@@ -63,7 +63,7 @@ export function renderQuiz(container, entry, onFinish) {
   nextBtn.textContent = "다음";
   nextBtn.hidden = true;
 
-  // 틀리면 그 자리에서 같은 문제를 다시 풀 수 있다. 기록은 첫 답만 남는다(다시 푼 답은 연습). (2026-12-13)
+  // 답하면(맞든 틀리든) 그 자리에서 같은 문제를 다시 풀 수 있다. 기록은 첫 답만 남는다(다시 푼 답은 연습). (2026-12-13)
   const retryBtn = document.createElement("button");
   retryBtn.type = "button";
   retryBtn.className = "retry-btn";
@@ -129,7 +129,7 @@ export function renderQuiz(container, entry, onFinish) {
     renderFn(q, qBox, (answer) => {
       const ok = record(answer);
       nextBtn.hidden = false;
-      retryBtn.hidden = ok;
+      retryBtn.hidden = false; // 맞아도 다시 풀 수 있다 (2026-12-13)
     });
   }
 
