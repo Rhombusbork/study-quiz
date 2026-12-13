@@ -16,6 +16,7 @@ Deployed with GitHub Pages: pushing to the exam branch makes main's workflow dep
 - Plain HTML, CSS, JS (ES modules), no build. External libraries only after discussion.
 - If design principles or the deck format must change, ask the user before changing code.
 - Material in `~/study/materials/<과목>/`, the user's records in `~/study/system/notes/<과목>/`.
+- Changes across many decks: edit the generator/app code once and rebuild, never hand-edit JSON one by one (`~/personal_assistant/docs/token_saving.md` #9).
 - Decks are committed on the exam branch (now `2026-2-final`) and pushed without asking. main holds only app code.
 
 ## Cloud (phone) sessions
