@@ -67,13 +67,16 @@ export function renderResult(container, data, callbacks) {
     actions.appendChild(b);
     buttons.push({ codes: code, b });
   };
-  addBtn(`다음 챕터 ▶ ${data.nextTitle ?? ""} (N)`, ["KeyN"], callbacks.onNext, true);
+  addBtn(`다음 챕터 ▶ ${data.nextTitle ?? ""} (Enter / N)`, ["KeyN", "Enter", "NumpadEnter"], callbacks.onNext, true);
   addBtn("↻ 이 덱 다시 (R)", ["KeyR"], callbacks.onRetry);
   addBtn("홈으로 (H / Esc)", ["KeyH", "Escape"], callbacks.onHome);
   container.appendChild(actions);
 
+  // 마지막 문제를 Enter로 넘긴 그 키가 바로 다음 챕터로 새지 않게 잠깐 막는다 (2026-12-13)
+  const shownAt = Date.now();
   function onKeydown(e) {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key === "Enter" && (e.repeat || Date.now() - shownAt < 500)) return;
     const hit = buttons.find((x) => x.codes.includes(e.code));
     if (hit) {
       e.preventDefault();
