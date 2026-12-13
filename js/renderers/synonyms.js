@@ -66,6 +66,98 @@ N-말단 = N-terminus = N말단
 종양유전자 의존성 = oncogene addiction
 게이트키퍼 = gatekeeper
 혈당 감지기 = glucose sensor
+수화수 = 물 = 결합수 = water of hydration
+결합수 = 수화수 = bound water
+소수성 = 비극성 = hydrophobic
+비극성 = nonpolar = 소수성
+경직성 마비 = 강직성 마비 = spastic paralysis
+이완성 마비 = flaccid paralysis
+물설사 = 설사 = 수양성 설사
+탈수화 에너지 = 탈용매화 에너지 = desolvation energy
+하향 조절 = down-regulation = 다운레귤레이션
+탈감작 = desensitization = 둔감화
+메신저 = 전령 = messenger
+분비 = 방출 = secretion
+응고 = 혈액응고 = coagulation
+염증 = inflammation
+제2형 당뇨병 = 2형 당뇨병 = 2형 당뇨 = type 2 diabetes
+심혈관 질환 = 심장병 = 심혈관계 질환 = 동맥경화
+신장 = 콩팥 = kidney
+아세틸콜린 = ACh = acetylcholine
+디곡신 = digoxin = 강심배당체
+이매티닙 = 이마티닙 = imatinib = 글리벡
+구루병 = rickets
+골연화증 = osteomalacia
+자외선(UV-B) = UVB = UV
+글리코겐 합성효소 = glycogen synthase
+경구 수액 = ORS = 경구 수분 보충액
+사슬 종결법 = 생어법 = Sanger = 디데옥시법
+뉴클레오타이드 절제 수선 = 뉴클레오티드 절제 복구 = NER
+인산다이에스터 결합 = 인산이에스터 결합 = phosphodiester 결합 = 포스포다이에스터 결합
+상보적인 = complementary = 상보적
+역방향 = reverse
+정방향 = forward
+종 분화 = speciation
+유전자 중복 = gene duplication
+인간 유전체 사업 = 인간 게놈 프로젝트 = HGP
+유전자 발현량 = 발현량 = 발현 수준
+휴지 막전위 = 휴지 전위 = 안정 막전위 = resting potential
+혈소판 응집 = platelet aggregation
+기관지 수축 = 기관지 협착
+지방 = 중성지방 = TAG = 트라이아실글리세롤 = TG
+직선 = 일직선 = 곧은
+형광 = fluorescence
+COX = cyclooxygenase = 사이클로옥시제네이스 = 고리산소화효소
+NSAID = 비스테로이드성 소염제 = 비스테로이드성 항염증제 = NSAIDs
+PG = prostaglandin = 프로스타글란딘
+TX = thromboxane = 트롬복산
+PLA₂ = 포스포리파아제 A2 = phospholipase A2 = 포스포리페이스 A2
+PKA = 단백질 키나아제 A = protein kinase A
+cAMP = 고리형 AMP
+DAG = 다이아실글리세롤 = 디아실글리세롤
+IP₃ = 이노시톨 삼인산 = 이노시톨 3인산
+flippase = 플리파아제 = 플리페이스
+pRb = Rb
+Synteny = 신테니 = 공선성
+ortholog = 오솔로그 = 오쏠로그
+paralog = 파라로그
+homolog = 호몰로그 = 상동 유전자
+Driver = 드라이버
+Passenger = 패신저
+커진다 = 증가 = 늘어난다 = 커짐 = 증가한다
+작아진다 = 감소 = 줄어든다 = 작아짐 = 감소한다
+높여 = 증가시켜 = 올려
+낮춰 = 감소시켜 = 내려
+느려진다 = 감소 = 늦어진다
+떨어진다 = 감소 = 낮아진다
+빠르게 = 신속히 = 빨리
+결단 = 결정
+신뢰 = trust
+책무 = 책임 = 의무
+투명성 = transparency
+형평성 = 공평성 = equity
+효율성 = efficiency
+비례성 = 비례 원칙
+존엄 = 존엄성
+표절 = plagiarism
+위조 = fabrication = 날조
+변조 = falsification
+이중결합 = C=C = 2중결합
+평면 = planar
+열적 = thermal = 열
+빛 = 광화학 = photochemical = hν
+협동적 = 협동 = concerted
+비가역적 = irreversible
+삼각뿔 = 삼각뿔형 = trigonal pyramidal
+차폐 = shielding = 가리움
+탈차폐 = deshielding
+동위원소 = isotope
+산란 = scattering
+비휘발성 = nonvolatile
+정량 = 정량분석 = quantification
+감도 = sensitivity = 민감도
+선택성 = selectivity
+계간교차 = 계간 전이 = ISC = intersystem crossing
 자른다 = 분해한다 = 절단한다 = 끊는다
 포도당 = glucose = glu = Glc
 Na⁺/K⁺ ATPase = Na-K-ATPase = NaK ATPase = Na/K ATPase = 소듐-포타슘 펌프 = Na⁺/K⁺ 펌프
