@@ -17,7 +17,7 @@ export function render(question, container, onAnswer) {
   const revealBtn = document.createElement("button");
   revealBtn.type = "button";
   revealBtn.className = "selfcheck-reveal";
-  revealBtn.textContent = "다 그렸으면 정답 보기";
+  revealBtn.textContent = "다 그렸으면 정답 보기 (Space)";
   container.appendChild(revealBtn);
 
   // 정답을 본 뒤에 누르는 [맞았다] [틀렸다] 버튼 영역

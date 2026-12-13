@@ -136,7 +136,7 @@ export function render(question, container, onAnswer) {
 
   const submitBtn = document.createElement("button");
   submitBtn.type = "submit";
-  submitBtn.textContent = "제출";
+  submitBtn.textContent = "제출 (Enter)";
   form.appendChild(submitBtn);
 
   container.appendChild(form);

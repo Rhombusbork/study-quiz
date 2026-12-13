@@ -43,7 +43,7 @@ export function renderQuiz(container, entry, onFinish) {
     shuffleBtn.type = "button";
     shuffleBtn.className = "shuffle-btn";
     const label = () => {
-      shuffleBtn.textContent = session.shuffled ? "↩ 순서대로" : "🔀 섞기";
+      shuffleBtn.textContent = session.shuffled ? "↩ 순서대로 (S)" : "🔀 섞기 (S)";
       shuffleBtn.title = session.shuffled ? "남은 문제를 덱 순서로 되돌립니다" : "남은 문제를 섞습니다";
     };
     label();
@@ -60,7 +60,7 @@ export function renderQuiz(container, entry, onFinish) {
 
   const nextBtn = document.createElement("button");
   nextBtn.className = "next-btn";
-  nextBtn.textContent = "다음";
+  nextBtn.textContent = "다음 (Enter)";
   nextBtn.hidden = true;
 
   // 답하면(맞든 틀리든) 그 자리에서 같은 문제를 다시 풀 수 있다. 기록은 첫 답만 남는다(다시 푼 답은 연습). (2026-12-13)
@@ -86,6 +86,12 @@ export function renderQuiz(container, entry, onFinish) {
     if (e.code === "KeyR" && !e.ctrlKey && !e.metaKey && !e.altKey && !retryBtn.hidden && !typing) {
       e.preventDefault();
       retryBtn.click();
+      return;
+    }
+    // S(ㄴ) = 섞기/순서대로 토글 (2026-12-13)
+    if (e.code === "KeyS" && !e.ctrlKey && !e.metaKey && !e.altKey && !typing) {
+      e.preventDefault();
+      container.querySelector(".shuffle-btn")?.click();
       return;
     }
     if (e.key === "Enter" && !nextBtn.hidden) {

@@ -3,7 +3,8 @@
 import { getQuestionStats } from "../storage.js";
 
 // data: { deck, results, playedTotal }
-// callbacks: { onHome }
+// callbacks: { onHome, onNext|null, onRetry|null }
+// 단축키: N = 다음 덱, R = 이 덱 다시, H/Esc = 홈 (한글 자판이어도 e.code로 동작)
 export function renderResult(container, data, callbacks) {
   const { deck, results } = data;
   container.innerHTML = "";
@@ -50,8 +51,34 @@ export function renderResult(container, data, callbacks) {
     container.appendChild(list);
   }
 
-  const homeBtn = document.createElement("button");
-  homeBtn.textContent = "홈으로";
-  homeBtn.addEventListener("click", callbacks.onHome);
-  container.appendChild(homeBtn);
+  const actions = document.createElement("div");
+  actions.className = "result-actions";
+  const buttons = [];
+  const addBtn = (label, code, onClick, primary) => {
+    if (!onClick) return;
+    const b = document.createElement("button");
+    b.type = "button";
+    if (primary) b.className = "next-btn";
+    b.textContent = label;
+    b.addEventListener("click", () => {
+      document.removeEventListener("keydown", onKeydown);
+      onClick();
+    });
+    actions.appendChild(b);
+    buttons.push({ codes: code, b });
+  };
+  addBtn(`다음 챕터 ▶ ${data.nextTitle ?? ""} (N)`, ["KeyN"], callbacks.onNext, true);
+  addBtn("↻ 이 덱 다시 (R)", ["KeyR"], callbacks.onRetry);
+  addBtn("홈으로 (H / Esc)", ["KeyH", "Escape"], callbacks.onHome);
+  container.appendChild(actions);
+
+  function onKeydown(e) {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const hit = buttons.find((x) => x.codes.includes(e.code));
+    if (hit) {
+      e.preventDefault();
+      hit.b.click();
+    }
+  }
+  document.addEventListener("keydown", onKeydown);
 }

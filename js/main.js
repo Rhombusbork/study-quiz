@@ -7,6 +7,7 @@ import { renderHome } from "./ui/home.js";
 import { renderQuiz } from "./ui/quiz.js";
 import { renderResult } from "./ui/result.js";
 import { saveSession } from "./storage.js";
+import { installShortcutHelp } from "./ui/shortcuts.js";
 
 // 렌더러는 여기서 import만 해도 각 파일 안에서 스스로 등록된다(registerRenderer 호출).
 // 새 유형을 추가할 때는 렌더러 파일 하나 추가 + 여기에 import 한 줄만 있으면 된다.
@@ -89,8 +90,22 @@ function showQuiz(entry) {
   });
 }
 
+// 같은 과목에서 index.json 순서로 다음 덱(다음 챕터)을 찾는다. 없으면 null.
+function nextDeckEntry(deck) {
+  const same = deckEntries.filter((e) => !e.fatal && e.deck.subject === deck.subject);
+  const i = same.findIndex((e) => e.deck.deckId === deck.deckId);
+  return i >= 0 && i + 1 < same.length ? same[i + 1] : null;
+}
+
 function showResult(data) {
-  renderResult(app, data, { onHome: showHome });
+  const next = nextDeckEntry(data.deck);
+  const current = deckEntries.find((e) => !e.fatal && e.deck.deckId === data.deck.deckId);
+  renderResult(app, { ...data, nextTitle: next?.deck.title }, {
+    onHome: showHome,
+    onNext: next ? () => showQuiz(next) : null,
+    onRetry: current ? () => showQuiz(current) : null,
+  });
+  window.scrollTo(0, 0);
 }
 
 // 정상 문제들이 쓰는 그림 파일([[img:...]])이 실제로 있는지 확인하고,
@@ -118,6 +133,8 @@ async function excludeMissingImages(entries) {
     });
   }
 }
+
+installShortcutHelp();
 
 async function start() {
   const { indexError, results } = await loadAllDecks();
