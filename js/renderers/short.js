@@ -53,7 +53,7 @@ function hasKeyword(normInput, k) {
   return variants(k).some((v) => hasOne(normInput, v));
 }
 
-// 여러 낱말 키워드("GTPase 활성이 멈춰")는 낱말별로 본다: 한 글자 낱말(B 소단위의 B)은 꼭 있어야 하고,
+// 여러 낱말 키워드("GTPase 활성이 멈춰")는 낱말별로 본다: 한 글자 낱말(B 소단위의 B)과 영문·숫자 낱말은 꼭 있어야 하고,
 // 두 글자 이상 낱말은 절반(올림) 이상 있으면 된다. 붙여 쓴 그대로 있어도 맞다.
 function hasOne(normInput, k) {
   return [false, true].some((mu) => {
@@ -64,7 +64,9 @@ function hasOne(normInput, k) {
     const raw = k.trim().split(/[\s/·]+/).filter((w) => /[\p{L}\p{N}]/u.test(w));
     if (raw.length < 2) return false;
     const has = (w) => [w, ...(SYN.get(normalize(w)) || [])].some((v) => normInput.includes(stem(normalize(v, mu))));
-    const one = raw.filter((w) => stem(normalize(w, mu)).length === 1 && !/^[가-힣]$/.test(w)), long = raw.filter((w) => stem(normalize(w, mu)).length > 1); // 한글 한 글자(든·및)는 세지 않는다
+    // 영문·숫자가 든 낱말(G1, CDK4)은 용어라 꼭 있어야 한다 (2026-12-13, "G1에서 멈춘다"에 "성장을 멈춘다"가 정답 처리됨).
+    const must = (w) => (stem(normalize(w, mu)).length === 1 && !/^[가-힣]$/.test(w)) || /[A-Za-z0-9]/.test(w);
+    const one = raw.filter(must), long = raw.filter((w) => !must(w) && stem(normalize(w, mu)).length > 1); // 한글 한 글자(든·및)는 세지 않는다
     return one.every(has) && long.filter(has).length >= Math.ceil(long.length / 2);
   });
 }
