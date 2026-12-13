@@ -17,6 +17,7 @@ const LOOK = { μ: "m", γ: "y", ν: "v", ρ: "p", ω: "w", η: "n", χ: "x", τ
 function normalize(s, look = false) {
   return s.trim().replace(/\s+/g, "").normalize("NFKC").toLowerCase()
     .replace(/[α-ωϵϕ]/g, (c) => (look && LOOK[c]) || GREEK[c] || c)
+    .replace(/<?-+>|=>|[⟶➝➔]/g, "→") // 화살표: 3'->5' = 3′→5′ (2026-12-14)
     .replace(/[−–—‐]/g, "-")
     .replace(/-/g, "") // 하이픈·빼기 무시: caspase-3 = caspase3, Bcl-2 = Bcl2, Cl⁻이 = Cl-이 (전하 −도 같이 무시)
     .replace(/[′’‘`´]/g, "'");
