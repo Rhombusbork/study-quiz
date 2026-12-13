@@ -61,7 +61,9 @@ function hasOne(normInput, k) {
     if (nk === "" || normInput.includes(stem(nk))) return true;
     // 낱말은 공백·/·로 나눈다(Bax/Bak = Bax Bak). 낱말마다 같은 뜻 다른 표기도 인정(미토콘드리아 = mitochondria).
     // +·→ 같은 기호만 있는 낱말은 뺀다(세라마이드 + 포스포콜린 = 세라마이드와 포스포콜린).
-    const raw = k.trim().split(/[\s/·]+/).filter((w) => /[\p{L}\p{N}]/u.test(w));
+    const raw = k.trim().split(/[\s/·]+/).filter((w) => /[\p{L}\p{N}]/u.test(w))
+      // "2개와"·"1분자" 같은 개수 낱말은 숫자만 보면 된다 (2026-12-13, "Na+ 2 glu 1 분자"가 오답 처리됨).
+      .map((w) => w.replace(/^(\d+)(개|분자)[가-힣]*$/, "$1"));
     if (raw.length < 2) return false;
     const has = (w) => [w, ...(SYN.get(normalize(w)) || [])].some((v) => normInput.includes(stem(normalize(v, mu))));
     // 영문·숫자가 든 낱말(G1, CDK4)은 용어라 꼭 있어야 한다 (2026-12-13, "G1에서 멈춘다"에 "성장을 멈춘다"가 정답 처리됨).
