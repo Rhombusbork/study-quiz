@@ -368,8 +368,18 @@ h2 {
 .selfcheck-ok.chosen { background: #d6f5d6; border-color: #2e8b57; }
 .selfcheck-ng.chosen { background: #f9d6d6; border-color: #c0392b; }
 
-.retry-btn {
+.retry-btn,
+.prev-btn {
   margin-right: 0.5rem;
+}
+
+.review-note {
+  margin: 0.5rem 0;
+  padding: 0.4rem 0.7rem;
+  border-radius: 0.4rem;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 0.9rem;
 }
 
 /* 결과 화면 버튼 줄 + 단축키 안내 (2026-12-13) */

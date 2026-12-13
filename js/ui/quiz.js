@@ -70,8 +70,21 @@ export function renderQuiz(container, entry, onFinish) {
   retryBtn.textContent = "↻ 다시 풀기 (R)";
   retryBtn.hidden = true;
 
+  // 이전 문제로 돌아가 다시 볼 수 있다. 되돌아본 문제는 연습이라 기록에 남지 않는다. (2026-12-14)
+  const prevBtn = document.createElement("button");
+  prevBtn.type = "button";
+  prevBtn.className = "prev-btn";
+  prevBtn.textContent = "← 이전 (←)";
+  prevBtn.hidden = true;
+
+  const reviewNote = document.createElement("div");
+  reviewNote.className = "review-note";
+  reviewNote.hidden = true;
+
   container.appendChild(topBar);
+  container.appendChild(reviewNote);
   container.appendChild(qBox);
+  container.appendChild(prevBtn);
   container.appendChild(retryBtn);
   container.appendChild(nextBtn);
 
@@ -79,6 +92,9 @@ export function renderQuiz(container, entry, onFinish) {
   // 이렇게 미뤄 둬야 short.js의 "맞은 걸로 처리" 버튼이 엔진 코드를 건드리지 않고도
   // 넘어가기 전에 결과를 정정할 수 있다(onAnswer를 다시 호출해서 pendingAnswer를 덮어씀).
   let pendingAnswer = null;
+  const history = []; // 이미 넘긴 문제 [{ q, correct }] (푼 순서)
+  let viewPos = null; // null = 지금 문제, 숫자 = history에서 되돌아보는 위치
+  let shownQ = null; // 화면에 그려진 문제 (다시 풀기용)
 
   function onKeydown(e) {
     // R(한글 자판이면 ㄱ) = 다시 풀기. 입력칸에 글자를 치는 중에는 무시한다. (2026-12-13)
@@ -94,6 +110,12 @@ export function renderQuiz(container, entry, onFinish) {
       container.querySelector(".shuffle-btn")?.click();
       return;
     }
+    // ← = 이전 문제 (2026-12-14)
+    if (e.key === "ArrowLeft" && !e.ctrlKey && !e.metaKey && !e.altKey && !typing && !prevBtn.hidden) {
+      e.preventDefault();
+      goPrev();
+      return;
+    }
     if (e.key === "Enter" && !nextBtn.hidden) {
       e.preventDefault();
       // Shift+Enter = "맞은 걸로 처리" 누르고 바로 다음 문제로
@@ -104,13 +126,43 @@ export function renderQuiz(container, entry, onFinish) {
   document.addEventListener("keydown", onKeydown);
 
   function goNext() {
+    if (viewPos !== null) {
+      viewPos += 1;
+      if (viewPos < history.length) showPast();
+      else { viewPos = null; showCurrent(true); }
+      return;
+    }
     if (pendingAnswer) {
+      history.push({ q: session.current(), correct: pendingAnswer.correct });
       session.submitAnswer(pendingAnswer);
     }
     showCurrent();
   }
 
-  function showCurrent() {
+  function goPrev() {
+    if (viewPos === null) viewPos = history.length - 1;
+    else viewPos -= 1;
+    if (viewPos < 0) { viewPos = null; return; }
+    showPast();
+  }
+
+  function updatePrevBtn() {
+    prevBtn.hidden = viewPos === null ? history.length === 0 : viewPos === 0;
+  }
+
+  // 되돌아본 문제: 새로 풀어 볼 수 있지만 기록하지 않는다. 답하지 않고 바로 "다음"으로 넘어갈 수 있다.
+  function showPast() {
+    const h = history[viewPos];
+    progress.textContent = `${viewPos + 1} / ${session.total}`;
+    reviewNote.textContent = `되돌아본 문제 · 처음 답: ${h.correct ? "✔ 맞음" : "✘ 틀림"} · 다시 풀어도 기록되지 않아요`;
+    reviewNote.hidden = false;
+    renderAttempt(h.q, (answer) => answer.correct);
+    nextBtn.hidden = false;
+  }
+
+  // resume: 되돌아봤다가 돌아온 경우. 이미 답한 문제면 답은 그대로 두고 바로 넘어갈 수 있게 한다.
+  function showCurrent(resume = false) {
+    reviewNote.hidden = true;
     if (session.isFinished()) {
       document.removeEventListener("keydown", onKeydown);
       onFinish(session.getResults(), deck, playable.length);
@@ -119,6 +171,11 @@ export function renderQuiz(container, entry, onFinish) {
 
     const q = session.current();
     progress.textContent = `${session.currentIndex + 1} / ${session.total}`;
+    if (resume && pendingAnswer) {
+      renderAttempt(q, (answer) => answer.correct);
+      nextBtn.hidden = false;
+      return;
+    }
     pendingAnswer = null;
     renderAttempt(q, (answer) => {
       pendingAnswer = answer;
@@ -131,6 +188,8 @@ export function renderQuiz(container, entry, onFinish) {
     nextBtn.hidden = true;
     retryBtn.hidden = true;
     qBox.innerHTML = "";
+    shownQ = q;
+    updatePrevBtn();
     const renderFn = getRenderer(detectType(q));
     renderFn(q, qBox, (answer) => {
       const ok = record(answer);
@@ -142,9 +201,11 @@ export function renderQuiz(container, entry, onFinish) {
   retryBtn.addEventListener("click", () => {
     retryBtn.blur();
     // 다시 푼 답은 기록에 넣지 않는다. 첫 답(pendingAnswer)이 그대로 엔진에 넘어간다.
-    renderAttempt(session.current(), (answer) => answer.correct);
+    renderAttempt(shownQ, (answer) => answer.correct);
+    if (viewPos !== null || pendingAnswer) nextBtn.hidden = false;
   });
 
   nextBtn.addEventListener("click", goNext);
+  prevBtn.addEventListener("click", () => { prevBtn.blur(); goPrev(); });
   showCurrent();
 }
