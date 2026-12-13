@@ -4,7 +4,7 @@ import { registerRenderer } from "./registry.js";
 import { renderRichText } from "../ui/richtext.js";
 import { SYNONYM_GROUPS } from "./synonyms.js";
 
-// 그리스 문자 → 알파벳 (Gsα = gsa, β-제거 = b-제거). μ는 u로(μm = um), 아래 isCorrect에서 m도 인정.
+// 그리스 문자 → 알파벳 (Gsα = gsa, β-제거 = b-제거). 아래 isCorrect에서 모양이 닮은 알파벳(LOOK)도 인정.
 const GREEK = {
   α: "a", β: "b", γ: "g", δ: "d", ε: "e", ϵ: "e", ζ: "z", η: "h", θ: "th", ι: "i", κ: "k",
   λ: "l", μ: "u", ν: "n", ξ: "x", ο: "o", π: "p", ρ: "r", σ: "s", ς: "s", τ: "t", υ: "u",
@@ -12,9 +12,11 @@ const GREEK = {
 };
 
 // 비교 전 정규화: 공백 제거 → NFKC(위·아래 첨자 ⁺ ₂ → + 2, µ → μ) → 소문자 → 그리스 문자 → 알파벳 → 빼기·대시 기호 통일 → 프라임(′)·둥근 따옴표를 ' 로
-function normalize(s, mu = "u") {
+// 모양이 닮은 알파벳(γ → y, ν → v, ρ → p, μ → m …). 키보드로 그리스 문자를 못 칠 때 이것도 인정한다 (2026-12-13, "GBy").
+const LOOK = { μ: "m", γ: "y", ν: "v", ρ: "p", ω: "w", η: "n", χ: "x", τ: "t", ι: "i", κ: "k", ο: "o", υ: "u" };
+function normalize(s, look = false) {
   return s.trim().replace(/\s+/g, "").normalize("NFKC").toLowerCase()
-    .replace(/[α-ωϵϕ]/g, (c) => (c === "μ" ? mu : GREEK[c] ?? c))
+    .replace(/[α-ωϵϕ]/g, (c) => (look && LOOK[c]) || GREEK[c] || c)
     .replace(/[−–—‐]/g, "-")
     .replace(/-/g, "") // 하이픈·빼기 무시: caspase-3 = caspase3, Bcl-2 = Bcl2, Cl⁻이 = Cl-이 (전하 −도 같이 무시)
     .replace(/[′’‘`´]/g, "'");
@@ -54,7 +56,7 @@ function hasKeyword(normInput, k) {
 // 여러 낱말 키워드("GTPase 활성이 멈춰")는 낱말별로 본다: 한 글자 낱말(B 소단위의 B)은 꼭 있어야 하고,
 // 두 글자 이상 낱말은 절반(올림) 이상 있으면 된다. 붙여 쓴 그대로 있어도 맞다.
 function hasOne(normInput, k) {
-  return ["u", "m"].some((mu) => {
+  return [false, true].some((mu) => {
     const nk = normalize(k, mu);
     if (nk === "" || normInput.includes(stem(nk))) return true;
     // 낱말은 공백·/·로 나눈다(Bax/Bak = Bax Bak). 낱말마다 같은 뜻 다른 표기도 인정(미토콘드리아 = mitochondria).
