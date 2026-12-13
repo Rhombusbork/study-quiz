@@ -7,6 +7,13 @@
 > Decks, questions and explanations are written in Korean.
 
 ## 0. Before starting
+0. **Ask the question type before building, every time** (2026-12-14: a biochem "new questions" request was built as 4-choice MC when every existing
+   deck of that subject was 빈칸 → 부분서술 → 전체서술). Look at what the subject's existing decks are (`ls ~/study/quiz/decks/<과목>*`,
+   open one) and whether the subject is in `~/study/system/tools/decks.tsv`. Then ask the user in one line: question type · scope · roughly how many,
+   with the existing type as the recommended default. **No deck before that answer** — a wrong type wastes the whole build.
+   - In `decks.tsv` (refinery subject) → the default is the concept sheet → `sheet2deck.py` (`~/study/system/method/퀴즈_변환.md`), never hand-written JSON,
+     and the essay decks (`build_essay_decks*.py`) come last.
+   - Essay-only finals (biochem, ethics, analchem …) → MC is for drilling terms only, and only when the user asks for it.
 1. `ls -lt ~/study/materials/<과목>/` — materials live here since 2026-11-09; read `materials/...` paths in old docs as `~/study/materials/...`.
    The user may have added new material (PPT, past exams, problem books) silently. Check this **first**.
 2. Check the work branch (per semester/exam, e.g. `2026-2-final`). main holds only app code.
