@@ -65,7 +65,11 @@ function hasOne(normInput, k) {
       // "2개와"·"1분자" 같은 개수 낱말은 숫자만 보면 된다 (2026-12-13, "Na+ 2 glu 1 분자"가 오답 처리됨).
       .map((w) => w.replace(/^(\d+)(개|분자)[가-힣]*$/, "$1"));
     if (raw.length < 2) return false;
-    const has = (w) => [w, ...(SYN.get(normalize(w)) || [])].some((v) => normInput.includes(stem(normalize(v, mu))));
+    // 이온 전하(²⁺·⁺)는 안 써도 된다: Ca²⁺ = Ca (2026-12-13, "장내 Ca 흡수"가 오답 처리됨)
+    const has = (w) => [w, ...(SYN.get(normalize(w)) || [])].some((v) => {
+      const n = stem(normalize(v, mu));
+      return normInput.includes(n) || (/^[a-z]{1,2}\d?\+$/.test(n) && normInput.includes(n.replace(/\d?\+$/, "")));
+    });
     // 영문·숫자가 든 낱말(G1, CDK4)은 용어라 꼭 있어야 한다 (2026-12-13, "G1에서 멈춘다"에 "성장을 멈춘다"가 정답 처리됨).
     const must = (w) => (stem(normalize(w, mu)).length === 1 && !/^[가-힣]$/.test(w)) || /[A-Za-z0-9]/.test(w);
     const one = raw.filter(must), long = raw.filter((w) => !must(w) && stem(normalize(w, mu)).length > 1); // 한글 한 글자(든·및)는 세지 않는다
