@@ -6,6 +6,7 @@ const GROUPS = `
 아팝토솜 = apoptosome = 아폽토솜
 세포사멸 = apoptosis = 아폽토시스
 리소좀 = lysosome
+재순환 = 재활용 = recycling
 소포체 = endoplasmic reticulum = ER
 미토콘드리아 외막 = mitochondrial outer membrane = outer mitochondrial membrane
 미토콘드리아 = mitochondria = mitochondrion = mitochondrial
