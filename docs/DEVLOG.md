@@ -756,3 +756,10 @@ SMILES로 표현할 수 없는 전자 이동(굽은) 화살표, 반응 메커니
 - `js/renderers/short.js`: 여러 낱말 키워드는 낱말별로(한 글자 낱말은 필수, 나머지는 절반 이상). 긴 답(키워드 4개 초과·정답 40자 초과)은 textarea, Ctrl+Enter로 제출.
 
 **확인:** node — 콜레라 전체 서술 답안(키워드 11개, "GTPase 활성 멈춤"처럼 꼴이 달라도) 정답. "A소단위만 …"은 B 소단위·GTPase 활성이 멈춰 빠짐으로 오답. 브라우저: 정련 링크(?v=a)에서 콜레라 시트가 빈칸 1 → 질문 5 → 서술 1 순서인지, 서술 칸이 여러 줄인지 본다.
+
+## 2026-12-13 · 링크 뒤바꾸기: 기본 = 정련 덱, ?v=a = 나머지
+
+**요청:** 정련 덱을 기본 링크에, 나머지 덱을 `?v=a` 링크에.
+- `js/loader.js`: `refineOnly` 조건을 `!== "a"`로 뒤집었다.
+
+**링크:** 정련 https://rhombusbork.github.io/study-quiz/ · 나머지 https://rhombusbork.github.io/study-quiz/?v=a

@@ -21,8 +21,8 @@ async function loadDeckPaths() {
     if (!Array.isArray(data?.decks)) throw new Error('"decks" 배열이 없음');
     const valid = data.decks.filter((p) => typeof p === "string" && p.trim() !== "");
     const skipped = data.decks.length - valid.length;
-    // 링크로 덱 묶음을 나눈다: 주소에 ?v=a 가 있으면 정련 덱(폴더 이름이 -refine)만, 없으면 정련 덱을 뺀 나머지만.
-    const refineOnly = new URLSearchParams(location.search).get("v") === "a";
+    // 링크로 덱 묶음을 나눈다: 기본 주소는 정련 덱(폴더 이름이 -refine)만, ?v=a 가 있으면 정련 덱을 뺀 나머지만.
+    const refineOnly = new URLSearchParams(location.search).get("v") !== "a";
     const paths = valid.filter((p) => p.split("/")[0].endsWith("-refine") === refineOnly);
     return { paths, error: skipped > 0 ? `문자열이 아니거나 빈 경로 ${skipped}개를 건너뜀` : null };
   } catch (err) {
