@@ -763,3 +763,7 @@ SMILES로 표현할 수 없는 전자 이동(굽은) 화살표, 반응 메커니
 - `js/loader.js`: `refineOnly` 조건을 `!== "a"`로 뒤집었다.
 
 **링크:** 정련 https://rhombusbork.github.io/study-quiz/ · 나머지 https://rhombusbork.github.io/study-quiz/?v=a
+
+## 2026-12-13 틀린 문제 다시 풀기
+- 틀리면 "다음" 옆에 "↻ 다시 풀기" 버튼이 뜬다. 같은 문제를 그 자리에서 다시 그린다.
+- 기록(엔진·storage)에는 첫 답만 남는다. 다시 푼 답은 연습이라 기록하지 않는다. 엔진 코드는 안 고침.

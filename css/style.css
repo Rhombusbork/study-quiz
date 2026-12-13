@@ -367,3 +367,7 @@ h2 {
 .selfcheck-buttons button { padding: 0.6rem 1rem; }
 .selfcheck-ok.chosen { background: #d6f5d6; border-color: #2e8b57; }
 .selfcheck-ng.chosen { background: #f9d6d6; border-color: #c0392b; }
+
+.retry-btn {
+  margin-right: 0.5rem;
+}

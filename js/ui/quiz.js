@@ -63,8 +63,16 @@ export function renderQuiz(container, entry, onFinish) {
   nextBtn.textContent = "다음";
   nextBtn.hidden = true;
 
+  // 틀리면 그 자리에서 같은 문제를 다시 풀 수 있다. 기록은 첫 답만 남는다(다시 푼 답은 연습). (2026-12-13)
+  const retryBtn = document.createElement("button");
+  retryBtn.type = "button";
+  retryBtn.className = "retry-btn";
+  retryBtn.textContent = "↻ 다시 풀기";
+  retryBtn.hidden = true;
+
   container.appendChild(topBar);
   container.appendChild(qBox);
+  container.appendChild(retryBtn);
   container.appendChild(nextBtn);
 
   // 렌더러가 onAnswer로 넘긴 채점 결과를 잠시 들고 있다가, "다음"으로 넘어갈 때 엔진에 확정해서 넘긴다.
@@ -98,16 +106,31 @@ export function renderQuiz(container, entry, onFinish) {
 
     const q = session.current();
     progress.textContent = `${session.currentIndex + 1} / ${session.total}`;
-    nextBtn.hidden = true;
     pendingAnswer = null;
-    qBox.innerHTML = "";
-
-    const renderFn = getRenderer(detectType(q));
-    renderFn(q, qBox, (answer) => {
+    renderAttempt(q, (answer) => {
       pendingAnswer = answer;
-      nextBtn.hidden = false;
+      return answer.correct;
     });
   }
+
+  // 한 번 풀어 보게 그린다. record(answer)는 그 답을 어떻게 다룰지 정하고, 맞았는지를 돌려준다.
+  function renderAttempt(q, record) {
+    nextBtn.hidden = true;
+    retryBtn.hidden = true;
+    qBox.innerHTML = "";
+    const renderFn = getRenderer(detectType(q));
+    renderFn(q, qBox, (answer) => {
+      const ok = record(answer);
+      nextBtn.hidden = false;
+      retryBtn.hidden = ok;
+    });
+  }
+
+  retryBtn.addEventListener("click", () => {
+    retryBtn.blur();
+    // 다시 푼 답은 기록에 넣지 않는다. 첫 답(pendingAnswer)이 그대로 엔진에 넘어간다.
+    renderAttempt(session.current(), (answer) => answer.correct);
+  });
 
   nextBtn.addEventListener("click", goNext);
   showCurrent();
