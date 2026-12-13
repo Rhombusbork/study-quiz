@@ -66,6 +66,7 @@ N-말단 = N-terminus = N말단
 종양유전자 의존성 = oncogene addiction
 게이트키퍼 = gatekeeper
 혈당 감지기 = glucose sensor
+자른다 = 분해한다 = 절단한다 = 끊는다
 포도당 = glucose = glu = Glc
 Na⁺/K⁺ ATPase = Na-K-ATPase = NaK ATPase = Na/K ATPase = 소듐-포타슘 펌프 = Na⁺/K⁺ 펌프
 무스카린 = muscarinic
