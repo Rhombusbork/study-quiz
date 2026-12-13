@@ -661,7 +661,7 @@ SMILES로 표현할 수 없는 전자 이동(굽은) 화살표, 반응 메커니
 
 ## 유기반응메커니즘 기말 세트 + `selfcheck` 유형 (2026-12-01)
 
-- 자료: 비서(personal_assistant)의 LearningX 받기 기능으로 Canvas 교안 PDF 24개를 `~/study_system/materials/organic_mechanism/`에 받음. 비서 `config/courses.yaml`에 과목 연결 한 줄 추가(오프라인 과목이라 빠져 있었음).
+- 자료: 비서(personal_assistant)의 LearningX 받기 기능으로 Canvas 교안 PDF 24개를 `~/study/materials/organic_mechanism/`에 받음. 비서 `config/courses.yaml`에 과목 연결 한 줄 추가(오프라인 과목이라 빠져 있었음).
 - 과목 특징: 시험이 "메커니즘 그리기 8문제", 교안은 교수님 손풀이 그림뿐 → 사용자 지시: 교안 그림을 그대로 보여 주고 빈칸만 가리기 + 중간체 순서 맞추기 + 마지막엔 문제지만 보고 그리기.
 - 만든 것
   - `js/renderers/selfcheck.js`: 정답 보기 → 맞음/틀림 자가 채점. 등록은 main.js import 1줄, 엔진·quiz.js 수정 없음(설계 원칙 3). 덱 형식에 선택 필드 `type` 처음 도입 — `type` 없는 기존 덱은 그대로.
