@@ -11,19 +11,11 @@ Past exams repeat the same mechanisms; these 32 concepts are the ones the textbo
 ## Concept list (32, fixed — codes used by all rotations)
 N1–N4 Ch08 · D1–D5 Ch09 · L1–L7 Ch10 · M1–M8 Ch11 · S1–S8 Ch12. Code → key sentence: `new_concepts.py`.
 
-## Rotations (user's request: basics first, then detail)
-| Rotation | Variants | Content | State |
-|---|---|---|---|
-| 1 각인 | V1·V2·V3·V4 | definition ↔ term, short answer, "아닌 것". One fact per question | ✅ 7 decks, 176 q |
-| 2 구별 | V5·V6·V8 | true/false statements on the same axis, confusable partner pairs (테이-삭스↔니만-픽, 플리파제↔플로파제, 시각↔β-아드레날린) | 다음 |
-| 3 적용 | V7·V9 | drug/disease cases, past-exam essay format (키워드 지정형), graphs | |
-| 4 섞기 | all | across chapters, long mechanisms as step chains (`axis_next_lib.py`) | |
-
-## Rules kept in every rotation
-- Question text starts with `[Ch · 개념 이름]`; explanation ends with `핵심: <key sentence>` identical each time.
-- Wrong options are confusable neighbors (same family, paired item, one step off, direction flipped), never filler.
-- Build script warns when the answer is 1.4× the longest wrong option (≥ 8 chars); every deck shipped with 0 warnings.
-- Marked in the source doc as **not in the textbook** → never the answer: 백일해 독소, JAK-STAT, 오메프라졸, Wee1, CAK, γ-카복실화.
+## Question types (fixed 2026-12-14 by the user)
+Per topic, in the sheet order: ① 빈칸 (one answer sentence = one item) → ② 부분서술 (pure question, same numbering)
+→ ③ 전체서술 (write the whole topic). At the very end of the folder, ④ 개선된 전체서술 (exam-style prompt + 지정 용어).
+No multiple choice. Rules: `~/study/system/method/퀴즈_변환.md`.
+- Textbook says these are **not in it** → never an answer: 백일해 독소, JAK-STAT, 오메프라졸, Wee1, CAK, γ-카복실화.
 
 ## What was built (2026-12-14, finished)
 All 53 new topics live in the concept sheet `~/study/system/읽기/biochemistry/모범답안_뼈대.md` as topics 31–83,
