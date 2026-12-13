@@ -67,7 +67,7 @@ export function renderQuiz(container, entry, onFinish) {
   const retryBtn = document.createElement("button");
   retryBtn.type = "button";
   retryBtn.className = "retry-btn";
-  retryBtn.textContent = "↻ 다시 풀기";
+  retryBtn.textContent = "↻ 다시 풀기 (R)";
   retryBtn.hidden = true;
 
   container.appendChild(topBar);
@@ -81,6 +81,13 @@ export function renderQuiz(container, entry, onFinish) {
   let pendingAnswer = null;
 
   function onKeydown(e) {
+    // R(한글 자판이면 ㄱ) = 다시 풀기. 입력칸에 글자를 치는 중에는 무시한다. (2026-12-13)
+    const typing = e.target.matches?.("input:not(:disabled), textarea");
+    if (e.code === "KeyR" && !e.ctrlKey && !e.metaKey && !e.altKey && !retryBtn.hidden && !typing) {
+      e.preventDefault();
+      retryBtn.click();
+      return;
+    }
     if (e.key === "Enter" && !nextBtn.hidden) {
       e.preventDefault();
       // Shift+Enter = "맞은 걸로 처리" 누르고 바로 다음 문제로
