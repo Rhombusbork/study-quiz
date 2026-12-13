@@ -5,7 +5,7 @@
 
 ## 방법 1. Live Server (VS Code, 추천)
 
-1. VS Code에서 이 프로젝트 폴더(`quiz_system_project`)를 엽니다.
+1. VS Code에서 이 프로젝트 폴더(`~/study/quiz`)를 엽니다.
 2. 왼쪽 파일 목록에서 `index.html`을 **마우스 오른쪽 클릭** → **"Open with Live Server"** 를 누릅니다.
    - 또는 VS Code 오른쪽 아래 상태 표시줄의 **"Go Live"** 를 누릅니다.
 3. 브라우저가 자동으로 열립니다. (주소 예: `http://127.0.0.1:5500/index.html`)
@@ -30,4 +30,4 @@
 ## 폰에서 풀 때
 
 - GitHub에 올린(push) 뒤 GitHub Pages 주소로 접속합니다:
-  `https://neojun6007.github.io/quiz_system_project/`
+  `https://rhombusbork.github.io/study-quiz/` (나머지 덱은 `?v=a`)
