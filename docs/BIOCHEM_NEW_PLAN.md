@@ -25,13 +25,23 @@ N1–N4 Ch08 · D1–D5 Ch09 · L1–L7 Ch10 · M1–M8 Ch11 · S1–S8 Ch12. Co
 - Build script warns when the answer is 1.4× the longest wrong option (≥ 8 chars); every deck shipped with 0 warnings.
 - Marked in the source doc as **not in the textbook** → never the answer: 백일해 독소, JAK-STAT, 오메프라졸, Wee1, CAK, γ-카복실화.
 
-## Rotation 1 decks
-| Deck | Concepts | Q |
+## What was built (2026-12-14, finished)
+All 53 new topics live in the concept sheet `~/study/system/읽기/biochemistry/모범답안_뼈대.md` as topics 31–83,
+after the 30 past-exam topics, ordered **basic principles first (31–50), then long mechanisms (51–83)**.
+`python3 ~/study/system/tools/sheet2deck.py` builds 생화학 정련 `set-01`–`set-115` (빈칸 → 부분서술) and then
+`build_essay_decks.py` appends `set-116`–`set-124` (개선된 전체서술, 지정 용어 + 75% 핵심어). 1147 items total.
+
+| Block | Topics | Content |
 |---|---|---|
-| `new1-ch08` 핵산 기본 원리 | N1–N4 | 26 |
-| `new1-ch09` DNA 기술 기본 원리 | D1–D5 | 30 |
-| `new1-ch10` 지질 기본 원리 | L1–L7 | 30 |
-| `new1-ch11-1` 펌프와 수송체 | M1–M4 | 18 |
-| `new1-ch11-2` 막 비대칭·물·융합 | M5–M8 | 16 |
-| `new1-ch12-1` 시각·β-아드레날린·NO·p53 | S1–S4 | 24 |
-| `new1-ch12-2` CDK·인슐린·활동전위·핵 수용체 | S5–S8 | 24 |
+| 31–36 | Ch08 | 이중나선 안정화 · 변성/Tm/과색 · 자발적 손상 4종 · DNA 메틸화 · 화학 합성 방향 · 조절 뉴클레오타이드 |
+| 37–41 | Ch10 | 녹는점 원리 · 산패/부분 수소화 · ω 번호 · 포스포리페이스 · 아이코사노이드 |
+| 42–48 | Ch11 | 막 비대칭 3효소 · 아쿠아포린 · GLUT/Kt · 지질 뗏목 · 막 굴곡 · 측면 확산 · 수송 열역학 |
+| 49–50 | Ch12 | 핵 수용체 · 조직별 차이와 일반 원리 |
+| 51–55 | Ch11 | ATP 분해효소 4종 · SERCA · ABC/MDR1 · CFTR · SNARE 반융합 |
+| 56–71 | Ch12 | 시각 · β-아드레날린 · 종결/탈감작/편향 · NO-PKG · Ras · 인슐린 PI3K · 교차반응 · 모듈 결합 · CDK · p53-pRb · 종양유전자 3분류 · 항암제 · 세포자멸사 외인성 · 칼모둘린 · 활동전위/독소 · 콜레라 분자기전 |
+| 72–75 | Ch10 | 테이-삭스 · 비타민 K/와파린 · 비타민 A 두 갈래 · PAF/플라스말로젠 |
+| 76–82 | Ch09·Ch08 | CRISPR · 클로닝 선별 · 벡터 3종 · 발현계 · 친화 꼬리표 · 상호작용 3법 · 일루미나/SMRT |
+| 83 | Ch12 | FRET |
+
+Script changes: `build_essay_decks.py` now numbers its decks after the last regular set and deletes its own previous
+output, so the sheet can keep growing. Topic type rule (ask before building) → `QUIZ_PLANNING_METHOD.md` 0절 0번.
