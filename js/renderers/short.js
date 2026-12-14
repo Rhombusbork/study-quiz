@@ -153,10 +153,21 @@ export function render(question, container, onAnswer) {
   const form = document.createElement("form");
   form.className = "short-form";
 
-  const input = document.createElement("input");
-  input.type = "text";
+  // 한 줄로 시작해 글이 길어지면 줄바꿈되며 칸이 늘어난다(긴 서술도 전체가 보임). Enter = 제출 그대로. (2026-12-14)
+  const input = document.createElement("textarea");
+  input.rows = 1;
   input.className = "short-input";
   input.autocomplete = "off";
+  input.spellcheck = false;
+  const fit = () => { input.style.height = "auto"; input.style.height = `${input.scrollHeight + 2}px`; };
+  input.addEventListener("input", fit);
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey && !e.isComposing) {
+      e.preventDefault();
+      e.stopPropagation(); // 제출 직후 quiz.js가 같은 Enter로 '다음'까지 누르지 않게
+      form.requestSubmit();
+    }
+  });
   form.appendChild(input);
 
   const submitBtn = document.createElement("button");
