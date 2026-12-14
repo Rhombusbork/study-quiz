@@ -162,7 +162,7 @@ export function render(question, container, onAnswer) {
   const fit = () => { input.style.height = "auto"; input.style.height = `${input.scrollHeight + 2}px`; };
   input.addEventListener("input", fit);
   input.addEventListener("keydown", (e) => {
-    if (e.key === "Enter" && !e.shiftKey && !e.isComposing) {
+    if (e.key === "Enter" && !e.shiftKey) {
       e.preventDefault();
       e.stopPropagation(); // 제출 직후 quiz.js가 같은 Enter로 '다음'까지 누르지 않게
       form.requestSubmit();

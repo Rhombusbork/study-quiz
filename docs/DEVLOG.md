@@ -794,4 +794,4 @@ SMILES로 표현할 수 없는 전자 이동(굽은) 화살표, 반응 메커니
 
 ## 2026-12-14 · 주관식 입력 칸: 자동으로 늘어나는 textarea
 - `<input>` 한 줄이라 긴 서술은 앞부분이 가려졌다. `<textarea rows=1>`로 바꾸고 글이 길면 줄바꿈되며 높이가 늘어난다.
-- Enter = 제출 그대로(한글 조합 중 제외), Shift+Enter = 줄바꿈. 제출 Enter가 quiz.js의 '다음'까지 누르지 않게 stopPropagation.
+- Enter = 제출 그대로(한글 조합 중에도 한 번에 제출), Shift+Enter = 줄바꿈. 제출 Enter가 quiz.js의 '다음'까지 누르지 않게 stopPropagation.
