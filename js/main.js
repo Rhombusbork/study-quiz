@@ -50,6 +50,8 @@ function buildDeckEntries(loadResults) {
 }
 
 let deckEntries = [];
+let screen = "home"; // home | quiz | result
+let quiz = null; // 풀이 중인 퀴즈 (뒤로가기 처리용)
 
 // 지금 보고 있는 과목은 주소 끝의 #과목명 에 담는다.
 // 이렇게 하면 과목 페이지를 즐겨찾기할 수 있고, 브라우저 뒤로가기로 과목 목록에 돌아갈 수 있다.
@@ -58,6 +60,8 @@ function currentSubject() {
 }
 
 function showHome() {
+  screen = "home";
+  quiz = null;
   renderHome(app, deckEntries, currentSubject(), {
     // 주소만 바꾸면 아래 hashchange 처리기가 화면을 다시 그린다.
     onSelectSubject: (subject) => {
@@ -74,8 +78,21 @@ window.addEventListener("hashchange", () => {
   if (deckEntries.length > 0) showHome();
 });
 
+// 브라우저·폰 뒤로가기 (2026-12-14): 풀이 중이면 이전 문제로, 첫 문제면 과목 목록으로,
+// 결과 화면이면 과목 목록으로. 풀이 시작 때 기록을 하나 쌓아 두고, 뒤로가기로 빠질 때마다 다시 쌓는다.
+window.addEventListener("popstate", () => {
+  if (screen === "quiz" && quiz) {
+    if (quiz.back()) history.pushState({ quiz: true }, "");
+    else showHome();
+  } else if (screen === "result") {
+    showHome();
+  }
+});
+
 function showQuiz(entry) {
-  renderQuiz(app, entry, (results, deck, playedTotal) => {
+  screen = "quiz";
+  history.pushState({ quiz: true }, "");
+  quiz = renderQuiz(app, entry, (results, deck, playedTotal) => {
     // 문제를 하나라도 풀었으면 세션(한 번 끝까지 푼 기록)을 저장한다.
     if (results.length > 0) {
       saveSession({
@@ -98,6 +115,8 @@ function nextDeckEntry(deck) {
 }
 
 function showResult(data) {
+  screen = "result";
+  quiz = null;
   const next = nextDeckEntry(data.deck);
   const current = deckEntries.find((e) => !e.fatal && e.deck.deckId === data.deck.deckId);
   renderResult(app, { ...data, nextTitle: next?.deck.title }, {

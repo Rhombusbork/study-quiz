@@ -24,7 +24,7 @@ export function renderQuiz(container, entry, onFinish) {
     backBtn.textContent = "홈으로";
     backBtn.addEventListener("click", () => onFinish([], deck, 0));
     container.appendChild(backBtn);
-    return;
+    return null;
   }
 
   // 모든 덱은 전체 설정(홈의 "🔀 랜덤 섞기")을 따른다. 기본은 덱에 적힌 순서(배우는 순서) 그대로.
@@ -209,4 +209,15 @@ export function renderQuiz(container, entry, onFinish) {
   nextBtn.addEventListener("click", goNext);
   prevBtn.addEventListener("click", () => { prevBtn.blur(); goPrev(); });
   showCurrent();
+
+  // 브라우저·폰 뒤로가기용 (2026-12-14). 이전 문제가 있으면 그리로 가고 true,
+  // 첫 문제면 키 처리기를 정리하고 false(= 퀴즈에서 나가기).
+  return {
+    back() {
+      const canPrev = viewPos === null ? history.length > 0 : viewPos > 0;
+      if (canPrev) { goPrev(); return true; }
+      document.removeEventListener("keydown", onKeydown);
+      return false;
+    },
+  };
 }
