@@ -116,7 +116,8 @@ export function renderQuiz(container, entry, onFinish) {
       goPrev();
       return;
     }
-    if (e.key === "Enter" && !nextBtn.hidden) {
+    // 입력칸에 쓰는 중(다시 풀기·되돌아보기)이면 Enter는 제출로 둔다 (2026-12-14)
+    if (e.key === "Enter" && !nextBtn.hidden && !typing) {
       e.preventDefault();
       // Shift+Enter = "맞은 걸로 처리" 누르고 바로 다음 문제로
       if (e.shiftKey) container.querySelector(".fix-correct-btn:not(:disabled)")?.click();
