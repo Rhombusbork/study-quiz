@@ -168,6 +168,15 @@ export function render(question, container, onAnswer) {
       form.requestSubmit();
     }
   });
+  // 폰 키보드는 Enter keydown을 안 보내고 줄바꿈만 넣는 경우가 있어, 그 줄바꿈도 제출로 바꾼다 (2026-12-14)
+  let shiftHeld = false;
+  input.addEventListener("keydown", (e) => { shiftHeld = e.shiftKey; });
+  input.addEventListener("beforeinput", (e) => {
+    if (e.inputType === "insertLineBreak" && !shiftHeld) {
+      e.preventDefault();
+      form.requestSubmit();
+    }
+  });
   form.appendChild(input);
 
   const submitBtn = document.createElement("button");
