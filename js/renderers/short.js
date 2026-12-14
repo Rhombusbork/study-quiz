@@ -132,6 +132,24 @@ export function render(question, container, onAnswer) {
   renderRichText(qText, question.question);
   container.appendChild(qText);
 
+  // hint(선택): [💡 힌트]를 눌러야 보인다. 서술형의 지정 용어 등 (2026-12-14)
+  if (question.hint) {
+    const hintBtn = document.createElement("button");
+    hintBtn.type = "button";
+    hintBtn.className = "hint-btn";
+    hintBtn.textContent = "💡 힌트";
+    const hintBox = document.createElement("p");
+    hintBox.className = "hint-text";
+    hintBox.hidden = true;
+    renderRichText(hintBox, question.hint);
+    hintBtn.addEventListener("click", () => {
+      hintBox.hidden = !hintBox.hidden;
+      hintBtn.blur();
+    });
+    container.appendChild(hintBtn);
+    container.appendChild(hintBox);
+  }
+
   const form = document.createElement("form");
   form.className = "short-form";
 

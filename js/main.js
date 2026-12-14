@@ -112,7 +112,7 @@ function showResult(data) {
 // 없는 그림을 쓰는 문제는 다른 형식 오류와 똑같이 제외하고 홈에 경고로 표시한다.
 async function excludeMissingImages(entries) {
   const imagesOf = (q) =>
-    [q.question, q.explanation, ...(q.choices ?? []), ...[q.answer].flat()]
+    [q.question, q.explanation, q.hint, ...(q.choices ?? []), ...[q.answer].flat()]
       .filter((t) => typeof t === "string")
       .flatMap(findStructures)
       .filter((s) => s.kind === "img")
