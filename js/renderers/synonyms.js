@@ -410,6 +410,7 @@ Stokes 지름 = Stokes diameter
 벨몬트 보고서 = Belmont Report
 탈리도마이드 = thalidomide
 Ct가 작다 = Ct가 짧다 = Ct가 낮다
+RT-qPCR = qRT-PCR = real-time RT-PCR
 일반의약품 = OTC = over-the-counter
 `;
 

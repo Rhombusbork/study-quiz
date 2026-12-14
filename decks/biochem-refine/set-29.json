@@ -1,7 +1,7 @@
 {
   "deckId": "biochem-refine-29",
   "subject": "생화학 정련",
-  "title": "29. 클로닝 벡터 3요건 · mRNA 정량법",
+  "title": "29. 클로닝 벡터 3요건 · RT-qPCR로 mRNA 정량",
   "questions": [
     {
       "id": 1,
@@ -36,7 +36,7 @@
     },
     {
       "id": 2,
-      "question": "[28. mRNA 정량법 (Ch09) 🅱] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. qRT-PCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n\nqRT-PCR은 먼저 （①）로 mRNA를 （②）로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).",
+      "question": "[28. RT-qPCR로 mRNA 정량 (Ch09) 🅱] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. RT-qPCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n\nRT-qPCR은 먼저 （①）로 mRNA를 （②）로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).",
       "answer": [
         "역전사효소, cDNA",
         "역전사효소,cDNA",
@@ -47,11 +47,11 @@
         "역전사효소",
         "cDNA"
       ],
-      "explanation": "정답: 역전사효소, cDNA\n\n완성 문장: qRT-PCR은 먼저 「역전사효소」로 mRNA를 「cDNA」로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 소수를 정밀하게(qRT-PCR) vs 전부를 넓게(RNA-seq, 마이크로어레이).\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| qRT-PCR | quantitative Reverse Transcription PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n| RNA-seq | RNA sequencing: 전사체 전체를 서열분석 |\n\n답안\n1. qRT-PCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. qRT-PCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n5. RNA-seq은 mRNA를 cDNA로 바꿔 차세대 서열분석으로 읽고, 유전자마다 읽힌 수(read 수)로 정량한다.\n6. RNA-seq은 전체 전사체를 보고 새 전사체·스플라이싱 변이도 찾지만, 비용과 데이터 분석 부담이 크다.\n7. 마이크로어레이는 칩에 붙인 탐침에 형광 cDNA를 혼성화시켜 수천 개를 동시에 보지만, 아는 서열만 보고 민감도가 낮다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ Ct     (소수 유전자, 정밀)\nmRNA ─역전사→ cDNA ─차세대 서열분석→ read 수 (전체, 새 전사체, 비쌈)\nmRNA ─역전사→ 형광 cDNA ─칩 탐침에 혼성화→ 형광 세기 (아는 것만)\n```\n비유 돋보기(qRT-PCR) vs 위성 사진(RNA-seq) vs 정해진 칸만 있는 체크리스트(마이크로어레이)\n\n질문 사슬(답안 순서대로)\n1. qRT-PCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. qRT-PCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. qRT-PCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. qRT-PCR의 장점과 한계는?\n5. RNA-seq은 어떤 방법으로 읽고, 무엇으로 정량하나?\n6. RNA-seq이 보는 범위와 장점, 단점은?\n7. 마이크로어레이(mRNA 정량)의 원리와 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 소수를 정밀하게(qRT-PCR, Ct) vs 전부를 넓게(RNA-seq, read 수)"
+      "explanation": "정답: 역전사효소, cDNA\n\n완성 문장: RT-qPCR은 먼저 「역전사효소」로 mRNA를 「cDNA」로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 정한 몇 개 유전자를 정밀하게 잰다.\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| RT-qPCR | Reverse Transcription + quantitative PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n\n답안\n1. RT-qPCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. RT-qPCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ 형광이 기준선을 넘는 사이클 = Ct\n처음 양 많음 → Ct 작음 (Ct 1 차이 = 2배)\n```\n비유 돋보기: 보고 싶은 곳(프라이머)만 아주 정밀하게\n\n질문 사슬(답안 순서대로)\n1. RT-qPCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. RT-qPCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. RT-qPCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. RT-qPCR의 장점과 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 역전사 → 실시간 PCR → Ct (소수를 정밀하게)"
     },
     {
       "id": 3,
-      "question": "[28. mRNA 정량법 (Ch09) 🅱] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\n\n이어 （①）로 사이클마다 （②）을 재고, （②）이 기준선을 넘는 사이클 수 （③）로 정량한다.",
+      "question": "[28. RT-qPCR로 mRNA 정량 (Ch09) 🅱] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\n\n이어 （①）로 사이클마다 （②）을 재고, （②）이 기준선을 넘는 사이클 수 （③）로 정량한다.",
       "answer": [
         "실시간 PCR, 형광, Ct",
         "실시간 PCR,형광,Ct",
@@ -65,11 +65,11 @@
         "형광",
         "Ct"
       ],
-      "explanation": "정답: 실시간 PCR, 형광, Ct\n\n완성 문장: 이어 「실시간 PCR」로 사이클마다 「형광」을 재고, 형광이 기준선을 넘는 사이클 수 「Ct」로 정량한다.\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 소수를 정밀하게(qRT-PCR) vs 전부를 넓게(RNA-seq, 마이크로어레이).\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| qRT-PCR | quantitative Reverse Transcription PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n| RNA-seq | RNA sequencing: 전사체 전체를 서열분석 |\n\n답안\n1. qRT-PCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. qRT-PCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n5. RNA-seq은 mRNA를 cDNA로 바꿔 차세대 서열분석으로 읽고, 유전자마다 읽힌 수(read 수)로 정량한다.\n6. RNA-seq은 전체 전사체를 보고 새 전사체·스플라이싱 변이도 찾지만, 비용과 데이터 분석 부담이 크다.\n7. 마이크로어레이는 칩에 붙인 탐침에 형광 cDNA를 혼성화시켜 수천 개를 동시에 보지만, 아는 서열만 보고 민감도가 낮다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ Ct     (소수 유전자, 정밀)\nmRNA ─역전사→ cDNA ─차세대 서열분석→ read 수 (전체, 새 전사체, 비쌈)\nmRNA ─역전사→ 형광 cDNA ─칩 탐침에 혼성화→ 형광 세기 (아는 것만)\n```\n비유 돋보기(qRT-PCR) vs 위성 사진(RNA-seq) vs 정해진 칸만 있는 체크리스트(마이크로어레이)\n\n질문 사슬(답안 순서대로)\n1. qRT-PCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. qRT-PCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. qRT-PCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. qRT-PCR의 장점과 한계는?\n5. RNA-seq은 어떤 방법으로 읽고, 무엇으로 정량하나?\n6. RNA-seq이 보는 범위와 장점, 단점은?\n7. 마이크로어레이(mRNA 정량)의 원리와 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 소수를 정밀하게(qRT-PCR, Ct) vs 전부를 넓게(RNA-seq, read 수)"
+      "explanation": "정답: 실시간 PCR, 형광, Ct\n\n완성 문장: 이어 「실시간 PCR」로 사이클마다 「형광」을 재고, 형광이 기준선을 넘는 사이클 수 「Ct」로 정량한다.\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 정한 몇 개 유전자를 정밀하게 잰다.\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| RT-qPCR | Reverse Transcription + quantitative PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n\n답안\n1. RT-qPCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. RT-qPCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ 형광이 기준선을 넘는 사이클 = Ct\n처음 양 많음 → Ct 작음 (Ct 1 차이 = 2배)\n```\n비유 돋보기: 보고 싶은 곳(프라이머)만 아주 정밀하게\n\n질문 사슬(답안 순서대로)\n1. RT-qPCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. RT-qPCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. RT-qPCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. RT-qPCR의 장점과 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 역전사 → 실시간 PCR → Ct (소수를 정밀하게)"
     },
     {
       "id": 4,
-      "question": "[28. mRNA 정량법 (Ch09) 🅱] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. qRT-PCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n\n처음 mRNA가 많을수록 （①）, （①）가 1 작으면 처음 양이 약 （②）다.",
+      "question": "[28. RT-qPCR로 mRNA 정량 (Ch09) 🅱] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. RT-qPCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n\n처음 mRNA가 많을수록 （①）, （①）가 1 작으면 처음 양이 약 （②）다.",
       "answer": [
         "Ct가 작고, 2배",
         "Ct가 작고,2배",
@@ -82,11 +82,11 @@
         "Ct가 작고",
         "2배"
       ],
-      "explanation": "정답: Ct가 작고, 2배\n\n완성 문장: 처음 mRNA가 많을수록 「Ct가 작고」, Ct가 1 작으면 처음 양이 약 「2배」다.\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 소수를 정밀하게(qRT-PCR) vs 전부를 넓게(RNA-seq, 마이크로어레이).\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| qRT-PCR | quantitative Reverse Transcription PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n| RNA-seq | RNA sequencing: 전사체 전체를 서열분석 |\n\n답안\n1. qRT-PCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. qRT-PCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n5. RNA-seq은 mRNA를 cDNA로 바꿔 차세대 서열분석으로 읽고, 유전자마다 읽힌 수(read 수)로 정량한다.\n6. RNA-seq은 전체 전사체를 보고 새 전사체·스플라이싱 변이도 찾지만, 비용과 데이터 분석 부담이 크다.\n7. 마이크로어레이는 칩에 붙인 탐침에 형광 cDNA를 혼성화시켜 수천 개를 동시에 보지만, 아는 서열만 보고 민감도가 낮다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ Ct     (소수 유전자, 정밀)\nmRNA ─역전사→ cDNA ─차세대 서열분석→ read 수 (전체, 새 전사체, 비쌈)\nmRNA ─역전사→ 형광 cDNA ─칩 탐침에 혼성화→ 형광 세기 (아는 것만)\n```\n비유 돋보기(qRT-PCR) vs 위성 사진(RNA-seq) vs 정해진 칸만 있는 체크리스트(마이크로어레이)\n\n질문 사슬(답안 순서대로)\n1. qRT-PCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. qRT-PCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. qRT-PCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. qRT-PCR의 장점과 한계는?\n5. RNA-seq은 어떤 방법으로 읽고, 무엇으로 정량하나?\n6. RNA-seq이 보는 범위와 장점, 단점은?\n7. 마이크로어레이(mRNA 정량)의 원리와 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 소수를 정밀하게(qRT-PCR, Ct) vs 전부를 넓게(RNA-seq, read 수)"
+      "explanation": "정답: Ct가 작고, 2배\n\n완성 문장: 처음 mRNA가 많을수록 「Ct가 작고」, Ct가 1 작으면 처음 양이 약 「2배」다.\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 정한 몇 개 유전자를 정밀하게 잰다.\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| RT-qPCR | Reverse Transcription + quantitative PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n\n답안\n1. RT-qPCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. RT-qPCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ 형광이 기준선을 넘는 사이클 = Ct\n처음 양 많음 → Ct 작음 (Ct 1 차이 = 2배)\n```\n비유 돋보기: 보고 싶은 곳(프라이머)만 아주 정밀하게\n\n질문 사슬(답안 순서대로)\n1. RT-qPCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. RT-qPCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. RT-qPCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. RT-qPCR의 장점과 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 역전사 → 실시간 PCR → Ct (소수를 정밀하게)"
     },
     {
       "id": 5,
-      "question": "[28. mRNA 정량법 (Ch09) 🅱] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. qRT-PCR의 장점과 한계는?\n\nqRT-PCR은 （①）와 정확도가 높지만, 프라이머를 미리 정한 （②）만 볼 수 있다.",
+      "question": "[28. RT-qPCR로 mRNA 정량 (Ch09) 🅱] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. RT-qPCR의 장점과 한계는?\n\nRT-qPCR은 （①）와 정확도가 높지만, 프라이머를 미리 정한 （②）만 볼 수 있다.",
       "answer": [
         "민감도, 몇 개 유전자",
         "민감도,몇 개 유전자",
@@ -99,77 +99,24 @@
         "민감도",
         "몇 개 유전자"
       ],
-      "explanation": "정답: 민감도, 몇 개 유전자\n\n완성 문장: qRT-PCR은 「민감도」와 정확도가 높지만, 프라이머를 미리 정한 「몇 개 유전자」만 볼 수 있다.\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 소수를 정밀하게(qRT-PCR) vs 전부를 넓게(RNA-seq, 마이크로어레이).\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| qRT-PCR | quantitative Reverse Transcription PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n| RNA-seq | RNA sequencing: 전사체 전체를 서열분석 |\n\n답안\n1. qRT-PCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. qRT-PCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n5. RNA-seq은 mRNA를 cDNA로 바꿔 차세대 서열분석으로 읽고, 유전자마다 읽힌 수(read 수)로 정량한다.\n6. RNA-seq은 전체 전사체를 보고 새 전사체·스플라이싱 변이도 찾지만, 비용과 데이터 분석 부담이 크다.\n7. 마이크로어레이는 칩에 붙인 탐침에 형광 cDNA를 혼성화시켜 수천 개를 동시에 보지만, 아는 서열만 보고 민감도가 낮다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ Ct     (소수 유전자, 정밀)\nmRNA ─역전사→ cDNA ─차세대 서열분석→ read 수 (전체, 새 전사체, 비쌈)\nmRNA ─역전사→ 형광 cDNA ─칩 탐침에 혼성화→ 형광 세기 (아는 것만)\n```\n비유 돋보기(qRT-PCR) vs 위성 사진(RNA-seq) vs 정해진 칸만 있는 체크리스트(마이크로어레이)\n\n질문 사슬(답안 순서대로)\n1. qRT-PCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. qRT-PCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. qRT-PCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. qRT-PCR의 장점과 한계는?\n5. RNA-seq은 어떤 방법으로 읽고, 무엇으로 정량하나?\n6. RNA-seq이 보는 범위와 장점, 단점은?\n7. 마이크로어레이(mRNA 정량)의 원리와 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 소수를 정밀하게(qRT-PCR, Ct) vs 전부를 넓게(RNA-seq, read 수)"
+      "explanation": "정답: 민감도, 몇 개 유전자\n\n완성 문장: RT-qPCR은 「민감도」와 정확도가 높지만, 프라이머를 미리 정한 「몇 개 유전자」만 볼 수 있다.\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 정한 몇 개 유전자를 정밀하게 잰다.\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| RT-qPCR | Reverse Transcription + quantitative PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n\n답안\n1. RT-qPCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. RT-qPCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ 형광이 기준선을 넘는 사이클 = Ct\n처음 양 많음 → Ct 작음 (Ct 1 차이 = 2배)\n```\n비유 돋보기: 보고 싶은 곳(프라이머)만 아주 정밀하게\n\n질문 사슬(답안 순서대로)\n1. RT-qPCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. RT-qPCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. RT-qPCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. RT-qPCR의 장점과 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 역전사 → 실시간 PCR → Ct (소수를 정밀하게)"
     },
     {
       "id": 6,
-      "question": "[28. mRNA 정량법 (Ch09) 🅱] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. RNA-seq은 어떤 방법으로 읽고, 무엇으로 정량하나?\n\nRNA-seq은 mRNA를 cDNA로 바꿔 （①）으로 읽고, 유전자마다 （②）로 정량한다.",
+      "question": "[28. RT-qPCR로 mRNA 정량 (Ch09) 🅱] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. RT-qPCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?",
       "answer": [
-        "차세대 서열분석, 읽힌 수",
-        "차세대 서열분석,읽힌 수",
-        "차세대 서열분석 읽힌 수",
-        "차세대 서열분석읽힌 수",
-        "차세대서열분석,읽힌수",
-        "차세대서열분석읽힌수"
-      ],
-      "keywords": [
-        "차세대 서열분석",
-        "읽힌 수"
-      ],
-      "explanation": "정답: 차세대 서열분석, 읽힌 수\n\n완성 문장: RNA-seq은 mRNA를 cDNA로 바꿔 「차세대 서열분석」으로 읽고, 유전자마다 「읽힌 수」(read 수)로 정량한다.\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 소수를 정밀하게(qRT-PCR) vs 전부를 넓게(RNA-seq, 마이크로어레이).\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| qRT-PCR | quantitative Reverse Transcription PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n| RNA-seq | RNA sequencing: 전사체 전체를 서열분석 |\n\n답안\n1. qRT-PCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. qRT-PCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n5. RNA-seq은 mRNA를 cDNA로 바꿔 차세대 서열분석으로 읽고, 유전자마다 읽힌 수(read 수)로 정량한다.\n6. RNA-seq은 전체 전사체를 보고 새 전사체·스플라이싱 변이도 찾지만, 비용과 데이터 분석 부담이 크다.\n7. 마이크로어레이는 칩에 붙인 탐침에 형광 cDNA를 혼성화시켜 수천 개를 동시에 보지만, 아는 서열만 보고 민감도가 낮다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ Ct     (소수 유전자, 정밀)\nmRNA ─역전사→ cDNA ─차세대 서열분석→ read 수 (전체, 새 전사체, 비쌈)\nmRNA ─역전사→ 형광 cDNA ─칩 탐침에 혼성화→ 형광 세기 (아는 것만)\n```\n비유 돋보기(qRT-PCR) vs 위성 사진(RNA-seq) vs 정해진 칸만 있는 체크리스트(마이크로어레이)\n\n질문 사슬(답안 순서대로)\n1. qRT-PCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. qRT-PCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. qRT-PCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. qRT-PCR의 장점과 한계는?\n5. RNA-seq은 어떤 방법으로 읽고, 무엇으로 정량하나?\n6. RNA-seq이 보는 범위와 장점, 단점은?\n7. 마이크로어레이(mRNA 정량)의 원리와 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 소수를 정밀하게(qRT-PCR, Ct) vs 전부를 넓게(RNA-seq, read 수)"
-    },
-    {
-      "id": 7,
-      "question": "[28. mRNA 정량법 (Ch09) 🅱] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. RNA-seq이 보는 범위와 장점, 단점은?\n\nRNA-seq은 （①）를 보고 （②）·스플라이싱 변이도 찾지만, （③）과 데이터 분석 부담이 크다.",
-      "answer": [
-        "전체 전사체, 새 전사체, 비용",
-        "전체 전사체,새 전사체,비용",
-        "전체 전사체 새 전사체 비용",
-        "전체 전사체새 전사체비용",
-        "전체전사체,새전사체,비용",
-        "전체전사체새전사체비용"
-      ],
-      "keywords": [
-        "전체 전사체",
-        "새 전사체",
-        "비용"
-      ],
-      "explanation": "정답: 전체 전사체, 새 전사체, 비용\n\n완성 문장: RNA-seq은 「전체 전사체」를 보고 「새 전사체」·스플라이싱 변이도 찾지만, 「비용」과 데이터 분석 부담이 크다.\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 소수를 정밀하게(qRT-PCR) vs 전부를 넓게(RNA-seq, 마이크로어레이).\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| qRT-PCR | quantitative Reverse Transcription PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n| RNA-seq | RNA sequencing: 전사체 전체를 서열분석 |\n\n답안\n1. qRT-PCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. qRT-PCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n5. RNA-seq은 mRNA를 cDNA로 바꿔 차세대 서열분석으로 읽고, 유전자마다 읽힌 수(read 수)로 정량한다.\n6. RNA-seq은 전체 전사체를 보고 새 전사체·스플라이싱 변이도 찾지만, 비용과 데이터 분석 부담이 크다.\n7. 마이크로어레이는 칩에 붙인 탐침에 형광 cDNA를 혼성화시켜 수천 개를 동시에 보지만, 아는 서열만 보고 민감도가 낮다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ Ct     (소수 유전자, 정밀)\nmRNA ─역전사→ cDNA ─차세대 서열분석→ read 수 (전체, 새 전사체, 비쌈)\nmRNA ─역전사→ 형광 cDNA ─칩 탐침에 혼성화→ 형광 세기 (아는 것만)\n```\n비유 돋보기(qRT-PCR) vs 위성 사진(RNA-seq) vs 정해진 칸만 있는 체크리스트(마이크로어레이)\n\n질문 사슬(답안 순서대로)\n1. qRT-PCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. qRT-PCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. qRT-PCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. qRT-PCR의 장점과 한계는?\n5. RNA-seq은 어떤 방법으로 읽고, 무엇으로 정량하나?\n6. RNA-seq이 보는 범위와 장점, 단점은?\n7. 마이크로어레이(mRNA 정량)의 원리와 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 소수를 정밀하게(qRT-PCR, Ct) vs 전부를 넓게(RNA-seq, read 수)"
-    },
-    {
-      "id": 8,
-      "question": "[28. mRNA 정량법 (Ch09) 🅱] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 마이크로어레이(mRNA 정량)의 원리와 한계는?\n\n마이크로어레이는 칩에 붙인 （①）에 형광 cDNA를 （②）시켜 수천 개를 동시에 보지만, （③）만 보고 민감도가 낮다.",
-      "answer": [
-        "탐침, 혼성화, 아는 서열",
-        "탐침,혼성화,아는 서열",
-        "탐침 혼성화 아는 서열",
-        "탐침혼성화아는 서열",
-        "탐침,혼성화,아는서열",
-        "탐침혼성화아는서열"
-      ],
-      "keywords": [
-        "탐침",
-        "혼성화",
-        "아는 서열"
-      ],
-      "explanation": "정답: 탐침, 혼성화, 아는 서열\n\n완성 문장: 마이크로어레이는 칩에 붙인 「탐침」에 형광 cDNA를 「혼성화」시켜 수천 개를 동시에 보지만, 「아는 서열」만 보고 민감도가 낮다.\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 소수를 정밀하게(qRT-PCR) vs 전부를 넓게(RNA-seq, 마이크로어레이).\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| qRT-PCR | quantitative Reverse Transcription PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n| RNA-seq | RNA sequencing: 전사체 전체를 서열분석 |\n\n답안\n1. qRT-PCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. qRT-PCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n5. RNA-seq은 mRNA를 cDNA로 바꿔 차세대 서열분석으로 읽고, 유전자마다 읽힌 수(read 수)로 정량한다.\n6. RNA-seq은 전체 전사체를 보고 새 전사체·스플라이싱 변이도 찾지만, 비용과 데이터 분석 부담이 크다.\n7. 마이크로어레이는 칩에 붙인 탐침에 형광 cDNA를 혼성화시켜 수천 개를 동시에 보지만, 아는 서열만 보고 민감도가 낮다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ Ct     (소수 유전자, 정밀)\nmRNA ─역전사→ cDNA ─차세대 서열분석→ read 수 (전체, 새 전사체, 비쌈)\nmRNA ─역전사→ 형광 cDNA ─칩 탐침에 혼성화→ 형광 세기 (아는 것만)\n```\n비유 돋보기(qRT-PCR) vs 위성 사진(RNA-seq) vs 정해진 칸만 있는 체크리스트(마이크로어레이)\n\n질문 사슬(답안 순서대로)\n1. qRT-PCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. qRT-PCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. qRT-PCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. qRT-PCR의 장점과 한계는?\n5. RNA-seq은 어떤 방법으로 읽고, 무엇으로 정량하나?\n6. RNA-seq이 보는 범위와 장점, 단점은?\n7. 마이크로어레이(mRNA 정량)의 원리와 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 소수를 정밀하게(qRT-PCR, Ct) vs 전부를 넓게(RNA-seq, read 수)"
-    },
-    {
-      "id": 9,
-      "question": "[28. mRNA 정량법 (Ch09) 🅱] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. qRT-PCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?",
-      "answer": [
-        "qRT-PCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로)."
+        "RT-qPCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로)."
       ],
       "keywords": [
         "역전사효소",
         "cDNA"
       ],
       "minKeywords": 2,
-      "explanation": "핵심어: 역전사효소, cDNA\n\n모범 답: qRT-PCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 소수를 정밀하게(qRT-PCR) vs 전부를 넓게(RNA-seq, 마이크로어레이).\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| qRT-PCR | quantitative Reverse Transcription PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n| RNA-seq | RNA sequencing: 전사체 전체를 서열분석 |\n\n답안\n1. qRT-PCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. qRT-PCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n5. RNA-seq은 mRNA를 cDNA로 바꿔 차세대 서열분석으로 읽고, 유전자마다 읽힌 수(read 수)로 정량한다.\n6. RNA-seq은 전체 전사체를 보고 새 전사체·스플라이싱 변이도 찾지만, 비용과 데이터 분석 부담이 크다.\n7. 마이크로어레이는 칩에 붙인 탐침에 형광 cDNA를 혼성화시켜 수천 개를 동시에 보지만, 아는 서열만 보고 민감도가 낮다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ Ct     (소수 유전자, 정밀)\nmRNA ─역전사→ cDNA ─차세대 서열분석→ read 수 (전체, 새 전사체, 비쌈)\nmRNA ─역전사→ 형광 cDNA ─칩 탐침에 혼성화→ 형광 세기 (아는 것만)\n```\n비유 돋보기(qRT-PCR) vs 위성 사진(RNA-seq) vs 정해진 칸만 있는 체크리스트(마이크로어레이)\n\n질문 사슬(답안 순서대로)\n1. qRT-PCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. qRT-PCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. qRT-PCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. qRT-PCR의 장점과 한계는?\n5. RNA-seq은 어떤 방법으로 읽고, 무엇으로 정량하나?\n6. RNA-seq이 보는 범위와 장점, 단점은?\n7. 마이크로어레이(mRNA 정량)의 원리와 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 소수를 정밀하게(qRT-PCR, Ct) vs 전부를 넓게(RNA-seq, read 수)"
+      "explanation": "핵심어: 역전사효소, cDNA\n\n모범 답: RT-qPCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 정한 몇 개 유전자를 정밀하게 잰다.\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| RT-qPCR | Reverse Transcription + quantitative PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n\n답안\n1. RT-qPCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. RT-qPCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ 형광이 기준선을 넘는 사이클 = Ct\n처음 양 많음 → Ct 작음 (Ct 1 차이 = 2배)\n```\n비유 돋보기: 보고 싶은 곳(프라이머)만 아주 정밀하게\n\n질문 사슬(답안 순서대로)\n1. RT-qPCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. RT-qPCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. RT-qPCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. RT-qPCR의 장점과 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 역전사 → 실시간 PCR → Ct (소수를 정밀하게)"
     },
     {
-      "id": 10,
-      "question": "[28. mRNA 정량법 (Ch09) 🅱] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. qRT-PCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?",
+      "id": 7,
+      "question": "[28. RT-qPCR로 mRNA 정량 (Ch09) 🅱] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. RT-qPCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?",
       "answer": [
         "이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다."
       ],
@@ -178,7 +125,52 @@
         "Ct"
       ],
       "minKeywords": 2,
-      "explanation": "핵심어: 형광, Ct\n\n모범 답: 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 소수를 정밀하게(qRT-PCR) vs 전부를 넓게(RNA-seq, 마이크로어레이).\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| qRT-PCR | quantitative Reverse Transcription PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n| RNA-seq | RNA sequencing: 전사체 전체를 서열분석 |\n\n답안\n1. qRT-PCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. qRT-PCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n5. RNA-seq은 mRNA를 cDNA로 바꿔 차세대 서열분석으로 읽고, 유전자마다 읽힌 수(read 수)로 정량한다.\n6. RNA-seq은 전체 전사체를 보고 새 전사체·스플라이싱 변이도 찾지만, 비용과 데이터 분석 부담이 크다.\n7. 마이크로어레이는 칩에 붙인 탐침에 형광 cDNA를 혼성화시켜 수천 개를 동시에 보지만, 아는 서열만 보고 민감도가 낮다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ Ct     (소수 유전자, 정밀)\nmRNA ─역전사→ cDNA ─차세대 서열분석→ read 수 (전체, 새 전사체, 비쌈)\nmRNA ─역전사→ 형광 cDNA ─칩 탐침에 혼성화→ 형광 세기 (아는 것만)\n```\n비유 돋보기(qRT-PCR) vs 위성 사진(RNA-seq) vs 정해진 칸만 있는 체크리스트(마이크로어레이)\n\n질문 사슬(답안 순서대로)\n1. qRT-PCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. qRT-PCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. qRT-PCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. qRT-PCR의 장점과 한계는?\n5. RNA-seq은 어떤 방법으로 읽고, 무엇으로 정량하나?\n6. RNA-seq이 보는 범위와 장점, 단점은?\n7. 마이크로어레이(mRNA 정량)의 원리와 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 소수를 정밀하게(qRT-PCR, Ct) vs 전부를 넓게(RNA-seq, read 수)"
+      "explanation": "핵심어: 형광, Ct\n\n모범 답: 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 정한 몇 개 유전자를 정밀하게 잰다.\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| RT-qPCR | Reverse Transcription + quantitative PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n\n답안\n1. RT-qPCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. RT-qPCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ 형광이 기준선을 넘는 사이클 = Ct\n처음 양 많음 → Ct 작음 (Ct 1 차이 = 2배)\n```\n비유 돋보기: 보고 싶은 곳(프라이머)만 아주 정밀하게\n\n질문 사슬(답안 순서대로)\n1. RT-qPCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. RT-qPCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. RT-qPCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. RT-qPCR의 장점과 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 역전사 → 실시간 PCR → Ct (소수를 정밀하게)"
+    },
+    {
+      "id": 8,
+      "question": "[28. RT-qPCR로 mRNA 정량 (Ch09) 🅱] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. RT-qPCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?",
+      "answer": [
+        "처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다."
+      ],
+      "keywords": [
+        "Ct가 작고",
+        "2배"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: Ct가 작고, 2배\n\n모범 답: 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 정한 몇 개 유전자를 정밀하게 잰다.\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| RT-qPCR | Reverse Transcription + quantitative PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n\n답안\n1. RT-qPCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. RT-qPCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ 형광이 기준선을 넘는 사이클 = Ct\n처음 양 많음 → Ct 작음 (Ct 1 차이 = 2배)\n```\n비유 돋보기: 보고 싶은 곳(프라이머)만 아주 정밀하게\n\n질문 사슬(답안 순서대로)\n1. RT-qPCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. RT-qPCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. RT-qPCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. RT-qPCR의 장점과 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 역전사 → 실시간 PCR → Ct (소수를 정밀하게)"
+    },
+    {
+      "id": 9,
+      "question": "[28. RT-qPCR로 mRNA 정량 (Ch09) 🅱] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. RT-qPCR의 장점과 한계는?",
+      "answer": [
+        "RT-qPCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다."
+      ],
+      "keywords": [
+        "민감도",
+        "몇 개 유전자"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 민감도, 몇 개 유전자\n\n모범 답: RT-qPCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 정한 몇 개 유전자를 정밀하게 잰다.\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| RT-qPCR | Reverse Transcription + quantitative PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n\n답안\n1. RT-qPCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. RT-qPCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ 형광이 기준선을 넘는 사이클 = Ct\n처음 양 많음 → Ct 작음 (Ct 1 차이 = 2배)\n```\n비유 돋보기: 보고 싶은 곳(프라이머)만 아주 정밀하게\n\n질문 사슬(답안 순서대로)\n1. RT-qPCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. RT-qPCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. RT-qPCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. RT-qPCR의 장점과 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 역전사 → 실시간 PCR → Ct (소수를 정밀하게)"
+    },
+    {
+      "id": 10,
+      "question": "[28. RT-qPCR로 mRNA 정량 (Ch09) 🅱] 전체 서술: 이 주제를 처음부터 순서대로 서술하시오 (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. RT-qPCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. RT-qPCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다."
+      ],
+      "keywords": [
+        "역전사효소",
+        "cDNA",
+        "실시간 PCR",
+        "형광",
+        "Ct",
+        "Ct가 작고",
+        "2배",
+        "민감도",
+        "몇 개 유전자"
+      ],
+      "explanation": "핵심어: 역전사효소, cDNA, 실시간 PCR, 형광, Ct, Ct가 작고, 2배, 민감도, 몇 개 유전자\n\n모범 답:\n1. RT-qPCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. RT-qPCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n\n— 개념 시트 —\n원리 mRNA 양 = 유전자 발현량. 정한 몇 개 유전자를 정밀하게 잰다.\n\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| RT-qPCR | Reverse Transcription + quantitative PCR: RNA → cDNA → 실시간 PCR |\n| Ct | Cycle threshold: 형광이 기준선을 넘는 사이클 수 |\n\n답안\n1. RT-qPCR은 먼저 역전사효소로 mRNA를 cDNA로 바꾼다(PCR의 DNA 중합효소는 RNA를 주형으로 못 쓰므로).\n2. 이어 실시간 PCR로 사이클마다 형광을 재고, 형광이 기준선을 넘는 사이클 수 Ct로 정량한다.\n3. 처음 mRNA가 많을수록 Ct가 작고, Ct가 1 작으면 처음 양이 약 2배다.\n4. RT-qPCR은 민감도와 정확도가 높지만, 프라이머를 미리 정한 몇 개 유전자만 볼 수 있다.\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ 형광이 기준선을 넘는 사이클 = Ct\n처음 양 많음 → Ct 작음 (Ct 1 차이 = 2배)\n```\n비유 돋보기: 보고 싶은 곳(프라이머)만 아주 정밀하게\n\n질문 사슬(답안 순서대로)\n1. RT-qPCR의 첫 단계에서 무슨 효소로 mRNA를 무엇으로 바꾸나?\n2. RT-qPCR은 실시간 PCR에서 무엇을 재고, 어떤 값으로 정량하나?\n3. RT-qPCR에서 처음 mRNA 양과 Ct의 관계, Ct가 1 차이 날 때 양의 차이는?\n4. RT-qPCR의 장점과 한계는?\n\n📌 족보: mRNA 정량 방법 비교\n⚠️ 함정: Ct는 작을수록 많다. PCR 중합효소는 RNA를 주형으로 못 쓴다 → 역전사가 먼저.\n\n🔑 역전사 → 실시간 PCR → Ct (소수를 정밀하게)"
     }
   ]
 }
