@@ -11,6 +11,6 @@
 ```
 cd tools/ethics_applied
 python3 build_hier.py ../../decks/ethics-applied-refine
-python3 build_essay.py ../../decks/ethics-applied-refine cases1 cases2 cases3 cases4 cases5 cases6 cases7 cases8 cases9 cases10 cases11 cases12 cases13
-python3 build_essay.py - cases1 ... cases13   # 확인만 (파일 안 씀)
+python3 build_essay.py ../../decks/ethics-applied-refine cases1 cases2 cases3 cases4 cases5 cases6 cases7 cases8 cases9 cases10 cases11 cases12 cases13 cases14
+python3 build_essay.py - cases1 ... cases14   # 확인만 (파일 안 씀)
 ```
