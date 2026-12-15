@@ -1,0 +1,16 @@
+# 윤리학 응용 덱 생성기
+
+`decks/ethics-applied-refine/` 의 JSON은 손으로 고치지 말고 여기서 고친 뒤 다시 만든다.
+
+- `tree.txt` : 약학윤리 개념 포함관계 트리 (한 줄 = 개념, 2칸 들여쓰기 = 한 단계 아래).
+  `이름 | 별칭(쉼표) | 정의(문제 문구) | 메모`. `~` 로 시작하면 묶음 제목(문제 없음). `이름{키}` 는 이름이 겹칠 때 키를 따로 준다.
+- `build_hier.py` : 포함관계 주관식. 모든 부모-자식 연결을 1문항씩 만든다 → `hier-1~7.json`.
+- `cases*.py` + `build_essay.py` : 응용 서술형(selfcheck). 모범답안 안의 `⟦개념⟧` / `⟦표시|개념⟧` 표시로 개념어 사용 횟수를 센다.
+  개념마다 3회 미만이면 목록을 출력한다 → `essay-1~2.json`, `coverage.json`.
+
+```
+cd tools/ethics_applied
+python3 build_hier.py ../../decks/ethics-applied-refine
+python3 build_essay.py ../../decks/ethics-applied-refine cases1 cases2 cases3 cases4 cases5 cases6 cases7 cases8 cases9 cases10 cases11 cases12
+python3 build_essay.py - cases1 ... cases12   # 확인만 (파일 안 씀)
+```
