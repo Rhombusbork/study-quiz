@@ -3,6 +3,7 @@ HERE = __import__("os").path.dirname(__import__("os").path.abspath(__file__))
 sys.path.insert(0, HERE)
 from tree_lib import parse, ancestors, particle, flow
 from lecture_order import sec_of, range_title
+from blanks import blank, BLANKS
 
 nodes = parse(HERE + "/tree.txt")
 # 강의 절(개념시트 §) 순서 → 같은 절 안에서는 트리 순서(상위가 먼저)로 늘어놓고 10문제씩 끊는다.
@@ -14,10 +15,13 @@ for n in nodes:
     anc = ancestors(n)
     hint = anc[-2:]
     top = hint[0]
-    qtext = f"[{' ⊃ '.join(a['name'] for a in hint)} ⊃ ?] {n['phrase']}{particle(n['phrase'])}?"
+    qphrase, missing = blank(n)
+    for m in missing:
+        problems.append(f"빈칸 규칙 문구를 못 찾음: {n['name']} / {m}")
+    qtext = f"[{' ⊃ '.join(a['name'] for a in hint)} ⊃ ?] {qphrase}{particle(qphrase)}?"
     answers = [n["name"]] + [a for a in n["aliases"] if a != n["name"]]
     for a in answers:
-        if a in n["phrase"] and len(a) > 1:
+        if a in qphrase and len(a) > 1:
             problems.append(f"답 '{a}'이 문제에 노출: {n['name']}")
     alt = f" ({' · '.join(n['aliases'])}도 정답)" if n["aliases"] else ""
     full = " ⊃ ".join(a["name"] for a in anc) + " ⊃ " + n["name"]
