@@ -42,7 +42,7 @@ for i, c in enumerate(CASES, 1):
         lines.append(f"\n{L}. {label}: {body}\n　개념어: {' · '.join(used)}")
         for k in used:
             count[k] += 1
-    qs.append(dict(id=i, type="selfcheck",
+    qs.append(dict(id=i, type="write",
         question=f"[응용 서술형 {i} · {c['title']}] ({c['src']} · §{CASE_SEC[c['title']]} {SECTION_NAMES[CASE_SEC[c['title']]]})\n{strip(c['case'])}\n\n▶ {strip(c['ask'])} 쟁점을 밝히고, 윤리 이론·원칙과 개념어를 사례 사실에 붙여 입장을 정당화하시오. 대안과 반대 입장도 한 줄씩.",
         answer="모범답안 방향 — " + " / ".join(heads),
         explanation="\n".join(lines)))

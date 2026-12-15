@@ -404,3 +404,6 @@ h2 {
 /* 힌트 버튼(주관식 hint 필드) */
 .hint-btn { margin: 0 0 0.6rem; padding: 0.3rem 0.8rem; font-size: 0.9rem; }
 .hint-text { margin: 0 0 1rem; padding: 0.5rem 0.8rem; border-left: 3px solid #e0a800; white-space: pre-line; }
+
+/* 서술형 쓰기(write): 여러 줄 입력칸, 채점 없음 (2026-12-16) */
+.write-input { display: block; width: 100%; min-height: 140px; overflow: auto; margin: 0.8rem 0 0; }

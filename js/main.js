@@ -14,6 +14,7 @@ import { installShortcutHelp } from "./ui/shortcuts.js";
 import "./renderers/mcq.js";
 import "./renderers/short.js";
 import "./renderers/selfcheck.js";
+import "./renderers/write.js";
 
 const app = document.getElementById("app");
 

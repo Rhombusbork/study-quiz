@@ -99,11 +99,59 @@ function autoChunks(answer) {
   }).filter((c) => c.words.length);
 }
 
+// 엄격 채점("strict": true, 윤리학 응용 포함관계 덱). 기본 채점은 정답 글자가 답 안에 들어 있기만 하면 맞고
+// 여러 낱말 정답은 낱말 절반만 있어도 맞아서, 다른 개념("적극적 선행")을 써도 "선행"이 정답 처리됐다. (2026-12-16)
+// - 정답 하나: 띄어쓰기·하이픈·대소문자·괄호 부분·끝의 조사/"이다"만 빼고 정답(또는 인정 답·같은 뜻 표기)과 똑같아야 한다.
+//   끝에 "원칙"/"의 원칙"을 붙인 것은 인정(해악금지의 원칙 = 해악금지).
+// - 묶음(keywords): 핵심어가 하나도 빠짐없이 통째로 들어 있어야 하고, 구성 요소에 없는 말(두 글자 이상)이 더 있으면 오답.
+const STRICT_FILL = ["이다", "입니다", "임", "원칙", "조건", "단계", "그리고", "및", "등", "대"];
+function strictForms(k) {
+  const out = new Set();
+  for (const v of variants(k)) {
+    const n = normalize(v).replace(/[()]/g, "");
+    if (n) out.add(n);
+  }
+  return [...out];
+}
+function strictCore(normInput) {
+  let t = normInput.replace(/^[\s"'“”‘’(]+|[\s"'“”‘’).!?。]+$/g, "");
+  for (const e of ["입니다", "이다", "임", "다"]) if (t.length - e.length >= 2 && t.endsWith(e)) { t = t.slice(0, -e.length); break; }
+  return t;
+}
+function gradeStrict(input, question) {
+  const normInput = normalize(input);
+  if (normInput === "") return { correct: false, missing: [] };
+  const answers = Array.isArray(question.answer) ? question.answer : [question.answer];
+  const kws = Array.isArray(question.keywords) && question.keywords.length ? question.keywords : null;
+  if (!kws) {
+    const core = strictCore(normInput);
+    const cands = new Set([core, stem(core)]);
+    for (const c of [...cands]) for (const suf of ["의원칙", "원칙"]) if (c.endsWith(suf) && c.length > suf.length + 1) cands.add(c.slice(0, -suf.length));
+    const ok = answers.some((a) => strictForms(String(a)).some((f) => cands.has(f) || cands.has(stem(f))));
+    return { correct: ok, missing: [] };
+  }
+  const missing = kws.filter((k) => !strictForms(k).some((f) => normInput.includes(f)));
+  // 구성 요소(정답 "A · B · C")·핵심어와 그 낱말들을 지우고 남는 말이 있으면 쓸데없는(틀린) 항목을 더 쓴 것
+  const members = String(answers[0]).split(/\s*·\s*/);
+  const pieces = new Set();
+  for (const m of [...members, ...kws]) {
+    for (const f of strictForms(m)) pieces.add(f);
+    for (const w of m.split(/[\s·/]+/)) for (const f of strictForms(w)) if (f.length >= 2) pieces.add(f);
+  }
+  let rest = normInput;
+  for (const f of [...pieces].sort((a, b) => b.length - a.length)) rest = rest.split(f).join("|");
+  const fill = new Set(STRICT_FILL.map((w) => normalize(w)));
+  const extra = rest.split(/[|,.·/\\→>:;()\[\]0-9~-]+/).map((w) => w.trim())
+    .map((w) => (w.length >= 2 ? stem(w) : w)).filter((w) => w.length >= 2 && /[\p{L}]/u.test(w) && !fill.has(w));
+  return { correct: !missing.length && !extra.length, missing, wrong: [], extra };
+}
+
 // 채점: 순서·조사·동사 꼴은 보지 않고 핵심어만 본다. { correct, missing } 를 돌려준다.
 // - keywords가 있으면: minKeywords개(없으면 전부) 이상 들어 있으면 정답. (정련 덱 순수 질문은 4개 이상이면 60%)
 // - 없고 정답이 긴 핵심어 목록이면: "·" 덩어리의 절반(내림) 이상이 들어 있으면 정답.
 // - 그 밖에는: 정답(배열이면 그중 하나)의 줄기가 답에 들어 있으면 정답.
 function grade(input, question) {
+  if (question.strict) return gradeStrict(input, question);
   const normInput = normalize(input);
   if (normInput === "") return { correct: false, missing: [] };
   const answers = Array.isArray(question.answer) ? question.answer : [question.answer];
@@ -196,7 +244,7 @@ export function render(question, container, onAnswer) {
     answered = true;
 
     const response = input.value;
-    const { correct, missing, wrong = [] } = grade(response, question);
+    const { correct, missing, wrong = [], extra = [] } = grade(response, question);
 
     input.disabled = true;
     submitBtn.disabled = true;
@@ -212,6 +260,12 @@ export function render(question, container, onAnswer) {
       wLine.className = "short-answer";
       wLine.textContent = `번호가 틀림: ${wrong.join(", ")} 자리에 다른 번호를 씀`;
       container.appendChild(wLine);
+    }
+    if (extra && extra.length) {
+      const exLine = document.createElement("p");
+      exLine.className = "short-answer";
+      exLine.textContent = `구성 요소가 아닌 말: ${extra.join(", ")}`;
+      container.appendChild(exLine);
     }
     if (missing.length) {
       const missLine = document.createElement("p");

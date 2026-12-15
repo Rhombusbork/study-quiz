@@ -61,7 +61,7 @@ for pi in range(0, len(allq), 10):
     gid = f"{pi // 10 + 1:02d}"
     title = f"포함관계 {gid} · {range_title([q['_sec'] for q in qs])} ({pi + 1}~{pi + len(qs)})"
     out[gid] = {"deckId": f"ethics-applied-hier-{gid}", "subject": "윤리학 응용", "title": title,
-                "questions": [dict({"id": i, "question": q["question"], "answer": q["answer"]}, **({"keywords": q["keywords"]} if q.get("keywords") else {}), explanation=q["explanation"]) for i, q in enumerate(qs, 1)]}
+                "questions": [dict({"id": i, "question": q["question"], "answer": q["answer"]}, **({"keywords": q["keywords"]} if q.get("keywords") else {}), strict=True, explanation=q["explanation"]) for i, q in enumerate(qs, 1)]}
 if __name__ == "__main__":
     import os
     od = sys.argv[1]
