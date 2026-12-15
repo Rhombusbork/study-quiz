@@ -30,7 +30,7 @@ for n in nodes:
                f"포함관계: {full}\n"
                f"흐름도:\n{flow(n, top)}")
         allq.append(dict(question=qtext, answer=" · ".join(members), keywords=kws, explanation=exp,
-                         _sec=sec_of(n), _sort=(sec_of(n), nodes.index(n))))
+                         _sec=sec_of(n), _sort=(sec_of(n), nodes.index(n)), _node=n))
         continue
     qphrase, missing = blank(n)
     for m in missing:
@@ -45,8 +45,15 @@ for n in nodes:
            f"정의: {n['name']} = {n['phrase']}" + (f". {n['note']}" if n["note"] else "") + "\n"
            f"포함관계: {full}\n"
            f"흐름도:\n{flow(n, top)}")
-    allq.append(dict(question=qtext, answer=answers, explanation=exp, _sec=sec_of(n), _sort=(sec_of(n), nodes.index(n))))
+    allq.append(dict(question=qtext, answer=answers, explanation=exp, _sec=sec_of(n), _sort=(sec_of(n), nodes.index(n)), _node=n))
 
+# 묶음 문제는 구성 요소(직속 하위 개념)를 하나씩 묻는 문제들 바로 뒤에 둔다: 하나하나 채운 다음 한꺼번에 채우게.
+key_of = {id(q["_node"]): q["_sort"] for q in allq}
+for q in allq:
+    if q.get("keywords"):
+        kids = [key_of[id(c)] for c in nodes if c["parent"] is q["_node"] and id(c) in key_of]
+        if kids:
+            q["_sort"] = max(kids + [q["_sort"]]) + (1,)
 allq.sort(key=lambda q: q["_sort"])
 out = {}
 for pi in range(0, len(allq), 10):
