@@ -412,6 +412,35 @@ Stokes 지름 = Stokes diameter
 Ct가 작다 = Ct가 짧다 = Ct가 낮다
 RT-qPCR = qRT-PCR = real-time RT-PCR
 일반의약품 = OTC = over-the-counter
+중도절단 = censoring = censored
+카플란-마이어 = kaplan-meier = km
+로그순위 = log-rank = 로그랭크
+위험비 = hazard ratio = hr
+비례위험 = proportional hazards
+쇤펠트 잔차 = schoenfeld residuals
+오즈비 = odds ratio
+로그오즈 = log odds = logit
+과적합 = overfitting = 오버피팅
+교차검증 = cross-validation = 교차 검증
+하이퍼파라미터 = hyperparameter
+윌콕슨 순위합 = wilcoxon rank-sum
+맨-휘트니 = mann-whitney
+크러스컬-월리스 = kruskal-wallis
+가족오류율 = familywise error rate = fwer
+피어슨 상관 = pearson correlation
+합의 군집화 = consensus clustering
+디컨볼루션 = deconvolution
+다중공선성 = multicollinearity
+서포트 벡터 회귀 = support vector regression = svr
+넘침 = spillover
+엘라스틱넷 = elastic net
+합성치사 = synthetic lethality
+랜덤 포레스트 = random forest
+배깅 = bagging
+격자 탐색 = grid search
+복원 추출 = bootstrap = 부트스트랩
+종양 변이 부담 = tumor mutational burden = tmb
+무진행 간격 = progression-free interval = pfi
 `;
 
 // 한 줄 = 이름 목록
