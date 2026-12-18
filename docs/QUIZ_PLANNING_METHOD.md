@@ -130,7 +130,7 @@ Example: `decks/orgchem-final-refine/final-s8-memo25-*.json`, generator `~/study
 - Crop with `~/study/.tools/exam_crop.py <pdf> <첫쪽> <끝쪽> <폴더>`, run on the **clean source PDF** (no handwriting, no red notes). It removes the light-gray watermark.
   Look at every crop: no names or student numbers (public repo), no printed answers (cover them with a white box), and no lines lost (raise that question's threshold, e.g. `7:175`).
 - **Question order and option order = the 족보, never changed.** Deck gets `"fixedOrder": true` (app ignores shuffle). Options the 족보 lacks (short answer / drawing / "옳은 것 고르기" with no list) → write a few MC options.
-- Where the user corrected or reconstructed a question, use their version (redrawn figure with RDKit if needed). 족보 복원실패 → the reconstructed text from the exam deck.
+- **Corrections first:** read the handwritten (red) version, list every figure/text fix the user made (e.g. 25-15 라 → pyrimidine, 25-19 reactant, 25-26 C=C), show the list, then apply each fix **onto the clean crop in the same thin black-line style** (erase the wrong part, copy a neighbouring ring or draw lines/text with PIL; example `~/study/.tools/fix_memo25.py`). Whole reconstructed questions → RDKit figure. 족보 복원실패 → the reconstructed text from the exam deck.
 - No handwriting images anywhere in the deck. Folder ends in `-refine` (default link).
 
 ## 4. Reporting to the user
