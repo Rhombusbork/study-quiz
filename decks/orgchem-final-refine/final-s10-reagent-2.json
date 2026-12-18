@@ -1,0 +1,156 @@
+{
+  "deckId": "orgchem-final-s10-reagent-2",
+  "subject": "유기약화학 직전",
+  "title": "10단계 직전 ②: 시약 이름 11–20 (유기금속·짝지음)",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[시약 이름] 올레핀 상호교환반응에 쓰는, 탄소–금속 이중결합을 가진 루테늄(Ru) 유기금속 촉매이다. 설계한 사람의 이름을 딴 이 촉매의 이름은?\n[[img:orgchem-final-refine/images/reagent/r11.png|시약 구조]]",
+      "answer": [
+        "Grubbs 촉매",
+        "Grubbs",
+        "Grubbs catalyst",
+        "그럽스 촉매",
+        "그럽스"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: Grubbs 촉매  (인정: Grubbs, Grubbs catalyst, 그럽스 촉매 …)\n역할: Ru=C 금속 카벤 → 올레핀 상호교환(RCM·교차). Robert Grubbs, 2005 노벨상\n족보: 23-15 · 24-28 · 25-30"
+    },
+    {
+      "id": 2,
+      "question": "[시약 이름] 같은 올레핀 상호교환반응 촉매지만 금속이 몰리브데넘(Mo, 또는 W)이며 활성이 크고 공기·수분에 민감하다. 설계한 사람의 이름을 딴 이 촉매의 이름은?\n[[img:orgchem-final-refine/images/reagent/r12.png|시약 구조]]",
+      "answer": [
+        "Schrock 촉매",
+        "Schrock",
+        "Schrock catalyst",
+        "슈록 촉매",
+        "슈록"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: Schrock 촉매  (인정: Schrock, Schrock catalyst, 슈록 촉매 …)\n역할: Mo(W)=C 금속 카벤 → 올레핀 상호교환. 활성 크지만 공기·수분에 민감. Richard Schrock, 2005 노벨상\n족보: 25-30 보기"
+    },
+    {
+      "id": 3,
+      "question": "[시약 이름] 로듐(Rh)에 트라이페닐포스핀 세 개와 Cl이 붙은 착물로, 알켄을 H₂로 균일계 수소화한다. 사람 이름을 딴 이 촉매의 이름은?\n[[img:orgchem-final-refine/images/reagent/r13.png|시약 구조]]",
+      "answer": [
+        "Wilkinson 촉매",
+        "Wilkinson",
+        "Wilkinson catalyst",
+        "윌킨슨 촉매",
+        "윌킨슨"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: Wilkinson 촉매  (인정: Wilkinson, Wilkinson catalyst, 윌킨슨 촉매 …)\n역할: RhCl(PPh₃)₃ → 알켄 균일계 수소화. Geoffrey Wilkinson, 1973 노벨상\n족보: 25-30 보기"
+    },
+    {
+      "id": 4,
+      "question": "[시약 이름] R₂CuLi 형태의 유기구리 시약으로, α,β-불포화 카보닐에 1,4-첨가하거나 할로젠화물과 짝지음 반응을 한다. 사람 이름을 딴 이 시약의 이름은?\n[[img:orgchem-final-refine/images/reagent/r14.png|시약 구조]]",
+      "answer": [
+        "Gilman 시약",
+        "Gilman",
+        "Gilman reagent",
+        "길만 시약",
+        "길먼 시약",
+        "유기구리 시약",
+        "쿠프레이트",
+        "organocuprate"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: Gilman 시약  (인정: Gilman, Gilman reagent, 길만 시약 …)\n역할: R₂CuLi → α,β-불포화 카보닐 1,4-첨가, R–X와 짝지음. Henry Gilman\n족보: 25-30 보기"
+    },
+    {
+      "id": 5,
+      "question": "[시약 이름] 바이닐(아릴) 할라이드와 유기붕소 화합물을 염기와 함께 C–C로 연결하는 짝지음 반응의 0가 팔라듐 촉매이다. 다음 촉매의 화학식(또는 이름)은?\n[[img:orgchem-final-refine/images/reagent/r15.png|시약 구조]]",
+      "answer": [
+        "Pd(PPh3)4",
+        "테트라키스(트라이페닐포스핀)팔라듐",
+        "tetrakis(triphenylphosphine)palladium",
+        "팔라듐 촉매",
+        "Suzuki 촉매"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: Pd(PPh3)4  (인정: 테트라키스(트라이페닐포스핀)팔라듐, tetrakis(triphenylphosphine)palladium, 팔라듐 촉매 …)\n역할: Suzuki 반응의 Pd(0) 촉매 (+ 염기): 할로젠화물과 유기붕소를 C–C로 연결 (시험지 그림엔 생략)\n족보: 23-12 · 25-25"
+    },
+    {
+      "id": 6,
+      "question": "[시약 이름] 위 팔라듐 짝지음 반응에서 할로젠화물의 짝이 되는 화합물로, 붕소가 붙은 탄소가 새 C–C 결합을 만든다. 이 화합물의 종류(이름)는?\n[[img:orgchem-final-refine/images/reagent/r16.png|시약 구조]]",
+      "answer": [
+        "유기붕소 화합물",
+        "유기붕소",
+        "보론산 에스터",
+        "카테콜 보론산 에스터",
+        "바이닐 보론산 에스터",
+        "organoborane",
+        "boronate ester",
+        "boronic ester"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: 유기붕소 화합물  (인정: 유기붕소, 보론산 에스터, 카테콜 보론산 에스터 …)\n역할: Suzuki 반응의 유기붕소 짝: B가 붙은 탄소가 할로젠화물 탄소와 결합, C=C 입체(E) 유지\n족보: 23-12 · 25-25"
+    },
+    {
+      "id": 7,
+      "question": "[시약 이름] Zn(Cu)와 함께 알켄에 CH₂ 하나를 붙여 사이클로프로페인을 만드는 반응의 시약이다. 다음 화합물의 이름은?\n[[img:orgchem-final-refine/images/reagent/r17.png|시약 구조]]",
+      "answer": [
+        "다이아이오도메테인",
+        "diiodomethane",
+        "CH2I2",
+        "메틸렌 아이오다이드",
+        "methylene iodide",
+        "아이오딘화 메틸렌"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: 다이아이오도메테인  (인정: diiodomethane, CH2I2, 메틸렌 아이오다이드 …)\n역할: Simmons–Smith: CH₂I₂ + Zn(Cu) → 카베노이드 → 알켄에 CH₂ (사이클로프로페인)\n족보: 24-27 · 25-27"
+    },
+    {
+      "id": 8,
+      "question": "[시약 이름] 위 반응에서 실제로 알켄과 반응하는 활성종으로, 자유 카벤이 아니라 금속이 붙은 카벤 유사체이다. 이 시약을 부르는 이름은?\n[[img:orgchem-final-refine/images/reagent/r18.png|시약 구조]]",
+      "answer": [
+        "Simmons-Smith 시약",
+        "시몬스-스미스 시약",
+        "카베노이드",
+        "carbenoid",
+        "iodomethylzinc iodide",
+        "아이오도메틸징크 아이오다이드"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: Simmons-Smith 시약  (인정: 시몬스-스미스 시약, 카베노이드, carbenoid …)\n역할: CH₂I₂ + Zn(Cu)로 생기는 활성 시약 (자유 카벤 아님) → 동일면(syn)으로 CH₂ 첨가, 입체 유지\n족보: 24-27 · 25-27"
+    },
+    {
+      "id": 9,
+      "question": "[시약 이름] 4차 암모늄 아이오다이드의 I⁻를 OH⁻로 바꿔, 가열하면 덜 치환된 알켄이 생기게 하는 시약이다. 다음 시약의 이름은?\n[[img:orgchem-final-refine/images/reagent/r19.png|시약 구조]]",
+      "answer": [
+        "산화 은",
+        "산화은",
+        "silver oxide",
+        "Ag2O"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: 산화 은  (인정: 산화은, silver oxide, Ag2O …)\n역할: Hofmann 제거 2단계: I⁻를 OH⁻로 바꿔 → 가열 시 E2 (덜 치환된 알켄)\n족보: 25-18 나 (시험지엔 생략)"
+    },
+    {
+      "id": 10,
+      "question": "[시약 이름] 아릴 다이아조늄염의 N₂⁺를 Br로 바꾸는 반응(인명반응)의 시약이다. 다음 시약의 이름은?\n[[img:orgchem-final-refine/images/reagent/r20.png|시약 구조]]",
+      "answer": [
+        "브로민화 구리",
+        "브롬화 구리",
+        "브로민화 구리(I)",
+        "copper bromide",
+        "copper(I) bromide",
+        "CuBr"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: 브로민화 구리  (인정: 브롬화 구리, 브로민화 구리(I), copper bromide …)\n역할: Sandmeyer: 아릴 다이아조늄염 ArN₂⁺ → ArBr. 지방족 아민에는 X (25-18 다가 틀린 이유)\n족보: 25-18 다"
+    }
+  ],
+  "fixedOrder": true
+}
