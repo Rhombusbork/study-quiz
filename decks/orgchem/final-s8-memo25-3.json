@@ -1,0 +1,128 @@
+{
+  "deckId": "orgchem-final-s8-memo25-3",
+  "subject": "유기약화학",
+  "title": "8단계 직전 외우기 ③: 2025-2 기말 21–30번",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[2025-2 기말 21번] 정답은 （　　）이다.\n[[img:orgchem/images/memo-2025/q21.jpg|21번 족보 원본]]",
+      "choices": [
+        "① 파이(π) 결합을 가지는 두 화합물이 반응하여 고리를 형성한다.",
+        "② 반응은 입체특이적이며 협동적으로 진행된다.",
+        "③ 반응 경로는 반응물 분자 오비탈의 대칭성에 의해 결정된다.",
+        "④ 열 또는 빛에 의해 개시될 수 있다.",
+        "⑤ 열적 [2+2] 고리화첨가반응으로 사이클로뷰테인을 생성한다."
+      ],
+      "answer": "⑤ 열적 [2+2] 고리화첨가반응으로 사이클로뷰테인을 생성한다.",
+      "explanation": "정답: ⑤\n한 분자의 HOMO와 다른 분자의 LUMO가 같은 위상으로 겹쳐야(동일면) 반응이 허용된다.\n• [4+2](Diels–Alder): 열적으로 허용\n• [2+2]: 열적으로는 HOMO/LUMO 위상이 맞지 않아 '금지', 빛(hν)을 쪼여야 진행 → 광화학적 [2+2]로 사이클로뷰테인 생성\n①~④는 모두 맞는 설명이다(협동적·입체특이적, 오비탈 대칭이 결정).\n\n[[img:orgchem/images/memo-2025/a21.jpg|21번 필기 답]]"
+    },
+    {
+      "id": 2,
+      "question": "[2025-2 기말 22번] 정답은 （　　）이다.\n[[img:orgchem/images/memo-2025/q22.jpg|22번 족보 원본]]",
+      "choices": [
+        "① [[smi:O=C1CCCCC1c1ccccc1]]",
+        "② [[smi:CC(=O)C1(c2ccccc2)CCC1]]",
+        "③ [[smi:O=C1CCCCCC1c1ccccc1]]",
+        "④ [[smi:CC(=O)C(CCCO)c1ccccc1]]"
+      ],
+      "answer": "① [[smi:O=C1CCCCC1c1ccccc1]]",
+      "explanation": "정답: 2-페닐사이클로헥산온 (29번과 같은 문제, 시험지에 정답 표시됨)\n[[smi:O=C1CCCCC1c1ccccc1]]\n1) LDA, −78 °C → 덜 치환된 쪽(CH₃)의 수소를 떼는 속도론적 엔올 음이온\n2) 그 탄소가 같은 분자 끝의 C–Br을 분자 내 SN2 공격 → 고리 형성\n고리 원자 세기: CH₂(전 CH₃)–C(=O)–CH(Ph)–CH₂–CH₂–CH₂ → 6원 고리. Ph는 C=O 옆 → 2-페닐사이클로헥산온.\n(만약 Ph 쪽 탄소에서 반응하면 4원 고리라 불리하다.)\n[교수님 정답] [[img:orgchem/images/exam-2023-2-final/a04.png|2-페닐사이클로헥산온]]\n\n[[img:orgchem/images/memo-2025/a22.jpg|22번 필기 답]]"
+    },
+    {
+      "id": 3,
+      "question": "[2025-2 기말 23번] 정답은 （　　）이다.\n[[img:orgchem/images/memo-2025/q23.jpg|23번 족보 원본]]",
+      "choices": [
+        "① [[smi:[H][C@@]12CCC[C@@]1([H])C=CC=C2]] cis",
+        "② [[smi:[H][C@@]12CCC[C@]1([H])C=CC=C2]] trans",
+        "③ 열적으로는 금지라 반응하지 않는다"
+      ],
+      "answer": "② [[smi:[H][C@@]12CCC[C@]1([H])C=CC=C2]] trans",
+      "explanation": "정답: trans\n생성물: 트랜스-바이사이클로[4.3.0]노나-2,4-다이엔 [[smi:[H][C@@]12CCC[C@]1([H])C=CC=C2]]\n• 6π 전자(전자쌍 3개, 홀수) → 열적 조건 반대방향 회전(disrotatory)\n• 고리 안 트라이엔의 끝 C=C 중 하나가 E, 하나가 Z라서 끝의 두 수소 중 하나는 안쪽, 하나는 바깥쪽을 향한다. 이를 반대방향으로 돌리면 두 H가 반대 면 → trans\n(시험지 정답 그림과 같음)\n[교수님 정답] [[img:orgchem/images/exam-2023-2-final/a16.png|트랜스 이환 다이엔]]\n\n[[img:orgchem/images/memo-2025/a23.jpg|23번 필기 답]]"
+    },
+    {
+      "id": 4,
+      "question": "[2025-2 기말 24번] 정답은 （　　）이다.\n[[img:orgchem/images/memo-2025/q24.jpg|24번 족보 원본]]",
+      "choices": [
+        "① [[smi:Cc1ccc(OCC=C)cc1]]",
+        "② [[smi:O=C1C=CC(C)=CC1CC=C]]",
+        "③ [[smi:Cc1ccc(O)c(CC=C)c1]]",
+        "④ [[smi:Cc1ccc(O)cc1CC=C]]"
+      ],
+      "answer": "③ [[smi:Cc1ccc(O)c(CC=C)c1]]",
+      "explanation": "정답: 2-알릴-4-메틸페놀\n[[smi:Cc1ccc(O)c(CC=C)c1]]\n알릴 아릴 에터의 Claisen 자리옮김([3,3]):\n1) O–CH₂ 결합이 끊기면서 알릴기의 끝 탄소(=CH₂)가 벤젠 고리의 ortho 탄소와 새 C–C 결합을 만든다(6원 고리 전이상태, 협동적).\n2) 고리는 잠시 사이클로헥사다이엔온(케톤)이 된다.\n3) 토토머화로 방향족이 회복되어 페놀(OH)이 된다.\n→ 알릴기는 O의 ortho 자리로, 메틸(para)은 그대로.\n\n[[img:orgchem/images/memo-2025/a24.jpg|24번 필기 답]]"
+    },
+    {
+      "id": 5,
+      "question": "[2025-2 기말 25번] 정답은 （　　）이다.\n[[img:orgchem/images/memo-2025/q25.jpg|25번 족보 원본]]",
+      "choices": [
+        "① [[smi:CC/C(C)=C/C=C/CC]]",
+        "② [[smi:CC/C(C)=C/C=C\\CC]]",
+        "③ [[smi:CC/C=C/C=C/CC]]",
+        "④ [[smi:CCC(C)=CC=C(C)CC]]"
+      ],
+      "answer": "① [[smi:CC/C(C)=C/C=C/CC]]",
+      "explanation": "정답: (3E,5E)-3-메틸옥타-3,5-다이엔\n[[smi:CC/C(C)=C/C=C/CC]]\nSuzuki 반응: 바이닐(또는 아릴) 할라이드 + 유기붕소 화합물 → Pd 촉매 + 염기 → 두 탄소가 직접 C–C 결합.\n• I가 붙어 있던 탄소와 B가 붙어 있던 탄소가 서로 연결된다.\n• 두 C=C의 입체(E/Z)는 그대로 유지된다(입체특이적).\n※ 시험지 그림에는 Pd 촉매·염기가 생략되어 있다.\n\n[[img:orgchem/images/memo-2025/a25.jpg|25번 필기 답]]"
+    },
+    {
+      "id": 6,
+      "question": "[2025-2 기말 26번] 정답은 （　　）이다.\n[[img:orgchem/images/memo-2025/a26.jpg|26번 족보 원본]]",
+      "choices": [
+        "① [[smi:O=C1OCCC(C=C)C1C(C=C)CCCCC]]",
+        "② [[smi:O=C1OCCC2C=CC(CCCCC)C12]]",
+        "③ [[smi:O=C1OCCC(CC=C)C1C(C=C)CCCCC]]",
+        "④ [[smi:C=CCOC(=O)C(C=C)CCCCC]]"
+      ],
+      "answer": "① [[smi:O=C1OCCC(C=C)C1C(C=C)CCCCC]]",
+      "explanation": "정답: ①\nRCM(Grubbs 촉매): 분자 안의 두 말단 알켄(–CH=CH₂ 두 개)이 만나 고리 C=C를 만들고 에틸렌(CH₂=CH₂)이 빠져나간다.\n거꾸로 풀기: 생성물 고리의 C=C를 끊고, 끊긴 양쪽 탄소에 각각 =CH₂를 붙인다.\n→ 락톤 고리의 두 이웃 탄소에 바이닐기가 하나씩 달린 다이엔 ①\n② 생성물 자체 ③ 알릴기라서 고리가 6원이 됨 ④ 락톤 고리가 없다\n\n[재구성] 족보 복원이 잘못되었거나 빠진 부분을 2025년 시험지 그림에는 5원 고리의 C=C가 빠져 있었다. RCM 생성물에는 C=C가 있어야 하므로 넣어서 다시 그렸다(2024년 그림과 같음).\n\n[[img:orgchem/images/memo-2025/a26.jpg|26번 필기 답]]"
+    },
+    {
+      "id": 7,
+      "question": "[2025-2 기말 27번] 정답은 （　　）이다.\n[[img:orgchem/images/memo-2025/q27.jpg|27번 족보 원본]]",
+      "choices": [
+        "① [[smi:C1CCC2OC2C1]]",
+        "② [[smi:CC1CCCCC1]]",
+        "③ [[smi:C1CCC2CC2C1]]",
+        "④ [[smi:C1=CCCCCC1]]"
+      ],
+      "answer": "③ [[smi:C1CCC2CC2C1]]",
+      "explanation": "정답: 바이사이클로[4.1.0]헵테인 (노르카레인)\n[[smi:C1CCC2CC2C1]]\nSimmons–Smith 반응: CH₂I₂ + Zn(Cu) → ICH₂ZnI(카베노이드). 알켄에 CH₂를 동일면(syn)으로 한 번에 붙여 사이클로프로페인을 만든다.\n• 입체특이적: 알켄의 cis/trans 관계가 그대로 유지된다.\n• 자유 카벤(:CH₂)과 달리 C–H 삽입 같은 부반응이 적다.\n\n[[img:orgchem/images/memo-2025/a27.jpg|27번 필기 답]]"
+    },
+    {
+      "id": 8,
+      "question": "[2025-2 기말 28번] 정답은 （　　）이다.\n[[img:orgchem/images/memo-2025/q28.jpg|28번 족보 원본]]",
+      "choices": [
+        "① [[smi:CCOC(=O)C12CCCC1=C(C)C(=O)CC2]]",
+        "② [[smi:CCOC(=O)C12CCCC1=CC(=O)CC2]]",
+        "③ [[smi:CCOC(=O)C1CCC(=O)C1CCC(=O)CC]]",
+        "④ [[smi:CCOC(=O)C12CCCC1(O)C(C)C(=O)CC2]]"
+      ],
+      "answer": "① [[smi:CCOC(=O)C12CCCC1=C(C)C(=O)CC2]]",
+      "explanation": "정답: ①\n🔎 단계별 과정\nNaOEt (마이클) — 두 C=O 사이 탄소의 엔올 음이온이 β탄소에 1,4-첨가\n[[rxn:CCOC(=O)C1CCCC1=O>>CCOC(=O)C1(CCC(=O)CC)CCCC1=O|NaOEt (마이클)]]\nNaOEt (분자 내 알돌) — 에틸 케톤의 CH₂ 엔올 음이온이 고리 C=O 공격 → 6원 고리  ← 오답 보기와 같은 구조(여기서 멈춘 것)\n[[rxn:CCOC(=O)C1(CCC(=O)CC)CCCC1=O>>CCOC(=O)C12CCCC1(O)C(C)C(=O)CC2|NaOEt (분자 내 알돌)]]\n(탈수, E1cB) — 콘쥬게이션 엔온\n[[rxn:CCOC(=O)C12CCCC1(O)C(C)C(=O)CC2>>CCOC(=O)C12CCCC1=C(C)C(=O)CC2|(탈수, E1cB)]]\n\nRobinson 고리만듦 = 마이클 첨가 + 분자 내 알돌 축합 → 새 사이클로헥센온 고리.\n1) 마이클: β-케토 에스터의 가장 산성인 α-H(두 C=O 사이, 고리 접합이 될 탄소)가 떨어져 바이닐 케톤의 =CH₂(β탄소)를 공격 → ③(1,5-다이카보닐 중간체)\n2) 알돌: 에틸 케톤 쪽 CH₂(α)가 엔올 음이온이 되어 고리의 C=O를 공격 → 6원 고리\n3) 탈수 → α,β-불포화 케톤(C=C에 메틸이 붙음), 에스터는 고리 접합 탄소에 남는다.\n② 메틸이 없음(메틸 바이닐 케톤을 썼을 때) ④ 탈수 전 알돌 생성물\n✔ 2023년 원본 시험지의 교수님 정답과 같다.\n[교수님 정답] [[img:orgchem/images/exam-2023-2-final/a07.png|이환 엔온]]\n\n[[img:orgchem/images/memo-2025/a28.jpg|28번 필기 답]]"
+    },
+    {
+      "id": 9,
+      "question": "[2025-2 기말 29번] 정답은 （　　）이다.\n[[img:orgchem/images/memo-2025/q29.jpg|29번 족보 원본]]",
+      "choices": [
+        "① [[smi:O=C1CCCCC1c1ccccc1]]",
+        "② [[smi:CC(=O)C1(c2ccccc2)CCC1]]",
+        "③ [[smi:O=C1CCCCCC1c1ccccc1]]",
+        "④ [[smi:CC(=O)C(CCCO)c1ccccc1]]"
+      ],
+      "answer": "① [[smi:O=C1CCCCC1c1ccccc1]]",
+      "explanation": "정답: ① 2-페닐사이클로헥산온 (시험지 정답 표시와 같음)\nLDA(−78 °C) → 덜 치환된 CH₃ 쪽 속도론적 엔올 음이온 → 분자 내 SN2로 C–Br 탄소 공격 → 6원 고리.\n② Ph 쪽(더 치환된 쪽, 열역학적) 엔올 음이온이 반응한 경우 → 4원 고리라 불리\n③ 7원 고리: 탄소 수가 맞지 않음\n④ Br이 OH로 치환된 것(엔올 음이온 반응 아님)\n[교수님 정답] [[img:orgchem/images/exam-2023-2-final/a04.png|2-페닐사이클로헥산온]]\n\n[[img:orgchem/images/memo-2025/a29.jpg|29번 필기 답]]"
+    },
+    {
+      "id": 10,
+      "question": "[2025-2 기말 30번] 정답은 （　　）이다.\n[[img:orgchem/images/memo-2025/q30.jpg|30번 족보 원본]]",
+      "choices": [
+        "① Wilkinson 촉매",
+        "② Grubbs 촉매",
+        "③ Schrock 촉매",
+        "④ Lindlar 촉매",
+        "⑤ Gilman 시약"
+      ],
+      "answer": "② Grubbs 촉매",
+      "explanation": "정답: Grubbs 촉매(그럽스 촉매)\n구조: Cl₂(PCy₃)₂Ru=CHPh — Ru=C 이중결합(금속 카벤)이 알켄과 [2+2]로 메탈라사이클로뷰테인을 만들었다가 다시 깨지며 알켄 조각을 바꾼다.\nGrubbs, Schrock, Chauvin이 2005년 노벨 화학상을 받았다.\n종류: 교차 상호교환(cross), 고리 닫힘(RCM), 고리 열림 중합(ROMP).\n오답: Wilkinson = Rh 수소화 촉매 · Schrock = Mo/W 상호교환 촉매(Ru 아님) · Lindlar = 알카인 → cis 알켄 · Gilman = R₂CuLi\n\n[[img:orgchem/images/memo-2025/a30.jpg|30번 필기 답]]"
+    }
+  ]
+}
