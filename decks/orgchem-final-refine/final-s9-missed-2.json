@@ -1,0 +1,71 @@
+{
+  "deckId": "orgchem-final-s9-missed-2",
+  "subject": "유기약화학 직전",
+  "title": "9단계 직전 ②: 23·24 기출 중 25에 안 나온 것 (23-14~24-8)",
+  "questions": [
+    {
+      "id": 1,
+      "type": "selfcheck",
+      "question": "[2023-2 기말 14번] 답을 종이에 그린(쓴) 뒤 [정답 보기]로 확인하고 스스로 채점하시오.\n[[img:orgchem-final-refine/images/memo-2324/c23-14.png|족보 원본]]",
+      "answer": "[[img:orgchem-final-refine/images/memo-2324/s23-14-0.png|구조식]]\n분자 내 Simmons–Smith → 삼환 화합물 (CHI₂ 탄소가 고리 C=C에 붙어 사이클로프로페인)",
+      "explanation": "정답: 분자 내 Simmons–Smith로 생긴 삼환 화합물(정답 그림 참고)\n1,1-다이아이오도 탄소(CHI₂)가 Zn(Cu)와 카베노이드(IZn–CHI)가 되고, 같은 분자 안의 사이클로헥센 C=C에 그 탄소가 통째로 붙어 사이클로프로페인을 만든다. 사슬이 짧아 고리 C=C와 사슬이 다리로 이어진 삼환 구조가 된다.\n분자 사이 반응이라면 CH₂I₂ + Zn(Cu)로 CH₂가 붙는 보통 Simmons–Smith(2025년 27번).\n[교수님 정답] [[img:orgchem/images/exam-2023-2-final/a14.png|삼환 화합물]]"
+    },
+    {
+      "id": 2,
+      "type": "selfcheck",
+      "question": "[2023-2 기말 17번] 답을 종이에 그린(쓴) 뒤 [정답 보기]로 확인하고 스스로 채점하시오.\n[[img:orgchem-final-refine/images/memo-2324/c23-17.png|족보 원본]]",
+      "answer": "[[img:orgchem-final-refine/images/memo-2324/s23-17-0.png|구조식]]\noxy-Cope → 고리가 4탄소 커진 9원 고리 케톤 (엔올 → 토토머화)",
+      "explanation": "정답: 고리가 넓어진 9원 고리 불포화 케톤(정답 그림)\noxy-Cope: 1,5-다이엔(바이닐–C(OH)–C–C(=CH₂)) 의 3번 탄소에 OH.\n1) 고리의 C(OH)–C 결합(3,4번 σ결합)이 끊어지고 바이닐 말단과 아이소프로펜일 말단(1,6번)이 새로 결합 → 5원 고리가 9원 고리로 커진다(고리 확장).\n2) OH가 붙은 탄소는 엔올(C=C–OH)이 되었다가 토토머화되어 C=O.\n카보닐 형성이 비가역 구동력. KH(음이온 oxy-Cope)를 쓰면 10¹⁰배 이상 빨라진다.\n[교수님 정답] [[img:orgchem/images/exam-2023-2-final/a17.png|9원 고리 케톤]]"
+    },
+    {
+      "id": 3,
+      "question": "[2023-2 기말 18번] (위: 17번 반응) 정답을 쓰시오.\n[[img:orgchem-final-refine/images/memo-2324/c23-17.png|족보 원본]]\n[[img:orgchem-final-refine/images/memo-2324/c23-18.png|족보 원본]]",
+      "answer": [
+        "oxy-Cope rearrangement",
+        "oxy-Cope",
+        "옥시 코프 자리옮김",
+        "옥시코프 자리옮김",
+        "옥시 코프",
+        "옥시코프",
+        "oxy Cope"
+      ],
+      "hint": "인명반응 이름 (한글·영문)",
+      "strict": true,
+      "explanation": "정답: oxy-Cope rearrangement(옥시 코프 자리옮김) — 교수님 정답\n1,5-다이엔 + 3번 탄소의 OH → [3,3] → 엔올 → 카보닐. OH가 없으면 Cope, 사슬에 O가 있으면(알릴 바이닐 에터) Claisen."
+    },
+    {
+      "id": 4,
+      "type": "selfcheck",
+      "question": "[2023-2 기말 19번 = 2024-2 기말 29번 ⭐] 답을 종이에 그린(쓴) 뒤 [정답 보기]로 확인하고 스스로 채점하시오.\n[[img:orgchem-final-refine/images/memo-2324/c23-19.png|족보 원본]]",
+      "answer": "[[img:orgchem-final-refine/images/memo-2324/r23-19.png|합성 경로]]\n나이트로화 → 염소화(NO₂가 메타 지향) → 환원(NH₂) → 다이아조화(N₂⁺) → 가수분해(OH)",
+      "explanation": "정답 경로:\n[[smi:c1ccccc1]] → (1) HNO₃, H₂SO₄ → 나이트로벤젠 [[smi:O=[N+]([O-])c1ccccc1]]\n(2) Cl₂, FeCl₃ → m-클로로나이트로벤젠 [[smi:O=[N+]([O-])c1cccc(Cl)c1]] (NO₂는 meta 지향)\n(3) H₂, Pd-C (또는 Fe/Sn, HCl) → m-클로로아닐린 [[smi:Nc1cccc(Cl)c1]]\n(4) NaNO₂, HCl, 0 °C → 다이아조늄염 [[smi:Clc1cccc([N+]#N)c1]]\n(5) H₂O, 가열 (또는 Cu₂O, Cu²⁺, H₂O) → m-클로로페놀 [[smi:Oc1cccc(Cl)c1]]\n핵심: Cl과 OH는 둘 다 o,p-지향기라 직접 meta로 만들 수 없다. 그래서 meta 지향기 NO₂를 먼저 넣어 자리를 정한 뒤, NO₂ → NH₂ → N₂⁺ → OH로 바꾼다.\n[교수님 정답] [[img:orgchem/images/exam-2023-2-final/a19.png|합성 경로]]"
+    },
+    {
+      "id": 5,
+      "question": "[2024-2 기말 7번] (보기는 족보 복원 글) 정답은 （　　）이다.\n[[img:orgchem-final-refine/images/memo-2324/c24-07.png|족보 원본]]",
+      "choices": [
+        "① 열적 반응에서 파이 전자쌍 수가 짝수일 경우 동일 방향 회전 또는 반대면 회전을 한다.",
+        "② 열적 반응조건에서 홀수이면 반대 방향 회전 또는 동일면 회전을 한다.",
+        "③ 광화학적 반응에서 파이 전자쌍이 짝수일 경우 반대방향 회전 또는 동일면 회전을 한다.",
+        "④ TECA 규칙은 Woodward–Hoffmann이 처음 제시하였다.",
+        "⑤ TECA 규칙은 pericyclic 반응에서 예외없이 모두 적용된다."
+      ],
+      "answer": "⑤ TECA 규칙은 pericyclic 반응에서 예외없이 모두 적용된다.",
+      "explanation": "정답: ⑤\nWoodward–Hoffmann 규칙을 외우기 쉽게 줄인 것이 TECA다.\n• Thermal + Even 전자쌍 → Conrotatory(동일방향 회전) / Antarafacial(반대면)\n• 열적 + 홀수 → Disrotatory(반대방향) / Suprafacial(동일면)\n• 빛(hν)이면 위 결과가 모두 뒤바뀐다.\n①②③ (O) 위 규칙 그대로.\n④ (O) 궤도 대칭 보존 원리는 Woodward와 Hoffmann이 제시했다(TECA는 그 규칙의 요약).\n⑤ (X) 이 규칙은 '협동(concerted) 페리고리 반응'에만 적용된다. 단계적(라디칼·이온) 경로로 가는 반응 등은 따르지 않는다. 또 대칭 허용/금지 '경향'을 말하는 것이지 모든 반응을 예외 없이 설명하진 않는다."
+    },
+    {
+      "id": 6,
+      "question": "[2024-2 기말 8번] 정답은 （　　）이다.\n[[img:orgchem-final-refine/images/memo-2324/c24-08.png|족보 원본]]",
+      "choices": [
+        "① CH₂O",
+        "② C₂H₂O₂ (글라이옥살, OHC–CHO)",
+        "③ CH₃(CH₂)₂CHO",
+        "④ C₆H₅CHO",
+        "⑤ (CH₃)₃CCHO"
+      ],
+      "answer": "③ CH₃(CH₂)₂CHO",
+      "explanation": "정답: ③ 뷰탄알\n자기 알돌 반응을 하려면 엔올 음이온이 되어야 하므로 α-수소가 있어야 한다.\n① 폼알데하이드: α탄소 없음 X\n② 글라이옥살: 두 탄소가 모두 C=O → α-H 없음 X\n③ 뷰탄알: α-CH₂ 있음 → 자기 알돌 가능 O → 생성물 2-에틸-3-하이드록시헥산알\n④ 벤즈알데하이드: α 자리가 벤젠 고리 X\n⑤ 피발알데하이드((CH₃)₃C–CHO): α탄소가 4차(H 없음) X\n(①②④⑤는 α-H가 없어 '받개'로만 쓰인다 → 교차 알돌에 유용)\n\n[재구성] 족보 복원이 잘못되었거나 빠진 부분을 족보의 (CH₃)₃CHO는 존재할 수 없는 화학식이라 피발알데하이드 (CH₃)₃CCHO로 고쳤다."
+    }
+  ],
+  "fixedOrder": true
+}
