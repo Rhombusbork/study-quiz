@@ -31,12 +31,12 @@ export function render(question, container, onAnswer) {
   const okBtn = document.createElement("button");
   okBtn.type = "button";
   okBtn.className = "selfcheck-ok";
-  okBtn.textContent = "1 맞게 그렸다";
+  okBtn.textContent = "1 맞게 그렸다 (Enter: 바로 다음)";
 
   const ngBtn = document.createElement("button");
   ngBtn.type = "button";
   ngBtn.className = "selfcheck-ng";
-  ngBtn.textContent = "2 틀린 곳이 있다";
+  ngBtn.textContent = "2 틀린 곳이 있다 (R: 틀림 기록 후 다시 풀기)";
 
   const resultLine = document.createElement("p");
   resultLine.className = "short-result";
@@ -49,6 +49,7 @@ export function render(question, container, onAnswer) {
   container.appendChild(judge);
 
   let revealed = false;
+  let decided = false;
 
   function reveal() {
     if (revealed) return;
@@ -67,6 +68,7 @@ export function render(question, container, onAnswer) {
   // 한 번 고른 뒤에도 다시 누르면 바꿀 수 있다(다음으로 넘어가기 전까지). 엔진에는 마지막 값이 들어간다.
   function decide(correct) {
     if (!revealed) return;
+    decided = true;
     okBtn.classList.toggle("chosen", correct);
     ngBtn.classList.toggle("chosen", !correct);
     resultLine.hidden = false;
@@ -79,7 +81,7 @@ export function render(question, container, onAnswer) {
   okBtn.addEventListener("click", () => decide(true));
   ngBtn.addEventListener("click", () => decide(false));
 
-  // 키보드: 정답 보기 전 Space/Enter → 정답 보기, 본 뒤 1/2 → 맞음/틀림.
+  // 키보드: 정답 보기 전 Space/Enter → 정답 보기, 본 뒤 1/2 → 맞음/틀림, Enter → 맞음+다음, R → 틀림+다시 풀기.
   // 이 문제 화면이 사라지면(다음 문제) 스스로 리스너를 뗀다.
   function onKey(e) {
     if (!container.isConnected || !container.contains(qText)) {
@@ -89,6 +91,16 @@ export function render(question, container, onAnswer) {
     if (!revealed && (e.key === " " || e.key === "Enter")) {
       e.preventDefault();
       reveal();
+    } else if (revealed && !decided && e.key === "Enter") {
+      // 정답을 본 뒤 Enter = 맞게 그렸다 + 바로 다음 문제 (2026-12-18)
+      e.preventDefault();
+      decide(true);
+      document.querySelector(".next-btn:not([hidden])")?.click();
+    } else if (revealed && !decided && e.code === "KeyR" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      // 정답을 본 뒤 R = 틀림으로 기록 + 같은 문제 다시 풀기 (기록은 첫 답만 남음)
+      e.preventDefault();
+      decide(false);
+      document.querySelector(".retry-btn:not([hidden])")?.click();
     } else if (revealed && e.key === "1") {
       decide(true);
     } else if (revealed && e.key === "2") {

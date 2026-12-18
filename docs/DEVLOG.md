@@ -806,3 +806,5 @@ SMILES로 표현할 수 없는 전자 이동(굽은) 화살표, 반응 메커니
 ## 2026-12-18
 - 덱 필드 `fixedOrder`: true면 섞기 설정과 상관없이 문제·선지 순서 고정, 풀이 중 🔀 버튼 숨김 (js/ui/quiz.js, js/renderers/mcq.js). 족보 외우기 덱용.
 - 유기약화학 직전 덱 5개를 `decks/orgchem-final-refine/`로 옮김(기본 주소에 보이게).
+
+- selfcheck: 정답을 본 뒤 Enter = 맞게 그렸다 + 바로 다음, R = 틀림 기록 + 같은 문제 다시 풀기 (js/renderers/selfcheck.js).
