@@ -1,0 +1,98 @@
+{
+  "deckId": "orgchem-final-s7-hetero-2",
+  "subject": "유기약화학",
+  "title": "7단계 직전 ②: 헤테로고리 이름 11–17",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[Ch25 · 헤테로고리 이름] 이 고리의 이름은 （　　）이다.\n[[smi:C1COCCN1]]",
+      "choices": [
+        "morpholine (모폴린)",
+        "piperazine (피페라진)",
+        "piperidine (피페리딘)",
+        "tetrahydrofuran (테트라하이드로퓨란(THF))",
+        "pyrazine (피라진)"
+      ],
+      "answer": "morpholine (모폴린)",
+      "explanation": "정답: morpholine (모폴린)\n단서: 6원 포화 · O와 NH가 1,4\n\n헷갈리는 짝:\n• piperazine (피페라진) — 6원 포화 · NH 두 개가 1,4 (방향족이면 pyrazine)\n• piperidine (피페리딘) — 6원 고리 · 포화 · NH 1개\n• tetrahydrofuran (테트라하이드로퓨란(THF)) — 5원 고리 · 포화 · O 1개 (용매 THF)\n• pyrazine (피라진) — 6원 방향족 · N 두 개가 1,4 (마주 봄)\n\n핵심: -idine/-olidine(피페리딘·피롤리딘) = 포화, pyrrole·pyridine = 방향족 / N 두 개는 자리로: 1,2-피리다진·1,3-피리미딘·1,4-피라진, 5원은 1,2-피라졸·1,3-이미다졸."
+    },
+    {
+      "id": 2,
+      "question": "[Ch25 · 헤테로고리 이름] 이 고리의 이름은 （　　）이다.\n[[smi:c1cncnc1]]",
+      "choices": [
+        "pyrazine (피라진)",
+        "pyridazine (피리다진)",
+        "pyrimidine (피리미딘)",
+        "pyridine (피리딘)",
+        "purine (퓨린)"
+      ],
+      "answer": "pyrimidine (피리미딘)",
+      "explanation": "정답: pyrimidine (피리미딘)\n단서: 6원 방향족 · N 두 개가 1,3 (25-15 라)\n\n헷갈리는 짝:\n• pyrazine (피라진) — 6원 방향족 · N 두 개가 1,4 (마주 봄)\n• pyridazine (피리다진) — 6원 방향족 · N 두 개가 1,2 (바로 붙음)\n• pyridine (피리딘) — 6원 고리 · 방향족 · N 1개\n• purine (퓨린) — 피리미딘(6원 N 2) + 이미다졸(5원 N 2) 융합 = N 4개\n\n핵심: -idine/-olidine(피페리딘·피롤리딘) = 포화, pyrrole·pyridine = 방향족 / N 두 개는 자리로: 1,2-피리다진·1,3-피리미딘·1,4-피라진, 5원은 1,2-피라졸·1,3-이미다졸."
+    },
+    {
+      "id": 3,
+      "question": "[Ch25 · 헤테로고리 이름] 이 고리의 이름은 （　　）이다.\n[[smi:c1cnccn1]]",
+      "choices": [
+        "pyrimidine (피리미딘)",
+        "pyridazine (피리다진)",
+        "piperazine (피페라진)",
+        "pyridine (피리딘)",
+        "pyrazine (피라진)"
+      ],
+      "answer": "pyrazine (피라진)",
+      "explanation": "정답: pyrazine (피라진)\n단서: 6원 방향족 · N 두 개가 1,4 (마주 봄)\n\n헷갈리는 짝:\n• pyrimidine (피리미딘) — 6원 방향족 · N 두 개가 1,3 (25-15 라)\n• pyridazine (피리다진) — 6원 방향족 · N 두 개가 1,2 (바로 붙음)\n• piperazine (피페라진) — 6원 포화 · NH 두 개가 1,4 (방향족이면 pyrazine)\n• pyridine (피리딘) — 6원 고리 · 방향족 · N 1개\n\n핵심: -idine/-olidine(피페리딘·피롤리딘) = 포화, pyrrole·pyridine = 방향족 / N 두 개는 자리로: 1,2-피리다진·1,3-피리미딘·1,4-피라진, 5원은 1,2-피라졸·1,3-이미다졸."
+    },
+    {
+      "id": 4,
+      "question": "[Ch25 · 헤테로고리 이름] 이 고리의 이름은 （　　）이다.\n[[smi:c1ccnnc1]]",
+      "choices": [
+        "pyrimidine (피리미딘)",
+        "pyridazine (피리다진)",
+        "pyrazine (피라진)",
+        "pyrazole (피라졸)",
+        "pyridine (피리딘)"
+      ],
+      "answer": "pyridazine (피리다진)",
+      "explanation": "정답: pyridazine (피리다진)\n단서: 6원 방향족 · N 두 개가 1,2 (바로 붙음)\n\n헷갈리는 짝:\n• pyrimidine (피리미딘) — 6원 방향족 · N 두 개가 1,3 (25-15 라)\n• pyrazine (피라진) — 6원 방향족 · N 두 개가 1,4 (마주 봄)\n• pyrazole (피라졸) — 5원 방향족 · N 두 개가 1,2 (바로 붙음)\n• pyridine (피리딘) — 6원 고리 · 방향족 · N 1개\n\n핵심: -idine/-olidine(피페리딘·피롤리딘) = 포화, pyrrole·pyridine = 방향족 / N 두 개는 자리로: 1,2-피리다진·1,3-피리미딘·1,4-피라진, 5원은 1,2-피라졸·1,3-이미다졸."
+    },
+    {
+      "id": 5,
+      "question": "[Ch25 · 헤테로고리 이름] 이 고리의 이름은 （　　）이다.\n[[smi:c1ccc2[nH]ccc2c1]]",
+      "choices": [
+        "quinoline (퀴놀린)",
+        "purine (퓨린)",
+        "pyrrole (피롤)",
+        "indole (인돌)",
+        "isoquinoline (아이소퀴놀린)"
+      ],
+      "answer": "indole (인돌)",
+      "explanation": "정답: indole (인돌)\n단서: 벤젠 + 피롤(5원 NH) 융합\n\n헷갈리는 짝:\n• quinoline (퀴놀린) — 벤젠 + 피리딘 융합, N이 고리 접합 바로 옆 (한 칸 떨어지면 isoquinoline)\n• purine (퓨린) — 피리미딘(6원 N 2) + 이미다졸(5원 N 2) 융합 = N 4개\n• pyrrole (피롤) — 5원 고리 · 방향족 · NH 1개 (O면 furan)\n• isoquinoline (아이소퀴놀린) — 벤젠 + 피리딘 융합, N이 접합에서 한 칸 떨어짐\n\n핵심: -idine/-olidine(피페리딘·피롤리딘) = 포화, pyrrole·pyridine = 방향족 / N 두 개는 자리로: 1,2-피리다진·1,3-피리미딘·1,4-피라진, 5원은 1,2-피라졸·1,3-이미다졸."
+    },
+    {
+      "id": 6,
+      "question": "[Ch25 · 헤테로고리 이름] 이 고리의 이름은 （　　）이다.\n[[smi:c1ccc2ncccc2c1]]",
+      "choices": [
+        "quinoline (퀴놀린)",
+        "isoquinoline (아이소퀴놀린)",
+        "indole (인돌)",
+        "pyridine (피리딘)",
+        "purine (퓨린)"
+      ],
+      "answer": "quinoline (퀴놀린)",
+      "explanation": "정답: quinoline (퀴놀린)\n단서: 벤젠 + 피리딘 융합, N이 고리 접합 바로 옆 (한 칸 떨어지면 isoquinoline)\n\n헷갈리는 짝:\n• isoquinoline (아이소퀴놀린) — 벤젠 + 피리딘 융합, N이 접합에서 한 칸 떨어짐\n• indole (인돌) — 벤젠 + 피롤(5원 NH) 융합\n• pyridine (피리딘) — 6원 고리 · 방향족 · N 1개\n• purine (퓨린) — 피리미딘(6원 N 2) + 이미다졸(5원 N 2) 융합 = N 4개\n\n핵심: -idine/-olidine(피페리딘·피롤리딘) = 포화, pyrrole·pyridine = 방향족 / N 두 개는 자리로: 1,2-피리다진·1,3-피리미딘·1,4-피라진, 5원은 1,2-피라졸·1,3-이미다졸."
+    },
+    {
+      "id": 7,
+      "question": "[Ch25 · 헤테로고리 이름] 이 고리의 이름은 （　　）이다.\n[[smi:c1ncc2[nH]cnc2n1]]",
+      "choices": [
+        "pyrimidine (피리미딘)",
+        "imidazole (이미다졸)",
+        "purine (퓨린)",
+        "indole (인돌)",
+        "quinoline (퀴놀린)"
+      ],
+      "answer": "purine (퓨린)",
+      "explanation": "정답: purine (퓨린)\n단서: 피리미딘(6원 N 2) + 이미다졸(5원 N 2) 융합 = N 4개\n\n헷갈리는 짝:\n• pyrimidine (피리미딘) — 6원 방향족 · N 두 개가 1,3 (25-15 라)\n• imidazole (이미다졸) — 5원 방향족 · N 두 개가 1,3 (사이에 C 하나)\n• indole (인돌) — 벤젠 + 피롤(5원 NH) 융합\n• quinoline (퀴놀린) — 벤젠 + 피리딘 융합, N이 고리 접합 바로 옆 (한 칸 떨어지면 isoquinoline)\n\n핵심: -idine/-olidine(피페리딘·피롤리딘) = 포화, pyrrole·pyridine = 방향족 / N 두 개는 자리로: 1,2-피리다진·1,3-피리미딘·1,4-피라진, 5원은 1,2-피라졸·1,3-이미다졸."
+    }
+  ]
+}
