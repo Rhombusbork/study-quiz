@@ -70,54 +70,49 @@
     },
     {
       "id": 6,
-      "question": "[2025-2 기말 6번] 정답은 （　　）이다.\n[[img:orgchem-final-refine/images/memo-2025/c06.png|6번 족보 원본]]",
-      "choices": [
-        "a",
-        "a, c",
+      "question": "[2025-2 기말 6번] 정답을 쓰시오.\n[[img:orgchem-final-refine/images/memo-2025/c06.png|6번 족보 원본]]",
+      "answer": [
         "a, c, d",
-        "b, d",
-        "c, d"
+        "a,c,d",
+        "acd"
       ],
-      "answer": "a, c, d",
+      "hint": "기호를 쉼표로 (예: a, b)",
+      "strict": true,
       "explanation": "정답: a, c, d\nGabriel 합성: 프탈이미드 음이온 + R–X(SN2) → 가수분해(또는 N₂H₄) → R–NH₂\n→ ① 1차 아민만 생긴다 ② R–X가 SN2를 할 수 있어야 한다(메틸·1차·일부 2차 할라이드).\na. 2-에틸아닐린: N이 벤젠 고리에 직접 붙음 → 아릴 할라이드는 SN2 불가 → X\nb. 벤질아민: PhCH₂Br은 SN2 잘 함 → O\nc. N-에틸벤질아민: 2차 아민 → Gabriel로는 1차 아민만 → X\nd. N이 3차 탄소에 붙은 1차 아민: 3차 할라이드는 SN2 불가(제거반응) → X\n(Smith 교재 연습문제 23.8과 같은 문제)"
     },
     {
       "id": 7,
-      "question": "[2025-2 기말 7번] 정답은 （　　）이다.\n[[img:orgchem-final-refine/images/memo-2025/c07.png|7번 족보 원본]]",
-      "choices": [
-        "ㄱ",
-        "ㄴ",
-        "ㄱ, ㄴ",
-        "ㄴ, ㄷ",
-        "ㄱ, ㄴ, ㄷ"
+      "question": "[2025-2 기말 7번] 정답을 쓰시오.\n[[img:orgchem-final-refine/images/memo-2025/c07.png|7번 족보 원본]]",
+      "answer": [
+        "ㄱ, ㄴ, ㄷ",
+        "ㄱ,ㄴ,ㄷ",
+        "ㄱㄴㄷ"
       ],
-      "answer": "ㄱ, ㄴ, ㄷ",
+      "hint": "기호를 쉼표로 (예: ㄱ, ㄴ)",
+      "strict": true,
       "explanation": "정답: ㄱ, ㄴ, ㄷ\nㄱ. (O) 숙신산을 가열하면 분자 안에서 물이 빠져 5원 고리 무수물(숙신산 무수물)이 된다.\nㄴ. (O) 프탈산 → 가열 → 프탈산 무수물 + H₂O (마찬가지로 5원 고리라 쉽다)\nㄷ. (O) (2E,4E)-헥사-2,4-다이엔-1-올(s-cis 가능 다이엔) + 말레산 무수물(친다이엔체) → Diels–Alder(endo) → 생긴 고리 옆의 CH₂OH가 무수물을 분자 내 공격해 고리를 열면서 5원 락톤 + COOH가 생긴다(연속 반응, Smith 교재 예제).\n※ 족보에 보기가 없어 앱에서 보기를 만들었다.\n⚠ 족보에 정답이 없어 교재(Smith 유기화학) 기준으로 판단한 추정 정답입니다. 강의 내용과 다르면 알려주세요."
     },
     {
       "id": 8,
-      "question": "[2025-2 기말 8번] 정답은 （　　）이다.\n[[img:orgchem-final-refine/images/memo-2025/c08.png|8번 족보 원본]]",
-      "choices": [
-        "ㄱ, ㄴ",
-        "ㄷ, ㄹ",
+      "question": "[2025-2 기말 8번] 정답을 쓰시오.\n[[img:orgchem-final-refine/images/memo-2025/c08.png|8번 족보 원본]]",
+      "answer": [
         "ㄱ, ㄴ, ㄹ",
-        "ㄴ, ㄷ, ㄹ",
-        "ㄱ, ㄴ, ㄷ, ㄹ"
+        "ㄱ,ㄴ,ㄹ",
+        "ㄱㄴㄹ"
       ],
-      "answer": "ㄱ, ㄴ, ㄹ",
+      "hint": "기호를 쉼표로 (예: ㄱ, ㄴ)",
+      "strict": true,
       "explanation": "정답: ㄱ, ㄴ, ㄹ\n말론산 에스터 합성 = CH₂(CO₂Et)₂ → 엔올 음이온 + R–X(SN2) → 가수분해·가열(탈카복실화) → R–CH₂–COOH (또는 R,R'–CH–COOH).\n즉 생성물을 'α탄소 + 거기 붙은 R기'로 나눠, R–X가 SN2를 할 수 있어야 한다.\nㄱ. PhCH₂COOH: R = 페닐 → Ph–X(아릴 할라이드)는 SN2 불가 → X\nㄴ. CH₂=CHCH₂COOH: R = 바이닐 → 바이닐 할라이드는 SN2 불가 → X\nㄷ. PhCH₂CH₂COOH: R = 벤질 → PhCH₂Br은 SN2 아주 잘 함 → O\nㄹ. (CH₃)₃CCOOH: α탄소에 R이 3개 필요한데 말론산 에스터의 α-H는 2개뿐 → X"
     },
     {
       "id": 9,
-      "question": "[2025-2 기말 9번] 정답은 （　　）이다.\n[[img:orgchem-final-refine/images/memo-2025/c09.png|9번 족보 원본]]",
-      "choices": [
+      "question": "[2025-2 기말 9번] 정답을 쓰시오.\n[[img:orgchem-final-refine/images/memo-2025/c09.png|9번 족보 원본]]",
+      "answer": [
         "①",
-        "②",
-        "③",
-        "④",
-        "⑤"
+        "1"
       ],
-      "answer": "①",
+      "hint": "번호를 쉼표로 (예: ①, ② 또는 1, 2)",
+      "strict": true,
       "explanation": "정답: ① 만\n마이클 받개는 C=C가 C=O에 바로 붙어 콘쥬게이션된 α,β-불포화 카보닐이어야 β탄소가 친전자성이 된다.\n① 헥스-3-엔-2-온 [[smi:CC(=O)/C=C/CC]] α,β-불포화 케톤 O\n② 헥스-4-엔-2-온: C=C가 C=O에서 한 칸 떨어짐(β,γ) → 콘쥬게이션 X\n③ 바이닐(프로펜일) 에스터: C=C가 C=O가 아니라 O에 붙어 있다 → 오히려 전자가 풍부한 엔올 에터형 X\n④ 포화 에스터 X  ⑤ 알릴 알코올(C=O 없음) X\n⚠ 족보에 정답이 없어 교재(Smith 유기화학) 기준으로 판단한 추정 정답입니다. 강의 내용과 다르면 알려주세요."
     },
     {

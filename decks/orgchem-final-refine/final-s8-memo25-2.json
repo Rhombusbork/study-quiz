@@ -31,15 +31,17 @@
     },
     {
       "id": 3,
-      "question": "[2025-2 기말 13번] 정답은 （　　）이다.\n[[img:orgchem-final-refine/images/memo-2025/c13.png|13번 족보 원본]]",
-      "choices": [
-        "③",
-        "①, ②",
+      "question": "[2025-2 기말 13번] 정답을 쓰시오.\n[[img:orgchem-final-refine/images/memo-2025/c13.png|13번 족보 원본]]",
+      "answer": [
         "②, ③",
-        "②, ③, ④",
-        "③, ⑤"
+        "②,③",
+        "②③",
+        "2, 3",
+        "2,3",
+        "23"
       ],
-      "answer": "②, ③",
+      "hint": "번호를 쉼표로 (예: ①, ② 또는 1, 2)",
+      "strict": true,
       "explanation": "정답: ②, ③\n① 펜탄-2-아민: C2에 H, CH₃, NH₂, 프로필 → 4개가 모두 달라 카이랄 O\n② C2에 메틸 두 개(쐐기·점선) → 같은 기 2개 → 카이랄 아님\n③ 4차 암모늄 N⁺에 H, 에틸, 메틸, 메틸 → 메틸이 둘이라 카이랄 아님\n④ C에 CH₃, OH, NH₂, 에틸 → 카이랄 O\n⑤ 암페타민 형태: C에 NH₂, H, CH₂Ph, CH₃ → 카이랄 O\n⚠ 족보에 정답이 없어 교재(Smith 유기화학) 기준으로 판단한 추정 정답입니다. 강의 내용과 다르면 알려주세요."
     },
     {
@@ -70,14 +72,9 @@
     },
     {
       "id": 6,
-      "question": "[2025-2 기말 16번 · 족보 복원실패 → 재구성] 다음 반응을 통해 가장 우세하게 얻어질 것으로 기대되는 주 생성물(major product)은? (원래 그리기 문제 → 보기로 바꿈)\n[[img:orgchem-final-refine/images/memo-2025/s16_9f347550db.png|구조식]]  [1] LiAlH₄  [2] H₂O\n\n정답은 （　　）이다.",
-      "choices": [
-        "① [[img:orgchem-final-refine/images/memo-2025/s16_a2174cad45.png|구조식]]",
-        "② [[img:orgchem-final-refine/images/memo-2025/s16_1322a550c9.png|구조식]]",
-        "③ [[img:orgchem-final-refine/images/memo-2025/s16_3d23d231d8.png|구조식]]",
-        "④ [[img:orgchem-final-refine/images/memo-2025/s16_af9341acaa.png|구조식]]"
-      ],
-      "answer": "① [[img:orgchem-final-refine/images/memo-2025/s16_a2174cad45.png|구조식]]",
+      "type": "selfcheck",
+      "question": "[2025-2 기말 16번 · 족보 복원실패 → 재구성] 다음 반응을 통해 가장 우세하게 얻어질 것으로 기대되는 주 생성물(major product)은? (원래 그리기 문제 → 보기로 바꿈)\n[[img:orgchem-final-refine/images/memo-2025/s16_9f347550db.png|구조식]]  [1] LiAlH₄  [2] H₂O\n\n답을 종이에 그린 뒤 [정답 보기]로 확인하고 스스로 채점하시오.",
+      "answer": "[[img:orgchem-final-refine/images/memo-2025/s16_a2174cad45.png|구조식]]\n2-메틸뷰테인-1,4-다이아민",
       "explanation": "정답: ① 2-메틸뷰테인-1,4-다이아민\n🔎 단계별 과정\n[1] LiAlH₄ — 아마이드 C=O → CH₂, C≡N → CH₂–N (Al 착물 상태)\n[[rxn:NC(=O)CC(C)C#N>>NCCC(C)CN|[1] LiAlH₄]]\n[2] H₂O — 양성자화·Al 제거 → 다이아민\n[[rxn:NCCC(C)CN>>NCCC(C)CN|[2] H₂O]]\n\nLiAlH₄는 두 작용기를 모두 아민으로 환원한다.\n• 아마이드 C(=O)NH₂ → CH₂NH₂ (C=O가 CH₂로, N은 남음)\n• 나이트릴 C≡N → CH₂NH₂\n② 아마이드가 알코올이 된 것(에스터일 때의 결과) ③ 나이트릴만 환원 ④ 가수분해 생성물\n[교수님 정답] [[img:orgchem/images/exam-2023-2-final/a11.png|다이아민]]\n\n[재구성] 족보 복원이 잘못되었거나 빠진 부분을 2025년 16번은 복원되지 않았다(2024년 17번 자리와 같음). 아민 단원 자리라 2023년 원본 11번으로 채웠다(추정). 이전에 넣었던 Gabriel 문제는 6번과 겹쳐서 뺐다."
     },
     {
@@ -95,15 +92,12 @@
     },
     {
       "id": 8,
-      "question": "[2025-2 기말 18번] 정답은 （　　）이다.\n[[img:orgchem-final-refine/images/memo-2025/c18.png|18번 족보 원본]]",
-      "choices": [
-        "가",
-        "나",
-        "가, 나",
-        "나, 다",
-        "가, 다"
+      "question": "[2025-2 기말 18번] 정답을 쓰시오.\n[[img:orgchem-final-refine/images/memo-2025/c18.png|18번 족보 원본]]",
+      "answer": [
+        "나"
       ],
-      "answer": "나",
+      "hint": "가·나·다 중에서",
+      "strict": true,
       "explanation": "정답: 나\n가. (X) 아민(또는 알케인)에 AlCl₃만 넣어서 알킬기가 붙지 않는다. Friedel–Crafts는 방향족 고리에서 일어나는 반응이고, 아민은 오히려 AlCl₃와 착물을 만들어 FC를 방해한다.\n나. (O) Hofmann 제거: CH₃I(과량)로 4차 암모늄염을 만들고 → Ag₂O, 가열 → E2. 이탈기가 크므로 '덜 치환된 알켄(Hofmann 생성물)'이 주생성물.\n  2-메틸사이클로펜탄아민 → 메틸이 없는 쪽 β-H가 빠져 3-메틸사이클로펜텐(덜 치환된 알켄) [[smi:CC1CCC=C1]]. 시험지에는 Ag₂O·가열이 생략되어 있다.\n※ 족보에 보기가 없어 2024년 19번과 같은 보기를 붙였다.\n다. (X) CuBr/CuCl/CuCN은 Sandmeyer 반응 시약으로, '아릴 다이아조늄염(ArN₂⁺)'을 ArBr 등으로 바꾼다. 지방족 아민이 Cu 치환체가 되는 반응은 없다."
     },
     {
