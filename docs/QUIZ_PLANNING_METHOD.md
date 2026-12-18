@@ -124,6 +124,15 @@ Missing material (PPT, problem books, recordings), unclear scope, choices the us
 - Keep question `id`s when editing existing decks.
 - Each stage: check with `.github/scripts/check_decks.py` → commit → **push without asking** (Pages update).
 
+## 3-1. Past-exam memorization decks (족보 외우기) — user rule 2026-12-18
+Example: `decks/orgchem-final-refine/final-s8-memo25-*.json`, generator `~/study/.tools/orgchem_lastminute.py`.
+- **One question = one 족보 question, picture taken from the 족보 itself**, then "정답은 （　　）이다." with MC choices. Never redraw the question.
+- Crop with `~/study/.tools/exam_crop.py <pdf> <첫쪽> <끝쪽> <폴더>`, run on the **clean source PDF** (no handwriting, no red notes). It removes the light-gray watermark.
+  Look at every crop: no names or student numbers (public repo), no printed answers (cover them with a white box), and no lines lost (raise that question's threshold, e.g. `7:175`).
+- **Question order and option order = the 족보, never changed.** Deck gets `"fixedOrder": true` (app ignores shuffle). Options the 족보 lacks (short answer / drawing / "옳은 것 고르기" with no list) → write a few MC options.
+- Where the user corrected or reconstructed a question, use their version (redrawn figure with RDKit if needed). 족보 복원실패 → the reconstructed text from the exam deck.
+- No handwriting images anywhere in the deck. Folder ends in `-refine` (default link).
+
 ## 4. Reporting to the user
 - In the user's language, understandable for beginners. Summarize in tables.
 - Planning stage: type table · build order · wrong-option system · one example · what to get/ask.
