@@ -17,6 +17,7 @@ Deployed with GitHub Pages: pushing to the exam branch makes main's workflow dep
 - If design principles or the deck format must change, ask the user before changing code.
 - Material in `~/study/materials/<과목>/`, the user's records in `~/study/system/notes/<과목>/`.
 - Changes across many decks: edit the generator/app code once and rebuild, never hand-edit JSON one by one (`~/personal_assistant/docs/token_saving.md` #9).
+- **The default link shows only decks whose folder name ends in `-refine`** (`?v=a` shows the rest). Every new deck the user asks for goes in a `-refine` folder (e.g. `orgchem-final-refine/`) so it appears on the default link. Never add to a `sheet2deck.py` folder (it wipes them).
 - Decks are committed on the exam branch (now `2026-2-final`) and pushed without asking. main holds only app code.
 
 ## Cloud (phone) sessions

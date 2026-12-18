@@ -1,6 +1,6 @@
 {
   "deckId": "orgchem-final-s7-hetero-2",
-  "subject": "유기약화학",
+  "subject": "유기약화학 직전",
   "title": "7단계 직전 ②: 헤테로고리 이름 11–17",
   "questions": [
     {
@@ -94,5 +94,6 @@
       "answer": "purine (퓨린)",
       "explanation": "정답: purine (퓨린)\n단서: 피리미딘(6원 N 2) + 이미다졸(5원 N 2) 융합 = N 4개\n\n헷갈리는 짝:\n• pyrimidine (피리미딘) — 6원 방향족 · N 두 개가 1,3 (25-15 라)\n• imidazole (이미다졸) — 5원 방향족 · N 두 개가 1,3 (사이에 C 하나)\n• indole (인돌) — 벤젠 + 피롤(5원 NH) 융합\n• quinoline (퀴놀린) — 벤젠 + 피리딘 융합, N이 고리 접합 바로 옆 (한 칸 떨어지면 isoquinoline)\n\n핵심: -idine/-olidine(피페리딘·피롤리딘) = 포화, pyrrole·pyridine = 방향족 / N 두 개는 자리로: 1,2-피리다진·1,3-피리미딘·1,4-피라진, 5원은 1,2-피라졸·1,3-이미다졸."
     }
-  ]
+  ],
+  "fixedOrder": true
 }

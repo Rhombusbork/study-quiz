@@ -11,7 +11,10 @@ export function renderQuiz(container, entry, onFinish) {
 
   // 아직 렌더러가 없는 유형(지금 단계에서는 주관식)은 자동으로 제외한다.
   // 나중에 renderers/short.js가 등록되면 이 필터를 거치지 않고 그대로 섞여 들어간다.
-  const playable = validQuestions.filter((q) => hasRenderer(detectType(q)));
+  const playable0 = validQuestions.filter((q) => hasRenderer(detectType(q)));
+  // 덱에 "fixedOrder": true 가 있으면 섞기 설정과 상관없이 문제·선지 순서를 덱 그대로 고정한다 (족보 외우기 덱, 2026-12-18).
+  const fixed = deck.fixedOrder === true;
+  const playable = fixed ? playable0.map((q) => ({ ...q, fixedOrder: true })) : playable0;
 
   container.innerHTML = "";
 
@@ -29,7 +32,7 @@ export function renderQuiz(container, entry, onFinish) {
 
   // 모든 덱은 전체 설정(홈의 "🔀 랜덤 섞기")을 따른다. 기본은 덱에 적힌 순서(배우는 순서) 그대로.
   // 풀이 중에도 🔀 버튼으로 남은 문제만 섞거나 되돌릴 수 있다. (2026-12-11)
-  const session = createQuizSession(playable, deck.deckId, { shuffle: getSetting("shuffle") });
+  const session = createQuizSession(playable, deck.deckId, { shuffle: !fixed && getSetting("shuffle") });
 
   const topBar = document.createElement("div");
   topBar.className = "quiz-topbar";
@@ -38,7 +41,7 @@ export function renderQuiz(container, entry, onFinish) {
   progress.className = "quiz-progress";
   topBar.appendChild(progress);
 
-  {
+  if (!fixed) {
     const shuffleBtn = document.createElement("button");
     shuffleBtn.type = "button";
     shuffleBtn.className = "shuffle-btn";
