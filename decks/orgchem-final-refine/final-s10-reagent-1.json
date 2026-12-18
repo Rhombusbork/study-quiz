@@ -1,0 +1,143 @@
+{
+  "deckId": "orgchem-final-s10-reagent-1",
+  "subject": "유기약화학 직전",
+  "title": "10단계 직전 ①: 시약 이름 1–10 (염기·카보닐·아민)",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[시약 이름] 부피가 큰 두 알킬기 때문에 친핵체로는 거의 작용하지 못하는 매우 강한 염기로, −78 °C THF에서 덜 치환된 쪽 α-수소를 떼어 속도론적 엔올 음이온을 만든다. 다음 시약의 이름(약어 가능)은?\n[[img:orgchem-final-refine/images/reagent/r01.png|시약 구조]]",
+      "answer": [
+        "LDA",
+        "리튬 다이아이소프로필아마이드",
+        "lithium diisopropylamide",
+        "리튬다이아이소프로필아마이드"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: LDA  (인정: 리튬 다이아이소프로필아마이드, lithium diisopropylamide, 리튬다이아이소프로필아마이드 …)\n역할: 부피 큰 비친핵성 강염기 → −78 °C THF에서 덜 치환된 쪽 α-H를 떼어 속도론적 엔올 음이온\n족보: 23-2 · 25-2 · 25-22/29"
+    },
+    {
+      "id": 2,
+      "question": "[시약 이름] 에탄올을 용매로 함께 쓰는 알콕사이드 염기로, 열역학적 엔올 음이온 형성·Claisen 축합·Robinson 고리만듦에 쓰인다. 다음 시약의 이름은?\n[[img:orgchem-final-refine/images/reagent/r02.png|시약 구조]]",
+      "answer": [
+        "소듐 에톡사이드",
+        "나트륨 에톡사이드",
+        "NaOEt",
+        "sodium ethoxide"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: 소듐 에톡사이드  (인정: 나트륨 에톡사이드, NaOEt, sodium ethoxide …)\n역할: 알콕사이드 염기 → 열역학적 엔올 음이온·말론산 에스터·Claisen·Robinson (평형 조건)\n족보: 25-5 · 25-12 · 25-28"
+    },
+    {
+      "id": 3,
+      "question": "[시약 이름] 중수(D₂O)에 녹여 카보닐의 α-수소를 중수소로 바꿀 때 쓰는 염기이다. 다음 시약의 화학식(또는 이름)은?\n[[img:orgchem-final-refine/images/reagent/r03.png|시약 구조]]",
+      "answer": [
+        "KOD",
+        "포타슘 듀테록사이드",
+        "칼륨 듀테록사이드",
+        "potassium deuteroxide"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: KOD  (인정: 포타슘 듀테록사이드, 칼륨 듀테록사이드, potassium deuteroxide …)\n역할: D₂O 안의 염기 → α-H를 하나씩 D로 바꿈 (α-H 개수 세기)\n족보: 25-4"
+    },
+    {
+      "id": 4,
+      "question": "[시약 이름] 두 에스터 카보닐 사이의 CH₂(pKa 약 13)를 염기로 떼어 할로젠화 알킬과 SN2 반응시킨 뒤, 가수분해·탈카복실화하여 치환 아세트산을 만드는 출발물질이다. 다음 화합물의 이름은?\n[[img:orgchem-final-refine/images/reagent/r04.png|시약 구조]]",
+      "answer": [
+        "말론산 다이에틸",
+        "다이에틸 말로네이트",
+        "diethyl malonate",
+        "말론산 에스터",
+        "말론산 다이에틸 에스터"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: 말론산 다이에틸  (인정: 다이에틸 말로네이트, diethyl malonate, 말론산 에스터 …)\n역할: 두 C=O 사이 CH₂ (pKa 13) → 엔올 음이온 + R–X(SN2) → 가수분해·탈카복실화 → R–CH₂COOH\n족보: 23-3 · 25-3 · 25-8"
+    },
+    {
+      "id": 5,
+      "question": "[시약 이름] N–H가 두 C=O 사이에 있어 산성이 크며, 음이온을 1차 할로젠화 알킬과 반응시킨 뒤 가수분해하면 1차 아민만 얻는 합성법의 출발물질이다. 다음 화합물의 이름은?\n[[img:orgchem-final-refine/images/reagent/r05.png|시약 구조]]",
+      "answer": [
+        "프탈이미드",
+        "phthalimide"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: 프탈이미드  (인정: phthalimide …)\n역할: Gabriel 합성: N–H(pKa 8.3) → 음이온 + 1차 R–X(SN2) → 가수분해 → 1차 아민만\n족보: 23-9 · 24-22 · 25-6"
+    },
+    {
+      "id": 6,
+      "question": "[시약 이름] 가장 간단한 α,β-불포화 케톤으로, 엔올 음이온의 마이클 받개가 되어 새 사이클로헥센온 고리를 만드는 고리만듦 반응에 쓰인다. 다음 화합물의 이름은?\n[[img:orgchem-final-refine/images/reagent/r06.png|시약 구조]]",
+      "answer": [
+        "메틸 바이닐 케톤",
+        "methyl vinyl ketone",
+        "MVK",
+        "뷰트-3-엔-2-온",
+        "but-3-en-2-one",
+        "3-buten-2-one"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: 메틸 바이닐 케톤  (인정: methyl vinyl ketone, MVK, 뷰트-3-엔-2-온 …)\n역할: α,β-불포화 케톤 = 마이클 받개 → Robinson 고리만듦의 기본 받개\n족보: 23-8 (25-28은 에틸 버전)"
+    },
+    {
+      "id": 7,
+      "question": "[시약 이름] 전자가 부족한 C=C를 가진 고리형 무수물로, 다이엔과 [4+2] 고리화첨가하는 대표적인 친다이엔체이다. 다음 화합물의 이름은?\n[[img:orgchem-final-refine/images/reagent/r07.png|시약 구조]]",
+      "answer": [
+        "말레산 무수물",
+        "무수 말레산",
+        "maleic anhydride"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: 말레산 무수물  (인정: 무수 말레산, maleic anhydride …)\n역할: 전자 부족 C=C → Diels–Alder 친다이엔체 (25-7 ㄷ)\n족보: 25-7"
+    },
+    {
+      "id": 8,
+      "question": "[시약 이름] 아마이드와 나이트릴을 아민으로, 에스터를 1차 알코올로 환원하는 강한 하이드라이드 환원제이다. 다음 시약의 이름(화학식 가능)은?\n[[img:orgchem-final-refine/images/reagent/r08.png|시약 구조]]",
+      "answer": [
+        "LiAlH4",
+        "리튬 알루미늄 하이드라이드",
+        "수소화 알루미늄 리튬",
+        "lithium aluminum hydride",
+        "LAH"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: LiAlH4  (인정: 리튬 알루미늄 하이드라이드, 수소화 알루미늄 리튬, lithium aluminum hydride …)\n역할: 강한 환원제: 아마이드·나이트릴 → 아민, 에스터 → 1차 알코올\n족보: 23-11 · 25-16"
+    },
+    {
+      "id": 9,
+      "question": "[시약 이름] 아민을 과량으로 처리하여 4차 암모늄염으로 만든 뒤 Ag₂O·가열로 덜 치환된 알켄을 얻는 제거반응의 첫 시약이다. 다음 시약의 이름은?\n[[img:orgchem-final-refine/images/reagent/r09.png|시약 구조]]",
+      "answer": [
+        "아이오도메테인",
+        "iodomethane",
+        "methyl iodide",
+        "메틸 아이오다이드",
+        "아이오딘화 메틸",
+        "요오드화 메틸",
+        "CH3I"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: 아이오도메테인  (인정: iodomethane, methyl iodide, 메틸 아이오다이드 …)\n역할: Hofmann 제거 1단계: 아민을 과량 CH₃I로 4차 암모늄염 → Ag₂O, Δ → 덜 치환된 알켄\n족보: 25-18 나"
+    },
+    {
+      "id": 10,
+      "question": "[시약 이름] HCl과 함께 1차 아릴아민을 아릴 다이아조늄염(ArN₂⁺)으로 바꾸는 시약이다. 다음 시약의 이름은?\n[[img:orgchem-final-refine/images/reagent/r10.png|시약 구조]]",
+      "answer": [
+        "아질산 나트륨",
+        "아질산나트륨",
+        "sodium nitrite",
+        "소듐 나이트라이트",
+        "NaNO2"
+      ],
+      "hint": "한글·영문·약어 모두 인정",
+      "strict": true,
+      "explanation": "정답: 아질산 나트륨  (인정: 아질산나트륨, sodium nitrite, 소듐 나이트라이트 …)\n역할: NaNO₂ + HCl → 1차 아릴아민을 다이아조늄염(ArN₂⁺)으로 → Sandmeyer·가수분해\n족보: 23-19 · 24-29"
+    }
+  ],
+  "fixedOrder": true
+}
