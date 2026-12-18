@@ -32,12 +32,12 @@
       "id": 3,
       "question": "[2025-2 기말 23번] 정답은 （　　）이다.\n[[img:orgchem-final-refine/images/memo-2025/c23.png|23번 족보 원본]]",
       "choices": [
-        "① [[smi:[H][C@@]12CCC[C@@]1([H])C=CC=C2]] cis",
-        "② [[smi:[H][C@@]12CCC[C@]1([H])C=CC=C2]] trans",
+        "① [[smi:[H][C@@]12CCC[C@]1([H])C=CC=C2]] cis",
+        "② [[smi:[H][C@@]12CCC[C@@]1([H])C=CC=C2]] trans",
         "③ 열적으로는 금지라 반응하지 않는다"
       ],
-      "answer": "② [[smi:[H][C@@]12CCC[C@]1([H])C=CC=C2]] trans",
-      "explanation": "정답: trans\n생성물: 트랜스-바이사이클로[4.3.0]노나-2,4-다이엔 [[smi:[H][C@@]12CCC[C@]1([H])C=CC=C2]]\n• 6π 전자(전자쌍 3개, 홀수) → 열적 조건 반대방향 회전(disrotatory)\n• 고리 안 트라이엔의 끝 C=C 중 하나가 E, 하나가 Z라서 끝의 두 수소 중 하나는 안쪽, 하나는 바깥쪽을 향한다. 이를 반대방향으로 돌리면 두 H가 반대 면 → trans\n(시험지 정답 그림과 같음)\n[교수님 정답] [[img:orgchem/images/exam-2023-2-final/a16.png|트랜스 이환 다이엔]]"
+      "answer": "② [[smi:[H][C@@]12CCC[C@@]1([H])C=CC=C2]] trans",
+      "explanation": "정답: trans\n생성물: 트랜스-바이사이클로[4.3.0]노나-2,4-다이엔 [[smi:[H][C@@]12CCC[C@@]1([H])C=CC=C2]]\n• 6π 전자(전자쌍 3개, 홀수) → 열적 조건 반대방향 회전(disrotatory)\n• 고리 안 트라이엔의 끝 C=C 중 하나가 E, 하나가 Z라서 끝의 두 수소 중 하나는 안쪽, 하나는 바깥쪽을 향한다. 이를 반대방향으로 돌리면 두 H가 반대 면 → trans\n(시험지 정답 그림과 같음)\n[교수님 정답] [[img:orgchem/images/exam-2023-2-final/a16.png|트랜스 이환 다이엔]]"
     },
     {
       "id": 4,
