@@ -1,0 +1,79 @@
+{
+  "deckId": "orgchem-final-s9-missed-1",
+  "subject": "유기약화학 직전",
+  "title": "9단계 직전 ①: 23·24 기출 중 25에 안 나온 것 (23-1~13)",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[2023-2 기말 1번] 정답은 （　　）이다.\n[[img:orgchem-final-refine/images/memo-2324/c23-01.png|족보 원본]]",
+      "choices": [
+        "① 1개 이상의 알파수소를 갖는 알데하이드나 케톤은 엔올과 평형을 이룬다.",
+        "② 케토와 엔올은 수소와 이중결합의 위치가 다르므로 서로 구조이성질체이다.",
+        "③ 알파수소가 없으면 엔올 평형이 불가능하고 케토 형태로만 존재한다.",
+        "④ 케토가 엔올보다 안정하므로 평형은 항상 케토쪽으로 크게 치우친다.",
+        "⑤ 카보닐 알파위치의 입체발생중심이 쉽게 라세미화되는 이유는 케토-엔올 토토머화 때문이다."
+      ],
+      "answer": "④ 케토가 엔올보다 안정하므로 평형은 항상 케토쪽으로 크게 치우친다.",
+      "explanation": "정답: ④\n'항상'이 틀렸다. 단순 케톤은 케토형이 99% 이상이지만, 1,3-다이카보닐(예: 2,4-펜테인다이온)은 엔올이 콘쥬게이션 + 분자 내 수소결합으로 안정해 엔올형이 우세하다. 페놀은 방향족성 때문에 엔올형만 존재한다.\n[[smi:CC(=O)CC(C)=O]] ⇌ [[smi:CC(O)=CC(C)=O]]\n①②③⑤는 맞는 설명(토토머 = 구조이성질체, α-H 필요, 평면 엔올을 거쳐 라세미화).\n⚠ 족보에 정답이 없어 교재(Smith 유기화학) 기준으로 판단한 추정 정답입니다. 강의 내용과 다르면 알려주세요."
+    },
+    {
+      "id": 2,
+      "type": "selfcheck",
+      "question": "[2023-2 기말 5번] 답을 종이에 그린(쓴) 뒤 [정답 보기]로 확인하고 스스로 채점하시오.\n[[img:orgchem-final-refine/images/memo-2324/c23-05.png|족보 원본]]",
+      "answer": "[[img:orgchem-final-refine/images/memo-2324/s23-05-0.png|구조식]]\n사이클로헥산온 (두 분자가 알돌 축합)",
+      "explanation": "정답: 사이클로헥산온 2분자(자기 알돌 축합)\n[[smi:O=C1CCCCC1]]\n거꾸로 풀기: α,β-불포화 케톤의 C=C를 끊어 C=O 쪽 α탄소는 엔올 음이온, 반대쪽 탄소는 C=O로 되돌린다 → 양쪽 모두 사이클로헥산온.\n사이클로헥산온 엔올 음이온 + 다른 사이클로헥산온의 C=O → β-하이드록시 케톤 → 탈수 → 2-사이클로헥실리덴사이클로헥산온.\n[교수님 정답] [[img:orgchem/images/exam-2023-2-final/a05.png|사이클로헥산온]]"
+    },
+    {
+      "id": 3,
+      "type": "selfcheck",
+      "question": "[2023-2 기말 6번] 답을 종이에 그린(쓴) 뒤 [정답 보기]로 확인하고 스스로 채점하시오.\n[[img:orgchem-final-refine/images/memo-2324/c23-06.png|족보 원본]]",
+      "answer": "[[img:orgchem-final-refine/images/memo-2324/s23-06-0.png|구조식]] [[img:orgchem-final-refine/images/memo-2324/s23-06-1.png|구조식]]\n5원 고리 β-케토 에스터 2개 (어느 쪽 α-C가 엔올 음이온이 되느냐에 따라)",
+      "explanation": "정답: 두 가지 5원 고리 β-케토 에스터\n[[smi:CCOC(=O)C1CC(C)(C)CC1=O]] , [[smi:CCOC(=O)C1CCC(=O)C1(C)C]]\n1,6-다이에스터 → 5원 고리. 대칭이 아니라서 어느 에스터의 α탄소가 엔올 음이온이 되느냐에 따라 2가지가 생긴다.\n• 왼쪽 CH₂(다이메틸에서 먼 쪽)의 엔올 음이온이 오른쪽 에스터를 공격 → 다이메틸이 고리의 C=O·CO₂Et에서 떨어진 자리\n• 오른쪽 CH₂(다이메틸 바로 옆)의 엔올 음이온이 왼쪽 에스터를 공격 → 다이메틸이 CO₂Et 탄소 옆\n(그리기 문제라 그린 뒤 정답 그림과 비교하고 '맞은 걸로 처리')\n[교수님 정답] [[img:orgchem/images/exam-2023-2-final/a06.png|두 생성물]]"
+    },
+    {
+      "id": 4,
+      "type": "selfcheck",
+      "question": "[2023-2 기말 8번] 답을 종이에 그린(쓴) 뒤 [정답 보기]로 확인하고 스스로 채점하시오.\n[[img:orgchem-final-refine/images/memo-2324/c23-08.png|족보 원본]]",
+      "answer": "[[img:orgchem-final-refine/images/memo-2324/s23-08-0.png|구조식]] [[img:orgchem-final-refine/images/memo-2324/s23-08-1.png|구조식]]\n메틸 바이닐 케톤 + 2-메틸-5-아이소프로펜일사이클로헥산온",
+      "explanation": "정답: 메틸 바이닐 케톤 [[smi:C=CC(C)=O]] + 2-메틸-5-아이소프로펜일사이클로헥산온 [[smi:CC1CCC(C(C)=C)CC1=O]]\n거꾸로 풀기(Robinson 역합성):\n1) 새로 생긴 사이클로헥센온 고리에서 C=C(알돌 탈수로 생긴 결합)를 끊어 C=O로 되돌린다 → 1,5-다이케톤\n2) 고리 접합의 4차 탄소(메틸이 붙은 곳)와 CH₂CH₂C(=O)CH₃ 사슬 사이를 끊는다(마이클 결합) → 케톤 엔올 음이온 + MVK\n고리 접합에 메틸이 있으므로 출발 케톤은 α에 메틸이 있는 사이클로헥산온(더 치환된 α탄소가 마이클 주개로 반응).\n[교수님 정답] [[img:orgchem/images/exam-2023-2-final/a08.png|MVK + 케톤]]"
+    },
+    {
+      "id": 5,
+      "type": "selfcheck",
+      "question": "[2023-2 기말 9번 = 2024-2 기말 22번 ⭐] 답을 종이에 그린(쓴) 뒤 [정답 보기]로 확인하고 스스로 채점하시오.\n[[img:orgchem-final-refine/images/memo-2324/c23-09.png|족보 원본]]",
+      "answer": "[[img:orgchem-final-refine/images/memo-2324/s23-09-0.png|구조식]]\n아이소뷰틸아민 (Gabriel 합성)",
+      "explanation": "정답: 아이소뷰틸아민 (2-메틸프로판-1-아민)\n🔎 단계별 과정\n[1] KOH — 두 C=O 사이 N–H(산성) 탈양성자화\n[[rxn:O=C1NC(=O)c2ccccc21>>O=C1[N-]C(=O)c2ccccc21|[1] KOH]]\n[2] (CH₃)₂CHCH₂Cl — SN2 → N-알킬프탈이미드\n[[rxn:O=C1[N-]C(=O)c2ccccc21>>CC(C)CN1C(=O)c2ccccc2C1=O|[2] (CH₃)₂CHCH₂Cl]]\n[3] OH⁻, H₂O — 가수분해 → 아이소뷰틸아민\n[[rxn:CC(C)CN1C(=O)c2ccccc2C1=O>>CC(C)CN|[3] OH⁻, H₂O]]\n\n[[smi:CC(C)CN]]\nGabriel 합성 3단계:\n[1] KOH: 프탈이미드 N–H(pKa ≈ 8, 두 C=O 사이라 산성)를 떼어 프탈이미드 음이온\n[2] 1차 할라이드와 SN2 → N-알킬프탈이미드\n[3] 염기 가수분해 → 1차 아민 + 프탈산 음이온\n→ 알킬기 (CH₃)₂CHCH₂–가 그대로 NH₂에 붙는다. 과알킬화가 없어 1차 아민만 얻는다.\n[교수님 정답] [[img:orgchem/images/exam-2023-2-final/a09.png|아이소뷰틸아민]]"
+    },
+    {
+      "id": 6,
+      "question": "[2023-2 기말 10번] (위: 9번 반응) 정답을 쓰시오.\n[[img:orgchem-final-refine/images/memo-2324/c23-09.png|족보 원본]]\n[[img:orgchem-final-refine/images/memo-2324/c23-10.png|족보 원본]]",
+      "answer": [
+        "Gabriel synthesis",
+        "Gabriel 합성",
+        "가브리엘 합성",
+        "Gabriel",
+        "가브리엘"
+      ],
+      "hint": "인명반응 이름 (한글·영문)",
+      "strict": true,
+      "explanation": "정답: Gabriel synthesis(가브리엘 합성) — 교수님 정답\n프탈이미드 음이온의 SN2 → 가수분해 → 1차 아민만 생긴다(과알킬화 없음)."
+    },
+    {
+      "id": 7,
+      "question": "[2023-2 기말 13번] (위: 12번 반응 — 2025-2 기말 25번과 같은 반응) 정답을 쓰시오.\n[[img:orgchem-final-refine/images/memo-2324/c23-12.png|족보 원본]]\n[[img:orgchem-final-refine/images/memo-2324/c23-13.png|족보 원본]]",
+      "answer": [
+        "Suzuki reaction",
+        "Suzuki 반응",
+        "스즈키 반응",
+        "Suzuki coupling",
+        "스즈키 커플링",
+        "Suzuki",
+        "스즈키"
+      ],
+      "hint": "인명반응 이름 (한글·영문)",
+      "strict": true,
+      "explanation": "정답: Suzuki reaction(스즈키 반응) — 교수님 정답\n유기 할라이드 + 유기붕소 + Pd 촉매 + 염기 → C–C 결합."
+    }
+  ],
+  "fixedOrder": true
+}
