@@ -70,14 +70,14 @@
     },
     {
       "id": 6,
-      "question": "[2025-2 기말 16번 · 족보 복원실패 → 재구성] 다음 반응을 통해 가장 우세하게 얻어질 것으로 기대되는 주 생성물(major product)은? (원래 그리기 문제 → 보기로 바꿈)\n[[smi:NC(=O)CC(C)C#N]]  [1] LiAlH₄  [2] H₂O\n\n정답은 （　　）이다.",
+      "question": "[2025-2 기말 16번 · 족보 복원실패 → 재구성] 다음 반응을 통해 가장 우세하게 얻어질 것으로 기대되는 주 생성물(major product)은? (원래 그리기 문제 → 보기로 바꿈)\n[[img:orgchem-final-refine/images/memo-2025/s16_9f347550db.png|구조식]]  [1] LiAlH₄  [2] H₂O\n\n정답은 （　　）이다.",
       "choices": [
-        "① [[smi:NCCC(C)CN]]",
-        "② [[smi:OCCC(C)CN]]",
-        "③ [[smi:NC(=O)CC(C)CN]]",
-        "④ [[smi:OC(=O)CC(C)C(=O)O]]"
+        "① [[img:orgchem-final-refine/images/memo-2025/s16_a2174cad45.png|구조식]]",
+        "② [[img:orgchem-final-refine/images/memo-2025/s16_1322a550c9.png|구조식]]",
+        "③ [[img:orgchem-final-refine/images/memo-2025/s16_3d23d231d8.png|구조식]]",
+        "④ [[img:orgchem-final-refine/images/memo-2025/s16_af9341acaa.png|구조식]]"
       ],
-      "answer": "① [[smi:NCCC(C)CN]]",
+      "answer": "① [[img:orgchem-final-refine/images/memo-2025/s16_a2174cad45.png|구조식]]",
       "explanation": "정답: ① 2-메틸뷰테인-1,4-다이아민\n🔎 단계별 과정\n[1] LiAlH₄ — 아마이드 C=O → CH₂, C≡N → CH₂–N (Al 착물 상태)\n[[rxn:NC(=O)CC(C)C#N>>NCCC(C)CN|[1] LiAlH₄]]\n[2] H₂O — 양성자화·Al 제거 → 다이아민\n[[rxn:NCCC(C)CN>>NCCC(C)CN|[2] H₂O]]\n\nLiAlH₄는 두 작용기를 모두 아민으로 환원한다.\n• 아마이드 C(=O)NH₂ → CH₂NH₂ (C=O가 CH₂로, N은 남음)\n• 나이트릴 C≡N → CH₂NH₂\n② 아마이드가 알코올이 된 것(에스터일 때의 결과) ③ 나이트릴만 환원 ④ 가수분해 생성물\n[교수님 정답] [[img:orgchem/images/exam-2023-2-final/a11.png|다이아민]]\n\n[재구성] 족보 복원이 잘못되었거나 빠진 부분을 2025년 16번은 복원되지 않았다(2024년 17번 자리와 같음). 아민 단원 자리라 2023년 원본 11번으로 채웠다(추정). 이전에 넣었던 Gabriel 문제는 6번과 겹쳐서 뺐다."
     },
     {
