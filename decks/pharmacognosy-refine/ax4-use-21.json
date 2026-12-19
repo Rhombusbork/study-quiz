@@ -1,0 +1,132 @@
+{
+ "deckId": "pharmacognosy-refine-ax4-use-21",
+ "subject": "생약학 족보",
+ "title": "④ 효능 21 · 장미과·현삼과 (201~210)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능 · Rosaceae] Sanguisorbae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. anti-thrombin\nㄴ. 매독·수은 중독\nㄷ. DNA topoisomerase 억제\nㄹ. 숙취(주독) 해소",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Sanguisorbae Radix = 지유 (장미과 Rosaceae)\n정답: ㄱ, ㄷ\n\n보기 풀이\n✔ ㄱ. anti-thrombin → 지유의 효능·약리\n✗ ㄴ. 매독·수은 중독 → 토복령(Smilacis Rhizoma)의 효능\n✔ ㄷ. DNA topoisomerase 억제 → 지유의 효능·약리 (sanguiin H-6)\n✗ ㄹ. 숙취(주독) 해소 → 갈화(Puerariae Flos)의 효능\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: sanguiin H6 = tannin → 지유\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능 · Rosaceae] Armeniacae Semen 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "sanguiin H-6 · 지혈(초탄)·수렴",
+    "amygdalin · 지혈(초탄)·수렴",
+    "amygdalin · 진해·거담·평천",
+    "prunuside · 진해·거담·평천",
+    "prunuside · 윤장·통변·이뇨(변비·부종)"
+   ],
+   "answer": "amygdalin · 진해·거담·평천",
+   "explanation": "Armeniacae Semen = 행인 (장미과 Rosaceae)\n정답: amygdalin · 진해·거담·평천\n\n카드 약리·응용\n약리:\n· 진해: amygdalin(가수분해 → HCN이 호흡중추 진정)\n· 거담, 통변(윤장)\n· AChE 저해\n응용: 거담·진해·평천·윤장(통변)\n\n보기 풀이\n✗ sanguiin H-6 · 지혈(초탄)·수렴 → 지유(Sanguisorbae Radix)의 성분·효능\n✗ amygdalin · 지혈(초탄)·수렴 → 함정: amygdalin은(는) 행인의 성분이 맞지만 '지혈(초탄)·수렴'은(는) 지유(Sanguisorbae Radix)의 효능\n✔ amygdalin · 진해·거담·평천 → 행인의 성분·효능\n✗ prunuside · 진해·거담·평천 → 함정: '진해·거담·평천'은(는) 행인의 효능이 맞지만 prunuside은(는) 욱리인(Pruni Japonicae Semen)의 성분\n✗ prunuside · 윤장·통변·이뇨(변비·부종) → 욱리인(Pruni Japonicae Semen)의 성분·효능\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: amygdalin = 청산배당체 → 행인·고편도\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능 · Rosaceae] Armeniacae Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 고혈압(reserpine)\nㄴ. 윤장(통변)\nㄷ. 진해(HCN이 호흡중추 진정)\nㄹ. AChE 저해",
+   "answer": [
+    "ㄴㄷㄹ",
+    "ㄴ,ㄷ,ㄹ",
+    "ㄴ, ㄷ, ㄹ",
+    "ㄴ ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Armeniacae Semen = 행인 (장미과 Rosaceae)\n정답: ㄴ, ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 고혈압(reserpine) → 인도사목(Rauwolfiae Radix)의 효능\n✔ ㄴ. 윤장(통변) → 행인의 효능·약리\n✔ ㄷ. 진해(HCN이 호흡중추 진정) → 행인의 효능·약리 (amygdalin)\n✔ ㄹ. AChE 저해 → 행인의 효능·약리\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: amygdalin = 청산배당체 → 행인·고편도\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 4,
+   "question": "[효능 · Rosaceae] Amygdali Semen Amara 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "sanguiin H-6 · 지혈(초탄)·수렴",
+    "amygdalin · 지혈(초탄)·수렴",
+    "prunuside · 윤장·통변·이뇨(변비·부종)",
+    "prunuside · 진해·거담(행인수 대용)",
+    "amygdalin · 진해·거담(행인수 대용)"
+   ],
+   "answer": "amygdalin · 진해·거담(행인수 대용)",
+   "explanation": "Amygdali Semen Amara = 고편도 (장미과 Rosaceae)\n정답: amygdalin · 진해·거담(행인수 대용)\n\n카드 약리·응용\n약리:\n· 진해((다른 생약)과 같음)\n응용: 진해·거담, (다른 생약)수 대용\n\n보기 풀이\n✗ sanguiin H-6 · 지혈(초탄)·수렴 → 지유(Sanguisorbae Radix)의 성분·효능\n✗ amygdalin · 지혈(초탄)·수렴 → 함정: amygdalin은(는) 고편도의 성분이 맞지만 '지혈(초탄)·수렴'은(는) 지유(Sanguisorbae Radix)의 효능\n✗ prunuside · 윤장·통변·이뇨(변비·부종) → 욱리인(Pruni Japonicae Semen)의 성분·효능\n✗ prunuside · 진해·거담(행인수 대용) → 함정: '진해·거담(행인수 대용)'은(는) 고편도의 효능이 맞지만 prunuside은(는) 욱리인(Pruni Japonicae Semen)의 성분\n✔ amygdalin · 진해·거담(행인수 대용) → 고편도의 성분·효능\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: amygdalin → 행인·고편도\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능 · Rosaceae] Persicae Semen 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "paeoniflorin · 수렴·완화·진경·진통",
+    "amygdalin · 소염성 구어혈(월경불순·타박상)",
+    "paeoniflorin · 소염성 구어혈(월경불순·타박상)",
+    "amygdalin · 지혈(초탄)·수렴",
+    "sanguiin H-6 · 지혈(초탄)·수렴"
+   ],
+   "answer": "amygdalin · 소염성 구어혈(월경불순·타박상)",
+   "explanation": "Persicae Semen = 도인 (장미과 Rosaceae)\n정답: amygdalin · 소염성 구어혈(월경불순·타박상)\n\n카드 약리·응용\n약리:\n· 진해·거담\n· 혈액응고 억제(1% 알코올 추출물), 항염증, 해독, 통변\n응용: 소염성 구어혈약 — 하복부 복만, 월경불순, 타박상 동통, 산후 어혈 통증, 관절통\n\n보기 풀이\n✗ paeoniflorin · 수렴·완화·진경·진통 → 작약(Paeoniae Radix)의 성분·효능\n✔ amygdalin · 소염성 구어혈(월경불순·타박상) → 도인의 성분·효능\n✗ paeoniflorin · 소염성 구어혈(월경불순·타박상) → 함정: '소염성 구어혈(월경불순·타박상)'은(는) 도인의 효능이 맞지만 paeoniflorin은(는) 작약(Paeoniae Radix)의 성분\n✗ amygdalin · 지혈(초탄)·수렴 → 함정: amygdalin은(는) 도인의 성분이 맞지만 '지혈(초탄)·수렴'은(는) 지유(Sanguisorbae Radix)의 효능\n✗ sanguiin H-6 · 지혈(초탄)·수렴 → 지유(Sanguisorbae Radix)의 성분·효능\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능 · Rosaceae] Persicae Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 협심증(관상동맥 확장)\nㄴ. 혈액응고 억제\nㄷ. 열성 이질(하리)\nㄹ. 진해·거담",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Persicae Semen = 도인 (장미과 Rosaceae)\n정답: ㄴ, ㄹ\n\n보기 풀이\n✗ ㄱ. 협심증(관상동맥 확장) → 단삼(Salviae Miltiorrhizae Radix)의 효능\n✔ ㄴ. 혈액응고 억제 → 도인의 효능·약리 (1% 알코올 추출물)\n✗ ㄷ. 열성 이질(하리) → 백두옹(Pulsatillae Radix)의 효능\n✔ ㄹ. 진해·거담 → 도인의 효능·약리\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 7,
+   "question": "[효능 · Rosaceae] Persicae Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 관절통·산후 어혈 통증\nㄴ. 명목(눈을 밝게)\nㄷ. 항염증·해독·통변\nㄹ. 백반증(멜라닌 생성 촉진)",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Persicae Semen = 도인 (장미과 Rosaceae)\n정답: ㄱ, ㄷ\n\n보기 풀이\n✔ ㄱ. 관절통·산후 어혈 통증 → 도인의 효능·약리\n✗ ㄴ. 명목(눈을 밝게) → 결명자(Cassiae Semen)의 효능\n✔ ㄷ. 항염증·해독·통변 → 도인의 효능·약리\n✗ ㄹ. 백반증(멜라닌 생성 촉진) → 보골지(Psoraleae Semen)의 효능\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 8,
+   "question": "[효능 · Rosaceae] Pruni Japonicae Semen 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "paeoniflorin · 수렴·완화·진경·진통",
+    "prunuside · 지혈(초탄)·수렴",
+    "prunuside · 윤장·통변·이뇨(변비·부종)",
+    "paeoniflorin · 윤장·통변·이뇨(변비·부종)",
+    "sanguiin H-6 · 지혈(초탄)·수렴"
+   ],
+   "answer": "prunuside · 윤장·통변·이뇨(변비·부종)",
+   "explanation": "Pruni Japonicae Semen = 욱리인 (장미과 Rosaceae)\n정답: prunuside · 윤장·통변·이뇨(변비·부종)\n\n카드 약리·응용\n약리:\n· 완하·이뇨(한방)\n응용: 윤장·통변·이뇨 — 변비, 부종\n\n보기 풀이\n✗ paeoniflorin · 수렴·완화·진경·진통 → 작약(Paeoniae Radix)의 성분·효능\n✗ prunuside · 지혈(초탄)·수렴 → 함정: prunuside은(는) 욱리인의 성분이 맞지만 '지혈(초탄)·수렴'은(는) 지유(Sanguisorbae Radix)의 효능\n✔ prunuside · 윤장·통변·이뇨(변비·부종) → 욱리인의 성분·효능\n✗ paeoniflorin · 윤장·통변·이뇨(변비·부종) → 함정: '윤장·통변·이뇨(변비·부종)'은(는) 욱리인의 효능이 맞지만 paeoniflorin은(는) 작약(Paeoniae Radix)의 성분\n✗ sanguiin H-6 · 지혈(초탄)·수렴 → 지유(Sanguisorbae Radix)의 성분·효능\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 카드(⚠ 해당 칸은 일반 지식 보충 표시 — 약전·교재 원문 미확인) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능 · Scrophulariaceae] Rehmanniae Radix 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "harpagide · 청열해독(부종)",
+    "catalpol · 지혈(초탄)·수렴",
+    "harpagide · 청열·양혈(생지황)",
+    "catalpol · 청열·양혈(생지황)",
+    "sanguiin H-6 · 지혈(초탄)·수렴"
+   ],
+   "answer": "catalpol · 청열·양혈(생지황)",
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n정답: catalpol · 청열·양혈(생지황)\n\n카드 약리·응용\n약리:\n· 강심·이뇨·혈당강하(catalpol)\n· 뇌세포 보호(catalpol — 기억력 개선, 신경 보호)\n· 간세포 보호(iridoid 배당체), 항알러지\n응용: (생지황) 청열·양혈. 건지황·숙지황의 원료\n\n보기 풀이\n✗ harpagide · 청열해독(부종) → 현삼(Scrophulariae Radix)의 성분·효능\n✗ catalpol · 지혈(초탄)·수렴 → 함정: catalpol은(는) 지황의 성분이 맞지만 '지혈(초탄)·수렴'은(는) 지유(Sanguisorbae Radix)의 효능\n✗ harpagide · 청열·양혈(생지황) → 함정: '청열·양혈(생지황)'은(는) 지황의 효능이 맞지만 harpagide은(는) 현삼(Scrophulariae Radix)의 성분\n✔ catalpol · 청열·양혈(생지황) → 지황의 성분·효능\n✗ sanguiin H-6 · 지혈(초탄)·수렴 → 지유(Sanguisorbae Radix)의 성분·효능\n\n📊 족보 등급 S (5개 연도에 정답·주제로 출제)\n★ 족보: 지황에 많고 건지황·숙지황에 적은 성분 = stachyose / catalpol = iridoid → 지황\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 10,
+   "question": "[효능 · Scrophulariaceae] Rehmanniae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 강심·이뇨·혈당강하\nㄴ. 뇌세포 보호(기억력 개선)\nㄷ. 농업용 살충제\nㄹ. 매독·수은 중독",
+   "answer": [
+    "ㄱㄴ",
+    "ㄱ,ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ ㄴ"
+   ],
+   "strict": true,
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n정답: ㄱ, ㄴ\n\n보기 풀이\n✔ ㄱ. 강심·이뇨·혈당강하 → 지황의 효능·약리 (catalpol)\n✔ ㄴ. 뇌세포 보호(기억력 개선) → 지황의 효능·약리 (catalpol)\n✗ ㄷ. 농업용 살충제 → 데리스근(Derridis Radix)의 효능\n✗ ㄹ. 매독·수은 중독 → 토복령(Smilacis Rhizoma)의 효능\n\n📊 족보 등급 S (5개 연도에 정답·주제로 출제)\n★ 족보: 지황에 많고 건지황·숙지황에 적은 성분 = stachyose / catalpol = iridoid → 지황\n근거: 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}

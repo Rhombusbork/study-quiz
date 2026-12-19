@@ -1,0 +1,132 @@
+{
+ "deckId": "pharmacognosy-refine-ax4-use-34",
+ "subject": "생약학 족보",
+ "title": "④ 효능 34 · 아마과·육두구과·질경이과·마전과 (331~340)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능 · Linaceae] Lini Semen 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "myristicin · 완하·피부 연화(습포)",
+    "linamarin · 불면증(최면·진정)",
+    "linamarin · 완하·피부 연화(습포)",
+    "sanjoinine A · 불면증(최면·진정)",
+    "myristicin · 구풍(복부 팽만)"
+   ],
+   "answer": "linamarin · 완하·피부 연화(습포)",
+   "explanation": "Lini Semen = 아마인 (아마과 Linaceae)\n정답: linamarin · 완하·피부 연화(습포)\n\n카드 약리·응용\n약리:\n· 완하(점액질·지방유)\n· 콜레스테롤 저하(α-linolenic acid)\n· linamarin 가수분해 → HCN(독성)\n응용: 완하·피부 연화(습포), 아마인유\n\n보기 풀이\n✗ myristicin · 완하·피부 연화(습포) → 함정: '완하·피부 연화(습포)'은(는) 아마인의 효능이 맞지만 myristicin은(는) 육두구(Myristicae Semen)의 성분\n✗ linamarin · 불면증(최면·진정) → 함정: linamarin은(는) 아마인의 성분이 맞지만 '불면증(최면·진정)'은(는) 산조인(Zizyphi Semen)의 효능\n✔ linamarin · 완하·피부 연화(습포) → 아마인의 성분·효능\n✗ sanjoinine A · 불면증(최면·진정) → 산조인(Zizyphi Semen)의 성분·효능\n✗ myristicin · 구풍(복부 팽만) → 육두구(Myristicae Semen)의 성분·효능\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: linamarin = 청산배당체(cyanogenic glycoside) → 아마인\n근거: 카드(⚠ 해당 칸은 일반 지식 보충 표시 — 약전·교재 원문 미확인) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능 · Linaceae] Lini Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 콜레스테롤 저하\nㄴ. 급성 심부전(정맥주사 강심)\nㄷ. 완하·피부 연화(습포)\nㄹ. 지한(땀을 멈춤)",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Lini Semen = 아마인 (아마과 Linaceae)\n정답: ㄱ, ㄷ\n\n보기 풀이\n✔ ㄱ. 콜레스테롤 저하 → 아마인의 효능·약리 (α-linolenic acid)\n✗ ㄴ. 급성 심부전(정맥주사 강심) → 스트로판투스(Strophanthi Semen)의 효능\n✔ ㄷ. 완하·피부 연화(습포) → 아마인의 효능·약리 (linamarin)\n✗ ㄹ. 지한(땀을 멈춤) → 황기(Astragali Radix)의 효능\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: linamarin = 청산배당체(cyanogenic glycoside) → 아마인\n근거: 카드(⚠ 해당 칸은 일반 지식 보충 표시 — 약전·교재 원문 미확인) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능 · Myristicaceae] Myristicae Semen 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "plantasan · 완하(종피 점액질, 물리적)",
+    "linamarin · 완하·피부 연화(습포)",
+    "myristicin · 구풍(복부 팽만)",
+    "plantasan · 구풍(복부 팽만)",
+    "myristicin · 완하·피부 연화(습포)"
+   ],
+   "answer": "myristicin · 구풍(복부 팽만)",
+   "explanation": "Myristicae Semen = 육두구 (육두구과 Myristicaceae)\n정답: myristicin · 구풍(복부 팽만)\n연결: 구풍·건위는 eugenol, myristicin은 환각 성분(족보 2020-2·2025-2)\n\n카드 약리·응용\n약리:\n· 구풍·건위: eugenol\n· 항암: dihydroguaiaretic acid\n· 항염증: myristicin, eugenol\n· 환각: myristicin(체내에서 MMDA 같은 amine으로 대사)\n응용: 구풍제(복부 팽만), 방향성 건위제, 향미료\n\n보기 풀이\n✗ plantasan · 완하(종피 점액질, 물리적) → 차전자(Plantaginis Semen)의 성분·효능\n✗ linamarin · 완하·피부 연화(습포) → 아마인(Lini Semen)의 성분·효능\n✔ myristicin · 구풍(복부 팽만) → 육두구의 성분·효능\n✗ plantasan · 구풍(복부 팽만) → 함정: '구풍(복부 팽만)'은(는) 육두구의 효능이 맞지만 plantasan은(는) 차전자(Plantaginis Semen)의 성분\n✗ myristicin · 완하·피부 연화(습포) → 함정: myristicin은(는) 육두구의 성분이 맞지만 '완하·피부 연화(습포)'은(는) 아마인(Lini Semen)의 효능\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 육두구 환각 성분 = myristicin\n근거: 족보 2020-2·2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 4,
+   "question": "[효능 · Myristicaceae] Myristicae Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 항암\nㄴ. 지혈\nㄷ. 진해·거담\nㄹ. 방향성 건위",
+   "answer": [
+    "ㄱㄹ",
+    "ㄱ,ㄹ",
+    "ㄱ, ㄹ",
+    "ㄱ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Myristicae Semen = 육두구 (육두구과 Myristicaceae)\n정답: ㄱ, ㄹ\n\n보기 풀이\n✔ ㄱ. 항암 → 육두구의 효능·약리 (dihydroguaiaretic acid)\n✗ ㄴ. 지혈 → 육두구의 효능 아님(자료에 '효능 아님'으로 명시)\n✗ ㄷ. 진해·거담 → 육두구의 효능 아님(자료에 '효능 아님'으로 명시)\n✔ ㄹ. 방향성 건위 → 육두구의 효능·약리 (eugenol)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 육두구 환각 성분 = myristicin\n근거: 족보 2020-2·2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능 · Myristicaceae] Myristicae Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 사하\nㄴ. 향미료\nㄷ. 항염증\nㄹ. 각성(중추 흥분)",
+   "answer": [
+    "ㄴㄷ",
+    "ㄴ,ㄷ",
+    "ㄴ, ㄷ",
+    "ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Myristicae Semen = 육두구 (육두구과 Myristicaceae)\n정답: ㄴ, ㄷ\n\n보기 풀이\n✗ ㄱ. 사하 → 육두구의 효능 아님(자료에 '효능 아님'으로 명시)\n✔ ㄴ. 향미료 → 육두구의 효능·약리\n✔ ㄷ. 항염증 → 육두구의 효능·약리 (myristicin·eugenol)\n✗ ㄹ. 각성(중추 흥분) → 커피두(Coffeae Semen)의 효능\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 육두구 환각 성분 = myristicin\n근거: 족보 2020-2·2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능 · Myristicaceae] Myristicae Semen 의 효능·약리로 알맞지 않은 것은?",
+   "choices": [
+    "항염증",
+    "구풍(복부 팽만)",
+    "방향성 건위",
+    "항암",
+    "진해·거담"
+   ],
+   "answer": "진해·거담",
+   "explanation": "Myristicae Semen = 육두구 (육두구과 Myristicaceae)\n정답: 진해·거담 — 육두구의 효능이 아님\n\n보기 풀이\n✗ 항염증 → 육두구의 효능 맞음\n✗ 구풍(복부 팽만) → 육두구의 효능 맞음\n✗ 방향성 건위 → 육두구의 효능 맞음\n✗ 항암 → 육두구의 효능 맞음\n✔ 진해·거담 → 육두구의 효능 아님\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 육두구 환각 성분 = myristicin\n근거: 족보 2020-2·2025-2 / 창작 해설(효능 축·카드 덱) / 창작 해설(효능 아닌 것 축)"
+  },
+  {
+   "id": 7,
+   "question": "[효능 · Plantaginaceae] Plantaginis Semen 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "plantasan · 완하(종피 점액질, 물리적)",
+    "strychnine · 고미건위(위장 아토니·소화불량)",
+    "myristicin · 구풍(복부 팽만)",
+    "plantasan · 구풍(복부 팽만)",
+    "strychnine · 완하(종피 점액질, 물리적)"
+   ],
+   "answer": "plantasan · 완하(종피 점액질, 물리적)",
+   "explanation": "Plantaginis Semen = 차전자 (질경이과 Plantaginaceae)\n정답: plantasan · 완하(종피 점액질, 물리적)\n\n카드 약리·응용\n약리:\n· 종피 점액질 → 물리적 완하제(변비)\n· 이뇨(수분·요소·NaCl·요산 배설↑)\n· 진해(plantaginin)\n응용: 소염·이뇨·점활·지사·진해\n\n보기 풀이\n✔ plantasan · 완하(종피 점액질, 물리적) → 차전자의 성분·효능\n✗ strychnine · 고미건위(위장 아토니·소화불량) → 호미카(Strychni Semen)의 성분·효능\n✗ myristicin · 구풍(복부 팽만) → 육두구(Myristicae Semen)의 성분·효능\n✗ plantasan · 구풍(복부 팽만) → 함정: plantasan은(는) 차전자의 성분이 맞지만 '구풍(복부 팽만)'은(는) 육두구(Myristicae Semen)의 효능\n✗ strychnine · 완하(종피 점액질, 물리적) → 함정: '완하(종피 점액질, 물리적)'은(는) 차전자의 효능이 맞지만 strychnine은(는) 호미카(Strychni Semen)의 성분\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 8,
+   "question": "[효능 · Plantaginaceae] Plantaginis Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 농업용 살충제\nㄴ. 이뇨(수분·요소·NaCl·요산 배설 증가)\nㄷ. 소염·지사\nㄹ. 진해",
+   "answer": [
+    "ㄴㄷㄹ",
+    "ㄴ,ㄷ,ㄹ",
+    "ㄴ, ㄷ, ㄹ",
+    "ㄴ ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Plantaginis Semen = 차전자 (질경이과 Plantaginaceae)\n정답: ㄴ, ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 농업용 살충제 → 데리스근(Derridis Radix)의 효능\n✔ ㄴ. 이뇨(수분·요소·NaCl·요산 배설 증가) → 차전자의 효능·약리\n✔ ㄷ. 소염·지사 → 차전자의 효능·약리\n✔ ㄹ. 진해 → 차전자의 효능·약리 (plantaginin)\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능 · Loganiaceae] Strychni Semen 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "myristicin · 구풍(복부 팽만)",
+    "plantasan · 완하(종피 점액질, 물리적)",
+    "myristicin · 고미건위(위장 아토니·소화불량)",
+    "strychnine · 고미건위(위장 아토니·소화불량)",
+    "strychnine · 완하(종피 점액질, 물리적)"
+   ],
+   "answer": "strychnine · 고미건위(위장 아토니·소화불량)",
+   "explanation": "Strychni Semen = 호미카 (마전과 Loganiaceae)\n정답: strychnine · 고미건위(위장 아토니·소화불량)\n\n카드 약리·응용\n약리:\n· 중추 흥분: strychnine → 척수 반사 흥분성↑ → 중독 시 후궁반장(opisthotonus) 경련\n· 건위: 위액 분비 촉진(strychnine, brucine)\n· 가열하면 strychnine·brucine이 크게 줄어듦\n응용: 고미건위약, 위장 아토니, 소화불량. brucine은 HNO₃ 검출\n\n보기 풀이\n✗ myristicin · 구풍(복부 팽만) → 육두구(Myristicae Semen)의 성분·효능\n✗ plantasan · 완하(종피 점액질, 물리적) → 차전자(Plantaginis Semen)의 성분·효능\n✗ myristicin · 고미건위(위장 아토니·소화불량) → 함정: '고미건위(위장 아토니·소화불량)'은(는) 호미카의 효능이 맞지만 myristicin은(는) 육두구(Myristicae Semen)의 성분\n✔ strychnine · 고미건위(위장 아토니·소화불량) → 호미카의 성분·효능\n✗ strychnine · 완하(종피 점액질, 물리적) → 함정: strychnine은(는) 호미카의 성분이 맞지만 '완하(종피 점액질, 물리적)'은(는) 차전자(Plantaginis Semen)의 효능\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 과량 → 경련 발작·질식 사망 → 호미카\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 10,
+   "question": "[효능 · Loganiaceae] Strychni Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 숙취(주독) 해소\nㄴ. 위액 분비 촉진\nㄷ. 자궁출혈 지혈\nㄹ. 중추 흥분(척수 반사 흥분성 증가)",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Strychni Semen = 호미카 (마전과 Loganiaceae)\n정답: ㄴ, ㄹ\n\n보기 풀이\n✗ ㄱ. 숙취(주독) 해소 → 갈화(Puerariae Flos)의 효능\n✔ ㄴ. 위액 분비 촉진 → 호미카의 효능·약리 (strychnine·brucine)\n✗ ㄷ. 자궁출혈 지혈 → 히드라스티스근(Hydrastidis Rhizoma)의 효능\n✔ ㄹ. 중추 흥분(척수 반사 흥분성 증가) → 호미카의 효능·약리 (strychnine)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 과량 → 경련 발작·질식 사망 → 호미카\n근거: 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}

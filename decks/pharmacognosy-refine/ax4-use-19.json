@@ -1,0 +1,133 @@
+{
+ "deckId": "pharmacognosy-refine-ax4-use-19",
+ "subject": "생약학 족보",
+ "title": "④ 효능 19 · 생강과·석죽과·협죽도과 (181~190)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능 · Zingiberaceae] Curcumae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 협심증(관상동맥 확장)\nㄴ. 뱀독 중화\nㄷ. 지혈·통경\nㄹ. 대장성 사하제",
+   "answer": [
+    "ㄴㄷ",
+    "ㄴ,ㄷ",
+    "ㄴ, ㄷ",
+    "ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Curcumae Radix = 울금 (생강과 Zingiberaceae)\n정답: ㄴ, ㄷ\n\n보기 풀이\n✗ ㄱ. 협심증(관상동맥 확장) → 단삼(Salviae Miltiorrhizae Radix)의 효능\n✔ ㄴ. 뱀독 중화 → 울금의 효능·약리 (ar-turmerone)\n✔ ㄷ. 지혈·통경 → 울금의 효능·약리\n✗ ㄹ. 대장성 사하제 → 대황(Rhei Radix et Rhizoma)의 효능\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: 강황 지표성분 curcumin = diarylheptanoid / 울금(덩이뿌리) vs 강황(뿌리줄기)\n근거: 족보 2023-2(강황)·2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능 · Zingiberaceae] Curcumae Radix 의 효능·약리로 알맞지 않은 것은?",
+   "choices": [
+    "혈소판 응집 억제",
+    "소염",
+    "간세포 보호",
+    "이담(담즙 분비)·황달",
+    "진해·거담"
+   ],
+   "answer": "진해·거담",
+   "explanation": "Curcumae Radix = 울금 (생강과 Zingiberaceae)\n정답: 진해·거담 — 울금의 효능이 아님\n\n보기 풀이\n✗ 혈소판 응집 억제 → 울금의 효능 맞음\n✗ 소염 → 울금의 효능 맞음\n✗ 간세포 보호 → 울금의 효능 맞음\n✗ 이담(담즙 분비)·황달 → 울금의 효능 맞음\n✔ 진해·거담 → 울금의 효능 아님\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: 강황 지표성분 curcumin = diarylheptanoid / 울금(덩이뿌리) vs 강황(뿌리줄기)\n근거: 족보 2023-2(강황)·2025-2 / 창작 해설(효능 축·카드 덱) / 창작 해설(효능 아닌 것 축)"
+  },
+  {
+   "id": 3,
+   "question": "[효능 · Zingiberaceae] Curcumae Rhizoma 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "curzerenone · 건위·구어혈·통경",
+    "inokosterone · 통경·구어혈(월경불순)",
+    "dichotomin · 해열·거담(진해거담약)",
+    "inokosterone · 건위·구어혈·통경",
+    "curzerenone · 해열·거담(진해거담약)"
+   ],
+   "answer": "curzerenone · 건위·구어혈·통경",
+   "explanation": "Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n정답: curzerenone · 건위·구어혈·통경\n연결: 진해거담약 아님(족보 2025-2)\n\n카드 약리·응용\n약리:\n· 건위·흡수 촉진(위액·췌장액·담즙 분비↑)\n· 항암: curcuminoid, 정유(혈관신생 억제)\n· 간세포 보호, 진통(curcumenol)\n응용: 건위·구어혈·통경·진통약\n\n보기 풀이\n✔ curzerenone · 건위·구어혈·통경 → 아출의 성분·효능\n✗ inokosterone · 통경·구어혈(월경불순) → 우슬(Achyranthis Radix)의 성분·효능\n✗ dichotomin · 해열·거담(진해거담약) → 은시호(Stellariae seu Gypsophilae Radix)의 성분·효능\n✗ inokosterone · 건위·구어혈·통경 → 함정: '건위·구어혈·통경'은(는) 아출의 효능이 맞지만 inokosterone은(는) 우슬(Achyranthis Radix)의 성분\n✗ curzerenone · 해열·거담(진해거담약) → 함정: curzerenone은(는) 아출의 성분이 맞지만 '해열·거담(진해거담약)'은(는) 은시호(Stellariae seu Gypsophilae Radix)의 효능\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: 생강과 생약: 강황·생강·아출·울금\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 4,
+   "question": "[효능 · Zingiberaceae] Curcumae Rhizoma 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 자궁출혈 지혈\nㄴ. 진해·거담\nㄷ. 흡수 촉진(위액·췌장액·담즙 분비 증가)\nㄹ. 항암",
+   "answer": [
+    "ㄷㄹ",
+    "ㄷ,ㄹ",
+    "ㄷ, ㄹ",
+    "ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n정답: ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 자궁출혈 지혈 → 히드라스티스근(Hydrastidis Rhizoma)의 효능\n✗ ㄴ. 진해·거담 → 아출의 효능 아님(자료에 '효능 아님'으로 명시)\n✔ ㄷ. 흡수 촉진(위액·췌장액·담즙 분비 증가) → 아출의 효능·약리\n✔ ㄹ. 항암 → 아출의 효능·약리 (curcuminoid·정유)\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: 생강과 생약: 강황·생강·아출·울금\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능 · Zingiberaceae] Curcumae Rhizoma 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 간세포 보호\nㄴ. 진통\nㄷ. 열성 이질(하리)\nㄹ. 대장성 사하제",
+   "answer": [
+    "ㄱㄴ",
+    "ㄱ,ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ ㄴ"
+   ],
+   "strict": true,
+   "explanation": "Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n정답: ㄱ, ㄴ\n\n보기 풀이\n✔ ㄱ. 간세포 보호 → 아출의 효능·약리\n✔ ㄴ. 진통 → 아출의 효능·약리 (curcumenol)\n✗ ㄷ. 열성 이질(하리) → 백두옹(Pulsatillae Radix)의 효능\n✗ ㄹ. 대장성 사하제 → 대황(Rhei Radix et Rhizoma)의 효능\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: 생강과 생약: 강황·생강·아출·울금\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능 · Zingiberaceae] Curcumae Rhizoma 의 효능·약리로 알맞지 않은 것은?",
+   "choices": [
+    "진해·거담",
+    "간세포 보호",
+    "건위·구어혈·통경",
+    "흡수 촉진(위액·췌장액·담즙 분비 증가)",
+    "항암"
+   ],
+   "answer": "진해·거담",
+   "explanation": "Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n정답: 진해·거담 — 아출의 효능이 아님\n\n보기 풀이\n✔ 진해·거담 → 아출의 효능 아님\n✗ 간세포 보호 → 아출의 효능 맞음\n✗ 건위·구어혈·통경 → 아출의 효능 맞음\n✗ 흡수 촉진(위액·췌장액·담즙 분비 증가) → 아출의 효능 맞음\n✗ 항암 → 아출의 효능 맞음\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: 생강과 생약: 강황·생강·아출·울금\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱) / 창작 해설(효능 아닌 것 축)"
+  },
+  {
+   "id": 7,
+   "question": "[효능 · Caryophyllaceae] Stellariae seu Gypsophilae Radix 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "dichotomin · 해열·거담(진해거담약)",
+    "curzerenone · 건위·구어혈·통경",
+    "dichotomin · 이담(담즙 분비)·황달",
+    "curzerenone · 해열·거담(진해거담약)",
+    "curcumin · 이담(담즙 분비)·황달"
+   ],
+   "answer": "dichotomin · 해열·거담(진해거담약)",
+   "explanation": "Stellariae seu Gypsophilae Radix = 은시호 (석죽과 Caryophyllaceae)\n정답: dichotomin · 해열·거담(진해거담약)\n연결: 족보 2025-2 진해거담약 = 절패모·은시호\n\n카드 약리·응용\n약리:\n· 해열·거담\n응용: 진해·거담·해열약\n\n보기 풀이\n✔ dichotomin · 해열·거담(진해거담약) → 은시호의 성분·효능\n✗ curzerenone · 건위·구어혈·통경 → 아출(Curcumae Rhizoma)의 성분·효능\n✗ dichotomin · 이담(담즙 분비)·황달 → 함정: dichotomin은(는) 은시호의 성분이 맞지만 '이담(담즙 분비)·황달'은(는) 울금(Curcumae Radix)의 효능\n✗ curzerenone · 해열·거담(진해거담약) → 함정: '해열·거담(진해거담약)'은(는) 은시호의 효능이 맞지만 curzerenone은(는) 아출(Curcumae Rhizoma)의 성분\n✗ curcumin · 이담(담즙 분비)·황달 → 울금(Curcumae Radix)의 성분·효능\n\n📊 족보 등급 A (2개 연도에 정답·주제로 출제)\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 8,
+   "question": "[효능 · Apocynaceae] Rauwolfiae Radix 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "reserpine · 급성 심부전(정맥주사 강심)",
+    "dichotomin · 해열·거담(진해거담약)",
+    "G-strophanthin · 급성 심부전(정맥주사 강심)",
+    "reserpine · 고혈압(혈압강하제)",
+    "dichotomin · 고혈압(혈압강하제)"
+   ],
+   "answer": "reserpine · 고혈압(혈압강하제)",
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n정답: reserpine · 고혈압(혈압강하제)\n연결: reserpine → catecholamine 고갈(족보 2025-2)\n\n카드 약리·응용\n약리:\n· 혈압강하·진정·최면: reserpine → 말초 catecholamine 고갈 → 지속적 혈압강하·심박수 감소, 중추 serotonin 고갈 → 진정\n· ajmalicine(= raubasine): α-수용체 차단, 뇌혈류 증가\n· ajmaline: 항부정맥(현재 판매 안 됨)\n응용: 혈압강하제, 정신안정제, reserpine 제조 원료(동맥성 고혈압, thiazide계 이뇨제와 병용)\n\n보기 풀이\n✗ reserpine · 급성 심부전(정맥주사 강심) → 함정: reserpine은(는) 인도사목의 성분이 맞지만 '급성 심부전(정맥주사 강심)'은(는) 스트로판투스(Strophanthi Semen)의 효능\n✗ dichotomin · 해열·거담(진해거담약) → 은시호(Stellariae seu Gypsophilae Radix)의 성분·효능\n✗ G-strophanthin · 급성 심부전(정맥주사 강심) → 스트로판투스(Strophanthi Semen)의 성분·효능\n✔ reserpine · 고혈압(혈압강하제) → 인도사목의 성분·효능\n✗ dichotomin · 고혈압(혈압강하제) → 함정: '고혈압(혈압강하제)'은(는) 인도사목의 효능이 맞지만 dichotomin은(는) 은시호(Stellariae seu Gypsophilae Radix)의 성분\n\n📊 족보 등급 S (6개 연도에 정답·주제로 출제)\n★ 족보: reserpine 0.8% → 인도사목 / 산지: 인도\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능 · Apocynaceae] Rauwolfiae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 진정·정신안정\nㄴ. α 차단·뇌혈류 증가\nㄷ. 항부정맥\nㄹ. 각성",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n정답: ㄱ, ㄴ, ㄷ\n\n보기 풀이\n✔ ㄱ. 진정·정신안정 → 인도사목의 효능·약리 (reserpine)\n✔ ㄴ. α 차단·뇌혈류 증가 → 인도사목의 효능·약리 (ajmalicine)\n✔ ㄷ. 항부정맥 → 인도사목의 효능·약리 (ajmaline)\n✗ ㄹ. 각성 → 인도사목의 효능 아님(자료에 '효능 아님'으로 명시)\n\n📊 족보 등급 S (6개 연도에 정답·주제로 출제)\n★ 족보: reserpine 0.8% → 인도사목 / 산지: 인도\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 10,
+   "question": "[효능 · Apocynaceae] Rauwolfiae Radix 의 효능·약리로 알맞지 않은 것은?",
+   "choices": [
+    "α 차단·뇌혈류 증가",
+    "항부정맥",
+    "각성",
+    "고혈압(혈압강하제)",
+    "진정·정신안정"
+   ],
+   "answer": "각성",
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n정답: 각성 — 인도사목의 효능이 아님\n\n보기 풀이\n✗ α 차단·뇌혈류 증가 → 인도사목의 효능 맞음\n✗ 항부정맥 → 인도사목의 효능 맞음\n✔ 각성 → 인도사목의 효능 아님\n✗ 고혈압(혈압강하제) → 인도사목의 효능 맞음\n✗ 진정·정신안정 → 인도사목의 효능 맞음\n\n📊 족보 등급 S (6개 연도에 정답·주제로 출제)\n★ 족보: reserpine 0.8% → 인도사목 / 산지: 인도\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱) / 창작 해설(효능 아닌 것 축)"
+  }
+ ]
+}

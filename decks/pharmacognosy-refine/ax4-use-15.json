@@ -1,0 +1,132 @@
+{
+ "deckId": "pharmacognosy-refine-ax4-use-15",
+ "subject": "생약학 족보",
+ "title": "④ 효능 15 · 미나리아재비과·박주가리과·백부과·원지과 (141~150)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능 · Ranunculaceae] Hydrastidis Rhizoma 의 효능·약리로 알맞지 않은 것은?",
+   "choices": [
+    "자궁출혈·월경과다 지혈",
+    "살균성 고미건위",
+    "항미생물",
+    "혈관수축",
+    "혈관 확장"
+   ],
+   "answer": "혈관 확장",
+   "explanation": "Hydrastidis Rhizoma = 히드라스티스근 (미나리아재비과 Ranunculaceae)\n정답: 혈관 확장 — 히드라스티스근의 효능이 아님\n\n보기 풀이\n✗ 자궁출혈·월경과다 지혈 → 히드라스티스근의 효능 맞음\n✗ 살균성 고미건위 → 히드라스티스근의 효능 맞음\n✗ 항미생물 → 히드라스티스근의 효능 맞음\n✗ 혈관수축 → 히드라스티스근의 효능 맞음\n✔ 혈관 확장 → 히드라스티스근의 효능 아님\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 히드라스티스근 효능 = 자궁지혈·혈관수축\n근거: 족보 2024-1 / 창작 해설(효능 축·카드 덱) / 창작 해설(효능 아닌 것 축)"
+  },
+  {
+   "id": 2,
+   "question": "[효능 · Asclepiadaceae] Cynanchi Atrati Radix et Rhizoma 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "aconitine · 진통·강심·강장(신진대사 항진)",
+    "atratoside · 해열·이뇨(열병 발열·사지 부종)",
+    "aconitine · 해열·이뇨(열병 발열·사지 부종)",
+    "atratoside · 열성 하리(이질)",
+    "pulsatilloside A~C · 열성 하리(이질)"
+   ],
+   "answer": "atratoside · 해열·이뇨(열병 발열·사지 부종)",
+   "explanation": "Cynanchi Atrati Radix et Rhizoma = 백미 (박주가리과 Asclepiadaceae)\n정답: atratoside · 해열·이뇨(열병 발열·사지 부종)\n\n카드 약리·응용\n약리:\n· 해열·이뇨\n· 항암·항염증(glaucogenin C 배당체, NF-κB 억제)\n· pregnane glycoside: AChE 억제 → 기억력 개선\n응용: 해열·이뇨약 — 열병 중기·말기 발열, 뇌졸중 환자의 사지 부종\n\n보기 풀이\n✗ aconitine · 진통·강심·강장(신진대사 항진) → 부자(Aconiti Lateralis Radix Preparata)의 성분·효능\n✔ atratoside · 해열·이뇨(열병 발열·사지 부종) → 백미의 성분·효능\n✗ aconitine · 해열·이뇨(열병 발열·사지 부종) → 함정: '해열·이뇨(열병 발열·사지 부종)'은(는) 백미의 효능이 맞지만 aconitine은(는) 부자(Aconiti Lateralis Radix Preparata)의 성분\n✗ atratoside · 열성 하리(이질) → 함정: atratoside은(는) 백미의 성분이 맞지만 '열성 하리(이질)'은(는) 백두옹(Pulsatillae Radix)의 효능\n✗ pulsatilloside A~C · 열성 하리(이질) → 백두옹(Pulsatillae Radix)의 성분·효능\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능 · Asclepiadaceae] Cynanchi Atrati Radix et Rhizoma 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 통풍 발작\nㄴ. 간세포 보호\nㄷ. 기억력 개선(AChE 억제)\nㄹ. 항암·항염증(NF-κB 억제)",
+   "answer": [
+    "ㄷㄹ",
+    "ㄷ,ㄹ",
+    "ㄷ, ㄹ",
+    "ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Cynanchi Atrati Radix et Rhizoma = 백미 (박주가리과 Asclepiadaceae)\n정답: ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 통풍 발작 → 콜히쿰자(Colchici Semen)의 효능\n✗ ㄴ. 간세포 보호 → 시호(Bupleuri Radix)의 효능\n✔ ㄷ. 기억력 개선(AChE 억제) → 백미의 효능·약리 (pregnane glycoside)\n✔ ㄹ. 항암·항염증(NF-κB 억제) → 백미의 효능·약리 (glaucogenin C 배당체)\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 4,
+   "question": "[효능 · Stemonaceae] Stemonae Radix 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "stemonine · 해열·이뇨(열병 발열·사지 부종)",
+    "senegin I~IV · 거담·진해(기관지염·폐렴)",
+    "atratoside · 해열·이뇨(열병 발열·사지 부종)",
+    "stemonine · 진해·살충(백일해·폐결핵, 회충·요충)",
+    "senegin I~IV · 진해·살충(백일해·폐결핵, 회충·요충)"
+   ],
+   "answer": "stemonine · 진해·살충(백일해·폐결핵, 회충·요충)",
+   "explanation": "Stemonae Radix = 백부근 (백부과 Stemonaceae)\n정답: stemonine · 진해·살충(백일해·폐결핵, 회충·요충)\n\n카드 약리·응용\n약리:\n· 항세균·항진균: 결핵균·적리균·대장균 등 억제, Candida 항진균(bibenzyl)\n· 살충: EtOH 추출물 — 피부 자극 없이 이에 강한 살충, alkaloid\n· 진해: alkaloid가 호흡중추 흥분성 감퇴\n· stemofoline: P-glycoprotein 저해 → 항암제 내성 감소\n응용: 진해·살충약 — 폐결핵, 백일해. 회충·요충 구충, 옴에 외용\n\n보기 풀이\n✗ stemonine · 해열·이뇨(열병 발열·사지 부종) → 함정: stemonine은(는) 백부근의 성분이 맞지만 '해열·이뇨(열병 발열·사지 부종)'은(는) 백미(Cynanchi Atrati Radix et Rhizoma)의 효능\n✗ senegin I~IV · 거담·진해(기관지염·폐렴) → 세네가(Senegae Radix)의 성분·효능\n✗ atratoside · 해열·이뇨(열병 발열·사지 부종) → 백미(Cynanchi Atrati Radix et Rhizoma)의 성분·효능\n✔ stemonine · 진해·살충(백일해·폐결핵, 회충·요충) → 백부근의 성분·효능\n✗ senegin I~IV · 진해·살충(백일해·폐결핵, 회충·요충) → 함정: '진해·살충(백일해·폐결핵, 회충·요충)'은(는) 백부근의 효능이 맞지만 senegin I~IV은(는) 세네가(Senegae Radix)의 성분\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n★ 족보: 구충·살충 생약 → 백부근 / 진해 → 백부근\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능 · Stemonaceae] Stemonae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 협심증(관상동맥 확장)\nㄴ. 숙취(주독) 해소\nㄷ. 이 살충(피부 자극 없음)\nㄹ. 진해(호흡중추 흥분성 감퇴)",
+   "answer": [
+    "ㄷㄹ",
+    "ㄷ,ㄹ",
+    "ㄷ, ㄹ",
+    "ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Stemonae Radix = 백부근 (백부과 Stemonaceae)\n정답: ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 협심증(관상동맥 확장) → 단삼(Salviae Miltiorrhizae Radix)의 효능\n✗ ㄴ. 숙취(주독) 해소 → 갈화(Puerariae Flos)의 효능\n✔ ㄷ. 이 살충(피부 자극 없음) → 백부근의 효능·약리 (EtOH 추출물·alkaloid)\n✔ ㄹ. 진해(호흡중추 흥분성 감퇴) → 백부근의 효능·약리 (alkaloid)\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n★ 족보: 구충·살충 생약 → 백부근 / 진해 → 백부근\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능 · Stemonaceae] Stemonae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 매독·수은 중독\nㄴ. 항암제 내성 감소(P-gp 저해)\nㄷ. 간세포 보호\nㄹ. 항세균·항진균(결핵균 등)",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Stemonae Radix = 백부근 (백부과 Stemonaceae)\n정답: ㄴ, ㄹ\n\n보기 풀이\n✗ ㄱ. 매독·수은 중독 → 토복령(Smilacis Rhizoma)의 효능\n✔ ㄴ. 항암제 내성 감소(P-gp 저해) → 백부근의 효능·약리 (stemofoline)\n✗ ㄷ. 간세포 보호 → 시호(Bupleuri Radix)의 효능\n✔ ㄹ. 항세균·항진균(결핵균 등) → 백부근의 효능·약리\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n★ 족보: 구충·살충 생약 → 백부근 / 진해 → 백부근\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 7,
+   "question": "[효능 · Polygalaceae] Senegae Radix 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "senegin I~IV · 거담·진해(기관지염·폐렴)",
+    "senegin I~IV · 강장·진통(요통·골절·태동불안)",
+    "onjisaponin · 자극성 거담(거담·진해)",
+    "loganin · 강장·진통(요통·골절·태동불안)",
+    "onjisaponin · 거담·진해(기관지염·폐렴)"
+   ],
+   "answer": "senegin I~IV · 거담·진해(기관지염·폐렴)",
+   "explanation": "Senegae Radix = 세네가 (원지과 Polygalaceae)\n정답: senegin I~IV · 거담·진해(기관지염·폐렴)\n\n카드 약리·응용\n약리:\n· 진해·거담: (다른 생약)와 비슷하나 더 강함, 이뇨\n· 항암, 혈관신생 억제(saponin)\n· 항남성호르몬: hydroxyxanthone(5α-DHT 결합 억제)\n· 혈당강하: senegin II·III\n응용: 거담·진해약 — 기관지염, 폐렴\n\n보기 풀이\n✔ senegin I~IV · 거담·진해(기관지염·폐렴) → 세네가의 성분·효능\n✗ senegin I~IV · 강장·진통(요통·골절·태동불안) → 함정: senegin I~IV은(는) 세네가의 성분이 맞지만 '강장·진통(요통·골절·태동불안)'은(는) 속단(Dipsaci Radix)의 효능\n✗ onjisaponin · 자극성 거담(거담·진해) → 원지(Polygalae Radix)의 성분·효능\n✗ loganin · 강장·진통(요통·골절·태동불안) → 속단(Dipsaci Radix)의 성분·효능\n✗ onjisaponin · 거담·진해(기관지염·폐렴) → 함정: '거담·진해(기관지염·폐렴)'은(는) 세네가의 효능이 맞지만 onjisaponin은(는) 원지(Polygalae Radix)의 성분\n\n📊 족보 등급 S (7개 연도에 정답·주제로 출제)\n★ 족보: 세네가 317 nm 흡수 / 3대 거담 생약(세네가·원지·길경) / 산지: 북미\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 8,
+   "question": "[효능 · Polygalaceae] Senegae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 조충 구제\nㄴ. 이뇨\nㄷ. 혈당강하\nㄹ. 안태(임신 유지)",
+   "answer": [
+    "ㄴㄷ",
+    "ㄴ,ㄷ",
+    "ㄴ, ㄷ",
+    "ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Senegae Radix = 세네가 (원지과 Polygalaceae)\n정답: ㄴ, ㄷ\n\n보기 풀이\n✗ ㄱ. 조충 구제 → 빈랑자(Arecae Semen)의 효능\n✔ ㄴ. 이뇨 → 세네가의 효능·약리\n✔ ㄷ. 혈당강하 → 세네가의 효능·약리 (senegin II·III)\n✗ ㄹ. 안태(임신 유지) → 백출(Atractylodis Rhizoma Alba)의 효능\n\n📊 족보 등급 S (7개 연도에 정답·주제로 출제)\n★ 족보: 세네가 317 nm 흡수 / 3대 거담 생약(세네가·원지·길경) / 산지: 북미\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능 · Polygalaceae] Senegae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 항남성호르몬\nㄴ. 항암·혈관신생 억제\nㄷ. 구풍(복부 팽만)\nㄹ. 초기 녹내장",
+   "answer": [
+    "ㄱㄴ",
+    "ㄱ,ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ ㄴ"
+   ],
+   "strict": true,
+   "explanation": "Senegae Radix = 세네가 (원지과 Polygalaceae)\n정답: ㄱ, ㄴ\n\n보기 풀이\n✔ ㄱ. 항남성호르몬 → 세네가의 효능·약리 (hydroxyxanthone)\n✔ ㄴ. 항암·혈관신생 억제 → 세네가의 효능·약리 (saponin)\n✗ ㄷ. 구풍(복부 팽만) → 육두구(Myristicae Semen)의 효능\n✗ ㄹ. 초기 녹내장 → 카라발두(Physostigmatis Semen)의 효능\n\n📊 족보 등급 S (7개 연도에 정답·주제로 출제)\n★ 족보: 세네가 317 nm 흡수 / 3대 거담 생약(세네가·원지·길경) / 산지: 북미\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 10,
+   "question": "[효능 · Polygalaceae] Polygalae Radix 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "senegin I~IV · 거담·진해(기관지염·폐렴)",
+    "onjisaponin · 해열·이뇨(열병 발열·사지 부종)",
+    "onjisaponin · 자극성 거담(거담·진해)",
+    "senegin I~IV · 자극성 거담(거담·진해)",
+    "atratoside · 해열·이뇨(열병 발열·사지 부종)"
+   ],
+   "answer": "onjisaponin · 자극성 거담(거담·진해)",
+   "explanation": "Polygalae Radix = 원지 (원지과 Polygalaceae)\n정답: onjisaponin · 자극성 거담(거담·진해)\n연결: 족보 2023-2·2024-1 원지 주된 효능 = 거담·진해·소염·진정\n\n카드 약리·응용\n약리:\n· 거담: 기관지 반사 → 기관지 점막 분비물↑(tenuigenin은 senegin 유사)\n· 뇌세포 보호·진정: onjisaponin → NGF 분비↑, 기억력 개선, cAMP PDE 억제, 수면 연장\n· 항우울(tenuifoliside A, disinapoylsucrose), 구충\n· 자궁 수축\n응용: 자극성 거담약(stimulant expectorant), 진해·소염·진정약\n\n보기 풀이\n✗ senegin I~IV · 거담·진해(기관지염·폐렴) → 세네가(Senegae Radix)의 성분·효능\n✗ onjisaponin · 해열·이뇨(열병 발열·사지 부종) → 함정: onjisaponin은(는) 원지의 성분이 맞지만 '해열·이뇨(열병 발열·사지 부종)'은(는) 백미(Cynanchi Atrati Radix et Rhizoma)의 효능\n✔ onjisaponin · 자극성 거담(거담·진해) → 원지의 성분·효능\n✗ senegin I~IV · 자극성 거담(거담·진해) → 함정: '자극성 거담(거담·진해)'은(는) 원지의 효능이 맞지만 senegin I~IV은(는) 세네가(Senegae Radix)의 성분\n✗ atratoside · 해열·이뇨(열병 발열·사지 부종) → 백미(Cynanchi Atrati Radix et Rhizoma)의 성분·효능\n\n📊 족보 등급 S (6개 연도에 정답·주제로 출제)\n★ 족보: 3대 거담 생약(세네가·원지·길경)\n근거: 족보 2023-2·2024-1·2025-2 / 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}

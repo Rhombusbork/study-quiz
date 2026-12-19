@@ -1,0 +1,133 @@
+{
+ "deckId": "pharmacognosy-refine-ax4-use-13",
+ "subject": "생약학 족보",
+ "title": "④ 효능 13 · 미나리아재비과 (121~130)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능 · Ranunculaceae] Aconiti Lateralis Radix Preparata 의 효능·약리로 알맞지 않은 것은?",
+   "choices": [
+    "진통·강심·강장(신진대사 항진)",
+    "항염증",
+    "강심",
+    "해열",
+    "혈당강하"
+   ],
+   "answer": "해열",
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 (미나리아재비과 Ranunculaceae)\n정답: 해열 — 부자의 효능이 아님\n\n보기 풀이\n✗ 진통·강심·강장(신진대사 항진) → 부자의 효능 맞음\n✗ 항염증 → 부자의 효능 맞음\n✗ 강심 → 부자의 효능 맞음\n✔ 해열 → 부자의 효능 아님\n✗ 혈당강하 → 부자의 효능 맞음\n\n📊 족보 등급 S (7개 연도에 정답·주제로 출제)\n★ 족보: 진통 순서 mesaconitine > aconitine > hypaconitine / 강심 성분 higenamine / 법제 → aconine(저독성) / 법제 필수: 부자·천오·초오 / 임부 금기 → 부자\n근거: 족보 2022-2(higenamine 강심)·2024-1(해열 아님)·진통 순서 2022-2~2025-2 / 창작 해설(효능 축·카드 덱) / 창작 해설(효능 아닌 것 축)"
+  },
+  {
+   "id": 2,
+   "question": "[효능 · Ranunculaceae] Aconiti Tuber 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "berberine · 진통·진경(찬 기운으로 인한 통증·저림)",
+    "aconitine · 진통·진경(찬 기운으로 인한 통증·저림)",
+    "pulsatilloside A~C · 열성 하리(이질)",
+    "berberine · 세균성 설사(지사)",
+    "aconitine · 열성 하리(이질)"
+   ],
+   "answer": "aconitine · 진통·진경(찬 기운으로 인한 통증·저림)",
+   "explanation": "Aconiti Tuber = 천오 (미나리아재비과 Ranunculaceae)\n정답: aconitine · 진통·진경(찬 기운으로 인한 통증·저림)\n\n카드 약리·응용\n약리:\n· (다른 생약)는 양기를 보충, 오두(천오)는 냉증 등 찬 기운으로 인한 통증·저림에\n· aconitine: 강심, 일시적 혈압강하\n· 부종 억제, κ-opioid receptor 활성 → 모르핀 의존 억제\n응용: 한방: 진통·진경·강장\n\n보기 풀이\n✗ berberine · 진통·진경(찬 기운으로 인한 통증·저림) → 함정: '진통·진경(찬 기운으로 인한 통증·저림)'은(는) 천오의 효능이 맞지만 berberine은(는) 황련(Coptidis Rhizoma)의 성분\n✔ aconitine · 진통·진경(찬 기운으로 인한 통증·저림) → 천오의 성분·효능\n✗ pulsatilloside A~C · 열성 하리(이질) → 백두옹(Pulsatillae Radix)의 성분·효능\n✗ berberine · 세균성 설사(지사) → 황련(Coptidis Rhizoma)의 성분·효능\n✗ aconitine · 열성 하리(이질) → 함정: aconitine은(는) 천오의 성분이 맞지만 '열성 하리(이질)'은(는) 백두옹(Pulsatillae Radix)의 효능\n\n📊 족보 등급 S (6개 연도에 정답·주제로 출제)\n★ 족보: 부자 = 자근, 천오 = 모근 / 오두는 감초·검은콩으로 법제\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능 · Ranunculaceae] Aconiti Tuber 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 강심·일시적 혈압강하\nㄴ. 부종 억제\nㄷ. 모르핀 의존 억제(κ-opioid receptor)\nㄹ. 조충 구제",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Aconiti Tuber = 천오 (미나리아재비과 Ranunculaceae)\n정답: ㄱ, ㄴ, ㄷ\n\n보기 풀이\n✔ ㄱ. 강심·일시적 혈압강하 → 천오의 효능·약리 (aconitine)\n✔ ㄴ. 부종 억제 → 천오의 효능·약리\n✔ ㄷ. 모르핀 의존 억제(κ-opioid receptor) → 천오의 효능·약리\n✗ ㄹ. 조충 구제 → 빈랑자(Arecae Semen)의 효능\n\n📊 족보 등급 S (6개 연도에 정답·주제로 출제)\n★ 족보: 부자 = 자근, 천오 = 모근 / 오두는 감초·검은콩으로 법제\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 4,
+   "question": "[효능 · Ranunculaceae] Aconiti Ciliare Tuber 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "hydrastine · 진통·강심(부자와 같은 용도)",
+    "hydrastine · 자궁출혈·월경과다 지혈",
+    "aconitine · 진통·강심(부자와 같은 용도)",
+    "aconitine · 열성 하리(이질)",
+    "pulsatilloside A~C · 열성 하리(이질)"
+   ],
+   "answer": "aconitine · 진통·강심(부자와 같은 용도)",
+   "explanation": "Aconiti Ciliare Tuber = 초오 (미나리아재비과 Ranunculaceae)\n정답: aconitine · 진통·강심(부자와 같은 용도)\n\n카드 약리·응용\n약리:\n· 발모 촉진(Wnt/β-catenin 활성)\n· 진통·강심((다른 생약) 참조)\n응용: (다른 생약)와 같으나 (다른 생약)만큼 쓰이지 않음\n\n보기 풀이\n✗ hydrastine · 진통·강심(부자와 같은 용도) → 함정: '진통·강심(부자와 같은 용도)'은(는) 초오의 효능이 맞지만 hydrastine은(는) 히드라스티스근(Hydrastidis Rhizoma)의 성분\n✗ hydrastine · 자궁출혈·월경과다 지혈 → 히드라스티스근(Hydrastidis Rhizoma)의 성분·효능\n✔ aconitine · 진통·강심(부자와 같은 용도) → 초오의 성분·효능\n✗ aconitine · 열성 하리(이질) → 함정: aconitine은(는) 초오의 성분이 맞지만 '열성 하리(이질)'은(는) 백두옹(Pulsatillae Radix)의 효능\n✗ pulsatilloside A~C · 열성 하리(이질) → 백두옹(Pulsatillae Radix)의 성분·효능\n\n📊 족보 등급 A (2개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능 · Ranunculaceae] Aconiti Ciliare Tuber 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 발모 촉진(Wnt/β-catenin)\nㄴ. 협심증(관상동맥 확장)\nㄷ. 진통·강심(부자와 같은 용도)\nㄹ. 이담(담즙 분비)",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Aconiti Ciliare Tuber = 초오 (미나리아재비과 Ranunculaceae)\n정답: ㄱ, ㄷ\n\n보기 풀이\n✔ ㄱ. 발모 촉진(Wnt/β-catenin) → 초오의 효능·약리\n✗ ㄴ. 협심증(관상동맥 확장) → 단삼(Salviae Miltiorrhizae Radix)의 효능\n✔ ㄷ. 진통·강심(부자와 같은 용도) → 초오의 효능·약리 (aconitine)\n✗ ㄹ. 이담(담즙 분비) → 울금(Curcumae Radix)의 효능\n\n📊 족보 등급 A (2개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능 · Ranunculaceae] Clematidis Radix et Rhizoma 의 효능으로 옳은 것은?",
+   "choices": [
+    "열성 하리(이질)",
+    "세균성 설사(지사)",
+    "목에 걸린 생선가시(골연화)",
+    "갱년기 증상",
+    "자궁출혈·월경과다 지혈"
+   ],
+   "answer": "목에 걸린 생선가시(골연화)",
+   "explanation": "Clematidis Radix et Rhizoma = 위령선 (미나리아재비과 Ranunculaceae)\n정답: 목에 걸린 생선가시(골연화)\n※ 자료(카드·성분 축)에 이 생약의 성분이 없어 효능만 묻는다.\n\n카드 약리·응용\n약리:\n· 골연화: 목구멍에 걸린 (생선)뼈를 내려가게 함 — 식초 추출물이 생선뼈를 연화\n· 항진균(피부진균), 항당뇨(β세포 보호)\n· 해열·진통·항이뇨, 요산을 녹여 통풍에 효과\n응용: 거풍습약·진통약 — 신경통, 류머티스, 통풍, 근육통, 요통. 언어장애, 수족마비\n\n보기 풀이\n✗ 열성 하리(이질) → 백두옹(Pulsatillae Radix)의 효능\n✗ 세균성 설사(지사) → 황련(Coptidis Rhizoma)의 효능\n✔ 목에 걸린 생선가시(골연화) → 위령선\n✗ 갱년기 증상 → 승마(Cimicifugae Rhizoma)의 효능\n✗ 자궁출혈·월경과다 지혈 → 히드라스티스근(Hydrastidis Rhizoma)의 효능\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: 목구멍에 걸린 물고기 가시 → 위령선\n근거: 족보 2022-2·2023-2·2024-1·2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 7,
+   "question": "[효능 · Ranunculaceae] Clematidis Radix et Rhizoma 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 신경통·류머티스(거풍습)\nㄴ. 통풍(요산 용해)\nㄷ. 월경불순(부인과)\nㄹ. 진해·거담",
+   "answer": [
+    "ㄱㄴ",
+    "ㄱ,ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ ㄴ"
+   ],
+   "strict": true,
+   "explanation": "Clematidis Radix et Rhizoma = 위령선 (미나리아재비과 Ranunculaceae)\n정답: ㄱ, ㄴ\n\n보기 풀이\n✔ ㄱ. 신경통·류머티스(거풍습) → 위령선의 효능·약리\n✔ ㄴ. 통풍(요산 용해) → 위령선의 효능·약리\n✗ ㄷ. 월경불순(부인과) → 위령선의 효능 아님(자료에 '효능 아님'으로 명시)\n✗ ㄹ. 진해·거담 → 위령선의 효능 아님(자료에 '효능 아님'으로 명시)\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: 목구멍에 걸린 물고기 가시 → 위령선\n근거: 족보 2022-2·2023-2·2024-1·2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 8,
+   "question": "[효능 · Ranunculaceae] Clematidis Radix et Rhizoma 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 안태\nㄴ. 항진균(피부진균)\nㄷ. 항당뇨(β세포 보호)\nㄹ. 각성(중추 흥분)",
+   "answer": [
+    "ㄴㄷ",
+    "ㄴ,ㄷ",
+    "ㄴ, ㄷ",
+    "ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Clematidis Radix et Rhizoma = 위령선 (미나리아재비과 Ranunculaceae)\n정답: ㄴ, ㄷ\n\n보기 풀이\n✗ ㄱ. 안태 → 위령선의 효능 아님(자료에 '효능 아님'으로 명시)\n✔ ㄴ. 항진균(피부진균) → 위령선의 효능·약리\n✔ ㄷ. 항당뇨(β세포 보호) → 위령선의 효능·약리\n✗ ㄹ. 각성(중추 흥분) → 커피두(Coffeae Semen)의 효능\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: 목구멍에 걸린 물고기 가시 → 위령선\n근거: 족보 2022-2·2023-2·2024-1·2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능 · Ranunculaceae] Clematidis Radix et Rhizoma 의 효능·약리로 알맞지 않은 것은?",
+   "choices": [
+    "통풍(요산 용해)",
+    "항진균(피부진균)",
+    "신경통·류머티스(거풍습)",
+    "목에 걸린 생선가시(골연화)",
+    "월경불순(부인과)"
+   ],
+   "answer": "월경불순(부인과)",
+   "explanation": "Clematidis Radix et Rhizoma = 위령선 (미나리아재비과 Ranunculaceae)\n정답: 월경불순(부인과) — 위령선의 효능이 아님\n\n보기 풀이\n✗ 통풍(요산 용해) → 위령선의 효능 맞음\n✗ 항진균(피부진균) → 위령선의 효능 맞음\n✗ 신경통·류머티스(거풍습) → 위령선의 효능 맞음\n✗ 목에 걸린 생선가시(골연화) → 위령선의 효능 맞음\n✔ 월경불순(부인과) → 위령선의 효능 아님\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: 목구멍에 걸린 물고기 가시 → 위령선\n근거: 족보 2022-2·2023-2·2024-1·2025-2 / 창작 해설(효능 축·카드 덱) / 창작 해설(효능 아닌 것 축)"
+  },
+  {
+   "id": 10,
+   "question": "[효능 · Ranunculaceae] Cimicifugae Rhizoma 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "aconitine · 갱년기 증상",
+    "cimigenol · 자궁출혈·월경과다 지혈",
+    "cimigenol · 갱년기 증상",
+    "hydrastine · 자궁출혈·월경과다 지혈",
+    "aconitine · 진통·강심·강장(신진대사 항진)"
+   ],
+   "answer": "cimigenol · 갱년기 증상",
+   "explanation": "Cimicifugae Rhizoma = 승마 (미나리아재비과 Ranunculaceae)\n정답: cimigenol · 갱년기 증상\n연결: 카드: 갱년기 증상 = cycloartane(cimigenol 등). 성분 축 대표 성분 cimifugin(chromone)은 중추 억제\n\n카드 약리·응용\n약리:\n· 해열·진통: isoferulic acid, ferulic acid(발한)\n· 진경: visamminol, visnagin\n· 중추 억제: cimifugin\n· 항염증(isoferulic acid)\n응용: 해열·해독·발한·투진 — 감기 두통, 인후통, 탈항·자궁하수, 갱년기 증상(cycloartane)\n\n보기 풀이\n✗ aconitine · 갱년기 증상 → 함정: '갱년기 증상'은(는) 승마의 효능이 맞지만 aconitine은(는) 부자(Aconiti Lateralis Radix Preparata)의 성분\n✗ cimigenol · 자궁출혈·월경과다 지혈 → 함정: cimigenol은(는) 승마의 성분이 맞지만 '자궁출혈·월경과다 지혈'은(는) 히드라스티스근(Hydrastidis Rhizoma)의 효능\n✔ cimigenol · 갱년기 증상 → 승마의 성분·효능\n✗ hydrastine · 자궁출혈·월경과다 지혈 → 히드라스티스근(Hydrastidis Rhizoma)의 성분·효능\n✗ aconitine · 진통·강심·강장(신진대사 항진) → 부자(Aconiti Lateralis Radix Preparata)의 성분·효능\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 승마 과명 = 미나리아재비과 Ranunculaceae / visnagin·cimifugin·visamminol = chromone → 승마 / cycloartane 갱년기 생약 → 승마\n근거: 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}
