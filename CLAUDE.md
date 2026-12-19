@@ -17,7 +17,7 @@ Deployed with GitHub Pages: pushing to the exam branch makes main's workflow dep
 - If design principles or the deck format must change, ask the user before changing code.
 - Material in `~/study/materials/<과목>/`, the user's records in `~/study/system/notes/<과목>/`.
 - Changes across many decks: edit the generator/app code once and rebuild, never hand-edit JSON one by one (`~/personal_assistant/docs/token_saving.md` #9).
-- **The default link shows every deck folder except those listed in `"hidden"` of `decks/index.json`** (`?v=a` shows only the hidden ones). New folders appear by default; to hide old decks, add the folder name there. New decks the user asks for still go in their own folder, never into a `sheet2deck.py` folder (it wipes them).
+- **The default link shows every deck folder except those listed in `"hidden"` of `decks/index.json`** (`?v=a` shows only the hidden ones). New folders appear by default; to hide old decks, add the folder name there. `"pinned"` lists folders shown first on the home screen, in that order. New decks the user asks for still go in their own folder, never into a `sheet2deck.py` folder (it wipes them).
 - Decks are committed on the exam branch (now `2026-2-final`) and pushed without asking. main holds only app code.
 
 ## Cloud (phone) sessions

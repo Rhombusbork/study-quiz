@@ -24,7 +24,14 @@ async function loadDeckPaths() {
     // 링크로 덱 묶음을 나눈다: index.json의 "hidden"에 적힌 폴더는 기본 주소에서 빼고, ?v=a 에서는 그 폴더만 보인다.
     const hidden = new Set(Array.isArray(data.hidden) ? data.hidden : []);
     const showHidden = new URLSearchParams(location.search).get("v") === "a";
-    const paths = valid.filter((p) => hidden.has(p.split("/")[0]) === showHidden);
+    // "pinned"에 적힌 폴더는 그 순서대로 맨 위에 둔다(홈의 과목 순서 = 덱이 처음 나온 순서). 나머지는 index.json 순서 그대로.
+    const pinned = Array.isArray(data.pinned) ? data.pinned : [];
+    const rank = (p) => { const i = pinned.indexOf(p.split("/")[0]); return i < 0 ? pinned.length : i; };
+    const paths = valid
+      .filter((p) => hidden.has(p.split("/")[0]) === showHidden)
+      .map((p, i) => [rank(p), i, p])
+      .sort((a, b) => a[0] - b[0] || a[1] - b[1])
+      .map(([, , p]) => p);
     return { paths, error: skipped > 0 ? `문자열이 아니거나 빈 경로 ${skipped}개를 건너뜀` : null };
   } catch (err) {
     console.error("[loader] 덱 목록을 읽지 못했습니다:", err);
