@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax5-use2comp-s01",
+ "subject": "생약학 족보",
+ "title": "★ ⑤ 효능→성분 01 · 콩과·산형과 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능→성분 · Leguminosae] Puerariae Radix 에서 papaverine의 1/3 정도 되는 진경 작용을 나타내는 isoflavone 은?",
+   "choices": [
+    "glycyrrhizin",
+    "calycosin",
+    "formononetin",
+    "daidzein",
+    "tectorigenin"
+   ],
+   "answer": "daidzein",
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\n정답: daidzein\n핵심: 갈근의 해열·진경 = daidzein(papaverine의 1/3). puerarin은 혈당강하, tectorigenin은 갈화\n\n보기 풀이\n✗ glycyrrhizin → 감초(Glycyrrhizae Radix et Rhizoma)\n✗ calycosin → 황기(Astragali Radix)\n✗ formononetin → 갈근(Puerariae Radix)·감초(Glycyrrhizae Radix et Rhizoma)·황기(Astragali Radix)\n✔ daidzein → 갈근(Puerariae Radix)\n✗ tectorigenin → 갈화(Puerariae Flos)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: puerarin 2.0% → 갈근(지표) / 갈근 성분 계열 = isoflavonoid\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능→성분 · Leguminosae] 숙취(주독) 해소에 쓰는 생약(갈화해성탕, 칡의 꽃봉오리)의 대표 성분은?",
+   "choices": [
+    "formononetin",
+    "puerarin",
+    "glycyrrhizin",
+    "tectorigenin",
+    "matrine"
+   ],
+   "answer": "tectorigenin",
+   "explanation": "Puerariae Flos = 갈화 (콩과 Leguminosae)\n정답: tectorigenin\n핵심: 숙취 = Puerariae Flos(갈화, 칡의 꽃) → tectorigenin. 같은 칡이라도 뿌리(Puerariae Radix, 갈근)는 puerarin(알코올섭취억제 작용은 있으나 숙취 생약은 갈화)\n\n보기 풀이\n✗ formononetin → 갈근(Puerariae Radix)·감초(Glycyrrhizae Radix et Rhizoma)·황기(Astragali Radix)\n✗ puerarin → 갈근(Puerariae Radix)\n✗ glycyrrhizin → 감초(Glycyrrhizae Radix et Rhizoma)\n✔ tectorigenin → 갈화(Puerariae Flos)\n✗ matrine → 고삼(Sophorae Radix)\n\n📊 족보 등급 S (5개 연도에 정답·주제로 출제)\n★ 족보: 갈화 라틴명 Puerariae Flos / 갈화해성탕 → 숙취\n근거: 족보 2025-2(갈화해성탕 = 숙취) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능→성분 · Leguminosae] 독성 생약의 독성을 줄이고 여러 생약의 약효를 조화시키는 생약의 감미 성분(부신피질호르몬 유사 작용)은?",
+   "choices": [
+    "puerarin",
+    "rotenone",
+    "astragaloside IV",
+    "glycyrrhizin",
+    "matrine"
+   ],
+   "answer": "glycyrrhizin",
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\n정답: glycyrrhizin\n핵심: 해독·약효 조화 = Glycyrrhizae Radix et Rhizoma(감초) → glycyrrhizin(감미, 부신피질호르몬 유사; 과량이면 가성 알도스테론증)\n\n보기 풀이\n✗ puerarin → 갈근(Puerariae Radix)\n✗ rotenone → 데리스근(Tuba Radix)\n✗ astragaloside IV → 황기(Astragali Radix)\n✔ glycyrrhizin → 감초(Glycyrrhizae Radix et Rhizoma)\n✗ matrine → 고삼(Sophorae Radix)\n\n📊 족보 등급 S (7개 연도에 정답·주제로 출제)\n★ 족보: glycyrrhizin 2.5% → 감초 / 감초 + 독성 생약 → 독성 감소(조화) / glycyrrhizin → 알도스테론증\n근거: 족보 2020-2·2025-2(glycyrrhizin) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 4,
+   "question": "[효능→성분 · Leguminosae] Sophorae Radix 에서 nicotine 같은 작용으로 항원충·살충(가축 피부질환 외용)을 나타내는 alkaloid 는?",
+   "choices": [
+    "kurarinone",
+    "physostigmine",
+    "rotenone",
+    "matrine",
+    "puerarin"
+   ],
+   "answer": "matrine",
+   "explanation": "Sophorae Radix = 고삼 (콩과 Leguminosae)\n정답: matrine\n핵심: 고삼의 quinolizidine alkaloid matrine = nicotine 같은 작용 → 항원충·살충. kurarinone은 고삼의 prenylated flavonoid(카드에 살충 작용 연결 없음)\n\n보기 풀이\n✗ kurarinone → 고삼(Sophorae Radix)·진교(Gentianae Macrophyllae Radix)\n✗ physostigmine → 카라발두(Physostigmatis Semen)\n✗ rotenone → 데리스근(Tuba Radix)\n✔ matrine → 고삼(Sophorae Radix)\n✗ puerarin → 갈근(Puerariae Radix)\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: oxymatrine + matrine → 고삼(지표) / 구충·살충 생약 / matrine 계열 = quinolizidine 알칼로이드\n근거: 족보 2023-2·2024-1 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능→성분 · Leguminosae] Sophorae Radix 에서 항진균 작용을 나타내는 성분은?",
+   "choices": [
+    "rotenone",
+    "glycyrrhizin",
+    "maackiain",
+    "oxymatrine",
+    "matrine"
+   ],
+   "answer": "maackiain",
+   "explanation": "Sophorae Radix = 고삼 (콩과 Leguminosae)\n정답: maackiain\n핵심: 고삼 항진균 = maackiain(카드). matrine = 항원충·살충, oxymatrine → 체내에서 matrine(항천식)\n\n보기 풀이\n✗ rotenone → 데리스근(Tuba Radix)\n✗ glycyrrhizin → 감초(Glycyrrhizae Radix et Rhizoma)\n✔ maackiain → 고삼(Sophorae Radix)\n✗ oxymatrine → 고삼(Sophorae Radix)\n✗ matrine → 고삼(Sophorae Radix)\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: oxymatrine + matrine → 고삼(지표) / 구충·살충 생약 / matrine 계열 = quinolizidine 알칼로이드\n근거: 족보 2023-2·2024-1 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능→성분 · Leguminosae] 미토콘드리아 호흡(NADH dehydrogenase)을 저해하여 농업용 살충제로 쓰이는 rotenoid 는?",
+   "choices": [
+    "rotenone",
+    "matrine",
+    "physostigmine",
+    "pharbitin",
+    "psoralen"
+   ],
+   "answer": "rotenone",
+   "explanation": "Tuba Radix = 데리스근 (콩과 Leguminosae)\n정답: rotenone\n핵심: 농업용 살충제 = Tuba Radix(데리스근) → rotenone(homoisoflavonoid)\n\n보기 풀이\n✔ rotenone → 데리스근(Tuba Radix)\n✗ matrine → 고삼(Sophorae Radix)\n✗ physostigmine → 카라발두(Physostigmatis Semen)\n✗ pharbitin → 견우자(Pharbitidis Semen)\n✗ psoralen → 보골지(Psoraleae Semen)\n\n📊 족보 등급 S (5개 연도에 정답·주제로 출제)\n★ 족보: rotenone → 데리스근 → 살충 / 산지: 말레이·수마트라\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 7,
+   "question": "[효능→성분 · Leguminosae] 땀 기능 부전(도한·자한)에 지한약으로 쓰는 생약에서 estrogen 유사 작용을 나타내는 isoflavonoid 는?",
+   "choices": [
+    "glycyrrhizin",
+    "tectorigenin",
+    "puerarin",
+    "calycosin",
+    "daidzein"
+   ],
+   "answer": "calycosin",
+   "explanation": "Astragali Radix = 황기 (콩과 Leguminosae)\n정답: calycosin\n핵심: 지한 = Astragali Radix(황기). 황기 성분 중 estrogen 유사 = calycosin(카드). 대표 성분은 formononetin\n\n보기 풀이\n✗ glycyrrhizin → 감초(Glycyrrhizae Radix et Rhizoma)\n✗ tectorigenin → 갈화(Puerariae Flos)\n✗ puerarin → 갈근(Puerariae Radix)\n✔ calycosin → 황기(Astragali Radix)\n✗ daidzein → 갈근(Puerariae Radix)\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: 황기 = 지한(땀을 멈춤) / astragaloside = cycloartane형\n근거: 족보 2022-2·2023-2·2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 8,
+   "question": "[효능→성분 · Leguminosae] 광감작으로 멜라닌 생성을 촉진하여 백반증에 쓰는 콩과 씨앗 생약의 furanocoumarin 은?",
+   "choices": [
+    "cucurbitacin I",
+    "curcumin",
+    "decursin",
+    "psoralen",
+    "shikonin"
+   ],
+   "answer": "psoralen",
+   "explanation": "Psoraleae Semen = 보골지 (콩과 Leguminosae)\n정답: psoralen\n핵심: 백반증 = Psoraleae Semen(보골지) → psoralen. decursin(당귀)·cucurbitacin(괄루근)은 오히려 멜라닌 생성 억제. (백지도 psoralen·8-methoxypsoralen으로 백반증 개선)\n\n보기 풀이\n✗ cucurbitacin I → 괄루근(Trichosanthis Radix)\n✗ curcumin → 울금(Curcumae Radix)·아출(Curcumae Rhizoma)\n✗ decursin → 당귀(Angelicae Gigantis Radix)·전호(Peucedani Radix)\n✔ psoralen → 보골지(Psoraleae Semen)\n✗ shikonin → 자근(Lithospermi Radix)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 보골지 생리활성 = 멜라닌 생성 촉진\n근거: 족보 2020-2·2022-2·2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능→성분 · Leguminosae] 콜린에스터라제를 억제하여 초기 녹내장·근무력증·수술 후 장마비에 쓰는 alkaloid 는?",
+   "choices": [
+    "hyoscyamine",
+    "arecoline",
+    "strychnine",
+    "physostigmine",
+    "reserpine"
+   ],
+   "answer": "physostigmine",
+   "explanation": "Physostigmatis Semen = 카라발두 (콩과 Leguminosae)\n정답: physostigmine\n핵심: Physostigmatis Semen(카라발두) → physostigmine(eserine): ChE 억제 → 부교감신경 흥분. hyoscyamine은 반대(부교감 차단), arecoline은 muscarinic 작용약(ChE 억제 아님)\n\n보기 풀이\n✗ hyoscyamine → 스코폴리아근(Scopoliae Rhizoma)·벨라돈나근(Belladonnae Radix)·다투라엽(Daturae Folium)\n✗ arecoline → 빈랑자(Arecae Semen)\n✗ strychnine → 호미카(Strychni Semen)\n✔ physostigmine → 카라발두(Physostigmatis Semen)\n✗ reserpine → 인도사목(Rauwolfiae Radix)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 카라발두 적응증 = 초기 녹내장·근무력증·수술 후 장마비 (뇌졸중 아님) / ordeal bean = 카라발두 = Physostigma venenosum\n근거: 족보 2020-2·2022-2·2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 10,
+   "question": "[효능→성분 · Umbelliferae] Osterici seu Notopterygii Radix et Rhizoma 에서 진통·항염증 작용을 나타내는 coumarin 은?",
+   "choices": [
+    "praeruptorin A",
+    "ligustilide",
+    "hamaudol",
+    "decursin",
+    "notopterol"
+   ],
+   "answer": "notopterol",
+   "explanation": "Osterici seu Notopterygii Radix et Rhizoma = 강활 (산형과 Umbelliferae)\n정답: notopterol\n핵심: 강활 진통·항염증 = notopterol(카드). 대표·주성분은 nodakenin(2%)\n\n보기 풀이\n✗ praeruptorin A → 전호(Peucedani Radix)\n✗ ligustilide → 일당귀(Japonicae Angelicae Radix)·천궁(Cnidii Rhizoma)\n✗ hamaudol → 방풍(Saposhnikoviae Radix)\n✗ decursin → 당귀(Angelicae Gigantis Radix)·전호(Peucedani Radix)\n✔ notopterol → 강활(Osterici seu Notopterygii Radix et Rhizoma)\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}

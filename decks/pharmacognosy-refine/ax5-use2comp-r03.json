@@ -1,0 +1,33 @@
+{
+ "deckId": "pharmacognosy-refine-ax5-use2comp-r03",
+ "subject": "생약학 족보",
+ "title": "⑤ 효능→성분 (드묾) 03 · 야자과·질경이과 (21~22)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능→성분 · Palmae] 조충 구제에 쓰는 야자과 생약에서 muscarinic 작용약으로 부교감신경을 흥분시키는 pyridine alkaloid 는?",
+   "choices": [
+    "physostigmine",
+    "arecatannin",
+    "nicotine",
+    "guvacine",
+    "arecoline"
+   ],
+   "answer": "arecoline",
+   "explanation": "Arecae Semen = 빈랑자 (야자과 Palmae)\n정답: arecoline\n핵심: Arecae Semen(빈랑자) → arecoline(muscarinic 작용약). physostigmine(카라발두)은 ChE 억제. 조충 구제 성분은 카드에 따로 적혀 있지 않음\n\n보기 풀이\n✗ physostigmine → 카라발두(Physostigmatis Semen)\n✗ arecatannin → 빈랑자(Arecae Semen)\n✗ nicotine → 생약 성분이 아님(고삼 matrine이 nicotine 같은 작용)\n✗ guvacine → 빈랑자(Arecae Semen)\n✔ arecoline → 빈랑자(Arecae Semen)\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: 구충·살충 생약 → 빈랑자 / arecoline = pyridine alkaloid\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능→성분 · Plantaginaceae] Plantaginis Semen 에서 진해 작용을 나타내는 성분은?",
+   "choices": [
+    "catalpol",
+    "plantasan",
+    "plantaginin",
+    "aucubin",
+    "acteoside"
+   ],
+   "answer": "plantaginin",
+   "explanation": "Plantaginis Semen = 차전자 (질경이과 Plantaginaceae)\n정답: plantaginin\n핵심: 차전자: 진해 = plantaginin, 완하 = 종피 점액질(plantasan)\n\n보기 풀이\n✗ catalpol → 지황(Rehmanniae Radix)·차전자(Plantaginis Semen)\n✗ plantasan → 차전자(Plantaginis Semen)\n✔ plantaginin → 차전자(Plantaginis Semen)\n✗ aucubin → 지황(Rehmanniae Radix)·차전자(Plantaginis Semen)\n✗ acteoside → 한속단(Phlomidis Radix)·지황(Rehmanniae Radix)·차전자(Plantaginis Semen)\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}

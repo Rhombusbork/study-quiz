@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax5-use2comp-r01",
+ "subject": "생약학 족보",
+ "title": "⑤ 효능→성분 (드묾) 01 · 콩과·산형과·국화과·백부과·녹나무과·용담과… (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능→성분 · Leguminosae] 명목(눈을 밝게)·완하에 쓰는 콩과 씨앗 생약의 대표 성분은?",
+   "choices": [
+    "chrysophanol",
+    "psoralen",
+    "linamarin",
+    "pharbitin",
+    "sennoside A"
+   ],
+   "answer": "chrysophanol",
+   "explanation": "Cassiae Semen = 결명자 (콩과 Leguminosae)\n정답: chrysophanol\n핵심: 명목 = Cassiae Semen(결명자) → chrysophanol(anthraquinone)\n\n보기 풀이\n✔ chrysophanol → 결명자(Cassiae Semen)\n✗ psoralen → 보골지(Psoraleae Semen)\n✗ linamarin → 아마인(Lini Semen)\n✗ pharbitin → 견우자(Pharbitidis Semen)\n✗ sennoside A → 대황(Rhei Radix et Rhizoma)\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n★ 족보: 콩과 생약: 갈근·감초·고삼·데리스근·황기·결명자·백편두·카라발두\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능→성분 · Umbelliferae] Peucedani Radix 에서 관상동맥을 이완시켜 혈류량을 늘리는 성분은?",
+   "choices": [
+    "deoxypodophyllotoxin",
+    "decursin",
+    "ligustilide",
+    "praeruptorin C·E",
+    "praeruptorin A·B"
+   ],
+   "answer": "praeruptorin C·E",
+   "explanation": "Peucedani Radix = 전호 (산형과 Umbelliferae)\n정답: praeruptorin C·E\n핵심: 전호: 관상동맥 이완 = praeruptorin C·E, 항알러지 = praeruptorin A·B, 항암 = deoxypodophyllotoxin·falcarindiol\n\n보기 풀이\n✗ deoxypodophyllotoxin → 전호(Peucedani Radix)·백두옹(Pulsatillae Radix)\n✗ decursin → 당귀(Angelicae Gigantis Radix)·전호(Peucedani Radix)\n✗ ligustilide → 일당귀(Japonicae Angelicae Radix)·천궁(Cnidii Rhizoma)\n✔ praeruptorin C·E → 전호(Peucedani Radix)\n✗ praeruptorin A·B → 전호(Peucedani Radix)\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능→성분 · Compositae] Aucklandiae Radix 에서 담즙 분비를 촉진하고 스트레스 위궤양을 예방하는 sesquiterpene lactone 은?",
+   "choices": [
+    "β-eudesmol",
+    "linderane",
+    "cyperene",
+    "saussureamine A",
+    "costunolide"
+   ],
+   "answer": "costunolide",
+   "explanation": "Aucklandiae Radix = 목향 (국화과 Compositae)\n정답: costunolide\n핵심: 목향 건위 = costunolide(담즙 분비·스트레스 위궤양 예방, 항 HBV·항암도). saussureamine = 항궤양(amino acid–sesquiterpene)\n\n보기 풀이\n✗ β-eudesmol → 창출(Atractylodis Rhizoma)\n✗ linderane → 오약(Linderae Radix)\n✗ cyperene → 향부자(Cyperi Rhizoma)\n✗ saussureamine A → 목향(Aucklandiae Radix)\n✔ costunolide → 목향(Aucklandiae Radix)\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 4,
+   "question": "[효능→성분 · Stemonaceae] Stemonae Radix 에서 P-glycoprotein을 저해해 항암제 내성을 줄이는 alkaloid 는?",
+   "choices": [
+    "berberine",
+    "stemonine",
+    "stemofoline",
+    "tuberostemonine",
+    "alisol B 23-acetate"
+   ],
+   "answer": "stemofoline",
+   "explanation": "Stemonae Radix = 백부근 (백부과 Stemonaceae)\n정답: stemofoline\n핵심: 백부근 P-gp 저해 = stemofoline. 진해 = alkaloid(호흡중추 흥분성 감퇴). alisol B 23-acetate(택사)도 P-gp 억제지만 백부근 성분이 아님\n\n보기 풀이\n✗ berberine → 황련(Coptidis Rhizoma)·히드라스티스근(Hydrastidis Rhizoma)\n✗ stemonine → 백부근(Stemonae Radix)\n✔ stemofoline → 백부근(Stemonae Radix)\n✗ tuberostemonine → 백부근(Stemonae Radix)\n✗ alisol B 23-acetate → 택사(Alismatis Rhizoma)\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n★ 족보: 구충·살충 생약 → 백부근 / 진해 → 백부근\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능→성분 · Lauraceae] Linderae Radix 에서 prolyl endopeptidase 억제 작용을 나타내는 sesquiterpenoid 는?",
+   "choices": [
+    "β-eudesmol",
+    "magnoflorine",
+    "cyperene",
+    "costunolide",
+    "linderene"
+   ],
+   "answer": "linderene",
+   "explanation": "Linderae Radix = 오약 (녹나무과 Lauraceae)\n정답: linderene\n핵심: 오약 prolyl endopeptidase 억제 = linderene 등. 대표 성분은 linderane, 항류머티스 = 총 alkaloid\n\n보기 풀이\n✗ β-eudesmol → 창출(Atractylodis Rhizoma)\n✗ magnoflorine → 황련(Coptidis Rhizoma)·오약(Linderae Radix)·방기(Sinomeni Caulis et Rhizoma)\n✗ cyperene → 향부자(Cyperi Rhizoma)\n✗ costunolide → 목향(Aucklandiae Radix)\n✔ linderene → 오약(Linderae Radix)\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능→성분 · Gentianaceae] 고미건위약으로 쓰는 용담과 생약에서 위액 분비·위 운동을 촉진하는 secoiridoid 배당체는?",
+   "choices": [
+    "gentianine",
+    "linderane",
+    "gentiopicroside",
+    "gentisin",
+    "loganin"
+   ],
+   "answer": "gentiopicroside",
+   "explanation": "Gentianae Scabrae Radix et Rhizoma = 용담 (용담과 Gentianaceae)\n정답: gentiopicroside\n핵심: Gentianae Scabrae Radix et Rhizoma(용담) → gentiopicroside(= gentiopicrin, 쓴맛; 건위·항염증). gentisin = xanthone, gentianine = alkaloid\n\n보기 풀이\n✗ gentianine → 용담(Gentianae Scabrae Radix et Rhizoma)·진교(Gentianae Macrophyllae Radix)\n✗ linderane → 오약(Linderae Radix)\n✔ gentiopicroside → 용담(Gentianae Scabrae Radix et Rhizoma)\n✗ gentisin → 용담(Gentianae Scabrae Radix et Rhizoma)·겐티아나근(Gentianae Luteae Radix et Rhizoma)\n✗ loganin → 속단(Dipsaci Radix)·호미카(Strychni Semen)\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: 용담·겐티아나근 = 고미건위약(secoiridoid)\n근거: 족보 2023-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 7,
+   "question": "[효능→성분 · Gentianaceae] Gentianae Macrophyllae Radix 에서 관절염 항염증(부신피질 기능 항진) 작용을 나타내는 alkaloid 는?",
+   "choices": [
+    "swertiamarin",
+    "amarogentin",
+    "gentisin",
+    "gentianine",
+    "loganin"
+   ],
+   "answer": "gentianine",
+   "explanation": "Gentianae Macrophyllae Radix = 진교 (용담과 Gentianaceae)\n정답: gentianine\n핵심: 진교 항염증 = gentianine(혈당 증가·혈압강하도). swertiamarin = 겐티아나근 중추 억제, amarogentin = 겐티아나근 쓴맛\n\n보기 풀이\n✗ swertiamarin → 용담(Gentianae Scabrae Radix et Rhizoma)·겐티아나근(Gentianae Luteae Radix et Rhizoma)\n✗ amarogentin → 겐티아나근(Gentianae Luteae Radix et Rhizoma)\n✗ gentisin → 용담(Gentianae Scabrae Radix et Rhizoma)·겐티아나근(Gentianae Luteae Radix et Rhizoma)\n✔ gentianine → 진교(Gentianae Macrophyllae Radix)\n✗ loganin → 속단(Dipsaci Radix)·호미카(Strychni Semen)\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 8,
+   "question": "[효능→성분 · Zingiberaceae] Curcumae Rhizoma 에서 진통 작용을 나타내는 성분은?",
+   "choices": [
+    "curzerenone",
+    "ar-turmerone",
+    "curcumin",
+    "curcumenol",
+    "germacrone"
+   ],
+   "answer": "curcumenol",
+   "explanation": "Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n정답: curcumenol\n핵심: 아출 진통 = curcumenol, 항암 = curcuminoid·정유. 족보 2025-2 아출은 진해거담약 아님\n\n보기 풀이\n✗ curzerenone → 아출(Curcumae Rhizoma)\n✗ ar-turmerone → 울금(Curcumae Radix)·아출(Curcumae Rhizoma)\n✗ curcumin → 울금(Curcumae Radix)·아출(Curcumae Rhizoma)\n✔ curcumenol → 아출(Curcumae Rhizoma)\n✗ germacrone → 아출(Curcumae Rhizoma)\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: 생강과 생약: 강황·생강·아출·울금\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능→성분 · Apocynaceae] 급성 심부전·심장 천식에 정맥주사로 쓰는(digitalis보다 속효성) 강심배당체는?",
+   "choices": [
+    "colchicine",
+    "G-strophanthin(ouabain)",
+    "physostigmine",
+    "strychnine",
+    "reserpine"
+   ],
+   "answer": "G-strophanthin(ouabain)",
+   "explanation": "Strophanthi Semen = 스트로판투스 (협죽도과 Apocynaceae)\n정답: G-strophanthin(ouabain)\n핵심: Strophanthi Semen(스트로판투스) → G-strophanthin(= ouabain)\n\n보기 풀이\n✗ colchicine → 콜히쿰자(Colchici Semen)\n✔ G-strophanthin(ouabain) → 스트로판투스(Strophanthi Semen)\n✗ physostigmine → 카라발두(Physostigmatis Semen)\n✗ strychnine → 호미카(Strychni Semen)\n✗ reserpine → 인도사목(Rauwolfiae Radix)\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: ouabain → 스트로판투스\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 10,
+   "question": "[효능→성분 · Rosaceae] Armeniacae Semen 에서 가수분해로 생긴 HCN이 호흡중추를 진정시켜 진해 작용을 나타내는 청산배당체는?",
+   "choices": [
+    "emulsin",
+    "linamarin",
+    "prunuside",
+    "amygdalin",
+    "sinigrin"
+   ],
+   "answer": "amygdalin",
+   "explanation": "Armeniacae Semen = 행인 (장미과 Rosaceae)\n정답: amygdalin\n핵심: 행인 진해 = amygdalin(→ HCN). linamarin(아마인)도 청산배당체지만 행인 성분이 아님, emulsin은 효소\n\n보기 풀이\n✗ emulsin → 행인(Armeniacae Semen)·고편도(Amygdali Semen Amara)\n✗ linamarin → 아마인(Lini Semen)\n✗ prunuside → 도인(Persicae Semen)·욱리인(Pruni Japonicae Semen)\n✔ amygdalin → 행인(Armeniacae Semen)\n✗ sinigrin → 개자(Brassicae Semen)·정력자(Lepidii seu Descurainiae Semen)\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: amygdalin = 청산배당체 → 행인·고편도\n근거: 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}
