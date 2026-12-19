@@ -146,5 +146,19 @@ console.log("normal result:", r4, "expected wrong ~", wrongN);
 assert(r4[0].startsWith("다음 챕터"), "일반 덱은 다음 챕터 그대로");
 $$(".result-actions button").find((b) => b.textContent.startsWith("✘")).click(); await sleep(20);
 console.log("retry progress:", $(".quiz-progress").textContent, "src note hidden:", $(".source-note").hidden);
+// 틀린 것만 다시 푼 뒤에도 원래 덱의 다음 챕터로 넘어가기 (2026-12-19)
+const nextLabel = r4[0];
+const rtot = Number($(".quiz-progress").textContent.split("/")[1]);
+for (let i = 0; i < rtot; i++) { await answerCurrent(i !== 0); await next(); }
+const r5 = $$(".result-actions button").map((b) => b.textContent);
+console.log("retry result:", r5, $(".result-summary").textContent);
+assert(r5[0] === nextLabel, "틀린 것만 다시 뒤 다음 챕터 = 원래 덱의 다음");
+assert(r5.some((x) => x.startsWith("✘ 틀린 것만 다시 1문제")), "남은 1문제 틀린 것만");
+$$(".result-actions button").find((b) => b.textContent.startsWith("✘")).click(); await sleep(20);
+await answerCurrent(true); await next();
+const r6 = $$(".result-actions button").map((b) => b.textContent);
+assert(r6[0] === nextLabel && $(".result-summary").textContent.startsWith(mcqDeck.title + " — 틀린 것만 (1문제)"), "두 번 이어도 다음 챕터·제목 유지");
+$$(".result-actions button")[0].click(); await sleep(20);
+assert($(".quiz-progress").textContent.startsWith("1 /"), "다음 챕터 시작");
 console.log("done");
 process.exit();

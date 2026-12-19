@@ -125,17 +125,18 @@ function nextReviewBatch() {
 }
 
 // 결과 화면 "틀린 것만 다시": 이번 세션에서 틀린 문제만 원래 qid로 다시 낸다.
-function retryWrong(deck, results, inReview) {
+// origin: 처음 푼 진짜 덱. "틀린 것만 다시"를 몇 번 이어 풀어도 결과 화면의 "다음 챕터"는 그 덱의 다음 덱으로 간다 (2026-12-19).
+function retryWrong(deck, results, inReview, origin) {
   const items = results
     .filter((r) => !r.correct)
     .map((r) => qIndex.byQid.get(r.qid))
     .filter(Boolean);
   if (items.length === 0) return;
-  const title = `${deck.title} — 틀린 것만 (${items.length}문제)`;
+  const title = `${(origin ?? deck).title} — 틀린 것만 (${items.length}문제)`;
   // 일반 덱이면 같은 덱 안이라 출처 표시가 필요 없다.
   const entry = makeReviewEntry(items, { source: RETRY_WRONG_SOURCE, subject: deck.subject, title });
   if (!inReview) entry.validQuestions.forEach((q) => delete q.sourceTitle);
-  showQuiz(entry, { review: inReview });
+  showQuiz(entry, { review: inReview, origin });
 }
 
 // opts.review: 최근 오답 흐름 안에서 연 퀴즈인지 (결과 화면에 "다음 오답 20문제"를 띄울지)
@@ -168,7 +169,9 @@ function showResult(data, entry, opts = {}) {
   screen = "result";
   quiz = null;
   const inReview = opts.review === true && review !== null;
-  const retryWrongCb = () => retryWrong(data.deck, data.results, inReview);
+  // 일반 덱이면 그 덱이 origin. 틀린 것만 다시 푼 결과에서는 넘겨받은 origin을 그대로 쓴다.
+  const origin = inReview ? null : opts.origin ?? data.deck;
+  const retryWrongCb = () => retryWrong(data.deck, data.results, inReview, origin);
   if (inReview) {
     const left = remainingReview().length;
     renderResult(app, {
@@ -183,7 +186,7 @@ function showResult(data, entry, opts = {}) {
     window.scrollTo(0, 0);
     return;
   }
-  const next = nextDeckEntry(data.deck);
+  const next = nextDeckEntry(origin);
   const current = deckEntries.find((e) => !e.fatal && e.deck.deckId === data.deck.deckId) ?? entry;
   renderResult(app, { ...data, nextTitle: next?.deck.title }, {
     onHome: showHome,
