@@ -394,7 +394,7 @@ mcq(B, A, "대극", "임부 금기이며 Glycyrrhizae Radix et Rhizoma 와 함�
     ("Euphorbiae Pekinensis Radix", True, "대극 — 이뇨·준하약, 감초와 같이 쓰면 독성↑, 임부 금기"),
     ("Scutellariae Radix", False, "황금 — 소염·해열"),
     ("Stemonae Radix", False, "백부근"),
-    ("Derridis Radix", False, "데리스근 — 임부 금기지만 감초 배합 금기는 아님(rotenone 최기형성)"),
+    ("Tuba Radix", False, "데리스근 — 임부 금기지만 감초 배합 금기는 아님(rotenone 최기형성)"),
     ("Aconiti Lateralis Radix Preparata", False, "부자 — 오히려 감초와 달이면 독성 감소"),
 ], "대극: 사하·이뇨(준하약), 허약자는 토혈, 감초와 같이 쓰면 독성↑, 임부 금기.",
    "족보 2022-2 4번·2023-2 9번·2024-1 51번(3회) / 창작 해설(대극 카드)")
@@ -533,7 +533,7 @@ mcq(B, A, "육두구", "Myristicae Semen 에 약한 환각 작용을 일으키�
     ("borneol", False, "정유 성분"),
 ], "육두구 myristicin → 환각(우려할 정도는 아님). 대풍자 성분 보기의 myristicin은 함정(육두구 것).",
    "족보 2020-2 7번·2025-2 33번 / 창작 해설(금기·독성 축)")
-mcq(B, A, "데리스근", "Derridis Radix 의 살충 성분이자 최기형성이 있어 임부 금기인 성분은?", [
+mcq(B, A, "데리스근", "Tuba Radix 의 살충 성분이자 최기형성이 있어 임부 금기인 성분은?", [
     ("rotenone", True, "rotenoid(homoisoflavonoid) — 살충, 최기형성"),
     ("roemerine", False, "연자육 alkaloid"),
     ("nuciferine", False, "연자육 alkaloid"),
@@ -693,7 +693,7 @@ multi(B, A, "괄루근", "범위 생약 중 '임부 금기'로 정리된 생약�
 gnd(B, A, "다투라엽", "부교감신경을 차단하여 평활근 진경제로 쓰는 것을 모두 고르시오.", [
     ("Scopoliae Rhizoma", True, "스코폴리아근 — tropane(hyoscyamine·scopolamine)"),
     ("Sophorae Flos", False, "괴화(회화나무 꽃) — rutin, 지혈"),
-    ("Derridis Radix", False, "데리스근 — rotenone 살충"),
+    ("Tuba Radix", False, "데리스근 — rotenone 살충"),
     ("Daturae Folium", True, "다투라엽 — tropane"),
     ("Physostigmatis Semen", False, "카라발두 — physostigmine = 부교감 '흥분'(반대)"),
 ], "가지과 tropane alkaloid(스코폴리아근·벨라돈나근·다투라엽·히요스엽) = 부교감 차단 → 진경. 카라발두는 반대(AChE 억제).",
@@ -908,7 +908,7 @@ mcq(B, A, "지황", "다음 구조식(iridoid 배당체)을 포함한 생약은?
 ], "cyclopentane 고리에 OH 2개, epoxide 없음 → harpagide → 현삼. 지황 catalpol은 epoxide.",
    "족보 2023-1 4-6번·2025-2 96번", hd=head("현삼", "지황"))
 mcq(B, A, "데리스근", "다음 구조식의 성분을 함유한 생약은?\n[[smi:COc1cc2c(cc1OC)C1C(=O)c3ccc4OC(C(C)=C)Cc4c3OC1CO2]]", [
-    ("Derridis Radix", True, "rotenone(rotenoid) → 데리스근"),
+    ("Tuba Radix", True, "rotenone(rotenoid) → 데리스근"),
     ("Sophorae Radix", False, "고삼 — matrine"),
     ("Puerariae Radix", False, "갈근 — puerarin"),
     ("Astragali Radix", False, "황기 — astragaloside"),

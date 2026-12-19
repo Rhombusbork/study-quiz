@@ -444,7 +444,7 @@ f5("고삼", "Sophorae Radix 에서 항진균 작용을 나타내는 성분은?"
    "고삼 항진균 = maackiain(카드). matrine = 항원충·살충, oxymatrine → 체내에서 matrine(항천식)")
 f5("데리스근", "미토콘드리아 호흡(NADH dehydrogenase)을 저해하여 농업용 살충제로 쓰이는 rotenoid 는?", "rotenone",
    ["matrine@고삼", "physostigmine", "pharbitin", "psoralen@보골지"],
-   "농업용 살충제 = Derridis Radix(데리스근) → rotenone(homoisoflavonoid)")
+   "농업용 살충제 = Tuba Radix(데리스근) → rotenone(homoisoflavonoid)")
 f5("황기", "땀 기능 부전(도한·자한)에 지한약으로 쓰는 생약에서 estrogen 유사 작용을 나타내는 isoflavonoid 는?", "calycosin",
    ["puerarin@갈근", "glycyrrhizin", "tectorigenin", "daidzein@갈근"],
    "지한 = Astragali Radix(황기). 황기 성분 중 estrogen 유사 = calycosin(카드). 대표 성분은 formononetin")

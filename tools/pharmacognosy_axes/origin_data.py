@@ -10,7 +10,7 @@ a("갈근","Puerariae Radix",[("칡","Pueraria lobata")],"뿌리(그대로 또�
 a("갈화","Puerariae Flos",[("칡","Pueraria lobata")],"꽃(꽃봉오리)","J","같은 식물: 갈근 Puerariae Radix = 칡의 뿌리. 족보: '칡의 꽃봉오리에 해당하는 생약인 갈화'")
 a("감초","Glycyrrhizae Radix et Rhizoma",[("감초","Glycyrrhiza uralensis"),("광과감초","Glycyrrhiza glabra"),("창과감초","Glycyrrhiza inflata")],"뿌리 및 뿌리줄기(그대로 또는 주피를 제거한 것)","KP")
 a("고삼","Sophorae Radix",[("고삼(도둑놈의지팡이)","Sophora flavescens")],"뿌리","G")
-a("데리스근","Derridis Radix",[("데리스","Derris elliptica")],"뿌리","G","라틴 생약명은 덱 자료에 없어 일반 표기를 씀")
+a("데리스근","Tuba Radix",[("데리스","Derris elliptica")],"뿌리","G","라틴 생약명 Tuba Radix는 족보 2021-2 표기")
 a("황기","Astragali Radix",[("황기","Astragalus membranaceus"),("몽골황기","Astragalus membranaceus var. mongholicus")],"뿌리","G")
 a("결명자","Cassiae Semen",[("결명차","Cassia tora"),("결명","Cassia obtusifolia")],"잘 익은 씨","KP","주의: 결명차 = C. tora, 결명 = C. obtusifolia")
 a("백편두","Dolichos Semen",[("편두","Dolichos lablab")],"잘 익은 씨","G")
