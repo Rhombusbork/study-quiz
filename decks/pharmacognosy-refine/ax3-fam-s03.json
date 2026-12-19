@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax3-fam-s03",
+ "subject": "생약학 족보",
+ "title": "★ ③ 과 03 · 꿀풀과·대극과·두릅나무과·국화과 (21~30)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[과 · 라틴] Salviae Miltiorrhizae Radix 의 과는?",
+   "choices": [
+    "Labiatae",
+    "Zingiberaceae",
+    "Palmae",
+    "Cyperaceae",
+    "Convolvulaceae"
+   ],
+   "answer": "Labiatae",
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 → Labiatae 꿀풀과\nLabiatae = 꿀풀과 (다른 이름 Lamiaceae, 일반 지식)\n이 과 생약: 단삼 Salviae Miltiorrhizae Radix, 한속단 Phlomidis Radix, 황금 Scutellariae Radix\n\n보기 풀이\n✔ Labiatae = 꿀풀과 (단삼, 한속단, 황금)\n✗ Zingiberaceae = 생강과 (울금, 건강, 생강, 아출)\n✗ Palmae = 야자과 (빈랑자)\n✗ Cyperaceae = 사초과 (향부자)\n✗ Convolvulaceae = 메꽃과 (견우자, 토사자)"
+  },
+  {
+   "id": 2,
+   "question": "[과 · 라틴] Scutellariae Radix 의 과는?",
+   "choices": [
+    "Lauraceae",
+    "Alismataceae",
+    "Stemonaceae",
+    "Labiatae",
+    "Flacourtiaceae"
+   ],
+   "answer": "Labiatae",
+   "explanation": "Scutellariae Radix = 황금 → Labiatae 꿀풀과\nLabiatae = 꿀풀과 (다른 이름 Lamiaceae, 일반 지식)\n이 과 생약: 단삼 Salviae Miltiorrhizae Radix, 한속단 Phlomidis Radix, 황금 Scutellariae Radix\n\n보기 풀이\n✗ Lauraceae = 녹나무과 (오약)\n✗ Alismataceae = 택사과 (택사)\n✗ Stemonaceae = 백부과 (백부근)\n✔ Labiatae = 꿀풀과 (단삼, 한속단, 황금)\n✗ Flacourtiaceae = 이나무과 (대풍자)"
+  },
+  {
+   "id": 3,
+   "question": "[과 · 라틴] Euphorbiae Pekinensis Radix 의 과는?",
+   "choices": [
+    "Palmae",
+    "Menispermaceae",
+    "Cupressaceae",
+    "Euphorbiaceae",
+    "Araliaceae"
+   ],
+   "answer": "Euphorbiaceae",
+   "explanation": "Euphorbiae Pekinensis Radix = 대극 → Euphorbiaceae 대극과\nEuphorbiaceae = 대극과\n이 과 생약: 대극 Euphorbiae Pekinensis Radix, 파두 Crotonis Semen\n\n보기 풀이\n✗ Palmae = 야자과 (빈랑자)\n✗ Menispermaceae = 방기과 (칼룸바, 방기)\n✗ Cupressaceae = 측백나무과 (백자인)\n✔ Euphorbiaceae = 대극과 (대극, 파두)\n✗ Araliaceae = 두릅나무과 (독활, 삼칠, 인삼, 홍삼)"
+  },
+  {
+   "id": 4,
+   "question": "[과 · 라틴] Crotonis Semen 의 과는?",
+   "choices": [
+    "Boraginaceae",
+    "Palmae",
+    "Umbelliferae",
+    "Plantaginaceae",
+    "Euphorbiaceae"
+   ],
+   "answer": "Euphorbiaceae",
+   "explanation": "Crotonis Semen = 파두 → Euphorbiaceae 대극과\nEuphorbiaceae = 대극과\n이 과 생약: 대극 Euphorbiae Pekinensis Radix, 파두 Crotonis Semen\n\n보기 풀이\n✗ Boraginaceae = 지치과 (자근)\n✗ Palmae = 야자과 (빈랑자)\n✗ Umbelliferae = 산형과 (강활, 당귀, 일당귀, 방풍)\n✗ Plantaginaceae = 질경이과 (차전자)\n✔ Euphorbiaceae = 대극과 (대극, 파두)"
+  },
+  {
+   "id": 5,
+   "question": "[과 · 라틴] Araliae Continentalis Radix 의 과는?",
+   "choices": [
+    "Araliaceae",
+    "Compositae",
+    "Rhamnaceae",
+    "Taxaceae",
+    "Campanulaceae"
+   ],
+   "answer": "Araliaceae",
+   "explanation": "Araliae Continentalis Radix = 독활 → Araliaceae 두릅나무과\nAraliaceae = 두릅나무과\n이 과 생약: 독활 Araliae Continentalis Radix, 삼칠 Notoginseng Radix et Rhizoma, 인삼 Ginseng Radix, 홍삼 Ginseng Radix Rubra\n\n보기 풀이\n✔ Araliaceae = 두릅나무과 (독활, 삼칠, 인삼, 홍삼)\n✗ Compositae = 국화과 (목향, 백출, 창출)\n✗ Rhamnaceae = 갈매나무과 (산조인)\n✗ Taxaceae = 주목과 (비자)\n✗ Campanulaceae = 초롱꽃과 (길경, 당삼)"
+  },
+  {
+   "id": 6,
+   "question": "[과 · 라틴] Notoginseng Radix et Rhizoma 의 과는?",
+   "choices": [
+    "Araliaceae",
+    "Cruciferae",
+    "Polygalaceae",
+    "Flacourtiaceae",
+    "Araceae"
+   ],
+   "answer": "Araliaceae",
+   "explanation": "Notoginseng Radix et Rhizoma = 삼칠 → Araliaceae 두릅나무과\nAraliaceae = 두릅나무과\n이 과 생약: 독활 Araliae Continentalis Radix, 삼칠 Notoginseng Radix et Rhizoma, 인삼 Ginseng Radix, 홍삼 Ginseng Radix Rubra\n\n보기 풀이\n✔ Araliaceae = 두릅나무과 (독활, 삼칠, 인삼, 홍삼)\n✗ Cruciferae = 십자화과 (개자, 내복자, 정력자)\n✗ Polygalaceae = 원지과 (세네가, 원지)\n✗ Flacourtiaceae = 이나무과 (대풍자)\n✗ Araceae = 천남성과 (반하, 석창포, 천남성)"
+  },
+  {
+   "id": 7,
+   "question": "[과 · 라틴] Ginseng Radix 의 과는?",
+   "choices": [
+    "Rubiaceae",
+    "Sparganiaceae",
+    "Leguminosae",
+    "Araliaceae",
+    "Araceae"
+   ],
+   "answer": "Araliaceae",
+   "explanation": "Ginseng Radix = 인삼 → Araliaceae 두릅나무과\nAraliaceae = 두릅나무과\n이 과 생약: 독활 Araliae Continentalis Radix, 삼칠 Notoginseng Radix et Rhizoma, 인삼 Ginseng Radix, 홍삼 Ginseng Radix Rubra\n\n보기 풀이\n✗ Rubiaceae = 꼭두서니과 (천초근, 토근, 파극천, 커피두)\n✗ Sparganiaceae = 흑삼릉과 (삼릉)\n✗ Leguminosae = 콩과 (갈근, 갈화, 감초, 고삼)\n✔ Araliaceae = 두릅나무과 (독활, 삼칠, 인삼, 홍삼)\n✗ Araceae = 천남성과 (반하, 석창포, 천남성)"
+  },
+  {
+   "id": 8,
+   "question": "[과 · 라틴] Ginseng Radix Rubra 의 과는?",
+   "choices": [
+    "Dioscoreaceae",
+    "Gramineae",
+    "Araceae",
+    "Araliaceae",
+    "Campanulaceae"
+   ],
+   "answer": "Araliaceae",
+   "explanation": "Ginseng Radix Rubra = 홍삼 → Araliaceae 두릅나무과\nAraliaceae = 두릅나무과\n이 과 생약: 독활 Araliae Continentalis Radix, 삼칠 Notoginseng Radix et Rhizoma, 인삼 Ginseng Radix, 홍삼 Ginseng Radix Rubra\n\n보기 풀이\n✗ Dioscoreaceae = 마과 (산약)\n✗ Gramineae = 벼과 (노근, 모근, 의이인)\n✗ Araceae = 천남성과 (반하, 석창포, 천남성)\n✔ Araliaceae = 두릅나무과 (독활, 삼칠, 인삼, 홍삼)\n✗ Campanulaceae = 초롱꽃과 (길경, 당삼)"
+  },
+  {
+   "id": 9,
+   "question": "[과 · 라틴] Atractylodis Rhizoma Alba 의 과는?",
+   "choices": [
+    "Euphorbiaceae",
+    "Campanulaceae",
+    "Solanaceae",
+    "Compositae",
+    "Cruciferae"
+   ],
+   "answer": "Compositae",
+   "explanation": "Atractylodis Rhizoma Alba = 백출 → Compositae 국화과\nCompositae = 국화과 (다른 이름 Asteraceae, 일반 지식)\n이 과 생약: 목향 Aucklandiae Radix, 백출 Atractylodis Rhizoma Alba, 창출 Atractylodis Rhizoma\n\n보기 풀이\n✗ Euphorbiaceae = 대극과 (대극, 파두)\n✗ Campanulaceae = 초롱꽃과 (길경, 당삼)\n✗ Solanaceae = 가지과 (스코폴리아근, 벨라돈나근, 다투라엽)\n✔ Compositae = 국화과 (목향, 백출, 창출)\n✗ Cruciferae = 십자화과 (개자, 내복자, 정력자)"
+  },
+  {
+   "id": 10,
+   "question": "[과 · 라틴] Atractylodis Rhizoma 의 과는?",
+   "choices": [
+    "Ranunculaceae",
+    "Labiatae",
+    "Compositae",
+    "Apocynaceae",
+    "Rhamnaceae"
+   ],
+   "answer": "Compositae",
+   "explanation": "Atractylodis Rhizoma = 창출 → Compositae 국화과\nCompositae = 국화과 (다른 이름 Asteraceae, 일반 지식)\n이 과 생약: 목향 Aucklandiae Radix, 백출 Atractylodis Rhizoma Alba, 창출 Atractylodis Rhizoma\n\n보기 풀이\n✗ Ranunculaceae = 미나리아재비과 (백두옹, 부자, 천오, 초오)\n✗ Labiatae = 꿀풀과 (단삼, 한속단, 황금)\n✔ Compositae = 국화과 (목향, 백출, 창출)\n✗ Apocynaceae = 협죽도과 (인도사목, 스트로판투스)\n✗ Rhamnaceae = 갈매나무과 (산조인)"
+  }
+ ]
+}
