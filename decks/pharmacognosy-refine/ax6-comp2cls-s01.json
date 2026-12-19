@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-comp2cls-s01",
+ "subject": "생약학 족보",
+ "title": "★ ⑥ 성분→계열 01 · 콩과 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분→계열 · Leguminosae] puerarin 의 계열은?",
+   "choices": [
+    "anthraquinone",
+    "quinolizidine alkaloid",
+    "saponin",
+    "triterpenoid saponin",
+    "isoflavonoid"
+   ],
+   "answer": "isoflavonoid",
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\npuerarin → isoflavonoid\n카드 성분 줄: 갈근 — isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin\n\n보기 풀이\n✗ anthraquinone → 결명자·천초근·대황\n✗ quinolizidine alkaloid → 고삼·천골\n✗ saponin → 백편두\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✔ isoflavonoid → 갈근·갈화·황기\n\n근거: 족보 2023-1 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[성분→계열 · Leguminosae] daidzin 의 계열은?",
+   "choices": [
+    "anthraquinone",
+    "quinolizidine alkaloid",
+    "isoflavonoid",
+    "saponin",
+    "triterpenoid saponin"
+   ],
+   "answer": "isoflavonoid",
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\ndaidzin → isoflavonoid\n카드 성분 줄: 갈근 — isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin\n\n보기 풀이\n✗ anthraquinone → 결명자·천초근·대황\n✗ quinolizidine alkaloid → 고삼·천골\n✔ isoflavonoid → 갈근·갈화·황기\n✗ saponin → 백편두\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n\n근거: 족보 2023-1 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 3,
+   "question": "[성분→계열 · Leguminosae] formononetin 의 계열은?",
+   "choices": [
+    "quinolizidine alkaloid",
+    "saponin",
+    "triterpenoid saponin",
+    "anthraquinone",
+    "isoflavonoid"
+   ],
+   "answer": "isoflavonoid",
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\nAstragali Radix = 황기 (콩과 Leguminosae)\nformononetin → isoflavonoid\n카드 성분 줄: 갈근 — isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin / 감초 — isoflavone·isoflavan — formononetin, glabridin / 황기 — isoflavonoid — formononetin, calycosin, astraisoflavan, astrapterocarpan\n카드에서 함께 나오는 생약: 감초\n\n보기 풀이\n✗ quinolizidine alkaloid → 고삼·천골\n✗ saponin → 백편두\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ anthraquinone → 결명자·천초근·대황\n✔ isoflavonoid → 갈근·갈화·황기\n\n근거: 족보 2023-2·2024-1·2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 4,
+   "question": "[성분→계열 · Leguminosae] daidzein 의 계열은?",
+   "choices": [
+    "isoflavonoid",
+    "triterpenoid saponin",
+    "saponin",
+    "anthraquinone",
+    "quinolizidine alkaloid"
+   ],
+   "answer": "isoflavonoid",
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\ndaidzein → isoflavonoid\n카드 성분 줄: 갈근 — isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin / 보골지 — isoflavone — psoralenol, corylin, daidzein\n카드에서 함께 나오는 생약: 보골지\n\n보기 풀이\n✔ isoflavonoid → 갈근·갈화·황기\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ saponin → 백편두\n✗ anthraquinone → 결명자·천초근·대황\n✗ quinolizidine alkaloid → 고삼·천골\n\n근거: 족보 2023-2·2024-1 / 카드"
+  },
+  {
+   "id": 5,
+   "question": "[성분→계열 · Leguminosae] genistein 의 계열은?",
+   "choices": [
+    "triterpenoid saponin",
+    "isoflavonoid",
+    "quinolizidine alkaloid",
+    "saponin",
+    "anthraquinone"
+   ],
+   "answer": "isoflavonoid",
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\ngenistein → isoflavonoid\n카드 성분 줄: 갈근 — isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin\n\n보기 풀이\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✔ isoflavonoid → 갈근·갈화·황기\n✗ quinolizidine alkaloid → 고삼·천골\n✗ saponin → 백편두\n✗ anthraquinone → 결명자·천초근·대황\n\n근거: 족보 2023-2·2024-1 / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[성분→계열 · Leguminosae] tectorigenin 의 계열은?",
+   "choices": [
+    "anthraquinone",
+    "quinolizidine alkaloid",
+    "triterpenoid saponin",
+    "saponin",
+    "isoflavonoid"
+   ],
+   "answer": "isoflavonoid",
+   "explanation": "Puerariae Flos = 갈화 (콩과 Leguminosae)\ntectorigenin → isoflavonoid\n카드 성분 줄: 갈화 — isoflavonoid — tectorigenin, tectoridin, irisolidone, kakkalide\n\n보기 풀이\n✗ anthraquinone → 결명자·천초근·대황\n✗ quinolizidine alkaloid → 고삼·천골\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ saponin → 백편두\n✔ isoflavonoid → 갈근·갈화·황기\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[성분→계열 · Leguminosae] tectoridin 의 계열은?",
+   "choices": [
+    "saponin",
+    "isoflavonoid",
+    "quinolizidine alkaloid",
+    "triterpenoid saponin",
+    "anthraquinone"
+   ],
+   "answer": "isoflavonoid",
+   "explanation": "Puerariae Flos = 갈화 (콩과 Leguminosae)\ntectoridin → isoflavonoid\n카드 성분 줄: 갈화 — isoflavonoid — tectorigenin, tectoridin, irisolidone, kakkalide\n\n보기 풀이\n✗ saponin → 백편두\n✔ isoflavonoid → 갈근·갈화·황기\n✗ quinolizidine alkaloid → 고삼·천골\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ anthraquinone → 결명자·천초근·대황\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[성분→계열 · Leguminosae] glycyrrhizin 의 계열은?",
+   "choices": [
+    "quinolizidine alkaloid",
+    "isoflavonoid",
+    "rotenoid",
+    "triterpenoid saponin",
+    "prenyl flavonoid"
+   ],
+   "answer": "triterpenoid saponin",
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\nglycyrrhizin → triterpenoid saponin\n카드 성분 줄: 감초 — triterpene glycoside(oleanane) — glycyrrhizin(감미 성분, 3~7%) → 가수분해: glycyrrheti…\n\n보기 풀이\n✗ quinolizidine alkaloid → 고삼·천골\n✗ isoflavonoid → 갈근·갈화·황기\n✗ rotenoid → 데리스근\n✔ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ prenyl flavonoid → 고삼(kurarinone)\n\n근거: 족보 2020-2·2021-2·2022-2·2023-1·2023-2·2024-1·2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 9,
+   "question": "[성분→계열 · Leguminosae] liquiritin 의 계열은?",
+   "choices": [
+    "anthraquinone",
+    "triterpenoid saponin",
+    "saponin",
+    "quinolizidine alkaloid",
+    "flavonoid"
+   ],
+   "answer": "flavonoid",
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\nliquiritin → flavonoid\n카드 성분 줄: 감초 — flavanone — liquiritin, liquiritigenin / 감초 — chalcone — isoliquiritin, isoliquiritigenin, licochalcone\n\n보기 풀이\n✗ anthraquinone → 결명자·천초근·대황\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ saponin → 백편두\n✗ quinolizidine alkaloid → 고삼·천골\n✔ flavonoid → 황금·욱리인·토사자\n\n근거: 족보 2024-1·2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 10,
+   "question": "[성분→계열 · Leguminosae] matrine 의 계열은?",
+   "choices": [
+    "flavonoid",
+    "triterpenoid saponin",
+    "rotenoid",
+    "isoflavonoid",
+    "quinolizidine alkaloid"
+   ],
+   "answer": "quinolizidine alkaloid",
+   "explanation": "Sophorae Radix = 고삼 (콩과 Leguminosae)\nmatrine → quinolizidine alkaloid\n카드 성분 줄: 고삼 — alkaloid(quinolizidine, 1~2%) — matrine, oxymatrine, sophoranol, anagyrine, me…\n\n보기 풀이\n✗ flavonoid → 황금·욱리인·토사자\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ rotenoid → 데리스근\n✗ isoflavonoid → 갈근·갈화·황기\n✔ quinolizidine alkaloid → 고삼·천골\n\n근거: 족보 2022-2·2023-1·2023-2 / 창작 해설(성분 계열 축) / 카드"
+  }
+ ]
+}

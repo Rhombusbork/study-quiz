@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-cls-r01",
+ "subject": "생약학 족보",
+ "title": "⑥ 계열 (드묾) 01 · 콩과·산형과·꿀풀과·국화과·박주가리과·백부과… (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[계열 · Leguminosae] Cassiae Semen 의 주성분 계열은?",
+   "choices": [
+    "anthraquinone",
+    "triterpenoid saponin",
+    "rotenoid",
+    "isoflavonoid",
+    "quinolizidine alkaloid"
+   ],
+   "answer": "anthraquinone",
+   "explanation": "Cassiae Semen = 결명자 (콩과 Leguminosae)\n주성분 계열: anthraquinone — chrysophanol, obtusifolin\n카드 성분 목록: anthraquinone — chrysophanol, emodin, physcion, obtusifolin, auranti… / naphthalene 유도체 — torachrysone, rubrofusarin, cassiaside\n같은 계열 생약: 천초근·대황\n\n보기 풀이\n✔ anthraquinone → 결명자·천초근·대황\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ rotenoid → 데리스근\n✗ isoflavonoid → 갈근·갈화·황기\n✗ quinolizidine alkaloid → 고삼·천골\n\n근거: 창작 해설(성분 계열 축), 족보 등급 C / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[계열 · Leguminosae] Dolichos Semen 의 주성분 계열은?",
+   "choices": [
+    "saponin",
+    "rotenoid",
+    "isoflavonoid",
+    "anthraquinone",
+    "quinolizidine alkaloid"
+   ],
+   "answer": "saponin",
+   "explanation": "Dolichos Semen = 백편두 (콩과 Leguminosae)\n주성분 계열: saponin — lablab saponin I, lablaboside A~F\n(steroid(dolicholide)도 있음)\n카드 성분 목록: saponin — lablab saponin I, lablaboside A~F / steroid — dolicholide, dolichosterone / 기타 — phytoagglutinin A·B(적혈구 응집소), 단백질 22.7%, 탄수화물 57%\n\n보기 풀이\n✔ saponin → 백편두\n✗ rotenoid → 데리스근\n✗ isoflavonoid → 갈근·갈화·황기\n✗ anthraquinone → 결명자·천초근·대황\n✗ quinolizidine alkaloid → 고삼·천골\n\n근거: 카드 성분 목록(cls 축·족보에 없음)"
+  },
+  {
+   "id": 3,
+   "question": "[계열 · Umbelliferae] Peucedani Radix 의 주성분 계열은?",
+   "choices": [
+    "pyranocoumarin",
+    "chromone",
+    "phthalide",
+    "isoflavonoid",
+    "triterpenoid saponin"
+   ],
+   "answer": "pyranocoumarin",
+   "explanation": "Peucedani Radix = 전호 (산형과 Umbelliferae)\n주성분 계열: pyranocoumarin — praeruptorin A·B\n(khellactone형)\n카드 성분 목록: coumarin(pyranocoumarin, khellactone형) — praeruptorin A·B·C·E, qianh… / lignan — podophyllotoxin, deoxypodophyllotoxin, bursehernin / polyacetylene — falcarindiol\n같은 계열 생약: 당귀\n\n보기 풀이\n✔ pyranocoumarin → 당귀·전호\n✗ chromone → 방풍·승마\n✗ phthalide → 일당귀·천궁\n✗ isoflavonoid → 갈근·갈화·황기\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n\n근거: 창작 해설(성분 계열 축), 족보 등급 B · 1년 출제 / 카드"
+  },
+  {
+   "id": 4,
+   "question": "[계열 · Umbelliferae] Glehniae Radix cum Rhizoma 의 주성분 계열은?",
+   "choices": [
+    "quinolizidine alkaloid",
+    "triterpenoid saponin",
+    "polyacetylene",
+    "phthalide",
+    "isoflavonoid"
+   ],
+   "answer": "polyacetylene",
+   "explanation": "Glehniae Radix cum Rhizoma = 해방풍 (산형과 Umbelliferae)\n주성분 계열: polyacetylene — falcarindiol, panaxynol\n(방풍(chromone)과 구별)\n카드 성분 목록: polyacetylene — falcarindiol, panaxynol / furanocoumarin — imperatorin, bergapten, psoralen\n\n보기 풀이\n✗ quinolizidine alkaloid → 고삼·천골\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✔ polyacetylene → 해방풍\n✗ phthalide → 일당귀·천궁\n✗ isoflavonoid → 갈근·갈화·황기\n\n근거: 족보 2020-2·2024-1·2025-2 / 창작 해설(성분 계열 축), 족보 등급 B · 1년 출제 / 카드"
+  },
+  {
+   "id": 5,
+   "question": "[계열 · Labiatae] Phlomidis Radix 의 주성분 계열은?",
+   "choices": [
+    "phenylethanoid glycoside",
+    "phorbol ester",
+    "sesquiterpenoid",
+    "flavonoid",
+    "diterpenoid"
+   ],
+   "answer": "phenylethanoid glycoside",
+   "explanation": "Phlomidis Radix = 한속단 (꿀풀과 Labiatae)\n주성분 계열: phenylethanoid glycoside — acteoside(= verbascoside)\n카드 성분 목록: phenylethanoid — verbascoside(= acteoside), isoacteoside, forsythosi… / iridoid — shanzhiside methyl ester, phloyoside / norterpenoid — phlomisone / terpenoid — oleanolic acid, hederagenin\n\n보기 풀이\n✔ phenylethanoid glycoside → 한속단\n✗ phorbol ester → 파두\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ flavonoid → 황금·욱리인·토사자\n✗ diterpenoid → 단삼·대극·독활\n\n근거: 창작 해설(성분 계열 축), 족보 등급 B · 1년 출제 / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[계열 · Compositae] Aucklandiae Radix 의 주성분 계열은?",
+   "choices": [
+    "diterpenoid",
+    "diterpene alkaloid",
+    "triterpenoid saponin",
+    "dammarane saponin",
+    "sesquiterpene lactone"
+   ],
+   "answer": "sesquiterpene lactone",
+   "explanation": "Aucklandiae Radix = 목향 (국화과 Compositae)\n주성분 계열: sesquiterpene lactone — costunolide, dehydrocostuslactone\n카드 성분 목록: sesquiterpenoid(sesquiterpene lactone, 1~2.5%) — costunolide, dehydr… / amino acid–sesquiterpene 결합체 — saussureamine A~E / 기타 — ionone, shikokiol\n\n보기 풀이\n✗ diterpenoid → 단삼·대극·독활\n✗ diterpene alkaloid → 부자·천오·초오\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ dammarane saponin → 삼칠·인삼·홍삼\n✔ sesquiterpene lactone → 목향\n\n근거: 족보 2022-2 / 창작 해설(성분 계열 축), 족보 등급 B · 1년 출제 / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[계열 · Asclepiadaceae] Cynanchi Atrati Radix et Rhizoma 의 주성분 계열은?",
+   "choices": [
+    "protoberberine alkaloid",
+    "diterpene alkaloid",
+    "triterpenoid saponin",
+    "chromone",
+    "pregnane glycoside"
+   ],
+   "answer": "pregnane glycoside",
+   "explanation": "Cynanchi Atrati Radix et Rhizoma = 백미 (박주가리과 Asclepiadaceae)\n주성분 계열: pregnane glycoside — atratoside, cynatratoside\n카드 성분 목록: steroid glycoside(C21 pregnane) — atratoside A~D, cynatratoside, gla… / neolignan — tetramethoxy-bis(epoxyhydroxypropyl)biphenyl / acetophenone — acetovanillone\n\n보기 풀이\n✗ protoberberine alkaloid → 황련·히드라스티스근·칼룸바·현호색\n✗ diterpene alkaloid → 부자·천오·초오\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ chromone → 방풍·승마\n✔ pregnane glycoside → 백미\n\n근거: 창작 해설(성분 계열 축), 족보 등급 B · 1년 출제 / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[계열 · Stemonaceae] Stemonae Radix 의 주성분 계열은?",
+   "choices": [
+    "Stemona alkaloid",
+    "chromone",
+    "diterpene alkaloid",
+    "triterpenoid saponin",
+    "pregnane glycoside"
+   ],
+   "answer": "Stemona alkaloid",
+   "explanation": "Stemonae Radix = 백부근 (백부과 Stemonaceae)\n주성분 계열: Stemona alkaloid — stemonine, stemonamine\n(살충·진해)\n카드 성분 목록: alkaloid(Stemona alkaloid) — stemonine, stemonidine, stemonamine, st…\n\n보기 풀이\n✔ Stemona alkaloid → 백부근\n✗ chromone → 방풍·승마\n✗ diterpene alkaloid → 부자·천오·초오\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ pregnane glycoside → 백미\n\n근거: 창작 해설(성분 계열 축), 족보 등급 C / 카드"
+  },
+  {
+   "id": 9,
+   "question": "[계열 · Lauraceae] Linderae Radix 의 주성분 계열은?",
+   "choices": [
+    "iridoid",
+    "ecdysteroid",
+    "sesquiterpenoid",
+    "secoiridoid",
+    "phenylpropene"
+   ],
+   "answer": "sesquiterpenoid",
+   "explanation": "Linderae Radix = 오약 (녹나무과 Lauraceae)\n주성분 계열: sesquiterpenoid — linderane, linderene\n카드 성분 목록: sesquiterpenoid — linderenol, linderene, linderane, lindenenone, lin… / 이량체 — bilindestenolide / alkaloid — higenamine, magnoflorine, norisoboldine\n같은 계열 생약: 당삼·길초근·백출·창출·아출·향부자·백자인\n\n보기 풀이\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ ecdysteroid → 우슬\n✔ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ secoiridoid → 용담·겐티아나근·진교\n✗ phenylpropene → 세신·석창포·육두구\n\n근거: 창작 해설(성분 계열 축), 족보 등급 B · 1년 출제 / 카드"
+  },
+  {
+   "id": 10,
+   "question": "[계열 · Gentianaceae] Gentianae Scabrae Radix et Rhizoma 의 주성분 계열은?",
+   "choices": [
+    "sesquiterpenoid",
+    "diarylheptanoid",
+    "ecdysteroid",
+    "secoiridoid",
+    "phenylpropene"
+   ],
+   "answer": "secoiridoid",
+   "explanation": "Gentianae Scabrae Radix et Rhizoma = 용담 (용담과 Gentianaceae)\n주성분 계열: secoiridoid — gentiopicroside\n(쓴맛 성분)\n카드 성분 목록: secoiridoid glycoside(쓴맛) — gentiopicroside(= gentiopicrin, 7~10%), … / xanthone — gentisin / alkaloid — gentianine / phenolic acid — gentisic acid\n같은 계열 생약: 겐티아나근·진교\n\n보기 풀이\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ diarylheptanoid → 울금\n✗ ecdysteroid → 우슬\n✔ secoiridoid → 용담·겐티아나근·진교\n✗ phenylpropene → 세신·석창포·육두구\n\n근거: 족보 2024-1 / 창작 해설(성분 계열 축), 족보 등급 B · 1년 출제 / 카드"
+  }
+ ]
+}

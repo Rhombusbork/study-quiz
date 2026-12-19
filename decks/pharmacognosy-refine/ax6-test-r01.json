@@ -1,0 +1,134 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-test-r01",
+ "subject": "생약학 족보",
+ "title": "⑥ 확인시험 (드묾) 01 · 장미과·백합과 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[확인시험 · 계열] alkaloid 검출에 Dragendorff 시약과 함께 쓰는 시약의 반응은?",
+   "choices": [
+    "Liebermann-Burchard 반응",
+    "요오드 시액 → 청색(전분)",
+    "Bornträger 반응(알칼리 → 적색)",
+    "Mayer 시액 → 황백색 침전",
+    "기포 시험(흔들면 지속성 거품)"
+   ],
+   "answer": "Mayer 시액 → 황백색 침전",
+   "explanation": "Mayer 시액 → 황백색(흰색) 침전 — alkaloid 일반\n예: 천오(엷은 황백색)·초오·여로·절패모(흰색)·현호색(황갈색 솜 모양)·오약(흰색 혼탁), 방기는 회갈색(카드)\n\n보기 풀이\n✗ Liebermann-Burchard 반응 → saponin·steroid(triterpene) — 길경·독활·맥문동·산약·택사\n✗ 요오드 시액 → 청색(전분) → 전분 — 인삼\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✔ Mayer 시액 → 황백색 침전 → alkaloid 일반 — 천오·초오·오약·여로·절패모·현호색\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n\n근거: 족보 2023-1 총론 주관식 / 카드 / 노트 09주"
+  },
+  {
+   "id": 2,
+   "question": "[확인시험 · 계열] anthraquinone을 확인하는 반응은?",
+   "choices": [
+    "Fehling 시액 → 적갈색 침전(환원당)",
+    "Snelling 반응(표백분 → 적색)",
+    "Bornträger 반응(알칼리 → 적색)",
+    "기포 시험(흔들면 지속성 거품)",
+    "FeCl₃ → 청자색(페놀·탄닌)"
+   ],
+   "answer": "Bornträger 반응(알칼리 → 적색)",
+   "explanation": "anthraquinone → Bornträger 반응(10% KOH·NH₄OH 등 알칼리 → 적색)\n예: 대황(10% KOH → 적색, 승화 시험 황색 결정)·하수오(NH₄OH → 진한 붉은색)\n노트 09주 고침: Bornträger = 대황·하수오\n\n보기 풀이\n✗ Fehling 시액 → 적갈색 침전(환원당) → 환원당 — 숙지황·현삼·천문동\n✗ Snelling 반응(표백분 → 적색) → emetine(토근) — 토근\n✔ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✗ FeCl₃ → 청자색(페놀·탄닌) → tannin·phenol — 작약·지유\n\n근거: 족보 2023-2 / 창작 해설(확인시험 축) / 카드 / 노트 09주"
+  },
+  {
+   "id": 3,
+   "question": "[확인시험 · 계열] saponin을 시약 없이(물에 넣어) 확인하는 시험은?",
+   "choices": [
+    "Fehling 시액 → 적갈색 침전(환원당)",
+    "Dragendorff 시액 → 황적색 침전",
+    "기포 시험(흔들면 지속성 거품)",
+    "FeCl₃ → 청자색(페놀·탄닌)",
+    "요오드 시액 → 청색(전분)"
+   ],
+   "answer": "기포 시험(흔들면 지속성 거품)",
+   "explanation": "saponin → 기포 시험: 물에 끓여 흔들면 지속성 거품\n예: 당삼·삼칠·세네가·우슬·원지·인삼·지모·천남성·지유(카드)\n\n보기 풀이\n✗ Fehling 시액 → 적갈색 침전(환원당) → 환원당 — 숙지황·현삼·천문동\n✗ Dragendorff 시액 → 황적색 침전 → alkaloid 일반 — 고삼·부자·방기·빈랑자\n✔ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✗ FeCl₃ → 청자색(페놀·탄닌) → tannin·phenol — 작약·지유\n✗ 요오드 시액 → 청색(전분) → 전분 — 인삼\n\n근거: 족보 2023-2 실습 / 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 4,
+   "question": "[확인시험 · 계열] tannin·phenol을 확인하는 반응은?",
+   "choices": [
+    "염산 + sucrose → 붉은색(Baudouin 반응)",
+    "Bornträger 반응(알칼리 → 적색)",
+    "FeCl₃ → 청자색(페놀·탄닌)",
+    "기포 시험(흔들면 지속성 거품)",
+    "Dragendorff 시액 → 황적색 침전"
+   ],
+   "answer": "FeCl₃ → 청자색(페놀·탄닌)",
+   "explanation": "tannin·phenol → FeCl₃ → 청자색\n예: 작약(EtOH 여액 + FeCl₃ → 청자색~청녹색), 지유(물 여액 + FeCl₃ → 어두운 보라색), 하수오(물 여액 + FeCl₃ → 보라~파란색)\n\n보기 풀이\n✗ 염산 + sucrose → 붉은색(Baudouin 반응) → lignan(참기름 sesamolin, 족보 2023-2 실습)\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✔ FeCl₃ → 청자색(페놀·탄닌) → tannin·phenol — 작약·지유\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✗ Dragendorff 시액 → 황적색 침전 → alkaloid 일반 — 고삼·부자·방기·빈랑자\n\n근거: 족보 2023-2 / 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 5,
+   "question": "[확인시험 · 계열] 환원당을 확인하는 반응은?",
+   "choices": [
+    "염산 + sucrose → 붉은색(Baudouin 반응)",
+    "기포 시험(흔들면 지속성 거품)",
+    "Fehling 시액 → 적갈색 침전(환원당)",
+    "Bornträger 반응(알칼리 → 적색)",
+    "Vitali 반응(발연질산 → 적자색)"
+   ],
+   "answer": "Fehling 시액 → 적갈색 침전(환원당)",
+   "explanation": "환원당 → Fehling 시액 가열 → 적갈색(적자~적갈색) 침전\n예: 숙지황·현삼·천문동\n\n보기 풀이\n✗ 염산 + sucrose → 붉은색(Baudouin 반응) → lignan(참기름 sesamolin, 족보 2023-2 실습)\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✔ Fehling 시액 → 적갈색 침전(환원당) → 환원당 — 숙지황·현삼·천문동\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✗ Vitali 반응(발연질산 → 적자색) → tropane alkaloid — 스코폴리아근·벨라돈나근·다투라엽\n\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[확인시험 · 계열] 전분을 확인하는 반응은?",
+   "choices": [
+    "Snelling 반응(표백분 → 적색)",
+    "요오드 시액 → 청색(전분)",
+    "Vitali 반응(발연질산 → 적자색)",
+    "Dragendorff 시액 → 황적색 침전",
+    "Mayer 시액 → 황백색 침전"
+   ],
+   "answer": "요오드 시액 → 청색(전분)",
+   "explanation": "전분 → 요오드 시액 → 청색\n예: 인삼(횡단면 + 묽은 요오드 → 어두운 청색), 천남성(청자색)\n\n보기 풀이\n✗ Snelling 반응(표백분 → 적색) → emetine(토근) — 토근\n✔ 요오드 시액 → 청색(전분) → 전분 — 인삼\n✗ Vitali 반응(발연질산 → 적자색) → tropane alkaloid — 스코폴리아근·벨라돈나근·다투라엽\n✗ Dragendorff 시액 → 황적색 침전 → alkaloid 일반 — 고삼·부자·방기·빈랑자\n✗ Mayer 시액 → 황백색 침전 → alkaloid 일반 — 천오·초오·오약·여로·절패모·현호색\n\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[확인시험 · 계열] 참기름의 lignan(sesamolin)을 확인하는 정색 반응은?",
+   "choices": [
+    "염산 + sucrose → 붉은색(Baudouin 반응)",
+    "기포 시험(흔들면 지속성 거품)",
+    "Snelling 반응(표백분 → 적색)",
+    "Bornträger 반응(알칼리 → 적색)",
+    "Mg + 염산 → 적색(flavonoid, Shinoda 반응)"
+   ],
+   "answer": "염산 + sucrose → 붉은색(Baudouin 반응)",
+   "explanation": "lignan(참기름 sesamolin) + 염산·sucrose → 붉은색 = Baudouin 반응\n(족보 실습 문항. 이 범위 생약 중 Baudouin으로 확인하는 생약은 자료에 없음)\n\n보기 풀이\n✔ 염산 + sucrose → 붉은색(Baudouin 반응) → lignan(참기름 sesamolin, 족보 2023-2 실습)\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✗ Snelling 반응(표백분 → 적색) → emetine(토근) — 토근\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✗ Mg + 염산 → 적색(flavonoid, Shinoda 반응) → flavonoid(족보 2023-2 실습)\n\n근거: 족보 2023-2 실습"
+  },
+  {
+   "id": 8,
+   "question": "[확인시험 · 성분] amygdalin(청산배당체)이 분해되는 것을 확인하는 시험은?",
+   "choices": [
+    "Bornträger 반응(알칼리 → 적색)",
+    "Mayer 시액 → 황백색 침전",
+    "기포 시험(흔들면 지속성 거품)",
+    "빻으면 benzaldehyde 냄새·HCN 시험지 청색",
+    "Vitali 반응(발연질산 → 적자색)"
+   ],
+   "answer": "빻으면 benzaldehyde 냄새·HCN 시험지 청색",
+   "explanation": "Armeniacae Semen = 행인 (장미과 Rosaceae)\namygdalin → 빻으면 benzaldehyde 냄새·HCN 시험지 청색\n카드: 물을 넣고 빻으면 benzaldehyde 냄새, 데우면 HCN 시험지 청색\n\n보기 풀이\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✗ Mayer 시액 → 황백색 침전 → alkaloid 일반 — 천오·초오·오약·여로·절패모·현호색\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✔ 빻으면 benzaldehyde 냄새·HCN 시험지 청색 → 행인\n✗ Vitali 반응(발연질산 → 적자색) → tropane alkaloid — 스코폴리아근·벨라돈나근·다투라엽\n\n근거: 카드 / 창작 해설(확인시험 축)"
+  },
+  {
+   "id": 9,
+   "question": "[확인시험 · 쓰기] saponin 확인시험 두 가지를 모두 쓰시오. (반응 이름은 영문 전체로, 다른 하나는 우리말 시험 이름으로)",
+   "answer": "Liebermann-Burchard · 기포 시험",
+   "strict": true,
+   "explanation": "saponin → Liebermann-Burchard 반응(정색) + 기포 시험(흔들면 지속성 거품)\n근거: 족보 2023-2 실습 / 창작 해설(확인시험 축) / 카드",
+   "keywords": [
+    "Liebermann-Burchard",
+    "기포"
+   ]
+  },
+  {
+   "id": 10,
+   "question": "[확인시험 · 쓰기] 환원당을 확인하는 시액 이름을 쓰시오.",
+   "answer": [
+    "Fehling 시액",
+    "Fehling",
+    "펠링 시액",
+    "펠링"
+   ],
+   "strict": true,
+   "explanation": "Fehling 시액 → 적갈색 침전. 숙지황·현삼·천문동\n근거: 창작 해설(확인시험 축) / 카드"
+  }
+ ]
+}

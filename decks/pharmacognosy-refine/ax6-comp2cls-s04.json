@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-comp2cls-s04",
+ "subject": "생약학 족보",
+ "title": "★ ⑥ 성분→계열 04 · 산형과·박과·초롱꽃과·마타리과·꿀풀과 (31~40)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분→계열 · Umbelliferae] imperatorin 의 계열은?",
+   "choices": [
+    "triterpenoid saponin",
+    "polyacetylene",
+    "furanocoumarin",
+    "phthalide",
+    "chromone"
+   ],
+   "answer": "furanocoumarin",
+   "explanation": "Angelicae Dahuricae Radix = 백지 (산형과 Umbelliferae)\nimperatorin → furanocoumarin\n카드 성분 줄: 강활 — coumarin(furanocoumarin) — nodakenin(2%), notopterol, bergaptol, isoimperatori… / 당귀 — coumarin — nodakenin, umbelliferone, marmesin, xanthotoxin, isoimperatorin / 방풍 — coumarin(furanocoumarin) — psoralen, bergapten, imperatorin, phellopterin, del…\n카드에서 함께 나오는 생약: 강활·당귀·방풍·해방풍\n\n보기 풀이\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ polyacetylene → 해방풍\n✔ furanocoumarin → 보골지·강활·백지\n✗ phthalide → 일당귀·천궁\n✗ chromone → 방풍·승마\n\n근거: 족보 2022-2·2023-1 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[성분→계열 · Umbelliferae] saikosaponin a·d 의 계열은?",
+   "choices": [
+    "pyranocoumarin",
+    "phthalide",
+    "furanocoumarin",
+    "chromone",
+    "triterpenoid saponin"
+   ],
+   "answer": "triterpenoid saponin",
+   "explanation": "Bupleuri Radix = 시호 (산형과 Umbelliferae)\nsaikosaponin a·d → triterpenoid saponin\n카드 성분 줄: 시호 — triterpenoid saponin(oleanane) — saikosaponin a, b, c, d, e, f, g\n\n보기 풀이\n✗ pyranocoumarin → 당귀·전호\n✗ phthalide → 일당귀·천궁\n✗ furanocoumarin → 보골지·강활·백지\n✗ chromone → 방풍·승마\n✔ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n\n근거: 족보 2022-2·2023-1·2023-2·2024-1 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 3,
+   "question": "[성분→계열 · Umbelliferae] cnidilide 의 계열은?",
+   "choices": [
+    "phthalide",
+    "chromone",
+    "pyranocoumarin",
+    "furanocoumarin",
+    "triterpenoid saponin"
+   ],
+   "answer": "phthalide",
+   "explanation": "Cnidii Rhizoma = 천궁 (산형과 Umbelliferae)\ncnidilide → phthalide\n카드 성분 줄: 천궁 — phthalide(정유) — ligustilide, butylidenephthalide, butylphthalide, cnidilide, s…\n\n보기 풀이\n✔ phthalide → 일당귀·천궁\n✗ chromone → 방풍·승마\n✗ pyranocoumarin → 당귀·전호\n✗ furanocoumarin → 보골지·강활·백지\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 4,
+   "question": "[성분→계열 · Cucurbitaceae] trichosanthin 의 계열은?",
+   "choices": [
+    "단백질",
+    "phthalide",
+    "furanocoumarin",
+    "pyranocoumarin",
+    "triterpenoid"
+   ],
+   "answer": "단백질",
+   "explanation": "Trichosanthis Radix = 괄루근 (박과 Cucurbitaceae)\ntrichosanthin → 단백질\n카드 성분 줄: 괄루근 — 단백질 — trichosanthin(234 아미노산), karasurin\n\n보기 풀이\n✔ 단백질 → 괄루근\n✗ phthalide → 일당귀·천궁\n✗ furanocoumarin → 보골지·강활·백지\n✗ pyranocoumarin → 당귀·전호\n✗ triterpenoid → 괄루인·모근·삼릉·택사\n\n근거: 족보 2021-2·2022-2·2023-2·2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 5,
+   "question": "[성분→계열 · Cucurbitaceae] karounidiol 의 계열은?",
+   "choices": [
+    "triterpenoid",
+    "phthalide",
+    "furanocoumarin",
+    "pyranocoumarin",
+    "단백질"
+   ],
+   "answer": "triterpenoid",
+   "explanation": "Trichosanthis Semen = 괄루인 (박과 Cucurbitaceae)\nkarounidiol → triterpenoid\n카드 성분 줄: 괄루인 — multiflorane계(D:C-friedo-oleanane) triterpenoid — karounidiol, 7-oxoisomultifl…\n\n보기 풀이\n✔ triterpenoid → 괄루인·모근·삼릉·택사\n✗ phthalide → 일당귀·천궁\n✗ furanocoumarin → 보골지·강활·백지\n✗ pyranocoumarin → 당귀·전호\n✗ 단백질 → 괄루근\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[성분→계열 · Campanulaceae] platycodin D 의 계열은?",
+   "choices": [
+    "furanocoumarin",
+    "pyranocoumarin",
+    "triterpenoid saponin",
+    "단백질",
+    "sesquiterpenoid"
+   ],
+   "answer": "triterpenoid saponin",
+   "explanation": "Platycodi Radix = 길경 (초롱꽃과 Campanulaceae)\nplatycodin D → triterpenoid saponin\n\n보기 풀이\n✗ furanocoumarin → 보골지·강활·백지\n✗ pyranocoumarin → 당귀·전호\n✔ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ 단백질 → 괄루근\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n\n근거: 족보 2023-2·2024-1 / 창작 해설(성분 계열 축)"
+  },
+  {
+   "id": 7,
+   "question": "[성분→계열 · Valerianaceae] valerenic acid 의 계열은?",
+   "choices": [
+    "flavonoid",
+    "phenylethanoid glycoside",
+    "diterpenoid",
+    "triterpenoid saponin",
+    "sesquiterpenoid"
+   ],
+   "answer": "sesquiterpenoid",
+   "explanation": "Valerianae Radix et Rhizoma = 길초근 (마타리과 Valerianaceae)\nvalerenic acid → sesquiterpenoid\n카드 성분 줄: 길초근 — sesquiterpenoid — α-kessyl alcohol, kessylglycol diacetate, valerenic acid\n\n보기 풀이\n✗ flavonoid → 황금·욱리인·토사자\n✗ phenylethanoid glycoside → 한속단\n✗ diterpenoid → 단삼·대극·독활\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✔ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[성분→계열 · Valerianaceae] kessylglycol diacetate 의 계열은?",
+   "choices": [
+    "flavonoid",
+    "diterpenoid",
+    "triterpenoid saponin",
+    "phenylethanoid glycoside",
+    "sesquiterpenoid"
+   ],
+   "answer": "sesquiterpenoid",
+   "explanation": "Valerianae Radix et Rhizoma = 길초근 (마타리과 Valerianaceae)\nkessylglycol diacetate → sesquiterpenoid\n카드 성분 줄: 길초근 — sesquiterpenoid — α-kessyl alcohol, kessylglycol diacetate, valerenic acid\n\n보기 풀이\n✗ flavonoid → 황금·욱리인·토사자\n✗ diterpenoid → 단삼·대극·독활\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ phenylethanoid glycoside → 한속단\n✔ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 9,
+   "question": "[성분→계열 · Labiatae] tanshinone IIA 의 계열은?",
+   "choices": [
+    "phenylethanoid glycoside",
+    "phorbol ester",
+    "flavonoid",
+    "sesquiterpenoid",
+    "diterpenoid"
+   ],
+   "answer": "diterpenoid",
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\ntanshinone IIA → diterpenoid\n\n보기 풀이\n✗ phenylethanoid glycoside → 한속단\n✗ phorbol ester → 파두\n✗ flavonoid → 황금·욱리인·토사자\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✔ diterpenoid → 단삼·대극·독활\n\n근거: 창작 해설(성분 계열 축)"
+  },
+  {
+   "id": 10,
+   "question": "[성분→계열 · Labiatae] cryptotanshinone 의 계열은?",
+   "choices": [
+    "sesquiterpenoid",
+    "phenylethanoid glycoside",
+    "flavonoid",
+    "phorbol ester",
+    "diterpenoid"
+   ],
+   "answer": "diterpenoid",
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\ncryptotanshinone → diterpenoid\n카드 성분 줄: 단삼 — diterpenoid(abietane, quinone) — tanshinone I·IIA·IV, cryptotanshinone, dihydr…\n\n보기 풀이\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ phenylethanoid glycoside → 한속단\n✗ flavonoid → 황금·욱리인·토사자\n✗ phorbol ester → 파두\n✔ diterpenoid → 단삼·대극·독활\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  }
+ ]
+}

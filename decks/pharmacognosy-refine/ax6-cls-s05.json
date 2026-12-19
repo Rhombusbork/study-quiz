@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-cls-s05",
+ "subject": "생약학 족보",
+ "title": "★ ⑥ 계열 05 · 산토끼꽃과·비름과·생강과·석죽과·협죽도과·지치과… (41~50)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[계열 · Dipsacaceae] Dipsaci Radix 의 주성분 계열은?",
+   "choices": [
+    "phenylpropene",
+    "iridoid",
+    "ecdysteroid",
+    "sesquiterpenoid",
+    "Stemona alkaloid"
+   ],
+   "answer": "iridoid",
+   "explanation": "Dipsaci Radix = 속단 (산토끼꽃과 Dipsacaceae)\n주성분 계열: iridoid — loganin, sweroside\n(triterpene saponin(asperosaponin VI)도 있음)\n카드 성분 목록: iridoid — sweroside, loganin, dipsacus A, cantleyoside / triterpene saponin — asperosaponin VI(= akebia saponin D), hederagen… / phenolic acid — caffeic acid, caffeoylquinic acid\n같은 계열 생약: 지황·숙지황·현삼·파극천\n\n보기 풀이\n✗ phenylpropene → 세신·석창포·육두구\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ ecdysteroid → 우슬\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ Stemona alkaloid → 백부근\n\n근거: 족보 2023-1·2024-1 / 창작 해설(성분 계열 축), 족보 등급 S · 4년 출제 / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[계열 · Amaranthaceae] Achyranthis Radix 의 주성분 계열은?",
+   "choices": [
+    "cyclopeptide",
+    "diarylheptanoid",
+    "sesquiterpenoid",
+    "ecdysteroid",
+    "secoiridoid"
+   ],
+   "answer": "ecdysteroid",
+   "explanation": "Achyranthis Radix = 우슬 (비름과 Amaranthaceae)\n주성분 계열: ecdysteroid — inokosterone, ecdysterone\n(곤충 탈피호르몬)\n카드 성분 목록: ecdysteroid(곤충 탈피호르몬) — inokosterone, ecdysterone(20-hydroxyecdysone… / steroid — β-sitosterol, stigmasterol, rubrosterone / oleanolic acid계 saponin(소량) — achyranthoside A~F / acid — K-succinate, K-oxalate(다량)\n\n보기 풀이\n✗ cyclopeptide → 은시호\n✗ diarylheptanoid → 울금\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✔ ecdysteroid → 우슬\n✗ secoiridoid → 용담·겐티아나근·진교\n\n근거: 창작 해설(성분 계열 축), 족보 등급 S · 4년 출제 / 카드"
+  },
+  {
+   "id": 3,
+   "question": "[계열 · Zingiberaceae] Curcumae Radix 의 주성분 계열은?",
+   "choices": [
+    "sesquiterpenoid",
+    "diarylheptanoid",
+    "secoiridoid",
+    "cyclopeptide",
+    "ecdysteroid"
+   ],
+   "answer": "diarylheptanoid",
+   "explanation": "Curcumae Radix = 울금 (생강과 Zingiberaceae)\n주성분 계열: diarylheptanoid — curcumin\n(황색 색소)\n카드 성분 목록: 황색 색소(diarylheptanoid) — curcumin I·II·III / 정유(1.5~5.5%) — turmerone, ar-turmerone, zingiberene, 1,8-cineole\n\n보기 풀이\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✔ diarylheptanoid → 울금\n✗ secoiridoid → 용담·겐티아나근·진교\n✗ cyclopeptide → 은시호\n✗ ecdysteroid → 우슬\n\n근거: 창작 해설(성분 계열 축), 족보 등급 S · 4년 출제 / 카드"
+  },
+  {
+   "id": 4,
+   "question": "[계열 · Caryophyllaceae] Stellariae seu Gypsophilae Radix 의 주성분 계열은?",
+   "choices": [
+    "강심배당체",
+    "sesquiterpenoid",
+    "diarylheptanoid",
+    "cyclopeptide",
+    "indole alkaloid"
+   ],
+   "answer": "cyclopeptide",
+   "explanation": "Stellariae seu Gypsophilae Radix = 은시호 (석죽과 Caryophyllaceae)\n주성분 계열: cyclopeptide — dichotomin, gypsophin\n카드 성분 목록: cyclopeptide — dichotomin A~I, gypsophin / flavonoid — 6,8-di-C-galactosyl apigenin / triterpenoid saponin — gypsosaponin A~C, quillaic acid / steroid — α-spinasterol\n\n보기 풀이\n✗ 강심배당체 → 스트로판투스·정력자\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ diarylheptanoid → 울금\n✔ cyclopeptide → 은시호\n✗ indole alkaloid → 카라발두·인도사목·호미카\n\n근거: 창작 해설(성분 계열 축), 족보 등급 A · 2년 출제 / 카드"
+  },
+  {
+   "id": 5,
+   "question": "[계열 · Apocynaceae] Rauwolfiae Radix 의 주성분 계열은?",
+   "choices": [
+    "강심배당체",
+    "indole alkaloid",
+    "naphthoquinone",
+    "cyclopeptide",
+    "diarylheptanoid"
+   ],
+   "answer": "indole alkaloid",
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n주성분 계열: indole alkaloid — reserpine, ajmaline\n카드 성분 목록: indole alkaloid(0.8~1.3%) — reserpine, deserpidine, rescinnamine, aj…\n같은 계열 생약: 카라발두·호미카\n※ 족보(2023-2·2024-1): reserpine·rescinnamine = β-carboline ester alkaloid(indole 계열)\n\n보기 풀이\n✗ 강심배당체 → 스트로판투스·정력자\n✔ indole alkaloid → 카라발두·인도사목·호미카\n✗ naphthoquinone → 자근\n✗ cyclopeptide → 은시호\n✗ diarylheptanoid → 울금\n\n근거: 족보 2022-2·2023-1·2023-2·2024-1·2025-2 / 창작 해설(성분 계열 축), 족보 등급 S · 6년 출제 / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[계열 · Boraginaceae] Lithospermi Radix 의 주성분 계열은?",
+   "choices": [
+    "indole alkaloid",
+    "강심배당체",
+    "cyclopeptide",
+    "naphthoquinone",
+    "monoterpene glycoside"
+   ],
+   "answer": "naphthoquinone",
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\n주성분 계열: naphthoquinone — shikonin, acetylshikonin\n(적색 색소)\n카드 성분 목록: naphthoquinone 색소 — shikonin, acetylshikonin, isobutylshikonin, alka… / phenol성 화합물 — lithospermic acid A·B, rosmarinic acid / glycan — lithosperman A~C\n\n보기 풀이\n✗ indole alkaloid → 카라발두·인도사목·호미카\n✗ 강심배당체 → 스트로판투스·정력자\n✗ cyclopeptide → 은시호\n✔ naphthoquinone → 자근\n✗ monoterpene glycoside → 작약\n\n근거: 족보 2022-2·2023-1·2023-2·2024-1·2025-2 / 창작 해설(성분 계열 축), 족보 등급 S · 4년 출제 / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[계열 · Paeoniaceae] Paeoniae Radix 의 주성분 계열은?",
+   "choices": [
+    "naphthoquinone",
+    "monoterpene glycoside",
+    "indole alkaloid",
+    "flavonoid",
+    "청산배당체"
+   ],
+   "answer": "monoterpene glycoside",
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n주성분 계열: monoterpene glycoside — paeoniflorin, albiflorin\n(tannin·paeonol도 있음)\n카드 성분 목록: monoterpene glycoside(benzoate) — paeoniflorin, oxypaeoniflorin, ben… / tannin — gallotannin, galloylpaeoniflorin, pentagalloylglucose / phenol — paeonol / 산성 다당류 — peonan PA·SB\n\n보기 풀이\n✗ naphthoquinone → 자근\n✔ monoterpene glycoside → 작약\n✗ indole alkaloid → 카라발두·인도사목·호미카\n✗ flavonoid → 황금·욱리인·토사자\n✗ 청산배당체 → 행인·고편도·도인·아마인\n\n근거: 족보 2023-1 / 창작 해설(성분 계열 축), 족보 등급 A · 3년 출제 / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[계열 · Rosaceae] Sanguisorbae Radix 의 주성분 계열은?",
+   "choices": [
+    "monoterpene glycoside",
+    "flavonoid",
+    "iridoid",
+    "tannin",
+    "청산배당체"
+   ],
+   "answer": "tannin",
+   "explanation": "Sanguisorbae Radix = 지유 (장미과 Rosaceae)\n주성분 계열: tannin — sanguiin H-6\n(ellagitannin)\n카드 성분 목록: tannin(ellagitannin·gallotannin) — sanguiin H-1~H-11(sanguiin H-6 = … / triterpenoid — ziyuglycoside I·II, ursolic acid, sanguisoside A\n\n보기 풀이\n✗ monoterpene glycoside → 작약\n✗ flavonoid → 황금·욱리인·토사자\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✔ tannin → 지유\n✗ 청산배당체 → 행인·고편도·도인·아마인\n\n근거: 족보 2023-1·2024-1·2025-2 / 창작 해설(성분 계열 축), 족보 등급 A · 3년 출제 / 카드"
+  },
+  {
+   "id": 9,
+   "question": "[계열 · Scrophulariaceae] Rehmanniae Radix 의 주성분 계열은?",
+   "choices": [
+    "청산배당체",
+    "tannin",
+    "isoquinoline alkaloid",
+    "iridoid",
+    "anthraquinone"
+   ],
+   "answer": "iridoid",
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n주성분 계열: iridoid — catalpol, aucubin\n카드 성분 목록: iridoid — catalpol, aucubin, rehmannioside A~D, leonuride, melittoside / 당류 — stachyose(생○○에 가장 많음), raffinose, sucrose, manninotriose / caffeoyl glycoside — acteoside / 기타 — mannitol, norcarotenoid\n같은 계열 생약: 속단·숙지황·현삼·파극천\n\n보기 풀이\n✗ 청산배당체 → 행인·고편도·도인·아마인\n✗ tannin → 지유\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ anthraquinone → 결명자·천초근·대황\n\n근거: 족보 2024-1·2025-2 / 창작 해설(성분 계열 축), 족보 등급 S · 5년 출제 / 카드"
+  },
+  {
+   "id": 10,
+   "question": "[계열 · Scrophulariaceae] Rehmanniae Radix Preparata 의 주성분 계열은?",
+   "choices": [
+    "iridoid",
+    "청산배당체",
+    "tannin",
+    "flavonoid",
+    "anthraquinone"
+   ],
+   "answer": "iridoid",
+   "explanation": "Rehmanniae Radix Preparata = 숙지황 (현삼과 Scrophulariaceae)\n주성분 계열: iridoid — catalpol\n(지표는 찔 때 생기는 5-HMF)\n카드 성분 목록: furan 알데하이드(찔 때 생성) — 5-hydroxymethyl-2-furaldehyde(5-HMF) / iridoid(생□□보다 적음) — catalpol / 당류 — manninotriose(많음), stachyose(적음)\n같은 계열 생약: 속단·지황·현삼·파극천\n\n보기 풀이\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ 청산배당체 → 행인·고편도·도인·아마인\n✗ tannin → 지유\n✗ flavonoid → 황금·욱리인·토사자\n✗ anthraquinone → 결명자·천초근·대황\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축), 족보 등급 S · 6년 출제 / 카드"
+  }
+ ]
+}

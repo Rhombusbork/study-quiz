@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-comp2cls-s05",
+ "subject": "생약학 족보",
+ "title": "★ ⑥ 성분→계열 05 · 꿀풀과·대극과·두릅나무과 (41~50)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분→계열 · Labiatae] baicalin 의 계열은?",
+   "choices": [
+    "phorbol ester",
+    "phenylethanoid glycoside",
+    "flavonoid",
+    "triterpenoid saponin",
+    "sesquiterpenoid"
+   ],
+   "answer": "flavonoid",
+   "explanation": "Scutellariae Radix = 황금 (꿀풀과 Labiatae)\nbaicalin → flavonoid\n카드 성분 줄: 황금 — flavonoid(flavone) — baicalin, baicalein, wogonin, oroxylin A, skullcapflavone… / 황금 — diterpenoid — scutebaicalin\n\n보기 풀이\n✗ phorbol ester → 파두\n✗ phenylethanoid glycoside → 한속단\n✔ flavonoid → 황금·욱리인·토사자\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n\n근거: 족보 2022-2·2023-1·2023-2·2024-1 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[성분→계열 · Labiatae] wogonin 의 계열은?",
+   "choices": [
+    "flavonoid",
+    "phorbol ester",
+    "phenylethanoid glycoside",
+    "sesquiterpenoid",
+    "diterpenoid"
+   ],
+   "answer": "flavonoid",
+   "explanation": "Scutellariae Radix = 황금 (꿀풀과 Labiatae)\nwogonin → flavonoid\n카드 성분 줄: 황금 — flavonoid(flavone) — baicalin, baicalein, wogonin, oroxylin A, skullcapflavone…\n\n보기 풀이\n✔ flavonoid → 황금·욱리인·토사자\n✗ phorbol ester → 파두\n✗ phenylethanoid glycoside → 한속단\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ diterpenoid → 단삼·대극·독활\n\n근거: 족보 2023-1 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 3,
+   "question": "[성분→계열 · Euphorbiaceae] ingol 의 계열은?",
+   "choices": [
+    "dammarane saponin",
+    "phorbol ester",
+    "diterpenoid",
+    "flavonoid",
+    "phenylethanoid glycoside"
+   ],
+   "answer": "diterpenoid",
+   "explanation": "Euphorbiae Pekinensis Radix = 대극 (대극과 Euphorbiaceae)\ningol → diterpenoid\n카드 성분 줄: 대극 — diterpenoid — ingol, euphpekinensin\n\n보기 풀이\n✗ dammarane saponin → 삼칠·인삼·홍삼\n✗ phorbol ester → 파두\n✔ diterpenoid → 단삼·대극·독활\n✗ flavonoid → 황금·욱리인·토사자\n✗ phenylethanoid glycoside → 한속단\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 4,
+   "question": "[성분→계열 · Euphorbiaceae] euphpekinensin 의 계열은?",
+   "choices": [
+    "phenylethanoid glycoside",
+    "diterpenoid",
+    "dammarane saponin",
+    "phorbol ester",
+    "flavonoid"
+   ],
+   "answer": "diterpenoid",
+   "explanation": "Euphorbiae Pekinensis Radix = 대극 (대극과 Euphorbiaceae)\neuphpekinensin → diterpenoid\n카드 성분 줄: 대극 — diterpenoid — ingol, euphpekinensin\n\n보기 풀이\n✗ phenylethanoid glycoside → 한속단\n✔ diterpenoid → 단삼·대극·독활\n✗ dammarane saponin → 삼칠·인삼·홍삼\n✗ phorbol ester → 파두\n✗ flavonoid → 황금·욱리인·토사자\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 5,
+   "question": "[성분→계열 · Araliaceae] kaurenoic acid 의 계열은?",
+   "choices": [
+    "sesquiterpenoid",
+    "diterpenoid",
+    "dammarane saponin",
+    "phorbol ester",
+    "sesquiterpene lactone"
+   ],
+   "answer": "diterpenoid",
+   "explanation": "Araliae Continentalis Radix = 독활 (두릅나무과 Araliaceae)\nkaurenoic acid → diterpenoid\n카드 성분 줄: 독활 — diterpenoid(kaurane·pimarane) — kaurenoic acid, continentalic acid(pimaradieno…\n\n보기 풀이\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✔ diterpenoid → 단삼·대극·독활\n✗ dammarane saponin → 삼칠·인삼·홍삼\n✗ phorbol ester → 파두\n✗ sesquiterpene lactone → 목향\n\n근거: 족보 2022-2·2023-1·2024-1 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[성분→계열 · Araliaceae] continentalic acid 의 계열은?",
+   "choices": [
+    "sesquiterpenoid",
+    "diterpenoid",
+    "phorbol ester",
+    "sesquiterpene lactone",
+    "dammarane saponin"
+   ],
+   "answer": "diterpenoid",
+   "explanation": "Araliae Continentalis Radix = 독활 (두릅나무과 Araliaceae)\ncontinentalic acid → diterpenoid\n카드 성분 줄: 독활 — diterpenoid(kaurane·pimarane) — kaurenoic acid, continentalic acid(pimaradieno…\n\n보기 풀이\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✔ diterpenoid → 단삼·대극·독활\n✗ phorbol ester → 파두\n✗ sesquiterpene lactone → 목향\n✗ dammarane saponin → 삼칠·인삼·홍삼\n\n근거: 족보 2022-2·2023-1·2024-1 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[성분→계열 · Araliaceae] notoginsenoside R₁ 의 계열은?",
+   "choices": [
+    "dammarane saponin",
+    "sesquiterpene lactone",
+    "diterpenoid",
+    "sesquiterpenoid",
+    "phorbol ester"
+   ],
+   "answer": "dammarane saponin",
+   "explanation": "Notoginseng Radix et Rhizoma = 삼칠 (두릅나무과 Araliaceae)\nnotoginsenoside R₁ → dammarane saponin\n카드 성분 줄: 삼칠 — dammarane saponin(약 5%) — notoginsenoside R₁, ginsenoside Rb₁, Rg₁, Rd, Re\n\n보기 풀이\n✔ dammarane saponin → 삼칠·인삼·홍삼\n✗ sesquiterpene lactone → 목향\n✗ diterpenoid → 단삼·대극·독활\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ phorbol ester → 파두\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[성분→계열 · Araliaceae] ginsenoside Rb₁ 의 계열은?",
+   "choices": [
+    "diterpenoid",
+    "phorbol ester",
+    "dammarane saponin",
+    "sesquiterpene lactone",
+    "sesquiterpenoid"
+   ],
+   "answer": "dammarane saponin",
+   "explanation": "Notoginseng Radix et Rhizoma = 삼칠 (두릅나무과 Araliaceae)\nGinseng Radix = 인삼 (두릅나무과 Araliaceae)\nginsenoside Rb₁ → dammarane saponin\n카드 성분 줄: 삼칠 — dammarane saponin(약 5%) — notoginsenoside R₁, ginsenoside Rb₁, Rg₁, Rd, Re\n\n보기 풀이\n✗ diterpenoid → 단삼·대극·독활\n✗ phorbol ester → 파두\n✔ dammarane saponin → 삼칠·인삼·홍삼\n✗ sesquiterpene lactone → 목향\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n\n근거: 족보 2023-1 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 9,
+   "question": "[성분→계열 · Araliaceae] ginsenoside Rg₁ 의 계열은?",
+   "choices": [
+    "phorbol ester",
+    "sesquiterpene lactone",
+    "sesquiterpenoid",
+    "diterpenoid",
+    "dammarane saponin"
+   ],
+   "answer": "dammarane saponin",
+   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\nginsenoside Rg₁ → dammarane saponin\n\n보기 풀이\n✗ phorbol ester → 파두\n✗ sesquiterpene lactone → 목향\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ diterpenoid → 단삼·대극·독활\n✔ dammarane saponin → 삼칠·인삼·홍삼\n\n근거: 족보 2022-2·2023-1·2023-2 / 창작 해설(성분 계열 축)"
+  },
+  {
+   "id": 10,
+   "question": "[성분→계열 · Araliaceae] ginsenoside Rg₃ 의 계열은?",
+   "choices": [
+    "phorbol ester",
+    "diterpenoid",
+    "sesquiterpenoid",
+    "dammarane saponin",
+    "sesquiterpene lactone"
+   ],
+   "answer": "dammarane saponin",
+   "explanation": "Ginseng Radix Rubra = 홍삼 (두릅나무과 Araliaceae)\nginsenoside Rg₃ → dammarane saponin\n\n보기 풀이\n✗ phorbol ester → 파두\n✗ diterpenoid → 단삼·대극·독활\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✔ dammarane saponin → 삼칠·인삼·홍삼\n✗ sesquiterpene lactone → 목향\n\n근거: 창작 해설(성분 계열 축)"
+  }
+ ]
+}

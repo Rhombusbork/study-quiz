@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-comp2cls-r05",
+ "subject": "생약학 족보",
+ "title": "⑥ 성분→계열 (드묾) 05 · 수련과·택사과·십자화과·메꽃과·측백나무과·야자과 (41~50)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분→계열 · Nymphaeaceae] N-methylcoclaurine 의 계열은?",
+   "choices": [
+    "tropane alkaloid",
+    "isoquinoline alkaloid",
+    "triterpenoid",
+    "phenol 배당체",
+    "quinolizidine alkaloid"
+   ],
+   "answer": "isoquinoline alkaloid",
+   "explanation": "Nelumbinis Semen = 연자육 (수련과 Nymphaeaceae)\nN-methylcoclaurine → isoquinoline alkaloid\n카드 성분 줄: 연자육 — alkaloid(benzylisoquinoline·aporphine) — armepavine, N-methylcoclaurine, roeme…\n\n보기 풀이\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✔ isoquinoline alkaloid → 토근·방기·연자육\n✗ triterpenoid → 괄루인·모근·삼릉·택사\n✗ phenol 배당체 → 천마\n✗ quinolizidine alkaloid → 고삼·천골\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[성분→계열 · Alismataceae] alisol A·B 의 계열은?",
+   "choices": [
+    "sesquiterpenoid",
+    "isoquinoline alkaloid",
+    "phenol 배당체",
+    "quinolizidine alkaloid",
+    "triterpenoid"
+   ],
+   "answer": "triterpenoid",
+   "explanation": "Alismatis Rhizoma = 택사 (택사과 Alismataceae)\nalisol A·B → triterpenoid\n카드 성분 줄: 택사 — tetracyclic triterpenoid(protostane) — alisol A, alisol A monoacetate, alisol …\n\n보기 풀이\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✗ phenol 배당체 → 천마\n✗ quinolizidine alkaloid → 고삼·천골\n✔ triterpenoid → 괄루인·모근·삼릉·택사\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 3,
+   "question": "[성분→계열 · Cruciferae] sulphoraphene 의 계열은?",
+   "choices": [
+    "glucosinolate",
+    "protoberberine alkaloid",
+    "강심배당체",
+    "수지배당체",
+    "flavonoid"
+   ],
+   "answer": "glucosinolate",
+   "explanation": "Raphani Semen = 내복자 (십자화과 Cruciferae)\nsulphoraphene → glucosinolate\n카드 성분 줄: 내복자 — 기타 — sulphoraphene(항암)\n\n보기 풀이\n✔ glucosinolate → 개자·내복자\n✗ protoberberine alkaloid → 황련·히드라스티스근·칼룸바·현호색\n✗ 강심배당체 → 스트로판투스·정력자\n✗ 수지배당체 → 견우자\n✗ flavonoid → 황금·욱리인·토사자\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 4,
+   "question": "[성분→계열 · Cruciferae] brassinin 의 계열은?",
+   "choices": [
+    "수지배당체",
+    "protoberberine alkaloid",
+    "강심배당체",
+    "flavonoid",
+    "glucosinolate"
+   ],
+   "answer": "glucosinolate",
+   "explanation": "Raphani Semen = 내복자 (십자화과 Cruciferae)\nbrassinin → glucosinolate\n카드 성분 줄: 개자 — phytoalexin — brassinin, cyclobrassinin / 내복자 — 황 함유 stress metabolite — spirobrassinin, brassinin\n카드에서 함께 나오는 생약: 개자\n\n보기 풀이\n✗ 수지배당체 → 견우자\n✗ protoberberine alkaloid → 황련·히드라스티스근·칼룸바·현호색\n✗ 강심배당체 → 스트로판투스·정력자\n✗ flavonoid → 황금·욱리인·토사자\n✔ glucosinolate → 개자·내복자\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 5,
+   "question": "[성분→계열 · Cruciferae] helveticoside 의 계열은?",
+   "choices": [
+    "protoberberine alkaloid",
+    "수지배당체",
+    "강심배당체",
+    "glucosinolate",
+    "flavonoid"
+   ],
+   "answer": "강심배당체",
+   "explanation": "Lepidii seu Descurainiae Semen = 정력자 (십자화과 Cruciferae)\nhelveticoside → 강심배당체\n카드 성분 줄: 정력자 — 강심배당체 — helveticoside, evomonoside\n\n보기 풀이\n✗ protoberberine alkaloid → 황련·히드라스티스근·칼룸바·현호색\n✗ 수지배당체 → 견우자\n✔ 강심배당체 → 스트로판투스·정력자\n✗ glucosinolate → 개자·내복자\n✗ flavonoid → 황금·욱리인·토사자\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[성분→계열 · Cruciferae] evomonoside 의 계열은?",
+   "choices": [
+    "glucosinolate",
+    "flavonoid",
+    "수지배당체",
+    "강심배당체",
+    "protoberberine alkaloid"
+   ],
+   "answer": "강심배당체",
+   "explanation": "Lepidii seu Descurainiae Semen = 정력자 (십자화과 Cruciferae)\nevomonoside → 강심배당체\n카드 성분 줄: 정력자 — 강심배당체 — helveticoside, evomonoside\n\n보기 풀이\n✗ glucosinolate → 개자·내복자\n✗ flavonoid → 황금·욱리인·토사자\n✗ 수지배당체 → 견우자\n✔ 강심배당체 → 스트로판투스·정력자\n✗ protoberberine alkaloid → 황련·히드라스티스근·칼룸바·현호색\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[성분→계열 · Convolvulaceae] hyperoside 의 계열은?",
+   "choices": [
+    "glucosinolate",
+    "강심배당체",
+    "수지배당체",
+    "flavonoid",
+    "cyclopentenyl 지방산"
+   ],
+   "answer": "flavonoid",
+   "explanation": "Cuscutae Semen = 토사자 (메꽃과 Convolvulaceae)\nhyperoside → flavonoid\n카드 성분 줄: 토사자 — flavonoid — hyperoside, quercetin, kaempferol\n\n보기 풀이\n✗ glucosinolate → 개자·내복자\n✗ 강심배당체 → 스트로판투스·정력자\n✗ 수지배당체 → 견우자\n✔ flavonoid → 황금·욱리인·토사자\n✗ cyclopentenyl 지방산 → 대풍자\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[성분→계열 · Convolvulaceae] quercetin 의 계열은?",
+   "choices": [
+    "수지배당체",
+    "강심배당체",
+    "glucosinolate",
+    "cyclopentenyl 지방산",
+    "flavonoid"
+   ],
+   "answer": "flavonoid",
+   "explanation": "Cuscutae Semen = 토사자 (메꽃과 Convolvulaceae)\nquercetin → flavonoid\n카드 성분 줄: 대극 — flavonoid — quercetin, kaempferol, rutin / 토사자 — flavonoid — hyperoside, quercetin, kaempferol\n카드에서 함께 나오는 생약: 대극\n\n보기 풀이\n✗ 수지배당체 → 견우자\n✗ 강심배당체 → 스트로판투스·정력자\n✗ glucosinolate → 개자·내복자\n✗ cyclopentenyl 지방산 → 대풍자\n✔ flavonoid → 황금·욱리인·토사자\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 9,
+   "question": "[성분→계열 · Cupressaceae] cedrol 의 계열은?",
+   "choices": [
+    "지방유",
+    "sesquiterpenoid",
+    "cyclopentenyl 지방산",
+    "flavonoid",
+    "수지배당체"
+   ],
+   "answer": "sesquiterpenoid",
+   "explanation": "Thujae Semen = 백자인 (측백나무과 Cupressaceae)\ncedrol → sesquiterpenoid\n카드 성분 줄: 백자인 — sesquiterpenoid — cedrol, α-cuparenol\n\n보기 풀이\n✗ 지방유 → 비자\n✔ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ cyclopentenyl 지방산 → 대풍자\n✗ flavonoid → 황금·욱리인·토사자\n✗ 수지배당체 → 견우자\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 10,
+   "question": "[성분→계열 · Palmae] arecoline 의 계열은?",
+   "choices": [
+    "지방유",
+    "pyridine alkaloid",
+    "cyclopeptide alkaloid",
+    "청산배당체",
+    "sesquiterpenoid"
+   ],
+   "answer": "pyridine alkaloid",
+   "explanation": "Arecae Semen = 빈랑자 (야자과 Palmae)\narecoline → pyridine alkaloid\n카드 성분 줄: 빈랑자 — pyridine alkaloid — arecoline, arecaidine, guvacine, guvacoline\n\n보기 풀이\n✗ 지방유 → 비자\n✔ pyridine alkaloid → 빈랑자\n✗ cyclopeptide alkaloid → 산조인\n✗ 청산배당체 → 행인·고편도·도인·아마인\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  }
+ ]
+}

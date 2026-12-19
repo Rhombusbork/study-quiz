@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-comp2cls-s11",
+ "subject": "생약학 족보",
+ "title": "★ ⑥ 성분→계열 11 · 마디풀과·벼과·백합과 (101~110)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분→계열 · Polygonaceae] emodin 의 계열은?",
+   "choices": [
+    "stilbene",
+    "아미노산·단백질",
+    "protoberberine alkaloid",
+    "isoquinoline alkaloid",
+    "anthraquinone"
+   ],
+   "answer": "anthraquinone",
+   "explanation": "Rhei Radix et Rhizoma = 대황 (마디풀과 Polygonaceae)\nemodin → anthraquinone\n카드 성분 줄: 결명자 — anthraquinone — chrysophanol, emodin, physcion, obtusifolin, aurantio-obtusin / 하수오 — anthraquinone — chrysophanol, emodin, rhein, physcion / 대황 — anthraquinone — chrysophanol, emodin, aloe-emodin, rhein, physcion\n카드에서 함께 나오는 생약: 결명자·하수오\n\n보기 풀이\n✗ stilbene → 하수오\n✗ 아미노산·단백질 → 노근\n✗ protoberberine alkaloid → 황련·히드라스티스근·칼룸바·현호색\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✔ anthraquinone → 결명자·천초근·대황\n\n근거: 족보 2023-1·2023-2·2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[성분→계열 · Gramineae] coixenolide 의 계열은?",
+   "choices": [
+    "지방산 ester",
+    "아미노산·단백질",
+    "triterpenoid",
+    "anthraquinone",
+    "stilbene"
+   ],
+   "answer": "지방산 ester",
+   "explanation": "Coicis Semen = 의이인 (벼과 Gramineae)\ncoixenolide → 지방산 ester\n카드 성분 줄: 의이인 — 지방산 ester — coixenolide(항암)\n\n보기 풀이\n✔ 지방산 ester → 의이인\n✗ 아미노산·단백질 → 노근\n✗ triterpenoid → 괄루인·모근·삼릉·택사\n✗ anthraquinone → 결명자·천초근·대황\n✗ stilbene → 하수오\n\n근거: 족보 2022-2·2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 3,
+   "question": "[성분→계열 · Liliaceae] alliin 의 계열은?",
+   "choices": [
+    "xanthone",
+    "steroidal saponin",
+    "steroidal alkaloid",
+    "glycerol glycoside",
+    "황 함유 화합물"
+   ],
+   "answer": "황 함유 화합물",
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\nalliin → 황 함유 화합물\n카드 성분 줄: 대산 — 황함유 화합물 — alliin → (alliinase, 세포 파괴 시) → allicin(자극성 냄새) → diallyl disulfide\n\n보기 풀이\n✗ xanthone → 지모(mangiferin)\n✗ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ steroidal alkaloid → 여로·절패모\n✗ glycerol glycoside → 백합\n✔ 황 함유 화합물 → 대산·총백\n\n근거: 족보 2022-2·2023-1·2024-1·2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 4,
+   "question": "[성분→계열 · Liliaceae] allicin 의 계열은?",
+   "choices": [
+    "glycerol glycoside",
+    "steroidal saponin",
+    "steroidal alkaloid",
+    "xanthone",
+    "황 함유 화합물"
+   ],
+   "answer": "황 함유 화합물",
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\nAllii Fistulosi Bulbus = 총백 (백합과 Liliaceae)\nallicin → 황 함유 화합물\n카드 성분 줄: 대산 — 황함유 화합물 — alliin → (alliinase, 세포 파괴 시) → allicin(자극성 냄새) → diallyl disulfide / 총백 — 황함유 화합물 — allicin 계열(□□과 같은 황화합물 계열)\n(alliin = 냄새 없는 전구체 → alliinase → allicin = 냄새 성분, 노트 11주)\n\n보기 풀이\n✗ glycerol glycoside → 백합\n✗ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ steroidal alkaloid → 여로·절패모\n✗ xanthone → 지모(mangiferin)\n✔ 황 함유 화합물 → 대산·총백\n\n근거: 족보 2022-2·2024-1·2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 5,
+   "question": "[성분→계열 · Liliaceae] lilioside 의 계열은?",
+   "choices": [
+    "steroidal saponin",
+    "glycerol glycoside",
+    "황 함유 화합물",
+    "xanthone",
+    "steroidal alkaloid"
+   ],
+   "answer": "glycerol glycoside",
+   "explanation": "Lilii Bulbus = 백합 (백합과 Liliaceae)\nlilioside → glycerol glycoside\n카드 성분 줄: 백합 — glycerol glycoside — lilioside A~C\n\n보기 풀이\n✗ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✔ glycerol glycoside → 백합\n✗ 황 함유 화합물 → 대산·총백\n✗ xanthone → 지모(mangiferin)\n✗ steroidal alkaloid → 여로·절패모\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[성분→계열 · Liliaceae] peimine(= verticine) 의 계열은?",
+   "choices": [
+    "황 함유 화합물",
+    "steroidal alkaloid",
+    "steroidal saponin",
+    "glycerol glycoside",
+    "xanthone"
+   ],
+   "answer": "steroidal alkaloid",
+   "explanation": "Fritillariae Thunbergii Bulbus = 절패모 (백합과 Liliaceae)\npeimine(= verticine) → steroidal alkaloid\n카드 성분 줄: 절패모 — steroidal alkaloid — verticine(= peimine), verticinone(= peiminine), peiminosi…\n\n보기 풀이\n✗ 황 함유 화합물 → 대산·총백\n✔ steroidal alkaloid → 여로·절패모\n✗ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ glycerol glycoside → 백합\n✗ xanthone → 지모(mangiferin)\n\n근거: 족보 2020-2·2022-2·2023-2·2024-1 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[성분→계열 · Liliaceae] peiminine 의 계열은?",
+   "choices": [
+    "xanthone",
+    "steroidal alkaloid",
+    "steroidal saponin",
+    "glycerol glycoside",
+    "황 함유 화합물"
+   ],
+   "answer": "steroidal alkaloid",
+   "explanation": "Fritillariae Thunbergii Bulbus = 절패모 (백합과 Liliaceae)\npeiminine → steroidal alkaloid\n카드 성분 줄: 절패모 — steroidal alkaloid — verticine(= peimine), verticinone(= peiminine), peiminosi…\n\n보기 풀이\n✗ xanthone → 지모(mangiferin)\n✔ steroidal alkaloid → 여로·절패모\n✗ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ glycerol glycoside → 백합\n✗ 황 함유 화합물 → 대산·총백\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[성분→계열 · Liliaceae] timosaponin A-III 의 계열은?",
+   "choices": [
+    "황 함유 화합물",
+    "glycerol glycoside",
+    "steroidal saponin",
+    "flavonoid",
+    "steroidal alkaloid"
+   ],
+   "answer": "steroidal saponin",
+   "explanation": "Anemarrhenae Rhizoma = 지모 (백합과 Liliaceae)\ntimosaponin A-III → steroidal saponin\n\n보기 풀이\n✗ 황 함유 화합물 → 대산·총백\n✗ glycerol glycoside → 백합\n✔ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ flavonoid → 황금·욱리인·토사자\n✗ steroidal alkaloid → 여로·절패모\n\n근거: 창작 해설(성분 계열 축)"
+  },
+  {
+   "id": 9,
+   "question": "[성분→계열 · Liliaceae] mangiferin 의 계열은?",
+   "choices": [
+    "steroidal saponin",
+    "glycerol glycoside",
+    "황 함유 화합물",
+    "steroidal alkaloid",
+    "xanthone"
+   ],
+   "answer": "xanthone",
+   "explanation": "Anemarrhenae Rhizoma = 지모 (백합과 Liliaceae)\nmangiferin → xanthone\n카드 성분 줄: 지모 — xanthone C-glycoside — mangiferin, isomangiferin\n\n보기 풀이\n✗ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ glycerol glycoside → 백합\n✗ 황 함유 화합물 → 대산·총백\n✗ steroidal alkaloid → 여로·절패모\n✔ xanthone → 지모(mangiferin)\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 10,
+   "question": "[성분→계열 · Liliaceae] sibiricoside 의 계열은?",
+   "choices": [
+    "steroidal alkaloid",
+    "glycerol glycoside",
+    "황 함유 화합물",
+    "steroidal saponin",
+    "xanthone"
+   ],
+   "answer": "steroidal saponin",
+   "explanation": "Polygonati Rhizoma = 황정 (백합과 Liliaceae)\nsibiricoside → steroidal saponin\n카드 성분 줄: 황정 — steroidal saponin — sibiricoside A·B, kingianoside A~D, PO-1~PO-9(aglycone dio…\n\n보기 풀이\n✗ steroidal alkaloid → 여로·절패모\n✗ glycerol glycoside → 백합\n✗ 황 함유 화합물 → 대산·총백\n✔ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ xanthone → 지모(mangiferin)\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  }
+ ]
+}

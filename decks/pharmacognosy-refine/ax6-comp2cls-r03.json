@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-comp2cls-r03",
+ "subject": "생약학 족보",
+ "title": "⑥ 성분→계열 (드묾) 03 · 장미과·꼭두서니과·벼과·백합과 (21~30)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분→계열 · Rosaceae] amygdalin 의 계열은?",
+   "choices": [
+    "tannin",
+    "청산배당체",
+    "iridoid",
+    "flavonoid",
+    "monoterpene glycoside"
+   ],
+   "answer": "청산배당체",
+   "explanation": "Armeniacae Semen = 행인 (장미과 Rosaceae)\nAmygdali Semen Amara = 고편도 (장미과 Rosaceae)\nPersicae Semen = 도인 (장미과 Rosaceae)\nPruni Japonicae Semen = 욱리인 (장미과 Rosaceae)\namygdalin → 청산배당체\n카드 성분 줄: 행인 — 청산배당체(cyanogenic glycoside) — amygdalin, prunasin / 고편도 — 청산배당체 — amygdalin 2.5~4% / 도인 — 청산배당체 — amygdalin\n\n보기 풀이\n✗ tannin → 지유\n✔ 청산배당체 → 행인·고편도·도인·아마인\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ flavonoid → 황금·욱리인·토사자\n✗ monoterpene glycoside → 작약\n\n근거: 족보 2022-2·2024-1·2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[성분→계열 · Rosaceae] prunuside(= multiflorin A) 의 계열은?",
+   "choices": [
+    "flavonoid",
+    "청산배당체",
+    "iridoid",
+    "tannin",
+    "monoterpene glycoside"
+   ],
+   "answer": "flavonoid",
+   "explanation": "Pruni Japonicae Semen = 욱리인 (장미과 Rosaceae)\nprunuside(= multiflorin A) → flavonoid\n카드 성분 줄: 욱리인 — flavonoid — prunuside(= multiflorin A), multiflorin B, afzelin\n\n보기 풀이\n✔ flavonoid → 황금·욱리인·토사자\n✗ 청산배당체 → 행인·고편도·도인·아마인\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ tannin → 지유\n✗ monoterpene glycoside → 작약\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 3,
+   "question": "[성분→계열 · Rubiaceae] alizarin 의 계열은?",
+   "choices": [
+    "anthraquinone",
+    "furan 알데하이드",
+    "iridoid",
+    "isoquinoline alkaloid",
+    "purine alkaloid"
+   ],
+   "answer": "anthraquinone",
+   "explanation": "Rubiae Radix = 천초근 (꼭두서니과 Rubiaceae)\nalizarin → anthraquinone\n카드 성분 줄: 천초근 — anthraquinone — alizarin, purpurin, pseudopurpurin, munjistin, rubiadin / 파극천 — anthraquinone — tectoquinone, alizarin 1-methyl ether\n카드에서 함께 나오는 생약: 파극천\n\n보기 풀이\n✔ anthraquinone → 결명자·천초근·대황\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✗ purine alkaloid → 커피두\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 4,
+   "question": "[성분→계열 · Rubiaceae] purpurin 의 계열은?",
+   "choices": [
+    "furan 알데하이드",
+    "iridoid",
+    "anthraquinone",
+    "purine alkaloid",
+    "isoquinoline alkaloid"
+   ],
+   "answer": "anthraquinone",
+   "explanation": "Rubiae Radix = 천초근 (꼭두서니과 Rubiaceae)\npurpurin → anthraquinone\n카드 성분 줄: 천초근 — anthraquinone — alizarin, purpurin, pseudopurpurin, munjistin, rubiadin\n\n보기 풀이\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✔ anthraquinone → 결명자·천초근·대황\n✗ purine alkaloid → 커피두\n✗ isoquinoline alkaloid → 토근·방기·연자육\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 5,
+   "question": "[성분→계열 · Rubiaceae] monotropein 의 계열은?",
+   "choices": [
+    "iridoid",
+    "anthraquinone",
+    "furan 알데하이드",
+    "purine alkaloid",
+    "isoquinoline alkaloid"
+   ],
+   "answer": "iridoid",
+   "explanation": "Morindae Radix = 파극천 (꼭두서니과 Rubiaceae)\nmonotropein → iridoid\n카드 성분 줄: 파극천 — iridoid — morindolide, monotropein, asperuloside\n\n보기 풀이\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ anthraquinone → 결명자·천초근·대황\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ purine alkaloid → 커피두\n✗ isoquinoline alkaloid → 토근·방기·연자육\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[성분→계열 · Rubiaceae] asperuloside 의 계열은?",
+   "choices": [
+    "furan 알데하이드",
+    "purine alkaloid",
+    "isoquinoline alkaloid",
+    "iridoid",
+    "anthraquinone"
+   ],
+   "answer": "iridoid",
+   "explanation": "Morindae Radix = 파극천 (꼭두서니과 Rubiaceae)\nasperuloside → iridoid\n카드 성분 줄: 파극천 — iridoid — morindolide, monotropein, asperuloside\n\n보기 풀이\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ purine alkaloid → 커피두\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ anthraquinone → 결명자·천초근·대황\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[성분→계열 · Rubiaceae] caffeine 의 계열은?",
+   "choices": [
+    "iridoid",
+    "isoquinoline alkaloid",
+    "purine alkaloid",
+    "furan 알데하이드",
+    "anthraquinone"
+   ],
+   "answer": "purine alkaloid",
+   "explanation": "Coffeae Semen = 커피두 (꼭두서니과 Rubiaceae)\ncaffeine → purine alkaloid\n카드 성분 줄: 커피두 — purine alkaloid — caffeine, theobromine, theophylline\n\n보기 풀이\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✔ purine alkaloid → 커피두\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ anthraquinone → 결명자·천초근·대황\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[성분→계열 · Gramineae] cylindrin 의 계열은?",
+   "choices": [
+    "triterpenoid",
+    "stilbene",
+    "anthraquinone",
+    "아미노산·단백질",
+    "지방산 ester"
+   ],
+   "answer": "triterpenoid",
+   "explanation": "Imperatae Rhizoma = 모근 (벼과 Gramineae)\ncylindrin → triterpenoid\n카드 성분 줄: 모근 — triterpenoid — cylindrin, arundoin, fernenol\n\n보기 풀이\n✔ triterpenoid → 괄루인·모근·삼릉·택사\n✗ stilbene → 하수오\n✗ anthraquinone → 결명자·천초근·대황\n✗ 아미노산·단백질 → 노근\n✗ 지방산 ester → 의이인\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 9,
+   "question": "[성분→계열 · Gramineae] arundoin 의 계열은?",
+   "choices": [
+    "아미노산·단백질",
+    "triterpenoid",
+    "stilbene",
+    "지방산 ester",
+    "anthraquinone"
+   ],
+   "answer": "triterpenoid",
+   "explanation": "Imperatae Rhizoma = 모근 (벼과 Gramineae)\narundoin → triterpenoid\n카드 성분 줄: 모근 — triterpenoid — cylindrin, arundoin, fernenol\n\n보기 풀이\n✗ 아미노산·단백질 → 노근\n✔ triterpenoid → 괄루인·모근·삼릉·택사\n✗ stilbene → 하수오\n✗ 지방산 ester → 의이인\n✗ anthraquinone → 결명자·천초근·대황\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 10,
+   "question": "[성분→계열 · Liliaceae] ophiopogonin D 의 계열은?",
+   "choices": [
+    "glycerol glycoside",
+    "steroidal saponin",
+    "황 함유 화합물",
+    "xanthone",
+    "steroidal alkaloid"
+   ],
+   "answer": "steroidal saponin",
+   "explanation": "Liriopis seu Ophiopogonis Tuber = 맥문동 (백합과 Liliaceae)\nophiopogonin D → steroidal saponin\n\n보기 풀이\n✗ glycerol glycoside → 백합\n✔ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ 황 함유 화합물 → 대산·총백\n✗ xanthone → 지모(mangiferin)\n✗ steroidal alkaloid → 여로·절패모\n\n근거: 창작 해설(성분 계열 축)"
+  }
+ ]
+}

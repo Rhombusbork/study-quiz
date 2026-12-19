@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-comp2cls-r01",
+ "subject": "생약학 족보",
+ "title": "⑥ 성분→계열 (드묾) 01 · 콩과·산형과·꿀풀과·국화과·박주가리과 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분→계열 · Leguminosae] chrysophanol 의 계열은?",
+   "choices": [
+    "quinolizidine alkaloid",
+    "isoflavonoid",
+    "flavonoid",
+    "triterpenoid saponin",
+    "anthraquinone"
+   ],
+   "answer": "anthraquinone",
+   "explanation": "Cassiae Semen = 결명자 (콩과 Leguminosae)\nchrysophanol → anthraquinone\n카드 성분 줄: 결명자 — anthraquinone — chrysophanol, emodin, physcion, obtusifolin, aurantio-obtusin / 하수오 — anthraquinone — chrysophanol, emodin, rhein, physcion / 대황 — anthraquinone — chrysophanol, emodin, aloe-emodin, rhein, physcion\n카드에서 함께 나오는 생약: 하수오·대황\n\n보기 풀이\n✗ quinolizidine alkaloid → 고삼·천골\n✗ isoflavonoid → 갈근·갈화·황기\n✗ flavonoid → 황금·욱리인·토사자\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✔ anthraquinone → 결명자·천초근·대황\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[성분→계열 · Leguminosae] obtusifolin 의 계열은?",
+   "choices": [
+    "flavonoid",
+    "triterpenoid saponin",
+    "anthraquinone",
+    "quinolizidine alkaloid",
+    "isoflavonoid"
+   ],
+   "answer": "anthraquinone",
+   "explanation": "Cassiae Semen = 결명자 (콩과 Leguminosae)\nobtusifolin → anthraquinone\n카드 성분 줄: 결명자 — anthraquinone — chrysophanol, emodin, physcion, obtusifolin, aurantio-obtusin\n\n보기 풀이\n✗ flavonoid → 황금·욱리인·토사자\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✔ anthraquinone → 결명자·천초근·대황\n✗ quinolizidine alkaloid → 고삼·천골\n✗ isoflavonoid → 갈근·갈화·황기\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 3,
+   "question": "[성분→계열 · Umbelliferae] praeruptorin A·B 의 계열은?",
+   "choices": [
+    "phthalide",
+    "polyacetylene",
+    "chromone",
+    "pyranocoumarin",
+    "triterpenoid saponin"
+   ],
+   "answer": "pyranocoumarin",
+   "explanation": "Peucedani Radix = 전호 (산형과 Umbelliferae)\npraeruptorin A·B → pyranocoumarin\n카드 성분 줄: 전호 — coumarin(pyranocoumarin, khellactone형) — praeruptorin A·B·C·E, qianhucoumarin …\n\n보기 풀이\n✗ phthalide → 일당귀·천궁\n✗ polyacetylene → 해방풍\n✗ chromone → 방풍·승마\n✔ pyranocoumarin → 당귀·전호\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 4,
+   "question": "[성분→계열 · Umbelliferae] falcarindiol 의 계열은?",
+   "choices": [
+    "phthalide",
+    "furanocoumarin",
+    "polyacetylene",
+    "pyranocoumarin",
+    "chromone"
+   ],
+   "answer": "polyacetylene",
+   "explanation": "Glehniae Radix cum Rhizoma = 해방풍 (산형과 Umbelliferae)\nfalcarindiol → polyacetylene\n카드 성분 줄: 강활 — polyacetylene — falcarindiol / 일당귀 — polyacetylene — falcarindiol, falcarinol / 전호 — polyacetylene — falcarindiol\n카드에서 함께 나오는 생약: 강활·일당귀·전호·천궁\n\n보기 풀이\n✗ phthalide → 일당귀·천궁\n✗ furanocoumarin → 보골지·강활·백지\n✔ polyacetylene → 해방풍\n✗ pyranocoumarin → 당귀·전호\n✗ chromone → 방풍·승마\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 5,
+   "question": "[성분→계열 · Umbelliferae] panaxynol 의 계열은?",
+   "choices": [
+    "chromone",
+    "pyranocoumarin",
+    "polyacetylene",
+    "phthalide",
+    "furanocoumarin"
+   ],
+   "answer": "polyacetylene",
+   "explanation": "Glehniae Radix cum Rhizoma = 해방풍 (산형과 Umbelliferae)\npanaxynol → polyacetylene\n카드 성분 줄: 방풍 — polyacetylene — panaxynol / 해방풍 — polyacetylene — falcarindiol, panaxynol / 삼칠 — 기타 — trilinolein, panaxynol, 다당류, pananotin(항진균 단백질)\n카드에서 함께 나오는 생약: 방풍·삼칠·인삼\n\n보기 풀이\n✗ chromone → 방풍·승마\n✗ pyranocoumarin → 당귀·전호\n✔ polyacetylene → 해방풍\n✗ phthalide → 일당귀·천궁\n✗ furanocoumarin → 보골지·강활·백지\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[성분→계열 · Labiatae] acteoside(= verbascoside) 의 계열은?",
+   "choices": [
+    "flavonoid",
+    "phorbol ester",
+    "sesquiterpenoid",
+    "phenylethanoid glycoside",
+    "diterpenoid"
+   ],
+   "answer": "phenylethanoid glycoside",
+   "explanation": "Phlomidis Radix = 한속단 (꿀풀과 Labiatae)\nacteoside(= verbascoside) → phenylethanoid glycoside\n카드 성분 줄: 한속단 — phenylethanoid — verbascoside(= acteoside), isoacteoside, forsythoside B / 지황 — caffeoyl glycoside — acteoside / 차전자 — phenolic glycoside — acteoside, plantamajoside\n카드에서 함께 나오는 생약: 지황·차전자\n\n보기 풀이\n✗ flavonoid → 황금·욱리인·토사자\n✗ phorbol ester → 파두\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✔ phenylethanoid glycoside → 한속단\n✗ diterpenoid → 단삼·대극·독활\n\n근거: 족보 2023-1 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[성분→계열 · Compositae] costunolide 의 계열은?",
+   "choices": [
+    "dammarane saponin",
+    "diterpene alkaloid",
+    "diterpenoid",
+    "triterpenoid saponin",
+    "sesquiterpene lactone"
+   ],
+   "answer": "sesquiterpene lactone",
+   "explanation": "Aucklandiae Radix = 목향 (국화과 Compositae)\ncostunolide → sesquiterpene lactone\n카드 성분 줄: 목향 — sesquiterpenoid(sesquiterpene lactone, 1~2.5%) — costunolide, dehydrocostuslac…\n\n보기 풀이\n✗ dammarane saponin → 삼칠·인삼·홍삼\n✗ diterpene alkaloid → 부자·천오·초오\n✗ diterpenoid → 단삼·대극·독활\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✔ sesquiterpene lactone → 목향\n\n근거: 족보 2024-1 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[성분→계열 · Compositae] dehydrocostuslactone 의 계열은?",
+   "choices": [
+    "triterpenoid saponin",
+    "diterpenoid",
+    "dammarane saponin",
+    "diterpene alkaloid",
+    "sesquiterpene lactone"
+   ],
+   "answer": "sesquiterpene lactone",
+   "explanation": "Aucklandiae Radix = 목향 (국화과 Compositae)\ndehydrocostuslactone → sesquiterpene lactone\n카드 성분 줄: 목향 — sesquiterpenoid(sesquiterpene lactone, 1~2.5%) — costunolide, dehydrocostuslac…\n\n보기 풀이\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ diterpenoid → 단삼·대극·독활\n✗ dammarane saponin → 삼칠·인삼·홍삼\n✗ diterpene alkaloid → 부자·천오·초오\n✔ sesquiterpene lactone → 목향\n\n근거: 족보 2024-1 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 9,
+   "question": "[성분→계열 · Asclepiadaceae] atratoside 의 계열은?",
+   "choices": [
+    "benzylisoquinoline alkaloid",
+    "diterpene alkaloid",
+    "pregnane glycoside",
+    "triterpenoid saponin",
+    "chromone"
+   ],
+   "answer": "pregnane glycoside",
+   "explanation": "Cynanchi Atrati Radix et Rhizoma = 백미 (박주가리과 Asclepiadaceae)\natratoside → pregnane glycoside\n카드 성분 줄: 백미 — steroid glycoside(C21 pregnane) — atratoside A~D, cynatratoside, glaucoside, g…\n\n보기 풀이\n✗ benzylisoquinoline alkaloid → 부자(higenamine)\n✗ diterpene alkaloid → 부자·천오·초오\n✔ pregnane glycoside → 백미\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ chromone → 방풍·승마\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 10,
+   "question": "[성분→계열 · Asclepiadaceae] cynatratoside 의 계열은?",
+   "choices": [
+    "triterpenoid saponin",
+    "chromone",
+    "diterpene alkaloid",
+    "benzylisoquinoline alkaloid",
+    "pregnane glycoside"
+   ],
+   "answer": "pregnane glycoside",
+   "explanation": "Cynanchi Atrati Radix et Rhizoma = 백미 (박주가리과 Asclepiadaceae)\ncynatratoside → pregnane glycoside\n카드 성분 줄: 백미 — steroid glycoside(C21 pregnane) — atratoside A~D, cynatratoside, glaucoside, g…\n\n보기 풀이\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ chromone → 방풍·승마\n✗ diterpene alkaloid → 부자·천오·초오\n✗ benzylisoquinoline alkaloid → 부자(higenamine)\n✔ pregnane glycoside → 백미\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  }
+ ]
+}

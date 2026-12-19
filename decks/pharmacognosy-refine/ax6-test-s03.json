@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-test-s03",
+ "subject": "생약학 족보",
+ "title": "★ ⑥ 확인시험 03 · 초롱꽃과·꿀풀과·두릅나무과·국화과·미나리아재비과 (21~30)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[확인시험 · Campanulaceae] Codonopsis Pilosulae Radix 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "EtOH 여액 + H₂SO₄·Zn 가루 → 황색",
+    "ether 침출액 → UV에서 강한 형광",
+    "기포 시험(흔들면 지속성 거품)",
+    "ether 침출액 → UV에서 청색 형광",
+    "Dragendorff 시액 → 황적색 침전"
+   ],
+   "answer": "기포 시험(흔들면 지속성 거품)",
+   "explanation": "Codonopsis Pilosulae Radix = 당삼 (초롱꽃과 Campanulaceae)\n확인시험: 기포 시험(흔들면 지속성 거품)\n(물에 끓여 흔들면 지속성 거품)\n카드 확인시험: 물에 끓여 흔들면 지속성 거품(saponin)\n(성분 계열: sesquiterpenoid — 8β-hydroxyasterolid)\n\n보기 풀이\n✗ EtOH 여액 + H₂SO₄·Zn 가루 → 황색 → 단삼\n✗ ether 침출액 → UV에서 강한 형광 → 강활\n✔ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✗ ether 침출액 → UV에서 청색 형광 → 전호\n✗ Dragendorff 시액 → 황적색 침전 → alkaloid 일반 — 고삼·부자·방기·빈랑자\n\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[확인시험 · Labiatae] Salviae Miltiorrhizae Radix 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "Liebermann-Burchard 반응",
+    "기포 시험(흔들면 지속성 거품)",
+    "EtOH 여액 + H₂SO₄·Zn 가루 → 황색",
+    "EtOH 여액 + 염산 → 보라색",
+    "요오드 시액 → 청색(전분)"
+   ],
+   "answer": "EtOH 여액 + H₂SO₄·Zn 가루 → 황색",
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n확인시험: EtOH 여액 + H₂SO₄·Zn 가루 → 황색\n(EtOH 여액은 등황색)\n카드 확인시험: EtOH 여액은 등황색 → 묽은 H₂SO₄ + Zn 가루 → 황색\n(성분 계열: diterpenoid — tanshinone IIA, cryptotanshinone)\n\n보기 풀이\n✗ Liebermann-Burchard 반응 → saponin·steroid(triterpene) — 길경·독활·맥문동·산약·택사\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✔ EtOH 여액 + H₂SO₄·Zn 가루 → 황색 → 단삼\n✗ EtOH 여액 + 염산 → 보라색 → 목향\n✗ 요오드 시액 → 청색(전분) → 전분 — 인삼\n\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 3,
+   "question": "[확인시험 · Araliaceae] Araliae Continentalis Radix 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "Liebermann-Burchard 반응",
+    "EtOH 여액 + 염산 → 보라색",
+    "vanillin·HCl → 홍색(지속)",
+    "vanillin·HCl → 적색 안 나타남",
+    "요오드 시액 → 청색(전분)"
+   ],
+   "answer": "Liebermann-Burchard 반응",
+   "explanation": "Araliae Continentalis Radix = 독활 (두릅나무과 Araliaceae)\n확인시험: Liebermann-Burchard 반응\n(접계면 적색, 위층 황적색)\n카드 확인시험: ① Liebermann-Burchard: 접계면 적색, 위층 황적색 ② TLC\n(성분 계열: diterpenoid — kaurenoic acid, continentalic acid)\n\n보기 풀이\n✔ Liebermann-Burchard 반응 → saponin·steroid(triterpene) — 길경·독활·맥문동·산약·택사\n✗ EtOH 여액 + 염산 → 보라색 → 목향\n✗ vanillin·HCl → 홍색(지속) → 백출\n✗ vanillin·HCl → 적색 안 나타남 → 창출\n✗ 요오드 시액 → 청색(전분) → 전분 — 인삼\n\n근거: 족보 2025-2 / 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 4,
+   "question": "[확인시험 · Araliaceae] Notoginseng Radix et Rhizoma 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "기포 시험(흔들면 지속성 거품)",
+    "vanillin·HCl → 홍색(지속)",
+    "EtOH 여액 + 염산 → 보라색",
+    "요오드 시액 → 청색(전분)",
+    "vanillin·HCl → 적색 안 나타남"
+   ],
+   "answer": "기포 시험(흔들면 지속성 거품)",
+   "explanation": "Notoginseng Radix et Rhizoma = 삼칠 (두릅나무과 Araliaceae)\n확인시험: 기포 시험(흔들면 지속성 거품)\n(흔들면 지속성 거품, 빙초산 → 홍색)\n카드 확인시험: ① 빙초산 → 홍색 ② 흔들면 지속성 거품(saponin) ③ HOAc + H₂SO₄ → 노랑 → 홍색 → 보라 → 녹색 ④ 자외선 → 남색 형광\n(성분 계열: dammarane saponin — notoginsenoside R₁, ginsenoside Rb₁)\n\n보기 풀이\n✔ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✗ vanillin·HCl → 홍색(지속) → 백출\n✗ EtOH 여액 + 염산 → 보라색 → 목향\n✗ 요오드 시액 → 청색(전분) → 전분 — 인삼\n✗ vanillin·HCl → 적색 안 나타남 → 창출\n\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 5,
+   "question": "[확인시험 · Araliaceae] Ginseng Radix 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "vanillin·HCl → 홍색(지속)",
+    "EtOH 여액 + H₂SO₄·Zn 가루 → 황색",
+    "EtOH 여액 + 염산 → 보라색",
+    "vanillin·HCl → 적색 안 나타남",
+    "요오드 시액 → 청색(전분)"
+   ],
+   "answer": "요오드 시액 → 청색(전분)",
+   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n확인시험: 요오드 시액 → 청색(전분)\n(횡단면 + 묽은 요오드 → 어두운 청색(전분), 기포 시험)\n카드 확인시험: ① 횡단면 + 묽은 요오드 시액 → 어두운 청색(전분) ② 기포 시험(saponin) ③ TLC: ginsenoside Rg₁\n(성분 계열: dammarane saponin — ginsenoside Rb₁, Rg₁)\n\n보기 풀이\n✗ vanillin·HCl → 홍색(지속) → 백출\n✗ EtOH 여액 + H₂SO₄·Zn 가루 → 황색 → 단삼\n✗ EtOH 여액 + 염산 → 보라색 → 목향\n✗ vanillin·HCl → 적색 안 나타남 → 창출\n✔ 요오드 시액 → 청색(전분) → 전분 — 인삼\n\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[확인시험 · Compositae] Atractylodis Rhizoma Alba 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "기포 시험(흔들면 지속성 거품)",
+    "Liebermann-Burchard 반응",
+    "vanillin·HCl → 적색 안 나타남",
+    "EtOH 여액 + 염산 → 보라색",
+    "vanillin·HCl → 홍색(지속)"
+   ],
+   "answer": "vanillin·HCl → 홍색(지속)",
+   "explanation": "Atractylodis Rhizoma Alba = 백출 (국화과 Compositae)\n확인시험: vanillin·HCl → 홍색(지속)\n(창출은 1분 안에 적색이 안 나타남)\n카드 확인시험: EtOH 온침액 + vanillin·HCl → 홍색~홍자색(지속) — □□은 1분 안에 적색이 나타나지 않음\n(성분 계열: sesquiterpenoid — atractylon, atractylenolide)\n\n보기 풀이\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✗ Liebermann-Burchard 반응 → saponin·steroid(triterpene) — 길경·독활·맥문동·산약·택사\n✗ vanillin·HCl → 적색 안 나타남 → 창출\n✗ EtOH 여액 + 염산 → 보라색 → 목향\n✔ vanillin·HCl → 홍색(지속) → 백출\n\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[확인시험 · Compositae] Atractylodis Rhizoma 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "Liebermann-Burchard 반응",
+    "vanillin·HCl → 홍색(지속)",
+    "기포 시험(흔들면 지속성 거품)",
+    "EtOH 여액 + 염산 → 보라색",
+    "vanillin·HCl → 적색 안 나타남"
+   ],
+   "answer": "vanillin·HCl → 적색 안 나타남",
+   "explanation": "Atractylodis Rhizoma = 창출 (국화과 Compositae)\n확인시험: vanillin·HCl → 적색 안 나타남\n(백출(홍색)과 구별)\n카드 확인시험: vanillin·HCl → 1분 이내에 적색~적자색이 나타나지 않음\n(성분 계열: sesquiterpenoid — β-eudesmol, hinesol)\n\n보기 풀이\n✗ Liebermann-Burchard 반응 → saponin·steroid(triterpene) — 길경·독활·맥문동·산약·택사\n✗ vanillin·HCl → 홍색(지속) → 백출\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✗ EtOH 여액 + 염산 → 보라색 → 목향\n✔ vanillin·HCl → 적색 안 나타남 → 창출\n\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[확인시험 · Ranunculaceae] Pulsatillae Radix 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "EtOH 여액 + 염산 → 보라색",
+    "acetone 침전 → HOAc + H₂SO₄ 홍색 윤대",
+    "HCl + H₂O₂ → 적자색",
+    "Dragendorff 시액 → 황적색 침전",
+    "Mayer 시액 → 황백색 침전"
+   ],
+   "answer": "acetone 침전 → HOAc + H₂SO₄ 홍색 윤대",
+   "explanation": "Pulsatillae Radix = 백두옹 (미나리아재비과 Ranunculaceae)\n확인시험: acetone 침전 → HOAc + H₂SO₄ 홍색 윤대\n카드 확인시험: EtOH 엑스 + acetone 침전 → glacial HOAc + H₂SO₄ → 접촉면 홍색~홍자색 윤대\n(성분 계열: triterpenoid saponin — pulsatilloside A~C)\n\n보기 풀이\n✗ EtOH 여액 + 염산 → 보라색 → 목향\n✔ acetone 침전 → HOAc + H₂SO₄ 홍색 윤대 → 백두옹\n✗ HCl + H₂O₂ → 적자색 → 황련\n✗ Dragendorff 시액 → 황적색 침전 → alkaloid 일반 — 고삼·부자·방기·빈랑자\n✗ Mayer 시액 → 황백색 침전 → alkaloid 일반 — 천오·초오·오약·여로·절패모·현호색\n\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 9,
+   "question": "[확인시험 · Ranunculaceae] Aconiti Lateralis Radix Preparata 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "acetone 침전 → HOAc + H₂SO₄ 홍색 윤대",
+    "HCl + H₂O₂ → 적자색",
+    "EtOH 여액 + 염산 → 보라색",
+    "Dragendorff 시액 → 황적색 침전",
+    "vanillin·HCl → 홍색(지속)"
+   ],
+   "answer": "Dragendorff 시액 → 황적색 침전",
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 (미나리아재비과 Ranunculaceae)\n확인시험: Dragendorff 시액 → 황적색 침전\n(카드: UV 231·274 nm 흡수극대, aconitine 한도 TLC(Dragendorff))\n카드 확인시험: UV 231·274 nm 흡수극대, aconitine 한도 TLC(Dragendorff — 표준보다 진하지 않을 것)\n노트 09주(고침): 부자 = Dragendorff, 천오·초오 = Mayer\n※ 자료마다 다름: 족보(2022-2·2023-2·2025-2 부자·오두 보기)는 '부자, 천오, 초오 모두 Mayer 시약으로 확인 가능하다'를 맞는 보기로 둠 → 이 문제는 Mayer를 오답 보기로 쓰지 않음\n(성분 계열: diterpene alkaloid — aconitine, mesaconitine)\n\n보기 풀이\n✗ acetone 침전 → HOAc + H₂SO₄ 홍색 윤대 → 백두옹\n✗ HCl + H₂O₂ → 적자색 → 황련\n✗ EtOH 여액 + 염산 → 보라색 → 목향\n✔ Dragendorff 시액 → 황적색 침전 → alkaloid 일반 — 고삼·부자·방기·빈랑자\n✗ vanillin·HCl → 홍색(지속) → 백출\n\n근거: 족보 2022-2·2023-2·2025-2 / 창작 해설(확인시험 축) / 노트 09주 / 카드"
+  },
+  {
+   "id": 10,
+   "question": "[확인시험 · Ranunculaceae] Aconiti Tuber 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "Mayer 시액 → 황백색 침전",
+    "acetone 침전 → HOAc + H₂SO₄ 홍색 윤대",
+    "vanillin·HCl → 홍색(지속)",
+    "EtOH 여액 + 염산 → 보라색",
+    "HCl + H₂O₂ → 적자색"
+   ],
+   "answer": "Mayer 시액 → 황백색 침전",
+   "explanation": "Aconiti Tuber = 천오 (미나리아재비과 Ranunculaceae)\n확인시험: Mayer 시액 → 황백색 침전\n(Mayer → 엷은 황백색 침전)\n카드 확인시험: 묽은 HOAc 여액 + Mayer 시액 → 엷은 황백색 침전\n노트 09주(고침): 천오·초오 = Mayer, 부자 = Dragendorff\n(성분 계열: diterpene alkaloid — aconitine, hypaconitine)\n\n보기 풀이\n✔ Mayer 시액 → 황백색 침전 → alkaloid 일반 — 천오·초오·오약·여로·절패모·현호색\n✗ acetone 침전 → HOAc + H₂SO₄ 홍색 윤대 → 백두옹\n✗ vanillin·HCl → 홍색(지속) → 백출\n✗ EtOH 여액 + 염산 → 보라색 → 목향\n✗ HCl + H₂O₂ → 적자색 → 황련\n\n근거: 족보 2022-2·2023-2·2025-2 / 창작 해설(확인시험 축) / 노트 09주 / 카드"
+  }
+ ]
+}

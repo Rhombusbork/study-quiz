@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-test-s05",
+ "subject": "생약학 족보",
+ "title": "★ ⑥ 확인시험 05 · 현삼과·꼭두서니과·방기과·마디풀과·백합과·천남성과 (41~50)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[확인시험 · Scrophulariaceae] Rehmanniae Radix Preparata 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "빻으면 benzaldehyde 냄새·HCN 시험지 청색",
+    "Snelling 반응(표백분 → 적색)",
+    "Fehling 시액 → 적갈색 침전(환원당)",
+    "FeCl₃ → 청자색(페놀·탄닌)",
+    "H₂SO₄ + 염소 시액 → 접계면 적색"
+   ],
+   "answer": "Fehling 시액 → 적갈색 침전(환원당)",
+   "explanation": "Rehmanniae Radix Preparata = 숙지황 (현삼과 Scrophulariaceae)\n확인시험: Fehling 시액 → 적갈색 침전(환원당)\n(물 여액 + Fehling 가열 → 적자~적갈색)\n카드 확인시험: 물 여액 + Fehling 시액 가열 → 적자~적갈색 침전(환원당)\n(성분 계열: iridoid — catalpol)\n\n보기 풀이\n✗ 빻으면 benzaldehyde 냄새·HCN 시험지 청색 → 행인\n✗ Snelling 반응(표백분 → 적색) → emetine(토근) — 토근\n✔ Fehling 시액 → 적갈색 침전(환원당) → 환원당 — 숙지황·현삼·천문동\n✗ FeCl₃ → 청자색(페놀·탄닌) → tannin·phenol — 작약·지유\n✗ H₂SO₄ + 염소 시액 → 접계면 적색 → 칼룸바\n\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[확인시험 · Scrophulariaceae] Scrophulariae Radix 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "FeCl₃ → 청자색(페놀·탄닌)",
+    "H₂SO₄ + 염소 시액 → 접계면 적색",
+    "Snelling 반응(표백분 → 적색)",
+    "빻으면 benzaldehyde 냄새·HCN 시험지 청색",
+    "Fehling 시액 → 적갈색 침전(환원당)"
+   ],
+   "answer": "Fehling 시액 → 적갈색 침전(환원당)",
+   "explanation": "Scrophulariae Radix = 현삼 (현삼과 Scrophulariaceae)\n확인시험: Fehling 시액 → 적갈색 침전(환원당)\n(Fehling 붉은 침전 + LB)\n카드 확인시험: ① Fehling 시액 → 붉은 침전 ② Liebermann-Burchard → 접계면 적갈색 ③ TLC: E-harpagoside\n(성분 계열: iridoid — harpagide, harpagoside)\n\n보기 풀이\n✗ FeCl₃ → 청자색(페놀·탄닌) → tannin·phenol — 작약·지유\n✗ H₂SO₄ + 염소 시액 → 접계면 적색 → 칼룸바\n✗ Snelling 반응(표백분 → 적색) → emetine(토근) — 토근\n✗ 빻으면 benzaldehyde 냄새·HCN 시험지 청색 → 행인\n✔ Fehling 시액 → 적갈색 침전(환원당) → 환원당 — 숙지황·현삼·천문동\n\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 3,
+   "question": "[확인시험 · Rubiaceae] Ipecacuanhae Radix et Rhizoma 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "Snelling 반응(표백분 → 적색)",
+    "FeCl₃ → 청자색(페놀·탄닌)",
+    "H₂SO₄ + 염소 시액 → 접계면 적색",
+    "빻으면 benzaldehyde 냄새·HCN 시험지 청색",
+    "Fehling 시액 → 적갈색 침전(환원당)"
+   ],
+   "answer": "Snelling 반응(표백분 → 적색)",
+   "explanation": "Ipecacuanhae Radix et Rhizoma = 토근 (꼭두서니과 Rubiaceae)\n확인시험: Snelling 반응(표백분 → 적색)\n(HCl 여액 + 표백분 → 주변 적색)\n카드 확인시험: HCl 여액 증발 + 표백분 → 주변 적색(Snelling 반응)\n(성분 계열: isoquinoline alkaloid — emetine, cephaeline)\n\n보기 풀이\n✔ Snelling 반응(표백분 → 적색) → emetine(토근) — 토근\n✗ FeCl₃ → 청자색(페놀·탄닌) → tannin·phenol — 작약·지유\n✗ H₂SO₄ + 염소 시액 → 접계면 적색 → 칼룸바\n✗ 빻으면 benzaldehyde 냄새·HCN 시험지 청색 → 행인\n✗ Fehling 시액 → 적갈색 침전(환원당) → 환원당 — 숙지황·현삼·천문동\n\n근거: 족보 2025-2 / 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 4,
+   "question": "[확인시험 · Menispermaceae] Calumbae Radix 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "Bornträger 반응(알칼리 → 적색)",
+    "Fehling 시액 → 적갈색 침전(환원당)",
+    "FeCl₃ → 청자색(페놀·탄닌)",
+    "Snelling 반응(표백분 → 적색)",
+    "H₂SO₄ + 염소 시액 → 접계면 적색"
+   ],
+   "answer": "H₂SO₄ + 염소 시액 → 접계면 적색",
+   "explanation": "Calumbae Radix = 칼룸바 (방기과 Menispermaceae)\n확인시험: H₂SO₄ + 염소 시액 → 접계면 적색\n카드 확인시험: 물 여액 + H₂SO₄ + 염소 시액 → 접계면 담적색~적색\n(성분 계열: protoberberine alkaloid — palmatine, jateorrhizine)\n\n보기 풀이\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✗ Fehling 시액 → 적갈색 침전(환원당) → 환원당 — 숙지황·현삼·천문동\n✗ FeCl₃ → 청자색(페놀·탄닌) → tannin·phenol — 작약·지유\n✗ Snelling 반응(표백분 → 적색) → emetine(토근) — 토근\n✔ H₂SO₄ + 염소 시액 → 접계면 적색 → 칼룸바\n\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 5,
+   "question": "[확인시험 · Menispermaceae] Sinomeni Caulis et Rhizoma 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "Fehling 시액 → 적갈색 침전(환원당)",
+    "Snelling 반응(표백분 → 적색)",
+    "H₂SO₄ + 염소 시액 → 접계면 적색",
+    "Bornträger 반응(알칼리 → 적색)",
+    "Dragendorff 시액 → 황적색 침전"
+   ],
+   "answer": "Dragendorff 시액 → 황적색 침전",
+   "explanation": "Sinomeni Caulis et Rhizoma = 방기 (방기과 Menispermaceae)\n확인시험: Dragendorff 시액 → 황적색 침전\n(Dragendorff 황적색 + Mayer 회갈색)\n카드 확인시험: ① Dragendorff 시액 → 황적색 침전 ② Mayer 시액 → 회갈색 침전(alkaloid)\n(성분 계열: isoquinoline alkaloid — sinomenine)\n\n보기 풀이\n✗ Fehling 시액 → 적갈색 침전(환원당) → 환원당 — 숙지황·현삼·천문동\n✗ Snelling 반응(표백분 → 적색) → emetine(토근) — 토근\n✗ H₂SO₄ + 염소 시액 → 접계면 적색 → 칼룸바\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✔ Dragendorff 시액 → 황적색 침전 → alkaloid 일반 — 고삼·부자·방기·빈랑자\n\n근거: 족보 2023-2 / 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[확인시험 · Polygonaceae] Polygoni Multiflori Radix 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "H₂SO₄ + 염소 시액 → 접계면 적색",
+    "Bornträger 반응(알칼리 → 적색)",
+    "Liebermann-Burchard 반응",
+    "Snelling 반응(표백분 → 적색)",
+    "Dragendorff 시액 → 황적색 침전"
+   ],
+   "answer": "Bornträger 반응(알칼리 → 적색)",
+   "explanation": "Polygoni Multiflori Radix = 하수오 (마디풀과 Polygonaceae)\n확인시험: Bornträger 반응(알칼리 → 적색)\n(NH₄OH → 진한 붉은색(anthraquinone) + FeCl₃)\n카드 확인시험: ① 가루 + NH₄OH → 진한 붉은색(anthraquinone, Bornträger 반응) ② 물 여액 + FeCl₃ → 보라~파란색 ③ TLC: stilbene glucoside\n노트 09주(고침): Bornträger = 대황·하수오\n(성분 계열: stilbene — 2,3,5,4′-tetrahydroxystilbene glucoside(TSG))\n\n보기 풀이\n✗ H₂SO₄ + 염소 시액 → 접계면 적색 → 칼룸바\n✔ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✗ Liebermann-Burchard 반응 → saponin·steroid(triterpene) — 길경·독활·맥문동·산약·택사\n✗ Snelling 반응(표백분 → 적색) → emetine(토근) — 토근\n✗ Dragendorff 시액 → 황적색 침전 → alkaloid 일반 — 고삼·부자·방기·빈랑자\n\n근거: 족보 2023-2·2025-2 / 창작 해설(확인시험 축) / 노트 09주 / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[확인시험 · Polygonaceae] Rhei Radix et Rhizoma 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "Dragendorff 시액 → 황적색 침전",
+    "Liebermann-Burchard 반응",
+    "Snelling 반응(표백분 → 적색)",
+    "H₂SO₄ + 염소 시액 → 접계면 적색",
+    "Bornträger 반응(알칼리 → 적색)"
+   ],
+   "answer": "Bornträger 반응(알칼리 → 적색)",
+   "explanation": "Rhei Radix et Rhizoma = 대황 (마디풀과 Polygonaceae)\n확인시험: Bornträger 반응(알칼리 → 적색)\n(10% KOH → 적색(anthraquinone), 승화 시험 황색 결정)\n카드 확인시험: ① Bornträger 반응(10% KOH → 적색, anthraquinone) ② 승화 시험(황색 결정) ③ TLC: sennoside A(365 nm 적색 형광)\n노트 09주(고침): Bornträger = 대황·하수오\n(성분 계열: anthraquinone — sennoside A, rhein, emodin)\n\n보기 풀이\n✗ Dragendorff 시액 → 황적색 침전 → alkaloid 일반 — 고삼·부자·방기·빈랑자\n✗ Liebermann-Burchard 반응 → saponin·steroid(triterpene) — 길경·독활·맥문동·산약·택사\n✗ Snelling 반응(표백분 → 적색) → emetine(토근) — 토근\n✗ H₂SO₄ + 염소 시액 → 접계면 적색 → 칼룸바\n✔ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n\n근거: 족보 2023-2·2025-2 / 창작 해설(확인시험 축) / 노트 09주 / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[확인시험 · Liliaceae] Fritillariae Thunbergii Bulbus 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "Bornträger 반응(알칼리 → 적색)",
+    "H₂SO₄ + 염소 시액 → 접계면 적색",
+    "Fehling 시액 → 적갈색 침전(환원당)",
+    "Mayer 시액 → 황백색 침전",
+    "기포 시험(흔들면 지속성 거품)"
+   ],
+   "answer": "Mayer 시액 → 황백색 침전",
+   "explanation": "Fritillariae Thunbergii Bulbus = 절패모 (백합과 Liliaceae)\n확인시험: Mayer 시액 → 황백색 침전\n(LB + Mayer 흰색 + Dragendorff 황적색)\n카드 확인시험: ① Liebermann-Burchard ② Mayer → 흰색 침전 ③ Dragendorff → 황적색\n(성분 계열: steroidal alkaloid — peimine(= verticine), peiminine)\n\n보기 풀이\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✗ H₂SO₄ + 염소 시액 → 접계면 적색 → 칼룸바\n✗ Fehling 시액 → 적갈색 침전(환원당) → 환원당 — 숙지황·현삼·천문동\n✔ Mayer 시액 → 황백색 침전 → alkaloid 일반 — 천오·초오·오약·여로·절패모·현호색\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 9,
+   "question": "[확인시험 · Liliaceae] Anemarrhenae Rhizoma 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "Fehling 시액 → 적갈색 침전(환원당)",
+    "Bornträger 반응(알칼리 → 적색)",
+    "H₂SO₄ + 염소 시액 → 접계면 적색",
+    "Mayer 시액 → 황백색 침전",
+    "Liebermann-Burchard 반응"
+   ],
+   "answer": "Liebermann-Burchard 반응",
+   "explanation": "Anemarrhenae Rhizoma = 지모 (백합과 Liliaceae)\n확인시험: Liebermann-Burchard 반응\n(saponin 기포 시험 + LB)\n카드 확인시험: ① saponin 기포 시험 ② Liebermann-Burchard\n※ 자료마다 다름: 창작 확인시험 축은 '기포 시험(흔들면 지속성 거품)', 족보 2025-2(61번)는 'Liebermann-Burchard 반응' → 족보를 따름(카드에는 둘 다)\n(성분 계열: steroidal saponin — timosaponin A-III(aglycone sarsasapogenin))\n\n보기 풀이\n✗ Fehling 시액 → 적갈색 침전(환원당) → 환원당 — 숙지황·현삼·천문동\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✗ H₂SO₄ + 염소 시액 → 접계면 적색 → 칼룸바\n✗ Mayer 시액 → 황백색 침전 → alkaloid 일반 — 천오·초오·오약·여로·절패모·현호색\n✔ Liebermann-Burchard 반응 → saponin·steroid(triterpene) — 길경·독활·맥문동·산약·택사\n\n근거: 족보 2025-2 / 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 10,
+   "question": "[확인시험 · Araceae] Arisaematis Rhizoma 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "Mayer 시액 → 황백색 침전",
+    "Fehling 시액 → 적갈색 침전(환원당)",
+    "Bornträger 반응(알칼리 → 적색)",
+    "기포 시험(흔들면 지속성 거품)",
+    "Vitali 반응(발연질산 → 적자색)"
+   ],
+   "answer": "기포 시험(흔들면 지속성 거품)",
+   "explanation": "Arisaematis Rhizoma = 천남성 (천남성과 Araceae)\n확인시험: 기포 시험(흔들면 지속성 거품)\n(거품 + LB(옅은 갈색) + 요오드(청자색)\n카드 확인시험: ① 흔들면 지속성 거품 ② Liebermann-Burchard → 옅은 갈색 ③ 요오드 시액 → 청자색\n\n보기 풀이\n✗ Mayer 시액 → 황백색 침전 → alkaloid 일반 — 천오·초오·오약·여로·절패모·현호색\n✗ Fehling 시액 → 적갈색 침전(환원당) → 환원당 — 숙지황·현삼·천문동\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✔ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✗ Vitali 반응(발연질산 → 적자색) → tropane alkaloid — 스코폴리아근·벨라돈나근·다투라엽\n\n근거: 창작 해설(확인시험 축) / 카드"
+  }
+ ]
+}
