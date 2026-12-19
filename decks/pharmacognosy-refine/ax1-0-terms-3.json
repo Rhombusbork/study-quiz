@@ -1,0 +1,72 @@
+{
+ "deckId": "pharmacognosy-refine-ax1-0-terms-3",
+ "subject": "생약학 족보",
+ "title": "① 약용부위 용어 3 · Radix·Rhizoma… 뜻 (21~25)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[약용부위 수식어] Rubra 의 뜻은?",
+   "choices": [
+    "~와 함께(붙은)",
+    "쓴 것",
+    "가공한 것(포제·법제)",
+    "신선한 것(날것)",
+    "붉은 것"
+   ],
+   "answer": "붉은 것",
+   "explanation": "Rubra = 붉은 것\n예: Ginseng Radix Rubra 홍삼\n\n보기 풀이\n✗ ~와 함께(붙은) → cum\n✗ 쓴 것 → Amara\n✗ 가공한 것(포제·법제) → Preparata\n✗ 신선한 것(날것) → Recens\n✔ 붉은 것 → Rubra"
+  },
+  {
+   "id": 2,
+   "question": "[약용부위 수식어] Recens 의 뜻은?",
+   "choices": [
+    "또는",
+    "붉은 것",
+    "곁(옆)의",
+    "신선한 것(날것)",
+    "및(그리고)"
+   ],
+   "answer": "신선한 것(날것)",
+   "explanation": "Recens = 신선한 것(날것)\n예: Zingiberis Rhizoma Recens 생강 (건강은 Zingiberis Rhizoma)\n\n보기 풀이\n✗ 또는 → seu\n✗ 붉은 것 → Rubra\n✗ 곁(옆)의 → Lateralis\n✔ 신선한 것(날것) → Recens\n✗ 및(그리고) → et"
+  },
+  {
+   "id": 3,
+   "question": "[약용부위 수식어] Alba 의 뜻은?",
+   "choices": [
+    "붉은 것",
+    "또는",
+    "가공한 것(포제·법제)",
+    "흰 것",
+    "및(그리고)"
+   ],
+   "answer": "흰 것",
+   "explanation": "Alba = 흰 것\n예: Atractylodis Rhizoma Alba 백출 (창출은 Atractylodis Rhizoma)\n\n보기 풀이\n✗ 붉은 것 → Rubra\n✗ 또는 → seu\n✗ 가공한 것(포제·법제) → Preparata\n✔ 흰 것 → Alba\n✗ 및(그리고) → et"
+  },
+  {
+   "id": 4,
+   "question": "[약용부위 수식어] Amara 의 뜻은?",
+   "choices": [
+    "흰 것",
+    "또는",
+    "~와 함께(붙은)",
+    "곁(옆)의",
+    "쓴 것"
+   ],
+   "answer": "쓴 것",
+   "explanation": "Amara = 쓴 것\n예: Amygdali Semen Amara 고편도(bitter almond)\n\n보기 풀이\n✗ 흰 것 → Alba\n✗ 또는 → seu\n✗ ~와 함께(붙은) → cum\n✗ 곁(옆)의 → Lateralis\n✔ 쓴 것 → Amara"
+  },
+  {
+   "id": 5,
+   "question": "[약용부위 수식어] Lateralis 의 뜻은?",
+   "choices": [
+    "붉은 것",
+    "및(그리고)",
+    "~와 함께(붙은)",
+    "또는",
+    "곁(옆)의"
+   ],
+   "answer": "곁(옆)의",
+   "explanation": "Lateralis = 곁(옆)의\n예: Aconiti Lateralis Radix Preparata 부자 = 곁뿌리(자근)를 가공한 것\n\n보기 풀이\n✗ 붉은 것 → Rubra\n✗ 및(그리고) → et\n✗ ~와 함께(붙은) → cum\n✗ 또는 → seu\n✔ 곁(옆)의 → Lateralis"
+  }
+ ]
+}

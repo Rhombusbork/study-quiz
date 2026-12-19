@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax1-origin-03",
+ "subject": "생약학 족보",
+ "title": "① 기원식물 03 · 박과·초롱꽃과·마타리과·꿀풀과·대극과·두릅나무과 (21~30)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기원 · Cucurbitaceae] Trichosanthis Semen 의 기원식물은?",
+   "choices": [
+    "Platycodon grandiflorum",
+    "Ostericum koreanum",
+    "Brassica juncea",
+    "Trichosanthes kirilowii",
+    "Hydrastis canadensis"
+   ],
+   "answer": "Trichosanthes kirilowii",
+   "explanation": "Trichosanthis Semen = 괄루인 = 하눌타리의 잘 익은 씨\n과: 박과 Cucurbitaceae\n기원: 하눌타리 Trichosanthes kirilowii, 쌍변괄루 Trichosanthes rosthornii\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 잘 익은 씨\n참고: 같은 식물: 괄루근 = 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Platycodon grandiflorum → 도라지 → Platycodi Radix 길경\n✗ Ostericum koreanum → 강활 → Osterici seu Notopterygii Radix et Rhizoma 강활\n✗ Brassica juncea → 겨자 → Brassicae Semen 개자\n✔ Trichosanthes kirilowii → 하눌타리 → Trichosanthis Radix 괄루근, Trichosanthis Semen 괄루인\n✗ Hydrastis canadensis → 히드라스티스 → Hydrastidis Rhizoma 히드라스티스근"
+  },
+  {
+   "id": 2,
+   "question": "[기원 · Campanulaceae] Platycodi Radix 의 기원식물은?",
+   "choices": [
+    "Anemarrhena asphodeloides",
+    "Prunus persica",
+    "Platycodon grandiflorum",
+    "Codonopsis pilosula",
+    "Aconitum carmichaeli"
+   ],
+   "answer": "Platycodon grandiflorum",
+   "explanation": "Platycodi Radix = 길경 = 도라지의 뿌리\n과: 초롱꽃과 Campanulaceae\n기원: 도라지 Platycodon grandiflorum\n약용부위: 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Anemarrhena asphodeloides → 지모 → Anemarrhenae Rhizoma 지모\n✗ Prunus persica → 복숭아나무 → Persicae Semen 도인\n✔ Platycodon grandiflorum → 도라지 → Platycodi Radix 길경\n✗ Codonopsis pilosula → 당삼 → Codonopsis Pilosulae Radix 당삼\n✗ Aconitum carmichaeli → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오"
+  },
+  {
+   "id": 3,
+   "question": "[기원 · Campanulaceae] Codonopsis Pilosulae Radix 의 기원식물은?",
+   "choices": [
+    "Stemona japonica",
+    "Rheum palmatum",
+    "Corydalis turtschaninovii f. yanhusuo",
+    "Codonopsis pilosula",
+    "Platycodon grandiflorum"
+   ],
+   "answer": "Codonopsis pilosula",
+   "explanation": "Codonopsis Pilosulae Radix = 당삼 = 당삼의 뿌리\n과: 초롱꽃과 Campanulaceae\n기원: 당삼 Codonopsis pilosula\n약용부위: 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Stemona japonica → 만생백부 → Stemonae Radix 백부근\n✗ Rheum palmatum → 장엽대황 → Rhei Radix et Rhizoma 대황\n✗ Corydalis turtschaninovii f. yanhusuo → 연호색 → Corydalis Tuber 현호색\n✔ Codonopsis pilosula → 당삼 → Codonopsis Pilosulae Radix 당삼\n✗ Platycodon grandiflorum → 도라지 → Platycodi Radix 길경"
+  },
+  {
+   "id": 4,
+   "question": "[기원 · Valerianaceae] Valerianae Radix et Rhizoma 의 기원식물은?",
+   "choices": [
+    "Polygala senega",
+    "Nelumbo nucifera",
+    "Valeriana fauriei",
+    "Derris elliptica",
+    "Cyperus rotundus"
+   ],
+   "answer": "Valeriana fauriei",
+   "explanation": "Valerianae Radix et Rhizoma = 길초근 = 쥐오줌풀의 뿌리 및 뿌리줄기\n과: 마타리과 Valerianaceae\n기원: 쥐오줌풀 Valeriana fauriei\n약용부위: 뿌리 및 뿌리줄기\n근거: 공부 노트로 확인\n\n보기 풀이\n✗ Polygala senega → 세네가 → Senegae Radix 세네가\n✗ Nelumbo nucifera → 연꽃 → Nelumbinis Semen 연자육\n✔ Valeriana fauriei → 쥐오줌풀 → Valerianae Radix et Rhizoma 길초근\n✗ Derris elliptica → 데리스 → Derridis Radix 데리스근\n✗ Cyperus rotundus → 향부자 → Cyperi Rhizoma 향부자"
+  },
+  {
+   "id": 5,
+   "question": "[기원 · Labiatae] Salviae Miltiorrhizae Radix 의 기원식물은?",
+   "choices": [
+    "Scutellaria baicalensis",
+    "Sanguisorba officinalis",
+    "Salvia miltiorrhiza",
+    "Phlomis umbrosa",
+    "Acorus gramineus"
+   ],
+   "answer": "Salvia miltiorrhiza",
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 = 단삼의 뿌리\n과: 꿀풀과 Labiatae\n기원: 단삼 Salvia miltiorrhiza\n약용부위: 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Scutellaria baicalensis → 황금 → Scutellariae Radix 황금\n✗ Sanguisorba officinalis → 오이풀 → Sanguisorbae Radix 지유\n✔ Salvia miltiorrhiza → 단삼 → Salviae Miltiorrhizae Radix 단삼\n✗ Phlomis umbrosa → 속단 → Phlomidis Radix 한속단\n✗ Acorus gramineus → 석창포 → Acori Graminei Rhizoma 석창포"
+  },
+  {
+   "id": 6,
+   "question": "[기원 · Labiatae] Phlomidis Radix 의 기원식물은?",
+   "choices": [
+    "Salvia miltiorrhiza",
+    "Dipsacus asperoides",
+    "Phlomis umbrosa",
+    "Rheum palmatum",
+    "Scutellaria baicalensis"
+   ],
+   "answer": "Phlomis umbrosa",
+   "explanation": "Phlomidis Radix = 한속단 = 속단의 뿌리\n과: 꿀풀과 Labiatae\n기원: 속단 Phlomis umbrosa\n약용부위: 뿌리\n참고: 족보: 속단(Dipsacus)과 한속단(Phlomis) 구별. 식물 이름이 '속단'인 것은 한속단의 기원\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Salvia miltiorrhiza → 단삼 → Salviae Miltiorrhizae Radix 단삼\n✗ Dipsacus asperoides → 천속단(속단 기원)\n✔ Phlomis umbrosa → 속단 → Phlomidis Radix 한속단\n✗ Rheum palmatum → 장엽대황 → Rhei Radix et Rhizoma 대황\n✗ Scutellaria baicalensis → 황금 → Scutellariae Radix 황금"
+  },
+  {
+   "id": 7,
+   "question": "[기원 · Labiatae] Scutellariae Radix 의 기원식물은?",
+   "choices": [
+    "Cephaelis ipecacuanha",
+    "Phlomis umbrosa",
+    "Salvia miltiorrhiza",
+    "Scutellaria baicalensis",
+    "Nelumbo nucifera"
+   ],
+   "answer": "Scutellaria baicalensis",
+   "explanation": "Scutellariae Radix = 황금 = 황금의 뿌리\n과: 꿀풀과 Labiatae\n기원: 황금 Scutellaria baicalensis\n약용부위: 뿌리\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Cephaelis ipecacuanha → 토근 → Ipecacuanhae Radix et Rhizoma 토근\n✗ Phlomis umbrosa → 속단 → Phlomidis Radix 한속단\n✗ Salvia miltiorrhiza → 단삼 → Salviae Miltiorrhizae Radix 단삼\n✔ Scutellaria baicalensis → 황금 → Scutellariae Radix 황금\n✗ Nelumbo nucifera → 연꽃 → Nelumbinis Semen 연자육"
+  },
+  {
+   "id": 8,
+   "question": "[기원 · Euphorbiaceae] Euphorbiae Pekinensis Radix 의 기원식물은?",
+   "choices": [
+    "Coix lacryma-jobi var. mayuen",
+    "Pharbitis nil",
+    "Croton tiglium",
+    "Arisaema amurense var. serratum",
+    "Euphorbia pekinensis"
+   ],
+   "answer": "Euphorbia pekinensis",
+   "explanation": "Euphorbiae Pekinensis Radix = 대극 = 대극의 뿌리\n과: 대극과 Euphorbiaceae\n기원: 대극 Euphorbia pekinensis\n약용부위: 뿌리\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Coix lacryma-jobi var. mayuen → 율무 → Coicis Semen 의이인\n✗ Pharbitis nil → 나팔꽃 → Pharbitidis Semen 견우자\n✗ Croton tiglium → 파두 → Crotonis Semen 파두\n✗ Arisaema amurense var. serratum → 천남성 → Arisaematis Rhizoma 천남성\n✔ Euphorbia pekinensis → 대극 → Euphorbiae Pekinensis Radix 대극"
+  },
+  {
+   "id": 9,
+   "question": "[기원 · Euphorbiaceae] Crotonis Semen 의 기원식물은?",
+   "choices": [
+    "Aconitum carmichaeli",
+    "Croton tiglium",
+    "Scrophularia buergeriana",
+    "Lithospermum erythrorhizon",
+    "Euphorbia pekinensis"
+   ],
+   "answer": "Croton tiglium",
+   "explanation": "Crotonis Semen = 파두 = 파두의 씨\n과: 대극과 Euphorbiaceae\n기원: 파두 Croton tiglium\n약용부위: 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Aconitum carmichaeli → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오\n✔ Croton tiglium → 파두 → Crotonis Semen 파두\n✗ Scrophularia buergeriana → 현삼 → Scrophulariae Radix 현삼\n✗ Lithospermum erythrorhizon → 지치 → Lithospermi Radix 자근\n✗ Euphorbia pekinensis → 대극 → Euphorbiae Pekinensis Radix 대극"
+  },
+  {
+   "id": 10,
+   "question": "[기원 · Araliaceae] Araliae Continentalis Radix 의 기원식물은?",
+   "choices": [
+    "Scutellaria baicalensis",
+    "Panax notoginseng",
+    "Rheum palmatum",
+    "Panax ginseng",
+    "Aralia continentalis"
+   ],
+   "answer": "Aralia continentalis",
+   "explanation": "Araliae Continentalis Radix = 독활 = 독활(땅두릅)의 뿌리\n과: 두릅나무과 Araliaceae\n기원: 독활(땅두릅) Aralia continentalis\n약용부위: 뿌리\n참고: 한국 독활은 두릅나무과 Aralia. 중국 독활은 산형과 Angelica pubescens라 다름\n근거: 약전 기원 비교 논문 표로 확인\n\n보기 풀이\n✗ Scutellaria baicalensis → 황금 → Scutellariae Radix 황금\n✗ Panax notoginseng → 삼칠 → Notoginseng Radix et Rhizoma 삼칠\n✗ Rheum palmatum → 장엽대황 → Rhei Radix et Rhizoma 대황\n✗ Panax ginseng → 인삼 → Ginseng Radix 인삼\n✔ Aralia continentalis → 독활(땅두릅) → Araliae Continentalis Radix 독활"
+  }
+ ]
+}

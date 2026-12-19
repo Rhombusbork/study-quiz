@@ -1,0 +1,91 @@
+{
+ "deckId": "pharmacognosy-refine-ax1-0-write",
+ "subject": "생약학 족보",
+ "title": "① 약용부위 용어 쓰기 · 한국어 → 라틴 (12문항)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[약용부위 쓰기] '뿌리'를 뜻하는 라틴 약용부위 용어를 쓰시오.",
+   "answer": "Radix",
+   "strict": true,
+   "explanation": "뿌리 = Radix\n예: Puerariae Radix 갈근, Ginseng Radix 인삼"
+  },
+  {
+   "id": 2,
+   "question": "[약용부위 쓰기] '뿌리줄기'를 뜻하는 라틴 약용부위 용어를 쓰시오.",
+   "answer": "Rhizoma",
+   "strict": true,
+   "explanation": "뿌리줄기 = Rhizoma\n예: Cnidii Rhizoma 천궁, Coptidis Rhizoma 황련"
+  },
+  {
+   "id": 3,
+   "question": "[약용부위 쓰기] '덩이뿌리 또는 덩이줄기'를 뜻하는 라틴 약용부위 용어를 쓰시오.",
+   "answer": "Tuber",
+   "strict": true,
+   "explanation": "덩이뿌리 또는 덩이줄기 = Tuber\n예: Liriopis seu Ophiopogonis Tuber 맥문동(덩이뿌리), Pinelliae Tuber 반하(덩이줄기)"
+  },
+  {
+   "id": 4,
+   "question": "[약용부위 쓰기] '비늘줄기'를 뜻하는 라틴 약용부위 용어를 쓰시오.",
+   "answer": "Bulbus",
+   "strict": true,
+   "explanation": "비늘줄기 = Bulbus\n예: Allii Bulbus 대산, Lilii Bulbus 백합, Fritillariae Thunbergii Bulbus 절패모"
+  },
+  {
+   "id": 5,
+   "question": "[약용부위 쓰기] '씨'를 뜻하는 라틴 약용부위 용어를 쓰시오.",
+   "answer": "Semen",
+   "strict": true,
+   "explanation": "씨 = Semen\n예: Armeniacae Semen 행인, Cassiae Semen 결명자"
+  },
+  {
+   "id": 6,
+   "question": "[약용부위 쓰기] '열매'를 뜻하는 라틴 약용부위 용어를 쓰시오.",
+   "answer": "Fructus",
+   "strict": true,
+   "explanation": "열매 = Fructus\n예: Amomi Fructus 사인, Xanthii Fructus 창이자(족보 보기)"
+  },
+  {
+   "id": 7,
+   "question": "[약용부위 쓰기] '꽃'를 뜻하는 라틴 약용부위 용어를 쓰시오.",
+   "answer": "Flos",
+   "strict": true,
+   "explanation": "꽃 = Flos\n예: Puerariae Flos 갈화"
+  },
+  {
+   "id": 8,
+   "question": "[약용부위 쓰기] '잎'를 뜻하는 라틴 약용부위 용어를 쓰시오.",
+   "answer": "Folium",
+   "strict": true,
+   "explanation": "잎 = Folium\n예: Daturae Folium 다투라엽, Belladonnae Folium 벨라돈나엽"
+  },
+  {
+   "id": 9,
+   "question": "[약용부위 쓰기] '전초(지상부)'를 뜻하는 라틴 약용부위 용어를 쓰시오.",
+   "answer": "Herba",
+   "strict": true,
+   "explanation": "전초(지상부) = Herba\n예: Ephedrae Herba 마황"
+  },
+  {
+   "id": 10,
+   "question": "[약용부위 쓰기] '껍질(수피)'를 뜻하는 라틴 약용부위 용어를 쓰시오.",
+   "answer": "Cortex",
+   "strict": true,
+   "explanation": "껍질(수피) = Cortex\n예: Cinchonae Cortex 기나피, Cinnamomi Cortex 육계"
+  },
+  {
+   "id": 11,
+   "question": "[약용부위 쓰기] '줄기'를 뜻하는 라틴 약용부위 용어를 쓰시오.",
+   "answer": "Caulis",
+   "strict": true,
+   "explanation": "줄기 = Caulis\n예: Sinomeni Caulis et Rhizoma 방기"
+  },
+  {
+   "id": 12,
+   "question": "[약용부위 쓰기] '열매껍질'를 뜻하는 라틴 약용부위 용어를 쓰시오.",
+   "answer": "Pericarpium",
+   "strict": true,
+   "explanation": "열매껍질 = Pericarpium\n예: Citri Unshius Pericarpium 진피"
+  }
+ ]
+}

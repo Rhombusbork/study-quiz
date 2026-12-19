@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax1-origin-09",
+ "subject": "생약학 족보",
+ "title": "① 기원식물 09 · 백합과 (81~90)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기원 · Liliaceae] Allii Fistulosi Bulbus 의 기원식물은?",
+   "choices": [
+    "Allium sativum",
+    "Lilium lancifolium",
+    "Veratrum maackii var. japonicum",
+    "Allium fistulosum",
+    "Smilax china"
+   ],
+   "answer": "Allium fistulosum",
+   "explanation": "Allii Fistulosi Bulbus = 총백 = 파의 비늘줄기\n과: 백합과 Liliaceae\n기원: 파 Allium fistulosum\n약용부위: 비늘줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Allium sativum → 마늘 → Allii Bulbus 대산\n✗ Lilium lancifolium → 참나리 → Lilii Bulbus 백합\n✗ Veratrum maackii var. japonicum → 여로 → Veratri Rhizoma 여로\n✔ Allium fistulosum → 파 → Allii Fistulosi Bulbus 총백\n✗ Smilax china → 청미래덩굴 → Smilacis Rhizoma 토복령"
+  },
+  {
+   "id": 2,
+   "question": "[기원 · Liliaceae] Liriopis seu Ophiopogonis Tuber 의 기원식물은?",
+   "choices": [
+    "Asparagus cochinchinensis",
+    "Allium fistulosum",
+    "Liriope platyphylla",
+    "Anemarrhena asphodeloides",
+    "Lilium lancifolium"
+   ],
+   "answer": "Liriope platyphylla",
+   "explanation": "Liriopis seu Ophiopogonis Tuber = 맥문동 = 맥문동의 덩이뿌리\n과: 백합과 Liliaceae\n기원: 맥문동 Liriope platyphylla, 소엽맥문동 Ophiopogon japonicus\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 덩이뿌리\n참고: seu = 또는: Liriope 또는 Ophiopogon\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Asparagus cochinchinensis → 천문동 → Asparagi Tuber 천문동\n✗ Allium fistulosum → 파 → Allii Fistulosi Bulbus 총백\n✔ Liriope platyphylla → 맥문동 → Liriopis seu Ophiopogonis Tuber 맥문동\n✗ Anemarrhena asphodeloides → 지모 → Anemarrhenae Rhizoma 지모\n✗ Lilium lancifolium → 참나리 → Lilii Bulbus 백합"
+  },
+  {
+   "id": 3,
+   "question": "[기원 · Liliaceae] Lilii Bulbus 의 기원식물은?",
+   "choices": [
+    "Allium sativum",
+    "Lilium lancifolium",
+    "Fritillaria thunbergii",
+    "Anemarrhena asphodeloides",
+    "Allium fistulosum"
+   ],
+   "answer": "Lilium lancifolium",
+   "explanation": "Lilii Bulbus = 백합 = 참나리의 비늘줄기\n과: 백합과 Liliaceae\n기원: 참나리 Lilium lancifolium, 당나리 Lilium brownii var. viridulum, 큰솔나리 Lilium pumilum\n(약전 기원 3종 — 대표 종을 정답으로 냄)\n약용부위: 비늘줄기\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Allium sativum → 마늘 → Allii Bulbus 대산\n✔ Lilium lancifolium → 참나리 → Lilii Bulbus 백합\n✗ Fritillaria thunbergii → 절패모 → Fritillariae Thunbergii Bulbus 절패모\n✗ Anemarrhena asphodeloides → 지모 → Anemarrhenae Rhizoma 지모\n✗ Allium fistulosum → 파 → Allii Fistulosi Bulbus 총백"
+  },
+  {
+   "id": 4,
+   "question": "[기원 · Liliaceae] Veratri Rhizoma 의 기원식물은?",
+   "choices": [
+    "Colchicum autumnale",
+    "Anemarrhena asphodeloides",
+    "Veratrum maackii var. japonicum",
+    "Allium fistulosum",
+    "Asparagus cochinchinensis"
+   ],
+   "answer": "Veratrum maackii var. japonicum",
+   "explanation": "Veratri Rhizoma = 여로 = 여로의 뿌리줄기\n과: 백합과 Liliaceae\n기원: 여로 Veratrum maackii var. japonicum\n약용부위: 뿌리줄기(및 뿌리)\n참고: 한국민족문화대백과 기준 학명. 약전 원문 미확인\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Colchicum autumnale → 콜히쿰 → Colchici Semen 콜히쿰자\n✗ Anemarrhena asphodeloides → 지모 → Anemarrhenae Rhizoma 지모\n✔ Veratrum maackii var. japonicum → 여로 → Veratri Rhizoma 여로\n✗ Allium fistulosum → 파 → Allii Fistulosi Bulbus 총백\n✗ Asparagus cochinchinensis → 천문동 → Asparagi Tuber 천문동"
+  },
+  {
+   "id": 5,
+   "question": "[기원 · Liliaceae] Fritillariae Thunbergii Bulbus 의 기원식물은?",
+   "choices": [
+    "Anemarrhena asphodeloides",
+    "Smilax china",
+    "Veratrum maackii var. japonicum",
+    "Fritillaria thunbergii",
+    "Lilium lancifolium"
+   ],
+   "answer": "Fritillaria thunbergii",
+   "explanation": "Fritillariae Thunbergii Bulbus = 절패모 = 절패모의 비늘줄기\n과: 백합과 Liliaceae\n기원: 절패모 Fritillaria thunbergii\n약용부위: 비늘줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Anemarrhena asphodeloides → 지모 → Anemarrhenae Rhizoma 지모\n✗ Smilax china → 청미래덩굴 → Smilacis Rhizoma 토복령\n✗ Veratrum maackii var. japonicum → 여로 → Veratri Rhizoma 여로\n✔ Fritillaria thunbergii → 절패모 → Fritillariae Thunbergii Bulbus 절패모\n✗ Lilium lancifolium → 참나리 → Lilii Bulbus 백합"
+  },
+  {
+   "id": 6,
+   "question": "[기원 · Liliaceae] Anemarrhenae Rhizoma 의 기원식물은?",
+   "choices": [
+    "Anemarrhena asphodeloides",
+    "Asparagus cochinchinensis",
+    "Liriope platyphylla",
+    "Lilium lancifolium",
+    "Smilax china"
+   ],
+   "answer": "Anemarrhena asphodeloides",
+   "explanation": "Anemarrhenae Rhizoma = 지모 = 지모의 뿌리줄기\n과: 백합과 Liliaceae\n기원: 지모 Anemarrhena asphodeloides\n약용부위: 뿌리줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Anemarrhena asphodeloides → 지모 → Anemarrhenae Rhizoma 지모\n✗ Asparagus cochinchinensis → 천문동 → Asparagi Tuber 천문동\n✗ Liriope platyphylla → 맥문동 → Liriopis seu Ophiopogonis Tuber 맥문동\n✗ Lilium lancifolium → 참나리 → Lilii Bulbus 백합\n✗ Smilax china → 청미래덩굴 → Smilacis Rhizoma 토복령"
+  },
+  {
+   "id": 7,
+   "question": "[기원 · Liliaceae] Asparagi Tuber 의 기원식물은?",
+   "choices": [
+    "Smilax china",
+    "Fritillaria thunbergii",
+    "Colchicum autumnale",
+    "Liriope platyphylla",
+    "Asparagus cochinchinensis"
+   ],
+   "answer": "Asparagus cochinchinensis",
+   "explanation": "Asparagi Tuber = 천문동 = 천문동의 덩이뿌리\n과: 백합과 Liliaceae\n기원: 천문동 Asparagus cochinchinensis\n약용부위: 덩이뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Smilax china → 청미래덩굴 → Smilacis Rhizoma 토복령\n✗ Fritillaria thunbergii → 절패모 → Fritillariae Thunbergii Bulbus 절패모\n✗ Colchicum autumnale → 콜히쿰 → Colchici Semen 콜히쿰자\n✗ Liriope platyphylla → 맥문동 → Liriopis seu Ophiopogonis Tuber 맥문동\n✔ Asparagus cochinchinensis → 천문동 → Asparagi Tuber 천문동"
+  },
+  {
+   "id": 8,
+   "question": "[기원 · Liliaceae] Smilacis Rhizoma 의 기원식물은?",
+   "choices": [
+    "Asparagus cochinchinensis",
+    "Smilax china",
+    "Fritillaria thunbergii",
+    "Lilium lancifolium",
+    "Polygonatum sibiricum"
+   ],
+   "answer": "Smilax china",
+   "explanation": "Smilacis Rhizoma = 토복령 = 청미래덩굴의 뿌리줄기\n과: 백합과 Liliaceae\n기원: 청미래덩굴 Smilax china, 광엽발계 Smilax glabra\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리줄기\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Asparagus cochinchinensis → 천문동 → Asparagi Tuber 천문동\n✔ Smilax china → 청미래덩굴 → Smilacis Rhizoma 토복령\n✗ Fritillaria thunbergii → 절패모 → Fritillariae Thunbergii Bulbus 절패모\n✗ Lilium lancifolium → 참나리 → Lilii Bulbus 백합\n✗ Polygonatum sibiricum → 층층갈고리둥굴레 → Polygonati Rhizoma 황정"
+  },
+  {
+   "id": 9,
+   "question": "[기원 · Liliaceae] Polygonati Rhizoma 의 기원식물은?",
+   "choices": [
+    "Lilium lancifolium",
+    "Polygonatum odoratum",
+    "Asparagus cochinchinensis",
+    "Allium sativum",
+    "Polygonatum sibiricum"
+   ],
+   "answer": "Polygonatum sibiricum",
+   "explanation": "Polygonati Rhizoma = 황정 = 층층갈고리둥굴레의 뿌리줄기\n과: 백합과 Liliaceae\n기원: 층층갈고리둥굴레 Polygonatum sibiricum, 진황정 Polygonatum falcatum, 전황정 Polygonatum kingianum, 다화황정 Polygonatum cyrtonema\n(약전 기원 4종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리줄기\n참고: 족보: 둥굴레 P. odoratum은 옥죽(위유)의 기원이라 황정 기원이 아님\n근거: 공부 노트로 확인\n\n보기 풀이\n✗ Lilium lancifolium → 참나리 → Lilii Bulbus 백합\n✗ Polygonatum odoratum → 둥굴레(옥죽 기원)\n✗ Asparagus cochinchinensis → 천문동 → Asparagi Tuber 천문동\n✗ Allium sativum → 마늘 → Allii Bulbus 대산\n✔ Polygonatum sibiricum → 층층갈고리둥굴레 → Polygonati Rhizoma 황정"
+  },
+  {
+   "id": 10,
+   "question": "[기원 · Liliaceae] Colchici Semen 의 기원식물은?",
+   "choices": [
+    "Fritillaria thunbergii",
+    "Colchicum autumnale",
+    "Lilium lancifolium",
+    "Liriope platyphylla",
+    "Allium sativum"
+   ],
+   "answer": "Colchicum autumnale",
+   "explanation": "Colchici Semen = 콜히쿰자 = 콜히쿰의 씨\n과: 백합과 Liliaceae\n기원: 콜히쿰 Colchicum autumnale\n약용부위: 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Fritillaria thunbergii → 절패모 → Fritillariae Thunbergii Bulbus 절패모\n✔ Colchicum autumnale → 콜히쿰 → Colchici Semen 콜히쿰자\n✗ Lilium lancifolium → 참나리 → Lilii Bulbus 백합\n✗ Liriope platyphylla → 맥문동 → Liriopis seu Ophiopogonis Tuber 맥문동\n✗ Allium sativum → 마늘 → Allii Bulbus 대산"
+  }
+ ]
+}

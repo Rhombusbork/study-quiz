@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax1-0-terms-2",
+ "subject": "생약학 족보",
+ "title": "① 약용부위 용어 2 · Radix·Rhizoma… 뜻 (11~20)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[약용부위 용어] Cortex 의 뜻은?",
+   "choices": [
+    "줄기 및 뿌리줄기",
+    "껍질(수피)",
+    "열매껍질",
+    "비늘줄기",
+    "뿌리"
+   ],
+   "answer": "껍질(수피)",
+   "explanation": "Cortex = 껍질(수피)\n예: Cinchonae Cortex 기나피, Cinnamomi Cortex 육계\n\n보기 풀이\n✗ 줄기 및 뿌리줄기 → Caulis et Rhizoma\n✔ 껍질(수피) → Cortex\n✗ 열매껍질 → Pericarpium\n✗ 비늘줄기 → Bulbus\n✗ 뿌리 → Radix"
+  },
+  {
+   "id": 2,
+   "question": "[약용부위 용어] Caulis 의 뜻은?",
+   "choices": [
+    "뿌리줄기",
+    "뿌리",
+    "줄기",
+    "뿌리줄기가 붙은 뿌리",
+    "줄기 및 뿌리줄기"
+   ],
+   "answer": "줄기",
+   "explanation": "Caulis = 줄기\n예: Sinomeni Caulis et Rhizoma 방기\n\n보기 풀이\n✗ 뿌리줄기 → Rhizoma\n✗ 뿌리 → Radix\n✔ 줄기 → Caulis\n✗ 뿌리줄기가 붙은 뿌리 → Radix cum Rhizoma\n✗ 줄기 및 뿌리줄기 → Caulis et Rhizoma"
+  },
+  {
+   "id": 3,
+   "question": "[약용부위 용어] Caulis et Rhizoma 의 뜻은?",
+   "choices": [
+    "덩이뿌리 또는 덩이줄기",
+    "잎",
+    "씨",
+    "줄기 및 뿌리줄기",
+    "전초(지상부)"
+   ],
+   "answer": "줄기 및 뿌리줄기",
+   "explanation": "Caulis et Rhizoma = 줄기 및 뿌리줄기\n예: Sinomeni Caulis et Rhizoma 방기\n\n보기 풀이\n✗ 덩이뿌리 또는 덩이줄기 → Tuber\n✗ 잎 → Folium\n✗ 씨 → Semen\n✔ 줄기 및 뿌리줄기 → Caulis et Rhizoma\n✗ 전초(지상부) → Herba"
+  },
+  {
+   "id": 4,
+   "question": "[약용부위 용어] Ramulus 의 뜻은?",
+   "choices": [
+    "어린가지",
+    "뿌리줄기가 붙은 뿌리",
+    "전초(지상부)",
+    "비늘줄기",
+    "씨"
+   ],
+   "answer": "어린가지",
+   "explanation": "Ramulus = 어린가지\n예: Cinnamomi Ramulus 계지\n\n보기 풀이\n✔ 어린가지 → Ramulus\n✗ 뿌리줄기가 붙은 뿌리 → Radix cum Rhizoma\n✗ 전초(지상부) → Herba\n✗ 비늘줄기 → Bulbus\n✗ 씨 → Semen"
+  },
+  {
+   "id": 5,
+   "question": "[약용부위 용어] Pericarpium 의 뜻은?",
+   "choices": [
+    "뿌리줄기가 붙은 뿌리",
+    "껍질(수피)",
+    "어린가지",
+    "줄기 및 뿌리줄기",
+    "열매껍질"
+   ],
+   "answer": "열매껍질",
+   "explanation": "Pericarpium = 열매껍질\n예: Citri Unshius Pericarpium 진피\n\n보기 풀이\n✗ 뿌리줄기가 붙은 뿌리 → Radix cum Rhizoma\n✗ 껍질(수피) → Cortex\n✗ 어린가지 → Ramulus\n✗ 줄기 및 뿌리줄기 → Caulis et Rhizoma\n✔ 열매껍질 → Pericarpium"
+  },
+  {
+   "id": 6,
+   "question": "[약용부위 용어] Radix cum Rhizoma 의 뜻은?",
+   "choices": [
+    "뿌리줄기가 붙은 뿌리",
+    "껍질(수피)",
+    "전초(지상부)",
+    "열매",
+    "꽃"
+   ],
+   "answer": "뿌리줄기가 붙은 뿌리",
+   "explanation": "Radix cum Rhizoma = 뿌리줄기가 붙은 뿌리\n예: Glehniae Radix cum Rhizoma 해방풍\n\n보기 풀이\n✔ 뿌리줄기가 붙은 뿌리 → Radix cum Rhizoma\n✗ 껍질(수피) → Cortex\n✗ 전초(지상부) → Herba\n✗ 열매 → Fructus\n✗ 꽃 → Flos"
+  },
+  {
+   "id": 7,
+   "question": "[약용부위 수식어] et 의 뜻은?",
+   "choices": [
+    "쓴 것",
+    "~와 함께(붙은)",
+    "붉은 것",
+    "가공한 것(포제·법제)",
+    "및(그리고)"
+   ],
+   "answer": "및(그리고)",
+   "explanation": "et = 및(그리고)\n예: Radix et Rhizoma = 뿌리 및 뿌리줄기\n\n보기 풀이\n✗ 쓴 것 → Amara\n✗ ~와 함께(붙은) → cum\n✗ 붉은 것 → Rubra\n✗ 가공한 것(포제·법제) → Preparata\n✔ 및(그리고) → et"
+  },
+  {
+   "id": 8,
+   "question": "[약용부위 수식어] seu 의 뜻은?",
+   "choices": [
+    "~와 함께(붙은)",
+    "또는",
+    "신선한 것(날것)",
+    "흰 것",
+    "곁(옆)의"
+   ],
+   "answer": "또는",
+   "explanation": "seu = 또는\n예: Liriopis seu Ophiopogonis Tuber = Liriope 또는 Ophiopogon의 덩이뿌리(맥문동)\n\n보기 풀이\n✗ ~와 함께(붙은) → cum\n✔ 또는 → seu\n✗ 신선한 것(날것) → Recens\n✗ 흰 것 → Alba\n✗ 곁(옆)의 → Lateralis"
+  },
+  {
+   "id": 9,
+   "question": "[약용부위 수식어] cum 의 뜻은?",
+   "choices": [
+    "~와 함께(붙은)",
+    "또는",
+    "쓴 것",
+    "신선한 것(날것)",
+    "붉은 것"
+   ],
+   "answer": "~와 함께(붙은)",
+   "explanation": "cum = ~와 함께(붙은)\n예: Glehniae Radix cum Rhizoma = 뿌리줄기가 붙은 뿌리(해방풍)\n\n보기 풀이\n✔ ~와 함께(붙은) → cum\n✗ 또는 → seu\n✗ 쓴 것 → Amara\n✗ 신선한 것(날것) → Recens\n✗ 붉은 것 → Rubra"
+  },
+  {
+   "id": 10,
+   "question": "[약용부위 수식어] Preparata 의 뜻은?",
+   "choices": [
+    "가공한 것(포제·법제)",
+    "곁(옆)의",
+    "및(그리고)",
+    "신선한 것(날것)",
+    "쓴 것"
+   ],
+   "answer": "가공한 것(포제·법제)",
+   "explanation": "Preparata = 가공한 것(포제·법제)\n예: Aconiti Lateralis Radix Preparata 부자, Rehmanniae Radix Preparata 숙지황\n\n보기 풀이\n✔ 가공한 것(포제·법제) → Preparata\n✗ 곁(옆)의 → Lateralis\n✗ 및(그리고) → et\n✗ 신선한 것(날것) → Recens\n✗ 쓴 것 → Amara"
+  }
+ ]
+}

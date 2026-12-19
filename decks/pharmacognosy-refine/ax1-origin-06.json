@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax1-origin-06",
+ "subject": "생약학 족보",
+ "title": "① 기원식물 06 · 용담과·비름과·생강과·석죽과·협죽도과·지치과 (51~60)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기원 · Gentianaceae] Gentianae Scabrae Radix et Rhizoma 의 기원식물은?",
+   "choices": [
+    "Gentiana scabra",
+    "Brassica juncea",
+    "Cassia tora",
+    "Gentiana macrophylla",
+    "Gentiana lutea"
+   ],
+   "answer": "Gentiana scabra",
+   "explanation": "Gentianae Scabrae Radix et Rhizoma = 용담 = 용담의 뿌리 및 뿌리줄기\n과: 용담과 Gentianaceae\n기원: 용담 Gentiana scabra\n약용부위: 뿌리 및 뿌리줄기\n참고: 과남풀 등 동속식물도 기원(미확인)\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Gentiana scabra → 용담 → Gentianae Scabrae Radix et Rhizoma 용담\n✗ Brassica juncea → 겨자 → Brassicae Semen 개자\n✗ Cassia tora → 결명차 → Cassiae Semen 결명자\n✗ Gentiana macrophylla → 진교 → Gentianae Macrophyllae Radix 진교\n✗ Gentiana lutea → 겐티아나 → Gentianae Luteae Radix et Rhizoma 겐티아나근"
+  },
+  {
+   "id": 2,
+   "question": "[기원 · Gentianaceae] Gentianae Luteae Radix et Rhizoma 의 기원식물은?",
+   "choices": [
+    "Gentiana scabra",
+    "Gentiana lutea",
+    "Allium sativum",
+    "Colchicum autumnale",
+    "Gentiana macrophylla"
+   ],
+   "answer": "Gentiana lutea",
+   "explanation": "Gentianae Luteae Radix et Rhizoma = 겐티아나근 = 겐티아나의 뿌리 및 뿌리줄기\n과: 용담과 Gentianaceae\n기원: 겐티아나 Gentiana lutea\n약용부위: 뿌리 및 뿌리줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Gentiana scabra → 용담 → Gentianae Scabrae Radix et Rhizoma 용담\n✔ Gentiana lutea → 겐티아나 → Gentianae Luteae Radix et Rhizoma 겐티아나근\n✗ Allium sativum → 마늘 → Allii Bulbus 대산\n✗ Colchicum autumnale → 콜히쿰 → Colchici Semen 콜히쿰자\n✗ Gentiana macrophylla → 진교 → Gentianae Macrophyllae Radix 진교"
+  },
+  {
+   "id": 3,
+   "question": "[기원 · Gentianaceae] Gentianae Macrophyllae Radix 의 기원식물은?",
+   "choices": [
+    "Gentiana scabra",
+    "Gentiana macrophylla",
+    "Zizyphus jujuba var. spinosa",
+    "Panax ginseng",
+    "Gentiana lutea"
+   ],
+   "answer": "Gentiana macrophylla",
+   "explanation": "Gentianae Macrophyllae Radix = 진교 = 진교의 뿌리\n과: 용담과 Gentianaceae\n기원: 진교 Gentiana macrophylla\n약용부위: 뿌리\n참고: 다른 동속식물도 기원(미확인)\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Gentiana scabra → 용담 → Gentianae Scabrae Radix et Rhizoma 용담\n✔ Gentiana macrophylla → 진교 → Gentianae Macrophyllae Radix 진교\n✗ Zizyphus jujuba var. spinosa → 묏대추나무 → Zizyphi Semen 산조인\n✗ Panax ginseng → 인삼 → Ginseng Radix 인삼\n✗ Gentiana lutea → 겐티아나 → Gentianae Luteae Radix et Rhizoma 겐티아나근"
+  },
+  {
+   "id": 4,
+   "question": "[기원 · Amaranthaceae] Achyranthis Radix 의 기원식물은?",
+   "choices": [
+    "Achyranthes japonica",
+    "Coffea arabica",
+    "Cuscuta japonica",
+    "Scutellaria baicalensis",
+    "Psoralea corylifolia"
+   ],
+   "answer": "Achyranthes japonica",
+   "explanation": "Achyranthis Radix = 우슬 = 쇠무릎의 뿌리\n과: 비름과 Amaranthaceae\n기원: 쇠무릎 Achyranthes japonica, 우슬 Achyranthes bidentata\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리\n근거: 약전 기원 비교 논문 표로 확인\n\n보기 풀이\n✔ Achyranthes japonica → 쇠무릎 → Achyranthis Radix 우슬\n✗ Coffea arabica → 커피나무 → Coffeae Semen 커피두\n✗ Cuscuta japonica → 새삼 → Cuscutae Semen 토사자\n✗ Scutellaria baicalensis → 황금 → Scutellariae Radix 황금\n✗ Psoralea corylifolia → 보골지 → Psoraleae Semen 보골지"
+  },
+  {
+   "id": 5,
+   "question": "[기원 · Zingiberaceae] Curcumae Radix 의 기원식물은?",
+   "choices": [
+    "Hydrastis canadensis",
+    "Phlomis umbrosa",
+    "Polygonum multiflorum",
+    "Curcuma longa",
+    "Atropa belladonna"
+   ],
+   "answer": "Curcuma longa",
+   "explanation": "Curcumae Radix = 울금 = 강황의 덩이뿌리\n과: 생강과 Zingiberaceae\n기원: 강황 Curcuma longa, 온울금 Curcuma wenyujin, 광서아출 Curcuma kwangsiensis, 봉아출 Curcuma phaeocaulis\n(약전 기원 4종 — 대표 종을 정답으로 냄)\n약용부위: 덩이뿌리\n참고: 울금의 대표 기원식물 이름이 '강황'(C. longa). 아출(뿌리줄기)과 식물이 겹침\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Hydrastis canadensis → 히드라스티스 → Hydrastidis Rhizoma 히드라스티스근\n✗ Phlomis umbrosa → 속단 → Phlomidis Radix 한속단\n✗ Polygonum multiflorum → 하수오 → Polygoni Multiflori Radix 하수오\n✔ Curcuma longa → 강황 → Curcumae Radix 울금\n✗ Atropa belladonna → 벨라돈나 → Belladonnae Radix 벨라돈나근"
+  },
+  {
+   "id": 6,
+   "question": "[기원 · Zingiberaceae] Curcumae Rhizoma 의 기원식물은?",
+   "choices": [
+    "Sanguisorba officinalis",
+    "Curcuma longa",
+    "Rehmannia glutinosa",
+    "Curcuma phaeocaulis",
+    "Gentiana scabra"
+   ],
+   "answer": "Curcuma phaeocaulis",
+   "explanation": "Curcumae Rhizoma = 아출 = 봉아출의 뿌리줄기\n과: 생강과 Zingiberaceae\n기원: 봉아출 Curcuma phaeocaulis, 광서아출 Curcuma kwangsiensis, 온울금 Curcuma wenyujin\n(약전 기원 3종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리줄기(그대로 또는 쪄서 말린 것)\n참고: 울금(덩이뿌리)과 식물이 겹침: Radix vs Rhizoma로 구별\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Sanguisorba officinalis → 오이풀 → Sanguisorbae Radix 지유\n✗ Curcuma longa → 강황 → Curcumae Radix 울금\n✗ Rehmannia glutinosa → 지황 → Rehmanniae Radix 지황\n✔ Curcuma phaeocaulis → 봉아출 → Curcumae Radix 울금, Curcumae Rhizoma 아출\n✗ Gentiana scabra → 용담 → Gentianae Scabrae Radix et Rhizoma 용담"
+  },
+  {
+   "id": 7,
+   "question": "[기원 · Caryophyllaceae] Stellariae seu Gypsophilae Radix 의 기원식물은?",
+   "choices": [
+    "Stellaria dichotoma var. lanceolata",
+    "Aconitum carmichaeli",
+    "Atractylodes lancea",
+    "Angelica acutiloba",
+    "Hydrastis canadensis"
+   ],
+   "answer": "Stellaria dichotoma var. lanceolata",
+   "explanation": "Stellariae seu Gypsophilae Radix = 은시호 = 은시호의 뿌리\n과: 석죽과 Caryophyllaceae\n기원: 은시호 Stellaria dichotoma var. lanceolata, 대나물 Gypsophila oldhamiana\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리\n참고: seu = 또는: Stellaria 또는 Gypsophila. 족보 보기에 Gypsophila oldhamiana가 나옴\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Stellaria dichotoma var. lanceolata → 은시호 → Stellariae seu Gypsophilae Radix 은시호\n✗ Aconitum carmichaeli → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오\n✗ Atractylodes lancea → 모창출 → Atractylodis Rhizoma 창출\n✗ Angelica acutiloba → 일당귀 → Japonicae Angelicae Radix 일당귀\n✗ Hydrastis canadensis → 히드라스티스 → Hydrastidis Rhizoma 히드라스티스근"
+  },
+  {
+   "id": 8,
+   "question": "[기원 · Apocynaceae] Rauwolfiae Radix 의 기원식물은?",
+   "choices": [
+    "Strophanthus kombe",
+    "Astragalus membranaceus",
+    "Trichosanthes kirilowii",
+    "Lepidium apetalum",
+    "Rauwolfia serpentina"
+   ],
+   "answer": "Rauwolfia serpentina",
+   "explanation": "Rauwolfiae Radix = 인도사목 = 인도사목의 뿌리\n과: 협죽도과 Apocynaceae\n기원: 인도사목 Rauwolfia serpentina\n약용부위: 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Strophanthus kombe → 스트로판투스 → Strophanthi Semen 스트로판투스\n✗ Astragalus membranaceus → 황기 → Astragali Radix 황기\n✗ Trichosanthes kirilowii → 하눌타리 → Trichosanthis Radix 괄루근, Trichosanthis Semen 괄루인\n✗ Lepidium apetalum → 다닥냉이 → Lepidii seu Descurainiae Semen 정력자\n✔ Rauwolfia serpentina → 인도사목 → Rauwolfiae Radix 인도사목"
+  },
+  {
+   "id": 9,
+   "question": "[기원 · Apocynaceae] Strophanthi Semen 의 기원식물은?",
+   "choices": [
+    "Zizyphus jujuba var. spinosa",
+    "Allium fistulosum",
+    "Rauwolfia serpentina",
+    "Strophanthus kombe",
+    "Imperata cylindrica var. koenigii"
+   ],
+   "answer": "Strophanthus kombe",
+   "explanation": "Strophanthi Semen = 스트로판투스 = 스트로판투스의 씨\n과: 협죽도과 Apocynaceae\n기원: 스트로판투스 Strophanthus kombe\n약용부위: 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Zizyphus jujuba var. spinosa → 묏대추나무 → Zizyphi Semen 산조인\n✗ Allium fistulosum → 파 → Allii Fistulosi Bulbus 총백\n✗ Rauwolfia serpentina → 인도사목 → Rauwolfiae Radix 인도사목\n✔ Strophanthus kombe → 스트로판투스 → Strophanthi Semen 스트로판투스\n✗ Imperata cylindrica var. koenigii → 띠 → Imperatae Rhizoma 모근"
+  },
+  {
+   "id": 10,
+   "question": "[기원 · Boraginaceae] Lithospermi Radix 의 기원식물은?",
+   "choices": [
+    "Lepidium apetalum",
+    "Pueraria lobata",
+    "Scopolia japonica",
+    "Lithospermum erythrorhizon",
+    "Pulsatilla koreana"
+   ],
+   "answer": "Lithospermum erythrorhizon",
+   "explanation": "Lithospermi Radix = 자근 = 지치의 뿌리\n과: 지치과 Boraginaceae\n기원: 지치 Lithospermum erythrorhizon\n약용부위: 뿌리\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Lepidium apetalum → 다닥냉이 → Lepidii seu Descurainiae Semen 정력자\n✗ Pueraria lobata → 칡 → Puerariae Radix 갈근, Puerariae Flos 갈화\n✗ Scopolia japonica → 미치광이풀 → Scopoliae Rhizoma 스코폴리아근\n✔ Lithospermum erythrorhizon → 지치 → Lithospermi Radix 자근\n✗ Pulsatilla koreana → 할미꽃 → Pulsatillae Radix 백두옹"
+  }
+ ]
+}

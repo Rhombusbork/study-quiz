@@ -1,0 +1,124 @@
+{
+ "deckId": "pharmacognosy-refine-ax1-0-trick-2",
+ "subject": "생약학 족보",
+ "title": "① 약용부위 함정 2 · Tuber·덩이뿌리·덩이줄기 (11~19)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[약용부위 · Alismataceae] Alismatis Rhizoma 의 실제 약용부위는?",
+   "choices": [
+    "비늘줄기",
+    "덩이줄기",
+    "자근(곁뿌리)을 가공한 것",
+    "모근(덩이뿌리)",
+    "뿌리줄기"
+   ],
+   "answer": "덩이줄기",
+   "explanation": "Alismatis Rhizoma = 택사\n약전 약용부위: 덩이줄기\n기원: 질경이택사 Alisma orientale\n참고: 족보 정답 학명 Alisma orientale\n근거: 족보 보기·정답으로 확인"
+  },
+  {
+   "id": 2,
+   "question": "[약용부위 · Zingiberaceae] Curcumae Radix 의 실제 약용부위는?",
+   "choices": [
+    "뿌리 및 뿌리줄기",
+    "비늘줄기",
+    "덩이뿌리",
+    "덩이줄기",
+    "줄기 및 뿌리줄기"
+   ],
+   "answer": "덩이뿌리",
+   "explanation": "Curcumae Radix = 울금\n약전 약용부위: 덩이뿌리\n기원: 강황 Curcuma longa, 온울금 Curcuma wenyujin, 광서아출 Curcuma kwangsiensis, 봉아출 Curcuma phaeocaulis\n참고: 울금의 대표 기원식물 이름이 '강황'(C. longa). 아출(뿌리줄기)과 식물이 겹침\n근거: ⚠ 약전 원문 미확인(일반 지식)"
+  },
+  {
+   "id": 3,
+   "question": "[약용부위 · Zingiberaceae] Curcumae Rhizoma 의 실제 약용부위는?",
+   "choices": [
+    "뿌리줄기",
+    "비늘줄기",
+    "자근(곁뿌리)을 가공한 것",
+    "덩이뿌리",
+    "덩이줄기"
+   ],
+   "answer": "뿌리줄기",
+   "explanation": "Curcumae Rhizoma = 아출\n약전 약용부위: 뿌리줄기(그대로 또는 쪄서 말린 것)\n기원: 봉아출 Curcuma phaeocaulis, 광서아출 Curcuma kwangsiensis, 온울금 Curcuma wenyujin\n참고: 울금(덩이뿌리)과 식물이 겹침: Radix vs Rhizoma로 구별\n근거: 약전·생약규격집 원문 확인"
+  },
+  {
+   "id": 4,
+   "question": "[약용부위 · Polygonaceae] Polygoni Multiflori Radix 의 실제 약용부위는?",
+   "choices": [
+    "뿌리줄기",
+    "줄기 및 뿌리줄기",
+    "덩이뿌리",
+    "자근(곁뿌리)을 가공한 것",
+    "비늘줄기"
+   ],
+   "answer": "덩이뿌리",
+   "explanation": "Polygoni Multiflori Radix = 하수오\n약전 약용부위: 덩이뿌리\n기원: 하수오 Polygonum multiflorum\n참고: 약전 과명 표기는 여뀌과\n근거: 약전·생약규격집 원문 확인"
+  },
+  {
+   "id": 5,
+   "question": "[약용부위 · Stemonaceae] Stemonae Radix 의 실제 약용부위는?",
+   "choices": [
+    "자근(곁뿌리)을 가공한 것",
+    "뿌리 및 뿌리줄기",
+    "덩이뿌리",
+    "비늘줄기",
+    "뿌리줄기"
+   ],
+   "answer": "덩이뿌리",
+   "explanation": "Stemonae Radix = 백부근\n약전 약용부위: 덩이뿌리\n기원: 만생백부 Stemona japonica, 직립백부 Stemona sessilifolia, 대엽백부 Stemona tuberosa\n근거: 약전·생약규격집 원문 확인"
+  },
+  {
+   "id": 6,
+   "question": "[약용부위 · Dioscoreaceae] Dioscoreae Rhizoma 의 실제 약용부위는?",
+   "choices": [
+    "비늘줄기",
+    "덩이줄기",
+    "뿌리줄기",
+    "덩이뿌리",
+    "자근(곁뿌리)을 가공한 것"
+   ],
+   "answer": "뿌리줄기",
+   "explanation": "Dioscoreae Rhizoma = 산약\n약전 약용부위: 뿌리줄기(담근체)\n기원: 마 Dioscorea batatas, 참마 Dioscorea japonica\n참고: 족보: D. tokoro·D. nipponica는 기원이 아님\n근거: 족보 보기·정답으로 확인"
+  },
+  {
+   "id": 7,
+   "question": "[약용부위 · Menispermaceae] Sinomeni Caulis et Rhizoma 의 실제 약용부위는?",
+   "choices": [
+    "덩이뿌리",
+    "줄기 및 뿌리줄기",
+    "자근(곁뿌리)을 가공한 것",
+    "뿌리 및 뿌리줄기",
+    "덩이줄기"
+   ],
+   "answer": "줄기 및 뿌리줄기",
+   "explanation": "Sinomeni Caulis et Rhizoma = 방기\n약전 약용부위: 줄기 및 뿌리줄기\n기원: 방기(청풍등) Sinomenium acutum\n근거: ⚠ 약전 원문 미확인(일반 지식)"
+  },
+  {
+   "id": 8,
+   "question": "[약용부위 · Umbelliferae] Glehniae Radix cum Rhizoma 의 실제 약용부위는?",
+   "choices": [
+    "덩이뿌리",
+    "자근(곁뿌리)을 가공한 것",
+    "비늘줄기",
+    "모근(덩이뿌리)",
+    "뿌리 및 뿌리줄기"
+   ],
+   "answer": "뿌리 및 뿌리줄기",
+   "explanation": "Glehniae Radix cum Rhizoma = 해방풍\n약전 약용부위: 뿌리 및 뿌리줄기\n기원: 갯방풍 Glehnia littoralis\n참고: cum = ~와 함께\n근거: ⚠ 약전 원문 미확인(일반 지식)"
+  },
+  {
+   "id": 9,
+   "question": "[약용부위 · Leguminosae] Puerariae Flos 의 실제 약용부위는?",
+   "choices": [
+    "뿌리",
+    "꽃(꽃봉오리)",
+    "뿌리 및 뿌리줄기",
+    "덩이뿌리",
+    "비늘줄기"
+   ],
+   "answer": "꽃(꽃봉오리)",
+   "explanation": "Puerariae Flos = 갈화\n약전 약용부위: 꽃(꽃봉오리)\n기원: 칡 Pueraria lobata\n참고: 같은 식물: 갈근 Puerariae Radix = 칡의 뿌리. 족보: '칡의 꽃봉오리에 해당하는 생약인 갈화'\n근거: 족보 보기·정답으로 확인"
+  }
+ ]
+}

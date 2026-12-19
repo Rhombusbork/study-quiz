@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax1-origin-11",
+ "subject": "생약학 족보",
+ "title": "① 기원식물 11 · 난초과·택사과·사초과·양귀비과·십자화과·메꽃과·이나무과 (101~110)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기원 · Orchidaceae] Gastrodiae Rhizoma 의 기원식물은?",
+   "choices": [
+    "Gastrodia elata",
+    "Morinda officinalis",
+    "Aconitum carmichaeli",
+    "Dioscorea batatas",
+    "Raphanus sativus"
+   ],
+   "answer": "Gastrodia elata",
+   "explanation": "Gastrodiae Rhizoma = 천마 = 천마의 덩이줄기\n과: 난초과 Orchidaceae\n기원: 천마 Gastrodia elata\n약용부위: 덩이줄기(쪄서 말린 것)\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Gastrodia elata → 천마 → Gastrodiae Rhizoma 천마\n✗ Morinda officinalis → 파극천 → Morindae Radix 파극천\n✗ Aconitum carmichaeli → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오\n✗ Dioscorea batatas → 마 → Dioscoreae Rhizoma 산약\n✗ Raphanus sativus → 무 → Raphani Semen 내복자"
+  },
+  {
+   "id": 2,
+   "question": "[기원 · Alismataceae] Alismatis Rhizoma 의 기원식물은?",
+   "choices": [
+    "Alisma orientale",
+    "Dioscorea batatas",
+    "Sanguisorba officinalis",
+    "Rauwolfia serpentina",
+    "Cephaelis ipecacuanha"
+   ],
+   "answer": "Alisma orientale",
+   "explanation": "Alismatis Rhizoma = 택사 = 질경이택사의 덩이줄기\n과: 택사과 Alismataceae\n기원: 질경이택사 Alisma orientale\n약용부위: 덩이줄기\n참고: 족보 정답 학명 Alisma orientale\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✔ Alisma orientale → 질경이택사 → Alismatis Rhizoma 택사\n✗ Dioscorea batatas → 마 → Dioscoreae Rhizoma 산약\n✗ Sanguisorba officinalis → 오이풀 → Sanguisorbae Radix 지유\n✗ Rauwolfia serpentina → 인도사목 → Rauwolfiae Radix 인도사목\n✗ Cephaelis ipecacuanha → 토근 → Ipecacuanhae Radix et Rhizoma 토근"
+  },
+  {
+   "id": 3,
+   "question": "[기원 · Cyperaceae] Cyperi Rhizoma 의 기원식물은?",
+   "choices": [
+    "Cyperus rotundus",
+    "Aralia continentalis",
+    "Dipsacus asperoides",
+    "Prunus persica",
+    "Allium fistulosum"
+   ],
+   "answer": "Cyperus rotundus",
+   "explanation": "Cyperi Rhizoma = 향부자 = 향부자의 뿌리줄기\n과: 사초과 Cyperaceae\n기원: 향부자 Cyperus rotundus\n약용부위: 뿌리줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Cyperus rotundus → 향부자 → Cyperi Rhizoma 향부자\n✗ Aralia continentalis → 독활(땅두릅) → Araliae Continentalis Radix 독활\n✗ Dipsacus asperoides → 천속단 → Dipsaci Radix 속단\n✗ Prunus persica → 복숭아나무 → Persicae Semen 도인\n✗ Allium fistulosum → 파 → Allii Fistulosi Bulbus 총백"
+  },
+  {
+   "id": 4,
+   "question": "[기원 · Papaveraceae] Corydalis Tuber 의 기원식물은?",
+   "choices": [
+    "Polygala senega",
+    "Platycodon grandiflorum",
+    "Glycyrrhiza uralensis",
+    "Corydalis turtschaninovii f. yanhusuo",
+    "Cephaelis ipecacuanha"
+   ],
+   "answer": "Corydalis turtschaninovii f. yanhusuo",
+   "explanation": "Corydalis Tuber = 현호색 = 연호색의 덩이줄기\n과: 양귀비과 Papaveraceae\n기원: 연호색 Corydalis turtschaninovii f. yanhusuo\n약용부위: 덩이줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Polygala senega → 세네가 → Senegae Radix 세네가\n✗ Platycodon grandiflorum → 도라지 → Platycodi Radix 길경\n✗ Glycyrrhiza uralensis → 감초 → Glycyrrhizae Radix et Rhizoma 감초\n✔ Corydalis turtschaninovii f. yanhusuo → 연호색 → Corydalis Tuber 현호색\n✗ Cephaelis ipecacuanha → 토근 → Ipecacuanhae Radix et Rhizoma 토근"
+  },
+  {
+   "id": 5,
+   "question": "[기원 · Cruciferae] Brassicae Semen 의 기원식물은?",
+   "choices": [
+    "Brassica juncea",
+    "Lepidium apetalum",
+    "Alisma orientale",
+    "Raphanus sativus",
+    "Phragmites communis"
+   ],
+   "answer": "Brassica juncea",
+   "explanation": "Brassicae Semen = 개자 = 겨자의 잘 익은 씨\n과: 십자화과 Cruciferae\n기원: 겨자 Brassica juncea\n약용부위: 잘 익은 씨\n근거: 공부 노트로 확인\n\n보기 풀이\n✔ Brassica juncea → 겨자 → Brassicae Semen 개자\n✗ Lepidium apetalum → 다닥냉이 → Lepidii seu Descurainiae Semen 정력자\n✗ Alisma orientale → 질경이택사 → Alismatis Rhizoma 택사\n✗ Raphanus sativus → 무 → Raphani Semen 내복자\n✗ Phragmites communis → 갈대 → Phragmitis Rhizoma 노근"
+  },
+  {
+   "id": 6,
+   "question": "[기원 · Cruciferae] Raphani Semen 의 기원식물은?",
+   "choices": [
+    "Raphanus sativus",
+    "Dolichos lablab",
+    "Lepidium apetalum",
+    "Brassica juncea",
+    "Coffea arabica"
+   ],
+   "answer": "Raphanus sativus",
+   "explanation": "Raphani Semen = 내복자 = 무의 잘 익은 씨\n과: 십자화과 Cruciferae\n기원: 무 Raphanus sativus\n약용부위: 잘 익은 씨\n근거: 공부 노트로 확인\n\n보기 풀이\n✔ Raphanus sativus → 무 → Raphani Semen 내복자\n✗ Dolichos lablab → 편두 → Dolichos Semen 백편두\n✗ Lepidium apetalum → 다닥냉이 → Lepidii seu Descurainiae Semen 정력자\n✗ Brassica juncea → 겨자 → Brassicae Semen 개자\n✗ Coffea arabica → 커피나무 → Coffeae Semen 커피두"
+  },
+  {
+   "id": 7,
+   "question": "[기원 · Cruciferae] Lepidii seu Descurainiae Semen 의 기원식물은?",
+   "choices": [
+    "Lepidium apetalum",
+    "Euphorbia pekinensis",
+    "Coptis japonica",
+    "Brassica juncea",
+    "Raphanus sativus"
+   ],
+   "answer": "Lepidium apetalum",
+   "explanation": "Lepidii seu Descurainiae Semen = 정력자 = 다닥냉이의 잘 익은 씨\n과: 십자화과 Cruciferae\n기원: 다닥냉이 Lepidium apetalum, 재쑥 Descurainia sophia\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 잘 익은 씨\n참고: seu = 또는: Lepidium 또는 Descurainia\n근거: 공부 노트로 확인\n\n보기 풀이\n✔ Lepidium apetalum → 다닥냉이 → Lepidii seu Descurainiae Semen 정력자\n✗ Euphorbia pekinensis → 대극 → Euphorbiae Pekinensis Radix 대극\n✗ Coptis japonica → 황련 → Coptidis Rhizoma 황련\n✗ Brassica juncea → 겨자 → Brassicae Semen 개자\n✗ Raphanus sativus → 무 → Raphani Semen 내복자"
+  },
+  {
+   "id": 8,
+   "question": "[기원 · Convolvulaceae] Pharbitidis Semen 의 기원식물은?",
+   "choices": [
+    "Polygonum multiflorum",
+    "Polygonatum sibiricum",
+    "Pharbitis nil",
+    "Rauwolfia serpentina",
+    "Cuscuta japonica"
+   ],
+   "answer": "Pharbitis nil",
+   "explanation": "Pharbitidis Semen = 견우자 = 나팔꽃의 잘 익은 씨\n과: 메꽃과 Convolvulaceae\n기원: 나팔꽃 Pharbitis nil, 둥근잎나팔꽃 Pharbitis purpurea\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 잘 익은 씨\n근거: 공부 노트로 확인\n\n보기 풀이\n✗ Polygonum multiflorum → 하수오 → Polygoni Multiflori Radix 하수오\n✗ Polygonatum sibiricum → 층층갈고리둥굴레 → Polygonati Rhizoma 황정\n✔ Pharbitis nil → 나팔꽃 → Pharbitidis Semen 견우자\n✗ Rauwolfia serpentina → 인도사목 → Rauwolfiae Radix 인도사목\n✗ Cuscuta japonica → 새삼 → Cuscutae Semen 토사자"
+  },
+  {
+   "id": 9,
+   "question": "[기원 · Convolvulaceae] Cuscutae Semen 의 기원식물은?",
+   "choices": [
+    "Clematis mandshurica",
+    "Cephaelis ipecacuanha",
+    "Cuscuta japonica",
+    "Astragalus membranaceus",
+    "Pharbitis nil"
+   ],
+   "answer": "Cuscuta japonica",
+   "explanation": "Cuscutae Semen = 토사자 = 새삼의 잘 익은 씨\n과: 메꽃과 Convolvulaceae\n기원: 새삼 Cuscuta japonica, 갯실새삼 Cuscuta chinensis\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 잘 익은 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Clematis mandshurica → 으아리 → Clematidis Radix et Rhizoma 위령선\n✗ Cephaelis ipecacuanha → 토근 → Ipecacuanhae Radix et Rhizoma 토근\n✔ Cuscuta japonica → 새삼 → Cuscutae Semen 토사자\n✗ Astragalus membranaceus → 황기 → Astragali Radix 황기\n✗ Pharbitis nil → 나팔꽃 → Pharbitidis Semen 견우자"
+  },
+  {
+   "id": 10,
+   "question": "[기원 · Flacourtiaceae] Hydnocarpi Semen 의 기원식물은?",
+   "choices": [
+    "Anemarrhena asphodeloides",
+    "Hydnocarpus anthelmintica",
+    "Cnidium officinale",
+    "Jateorhiza columba",
+    "Gentiana scabra"
+   ],
+   "answer": "Hydnocarpus anthelmintica",
+   "explanation": "Hydnocarpi Semen = 대풍자 = 대풍자의 씨\n과: 이나무과 Flacourtiaceae\n기원: 대풍자 Hydnocarpus anthelmintica\n약용부위: 씨\n참고: 관능검사지침: 동속 근연식물(해남대풍자 등)도 함께 언급. 과명은 산유자나무과로도 씀\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Anemarrhena asphodeloides → 지모 → Anemarrhenae Rhizoma 지모\n✔ Hydnocarpus anthelmintica → 대풍자 → Hydnocarpi Semen 대풍자\n✗ Cnidium officinale → 천궁 → Cnidii Rhizoma 천궁\n✗ Jateorhiza columba → 칼룸바 → Calumbae Radix 칼룸바\n✗ Gentiana scabra → 용담 → Gentianae Scabrae Radix et Rhizoma 용담"
+  }
+ ]
+}

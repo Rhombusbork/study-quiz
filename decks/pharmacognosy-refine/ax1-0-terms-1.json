@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax1-0-terms-1",
+ "subject": "생약학 족보",
+ "title": "① 약용부위 용어 1 · Radix·Rhizoma… 뜻 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[약용부위 용어] Radix 의 뜻은?",
+   "choices": [
+    "열매",
+    "껍질(수피)",
+    "줄기 및 뿌리줄기",
+    "뿌리줄기가 붙은 뿌리",
+    "뿌리"
+   ],
+   "answer": "뿌리",
+   "explanation": "Radix = 뿌리\n예: Puerariae Radix 갈근, Ginseng Radix 인삼\n\n보기 풀이\n✗ 열매 → Fructus\n✗ 껍질(수피) → Cortex\n✗ 줄기 및 뿌리줄기 → Caulis et Rhizoma\n✗ 뿌리줄기가 붙은 뿌리 → Radix cum Rhizoma\n✔ 뿌리 → Radix"
+  },
+  {
+   "id": 2,
+   "question": "[약용부위 용어] Rhizoma 의 뜻은?",
+   "choices": [
+    "뿌리줄기",
+    "껍질(수피)",
+    "줄기",
+    "비늘줄기",
+    "덩이뿌리 또는 덩이줄기"
+   ],
+   "answer": "뿌리줄기",
+   "explanation": "Rhizoma = 뿌리줄기\n예: Cnidii Rhizoma 천궁, Coptidis Rhizoma 황련\n\n보기 풀이\n✔ 뿌리줄기 → Rhizoma\n✗ 껍질(수피) → Cortex\n✗ 줄기 → Caulis\n✗ 비늘줄기 → Bulbus\n✗ 덩이뿌리 또는 덩이줄기 → Tuber"
+  },
+  {
+   "id": 3,
+   "question": "[약용부위 용어] Radix et Rhizoma 의 뜻은?",
+   "choices": [
+    "잎",
+    "뿌리 및 뿌리줄기",
+    "뿌리줄기",
+    "전초(지상부)",
+    "껍질(수피)"
+   ],
+   "answer": "뿌리 및 뿌리줄기",
+   "explanation": "Radix et Rhizoma = 뿌리 및 뿌리줄기\n예: Glycyrrhizae Radix et Rhizoma 감초, Rhei Radix et Rhizoma 대황\n\n보기 풀이\n✗ 잎 → Folium\n✔ 뿌리 및 뿌리줄기 → Radix et Rhizoma\n✗ 뿌리줄기 → Rhizoma\n✗ 전초(지상부) → Herba\n✗ 껍질(수피) → Cortex"
+  },
+  {
+   "id": 4,
+   "question": "[약용부위 용어] Tuber 의 뜻은?",
+   "choices": [
+    "덩이뿌리 또는 덩이줄기",
+    "잎",
+    "씨",
+    "비늘줄기",
+    "줄기 및 뿌리줄기"
+   ],
+   "answer": "덩이뿌리 또는 덩이줄기",
+   "explanation": "Tuber = 덩이뿌리 또는 덩이줄기\n예: Liriopis seu Ophiopogonis Tuber 맥문동(덩이뿌리), Pinelliae Tuber 반하(덩이줄기)\n\n보기 풀이\n✔ 덩이뿌리 또는 덩이줄기 → Tuber\n✗ 잎 → Folium\n✗ 씨 → Semen\n✗ 비늘줄기 → Bulbus\n✗ 줄기 및 뿌리줄기 → Caulis et Rhizoma"
+  },
+  {
+   "id": 5,
+   "question": "[약용부위 용어] Bulbus 의 뜻은?",
+   "choices": [
+    "줄기 및 뿌리줄기",
+    "어린가지",
+    "잎",
+    "비늘줄기",
+    "덩이뿌리 또는 덩이줄기"
+   ],
+   "answer": "비늘줄기",
+   "explanation": "Bulbus = 비늘줄기\n예: Allii Bulbus 대산, Lilii Bulbus 백합, Fritillariae Thunbergii Bulbus 절패모\n\n보기 풀이\n✗ 줄기 및 뿌리줄기 → Caulis et Rhizoma\n✗ 어린가지 → Ramulus\n✗ 잎 → Folium\n✔ 비늘줄기 → Bulbus\n✗ 덩이뿌리 또는 덩이줄기 → Tuber"
+  },
+  {
+   "id": 6,
+   "question": "[약용부위 용어] Semen 의 뜻은?",
+   "choices": [
+    "뿌리줄기",
+    "껍질(수피)",
+    "줄기 및 뿌리줄기",
+    "씨",
+    "덩이뿌리 또는 덩이줄기"
+   ],
+   "answer": "씨",
+   "explanation": "Semen = 씨\n예: Armeniacae Semen 행인, Cassiae Semen 결명자\n\n보기 풀이\n✗ 뿌리줄기 → Rhizoma\n✗ 껍질(수피) → Cortex\n✗ 줄기 및 뿌리줄기 → Caulis et Rhizoma\n✔ 씨 → Semen\n✗ 덩이뿌리 또는 덩이줄기 → Tuber"
+  },
+  {
+   "id": 7,
+   "question": "[약용부위 용어] Fructus 의 뜻은?",
+   "choices": [
+    "잎",
+    "뿌리줄기",
+    "껍질(수피)",
+    "비늘줄기",
+    "열매"
+   ],
+   "answer": "열매",
+   "explanation": "Fructus = 열매\n예: Amomi Fructus 사인, Xanthii Fructus 창이자(족보 보기)\n\n보기 풀이\n✗ 잎 → Folium\n✗ 뿌리줄기 → Rhizoma\n✗ 껍질(수피) → Cortex\n✗ 비늘줄기 → Bulbus\n✔ 열매 → Fructus"
+  },
+  {
+   "id": 8,
+   "question": "[약용부위 용어] Flos 의 뜻은?",
+   "choices": [
+    "어린가지",
+    "뿌리",
+    "뿌리 및 뿌리줄기",
+    "잎",
+    "꽃"
+   ],
+   "answer": "꽃",
+   "explanation": "Flos = 꽃\n예: Puerariae Flos 갈화\n\n보기 풀이\n✗ 어린가지 → Ramulus\n✗ 뿌리 → Radix\n✗ 뿌리 및 뿌리줄기 → Radix et Rhizoma\n✗ 잎 → Folium\n✔ 꽃 → Flos"
+  },
+  {
+   "id": 9,
+   "question": "[약용부위 용어] Folium 의 뜻은?",
+   "choices": [
+    "뿌리줄기가 붙은 뿌리",
+    "껍질(수피)",
+    "뿌리",
+    "잎",
+    "줄기"
+   ],
+   "answer": "잎",
+   "explanation": "Folium = 잎\n예: Daturae Folium 다투라엽, Belladonnae Folium 벨라돈나엽\n\n보기 풀이\n✗ 뿌리줄기가 붙은 뿌리 → Radix cum Rhizoma\n✗ 껍질(수피) → Cortex\n✗ 뿌리 → Radix\n✔ 잎 → Folium\n✗ 줄기 → Caulis"
+  },
+  {
+   "id": 10,
+   "question": "[약용부위 용어] Herba 의 뜻은?",
+   "choices": [
+    "꽃",
+    "전초(지상부)",
+    "비늘줄기",
+    "열매",
+    "뿌리"
+   ],
+   "answer": "전초(지상부)",
+   "explanation": "Herba = 전초(지상부)\n예: Ephedrae Herba 마황\n\n보기 풀이\n✗ 꽃 → Flos\n✔ 전초(지상부) → Herba\n✗ 비늘줄기 → Bulbus\n✗ 열매 → Fructus\n✗ 뿌리 → Radix"
+  }
+ ]
+}

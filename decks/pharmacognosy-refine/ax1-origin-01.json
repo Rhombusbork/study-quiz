@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax1-origin-01",
+ "subject": "생약학 족보",
+ "title": "① 기원식물 01 · 콩과 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기원 · Leguminosae] Puerariae Radix 의 기원식물은?",
+   "choices": [
+    "Glycyrrhiza uralensis",
+    "Astragalus membranaceus",
+    "Pueraria lobata",
+    "Derris elliptica",
+    "Dolichos lablab"
+   ],
+   "answer": "Pueraria lobata",
+   "explanation": "Puerariae Radix = 갈근 = 칡의 뿌리\n과: 콩과 Leguminosae\n기원: 칡 Pueraria lobata\n약용부위: 뿌리(그대로 또는 주피를 제거한 것)\n참고: 같은 식물: 갈화 Puerariae Flos = 칡의 꽃(꽃봉오리)\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Glycyrrhiza uralensis → 감초 → Glycyrrhizae Radix et Rhizoma 감초\n✗ Astragalus membranaceus → 황기 → Astragali Radix 황기\n✔ Pueraria lobata → 칡 → Puerariae Radix 갈근, Puerariae Flos 갈화\n✗ Derris elliptica → 데리스 → Derridis Radix 데리스근\n✗ Dolichos lablab → 편두 → Dolichos Semen 백편두"
+  },
+  {
+   "id": 2,
+   "question": "[기원 · Leguminosae] Puerariae Flos 의 기원식물은?",
+   "choices": [
+    "Physostigma venenosum",
+    "Sophora flavescens",
+    "Dolichos lablab",
+    "Pueraria lobata",
+    "Glycyrrhiza uralensis"
+   ],
+   "answer": "Pueraria lobata",
+   "explanation": "Puerariae Flos = 갈화 = 칡의 꽃\n과: 콩과 Leguminosae\n기원: 칡 Pueraria lobata\n약용부위: 꽃(꽃봉오리)\n참고: 같은 식물: 갈근 Puerariae Radix = 칡의 뿌리. 족보: '칡의 꽃봉오리에 해당하는 생약인 갈화'\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Physostigma venenosum → 카라발두(Calabar bean) → Physostigmatis Semen 카라발두\n✗ Sophora flavescens → 고삼(도둑놈의지팡이) → Sophorae Radix 고삼\n✗ Dolichos lablab → 편두 → Dolichos Semen 백편두\n✔ Pueraria lobata → 칡 → Puerariae Radix 갈근, Puerariae Flos 갈화\n✗ Glycyrrhiza uralensis → 감초 → Glycyrrhizae Radix et Rhizoma 감초"
+  },
+  {
+   "id": 3,
+   "question": "[기원 · Leguminosae] Glycyrrhizae Radix et Rhizoma 의 기원식물은?",
+   "choices": [
+    "Pueraria lobata",
+    "Derris elliptica",
+    "Psoralea corylifolia",
+    "Astragalus membranaceus",
+    "Glycyrrhiza uralensis"
+   ],
+   "answer": "Glycyrrhiza uralensis",
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 = 감초의 뿌리 및 뿌리줄기\n과: 콩과 Leguminosae\n기원: 감초 Glycyrrhiza uralensis, 광과감초 Glycyrrhiza glabra, 창과감초 Glycyrrhiza inflata\n(약전 기원 3종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리 및 뿌리줄기(그대로 또는 주피를 제거한 것)\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Pueraria lobata → 칡 → Puerariae Radix 갈근, Puerariae Flos 갈화\n✗ Derris elliptica → 데리스 → Derridis Radix 데리스근\n✗ Psoralea corylifolia → 보골지 → Psoraleae Semen 보골지\n✗ Astragalus membranaceus → 황기 → Astragali Radix 황기\n✔ Glycyrrhiza uralensis → 감초 → Glycyrrhizae Radix et Rhizoma 감초"
+  },
+  {
+   "id": 4,
+   "question": "[기원 · Leguminosae] Sophorae Radix 의 기원식물은?",
+   "choices": [
+    "Dolichos lablab",
+    "Pueraria lobata",
+    "Psoralea corylifolia",
+    "Cassia tora",
+    "Sophora flavescens"
+   ],
+   "answer": "Sophora flavescens",
+   "explanation": "Sophorae Radix = 고삼 = 고삼(도둑놈의지팡이)의 뿌리\n과: 콩과 Leguminosae\n기원: 고삼(도둑놈의지팡이) Sophora flavescens\n약용부위: 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Dolichos lablab → 편두 → Dolichos Semen 백편두\n✗ Pueraria lobata → 칡 → Puerariae Radix 갈근, Puerariae Flos 갈화\n✗ Psoralea corylifolia → 보골지 → Psoraleae Semen 보골지\n✗ Cassia tora → 결명차 → Cassiae Semen 결명자\n✔ Sophora flavescens → 고삼(도둑놈의지팡이) → Sophorae Radix 고삼"
+  },
+  {
+   "id": 5,
+   "question": "[기원 · Leguminosae] Derridis Radix 의 기원식물은?",
+   "choices": [
+    "Cassia tora",
+    "Physostigma venenosum",
+    "Derris elliptica",
+    "Pueraria lobata",
+    "Astragalus membranaceus"
+   ],
+   "answer": "Derris elliptica",
+   "explanation": "Derridis Radix = 데리스근 = 데리스의 뿌리\n과: 콩과 Leguminosae\n기원: 데리스 Derris elliptica\n약용부위: 뿌리\n참고: 라틴 생약명은 덱 자료에 없어 일반 표기를 씀\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Cassia tora → 결명차 → Cassiae Semen 결명자\n✗ Physostigma venenosum → 카라발두(Calabar bean) → Physostigmatis Semen 카라발두\n✔ Derris elliptica → 데리스 → Derridis Radix 데리스근\n✗ Pueraria lobata → 칡 → Puerariae Radix 갈근, Puerariae Flos 갈화\n✗ Astragalus membranaceus → 황기 → Astragali Radix 황기"
+  },
+  {
+   "id": 6,
+   "question": "[기원 · Leguminosae] Astragali Radix 의 기원식물은?",
+   "choices": [
+    "Cassia tora",
+    "Astragalus membranaceus",
+    "Psoralea corylifolia",
+    "Sophora flavescens",
+    "Dolichos lablab"
+   ],
+   "answer": "Astragalus membranaceus",
+   "explanation": "Astragali Radix = 황기 = 황기의 뿌리\n과: 콩과 Leguminosae\n기원: 황기 Astragalus membranaceus, 몽골황기 Astragalus membranaceus var. mongholicus\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Cassia tora → 결명차 → Cassiae Semen 결명자\n✔ Astragalus membranaceus → 황기 → Astragali Radix 황기\n✗ Psoralea corylifolia → 보골지 → Psoraleae Semen 보골지\n✗ Sophora flavescens → 고삼(도둑놈의지팡이) → Sophorae Radix 고삼\n✗ Dolichos lablab → 편두 → Dolichos Semen 백편두"
+  },
+  {
+   "id": 7,
+   "question": "[기원 · Leguminosae] Cassiae Semen 의 기원식물은?",
+   "choices": [
+    "Cassia tora",
+    "Astragalus membranaceus",
+    "Sophora flavescens",
+    "Derris elliptica",
+    "Physostigma venenosum"
+   ],
+   "answer": "Cassia tora",
+   "explanation": "Cassiae Semen = 결명자 = 결명차의 잘 익은 씨\n과: 콩과 Leguminosae\n기원: 결명차 Cassia tora, 결명 Cassia obtusifolia\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 잘 익은 씨\n참고: 주의: 결명차 = C. tora, 결명 = C. obtusifolia\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✔ Cassia tora → 결명차 → Cassiae Semen 결명자\n✗ Astragalus membranaceus → 황기 → Astragali Radix 황기\n✗ Sophora flavescens → 고삼(도둑놈의지팡이) → Sophorae Radix 고삼\n✗ Derris elliptica → 데리스 → Derridis Radix 데리스근\n✗ Physostigma venenosum → 카라발두(Calabar bean) → Physostigmatis Semen 카라발두"
+  },
+  {
+   "id": 8,
+   "question": "[기원 · Leguminosae] Dolichos Semen 의 기원식물은?",
+   "choices": [
+    "Dolichos lablab",
+    "Psoralea corylifolia",
+    "Sophora flavescens",
+    "Pueraria lobata",
+    "Physostigma venenosum"
+   ],
+   "answer": "Dolichos lablab",
+   "explanation": "Dolichos Semen = 백편두 = 편두의 잘 익은 씨\n과: 콩과 Leguminosae\n기원: 편두 Dolichos lablab\n약용부위: 잘 익은 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Dolichos lablab → 편두 → Dolichos Semen 백편두\n✗ Psoralea corylifolia → 보골지 → Psoraleae Semen 보골지\n✗ Sophora flavescens → 고삼(도둑놈의지팡이) → Sophorae Radix 고삼\n✗ Pueraria lobata → 칡 → Puerariae Radix 갈근, Puerariae Flos 갈화\n✗ Physostigma venenosum → 카라발두(Calabar bean) → Physostigmatis Semen 카라발두"
+  },
+  {
+   "id": 9,
+   "question": "[기원 · Leguminosae] Psoraleae Semen 의 기원식물은?",
+   "choices": [
+    "Cassia tora",
+    "Pueraria lobata",
+    "Psoralea corylifolia",
+    "Sophora flavescens",
+    "Derris elliptica"
+   ],
+   "answer": "Psoralea corylifolia",
+   "explanation": "Psoraleae Semen = 보골지 = 보골지의 잘 익은 열매\n과: 콩과 Leguminosae\n기원: 보골지 Psoralea corylifolia\n약용부위: 잘 익은 열매(씨)\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Cassia tora → 결명차 → Cassiae Semen 결명자\n✗ Pueraria lobata → 칡 → Puerariae Radix 갈근, Puerariae Flos 갈화\n✔ Psoralea corylifolia → 보골지 → Psoraleae Semen 보골지\n✗ Sophora flavescens → 고삼(도둑놈의지팡이) → Sophorae Radix 고삼\n✗ Derris elliptica → 데리스 → Derridis Radix 데리스근"
+  },
+  {
+   "id": 10,
+   "question": "[기원 · Leguminosae] Physostigmatis Semen 의 기원식물은?",
+   "choices": [
+    "Derris elliptica",
+    "Glycyrrhiza uralensis",
+    "Sophora flavescens",
+    "Cassia tora",
+    "Physostigma venenosum"
+   ],
+   "answer": "Physostigma venenosum",
+   "explanation": "Physostigmatis Semen = 카라발두 = 카라발두(Calabar bean)의 씨\n과: 콩과 Leguminosae\n기원: 카라발두(Calabar bean) Physostigma venenosum\n약용부위: 씨\n참고: Ordeal bean = Calabar bean. 족보 정답 학명 Physostigma venenosum\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Derris elliptica → 데리스 → Derridis Radix 데리스근\n✗ Glycyrrhiza uralensis → 감초 → Glycyrrhizae Radix et Rhizoma 감초\n✗ Sophora flavescens → 고삼(도둑놈의지팡이) → Sophorae Radix 고삼\n✗ Cassia tora → 결명차 → Cassiae Semen 결명자\n✔ Physostigma venenosum → 카라발두(Calabar bean) → Physostigmatis Semen 카라발두"
+  }
+ ]
+}
