@@ -10,7 +10,7 @@ const NO_CACHE = { cache: "no-cache" };
 // 파일이 없거나 형식이 깨졌으면 paths는 빈 배열, error에 이유를 담는다(홈 화면에 표시, 앱은 멈추지 않음).
 async function loadDeckPaths() {
   try {
-    const res = await fetch(`${DECKS_BASE}index.json`, NO_CACHE);
+    const res = await fetchRetry(`${DECKS_BASE}index.json`);
     if (!res.ok) throw new Error(`파일을 찾지 못함 (응답 ${res.status})`);
     let data;
     try {
@@ -34,9 +34,22 @@ async function loadDeckPaths() {
 }
 
 // 덱 파일 하나를 읽는다. 성공하면 { ok: true, path, deck }, 실패하면 { ok: false, path, error } 를 돌려준다.
+// GitHub Pages는 덱 100여 개를 한꺼번에 받으면 가끔 503 같은 일시 오류를 낸다 → 5xx·네트워크 오류면 잠깐 쉬고 최대 3번 다시 받는다.
+async function fetchRetry(url, tries = 4) {
+  for (let i = 1; ; i++) {
+    try {
+      const res = await fetch(url, NO_CACHE);
+      if (res.status < 500 || i >= tries) return res;
+    } catch (err) {
+      if (i >= tries) throw err;
+    }
+    await new Promise((r) => setTimeout(r, 400 * i));
+  }
+}
+
 async function loadDeck(path) {
   try {
-    const res = await fetch(`${DECKS_BASE}${path}`, NO_CACHE);
+    const res = await fetchRetry(`${DECKS_BASE}${path}`);
     if (!res.ok) throw new Error(`파일을 찾지 못함 (응답 ${res.status})`);
     let deck;
     try {

@@ -808,3 +808,4 @@ SMILES로 표현할 수 없는 전자 이동(굽은) 화살표, 반응 메커니
 - 유기약화학 직전 덱 5개를 `decks/orgchem-final-refine/`로 옮김(기본 주소에 보이게).
 
 - selfcheck: 정답을 본 뒤 Enter = 맞게 그렸다 + 바로 다음, R = 틀림 기록 + 같은 문제 다시 풀기 (js/renderers/selfcheck.js).
+- 2026-12-19: loader.js — 5xx·네트워크 오류 시 최대 3번 재시도 (Pages 503로 덱 하나가 빠지던 문제)
