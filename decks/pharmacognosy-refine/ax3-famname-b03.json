@@ -1,49 +1,36 @@
 {
  "deckId": "pharmacognosy-refine-ax3-famname-b03",
  "subject": "생약학 · 기원·과",
- "title": "③ 과 이름 03 (21~30)",
+ "title": "③ 과 이름 03 · 섞음 (21~30)",
  "questions": [
   {
    "id": 1,
-   "question": "[과 이름] Apocynaceae 의 한국어 과명은?",
+   "question": "[과 이름] Gentianaceae 의 한국어 과명은?",
    "choices": [
-    "십자화과",
-    "마과",
-    "협죽도과",
     "난초과",
-    "꿀풀과"
+    "갈매나무과",
+    "석죽과",
+    "원지과",
+    "용담과"
    ],
-   "answer": "협죽도과",
-   "explanation": "Apocynaceae = 협죽도과\n이 과 생약: 인도사목 Rauwolfiae Radix, 스트로판투스 Strophanthi Semen\n\n보기 풀이\n✗ 십자화과 = Cruciferae\n✗ 마과 = Dioscoreaceae\n✔ 협죽도과 = Apocynaceae\n✗ 난초과 = Orchidaceae\n✗ 꿀풀과 = Labiatae"
+   "answer": "용담과",
+   "explanation": "Gentianaceae = 용담과\n이 과 생약: 용담 Gentianae Scabrae Radix et Rhizoma, 겐티아나근 Gentianae Luteae Radix et Rhizoma, 진교 Gentianae Macrophyllae Radix\n\n보기 풀이\n✗ 난초과 = Orchidaceae\n✗ 갈매나무과 = Rhamnaceae\n✗ 석죽과 = Caryophyllaceae\n✗ 원지과 = Polygalaceae\n✔ 용담과 = Gentianaceae"
   },
   {
    "id": 2,
-   "question": "[과 이름] Boraginaceae 의 한국어 과명은?",
+   "question": "[과 이름] Loganiaceae 의 한국어 과명은?",
    "choices": [
-    "사초과",
-    "양귀비과",
-    "쥐방울덩굴과",
-    "가지과",
-    "지치과"
+    "마전과",
+    "콩과",
+    "대극과",
+    "수련과",
+    "난초과"
    ],
-   "answer": "지치과",
-   "explanation": "Boraginaceae = 지치과\n이 과 생약: 자근 Lithospermi Radix\n\n보기 풀이\n✗ 사초과 = Cyperaceae\n✗ 양귀비과 = Papaveraceae\n✗ 쥐방울덩굴과 = Aristolochiaceae\n✗ 가지과 = Solanaceae\n✔ 지치과 = Boraginaceae"
+   "answer": "마전과",
+   "explanation": "Loganiaceae = 마전과\n이 과 생약: 호미카 Strychni Semen\n\n보기 풀이\n✔ 마전과 = Loganiaceae\n✗ 콩과 = Leguminosae\n✗ 대극과 = Euphorbiaceae\n✗ 수련과 = Nymphaeaceae\n✗ 난초과 = Orchidaceae"
   },
   {
    "id": 3,
-   "question": "[과 이름] Paeoniaceae 의 한국어 과명은?",
-   "choices": [
-    "흑삼릉과",
-    "작약과",
-    "천남성과",
-    "대극과",
-    "난초과"
-   ],
-   "answer": "작약과",
-   "explanation": "Paeoniaceae = 작약과\n이 과 생약: 작약 Paeoniae Radix\n\n보기 풀이\n✗ 흑삼릉과 = Sparganiaceae\n✔ 작약과 = Paeoniaceae\n✗ 천남성과 = Araceae\n✗ 대극과 = Euphorbiaceae\n✗ 난초과 = Orchidaceae"
-  },
-  {
-   "id": 4,
    "question": "[과 이름] Rosaceae 의 한국어 과명은?",
    "choices": [
     "장미과",
@@ -56,46 +43,7 @@
    "explanation": "Rosaceae = 장미과\n이 과 생약: 지유 Sanguisorbae Radix, 행인 Armeniacae Semen, 고편도 Amygdali Semen Amara, 도인 Persicae Semen, 욱리인 Pruni Japonicae Semen\n\n보기 풀이\n✔ 장미과 = Rosaceae\n✗ 난초과 = Orchidaceae\n✗ 백부과 = Stemonaceae\n✗ 생강과 = Zingiberaceae\n✗ 산토끼꽃과 = Dipsacaceae"
   },
   {
-   "id": 5,
-   "question": "[과 이름] Scrophulariaceae 의 한국어 과명은?",
-   "choices": [
-    "현삼과",
-    "메꽃과",
-    "녹나무과",
-    "박과",
-    "갈매나무과"
-   ],
-   "answer": "현삼과",
-   "explanation": "Scrophulariaceae = 현삼과\n이 과 생약: 지황 Rehmanniae Radix, 숙지황 Rehmanniae Radix Preparata, 현삼 Scrophulariae Radix\n\n보기 풀이\n✔ 현삼과 = Scrophulariaceae\n✗ 메꽃과 = Convolvulaceae\n✗ 녹나무과 = Lauraceae\n✗ 박과 = Cucurbitaceae\n✗ 갈매나무과 = Rhamnaceae"
-  },
-  {
-   "id": 6,
-   "question": "[과 이름] Rubiaceae 의 한국어 과명은?",
-   "choices": [
-    "현삼과",
-    "아마과",
-    "마디풀과",
-    "꼭두서니과",
-    "지치과"
-   ],
-   "answer": "꼭두서니과",
-   "explanation": "Rubiaceae = 꼭두서니과\n이 과 생약: 천초근 Rubiae Radix, 토근 Ipecacuanhae Radix et Rhizoma, 파극천 Morindae Radix, 커피두 Coffeae Semen\n\n보기 풀이\n✗ 현삼과 = Scrophulariaceae\n✗ 아마과 = Linaceae\n✗ 마디풀과 = Polygonaceae\n✔ 꼭두서니과 = Rubiaceae\n✗ 지치과 = Boraginaceae"
-  },
-  {
-   "id": 7,
-   "question": "[과 이름] Menispermaceae 의 한국어 과명은?",
-   "choices": [
-    "측백나무과",
-    "방기과",
-    "용담과",
-    "미나리아재비과",
-    "주목과"
-   ],
-   "answer": "방기과",
-   "explanation": "Menispermaceae = 방기과\n이 과 생약: 칼룸바 Calumbae Radix, 방기 Sinomeni Caulis et Rhizoma\n\n보기 풀이\n✗ 측백나무과 = Cupressaceae\n✔ 방기과 = Menispermaceae\n✗ 용담과 = Gentianaceae\n✗ 미나리아재비과 = Ranunculaceae\n✗ 주목과 = Taxaceae"
-  },
-  {
-   "id": 8,
+   "id": 4,
    "question": "[과 이름] Polygonaceae 의 한국어 과명은?",
    "choices": [
     "석죽과",
@@ -108,30 +56,82 @@
    "explanation": "Polygonaceae = 마디풀과\n이 과 생약: 하수오 Polygoni Multiflori Radix, 대황 Rhei Radix et Rhizoma\n\n보기 풀이\n✗ 석죽과 = Caryophyllaceae\n✗ 국화과 = Compositae\n✔ 마디풀과 = Polygonaceae\n✗ 이나무과 = Flacourtiaceae\n✗ 십자화과 = Cruciferae"
   },
   {
-   "id": 9,
-   "question": "[과 이름] Gramineae 의 한국어 과명은?",
+   "id": 5,
+   "question": "[과 이름] Cucurbitaceae 의 한국어 과명은?",
    "choices": [
-    "수련과",
-    "쥐방울덩굴과",
-    "벼과",
-    "천남성과",
-    "방기과"
+    "흑삼릉과",
+    "박과",
+    "국화과",
+    "택사과",
+    "십자화과"
    ],
-   "answer": "벼과",
-   "explanation": "Gramineae = 벼과 (다른 이름 Poaceae, 일반 지식)\n이 과 생약: 노근 Phragmitis Rhizoma, 모근 Imperatae Rhizoma, 의이인 Coicis Semen\n\n보기 풀이\n✗ 수련과 = Nymphaeaceae\n✗ 쥐방울덩굴과 = Aristolochiaceae\n✔ 벼과 = Gramineae\n✗ 천남성과 = Araceae\n✗ 방기과 = Menispermaceae"
+   "answer": "박과",
+   "explanation": "Cucurbitaceae = 박과\n이 과 생약: 괄루근 Trichosanthis Radix, 괄루인 Trichosanthis Semen\n\n보기 풀이\n✗ 흑삼릉과 = Sparganiaceae\n✔ 박과 = Cucurbitaceae\n✗ 국화과 = Compositae\n✗ 택사과 = Alismataceae\n✗ 십자화과 = Cruciferae"
+  },
+  {
+   "id": 6,
+   "question": "[과 이름] Araliaceae 의 한국어 과명은?",
+   "choices": [
+    "난초과",
+    "마타리과",
+    "꿀풀과",
+    "두릅나무과",
+    "백부과"
+   ],
+   "answer": "두릅나무과",
+   "explanation": "Araliaceae = 두릅나무과\n이 과 생약: 독활 Araliae Continentalis Radix, 삼칠 Notoginseng Radix et Rhizoma, 인삼 Ginseng Radix, 홍삼 Ginseng Radix Rubra\n\n보기 풀이\n✗ 난초과 = Orchidaceae\n✗ 마타리과 = Valerianaceae\n✗ 꿀풀과 = Labiatae\n✔ 두릅나무과 = Araliaceae\n✗ 백부과 = Stemonaceae"
+  },
+  {
+   "id": 7,
+   "question": "[과 이름] Cupressaceae 의 한국어 과명은?",
+   "choices": [
+    "국화과",
+    "측백나무과",
+    "난초과",
+    "꼭두서니과",
+    "원지과"
+   ],
+   "answer": "측백나무과",
+   "explanation": "Cupressaceae = 측백나무과\n이 과 생약: 백자인 Thujae Semen\n\n보기 풀이\n✗ 국화과 = Compositae\n✔ 측백나무과 = Cupressaceae\n✗ 난초과 = Orchidaceae\n✗ 꼭두서니과 = Rubiaceae\n✗ 원지과 = Polygalaceae"
+  },
+  {
+   "id": 8,
+   "question": "[과 이름] Umbelliferae 의 한국어 과명은?",
+   "choices": [
+    "산형과",
+    "메꽃과",
+    "야자과",
+    "산토끼꽃과",
+    "원지과"
+   ],
+   "answer": "산형과",
+   "explanation": "Umbelliferae = 산형과 (다른 이름 Apiaceae, 일반 지식)\n이 과 생약: 강활 Osterici seu Notopterygii Radix et Rhizoma, 당귀 Angelicae Gigantis Radix, 일당귀 Japonicae Angelicae Radix, 방풍 Saposhnikoviae Radix, 백지 Angelicae Dahuricae Radix, 시호 Bupleuri Radix, 전호 Peucedani Radix, 천궁 Cnidii Rhizoma, 해방풍 Glehniae Radix cum Rhizoma\n\n보기 풀이\n✔ 산형과 = Umbelliferae\n✗ 메꽃과 = Convolvulaceae\n✗ 야자과 = Palmae\n✗ 산토끼꽃과 = Dipsacaceae\n✗ 원지과 = Polygalaceae"
+  },
+  {
+   "id": 9,
+   "question": "[과 이름] Polygalaceae 의 한국어 과명은?",
+   "choices": [
+    "용담과",
+    "측백나무과",
+    "원지과",
+    "아마과",
+    "양귀비과"
+   ],
+   "answer": "원지과",
+   "explanation": "Polygalaceae = 원지과\n이 과 생약: 세네가 Senegae Radix, 원지 Polygalae Radix\n\n보기 풀이\n✗ 용담과 = Gentianaceae\n✗ 측백나무과 = Cupressaceae\n✔ 원지과 = Polygalaceae\n✗ 아마과 = Linaceae\n✗ 양귀비과 = Papaveraceae"
   },
   {
    "id": 10,
-   "question": "[과 이름] Liliaceae 의 한국어 과명은?",
+   "question": "[과 이름] Dioscoreaceae 의 한국어 과명은?",
    "choices": [
-    "난초과",
-    "박주가리과",
-    "백합과",
-    "산형과",
+    "생강과",
+    "마과",
+    "마전과",
+    "마타리과",
     "용담과"
    ],
-   "answer": "백합과",
-   "explanation": "Liliaceae = 백합과\n이 과 생약: 대산 Allii Bulbus, 총백 Allii Fistulosi Bulbus, 맥문동 Liriopis seu Ophiopogonis Tuber, 백합 Lilii Bulbus, 여로 Veratri Rhizoma, 절패모 Fritillariae Thunbergii Bulbus, 지모 Anemarrhenae Rhizoma, 천문동 Asparagi Tuber, 토복령 Smilacis Rhizoma, 황정 Polygonati Rhizoma, 콜히쿰자 Colchici Semen\n\n보기 풀이\n✗ 난초과 = Orchidaceae\n✗ 박주가리과 = Asclepiadaceae\n✔ 백합과 = Liliaceae\n✗ 산형과 = Umbelliferae\n✗ 용담과 = Gentianaceae"
+   "answer": "마과",
+   "explanation": "Dioscoreaceae = 마과\n이 과 생약: 산약 Dioscoreae Rhizoma\n\n보기 풀이\n✗ 생강과 = Zingiberaceae\n✔ 마과 = Dioscoreaceae\n✗ 마전과 = Loganiaceae\n✗ 마타리과 = Valerianaceae\n✗ 용담과 = Gentianaceae"
   }
  ]
 }

@@ -1,10 +1,88 @@
 {
  "deckId": "pharmacognosy-refine-ax3-fam-s02",
  "subject": "생약학 · 기원·과",
- "title": "★ ③ 과 02 · 산형과·박과·초롱꽃과·마타리과 (11~20)",
+ "title": "★ ③ 과 02 · 섞음 (11~20)",
  "questions": [
   {
    "id": 1,
+   "question": "[과 · 라틴] Notoginseng Radix et Rhizoma 의 과는?",
+   "choices": [
+    "Araliaceae",
+    "Cruciferae",
+    "Polygalaceae",
+    "Flacourtiaceae",
+    "Araceae"
+   ],
+   "answer": "Araliaceae",
+   "explanation": "Notoginseng Radix et Rhizoma = 삼칠 → Araliaceae 두릅나무과\nAraliaceae = 두릅나무과\n이 과 생약: 독활 Araliae Continentalis Radix, 삼칠 Notoginseng Radix et Rhizoma, 인삼 Ginseng Radix, 홍삼 Ginseng Radix Rubra\n\n보기 풀이\n✔ Araliaceae = 두릅나무과 (독활, 삼칠, 인삼, 홍삼)\n✗ Cruciferae = 십자화과 (개자, 내복자, 정력자)\n✗ Polygalaceae = 원지과 (세네가, 원지)\n✗ Flacourtiaceae = 이나무과 (대풍자)\n✗ Araceae = 천남성과 (반하, 석창포, 천남성)"
+  },
+  {
+   "id": 2,
+   "question": "[과 · 라틴] Allii Bulbus 의 과는?",
+   "choices": [
+    "Lauraceae",
+    "Solanaceae",
+    "Zingiberaceae",
+    "Liliaceae",
+    "Polygalaceae"
+   ],
+   "answer": "Liliaceae",
+   "explanation": "Allii Bulbus = 대산 → Liliaceae 백합과\nLiliaceae = 백합과\n이 과 생약: 대산 Allii Bulbus, 총백 Allii Fistulosi Bulbus, 맥문동 Liriopis seu Ophiopogonis Tuber, 백합 Lilii Bulbus, 여로 Veratri Rhizoma, 절패모 Fritillariae Thunbergii Bulbus, 지모 Anemarrhenae Rhizoma, 천문동 Asparagi Tuber, 토복령 Smilacis Rhizoma, 황정 Polygonati Rhizoma, 콜히쿰자 Colchici Semen\n\n보기 풀이\n✗ Lauraceae = 녹나무과 (오약)\n✗ Solanaceae = 가지과 (스코폴리아근, 벨라돈나근, 다투라엽)\n✗ Zingiberaceae = 생강과 (울금, 건강, 생강, 아출)\n✔ Liliaceae = 백합과 (대산, 총백, 맥문동, 백합)\n✗ Polygalaceae = 원지과 (세네가, 원지)"
+  },
+  {
+   "id": 3,
+   "question": "[과 · 라틴] Stellariae seu Gypsophilae Radix 의 과는?",
+   "choices": [
+    "Araliaceae",
+    "Menispermaceae",
+    "Caryophyllaceae",
+    "Amaranthaceae",
+    "Cupressaceae"
+   ],
+   "answer": "Caryophyllaceae",
+   "explanation": "Stellariae seu Gypsophilae Radix = 은시호 → Caryophyllaceae 석죽과\nCaryophyllaceae = 석죽과\n이 과 생약: 은시호 Stellariae seu Gypsophilae Radix\n\n보기 풀이\n✗ Araliaceae = 두릅나무과 (독활, 삼칠, 인삼, 홍삼)\n✗ Menispermaceae = 방기과 (칼룸바, 방기)\n✔ Caryophyllaceae = 석죽과 (은시호)\n✗ Amaranthaceae = 비름과 (우슬)\n✗ Cupressaceae = 측백나무과 (백자인)"
+  },
+  {
+   "id": 4,
+   "question": "[과 · 라틴] Calumbae Radix 의 과는?",
+   "choices": [
+    "Linaceae",
+    "Dipsacaceae",
+    "Convolvulaceae",
+    "Papaveraceae",
+    "Menispermaceae"
+   ],
+   "answer": "Menispermaceae",
+   "explanation": "Calumbae Radix = 칼룸바 → Menispermaceae 방기과\nMenispermaceae = 방기과\n이 과 생약: 칼룸바 Calumbae Radix, 방기 Sinomeni Caulis et Rhizoma\n\n보기 풀이\n✗ Linaceae = 아마과 (아마인)\n✗ Dipsacaceae = 산토끼꽃과 (속단)\n✗ Convolvulaceae = 메꽃과 (견우자, 토사자)\n✗ Papaveraceae = 양귀비과 (현호색)\n✔ Menispermaceae = 방기과 (칼룸바, 방기)"
+  },
+  {
+   "id": 5,
+   "question": "[과 · 라틴] Cimicifugae Rhizoma 의 과는?",
+   "choices": [
+    "Zingiberaceae",
+    "Solanaceae",
+    "Cruciferae",
+    "Ranunculaceae",
+    "Rosaceae"
+   ],
+   "answer": "Ranunculaceae",
+   "explanation": "Cimicifugae Rhizoma = 승마 → Ranunculaceae 미나리아재비과\nRanunculaceae = 미나리아재비과\n이 과 생약: 백두옹 Pulsatillae Radix, 부자 Aconiti Lateralis Radix Preparata, 천오 Aconiti Tuber, 초오 Aconiti Ciliare Tuber, 위령선 Clematidis Radix et Rhizoma, 승마 Cimicifugae Rhizoma, 황련 Coptidis Rhizoma, 히드라스티스근 Hydrastidis Rhizoma\n\n보기 풀이\n✗ Zingiberaceae = 생강과 (울금, 건강, 생강, 아출)\n✗ Solanaceae = 가지과 (스코폴리아근, 벨라돈나근, 다투라엽)\n✗ Cruciferae = 십자화과 (개자, 내복자, 정력자)\n✔ Ranunculaceae = 미나리아재비과 (백두옹, 부자, 천오, 초오)\n✗ Rosaceae = 장미과 (지유, 행인, 고편도, 도인)"
+  },
+  {
+   "id": 6,
+   "question": "[과 · 라틴] Scopoliae Rhizoma 의 과는?",
+   "choices": [
+    "Campanulaceae",
+    "Alismataceae",
+    "Nymphaeaceae",
+    "Boraginaceae",
+    "Solanaceae"
+   ],
+   "answer": "Solanaceae",
+   "explanation": "Scopoliae Rhizoma = 스코폴리아근 → Solanaceae 가지과\nSolanaceae = 가지과\n이 과 생약: 스코폴리아근 Scopoliae Rhizoma, 벨라돈나근 Belladonnae Radix, 다투라엽 Daturae Folium\n\n보기 풀이\n✗ Campanulaceae = 초롱꽃과 (길경, 당삼)\n✗ Alismataceae = 택사과 (택사)\n✗ Nymphaeaceae = 수련과 (천골, 연자육)\n✗ Boraginaceae = 지치과 (자근)\n✔ Solanaceae = 가지과 (스코폴리아근, 벨라돈나근, 다투라엽)"
+  },
+  {
+   "id": 7,
    "question": "[과 · 라틴] Japonicae Angelicae Radix 의 과는?",
    "choices": [
     "Polygalaceae",
@@ -17,121 +95,43 @@
    "explanation": "Japonicae Angelicae Radix = 일당귀 → Umbelliferae 산형과\nUmbelliferae = 산형과 (다른 이름 Apiaceae, 일반 지식)\n이 과 생약: 강활 Osterici seu Notopterygii Radix et Rhizoma, 당귀 Angelicae Gigantis Radix, 일당귀 Japonicae Angelicae Radix, 방풍 Saposhnikoviae Radix, 백지 Angelicae Dahuricae Radix, 시호 Bupleuri Radix, 전호 Peucedani Radix, 천궁 Cnidii Rhizoma, 해방풍 Glehniae Radix cum Rhizoma\n\n보기 풀이\n✗ Polygalaceae = 원지과 (세네가, 원지)\n✗ Solanaceae = 가지과 (스코폴리아근, 벨라돈나근, 다투라엽)\n✔ Umbelliferae = 산형과 (강활, 당귀, 일당귀, 방풍)\n✗ Linaceae = 아마과 (아마인)\n✗ Caryophyllaceae = 석죽과 (은시호)"
   },
   {
-   "id": 2,
-   "question": "[과 · 라틴] Saposhnikoviae Radix 의 과는?",
-   "choices": [
-    "Labiatae",
-    "Umbelliferae",
-    "Solanaceae",
-    "Palmae",
-    "Myristicaceae"
-   ],
-   "answer": "Umbelliferae",
-   "explanation": "Saposhnikoviae Radix = 방풍 → Umbelliferae 산형과\nUmbelliferae = 산형과 (다른 이름 Apiaceae, 일반 지식)\n이 과 생약: 강활 Osterici seu Notopterygii Radix et Rhizoma, 당귀 Angelicae Gigantis Radix, 일당귀 Japonicae Angelicae Radix, 방풍 Saposhnikoviae Radix, 백지 Angelicae Dahuricae Radix, 시호 Bupleuri Radix, 전호 Peucedani Radix, 천궁 Cnidii Rhizoma, 해방풍 Glehniae Radix cum Rhizoma\n\n보기 풀이\n✗ Labiatae = 꿀풀과 (단삼, 한속단, 황금)\n✔ Umbelliferae = 산형과 (강활, 당귀, 일당귀, 방풍)\n✗ Solanaceae = 가지과 (스코폴리아근, 벨라돈나근, 다투라엽)\n✗ Palmae = 야자과 (빈랑자)\n✗ Myristicaceae = 육두구과 (육두구)"
-  },
-  {
-   "id": 3,
-   "question": "[과 · 라틴] Angelicae Dahuricae Radix 의 과는?",
-   "choices": [
-    "Linaceae",
-    "Araceae",
-    "Zingiberaceae",
-    "Umbelliferae",
-    "Rosaceae"
-   ],
-   "answer": "Umbelliferae",
-   "explanation": "Angelicae Dahuricae Radix = 백지 → Umbelliferae 산형과\nUmbelliferae = 산형과 (다른 이름 Apiaceae, 일반 지식)\n이 과 생약: 강활 Osterici seu Notopterygii Radix et Rhizoma, 당귀 Angelicae Gigantis Radix, 일당귀 Japonicae Angelicae Radix, 방풍 Saposhnikoviae Radix, 백지 Angelicae Dahuricae Radix, 시호 Bupleuri Radix, 전호 Peucedani Radix, 천궁 Cnidii Rhizoma, 해방풍 Glehniae Radix cum Rhizoma\n\n보기 풀이\n✗ Linaceae = 아마과 (아마인)\n✗ Araceae = 천남성과 (반하, 석창포, 천남성)\n✗ Zingiberaceae = 생강과 (울금, 건강, 생강, 아출)\n✔ Umbelliferae = 산형과 (강활, 당귀, 일당귀, 방풍)\n✗ Rosaceae = 장미과 (지유, 행인, 고편도, 도인)"
-  },
-  {
-   "id": 4,
-   "question": "[과 · 라틴] Bupleuri Radix 의 과는?",
-   "choices": [
-    "Plantaginaceae",
-    "Caryophyllaceae",
-    "Paeoniaceae",
-    "Araceae",
-    "Umbelliferae"
-   ],
-   "answer": "Umbelliferae",
-   "explanation": "Bupleuri Radix = 시호 → Umbelliferae 산형과\nUmbelliferae = 산형과 (다른 이름 Apiaceae, 일반 지식)\n이 과 생약: 강활 Osterici seu Notopterygii Radix et Rhizoma, 당귀 Angelicae Gigantis Radix, 일당귀 Japonicae Angelicae Radix, 방풍 Saposhnikoviae Radix, 백지 Angelicae Dahuricae Radix, 시호 Bupleuri Radix, 전호 Peucedani Radix, 천궁 Cnidii Rhizoma, 해방풍 Glehniae Radix cum Rhizoma\n\n보기 풀이\n✗ Plantaginaceae = 질경이과 (차전자)\n✗ Caryophyllaceae = 석죽과 (은시호)\n✗ Paeoniaceae = 작약과 (작약)\n✗ Araceae = 천남성과 (반하, 석창포, 천남성)\n✔ Umbelliferae = 산형과 (강활, 당귀, 일당귀, 방풍)"
-  },
-  {
-   "id": 5,
-   "question": "[과 · 라틴] Cnidii Rhizoma 의 과는?",
-   "choices": [
-    "Valerianaceae",
-    "Leguminosae",
-    "Umbelliferae",
-    "Paeoniaceae",
-    "Orchidaceae"
-   ],
-   "answer": "Umbelliferae",
-   "explanation": "Cnidii Rhizoma = 천궁 → Umbelliferae 산형과\nUmbelliferae = 산형과 (다른 이름 Apiaceae, 일반 지식)\n이 과 생약: 강활 Osterici seu Notopterygii Radix et Rhizoma, 당귀 Angelicae Gigantis Radix, 일당귀 Japonicae Angelicae Radix, 방풍 Saposhnikoviae Radix, 백지 Angelicae Dahuricae Radix, 시호 Bupleuri Radix, 전호 Peucedani Radix, 천궁 Cnidii Rhizoma, 해방풍 Glehniae Radix cum Rhizoma\n\n보기 풀이\n✗ Valerianaceae = 마타리과 (길초근)\n✗ Leguminosae = 콩과 (갈근, 갈화, 감초, 고삼)\n✔ Umbelliferae = 산형과 (강활, 당귀, 일당귀, 방풍)\n✗ Paeoniaceae = 작약과 (작약)\n✗ Orchidaceae = 난초과 (천마)"
-  },
-  {
-   "id": 6,
-   "question": "[과 · 라틴] Trichosanthis Radix 의 과는?",
-   "choices": [
-    "Caryophyllaceae",
-    "Cupressaceae",
-    "Boraginaceae",
-    "Menispermaceae",
-    "Cucurbitaceae"
-   ],
-   "answer": "Cucurbitaceae",
-   "explanation": "Trichosanthis Radix = 괄루근 → Cucurbitaceae 박과\nCucurbitaceae = 박과\n이 과 생약: 괄루근 Trichosanthis Radix, 괄루인 Trichosanthis Semen\n\n보기 풀이\n✗ Caryophyllaceae = 석죽과 (은시호)\n✗ Cupressaceae = 측백나무과 (백자인)\n✗ Boraginaceae = 지치과 (자근)\n✗ Menispermaceae = 방기과 (칼룸바, 방기)\n✔ Cucurbitaceae = 박과 (괄루근, 괄루인)"
-  },
-  {
-   "id": 7,
-   "question": "[과 · 라틴] Trichosanthis Semen 의 과는?",
-   "choices": [
-    "Linaceae",
-    "Leguminosae",
-    "Palmae",
-    "Cucurbitaceae",
-    "Cyperaceae"
-   ],
-   "answer": "Cucurbitaceae",
-   "explanation": "Trichosanthis Semen = 괄루인 → Cucurbitaceae 박과\nCucurbitaceae = 박과\n이 과 생약: 괄루근 Trichosanthis Radix, 괄루인 Trichosanthis Semen\n\n보기 풀이\n✗ Linaceae = 아마과 (아마인)\n✗ Leguminosae = 콩과 (갈근, 갈화, 감초, 고삼)\n✗ Palmae = 야자과 (빈랑자)\n✔ Cucurbitaceae = 박과 (괄루근, 괄루인)\n✗ Cyperaceae = 사초과 (향부자)"
-  },
-  {
    "id": 8,
-   "question": "[과 · 라틴] Platycodi Radix 의 과는?",
+   "question": "[과 · 라틴] Myristicae Semen 의 과는?",
    "choices": [
+    "Nymphaeaceae",
     "Myristicaceae",
-    "Paeoniaceae",
-    "Campanulaceae",
-    "Sparganiaceae",
-    "Menispermaceae"
+    "Solanaceae",
+    "Zingiberaceae",
+    "Sparganiaceae"
    ],
-   "answer": "Campanulaceae",
-   "explanation": "Platycodi Radix = 길경 → Campanulaceae 초롱꽃과\nCampanulaceae = 초롱꽃과\n이 과 생약: 길경 Platycodi Radix, 당삼 Codonopsis Pilosulae Radix\n\n보기 풀이\n✗ Myristicaceae = 육두구과 (육두구)\n✗ Paeoniaceae = 작약과 (작약)\n✔ Campanulaceae = 초롱꽃과 (길경, 당삼)\n✗ Sparganiaceae = 흑삼릉과 (삼릉)\n✗ Menispermaceae = 방기과 (칼룸바, 방기)"
+   "answer": "Myristicaceae",
+   "explanation": "Myristicae Semen = 육두구 → Myristicaceae 육두구과\nMyristicaceae = 육두구과\n이 과 생약: 육두구 Myristicae Semen\n\n보기 풀이\n✗ Nymphaeaceae = 수련과 (천골, 연자육)\n✔ Myristicaceae = 육두구과 (육두구)\n✗ Solanaceae = 가지과 (스코폴리아근, 벨라돈나근, 다투라엽)\n✗ Zingiberaceae = 생강과 (울금, 건강, 생강, 아출)\n✗ Sparganiaceae = 흑삼릉과 (삼릉)"
   },
   {
    "id": 9,
-   "question": "[과 · 라틴] Codonopsis Pilosulae Radix 의 과는?",
+   "question": "[과 · 라틴] Zingiberis Rhizoma 의 과는?",
    "choices": [
+    "Valerianaceae",
+    "Solanaceae",
+    "Zingiberaceae",
     "Campanulaceae",
-    "Convolvulaceae",
-    "Sparganiaceae",
-    "Araliaceae",
-    "Gentianaceae"
+    "Stemonaceae"
    ],
-   "answer": "Campanulaceae",
-   "explanation": "Codonopsis Pilosulae Radix = 당삼 → Campanulaceae 초롱꽃과\nCampanulaceae = 초롱꽃과\n이 과 생약: 길경 Platycodi Radix, 당삼 Codonopsis Pilosulae Radix\n\n보기 풀이\n✔ Campanulaceae = 초롱꽃과 (길경, 당삼)\n✗ Convolvulaceae = 메꽃과 (견우자, 토사자)\n✗ Sparganiaceae = 흑삼릉과 (삼릉)\n✗ Araliaceae = 두릅나무과 (독활, 삼칠, 인삼, 홍삼)\n✗ Gentianaceae = 용담과 (용담, 겐티아나근, 진교)"
+   "answer": "Zingiberaceae",
+   "explanation": "Zingiberis Rhizoma = 건강 → Zingiberaceae 생강과\nZingiberaceae = 생강과\n이 과 생약: 울금 Curcumae Radix, 건강 Zingiberis Rhizoma, 생강 Zingiberis Rhizoma Recens, 아출 Curcumae Rhizoma\n\n보기 풀이\n✗ Valerianaceae = 마타리과 (길초근)\n✗ Solanaceae = 가지과 (스코폴리아근, 벨라돈나근, 다투라엽)\n✔ Zingiberaceae = 생강과 (울금, 건강, 생강, 아출)\n✗ Campanulaceae = 초롱꽃과 (길경, 당삼)\n✗ Stemonaceae = 백부과 (백부근)"
   },
   {
    "id": 10,
-   "question": "[과 · 라틴] Valerianae Radix et Rhizoma 의 과는?",
+   "question": "[과 · 라틴] Astragali Radix 의 과는?",
    "choices": [
-    "Rubiaceae",
-    "Papaveraceae",
-    "Gentianaceae",
-    "Alismataceae",
-    "Valerianaceae"
+    "Cucurbitaceae",
+    "Leguminosae",
+    "Zingiberaceae",
+    "Valerianaceae",
+    "Scrophulariaceae"
    ],
-   "answer": "Valerianaceae",
-   "explanation": "Valerianae Radix et Rhizoma = 길초근 → Valerianaceae 마타리과\nValerianaceae = 마타리과\n이 과 생약: 길초근 Valerianae Radix et Rhizoma\n\n보기 풀이\n✗ Rubiaceae = 꼭두서니과 (천초근, 토근, 파극천, 커피두)\n✗ Papaveraceae = 양귀비과 (현호색)\n✗ Gentianaceae = 용담과 (용담, 겐티아나근, 진교)\n✗ Alismataceae = 택사과 (택사)\n✔ Valerianaceae = 마타리과 (길초근)"
+   "answer": "Leguminosae",
+   "explanation": "Astragali Radix = 황기 → Leguminosae 콩과\nLeguminosae = 콩과 (다른 이름 Fabaceae, 일반 지식)\n이 과 생약: 갈근 Puerariae Radix, 갈화 Puerariae Flos, 감초 Glycyrrhizae Radix et Rhizoma, 고삼 Sophorae Radix, 데리스근 Tuba Radix, 황기 Astragali Radix, 결명자 Cassiae Semen, 백편두 Dolichos Semen, 보골지 Psoraleae Semen, 카라발두 Physostigmatis Semen\n\n보기 풀이\n✗ Cucurbitaceae = 박과 (괄루근, 괄루인)\n✔ Leguminosae = 콩과 (갈근, 갈화, 감초, 고삼)\n✗ Zingiberaceae = 생강과 (울금, 건강, 생강, 아출)\n✗ Valerianaceae = 마타리과 (길초근)\n✗ Scrophulariaceae = 현삼과 (지황, 숙지황, 현삼)"
   }
  ]
 }

@@ -1,114 +1,23 @@
 {
  "deckId": "pharmacognosy-refine-ax3-fam-r03",
  "subject": "생약학 · 기원·과",
- "title": "③ 과 (드묾) 03 · 꼭두서니과·벼과·백합과·천남성과 (21~30)",
+ "title": "③ 과 (드묾) 03 · 섞음 (21~30)",
  "questions": [
   {
    "id": 1,
-   "question": "[과 · 라틴] Coffeae Semen 의 과는?",
+   "question": "[과 · 라틴] Acori Graminei Rhizoma 의 과는?",
    "choices": [
-    "Rubiaceae",
-    "Taxaceae",
-    "Polygalaceae",
-    "Linaceae",
-    "Dipsacaceae"
+    "Leguminosae",
+    "Gentianaceae",
+    "Valerianaceae",
+    "Asclepiadaceae",
+    "Araceae"
    ],
-   "answer": "Rubiaceae",
-   "explanation": "Coffeae Semen = 커피두 → Rubiaceae 꼭두서니과\nRubiaceae = 꼭두서니과\n이 과 생약: 천초근 Rubiae Radix, 토근 Ipecacuanhae Radix et Rhizoma, 파극천 Morindae Radix, 커피두 Coffeae Semen\n\n보기 풀이\n✔ Rubiaceae = 꼭두서니과 (천초근, 토근, 파극천, 커피두)\n✗ Taxaceae = 주목과 (비자)\n✗ Polygalaceae = 원지과 (세네가, 원지)\n✗ Linaceae = 아마과 (아마인)\n✗ Dipsacaceae = 산토끼꽃과 (속단)"
+   "answer": "Araceae",
+   "explanation": "Acori Graminei Rhizoma = 석창포 → Araceae 천남성과\nAraceae = 천남성과\n이 과 생약: 반하 Pinelliae Tuber, 석창포 Acori Graminei Rhizoma, 천남성 Arisaematis Rhizoma\n\n보기 풀이\n✗ Leguminosae = 콩과 (갈근, 갈화, 감초, 고삼)\n✗ Gentianaceae = 용담과 (용담, 겐티아나근, 진교)\n✗ Valerianaceae = 마타리과 (길초근)\n✗ Asclepiadaceae = 박주가리과 (백미)\n✔ Araceae = 천남성과 (반하, 석창포, 천남성)"
   },
   {
    "id": 2,
-   "question": "[과 · 라틴] Phragmitis Rhizoma 의 과는?",
-   "choices": [
-    "Sparganiaceae",
-    "Flacourtiaceae",
-    "Gramineae",
-    "Dioscoreaceae",
-    "Asclepiadaceae"
-   ],
-   "answer": "Gramineae",
-   "explanation": "Phragmitis Rhizoma = 노근 → Gramineae 벼과\nGramineae = 벼과 (다른 이름 Poaceae, 일반 지식)\n이 과 생약: 노근 Phragmitis Rhizoma, 모근 Imperatae Rhizoma, 의이인 Coicis Semen\n\n보기 풀이\n✗ Sparganiaceae = 흑삼릉과 (삼릉)\n✗ Flacourtiaceae = 이나무과 (대풍자)\n✔ Gramineae = 벼과 (노근, 모근, 의이인)\n✗ Dioscoreaceae = 마과 (산약)\n✗ Asclepiadaceae = 박주가리과 (백미)"
-  },
-  {
-   "id": 3,
-   "question": "[과 · 라틴] Imperatae Rhizoma 의 과는?",
-   "choices": [
-    "Umbelliferae",
-    "Euphorbiaceae",
-    "Gramineae",
-    "Menispermaceae",
-    "Stemonaceae"
-   ],
-   "answer": "Gramineae",
-   "explanation": "Imperatae Rhizoma = 모근 → Gramineae 벼과\nGramineae = 벼과 (다른 이름 Poaceae, 일반 지식)\n이 과 생약: 노근 Phragmitis Rhizoma, 모근 Imperatae Rhizoma, 의이인 Coicis Semen\n\n보기 풀이\n✗ Umbelliferae = 산형과 (강활, 당귀, 일당귀, 방풍)\n✗ Euphorbiaceae = 대극과 (대극, 파두)\n✔ Gramineae = 벼과 (노근, 모근, 의이인)\n✗ Menispermaceae = 방기과 (칼룸바, 방기)\n✗ Stemonaceae = 백부과 (백부근)"
-  },
-  {
-   "id": 4,
-   "question": "[과 · 라틴] Allii Fistulosi Bulbus 의 과는?",
-   "choices": [
-    "Liliaceae",
-    "Polygonaceae",
-    "Campanulaceae",
-    "Loganiaceae",
-    "Plantaginaceae"
-   ],
-   "answer": "Liliaceae",
-   "explanation": "Allii Fistulosi Bulbus = 총백 → Liliaceae 백합과\nLiliaceae = 백합과\n이 과 생약: 대산 Allii Bulbus, 총백 Allii Fistulosi Bulbus, 맥문동 Liriopis seu Ophiopogonis Tuber, 백합 Lilii Bulbus, 여로 Veratri Rhizoma, 절패모 Fritillariae Thunbergii Bulbus, 지모 Anemarrhenae Rhizoma, 천문동 Asparagi Tuber, 토복령 Smilacis Rhizoma, 황정 Polygonati Rhizoma, 콜히쿰자 Colchici Semen\n\n보기 풀이\n✔ Liliaceae = 백합과 (대산, 총백, 맥문동, 백합)\n✗ Polygonaceae = 마디풀과 (하수오, 대황)\n✗ Campanulaceae = 초롱꽃과 (길경, 당삼)\n✗ Loganiaceae = 마전과 (호미카)\n✗ Plantaginaceae = 질경이과 (차전자)"
-  },
-  {
-   "id": 5,
-   "question": "[과 · 라틴] Liriopis seu Ophiopogonis Tuber 의 과는?",
-   "choices": [
-    "Menispermaceae",
-    "Boraginaceae",
-    "Rosaceae",
-    "Liliaceae",
-    "Orchidaceae"
-   ],
-   "answer": "Liliaceae",
-   "explanation": "Liriopis seu Ophiopogonis Tuber = 맥문동 → Liliaceae 백합과\nLiliaceae = 백합과\n이 과 생약: 대산 Allii Bulbus, 총백 Allii Fistulosi Bulbus, 맥문동 Liriopis seu Ophiopogonis Tuber, 백합 Lilii Bulbus, 여로 Veratri Rhizoma, 절패모 Fritillariae Thunbergii Bulbus, 지모 Anemarrhenae Rhizoma, 천문동 Asparagi Tuber, 토복령 Smilacis Rhizoma, 황정 Polygonati Rhizoma, 콜히쿰자 Colchici Semen\n\n보기 풀이\n✗ Menispermaceae = 방기과 (칼룸바, 방기)\n✗ Boraginaceae = 지치과 (자근)\n✗ Rosaceae = 장미과 (지유, 행인, 고편도, 도인)\n✔ Liliaceae = 백합과 (대산, 총백, 맥문동, 백합)\n✗ Orchidaceae = 난초과 (천마)"
-  },
-  {
-   "id": 6,
-   "question": "[과 · 라틴] Veratri Rhizoma 의 과는?",
-   "choices": [
-    "Gentianaceae",
-    "Euphorbiaceae",
-    "Liliaceae",
-    "Araliaceae",
-    "Sparganiaceae"
-   ],
-   "answer": "Liliaceae",
-   "explanation": "Veratri Rhizoma = 여로 → Liliaceae 백합과\nLiliaceae = 백합과\n이 과 생약: 대산 Allii Bulbus, 총백 Allii Fistulosi Bulbus, 맥문동 Liriopis seu Ophiopogonis Tuber, 백합 Lilii Bulbus, 여로 Veratri Rhizoma, 절패모 Fritillariae Thunbergii Bulbus, 지모 Anemarrhenae Rhizoma, 천문동 Asparagi Tuber, 토복령 Smilacis Rhizoma, 황정 Polygonati Rhizoma, 콜히쿰자 Colchici Semen\n\n보기 풀이\n✗ Gentianaceae = 용담과 (용담, 겐티아나근, 진교)\n✗ Euphorbiaceae = 대극과 (대극, 파두)\n✔ Liliaceae = 백합과 (대산, 총백, 맥문동, 백합)\n✗ Araliaceae = 두릅나무과 (독활, 삼칠, 인삼, 홍삼)\n✗ Sparganiaceae = 흑삼릉과 (삼릉)"
-  },
-  {
-   "id": 7,
-   "question": "[과 · 라틴] Asparagi Tuber 의 과는?",
-   "choices": [
-    "Lauraceae",
-    "Solanaceae",
-    "Cyperaceae",
-    "Euphorbiaceae",
-    "Liliaceae"
-   ],
-   "answer": "Liliaceae",
-   "explanation": "Asparagi Tuber = 천문동 → Liliaceae 백합과\nLiliaceae = 백합과\n이 과 생약: 대산 Allii Bulbus, 총백 Allii Fistulosi Bulbus, 맥문동 Liriopis seu Ophiopogonis Tuber, 백합 Lilii Bulbus, 여로 Veratri Rhizoma, 절패모 Fritillariae Thunbergii Bulbus, 지모 Anemarrhenae Rhizoma, 천문동 Asparagi Tuber, 토복령 Smilacis Rhizoma, 황정 Polygonati Rhizoma, 콜히쿰자 Colchici Semen\n\n보기 풀이\n✗ Lauraceae = 녹나무과 (오약)\n✗ Solanaceae = 가지과 (스코폴리아근, 벨라돈나근, 다투라엽)\n✗ Cyperaceae = 사초과 (향부자)\n✗ Euphorbiaceae = 대극과 (대극, 파두)\n✔ Liliaceae = 백합과 (대산, 총백, 맥문동, 백합)"
-  },
-  {
-   "id": 8,
-   "question": "[과 · 라틴] Smilacis Rhizoma 의 과는?",
-   "choices": [
-    "Convolvulaceae",
-    "Boraginaceae",
-    "Liliaceae",
-    "Compositae",
-    "Menispermaceae"
-   ],
-   "answer": "Liliaceae",
-   "explanation": "Smilacis Rhizoma = 토복령 → Liliaceae 백합과\nLiliaceae = 백합과\n이 과 생약: 대산 Allii Bulbus, 총백 Allii Fistulosi Bulbus, 맥문동 Liriopis seu Ophiopogonis Tuber, 백합 Lilii Bulbus, 여로 Veratri Rhizoma, 절패모 Fritillariae Thunbergii Bulbus, 지모 Anemarrhenae Rhizoma, 천문동 Asparagi Tuber, 토복령 Smilacis Rhizoma, 황정 Polygonati Rhizoma, 콜히쿰자 Colchici Semen\n\n보기 풀이\n✗ Convolvulaceae = 메꽃과 (견우자, 토사자)\n✗ Boraginaceae = 지치과 (자근)\n✔ Liliaceae = 백합과 (대산, 총백, 맥문동, 백합)\n✗ Compositae = 국화과 (목향, 백출, 창출)\n✗ Menispermaceae = 방기과 (칼룸바, 방기)"
-  },
-  {
-   "id": 9,
    "question": "[과 · 라틴] Colchici Semen 의 과는?",
    "choices": [
     "Apocynaceae",
@@ -121,17 +30,108 @@
    "explanation": "Colchici Semen = 콜히쿰자 → Liliaceae 백합과\nLiliaceae = 백합과\n이 과 생약: 대산 Allii Bulbus, 총백 Allii Fistulosi Bulbus, 맥문동 Liriopis seu Ophiopogonis Tuber, 백합 Lilii Bulbus, 여로 Veratri Rhizoma, 절패모 Fritillariae Thunbergii Bulbus, 지모 Anemarrhenae Rhizoma, 천문동 Asparagi Tuber, 토복령 Smilacis Rhizoma, 황정 Polygonati Rhizoma, 콜히쿰자 Colchici Semen\n\n보기 풀이\n✗ Apocynaceae = 협죽도과 (인도사목, 스트로판투스)\n✗ Boraginaceae = 지치과 (자근)\n✗ Leguminosae = 콩과 (갈근, 갈화, 감초, 고삼)\n✔ Liliaceae = 백합과 (대산, 총백, 맥문동, 백합)\n✗ Sparganiaceae = 흑삼릉과 (삼릉)"
   },
   {
-   "id": 10,
-   "question": "[과 · 라틴] Acori Graminei Rhizoma 의 과는?",
+   "id": 3,
+   "question": "[과 · 라틴] Rubiae Radix 의 과는?",
    "choices": [
-    "Leguminosae",
-    "Gentianaceae",
-    "Valerianaceae",
-    "Asclepiadaceae",
-    "Araceae"
+    "Campanulaceae",
+    "Rosaceae",
+    "Euphorbiaceae",
+    "Rubiaceae",
+    "Convolvulaceae"
    ],
-   "answer": "Araceae",
-   "explanation": "Acori Graminei Rhizoma = 석창포 → Araceae 천남성과\nAraceae = 천남성과\n이 과 생약: 반하 Pinelliae Tuber, 석창포 Acori Graminei Rhizoma, 천남성 Arisaematis Rhizoma\n\n보기 풀이\n✗ Leguminosae = 콩과 (갈근, 갈화, 감초, 고삼)\n✗ Gentianaceae = 용담과 (용담, 겐티아나근, 진교)\n✗ Valerianaceae = 마타리과 (길초근)\n✗ Asclepiadaceae = 박주가리과 (백미)\n✔ Araceae = 천남성과 (반하, 석창포, 천남성)"
+   "answer": "Rubiaceae",
+   "explanation": "Rubiae Radix = 천초근 → Rubiaceae 꼭두서니과\nRubiaceae = 꼭두서니과\n이 과 생약: 천초근 Rubiae Radix, 토근 Ipecacuanhae Radix et Rhizoma, 파극천 Morindae Radix, 커피두 Coffeae Semen\n\n보기 풀이\n✗ Campanulaceae = 초롱꽃과 (길경, 당삼)\n✗ Rosaceae = 장미과 (지유, 행인, 고편도, 도인)\n✗ Euphorbiaceae = 대극과 (대극, 파두)\n✔ Rubiaceae = 꼭두서니과 (천초근, 토근, 파극천, 커피두)\n✗ Convolvulaceae = 메꽃과 (견우자, 토사자)"
+  },
+  {
+   "id": 4,
+   "question": "[과 · 라틴] Cassiae Semen 의 과는?",
+   "choices": [
+    "Rosaceae",
+    "Apocynaceae",
+    "Cruciferae",
+    "Leguminosae",
+    "Caryophyllaceae"
+   ],
+   "answer": "Leguminosae",
+   "explanation": "Cassiae Semen = 결명자 → Leguminosae 콩과\nLeguminosae = 콩과 (다른 이름 Fabaceae, 일반 지식)\n이 과 생약: 갈근 Puerariae Radix, 갈화 Puerariae Flos, 감초 Glycyrrhizae Radix et Rhizoma, 고삼 Sophorae Radix, 데리스근 Tuba Radix, 황기 Astragali Radix, 결명자 Cassiae Semen, 백편두 Dolichos Semen, 보골지 Psoraleae Semen, 카라발두 Physostigmatis Semen\n\n보기 풀이\n✗ Rosaceae = 장미과 (지유, 행인, 고편도, 도인)\n✗ Apocynaceae = 협죽도과 (인도사목, 스트로판투스)\n✗ Cruciferae = 십자화과 (개자, 내복자, 정력자)\n✔ Leguminosae = 콩과 (갈근, 갈화, 감초, 고삼)\n✗ Caryophyllaceae = 석죽과 (은시호)"
+  },
+  {
+   "id": 5,
+   "question": "[과 · 라틴] Glehniae Radix cum Rhizoma 의 과는?",
+   "choices": [
+    "Amaranthaceae",
+    "Convolvulaceae",
+    "Compositae",
+    "Umbelliferae",
+    "Myristicaceae"
+   ],
+   "answer": "Umbelliferae",
+   "explanation": "Glehniae Radix cum Rhizoma = 해방풍 → Umbelliferae 산형과\nUmbelliferae = 산형과 (다른 이름 Apiaceae, 일반 지식)\n이 과 생약: 강활 Osterici seu Notopterygii Radix et Rhizoma, 당귀 Angelicae Gigantis Radix, 일당귀 Japonicae Angelicae Radix, 방풍 Saposhnikoviae Radix, 백지 Angelicae Dahuricae Radix, 시호 Bupleuri Radix, 전호 Peucedani Radix, 천궁 Cnidii Rhizoma, 해방풍 Glehniae Radix cum Rhizoma\n\n보기 풀이\n✗ Amaranthaceae = 비름과 (우슬)\n✗ Convolvulaceae = 메꽃과 (견우자, 토사자)\n✗ Compositae = 국화과 (목향, 백출, 창출)\n✔ Umbelliferae = 산형과 (강활, 당귀, 일당귀, 방풍)\n✗ Myristicaceae = 육두구과 (육두구)"
+  },
+  {
+   "id": 6,
+   "question": "[과 · 라틴] Lepidii seu Descurainiae Semen 의 과는?",
+   "choices": [
+    "Cruciferae",
+    "Linaceae",
+    "Orchidaceae",
+    "Aristolochiaceae",
+    "Paeoniaceae"
+   ],
+   "answer": "Cruciferae",
+   "explanation": "Lepidii seu Descurainiae Semen = 정력자 → Cruciferae 십자화과\nCruciferae = 십자화과 (다른 이름 Brassicaceae, 일반 지식)\n이 과 생약: 개자 Brassicae Semen, 내복자 Raphani Semen, 정력자 Lepidii seu Descurainiae Semen\n\n보기 풀이\n✔ Cruciferae = 십자화과 (개자, 내복자, 정력자)\n✗ Linaceae = 아마과 (아마인)\n✗ Orchidaceae = 난초과 (천마)\n✗ Aristolochiaceae = 쥐방울덩굴과 (세신)\n✗ Paeoniaceae = 작약과 (작약)"
+  },
+  {
+   "id": 7,
+   "question": "[과 · 라틴] Gentianae Luteae Radix et Rhizoma 의 과는?",
+   "choices": [
+    "Flacourtiaceae",
+    "Labiatae",
+    "Gentianaceae",
+    "Myristicaceae",
+    "Loganiaceae"
+   ],
+   "answer": "Gentianaceae",
+   "explanation": "Gentianae Luteae Radix et Rhizoma = 겐티아나근 → Gentianaceae 용담과\nGentianaceae = 용담과\n이 과 생약: 용담 Gentianae Scabrae Radix et Rhizoma, 겐티아나근 Gentianae Luteae Radix et Rhizoma, 진교 Gentianae Macrophyllae Radix\n\n보기 풀이\n✗ Flacourtiaceae = 이나무과 (대풍자)\n✗ Labiatae = 꿀풀과 (단삼, 한속단, 황금)\n✔ Gentianaceae = 용담과 (용담, 겐티아나근, 진교)\n✗ Myristicaceae = 육두구과 (육두구)\n✗ Loganiaceae = 마전과 (호미카)"
+  },
+  {
+   "id": 8,
+   "question": "[과 · 라틴] Armeniacae Semen 의 과는?",
+   "choices": [
+    "Taxaceae",
+    "Cyperaceae",
+    "Flacourtiaceae",
+    "Rosaceae",
+    "Solanaceae"
+   ],
+   "answer": "Rosaceae",
+   "explanation": "Armeniacae Semen = 행인 → Rosaceae 장미과\nRosaceae = 장미과\n이 과 생약: 지유 Sanguisorbae Radix, 행인 Armeniacae Semen, 고편도 Amygdali Semen Amara, 도인 Persicae Semen, 욱리인 Pruni Japonicae Semen\n\n보기 풀이\n✗ Taxaceae = 주목과 (비자)\n✗ Cyperaceae = 사초과 (향부자)\n✗ Flacourtiaceae = 이나무과 (대풍자)\n✔ Rosaceae = 장미과 (지유, 행인, 고편도, 도인)\n✗ Solanaceae = 가지과 (스코폴리아근, 벨라돈나근, 다투라엽)"
+  },
+  {
+   "id": 9,
+   "question": "[과 · 라틴] Allii Fistulosi Bulbus 의 과는?",
+   "choices": [
+    "Liliaceae",
+    "Polygonaceae",
+    "Campanulaceae",
+    "Loganiaceae",
+    "Plantaginaceae"
+   ],
+   "answer": "Liliaceae",
+   "explanation": "Allii Fistulosi Bulbus = 총백 → Liliaceae 백합과\nLiliaceae = 백합과\n이 과 생약: 대산 Allii Bulbus, 총백 Allii Fistulosi Bulbus, 맥문동 Liriopis seu Ophiopogonis Tuber, 백합 Lilii Bulbus, 여로 Veratri Rhizoma, 절패모 Fritillariae Thunbergii Bulbus, 지모 Anemarrhenae Rhizoma, 천문동 Asparagi Tuber, 토복령 Smilacis Rhizoma, 황정 Polygonati Rhizoma, 콜히쿰자 Colchici Semen\n\n보기 풀이\n✔ Liliaceae = 백합과 (대산, 총백, 맥문동, 백합)\n✗ Polygonaceae = 마디풀과 (하수오, 대황)\n✗ Campanulaceae = 초롱꽃과 (길경, 당삼)\n✗ Loganiaceae = 마전과 (호미카)\n✗ Plantaginaceae = 질경이과 (차전자)"
+  },
+  {
+   "id": 10,
+   "question": "[과 · 라틴] Thujae Semen 의 과는?",
+   "choices": [
+    "Cupressaceae",
+    "Campanulaceae",
+    "Nymphaeaceae",
+    "Cucurbitaceae",
+    "Flacourtiaceae"
+   ],
+   "answer": "Cupressaceae",
+   "explanation": "Thujae Semen = 백자인 → Cupressaceae 측백나무과\nCupressaceae = 측백나무과\n이 과 생약: 백자인 Thujae Semen\n\n보기 풀이\n✔ Cupressaceae = 측백나무과 (백자인)\n✗ Campanulaceae = 초롱꽃과 (길경, 당삼)\n✗ Nymphaeaceae = 수련과 (천골, 연자육)\n✗ Cucurbitaceae = 박과 (괄루근, 괄루인)\n✗ Flacourtiaceae = 이나무과 (대풍자)"
   }
  ]
 }
