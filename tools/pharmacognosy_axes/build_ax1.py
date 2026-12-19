@@ -138,7 +138,7 @@ for d in order:
     summ = f"{x['latin']} = {d} = {x['plants'][0][0]}의 {x['part'].split('(')[0]}"
     expl = (f"{summ}\n과: {fam}\n기원: {origin}{more}\n약용부위: {x['part']}"
             + (f"\n참고: {x['note']}" if x['note'] else "") + f"\n근거: {SRC[x['src']]}\n\n보기 풀이\n" + "\n".join(lines))
-    origin_qs.append({"question": f"[기원 · {fam.split()[1]}] {x['latin']} 의 기원식물은?", "choices": ch, "answer": ans, "explanation": expl, "_fam": fam})
+    origin_qs.append({"question": f"[기원 · {fam.split()[1]}] {d}의 기원식물은?", "choices": ch, "answer": ans, "explanation": expl, "_fam": fam})
 
 def chunks(qs, n=10):
     return [qs[i:i + n] for i in range(0, len(qs), n)]
