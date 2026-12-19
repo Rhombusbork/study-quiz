@@ -1,0 +1,59 @@
+{
+ "deckId": "pharmacognosy-refine-ax5-use2comp-11",
+ "subject": "생약학 족보",
+ "title": "⑤ 효능→성분 11 · 갈매나무과·육두구과·질경이과·마전과 (101~104)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능→성분 · Rhamnaceae] 불면증(최면약)에 쓰는 생약의 flavonoid 중 진정 작용이 가장 강한 것은?",
+   "choices": [
+    "valerenic acid",
+    "sanjoinine A",
+    "gastrodin",
+    "swertisin",
+    "spinosin"
+   ],
+   "answer": "swertisin",
+   "explanation": "Zizyphi Semen = 산조인 (갈매나무과 Rhamnaceae)\n정답: swertisin\n핵심: Zizyphi Semen(산조인): 진정 = saponin(jujuboside A)·flavonoid(swertisin이 가장 강함)·지방유. 볶은 산조인이 더 강함\n\n보기 풀이\n✗ valerenic acid → 길초근(Valerianae Radix et Rhizoma)\n✗ sanjoinine A → 산조인(Zizyphi Semen)\n✗ gastrodin → 천마(Gastrodiae Rhizoma)\n✔ swertisin → 산조인(Zizyphi Semen)\n✗ spinosin → 산조인(Zizyphi Semen)\n\n📊 족보 등급 A (2개 연도에 정답·주제로 출제)\n★ 족보: 산조인 과명 = 갈매나무과 Rhamnaceae / sanjoinine = cyclopeptide alkaloid / 산조인 saponin = dammarane(jujuboside)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능→성분 · Myristicaceae] 구풍(복부 팽만)제로 쓰는 Myristicae Semen 에서 구풍·건위 작용을 나타내는 성분은?",
+   "choices": [
+    "malabaricone A",
+    "eugenol",
+    "myristicin",
+    "safrole",
+    "dihydroguaiaretic acid"
+   ],
+   "answer": "eugenol",
+   "explanation": "Myristicae Semen = 육두구 (육두구과 Myristicaceae)\n정답: eugenol\n핵심: 육두구: 구풍·건위 = eugenol, 환각 = myristicin(족보), 항암 = dihydroguaiaretic acid\n\n보기 풀이\n✗ malabaricone A → 육두구(Myristicae Semen)\n✔ eugenol → 육두구(Myristicae Semen)\n✗ myristicin → 육두구(Myristicae Semen)\n✗ safrole → 세신(Asari Radix et Rhizoma)·육두구(Myristicae Semen)\n✗ dihydroguaiaretic acid → 육두구(Myristicae Semen)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 육두구 환각 성분 = myristicin\n근거: 족보 2020-2·2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능→성분 · Plantaginaceae] Plantaginis Semen 에서 진해 작용을 나타내는 성분은?",
+   "choices": [
+    "catalpol",
+    "plantasan",
+    "plantaginin",
+    "aucubin",
+    "acteoside"
+   ],
+   "answer": "plantaginin",
+   "explanation": "Plantaginis Semen = 차전자 (질경이과 Plantaginaceae)\n정답: plantaginin\n핵심: 차전자: 진해 = plantaginin, 완하 = 종피 점액질(plantasan)\n\n보기 풀이\n✗ catalpol → 지황(Rehmanniae Radix)·차전자(Plantaginis Semen)\n✗ plantasan → 차전자(Plantaginis Semen)\n✔ plantaginin → 차전자(Plantaginis Semen)\n✗ aucubin → 지황(Rehmanniae Radix)·차전자(Plantaginis Semen)\n✗ acteoside → 한속단(Phlomidis Radix)·지황(Rehmanniae Radix)·차전자(Plantaginis Semen)\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 4,
+   "question": "[효능→성분 · Loganiaceae] Strychni Semen 에서 척수 반사 흥분성을 높여 중추 흥분(중독 시 후궁반장)을 일으키는 alkaloid 는?",
+   "choices": [
+    "strychnine",
+    "loganin",
+    "colchicine",
+    "brucine",
+    "physostigmine"
+   ],
+   "answer": "strychnine",
+   "explanation": "Strychni Semen = 호미카 (마전과 Loganiaceae)\n정답: strychnine\n핵심: 호미카: 중추 흥분 = strychnine, 건위(위액 분비) = strychnine·brucine. brucine은 HNO₃ 검출에도 씀\n\n보기 풀이\n✔ strychnine → 호미카(Strychni Semen)\n✗ loganin → 속단(Dipsaci Radix)·호미카(Strychni Semen)\n✗ colchicine → 콜히쿰자(Colchici Semen)\n✗ brucine → 호미카(Strychni Semen)\n✗ physostigmine → 카라발두(Physostigmatis Semen)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 과량 → 경련 발작·질식 사망 → 호미카\n근거: 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}

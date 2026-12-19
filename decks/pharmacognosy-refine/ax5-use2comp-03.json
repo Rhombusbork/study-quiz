@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax5-use2comp-03",
+ "subject": "생약학 족보",
+ "title": "⑤ 효능→성분 03 · 박과·초롱꽃과·마타리과·꿀풀과 (21~30)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능→성분 · Cucurbitaceae] Trichosanthis Radix 에서 혈당강하 작용을 나타내는 glycan 은?",
+   "choices": [
+    "panaxan A",
+    "trichosan A~E",
+    "trichosanthin",
+    "aconitan A",
+    "cucurbitacin I"
+   ],
+   "answer": "trichosan A~E",
+   "explanation": "Trichosanthis Radix = 괄루근 (박과 Cucurbitaceae)\n정답: trichosan A~E\n핵심: 괄루근 혈당강하 = trichosan A~E(glycan). panaxan(인삼)·aconitan(부자)도 혈당강하 glycan이지만 괄루근 성분이 아님\n\n보기 풀이\n✗ panaxan A → 인삼(Ginseng Radix)\n✔ trichosan A~E → 괄루근(Trichosanthis Radix)\n✗ trichosanthin → 괄루근(Trichosanthis Radix)\n✗ aconitan A → 부자(Aconiti Lateralis Radix Preparata)\n✗ cucurbitacin I → 괄루근(Trichosanthis Radix)\n\n📊 족보 등급 S (5개 연도에 정답·주제로 출제)\n★ 족보: trichosanthin → 괄루근 → 임부 금기\n근거: 족보 2022-2·2023-2·2025-2(trichosanthin 임부 금기) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능→성분 · Cucurbitaceae] Trichosanthis Semen 에서 항암 작용을 나타내는 multiflorane계 triterpenoid 는?",
+   "choices": [
+    "karounidiol",
+    "trichosanthin",
+    "betulinic acid",
+    "coixenolide",
+    "cucurbitacin B"
+   ],
+   "answer": "karounidiol",
+   "explanation": "Trichosanthis Semen = 괄루인 (박과 Cucurbitaceae)\n정답: karounidiol\n핵심: 괄루인 항암 = karounidiol. 완하는 지방유\n\n보기 풀이\n✔ karounidiol → 괄루인(Trichosanthis Semen)\n✗ trichosanthin → 괄루근(Trichosanthis Radix)\n✗ betulinic acid → 삼릉(Sparganii Rhizoma)\n✗ coixenolide → 의이인(Coicis Semen)\n✗ cucurbitacin B → 괄루근(Trichosanthis Radix)\n\n📊 족보 등급 S (5개 연도에 정답·주제로 출제)\n★ 족보: 박과 2개 = 괄루근·괄루인\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능→성분 · Campanulaceae] Platycodi Radix 에서 진통·소염 작용을 나타내는 saponin 은?",
+   "choices": [
+    "glycyrrhizin",
+    "onjisaponin",
+    "senegin II",
+    "saikosaponin a",
+    "platycodin D"
+   ],
+   "answer": "platycodin D",
+   "explanation": "Platycodi Radix = 길경 (초롱꽃과 Campanulaceae)\n정답: platycodin D\n핵심: 길경: 거담 = saponin(위점막 자극), 진통·소염 = platycodin D\n\n보기 풀이\n✗ glycyrrhizin → 감초(Glycyrrhizae Radix et Rhizoma)\n✗ onjisaponin → 원지(Polygalae Radix)\n✗ senegin II → 세네가(Senegae Radix)\n✗ saikosaponin a → 시호(Bupleuri Radix)\n✔ platycodin D → 길경(Platycodi Radix)\n\n📊 족보 등급 S (5개 연도에 정답·주제로 출제)\n★ 족보: 3대 거담 생약(길경·원지·세네가) / LB 반응 → 길경\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 4,
+   "question": "[효능→성분 · Valerianaceae] 히스테리·심계항진에 진정제로 쓰는 생약에서 진정 작용을 나타내는 sesquiterpenoid 는?",
+   "choices": [
+    "β-eudesmol",
+    "gastrodin",
+    "kessylglycol diacetate",
+    "α-kessyl alcohol",
+    "valerenic acid"
+   ],
+   "answer": "kessylglycol diacetate",
+   "explanation": "Valerianae Radix et Rhizoma = 길초근 (마타리과 Valerianaceae)\n정답: kessylglycol diacetate\n핵심: 진정제 = Valerianae Radix et Rhizoma(길초근, 족보 2025-2): 진정 = kessylglycol diacetate, 항불안 = valerenic acid, 항우울 = α-kessyl alcohol\n\n보기 풀이\n✗ β-eudesmol → 창출(Atractylodis Rhizoma)\n✗ gastrodin → 천마(Gastrodiae Rhizoma)\n✔ kessylglycol diacetate → 길초근(Valerianae Radix et Rhizoma)\n✗ α-kessyl alcohol → 길초근(Valerianae Radix et Rhizoma)\n✗ valerenic acid → 길초근(Valerianae Radix et Rhizoma)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 진정 → 길초근 / valepotriate → 발레리아나근\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능→성분 · Valerianaceae] Valerianae Radix et Rhizoma 에서 항불안 작용을 나타내는 성분은?",
+   "choices": [
+    "gastrodin",
+    "α-kessyl alcohol",
+    "valerenic acid",
+    "β-asarone",
+    "kessylglycol diacetate"
+   ],
+   "answer": "valerenic acid",
+   "explanation": "Valerianae Radix et Rhizoma = 길초근 (마타리과 Valerianaceae)\n정답: valerenic acid\n핵심: 길초근 항불안 = valerenic acid(성분 축 대표 성분)\n\n보기 풀이\n✗ gastrodin → 천마(Gastrodiae Rhizoma)\n✗ α-kessyl alcohol → 길초근(Valerianae Radix et Rhizoma)\n✔ valerenic acid → 길초근(Valerianae Radix et Rhizoma)\n✗ β-asarone → 석창포(Acori Graminei Rhizoma)\n✗ kessylglycol diacetate → 길초근(Valerianae Radix et Rhizoma)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 진정 → 길초근 / valepotriate → 발레리아나근\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능→성분 · Valerianaceae] Valerianae Radix et Rhizoma 에서 항우울 작용을 나타내는 성분은?",
+   "choices": [
+    "kessylglycol diacetate",
+    "tenuifoliside A",
+    "jujuboside A",
+    "α-kessyl alcohol",
+    "valerenic acid"
+   ],
+   "answer": "α-kessyl alcohol",
+   "explanation": "Valerianae Radix et Rhizoma = 길초근 (마타리과 Valerianaceae)\n정답: α-kessyl alcohol\n핵심: 길초근 항우울 = α-kessyl alcohol. tenuifoliside A는 원지의 항우울 성분\n\n보기 풀이\n✗ kessylglycol diacetate → 길초근(Valerianae Radix et Rhizoma)\n✗ tenuifoliside A → 원지(Polygalae Radix)\n✗ jujuboside A → 산조인(Zizyphi Semen)\n✔ α-kessyl alcohol → 길초근(Valerianae Radix et Rhizoma)\n✗ valerenic acid → 길초근(Valerianae Radix et Rhizoma)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 진정 → 길초근 / valepotriate → 발레리아나근\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 7,
+   "question": "[효능→성분 · Labiatae] 협심증(관상동맥 확장)에 쓰는 꿀풀과 생약(족보 2025-2 적응증)의 대표 성분 계열은?",
+   "choices": [
+    "tanshinone(abietane diterpenoid quinone)",
+    "baicalin(flavone)",
+    "paeoniflorin(monoterpene glycoside)",
+    "rosmarinic acid(phenolic acid)",
+    "acteoside(phenylethanoid)"
+   ],
+   "answer": "tanshinone(abietane diterpenoid quinone)",
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n정답: tanshinone(abietane diterpenoid quinone)\n핵심: 협심증 = Salviae Miltiorrhizae Radix(단삼) → tanshinone류(관상동맥 확장: tanshinone I·IV·cryptotanshinone). rosmarinic acid도 단삼 성분이지만 관상동맥 확장 성분으로 적혀 있지 않음\n\n보기 풀이\n✔ tanshinone(abietane diterpenoid quinone) → 단삼(Salviae Miltiorrhizae Radix)\n✗ baicalin(flavone) → 황금(Scutellariae Radix)\n✗ paeoniflorin(monoterpene glycoside) → 작약(Paeoniae Radix)\n✗ rosmarinic acid(phenolic acid) → 단삼(Salviae Miltiorrhizae Radix)·자근(Lithospermi Radix)\n✗ acteoside(phenylethanoid) → 한속단(Phlomidis Radix)·지황(Rehmanniae Radix)·차전자(Plantaginis Semen)\n\n📊 족보 등급 S (5개 연도에 정답·주제로 출제)\n★ 족보: salvianolic acid 4.1% → 단삼 / tanshinone = diterpenoid → 단삼 / 단삼 → 협심증(관상동맥 확장)\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱) / 노트(단삼 짝꿍 tanshinone)"
+  },
+  {
+   "id": 8,
+   "question": "[효능→성분 · Labiatae] Salviae Miltiorrhizae Radix 에서 알코올섭취억제 작용을 나타내는 성분은?",
+   "choices": [
+    "tanshinone IV",
+    "miltirone",
+    "lithospermic acid",
+    "baicalein",
+    "puerarin"
+   ],
+   "answer": "miltirone",
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n정답: miltirone\n핵심: 단삼: 알코올섭취억제 = miltirone, HIV-1 integrase 억제 = lithospermic acid, 관상동맥 확장 = tanshinone I·IV·cryptotanshinone. puerarin(갈근)도 알코올섭취억제지만 단삼 성분이 아님\n\n보기 풀이\n✗ tanshinone IV → 단삼(Salviae Miltiorrhizae Radix)\n✔ miltirone → 단삼(Salviae Miltiorrhizae Radix)\n✗ lithospermic acid → 단삼(Salviae Miltiorrhizae Radix)·자근(Lithospermi Radix)\n✗ baicalein → 황금(Scutellariae Radix)\n✗ puerarin → 갈근(Puerariae Radix)\n\n📊 족보 등급 S (5개 연도에 정답·주제로 출제)\n★ 족보: salvianolic acid 4.1% → 단삼 / tanshinone = diterpenoid → 단삼 / 단삼 → 협심증(관상동맥 확장)\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능→성분 · Labiatae] Salviae Miltiorrhizae Radix 에서 HIV-1 integrase 억제 작용을 나타내는 성분은?",
+   "choices": [
+    "wogonin",
+    "salvianolic acid A",
+    "lithospermic acid",
+    "miltirone",
+    "tanshinone IIA"
+   ],
+   "answer": "lithospermic acid",
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n정답: lithospermic acid\n핵심: 단삼 HIV-1 integrase 억제 = lithospermic acid(카드)\n\n보기 풀이\n✗ wogonin → 황금(Scutellariae Radix)\n✗ salvianolic acid A → 단삼(Salviae Miltiorrhizae Radix)\n✔ lithospermic acid → 단삼(Salviae Miltiorrhizae Radix)\n✗ miltirone → 단삼(Salviae Miltiorrhizae Radix)\n✗ tanshinone IIA → 단삼(Salviae Miltiorrhizae Radix)\n\n📊 족보 등급 S (5개 연도에 정답·주제로 출제)\n★ 족보: salvianolic acid 4.1% → 단삼 / tanshinone = diterpenoid → 단삼 / 단삼 → 협심증(관상동맥 확장)\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 10,
+   "question": "[효능→성분 · Labiatae] Scutellariae Radix 에서 해열 작용을 나타내는 flavone 은?",
+   "choices": [
+    "tanshinone IIA",
+    "wogonin",
+    "baicalein",
+    "oroxylin A",
+    "acteoside"
+   ],
+   "answer": "baicalein",
+   "explanation": "Scutellariae Radix = 황금 (꿀풀과 Labiatae)\n정답: baicalein\n핵심: 황금: 해열 = baicalein, 이담 = baicalin·baicalein(wogonin은 없음), 진정 = oroxylin A·wogonin(benzodiazepine 수용체)\n\n보기 풀이\n✗ tanshinone IIA → 단삼(Salviae Miltiorrhizae Radix)\n✗ wogonin → 황금(Scutellariae Radix)\n✔ baicalein → 황금(Scutellariae Radix)\n✗ oroxylin A → 황금(Scutellariae Radix)\n✗ acteoside → 한속단(Phlomidis Radix)·지황(Rehmanniae Radix)·차전자(Plantaginis Semen)\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: baicalin·baicalein → 황금 / baicalin 10% → 황금(지표)\n근거: 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}

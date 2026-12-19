@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax5-use2comp-07",
+ "subject": "생약학 족보",
+ "title": "⑤ 효능→성분 07 · 생강과·협죽도과·지치과·작약과·장미과·현삼과 (61~70)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능→성분 · Zingiberaceae] Curcumae Rhizoma 에서 진통 작용을 나타내는 성분은?",
+   "choices": [
+    "curzerenone",
+    "ar-turmerone",
+    "curcumin",
+    "curcumenol",
+    "germacrone"
+   ],
+   "answer": "curcumenol",
+   "explanation": "Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n정답: curcumenol\n핵심: 아출 진통 = curcumenol, 항암 = curcuminoid·정유. 족보 2025-2 아출은 진해거담약 아님\n\n보기 풀이\n✗ curzerenone → 아출(Curcumae Rhizoma)\n✗ ar-turmerone → 울금(Curcumae Radix)·아출(Curcumae Rhizoma)\n✗ curcumin → 울금(Curcumae Radix)·아출(Curcumae Rhizoma)\n✔ curcumenol → 아출(Curcumae Rhizoma)\n✗ germacrone → 아출(Curcumae Rhizoma)\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: 생강과 생약: 강황·생강·아출·울금\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능→성분 · Apocynaceae] 말초 catecholamine을 고갈시켜 지속적인 혈압강하를 일으키는 Rauwolfiae Radix 의 indole alkaloid 는?",
+   "choices": [
+    "reserpine",
+    "strychnine",
+    "physostigmine",
+    "ajmaline",
+    "ajmalicine"
+   ],
+   "answer": "reserpine",
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n정답: reserpine\n핵심: 인도사목 혈압강하·진정 = reserpine(족보 2025-2). ajmaline = 항부정맥, ajmalicine = α 차단·뇌혈류 증가\n\n보기 풀이\n✔ reserpine → 인도사목(Rauwolfiae Radix)\n✗ strychnine → 호미카(Strychni Semen)\n✗ physostigmine → 카라발두(Physostigmatis Semen)\n✗ ajmaline → 인도사목(Rauwolfiae Radix)\n✗ ajmalicine → 인도사목(Rauwolfiae Radix)\n\n📊 족보 등급 S (6개 연도에 정답·주제로 출제)\n★ 족보: reserpine 0.8% → 인도사목 / 산지: 인도\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능→성분 · Apocynaceae] Rauwolfiae Radix 에서 항부정맥 작용을 나타내는 alkaloid 는?",
+   "choices": [
+    "rescinnamine",
+    "reserpine",
+    "serpentine",
+    "ajmalicine",
+    "ajmaline"
+   ],
+   "answer": "ajmaline",
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n정답: ajmaline\n핵심: 인도사목 항부정맥 = ajmaline(현재 판매 안 됨)\n\n보기 풀이\n✗ rescinnamine → 인도사목(Rauwolfiae Radix)\n✗ reserpine → 인도사목(Rauwolfiae Radix)\n✗ serpentine → 인도사목(Rauwolfiae Radix)\n✗ ajmalicine → 인도사목(Rauwolfiae Radix)\n✔ ajmaline → 인도사목(Rauwolfiae Radix)\n\n📊 족보 등급 S (6개 연도에 정답·주제로 출제)\n★ 족보: reserpine 0.8% → 인도사목 / 산지: 인도\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 4,
+   "question": "[효능→성분 · Apocynaceae] 급성 심부전·심장 천식에 정맥주사로 쓰는(digitalis보다 속효성) 강심배당체는?",
+   "choices": [
+    "colchicine",
+    "G-strophanthin(ouabain)",
+    "physostigmine",
+    "strychnine",
+    "reserpine"
+   ],
+   "answer": "G-strophanthin(ouabain)",
+   "explanation": "Strophanthi Semen = 스트로판투스 (협죽도과 Apocynaceae)\n정답: G-strophanthin(ouabain)\n핵심: Strophanthi Semen(스트로판투스) → G-strophanthin(= ouabain)\n\n보기 풀이\n✗ colchicine → 콜히쿰자(Colchici Semen)\n✔ G-strophanthin(ouabain) → 스트로판투스(Strophanthi Semen)\n✗ physostigmine → 카라발두(Physostigmatis Semen)\n✗ strychnine → 호미카(Strychni Semen)\n✗ reserpine → 인도사목(Rauwolfiae Radix)\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: ouabain → 스트로판투스\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능→성분 · Boraginaceae] 습진·화상 외용에 쓰는 Lithospermi Radix 에서 항진균·육아형성 촉진 작용을 나타내는 naphthoquinone 은?",
+   "choices": [
+    "lithosperman A",
+    "lithospermic acid",
+    "alizarin",
+    "curcumin",
+    "shikonin"
+   ],
+   "answer": "shikonin",
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\n정답: shikonin\n핵심: 자근 = shikonin(항진균·육아형성 촉진·항암; 족보 2023-2). lithosperman = 혈당강하 glycan\n\n보기 풀이\n✗ lithosperman A → 자근(Lithospermi Radix)\n✗ lithospermic acid → 단삼(Salviae Miltiorrhizae Radix)·자근(Lithospermi Radix)\n✗ alizarin → 천초근(Rubiae Radix)·파극천(Morindae Radix)\n✗ curcumin → 울금(Curcumae Radix)·아출(Curcumae Rhizoma)\n✔ shikonin → 자근(Lithospermi Radix)\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: shikonin = naphthoquinone → 자근\n근거: 족보 2023-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능→성분 · Paeoniaceae] Paeoniae Radix 에서 항알러지 작용을 나타내는 monoterpene glycoside 는?",
+   "choices": [
+    "pentagalloylglucose",
+    "benzoylpaeoniflorin",
+    "paeoniflorin",
+    "albiflorin",
+    "paeonol"
+   ],
+   "answer": "benzoylpaeoniflorin",
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n정답: benzoylpaeoniflorin\n핵심: 작약: 항알러지 = benzoylpaeoniflorin, 진경·진정·혈당강하 = paeoniflorin, 항균·위액분비 억제 = paeonol\n\n보기 풀이\n✗ pentagalloylglucose → 대극(Euphorbiae Pekinensis Radix)·작약(Paeoniae Radix)\n✔ benzoylpaeoniflorin → 작약(Paeoniae Radix)\n✗ paeoniflorin → 작약(Paeoniae Radix)\n✗ albiflorin → 작약(Paeoniae Radix)\n✗ paeonol → 작약(Paeoniae Radix)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: paeoniflorin → 작약(지표) / 사물탕 구성 생약\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 7,
+   "question": "[효능→성분 · Paeoniaceae] Paeoniae Radix 에서 항균·중추억제·위액분비 억제 작용을 나타내는 phenol 은?",
+   "choices": [
+    "oxypaeoniflorin",
+    "benzoylpaeoniflorin",
+    "paeonol",
+    "gallic acid",
+    "paeoniflorin"
+   ],
+   "answer": "paeonol",
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n정답: paeonol\n핵심: 작약 paeonol = 항균·중추억제·항염증·위액분비 억제\n\n보기 풀이\n✗ oxypaeoniflorin → 작약(Paeoniae Radix)\n✗ benzoylpaeoniflorin → 작약(Paeoniae Radix)\n✔ paeonol → 작약(Paeoniae Radix)\n✗ gallic acid → 대극(Euphorbiae Pekinensis Radix)·지유(Sanguisorbae Radix)\n✗ paeoniflorin → 작약(Paeoniae Radix)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: paeoniflorin → 작약(지표) / 사물탕 구성 생약\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 8,
+   "question": "[효능→성분 · Rosaceae] Sanguisorbae Radix 에서 DNA topoisomerase 억제 작용을 나타내는 dimeric ellagitannin 은?",
+   "choices": [
+    "sanguiin H-6",
+    "pedunculagin",
+    "ziyuglycoside I",
+    "sanguiin H-11",
+    "catechin"
+   ],
+   "answer": "sanguiin H-6",
+   "explanation": "Sanguisorbae Radix = 지유 (장미과 Rosaceae)\n정답: sanguiin H-6\n핵심: 지유: DNA topoisomerase 억제 = sanguiin H-6, 항염증 = sanguiin H-11, 수렴·지혈 = tannin\n\n보기 풀이\n✔ sanguiin H-6 → 지유(Sanguisorbae Radix)\n✗ pedunculagin → 지유(Sanguisorbae Radix)\n✗ ziyuglycoside I → 지유(Sanguisorbae Radix)\n✗ sanguiin H-11 → 지유(Sanguisorbae Radix)\n✗ catechin → 지유(Sanguisorbae Radix)·빈랑자(Arecae Semen)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: sanguiin H6 = tannin → 지유\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능→성분 · Rosaceae] Armeniacae Semen 에서 가수분해로 생긴 HCN이 호흡중추를 진정시켜 진해 작용을 나타내는 청산배당체는?",
+   "choices": [
+    "emulsin",
+    "linamarin",
+    "prunuside",
+    "amygdalin",
+    "sinigrin"
+   ],
+   "answer": "amygdalin",
+   "explanation": "Armeniacae Semen = 행인 (장미과 Rosaceae)\n정답: amygdalin\n핵심: 행인 진해 = amygdalin(→ HCN). linamarin(아마인)도 청산배당체지만 행인 성분이 아님, emulsin은 효소\n\n보기 풀이\n✗ emulsin → 행인(Armeniacae Semen)·고편도(Amygdali Semen Amara)\n✗ linamarin → 아마인(Lini Semen)\n✗ prunuside → 도인(Persicae Semen)·욱리인(Pruni Japonicae Semen)\n✔ amygdalin → 행인(Armeniacae Semen)\n✗ sinigrin → 개자(Brassicae Semen)·정력자(Lepidii seu Descurainiae Semen)\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: amygdalin = 청산배당체 → 행인·고편도\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 10,
+   "question": "[효능→성분 · Scrophulariaceae] Rehmanniae Radix 에서 강심·이뇨·혈당강하·뇌세포 보호 작용을 나타내는 iridoid 는?",
+   "choices": [
+    "harpagide",
+    "stachyose",
+    "catalpol",
+    "acteoside",
+    "mannitol"
+   ],
+   "answer": "catalpol",
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n정답: catalpol\n핵심: 지황 = catalpol. stachyose는 생지황에 많은 당(건지황·숙지황에서 감소)\n\n보기 풀이\n✗ harpagide → 현삼(Scrophulariae Radix)\n✗ stachyose → 세네가(Senegae Radix)·지황(Rehmanniae Radix)\n✔ catalpol → 지황(Rehmanniae Radix)\n✗ acteoside → 한속단(Phlomidis Radix)·지황(Rehmanniae Radix)·차전자(Plantaginis Semen)\n✗ mannitol → 지황(Rehmanniae Radix)·천남성(Arisaematis Rhizoma)\n\n📊 족보 등급 S (5개 연도에 정답·주제로 출제)\n★ 족보: 지황에 많고 건지황·숙지황에 적은 성분 = stachyose / catalpol = iridoid → 지황\n근거: 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}
