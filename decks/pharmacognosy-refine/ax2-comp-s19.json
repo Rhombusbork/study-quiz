@@ -1,0 +1,131 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-comp-s19",
+ "subject": "생약학 족보",
+ "title": "★ ② 성분 19 · 장미과·현삼과 (181~190)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분 · Rosaceae] Sanguisorbae Radix 의 대표 성분은?",
+   "choices": [
+    "prunuside",
+    "ingol",
+    "multiflorin A·B",
+    "estrone",
+    "sanguiin H-6"
+   ],
+   "answer": "sanguiin H-6",
+   "explanation": "Sanguisorbae Radix = 지유 (장미과 Rosaceae)\n기원: 오이풀 Sanguisorba officinalis — 뿌리\n\n성분(자료 전체):\n· tannin(ellagitannin·gallotannin) — sanguiin H-6, pedunculagin, gallic acid, catechin\n· triterpenoid — ziyuglycoside I·II, ursolic acid, sanguisoside A\n대표 성분(대표 성분 축): sanguiin H-6\n\n보기 풀이\n✗ prunuside → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n✗ ingol → 대극(Euphorbiae Pekinensis Radix) diterpenoid — 이 생약 성분 아님\n✗ multiflorin A·B → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n✗ estrone → 행인(Armeniacae Semen) steroid — 이 생약 성분 아님\n✔ sanguiin H-6 → 지유의 tannin(ellagitannin·gallotannin) — dimeric ellagitannin, 카드: sanguiin H-1~H-11\n\n근거: 족보 2023-1, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 2,
+   "question": "[성분 · Rosaceae] Sanguisorbae Radix 의 triterpenoid 성분을 모두 쓰시오 (3개)",
+   "answer": "ziyuglycoside · ursolic acid · sanguisoside A",
+   "keywords": [
+    "ziyuglycoside",
+    "ursolic acid",
+    "sanguisoside A"
+   ],
+   "strict": true,
+   "explanation": "Sanguisorbae Radix = 지유 (장미과 Rosaceae)\n기원: 오이풀 Sanguisorba officinalis — 뿌리\n\n성분(자료 전체):\n· tannin(ellagitannin·gallotannin) — sanguiin H-6, pedunculagin, gallic acid, catechin\n· triterpenoid — ziyuglycoside I·II, ursolic acid, sanguisoside A\n대표 성분(대표 성분 축): sanguiin H-6\n\n정답 풀이 (triterpenoid 3개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ ziyuglycoside I·II → 지유의 triterpenoid\n✔ ursolic acid → 지유의 triterpenoid\n✔ sanguisoside A → 지유의 triterpenoid\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Rosaceae] Sanguisorbae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. gallic acid\nㄴ. pedunculagin\nㄷ. multiflorin B\nㄹ. catechin",
+   "answer": [
+    "ㄱㄴㄹ",
+    "ㄱ,ㄴ,ㄹ",
+    "ㄱ, ㄴ, ㄹ",
+    "ㄱ·ㄴ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Sanguisorbae Radix = 지유 (장미과 Rosaceae)\n기원: 오이풀 Sanguisorba officinalis — 뿌리\n정답: ㄱ, ㄴ, ㄹ\n\n성분(자료 전체):\n· tannin(ellagitannin·gallotannin) — sanguiin H-6, pedunculagin, gallic acid, catechin\n· triterpenoid — ziyuglycoside I·II, ursolic acid, sanguisoside A\n대표 성분(대표 성분 축): sanguiin H-6\n\n보기 풀이\n○ ㄱ. gallic acid → 지유의 tannin(ellagitannin·gallotannin) (같은 성분: 대극(Euphorbiae Pekinensis Radix))\n○ ㄴ. pedunculagin → 지유의 tannin(ellagitannin·gallotannin)\n✗ ㄷ. multiflorin B → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n○ ㄹ. catechin → 지유의 tannin(ellagitannin·gallotannin) (같은 성분: 빈랑자(Arecae Semen))\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Scrophulariaceae] Rehmanniae Radix 의 대표 성분은?",
+   "choices": [
+    "sanguiin H-6",
+    "matrine",
+    "catalpol",
+    "alisol A·B",
+    "helveticoside"
+   ],
+   "answer": "catalpol",
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n기원: 지황 Rehmannia glutinosa — 뿌리\n\n성분(자료 전체):\n· iridoid — catalpol, aucubin, rehmannioside A~D, leonuride, melittoside\n· 당류 — stachyose, raffinose, sucrose, manninotriose\n· caffeoyl glycoside — acteoside(= verbascoside)\n· 기타 — mannitol\n대표 성분(대표 성분 축): catalpol\n\n보기 풀이\n✗ sanguiin H-6 → 지유(Sanguisorbae Radix) tannin(ellagitannin·gallotannin) — 이 생약 성분 아님\n✗ matrine → 고삼(Sophorae Radix) alkaloid(quinolizidine) — 이 생약 성분 아님\n✔ catalpol → 지황의 iridoid (같은 성분: 차전자(Plantaginis Semen))\n✗ alisol A·B → 택사(Alismatis Rhizoma) tetracyclic triterpenoid(protostane) — 이 생약 성분 아님\n✗ helveticoside → 정력자(Lepidii seu Descurainiae Semen) 강심배당체 — 이 생약 성분 아님\n\n근거: 족보 2020-2, 2022-2, 2023-1, 2023-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 11주"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Scrophulariaceae] Rehmanniae Radix 의 당류 성분을 모두 쓰시오 (4개)",
+   "answer": "stachyose · raffinose · sucrose · manninotriose",
+   "keywords": [
+    "stachyose",
+    "raffinose",
+    "sucrose",
+    "manninotriose"
+   ],
+   "strict": true,
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n기원: 지황 Rehmannia glutinosa — 뿌리\n\n성분(자료 전체):\n· iridoid — catalpol, aucubin, rehmannioside A~D, leonuride, melittoside\n· 당류 — stachyose, raffinose, sucrose, manninotriose\n· caffeoyl glycoside — acteoside(= verbascoside)\n· 기타 — mannitol\n대표 성분(대표 성분 축): catalpol\n\n정답 풀이 (당류 4개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ stachyose → 지황의 당류 — 생지황에 가장 많음 (같은 성분: 세네가(Senegae Radix))\n✔ raffinose → 지황의 당류 (같은 성분: 세네가(Senegae Radix))\n✔ sucrose → 지황의 당류\n✔ manninotriose → 지황의 당류\n\n근거: 족보 2022-2, 2023-1, 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 11주"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Scrophulariaceae] 다음 중 Rehmanniae Radix 에 들어 있는 성분은?",
+   "choices": [
+    "armepavine",
+    "arecoline",
+    "dioscin",
+    "aucubin",
+    "ginsenoside Rb₁"
+   ],
+   "answer": "aucubin",
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n기원: 지황 Rehmannia glutinosa — 뿌리\n\n성분(자료 전체):\n· iridoid — catalpol, aucubin, rehmannioside A~D, leonuride, melittoside\n· 당류 — stachyose, raffinose, sucrose, manninotriose\n· caffeoyl glycoside — acteoside(= verbascoside)\n· 기타 — mannitol\n대표 성분(대표 성분 축): catalpol\n\n보기 풀이\n✗ armepavine → 연자육(Nelumbinis Semen) alkaloid(benzylisoquinoline·aporphine) — 이 생약 성분 아님\n✗ arecoline → 빈랑자(Arecae Semen) pyridine alkaloid — 이 생약 성분 아님\n✗ dioscin → 토복령(Smilacis Rhizoma) steroidal saponin·산약(Dioscoreae Rhizoma) steroidal saponin — 이 생약 성분 아님\n✔ aucubin → 지황의 iridoid (같은 성분: 차전자(Plantaginis Semen))\n✗ ginsenoside Rb₁ → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin·인삼(Ginseng Radix) dammarane계 saponin(PPD) — 이 생약 성분 아님\n\n근거: 족보 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Scrophulariaceae] Rehmanniae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. rehmannioside A~D\nㄴ. melittoside\nㄷ. leonuride\nㄹ. licochalcone",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ·ㄴ·ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n기원: 지황 Rehmannia glutinosa — 뿌리\n정답: ㄱ, ㄴ, ㄷ\n\n성분(자료 전체):\n· iridoid — catalpol, aucubin, rehmannioside A~D, leonuride, melittoside\n· 당류 — stachyose, raffinose, sucrose, manninotriose\n· caffeoyl glycoside — acteoside(= verbascoside)\n· 기타 — mannitol\n대표 성분(대표 성분 축): catalpol\n\n보기 풀이\n○ ㄱ. rehmannioside A~D → 지황의 iridoid\n○ ㄴ. melittoside → 지황의 iridoid\n○ ㄷ. leonuride → 지황의 iridoid\n✗ ㄹ. licochalcone → 감초(Glycyrrhizae Radix et Rhizoma) chalcone — 이 생약 성분 아님\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Scrophulariaceae] Rehmanniae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. dichotomin\nㄴ. mannitol\nㄷ. ligustilide\nㄹ. acteoside",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n기원: 지황 Rehmannia glutinosa — 뿌리\n정답: ㄴ, ㄹ\n\n성분(자료 전체):\n· iridoid — catalpol, aucubin, rehmannioside A~D, leonuride, melittoside\n· 당류 — stachyose, raffinose, sucrose, manninotriose\n· caffeoyl glycoside — acteoside(= verbascoside)\n· 기타 — mannitol\n대표 성분(대표 성분 축): catalpol\n\n보기 풀이\n✗ ㄱ. dichotomin → 은시호(Stellariae seu Gypsophilae Radix) cyclopeptide — 이 생약 성분 아님\n○ ㄴ. mannitol → 지황의 기타 (같은 성분: 천남성(Arisaematis Rhizoma))\n✗ ㄷ. ligustilide → 일당귀(Japonicae Angelicae Radix) phthalide·천궁(Cnidii Rhizoma) phthalide(정유) — 이 생약 성분 아님\n○ ㄹ. acteoside → 지황의 caffeoyl glycoside (같은 성분: 한속단(Phlomidis Radix)·차전자(Plantaginis Semen))\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 9,
+   "question": "[성분 · Scrophulariaceae] Scrophulariae Radix 의 대표 성분은?",
+   "choices": [
+    "allicin",
+    "cyperene",
+    "reserpine",
+    "harpagide",
+    "trichosanthin"
+   ],
+   "answer": "harpagide",
+   "explanation": "Scrophulariae Radix = 현삼 (현삼과 Scrophulariaceae)\n기원: 현삼 Scrophularia buergeriana, 중국현삼 Scrophularia ningpoensis — 뿌리\n\n성분(자료 전체):\n· iridoid — harpagide, harpagoside, 8-O-(p-methoxycinnamoyl)harpagide\n· phenylpropanoid — p-methoxycinnamic acid, buergeriside A₁·B₁·C₁\n대표 성분(대표 성분 축): harpagide\n\n보기 풀이\n✗ allicin → 대산(Allii Bulbus) 황함유 화합물·총백(Allii Fistulosi Bulbus) 황함유 화합물 — 이 생약 성분 아님\n✗ cyperene → 향부자(Cyperi Rhizoma) sesquiterpenoid(정유) — 이 생약 성분 아님\n✗ reserpine → 인도사목(Rauwolfiae Radix) indole alkaloid — 이 생약 성분 아님\n✔ harpagide → 현삼의 iridoid\n✗ trichosanthin → 괄루근(Trichosanthis Radix) 단백질 — 이 생약 성분 아님\n\n근거: 족보 2023-1, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 10,
+   "question": "[성분 · Scrophulariaceae] Scrophulariae Radix 의 phenylpropanoid 성분을 모두 쓰시오 (2개)",
+   "answer": "p-methoxycinnamic acid · buergeriside",
+   "keywords": [
+    "p-methoxycinnamic acid",
+    "buergeriside"
+   ],
+   "strict": true,
+   "explanation": "Scrophulariae Radix = 현삼 (현삼과 Scrophulariaceae)\n기원: 현삼 Scrophularia buergeriana, 중국현삼 Scrophularia ningpoensis — 뿌리\n\n성분(자료 전체):\n· iridoid — harpagide, harpagoside, 8-O-(p-methoxycinnamoyl)harpagide\n· phenylpropanoid — p-methoxycinnamic acid, buergeriside A₁·B₁·C₁\n대표 성분(대표 성분 축): harpagide\n\n정답 풀이 (phenylpropanoid 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ p-methoxycinnamic acid → 현삼의 phenylpropanoid (같은 성분: 세네가(Senegae Radix))\n✔ buergeriside A₁·B₁·C₁ → 현삼의 phenylpropanoid\n\n근거: 족보 2023-2, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-comp-r03",
+ "subject": "생약학 족보",
+ "title": "② 성분 (드묾) 03 · 국화과·박주가리과·백부과 (21~30)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분 · Compositae] Aucklandiae Radix 의 대표 성분은?",
+   "choices": [
+    "cylindrin",
+    "atractyloside A·B",
+    "atractyloside A~I",
+    "nupharidine",
+    "costunolide"
+   ],
+   "answer": "costunolide",
+   "explanation": "Aucklandiae Radix = 목향 (국화과 Compositae)\n기원: 목향 Aucklandia lappa — 뿌리\n\n성분(자료 전체):\n· sesquiterpene lactone — costunolide, dehydrocostuslactone, alantolactone, saussurealactone, costic acid, cynaropicrin\n· amino acid–sesquiterpene 결합체 — saussureamine A~E\n· 기타 — ionone, shikokiol\n대표 성분(대표 성분 축): costunolide\n\n보기 풀이\n✗ cylindrin → 모근(Imperatae Rhizoma) triterpenoid — 이 생약 성분 아님\n✗ atractyloside A·B → 백출(Atractylodis Rhizoma Alba) sesquiterpene glycoside·창출(Atractylodis Rhizoma) sesquiterpene glycoside — 이 생약 성분 아님\n✗ atractyloside A~I → 백출(Atractylodis Rhizoma Alba) sesquiterpene glycoside·창출(Atractylodis Rhizoma) sesquiterpene glycoside — 이 생약 성분 아님\n✗ nupharidine → 천골(Nupharis Rhizoma) quinolizidine alkaloid — 이 생약 성분 아님\n✔ costunolide → 목향의 sesquiterpene lactone\n\n근거: 족보 2021-2, 2022-2, 2023-2, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주"
+  },
+  {
+   "id": 2,
+   "question": "[성분 · Compositae] 다음 중 Aucklandiae Radix 에 들어 있는 성분은?",
+   "choices": [
+    "allicin",
+    "atractylodin",
+    "atractan A~C",
+    "dehydrocostuslactone",
+    "sanjoinine A"
+   ],
+   "answer": "dehydrocostuslactone",
+   "explanation": "Aucklandiae Radix = 목향 (국화과 Compositae)\n기원: 목향 Aucklandia lappa — 뿌리\n\n성분(자료 전체):\n· sesquiterpene lactone — costunolide, dehydrocostuslactone, alantolactone, saussurealactone, costic acid, cynaropicrin\n· amino acid–sesquiterpene 결합체 — saussureamine A~E\n· 기타 — ionone, shikokiol\n대표 성분(대표 성분 축): costunolide\n\n보기 풀이\n✗ allicin → 대산(Allii Bulbus) 황함유 화합물·총백(Allii Fistulosi Bulbus) 황함유 화합물 — 이 생약 성분 아님\n✗ atractylodin → 창출(Atractylodis Rhizoma) polyacetylene — 이 생약 성분 아님\n✗ atractan A~C → 백출(Atractylodis Rhizoma Alba) 다당체 — 이 생약 성분 아님\n✔ dehydrocostuslactone → 목향의 sesquiterpene lactone\n✗ sanjoinine A → 산조인(Zizyphi Semen) cyclopeptide alkaloid — 이 생약 성분 아님\n\n근거: 족보 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Compositae] Aucklandiae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. saussurealactone\nㄴ. alantolactone\nㄷ. costic acid\nㄹ. cimicifugic acid",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ·ㄴ·ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Aucklandiae Radix = 목향 (국화과 Compositae)\n기원: 목향 Aucklandia lappa — 뿌리\n정답: ㄱ, ㄴ, ㄷ\n\n성분(자료 전체):\n· sesquiterpene lactone — costunolide, dehydrocostuslactone, alantolactone, saussurealactone, costic acid, cynaropicrin\n· amino acid–sesquiterpene 결합체 — saussureamine A~E\n· 기타 — ionone, shikokiol\n대표 성분(대표 성분 축): costunolide\n\n보기 풀이\n○ ㄱ. saussurealactone → 목향의 sesquiterpene lactone\n○ ㄴ. alantolactone → 목향의 sesquiterpene lactone\n○ ㄷ. costic acid → 목향의 sesquiterpene lactone\n✗ ㄹ. cimicifugic acid → 승마(Cimicifugae Rhizoma) benzyltartaric acid 유도체 — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Compositae] Aucklandiae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. ionone\nㄴ. saussureamine A~E\nㄷ. cynaropicrin\nㄹ. shikokiol",
+   "answer": [
+    "ㄱㄴㄷㄹ",
+    "ㄱ,ㄴ,ㄷ,ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ·ㄴ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Aucklandiae Radix = 목향 (국화과 Compositae)\n기원: 목향 Aucklandia lappa — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· sesquiterpene lactone — costunolide, dehydrocostuslactone, alantolactone, saussurealactone, costic acid, cynaropicrin\n· amino acid–sesquiterpene 결합체 — saussureamine A~E\n· 기타 — ionone, shikokiol\n대표 성분(대표 성분 축): costunolide\n\n보기 풀이\n○ ㄱ. ionone → 목향의 기타\n○ ㄴ. saussureamine A~E → 목향의 amino acid–sesquiterpene 결합체\n○ ㄷ. cynaropicrin → 목향의 sesquiterpene lactone\n○ ㄹ. shikokiol → 목향의 기타\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Asclepiadaceae] Cynanchi Atrati Radix et Rhizoma 의 대표 성분은?",
+   "choices": [
+    "dichotomin",
+    "oxypeucedanin",
+    "corydaline",
+    "atratoside",
+    "strychnine"
+   ],
+   "answer": "atratoside",
+   "explanation": "Cynanchi Atrati Radix et Rhizoma = 백미 (박주가리과 Asclepiadaceae)\n기원: 백미꽃 Cynanchum atratum, 만생백미 Cynanchum versicolor — 뿌리 및 뿌리줄기\n\n성분(자료 전체):\n· steroid glycoside(C21 pregnane) — atratoside, cynatratoside, glaucoside, glaucogenin, atratogenin\n· neolignan — tetramethoxy-bis(epoxyhydroxypropyl)biphenyl\n· acetophenone — acetovanillone\n대표 성분(대표 성분 축): atratoside\n\n보기 풀이\n✗ dichotomin → 은시호(Stellariae seu Gypsophilae Radix) cyclopeptide — 이 생약 성분 아님\n✗ oxypeucedanin → 강활(Osterici seu Notopterygii Radix et Rhizoma) coumarin(furanocoumarin)·백지(Angelicae Dahuricae Radix) furanocoumarin — 이 생약 성분 아님\n✗ corydaline → 현호색(Corydalis Tuber) isoquinoline alkaloid(protoberberine 등) — 이 생약 성분 아님\n✔ atratoside → 백미의 steroid glycoside(C21 pregnane)\n✗ strychnine → 호미카(Strychni Semen) indole alkaloid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Asclepiadaceae] 다음 중 Cynanchi Atrati Radix et Rhizoma 에 들어 있는 성분은?",
+   "choices": [
+    "puerarin",
+    "berberine",
+    "arecoline",
+    "cynatratoside",
+    "sibiricoside"
+   ],
+   "answer": "cynatratoside",
+   "explanation": "Cynanchi Atrati Radix et Rhizoma = 백미 (박주가리과 Asclepiadaceae)\n기원: 백미꽃 Cynanchum atratum, 만생백미 Cynanchum versicolor — 뿌리 및 뿌리줄기\n\n성분(자료 전체):\n· steroid glycoside(C21 pregnane) — atratoside, cynatratoside, glaucoside, glaucogenin, atratogenin\n· neolignan — tetramethoxy-bis(epoxyhydroxypropyl)biphenyl\n· acetophenone — acetovanillone\n대표 성분(대표 성분 축): atratoside\n\n보기 풀이\n✗ puerarin → 갈근(Puerariae Radix) isoflavonoid — 이 생약 성분 아님\n✗ berberine → 황련(Coptidis Rhizoma) isoquinoline alkaloid(protoberberine)·히드라스티스근(Hydrastidis Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n✗ arecoline → 빈랑자(Arecae Semen) pyridine alkaloid — 이 생약 성분 아님\n✔ cynatratoside → 백미의 steroid glycoside(C21 pregnane)\n✗ sibiricoside → 황정(Polygonati Rhizoma) steroidal saponin — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Asclepiadaceae] Cynanchi Atrati Radix et Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. glaucogenin\nㄴ. notoginsenoside R₁\nㄷ. glaucoside\nㄹ. dipsacus A",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ·ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Cynanchi Atrati Radix et Rhizoma = 백미 (박주가리과 Asclepiadaceae)\n기원: 백미꽃 Cynanchum atratum, 만생백미 Cynanchum versicolor — 뿌리 및 뿌리줄기\n정답: ㄱ, ㄷ\n\n성분(자료 전체):\n· steroid glycoside(C21 pregnane) — atratoside, cynatratoside, glaucoside, glaucogenin, atratogenin\n· neolignan — tetramethoxy-bis(epoxyhydroxypropyl)biphenyl\n· acetophenone — acetovanillone\n대표 성분(대표 성분 축): atratoside\n\n보기 풀이\n○ ㄱ. glaucogenin → 백미의 steroid glycoside(C21 pregnane)\n✗ ㄴ. notoginsenoside R₁ → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin — 이 생약 성분 아님\n○ ㄷ. glaucoside → 백미의 steroid glycoside(C21 pregnane)\n✗ ㄹ. dipsacus A → 속단(Dipsaci Radix) iridoid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Asclepiadaceae] Cynanchi Atrati Radix et Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. acetovanillone\nㄴ. platycodigenin\nㄷ. atratogenin\nㄹ. tetramethoxy-bis(epoxyhydroxypropyl)biphenyl",
+   "answer": [
+    "ㄱㄷㄹ",
+    "ㄱ,ㄷ,ㄹ",
+    "ㄱ, ㄷ, ㄹ",
+    "ㄱ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Cynanchi Atrati Radix et Rhizoma = 백미 (박주가리과 Asclepiadaceae)\n기원: 백미꽃 Cynanchum atratum, 만생백미 Cynanchum versicolor — 뿌리 및 뿌리줄기\n정답: ㄱ, ㄷ, ㄹ\n\n성분(자료 전체):\n· steroid glycoside(C21 pregnane) — atratoside, cynatratoside, glaucoside, glaucogenin, atratogenin\n· neolignan — tetramethoxy-bis(epoxyhydroxypropyl)biphenyl\n· acetophenone — acetovanillone\n대표 성분(대표 성분 축): atratoside\n\n보기 풀이\n○ ㄱ. acetovanillone → 백미의 acetophenone\n✗ ㄴ. platycodigenin → 길경(Platycodi Radix) triterpenoid saponin — 이 생약 성분 아님\n○ ㄷ. atratogenin → 백미의 steroid glycoside(C21 pregnane)\n○ ㄹ. tetramethoxy-bis(epoxyhydroxypropyl)biphenyl → 백미의 neolignan\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 9,
+   "question": "[성분 · Stemonaceae] Stemonae Radix 의 대표 성분은?",
+   "choices": [
+    "arecoline",
+    "sibiricoside",
+    "plantasan",
+    "rotenone",
+    "stemonine"
+   ],
+   "answer": "stemonine",
+   "explanation": "Stemonae Radix = 백부근 (백부과 Stemonaceae)\n기원: 만생백부 Stemona japonica, 직립백부 Stemona sessilifolia, 대엽백부 Stemona tuberosa — 덩이뿌리\n\n성분(자료 전체):\n· alkaloid(Stemona alkaloid) — stemonine, stemonidine, stemonamine, stemofoline, tuberostemonine, protostemonine\n대표 성분(대표 성분 축): stemonine\n\n보기 풀이\n✗ arecoline → 빈랑자(Arecae Semen) pyridine alkaloid — 이 생약 성분 아님\n✗ sibiricoside → 황정(Polygonati Rhizoma) steroidal saponin — 이 생약 성분 아님\n✗ plantasan → 차전자(Plantaginis Semen) mucilage — 이 생약 성분 아님\n✗ rotenone → 데리스근(Tuba Radix) homoisoflavonoid(rotenoid) — 이 생약 성분 아님\n✔ stemonine → 백부근의 alkaloid(Stemona alkaloid)\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 10,
+   "question": "[성분 · Stemonaceae] 다음 중 Stemonae Radix 에 들어 있는 성분은?",
+   "choices": [
+    "saikosaponin a·d",
+    "stemonidine",
+    "hamaudol",
+    "asparacoside",
+    "dioscin"
+   ],
+   "answer": "stemonidine",
+   "explanation": "Stemonae Radix = 백부근 (백부과 Stemonaceae)\n기원: 만생백부 Stemona japonica, 직립백부 Stemona sessilifolia, 대엽백부 Stemona tuberosa — 덩이뿌리\n\n성분(자료 전체):\n· alkaloid(Stemona alkaloid) — stemonine, stemonidine, stemonamine, stemofoline, tuberostemonine, protostemonine\n대표 성분(대표 성분 축): stemonine\n\n보기 풀이\n✗ saikosaponin a·d → 시호(Bupleuri Radix) triterpenoid saponin(oleanane) — 이 생약 성분 아님\n✔ stemonidine → 백부근의 alkaloid(Stemona alkaloid)\n✗ hamaudol → 방풍(Saposhnikoviae Radix) chromone — 이 생약 성분 아님\n✗ asparacoside → 천문동(Asparagi Tuber) spirostanol glycoside — 이 생약 성분 아님\n✗ dioscin → 토복령(Smilacis Rhizoma) steroidal saponin·산약(Dioscoreae Rhizoma) steroidal saponin — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  }
+ ]
+}

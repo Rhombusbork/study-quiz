@@ -1,0 +1,131 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-comp-s18",
+ "subject": "생약학 족보",
+ "title": "★ ② 성분 18 · 협죽도과·지치과·작약과 (171~180)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분 · Apocynaceae] 다음 중 Rauwolfiae Radix 에 들어 있는 성분은?",
+   "choices": [
+    "cymarin",
+    "linderane",
+    "coixenolide",
+    "deserpidine",
+    "prunuside"
+   ],
+   "answer": "deserpidine",
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n기원: 인도사목 Rauwolfia serpentina — 뿌리\n\n성분(자료 전체):\n· indole alkaloid — reserpine, deserpidine, rescinnamine, ajmaline, ajmalicine, serpentine\n대표 성분(대표 성분 축): reserpine\n약전 지표: 총 alkaloid(reserpine으로서) 0.8% 이상\n\n보기 풀이\n✗ cymarin → 스트로판투스(Strophanthi Semen) 강심배당체(cardenolide) — 이 생약 성분 아님\n✗ linderane → 오약(Linderae Radix) sesquiterpenoid — 이 생약 성분 아님\n✗ coixenolide → 의이인(Coicis Semen) 지방산 ester — 이 생약 성분 아님\n✔ deserpidine → 인도사목의 indole alkaloid\n✗ prunuside → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 2,
+   "question": "[성분 · Apocynaceae] Rauwolfiae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. serpentine\nㄴ. ajmalicine\nㄷ. rescinnamine\nㄹ. ajmaline",
+   "answer": [
+    "ㄱㄴㄷㄹ",
+    "ㄱ,ㄴ,ㄷ,ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ·ㄴ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n기원: 인도사목 Rauwolfia serpentina — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· indole alkaloid — reserpine, deserpidine, rescinnamine, ajmaline, ajmalicine, serpentine\n대표 성분(대표 성분 축): reserpine\n약전 지표: 총 alkaloid(reserpine으로서) 0.8% 이상\n\n보기 풀이\n○ ㄱ. serpentine → 인도사목의 indole alkaloid\n○ ㄴ. ajmalicine → 인도사목의 indole alkaloid\n○ ㄷ. rescinnamine → 인도사목의 indole alkaloid\n○ ㄹ. ajmaline → 인도사목의 indole alkaloid\n\n근거: 족보 2023-2, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Boraginaceae] Lithospermi Radix 의 대표 성분은?",
+   "choices": [
+    "shikonin",
+    "sinomenine",
+    "cyperene",
+    "strychnine",
+    "onjisaponin"
+   ],
+   "answer": "shikonin",
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\n기원: 지치 Lithospermum erythrorhizon — 뿌리\n\n성분(자료 전체):\n· naphthoquinone 색소 — shikonin, acetylshikonin, isobutylshikonin, alkannin, deoxyshikonin\n· phenol성 화합물 — lithospermic acid A·B, rosmarinic acid\n· glycan — lithosperman A~C\n대표 성분(대표 성분 축): shikonin\n\n보기 풀이\n✔ shikonin → 자근의 naphthoquinone 색소\n✗ sinomenine → 방기(Sinomeni Caulis et Rhizoma) phenanthrene(morphinan)계 alkaloid — 이 생약 성분 아님\n✗ cyperene → 향부자(Cyperi Rhizoma) sesquiterpenoid(정유) — 이 생약 성분 아님\n✗ strychnine → 호미카(Strychni Semen) indole alkaloid — 이 생약 성분 아님\n✗ onjisaponin → 원지(Polygalae Radix) triterpenoid saponin — 이 생약 성분 아님\n\n근거: 족보 2020-2, 2022-2, 2023-1, 2023-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 10주"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Boraginaceae] Lithospermi Radix 의 phenol성 화합물 성분을 모두 쓰시오 (2개)",
+   "answer": "lithospermic acid · rosmarinic acid",
+   "keywords": [
+    "lithospermic acid",
+    "rosmarinic acid"
+   ],
+   "strict": true,
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\n기원: 지치 Lithospermum erythrorhizon — 뿌리\n\n성분(자료 전체):\n· naphthoquinone 색소 — shikonin, acetylshikonin, isobutylshikonin, alkannin, deoxyshikonin\n· phenol성 화합물 — lithospermic acid A·B, rosmarinic acid\n· glycan — lithosperman A~C\n대표 성분(대표 성분 축): shikonin\n\n정답 풀이 (phenol성 화합물 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ lithospermic acid A·B → 자근의 phenol성 화합물 (같은 성분: 단삼(Salviae Miltiorrhizae Radix))\n✔ rosmarinic acid → 자근의 phenol성 화합물 (같은 성분: 단삼(Salviae Miltiorrhizae Radix))\n\n근거: 족보 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Boraginaceae] 다음 중 Lithospermi Radix 에 들어 있는 성분은?",
+   "choices": [
+    "notoginsenoside R₁",
+    "nodakenin",
+    "acetylshikonin",
+    "myristicin",
+    "prunuside"
+   ],
+   "answer": "acetylshikonin",
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\n기원: 지치 Lithospermum erythrorhizon — 뿌리\n\n성분(자료 전체):\n· naphthoquinone 색소 — shikonin, acetylshikonin, isobutylshikonin, alkannin, deoxyshikonin\n· phenol성 화합물 — lithospermic acid A·B, rosmarinic acid\n· glycan — lithosperman A~C\n대표 성분(대표 성분 축): shikonin\n\n보기 풀이\n✗ notoginsenoside R₁ → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin — 이 생약 성분 아님\n✗ nodakenin → 강활(Osterici seu Notopterygii Radix et Rhizoma) coumarin(furanocoumarin)·당귀(Angelicae Gigantis Radix) coumarin·전호(Peucedani Radix) coumarin(pyranocoumarin, khellactone형) — 이 생약 성분 아님\n✔ acetylshikonin → 자근의 naphthoquinone 색소\n✗ myristicin → 육두구(Myristicae Semen) phenylpropene — 이 생약 성분 아님\n✗ prunuside → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1, 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 10주"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Boraginaceae] Lithospermi Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. alkannin\nㄴ. lithosperman A~C\nㄷ. deoxyshikonin\nㄹ. isobutylshikonin",
+   "answer": [
+    "ㄱㄴㄷㄹ",
+    "ㄱ,ㄴ,ㄷ,ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ·ㄴ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\n기원: 지치 Lithospermum erythrorhizon — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· naphthoquinone 색소 — shikonin, acetylshikonin, isobutylshikonin, alkannin, deoxyshikonin\n· phenol성 화합물 — lithospermic acid A·B, rosmarinic acid\n· glycan — lithosperman A~C\n대표 성분(대표 성분 축): shikonin\n\n보기 풀이\n○ ㄱ. alkannin → 자근의 naphthoquinone 색소\n○ ㄴ. lithosperman A~C → 자근의 glycan\n○ ㄷ. deoxyshikonin → 자근의 naphthoquinone 색소\n○ ㄹ. isobutylshikonin → 자근의 naphthoquinone 색소\n\n근거: 족보 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Paeoniaceae] Paeoniae Radix 의 대표 성분은?",
+   "choices": [
+    "dichotomin",
+    "alliin",
+    "paeoniflorin",
+    "reserpine",
+    "alizarin"
+   ],
+   "answer": "paeoniflorin",
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n기원: 작약 Paeonia lactiflora — 뿌리\n\n성분(자료 전체):\n· monoterpene glycoside(benzoate) — paeoniflorin, oxypaeoniflorin, benzoylpaeoniflorin, albiflorin\n· tannin — gallotannin, galloylpaeoniflorin, pentagalloylglucose\n· phenol — paeonol\n· 산성 다당류 — peonan PA·SB\n대표 성분(대표 성분 축): paeoniflorin\n약전 지표: albiflorin + paeoniflorin 2.3% 이상\n\n보기 풀이\n✗ dichotomin → 은시호(Stellariae seu Gypsophilae Radix) cyclopeptide — 이 생약 성분 아님\n✗ alliin → 대산(Allii Bulbus) 황함유 화합물 — 이 생약 성분 아님\n✔ paeoniflorin → 작약의 monoterpene glycoside(benzoate)\n✗ reserpine → 인도사목(Rauwolfiae Radix) indole alkaloid — 이 생약 성분 아님\n✗ alizarin → 천초근(Rubiae Radix) anthraquinone — 이 생약 성분 아님\n\n근거: 족보 2023-1, 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 11주"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Paeoniaceae] Paeoniae Radix 의 tannin 성분을 모두 쓰시오 (3개)",
+   "answer": "gallotannin · galloylpaeoniflorin · pentagalloylglucose",
+   "keywords": [
+    "gallotannin",
+    "galloylpaeoniflorin",
+    "pentagalloylglucose"
+   ],
+   "strict": true,
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n기원: 작약 Paeonia lactiflora — 뿌리\n\n성분(자료 전체):\n· monoterpene glycoside(benzoate) — paeoniflorin, oxypaeoniflorin, benzoylpaeoniflorin, albiflorin\n· tannin — gallotannin, galloylpaeoniflorin, pentagalloylglucose\n· phenol — paeonol\n· 산성 다당류 — peonan PA·SB\n대표 성분(대표 성분 축): paeoniflorin\n약전 지표: albiflorin + paeoniflorin 2.3% 이상\n\n정답 풀이 (tannin 3개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ gallotannin → 작약의 tannin\n✔ galloylpaeoniflorin → 작약의 tannin\n✔ pentagalloylglucose → 작약의 tannin (같은 성분: 대극(Euphorbiae Pekinensis Radix))\n\n근거: 족보 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 9,
+   "question": "[성분 · Paeoniaceae] 다음 중 Paeoniae Radix 에 들어 있는 성분은?",
+   "choices": [
+    "colchicine",
+    "ingol",
+    "platycodin D",
+    "oxypaeoniflorin",
+    "inokosterone"
+   ],
+   "answer": "oxypaeoniflorin",
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n기원: 작약 Paeonia lactiflora — 뿌리\n\n성분(자료 전체):\n· monoterpene glycoside(benzoate) — paeoniflorin, oxypaeoniflorin, benzoylpaeoniflorin, albiflorin\n· tannin — gallotannin, galloylpaeoniflorin, pentagalloylglucose\n· phenol — paeonol\n· 산성 다당류 — peonan PA·SB\n대표 성분(대표 성분 축): paeoniflorin\n약전 지표: albiflorin + paeoniflorin 2.3% 이상\n\n보기 풀이\n✗ colchicine → 콜히쿰자(Colchici Semen) alkaloid(tropolone) — 이 생약 성분 아님\n✗ ingol → 대극(Euphorbiae Pekinensis Radix) diterpenoid — 이 생약 성분 아님\n✗ platycodin D → 길경(Platycodi Radix) triterpenoid saponin — 이 생약 성분 아님\n✔ oxypaeoniflorin → 작약의 monoterpene glycoside(benzoate)\n✗ inokosterone → 우슬(Achyranthis Radix) ecdysteroid(곤충 탈피호르몬) — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 10,
+   "question": "[성분 · Paeoniaceae] Paeoniae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. peonan PA·SB\nㄴ. paeonol\nㄷ. albiflorin\nㄹ. benzoylpaeoniflorin",
+   "answer": [
+    "ㄱㄴㄷㄹ",
+    "ㄱ,ㄴ,ㄷ,ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ·ㄴ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n기원: 작약 Paeonia lactiflora — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· monoterpene glycoside(benzoate) — paeoniflorin, oxypaeoniflorin, benzoylpaeoniflorin, albiflorin\n· tannin — gallotannin, galloylpaeoniflorin, pentagalloylglucose\n· phenol — paeonol\n· 산성 다당류 — peonan PA·SB\n대표 성분(대표 성분 축): paeoniflorin\n약전 지표: albiflorin + paeoniflorin 2.3% 이상\n\n보기 풀이\n○ ㄱ. peonan PA·SB → 작약의 산성 다당류\n○ ㄴ. paeonol → 작약의 phenol\n○ ㄷ. albiflorin → 작약의 monoterpene glycoside(benzoate)\n○ ㄹ. benzoylpaeoniflorin → 작약의 monoterpene glycoside(benzoate)\n\n근거: 족보 2023-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 11주"
+  }
+ ]
+}

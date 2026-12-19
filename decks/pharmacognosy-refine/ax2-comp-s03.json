@@ -1,0 +1,129 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-comp-s03",
+ "subject": "생약학 족보",
+ "title": "★ ② 성분 03 · 콩과 (21~30)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분 · Leguminosae] Tuba Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. elliptone\nㄴ. toxicarol\nㄷ. malaccol\nㄹ. eseramine",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ·ㄴ·ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Tuba Radix = 데리스근 (콩과 Leguminosae)\n기원: 데리스 Derris elliptica — 뿌리\n정답: ㄱ, ㄴ, ㄷ\n\n성분(자료 전체):\n· homoisoflavonoid(rotenoid) — rotenone, tephrosin, toxicarol, elliptone, malaccol\n대표 성분(대표 성분 축): rotenone\n\n보기 풀이\n○ ㄱ. elliptone → 데리스근의 homoisoflavonoid(rotenoid)\n○ ㄴ. toxicarol → 데리스근의 homoisoflavonoid(rotenoid)\n○ ㄷ. malaccol → 데리스근의 homoisoflavonoid(rotenoid)\n✗ ㄹ. eseramine → 카라발두(Physostigmatis Semen) indole alkaloid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 2,
+   "question": "[성분 · Leguminosae] Astragali Radix 의 대표 성분은?",
+   "choices": [
+    "formononetin",
+    "physostigmine",
+    "matrine",
+    "inokosterone",
+    "rotenone"
+   ],
+   "answer": "formononetin",
+   "explanation": "Astragali Radix = 황기 (콩과 Leguminosae)\n기원: 황기 Astragalus membranaceus, 몽골황기 Astragalus membranaceus var. mongholicus — 뿌리\n\n성분(자료 전체):\n· isoflavonoid — formononetin, calycosin, astraisoflavan, astrapterocarpan\n· triterpene saponin — astragaloside I~IV, soyasaponin I\n· 기타 — canavanine, GABA\n대표 성분(대표 성분 축): formononetin\n\n보기 풀이\n✔ formononetin → 황기의 isoflavonoid (같은 성분: 갈근(Puerariae Radix)·감초(Glycyrrhizae Radix et Rhizoma))\n✗ physostigmine → 카라발두(Physostigmatis Semen) indole alkaloid — 이 생약 성분 아님\n✗ matrine → 고삼(Sophorae Radix) alkaloid(quinolizidine) — 이 생약 성분 아님\n✗ inokosterone → 우슬(Achyranthis Radix) ecdysteroid(곤충 탈피호르몬) — 이 생약 성분 아님\n✗ rotenone → 데리스근(Tuba Radix) homoisoflavonoid(rotenoid) — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1, 2023-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Leguminosae] Astragali Radix 의 triterpene saponin 성분을 모두 쓰시오 (2개)",
+   "answer": "astragaloside · soyasaponin I",
+   "keywords": [
+    "astragaloside",
+    "soyasaponin I"
+   ],
+   "strict": true,
+   "explanation": "Astragali Radix = 황기 (콩과 Leguminosae)\n기원: 황기 Astragalus membranaceus, 몽골황기 Astragalus membranaceus var. mongholicus — 뿌리\n\n성분(자료 전체):\n· isoflavonoid — formononetin, calycosin, astraisoflavan, astrapterocarpan\n· triterpene saponin — astragaloside I~IV, soyasaponin I\n· 기타 — canavanine, GABA\n대표 성분(대표 성분 축): formononetin\n\n정답 풀이 (triterpene saponin 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ astragaloside I~IV → 황기의 triterpene saponin — cycloartane형\n✔ soyasaponin I → 황기의 triterpene saponin — oleanane형 (같은 성분: 갈근(Puerariae Radix)·고삼(Sophorae Radix))\n\n근거: 족보 2023-1, 2023-2, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Leguminosae] 다음 중 Astragali Radix 에 들어 있는 성분은?",
+   "choices": [
+    "eseramine",
+    "sophoranol",
+    "smilax saponin",
+    "calycosin",
+    "obtusifolin"
+   ],
+   "answer": "calycosin",
+   "explanation": "Astragali Radix = 황기 (콩과 Leguminosae)\n기원: 황기 Astragalus membranaceus, 몽골황기 Astragalus membranaceus var. mongholicus — 뿌리\n\n성분(자료 전체):\n· isoflavonoid — formononetin, calycosin, astraisoflavan, astrapterocarpan\n· triterpene saponin — astragaloside I~IV, soyasaponin I\n· 기타 — canavanine, GABA\n대표 성분(대표 성분 축): formononetin\n\n보기 풀이\n✗ eseramine → 카라발두(Physostigmatis Semen) indole alkaloid — 이 생약 성분 아님\n✗ sophoranol → 고삼(Sophorae Radix) alkaloid(quinolizidine) — 이 생약 성분 아님\n✗ smilax saponin → 토복령(Smilacis Rhizoma) steroidal saponin — 이 생약 성분 아님\n✔ calycosin → 황기의 isoflavonoid\n✗ obtusifolin → 결명자(Cassiae Semen) anthraquinone — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Leguminosae] Astragali Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. astrapterocarpan\nㄴ. canavanine\nㄷ. GABA\nㄹ. astraisoflavan",
+   "answer": [
+    "ㄱㄴㄷㄹ",
+    "ㄱ,ㄴ,ㄷ,ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ·ㄴ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Astragali Radix = 황기 (콩과 Leguminosae)\n기원: 황기 Astragalus membranaceus, 몽골황기 Astragalus membranaceus var. mongholicus — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· isoflavonoid — formononetin, calycosin, astraisoflavan, astrapterocarpan\n· triterpene saponin — astragaloside I~IV, soyasaponin I\n· 기타 — canavanine, GABA\n대표 성분(대표 성분 축): formononetin\n\n보기 풀이\n○ ㄱ. astrapterocarpan → 황기의 isoflavonoid\n○ ㄴ. canavanine → 황기의 기타\n○ ㄷ. GABA → 황기의 기타\n○ ㄹ. astraisoflavan → 황기의 isoflavonoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Leguminosae] Psoraleae Semen 의 대표 성분은?",
+   "choices": [
+    "glycyrrhizin",
+    "rotenone",
+    "smilax saponin",
+    "physostigmine",
+    "psoralen"
+   ],
+   "answer": "psoralen",
+   "explanation": "Psoraleae Semen = 보골지 (콩과 Leguminosae)\n기원: 보골지 Psoralea corylifolia — 잘 익은 열매(씨)\n\n성분(자료 전체):\n· coumarin(furanocoumarin) — psoralen, angelicin, isopsoralen, bakuchicin\n· terpene phenylpropanoid — bakuchiol\n· coumestan — corylidin, psoralidin\n· isoflavone — psoralenol, corylin, daidzein\n대표 성분(대표 성분 축): psoralen\n\n보기 풀이\n✗ glycyrrhizin → 감초(Glycyrrhizae Radix et Rhizoma) triterpene glycoside(oleanane) — 이 생약 성분 아님\n✗ rotenone → 데리스근(Tuba Radix) homoisoflavonoid(rotenoid) — 이 생약 성분 아님\n✗ smilax saponin → 토복령(Smilacis Rhizoma) steroidal saponin — 이 생약 성분 아님\n✗ physostigmine → 카라발두(Physostigmatis Semen) indole alkaloid — 이 생약 성분 아님\n✔ psoralen → 보골지의 coumarin(furanocoumarin) (같은 성분: 방풍(Saposhnikoviae Radix)·백지(Angelicae Dahuricae Radix)·해방풍(Glehniae Radix cum Rhizoma))\n\n근거: 족보 2022-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Leguminosae] Psoraleae Semen 의 coumestan 성분을 모두 쓰시오 (2개)",
+   "answer": "corylidin · psoralidin",
+   "keywords": [
+    "corylidin",
+    "psoralidin"
+   ],
+   "strict": true,
+   "explanation": "Psoraleae Semen = 보골지 (콩과 Leguminosae)\n기원: 보골지 Psoralea corylifolia — 잘 익은 열매(씨)\n\n성분(자료 전체):\n· coumarin(furanocoumarin) — psoralen, angelicin, isopsoralen, bakuchicin\n· terpene phenylpropanoid — bakuchiol\n· coumestan — corylidin, psoralidin\n· isoflavone — psoralenol, corylin, daidzein\n대표 성분(대표 성분 축): psoralen\n\n정답 풀이 (coumestan 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ corylidin → 보골지의 coumestan\n✔ psoralidin → 보골지의 coumestan\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Leguminosae] 다음 중 Psoraleae Semen 에 들어 있는 성분은?",
+   "choices": [
+    "elliptone",
+    "angelicin",
+    "asparacoside",
+    "matrine",
+    "lablab saponin I"
+   ],
+   "answer": "angelicin",
+   "explanation": "Psoraleae Semen = 보골지 (콩과 Leguminosae)\n기원: 보골지 Psoralea corylifolia — 잘 익은 열매(씨)\n\n성분(자료 전체):\n· coumarin(furanocoumarin) — psoralen, angelicin, isopsoralen, bakuchicin\n· terpene phenylpropanoid — bakuchiol\n· coumestan — corylidin, psoralidin\n· isoflavone — psoralenol, corylin, daidzein\n대표 성분(대표 성분 축): psoralen\n\n보기 풀이\n✗ elliptone → 데리스근(Tuba Radix) homoisoflavonoid(rotenoid) — 이 생약 성분 아님\n✔ angelicin → 보골지의 coumarin(furanocoumarin)\n✗ asparacoside → 천문동(Asparagi Tuber) spirostanol glycoside — 이 생약 성분 아님\n✗ matrine → 고삼(Sophorae Radix) alkaloid(quinolizidine) — 이 생약 성분 아님\n✗ lablab saponin I → 백편두(Dolichos Semen) saponin — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 9,
+   "question": "[성분 · Leguminosae] Psoraleae Semen 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. bakuchicin\nㄴ. kudzusaponin\nㄷ. bakuchiol\nㄹ. isopsoralen",
+   "answer": [
+    "ㄱㄷㄹ",
+    "ㄱ,ㄷ,ㄹ",
+    "ㄱ, ㄷ, ㄹ",
+    "ㄱ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Psoraleae Semen = 보골지 (콩과 Leguminosae)\n기원: 보골지 Psoralea corylifolia — 잘 익은 열매(씨)\n정답: ㄱ, ㄷ, ㄹ\n\n성분(자료 전체):\n· coumarin(furanocoumarin) — psoralen, angelicin, isopsoralen, bakuchicin\n· terpene phenylpropanoid — bakuchiol\n· coumestan — corylidin, psoralidin\n· isoflavone — psoralenol, corylin, daidzein\n대표 성분(대표 성분 축): psoralen\n\n보기 풀이\n○ ㄱ. bakuchicin → 보골지의 coumarin(furanocoumarin)\n✗ ㄴ. kudzusaponin → 갈근(Puerariae Radix) triterpenoid saponin — 이 생약 성분 아님\n○ ㄷ. bakuchiol → 보골지의 terpene phenylpropanoid\n○ ㄹ. isopsoralen → 보골지의 coumarin(furanocoumarin)\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 10,
+   "question": "[성분 · Leguminosae] Psoraleae Semen 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. daidzein\nㄴ. tephrosin\nㄷ. corylin\nㄹ. psoralenol",
+   "answer": [
+    "ㄱㄷㄹ",
+    "ㄱ,ㄷ,ㄹ",
+    "ㄱ, ㄷ, ㄹ",
+    "ㄱ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Psoraleae Semen = 보골지 (콩과 Leguminosae)\n기원: 보골지 Psoralea corylifolia — 잘 익은 열매(씨)\n정답: ㄱ, ㄷ, ㄹ\n\n성분(자료 전체):\n· coumarin(furanocoumarin) — psoralen, angelicin, isopsoralen, bakuchicin\n· terpene phenylpropanoid — bakuchiol\n· coumestan — corylidin, psoralidin\n· isoflavone — psoralenol, corylin, daidzein\n대표 성분(대표 성분 축): psoralen\n\n보기 풀이\n○ ㄱ. daidzein → 보골지의 isoflavone (같은 성분: 갈근(Puerariae Radix))\n✗ ㄴ. tephrosin → 데리스근(Tuba Radix) homoisoflavonoid(rotenoid) — 이 생약 성분 아님\n○ ㄷ. corylin → 보골지의 isoflavone\n○ ㄹ. psoralenol → 보골지의 isoflavone\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  }
+ ]
+}
