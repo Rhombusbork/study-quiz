@@ -1,0 +1,85 @@
+{
+ "deckId": "pharmacognosy-refine-ax1-0-trick-r01",
+ "subject": "생약학 족보",
+ "title": "① 약용부위 함정 (드묾) 01 · 백합과·택사과·생강과·백부과·산형과 (1~6)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[약용부위 · Liliaceae] Liriopis seu Ophiopogonis Tuber 의 실제 약용부위는?",
+   "choices": [
+    "뿌리줄기",
+    "자근(곁뿌리)을 가공한 것",
+    "비늘줄기",
+    "덩이뿌리",
+    "덩이줄기"
+   ],
+   "answer": "덩이뿌리",
+   "explanation": "Liriopis seu Ophiopogonis Tuber = 맥문동\n약전 약용부위: 덩이뿌리\n기원: 맥문동 Liriope platyphylla, 소엽맥문동 Ophiopogon japonicus\n참고: seu = 또는: Liriope 또는 Ophiopogon\n근거: 약전·생약규격집 원문 확인"
+  },
+  {
+   "id": 2,
+   "question": "[약용부위 · Liliaceae] Asparagi Tuber 의 실제 약용부위는?",
+   "choices": [
+    "비늘줄기",
+    "뿌리줄기",
+    "덩이뿌리",
+    "덩이줄기",
+    "자근(곁뿌리)을 가공한 것"
+   ],
+   "answer": "덩이뿌리",
+   "explanation": "Asparagi Tuber = 천문동\n약전 약용부위: 덩이뿌리\n기원: 천문동 Asparagus cochinchinensis\n근거: ⚠ 약전 원문 미확인(일반 지식)"
+  },
+  {
+   "id": 3,
+   "question": "[약용부위 · Alismataceae] Alismatis Rhizoma 의 실제 약용부위는?",
+   "choices": [
+    "비늘줄기",
+    "덩이줄기",
+    "자근(곁뿌리)을 가공한 것",
+    "모근(덩이뿌리)",
+    "뿌리줄기"
+   ],
+   "answer": "덩이줄기",
+   "explanation": "Alismatis Rhizoma = 택사\n약전 약용부위: 덩이줄기\n기원: 질경이택사 Alisma orientale\n참고: 족보 정답 학명 Alisma orientale\n근거: 족보 보기·정답으로 확인"
+  },
+  {
+   "id": 4,
+   "question": "[약용부위 · Zingiberaceae] Curcumae Rhizoma 의 실제 약용부위는?",
+   "choices": [
+    "뿌리줄기",
+    "비늘줄기",
+    "자근(곁뿌리)을 가공한 것",
+    "덩이뿌리",
+    "덩이줄기"
+   ],
+   "answer": "뿌리줄기",
+   "explanation": "Curcumae Rhizoma = 아출\n약전 약용부위: 뿌리줄기(그대로 또는 쪄서 말린 것)\n기원: 봉아출 Curcuma phaeocaulis, 광서아출 Curcuma kwangsiensis, 온울금 Curcuma wenyujin\n참고: 울금(덩이뿌리)과 식물이 겹침: Radix vs Rhizoma로 구별\n근거: 약전·생약규격집 원문 확인"
+  },
+  {
+   "id": 5,
+   "question": "[약용부위 · Stemonaceae] Stemonae Radix 의 실제 약용부위는?",
+   "choices": [
+    "자근(곁뿌리)을 가공한 것",
+    "뿌리 및 뿌리줄기",
+    "덩이뿌리",
+    "비늘줄기",
+    "뿌리줄기"
+   ],
+   "answer": "덩이뿌리",
+   "explanation": "Stemonae Radix = 백부근\n약전 약용부위: 덩이뿌리\n기원: 만생백부 Stemona japonica, 직립백부 Stemona sessilifolia, 대엽백부 Stemona tuberosa\n근거: 약전·생약규격집 원문 확인"
+  },
+  {
+   "id": 6,
+   "question": "[약용부위 · Umbelliferae] Glehniae Radix cum Rhizoma 의 실제 약용부위는?",
+   "choices": [
+    "덩이뿌리",
+    "자근(곁뿌리)을 가공한 것",
+    "비늘줄기",
+    "모근(덩이뿌리)",
+    "뿌리 및 뿌리줄기"
+   ],
+   "answer": "뿌리 및 뿌리줄기",
+   "explanation": "Glehniae Radix cum Rhizoma = 해방풍\n약전 약용부위: 뿌리 및 뿌리줄기\n기원: 갯방풍 Glehnia littoralis\n참고: cum = ~와 함께\n근거: ⚠ 약전 원문 미확인(일반 지식)"
+  }
+ ]
+}

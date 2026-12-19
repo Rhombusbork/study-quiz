@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax1-origin-r01",
+ "subject": "생약학 족보",
+ "title": "① 기원식물 (드묾) 01 · 콩과·산형과·꿀풀과·국화과·박주가리과·백부과… (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기원 · Leguminosae] 결명자의 기원식물은?",
+   "choices": [
+    "Cassia tora",
+    "Astragalus membranaceus",
+    "Sophora flavescens",
+    "Derris elliptica",
+    "Physostigma venenosum"
+   ],
+   "answer": "Cassia tora",
+   "explanation": "Cassiae Semen = 결명자 = 결명차의 잘 익은 씨\n과: 콩과 Leguminosae\n기원: 결명차 Cassia tora, 결명 Cassia obtusifolia\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 잘 익은 씨\n참고: 주의: 결명차 = C. tora, 결명 = C. obtusifolia\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✔ Cassia tora → 결명차 → Cassiae Semen 결명자\n✗ Astragalus membranaceus → 황기 → Astragali Radix 황기\n✗ Sophora flavescens → 고삼(도둑놈의지팡이) → Sophorae Radix 고삼\n✗ Derris elliptica → 데리스 → Tuba Radix 데리스근\n✗ Physostigma venenosum → 카라발두(Calabar bean) → Physostigmatis Semen 카라발두"
+  },
+  {
+   "id": 2,
+   "question": "[기원 · Leguminosae] 백편두의 기원식물은?",
+   "choices": [
+    "Dolichos lablab",
+    "Psoralea corylifolia",
+    "Sophora flavescens",
+    "Pueraria lobata",
+    "Physostigma venenosum"
+   ],
+   "answer": "Dolichos lablab",
+   "explanation": "Dolichos Semen = 백편두 = 편두의 잘 익은 씨\n과: 콩과 Leguminosae\n기원: 편두 Dolichos lablab\n약용부위: 잘 익은 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Dolichos lablab → 편두 → Dolichos Semen 백편두\n✗ Psoralea corylifolia → 보골지 → Psoraleae Semen 보골지\n✗ Sophora flavescens → 고삼(도둑놈의지팡이) → Sophorae Radix 고삼\n✗ Pueraria lobata → 칡 → Puerariae Radix 갈근, Puerariae Flos 갈화\n✗ Physostigma venenosum → 카라발두(Calabar bean) → Physostigmatis Semen 카라발두"
+  },
+  {
+   "id": 3,
+   "question": "[기원 · Umbelliferae] 전호의 기원식물은?",
+   "choices": [
+    "Angelica decursiva",
+    "Angelica acutiloba",
+    "Angelica gigas",
+    "Glehnia littoralis",
+    "Angelica dahurica"
+   ],
+   "answer": "Angelica decursiva",
+   "explanation": "Peucedani Radix = 전호 = 바디나물의 뿌리\n과: 산형과 Umbelliferae\n기원: 바디나물 Angelica decursiva, 백화전호 Peucedanum praeruptorum\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리\n참고: 족보: 천호(전호) 학명 = Angelica decursiva, Peucedanum praeruptorum\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✔ Angelica decursiva → 바디나물 → Peucedani Radix 전호\n✗ Angelica acutiloba → 일당귀 → Japonicae Angelicae Radix 일당귀\n✗ Angelica gigas → 참당귀 → Angelicae Gigantis Radix 당귀\n✗ Glehnia littoralis → 갯방풍 → Glehniae Radix cum Rhizoma 해방풍\n✗ Angelica dahurica → 구릿대 → Angelicae Dahuricae Radix 백지"
+  },
+  {
+   "id": 4,
+   "question": "[기원 · Umbelliferae] 해방풍의 기원식물은?",
+   "choices": [
+    "Ostericum koreanum",
+    "Glehnia littoralis",
+    "Angelica decursiva",
+    "Bupleurum falcatum",
+    "Angelica dahurica"
+   ],
+   "answer": "Glehnia littoralis",
+   "explanation": "Glehniae Radix cum Rhizoma = 해방풍 = 갯방풍의 뿌리 및 뿌리줄기\n과: 산형과 Umbelliferae\n기원: 갯방풍 Glehnia littoralis\n약용부위: 뿌리 및 뿌리줄기\n참고: cum = ~와 함께\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Ostericum koreanum → 강활 → Osterici seu Notopterygii Radix et Rhizoma 강활\n✔ Glehnia littoralis → 갯방풍 → Glehniae Radix cum Rhizoma 해방풍\n✗ Angelica decursiva → 바디나물 → Peucedani Radix 전호\n✗ Bupleurum falcatum → 시호 → Bupleuri Radix 시호\n✗ Angelica dahurica → 구릿대 → Angelicae Dahuricae Radix 백지"
+  },
+  {
+   "id": 5,
+   "question": "[기원 · Labiatae] 한속단의 기원식물은?",
+   "choices": [
+    "Salvia miltiorrhiza",
+    "Dipsacus asperoides",
+    "Phlomis umbrosa",
+    "Rheum palmatum",
+    "Scutellaria baicalensis"
+   ],
+   "answer": "Phlomis umbrosa",
+   "explanation": "Phlomidis Radix = 한속단 = 속단의 뿌리\n과: 꿀풀과 Labiatae\n기원: 속단 Phlomis umbrosa\n약용부위: 뿌리\n참고: 족보: 속단(Dipsacus)과 한속단(Phlomis) 구별. 식물 이름이 '속단'인 것은 한속단의 기원\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Salvia miltiorrhiza → 단삼 → Salviae Miltiorrhizae Radix 단삼\n✗ Dipsacus asperoides → 천속단(속단 기원)\n✔ Phlomis umbrosa → 속단 → Phlomidis Radix 한속단\n✗ Rheum palmatum → 장엽대황 → Rhei Radix et Rhizoma 대황\n✗ Scutellaria baicalensis → 황금 → Scutellariae Radix 황금"
+  },
+  {
+   "id": 6,
+   "question": "[기원 · Compositae] 목향의 기원식물은?",
+   "choices": [
+    "Atractylodes japonica",
+    "Stemona japonica",
+    "Atractylodes lancea",
+    "Aucklandia lappa",
+    "Cephaelis ipecacuanha"
+   ],
+   "answer": "Aucklandia lappa",
+   "explanation": "Aucklandiae Radix = 목향 = 목향의 뿌리\n과: 국화과 Compositae\n기원: 목향 Aucklandia lappa\n약용부위: 뿌리\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Atractylodes japonica → 삽주 → Atractylodis Rhizoma Alba 백출\n✗ Stemona japonica → 만생백부 → Stemonae Radix 백부근\n✗ Atractylodes lancea → 모창출 → Atractylodis Rhizoma 창출\n✔ Aucklandia lappa → 목향 → Aucklandiae Radix 목향\n✗ Cephaelis ipecacuanha → 토근 → Ipecacuanhae Radix et Rhizoma 토근"
+  },
+  {
+   "id": 7,
+   "question": "[기원 · Asclepiadaceae] 백미의 기원식물은?",
+   "choices": [
+    "Rheum palmatum",
+    "Cynanchum atratum",
+    "Areca catechu",
+    "Prunus persica",
+    "Physostigma venenosum"
+   ],
+   "answer": "Cynanchum atratum",
+   "explanation": "Cynanchi Atrati Radix et Rhizoma = 백미 = 백미꽃의 뿌리 및 뿌리줄기\n과: 박주가리과 Asclepiadaceae\n기원: 백미꽃 Cynanchum atratum, 만생백미 Cynanchum versicolor\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리 및 뿌리줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Rheum palmatum → 장엽대황 → Rhei Radix et Rhizoma 대황\n✔ Cynanchum atratum → 백미꽃 → Cynanchi Atrati Radix et Rhizoma 백미\n✗ Areca catechu → 빈랑 → Arecae Semen 빈랑자\n✗ Prunus persica → 복숭아나무 → Persicae Semen 도인\n✗ Physostigma venenosum → 카라발두(Calabar bean) → Physostigmatis Semen 카라발두"
+  },
+  {
+   "id": 8,
+   "question": "[기원 · Stemonaceae] 백부근의 기원식물은?",
+   "choices": [
+    "Pinellia ternata",
+    "Stemona japonica",
+    "Derris elliptica",
+    "Hydrastis canadensis",
+    "Euphorbia pekinensis"
+   ],
+   "answer": "Stemona japonica",
+   "explanation": "Stemonae Radix = 백부근 = 만생백부의 덩이뿌리\n과: 백부과 Stemonaceae\n기원: 만생백부 Stemona japonica, 직립백부 Stemona sessilifolia, 대엽백부 Stemona tuberosa\n(약전 기원 3종 — 대표 종을 정답으로 냄)\n약용부위: 덩이뿌리\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Pinellia ternata → 반하 → Pinelliae Tuber 반하\n✔ Stemona japonica → 만생백부 → Stemonae Radix 백부근\n✗ Derris elliptica → 데리스 → Tuba Radix 데리스근\n✗ Hydrastis canadensis → 히드라스티스 → Hydrastidis Rhizoma 히드라스티스근\n✗ Euphorbia pekinensis → 대극 → Euphorbiae Pekinensis Radix 대극"
+  },
+  {
+   "id": 9,
+   "question": "[기원 · Lauraceae] 오약의 기원식물은?",
+   "choices": [
+    "Lindera strychnifolia",
+    "Angelica decursiva",
+    "Achyranthes japonica",
+    "Pinellia ternata",
+    "Prunus amygdalus var. amara"
+   ],
+   "answer": "Lindera strychnifolia",
+   "explanation": "Linderae Radix = 오약 = 오약의 뿌리\n과: 녹나무과 Lauraceae\n기원: 오약 Lindera strychnifolia\n약용부위: 뿌리\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✔ Lindera strychnifolia → 오약 → Linderae Radix 오약\n✗ Angelica decursiva → 바디나물 → Peucedani Radix 전호\n✗ Achyranthes japonica → 쇠무릎 → Achyranthis Radix 우슬\n✗ Pinellia ternata → 반하 → Pinelliae Tuber 반하\n✗ Prunus amygdalus var. amara → 고편도 → Amygdali Semen Amara 고편도"
+  },
+  {
+   "id": 10,
+   "question": "[기원 · Gentianaceae] 용담의 기원식물은?",
+   "choices": [
+    "Gentiana scabra",
+    "Brassica juncea",
+    "Cassia tora",
+    "Gentiana macrophylla",
+    "Gentiana lutea"
+   ],
+   "answer": "Gentiana scabra",
+   "explanation": "Gentianae Scabrae Radix et Rhizoma = 용담 = 용담의 뿌리 및 뿌리줄기\n과: 용담과 Gentianaceae\n기원: 용담 Gentiana scabra\n약용부위: 뿌리 및 뿌리줄기\n참고: 과남풀 등 동속식물도 기원(미확인)\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Gentiana scabra → 용담 → Gentianae Scabrae Radix et Rhizoma 용담\n✗ Brassica juncea → 겨자 → Brassicae Semen 개자\n✗ Cassia tora → 결명차 → Cassiae Semen 결명자\n✗ Gentiana macrophylla → 진교 → Gentianae Macrophyllae Radix 진교\n✗ Gentiana lutea → 겐티아나 → Gentianae Luteae Radix et Rhizoma 겐티아나근"
+  }
+ ]
+}

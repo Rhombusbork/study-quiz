@@ -1,0 +1,46 @@
+{
+ "deckId": "pharmacognosy-refine-ax1-0-trick-s02",
+ "subject": "생약학 족보",
+ "title": "★ ① 약용부위 함정 02 · 마과·방기과·콩과 (11~13)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[약용부위 · Dioscoreaceae] Dioscoreae Rhizoma 의 실제 약용부위는?",
+   "choices": [
+    "비늘줄기",
+    "덩이줄기",
+    "뿌리줄기",
+    "덩이뿌리",
+    "자근(곁뿌리)을 가공한 것"
+   ],
+   "answer": "뿌리줄기",
+   "explanation": "Dioscoreae Rhizoma = 산약\n약전 약용부위: 뿌리줄기(담근체)\n기원: 마 Dioscorea batatas, 참마 Dioscorea japonica\n참고: 족보: D. tokoro·D. nipponica는 기원이 아님\n근거: 족보 보기·정답으로 확인"
+  },
+  {
+   "id": 2,
+   "question": "[약용부위 · Menispermaceae] Sinomeni Caulis et Rhizoma 의 실제 약용부위는?",
+   "choices": [
+    "덩이뿌리",
+    "줄기 및 뿌리줄기",
+    "자근(곁뿌리)을 가공한 것",
+    "뿌리 및 뿌리줄기",
+    "덩이줄기"
+   ],
+   "answer": "줄기 및 뿌리줄기",
+   "explanation": "Sinomeni Caulis et Rhizoma = 방기\n약전 약용부위: 줄기 및 뿌리줄기\n기원: 방기(청풍등) Sinomenium acutum\n근거: ⚠ 약전 원문 미확인(일반 지식)"
+  },
+  {
+   "id": 3,
+   "question": "[약용부위 · Leguminosae] Puerariae Flos 의 실제 약용부위는?",
+   "choices": [
+    "뿌리",
+    "꽃(꽃봉오리)",
+    "뿌리 및 뿌리줄기",
+    "덩이뿌리",
+    "비늘줄기"
+   ],
+   "answer": "꽃(꽃봉오리)",
+   "explanation": "Puerariae Flos = 갈화\n약전 약용부위: 꽃(꽃봉오리)\n기원: 칡 Pueraria lobata\n참고: 같은 식물: 갈근 Puerariae Radix = 칡의 뿌리. 족보: '칡의 꽃봉오리에 해당하는 생약인 갈화'\n근거: 족보 보기·정답으로 확인"
+  }
+ ]
+}

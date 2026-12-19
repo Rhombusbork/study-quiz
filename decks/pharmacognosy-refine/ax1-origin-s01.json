@@ -1,7 +1,7 @@
 {
- "deckId": "pharmacognosy-refine-ax1-origin-01",
+ "deckId": "pharmacognosy-refine-ax1-origin-s01",
  "subject": "생약학 족보",
- "title": "① 기원식물 01 · 콩과 (1~10)",
+ "title": "★ ① 기원식물 01 · 콩과·산형과 (1~10)",
  "questions": [
   {
    "id": 1,
@@ -83,32 +83,6 @@
   },
   {
    "id": 7,
-   "question": "[기원 · Leguminosae] 결명자의 기원식물은?",
-   "choices": [
-    "Cassia tora",
-    "Astragalus membranaceus",
-    "Sophora flavescens",
-    "Derris elliptica",
-    "Physostigma venenosum"
-   ],
-   "answer": "Cassia tora",
-   "explanation": "Cassiae Semen = 결명자 = 결명차의 잘 익은 씨\n과: 콩과 Leguminosae\n기원: 결명차 Cassia tora, 결명 Cassia obtusifolia\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 잘 익은 씨\n참고: 주의: 결명차 = C. tora, 결명 = C. obtusifolia\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✔ Cassia tora → 결명차 → Cassiae Semen 결명자\n✗ Astragalus membranaceus → 황기 → Astragali Radix 황기\n✗ Sophora flavescens → 고삼(도둑놈의지팡이) → Sophorae Radix 고삼\n✗ Derris elliptica → 데리스 → Tuba Radix 데리스근\n✗ Physostigma venenosum → 카라발두(Calabar bean) → Physostigmatis Semen 카라발두"
-  },
-  {
-   "id": 8,
-   "question": "[기원 · Leguminosae] 백편두의 기원식물은?",
-   "choices": [
-    "Dolichos lablab",
-    "Psoralea corylifolia",
-    "Sophora flavescens",
-    "Pueraria lobata",
-    "Physostigma venenosum"
-   ],
-   "answer": "Dolichos lablab",
-   "explanation": "Dolichos Semen = 백편두 = 편두의 잘 익은 씨\n과: 콩과 Leguminosae\n기원: 편두 Dolichos lablab\n약용부위: 잘 익은 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Dolichos lablab → 편두 → Dolichos Semen 백편두\n✗ Psoralea corylifolia → 보골지 → Psoraleae Semen 보골지\n✗ Sophora flavescens → 고삼(도둑놈의지팡이) → Sophorae Radix 고삼\n✗ Pueraria lobata → 칡 → Puerariae Radix 갈근, Puerariae Flos 갈화\n✗ Physostigma venenosum → 카라발두(Calabar bean) → Physostigmatis Semen 카라발두"
-  },
-  {
-   "id": 9,
    "question": "[기원 · Leguminosae] 보골지의 기원식물은?",
    "choices": [
     "Cassia tora",
@@ -121,7 +95,7 @@
    "explanation": "Psoraleae Semen = 보골지 = 보골지의 잘 익은 열매\n과: 콩과 Leguminosae\n기원: 보골지 Psoralea corylifolia\n약용부위: 잘 익은 열매(씨)\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Cassia tora → 결명차 → Cassiae Semen 결명자\n✗ Pueraria lobata → 칡 → Puerariae Radix 갈근, Puerariae Flos 갈화\n✔ Psoralea corylifolia → 보골지 → Psoraleae Semen 보골지\n✗ Sophora flavescens → 고삼(도둑놈의지팡이) → Sophorae Radix 고삼\n✗ Derris elliptica → 데리스 → Tuba Radix 데리스근"
   },
   {
-   "id": 10,
+   "id": 8,
    "question": "[기원 · Leguminosae] 카라발두의 기원식물은?",
    "choices": [
     "Derris elliptica",
@@ -132,6 +106,32 @@
    ],
    "answer": "Physostigma venenosum",
    "explanation": "Physostigmatis Semen = 카라발두 = 카라발두(Calabar bean)의 씨\n과: 콩과 Leguminosae\n기원: 카라발두(Calabar bean) Physostigma venenosum\n약용부위: 씨\n참고: Ordeal bean = Calabar bean. 족보 정답 학명 Physostigma venenosum\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Derris elliptica → 데리스 → Tuba Radix 데리스근\n✗ Glycyrrhiza uralensis → 감초 → Glycyrrhizae Radix et Rhizoma 감초\n✗ Sophora flavescens → 고삼(도둑놈의지팡이) → Sophorae Radix 고삼\n✗ Cassia tora → 결명차 → Cassiae Semen 결명자\n✔ Physostigma venenosum → 카라발두(Calabar bean) → Physostigmatis Semen 카라발두"
+  },
+  {
+   "id": 9,
+   "question": "[기원 · Umbelliferae] 강활의 기원식물은?",
+   "choices": [
+    "Glehnia littoralis",
+    "Ostericum koreanum",
+    "Angelica dahurica",
+    "Angelica acutiloba",
+    "Angelica gigas"
+   ],
+   "answer": "Ostericum koreanum",
+   "explanation": "Osterici seu Notopterygii Radix et Rhizoma = 강활 = 강활의 강활은 뿌리, 중국강활·관엽강활은 뿌리줄기 및 뿌리\n과: 산형과 Umbelliferae\n기원: 강활 Ostericum koreanum, 중국강활 Notopterygium incisum, 관엽강활 Notopterygium forbesii\n(약전 기원 3종 — 대표 종을 정답으로 냄)\n약용부위: 강활은 뿌리, 중국강활·관엽강활은 뿌리줄기 및 뿌리\n참고: seu = 또는: Ostericum 또는 Notopterygium\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Glehnia littoralis → 갯방풍 → Glehniae Radix cum Rhizoma 해방풍\n✔ Ostericum koreanum → 강활 → Osterici seu Notopterygii Radix et Rhizoma 강활\n✗ Angelica dahurica → 구릿대 → Angelicae Dahuricae Radix 백지\n✗ Angelica acutiloba → 일당귀 → Japonicae Angelicae Radix 일당귀\n✗ Angelica gigas → 참당귀 → Angelicae Gigantis Radix 당귀"
+  },
+  {
+   "id": 10,
+   "question": "[기원 · Umbelliferae] 당귀의 기원식물은?",
+   "choices": [
+    "Angelica dahurica",
+    "Angelica acutiloba",
+    "Angelica gigas",
+    "Angelica decursiva",
+    "Angelica sinensis"
+   ],
+   "answer": "Angelica gigas",
+   "explanation": "Angelicae Gigantis Radix = 당귀 = 참당귀의 뿌리\n과: 산형과 Umbelliferae\n기원: 참당귀 Angelica gigas\n약용부위: 뿌리\n참고: 한국 당귀 = 참당귀(decursin). 일당귀 A. acutiloba·중국당귀 A. sinensis는 phthalide\n근거: 공부 노트로 확인\n\n보기 풀이\n✗ Angelica dahurica → 구릿대 → Angelicae Dahuricae Radix 백지\n✗ Angelica acutiloba → 일당귀\n✔ Angelica gigas → 참당귀 → Angelicae Gigantis Radix 당귀\n✗ Angelica decursiva → 바디나물 → Peucedani Radix 전호\n✗ Angelica sinensis → 중국당귀"
   }
  ]
 }

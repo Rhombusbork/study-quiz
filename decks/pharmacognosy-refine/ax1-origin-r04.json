@@ -1,0 +1,124 @@
+{
+ "deckId": "pharmacognosy-refine-ax1-origin-r04",
+ "subject": "생약학 족보",
+ "title": "① 기원식물 (드묾) 04 · 수련과·택사과·십자화과·메꽃과·측백나무과·주목과… (31~39)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기원 · Nymphaeaceae] 연자육의 기원식물은?",
+   "choices": [
+    "Linum usitatissimum",
+    "Trichosanthes kirilowii",
+    "Nuphar japonicum",
+    "Polygonatum sibiricum",
+    "Nelumbo nucifera"
+   ],
+   "answer": "Nelumbo nucifera",
+   "explanation": "Nelumbinis Semen = 연자육 = 연꽃의 잘 익은 씨\n과: 수련과 Nymphaeaceae\n기원: 연꽃 Nelumbo nucifera\n약용부위: 잘 익은 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Linum usitatissimum → 아마 → Lini Semen 아마인\n✗ Trichosanthes kirilowii → 하눌타리 → Trichosanthis Radix 괄루근, Trichosanthis Semen 괄루인\n✗ Nuphar japonicum → 개연꽃 → Nupharis Rhizoma 천골\n✗ Polygonatum sibiricum → 층층갈고리둥굴레 → Polygonati Rhizoma 황정\n✔ Nelumbo nucifera → 연꽃 → Nelumbinis Semen 연자육"
+  },
+  {
+   "id": 2,
+   "question": "[기원 · Alismataceae] 택사의 기원식물은?",
+   "choices": [
+    "Alisma orientale",
+    "Dioscorea batatas",
+    "Sanguisorba officinalis",
+    "Rauwolfia serpentina",
+    "Cephaelis ipecacuanha"
+   ],
+   "answer": "Alisma orientale",
+   "explanation": "Alismatis Rhizoma = 택사 = 질경이택사의 덩이줄기\n과: 택사과 Alismataceae\n기원: 질경이택사 Alisma orientale\n약용부위: 덩이줄기\n참고: 족보 정답 학명 Alisma orientale\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✔ Alisma orientale → 질경이택사 → Alismatis Rhizoma 택사\n✗ Dioscorea batatas → 마 → Dioscoreae Rhizoma 산약\n✗ Sanguisorba officinalis → 오이풀 → Sanguisorbae Radix 지유\n✗ Rauwolfia serpentina → 인도사목 → Rauwolfiae Radix 인도사목\n✗ Cephaelis ipecacuanha → 토근 → Ipecacuanhae Radix et Rhizoma 토근"
+  },
+  {
+   "id": 3,
+   "question": "[기원 · Cruciferae] 내복자의 기원식물은?",
+   "choices": [
+    "Raphanus sativus",
+    "Dolichos lablab",
+    "Lepidium apetalum",
+    "Brassica juncea",
+    "Coffea arabica"
+   ],
+   "answer": "Raphanus sativus",
+   "explanation": "Raphani Semen = 내복자 = 무의 잘 익은 씨\n과: 십자화과 Cruciferae\n기원: 무 Raphanus sativus\n약용부위: 잘 익은 씨\n근거: 공부 노트로 확인\n\n보기 풀이\n✔ Raphanus sativus → 무 → Raphani Semen 내복자\n✗ Dolichos lablab → 편두 → Dolichos Semen 백편두\n✗ Lepidium apetalum → 다닥냉이 → Lepidii seu Descurainiae Semen 정력자\n✗ Brassica juncea → 겨자 → Brassicae Semen 개자\n✗ Coffea arabica → 커피나무 → Coffeae Semen 커피두"
+  },
+  {
+   "id": 4,
+   "question": "[기원 · Cruciferae] 정력자의 기원식물은?",
+   "choices": [
+    "Lepidium apetalum",
+    "Euphorbia pekinensis",
+    "Coptis japonica",
+    "Brassica juncea",
+    "Raphanus sativus"
+   ],
+   "answer": "Lepidium apetalum",
+   "explanation": "Lepidii seu Descurainiae Semen = 정력자 = 다닥냉이의 잘 익은 씨\n과: 십자화과 Cruciferae\n기원: 다닥냉이 Lepidium apetalum, 재쑥 Descurainia sophia\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 잘 익은 씨\n참고: seu = 또는: Lepidium 또는 Descurainia\n근거: 공부 노트로 확인\n\n보기 풀이\n✔ Lepidium apetalum → 다닥냉이 → Lepidii seu Descurainiae Semen 정력자\n✗ Euphorbia pekinensis → 대극 → Euphorbiae Pekinensis Radix 대극\n✗ Coptis japonica → 황련 → Coptidis Rhizoma 황련\n✗ Brassica juncea → 겨자 → Brassicae Semen 개자\n✗ Raphanus sativus → 무 → Raphani Semen 내복자"
+  },
+  {
+   "id": 5,
+   "question": "[기원 · Convolvulaceae] 토사자의 기원식물은?",
+   "choices": [
+    "Clematis mandshurica",
+    "Cephaelis ipecacuanha",
+    "Cuscuta japonica",
+    "Astragalus membranaceus",
+    "Pharbitis nil"
+   ],
+   "answer": "Cuscuta japonica",
+   "explanation": "Cuscutae Semen = 토사자 = 새삼의 잘 익은 씨\n과: 메꽃과 Convolvulaceae\n기원: 새삼 Cuscuta japonica, 갯실새삼 Cuscuta chinensis\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 잘 익은 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Clematis mandshurica → 으아리 → Clematidis Radix et Rhizoma 위령선\n✗ Cephaelis ipecacuanha → 토근 → Ipecacuanhae Radix et Rhizoma 토근\n✔ Cuscuta japonica → 새삼 → Cuscutae Semen 토사자\n✗ Astragalus membranaceus → 황기 → Astragali Radix 황기\n✗ Pharbitis nil → 나팔꽃 → Pharbitidis Semen 견우자"
+  },
+  {
+   "id": 6,
+   "question": "[기원 · Cupressaceae] 백자인의 기원식물은?",
+   "choices": [
+    "Thuja orientalis",
+    "Dipsacus asperoides",
+    "Lindera strychnifolia",
+    "Coptis japonica",
+    "Datura stramonium"
+   ],
+   "answer": "Thuja orientalis",
+   "explanation": "Thujae Semen = 백자인 = 측백나무의 씨\n과: 측백나무과 Cupressaceae\n기원: 측백나무 Thuja orientalis\n약용부위: 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Thuja orientalis → 측백나무 → Thujae Semen 백자인\n✗ Dipsacus asperoides → 천속단 → Dipsaci Radix 속단\n✗ Lindera strychnifolia → 오약 → Linderae Radix 오약\n✗ Coptis japonica → 황련 → Coptidis Rhizoma 황련\n✗ Datura stramonium → 독말풀(다투라) → Daturae Folium 다투라엽"
+  },
+  {
+   "id": 7,
+   "question": "[기원 · Taxaceae] 비자의 기원식물은?",
+   "choices": [
+    "Pulsatilla koreana",
+    "Zizyphus jujuba var. spinosa",
+    "Strophanthus kombe",
+    "Panax ginseng",
+    "Torreya nucifera"
+   ],
+   "answer": "Torreya nucifera",
+   "explanation": "Torreyae Semen = 비자 = 비자나무의 씨\n과: 주목과 Taxaceae\n기원: 비자나무 Torreya nucifera\n약용부위: 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Pulsatilla koreana → 할미꽃 → Pulsatillae Radix 백두옹\n✗ Zizyphus jujuba var. spinosa → 묏대추나무 → Zizyphi Semen 산조인\n✗ Strophanthus kombe → 스트로판투스 → Strophanthi Semen 스트로판투스\n✗ Panax ginseng → 인삼 → Ginseng Radix 인삼\n✔ Torreya nucifera → 비자나무 → Torreyae Semen 비자"
+  },
+  {
+   "id": 8,
+   "question": "[기원 · Palmae] 빈랑자의 기원식물은?",
+   "choices": [
+    "Phlomis umbrosa",
+    "Coix lacryma-jobi var. mayuen",
+    "Bupleurum falcatum",
+    "Cynanchum atratum",
+    "Areca catechu"
+   ],
+   "answer": "Areca catechu",
+   "explanation": "Arecae Semen = 빈랑자 = 빈랑의 씨\n과: 야자과 Palmae\n기원: 빈랑 Areca catechu\n약용부위: 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Phlomis umbrosa → 속단 → Phlomidis Radix 한속단\n✗ Coix lacryma-jobi var. mayuen → 율무 → Coicis Semen 의이인\n✗ Bupleurum falcatum → 시호 → Bupleuri Radix 시호\n✗ Cynanchum atratum → 백미꽃 → Cynanchi Atrati Radix et Rhizoma 백미\n✔ Areca catechu → 빈랑 → Arecae Semen 빈랑자"
+  },
+  {
+   "id": 9,
+   "question": "[기원 · Plantaginaceae] 차전자의 기원식물은?",
+   "choices": [
+    "Plantago asiatica",
+    "Thuja orientalis",
+    "Nelumbo nucifera",
+    "Cynanchum atratum",
+    "Hydnocarpus anthelmintica"
+   ],
+   "answer": "Plantago asiatica",
+   "explanation": "Plantaginis Semen = 차전자 = 질경이의 잘 익은 씨\n과: 질경이과 Plantaginaceae\n기원: 질경이 Plantago asiatica, 털질경이 Plantago depressa\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 잘 익은 씨\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✔ Plantago asiatica → 질경이 → Plantaginis Semen 차전자\n✗ Thuja orientalis → 측백나무 → Thujae Semen 백자인\n✗ Nelumbo nucifera → 연꽃 → Nelumbinis Semen 연자육\n✗ Cynanchum atratum → 백미꽃 → Cynanchi Atrati Radix et Rhizoma 백미\n✗ Hydnocarpus anthelmintica → 대풍자 → Hydnocarpi Semen 대풍자"
+  }
+ ]
+}

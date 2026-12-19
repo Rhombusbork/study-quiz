@@ -1,10 +1,62 @@
 {
- "deckId": "pharmacognosy-refine-ax1-origin-05",
+ "deckId": "pharmacognosy-refine-ax1-origin-s04",
  "subject": "생약학 족보",
- "title": "① 기원식물 05 · 미나리아재비과·박주가리과·백부과·원지과·쥐방울덩굴과·산토끼꽃과·녹나무과 (41~50)",
+ "title": "★ ① 기원식물 04 · 미나리아재비과·원지과·쥐방울덩굴과 (31~40)",
  "questions": [
   {
    "id": 1,
+   "question": "[기원 · Ranunculaceae] 부자의 기원식물은?",
+   "choices": [
+    "Aconitum kusnezoffii",
+    "Aconitum koreanum",
+    "Aconitum carmichaeli",
+    "Aconitum ciliare",
+    "Cimicifuga heracleifolia"
+   ],
+   "answer": "Aconitum carmichaeli",
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 = 오두의 자근\n과: 미나리아재비과 Ranunculaceae\n기원: 오두 Aconitum carmichaeli\n약용부위: 자근(子根, 곁뿌리)을 가공한 것(염부자·부자편·포부자)\n참고: 같은 식물: 천오 = 오두의 모근. 족보: 부자는 자근, 오두는 모근\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Aconitum kusnezoffii → 이삭바꽃(초오 기원)\n✗ Aconitum koreanum → 백부자 기원\n✔ Aconitum carmichaeli → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오\n✗ Aconitum ciliare → 놋젓가락나물(초오 기원)\n✗ Cimicifuga heracleifolia → 눈빛승마 → Cimicifugae Rhizoma 승마"
+  },
+  {
+   "id": 2,
+   "question": "[기원 · Ranunculaceae] 천오의 기원식물은?",
+   "choices": [
+    "Aconitum koreanum",
+    "Aconitum carmichaeli",
+    "Cimicifuga heracleifolia",
+    "Aconitum ciliare",
+    "Aconitum kusnezoffii"
+   ],
+   "answer": "Aconitum carmichaeli",
+   "explanation": "Aconiti Tuber = 천오 = 오두의 모근\n과: 미나리아재비과 Ranunculaceae\n기원: 오두 Aconitum carmichaeli\n약용부위: 모근(母根, 덩이뿌리)\n참고: 족보: 천오 기원 = Aconitum carmichaeli (kusnezoffii·ciliare는 초오, koreanum은 백부자)\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Aconitum koreanum → 백부자 기원\n✔ Aconitum carmichaeli → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오\n✗ Cimicifuga heracleifolia → 눈빛승마 → Cimicifugae Rhizoma 승마\n✗ Aconitum ciliare → 놋젓가락나물(초오 기원)\n✗ Aconitum kusnezoffii → 이삭바꽃(초오 기원)"
+  },
+  {
+   "id": 3,
+   "question": "[기원 · Ranunculaceae] 초오의 기원식물은?",
+   "choices": [
+    "Cimicifuga heracleifolia",
+    "Aconitum carmichaeli",
+    "Aconitum koreanum",
+    "Clematis mandshurica",
+    "Aconitum ciliare"
+   ],
+   "answer": "Aconitum ciliare",
+   "explanation": "Aconiti Ciliare Tuber = 초오 = 놋젓가락나물의 덩이뿌리\n과: 미나리아재비과 Ranunculaceae\n기원: 놋젓가락나물 Aconitum ciliare, 이삭바꽃 Aconitum kusnezoffii\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 덩이뿌리\n참고: 라틴명에 ciliare가 들어 있음. 천오(A. carmichaeli)와 구별\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Cimicifuga heracleifolia → 눈빛승마 → Cimicifugae Rhizoma 승마\n✗ Aconitum carmichaeli → 오두(천오·부자 기원)\n✗ Aconitum koreanum → 백부자 기원\n✗ Clematis mandshurica → 으아리 → Clematidis Radix et Rhizoma 위령선\n✔ Aconitum ciliare → 놋젓가락나물 → Aconiti Ciliare Tuber 초오"
+  },
+  {
+   "id": 4,
+   "question": "[기원 · Ranunculaceae] 위령선의 기원식물은?",
+   "choices": [
+    "Hydrastis canadensis",
+    "Pulsatilla koreana",
+    "Coptis japonica",
+    "Clematis mandshurica",
+    "Aconitum carmichaeli"
+   ],
+   "answer": "Clematis mandshurica",
+   "explanation": "Clematidis Radix et Rhizoma = 위령선 = 으아리의 뿌리\n과: 미나리아재비과 Ranunculaceae\n기원: 으아리 Clematis mandshurica\n약용부위: 뿌리(및 뿌리줄기)\n참고: 으아리 또는 동속 근연식물\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Hydrastis canadensis → 히드라스티스 → Hydrastidis Rhizoma 히드라스티스근\n✗ Pulsatilla koreana → 할미꽃 → Pulsatillae Radix 백두옹\n✗ Coptis japonica → 황련 → Coptidis Rhizoma 황련\n✔ Clematis mandshurica → 으아리 → Clematidis Radix et Rhizoma 위령선\n✗ Aconitum carmichaeli → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오"
+  },
+  {
+   "id": 5,
    "question": "[기원 · Ranunculaceae] 승마의 기원식물은?",
    "choices": [
     "Hydrastis canadensis",
@@ -17,7 +69,7 @@
    "explanation": "Cimicifugae Rhizoma = 승마 = 눈빛승마의 뿌리줄기\n과: 미나리아재비과 Ranunculaceae\n기원: 눈빛승마 Cimicifuga heracleifolia\n약용부위: 뿌리줄기\n참고: 족보 정답 학명 Cimicifuga heracleifolia(한글명 눈빛승마와 다른 승마속 기원은 약전 원문 미확인)\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Hydrastis canadensis → 히드라스티스 → Hydrastidis Rhizoma 히드라스티스근\n✗ Aconitum carmichaeli → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오\n✔ Cimicifuga heracleifolia → 눈빛승마 → Cimicifugae Rhizoma 승마\n✗ Clematis mandshurica → 으아리 → Clematidis Radix et Rhizoma 위령선\n✗ Coptis japonica → 황련 → Coptidis Rhizoma 황련"
   },
   {
-   "id": 2,
+   "id": 6,
    "question": "[기원 · Ranunculaceae] 황련의 기원식물은?",
    "choices": [
     "Pulsatilla koreana",
@@ -30,7 +82,7 @@
    "explanation": "Coptidis Rhizoma = 황련 = 황련의 뿌리줄기\n과: 미나리아재비과 Ranunculaceae\n기원: 황련 Coptis japonica, 중국황련 Coptis chinensis, 삼각엽황련 Coptis deltoidea, 운련 Coptis teeta\n(약전 기원 4종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리줄기(뿌리를 제거한 것)\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Pulsatilla koreana → 할미꽃 → Pulsatillae Radix 백두옹\n✗ Aconitum carmichaeli → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오\n✗ Cimicifuga heracleifolia → 눈빛승마 → Cimicifugae Rhizoma 승마\n✗ Aconitum ciliare → 놋젓가락나물 → Aconiti Ciliare Tuber 초오\n✔ Coptis japonica → 황련 → Coptidis Rhizoma 황련"
   },
   {
-   "id": 3,
+   "id": 7,
    "question": "[기원 · Ranunculaceae] 히드라스티스근의 기원식물은?",
    "choices": [
     "Clematis mandshurica",
@@ -43,33 +95,7 @@
    "explanation": "Hydrastidis Rhizoma = 히드라스티스근 = 히드라스티스의 뿌리줄기 및 뿌리\n과: 미나리아재비과 Ranunculaceae\n기원: 히드라스티스 Hydrastis canadensis\n약용부위: 뿌리줄기 및 뿌리\n참고: 라틴명은 족보 표기(Hydrastidis Rhizoma)\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Clematis mandshurica → 으아리 → Clematidis Radix et Rhizoma 위령선\n✔ Hydrastis canadensis → 히드라스티스 → Hydrastidis Rhizoma 히드라스티스근\n✗ Coptis japonica → 황련 → Coptidis Rhizoma 황련\n✗ Cimicifuga heracleifolia → 눈빛승마 → Cimicifugae Rhizoma 승마\n✗ Pulsatilla koreana → 할미꽃 → Pulsatillae Radix 백두옹"
   },
   {
-   "id": 4,
-   "question": "[기원 · Asclepiadaceae] 백미의 기원식물은?",
-   "choices": [
-    "Rheum palmatum",
-    "Cynanchum atratum",
-    "Areca catechu",
-    "Prunus persica",
-    "Physostigma venenosum"
-   ],
-   "answer": "Cynanchum atratum",
-   "explanation": "Cynanchi Atrati Radix et Rhizoma = 백미 = 백미꽃의 뿌리 및 뿌리줄기\n과: 박주가리과 Asclepiadaceae\n기원: 백미꽃 Cynanchum atratum, 만생백미 Cynanchum versicolor\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리 및 뿌리줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Rheum palmatum → 장엽대황 → Rhei Radix et Rhizoma 대황\n✔ Cynanchum atratum → 백미꽃 → Cynanchi Atrati Radix et Rhizoma 백미\n✗ Areca catechu → 빈랑 → Arecae Semen 빈랑자\n✗ Prunus persica → 복숭아나무 → Persicae Semen 도인\n✗ Physostigma venenosum → 카라발두(Calabar bean) → Physostigmatis Semen 카라발두"
-  },
-  {
-   "id": 5,
-   "question": "[기원 · Stemonaceae] 백부근의 기원식물은?",
-   "choices": [
-    "Pinellia ternata",
-    "Stemona japonica",
-    "Derris elliptica",
-    "Hydrastis canadensis",
-    "Euphorbia pekinensis"
-   ],
-   "answer": "Stemona japonica",
-   "explanation": "Stemonae Radix = 백부근 = 만생백부의 덩이뿌리\n과: 백부과 Stemonaceae\n기원: 만생백부 Stemona japonica, 직립백부 Stemona sessilifolia, 대엽백부 Stemona tuberosa\n(약전 기원 3종 — 대표 종을 정답으로 냄)\n약용부위: 덩이뿌리\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Pinellia ternata → 반하 → Pinelliae Tuber 반하\n✔ Stemona japonica → 만생백부 → Stemonae Radix 백부근\n✗ Derris elliptica → 데리스 → Tuba Radix 데리스근\n✗ Hydrastis canadensis → 히드라스티스 → Hydrastidis Rhizoma 히드라스티스근\n✗ Euphorbia pekinensis → 대극 → Euphorbiae Pekinensis Radix 대극"
-  },
-  {
-   "id": 6,
+   "id": 8,
    "question": "[기원 · Polygalaceae] 세네가의 기원식물은?",
    "choices": [
     "Acorus gramineus",
@@ -82,7 +108,7 @@
    "explanation": "Senegae Radix = 세네가 = 세네가의 뿌리\n과: 원지과 Polygalaceae\n기원: 세네가 Polygala senega\n약용부위: 뿌리\n참고: 라틴 생약명은 덱 자료에 없어 일반 표기를 씀. 원지(P. tenuifolia)와 같은 속\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Acorus gramineus → 석창포 → Acori Graminei Rhizoma 석창포\n✗ Pharbitis nil → 나팔꽃 → Pharbitidis Semen 견우자\n✔ Polygala senega → 세네가 → Senegae Radix 세네가\n✗ Polygala tenuifolia → 원지 → Polygalae Radix 원지\n✗ Hydnocarpus anthelmintica → 대풍자 → Hydnocarpi Semen 대풍자"
   },
   {
-   "id": 7,
+   "id": 9,
    "question": "[기원 · Polygalaceae] 원지의 기원식물은?",
    "choices": [
     "Phlomis umbrosa",
@@ -95,7 +121,7 @@
    "explanation": "Polygalae Radix = 원지 = 원지의 뿌리\n과: 원지과 Polygalaceae\n기원: 원지 Polygala tenuifolia\n약용부위: 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Phlomis umbrosa → 속단 → Phlomidis Radix 한속단\n✔ Polygala tenuifolia → 원지 → Polygalae Radix 원지\n✗ Areca catechu → 빈랑 → Arecae Semen 빈랑자\n✗ Coffea arabica → 커피나무 → Coffeae Semen 커피두\n✗ Polygala senega → 세네가 → Senegae Radix 세네가"
   },
   {
-   "id": 8,
+   "id": 10,
    "question": "[기원 · Aristolochiaceae] 세신의 기원식물은?",
    "choices": [
     "Strychnos nux-vomica",
@@ -106,32 +132,6 @@
    ],
    "answer": "Asiasarum heterotropoides var. mandshuricum",
    "explanation": "Asari Radix et Rhizoma = 세신 = 민족도리풀의 뿌리 및 뿌리줄기\n과: 쥐방울덩굴과 Aristolochiaceae\n기원: 민족도리풀 Asiasarum heterotropoides var. mandshuricum, 서울족도리풀 Asiasarum sieboldii var. seoulense\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리 및 뿌리줄기\n참고: 지상부에 aristolochic acid(신장독성) → 뿌리·뿌리줄기만 씀\n근거: 약전 기원 비교 논문 표로 확인\n\n보기 풀이\n✗ Strychnos nux-vomica → 마전 → Strychni Semen 호미카\n✗ Linum usitatissimum → 아마 → Lini Semen 아마인\n✗ Platycodon grandiflorum → 도라지 → Platycodi Radix 길경\n✔ Asiasarum heterotropoides var. mandshuricum → 민족도리풀 → Asari Radix et Rhizoma 세신\n✗ Prunus armeniaca var. ansu → 살구나무 → Armeniacae Semen 행인"
-  },
-  {
-   "id": 9,
-   "question": "[기원 · Dipsacaceae] 속단의 기원식물은?",
-   "choices": [
-    "Aconitum carmichaeli",
-    "Dipsacus asperoides",
-    "Polygala tenuifolia",
-    "Rehmannia glutinosa",
-    "Phlomis umbrosa"
-   ],
-   "answer": "Dipsacus asperoides",
-   "explanation": "Dipsaci Radix = 속단 = 천속단의 뿌리\n과: 산토끼꽃과 Dipsacaceae\n기원: 천속단 Dipsacus asperoides\n약용부위: 뿌리\n참고: 족보: 속단 기원 = Dipsacus asperoides. Phlomis umbrosa는 한속단\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Aconitum carmichaeli → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오\n✔ Dipsacus asperoides → 천속단 → Dipsaci Radix 속단\n✗ Polygala tenuifolia → 원지 → Polygalae Radix 원지\n✗ Rehmannia glutinosa → 지황 → Rehmanniae Radix 지황\n✗ Phlomis umbrosa → 속단(한속단 기원)"
-  },
-  {
-   "id": 10,
-   "question": "[기원 · Lauraceae] 오약의 기원식물은?",
-   "choices": [
-    "Lindera strychnifolia",
-    "Angelica decursiva",
-    "Achyranthes japonica",
-    "Pinellia ternata",
-    "Prunus amygdalus var. amara"
-   ],
-   "answer": "Lindera strychnifolia",
-   "explanation": "Linderae Radix = 오약 = 오약의 뿌리\n과: 녹나무과 Lauraceae\n기원: 오약 Lindera strychnifolia\n약용부위: 뿌리\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✔ Lindera strychnifolia → 오약 → Linderae Radix 오약\n✗ Angelica decursiva → 바디나물 → Peucedani Radix 전호\n✗ Achyranthes japonica → 쇠무릎 → Achyranthis Radix 우슬\n✗ Pinellia ternata → 반하 → Pinelliae Tuber 반하\n✗ Prunus amygdalus var. amara → 고편도 → Amygdali Semen Amara 고편도"
   }
  ]
 }

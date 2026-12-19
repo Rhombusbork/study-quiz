@@ -1,36 +1,10 @@
 {
- "deckId": "pharmacognosy-refine-ax1-0-trick-1",
+ "deckId": "pharmacognosy-refine-ax1-0-trick-s01",
  "subject": "생약학 족보",
- "title": "① 약용부위 함정 1 · Tuber·덩이뿌리·덩이줄기 (1~10)",
+ "title": "★ ① 약용부위 함정 01 · 천남성과·양귀비과·미나리아재비과·흑삼릉과·난초과·생강과… (1~10)",
  "questions": [
   {
    "id": 1,
-   "question": "[약용부위 · Liliaceae] Liriopis seu Ophiopogonis Tuber 의 실제 약용부위는?",
-   "choices": [
-    "뿌리줄기",
-    "자근(곁뿌리)을 가공한 것",
-    "비늘줄기",
-    "덩이뿌리",
-    "덩이줄기"
-   ],
-   "answer": "덩이뿌리",
-   "explanation": "Liriopis seu Ophiopogonis Tuber = 맥문동\n약전 약용부위: 덩이뿌리\n기원: 맥문동 Liriope platyphylla, 소엽맥문동 Ophiopogon japonicus\n참고: seu = 또는: Liriope 또는 Ophiopogon\n근거: 약전·생약규격집 원문 확인"
-  },
-  {
-   "id": 2,
-   "question": "[약용부위 · Liliaceae] Asparagi Tuber 의 실제 약용부위는?",
-   "choices": [
-    "비늘줄기",
-    "뿌리줄기",
-    "덩이뿌리",
-    "덩이줄기",
-    "자근(곁뿌리)을 가공한 것"
-   ],
-   "answer": "덩이뿌리",
-   "explanation": "Asparagi Tuber = 천문동\n약전 약용부위: 덩이뿌리\n기원: 천문동 Asparagus cochinchinensis\n근거: ⚠ 약전 원문 미확인(일반 지식)"
-  },
-  {
-   "id": 3,
    "question": "[약용부위 · Araceae] Pinelliae Tuber 의 실제 약용부위는?",
    "choices": [
     "뿌리 및 뿌리줄기",
@@ -43,7 +17,7 @@
    "explanation": "Pinelliae Tuber = 반하\n약전 약용부위: 덩이줄기(주피를 제거한 것)\n기원: 반하 Pinellia ternata\n근거: ⚠ 약전 원문 미확인(일반 지식)"
   },
   {
-   "id": 4,
+   "id": 2,
    "question": "[약용부위 · Papaveraceae] Corydalis Tuber 의 실제 약용부위는?",
    "choices": [
     "줄기 및 뿌리줄기",
@@ -56,7 +30,7 @@
    "explanation": "Corydalis Tuber = 현호색\n약전 약용부위: 덩이줄기\n기원: 연호색 Corydalis turtschaninovii f. yanhusuo\n근거: ⚠ 약전 원문 미확인(일반 지식)"
   },
   {
-   "id": 5,
+   "id": 3,
    "question": "[약용부위 · Ranunculaceae] Aconiti Tuber 의 실제 약용부위는?",
    "choices": [
     "자근(곁뿌리)을 가공한 것",
@@ -69,7 +43,7 @@
    "explanation": "Aconiti Tuber = 천오\n약전 약용부위: 모근(母根, 덩이뿌리)\n기원: 오두 Aconitum carmichaeli\n참고: 족보: 천오 기원 = Aconitum carmichaeli (kusnezoffii·ciliare는 초오, koreanum은 백부자)\n근거: 족보 보기·정답으로 확인"
   },
   {
-   "id": 6,
+   "id": 4,
    "question": "[약용부위 · Ranunculaceae] Aconiti Ciliare Tuber 의 실제 약용부위는?",
    "choices": [
     "줄기 및 뿌리줄기",
@@ -82,7 +56,7 @@
    "explanation": "Aconiti Ciliare Tuber = 초오\n약전 약용부위: 덩이뿌리\n기원: 놋젓가락나물 Aconitum ciliare, 이삭바꽃 Aconitum kusnezoffii\n참고: 라틴명에 ciliare가 들어 있음. 천오(A. carmichaeli)와 구별\n근거: ⚠ 약전 원문 미확인(일반 지식)"
   },
   {
-   "id": 7,
+   "id": 5,
    "question": "[약용부위 · Ranunculaceae] Aconiti Lateralis Radix Preparata 의 실제 약용부위는?",
    "choices": [
     "덩이줄기",
@@ -95,7 +69,7 @@
    "explanation": "Aconiti Lateralis Radix Preparata = 부자\n약전 약용부위: 자근(子根, 곁뿌리)을 가공한 것(염부자·부자편·포부자)\n기원: 오두 Aconitum carmichaeli\n참고: 같은 식물: 천오 = 오두의 모근. 족보: 부자는 자근, 오두는 모근\n근거: 약전·생약규격집 원문 확인"
   },
   {
-   "id": 8,
+   "id": 6,
    "question": "[약용부위 · Araceae] Arisaematis Rhizoma 의 실제 약용부위는?",
    "choices": [
     "덩이뿌리",
@@ -108,7 +82,7 @@
    "explanation": "Arisaematis Rhizoma = 천남성\n약전 약용부위: 덩이줄기\n기원: 천남성 Arisaema amurense var. serratum\n참고: 라틴명은 Rhizoma지만 실제 약용부위는 덩이줄기. 동속식물도 기원(미확인). 족보 보기에 Arisaema amurense가 나옴\n근거: ⚠ 약전 원문 미확인(일반 지식)"
   },
   {
-   "id": 9,
+   "id": 7,
    "question": "[약용부위 · Sparganiaceae] Sparganii Rhizoma 의 실제 약용부위는?",
    "choices": [
     "덩이뿌리",
@@ -121,7 +95,7 @@
    "explanation": "Sparganii Rhizoma = 삼릉\n약전 약용부위: 덩이줄기\n기원: 흑삼릉 Sparganium stoloniferum\n근거: ⚠ 약전 원문 미확인(일반 지식)"
   },
   {
-   "id": 10,
+   "id": 8,
    "question": "[약용부위 · Orchidaceae] Gastrodiae Rhizoma 의 실제 약용부위는?",
    "choices": [
     "자근(곁뿌리)을 가공한 것",
@@ -132,6 +106,32 @@
    ],
    "answer": "덩이줄기",
    "explanation": "Gastrodiae Rhizoma = 천마\n약전 약용부위: 덩이줄기(쪄서 말린 것)\n기원: 천마 Gastrodia elata\n근거: ⚠ 약전 원문 미확인(일반 지식)"
+  },
+  {
+   "id": 9,
+   "question": "[약용부위 · Zingiberaceae] Curcumae Radix 의 실제 약용부위는?",
+   "choices": [
+    "뿌리 및 뿌리줄기",
+    "비늘줄기",
+    "덩이뿌리",
+    "덩이줄기",
+    "줄기 및 뿌리줄기"
+   ],
+   "answer": "덩이뿌리",
+   "explanation": "Curcumae Radix = 울금\n약전 약용부위: 덩이뿌리\n기원: 강황 Curcuma longa, 온울금 Curcuma wenyujin, 광서아출 Curcuma kwangsiensis, 봉아출 Curcuma phaeocaulis\n참고: 울금의 대표 기원식물 이름이 '강황'(C. longa). 아출(뿌리줄기)과 식물이 겹침\n근거: ⚠ 약전 원문 미확인(일반 지식)"
+  },
+  {
+   "id": 10,
+   "question": "[약용부위 · Polygonaceae] Polygoni Multiflori Radix 의 실제 약용부위는?",
+   "choices": [
+    "뿌리줄기",
+    "줄기 및 뿌리줄기",
+    "덩이뿌리",
+    "자근(곁뿌리)을 가공한 것",
+    "비늘줄기"
+   ],
+   "answer": "덩이뿌리",
+   "explanation": "Polygoni Multiflori Radix = 하수오\n약전 약용부위: 덩이뿌리\n기원: 하수오 Polygonum multiflorum\n참고: 약전 과명 표기는 여뀌과\n근거: 약전·생약규격집 원문 확인"
   }
  ]
 }

@@ -1,36 +1,62 @@
 {
- "deckId": "pharmacognosy-refine-ax1-origin-07",
+ "deckId": "pharmacognosy-refine-ax1-origin-r02",
  "subject": "생약학 족보",
- "title": "① 기원식물 07 · 작약과·장미과·현삼과·꼭두서니과 (61~70)",
+ "title": "① 기원식물 (드묾) 02 · 용담과·생강과·협죽도과·장미과·꼭두서니과 (11~20)",
  "questions": [
   {
    "id": 1,
-   "question": "[기원 · Paeoniaceae] 작약의 기원식물은?",
+   "question": "[기원 · Gentianaceae] 겐티아나근의 기원식물은?",
    "choices": [
-    "Pueraria lobata",
-    "Scrophularia buergeriana",
-    "Paeonia lactiflora",
-    "Saposhnikovia divaricata",
-    "Pharbitis nil"
+    "Gentiana scabra",
+    "Gentiana lutea",
+    "Allium sativum",
+    "Colchicum autumnale",
+    "Gentiana macrophylla"
    ],
-   "answer": "Paeonia lactiflora",
-   "explanation": "Paeoniae Radix = 작약 = 작약의 뿌리\n과: 작약과 Paeoniaceae\n기원: 작약 Paeonia lactiflora\n약용부위: 뿌리\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Pueraria lobata → 칡 → Puerariae Radix 갈근, Puerariae Flos 갈화\n✗ Scrophularia buergeriana → 현삼 → Scrophulariae Radix 현삼\n✔ Paeonia lactiflora → 작약 → Paeoniae Radix 작약\n✗ Saposhnikovia divaricata → 방풍 → Saposhnikoviae Radix 방풍\n✗ Pharbitis nil → 나팔꽃 → Pharbitidis Semen 견우자"
+   "answer": "Gentiana lutea",
+   "explanation": "Gentianae Luteae Radix et Rhizoma = 겐티아나근 = 겐티아나의 뿌리 및 뿌리줄기\n과: 용담과 Gentianaceae\n기원: 겐티아나 Gentiana lutea\n약용부위: 뿌리 및 뿌리줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Gentiana scabra → 용담 → Gentianae Scabrae Radix et Rhizoma 용담\n✔ Gentiana lutea → 겐티아나 → Gentianae Luteae Radix et Rhizoma 겐티아나근\n✗ Allium sativum → 마늘 → Allii Bulbus 대산\n✗ Colchicum autumnale → 콜히쿰 → Colchici Semen 콜히쿰자\n✗ Gentiana macrophylla → 진교 → Gentianae Macrophyllae Radix 진교"
   },
   {
    "id": 2,
-   "question": "[기원 · Rosaceae] 지유의 기원식물은?",
+   "question": "[기원 · Gentianaceae] 진교의 기원식물은?",
    "choices": [
-    "Prunus armeniaca var. ansu",
-    "Prunus japonica",
-    "Sanguisorba officinalis",
-    "Prunus amygdalus var. amara",
-    "Prunus persica"
+    "Gentiana scabra",
+    "Gentiana macrophylla",
+    "Zizyphus jujuba var. spinosa",
+    "Panax ginseng",
+    "Gentiana lutea"
    ],
-   "answer": "Sanguisorba officinalis",
-   "explanation": "Sanguisorbae Radix = 지유 = 오이풀의 뿌리\n과: 장미과 Rosaceae\n기원: 오이풀 Sanguisorba officinalis\n약용부위: 뿌리\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Prunus armeniaca var. ansu → 살구나무 → Armeniacae Semen 행인\n✗ Prunus japonica → 이스라지 → Pruni Japonicae Semen 욱리인\n✔ Sanguisorba officinalis → 오이풀 → Sanguisorbae Radix 지유\n✗ Prunus amygdalus var. amara → 고편도 → Amygdali Semen Amara 고편도\n✗ Prunus persica → 복숭아나무 → Persicae Semen 도인"
+   "answer": "Gentiana macrophylla",
+   "explanation": "Gentianae Macrophyllae Radix = 진교 = 진교의 뿌리\n과: 용담과 Gentianaceae\n기원: 진교 Gentiana macrophylla\n약용부위: 뿌리\n참고: 다른 동속식물도 기원(미확인)\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Gentiana scabra → 용담 → Gentianae Scabrae Radix et Rhizoma 용담\n✔ Gentiana macrophylla → 진교 → Gentianae Macrophyllae Radix 진교\n✗ Zizyphus jujuba var. spinosa → 묏대추나무 → Zizyphi Semen 산조인\n✗ Panax ginseng → 인삼 → Ginseng Radix 인삼\n✗ Gentiana lutea → 겐티아나 → Gentianae Luteae Radix et Rhizoma 겐티아나근"
   },
   {
    "id": 3,
+   "question": "[기원 · Zingiberaceae] 아출의 기원식물은?",
+   "choices": [
+    "Sanguisorba officinalis",
+    "Curcuma longa",
+    "Rehmannia glutinosa",
+    "Curcuma phaeocaulis",
+    "Gentiana scabra"
+   ],
+   "answer": "Curcuma phaeocaulis",
+   "explanation": "Curcumae Rhizoma = 아출 = 봉아출의 뿌리줄기\n과: 생강과 Zingiberaceae\n기원: 봉아출 Curcuma phaeocaulis, 광서아출 Curcuma kwangsiensis, 온울금 Curcuma wenyujin\n(약전 기원 3종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리줄기(그대로 또는 쪄서 말린 것)\n참고: 울금(덩이뿌리)과 식물이 겹침: Radix vs Rhizoma로 구별\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Sanguisorba officinalis → 오이풀 → Sanguisorbae Radix 지유\n✗ Curcuma longa → 강황 → Curcumae Radix 울금\n✗ Rehmannia glutinosa → 지황 → Rehmanniae Radix 지황\n✔ Curcuma phaeocaulis → 봉아출 → Curcumae Radix 울금, Curcumae Rhizoma 아출\n✗ Gentiana scabra → 용담 → Gentianae Scabrae Radix et Rhizoma 용담"
+  },
+  {
+   "id": 4,
+   "question": "[기원 · Apocynaceae] 스트로판투스의 기원식물은?",
+   "choices": [
+    "Zizyphus jujuba var. spinosa",
+    "Allium fistulosum",
+    "Rauwolfia serpentina",
+    "Strophanthus kombe",
+    "Imperata cylindrica var. koenigii"
+   ],
+   "answer": "Strophanthus kombe",
+   "explanation": "Strophanthi Semen = 스트로판투스 = 스트로판투스의 씨\n과: 협죽도과 Apocynaceae\n기원: 스트로판투스 Strophanthus kombe\n약용부위: 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Zizyphus jujuba var. spinosa → 묏대추나무 → Zizyphi Semen 산조인\n✗ Allium fistulosum → 파 → Allii Fistulosi Bulbus 총백\n✗ Rauwolfia serpentina → 인도사목 → Rauwolfiae Radix 인도사목\n✔ Strophanthus kombe → 스트로판투스 → Strophanthi Semen 스트로판투스\n✗ Imperata cylindrica var. koenigii → 띠 → Imperatae Rhizoma 모근"
+  },
+  {
+   "id": 5,
    "question": "[기원 · Rosaceae] 행인의 기원식물은?",
    "choices": [
     "Prunus armeniaca var. ansu",
@@ -43,7 +69,7 @@
    "explanation": "Armeniacae Semen = 행인 = 살구나무의 잘 익은 씨\n과: 장미과 Rosaceae\n기원: 살구나무 Prunus armeniaca var. ansu, 개살구나무 Prunus mandshurica var. glabra, 시베리아살구 Prunus sibirica, 아르메니아살구 Prunus armeniaca\n(약전 기원 4종 — 대표 종을 정답으로 냄)\n약용부위: 잘 익은 씨\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✔ Prunus armeniaca var. ansu → 살구나무 → Armeniacae Semen 행인\n✗ Prunus amygdalus var. amara → 고편도 → Amygdali Semen Amara 고편도\n✗ Prunus japonica → 이스라지 → Pruni Japonicae Semen 욱리인\n✗ Sanguisorba officinalis → 오이풀 → Sanguisorbae Radix 지유\n✗ Prunus persica → 복숭아나무 → Persicae Semen 도인"
   },
   {
-   "id": 4,
+   "id": 6,
    "question": "[기원 · Rosaceae] 고편도의 기원식물은?",
    "choices": [
     "Prunus amygdalus var. amara",
@@ -56,7 +82,7 @@
    "explanation": "Amygdali Semen Amara = 고편도 = 고편도의 씨\n과: 장미과 Rosaceae\n기원: 고편도 Prunus amygdalus var. amara\n약용부위: 씨\n참고: Amara = 쓴(bitter almond)\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Prunus amygdalus var. amara → 고편도 → Amygdali Semen Amara 고편도\n✗ Prunus japonica → 이스라지 → Pruni Japonicae Semen 욱리인\n✗ Prunus armeniaca var. ansu → 살구나무 → Armeniacae Semen 행인\n✗ Sanguisorba officinalis → 오이풀 → Sanguisorbae Radix 지유\n✗ Prunus persica → 복숭아나무 → Persicae Semen 도인"
   },
   {
-   "id": 5,
+   "id": 7,
    "question": "[기원 · Rosaceae] 도인의 기원식물은?",
    "choices": [
     "Prunus japonica",
@@ -69,7 +95,7 @@
    "explanation": "Persicae Semen = 도인 = 복숭아나무의 잘 익은 씨\n과: 장미과 Rosaceae\n기원: 복숭아나무 Prunus persica, 산복사 Prunus davidiana\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 잘 익은 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Prunus japonica → 이스라지 → Pruni Japonicae Semen 욱리인\n✗ Sanguisorba officinalis → 오이풀 → Sanguisorbae Radix 지유\n✗ Prunus armeniaca var. ansu → 살구나무 → Armeniacae Semen 행인\n✔ Prunus persica → 복숭아나무 → Persicae Semen 도인\n✗ Prunus amygdalus var. amara → 고편도 → Amygdali Semen Amara 고편도"
   },
   {
-   "id": 6,
+   "id": 8,
    "question": "[기원 · Rosaceae] 욱리인의 기원식물은?",
    "choices": [
     "Prunus japonica",
@@ -80,32 +106,6 @@
    ],
    "answer": "Prunus japonica",
    "explanation": "Pruni Japonicae Semen = 욱리인 = 이스라지의 잘 익은 씨\n과: 장미과 Rosaceae\n기원: 이스라지 Prunus japonica\n약용부위: 잘 익은 씨\n참고: 동속 근연식물도 기원(미확인)\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Prunus japonica → 이스라지 → Pruni Japonicae Semen 욱리인\n✗ Prunus armeniaca var. ansu → 살구나무 → Armeniacae Semen 행인\n✗ Sanguisorba officinalis → 오이풀 → Sanguisorbae Radix 지유\n✗ Prunus amygdalus var. amara → 고편도 → Amygdali Semen Amara 고편도\n✗ Prunus persica → 복숭아나무 → Persicae Semen 도인"
-  },
-  {
-   "id": 7,
-   "question": "[기원 · Scrophulariaceae] 지황의 기원식물은?",
-   "choices": [
-    "Asiasarum heterotropoides var. mandshuricum",
-    "Scrophularia buergeriana",
-    "Lilium lancifolium",
-    "Prunus amygdalus var. amara",
-    "Rehmannia glutinosa"
-   ],
-   "answer": "Rehmannia glutinosa",
-   "explanation": "Rehmanniae Radix = 지황 = 지황의 뿌리\n과: 현삼과 Scrophulariaceae\n기원: 지황 Rehmannia glutinosa\n약용부위: 뿌리\n참고: 같은 식물: 건지황·숙지황\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Asiasarum heterotropoides var. mandshuricum → 민족도리풀 → Asari Radix et Rhizoma 세신\n✗ Scrophularia buergeriana → 현삼 → Scrophulariae Radix 현삼\n✗ Lilium lancifolium → 참나리 → Lilii Bulbus 백합\n✗ Prunus amygdalus var. amara → 고편도 → Amygdali Semen Amara 고편도\n✔ Rehmannia glutinosa → 지황 → Rehmanniae Radix 지황"
-  },
-  {
-   "id": 8,
-   "question": "[기원 · Scrophulariaceae] 현삼의 기원식물은?",
-   "choices": [
-    "Rehmannia glutinosa",
-    "Allium sativum",
-    "Scrophularia buergeriana",
-    "Alisma orientale",
-    "Glycyrrhiza uralensis"
-   ],
-   "answer": "Scrophularia buergeriana",
-   "explanation": "Scrophulariae Radix = 현삼 = 현삼의 뿌리\n과: 현삼과 Scrophulariaceae\n기원: 현삼 Scrophularia buergeriana, 중국현삼 Scrophularia ningpoensis\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Rehmannia glutinosa → 지황 → Rehmanniae Radix 지황\n✗ Allium sativum → 마늘 → Allii Bulbus 대산\n✔ Scrophularia buergeriana → 현삼 → Scrophulariae Radix 현삼\n✗ Alisma orientale → 질경이택사 → Alismatis Rhizoma 택사\n✗ Glycyrrhiza uralensis → 감초 → Glycyrrhizae Radix et Rhizoma 감초"
   },
   {
    "id": 9,
@@ -122,16 +122,16 @@
   },
   {
    "id": 10,
-   "question": "[기원 · Rubiaceae] 토근의 기원식물은?",
+   "question": "[기원 · Rubiaceae] 파극천의 기원식물은?",
    "choices": [
-    "Coffea arabica",
-    "Morinda officinalis",
     "Rubia akane",
     "Cephaelis ipecacuanha",
-    "Hydnocarpus anthelmintica"
+    "Coffea arabica",
+    "Areca catechu",
+    "Morinda officinalis"
    ],
-   "answer": "Cephaelis ipecacuanha",
-   "explanation": "Ipecacuanhae Radix et Rhizoma = 토근 = 토근의 뿌리 및 뿌리줄기\n과: 꼭두서니과 Rubiaceae\n기원: 토근 Cephaelis ipecacuanha\n약용부위: 뿌리 및 뿌리줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Coffea arabica → 커피나무 → Coffeae Semen 커피두\n✗ Morinda officinalis → 파극천 → Morindae Radix 파극천\n✗ Rubia akane → 꼭두서니 → Rubiae Radix 천초근\n✔ Cephaelis ipecacuanha → 토근 → Ipecacuanhae Radix et Rhizoma 토근\n✗ Hydnocarpus anthelmintica → 대풍자 → Hydnocarpi Semen 대풍자"
+   "answer": "Morinda officinalis",
+   "explanation": "Morindae Radix = 파극천 = 파극천의 뿌리\n과: 꼭두서니과 Rubiaceae\n기원: 파극천 Morinda officinalis\n약용부위: 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Rubia akane → 꼭두서니 → Rubiae Radix 천초근\n✗ Cephaelis ipecacuanha → 토근 → Ipecacuanhae Radix et Rhizoma 토근\n✗ Coffea arabica → 커피나무 → Coffeae Semen 커피두\n✗ Areca catechu → 빈랑 → Arecae Semen 빈랑자\n✔ Morinda officinalis → 파극천 → Morindae Radix 파극천"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "deckId": "pharmacognosy-refine-ax1-0-write",
+ "deckId": "pharmacognosy-refine-ax1-0-write-b01",
  "subject": "생약학 족보",
- "title": "① 약용부위 용어 쓰기 · 한국어 → 라틴 (12문항)",
+ "title": "① 약용부위 용어 쓰기 · 한국어 → 라틴 01 (1~10)",
  "questions": [
   {
    "id": 1,
@@ -72,20 +72,6 @@
    "answer": "Cortex",
    "strict": true,
    "explanation": "껍질(수피) = Cortex\n예: Cinchonae Cortex 기나피, Cinnamomi Cortex 육계"
-  },
-  {
-   "id": 11,
-   "question": "[약용부위 쓰기] '줄기'를 뜻하는 라틴 약용부위 용어를 쓰시오.",
-   "answer": "Caulis",
-   "strict": true,
-   "explanation": "줄기 = Caulis\n예: Sinomeni Caulis et Rhizoma 방기"
-  },
-  {
-   "id": 12,
-   "question": "[약용부위 쓰기] '열매껍질'를 뜻하는 라틴 약용부위 용어를 쓰시오.",
-   "answer": "Pericarpium",
-   "strict": true,
-   "explanation": "열매껍질 = Pericarpium\n예: Citri Unshius Pericarpium 진피"
   }
  ]
 }

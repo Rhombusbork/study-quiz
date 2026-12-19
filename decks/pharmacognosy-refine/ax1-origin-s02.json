@@ -1,36 +1,10 @@
 {
- "deckId": "pharmacognosy-refine-ax1-origin-02",
+ "deckId": "pharmacognosy-refine-ax1-origin-s02",
  "subject": "생약학 족보",
- "title": "① 기원식물 02 · 산형과·박과 (11~20)",
+ "title": "★ ① 기원식물 02 · 산형과·박과·초롱꽃과·마타리과 (11~20)",
  "questions": [
   {
    "id": 1,
-   "question": "[기원 · Umbelliferae] 강활의 기원식물은?",
-   "choices": [
-    "Glehnia littoralis",
-    "Ostericum koreanum",
-    "Angelica dahurica",
-    "Angelica acutiloba",
-    "Angelica gigas"
-   ],
-   "answer": "Ostericum koreanum",
-   "explanation": "Osterici seu Notopterygii Radix et Rhizoma = 강활 = 강활의 강활은 뿌리, 중국강활·관엽강활은 뿌리줄기 및 뿌리\n과: 산형과 Umbelliferae\n기원: 강활 Ostericum koreanum, 중국강활 Notopterygium incisum, 관엽강활 Notopterygium forbesii\n(약전 기원 3종 — 대표 종을 정답으로 냄)\n약용부위: 강활은 뿌리, 중국강활·관엽강활은 뿌리줄기 및 뿌리\n참고: seu = 또는: Ostericum 또는 Notopterygium\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Glehnia littoralis → 갯방풍 → Glehniae Radix cum Rhizoma 해방풍\n✔ Ostericum koreanum → 강활 → Osterici seu Notopterygii Radix et Rhizoma 강활\n✗ Angelica dahurica → 구릿대 → Angelicae Dahuricae Radix 백지\n✗ Angelica acutiloba → 일당귀 → Japonicae Angelicae Radix 일당귀\n✗ Angelica gigas → 참당귀 → Angelicae Gigantis Radix 당귀"
-  },
-  {
-   "id": 2,
-   "question": "[기원 · Umbelliferae] 당귀의 기원식물은?",
-   "choices": [
-    "Angelica dahurica",
-    "Angelica acutiloba",
-    "Angelica gigas",
-    "Angelica decursiva",
-    "Angelica sinensis"
-   ],
-   "answer": "Angelica gigas",
-   "explanation": "Angelicae Gigantis Radix = 당귀 = 참당귀의 뿌리\n과: 산형과 Umbelliferae\n기원: 참당귀 Angelica gigas\n약용부위: 뿌리\n참고: 한국 당귀 = 참당귀(decursin). 일당귀 A. acutiloba·중국당귀 A. sinensis는 phthalide\n근거: 공부 노트로 확인\n\n보기 풀이\n✗ Angelica dahurica → 구릿대 → Angelicae Dahuricae Radix 백지\n✗ Angelica acutiloba → 일당귀\n✔ Angelica gigas → 참당귀 → Angelicae Gigantis Radix 당귀\n✗ Angelica decursiva → 바디나물 → Peucedani Radix 전호\n✗ Angelica sinensis → 중국당귀"
-  },
-  {
-   "id": 3,
    "question": "[기원 · Umbelliferae] 일당귀의 기원식물은?",
    "choices": [
     "Angelica decursiva",
@@ -43,7 +17,7 @@
    "explanation": "Japonicae Angelicae Radix = 일당귀 = 일당귀의 뿌리\n과: 산형과 Umbelliferae\n기원: 일당귀 Angelica acutiloba\n약용부위: 뿌리\n참고: 참당귀 A. gigas와 구별\n근거: 공부 노트로 확인\n\n보기 풀이\n✗ Angelica decursiva → 바디나물 → Peucedani Radix 전호\n✗ Angelica gigas → 참당귀(당귀 기원)\n✗ Angelica sinensis → 중국당귀\n✔ Angelica acutiloba → 일당귀 → Japonicae Angelicae Radix 일당귀\n✗ Angelica dahurica → 구릿대 → Angelicae Dahuricae Radix 백지"
   },
   {
-   "id": 4,
+   "id": 2,
    "question": "[기원 · Umbelliferae] 방풍의 기원식물은?",
    "choices": [
     "Cnidium officinale",
@@ -56,7 +30,7 @@
    "explanation": "Saposhnikoviae Radix = 방풍 = 방풍의 뿌리\n과: 산형과 Umbelliferae\n기원: 방풍 Saposhnikovia divaricata\n약용부위: 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Cnidium officinale → 천궁 → Cnidii Rhizoma 천궁\n✗ Angelica decursiva → 바디나물 → Peucedani Radix 전호\n✔ Saposhnikovia divaricata → 방풍 → Saposhnikoviae Radix 방풍\n✗ Ostericum koreanum → 강활 → Osterici seu Notopterygii Radix et Rhizoma 강활\n✗ Bupleurum falcatum → 시호 → Bupleuri Radix 시호"
   },
   {
-   "id": 5,
+   "id": 3,
    "question": "[기원 · Umbelliferae] 백지의 기원식물은?",
    "choices": [
     "Angelica dahurica",
@@ -69,7 +43,7 @@
    "explanation": "Angelicae Dahuricae Radix = 백지 = 구릿대의 뿌리\n과: 산형과 Umbelliferae\n기원: 구릿대 Angelica dahurica, 항백지 Angelica dahurica var. formosana\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✔ Angelica dahurica → 구릿대 → Angelicae Dahuricae Radix 백지\n✗ Saposhnikovia divaricata → 방풍 → Saposhnikoviae Radix 방풍\n✗ Angelica acutiloba → 일당귀 → Japonicae Angelicae Radix 일당귀\n✗ Angelica decursiva → 바디나물 → Peucedani Radix 전호\n✗ Angelica gigas → 참당귀 → Angelicae Gigantis Radix 당귀"
   },
   {
-   "id": 6,
+   "id": 4,
    "question": "[기원 · Umbelliferae] 시호의 기원식물은?",
    "choices": [
     "Angelica acutiloba",
@@ -82,20 +56,7 @@
    "explanation": "Bupleuri Radix = 시호 = 시호의 뿌리\n과: 산형과 Umbelliferae\n기원: 시호 Bupleurum falcatum\n약용부위: 뿌리\n참고: 약전은 시호와 그 변종을 함께 기원으로 둠(미확인)\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Angelica acutiloba → 일당귀 → Japonicae Angelicae Radix 일당귀\n✗ Angelica dahurica → 구릿대 → Angelicae Dahuricae Radix 백지\n✔ Bupleurum falcatum → 시호 → Bupleuri Radix 시호\n✗ Cnidium officinale → 천궁 → Cnidii Rhizoma 천궁\n✗ Ostericum koreanum → 강활 → Osterici seu Notopterygii Radix et Rhizoma 강활"
   },
   {
-   "id": 7,
-   "question": "[기원 · Umbelliferae] 전호의 기원식물은?",
-   "choices": [
-    "Angelica decursiva",
-    "Angelica acutiloba",
-    "Angelica gigas",
-    "Glehnia littoralis",
-    "Angelica dahurica"
-   ],
-   "answer": "Angelica decursiva",
-   "explanation": "Peucedani Radix = 전호 = 바디나물의 뿌리\n과: 산형과 Umbelliferae\n기원: 바디나물 Angelica decursiva, 백화전호 Peucedanum praeruptorum\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리\n참고: 족보: 천호(전호) 학명 = Angelica decursiva, Peucedanum praeruptorum\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✔ Angelica decursiva → 바디나물 → Peucedani Radix 전호\n✗ Angelica acutiloba → 일당귀 → Japonicae Angelicae Radix 일당귀\n✗ Angelica gigas → 참당귀 → Angelicae Gigantis Radix 당귀\n✗ Glehnia littoralis → 갯방풍 → Glehniae Radix cum Rhizoma 해방풍\n✗ Angelica dahurica → 구릿대 → Angelicae Dahuricae Radix 백지"
-  },
-  {
-   "id": 8,
+   "id": 5,
    "question": "[기원 · Umbelliferae] 천궁의 기원식물은?",
    "choices": [
     "Glehnia littoralis",
@@ -108,20 +69,7 @@
    "explanation": "Cnidii Rhizoma = 천궁 = 천궁의 뿌리줄기\n과: 산형과 Umbelliferae\n기원: 천궁 Cnidium officinale, 중국천궁 Ligusticum chuanxiong\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리줄기(그대로 또는 끓는 물에 데친 것)\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Glehnia littoralis → 갯방풍 → Glehniae Radix cum Rhizoma 해방풍\n✗ Saposhnikovia divaricata → 방풍 → Saposhnikoviae Radix 방풍\n✗ Angelica acutiloba → 일당귀 → Japonicae Angelicae Radix 일당귀\n✗ Angelica gigas → 참당귀 → Angelicae Gigantis Radix 당귀\n✔ Cnidium officinale → 천궁 → Cnidii Rhizoma 천궁"
   },
   {
-   "id": 9,
-   "question": "[기원 · Umbelliferae] 해방풍의 기원식물은?",
-   "choices": [
-    "Ostericum koreanum",
-    "Glehnia littoralis",
-    "Angelica decursiva",
-    "Bupleurum falcatum",
-    "Angelica dahurica"
-   ],
-   "answer": "Glehnia littoralis",
-   "explanation": "Glehniae Radix cum Rhizoma = 해방풍 = 갯방풍의 뿌리 및 뿌리줄기\n과: 산형과 Umbelliferae\n기원: 갯방풍 Glehnia littoralis\n약용부위: 뿌리 및 뿌리줄기\n참고: cum = ~와 함께\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Ostericum koreanum → 강활 → Osterici seu Notopterygii Radix et Rhizoma 강활\n✔ Glehnia littoralis → 갯방풍 → Glehniae Radix cum Rhizoma 해방풍\n✗ Angelica decursiva → 바디나물 → Peucedani Radix 전호\n✗ Bupleurum falcatum → 시호 → Bupleuri Radix 시호\n✗ Angelica dahurica → 구릿대 → Angelicae Dahuricae Radix 백지"
-  },
-  {
-   "id": 10,
+   "id": 6,
    "question": "[기원 · Cucurbitaceae] 괄루근의 기원식물은?",
    "choices": [
     "Trichosanthes kirilowii",
@@ -132,6 +80,58 @@
    ],
    "answer": "Trichosanthes kirilowii",
    "explanation": "Trichosanthis Radix = 괄루근 = 하눌타리의 뿌리\n과: 박과 Cucurbitaceae\n기원: 하눌타리 Trichosanthes kirilowii, 쌍변괄루 Trichosanthes rosthornii\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리(피층을 제거한 것)\n참고: 별명 천화분. 같은 식물: 괄루인 = 씨\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✔ Trichosanthes kirilowii → 하눌타리 → Trichosanthis Radix 괄루근, Trichosanthis Semen 괄루인\n✗ Phragmites communis → 갈대 → Phragmitis Rhizoma 노근\n✗ Corydalis turtschaninovii f. yanhusuo → 연호색 → Corydalis Tuber 현호색\n✗ Raphanus sativus → 무 → Raphani Semen 내복자\n✗ Allium fistulosum → 파 → Allii Fistulosi Bulbus 총백"
+  },
+  {
+   "id": 7,
+   "question": "[기원 · Cucurbitaceae] 괄루인의 기원식물은?",
+   "choices": [
+    "Platycodon grandiflorum",
+    "Ostericum koreanum",
+    "Brassica juncea",
+    "Trichosanthes kirilowii",
+    "Hydrastis canadensis"
+   ],
+   "answer": "Trichosanthes kirilowii",
+   "explanation": "Trichosanthis Semen = 괄루인 = 하눌타리의 잘 익은 씨\n과: 박과 Cucurbitaceae\n기원: 하눌타리 Trichosanthes kirilowii, 쌍변괄루 Trichosanthes rosthornii\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 잘 익은 씨\n참고: 같은 식물: 괄루근 = 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Platycodon grandiflorum → 도라지 → Platycodi Radix 길경\n✗ Ostericum koreanum → 강활 → Osterici seu Notopterygii Radix et Rhizoma 강활\n✗ Brassica juncea → 겨자 → Brassicae Semen 개자\n✔ Trichosanthes kirilowii → 하눌타리 → Trichosanthis Radix 괄루근, Trichosanthis Semen 괄루인\n✗ Hydrastis canadensis → 히드라스티스 → Hydrastidis Rhizoma 히드라스티스근"
+  },
+  {
+   "id": 8,
+   "question": "[기원 · Campanulaceae] 길경의 기원식물은?",
+   "choices": [
+    "Anemarrhena asphodeloides",
+    "Prunus persica",
+    "Platycodon grandiflorum",
+    "Codonopsis pilosula",
+    "Aconitum carmichaeli"
+   ],
+   "answer": "Platycodon grandiflorum",
+   "explanation": "Platycodi Radix = 길경 = 도라지의 뿌리\n과: 초롱꽃과 Campanulaceae\n기원: 도라지 Platycodon grandiflorum\n약용부위: 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Anemarrhena asphodeloides → 지모 → Anemarrhenae Rhizoma 지모\n✗ Prunus persica → 복숭아나무 → Persicae Semen 도인\n✔ Platycodon grandiflorum → 도라지 → Platycodi Radix 길경\n✗ Codonopsis pilosula → 당삼 → Codonopsis Pilosulae Radix 당삼\n✗ Aconitum carmichaeli → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오"
+  },
+  {
+   "id": 9,
+   "question": "[기원 · Campanulaceae] 당삼의 기원식물은?",
+   "choices": [
+    "Stemona japonica",
+    "Rheum palmatum",
+    "Corydalis turtschaninovii f. yanhusuo",
+    "Codonopsis pilosula",
+    "Platycodon grandiflorum"
+   ],
+   "answer": "Codonopsis pilosula",
+   "explanation": "Codonopsis Pilosulae Radix = 당삼 = 당삼의 뿌리\n과: 초롱꽃과 Campanulaceae\n기원: 당삼 Codonopsis pilosula\n약용부위: 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Stemona japonica → 만생백부 → Stemonae Radix 백부근\n✗ Rheum palmatum → 장엽대황 → Rhei Radix et Rhizoma 대황\n✗ Corydalis turtschaninovii f. yanhusuo → 연호색 → Corydalis Tuber 현호색\n✔ Codonopsis pilosula → 당삼 → Codonopsis Pilosulae Radix 당삼\n✗ Platycodon grandiflorum → 도라지 → Platycodi Radix 길경"
+  },
+  {
+   "id": 10,
+   "question": "[기원 · Valerianaceae] 길초근의 기원식물은?",
+   "choices": [
+    "Polygala senega",
+    "Nelumbo nucifera",
+    "Valeriana fauriei",
+    "Derris elliptica",
+    "Cyperus rotundus"
+   ],
+   "answer": "Valeriana fauriei",
+   "explanation": "Valerianae Radix et Rhizoma = 길초근 = 쥐오줌풀의 뿌리 및 뿌리줄기\n과: 마타리과 Valerianaceae\n기원: 쥐오줌풀 Valeriana fauriei\n약용부위: 뿌리 및 뿌리줄기\n근거: 공부 노트로 확인\n\n보기 풀이\n✗ Polygala senega → 세네가 → Senegae Radix 세네가\n✗ Nelumbo nucifera → 연꽃 → Nelumbinis Semen 연자육\n✔ Valeriana fauriei → 쥐오줌풀 → Valerianae Radix et Rhizoma 길초근\n✗ Derris elliptica → 데리스 → Tuba Radix 데리스근\n✗ Cyperus rotundus → 향부자 → Cyperi Rhizoma 향부자"
   }
  ]
 }

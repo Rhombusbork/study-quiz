@@ -1,10 +1,49 @@
 {
- "deckId": "pharmacognosy-refine-ax1-origin-09",
+ "deckId": "pharmacognosy-refine-ax1-origin-r03",
  "subject": "생약학 족보",
- "title": "① 기원식물 09 · 백합과 (81~90)",
+ "title": "① 기원식물 (드묾) 03 · 꼭두서니과·벼과·백합과·천남성과 (21~30)",
  "questions": [
   {
    "id": 1,
+   "question": "[기원 · Rubiaceae] 커피두의 기원식물은?",
+   "choices": [
+    "Rheum palmatum",
+    "Morinda officinalis",
+    "Rubia akane",
+    "Cephaelis ipecacuanha",
+    "Coffea arabica"
+   ],
+   "answer": "Coffea arabica",
+   "explanation": "Coffeae Semen = 커피두 = 커피나무의 씨\n과: 꼭두서니과 Rubiaceae\n기원: 커피나무 Coffea arabica\n약용부위: 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Rheum palmatum → 장엽대황 → Rhei Radix et Rhizoma 대황\n✗ Morinda officinalis → 파극천 → Morindae Radix 파극천\n✗ Rubia akane → 꼭두서니 → Rubiae Radix 천초근\n✗ Cephaelis ipecacuanha → 토근 → Ipecacuanhae Radix et Rhizoma 토근\n✔ Coffea arabica → 커피나무 → Coffeae Semen 커피두"
+  },
+  {
+   "id": 2,
+   "question": "[기원 · Gramineae] 노근의 기원식물은?",
+   "choices": [
+    "Phragmites communis",
+    "Imperata cylindrica var. koenigii",
+    "Aconitum carmichaeli",
+    "Codonopsis pilosula",
+    "Coix lacryma-jobi var. mayuen"
+   ],
+   "answer": "Phragmites communis",
+   "explanation": "Phragmitis Rhizoma = 노근 = 갈대의 뿌리줄기\n과: 벼과 Gramineae\n기원: 갈대 Phragmites communis\n약용부위: 뿌리줄기\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✔ Phragmites communis → 갈대 → Phragmitis Rhizoma 노근\n✗ Imperata cylindrica var. koenigii → 띠 → Imperatae Rhizoma 모근\n✗ Aconitum carmichaeli → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오\n✗ Codonopsis pilosula → 당삼 → Codonopsis Pilosulae Radix 당삼\n✗ Coix lacryma-jobi var. mayuen → 율무 → Coicis Semen 의이인"
+  },
+  {
+   "id": 3,
+   "question": "[기원 · Gramineae] 모근의 기원식물은?",
+   "choices": [
+    "Coix lacryma-jobi var. mayuen",
+    "Phragmites communis",
+    "Lithospermum erythrorhizon",
+    "Fritillaria thunbergii",
+    "Imperata cylindrica var. koenigii"
+   ],
+   "answer": "Imperata cylindrica var. koenigii",
+   "explanation": "Imperatae Rhizoma = 모근 = 띠의 뿌리줄기\n과: 벼과 Gramineae\n기원: 띠 Imperata cylindrica var. koenigii\n약용부위: 뿌리줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Coix lacryma-jobi var. mayuen → 율무 → Coicis Semen 의이인\n✗ Phragmites communis → 갈대 → Phragmitis Rhizoma 노근\n✗ Lithospermum erythrorhizon → 지치 → Lithospermi Radix 자근\n✗ Fritillaria thunbergii → 절패모 → Fritillariae Thunbergii Bulbus 절패모\n✔ Imperata cylindrica var. koenigii → 띠 → Imperatae Rhizoma 모근"
+  },
+  {
+   "id": 4,
    "question": "[기원 · Liliaceae] 총백의 기원식물은?",
    "choices": [
     "Allium sativum",
@@ -17,7 +56,7 @@
    "explanation": "Allii Fistulosi Bulbus = 총백 = 파의 비늘줄기\n과: 백합과 Liliaceae\n기원: 파 Allium fistulosum\n약용부위: 비늘줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Allium sativum → 마늘 → Allii Bulbus 대산\n✗ Lilium lancifolium → 참나리 → Lilii Bulbus 백합\n✗ Veratrum maackii var. japonicum → 여로 → Veratri Rhizoma 여로\n✔ Allium fistulosum → 파 → Allii Fistulosi Bulbus 총백\n✗ Smilax china → 청미래덩굴 → Smilacis Rhizoma 토복령"
   },
   {
-   "id": 2,
+   "id": 5,
    "question": "[기원 · Liliaceae] 맥문동의 기원식물은?",
    "choices": [
     "Asparagus cochinchinensis",
@@ -30,20 +69,7 @@
    "explanation": "Liriopis seu Ophiopogonis Tuber = 맥문동 = 맥문동의 덩이뿌리\n과: 백합과 Liliaceae\n기원: 맥문동 Liriope platyphylla, 소엽맥문동 Ophiopogon japonicus\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 덩이뿌리\n참고: seu = 또는: Liriope 또는 Ophiopogon\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Asparagus cochinchinensis → 천문동 → Asparagi Tuber 천문동\n✗ Allium fistulosum → 파 → Allii Fistulosi Bulbus 총백\n✔ Liriope platyphylla → 맥문동 → Liriopis seu Ophiopogonis Tuber 맥문동\n✗ Anemarrhena asphodeloides → 지모 → Anemarrhenae Rhizoma 지모\n✗ Lilium lancifolium → 참나리 → Lilii Bulbus 백합"
   },
   {
-   "id": 3,
-   "question": "[기원 · Liliaceae] 백합의 기원식물은?",
-   "choices": [
-    "Allium sativum",
-    "Lilium lancifolium",
-    "Fritillaria thunbergii",
-    "Anemarrhena asphodeloides",
-    "Allium fistulosum"
-   ],
-   "answer": "Lilium lancifolium",
-   "explanation": "Lilii Bulbus = 백합 = 참나리의 비늘줄기\n과: 백합과 Liliaceae\n기원: 참나리 Lilium lancifolium, 당나리 Lilium brownii var. viridulum, 큰솔나리 Lilium pumilum\n(약전 기원 3종 — 대표 종을 정답으로 냄)\n약용부위: 비늘줄기\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Allium sativum → 마늘 → Allii Bulbus 대산\n✔ Lilium lancifolium → 참나리 → Lilii Bulbus 백합\n✗ Fritillaria thunbergii → 절패모 → Fritillariae Thunbergii Bulbus 절패모\n✗ Anemarrhena asphodeloides → 지모 → Anemarrhenae Rhizoma 지모\n✗ Allium fistulosum → 파 → Allii Fistulosi Bulbus 총백"
-  },
-  {
-   "id": 4,
+   "id": 6,
    "question": "[기원 · Liliaceae] 여로의 기원식물은?",
    "choices": [
     "Colchicum autumnale",
@@ -54,32 +80,6 @@
    ],
    "answer": "Veratrum maackii var. japonicum",
    "explanation": "Veratri Rhizoma = 여로 = 여로의 뿌리줄기\n과: 백합과 Liliaceae\n기원: 여로 Veratrum maackii var. japonicum\n약용부위: 뿌리줄기(및 뿌리)\n참고: 한국민족문화대백과 기준 학명. 약전 원문 미확인\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Colchicum autumnale → 콜히쿰 → Colchici Semen 콜히쿰자\n✗ Anemarrhena asphodeloides → 지모 → Anemarrhenae Rhizoma 지모\n✔ Veratrum maackii var. japonicum → 여로 → Veratri Rhizoma 여로\n✗ Allium fistulosum → 파 → Allii Fistulosi Bulbus 총백\n✗ Asparagus cochinchinensis → 천문동 → Asparagi Tuber 천문동"
-  },
-  {
-   "id": 5,
-   "question": "[기원 · Liliaceae] 절패모의 기원식물은?",
-   "choices": [
-    "Anemarrhena asphodeloides",
-    "Smilax china",
-    "Veratrum maackii var. japonicum",
-    "Fritillaria thunbergii",
-    "Lilium lancifolium"
-   ],
-   "answer": "Fritillaria thunbergii",
-   "explanation": "Fritillariae Thunbergii Bulbus = 절패모 = 절패모의 비늘줄기\n과: 백합과 Liliaceae\n기원: 절패모 Fritillaria thunbergii\n약용부위: 비늘줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Anemarrhena asphodeloides → 지모 → Anemarrhenae Rhizoma 지모\n✗ Smilax china → 청미래덩굴 → Smilacis Rhizoma 토복령\n✗ Veratrum maackii var. japonicum → 여로 → Veratri Rhizoma 여로\n✔ Fritillaria thunbergii → 절패모 → Fritillariae Thunbergii Bulbus 절패모\n✗ Lilium lancifolium → 참나리 → Lilii Bulbus 백합"
-  },
-  {
-   "id": 6,
-   "question": "[기원 · Liliaceae] 지모의 기원식물은?",
-   "choices": [
-    "Anemarrhena asphodeloides",
-    "Asparagus cochinchinensis",
-    "Liriope platyphylla",
-    "Lilium lancifolium",
-    "Smilax china"
-   ],
-   "answer": "Anemarrhena asphodeloides",
-   "explanation": "Anemarrhenae Rhizoma = 지모 = 지모의 뿌리줄기\n과: 백합과 Liliaceae\n기원: 지모 Anemarrhena asphodeloides\n약용부위: 뿌리줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Anemarrhena asphodeloides → 지모 → Anemarrhenae Rhizoma 지모\n✗ Asparagus cochinchinensis → 천문동 → Asparagi Tuber 천문동\n✗ Liriope platyphylla → 맥문동 → Liriopis seu Ophiopogonis Tuber 맥문동\n✗ Lilium lancifolium → 참나리 → Lilii Bulbus 백합\n✗ Smilax china → 청미래덩굴 → Smilacis Rhizoma 토복령"
   },
   {
    "id": 7,
@@ -109,19 +109,6 @@
   },
   {
    "id": 9,
-   "question": "[기원 · Liliaceae] 황정의 기원식물은?",
-   "choices": [
-    "Lilium lancifolium",
-    "Polygonatum odoratum",
-    "Asparagus cochinchinensis",
-    "Allium sativum",
-    "Polygonatum sibiricum"
-   ],
-   "answer": "Polygonatum sibiricum",
-   "explanation": "Polygonati Rhizoma = 황정 = 층층갈고리둥굴레의 뿌리줄기\n과: 백합과 Liliaceae\n기원: 층층갈고리둥굴레 Polygonatum sibiricum, 진황정 Polygonatum falcatum, 전황정 Polygonatum kingianum, 다화황정 Polygonatum cyrtonema\n(약전 기원 4종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리줄기\n참고: 족보: 둥굴레 P. odoratum은 옥죽(위유)의 기원이라 황정 기원이 아님\n근거: 공부 노트로 확인\n\n보기 풀이\n✗ Lilium lancifolium → 참나리 → Lilii Bulbus 백합\n✗ Polygonatum odoratum → 둥굴레(옥죽 기원)\n✗ Asparagus cochinchinensis → 천문동 → Asparagi Tuber 천문동\n✗ Allium sativum → 마늘 → Allii Bulbus 대산\n✔ Polygonatum sibiricum → 층층갈고리둥굴레 → Polygonati Rhizoma 황정"
-  },
-  {
-   "id": 10,
    "question": "[기원 · Liliaceae] 콜히쿰자의 기원식물은?",
    "choices": [
     "Fritillaria thunbergii",
@@ -132,6 +119,19 @@
    ],
    "answer": "Colchicum autumnale",
    "explanation": "Colchici Semen = 콜히쿰자 = 콜히쿰의 씨\n과: 백합과 Liliaceae\n기원: 콜히쿰 Colchicum autumnale\n약용부위: 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Fritillaria thunbergii → 절패모 → Fritillariae Thunbergii Bulbus 절패모\n✔ Colchicum autumnale → 콜히쿰 → Colchici Semen 콜히쿰자\n✗ Lilium lancifolium → 참나리 → Lilii Bulbus 백합\n✗ Liriope platyphylla → 맥문동 → Liriopis seu Ophiopogonis Tuber 맥문동\n✗ Allium sativum → 마늘 → Allii Bulbus 대산"
+  },
+  {
+   "id": 10,
+   "question": "[기원 · Araceae] 석창포의 기원식물은?",
+   "choices": [
+    "Acorus gramineus",
+    "Stemona japonica",
+    "Pinellia ternata",
+    "Coptis japonica",
+    "Arisaema amurense var. serratum"
+   ],
+   "answer": "Acorus gramineus",
+   "explanation": "Acori Graminei Rhizoma = 석창포 = 석창포의 뿌리줄기\n과: 천남성과 Araceae\n기원: 석창포 Acorus gramineus\n약용부위: 뿌리줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Acorus gramineus → 석창포 → Acori Graminei Rhizoma 석창포\n✗ Stemona japonica → 만생백부 → Stemonae Radix 백부근\n✗ Pinellia ternata → 반하 → Pinelliae Tuber 반하\n✗ Coptis japonica → 황련 → Coptidis Rhizoma 황련\n✗ Arisaema amurense var. serratum → 천남성 → Arisaematis Rhizoma 천남성"
   }
  ]
 }
