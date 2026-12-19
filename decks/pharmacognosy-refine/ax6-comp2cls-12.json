@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-comp2cls-12",
+ "subject": "생약학 족보",
+ "title": "⑥ 성분→계열 12 (111~120)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분→계열 · Scrophulariaceae] aucubin 의 계열은?",
+   "choices": [
+    "iridoid",
+    "flavonoid",
+    "청산배당체",
+    "tannin",
+    "furan 알데하이드"
+   ],
+   "answer": "iridoid",
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\nPlantaginis Semen = 차전자 (질경이과 Plantaginaceae)\naucubin → iridoid\n카드 성분 줄: 지황 — iridoid — catalpol, aucubin, rehmannioside A~D, leonuride, melittoside / 차전자 — iridoid — aucubin, catalpol\n\n보기 풀이\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ flavonoid → 황금·욱리인·토사자\n✗ 청산배당체 → 행인·고편도·도인·아마인\n✗ tannin → 지유\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[성분→계열 · Scrophulariaceae] 5-HMF(5-hydroxymethyl-2-furaldehyde) 의 계열은?",
+   "choices": [
+    "furan 알데하이드",
+    "tannin",
+    "청산배당체",
+    "flavonoid",
+    "iridoid"
+   ],
+   "answer": "furan 알데하이드",
+   "explanation": "Rehmanniae Radix Preparata = 숙지황 (현삼과 Scrophulariaceae)\n5-HMF(5-hydroxymethyl-2-furaldehyde) → furan 알데하이드\n카드 성분 줄: 당삼 — 기타 — saponin, 단백질, 비타민 B₁·B₂, 5-HMF / 숙지황 — furan 알데하이드(찔 때 생성) — 5-hydroxymethyl-2-furaldehyde(5-HMF)\n카드에서 함께 나오는 생약: 당삼\n\n보기 풀이\n✔ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ tannin → 지유\n✗ 청산배당체 → 행인·고편도·도인·아마인\n✗ flavonoid → 황금·욱리인·토사자\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n\n근거: 족보 2022-2·2025-2 / 카드 / 카드"
+  },
+  {
+   "id": 3,
+   "question": "[성분→계열 · Scrophulariaceae] harpagide 의 계열은?",
+   "choices": [
+    "청산배당체",
+    "iridoid",
+    "tannin",
+    "flavonoid",
+    "furan 알데하이드"
+   ],
+   "answer": "iridoid",
+   "explanation": "Scrophulariae Radix = 현삼 (현삼과 Scrophulariaceae)\nharpagide → iridoid\n카드 성분 줄: 현삼 — iridoid — harpagide, harpagoside, 8-O-(p-methoxycinnamoyl)harpagide\n\n보기 풀이\n✗ 청산배당체 → 행인·고편도·도인·아마인\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ tannin → 지유\n✗ flavonoid → 황금·욱리인·토사자\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 4,
+   "question": "[성분→계열 · Scrophulariaceae] harpagoside 의 계열은?",
+   "choices": [
+    "furan 알데하이드",
+    "청산배당체",
+    "iridoid",
+    "tannin",
+    "flavonoid"
+   ],
+   "answer": "iridoid",
+   "explanation": "Scrophulariae Radix = 현삼 (현삼과 Scrophulariaceae)\nharpagoside → iridoid\n카드 성분 줄: 현삼 — iridoid — harpagide, harpagoside, 8-O-(p-methoxycinnamoyl)harpagide\n\n보기 풀이\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ 청산배당체 → 행인·고편도·도인·아마인\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ tannin → 지유\n✗ flavonoid → 황금·욱리인·토사자\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 5,
+   "question": "[성분→계열 · Rubiaceae] alizarin 의 계열은?",
+   "choices": [
+    "anthraquinone",
+    "furan 알데하이드",
+    "iridoid",
+    "isoquinoline alkaloid",
+    "purine alkaloid"
+   ],
+   "answer": "anthraquinone",
+   "explanation": "Rubiae Radix = 천초근 (꼭두서니과 Rubiaceae)\nalizarin → anthraquinone\n카드 성분 줄: 천초근 — anthraquinone — alizarin, purpurin, pseudopurpurin, munjistin, rubiadin / 파극천 — anthraquinone — tectoquinone, alizarin 1-methyl ether\n카드에서 함께 나오는 생약: 파극천\n\n보기 풀이\n✔ anthraquinone → 결명자·천초근·대황\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✗ purine alkaloid → 커피두\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[성분→계열 · Rubiaceae] purpurin 의 계열은?",
+   "choices": [
+    "furan 알데하이드",
+    "iridoid",
+    "anthraquinone",
+    "purine alkaloid",
+    "isoquinoline alkaloid"
+   ],
+   "answer": "anthraquinone",
+   "explanation": "Rubiae Radix = 천초근 (꼭두서니과 Rubiaceae)\npurpurin → anthraquinone\n카드 성분 줄: 천초근 — anthraquinone — alizarin, purpurin, pseudopurpurin, munjistin, rubiadin\n\n보기 풀이\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✔ anthraquinone → 결명자·천초근·대황\n✗ purine alkaloid → 커피두\n✗ isoquinoline alkaloid → 토근·방기·연자육\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[성분→계열 · Rubiaceae] emetine 의 계열은?",
+   "choices": [
+    "purine alkaloid",
+    "isoquinoline alkaloid",
+    "iridoid",
+    "anthraquinone",
+    "furan 알데하이드"
+   ],
+   "answer": "isoquinoline alkaloid",
+   "explanation": "Ipecacuanhae Radix et Rhizoma = 토근 (꼭두서니과 Rubiaceae)\nemetine → isoquinoline alkaloid\n카드 성분 줄: 토근 — isoquinoline alkaloid(2~3%) — emetine, cephaeline, emetamine, psychotrine, pro…\n\n보기 풀이\n✗ purine alkaloid → 커피두\n✔ isoquinoline alkaloid → 토근·방기·연자육\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ anthraquinone → 결명자·천초근·대황\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n\n근거: 족보 2023-1·2023-2·2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[성분→계열 · Rubiaceae] cephaeline 의 계열은?",
+   "choices": [
+    "furan 알데하이드",
+    "anthraquinone",
+    "purine alkaloid",
+    "iridoid",
+    "isoquinoline alkaloid"
+   ],
+   "answer": "isoquinoline alkaloid",
+   "explanation": "Ipecacuanhae Radix et Rhizoma = 토근 (꼭두서니과 Rubiaceae)\ncephaeline → isoquinoline alkaloid\n카드 성분 줄: 토근 — isoquinoline alkaloid(2~3%) — emetine, cephaeline, emetamine, psychotrine, pro…\n\n보기 풀이\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ anthraquinone → 결명자·천초근·대황\n✗ purine alkaloid → 커피두\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✔ isoquinoline alkaloid → 토근·방기·연자육\n\n근거: 족보 2023-1·2023-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 9,
+   "question": "[성분→계열 · Rubiaceae] monotropein 의 계열은?",
+   "choices": [
+    "iridoid",
+    "anthraquinone",
+    "furan 알데하이드",
+    "purine alkaloid",
+    "isoquinoline alkaloid"
+   ],
+   "answer": "iridoid",
+   "explanation": "Morindae Radix = 파극천 (꼭두서니과 Rubiaceae)\nmonotropein → iridoid\n카드 성분 줄: 파극천 — iridoid — morindolide, monotropein, asperuloside\n\n보기 풀이\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ anthraquinone → 결명자·천초근·대황\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ purine alkaloid → 커피두\n✗ isoquinoline alkaloid → 토근·방기·연자육\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 10,
+   "question": "[성분→계열 · Rubiaceae] asperuloside 의 계열은?",
+   "choices": [
+    "furan 알데하이드",
+    "purine alkaloid",
+    "isoquinoline alkaloid",
+    "iridoid",
+    "anthraquinone"
+   ],
+   "answer": "iridoid",
+   "explanation": "Morindae Radix = 파극천 (꼭두서니과 Rubiaceae)\nasperuloside → iridoid\n카드 성분 줄: 파극천 — iridoid — morindolide, monotropein, asperuloside\n\n보기 풀이\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ purine alkaloid → 커피두\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ anthraquinone → 결명자·천초근·대황\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  }
+ ]
+}

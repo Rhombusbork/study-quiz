@@ -1,0 +1,138 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-test-09",
+ "subject": "생약학 족보",
+ "title": "⑥ 확인시험 09 (81~90)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[확인시험 · 쓰기 · Araliaceae] Ginseng Radix 의 횡단면에 떨어뜨려 어두운 청색이 나타나는 시액 이름을 쓰시오.",
+   "answer": [
+    "요오드 시액",
+    "요오드",
+    "iodine"
+   ],
+   "strict": true,
+   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n확인시험: 요오드 시액 → 청색(전분)\n카드 확인시험: ① 횡단면 + 묽은 요오드 시액 → 어두운 청색(전분) ② 기포 시험(saponin) ③ TLC: ginsenoside Rg₁\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[확인시험 · 쓰기 · Ranunculaceae] Aconiti Lateralis Radix Preparata 의 알칼로이드 확인에 쓰는 시액 이름을(노트 09주 기준) 쓰시오.",
+   "answer": [
+    "Dragendorff",
+    "Dragendorff 시액",
+    "Dragendorff 시약",
+    "드라겐도르프"
+   ],
+   "strict": true,
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 (미나리아재비과 Ranunculaceae)\n확인시험: Dragendorff 시액 → 황적색 침전\n카드 확인시험: UV 231·274 nm 흡수극대, aconitine 한도 TLC(Dragendorff — 표준보다 진하지 않을 것)\n노트 09주(고침): 부자 = Dragendorff, 천오·초오 = Mayer. 족보는 '셋 모두 Mayer로 확인 가능'도 맞는 보기로 둠\n근거: 족보 2022-2·2023-2·2025-2 / 창작 해설(확인시험 축) / 카드 / 노트 09주"
+  },
+  {
+   "id": 3,
+   "question": "[확인시험 · 쓰기 · Ranunculaceae] Aconiti Tuber 의 알칼로이드 확인에 쓰는 시액 이름을 쓰시오.",
+   "answer": [
+    "Mayer",
+    "Mayer 시액",
+    "Mayer 시약",
+    "마이어"
+   ],
+   "strict": true,
+   "explanation": "Aconiti Tuber = 천오 (미나리아재비과 Ranunculaceae)\n확인시험: Mayer 시액 → 황백색 침전\n카드 확인시험: 묽은 HOAc 여액 + Mayer 시액 → 엷은 황백색 침전\n노트 09주(고침): 부자 = Dragendorff, 천오·초오 = Mayer. 족보는 '셋 모두 Mayer로 확인 가능'도 맞는 보기로 둠\n근거: 족보 2022-2·2023-2·2025-2 / 창작 해설(확인시험 축) / 카드 / 노트 09주"
+  },
+  {
+   "id": 4,
+   "question": "[확인시험 · 쓰기 · Ranunculaceae] Aconiti Ciliare Tuber 의 알칼로이드 확인에 쓰는 시액 이름을 쓰시오.",
+   "answer": [
+    "Mayer",
+    "Mayer 시액",
+    "Mayer 시약",
+    "마이어"
+   ],
+   "strict": true,
+   "explanation": "Aconiti Ciliare Tuber = 초오 (미나리아재비과 Ranunculaceae)\n확인시험: Mayer 시액 → 황백색 침전\n카드 확인시험: Mayer 시액 → 황백색 침전\n노트 09주(고침): 부자 = Dragendorff, 천오·초오 = Mayer. 족보는 '셋 모두 Mayer로 확인 가능'도 맞는 보기로 둠\n근거: 족보 2022-2·2023-2·2025-2 / 창작 해설(확인시험 축) / 카드 / 노트 09주"
+  },
+  {
+   "id": 5,
+   "question": "[확인시험 · 쓰기 · Paeoniaceae] Paeoniae Radix 의 확인시험 시약을 화학식으로 쓰시오.",
+   "answer": [
+    "FeCl₃",
+    "FeCl3",
+    "FeCl₃ 시액",
+    "FeCl3 시액",
+    "염화제이철",
+    "염화철"
+   ],
+   "strict": true,
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n확인시험: FeCl₃ → 청자색(페놀·탄닌)\n카드 확인시험: ① EtOH 여액 + FeCl₃ → 청자색~청녹색(tannin 등 페놀) ② TLC: paeoniflorin(Rf 0.25)\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[확인시험 · 쓰기 · Rosaceae] Sanguisorbae Radix 의 확인시험 시약을 화학식으로 쓰시오.",
+   "answer": [
+    "FeCl₃",
+    "FeCl3",
+    "FeCl₃ 시액",
+    "FeCl3 시액",
+    "염화제이철",
+    "염화철"
+   ],
+   "strict": true,
+   "explanation": "Sanguisorbae Radix = 지유 (장미과 Rosaceae)\n확인시험: FeCl₃ → 청자색(페놀·탄닌)\n카드 확인시험: ① 물 여액 + FeCl₃ → 어두운 보라색 ② 흔들면 지속성 거품 ③ TLC + 1% FeCl₃ → 청자색 반점\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[확인시험 · 쓰기 · Scrophulariaceae] Rehmanniae Radix Preparata 의 확인시험 시액 이름을 쓰시오.",
+   "answer": [
+    "Fehling 시액",
+    "Fehling",
+    "펠링 시액",
+    "펠링"
+   ],
+   "strict": true,
+   "explanation": "Rehmanniae Radix Preparata = 숙지황 (현삼과 Scrophulariaceae)\n확인시험: Fehling 시액 → 적갈색 침전(환원당)\n카드 확인시험: 물 여액 + Fehling 시액 가열 → 적자~적갈색 침전(환원당)\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[확인시험 · 쓰기 · Rubiaceae] Ipecacuanhae Radix et Rhizoma 의 확인시험 반응 이름을 쓰시오.",
+   "answer": [
+    "Snelling 반응",
+    "Snelling",
+    "스넬링 반응",
+    "스넬링"
+   ],
+   "strict": true,
+   "explanation": "Ipecacuanhae Radix et Rhizoma = 토근 (꼭두서니과 Rubiaceae)\n확인시험: Snelling 반응(표백분 → 적색)\n카드 확인시험: HCl 여액 증발 + 표백분 → 주변 적색(Snelling 반응)\n근거: 족보 2025-2 / 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 9,
+   "question": "[확인시험 · 쓰기 · Polygonaceae] Polygoni Multiflori Radix 의 확인시험 반응 이름을 쓰시오.",
+   "answer": [
+    "Bornträger 반응",
+    "Bornträger",
+    "Borntrager",
+    "Borntraeger",
+    "Borntrager 반응",
+    "보른트래거 반응",
+    "보른트래거",
+    "보른트레거"
+   ],
+   "strict": true,
+   "explanation": "Polygoni Multiflori Radix = 하수오 (마디풀과 Polygonaceae)\n확인시험: Bornträger 반응(알칼리 → 적색)\n카드 확인시험: ① 가루 + NH₄OH → 진한 붉은색(anthraquinone, Bornträger 반응) ② 물 여액 + FeCl₃ → 보라~파란색 ③ TLC: stilbene glucoside\n근거: 족보 2023-2·2025-2 / 창작 해설(확인시험 축) / 카드 / 노트 09주"
+  },
+  {
+   "id": 10,
+   "question": "[확인시험 · 쓰기 · Polygonaceae] Rhei Radix et Rhizoma 의 확인시험 반응 이름을 쓰시오.",
+   "answer": [
+    "Bornträger 반응",
+    "Bornträger",
+    "Borntrager",
+    "Borntraeger",
+    "Borntrager 반응",
+    "보른트래거 반응",
+    "보른트래거",
+    "보른트레거"
+   ],
+   "strict": true,
+   "explanation": "Rhei Radix et Rhizoma = 대황 (마디풀과 Polygonaceae)\n확인시험: Bornträger 반응(알칼리 → 적색)\n카드 확인시험: ① Bornträger 반응(10% KOH → 적색, anthraquinone) ② 승화 시험(황색 결정) ③ TLC: sennoside A(365 nm 적색 형광)\n근거: 족보 2023-2·2025-2 / 창작 해설(확인시험 축) / 카드 / 노트 09주"
+  }
+ ]
+}

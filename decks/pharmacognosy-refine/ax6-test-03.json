@@ -1,0 +1,133 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-test-03",
+ "subject": "생약학 족보",
+ "title": "⑥ 확인시험 03 (21~30)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[확인시험 · 쓰기] anthraquinone을 확인하는 반응 이름을 쓰시오.",
+   "answer": [
+    "Bornträger 반응",
+    "Bornträger",
+    "Borntrager",
+    "Borntraeger",
+    "Borntrager 반응",
+    "보른트래거 반응",
+    "보른트래거",
+    "보른트레거"
+   ],
+   "strict": true,
+   "explanation": "anthraquinone → Bornträger 반응(알칼리 → 적색). 대황·하수오\n근거: 족보 2023-2 / 노트 09주"
+  },
+  {
+   "id": 2,
+   "question": "[확인시험 · 쓰기] alkaloid 검출 시약 두 가지를 모두 쓰시오. (시약 이름만, 영문으로)",
+   "answer": "Dragendorff · Mayer",
+   "strict": true,
+   "explanation": "Dragendorff 시액 → 황적색 침전, Mayer 시액 → 황백색 침전\n근거: 족보 2023-1 총론(14번) / 족보 2023-2 실습",
+   "keywords": [
+    "Dragendorff",
+    "Mayer"
+   ]
+  },
+  {
+   "id": 3,
+   "question": "[확인시험 · 쓰기] saponin 확인시험 두 가지를 모두 쓰시오. (반응 이름은 영문 전체로, 다른 하나는 우리말 시험 이름으로)",
+   "answer": "Liebermann-Burchard · 기포 시험",
+   "strict": true,
+   "explanation": "saponin → Liebermann-Burchard 반응(정색) + 기포 시험(흔들면 지속성 거품)\n근거: 족보 2023-2 실습 / 창작 해설(확인시험 축) / 카드",
+   "keywords": [
+    "Liebermann-Burchard",
+    "기포"
+   ]
+  },
+  {
+   "id": 4,
+   "question": "[확인시험 · 쓰기] tannin·phenol을 확인하는 시약을 화학식으로 쓰시오.",
+   "answer": [
+    "FeCl₃",
+    "FeCl3",
+    "FeCl₃ 시액",
+    "FeCl3 시액",
+    "염화제이철",
+    "염화철"
+   ],
+   "strict": true,
+   "explanation": "FeCl₃ → 청자색. 작약·지유·하수오\n근거: 족보 2023-2 / 창작 해설(확인시험 축)"
+  },
+  {
+   "id": 5,
+   "question": "[확인시험 · 쓰기] flavonoid를 확인하는 정색 반응에서 염산과 함께 넣는 금속은? (원소 기호)",
+   "answer": [
+    "Mg",
+    "마그네슘",
+    "magnesium"
+   ],
+   "strict": true,
+   "explanation": "Mg + 염산 → 적색(Shinoda 반응), 황금\n근거: 족보 2023-2 실습"
+  },
+  {
+   "id": 6,
+   "question": "[확인시험 · 쓰기] 환원당을 확인하는 시액 이름을 쓰시오.",
+   "answer": [
+    "Fehling 시액",
+    "Fehling",
+    "펠링 시액",
+    "펠링"
+   ],
+   "strict": true,
+   "explanation": "Fehling 시액 → 적갈색 침전. 숙지황·현삼·천문동\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[확인시험 · 쓰기] emetine을 확인하는 반응 이름을 쓰시오.",
+   "answer": [
+    "Snelling 반응",
+    "Snelling",
+    "스넬링 반응",
+    "스넬링"
+   ],
+   "strict": true,
+   "explanation": "emetine → Snelling 반응(표백분 → 적색). 토근\n근거: 족보 2025-2 / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[확인시험 · Leguminosae] Sophorae Radix 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "ether 침출액 → UV에서 청색 형광",
+    "ether 침출액 → UV에서 강한 형광",
+    "Dragendorff 시액 → 황적색 침전",
+    "EtOH 여액 + H₂SO₄·Zn 가루 → 황색",
+    "요오드 시액 → 청색(전분)"
+   ],
+   "answer": "Dragendorff 시액 → 황적색 침전",
+   "explanation": "Sophorae Radix = 고삼 (콩과 Leguminosae)\n확인시험: Dragendorff 시액 → 황적색 침전\n(알칼로이드 → Dragendorff 등황색 침전)\n카드 확인시험: ① Dragendorff 시액 → 등황색 침전(알칼로이드) ② TLC\n(성분 계열: quinolizidine alkaloid — matrine, oxymatrine)\n\n보기 풀이\n✗ ether 침출액 → UV에서 청색 형광 → 전호\n✗ ether 침출액 → UV에서 강한 형광 → 강활\n✔ Dragendorff 시액 → 황적색 침전 → alkaloid 일반 — 고삼·부자·방기·빈랑자\n✗ EtOH 여액 + H₂SO₄·Zn 가루 → 황색 → 단삼\n✗ 요오드 시액 → 청색(전분) → 전분 — 인삼\n\n근거: 족보 2023-2 / 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 9,
+   "question": "[확인시험 · Umbelliferae] Osterici seu Notopterygii Radix et Rhizoma 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "Dragendorff 시액 → 황적색 침전",
+    "Liebermann-Burchard 반응",
+    "기포 시험(흔들면 지속성 거품)",
+    "EtOH 여액 + H₂SO₄·Zn 가루 → 황색",
+    "ether 침출액 → UV에서 강한 형광"
+   ],
+   "answer": "ether 침출액 → UV에서 강한 형광",
+   "explanation": "Osterici seu Notopterygii Radix et Rhizoma = 강활 (산형과 Umbelliferae)\n확인시험: ether 침출액 → UV에서 강한 형광\n(furanocoumarin 형광)\n카드 확인시험: ether 침출액이 자외선에서 강한 형광\n(성분 계열: furanocoumarin — nodakenin, notopterol)\n\n보기 풀이\n✗ Dragendorff 시액 → 황적색 침전 → alkaloid 일반 — 고삼·부자·방기·빈랑자\n✗ Liebermann-Burchard 반응 → saponin·steroid(triterpene) — 길경·독활·맥문동·산약·택사\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✗ EtOH 여액 + H₂SO₄·Zn 가루 → 황색 → 단삼\n✔ ether 침출액 → UV에서 강한 형광 → 강활\n\n근거: 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 10,
+   "question": "[확인시험 · Umbelliferae] Peucedani Radix 의 확인시험으로 옳은 것은?",
+   "choices": [
+    "EtOH 여액 + H₂SO₄·Zn 가루 → 황색",
+    "Dragendorff 시액 → 황적색 침전",
+    "기포 시험(흔들면 지속성 거품)",
+    "Liebermann-Burchard 반응",
+    "ether 침출액 → UV에서 청색 형광"
+   ],
+   "answer": "ether 침출액 → UV에서 청색 형광",
+   "explanation": "Peucedani Radix = 전호 (산형과 Umbelliferae)\n확인시험: ether 침출액 → UV에서 청색 형광\n(coumarin 형광)\n카드 확인시험: ether 침출액 → 자외선에서 청색 형광\n(성분 계열: pyranocoumarin — praeruptorin A·B)\n\n보기 풀이\n✗ EtOH 여액 + H₂SO₄·Zn 가루 → 황색 → 단삼\n✗ Dragendorff 시액 → 황적색 침전 → alkaloid 일반 — 고삼·부자·방기·빈랑자\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✗ Liebermann-Burchard 반응 → saponin·steroid(triterpene) — 길경·독활·맥문동·산약·택사\n✔ ether 침출액 → UV에서 청색 형광 → 전호\n\n근거: 창작 해설(확인시험 축) / 카드"
+  }
+ ]
+}

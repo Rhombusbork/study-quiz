@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-test-02",
+ "subject": "생약학 족보",
+ "title": "⑥ 확인시험 02 (11~20)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[확인시험 · 계열] 토근의 emetine(isoquinoline alkaloid)을 확인하는 반응은?",
+   "choices": [
+    "Snelling 반응(표백분 → 적색)",
+    "Vitali 반응(발연질산 → 적자색)",
+    "Bornträger 반응(알칼리 → 적색)",
+    "기포 시험(흔들면 지속성 거품)",
+    "Mg + 염산 → 적색(flavonoid, Shinoda 반응)"
+   ],
+   "answer": "Snelling 반응(표백분 → 적색)",
+   "explanation": "emetine → Snelling 반응: HCl 여액 증발 + 표백분 → 주변 적색\n\n보기 풀이\n✔ Snelling 반응(표백분 → 적색) → emetine(토근) — 토근\n✗ Vitali 반응(발연질산 → 적자색) → tropane alkaloid — 스코폴리아근·벨라돈나근·다투라엽\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✗ Mg + 염산 → 적색(flavonoid, Shinoda 반응) → flavonoid(족보 2023-2 실습)\n\n근거: 족보 2025-2 / 창작 해설(확인시험 축) / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[확인시험 · 계열] 참기름의 lignan(sesamolin)을 확인하는 정색 반응은?",
+   "choices": [
+    "염산 + sucrose → 붉은색(Baudouin 반응)",
+    "기포 시험(흔들면 지속성 거품)",
+    "Snelling 반응(표백분 → 적색)",
+    "Bornträger 반응(알칼리 → 적색)",
+    "Mg + 염산 → 적색(flavonoid, Shinoda 반응)"
+   ],
+   "answer": "염산 + sucrose → 붉은색(Baudouin 반응)",
+   "explanation": "lignan(참기름 sesamolin) + 염산·sucrose → 붉은색 = Baudouin 반응\n(족보 실습 문항. 이 범위 생약 중 Baudouin으로 확인하는 생약은 자료에 없음)\n\n보기 풀이\n✔ 염산 + sucrose → 붉은색(Baudouin 반응) → lignan(참기름 sesamolin, 족보 2023-2 실습)\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✗ Snelling 반응(표백분 → 적색) → emetine(토근) — 토근\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✗ Mg + 염산 → 적색(flavonoid, Shinoda 반응) → flavonoid(족보 2023-2 실습)\n\n근거: 족보 2023-2 실습"
+  },
+  {
+   "id": 3,
+   "question": "[확인시험 · 성분] berberine(protoberberine alkaloid)을 확인하는 반응은?",
+   "choices": [
+    "기포 시험(흔들면 지속성 거품)",
+    "Vitali 반응(발연질산 → 적자색)",
+    "Liebermann-Burchard 반응",
+    "Bornträger 반응(알칼리 → 적색)",
+    "HCl + H₂O₂ → 적자색"
+   ],
+   "answer": "HCl + H₂O₂ → 적자색",
+   "explanation": "Coptidis Rhizoma = 황련 (미나리아재비과 Ranunculaceae)\nberberine → HCl + H₂O₂ → 적자색\n카드: ① HCl + H₂O₂ → 적자색(berberine)\n\n보기 풀이\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✗ Vitali 반응(발연질산 → 적자색) → tropane alkaloid — 스코폴리아근·벨라돈나근·다투라엽\n✗ Liebermann-Burchard 반응 → saponin·steroid(triterpene) — 길경·독활·맥문동·산약·택사\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✔ HCl + H₂O₂ → 적자색 → 황련\n\n근거: 카드 / 창작 해설(확인시험 축)"
+  },
+  {
+   "id": 4,
+   "question": "[확인시험 · 성분] shikonin(naphthoquinone 적색 색소)을 확인하는 시험은?",
+   "choices": [
+    "가열 → 붉은 증기·적갈색 기름방울",
+    "Liebermann-Burchard 반응",
+    "Bornträger 반응(알칼리 → 적색)",
+    "Vitali 반응(발연질산 → 적자색)",
+    "Mayer 시액 → 황백색 침전"
+   ],
+   "answer": "가열 → 붉은 증기·적갈색 기름방울",
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\nshikonin → 가열 → 붉은 증기·적갈색 기름방울\n카드: 가열 → 붉은 증기, 관 벽에 적갈색 기름방울(shikonin) / EtOH 적색액 + NaOH → 청자색\n\n보기 풀이\n✔ 가열 → 붉은 증기·적갈색 기름방울 → 자근\n✗ Liebermann-Burchard 반응 → saponin·steroid(triterpene) — 길경·독활·맥문동·산약·택사\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✗ Vitali 반응(발연질산 → 적자색) → tropane alkaloid — 스코폴리아근·벨라돈나근·다투라엽\n✗ Mayer 시액 → 황백색 침전 → alkaloid 일반 — 천오·초오·오약·여로·절패모·현호색\n\n근거: 족보 2022-2·2023-2·2025-2 / 카드 / 창작 해설(확인시험 축)"
+  },
+  {
+   "id": 5,
+   "question": "[확인시험 · 성분] amygdalin(청산배당체)이 분해되는 것을 확인하는 시험은?",
+   "choices": [
+    "Bornträger 반응(알칼리 → 적색)",
+    "Mayer 시액 → 황백색 침전",
+    "기포 시험(흔들면 지속성 거품)",
+    "빻으면 benzaldehyde 냄새·HCN 시험지 청색",
+    "Vitali 반응(발연질산 → 적자색)"
+   ],
+   "answer": "빻으면 benzaldehyde 냄새·HCN 시험지 청색",
+   "explanation": "Armeniacae Semen = 행인 (장미과 Rosaceae)\namygdalin → 빻으면 benzaldehyde 냄새·HCN 시험지 청색\n카드: 물을 넣고 빻으면 benzaldehyde 냄새, 데우면 HCN 시험지 청색\n\n보기 풀이\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✗ Mayer 시액 → 황백색 침전 → alkaloid 일반 — 천오·초오·오약·여로·절패모·현호색\n✗ 기포 시험(흔들면 지속성 거품) → saponin — 당삼·삼칠·원지·우슬·지모·천남성\n✔ 빻으면 benzaldehyde 냄새·HCN 시험지 청색 → 행인\n✗ Vitali 반응(발연질산 → 적자색) → tropane alkaloid — 스코폴리아근·벨라돈나근·다투라엽\n\n근거: 카드 / 창작 해설(확인시험 축)"
+  },
+  {
+   "id": 6,
+   "question": "[확인시험 · 성분] sinigrin(glucosinolate)이 분해되어 생기는 allyl isothiocyanate를 확인하는 시험은?",
+   "choices": [
+    "Bornträger 반응(알칼리 → 적색)",
+    "vanillin·HCl → 적색 안 나타남",
+    "Vitali 반응(발연질산 → 적자색)",
+    "자극성 냄새 + phenylhydrazine 침상 결정",
+    "Dragendorff 시액 → 황적색 침전"
+   ],
+   "answer": "자극성 냄새 + phenylhydrazine 침상 결정",
+   "explanation": "Brassicae Semen = 개자 (십자화과 Cruciferae)\nsinigrin → 자극성 냄새 + phenylhydrazine 침상 결정\n카드: 자극성 냄새(allyl isothiocyanate) + 수증기 증류액 + phenylhydrazine → 침상 결정\n\n보기 풀이\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✗ vanillin·HCl → 적색 안 나타남 → 창출\n✗ Vitali 반응(발연질산 → 적자색) → tropane alkaloid — 스코폴리아근·벨라돈나근·다투라엽\n✔ 자극성 냄새 + phenylhydrazine 침상 결정 → 개자\n✗ Dragendorff 시액 → 황적색 침전 → alkaloid 일반 — 고삼·부자·방기·빈랑자\n\n근거: 카드 / 창작 해설(확인시험 축)"
+  },
+  {
+   "id": 7,
+   "question": "[확인시험 · 성분] brucine·strychnine(indole alkaloid)을 확인하는 정색 반응은?",
+   "choices": [
+    "Vitali 반응(발연질산 → 적자색)",
+    "자극성 냄새 + phenylhydrazine 침상 결정",
+    "절편 + 80% H₂SO₄ → 진한 녹색",
+    "HNO₃·K₂Cr₂O₇ 정색(brucine·strychnine)",
+    "Liebermann-Burchard 반응"
+   ],
+   "answer": "HNO₃·K₂Cr₂O₇ 정색(brucine·strychnine)",
+   "explanation": "Strychni Semen = 호미카 (마전과 Loganiaceae)\nbrucine·strychnine → HNO₃·K₂Cr₂O₇ 정색(brucine·strychnine)\n카드: HNO₃ → 적색(brucine), K₂Cr₂O₇ + H₂SO₄ → 자색 → 적색(strychnine)\n\n보기 풀이\n✗ Vitali 반응(발연질산 → 적자색) → tropane alkaloid — 스코폴리아근·벨라돈나근·다투라엽\n✗ 자극성 냄새 + phenylhydrazine 침상 결정 → 개자\n✗ 절편 + 80% H₂SO₄ → 진한 녹색 → 스트로판투스\n✔ HNO₃·K₂Cr₂O₇ 정색(brucine·strychnine) → 호미카\n✗ Liebermann-Burchard 반응 → saponin·steroid(triterpene) — 길경·독활·맥문동·산약·택사\n\n근거: 카드 / 창작 해설(확인시험 축)"
+  },
+  {
+   "id": 8,
+   "question": "[확인시험 · 성분] 6-gingerol(신미 성분)을 TLC에서 확인하는 발색은?",
+   "choices": [
+    "2,4-DNPH → 다갈색 반점(6-gingerol)",
+    "Vitali 반응(발연질산 → 적자색)",
+    "Dragendorff 시액 → 황적색 침전",
+    "vanillin·HCl → 홍색(지속)",
+    "ether 침출액 → UV에서 강한 형광"
+   ],
+   "answer": "2,4-DNPH → 다갈색 반점(6-gingerol)",
+   "explanation": "Zingiberis Rhizoma = 건강 (생강과 Zingiberaceae)\n6-gingerol → 2,4-DNPH → 다갈색 반점(6-gingerol)\n카드: TLC + 2,4-dinitrophenylhydrazine → 다갈색 반점(6-gingerol)\n\n보기 풀이\n✔ 2,4-DNPH → 다갈색 반점(6-gingerol) → 건강\n✗ Vitali 반응(발연질산 → 적자색) → tropane alkaloid — 스코폴리아근·벨라돈나근·다투라엽\n✗ Dragendorff 시액 → 황적색 침전 → alkaloid 일반 — 고삼·부자·방기·빈랑자\n✗ vanillin·HCl → 홍색(지속) → 백출\n✗ ether 침출액 → UV에서 강한 형광 → 강활\n\n근거: 카드 / 창작 해설(확인시험 축)"
+  },
+  {
+   "id": 9,
+   "question": "[확인시험 · 성분] p-methoxycinnamic acid(세네가 물 여액)를 확인하는 방법은?",
+   "choices": [
+    "Dragendorff 시액 → 황적색 침전",
+    "Bornträger 반응(알칼리 → 적색)",
+    "FeCl₃ → 청자색(페놀·탄닌)",
+    "Fehling 시액 → 적갈색 침전(환원당)",
+    "흡수극대 317 nm"
+   ],
+   "answer": "흡수극대 317 nm",
+   "explanation": "Senegae Radix = 세네가 (원지과 Polygalaceae)\np-methoxycinnamic acid → 흡수극대 317 nm\n카드: 물 여액의 흡수극대 317 nm(족보 답: p-methoxycinnamic acid 때문), 지속성 거품\n\n보기 풀이\n✗ Dragendorff 시액 → 황적색 침전 → alkaloid 일반 — 고삼·부자·방기·빈랑자\n✗ Bornträger 반응(알칼리 → 적색) → anthraquinone — 하수오·대황\n✗ FeCl₃ → 청자색(페놀·탄닌) → tannin·phenol — 작약·지유\n✗ Fehling 시액 → 적갈색 침전(환원당) → 환원당 — 숙지황·현삼·천문동\n✔ 흡수극대 317 nm → 세네가\n\n근거: 카드 / 창작 해설(확인시험 축)"
+  },
+  {
+   "id": 10,
+   "question": "[확인시험 · 쓰기] tropane alkaloid를 확인하는 반응 이름을 쓰시오.",
+   "answer": [
+    "Vitali 반응",
+    "Vitali",
+    "비탈리 반응",
+    "비탈리",
+    "개량 Vitali 반응"
+   ],
+   "strict": true,
+   "explanation": "tropane alkaloid → Vitali 반응(발연질산 → 적자색). 스코폴리아근·벨라돈나근·다투라엽\n근거: 족보 2022-2·2025-2 / 창작 해설(확인시험 축)"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-comp2cls-16",
+ "subject": "생약학 족보",
+ "title": "⑥ 성분→계열 16 (151~160)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분→계열 · Araceae] α-asarone 의 계열은?",
+   "choices": [
+    "phenol 화합물",
+    "phenylpropene",
+    "glycerol glycoside",
+    "steroidal saponin",
+    "황 함유 화합물"
+   ],
+   "answer": "phenylpropene",
+   "explanation": "Acori Graminei Rhizoma = 석창포 (천남성과 Araceae)\nα-asarone → phenylpropene\n카드 성분 줄: 석창포 — 정유(0.5~0.9%, phenylpropanoid) — β-asarone(주성분), α-asarone, caryophyllene, meth…\n\n보기 풀이\n✗ phenol 화합물 → 반하\n✔ phenylpropene → 세신·석창포·육두구\n✗ glycerol glycoside → 백합\n✗ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ 황 함유 화합물 → 대산·총백\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[성분→계열 · Sparganiaceae] betulinic acid 의 계열은?",
+   "choices": [
+    "triterpenoid",
+    "steroidal saponin",
+    "tropane alkaloid",
+    "phenol 화합물",
+    "phenylpropene"
+   ],
+   "answer": "triterpenoid",
+   "explanation": "Sparganii Rhizoma = 삼릉 (흑삼릉과 Sparganiaceae)\nbetulinic acid → triterpenoid\n카드 성분 줄: 삼릉 — triterpenoid — betulinic acid, betulin\n\n보기 풀이\n✔ triterpenoid → 괄루인·모근·삼릉·택사\n✗ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ phenol 화합물 → 반하\n✗ phenylpropene → 세신·석창포·육두구\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 3,
+   "question": "[성분→계열 · Sparganiaceae] betulin 의 계열은?",
+   "choices": [
+    "steroidal saponin",
+    "triterpenoid",
+    "tropane alkaloid",
+    "phenol 화합물",
+    "phenylpropene"
+   ],
+   "answer": "triterpenoid",
+   "explanation": "Sparganii Rhizoma = 삼릉 (흑삼릉과 Sparganiaceae)\nbetulin → triterpenoid\n카드 성분 줄: 길경 — lupane계 triterpenoid — betulin / 삼릉 — triterpenoid — betulinic acid, betulin\n카드에서 함께 나오는 생약: 길경\n\n보기 풀이\n✗ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✔ triterpenoid → 괄루인·모근·삼릉·택사\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ phenol 화합물 → 반하\n✗ phenylpropene → 세신·석창포·육두구\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 4,
+   "question": "[성분→계열 · Solanaceae] hyoscyamine 의 계열은?",
+   "choices": [
+    "steroidal saponin",
+    "isoquinoline alkaloid",
+    "quinolizidine alkaloid",
+    "tropane alkaloid",
+    "triterpenoid"
+   ],
+   "answer": "tropane alkaloid",
+   "explanation": "Scopoliae Rhizoma = 스코폴리아근 (가지과 Solanaceae)\nBelladonnae Radix = 벨라돈나근 (가지과 Solanaceae)\nDaturae Folium = 다투라엽 (가지과 Solanaceae)\nhyoscyamine → tropane alkaloid\n카드 성분 줄: 스코폴리아근 — tropane alkaloid — (−)-hyoscyamine(→ 라세미화 = atropine), scopolamine, apoatropine / 벨라돈나근 — tropane alkaloid — (−)-hyoscyamine, (−)-scopolamine, atropine, apoatropine / 다투라엽 — tropane alkaloid — (−)-hyoscyamine, atropine, scopolamine, metelodine\n\n보기 풀이\n✗ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✗ quinolizidine alkaloid → 고삼·천골\n✔ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ triterpenoid → 괄루인·모근·삼릉·택사\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 5,
+   "question": "[성분→계열 · Solanaceae] scopolamine 의 계열은?",
+   "choices": [
+    "triterpenoid",
+    "quinolizidine alkaloid",
+    "tropane alkaloid",
+    "steroidal saponin",
+    "isoquinoline alkaloid"
+   ],
+   "answer": "tropane alkaloid",
+   "explanation": "Scopoliae Rhizoma = 스코폴리아근 (가지과 Solanaceae)\nBelladonnae Radix = 벨라돈나근 (가지과 Solanaceae)\nDaturae Folium = 다투라엽 (가지과 Solanaceae)\nscopolamine → tropane alkaloid\n카드 성분 줄: 스코폴리아근 — tropane alkaloid — (−)-hyoscyamine(→ 라세미화 = atropine), scopolamine, apoatropine / 벨라돈나근 — tropane alkaloid — (−)-hyoscyamine, (−)-scopolamine, atropine, apoatropine / 다투라엽 — tropane alkaloid — (−)-hyoscyamine, atropine, scopolamine, metelodine\n\n보기 풀이\n✗ triterpenoid → 괄루인·모근·삼릉·택사\n✗ quinolizidine alkaloid → 고삼·천골\n✔ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ isoquinoline alkaloid → 토근·방기·연자육\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[성분→계열 · Nymphaeaceae] nupharidine 의 계열은?",
+   "choices": [
+    "isoquinoline alkaloid",
+    "tropane alkaloid",
+    "quinolizidine alkaloid",
+    "triterpenoid",
+    "phenol 배당체"
+   ],
+   "answer": "quinolizidine alkaloid",
+   "explanation": "Nupharis Rhizoma = 천골 (수련과 Nymphaeaceae)\nnupharidine → quinolizidine alkaloid\n카드 성분 줄: 천골 — quinolizidine alkaloid — nupharidine, deoxynupharidine, nupharamine / 천골 — dimeric sesquiterpene thioalkaloid — thiobinupharidine(왜개연꽃)\n\n보기 풀이\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✔ quinolizidine alkaloid → 고삼·천골\n✗ triterpenoid → 괄루인·모근·삼릉·택사\n✗ phenol 배당체 → 천마\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[성분→계열 · Nymphaeaceae] armepavine 의 계열은?",
+   "choices": [
+    "quinolizidine alkaloid",
+    "triterpenoid",
+    "tropane alkaloid",
+    "phenol 배당체",
+    "isoquinoline alkaloid"
+   ],
+   "answer": "isoquinoline alkaloid",
+   "explanation": "Nelumbinis Semen = 연자육 (수련과 Nymphaeaceae)\narmepavine → isoquinoline alkaloid\n카드 성분 줄: 연자육 — alkaloid(benzylisoquinoline·aporphine) — armepavine, N-methylcoclaurine, roeme…\n\n보기 풀이\n✗ quinolizidine alkaloid → 고삼·천골\n✗ triterpenoid → 괄루인·모근·삼릉·택사\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ phenol 배당체 → 천마\n✔ isoquinoline alkaloid → 토근·방기·연자육\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[성분→계열 · Nymphaeaceae] N-methylcoclaurine 의 계열은?",
+   "choices": [
+    "tropane alkaloid",
+    "isoquinoline alkaloid",
+    "triterpenoid",
+    "phenol 배당체",
+    "quinolizidine alkaloid"
+   ],
+   "answer": "isoquinoline alkaloid",
+   "explanation": "Nelumbinis Semen = 연자육 (수련과 Nymphaeaceae)\nN-methylcoclaurine → isoquinoline alkaloid\n카드 성분 줄: 연자육 — alkaloid(benzylisoquinoline·aporphine) — armepavine, N-methylcoclaurine, roeme…\n\n보기 풀이\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✔ isoquinoline alkaloid → 토근·방기·연자육\n✗ triterpenoid → 괄루인·모근·삼릉·택사\n✗ phenol 배당체 → 천마\n✗ quinolizidine alkaloid → 고삼·천골\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 9,
+   "question": "[성분→계열 · Orchidaceae] gastrodin 의 계열은?",
+   "choices": [
+    "phenol 배당체",
+    "quinolizidine alkaloid",
+    "tropane alkaloid",
+    "triterpenoid",
+    "isoquinoline alkaloid"
+   ],
+   "answer": "phenol 배당체",
+   "explanation": "Gastrodiae Rhizoma = 천마 (난초과 Orchidaceae)\ngastrodin → phenol 배당체\n카드 성분 줄: 천마 — phenol 배당체(phenolic glycoside) — gastrodin, 4-hydroxybenzyl alcohol, vanillyl …\n\n보기 풀이\n✔ phenol 배당체 → 천마\n✗ quinolizidine alkaloid → 고삼·천골\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ triterpenoid → 괄루인·모근·삼릉·택사\n✗ isoquinoline alkaloid → 토근·방기·연자육\n\n근거: 족보 2020-2·2022-2·2023-2·2024-1·2025-2 / 창작 해설(성분 계열 축) / 카드"
+  },
+  {
+   "id": 10,
+   "question": "[성분→계열 · Alismataceae] alisol A·B 의 계열은?",
+   "choices": [
+    "sesquiterpenoid",
+    "isoquinoline alkaloid",
+    "phenol 배당체",
+    "quinolizidine alkaloid",
+    "triterpenoid"
+   ],
+   "answer": "triterpenoid",
+   "explanation": "Alismatis Rhizoma = 택사 (택사과 Alismataceae)\nalisol A·B → triterpenoid\n카드 성분 줄: 택사 — tetracyclic triterpenoid(protostane) — alisol A, alisol A monoacetate, alisol …\n\n보기 풀이\n✗ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✗ phenol 배당체 → 천마\n✗ quinolizidine alkaloid → 고삼·천골\n✔ triterpenoid → 괄루인·모근·삼릉·택사\n\n근거: 창작 해설(성분 계열 축) / 카드"
+  }
+ ]
+}

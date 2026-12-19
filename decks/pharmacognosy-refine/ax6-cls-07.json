@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax6-cls-07",
+ "subject": "생약학 족보",
+ "title": "⑥ 계열 07 · 작약과·장미과·현삼과·꼭두서니과 (61~70)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[계열 · Paeoniaceae] Paeoniae Radix 의 주성분 계열은?",
+   "choices": [
+    "naphthoquinone",
+    "monoterpene glycoside",
+    "indole alkaloid",
+    "flavonoid",
+    "청산배당체"
+   ],
+   "answer": "monoterpene glycoside",
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n주성분 계열: monoterpene glycoside — paeoniflorin, albiflorin\n(tannin·paeonol도 있음)\n카드 성분 목록: monoterpene glycoside(benzoate) — paeoniflorin, oxypaeoniflorin, ben… / tannin — gallotannin, galloylpaeoniflorin, pentagalloylglucose / phenol — paeonol / 산성 다당류 — peonan PA·SB\n\n보기 풀이\n✗ naphthoquinone → 자근\n✔ monoterpene glycoside → 작약\n✗ indole alkaloid → 카라발두·인도사목·호미카\n✗ flavonoid → 황금·욱리인·토사자\n✗ 청산배당체 → 행인·고편도·도인·아마인\n\n근거: 족보 2023-1 / 창작 해설(성분 계열 축), 족보 등급 A · 3년 출제 / 카드"
+  },
+  {
+   "id": 2,
+   "question": "[계열 · Rosaceae] Sanguisorbae Radix 의 주성분 계열은?",
+   "choices": [
+    "monoterpene glycoside",
+    "flavonoid",
+    "iridoid",
+    "tannin",
+    "청산배당체"
+   ],
+   "answer": "tannin",
+   "explanation": "Sanguisorbae Radix = 지유 (장미과 Rosaceae)\n주성분 계열: tannin — sanguiin H-6\n(ellagitannin)\n카드 성분 목록: tannin(ellagitannin·gallotannin) — sanguiin H-1~H-11(sanguiin H-6 = … / triterpenoid — ziyuglycoside I·II, ursolic acid, sanguisoside A\n\n보기 풀이\n✗ monoterpene glycoside → 작약\n✗ flavonoid → 황금·욱리인·토사자\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✔ tannin → 지유\n✗ 청산배당체 → 행인·고편도·도인·아마인\n\n근거: 족보 2023-1·2024-1·2025-2 / 창작 해설(성분 계열 축), 족보 등급 A · 3년 출제 / 카드"
+  },
+  {
+   "id": 3,
+   "question": "[계열 · Rosaceae] Armeniacae Semen 의 주성분 계열은?",
+   "choices": [
+    "monoterpene glycoside",
+    "iridoid",
+    "flavonoid",
+    "청산배당체",
+    "tannin"
+   ],
+   "answer": "청산배당체",
+   "explanation": "Armeniacae Semen = 행인 (장미과 Rosaceae)\n주성분 계열: 청산배당체 — amygdalin\n카드 성분 목록: 청산배당체(cyanogenic glycoside) — amygdalin, prunasin / steroid — estrone, α-estradiol / 효소 — emulsin\n같은 계열 생약: 고편도·도인·아마인\n\n보기 풀이\n✗ monoterpene glycoside → 작약\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ flavonoid → 황금·욱리인·토사자\n✔ 청산배당체 → 행인·고편도·도인·아마인\n✗ tannin → 지유\n\n근거: 족보 2024-1 / 창작 해설(성분 계열 축), 족보 등급 B · 1년 출제 / 카드"
+  },
+  {
+   "id": 4,
+   "question": "[계열 · Rosaceae] Amygdali Semen Amara 의 주성분 계열은?",
+   "choices": [
+    "iridoid",
+    "tannin",
+    "청산배당체",
+    "monoterpene glycoside",
+    "flavonoid"
+   ],
+   "answer": "청산배당체",
+   "explanation": "Amygdali Semen Amara = 고편도 (장미과 Rosaceae)\n주성분 계열: 청산배당체 — amygdalin\n카드 성분 목록: 청산배당체 — amygdalin 2.5~4% / 효소 — emulsin / 지방유(40~45%) — olein, linolein\n같은 계열 생약: 행인·도인·아마인\n\n보기 풀이\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ tannin → 지유\n✔ 청산배당체 → 행인·고편도·도인·아마인\n✗ monoterpene glycoside → 작약\n✗ flavonoid → 황금·욱리인·토사자\n\n근거: 족보 2024-1 / 창작 해설(성분 계열 축), 족보 등급 B · 1년 출제 / 카드"
+  },
+  {
+   "id": 5,
+   "question": "[계열 · Rosaceae] Persicae Semen 의 주성분 계열은?",
+   "choices": [
+    "iridoid",
+    "tannin",
+    "naphthoquinone",
+    "monoterpene glycoside",
+    "청산배당체"
+   ],
+   "answer": "청산배당체",
+   "explanation": "Persicae Semen = 도인 (장미과 Rosaceae)\n주성분 계열: 청산배당체 — amygdalin\n카드 성분 목록: 청산배당체 — amygdalin / flavonoid — multiflorin A·B, multinoside A\n같은 계열 생약: 행인·고편도·아마인\n\n보기 풀이\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ tannin → 지유\n✗ naphthoquinone → 자근\n✗ monoterpene glycoside → 작약\n✔ 청산배당체 → 행인·고편도·도인·아마인\n\n근거: 족보 2024-1 / 창작 해설(성분 계열 축), 족보 등급 C / 카드"
+  },
+  {
+   "id": 6,
+   "question": "[계열 · Rosaceae] Pruni Japonicae Semen 의 주성분 계열은?",
+   "choices": [
+    "monoterpene glycoside",
+    "tannin",
+    "flavonoid",
+    "iridoid",
+    "naphthoquinone"
+   ],
+   "answer": "flavonoid",
+   "explanation": "Pruni Japonicae Semen = 욱리인 (장미과 Rosaceae)\n주성분 계열: flavonoid — prunuside(= multiflorin A)\n(amygdalin(청산배당체)도 있음)\n카드 성분 목록: flavonoid — prunuside(= multiflorin A), multiflorin B, afzelin / 청산배당체 — amygdalin\n같은 계열 생약: 황금·토사자\n\n보기 풀이\n✗ monoterpene glycoside → 작약\n✗ tannin → 지유\n✔ flavonoid → 황금·욱리인·토사자\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ naphthoquinone → 자근\n\n근거: 창작 해설(성분 계열 축), 족보 등급 C / 카드"
+  },
+  {
+   "id": 7,
+   "question": "[계열 · Scrophulariaceae] Rehmanniae Radix 의 주성분 계열은?",
+   "choices": [
+    "청산배당체",
+    "tannin",
+    "isoquinoline alkaloid",
+    "iridoid",
+    "anthraquinone"
+   ],
+   "answer": "iridoid",
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n주성분 계열: iridoid — catalpol, aucubin\n카드 성분 목록: iridoid — catalpol, aucubin, rehmannioside A~D, leonuride, melittoside / 당류 — stachyose(생○○에 가장 많음), raffinose, sucrose, manninotriose / caffeoyl glycoside — acteoside / 기타 — mannitol, norcarotenoid\n같은 계열 생약: 속단·숙지황·현삼·파극천\n\n보기 풀이\n✗ 청산배당체 → 행인·고편도·도인·아마인\n✗ tannin → 지유\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ anthraquinone → 결명자·천초근·대황\n\n근거: 족보 2024-1·2025-2 / 창작 해설(성분 계열 축), 족보 등급 S · 5년 출제 / 카드"
+  },
+  {
+   "id": 8,
+   "question": "[계열 · Scrophulariaceae] Rehmanniae Radix Preparata 의 주성분 계열은?",
+   "choices": [
+    "iridoid",
+    "청산배당체",
+    "tannin",
+    "flavonoid",
+    "anthraquinone"
+   ],
+   "answer": "iridoid",
+   "explanation": "Rehmanniae Radix Preparata = 숙지황 (현삼과 Scrophulariaceae)\n주성분 계열: iridoid — catalpol\n(지표는 찔 때 생기는 5-HMF)\n카드 성분 목록: furan 알데하이드(찔 때 생성) — 5-hydroxymethyl-2-furaldehyde(5-HMF) / iridoid(생□□보다 적음) — catalpol / 당류 — manninotriose(많음), stachyose(적음)\n같은 계열 생약: 속단·지황·현삼·파극천\n\n보기 풀이\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ 청산배당체 → 행인·고편도·도인·아마인\n✗ tannin → 지유\n✗ flavonoid → 황금·욱리인·토사자\n✗ anthraquinone → 결명자·천초근·대황\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축), 족보 등급 S · 6년 출제 / 카드"
+  },
+  {
+   "id": 9,
+   "question": "[계열 · Scrophulariaceae] Scrophulariae Radix 의 주성분 계열은?",
+   "choices": [
+    "iridoid",
+    "flavonoid",
+    "tannin",
+    "anthraquinone",
+    "청산배당체"
+   ],
+   "answer": "iridoid",
+   "explanation": "Scrophulariae Radix = 현삼 (현삼과 Scrophulariaceae)\n주성분 계열: iridoid — harpagide, harpagoside\n카드 성분 목록: iridoid — harpagide, harpagoside, 8-O-(p-methoxycinnamoyl)harpagide / phenylpropanoid — p-methoxycinnamic acid, buergeriside A₁·B₁·C₁\n같은 계열 생약: 속단·지황·숙지황·파극천\n\n보기 풀이\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ flavonoid → 황금·욱리인·토사자\n✗ tannin → 지유\n✗ anthraquinone → 결명자·천초근·대황\n✗ 청산배당체 → 행인·고편도·도인·아마인\n\n근거: 족보 2023-1·2024-1·2025-2 / 창작 해설(성분 계열 축), 족보 등급 S · 5년 출제 / 카드"
+  },
+  {
+   "id": 10,
+   "question": "[계열 · Rubiaceae] Rubiae Radix 의 주성분 계열은?",
+   "choices": [
+    "anthraquinone",
+    "protoberberine alkaloid",
+    "iridoid",
+    "purine alkaloid",
+    "isoquinoline alkaloid"
+   ],
+   "answer": "anthraquinone",
+   "explanation": "Rubiae Radix = 천초근 (꼭두서니과 Rubiaceae)\n주성분 계열: anthraquinone — alizarin, purpurin\n(붉은 색소)\n카드 성분 목록: anthraquinone — alizarin, purpurin, pseudopurpurin, munjistin, rubia… / naphthoquinone·naphthohydroquinone — mollugin, furomollugin, dehydro… / cyclic hexapeptide — RA-I~V, VII, RA-700 / triterpene — rubifolic acid\n같은 계열 생약: 결명자·대황\n\n보기 풀이\n✔ anthraquinone → 결명자·천초근·대황\n✗ protoberberine alkaloid → 황련·히드라스티스근·칼룸바·현호색\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ purine alkaloid → 커피두\n✗ isoquinoline alkaloid → 토근·방기·연자육\n\n근거: 창작 해설(성분 계열 축), 족보 등급 B · 1년 출제 / 카드"
+  }
+ ]
+}
