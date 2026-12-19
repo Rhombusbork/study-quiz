@@ -3,6 +3,7 @@
 import { createQuizSession } from "../engine.js";
 import { getSetting } from "../storage.js";
 import { getRenderer, detectType, hasRenderer } from "../renderers/registry.js";
+import { fingerprint } from "../recentWrong.js";
 
 // entry: { deck, validQuestions } (home.js가 다루는 것과 같은 모양)
 // onFinish(results, deck, playedTotal): 세션이 끝나면 결과 화면으로 넘어가기 위해 호출
@@ -14,7 +15,8 @@ export function renderQuiz(container, entry, onFinish) {
   const playable0 = validQuestions.filter((q) => hasRenderer(detectType(q)));
   // 덱에 "fixedOrder": true 가 있으면 섞기 설정과 상관없이 문제·선지 순서를 덱 그대로 고정한다 (족보 외우기 덱, 2026-12-18).
   const fixed = deck.fixedOrder === true;
-  const playable = fixed ? playable0.map((q) => ({ ...q, fixedOrder: true })) : playable0;
+  // fp = 문제 내용 지문. 풀이 로그에 함께 남겨, 덱 이름이 바뀌어도 최근 오답을 찾게 한다 (2026-12-19).
+  const playable = playable0.map((q) => ({ ...q, ...(fixed ? { fixedOrder: true } : {}), fp: fingerprint(q) }));
 
   container.innerHTML = "";
 
@@ -80,11 +82,17 @@ export function renderQuiz(container, entry, onFinish) {
   prevBtn.textContent = "← 이전 (←)";
   prevBtn.hidden = true;
 
+  // 여러 덱에서 모은 문제(최근 오답)는 원래 어느 덱 문제인지 보여준다 (2026-12-19).
+  const srcNote = document.createElement("div");
+  srcNote.className = "source-note";
+  srcNote.hidden = true;
+
   const reviewNote = document.createElement("div");
   reviewNote.className = "review-note";
   reviewNote.hidden = true;
 
   container.appendChild(topBar);
+  container.appendChild(srcNote);
   container.appendChild(reviewNote);
   container.appendChild(qBox);
   container.appendChild(prevBtn);
@@ -193,6 +201,8 @@ export function renderQuiz(container, entry, onFinish) {
     retryBtn.hidden = true;
     qBox.innerHTML = "";
     shownQ = q;
+    srcNote.hidden = !q.sourceTitle;
+    srcNote.textContent = q.sourceTitle ? `출처: ${q.sourceTitle}` : "";
     updatePrevBtn();
     const renderFn = getRenderer(detectType(q));
     renderFn(q, qBox, (answer) => {

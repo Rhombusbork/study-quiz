@@ -9,7 +9,8 @@ import { getDeckSummary, exportAll, importAll, getSetting, setSetting } from "..
 //   - { path, fatal }                                  → 덱 전체 제외, 경고로만 표시
 //   - { path, deck, questionErrors, validQuestions }    → 정상 표시 대상 (문제별 오류는 있을 수 있음)
 // subject: 보여줄 과목명. 없거나 존재하지 않는 과목이면 과목 선택 화면을 그린다.
-// callbacks: { onSelectSubject(subject|null), onSelectDeck(entry), onImported() }
+// callbacks: { onSelectSubject(subject|null), onSelectDeck(entry), onImported(),
+//              getRecentWrong() → 최근 오답 목록, onRecentWrong(subject|null) → 최근 오답 풀기 시작 }
 export function renderHome(container, entries, subject, callbacks) {
   container.innerHTML = "";
   const bySubject = groupBySubject(entries);
@@ -25,6 +26,7 @@ export function renderHome(container, entries, subject, callbacks) {
 
   renderBackupControls(container, callbacks);
   renderSettings(container);
+  renderRecentWrongAll(container, bySubject, callbacks);
   renderErrorBox(container, entries);
   renderSubjectList(container, bySubject, callbacks);
 }
@@ -80,6 +82,7 @@ function renderSubjectPage(container, subject, decks, callbacks) {
   heading.textContent = subject;
   container.appendChild(heading);
   renderSettings(container);
+  renderRecentWrongSubject(container, subject, callbacks);
 
   const list = document.createElement("ul");
   list.className = "deck-list";
@@ -87,6 +90,73 @@ function renderSubjectPage(container, subject, decks, callbacks) {
     list.appendChild(renderDeckItem(e, callbacks));
   }
   container.appendChild(list);
+}
+
+// ── 최근 오답 (2026-12-19) ──
+// 문제마다 가장 최근 답이 틀린 것만, 가장 최근에 틀린 것부터 20문제씩 낸다. 다시 풀어 맞히면 빠진다.
+
+// 과목 목록 화면: "전체" + 과목별 선택 버튼(오답이 있는 과목만).
+function renderRecentWrongAll(container, bySubject, callbacks) {
+  if (!callbacks.getRecentWrong) return;
+  const list = callbacks.getRecentWrong();
+  const box = document.createElement("div");
+  box.className = "recent-wrong";
+
+  const head = document.createElement("div");
+  head.className = "recent-wrong-head";
+  head.textContent = list.length > 0 ? `📝 최근 오답 ${list.length}문제 · 20문제씩 · 과목 고르기` : "📝 최근 오답 없음";
+  box.appendChild(head);
+
+  if (list.length > 0) {
+    const counts = new Map();
+    for (const item of list) {
+      const subj = item.entry.deck.subject;
+      counts.set(subj, (counts.get(subj) ?? 0) + 1);
+    }
+    const row = document.createElement("div");
+    row.className = "recent-wrong-buttons";
+    const add = (label, subject) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.textContent = label;
+      b.addEventListener("click", () => callbacks.onRecentWrong(subject));
+      row.appendChild(b);
+    };
+    add(`전체 ${list.length}`, null);
+    // 과목 순서는 홈의 과목 목록 순서를 따른다.
+    for (const subj of bySubject.keys()) {
+      if (counts.has(subj)) add(`${subj} ${counts.get(subj)}`, subj);
+    }
+    box.appendChild(row);
+  } else {
+    const note = document.createElement("div");
+    note.className = "recent-wrong-note";
+    note.textContent = "틀린 문제가 생기면 여기서 과목별로 다시 풀 수 있어요.";
+    box.appendChild(note);
+  }
+  container.appendChild(box);
+}
+
+// 과목 페이지 맨 위: 이 과목의 최근 오답 버튼.
+function renderRecentWrongSubject(container, subject, callbacks) {
+  if (!callbacks.getRecentWrong) return;
+  const n = callbacks.getRecentWrong().filter((item) => item.entry.deck.subject === subject).length;
+  const box = document.createElement("div");
+  box.className = "recent-wrong";
+  if (n > 0) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "recent-wrong-main";
+    b.textContent = `📝 최근 오답 ${n}문제 풀기 (20문제씩, 최근 틀린 것부터)`;
+    b.addEventListener("click", () => callbacks.onRecentWrong(subject));
+    box.appendChild(b);
+  } else {
+    const note = document.createElement("div");
+    note.className = "recent-wrong-note";
+    note.textContent = "📝 이 과목은 최근 오답이 없어요.";
+    box.appendChild(note);
+  }
+  container.appendChild(box);
 }
 
 // 전체 설정: 🔀 랜덤 섞기 켬/끔. 모든 덱의 문제 순서와 객관식 선지 순서에 적용된다.

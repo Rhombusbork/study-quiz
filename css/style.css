@@ -407,3 +407,28 @@ h2 {
 
 /* 서술형 쓰기(write): 여러 줄 입력칸, 채점 없음 (2026-12-16) */
 .write-input { display: block; width: 100%; min-height: 140px; overflow: auto; margin: 0.8rem 0 0; }
+
+/* 최근 오답 (2026-12-19) */
+.recent-wrong {
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #f0c2c2;
+  border-left: 4px solid #d9534f;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+.recent-wrong-head { font-weight: 600; margin-bottom: 0.4rem; }
+.recent-wrong-note { color: #666; font-size: 0.9rem; }
+.recent-wrong-buttons { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.recent-wrong-buttons button,
+.recent-wrong-main {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 0.4rem;
+  background: #fff;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.recent-wrong-buttons button:hover,
+.recent-wrong-main:hover { border-color: #d9534f; }
+.source-note { color: #666; font-size: 0.85rem; margin: 0 0 0.4rem; }

@@ -3,8 +3,9 @@
 import { getQuestionStats } from "../storage.js";
 
 // data: { deck, results, playedTotal }
-// callbacks: { onHome, onNext|null, onRetry|null }
-// 단축키: N = 다음 덱, R = 이 덱 다시, H/Esc = 홈 (한글 자판이어도 e.code로 동작)
+// data.nextLabel(선택): 다음 버튼 글자를 바꿀 때(최근 오답의 "다음 오답 20문제").
+// callbacks: { onHome, onNext|null, onRetry|null, onRetryWrong|null }
+// 단축키: N = 다음 덱, R = 이 덱 다시, W = 틀린 것만 다시, H/Esc = 홈 (한글 자판이어도 e.code로 동작)
 export function renderResult(container, data, callbacks) {
   const { deck, results } = data;
   container.innerHTML = "";
@@ -67,7 +68,10 @@ export function renderResult(container, data, callbacks) {
     actions.appendChild(b);
     buttons.push({ codes: code, b });
   };
-  addBtn(`다음 챕터 ▶ ${data.nextTitle ?? ""} (Enter / N)`, ["KeyN", "Enter", "NumpadEnter"], callbacks.onNext, true);
+  addBtn(data.nextLabel ?? `다음 챕터 ▶ ${data.nextTitle ?? ""} (Enter / N)`, ["KeyN", "Enter", "NumpadEnter"], callbacks.onNext, true);
+  // 이번에 틀린 문제만 바로 다시 풀기 (2026-12-19). 여기서 푼 답도 원래 문제 기록으로 쌓인다.
+  const wrongCount = results.filter((r) => !r.correct).length;
+  addBtn(`✘ 틀린 것만 다시 ${wrongCount}문제 (W)`, ["KeyW"], wrongCount > 0 ? callbacks.onRetryWrong : null);
   addBtn("↻ 이 덱 다시 (R)", ["KeyR"], callbacks.onRetry);
   addBtn("홈으로 (H / Esc)", ["KeyH", "Escape"], callbacks.onHome);
   container.appendChild(actions);

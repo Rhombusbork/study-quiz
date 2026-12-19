@@ -8,6 +8,10 @@ import { renderQuiz } from "./ui/quiz.js";
 import { renderResult } from "./ui/result.js";
 import { saveSession } from "./storage.js";
 import { installShortcutHelp } from "./ui/shortcuts.js";
+import {
+  BATCH_SIZE, RECENT_WRONG_SOURCE, RETRY_WRONG_SOURCE,
+  buildQuestionIndex, recentWrongList, makeReviewEntry,
+} from "./recentWrong.js";
 
 // 렌더러는 여기서 import만 해도 각 파일 안에서 스스로 등록된다(registerRenderer 호출).
 // 새 유형을 추가할 때는 렌더러 파일 하나 추가 + 여기에 import 한 줄만 있으면 된다.
@@ -53,6 +57,9 @@ function buildDeckEntries(loadResults) {
 let deckEntries = [];
 let screen = "home"; // home | quiz | result
 let quiz = null; // 풀이 중인 퀴즈 (뒤로가기 처리용)
+let qIndex = { byQid: new Map(), byFp: new Map() }; // 불러온 모든 문제 색인 (최근 오답용)
+// 최근 오답을 20문제씩 이어 풀 때의 상태: { subject|null, seen: 이번에 이미 낸 qid }. 일반 덱을 열면 비운다.
+let review = null;
 
 // 지금 보고 있는 과목은 주소 끝의 #과목명 에 담는다.
 // 이렇게 하면 과목 페이지를 즐겨찾기할 수 있고, 브라우저 뒤로가기로 과목 목록에 돌아갈 수 있다.
@@ -68,8 +75,10 @@ function showHome() {
     onSelectSubject: (subject) => {
       location.hash = subject ? encodeURIComponent(subject) : "";
     },
-    onSelectDeck: showQuiz,
+    onSelectDeck: (entry) => { review = null; showQuiz(entry); },
     onImported: showHome,
+    getRecentWrong: () => recentWrongList(qIndex),
+    onRecentWrong: startRecentWrong,
   });
   window.scrollTo(0, 0);
 }
@@ -90,7 +99,47 @@ window.addEventListener("popstate", () => {
   }
 });
 
-function showQuiz(entry) {
+// 최근 오답 풀기 시작 (subject = null이면 전체 과목). 가장 최근에 틀린 것부터 20문제씩 낸다.
+function startRecentWrong(subject) {
+  review = { subject, seen: new Set() };
+  nextReviewBatch();
+}
+
+function remainingReview() {
+  return review ? recentWrongList(qIndex, { subject: review.subject, exclude: review.seen }) : [];
+}
+
+function nextReviewBatch() {
+  const list = remainingReview();
+  if (list.length === 0) { review = null; showHome(); return; }
+  const batch = list.slice(0, BATCH_SIZE);
+  const done = review.seen.size;
+  batch.forEach((item) => review.seen.add(item.qid));
+  const label = review.subject ?? "전체 과목";
+  const range = `${done + 1}~${done + batch.length}번째`;
+  showQuiz(makeReviewEntry(batch, {
+    source: RECENT_WRONG_SOURCE,
+    subject: review.subject,
+    title: `최근 오답 · ${label} (${range}, 남은 오답 ${list.length - batch.length}개)`,
+  }), { review: true });
+}
+
+// 결과 화면 "틀린 것만 다시": 이번 세션에서 틀린 문제만 원래 qid로 다시 낸다.
+function retryWrong(deck, results, inReview) {
+  const items = results
+    .filter((r) => !r.correct)
+    .map((r) => qIndex.byQid.get(r.qid))
+    .filter(Boolean);
+  if (items.length === 0) return;
+  const title = `${deck.title} — 틀린 것만 (${items.length}문제)`;
+  // 일반 덱이면 같은 덱 안이라 출처 표시가 필요 없다.
+  const entry = makeReviewEntry(items, { source: RETRY_WRONG_SOURCE, subject: deck.subject, title });
+  if (!inReview) entry.validQuestions.forEach((q) => delete q.sourceTitle);
+  showQuiz(entry, { review: inReview });
+}
+
+// opts.review: 최근 오답 흐름 안에서 연 퀴즈인지 (결과 화면에 "다음 오답 20문제"를 띄울지)
+function showQuiz(entry, opts = {}) {
   screen = "quiz";
   history.pushState({ quiz: true }, "");
   quiz = renderQuiz(app, entry, (results, deck, playedTotal) => {
@@ -104,7 +153,7 @@ function showQuiz(entry) {
         results: results.map((r) => ({ qid: r.qid, correct: r.correct })),
       });
     }
-    showResult({ deck, results, playedTotal });
+    showResult({ deck, results, playedTotal }, entry, opts);
   });
 }
 
@@ -115,15 +164,32 @@ function nextDeckEntry(deck) {
   return i >= 0 && i + 1 < same.length ? same[i + 1] : null;
 }
 
-function showResult(data) {
+function showResult(data, entry, opts = {}) {
   screen = "result";
   quiz = null;
+  const inReview = opts.review === true && review !== null;
+  const retryWrongCb = () => retryWrong(data.deck, data.results, inReview);
+  if (inReview) {
+    const left = remainingReview().length;
+    renderResult(app, {
+      ...data,
+      nextLabel: `다음 오답 ${Math.min(left, BATCH_SIZE)}문제 ▶ (남은 ${left}개) (Enter / N)`,
+    }, {
+      onHome: () => { review = null; showHome(); },
+      onNext: left > 0 ? nextReviewBatch : null,
+      onRetry: () => showQuiz(entry, opts),
+      onRetryWrong: retryWrongCb,
+    });
+    window.scrollTo(0, 0);
+    return;
+  }
   const next = nextDeckEntry(data.deck);
-  const current = deckEntries.find((e) => !e.fatal && e.deck.deckId === data.deck.deckId);
+  const current = deckEntries.find((e) => !e.fatal && e.deck.deckId === data.deck.deckId) ?? entry;
   renderResult(app, { ...data, nextTitle: next?.deck.title }, {
     onHome: showHome,
     onNext: next ? () => showQuiz(next) : null,
-    onRetry: current ? () => showQuiz(current) : null,
+    onRetry: current ? () => showQuiz(current, opts) : null,
+    onRetryWrong: retryWrongCb,
   });
   window.scrollTo(0, 0);
 }
@@ -162,6 +228,7 @@ async function start() {
   await excludeMissingImages(deckEntries);
   // index.json 자체의 문제는 덱 오류와 같은 자리(홈 경고 상자)에 보여준다.
   if (indexError) deckEntries.unshift({ path: "decks/index.json", fatal: indexError });
+  qIndex = buildQuestionIndex(deckEntries);
   showHome();
 }
 
