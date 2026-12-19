@@ -809,3 +809,4 @@ SMILES로 표현할 수 없는 전자 이동(굽은) 화살표, 반응 메커니
 
 - selfcheck: 정답을 본 뒤 Enter = 맞게 그렸다 + 바로 다음, R = 틀림 기록 + 같은 문제 다시 풀기 (js/renderers/selfcheck.js).
 - 2026-12-19: loader.js — 5xx·네트워크 오류 시 최대 3번 재시도 (Pages 503로 덱 하나가 빠지던 문제)
+- 2026-12-19: 기본 링크 규칙 변경 — '-refine 폴더만' → index.json "hidden" 목록에 없는 폴더 전부 (?v=a는 hidden만)

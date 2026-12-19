@@ -1,4 +1,14 @@
 {
+  "hidden": [
+    "analchem",
+    "biochem",
+    "ethics",
+    "oncology-skim",
+    "orgchem",
+    "orgmech",
+    "pharmacognosy",
+    "physpharm"
+  ],
   "decks": [
     "orgchem/exam-2025-2-final.json",
     "orgchem/exam-2024-2-final.json",
