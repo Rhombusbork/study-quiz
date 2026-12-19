@@ -1,0 +1,33 @@
+{
+ "deckId": "pharmacognosy-refine-ax3-fam-13",
+ "subject": "생약학 족보",
+ "title": "③ 과 13 · 질경이과·마전과 (121~122)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[과 · 라틴] Plantaginis Semen 의 과는?",
+   "choices": [
+    "Araliaceae",
+    "Araceae",
+    "Amaranthaceae",
+    "Plantaginaceae",
+    "Sparganiaceae"
+   ],
+   "answer": "Plantaginaceae",
+   "explanation": "Plantaginis Semen = 차전자 → Plantaginaceae 질경이과\nPlantaginaceae = 질경이과\n이 과 생약: 차전자 Plantaginis Semen\n\n보기 풀이\n✗ Araliaceae = 두릅나무과 (독활, 삼칠, 인삼, 홍삼)\n✗ Araceae = 천남성과 (반하, 석창포, 천남성)\n✗ Amaranthaceae = 비름과 (우슬)\n✔ Plantaginaceae = 질경이과 (차전자)\n✗ Sparganiaceae = 흑삼릉과 (삼릉)"
+  },
+  {
+   "id": 2,
+   "question": "[과 · 라틴] Strychni Semen 의 과는?",
+   "choices": [
+    "Campanulaceae",
+    "Loganiaceae",
+    "Apocynaceae",
+    "Araliaceae",
+    "Asclepiadaceae"
+   ],
+   "answer": "Loganiaceae",
+   "explanation": "Strychni Semen = 호미카 → Loganiaceae 마전과\nLoganiaceae = 마전과\n이 과 생약: 호미카 Strychni Semen\n\n보기 풀이\n✗ Campanulaceae = 초롱꽃과 (길경, 당삼)\n✔ Loganiaceae = 마전과 (호미카)\n✗ Apocynaceae = 협죽도과 (인도사목, 스트로판투스)\n✗ Araliaceae = 두릅나무과 (독활, 삼칠, 인삼, 홍삼)\n✗ Asclepiadaceae = 박주가리과 (백미)"
+  }
+ ]
+}
