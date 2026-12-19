@@ -1,0 +1,129 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-same-02",
+ "subject": "생약학 족보",
+ "title": "⑦ 같은 식물·가공 02 (11~20)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[같은 식물 · Araliaceae] 약전 지표성분이 ginsenoside Rg₁ 0.10% 이상, Rb₁ 0.20% 이상인 생약 두 가지를 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. Ginseng Radix\nㄴ. Ginseng Radix Rubra\nㄷ. Notoginseng Radix et Rhizoma\nㄹ. Codonopsis Pilosulae Radix",
+   "answer": [
+    "ㄱㄴ",
+    "ㄱ,ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ ㄴ"
+   ],
+   "strict": true,
+   "explanation": "Ginseng Radix = 인삼 / Ginseng Radix Rubra = 홍삼 (두릅나무과 Araliaceae)\n인삼과 홍삼은 같은 식물(Panax ginseng)이라 약전 지표 기준(Rg₁·Rb₁)이 같다. 차이는 홍삼 특유 성분(Rg₃·Rh₂ 등).\n정답: ㄱ, ㄴ\n\n보기 풀이\n✔ ㄱ. Ginseng Radix → 인삼 — Rg₁ 0.10%↑ + Rb₁ 0.20%↑\n✔ ㄴ. Ginseng Radix Rubra → 홍삼 — 인삼과 같은 기준\n✗ ㄷ. Notoginseng Radix et Rhizoma → 삼칠 — 활혈 성분 notoginsenoside(dammarane계)\n✗ ㄹ. Codonopsis Pilosulae Radix → 당삼(초롱꽃과) — 강장, 비위허약·설사\n근거: 족보 2022-2 주3-10번·2023-1 2-11번 / 창작 해설(지표성분 축)"
+  },
+  {
+   "id": 2,
+   "question": "[같은 식물 · Compositae] Atractylodis Rhizoma Alba 의 기원식물을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. Atractylodes macrocephala\nㄴ. Atractylodes lancea\nㄷ. Atractylodes japonica\nㄹ. Atractylodes chinensis",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Atractylodis Rhizoma Alba = 백출 / Atractylodis Rhizoma = 창출 (국화과 Compositae)\nAlba = 흰 것. 백출(Atractylodis Rhizoma Alba) = 삽주 A. japonica·백출 A. macrocephala, 창출(Atractylodis Rhizoma) = 모창출 A. lancea·북창출 A. chinensis.\n정답: ㄱ, ㄷ\n\n보기 풀이\n✔ ㄱ. Atractylodes macrocephala → 백출(큰꽃삽주·당백출) — 백출 기원\n✗ ㄴ. Atractylodes lancea → 모창출 — 창출 기원\n✔ ㄷ. Atractylodes japonica → 삽주 — 백출 기원\n✗ ㄹ. Atractylodes chinensis → 북창출 — 창출 기원\n근거: 족보 2020-2 3번·2025-2 42번 / origin_data"
+  },
+  {
+   "id": 3,
+   "question": "[같은 식물 · Compositae] Atractylodis Rhizoma 의 기원식물을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. 삽주\nㄴ. 당백출\nㄷ. 모창출\nㄹ. 북창출",
+   "answer": [
+    "ㄷㄹ",
+    "ㄷ,ㄹ",
+    "ㄷ, ㄹ",
+    "ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Atractylodis Rhizoma = 창출 / Atractylodis Rhizoma Alba = 백출 (국화과 Compositae)\n창출 = 모창출·북창출(이름에 '창출'), 백출 = 삽주·당백출.\n정답: ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 삽주 → 백출 기원(A. japonica)\n✗ ㄴ. 당백출 → 백출 기원(A. macrocephala)\n✔ ㄷ. 모창출 → 창출 기원(A. lancea)\n✔ ㄹ. 북창출 → 창출 기원(A. chinensis)\n근거: 족보 2022-2 1번·2023-2 2번·2024-1 52번·2025-2 43번(4회)"
+  },
+  {
+   "id": 4,
+   "question": "[같은 식물 · Compositae] vanillin·HCl 시액으로 Atractylodis Rhizoma Alba 와 Atractylodis Rhizoma 를 구별할 때 옳은 것은?",
+   "choices": [
+    "Alba: Mayer 침전 / Rhizoma: Dragendorff 침전",
+    "Alba: 1분 안에 적색이 나타나지 않음 / Rhizoma: 홍색~홍자색이 지속",
+    "둘 다 발연질산으로 적자색(Vitali)",
+    "Alba: 홍색~홍자색이 지속 / Rhizoma: 1분 안에 적색이 나타나지 않음",
+    "둘 다 10% KOH로 적색(Bornträger)"
+   ],
+   "answer": "Alba: 홍색~홍자색이 지속 / Rhizoma: 1분 안에 적색이 나타나지 않음",
+   "explanation": "Atractylodis Rhizoma Alba = 백출 / Atractylodis Rhizoma = 창출 (국화과 Compositae)\n백출: EtOH 온침액 + vanillin·HCl → 홍색~홍자색(지속). 창출: 1분 이내에 적색~적자색이 나타나지 않음.\n\n보기 풀이\n✗ Alba: Mayer 침전 / Rhizoma: Dragendorff 침전 → alkaloid 시약 — 백출·창출(sesquiterpenoid)과 무관\n✗ Alba: 1분 안에 적색이 나타나지 않음 / Rhizoma: 홍색~홍자색이 지속 → 뒤바꾼 것\n✗ 둘 다 발연질산으로 적자색(Vitali) → Vitali = tropane(스코폴리아근) 확인\n✔ Alba: 홍색~홍자색이 지속 / Rhizoma: 1분 안에 적색이 나타나지 않음 → 백출 양성, 창출 음성\n✗ 둘 다 10% KOH로 적색(Bornträger) → Bornträger = anthraquinone(대황·하수오) 확인\n근거: 창작 해설(백출·창출 카드)"
+  },
+  {
+   "id": 5,
+   "question": "[같은 식물 · Compositae] Atractylodis Rhizoma Alba 의 효능을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. 강압\nㄴ. 안태\nㄷ. 지혈\nㄹ. 방향성 건위",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Atractylodis Rhizoma Alba = 백출 / Atractylodis Rhizoma = 창출 (국화과 Compositae)\n백출: 방향성 건위·진정·이뇨·지한·자양·안태. 창출: 방향성 건위·정장·이뇨·발한(위내정수), 건위·이뇨 성분 β-eudesmol + hinesol.\n정답: ㄴ, ㄹ\n\n보기 풀이\n✗ ㄱ. 강압 → 백출 효능 아님\n✔ ㄴ. 안태 → 백출 — 진정·혈당강하·안태\n✗ ㄷ. 지혈 → 백출 효능 아님\n✔ ㄹ. 방향성 건위 → 백출·창출 공통(atractylon 건위)\n근거: 족보 2023-2 23번·2024-1 43번(안태)·59번(창출 = 방향성 건위제) / 창작 해설(백출·창출 카드)"
+  },
+  {
+   "id": 6,
+   "question": "[같은 식물 · Compositae] Atractylodis Rhizoma 의 건위·이뇨 작용 성분으로 옳은 것은?",
+   "choices": [
+    "costunolide",
+    "higenamine",
+    "β-eudesmol + hinesol",
+    "6-shogaol",
+    "atractan A~C"
+   ],
+   "answer": "β-eudesmol + hinesol",
+   "explanation": "Atractylodis Rhizoma = 창출 / Atractylodis Rhizoma Alba = 백출 (국화과 Compositae)\n같은 Atractylodes 속이라도 창출은 β-eudesmol·hinesol·atractylodin(polyacetylene), 백출은 atractylon·atractylenolide·atractan(다당체)이 특징.\n\n보기 풀이\n✗ costunolide → 목향의 sesquiterpene lactone\n✗ higenamine → 부자의 강심 성분\n✔ β-eudesmol + hinesol → 창출 — 건위·이뇨(β-eudesmol은 진경·진정도)\n✗ 6-shogaol → 건강의 신미 성분\n✗ atractan A~C → 백출의 다당체\n근거: 창작 해설(창출·백출 카드)"
+  },
+  {
+   "id": 7,
+   "question": "[같은 식물 · Ranunculaceae] Aconiti Lateralis Radix Preparata 와 Aconiti Tuber 에 대한 설명으로 틀린 것은?",
+   "choices": [
+    "Aconiti Lateralis Radix Preparata 는 자근, Aconiti Tuber 는 모근을 쓴다",
+    "aconitine 중독의 사망 원인은 심한 부정맥이다",
+    "Aconiti Lateralis Radix Preparata 는 소금으로 장시간 법제한 뒤 몇 가지 과정이 더 있고, Aconiti Tuber 는 감초·검은콩과 5시간 이상 끓인다",
+    "세 가지 Aconitum 생약(Aconiti Lateralis Radix Preparata·Aconiti Tuber·Aconiti Ciliare Tuber) 모두 Mayer 시약으로 확인할 수 있다",
+    "한방에서 Aconiti Lateralis Radix Preparata 는 찬 기운으로 인한 통증·저림에, Aconiti Tuber 는 양기 보충에 쓴다"
+   ],
+   "answer": "한방에서 Aconiti Lateralis Radix Preparata 는 찬 기운으로 인한 통증·저림에, Aconiti Tuber 는 양기 보충에 쓴다",
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 / Aconiti Tuber = 천오 (미나리아재비과 Ranunculaceae)\n같은 오두 Aconitum carmichaeli: 자근(곁뿌리)을 가공 = 부자(Lateralis = 곁의, Preparata = 가공), 모근 = 천오(오두).\n※ 확인시험: 천오·초오 카드는 Mayer, 부자 카드는 aconitine 한도 TLC(Dragendorff) — 족보 보기는 셋 다 Mayer 가능을 '맞음'으로 둠.\n\n보기 풀이\n✗ Aconiti Lateralis Radix Preparata 는 자근, Aconiti Tuber 는 모근을 쓴다 → 맞음 — 부자 = 자근(곁뿌리), 천오(오두) = 모근\n✗ aconitine 중독의 사망 원인은 심한 부정맥이다 → 맞음 — 혀끝 마비 → 부정맥(A-V node) → 24시간 내 사망\n✗ Aconiti Lateralis Radix Preparata 는 소금으로 장시간 법제한 뒤 몇 가지 과정이 더 있고, Aconiti Tuber 는 감초·검은콩과 5시간 이상 끓인다 → 맞음 — 염부자 등 / 천오 법제\n✗ 세 가지 Aconitum 생약(Aconiti Lateralis Radix Preparata·Aconiti Tuber·Aconiti Ciliare Tuber) 모두 Mayer 시약으로 확인할 수 있다 → 맞음 — diterpene alkaloid\n✔ 한방에서 Aconiti Lateralis Radix Preparata 는 찬 기운으로 인한 통증·저림에, Aconiti Tuber 는 양기 보충에 쓴다 → 틀림 — 뒤바뀜. 부자 = 양기 보충, 오두(천오) = 찬 기운으로 인한 통증·저림\n근거: 족보 2022-2 6번·2023-2 45번·2025-2 89번(3회) / 창작 해설(부자·천오·초오 카드) / 노트 9주"
+  },
+  {
+   "id": 8,
+   "question": "[같은 식물 · Ranunculaceae] 같은 식물(Aconitum carmichaeli)에서 오는 Aconiti Lateralis Radix Preparata 와 Aconiti Tuber 의 약용부위를 바르게 짝지은 것은?",
+   "choices": [
+    "자근(곁뿌리)을 가공한 것 / 모근(덩이뿌리)",
+    "뿌리줄기 / 덩이줄기",
+    "덩이줄기 / 비늘줄기",
+    "자근을 가공한 것 / 꽃",
+    "모근(덩이뿌리) / 자근(곁뿌리)을 가공한 것"
+   ],
+   "answer": "자근(곁뿌리)을 가공한 것 / 모근(덩이뿌리)",
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 / Aconiti Tuber = 천오 (미나리아재비과 Ranunculaceae)\nLateralis = 곁(옆)의 → 곁뿌리(자근), Preparata = 가공(법제)한 것. 천오(Aconiti Tuber) = 오두의 모근. 초오(Aconiti Ciliare Tuber) = 놋젓가락나물·이삭바꽃의 덩이뿌리.\n\n보기 풀이\n✔ 자근(곁뿌리)을 가공한 것 / 모근(덩이뿌리) → 부자 / 천오(오두)\n✗ 뿌리줄기 / 덩이줄기 → Aconitum 생약은 뿌리(자근·모근)를 쓴다\n✗ 덩이줄기 / 비늘줄기 → Tuber·Bulbus 용어를 섞은 오답\n✗ 자근을 가공한 것 / 꽃 → 천오는 꽃이 아니라 모근\n✗ 모근(덩이뿌리) / 자근(곁뿌리)을 가공한 것 → 뒤바꾼 것\n근거: 족보 2022-2 6번 보기(부자 자근·오두 모근) / origin_data"
+  },
+  {
+   "id": 9,
+   "question": "[같은 식물 · Ranunculaceae] Aconiti Tuber 의 기원식물은?",
+   "choices": [
+    "Aconitum ciliare",
+    "Aconitum koreanum",
+    "Aconitum kusnezoffii",
+    "Aconitum carmichaeli",
+    "Quisqualis indica"
+   ],
+   "answer": "Aconitum carmichaeli",
+   "explanation": "Aconiti Tuber = 천오 / Aconiti Ciliare Tuber = 초오 (미나리아재비과 Ranunculaceae)\n천오·부자 = A. carmichaeli 한 식물, 초오 = A. ciliare·A. kusnezoffii.\n\n보기 풀이\n✗ Aconitum ciliare → 놋젓가락나물 — 초오 기원(라틴명 Aconiti Ciliare Tuber)\n✗ Aconitum koreanum → 백부자 기원\n✗ Aconitum kusnezoffii → 이삭바꽃 — 초오 기원\n✔ Aconitum carmichaeli → 오두 — 천오(모근)·부자(자근)의 기원\n✗ Quisqualis indica → Aconitum이 아님(사군자 기원)\n근거: 족보 2024-1 29번 / origin_data(DECOY)"
+  },
+  {
+   "id": 10,
+   "question": "[같은 식물 · Zingiberaceae] 덩이뿌리를 약용부위로 쓰는 것을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. 강황\nㄴ. Zingiberis Rhizoma Recens\nㄷ. Curcumae Rhizoma\nㄹ. Curcumae Radix",
+   "answer": [
+    "ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Curcumae Radix = 울금 / Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n같은 Curcuma 속이 겹친다: 울금(Curcumae Radix) = 강황 C. longa 등의 덩이뿌리, 아출(Curcumae Rhizoma) = 봉아출·광서아출·온울금의 뿌리줄기, 강황 = C. longa의 뿌리줄기.\nRadix vs Rhizoma가 곧 덩이뿌리 vs 뿌리줄기 구별.\n정답: ㄹ\n\n보기 풀이\n✗ ㄱ. 강황 → Curcuma longa의 뿌리줄기\n✗ ㄴ. Zingiberis Rhizoma Recens → 생강 — 뿌리줄기\n✗ ㄷ. Curcumae Rhizoma → 아출 — 뿌리줄기\n✔ ㄹ. Curcumae Radix → 울금 — 덩이뿌리\n근거: 족보 2023-2 10번(원문 '덩이줄기를 쓰는 것' — 교재상 울금은 덩이뿌리라 재구성된 문항) / origin_data"
+  }
+ ]
+}

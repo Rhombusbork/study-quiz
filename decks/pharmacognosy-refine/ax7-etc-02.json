@@ -1,0 +1,135 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-etc-02",
+ "subject": "생약학 족보",
+ "title": "⑦ 기타 족보 포인트 02 (11~20)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기타 · Labiatae] 다음 구조식의 성분을 함유한 생약은?\n[[smi:Cc1coc2c1C(=O)C(=O)c1c-2ccc2c1CCCC2(C)C]]",
+   "choices": [
+    "Salviae Miltiorrhizae Radix",
+    "Angelicae Dahuricae Radix",
+    "Scrophulariae Radix",
+    "Lithospermi Radix",
+    "Scutellariae Radix"
+   ],
+   "answer": "Salviae Miltiorrhizae Radix",
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\nquinone끼리 구별: tanshinone(단삼, diterpene) vs shikonin(자근, naphthoquinone).\n\n보기 풀이\n✔ Salviae Miltiorrhizae Radix → tanshinone IIA(diterpene quinone) → 단삼\n✗ Angelicae Dahuricae Radix → 백지 — imperatorin\n✗ Scrophulariae Radix → 현삼 — harpagide\n✗ Lithospermi Radix → 자근 — shikonin(naphthoquinone)\n✗ Scutellariae Radix → 황금 — baicalin\n근거: 족보 2023-1 4-7번 / 2023-2 38번(tanshinone = diterpene)"
+  },
+  {
+   "id": 2,
+   "question": "[기타 · Ranunculaceae] 골연화 작용이 있어 물고기 가시가 목에 걸렸을 때 쓰는 생약은?",
+   "choices": [
+    "Rauwolfiae Radix",
+    "Polygalae Radix",
+    "Stellariae seu Gypsophilae Radix",
+    "Clematidis Radix et Rhizoma",
+    "Trichosanthis Radix"
+   ],
+   "answer": "Clematidis Radix et Rhizoma",
+   "explanation": "Clematidis Radix et Rhizoma = 위령선 (미나리아재비과 Ranunculaceae)\n위령선: 신경통·류머티스·통풍, 목에 걸린 생선 가시. 부인과 질환에는 쓰지 않음(현호색·천궁·당귀·향부자와 구별).\n\n보기 풀이\n✗ Rauwolfiae Radix → 인도사목\n✗ Polygalae Radix → 원지\n✗ Stellariae seu Gypsophilae Radix → 은시호\n✔ Clematidis Radix et Rhizoma → 위령선 — 거풍습·진통, 생선 가시\n✗ Trichosanthis Radix → 괄루근\n근거: 족보 2022-2 33번·2023-2 51번·2024-1 5번·2025-2 69번(4회)·2025-2 19번 / 노트 10주"
+  },
+  {
+   "id": 3,
+   "question": "[기타 · Polygalaceae] Senegae Radix 의 물 추출액이 자외선 흡수 스펙트럼 317 nm 부근에서 흡수 극대를 나타내는 원인 구조는?",
+   "choices": [
+    "platycodin D",
+    "nigakilactone D",
+    "gentianine",
+    "catalpol",
+    "p-methoxycinnamic acid"
+   ],
+   "answer": "p-methoxycinnamic acid",
+   "explanation": "Senegae Radix = 세네가 (원지과 Polygalaceae)\n세네가: 317 nm = p-methoxycinnamic acid, 특유 냄새 = methyl salicylate. 현삼에도 p-methoxycinnamic acid(기억력 개선)가 있음.\n\n보기 풀이\n✗ platycodin D → 길경 saponin\n✗ nigakilactone D → 족보 오답 보기\n✗ gentianine → 용담류 alkaloid\n✗ catalpol → 지황 iridoid\n✔ p-methoxycinnamic acid → 세네가 — 317 nm\n근거: 족보 2022-2 30번·2023-2 47번·2024-1 7번(3회)"
+  },
+  {
+   "id": 4,
+   "question": "[기타 · Dipsacaceae] Dipsaci Radix 의 기원식물 학명은?",
+   "choices": [
+    "Dipsacus asperoides",
+    "Achyranthes japonica",
+    "Lindera strychnifolia",
+    "Phlomis umbrosa",
+    "Curcuma longa"
+   ],
+   "answer": "Dipsacus asperoides",
+   "explanation": "Dipsaci Radix = 속단 (산토끼꽃과 Dipsacaceae) / Phlomidis Radix = 한속단 (꿀풀과 Labiatae)\n함정: 식물 이름이 '속단'인 Phlomis umbrosa는 한속단의 기원. 생약 속단 = Dipsacus asperoides.\n\n보기 풀이\n✔ Dipsacus asperoides → 천속단 — 속단(산토끼꽃과)\n✗ Achyranthes japonica → 쇠무릎 — 우슬 기원\n✗ Lindera strychnifolia → 오약\n✗ Phlomis umbrosa → 속단(식물 이름) — 한속단(꿀풀과)의 기원\n✗ Curcuma longa → 강황 — 울금 기원\n근거: 족보 2022-2 32번·2023-2 50번"
+  },
+  {
+   "id": 5,
+   "question": "[기타 · Amaranthaceae] 다음 구조식의 성분을 함유한 생약은?\n[[smi:CC(C)(O)CCC(O)C(C)(O)C1CCC2(O)C3=CC(=O)C4CC(O)C(O)CC4(C)C3CCC12C]]",
+   "choices": [
+    "Achyranthis Radix",
+    "Ginseng Radix",
+    "Glycyrrhizae Radix et Rhizoma",
+    "Rehmanniae Radix",
+    "Astragali Radix"
+   ],
+   "answer": "Achyranthis Radix",
+   "explanation": "Achyranthis Radix = 우슬 (비름과 Amaranthaceae)\necdysterone = 우슬 지표.\n\n보기 풀이\n✔ Achyranthis Radix → ecdysterone(곤충 탈피호르몬형 steroid) → 우슬\n✗ Ginseng Radix → 인삼 — dammarane saponin\n✗ Glycyrrhizae Radix et Rhizoma → 감초 — oleanane saponin\n✗ Rehmanniae Radix → 지황 — iridoid\n✗ Astragali Radix → 황기 — cycloartane saponin\n근거: 족보 2023-1 4-13번"
+  },
+  {
+   "id": 6,
+   "question": "[기타 · Apocynaceae] 다음 구조식의 성분을 함유한 생약은?\n[[smi:COC(=O)C1C(OC)C(OC(=O)c2cc(OC)c(OC)c(OC)c2)CC2CN3CCc4c([nH]c5cc(OC)ccc45)C3CC12]]",
+   "choices": [
+    "Rauwolfiae Radix",
+    "Senegae Radix",
+    "Sophorae Radix",
+    "Ipecacuanhae Radix et Rhizoma",
+    "Aconiti Lateralis Radix Preparata"
+   ],
+   "answer": "Rauwolfiae Radix",
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n인도사목 β-carboline ester alkaloid = reserpine·rescinnamine(족보 2회). reserpine → catecholamine 고갈 → 혈압강하.\n\n보기 풀이\n✔ Rauwolfiae Radix → reserpine(indole alkaloid, β-carboline ester) → 인도사목\n✗ Senegae Radix → 세네가 — saponin\n✗ Sophorae Radix → 고삼 — matrine(quinolizidine)\n✗ Ipecacuanhae Radix et Rhizoma → 토근 — emetine(isoquinoline)\n✗ Aconiti Lateralis Radix Preparata → 부자 — aconitine(diterpene alkaloid)\n근거: 족보 2023-1 4-10번·2023-2 7번·2024-1 31번·2025-2 23번"
+  },
+  {
+   "id": 7,
+   "question": "[기타 · Boraginaceae] 다음 구조식의 성분을 함유한 생약은?\n[[smi:CC(C)=CCC(O)C1=CC(=O)c2c(O)ccc(O)c2C1=O]]",
+   "choices": [
+    "Rhei Radix et Rhizoma",
+    "Sanguisorbae Radix",
+    "Lithospermi Radix",
+    "Polygoni Multiflori Radix",
+    "Salviae Miltiorrhizae Radix"
+   ],
+   "answer": "Lithospermi Radix",
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\n자근 shikonin: 항진균·육아 형성 촉진(족보 2회).\n\n보기 풀이\n✗ Rhei Radix et Rhizoma → 대황 — anthraquinone\n✗ Sanguisorbae Radix → 지유 — sanguiin H-6(ellagitannin)\n✔ Lithospermi Radix → shikonin(naphthoquinone) → 자근 — 항진균·육아 형성 촉진\n✗ Polygoni Multiflori Radix → 하수오 — stilbene glucoside·anthraquinone\n✗ Salviae Miltiorrhizae Radix → 단삼 — tanshinone\n근거: 족보 2023-1 4-15번·2023-2 46번·2025-2 46번"
+  },
+  {
+   "id": 8,
+   "question": "[기타 · Scrophulariaceae] 다음 구조식과 생약의 연결이 옳은 것을 모두 고르시오. (구조식 문항 묶음) (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. [[smi:OCC1OC(OC2OC=CC3C(O)C4(CO)OC4C23)C(O)C(O)C1O]] (epoxide 있는 iridoid) — Rehmanniae Radix\nㄴ. [[smi:OCC1OC(OC2OC=CC3(O)C(O)CC(C)(O)C23)C(O)C(O)C1O]] (epoxide 없는 iridoid) — Rehmanniae Radix\nㄷ. [[smi:CN1CCC=C(C1)C(=O)OC]] — Arecae Semen\nㄹ. [[smi:COC(=O)c1ccccc1O]] — Polygalae Radix",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Rehmanniae Radix = 지황 / Scrophulariae Radix = 현삼 (현삼과 Scrophulariaceae)\nepoxide 유무: catalpol(지황) vs harpagide(현삼) — 족보 3회. ※ 족보 구조식 그림은 복원되지 않아 대표 성분 구조로 다시 그린 것.\n정답: ㄱ, ㄷ\n\n보기 풀이\n✔ ㄱ. [[smi:OCC1OC(OC2OC=CC3C(O)C4(CO)OC4C23)C(O)C(O)C1O]] (epoxide 있는 iridoid) — Rehmanniae Radix → catalpol → 지황\n✗ ㄴ. [[smi:OCC1OC(OC2OC=CC3(O)C(O)CC(C)(O)C23)C(O)C(O)C1O]] (epoxide 없는 iridoid) — Rehmanniae Radix → harpagide → 현삼\n✔ ㄷ. [[smi:CN1CCC=C(C1)C(=O)OC]] — Arecae Semen → arecoline(pyridine alkaloid) → 빈랑자\n✗ ㄹ. [[smi:COC(=O)c1ccccc1O]] — Polygalae Radix → methyl salicylate → 세네가(특유 냄새)\n근거: 족보 2023-1 4-4·4-6·4-8번·2024-1 주4-4번·2025-2 96·97번"
+  },
+  {
+   "id": 9,
+   "question": "[기타 · Scrophulariaceae] 다음 구조식(iridoid 배당체)을 포함한 생약은?\n[[smi:OCC1OC(OC2OC=CC3(O)C(O)CC(C)(O)C23)C(O)C(O)C1O]]",
+   "choices": [
+    "Gastrodiae Rhizoma",
+    "Rehmanniae Radix",
+    "Scrophulariae Radix",
+    "Plantaginis Semen",
+    "Arecae Semen"
+   ],
+   "answer": "Scrophulariae Radix",
+   "explanation": "Scrophulariae Radix = 현삼 / Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\ncyclopentane 고리에 OH 2개, epoxide 없음 → harpagide → 현삼. 지황 catalpol은 epoxide.\n\n보기 풀이\n✗ Gastrodiae Rhizoma → 천마 — gastrodin(phenol glycoside)\n✗ Rehmanniae Radix → 지황 — catalpol(epoxide 있음)\n✔ Scrophulariae Radix → 현삼 — harpagide(epoxide 없음)·harpagoside\n✗ Plantaginis Semen → 차전자 — catalpol 소량\n✗ Arecae Semen → 빈랑자 — arecoline\n근거: 족보 2023-1 4-6번·2025-2 96번"
+  },
+  {
+   "id": 10,
+   "question": "[기타 · Polygonaceae] 금문계(금문대황)에 속하는 대황 식물을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. Rheum palmatum\nㄴ. Rheum tanguticum\nㄷ. Rheum officinale\nㄹ. Rheum coreanum\nㅁ. Rheum rhaponticum",
+   "answer": [
+    "ㄱㄴㄷㄹ",
+    "ㄱ,ㄴ,ㄷ,ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ ㄴ ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Rhei Radix et Rhizoma = 대황 (마디풀과 Polygonaceae)\n금문계 4종: palmatum·tanguticum·officinale·coreanum. 토대황계: rhaponticum.\n※ origin_data: R. coreanum은 약전 기원 아님 — 족보 2022-2 2번은 coreanum도 '금문계라 보기 의도상' 기원으로 본 것으로 해석됨.\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n보기 풀이\n✔ ㄱ. Rheum palmatum → 장엽대황 — 약전 기원\n✔ ㄴ. Rheum tanguticum → 탕구트대황 — 약전 기원\n✔ ㄷ. Rheum officinale → 약용대황 — 약전 기원\n✔ ㄹ. Rheum coreanum → 장군풀(조선대황) — 금문계지만 약전 기원은 아님\n✗ ㅁ. Rheum rhaponticum → 토대황계(rhaponticin)\n근거: 족보 2020-2 19번·2023-2 6번·2025-2 86번(3회)"
+  }
+ ]
+}

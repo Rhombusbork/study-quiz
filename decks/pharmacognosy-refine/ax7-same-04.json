@@ -1,0 +1,44 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-same-04",
+ "subject": "생약학 족보",
+ "title": "⑦ 같은 식물·가공 04 (31~33)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[같은 식물 · Liliaceae] Allii Bulbus 를 자르거나 빻아 세포가 깨질 때 alliin 을 allicin 으로 바꾸는 효소는? (주관식)",
+   "answer": [
+    "alliinase",
+    "알리이나제",
+    "알리나제"
+   ],
+   "strict": true,
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\nalliin(냄새 없는 전구체, S-allyl-L-cysteine sulfoxide) → alliinase → allicin(자극성 냄새) → diallyl disulfide.\nallicin + 비타민 B₁ → allithiamine.\n근거: 족보 2024-1 1번 / 노트 11주 / 창작 해설(대산 카드)"
+  },
+  {
+   "id": 2,
+   "question": "[같은 식물 · Liliaceae] Allii Bulbus 의 alliin 은 어떤 아미노산에서 유래하는가?",
+   "choices": [
+    "lysine",
+    "methionine",
+    "cysteine",
+    "tyrosine",
+    "tryptophan"
+   ],
+   "answer": "cysteine",
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\nalliin은 cysteine 유래 황 화합물. alliinase에 의해 allicin으로 바뀌어 마늘 특유의 냄새를 낸다.\n\n보기 풀이\n✗ lysine → piperidine·quinolizidine alkaloid 계열의 출발 물질\n✗ methionine → 황 함유 아미노산이지만 alliin의 모체가 아님\n✔ cysteine → alliin = S-allyl-L-cysteine sulfoxide\n✗ tyrosine → isoquinoline alkaloid 계열의 출발 물질\n✗ tryptophan → indole alkaloid(strictosidine 경로)의 출발 물질\n근거: 족보 2024-1 1번(보기 미복원 — 아미노산 보기로 재구성된 문항)"
+  },
+  {
+   "id": 3,
+   "question": "[같은 식물 · Liliaceae] Allii Bulbus 에서 실제로 자극성 강한 냄새를 내는 성분은?",
+   "choices": [
+    "allicin",
+    "6-gingerol",
+    "zingiberene",
+    "alliin",
+    "sinigrin"
+   ],
+   "answer": "allicin",
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\nalliin 자체는 냄새가 없고, 세포가 깨져 alliinase가 작용해야 allicin(냄새)이 생긴다.\n※ 자료마다 다름: 족보 원본 덱은 '냄새의 원인 성분을 모두 고르시오(allicin·alliin·zingiberene·gingerol)'에 allicin+alliin을 정답으로 두었지만(원 답 없음, 'allicin만 답일 수도' 메모), 노트는 '냄새 성분은 allicin 하나'.\n\n보기 풀이\n✔ allicin → alliinase가 만든 자극성 냄새 성분\n✗ 6-gingerol → 생강·건강의 신미 성분\n✗ zingiberene → 생강의 정유\n✗ alliin → 냄새 없는 전구체\n✗ sinigrin → 개자(십자화과)의 glucosinolate — myrosinase로 allyl isothiocyanate가 됨\n근거: 족보 2022-2 37번·2025-2 54번 / 노트 11주 / 창작 해설(대산 카드)"
+  }
+ ]
+}

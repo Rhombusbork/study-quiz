@@ -1,0 +1,104 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-list-05",
+ "subject": "생약학 족보",
+ "title": "⑦ 묶음 암기 05 (41~48)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[묶음 · Solanaceae] 부교감신경을 차단하여 평활근 진경제로 쓰는 것을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. Scopoliae Rhizoma\nㄴ. Sophorae Flos\nㄷ. Derridis Radix\nㄹ. Daturae Folium\nㅁ. Physostigmatis Semen",
+   "answer": [
+    "ㄱㄹ",
+    "ㄱ,ㄹ",
+    "ㄱ, ㄹ",
+    "ㄱ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Scopoliae Rhizoma = 스코폴리아근 / Daturae Folium = 다투라엽 (가지과 Solanaceae)\n가지과 tropane alkaloid(스코폴리아근·벨라돈나근·다투라엽·히요스엽) = 부교감 차단 → 진경. 카라발두는 반대(AChE 억제).\n정답: ㄱ, ㄹ\n\n보기 풀이\n✔ ㄱ. Scopoliae Rhizoma → 스코폴리아근 — tropane(hyoscyamine·scopolamine)\n✗ ㄴ. Sophorae Flos → 괴화(회화나무 꽃) — rutin, 지혈\n✗ ㄷ. Derridis Radix → 데리스근 — rotenone 살충\n✔ ㄹ. Daturae Folium → 다투라엽 — tropane\n✗ ㅁ. Physostigmatis Semen → 카라발두 — physostigmine = 부교감 '흥분'(반대)\n근거: 족보 2023-2 1번·2025-2 36번"
+  },
+  {
+   "id": 2,
+   "question": "[확인시험 · Solanaceae] Scopoliae Rhizoma 의 확인시험법으로 알맞은 것은?",
+   "choices": [
+    "Liebermann-Burchard 반응",
+    "Vitali 반응",
+    "Bornträger 반응",
+    "FeCl₃ 정색반응",
+    "Snelling 반응"
+   ],
+   "answer": "Vitali 반응",
+   "explanation": "Scopoliae Rhizoma = 스코폴리아근 (가지과 Solanaceae)\n스코폴리아근: tropane(tropic acid) → 발연질산 적자색~자색(개량 Vitali)\n\n보기 풀이\n✗ Liebermann-Burchard 반응 → steroid·triterpene saponin(산약·지모·맥문동·독활)\n✔ Vitali 반응 → tropane(스코폴리아근)\n✗ Bornträger 반응 → anthraquinone(대황·하수오)\n✗ FeCl₃ 정색반응 → phenol·tannin(하수오 물 여액 보라~파란색 등)\n✗ Snelling 반응 → 토근(emetine — 표백분 적색)\n근거: 족보 2025-2 58번(58~65 공통 보기) / 창작 해설(스코폴리아근 카드)"
+  },
+  {
+   "id": 3,
+   "question": "[묶음 · Nymphaeaceae] 범위 생약(122종) 중 Nymphaeaceae 에 속하는 생약을 모두 쓰시오 (2개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "천골 · 연자육",
+   "keywords": [
+    "천골",
+    "연자육"
+   ],
+   "strict": true,
+   "explanation": "Nymphaeaceae = 수련과\n· 천골 = Nupharis Rhizoma\n· 연자육 = Nelumbinis Semen\n근거: fam_order(과 자료) / 창작 해설(과 축)"
+  },
+  {
+   "id": 4,
+   "question": "[묶음 · Cruciferae] 범위 생약(122종) 중 Cruciferae 에 속하는 생약을 모두 쓰시오 (3개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "개자 · 내복자 · 정력자",
+   "keywords": [
+    "개자",
+    "내복자",
+    "정력자"
+   ],
+   "strict": true,
+   "explanation": "Cruciferae = 십자화과\n· 개자 = Brassicae Semen\n· 내복자 = Raphani Semen\n· 정력자 = Lepidii seu Descurainiae Semen\n근거: fam_order(과 자료) / 창작 해설(과 축)"
+  },
+  {
+   "id": 5,
+   "question": "[묶음 · Cruciferae] 황 화합물(sulfur containing compound)을 가진 생약이 아닌 것은?",
+   "choices": [
+    "Pharbitidis Semen",
+    "Brassicae Semen",
+    "Lepidii seu Descurainiae Semen",
+    "Raphani Semen",
+    "Wasabiae Radix"
+   ],
+   "answer": "Pharbitidis Semen",
+   "explanation": "Pharbitidis Semen = 견우자 (메꽃과 Convolvulaceae) / Brassicae Semen = 개자 (십자화과 Cruciferae)\n십자화과 씨·뿌리 = glucosinolate(sinigrin → myrosinase + H₂O → allyl isothiocyanate, 매운맛). 견우자만 메꽃과.\n\n보기 풀이\n✔ Pharbitidis Semen → 견우자(메꽃과) — 수지배당체 pharbitin(사하)\n✗ Brassicae Semen → 개자 — glucosinolate(sinigrin)\n✗ Lepidii seu Descurainiae Semen → 정력자 — 십자화과 glucosinolate\n✗ Raphani Semen → 내복자 — 십자화과 glucosinolate\n✗ Wasabiae Radix → 고추냉이 — 십자화과 glucosinolate\n근거: 족보 2025-2 1번 / 노트 13주"
+  },
+  {
+   "id": 6,
+   "question": "[묶음 · Cruciferae] allyl isothiocyanate 의 생성과 관련된 것을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. myrosinase\nㄴ. sinigrin\nㄷ. H₂O\nㄹ. cyanidin",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Brassicae Semen = 개자 (십자화과 Cruciferae)\nsinigrin + H₂O —(myrosinase)→ allyl isothiocyanate(겨자 매운맛).\n정답: ㄱ, ㄴ, ㄷ\n\n보기 풀이\n✔ ㄱ. myrosinase → 효소\n✔ ㄴ. sinigrin → glucosinolate 전구체(개자)\n✔ ㄷ. H₂O → 가수분해에 필요\n✗ ㄹ. cyanidin → anthocyanidin 색소 — 무관\n근거: 족보 2022-2 26번 / 노트 13주"
+  },
+  {
+   "id": 7,
+   "question": "[묶음 · Convolvulaceae] 범위 생약(122종) 중 Convolvulaceae 에 속하는 생약을 모두 쓰시오 (2개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "견우자 · 토사자",
+   "keywords": [
+    "견우자",
+    "토사자"
+   ],
+   "strict": true,
+   "explanation": "Convolvulaceae = 메꽃과\n· 견우자 = Pharbitidis Semen\n· 토사자 = Cuscutae Semen\n근거: fam_order(과 자료) / 창작 해설(과 축)"
+  },
+  {
+   "id": 8,
+   "question": "[묶음 · Cupressaceae] 구충·살충 효능이 없는 것은?",
+   "choices": [
+    "Torreyae Semen",
+    "Thujae Semen",
+    "Arecae Semen",
+    "Veratri Rhizoma",
+    "Hydnocarpi Semen"
+   ],
+   "answer": "Thujae Semen",
+   "explanation": "Thujae Semen = 백자인 (측백나무과 Cupressaceae)\n같은 유형: 살충·구충제로 쓸 수 없는 것 = 방풍(족보 2025-2 72번: 여로·고삼·데리스근·백부근은 살충·구충).\n\n보기 풀이\n✗ Torreyae Semen → 비자 — 구충\n✔ Thujae Semen → 백자인 — 진정·완하\n✗ Arecae Semen → 빈랑자 — 구충\n✗ Veratri Rhizoma → 여로 — 살충\n✗ Hydnocarpi Semen → 대풍자 — 한센병·구충\n근거: 족보 2025-2 48번·72번"
+  }
+ ]
+}

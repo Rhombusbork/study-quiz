@@ -1,0 +1,98 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-tox-03",
+ "subject": "생약학 족보",
+ "title": "⑦ 법제·금기·독성 03 (21~27)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[법제·독성 · Liliaceae] Fritillariae Thunbergii Bulbus 를 석회에 담갔다 말리는(법제) 동안 생겨 독성은 줄고 혈압강하는 늘어나는 성분은?",
+   "choices": [
+    "peimine N-oxide",
+    "6-shogaol",
+    "benzoylaconine",
+    "aconine",
+    "5-hydroxymethyl-2-furaldehyde"
+   ],
+   "answer": "peimine N-oxide",
+   "explanation": "Fritillariae Thunbergii Bulbus = 절패모 (백합과 Liliaceae)\n절패모: steroidal alkaloid verticine(=peimine)·verticinone(=peiminine)·peiminoside → 진해. 석회 법제 → peimine N-oxide(독성↓·혈압강하↑).\n'peimine·peiminoside 함유 생약 = 절패모'는 족보 5회 출제.\n\n보기 풀이\n✔ peimine N-oxide → 절패모 석회 법제 산물\n✗ 6-shogaol → 생강 건조 산물\n✗ benzoylaconine → 부자 법제 중간 산물\n✗ aconine → 부자 법제 산물\n✗ 5-hydroxymethyl-2-furaldehyde → 숙지황(찌기) 산물\n근거: 족보 2020-2 21번·2022-2 20번·2023-2 30번·2024-1 25번(peimine = 절패모) / 창작 해설(절패모 카드)"
+  },
+  {
+   "id": 2,
+   "question": "[법제·독성 · Araceae] 독성이 있어 반드시 생강(·백반)으로 법제한 뒤 써야 하는 생약은?",
+   "choices": [
+    "Rhei Radix et Rhizoma",
+    "Sinomeni Caulis et Rhizoma",
+    "Allii Bulbus",
+    "Pinelliae Tuber",
+    "Liriopis seu Ophiopogonis Tuber"
+   ],
+   "answer": "Pinelliae Tuber",
+   "explanation": "Pinelliae Tuber = 반하 (천남성과 Araceae)\n반하: 생강·백반 법제(강반하), 석회수에 담갔다 햇빛에 말림(법반하). 법제한 반하는 자극 없이 구토 억제 → 진토·진정·거담.\n\n보기 풀이\n✗ Rhei Radix et Rhizoma → 대황 — 채취 후 1년 이상 묵혀 사용\n✗ Sinomeni Caulis et Rhizoma → 방기 — 소염 진통(sinomenine)\n✗ Allii Bulbus → 대산 — 생마늘 과량 → 위 손상\n✔ Pinelliae Tuber → 반하 — 법제하지 않으면 오히려 구토 유발\n✗ Liriopis seu Ophiopogonis Tuber → 맥문동 — 진해·거담\n근거: 족보 2025-2 79번(73~81 공통 보기) / 창작 해설(반하 카드)"
+  },
+  {
+   "id": 3,
+   "question": "[법제·독성 · Araceae] 석회수에 담갔다가 햇빛에 말려 법제하는 생약은?",
+   "choices": [
+    "Cnidii Rhizoma",
+    "Glycyrrhizae Radix et Rhizoma",
+    "Pinelliae Tuber",
+    "Aconiti Lateralis Radix Preparata",
+    "Coptidis Rhizoma"
+   ],
+   "answer": "Pinelliae Tuber",
+   "explanation": "Pinelliae Tuber = 반하 (천남성과 Araceae)\n석회 법제 = 반하(석회수 → 법반하)·절패모(석회 가루 → peimine N-oxide).\n\n보기 풀이\n✗ Cnidii Rhizoma → 천궁 — 끓는 물에 데친 것도 약용(석회 법제 아님)\n✗ Glycyrrhizae Radix et Rhizoma → 감초 — 법제 대상이 아니라 독성을 줄이는 배합약\n✔ Pinelliae Tuber → 반하 — 법반하\n✗ Aconiti Lateralis Radix Preparata → 부자 — 소금물(염부자)·감초·검정콩(포부자) 법제\n✗ Coptidis Rhizoma → 황련 — 석회 법제 기록 없음\n근거: 족보 2025-2 57번 / 창작 해설(반하·절패모 카드·금기·독성 축)"
+  },
+  {
+   "id": 4,
+   "question": "[법제·독성 · Sparganiaceae] 임부 또는 월경량이 많은 가임기 여성에게 금기인 생약은?",
+   "choices": [
+    "Platycodi Radix",
+    "Atractylodis Rhizoma Alba",
+    "Puerariae Radix",
+    "Codonopsis Pilosulae Radix",
+    "Sparganii Rhizoma"
+   ],
+   "answer": "Sparganii Rhizoma",
+   "explanation": "Sparganii Rhizoma = 삼릉 (흑삼릉과 Sparganiaceae)\n삼릉(흑삼릉 덩이줄기): 통경·구어혈 → 임부 금기, 생리량 많을 때도 금기.\n※ 족보 원 보기의 '천화분'은 괄루근의 별명(임부 금기)이라 정답이 둘이 될 수 있어 이 문항에서는 뺐다.\n\n보기 풀이\n✗ Platycodi Radix → 길경 — 거담\n✗ Atractylodis Rhizoma Alba → 백출 — 오히려 안태\n✗ Puerariae Radix → 갈근 — 장기 복용해도 비교적 안전\n✗ Codonopsis Pilosulae Radix → 당삼 — 강장\n✔ Sparganii Rhizoma → 삼릉 — 통경·구어혈, 임부·생리량 많을 때 금기\n근거: 족보 2023-2 12번(보기 일부 교체) / 창작 해설(금기·독성 축)"
+  },
+  {
+   "id": 5,
+   "question": "[법제·독성 · Linaceae] Lini Semen 의 독성 성분 linamarin 은 어느 계열인가?",
+   "choices": [
+    "iridoid glycoside",
+    "phenol glycoside",
+    "cyanogenic glycoside(청산배당체)",
+    "anthraquinone glycoside",
+    "cardiac glycoside"
+   ],
+   "answer": "cyanogenic glycoside(청산배당체)",
+   "explanation": "Lini Semen = 아마인 (아마과 Linaceae)\n청산배당체: 아마인 linamarin, 행인·고편도 amygdalin → 가수분해 → HCN(청산).\n\n보기 풀이\n✗ iridoid glycoside → 지황 catalpol·현삼 harpagide\n✗ phenol glycoside → 천마 gastrodin\n✔ cyanogenic glycoside(청산배당체) → 가수분해 → HCN\n✗ anthraquinone glycoside → 대황·하수오\n✗ cardiac glycoside → 강심배당체(스트로판투스 등)\n근거: 족보 2020-2 5번·2022-2 14번·2024-1 2번·2025-2 35번·84번(5회) / 창작 해설(금기·독성 축)"
+  },
+  {
+   "id": 6,
+   "question": "[법제·독성 · Myristicaceae] Myristicae Semen 에 약한 환각 작용을 일으키는 성분은?",
+   "choices": [
+    "isoeugenol",
+    "eugenol",
+    "myristicin",
+    "linalool",
+    "borneol"
+   ],
+   "answer": "myristicin",
+   "explanation": "Myristicae Semen = 육두구 (육두구과 Myristicaceae)\n육두구 myristicin → 환각(우려할 정도는 아님). 대풍자 성분 보기의 myristicin은 함정(육두구 것).\n\n보기 풀이\n✗ isoeugenol → 정유 성분\n✗ eugenol → 정유 성분\n✔ myristicin → 15 g 이상 → 환각·심계항진\n✗ linalool → 정유 성분\n✗ borneol → 정유 성분\n근거: 족보 2020-2 7번·2025-2 33번 / 창작 해설(금기·독성 축)"
+  },
+  {
+   "id": 7,
+   "question": "[법제·독성 · Loganiaceae] Strychni Semen 과량 복용 시 나타나는 독성은?",
+   "choices": [
+    "HCN(청산) 중독",
+    "경련 발작 → 질식·피로로 사망(strychnine)",
+    "설사·호흡곤란(colchicine)",
+    "환각·심계항진",
+    "심실 세동"
+   ],
+   "answer": "경련 발작 → 질식·피로로 사망(strychnine)",
+   "explanation": "Strychni Semen = 호미카 (마전과 Loganiaceae)\n호미카(마전 씨): strychnine → 경련 발작(후궁반장) → 질식 사망.\n\n보기 풀이\n✗ HCN(청산) 중독 → 아마인·행인\n✔ 경련 발작 → 질식·피로로 사망(strychnine) → 호미카 — 후궁반장\n✗ 설사·호흡곤란(colchicine) → 콜히쿰자\n✗ 환각·심계항진 → 육두구 myristicin\n✗ 심실 세동 → 스트로판투스\n근거: 족보 2025-2 82번 / 창작 해설(금기·독성 축)"
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-same-03",
+ "subject": "생약학 족보",
+ "title": "⑦ 같은 식물·가공 03 (21~30)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[같은 식물 · Zingiberaceae] Curcumae Radix 와 Curcumae Rhizoma 의 응용을 바르게 짝지은 것은?",
+   "choices": [
+    "Radix: 이담·방향성 건위(간장염·담석증·황달) / Rhizoma: 건위·구어혈·통경·진통",
+    "Radix: 건위·구어혈·통경·진통 / Rhizoma: 이담·방향성 건위(황달)",
+    "Radix: 해열·지갈 / Rhizoma: 진해·거담",
+    "Radix: 발한·진토 / Rhizoma: 온리(溫裏)",
+    "Radix: 해열·발한 / Rhizoma: 숙취"
+   ],
+   "answer": "Radix: 이담·방향성 건위(간장염·담석증·황달) / Rhizoma: 건위·구어혈·통경·진통",
+   "explanation": "Curcumae Radix = 울금 / Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n울금: curcumin(diarylheptanoid) → 담즙 분비 촉진 = 이담약, 지혈·통경약으로도. 아출: 정유 sesquiterpenoid(curzerenone·curcumol)·curcuminoid → 건위·구어혈·통경·진통.\n\n보기 풀이\n✔ Radix: 이담·방향성 건위(간장염·담석증·황달) / Rhizoma: 건위·구어혈·통경·진통 → 울금 / 아출\n✗ Radix: 건위·구어혈·통경·진통 / Rhizoma: 이담·방향성 건위(황달) → 뒤바꾼 것\n✗ Radix: 해열·지갈 / Rhizoma: 진해·거담 → 괄루근·괄루인의 짝\n✗ Radix: 발한·진토 / Rhizoma: 온리(溫裏) → 생강·건강 쪽 효능\n✗ Radix: 해열·발한 / Rhizoma: 숙취 → 갈근·갈화의 짝\n근거: 창작 해설(울금·아출 카드) / 족보 2025-2 12번(아출 = 건위·구어혈)"
+  },
+  {
+   "id": 2,
+   "question": "[같은 식물 · Zingiberaceae] Curcuma longa 뿌리줄기(강황)의 지표성분으로 가장 알맞은 것을 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. yakuchinone\nㄴ. turmerone\nㄷ. 6-gingerol\nㄹ. curcumin",
+   "answer": [
+    "ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Curcumae Radix = 울금 (생강과 Zingiberaceae)\n생강과 성분을 섞은 함정. 강황 지표 = curcumin.\n정답: ㄹ\n\n보기 풀이\n✗ ㄱ. yakuchinone → 익지인 성분(생강과)\n✗ ㄴ. turmerone → 강황·울금의 정유 성분 — 지표성분은 아님\n✗ ㄷ. 6-gingerol → 건강(생강)의 지표\n✔ ㄹ. curcumin → 노란 색소, diarylheptanoid(C6–C7–C6)\n근거: 족보 2023-2 15번·2024-1 50번 / 노트 10주"
+  },
+  {
+   "id": 3,
+   "question": "[같은 식물 · Zingiberaceae] Zingiberis Rhizoma(말린 것)와 Zingiberis Rhizoma Recens(신선한 것)에 대한 설명으로 옳지 않은 것은?",
+   "choices": [
+    "Zingiberis Rhizoma Recens 를 건조하는 과정에서 shogaol 의 양이 증가한다",
+    "담즙 분비 증가·구토 억제 효과가 있어 멀미, 수술 후나 임산부의 구토에 효과적이다",
+    "진정·진통·일과성 혈압강하 및 위운동 억제 작용이 있다",
+    "Zingiberis Rhizoma 가 Zingiberis Rhizoma Recens 보다 땀 배출로 인한 발한 효과가 더 크다",
+    "항암 효능을 가진다"
+   ],
+   "answer": "Zingiberis Rhizoma 가 Zingiberis Rhizoma Recens 보다 땀 배출로 인한 발한 효과가 더 크다",
+   "explanation": "Zingiberis Rhizoma = 건강 / Zingiberis Rhizoma Recens = 생강 (생강과 Zingiberaceae)\n같은 생강 Zingiber officinale 뿌리줄기: 생강 = 신선한 것(Recens), 건강 = 주피를 벗겨 쪄서 말린 것.\n생강 = 6-gingerol 위주(6-shogaol 거의 없음) → 발한 강함(해표약, 辛溫). 건강 = 6-shogaol 많음(온리약, 辛熱), 지표 6-gingerol 0.4%↑.\n\n보기 풀이\n✗ Zingiberis Rhizoma Recens 를 건조하는 과정에서 shogaol 의 양이 증가한다 → 맞음 — 6-gingerol이 탈수되어 6-shogaol\n✗ 담즙 분비 증가·구토 억제 효과가 있어 멀미, 수술 후나 임산부의 구토에 효과적이다 → 맞음 — 공통 건위·진토\n✗ 진정·진통·일과성 혈압강하 및 위운동 억제 작용이 있다 → 맞음 — 6-gingerol·6-shogaol 공통\n✔ Zingiberis Rhizoma 가 Zingiberis Rhizoma Recens 보다 땀 배출로 인한 발한 효과가 더 크다 → 틀림 — 발한은 생강 > 건강\n✗ 항암 효능을 가진다 → 맞음 — 6-gingerol, 4-shogaol\n근거: 족보 2024-1 22번·2025-2 22번 / 노트 11주 / 창작 해설(건강·생강 카드)"
+  },
+  {
+   "id": 4,
+   "question": "[같은 식물 · Zingiberaceae] Zingiberis Rhizoma Recens 를 말리고 가열하는 동안 6-gingerol 이 탈수되어 늘어나는 성분은? (주관식)",
+   "answer": [
+    "6-shogaol",
+    "shogaol",
+    "쇼가올",
+    "6-쇼가올"
+   ],
+   "strict": true,
+   "explanation": "Zingiberis Rhizoma = 건강 / Zingiberis Rhizoma Recens = 생강 (생강과 Zingiberaceae)\n생강(6-gingerol 위주) → 건조·가열 → 6-gingerol 탈수 → 6-shogaol 증가 = 건강. 그래서 발한은 생강 > 건강, 항염은 6-shogaol.\n근거: 노트 11주 / 족보 2024-1 22번·2025-2 22번 보기 / 창작 해설(건강 카드)"
+  },
+  {
+   "id": 5,
+   "question": "[같은 식물 · Zingiberaceae] 6-gingerol·6-shogaol 의 공통 약리로 옳은 것을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. 진정\nㄴ. 진통\nㄷ. 일과성 혈압강하\nㄹ. 위운동 촉진",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Zingiberis Rhizoma = 건강 / Zingiberis Rhizoma Recens = 생강 (생강과 Zingiberaceae)\n6-gingerol·6-shogaol 공통: 진정·진통·일과성 혈압강하·위운동 억제. 항암 = 6-gingerol·4-shogaol, 항염 = 6-shogaol, 담즙 분비↑ = 6-gingerol.\n※ 자료마다 다름: 족보 2023-2 25번·2024-1 21번(6-gingerol 생리활성: 진통·소염·해열·위운동 억제 → 모두 정답 처리)의 '해열'은 노트·카드 목록에 없다.\n정답: ㄱ, ㄴ, ㄷ\n\n보기 풀이\n✔ ㄱ. 진정 → 공통\n✔ ㄴ. 진통 → 공통\n✔ ㄷ. 일과성 혈압강하 → 공통\n✗ ㄹ. 위운동 촉진 → 반대 — 위운동 '억제'\n근거: 족보 2023-2 25번·2024-1 21번 / 노트 11주 / 창작 해설(건강 카드)"
+  },
+  {
+   "id": 6,
+   "question": "[같은 식물 · Scrophulariaceae] Rehmanniae Radix(생지황)에는 많으나 건지황과 Rehmanniae Radix Preparata 에는 상대적으로 적은 성분은?",
+   "choices": [
+    "manninotriose",
+    "raffinose",
+    "5-hydroxymethyl-2-furaldehyde",
+    "sucrose",
+    "stachyose"
+   ],
+   "answer": "stachyose",
+   "explanation": "Rehmanniae Radix = 지황 / Rehmanniae Radix Preparata = 숙지황 (현삼과 Scrophulariaceae)\n지황 Rehmannia glutinosa 뿌리: 신선한 것 = 생지황, 말린 것 = 건지황, 술 등과 찌고 말리기를 반복 = 숙지황(Preparata).\n가공할수록 stachyose·catalpol(iridoid)↓, manninotriose↑, 5-HMF 생성. (catalpol도 줄지만 족보 대표 답은 stachyose)\n\n보기 풀이\n✗ manninotriose → 반대 — 건지황·숙지황에 많아진다\n✗ raffinose → 족보 오답 보기(증감 방향은 자료에 없음)\n✗ 5-hydroxymethyl-2-furaldehyde → 반대 — 찔 때 생겨 숙지황 지표(0.1%↑)\n✗ sucrose → 족보 오답 보기(증감 방향은 자료에 없음)\n✔ stachyose → 생지황에 가장 많은 당 — 말리고 찌면 분해\n근거: 족보 2022-2 27번·2023-2 40번·2025-2 8번(3회) / 노트 11주 / 창작 해설(지황·숙지황 카드)"
+  },
+  {
+   "id": 7,
+   "question": "[같은 식물 · Scrophulariaceae] Rehmanniae Radix 를 쪄서 Rehmanniae Radix Preparata 로 만들 때 늘어나거나 새로 생기는 성분을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. 5-hydroxymethyl-2-furaldehyde(5-HMF)\nㄴ. manninotriose\nㄷ. stachyose\nㄹ. catalpol",
+   "answer": [
+    "ㄱㄴ",
+    "ㄱ,ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ ㄴ"
+   ],
+   "strict": true,
+   "explanation": "Rehmanniae Radix = 지황 / Rehmanniae Radix Preparata = 숙지황 (현삼과 Scrophulariaceae)\n생지황 → 숙지황: stachyose·catalpol↓ / manninotriose↑ / 5-HMF 생성.\n정답: ㄱ, ㄴ\n\n보기 풀이\n✔ ㄱ. 5-hydroxymethyl-2-furaldehyde(5-HMF) → 찔 때 생성 — 숙지황 지표\n✔ ㄴ. manninotriose → 숙지황에 많음\n✗ ㄷ. stachyose → 생지황에 가장 많고 가공하면 줄어듦\n✗ ㄹ. catalpol → 생지황보다 적어짐(iridoid 배당체 감소)\n근거: 족보 2022-2 27번(stachyose vs manninotriose)·2023-2 40번 / 노트 11주 / 창작 해설(숙지황 카드)"
+  },
+  {
+   "id": 8,
+   "question": "[같은 식물 · Scrophulariaceae] Rehmanniae Radix Preparata 의 약전 지표성분은?",
+   "choices": [
+    "catalpol",
+    "rehmannioside A, D",
+    "stachyose",
+    "5-hydroxymethyl-2-furaldehyde",
+    "mannitol"
+   ],
+   "answer": "5-hydroxymethyl-2-furaldehyde",
+   "explanation": "Rehmanniae Radix Preparata = 숙지황 / Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n숙지황 지표 = 5-HMF 0.1% 이상. 숙지황 확인시험: 물 여액 + Fehling 가열 → 적자~적갈색 침전(환원당).\n\n보기 풀이\n✗ catalpol → 생지황의 대표 iridoid(숙지황에서는 감소)\n✗ rehmannioside A, D → 지황의 iridoid 배당체\n✗ stachyose → 생지황에 가장 많은 당\n✔ 5-hydroxymethyl-2-furaldehyde → 숙지황 지표 0.1%↑ — 찔 때 생김\n✗ mannitol → 지황의 기타 성분\n근거: 족보 2025-2 30번·2024-1 주2-6번·2023-1 4-5번 / 창작 해설(숙지황 카드)"
+  },
+  {
+   "id": 9,
+   "question": "[같은 식물 · Scrophulariaceae] Rehmanniae Radix Preparata 의 지표성분인 다음 구조의 이름을 풀어 쓰시오.\n[[smi:OCc1ccc(C=O)o1]] (주관식)",
+   "answer": [
+    "5-hydroxymethyl-2-furaldehyde",
+    "5-hydroxymethylfurfural",
+    "5-hydroxymethyl-2-furfural"
+   ],
+   "strict": true,
+   "explanation": "Rehmanniae Radix Preparata = 숙지황 (현삼과 Scrophulariaceae)\n5-HMF = 5-hydroxymethyl-2-furaldehyde(5-hydroxymethylfurfural). furan 고리 + CH₂OH + CHO. 지황을 찔 때(당 분해) 생겨 숙지황 지표(0.1%↑).\n근거: 족보 2020-2 4번·2022-2 주5번(같은 구조 2회) / 창작 해설(숙지황 카드)"
+  },
+  {
+   "id": 10,
+   "question": "[같은 식물 · Scrophulariaceae] Rehmanniae Radix Preparata 에만 있고 건지황·생지황에는 없는 약리 작용은?",
+   "choices": [
+    "뇌세포 보호(catalpol)",
+    "항알러지",
+    "말초혈관 순환 개선(적혈구 탄력성↑, 섬유소 분해 촉진)",
+    "혈당강하(catalpol)",
+    "간세포 보호(iridoid 배당체)"
+   ],
+   "answer": "말초혈관 순환 개선(적혈구 탄력성↑, 섬유소 분해 촉진)",
+   "explanation": "Rehmanniae Radix Preparata = 숙지황 / Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n지황: 강심·이뇨·혈당강하(catalpol), 뇌세포·간세포 보호 → 생지황 = 청열·양혈. 숙지황: 말초혈관 순환 개선 + 보혈·강장.\n\n보기 풀이\n✗ 뇌세포 보호(catalpol) → 생지황의 약리\n✗ 항알러지 → 지황·숙지황 모두에 있음\n✔ 말초혈관 순환 개선(적혈구 탄력성↑, 섬유소 분해 촉진) → 숙지황에만 — 건지황·생지황에는 없음\n✗ 혈당강하(catalpol) → 생지황의 약리\n✗ 간세포 보호(iridoid 배당체) → 생지황의 약리\n근거: 창작 해설(지황·숙지황 카드)"
+  }
+ ]
+}

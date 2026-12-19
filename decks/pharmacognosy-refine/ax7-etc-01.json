@@ -1,0 +1,135 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-etc-01",
+ "subject": "생약학 족보",
+ "title": "⑦ 기타 족보 포인트 01 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기타 · Leguminosae] Ordeal bean 으로 불리는 생약의 기원식물은?",
+   "choices": [
+    "Myristica fragrans",
+    "Coix lacryma-jobi var. mayuen",
+    "Plantago asiatica",
+    "Coffea arabica",
+    "Physostigma venenosum"
+   ],
+   "answer": "Physostigma venenosum",
+   "explanation": "Physostigmatis Semen = 카라발두 (콩과 Leguminosae)\nOrdeal bean = Calabar bean: 옛날 죄인 판별(시죄)에 먹인 독콩. physostigmine(= eserine).\n\n보기 풀이\n✗ Myristica fragrans → 육두구(육두구과)\n✗ Coix lacryma-jobi var. mayuen → 의이인(벼과)\n✗ Plantago asiatica → 차전자(질경이과)\n✗ Coffea arabica → 커피두(꼭두서니과)\n✔ Physostigma venenosum → 카라발두(Calabar bean, 콩과)\n근거: 족보 2022-2 3번·2025-2 17번 / 노트 14주"
+  },
+  {
+   "id": 2,
+   "question": "[기타 · Leguminosae] Physostigmatis Semen 의 적응증으로 옳은 것을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. 초기 녹내장\nㄴ. 근무력증\nㄷ. 뇌졸중\nㄹ. 수술 후 장마비",
+   "answer": [
+    "ㄱㄴㄹ",
+    "ㄱ,ㄴ,ㄹ",
+    "ㄱ, ㄴ, ㄹ",
+    "ㄱ ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Physostigmatis Semen = 카라발두 (콩과 Leguminosae)\nphysostigmine(콜린에스터라제 억제) → 부교감 흥분. 그 밖에 strychnine·atropine·curare 해독. 스코폴리아(부교감 차단)와 반대짝.\n정답: ㄱ, ㄴ, ㄹ\n\n보기 풀이\n✔ ㄱ. 초기 녹내장 → 동공 수축·안압 저하\n✔ ㄴ. 근무력증 → AChE 억제\n✗ ㄷ. 뇌졸중 → 적응증 아님\n✔ ㄹ. 수술 후 장마비 → 장운동 촉진\n근거: 족보 2020-2 11번·2022-2 11번·2025-2 24번(3회) / 노트 14주"
+  },
+  {
+   "id": 3,
+   "question": "[기타 · Leguminosae] Psoraleae Semen 의 한자명은?",
+   "choices": [
+    "決明子",
+    "白芷",
+    "骨碎補",
+    "地骨皮",
+    "補骨脂"
+   ],
+   "answer": "補骨脂",
+   "explanation": "Psoraleae Semen = 보골지 (콩과 Leguminosae)\n보골지(콩과 Psoralea corylifolia): psoralen → 멜라닌 생성 촉진(백반증). 주의: 정자 생성 방해.\n\n보기 풀이\n✗ 決明子 → 결명자\n✗ 白芷 → 백지\n✗ 骨碎補 → 골쇄보\n✗ 地骨皮 → 지골피\n✔ 補骨脂 → 보골지\n근거: 족보 2020-2 23번·2022-2 24번(보기 한자는 재구성)"
+  },
+  {
+   "id": 4,
+   "question": "[기타 · Leguminosae] Psoraleae Semen 의 생리활성으로 옳은 것은?",
+   "choices": [
+    "진해거담",
+    "부교감신경 흥분",
+    "항말라리아",
+    "멜라닌 생성 촉진",
+    "신미성 건위"
+   ],
+   "answer": "멜라닌 생성 촉진",
+   "explanation": "Psoraleae Semen = 보골지 (콩과 Leguminosae)\n보골지: furanocoumarin psoralen·angelicin → 멜라닌 생성 촉진, 관상동맥 확장, 자궁출혈 억제.\n\n보기 풀이\n✗ 진해거담 → 길경·원지·세네가 등\n✗ 부교감신경 흥분 → 카라발두\n✗ 항말라리아 → 향부자 α-cyperone(족보 해설)\n✔ 멜라닌 생성 촉진 → psoralen 광감작 → 백반증\n✗ 신미성 건위 → 건강 등\n근거: 족보 2020-2 15번·2022-2 17번·2025-2 45번(3회) / 창작 해설(보골지 카드)"
+  },
+  {
+   "id": 5,
+   "question": "[기타 · Leguminosae] 급만성 신염에 쓰고, 소아의 키 성장과 노인 강장 목적으로 쓰이며 보중익기탕의 주요 구성 생약인 것은?",
+   "choices": [
+    "Scutellariae Radix",
+    "Polygalae Radix",
+    "Morindae Radix",
+    "Astragali Radix",
+    "Scrophulariae Radix"
+   ],
+   "answer": "Astragali Radix",
+   "explanation": "Astragali Radix = 황기 (콩과 Leguminosae)\n황기 = 소아 키 성장·노인 강장·보중익기탕.\n\n보기 풀이\n✗ Scutellariae Radix → 황금\n✗ Polygalae Radix → 원지\n✗ Morindae Radix → 파극천\n✔ Astragali Radix → 황기 — astragaloside(cycloartane형 saponin)\n✗ Scrophulariae Radix → 현삼\n근거: 족보 2022-2 35번·2023-2 53번·2025-2 85번(3회)"
+  },
+  {
+   "id": 6,
+   "question": "[기타 · Leguminosae] 다음 구조식의 성분을 함유한 생약은?\n[[smi:COc1cc2c(cc1OC)C1C(=O)c3ccc4OC(C(C)=C)Cc4c3OC1CO2]]",
+   "choices": [
+    "Astragali Radix",
+    "Sophorae Radix",
+    "Derridis Radix",
+    "Glycyrrhizae Radix et Rhizoma",
+    "Puerariae Radix"
+   ],
+   "answer": "Derridis Radix",
+   "explanation": "Derridis Radix = 데리스근 (콩과 Leguminosae)\n오답 모두 콩과 — 같은 과 안에서 구조로 구별.\n\n보기 풀이\n✗ Astragali Radix → 황기 — astragaloside\n✗ Sophorae Radix → 고삼 — matrine\n✔ Derridis Radix → rotenone(rotenoid) → 데리스근\n✗ Glycyrrhizae Radix et Rhizoma → 감초 — glycyrrhizin\n✗ Puerariae Radix → 갈근 — puerarin\n근거: 족보 2023-1 4-2번·2024-1 주4-1번"
+  },
+  {
+   "id": 7,
+   "question": "[기타 · Umbelliferae] Peucedani Radix 의 기원식물 학명을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. Angelica acutiloba\nㄴ. Angelica decursiva\nㄷ. Angelica koreana\nㄹ. Peucedanum praeruptorum",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Peucedani Radix = 전호 (산형과 Umbelliferae)\n전호 = 바디나물 A. decursiva·백화전호 P. praeruptorum.\n정답: ㄴ, ㄹ\n\n보기 풀이\n✗ ㄱ. Angelica acutiloba → 일당귀\n✔ ㄴ. Angelica decursiva → 바디나물\n✗ ㄷ. Angelica koreana → 강활 계열 이름\n✔ ㄹ. Peucedanum praeruptorum → 백화전호\n근거: 족보 2023-2 5번 / origin_data"
+  },
+  {
+   "id": 8,
+   "question": "[기타 · Umbelliferae] 다음 구조식의 성분을 함유한 생약은?\n[[smi:CC(C)=CCOc1c2occc2cc2ccc(=O)oc12]]",
+   "choices": [
+    "Bupleuri Radix",
+    "Angelicae Gigantis Radix",
+    "Platycodi Radix",
+    "Glycyrrhizae Radix et Rhizoma",
+    "Angelicae Dahuricae Radix"
+   ],
+   "answer": "Angelicae Dahuricae Radix",
+   "explanation": "Angelicae Dahuricae Radix = 백지 (산형과 Umbelliferae)\n구릿대의 뿌리 = Angelicae Dahuricae Radix(족보 2025-2 71번).\n\n보기 풀이\n✗ Bupleuri Radix → 시호 — saikosaponin\n✗ Angelicae Gigantis Radix → 당귀 — decursin(pyranocoumarin)\n✗ Platycodi Radix → 길경 — platycodin\n✗ Glycyrrhizae Radix et Rhizoma → 감초\n✔ Angelicae Dahuricae Radix → imperatorin(furanocoumarin) → 백지(구릿대 뿌리)\n근거: 족보 2023-1 4-11번·2025-2 71번"
+  },
+  {
+   "id": 9,
+   "question": "[기타 · Campanulaceae] 강장약으로 식욕부진·설사·사지무력·피로(비위허약)에 쓰이는 생약은?",
+   "choices": [
+    "Atractylodis Rhizoma Alba",
+    "Angelicae Gigantis Radix",
+    "Cnidii Rhizoma",
+    "Dioscoreae Rhizoma",
+    "Codonopsis Pilosulae Radix"
+   ],
+   "answer": "Codonopsis Pilosulae Radix",
+   "explanation": "Codonopsis Pilosulae Radix = 당삼 (초롱꽃과 Campanulaceae)\n당삼 = 강장(피로 회복·허약·설사).\n\n보기 풀이\n✗ Atractylodis Rhizoma Alba → 백출 — 건위·안태\n✗ Angelicae Gigantis Radix → 당귀 — 보혈·구어혈\n✗ Cnidii Rhizoma → 천궁\n✗ Dioscoreae Rhizoma → 산약 — 자양·지사(족보 오답 보기)\n✔ Codonopsis Pilosulae Radix → 당삼(만삼, 초롱꽃과)\n근거: 족보 2023-2 58번·2024-1 19번·2025-2 52번(3회)"
+  },
+  {
+   "id": 10,
+   "question": "[기타 · Labiatae] 다음 성상에 해당하는 생약은?\n바깥면은 황갈색 또는 진한 노란색, 질은 단단하나 절단하기 쉽고, 자른 면은 노란색·중심부 적갈색. 햇수가 오래된 것은 뿌리 가운데가 썩거나 비어 어두운 갈색~적갈색. 냄새는 거의 없고 맛은 약간 쓰다.",
+   "choices": [
+    "Scutellariae Radix",
+    "Sophorae Radix",
+    "Astragali Radix",
+    "Phellodendri Cortex",
+    "Coptidis Rhizoma"
+   ],
+   "answer": "Scutellariae Radix",
+   "explanation": "Scutellariae Radix = 황금 (꿀풀과 Labiatae)\n'뿌리의 가운데가 썩음/비어 있음'이 단서 → 황금.\n\n보기 풀이\n✔ Scutellariae Radix → 황금 — 오래되어 속이 빈 것 = 고금(枯芩)\n✗ Sophorae Radix → 고삼\n✗ Astragali Radix → 황기\n✗ Phellodendri Cortex → 황백\n✗ Coptidis Rhizoma → 황련\n근거: 족보 2025-2 87번"
+  }
+ ]
+}

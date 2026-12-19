@@ -1,0 +1,115 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-region-01",
+ "subject": "생약학 족보",
+ "title": "⑦ 원산지 01 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[원산지 · Leguminosae] 원산지(주산지)가 '말레이반도·수마트라·보르네오·대만'인 생약은? (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "데리스근",
+    "Derridis Radix"
+   ],
+   "strict": true,
+   "explanation": "Derridis Radix = 데리스근 (콩과 Leguminosae)\n데리스근 → 말레이반도·수마트라·보르네오·대만\n근거: 족보 2022-2 주4-1번·2023-1 3-1번"
+  },
+  {
+   "id": 2,
+   "question": "[원산지 · Leguminosae] 원산지(주산지)가 '서아프리카'인 생약은? (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "카라발두",
+    "Physostigmatis Semen",
+    "스트로판투스",
+    "Strophanthi Semen"
+   ],
+   "strict": true,
+   "explanation": "Physostigmatis Semen = 카라발두 (콩과 Leguminosae) / Strophanthi Semen = 스트로판투스 (협죽도과 Apocynaceae)\n카라발두 → 서아프리카\n※ 스트로판투스는 동·서아프리카 늪지역 → 함께 인정.\n근거: 창작 해설(산지 축)"
+  },
+  {
+   "id": 3,
+   "question": "[원산지 · Umbelliferae] 원산지(주산지)가 '일본'인 생약은? (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "일당귀",
+    "Japonicae Angelicae Radix"
+   ],
+   "strict": true,
+   "explanation": "Japonicae Angelicae Radix = 일당귀 (산형과 Umbelliferae)\n일당귀 → 일본\n참당귀 = 한국, 중국당귀 = 중국.\n근거: 창작 해설(산지 축)"
+  },
+  {
+   "id": 4,
+   "question": "[원산지 · Araliaceae] 원산지(주산지)가 '중국 운남·광서(사천·호북도)'인 생약은? (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "삼칠",
+    "Notoginseng Radix et Rhizoma"
+   ],
+   "strict": true,
+   "explanation": "Notoginseng Radix et Rhizoma = 삼칠 (두릅나무과 Araliaceae)\n삼칠 → 중국 운남·광서(사천·호북도)\n별명 전칠.\n근거: 창작 해설(산지 축)"
+  },
+  {
+   "id": 5,
+   "question": "[원산지 · Compositae] 원산지(주산지)가 '인도·중국'인 생약은? (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "목향",
+    "Aucklandiae Radix"
+   ],
+   "strict": true,
+   "explanation": "Aucklandiae Radix = 목향 (국화과 Compositae)\n목향 → 인도·중국\n근거: 창작 해설(산지 축)"
+  },
+  {
+   "id": 6,
+   "question": "[원산지 · Polygalaceae] 원산지(주산지)가 '북미(미국 동부)'인 생약은? (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "세네가",
+    "Senegae Radix",
+    "히드라스티스근",
+    "Hydrastidis Rhizoma"
+   ],
+   "strict": true,
+   "explanation": "Senegae Radix = 세네가 (원지과 Polygalaceae) / Hydrastidis Rhizoma = 히드라스티스근 (미나리아재비과 Ranunculaceae)\n세네가 → 북미(미국 동부)\n※ 창작 산지 축은 히드라스티스근도 북아메리카 → 함께 인정. 족보는 근류 보기 중이라 세네가.\n근거: 족보 2021-2 5번·2022-2 주4-2번·2023-1 3-2번(답 = 세네가)"
+  },
+  {
+   "id": 7,
+   "question": "[원산지 · Polygalaceae] 원산지가 북아메리카인 생약을 범위 생약 중에서 모두 쓰시오 (2개, 한글 생약명). (주관식, 모두 쓰시오)",
+   "answer": "세네가 · 히드라스티스근",
+   "keywords": [
+    "세네가",
+    "히드라스티스근"
+   ],
+   "strict": true,
+   "explanation": "Senegae Radix = 세네가 (원지과 Polygalaceae) / Hydrastidis Rhizoma = 히드라스티스근 (미나리아재비과 Ranunculaceae)\n세네가(원지과, Polygala senega 뿌리) · 히드라스티스근(미나리아재비과, Hydrastis canadensis — berberine·hydrastine).\n근거: 족보 2021-2 5번·2022-2 주4-2번(세네가) / 창작 해설(산지 축)"
+  },
+  {
+   "id": 8,
+   "question": "[원산지 · Gentianaceae] 원산지(주산지)가 '유럽'인 생약은? (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "겐티아나근",
+    "Gentianae Luteae Radix et Rhizoma",
+    "벨라돈나근",
+    "Belladonnae Radix"
+   ],
+   "strict": true,
+   "explanation": "Gentianae Luteae Radix et Rhizoma = 겐티아나근 (용담과 Gentianaceae) / Belladonnae Radix = 벨라돈나근 (가지과 Solanaceae)\n겐티아나근 → 유럽\n※ 벨라돈나근도 유럽 → 함께 인정.\n근거: 창작 해설(산지 축)"
+  },
+  {
+   "id": 9,
+   "question": "[원산지 · Gentianaceae] 원산지가 유럽인 생약을 범위 생약 중에서 모두 쓰시오 (2개, 한글 생약명). (주관식, 모두 쓰시오)",
+   "answer": "겐티아나근 · 벨라돈나근",
+   "keywords": [
+    "겐티아나근",
+    "벨라돈나근"
+   ],
+   "strict": true,
+   "explanation": "Gentianae Luteae Radix et Rhizoma = 겐티아나근 (용담과 Gentianaceae) / Belladonnae Radix = 벨라돈나근 (가지과 Solanaceae)\n겐티아나근(용담과, Gentiana lutea) · 벨라돈나근(가지과, Atropa belladonna).\n근거: 창작 해설(산지 축)"
+  },
+  {
+   "id": 10,
+   "question": "[원산지 · Apocynaceae] 원산지(주산지)가 '인도(주산지)·버마·파키스탄·스리랑카·태국'인 생약은? (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "인도사목",
+    "Rauwolfiae Radix"
+   ],
+   "strict": true,
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n인도사목 → 인도(주산지)·버마·파키스탄·스리랑카·태국\n근거: 족보 2022-2 주4-3번·2023-1 3-3번·2024-1 주3-2번"
+  }
+ ]
+}
