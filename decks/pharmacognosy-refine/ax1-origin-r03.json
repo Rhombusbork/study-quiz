@@ -14,7 +14,7 @@
     "Coffea arabica"
    ],
    "answer": "Coffea arabica",
-   "explanation": "Coffeae Semen = 커피두 = 커피나무의 씨\n과: 꼭두서니과 Rubiaceae\n기원: 커피나무 Coffea arabica\n약용부위: 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Rheum palmatum → 장엽대황 → Rhei Radix et Rhizoma 대황\n✗ Morinda officinalis → 파극천 → Morindae Radix 파극천\n✗ Rubia akane → 꼭두서니 → Rubiae Radix 천초근\n✗ Cephaelis ipecacuanha → 토근 → Ipecacuanhae Radix et Rhizoma 토근\n✔ Coffea arabica → 커피나무 → Coffeae Semen 커피두"
+   "explanation": "Coffeae Semen = 커피두 = 커피나무의 씨\n과: 꼭두서니과 Rubiaceae\n기원: 커피나무 Coffea arabica\n약용부위: 씨\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Rheum palmatum (다른 과: 마디풀과) → 장엽대황 → Rhei Radix et Rhizoma 대황\n✗ Morinda officinalis → 파극천 → Morindae Radix 파극천\n✗ Rubia akane → 꼭두서니 → Rubiae Radix 천초근\n✗ Cephaelis ipecacuanha → 토근 → Ipecacuanhae Radix et Rhizoma 토근\n✔ Coffea arabica → 커피나무 → Coffeae Semen 커피두"
   },
   {
    "id": 2,
@@ -27,7 +27,7 @@
     "Coix lacryma-jobi var. mayuen"
    ],
    "answer": "Phragmites communis",
-   "explanation": "Phragmitis Rhizoma = 노근 = 갈대의 뿌리줄기\n과: 벼과 Gramineae\n기원: 갈대 Phragmites communis\n약용부위: 뿌리줄기\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✔ Phragmites communis → 갈대 → Phragmitis Rhizoma 노근\n✗ Imperata cylindrica var. koenigii → 띠 → Imperatae Rhizoma 모근\n✗ Aconitum carmichaeli → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오\n✗ Codonopsis pilosula → 당삼 → Codonopsis Pilosulae Radix 당삼\n✗ Coix lacryma-jobi var. mayuen → 율무 → Coicis Semen 의이인"
+   "explanation": "Phragmitis Rhizoma = 노근 = 갈대의 뿌리줄기\n과: 벼과 Gramineae\n기원: 갈대 Phragmites communis\n약용부위: 뿌리줄기\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✔ Phragmites communis → 갈대 → Phragmitis Rhizoma 노근\n✗ Imperata cylindrica var. koenigii → 띠 → Imperatae Rhizoma 모근\n✗ Aconitum carmichaeli (다른 과: 미나리아재비과) → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오\n✗ Codonopsis pilosula (다른 과: 초롱꽃과) → 당삼 → Codonopsis Pilosulae Radix 당삼\n✗ Coix lacryma-jobi var. mayuen → 율무 → Coicis Semen 의이인"
   },
   {
    "id": 3,
@@ -40,7 +40,7 @@
     "Imperata cylindrica var. koenigii"
    ],
    "answer": "Imperata cylindrica var. koenigii",
-   "explanation": "Imperatae Rhizoma = 모근 = 띠의 뿌리줄기\n과: 벼과 Gramineae\n기원: 띠 Imperata cylindrica var. koenigii\n약용부위: 뿌리줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Coix lacryma-jobi var. mayuen → 율무 → Coicis Semen 의이인\n✗ Phragmites communis → 갈대 → Phragmitis Rhizoma 노근\n✗ Lithospermum erythrorhizon → 지치 → Lithospermi Radix 자근\n✗ Fritillaria thunbergii → 절패모 → Fritillariae Thunbergii Bulbus 절패모\n✔ Imperata cylindrica var. koenigii → 띠 → Imperatae Rhizoma 모근"
+   "explanation": "Imperatae Rhizoma = 모근 = 띠의 뿌리줄기\n과: 벼과 Gramineae\n기원: 띠 Imperata cylindrica var. koenigii\n약용부위: 뿌리줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Coix lacryma-jobi var. mayuen → 율무 → Coicis Semen 의이인\n✗ Phragmites communis → 갈대 → Phragmitis Rhizoma 노근\n✗ Lithospermum erythrorhizon (다른 과: 지치과) → 지치 → Lithospermi Radix 자근\n✗ Fritillaria thunbergii (다른 과: 백합과) → 절패모 → Fritillariae Thunbergii Bulbus 절패모\n✔ Imperata cylindrica var. koenigii → 띠 → Imperatae Rhizoma 모근"
   },
   {
    "id": 4,
@@ -131,7 +131,7 @@
     "Arisaema amurense var. serratum"
    ],
    "answer": "Acorus gramineus",
-   "explanation": "Acori Graminei Rhizoma = 석창포 = 석창포의 뿌리줄기\n과: 천남성과 Araceae\n기원: 석창포 Acorus gramineus\n약용부위: 뿌리줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Acorus gramineus → 석창포 → Acori Graminei Rhizoma 석창포\n✗ Stemona japonica → 만생백부 → Stemonae Radix 백부근\n✗ Pinellia ternata → 반하 → Pinelliae Tuber 반하\n✗ Coptis japonica → 황련 → Coptidis Rhizoma 황련\n✗ Arisaema amurense var. serratum → 천남성 → Arisaematis Rhizoma 천남성"
+   "explanation": "Acori Graminei Rhizoma = 석창포 = 석창포의 뿌리줄기\n과: 천남성과 Araceae\n기원: 석창포 Acorus gramineus\n약용부위: 뿌리줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Acorus gramineus → 석창포 → Acori Graminei Rhizoma 석창포\n✗ Stemona japonica (다른 과: 백부과) → 만생백부 → Stemonae Radix 백부근\n✗ Pinellia ternata → 반하 → Pinelliae Tuber 반하\n✗ Coptis japonica (다른 과: 미나리아재비과) → 황련 → Coptidis Rhizoma 황련\n✗ Arisaema amurense var. serratum → 천남성 → Arisaematis Rhizoma 천남성"
   }
  ]
 }

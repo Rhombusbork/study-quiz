@@ -27,7 +27,7 @@
     "Asparagus cochinchinensis"
    ],
    "answer": "Pinellia ternata",
-   "explanation": "Pinelliae Tuber = 반하 = 반하의 덩이줄기\n과: 천남성과 Araceae\n기원: 반하 Pinellia ternata\n약용부위: 덩이줄기(주피를 제거한 것)\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Arisaema amurense var. serratum → 천남성 → Arisaematis Rhizoma 천남성\n✗ Acorus gramineus → 석창포 → Acori Graminei Rhizoma 석창포\n✔ Pinellia ternata → 반하 → Pinelliae Tuber 반하\n✗ Glycyrrhiza uralensis → 감초 → Glycyrrhizae Radix et Rhizoma 감초\n✗ Asparagus cochinchinensis → 천문동 → Asparagi Tuber 천문동"
+   "explanation": "Pinelliae Tuber = 반하 = 반하의 덩이줄기\n과: 천남성과 Araceae\n기원: 반하 Pinellia ternata\n약용부위: 덩이줄기(주피를 제거한 것)\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Arisaema amurense var. serratum → 천남성 → Arisaematis Rhizoma 천남성\n✗ Acorus gramineus → 석창포 → Acori Graminei Rhizoma 석창포\n✔ Pinellia ternata → 반하 → Pinelliae Tuber 반하\n✗ Glycyrrhiza uralensis (다른 과: 콩과) → 감초 → Glycyrrhizae Radix et Rhizoma 감초\n✗ Asparagus cochinchinensis (다른 과: 백합과) → 천문동 → Asparagi Tuber 천문동"
   },
   {
    "id": 3,
@@ -40,7 +40,7 @@
     "Acorus gramineus"
    ],
    "answer": "Arisaema amurense var. serratum",
-   "explanation": "Arisaematis Rhizoma = 천남성 = 천남성의 덩이줄기\n과: 천남성과 Araceae\n기원: 천남성 Arisaema amurense var. serratum\n약용부위: 덩이줄기\n참고: 라틴명은 Rhizoma지만 실제 약용부위는 덩이줄기. 동속식물도 기원(미확인). 족보 보기에 Arisaema amurense가 나옴\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Pinellia ternata → 반하 → Pinelliae Tuber 반하\n✗ Torreya nucifera → 비자나무 → Torreyae Semen 비자\n✗ Plantago asiatica → 질경이 → Plantaginis Semen 차전자\n✔ Arisaema amurense var. serratum → 천남성 → Arisaematis Rhizoma 천남성\n✗ Acorus gramineus → 석창포 → Acori Graminei Rhizoma 석창포"
+   "explanation": "Arisaematis Rhizoma = 천남성 = 천남성의 덩이줄기\n과: 천남성과 Araceae\n기원: 천남성 Arisaema amurense var. serratum\n약용부위: 덩이줄기\n참고: 라틴명은 Rhizoma지만 실제 약용부위는 덩이줄기. 동속식물도 기원(미확인). 족보 보기에 Arisaema amurense가 나옴\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Pinellia ternata → 반하 → Pinelliae Tuber 반하\n✗ Torreya nucifera (다른 과: 주목과) → 비자나무 → Torreyae Semen 비자\n✗ Plantago asiatica (다른 과: 질경이과) → 질경이 → Plantaginis Semen 차전자\n✔ Arisaema amurense var. serratum → 천남성 → Arisaematis Rhizoma 천남성\n✗ Acorus gramineus → 석창포 → Acori Graminei Rhizoma 석창포"
   },
   {
    "id": 4,
@@ -53,7 +53,7 @@
     "Allium fistulosum"
    ],
    "answer": "Dioscorea batatas",
-   "explanation": "Dioscoreae Rhizoma = 산약 = 마의 뿌리줄기\n과: 마과 Dioscoreaceae\n기원: 마 Dioscorea batatas, 참마 Dioscorea japonica\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리줄기(담근체)\n참고: 족보: D. tokoro·D. nipponica는 기원이 아님\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Dioscorea nipponica → 부채마(기원 아님)\n✔ Dioscorea batatas → 마 → Dioscoreae Rhizoma 산약\n✗ Dioscorea tokoro → 도꼬로마(기원 아님)\n✗ Linum usitatissimum → 아마 → Lini Semen 아마인\n✗ Allium fistulosum → 파 → Allii Fistulosi Bulbus 총백"
+   "explanation": "Dioscoreae Rhizoma = 산약 = 마의 뿌리줄기\n과: 마과 Dioscoreaceae\n기원: 마 Dioscorea batatas, 참마 Dioscorea japonica\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리줄기(담근체)\n참고: 족보: D. tokoro·D. nipponica는 기원이 아님\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Dioscorea nipponica → 부채마(기원 아님)\n✔ Dioscorea batatas → 마 → Dioscoreae Rhizoma 산약\n✗ Dioscorea tokoro → 도꼬로마(기원 아님)\n✗ Linum usitatissimum (다른 과: 아마과) → 아마 → Lini Semen 아마인\n✗ Allium fistulosum (다른 과: 백합과) → 파 → Allii Fistulosi Bulbus 총백"
   },
   {
    "id": 5,
@@ -66,7 +66,7 @@
     "Polygonum multiflorum"
    ],
    "answer": "Sparganium stoloniferum",
-   "explanation": "Sparganii Rhizoma = 삼릉 = 흑삼릉의 덩이줄기\n과: 흑삼릉과 Sparganiaceae\n기원: 흑삼릉 Sparganium stoloniferum\n약용부위: 덩이줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Atropa belladonna → 벨라돈나 → Belladonnae Radix 벨라돈나근\n✔ Sparganium stoloniferum → 흑삼릉 → Sparganii Rhizoma 삼릉\n✗ Curcuma phaeocaulis → 봉아출 → Curcumae Radix 울금, Curcumae Rhizoma 아출\n✗ Areca catechu → 빈랑 → Arecae Semen 빈랑자\n✗ Polygonum multiflorum → 하수오 → Polygoni Multiflori Radix 하수오"
+   "explanation": "Sparganii Rhizoma = 삼릉 = 흑삼릉의 덩이줄기\n과: 흑삼릉과 Sparganiaceae\n기원: 흑삼릉 Sparganium stoloniferum\n약용부위: 덩이줄기\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Atropa belladonna (다른 과: 가지과) → 벨라돈나 → Belladonnae Radix 벨라돈나근\n✔ Sparganium stoloniferum → 흑삼릉 → Sparganii Rhizoma 삼릉\n✗ Curcuma phaeocaulis (다른 과: 생강과) → 봉아출 → Curcumae Radix 울금, Curcumae Rhizoma 아출\n✗ Areca catechu (다른 과: 야자과) → 빈랑 → Arecae Semen 빈랑자\n✗ Polygonum multiflorum (다른 과: 마디풀과) → 하수오 → Polygoni Multiflori Radix 하수오"
   },
   {
    "id": 6,
@@ -79,7 +79,7 @@
     "Arisaema amurense var. serratum"
    ],
    "answer": "Scopolia japonica",
-   "explanation": "Scopoliae Rhizoma = 스코폴리아근 = 미치광이풀의 뿌리줄기\n과: 가지과 Solanaceae\n기원: 미치광이풀 Scopolia japonica, 서양미치광이풀 Scopolia carniolica\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리줄기\n참고: 라틴 생약명은 덱 자료에 없어 약전 영문·일반 표기를 씀\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Strychnos nux-vomica → 마전 → Strychni Semen 호미카\n✗ Datura stramonium → 독말풀(다투라) → Daturae Folium 다투라엽\n✗ Atropa belladonna → 벨라돈나 → Belladonnae Radix 벨라돈나근\n✔ Scopolia japonica → 미치광이풀 → Scopoliae Rhizoma 스코폴리아근\n✗ Arisaema amurense var. serratum → 천남성 → Arisaematis Rhizoma 천남성"
+   "explanation": "Scopoliae Rhizoma = 스코폴리아근 = 미치광이풀의 뿌리줄기\n과: 가지과 Solanaceae\n기원: 미치광이풀 Scopolia japonica, 서양미치광이풀 Scopolia carniolica\n(약전 기원 2종 — 대표 종을 정답으로 냄)\n약용부위: 뿌리줄기\n참고: 라틴 생약명은 덱 자료에 없어 약전 영문·일반 표기를 씀\n근거: 약전·생약규격집 원문 확인\n\n보기 풀이\n✗ Strychnos nux-vomica (다른 과: 마전과) → 마전 → Strychni Semen 호미카\n✗ Datura stramonium → 독말풀(다투라) → Daturae Folium 다투라엽\n✗ Atropa belladonna → 벨라돈나 → Belladonnae Radix 벨라돈나근\n✔ Scopolia japonica → 미치광이풀 → Scopoliae Rhizoma 스코폴리아근\n✗ Arisaema amurense var. serratum (다른 과: 천남성과) → 천남성 → Arisaematis Rhizoma 천남성"
   },
   {
    "id": 7,
@@ -92,7 +92,7 @@
     "Scopolia japonica"
    ],
    "answer": "Atropa belladonna",
-   "explanation": "Belladonnae Radix = 벨라돈나근 = 벨라돈나의 뿌리\n과: 가지과 Solanaceae\n기원: 벨라돈나 Atropa belladonna\n약용부위: 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Datura stramonium → 독말풀(다투라) → Daturae Folium 다투라엽\n✔ Atropa belladonna → 벨라돈나 → Belladonnae Radix 벨라돈나근\n✗ Myristica fragrans → 육두구 → Myristicae Semen 육두구\n✗ Pueraria lobata → 칡 → Puerariae Radix 갈근, Puerariae Flos 갈화\n✗ Scopolia japonica → 미치광이풀 → Scopoliae Rhizoma 스코폴리아근"
+   "explanation": "Belladonnae Radix = 벨라돈나근 = 벨라돈나의 뿌리\n과: 가지과 Solanaceae\n기원: 벨라돈나 Atropa belladonna\n약용부위: 뿌리\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Datura stramonium → 독말풀(다투라) → Daturae Folium 다투라엽\n✔ Atropa belladonna → 벨라돈나 → Belladonnae Radix 벨라돈나근\n✗ Myristica fragrans (다른 과: 육두구과) → 육두구 → Myristicae Semen 육두구\n✗ Pueraria lobata (다른 과: 콩과) → 칡 → Puerariae Radix 갈근, Puerariae Flos 갈화\n✗ Scopolia japonica → 미치광이풀 → Scopoliae Rhizoma 스코폴리아근"
   },
   {
    "id": 8,
@@ -105,7 +105,7 @@
     "Datura stramonium"
    ],
    "answer": "Datura stramonium",
-   "explanation": "Daturae Folium = 다투라엽 = 독말풀(다투라)의 잎\n과: 가지과 Solanaceae\n기원: 독말풀(다투라) Datura stramonium\n약용부위: 잎\n참고: ⚠ 기원 종(stramonium/metel)을 약전 원문으로 확인하지 못함\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Scopolia japonica → 미치광이풀 → Scopoliae Rhizoma 스코폴리아근\n✗ Pharbitis nil → 나팔꽃 → Pharbitidis Semen 견우자\n✗ Atropa belladonna → 벨라돈나 → Belladonnae Radix 벨라돈나근\n✗ Stemona japonica → 만생백부 → Stemonae Radix 백부근\n✔ Datura stramonium → 독말풀(다투라) → Daturae Folium 다투라엽"
+   "explanation": "Daturae Folium = 다투라엽 = 독말풀(다투라)의 잎\n과: 가지과 Solanaceae\n기원: 독말풀(다투라) Datura stramonium\n약용부위: 잎\n참고: ⚠ 기원 종(stramonium/metel)을 약전 원문으로 확인하지 못함\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✗ Scopolia japonica → 미치광이풀 → Scopoliae Rhizoma 스코폴리아근\n✗ Pharbitis nil (다른 과: 메꽃과) → 나팔꽃 → Pharbitidis Semen 견우자\n✗ Atropa belladonna → 벨라돈나 → Belladonnae Radix 벨라돈나근\n✗ Stemona japonica (다른 과: 백부과) → 만생백부 → Stemonae Radix 백부근\n✔ Datura stramonium → 독말풀(다투라) → Daturae Folium 다투라엽"
   },
   {
    "id": 9,
@@ -118,7 +118,7 @@
     "Angelica decursiva"
    ],
    "answer": "Nuphar japonicum",
-   "explanation": "Nupharis Rhizoma = 천골 = 개연꽃의 뿌리줄기\n과: 수련과 Nymphaeaceae\n기원: 개연꽃 Nuphar japonicum\n약용부위: 뿌리줄기\n참고: 족보: 개연꽃 및 동속식물의 뿌리줄기 = Nupharis Rhizoma\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Clematis mandshurica → 으아리 → Clematidis Radix et Rhizoma 위령선\n✗ Allium sativum → 마늘 → Allii Bulbus 대산\n✔ Nuphar japonicum → 개연꽃 → Nupharis Rhizoma 천골\n✗ Nelumbo nucifera → 연꽃 → Nelumbinis Semen 연자육\n✗ Angelica decursiva → 바디나물 → Peucedani Radix 전호"
+   "explanation": "Nupharis Rhizoma = 천골 = 개연꽃의 뿌리줄기\n과: 수련과 Nymphaeaceae\n기원: 개연꽃 Nuphar japonicum\n약용부위: 뿌리줄기\n참고: 족보: 개연꽃 및 동속식물의 뿌리줄기 = Nupharis Rhizoma\n근거: 족보 보기·정답으로 확인\n\n보기 풀이\n✗ Clematis mandshurica (다른 과: 미나리아재비과) → 으아리 → Clematidis Radix et Rhizoma 위령선\n✗ Allium sativum (다른 과: 백합과) → 마늘 → Allii Bulbus 대산\n✔ Nuphar japonicum → 개연꽃 → Nupharis Rhizoma 천골\n✗ Nelumbo nucifera → 연꽃 → Nelumbinis Semen 연자육\n✗ Angelica decursiva (다른 과: 산형과) → 바디나물 → Peucedani Radix 전호"
   },
   {
    "id": 10,
@@ -131,7 +131,7 @@
     "Raphanus sativus"
    ],
    "answer": "Gastrodia elata",
-   "explanation": "Gastrodiae Rhizoma = 천마 = 천마의 덩이줄기\n과: 난초과 Orchidaceae\n기원: 천마 Gastrodia elata\n약용부위: 덩이줄기(쪄서 말린 것)\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Gastrodia elata → 천마 → Gastrodiae Rhizoma 천마\n✗ Morinda officinalis → 파극천 → Morindae Radix 파극천\n✗ Aconitum carmichaeli → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오\n✗ Dioscorea batatas → 마 → Dioscoreae Rhizoma 산약\n✗ Raphanus sativus → 무 → Raphani Semen 내복자"
+   "explanation": "Gastrodiae Rhizoma = 천마 = 천마의 덩이줄기\n과: 난초과 Orchidaceae\n기원: 천마 Gastrodia elata\n약용부위: 덩이줄기(쪄서 말린 것)\n근거: ⚠ 약전 원문 미확인(일반 지식)\n\n보기 풀이\n✔ Gastrodia elata → 천마 → Gastrodiae Rhizoma 천마\n✗ Morinda officinalis (다른 과: 꼭두서니과) → 파극천 → Morindae Radix 파극천\n✗ Aconitum carmichaeli (다른 과: 미나리아재비과) → 오두 → Aconiti Lateralis Radix Preparata 부자, Aconiti Tuber 천오\n✗ Dioscorea batatas (다른 과: 마과) → 마 → Dioscoreae Rhizoma 산약\n✗ Raphanus sativus (다른 과: 십자화과) → 무 → Raphani Semen 내복자"
   }
  ]
 }
