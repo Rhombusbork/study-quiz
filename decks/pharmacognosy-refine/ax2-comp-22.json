@@ -1,0 +1,130 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-comp-22",
+ "subject": "생약학 족보",
+ "title": "② 성분 22 · 생강과·석죽과 (211~220)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분 · Zingiberaceae] 다음 중 Curcumae Radix 에 들어 있는 성분은?",
+   "choices": [
+    "puerarin",
+    "atratoside",
+    "inokosterone",
+    "turmerone",
+    "emetine"
+   ],
+   "answer": "turmerone",
+   "explanation": "Curcumae Radix = 울금 (생강과 Zingiberaceae)\n기원: 강황 Curcuma longa, 온울금 Curcuma wenyujin, 광서아출 Curcuma kwangsiensis, 봉아출 Curcuma phaeocaulis — 덩이뿌리\n\n성분(자료 전체):\n· 황색 색소(diarylheptanoid) — curcumin\n· 정유 — turmerone, ar-turmerone, zingiberene, 1,8-cineole\n대표 성분(대표 성분 축): curcumin\n\n보기 풀이\n✗ puerarin → 갈근(Puerariae Radix) isoflavonoid — 이 생약 성분 아님\n✗ atratoside → 백미(Cynanchi Atrati Radix et Rhizoma) steroid glycoside(C21 pregnane) — 이 생약 성분 아님\n✗ inokosterone → 우슬(Achyranthis Radix) ecdysteroid(곤충 탈피호르몬) — 이 생약 성분 아님\n✔ turmerone → 울금의 정유\n✗ emetine → 토근(Ipecacuanhae Radix et Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n\n근거: 족보 2023-2, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 10주"
+  },
+  {
+   "id": 2,
+   "question": "[성분 · Zingiberaceae] Curcumae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. ar-turmerone\nㄴ. zingiberene\nㄷ. amarogentin\nㄹ. 1,8-cineole",
+   "answer": [
+    "ㄱㄴㄹ",
+    "ㄱ,ㄴ,ㄹ",
+    "ㄱ, ㄴ, ㄹ",
+    "ㄱ·ㄴ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Curcumae Radix = 울금 (생강과 Zingiberaceae)\n기원: 강황 Curcuma longa, 온울금 Curcuma wenyujin, 광서아출 Curcuma kwangsiensis, 봉아출 Curcuma phaeocaulis — 덩이뿌리\n정답: ㄱ, ㄴ, ㄹ\n\n성분(자료 전체):\n· 황색 색소(diarylheptanoid) — curcumin\n· 정유 — turmerone, ar-turmerone, zingiberene, 1,8-cineole\n대표 성분(대표 성분 축): curcumin\n\n보기 풀이\n○ ㄱ. ar-turmerone → 울금의 정유 (같은 성분: 아출(Curcumae Rhizoma))\n○ ㄴ. zingiberene → 울금의 정유\n✗ ㄷ. amarogentin → 겐티아나근(Gentianae Luteae Radix et Rhizoma) secoiridoid glycoside(고미배당체) — 이 생약 성분 아님\n○ ㄹ. 1,8-cineole → 울금의 정유 (같은 성분: 세신(Asari Radix et Rhizoma))\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Zingiberaceae] Curcumae Rhizoma 의 대표 성분은?",
+   "choices": [
+    "valerenic acid",
+    "aconitine",
+    "curzerenone",
+    "oxypeucedanin",
+    "jervine"
+   ],
+   "answer": "curzerenone",
+   "explanation": "Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n기원: 봉아출 Curcuma phaeocaulis, 광서아출 Curcuma kwangsiensis, 온울금 Curcuma wenyujin — 뿌리줄기(그대로 또는 쪄서 말린 것)\n\n성분(자료 전체):\n· 정유 sesquiterpenoid — curzerenone, ar-turmerone, zederone, curdione, curcumol, germacrone\n· monoterpenoid — 1,4-cineole, α-pinene, camphor\n· curcuminoid — curcumin, demethoxycurcumin, bisdemethoxycurcumin\n· 약리 줄(카드) — curcumenol\n대표 성분(대표 성분 축): curzerenone\n\n보기 풀이\n✗ valerenic acid → 길초근(Valerianae Radix et Rhizoma) sesquiterpenoid — 이 생약 성분 아님\n✗ aconitine → 부자(Aconiti Lateralis Radix Preparata) diterpene alkaloid(aconitine계, 맹독성)·천오(Aconiti Tuber) diterpene alkaloid(aconitine계)·초오(Aconiti Ciliare Tuber) diterpene alkaloid — 이 생약 성분 아님\n✔ curzerenone → 아출의 정유 sesquiterpenoid\n✗ oxypeucedanin → 강활(Osterici seu Notopterygii Radix et Rhizoma) coumarin(furanocoumarin)·백지(Angelicae Dahuricae Radix) furanocoumarin — 이 생약 성분 아님\n✗ jervine → 여로(Veratri Rhizoma) steroidal alkaloid(jeveratrum) — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Zingiberaceae] Curcumae Rhizoma 의 monoterpenoid 성분을 모두 쓰시오 (3개) (α는 a, β는 b로 써도 됨)",
+   "answer": "1,4-cineole · α-pinene · camphor",
+   "keywords": [
+    "1,4-cineole",
+    "α-pinene",
+    "camphor"
+   ],
+   "strict": true,
+   "explanation": "Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n기원: 봉아출 Curcuma phaeocaulis, 광서아출 Curcuma kwangsiensis, 온울금 Curcuma wenyujin — 뿌리줄기(그대로 또는 쪄서 말린 것)\n\n성분(자료 전체):\n· 정유 sesquiterpenoid — curzerenone, ar-turmerone, zederone, curdione, curcumol, germacrone\n· monoterpenoid — 1,4-cineole, α-pinene, camphor\n· curcuminoid — curcumin, demethoxycurcumin, bisdemethoxycurcumin\n· 약리 줄(카드) — curcumenol\n대표 성분(대표 성분 축): curzerenone\n\n정답 풀이 (monoterpenoid 3개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ 1,4-cineole → 아출의 monoterpenoid\n✔ α-pinene → 아출의 monoterpenoid (같은 성분: 육두구(Myristicae Semen))\n✔ camphor → 아출의 monoterpenoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Zingiberaceae] 다음 중 Curcumae Rhizoma 에 들어 있는 성분은?",
+   "choices": [
+    "tanshinone IIA",
+    "armepavine",
+    "ar-turmerone",
+    "onjisaponin",
+    "sanguiin H-6"
+   ],
+   "answer": "ar-turmerone",
+   "explanation": "Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n기원: 봉아출 Curcuma phaeocaulis, 광서아출 Curcuma kwangsiensis, 온울금 Curcuma wenyujin — 뿌리줄기(그대로 또는 쪄서 말린 것)\n\n성분(자료 전체):\n· 정유 sesquiterpenoid — curzerenone, ar-turmerone, zederone, curdione, curcumol, germacrone\n· monoterpenoid — 1,4-cineole, α-pinene, camphor\n· curcuminoid — curcumin, demethoxycurcumin, bisdemethoxycurcumin\n· 약리 줄(카드) — curcumenol\n대표 성분(대표 성분 축): curzerenone\n\n보기 풀이\n✗ tanshinone IIA → 단삼(Salviae Miltiorrhizae Radix) diterpenoid(abietane, quinone) — 이 생약 성분 아님\n✗ armepavine → 연자육(Nelumbinis Semen) alkaloid(benzylisoquinoline·aporphine) — 이 생약 성분 아님\n✔ ar-turmerone → 아출의 정유 sesquiterpenoid (같은 성분: 울금(Curcumae Radix))\n✗ onjisaponin → 원지(Polygalae Radix) triterpenoid saponin — 이 생약 성분 아님\n✗ sanguiin H-6 → 지유(Sanguisorbae Radix) tannin(ellagitannin·gallotannin) — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Zingiberaceae] Curcumae Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. gentianine\nㄴ. curcumol\nㄷ. curdione\nㄹ. zederone",
+   "answer": [
+    "ㄴㄷㄹ",
+    "ㄴ,ㄷ,ㄹ",
+    "ㄴ, ㄷ, ㄹ",
+    "ㄴ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n기원: 봉아출 Curcuma phaeocaulis, 광서아출 Curcuma kwangsiensis, 온울금 Curcuma wenyujin — 뿌리줄기(그대로 또는 쪄서 말린 것)\n정답: ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· 정유 sesquiterpenoid — curzerenone, ar-turmerone, zederone, curdione, curcumol, germacrone\n· monoterpenoid — 1,4-cineole, α-pinene, camphor\n· curcuminoid — curcumin, demethoxycurcumin, bisdemethoxycurcumin\n· 약리 줄(카드) — curcumenol\n대표 성분(대표 성분 축): curzerenone\n\n보기 풀이\n✗ ㄱ. gentianine → 용담(Gentianae Scabrae Radix et Rhizoma) alkaloid·진교(Gentianae Macrophyllae Radix) alkaloid — 이 생약 성분 아님\n○ ㄴ. curcumol → 아출의 정유 sesquiterpenoid\n○ ㄷ. curdione → 아출의 정유 sesquiterpenoid\n○ ㄹ. zederone → 아출의 정유 sesquiterpenoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Zingiberaceae] Curcumae Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. germacrone\nㄴ. curcumin\nㄷ. benzoylaconine\nㄹ. rescinnamine",
+   "answer": [
+    "ㄱㄴ",
+    "ㄱ,ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ·ㄴ"
+   ],
+   "strict": true,
+   "explanation": "Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n기원: 봉아출 Curcuma phaeocaulis, 광서아출 Curcuma kwangsiensis, 온울금 Curcuma wenyujin — 뿌리줄기(그대로 또는 쪄서 말린 것)\n정답: ㄱ, ㄴ\n\n성분(자료 전체):\n· 정유 sesquiterpenoid — curzerenone, ar-turmerone, zederone, curdione, curcumol, germacrone\n· monoterpenoid — 1,4-cineole, α-pinene, camphor\n· curcuminoid — curcumin, demethoxycurcumin, bisdemethoxycurcumin\n· 약리 줄(카드) — curcumenol\n대표 성분(대표 성분 축): curzerenone\n\n보기 풀이\n○ ㄱ. germacrone → 아출의 정유 sesquiterpenoid\n○ ㄴ. curcumin → 아출의 curcuminoid (같은 성분: 울금(Curcumae Radix))\n✗ ㄷ. benzoylaconine → 부자(Aconiti Lateralis Radix Preparata) 법제 산물(카드·족보) — 이 생약 성분 아님\n✗ ㄹ. rescinnamine → 인도사목(Rauwolfiae Radix) indole alkaloid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Zingiberaceae] Curcumae Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. bisdemethoxycurcumin\nㄴ. ginsenoside Re\nㄷ. curcumenol\nㄹ. demethoxycurcumin",
+   "answer": [
+    "ㄱㄷㄹ",
+    "ㄱ,ㄷ,ㄹ",
+    "ㄱ, ㄷ, ㄹ",
+    "ㄱ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n기원: 봉아출 Curcuma phaeocaulis, 광서아출 Curcuma kwangsiensis, 온울금 Curcuma wenyujin — 뿌리줄기(그대로 또는 쪄서 말린 것)\n정답: ㄱ, ㄷ, ㄹ\n\n성분(자료 전체):\n· 정유 sesquiterpenoid — curzerenone, ar-turmerone, zederone, curdione, curcumol, germacrone\n· monoterpenoid — 1,4-cineole, α-pinene, camphor\n· curcuminoid — curcumin, demethoxycurcumin, bisdemethoxycurcumin\n· 약리 줄(카드) — curcumenol\n대표 성분(대표 성분 축): curzerenone\n\n보기 풀이\n○ ㄱ. bisdemethoxycurcumin → 아출의 curcuminoid\n✗ ㄴ. ginsenoside Re → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin·인삼(Ginseng Radix) dammarane계 saponin(PPT) — 이 생약 성분 아님\n○ ㄷ. curcumenol → 아출에 있음(약리 줄(카드)) — 진통\n○ ㄹ. demethoxycurcumin → 아출의 curcuminoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 9,
+   "question": "[성분 · Caryophyllaceae] Stellariae seu Gypsophilae Radix 의 대표 성분은?",
+   "choices": [
+    "curzerenone",
+    "helveticoside",
+    "dichotomin",
+    "nodakenin",
+    "arecoline"
+   ],
+   "answer": "dichotomin",
+   "explanation": "Stellariae seu Gypsophilae Radix = 은시호 (석죽과 Caryophyllaceae)\n기원: 은시호 Stellaria dichotoma var. lanceolata, 대나물 Gypsophila oldhamiana — 뿌리\n\n성분(자료 전체):\n· cyclopeptide — dichotomin, gypsophin\n· flavonoid — 6,8-di-C-galactosyl apigenin\n· triterpenoid saponin — gypsosaponin A~C, quillaic acid\n· steroid — α-spinasterol\n대표 성분(대표 성분 축): dichotomin\n\n보기 풀이\n✗ curzerenone → 아출(Curcumae Rhizoma) 정유 sesquiterpenoid — 이 생약 성분 아님\n✗ helveticoside → 정력자(Lepidii seu Descurainiae Semen) 강심배당체 — 이 생약 성분 아님\n✔ dichotomin → 은시호의 cyclopeptide\n✗ nodakenin → 강활(Osterici seu Notopterygii Radix et Rhizoma) coumarin(furanocoumarin)·당귀(Angelicae Gigantis Radix) coumarin·전호(Peucedani Radix) coumarin(pyranocoumarin, khellactone형) — 이 생약 성분 아님\n✗ arecoline → 빈랑자(Arecae Semen) pyridine alkaloid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 10,
+   "question": "[성분 · Caryophyllaceae] Stellariae seu Gypsophilae Radix 의 triterpenoid saponin 성분을 모두 쓰시오 (2개)",
+   "answer": "gypsosaponin · quillaic acid",
+   "keywords": [
+    "gypsosaponin",
+    "quillaic acid"
+   ],
+   "strict": true,
+   "explanation": "Stellariae seu Gypsophilae Radix = 은시호 (석죽과 Caryophyllaceae)\n기원: 은시호 Stellaria dichotoma var. lanceolata, 대나물 Gypsophila oldhamiana — 뿌리\n\n성분(자료 전체):\n· cyclopeptide — dichotomin, gypsophin\n· flavonoid — 6,8-di-C-galactosyl apigenin\n· triterpenoid saponin — gypsosaponin A~C, quillaic acid\n· steroid — α-spinasterol\n대표 성분(대표 성분 축): dichotomin\n\n정답 풀이 (triterpenoid saponin 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ gypsosaponin A~C → 은시호의 triterpenoid saponin\n✔ quillaic acid → 은시호의 triterpenoid saponin\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  }
+ ]
+}

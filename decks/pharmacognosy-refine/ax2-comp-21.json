@@ -1,0 +1,131 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-comp-21",
+ "subject": "생약학 족보",
+ "title": "② 성분 21 · 용담과·비름과·생강과 (201~210)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분 · Gentianaceae] Gentianae Luteae Radix et Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. isogentisin\nㄴ. isoorientin glucoside\nㄷ. β-hydrastine\nㄹ. gentisin",
+   "answer": [
+    "ㄱㄴㄹ",
+    "ㄱ,ㄴ,ㄹ",
+    "ㄱ, ㄴ, ㄹ",
+    "ㄱ·ㄴ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Gentianae Luteae Radix et Rhizoma = 겐티아나근 (용담과 Gentianaceae)\n기원: 겐티아나 Gentiana lutea — 뿌리 및 뿌리줄기\n정답: ㄱ, ㄴ, ㄹ\n\n성분(자료 전체):\n· secoiridoid glycoside(고미배당체) — gentiopicrin(= gentiopicroside), sweroside, swertiamarin, amarogentin\n· xanthone — gentisin, isogentisin\n· flavonoid — isoorientin glucoside\n대표 성분(대표 성분 축): gentiopicrin\n참고: 자료마다 표기 다름: 대표 성분 축은 겐티아나근 = gentiopicrin, 용담·진교 = gentiopicroside로 적지만 카드는 둘을 같은 성분(gentiopicroside = gentiopicrin)으로 적음.\n\n보기 풀이\n○ ㄱ. isogentisin → 겐티아나근의 xanthone\n○ ㄴ. isoorientin glucoside → 겐티아나근의 flavonoid\n✗ ㄷ. β-hydrastine → 히드라스티스근(Hydrastidis Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n○ ㄹ. gentisin → 겐티아나근의 xanthone (같은 성분: 용담(Gentianae Scabrae Radix et Rhizoma))\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 2,
+   "question": "[성분 · Gentianaceae] Gentianae Macrophyllae Radix 의 대표 성분은?",
+   "choices": [
+    "physostigmine",
+    "gentiopicroside",
+    "caffeine",
+    "sinomenine",
+    "hamaudol"
+   ],
+   "answer": "gentiopicroside",
+   "explanation": "Gentianae Macrophyllae Radix = 진교 (용담과 Gentianaceae)\n기원: 진교 Gentiana macrophylla — 뿌리\n\n성분(자료 전체):\n· secoiridoid glycoside — gentiopicroside(= gentiopicrin), sweroside, trifloroside\n· alkaloid — gentianine, gentianidine\n· flavonoid — kushenol I, kurarinone\n대표 성분(대표 성분 축): gentiopicroside\n참고: 자료마다 표기 다름: gentiopicroside = gentiopicrin(카드). 대표 성분 축은 진교 = gentiopicroside로 적음.\n\n보기 풀이\n✗ physostigmine → 카라발두(Physostigmatis Semen) indole alkaloid — 이 생약 성분 아님\n✔ gentiopicroside → 진교의 secoiridoid glycoside (같은 성분: 용담(Gentianae Scabrae Radix et Rhizoma)·겐티아나근(Gentianae Luteae Radix et Rhizoma))\n✗ caffeine → 커피두(Coffeae Semen) purine alkaloid — 이 생약 성분 아님\n✗ sinomenine → 방기(Sinomeni Caulis et Rhizoma) phenanthrene(morphinan)계 alkaloid — 이 생약 성분 아님\n✗ hamaudol → 방풍(Saposhnikoviae Radix) chromone — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Gentianaceae] Gentianae Macrophyllae Radix 의 alkaloid 성분을 모두 쓰시오 (2개)",
+   "answer": "gentianine · gentianidine",
+   "keywords": [
+    "gentianine",
+    "gentianidine"
+   ],
+   "strict": true,
+   "explanation": "Gentianae Macrophyllae Radix = 진교 (용담과 Gentianaceae)\n기원: 진교 Gentiana macrophylla — 뿌리\n\n성분(자료 전체):\n· secoiridoid glycoside — gentiopicroside(= gentiopicrin), sweroside, trifloroside\n· alkaloid — gentianine, gentianidine\n· flavonoid — kushenol I, kurarinone\n대표 성분(대표 성분 축): gentiopicroside\n참고: 자료마다 표기 다름: gentiopicroside = gentiopicrin(카드). 대표 성분 축은 진교 = gentiopicroside로 적음.\n\n정답 풀이 (alkaloid 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ gentianine → 진교의 alkaloid (같은 성분: 용담(Gentianae Scabrae Radix et Rhizoma))\n✔ gentianidine → 진교의 alkaloid\n\n근거: 족보 2023-2, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Gentianaceae] 다음 중 Gentianae Macrophyllae Radix 에 들어 있는 성분은?",
+   "choices": [
+    "onjisaponin",
+    "sweroside",
+    "linderane",
+    "gastrodin",
+    "lilioside"
+   ],
+   "answer": "sweroside",
+   "explanation": "Gentianae Macrophyllae Radix = 진교 (용담과 Gentianaceae)\n기원: 진교 Gentiana macrophylla — 뿌리\n\n성분(자료 전체):\n· secoiridoid glycoside — gentiopicroside(= gentiopicrin), sweroside, trifloroside\n· alkaloid — gentianine, gentianidine\n· flavonoid — kushenol I, kurarinone\n대표 성분(대표 성분 축): gentiopicroside\n참고: 자료마다 표기 다름: gentiopicroside = gentiopicrin(카드). 대표 성분 축은 진교 = gentiopicroside로 적음.\n\n보기 풀이\n✗ onjisaponin → 원지(Polygalae Radix) triterpenoid saponin — 이 생약 성분 아님\n✔ sweroside → 진교의 secoiridoid glycoside (같은 성분: 속단(Dipsaci Radix)·용담(Gentianae Scabrae Radix et Rhizoma)·겐티아나근(Gentianae Luteae Radix et Rhizoma))\n✗ linderane → 오약(Linderae Radix) sesquiterpenoid — 이 생약 성분 아님\n✗ gastrodin → 천마(Gastrodiae Rhizoma) phenol 배당체 — 이 생약 성분 아님\n✗ lilioside → 백합(Lilii Bulbus) glycerol glycoside — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Gentianaceae] Gentianae Macrophyllae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. trifloroside\nㄴ. kushenol I\nㄷ. kurarinone\nㄹ. stemonine",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ·ㄴ·ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Gentianae Macrophyllae Radix = 진교 (용담과 Gentianaceae)\n기원: 진교 Gentiana macrophylla — 뿌리\n정답: ㄱ, ㄴ, ㄷ\n\n성분(자료 전체):\n· secoiridoid glycoside — gentiopicroside(= gentiopicrin), sweroside, trifloroside\n· alkaloid — gentianine, gentianidine\n· flavonoid — kushenol I, kurarinone\n대표 성분(대표 성분 축): gentiopicroside\n참고: 자료마다 표기 다름: gentiopicroside = gentiopicrin(카드). 대표 성분 축은 진교 = gentiopicroside로 적음.\n\n보기 풀이\n○ ㄱ. trifloroside → 진교의 secoiridoid glycoside (같은 성분: 용담(Gentianae Scabrae Radix et Rhizoma))\n○ ㄴ. kushenol I → 진교의 flavonoid (같은 성분: 고삼(Sophorae Radix))\n○ ㄷ. kurarinone → 진교의 flavonoid (같은 성분: 고삼(Sophorae Radix))\n✗ ㄹ. stemonine → 백부근(Stemonae Radix) alkaloid(Stemona alkaloid) — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Amaranthaceae] Achyranthis Radix 의 대표 성분은?",
+   "choices": [
+    "stemonine",
+    "hydnocarpic acid",
+    "inokosterone",
+    "ingol",
+    "reserpine"
+   ],
+   "answer": "inokosterone",
+   "explanation": "Achyranthis Radix = 우슬 (비름과 Amaranthaceae)\n기원: 쇠무릎 Achyranthes japonica, 우슬 Achyranthes bidentata — 뿌리\n\n성분(자료 전체):\n· ecdysteroid(곤충 탈피호르몬) — inokosterone, ecdysterone(= 20-hydroxyecdysone), ponasteroside A\n· steroid — β-sitosterol, stigmasterol, rubrosterone\n· oleanolic acid계 saponin(소량) — achyranthoside A~F\n· acid — K-succinate, K-oxalate\n대표 성분(대표 성분 축): inokosterone\n참고: 약전 지표 = ecdysterone(20-hydroxyecdysone)(카드·지표성분 축). 족보 2023-2·2024-1 '우슬의 지표성분' 문항은 inokosterone·ecdysterone 둘 다 정답으로 처리(자료마다 다름).\n\n보기 풀이\n✗ stemonine → 백부근(Stemonae Radix) alkaloid(Stemona alkaloid) — 이 생약 성분 아님\n✗ hydnocarpic acid → 대풍자(Hydnocarpi Semen) 대풍자유 cyclopentenyl 지방산 — 이 생약 성분 아님\n✔ inokosterone → 우슬의 ecdysteroid(곤충 탈피호르몬)\n✗ ingol → 대극(Euphorbiae Pekinensis Radix) diterpenoid — 이 생약 성분 아님\n✗ reserpine → 인도사목(Rauwolfiae Radix) indole alkaloid — 이 생약 성분 아님\n\n근거: 족보 2023-2, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Amaranthaceae] Achyranthis Radix 의 steroid 성분을 모두 쓰시오 (3개) (α는 a, β는 b로 써도 됨)",
+   "answer": "β-sitosterol · stigmasterol · rubrosterone",
+   "keywords": [
+    "β-sitosterol",
+    "stigmasterol",
+    "rubrosterone"
+   ],
+   "strict": true,
+   "explanation": "Achyranthis Radix = 우슬 (비름과 Amaranthaceae)\n기원: 쇠무릎 Achyranthes japonica, 우슬 Achyranthes bidentata — 뿌리\n\n성분(자료 전체):\n· ecdysteroid(곤충 탈피호르몬) — inokosterone, ecdysterone(= 20-hydroxyecdysone), ponasteroside A\n· steroid — β-sitosterol, stigmasterol, rubrosterone\n· oleanolic acid계 saponin(소량) — achyranthoside A~F\n· acid — K-succinate, K-oxalate\n대표 성분(대표 성분 축): inokosterone\n참고: 약전 지표 = ecdysterone(20-hydroxyecdysone)(카드·지표성분 축). 족보 2023-2·2024-1 '우슬의 지표성분' 문항은 inokosterone·ecdysterone 둘 다 정답으로 처리(자료마다 다름).\n\n정답 풀이 (steroid 3개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ β-sitosterol → 우슬의 steroid (같은 성분: 천마(Gastrodiae Rhizoma))\n✔ stigmasterol → 우슬의 steroid (같은 성분: 시호(Bupleuri Radix))\n✔ rubrosterone → 우슬의 steroid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Amaranthaceae] 다음 중 Achyranthis Radix 에 들어 있는 성분은?",
+   "choices": [
+    "ecdysterone",
+    "atratoside",
+    "alizarin",
+    "asparacoside",
+    "linamarin"
+   ],
+   "answer": "ecdysterone",
+   "explanation": "Achyranthis Radix = 우슬 (비름과 Amaranthaceae)\n기원: 쇠무릎 Achyranthes japonica, 우슬 Achyranthes bidentata — 뿌리\n\n성분(자료 전체):\n· ecdysteroid(곤충 탈피호르몬) — inokosterone, ecdysterone(= 20-hydroxyecdysone), ponasteroside A\n· steroid — β-sitosterol, stigmasterol, rubrosterone\n· oleanolic acid계 saponin(소량) — achyranthoside A~F\n· acid — K-succinate, K-oxalate\n대표 성분(대표 성분 축): inokosterone\n참고: 약전 지표 = ecdysterone(20-hydroxyecdysone)(카드·지표성분 축). 족보 2023-2·2024-1 '우슬의 지표성분' 문항은 inokosterone·ecdysterone 둘 다 정답으로 처리(자료마다 다름).\n\n보기 풀이\n✔ ecdysterone → 우슬의 ecdysteroid(곤충 탈피호르몬)\n✗ atratoside → 백미(Cynanchi Atrati Radix et Rhizoma) steroid glycoside(C21 pregnane) — 이 생약 성분 아님\n✗ alizarin → 천초근(Rubiae Radix) anthraquinone — 이 생약 성분 아님\n✗ asparacoside → 천문동(Asparagi Tuber) spirostanol glycoside — 이 생약 성분 아님\n✗ linamarin → 아마인(Lini Semen) 청산배당체 — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1, 2023-2, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주"
+  },
+  {
+   "id": 9,
+   "question": "[성분 · Amaranthaceae] Achyranthis Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. K-oxalate\nㄴ. ponasteroside A\nㄷ. achyranthoside A~F\nㄹ. K-succinate",
+   "answer": [
+    "ㄱㄴㄷㄹ",
+    "ㄱ,ㄴ,ㄷ,ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ·ㄴ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Achyranthis Radix = 우슬 (비름과 Amaranthaceae)\n기원: 쇠무릎 Achyranthes japonica, 우슬 Achyranthes bidentata — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· ecdysteroid(곤충 탈피호르몬) — inokosterone, ecdysterone(= 20-hydroxyecdysone), ponasteroside A\n· steroid — β-sitosterol, stigmasterol, rubrosterone\n· oleanolic acid계 saponin(소량) — achyranthoside A~F\n· acid — K-succinate, K-oxalate\n대표 성분(대표 성분 축): inokosterone\n참고: 약전 지표 = ecdysterone(20-hydroxyecdysone)(카드·지표성분 축). 족보 2023-2·2024-1 '우슬의 지표성분' 문항은 inokosterone·ecdysterone 둘 다 정답으로 처리(자료마다 다름).\n\n보기 풀이\n○ ㄱ. K-oxalate → 우슬의 acid\n○ ㄴ. ponasteroside A → 우슬의 ecdysteroid(곤충 탈피호르몬)\n○ ㄷ. achyranthoside A~F → 우슬의 oleanolic acid계 saponin(소량)\n○ ㄹ. K-succinate → 우슬의 acid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 10,
+   "question": "[성분 · Zingiberaceae] Curcumae Radix 의 대표 성분은?",
+   "choices": [
+    "curcumin",
+    "praeruptorin A·B",
+    "ginsenoside Rb₁",
+    "linamarin",
+    "lilioside"
+   ],
+   "answer": "curcumin",
+   "explanation": "Curcumae Radix = 울금 (생강과 Zingiberaceae)\n기원: 강황 Curcuma longa, 온울금 Curcuma wenyujin, 광서아출 Curcuma kwangsiensis, 봉아출 Curcuma phaeocaulis — 덩이뿌리\n\n성분(자료 전체):\n· 황색 색소(diarylheptanoid) — curcumin\n· 정유 — turmerone, ar-turmerone, zingiberene, 1,8-cineole\n대표 성분(대표 성분 축): curcumin\n\n보기 풀이\n✔ curcumin → 울금의 황색 색소(diarylheptanoid) (같은 성분: 아출(Curcumae Rhizoma))\n✗ praeruptorin A·B → 전호(Peucedani Radix) coumarin(pyranocoumarin, khellactone형) — 이 생약 성분 아님\n✗ ginsenoside Rb₁ → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin·인삼(Ginseng Radix) dammarane계 saponin(PPD) — 이 생약 성분 아님\n✗ linamarin → 아마인(Lini Semen) 청산배당체 — 이 생약 성분 아님\n✗ lilioside → 백합(Lilii Bulbus) glycerol glycoside — 이 생약 성분 아님\n\n근거: 족보 2023-2, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 10주"
+  }
+ ]
+}

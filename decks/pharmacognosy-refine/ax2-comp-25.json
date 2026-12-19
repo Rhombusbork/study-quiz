@@ -1,0 +1,133 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-comp-25",
+ "subject": "생약학 족보",
+ "title": "② 성분 25 · 장미과·현삼과 (241~250)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분 · Rosaceae] Amygdali Semen Amara 의 대표 성분은?",
+   "choices": [
+    "plantasan",
+    "gentiopicroside",
+    "gentiopicrin",
+    "trichosanthin",
+    "amygdalin"
+   ],
+   "answer": "amygdalin",
+   "explanation": "Amygdali Semen Amara = 고편도 (장미과 Rosaceae)\n기원: 고편도 Prunus amygdalus var. amara — 씨\n\n성분(자료 전체):\n· 청산배당체 — amygdalin\n· 효소 — emulsin\n· 지방유 — olein, linolein\n대표 성분(대표 성분 축): amygdalin\n\n보기 풀이\n✗ plantasan → 차전자(Plantaginis Semen) mucilage — 이 생약 성분 아님\n✗ gentiopicroside → 용담(Gentianae Scabrae Radix et Rhizoma) secoiridoid glycoside(쓴맛)·겐티아나근(Gentianae Luteae Radix et Rhizoma) secoiridoid glycoside(고미배당체)·진교(Gentianae Macrophyllae Radix) secoiridoid glycoside — 이 생약 성분 아님\n✗ gentiopicrin → 용담(Gentianae Scabrae Radix et Rhizoma) secoiridoid glycoside(쓴맛)·겐티아나근(Gentianae Luteae Radix et Rhizoma) secoiridoid glycoside(고미배당체)·진교(Gentianae Macrophyllae Radix) secoiridoid glycoside — 이 생약 성분 아님\n✗ trichosanthin → 괄루근(Trichosanthis Radix) 단백질 — 이 생약 성분 아님\n✔ amygdalin → 고편도의 청산배당체 — 2.5~4% (같은 성분: 행인(Armeniacae Semen)·도인(Persicae Semen)·욱리인(Pruni Japonicae Semen))\n\n근거: 족보 2022-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 2,
+   "question": "[성분 · Rosaceae] Amygdali Semen Amara 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. olein\nㄴ. linolein\nㄷ. emulsin\nㄹ. peimine",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ·ㄴ·ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Amygdali Semen Amara = 고편도 (장미과 Rosaceae)\n기원: 고편도 Prunus amygdalus var. amara — 씨\n정답: ㄱ, ㄴ, ㄷ\n\n성분(자료 전체):\n· 청산배당체 — amygdalin\n· 효소 — emulsin\n· 지방유 — olein, linolein\n대표 성분(대표 성분 축): amygdalin\n\n보기 풀이\n○ ㄱ. olein → 고편도의 지방유\n○ ㄴ. linolein → 고편도의 지방유\n○ ㄷ. emulsin → 고편도의 효소 (같은 성분: 행인(Armeniacae Semen))\n✗ ㄹ. peimine → 절패모(Fritillariae Thunbergii Bulbus) steroidal alkaloid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Rosaceae] Persicae Semen 의 대표 성분은?",
+   "choices": [
+    "dichotomin",
+    "sinomenine",
+    "ophiopogonin D",
+    "allicin",
+    "amygdalin"
+   ],
+   "answer": "amygdalin",
+   "explanation": "Persicae Semen = 도인 (장미과 Rosaceae)\n기원: 복숭아나무 Prunus persica, 산복사 Prunus davidiana — 잘 익은 씨\n\n성분(자료 전체):\n· 청산배당체 — amygdalin\n· flavonoid — multiflorin A·B(= multiflorin A, multiflorin B, multiflorin, prunuside), multinoside A\n대표 성분(대표 성분 축): amygdalin\n\n보기 풀이\n✗ dichotomin → 은시호(Stellariae seu Gypsophilae Radix) cyclopeptide — 이 생약 성분 아님\n✗ sinomenine → 방기(Sinomeni Caulis et Rhizoma) phenanthrene(morphinan)계 alkaloid — 이 생약 성분 아님\n✗ ophiopogonin D → 맥문동(Liriopis seu Ophiopogonis Tuber) steroidal saponin — 이 생약 성분 아님\n✗ allicin → 대산(Allii Bulbus) 황함유 화합물·총백(Allii Fistulosi Bulbus) 황함유 화합물 — 이 생약 성분 아님\n✔ amygdalin → 도인의 청산배당체 (같은 성분: 행인(Armeniacae Semen)·고편도(Amygdali Semen Amara)·욱리인(Pruni Japonicae Semen))\n\n근거: 족보 2022-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Rosaceae] Persicae Semen 의 flavonoid 성분을 모두 쓰시오 (2개)",
+   "answer": "multiflorin · multinoside A",
+   "keywords": [
+    "multiflorin",
+    "multinoside A"
+   ],
+   "strict": true,
+   "explanation": "Persicae Semen = 도인 (장미과 Rosaceae)\n기원: 복숭아나무 Prunus persica, 산복사 Prunus davidiana — 잘 익은 씨\n\n성분(자료 전체):\n· 청산배당체 — amygdalin\n· flavonoid — multiflorin A·B(= multiflorin A, multiflorin B, multiflorin, prunuside), multinoside A\n대표 성분(대표 성분 축): amygdalin\n\n정답 풀이 (flavonoid 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ multiflorin A·B → 도인의 flavonoid (같은 성분: 욱리인(Pruni Japonicae Semen))\n✔ multinoside A → 도인의 flavonoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Rosaceae] Pruni Japonicae Semen 의 대표 성분은?",
+   "choices": [
+    "ginsenoside Rb₁",
+    "tanshinone IIA",
+    "prunuside",
+    "aconitine",
+    "rotenone"
+   ],
+   "answer": "prunuside",
+   "explanation": "Pruni Japonicae Semen = 욱리인 (장미과 Rosaceae)\n기원: 이스라지 Prunus japonica — 잘 익은 씨\n\n성분(자료 전체):\n· flavonoid — prunuside(= multiflorin A, multiflorin), multiflorin B, afzelin\n· 청산배당체 — amygdalin\n대표 성분(대표 성분 축): prunuside\n\n보기 풀이\n✗ ginsenoside Rb₁ → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin·인삼(Ginseng Radix) dammarane계 saponin(PPD) — 이 생약 성분 아님\n✗ tanshinone IIA → 단삼(Salviae Miltiorrhizae Radix) diterpenoid(abietane, quinone) — 이 생약 성분 아님\n✔ prunuside → 욱리인의 flavonoid (같은 성분: 도인(Persicae Semen))\n✗ aconitine → 부자(Aconiti Lateralis Radix Preparata) diterpene alkaloid(aconitine계, 맹독성)·천오(Aconiti Tuber) diterpene alkaloid(aconitine계)·초오(Aconiti Ciliare Tuber) diterpene alkaloid — 이 생약 성분 아님\n✗ rotenone → 데리스근(Derridis Radix) homoisoflavonoid(rotenoid) — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Rosaceae] Pruni Japonicae Semen 의 flavonoid 성분을 모두 쓰시오 (3개)",
+   "answer": "prunuside · multiflorin B · afzelin",
+   "keywords": [
+    "prunuside",
+    "multiflorin B",
+    "afzelin"
+   ],
+   "strict": true,
+   "explanation": "Pruni Japonicae Semen = 욱리인 (장미과 Rosaceae)\n기원: 이스라지 Prunus japonica — 잘 익은 씨\n\n성분(자료 전체):\n· flavonoid — prunuside(= multiflorin A, multiflorin), multiflorin B, afzelin\n· 청산배당체 — amygdalin\n대표 성분(대표 성분 축): prunuside\n\n정답 풀이 (flavonoid 3개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ prunuside → 욱리인의 flavonoid (같은 성분: 도인(Persicae Semen))\n✔ multiflorin B → 욱리인의 flavonoid (같은 성분: 도인(Persicae Semen))\n✔ afzelin → 욱리인의 flavonoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Rosaceae] 다음 중 Pruni Japonicae Semen 에 들어 있는 성분은?",
+   "choices": [
+    "matrine",
+    "amygdalin",
+    "linderane",
+    "nodakenin",
+    "caffeine"
+   ],
+   "answer": "amygdalin",
+   "explanation": "Pruni Japonicae Semen = 욱리인 (장미과 Rosaceae)\n기원: 이스라지 Prunus japonica — 잘 익은 씨\n\n성분(자료 전체):\n· flavonoid — prunuside(= multiflorin A, multiflorin), multiflorin B, afzelin\n· 청산배당체 — amygdalin\n대표 성분(대표 성분 축): prunuside\n\n보기 풀이\n✗ matrine → 고삼(Sophorae Radix) alkaloid(quinolizidine) — 이 생약 성분 아님\n✔ amygdalin → 욱리인의 청산배당체 (같은 성분: 행인(Armeniacae Semen)·고편도(Amygdali Semen Amara)·도인(Persicae Semen))\n✗ linderane → 오약(Linderae Radix) sesquiterpenoid — 이 생약 성분 아님\n✗ nodakenin → 강활(Osterici seu Notopterygii Radix et Rhizoma) coumarin(furanocoumarin)·당귀(Angelicae Gigantis Radix) coumarin·전호(Peucedani Radix) coumarin(pyranocoumarin, khellactone형) — 이 생약 성분 아님\n✗ caffeine → 커피두(Coffeae Semen) purine alkaloid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Scrophulariaceae] Rehmanniae Radix 의 대표 성분은?",
+   "choices": [
+    "sanguiin H-6",
+    "matrine",
+    "catalpol",
+    "alisol A·B",
+    "helveticoside"
+   ],
+   "answer": "catalpol",
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n기원: 지황 Rehmannia glutinosa — 뿌리\n\n성분(자료 전체):\n· iridoid — catalpol, aucubin, rehmannioside A~D, leonuride, melittoside\n· 당류 — stachyose, raffinose, sucrose, manninotriose\n· caffeoyl glycoside — acteoside(= verbascoside)\n· 기타 — mannitol\n대표 성분(대표 성분 축): catalpol\n\n보기 풀이\n✗ sanguiin H-6 → 지유(Sanguisorbae Radix) tannin(ellagitannin·gallotannin) — 이 생약 성분 아님\n✗ matrine → 고삼(Sophorae Radix) alkaloid(quinolizidine) — 이 생약 성분 아님\n✔ catalpol → 지황의 iridoid (같은 성분: 차전자(Plantaginis Semen))\n✗ alisol A·B → 택사(Alismatis Rhizoma) tetracyclic triterpenoid(protostane) — 이 생약 성분 아님\n✗ helveticoside → 정력자(Lepidii seu Descurainiae Semen) 강심배당체 — 이 생약 성분 아님\n\n근거: 족보 2020-2, 2022-2, 2023-1, 2023-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 11주"
+  },
+  {
+   "id": 9,
+   "question": "[성분 · Scrophulariaceae] Rehmanniae Radix 의 당류 성분을 모두 쓰시오 (4개)",
+   "answer": "stachyose · raffinose · sucrose · manninotriose",
+   "keywords": [
+    "stachyose",
+    "raffinose",
+    "sucrose",
+    "manninotriose"
+   ],
+   "strict": true,
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n기원: 지황 Rehmannia glutinosa — 뿌리\n\n성분(자료 전체):\n· iridoid — catalpol, aucubin, rehmannioside A~D, leonuride, melittoside\n· 당류 — stachyose, raffinose, sucrose, manninotriose\n· caffeoyl glycoside — acteoside(= verbascoside)\n· 기타 — mannitol\n대표 성분(대표 성분 축): catalpol\n\n정답 풀이 (당류 4개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ stachyose → 지황의 당류 — 생지황에 가장 많음 (같은 성분: 세네가(Senegae Radix))\n✔ raffinose → 지황의 당류 (같은 성분: 세네가(Senegae Radix))\n✔ sucrose → 지황의 당류\n✔ manninotriose → 지황의 당류\n\n근거: 족보 2022-2, 2023-1, 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 11주"
+  },
+  {
+   "id": 10,
+   "question": "[성분 · Scrophulariaceae] 다음 중 Rehmanniae Radix 에 들어 있는 성분은?",
+   "choices": [
+    "armepavine",
+    "arecoline",
+    "dioscin",
+    "aucubin",
+    "ginsenoside Rb₁"
+   ],
+   "answer": "aucubin",
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n기원: 지황 Rehmannia glutinosa — 뿌리\n\n성분(자료 전체):\n· iridoid — catalpol, aucubin, rehmannioside A~D, leonuride, melittoside\n· 당류 — stachyose, raffinose, sucrose, manninotriose\n· caffeoyl glycoside — acteoside(= verbascoside)\n· 기타 — mannitol\n대표 성분(대표 성분 축): catalpol\n\n보기 풀이\n✗ armepavine → 연자육(Nelumbinis Semen) alkaloid(benzylisoquinoline·aporphine) — 이 생약 성분 아님\n✗ arecoline → 빈랑자(Arecae Semen) pyridine alkaloid — 이 생약 성분 아님\n✗ dioscin → 토복령(Smilacis Rhizoma) steroidal saponin·산약(Dioscoreae Rhizoma) steroidal saponin — 이 생약 성분 아님\n✔ aucubin → 지황의 iridoid (같은 성분: 차전자(Plantaginis Semen))\n✗ ginsenoside Rb₁ → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin·인삼(Ginseng Radix) dammarane계 saponin(PPD) — 이 생약 성분 아님\n\n근거: 족보 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  }
+ ]
+}

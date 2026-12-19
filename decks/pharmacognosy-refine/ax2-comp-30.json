@@ -1,0 +1,130 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-comp-30",
+ "subject": "생약학 족보",
+ "title": "② 성분 30 · 백합과 (291~300)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분 · Liliaceae] Allii Bulbus 의 대표 성분은?",
+   "choices": [
+    "β-asarone",
+    "jervine",
+    "lilioside",
+    "alliin",
+    "timosaponin A-III"
+   ],
+   "answer": "alliin",
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\n기원: 마늘 Allium sativum — 비늘줄기\n\n성분(자료 전체):\n· 황함유 화합물 — alliin, allicin, diallyl disulfide\n· 기타 황화합물 — S-allylcysteine, S-allylmercapto-L-cysteine\n· 단백질·saponin — allivin, voghieroside\n· 다당류 — scorodose\n· 약리 줄(카드) — diallyl sulfide\n대표 성분(대표 성분 축): alliin\n\n보기 풀이\n✗ β-asarone → 석창포(Acori Graminei Rhizoma) 정유(phenylpropanoid) — 이 생약 성분 아님\n✗ jervine → 여로(Veratri Rhizoma) steroidal alkaloid(jeveratrum) — 이 생약 성분 아님\n✗ lilioside → 백합(Lilii Bulbus) glycerol glycoside — 이 생약 성분 아님\n✔ alliin → 대산의 황함유 화합물 — 냄새 없는 전구체\n✗ timosaponin A-III → 지모(Anemarrhenae Rhizoma) steroidal saponin — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 10주, 11주"
+  },
+  {
+   "id": 2,
+   "question": "[성분 · Liliaceae] Allii Bulbus 의 단백질·saponin 성분을 모두 쓰시오 (2개)",
+   "answer": "allivin · voghieroside",
+   "keywords": [
+    "allivin",
+    "voghieroside"
+   ],
+   "strict": true,
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\n기원: 마늘 Allium sativum — 비늘줄기\n\n성분(자료 전체):\n· 황함유 화합물 — alliin, allicin, diallyl disulfide\n· 기타 황화합물 — S-allylcysteine, S-allylmercapto-L-cysteine\n· 단백질·saponin — allivin, voghieroside\n· 다당류 — scorodose\n· 약리 줄(카드) — diallyl sulfide\n대표 성분(대표 성분 축): alliin\n\n정답 풀이 (단백질·saponin 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ allivin → 대산의 단백질·saponin\n✔ voghieroside → 대산의 단백질·saponin\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Liliaceae] 다음 중 Allii Bulbus 에 들어 있는 성분은?",
+   "choices": [
+    "allicin",
+    "gastrodin",
+    "ophiopogonin D",
+    "colchicine",
+    "asparacoside"
+   ],
+   "answer": "allicin",
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\n기원: 마늘 Allium sativum — 비늘줄기\n\n성분(자료 전체):\n· 황함유 화합물 — alliin, allicin, diallyl disulfide\n· 기타 황화합물 — S-allylcysteine, S-allylmercapto-L-cysteine\n· 단백질·saponin — allivin, voghieroside\n· 다당류 — scorodose\n· 약리 줄(카드) — diallyl sulfide\n대표 성분(대표 성분 축): alliin\n\n보기 풀이\n✔ allicin → 대산의 황함유 화합물 — alliinase가 세포 파괴 시 alliin에서 만듦 — 자극성 냄새 (같은 성분: 총백(Allii Fistulosi Bulbus))\n✗ gastrodin → 천마(Gastrodiae Rhizoma) phenol 배당체 — 이 생약 성분 아님\n✗ ophiopogonin D → 맥문동(Liriopis seu Ophiopogonis Tuber) steroidal saponin — 이 생약 성분 아님\n✗ colchicine → 콜히쿰자(Colchici Semen) alkaloid(tropolone) — 이 생약 성분 아님\n✗ asparacoside → 천문동(Asparagi Tuber) spirostanol glycoside — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 11주"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Liliaceae] Allii Bulbus 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. S-allylcysteine\nㄴ. peimine\nㄷ. cevine\nㄹ. diallyl disulfide",
+   "answer": [
+    "ㄱㄹ",
+    "ㄱ,ㄹ",
+    "ㄱ, ㄹ",
+    "ㄱ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\n기원: 마늘 Allium sativum — 비늘줄기\n정답: ㄱ, ㄹ\n\n성분(자료 전체):\n· 황함유 화합물 — alliin, allicin, diallyl disulfide\n· 기타 황화합물 — S-allylcysteine, S-allylmercapto-L-cysteine\n· 단백질·saponin — allivin, voghieroside\n· 다당류 — scorodose\n· 약리 줄(카드) — diallyl sulfide\n대표 성분(대표 성분 축): alliin\n\n보기 풀이\n○ ㄱ. S-allylcysteine → 대산의 기타 황화합물\n✗ ㄴ. peimine → 절패모(Fritillariae Thunbergii Bulbus) steroidal alkaloid — 이 생약 성분 아님\n✗ ㄷ. cevine → 여로(Veratri Rhizoma) steroidal alkaloid(ceveratrum) — 이 생약 성분 아님\n○ ㄹ. diallyl disulfide → 대산의 황함유 화합물\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Liliaceae] Allii Bulbus 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. diallyl sulfide\nㄴ. kingianoside\nㄷ. scorodose\nㄹ. S-allylmercapto-L-cysteine",
+   "answer": [
+    "ㄱㄷㄹ",
+    "ㄱ,ㄷ,ㄹ",
+    "ㄱ, ㄷ, ㄹ",
+    "ㄱ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\n기원: 마늘 Allium sativum — 비늘줄기\n정답: ㄱ, ㄷ, ㄹ\n\n성분(자료 전체):\n· 황함유 화합물 — alliin, allicin, diallyl disulfide\n· 기타 황화합물 — S-allylcysteine, S-allylmercapto-L-cysteine\n· 단백질·saponin — allivin, voghieroside\n· 다당류 — scorodose\n· 약리 줄(카드) — diallyl sulfide\n대표 성분(대표 성분 축): alliin\n\n보기 풀이\n○ ㄱ. diallyl sulfide → 대산에 있음(약리 줄(카드)) — 항암(CYP2E1 억제)\n✗ ㄴ. kingianoside → 황정(Polygonati Rhizoma) steroidal saponin — 이 생약 성분 아님\n○ ㄷ. scorodose → 대산의 다당류\n○ ㄹ. S-allylmercapto-L-cysteine → 대산의 기타 황화합물\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Liliaceae] Allii Fistulosi Bulbus 의 대표 성분은?",
+   "choices": [
+    "lilioside",
+    "gentiopicroside",
+    "allicin",
+    "dioscin",
+    "peimine"
+   ],
+   "answer": "allicin",
+   "explanation": "Allii Fistulosi Bulbus = 총백 (백합과 Liliaceae)\n기원: 파 Allium fistulosum — 비늘줄기\n\n성분(자료 전체):\n· 황함유 화합물 — allicin\n대표 성분(대표 성분 축): allicin\n\n보기 풀이\n✗ lilioside → 백합(Lilii Bulbus) glycerol glycoside — 이 생약 성분 아님\n✗ gentiopicroside → 용담(Gentianae Scabrae Radix et Rhizoma) secoiridoid glycoside(쓴맛)·겐티아나근(Gentianae Luteae Radix et Rhizoma) secoiridoid glycoside(고미배당체)·진교(Gentianae Macrophyllae Radix) secoiridoid glycoside — 이 생약 성분 아님\n✔ allicin → 총백의 황함유 화합물 — 카드: allicin 계열 — 대산과 같은 황화합물 계열 (같은 성분: 대산(Allii Bulbus))\n✗ dioscin → 토복령(Smilacis Rhizoma) steroidal saponin·산약(Dioscoreae Rhizoma) steroidal saponin — 이 생약 성분 아님\n✗ peimine → 절패모(Fritillariae Thunbergii Bulbus) steroidal alkaloid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Liliaceae] Liriopis seu Ophiopogonis Tuber 의 대표 성분은?",
+   "choices": [
+    "ophiopogonin D",
+    "colchicine",
+    "curzerenone",
+    "alliin",
+    "jervine"
+   ],
+   "answer": "ophiopogonin D",
+   "explanation": "Liriopis seu Ophiopogonis Tuber = 맥문동 (백합과 Liliaceae)\n기원: 맥문동 Liriope platyphylla, 소엽맥문동 Ophiopogon japonicus — 덩이뿌리\n\n성분(자료 전체):\n· steroidal saponin — ophiopogonin D, ophiopogonin A·B\n· homoisoflavonoid — ophiopogonone A·B\n대표 성분(대표 성분 축): ophiopogonin D\n\n보기 풀이\n✔ ophiopogonin D → 맥문동의 steroidal saponin\n✗ colchicine → 콜히쿰자(Colchici Semen) alkaloid(tropolone) — 이 생약 성분 아님\n✗ curzerenone → 아출(Curcumae Rhizoma) 정유 sesquiterpenoid — 이 생약 성분 아님\n✗ alliin → 대산(Allii Bulbus) 황함유 화합물 — 이 생약 성분 아님\n✗ jervine → 여로(Veratri Rhizoma) steroidal alkaloid(jeveratrum) — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Liliaceae] Liriopis seu Ophiopogonis Tuber 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. colchicoside\nㄴ. anemaran A~D\nㄷ. ophiopogonone A·B\nㄹ. ophiopogonin A·B",
+   "answer": [
+    "ㄷㄹ",
+    "ㄷ,ㄹ",
+    "ㄷ, ㄹ",
+    "ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Liriopis seu Ophiopogonis Tuber = 맥문동 (백합과 Liliaceae)\n기원: 맥문동 Liriope platyphylla, 소엽맥문동 Ophiopogon japonicus — 덩이뿌리\n정답: ㄷ, ㄹ\n\n성분(자료 전체):\n· steroidal saponin — ophiopogonin D, ophiopogonin A·B\n· homoisoflavonoid — ophiopogonone A·B\n대표 성분(대표 성분 축): ophiopogonin D\n\n보기 풀이\n✗ ㄱ. colchicoside → 콜히쿰자(Colchici Semen) alkaloid(tropolone) — 이 생약 성분 아님\n✗ ㄴ. anemaran A~D → 지모(Anemarrhenae Rhizoma) glycan — 이 생약 성분 아님\n○ ㄷ. ophiopogonone A·B → 맥문동의 homoisoflavonoid\n○ ㄹ. ophiopogonin A·B → 맥문동의 steroidal saponin\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 9,
+   "question": "[성분 · Liliaceae] Lilii Bulbus 의 대표 성분은?",
+   "choices": [
+    "jervine",
+    "lilioside",
+    "dichotomin",
+    "alliin",
+    "dioscin"
+   ],
+   "answer": "lilioside",
+   "explanation": "Lilii Bulbus = 백합 (백합과 Liliaceae)\n기원: 참나리 Lilium lancifolium, 당나리 Lilium brownii var. viridulum, 큰솔나리 Lilium pumilum — 비늘줄기\n\n성분(자료 전체):\n· glycerol glycoside — lilioside\n· carotenoid — karpoxanthin, lilixanthin\n대표 성분(대표 성분 축): lilioside\n\n보기 풀이\n✗ jervine → 여로(Veratri Rhizoma) steroidal alkaloid(jeveratrum) — 이 생약 성분 아님\n✔ lilioside → 백합의 glycerol glycoside\n✗ dichotomin → 은시호(Stellariae seu Gypsophilae Radix) cyclopeptide — 이 생약 성분 아님\n✗ alliin → 대산(Allii Bulbus) 황함유 화합물 — 이 생약 성분 아님\n✗ dioscin → 토복령(Smilacis Rhizoma) steroidal saponin·산약(Dioscoreae Rhizoma) steroidal saponin — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 10,
+   "question": "[성분 · Liliaceae] Lilii Bulbus 의 carotenoid 성분을 모두 쓰시오 (2개)",
+   "answer": "karpoxanthin · lilixanthin",
+   "keywords": [
+    "karpoxanthin",
+    "lilixanthin"
+   ],
+   "strict": true,
+   "explanation": "Lilii Bulbus = 백합 (백합과 Liliaceae)\n기원: 참나리 Lilium lancifolium, 당나리 Lilium brownii var. viridulum, 큰솔나리 Lilium pumilum — 비늘줄기\n\n성분(자료 전체):\n· glycerol glycoside — lilioside\n· carotenoid — karpoxanthin, lilixanthin\n대표 성분(대표 성분 축): lilioside\n\n정답 풀이 (carotenoid 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ karpoxanthin → 백합의 carotenoid\n✔ lilixanthin → 백합의 carotenoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  }
+ ]
+}

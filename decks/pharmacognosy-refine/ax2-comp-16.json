@@ -1,0 +1,129 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-comp-16",
+ "subject": "생약학 족보",
+ "title": "② 성분 16 · 미나리아재비과 (151~160)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분 · Ranunculaceae] Cimicifugae Rhizoma 의 대표 성분은?",
+   "choices": [
+    "paeoniflorin",
+    "aconitine",
+    "cimifugin",
+    "berberine",
+    "pulsatilloside A~C"
+   ],
+   "answer": "cimifugin",
+   "explanation": "Cimicifugae Rhizoma = 승마 (미나리아재비과 Ranunculaceae)\n기원: 눈빛승마 Cimicifuga heracleifolia — 뿌리줄기\n\n성분(자료 전체):\n· cycloartane계 triterpenoid — cimigenol, cimicifugoside, 25-O-methylcimigenol\n· chromone — cimifugin, visamminol, visnagin, khellol\n· benzyltartaric acid 유도체 — fukinolic acid, cimicifugic acid\n· phenolic acid — ferulic acid, isoferulic acid\n대표 성분(대표 성분 축): cimifugin\n\n보기 풀이\n✗ paeoniflorin → 작약(Paeoniae Radix) monoterpene glycoside(benzoate) — 이 생약 성분 아님\n✗ aconitine → 부자(Aconiti Lateralis Radix Preparata) diterpene alkaloid(aconitine계, 맹독성)·천오(Aconiti Tuber) diterpene alkaloid(aconitine계)·초오(Aconiti Ciliare Tuber) diterpene alkaloid — 이 생약 성분 아님\n✔ cimifugin → 승마의 chromone — 고미 (같은 성분: 방풍(Saposhnikoviae Radix))\n✗ berberine → 황련(Coptidis Rhizoma) isoquinoline alkaloid(protoberberine)·히드라스티스근(Hydrastidis Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n✗ pulsatilloside A~C → 백두옹(Pulsatillae Radix) triterpene saponin — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 2,
+   "question": "[성분 · Ranunculaceae] Cimicifugae Rhizoma 의 benzyltartaric acid 유도체 성분을 모두 쓰시오 (2개)",
+   "answer": "fukinolic acid · cimicifugic acid",
+   "keywords": [
+    "fukinolic acid",
+    "cimicifugic acid"
+   ],
+   "strict": true,
+   "explanation": "Cimicifugae Rhizoma = 승마 (미나리아재비과 Ranunculaceae)\n기원: 눈빛승마 Cimicifuga heracleifolia — 뿌리줄기\n\n성분(자료 전체):\n· cycloartane계 triterpenoid — cimigenol, cimicifugoside, 25-O-methylcimigenol\n· chromone — cimifugin, visamminol, visnagin, khellol\n· benzyltartaric acid 유도체 — fukinolic acid, cimicifugic acid\n· phenolic acid — ferulic acid, isoferulic acid\n대표 성분(대표 성분 축): cimifugin\n\n정답 풀이 (benzyltartaric acid 유도체 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ fukinolic acid → 승마의 benzyltartaric acid 유도체\n✔ cimicifugic acid → 승마의 benzyltartaric acid 유도체\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Ranunculaceae] 다음 중 Cimicifugae Rhizoma 에 들어 있는 성분은?",
+   "choices": [
+    "monotropein",
+    "palmatine",
+    "pulsatillic acid",
+    "hydrastinine",
+    "cimigenol"
+   ],
+   "answer": "cimigenol",
+   "explanation": "Cimicifugae Rhizoma = 승마 (미나리아재비과 Ranunculaceae)\n기원: 눈빛승마 Cimicifuga heracleifolia — 뿌리줄기\n\n성분(자료 전체):\n· cycloartane계 triterpenoid — cimigenol, cimicifugoside, 25-O-methylcimigenol\n· chromone — cimifugin, visamminol, visnagin, khellol\n· benzyltartaric acid 유도체 — fukinolic acid, cimicifugic acid\n· phenolic acid — ferulic acid, isoferulic acid\n대표 성분(대표 성분 축): cimifugin\n\n보기 풀이\n✗ monotropein → 파극천(Morindae Radix) iridoid — 이 생약 성분 아님\n✗ palmatine → 황련(Coptidis Rhizoma) isoquinoline alkaloid(protoberberine)·칼룸바(Calumbae Radix) alkaloid(protoberberine) — 이 생약 성분 아님\n✗ pulsatillic acid → 백두옹(Pulsatillae Radix) triterpene saponin — 이 생약 성분 아님\n✗ hydrastinine → 히드라스티스근(Hydrastidis Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n✔ cimigenol → 승마의 cycloartane계 triterpenoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Ranunculaceae] Cimicifugae Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. atisine\nㄴ. cimicifugoside\nㄷ. 25-O-methylcimigenol\nㄹ. visamminol",
+   "answer": [
+    "ㄴㄷㄹ",
+    "ㄴ,ㄷ,ㄹ",
+    "ㄴ, ㄷ, ㄹ",
+    "ㄴ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Cimicifugae Rhizoma = 승마 (미나리아재비과 Ranunculaceae)\n기원: 눈빛승마 Cimicifuga heracleifolia — 뿌리줄기\n정답: ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· cycloartane계 triterpenoid — cimigenol, cimicifugoside, 25-O-methylcimigenol\n· chromone — cimifugin, visamminol, visnagin, khellol\n· benzyltartaric acid 유도체 — fukinolic acid, cimicifugic acid\n· phenolic acid — ferulic acid, isoferulic acid\n대표 성분(대표 성분 축): cimifugin\n\n보기 풀이\n✗ ㄱ. atisine → 부자(Aconiti Lateralis Radix Preparata) diterpene alkaloid(atisine계, 저독성) — 이 생약 성분 아님\n○ ㄴ. cimicifugoside → 승마의 cycloartane계 triterpenoid\n○ ㄷ. 25-O-methylcimigenol → 승마의 cycloartane계 triterpenoid\n○ ㄹ. visamminol → 승마의 chromone\n\n근거: 족보 2023-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Ranunculaceae] Cimicifugae Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. pulsatilla saponin A~H\nㄴ. visnagin\nㄷ. mesaconitine\nㄹ. khellol",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Cimicifugae Rhizoma = 승마 (미나리아재비과 Ranunculaceae)\n기원: 눈빛승마 Cimicifuga heracleifolia — 뿌리줄기\n정답: ㄴ, ㄹ\n\n성분(자료 전체):\n· cycloartane계 triterpenoid — cimigenol, cimicifugoside, 25-O-methylcimigenol\n· chromone — cimifugin, visamminol, visnagin, khellol\n· benzyltartaric acid 유도체 — fukinolic acid, cimicifugic acid\n· phenolic acid — ferulic acid, isoferulic acid\n대표 성분(대표 성분 축): cimifugin\n\n보기 풀이\n✗ ㄱ. pulsatilla saponin A~H → 백두옹(Pulsatillae Radix) triterpene saponin — 이 생약 성분 아님\n○ ㄴ. visnagin → 승마의 chromone\n✗ ㄷ. mesaconitine → 부자(Aconiti Lateralis Radix Preparata) diterpene alkaloid(aconitine계, 맹독성)·천오(Aconiti Tuber) diterpene alkaloid(aconitine계)·초오(Aconiti Ciliare Tuber) diterpene alkaloid — 이 생약 성분 아님\n○ ㄹ. khellol → 승마의 chromone\n\n근거: 족보 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Ranunculaceae] Cimicifugae Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. ferulic acid\nㄴ. worenine\nㄷ. isoferulic acid\nㄹ. aconine",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ·ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Cimicifugae Rhizoma = 승마 (미나리아재비과 Ranunculaceae)\n기원: 눈빛승마 Cimicifuga heracleifolia — 뿌리줄기\n정답: ㄱ, ㄷ\n\n성분(자료 전체):\n· cycloartane계 triterpenoid — cimigenol, cimicifugoside, 25-O-methylcimigenol\n· chromone — cimifugin, visamminol, visnagin, khellol\n· benzyltartaric acid 유도체 — fukinolic acid, cimicifugic acid\n· phenolic acid — ferulic acid, isoferulic acid\n대표 성분(대표 성분 축): cimifugin\n\n보기 풀이\n○ ㄱ. ferulic acid → 승마의 phenolic acid (같은 성분: 천궁(Cnidii Rhizoma)·황련(Coptidis Rhizoma)·세네가(Senegae Radix))\n✗ ㄴ. worenine → 황련(Coptidis Rhizoma) isoquinoline alkaloid(protoberberine) — 이 생약 성분 아님\n○ ㄷ. isoferulic acid → 승마의 phenolic acid\n✗ ㄹ. aconine → 부자(Aconiti Lateralis Radix Preparata) 법제 산물(카드·족보) — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Ranunculaceae] Coptidis Rhizoma 의 대표 성분은?",
+   "choices": [
+    "cylindrin",
+    "berberine",
+    "aconitine",
+    "pulsatilloside A~C",
+    "fukinolic acid"
+   ],
+   "answer": "berberine",
+   "explanation": "Coptidis Rhizoma = 황련 (미나리아재비과 Ranunculaceae)\n기원: 황련 Coptis japonica, 중국황련 Coptis chinensis, 삼각엽황련 Coptis deltoidea, 운련 Coptis teeta — 뿌리줄기(뿌리를 제거한 것)\n\n성분(자료 전체):\n· isoquinoline alkaloid(protoberberine) — berberine, palmatine, coptisine, jateorrhizine, worenine\n· lignan — woorenoside, pinoresinol\n· 기타 — magnoflorine, ferulic acid\n대표 성분(대표 성분 축): berberine\n\n보기 풀이\n✗ cylindrin → 모근(Imperatae Rhizoma) triterpenoid — 이 생약 성분 아님\n✔ berberine → 황련의 isoquinoline alkaloid(protoberberine) (같은 성분: 히드라스티스근(Hydrastidis Rhizoma))\n✗ aconitine → 부자(Aconiti Lateralis Radix Preparata) diterpene alkaloid(aconitine계, 맹독성)·천오(Aconiti Tuber) diterpene alkaloid(aconitine계)·초오(Aconiti Ciliare Tuber) diterpene alkaloid — 이 생약 성분 아님\n✗ pulsatilloside A~C → 백두옹(Pulsatillae Radix) triterpene saponin — 이 생약 성분 아님\n✗ fukinolic acid → 승마(Cimicifugae Rhizoma) benzyltartaric acid 유도체 — 이 생약 성분 아님\n\n근거: 족보 2023-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 13주"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Ranunculaceae] Coptidis Rhizoma 의 lignan 성분을 모두 쓰시오 (2개)",
+   "answer": "woorenoside · pinoresinol",
+   "keywords": [
+    "woorenoside",
+    "pinoresinol"
+   ],
+   "strict": true,
+   "explanation": "Coptidis Rhizoma = 황련 (미나리아재비과 Ranunculaceae)\n기원: 황련 Coptis japonica, 중국황련 Coptis chinensis, 삼각엽황련 Coptis deltoidea, 운련 Coptis teeta — 뿌리줄기(뿌리를 제거한 것)\n\n성분(자료 전체):\n· isoquinoline alkaloid(protoberberine) — berberine, palmatine, coptisine, jateorrhizine, worenine\n· lignan — woorenoside, pinoresinol\n· 기타 — magnoflorine, ferulic acid\n대표 성분(대표 성분 축): berberine\n\n정답 풀이 (lignan 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ woorenoside → 황련의 lignan\n✔ pinoresinol → 황련의 lignan\n\n근거: 족보 2022-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 9,
+   "question": "[성분 · Ranunculaceae] 다음 중 Coptidis Rhizoma 에 들어 있는 성분은?",
+   "choices": [
+    "khellol",
+    "timosaponin A-III",
+    "ignavine",
+    "palmatine",
+    "pulsatillic acid"
+   ],
+   "answer": "palmatine",
+   "explanation": "Coptidis Rhizoma = 황련 (미나리아재비과 Ranunculaceae)\n기원: 황련 Coptis japonica, 중국황련 Coptis chinensis, 삼각엽황련 Coptis deltoidea, 운련 Coptis teeta — 뿌리줄기(뿌리를 제거한 것)\n\n성분(자료 전체):\n· isoquinoline alkaloid(protoberberine) — berberine, palmatine, coptisine, jateorrhizine, worenine\n· lignan — woorenoside, pinoresinol\n· 기타 — magnoflorine, ferulic acid\n대표 성분(대표 성분 축): berberine\n\n보기 풀이\n✗ khellol → 승마(Cimicifugae Rhizoma) chromone — 이 생약 성분 아님\n✗ timosaponin A-III → 지모(Anemarrhenae Rhizoma) steroidal saponin — 이 생약 성분 아님\n✗ ignavine → 부자(Aconiti Lateralis Radix Preparata) diterpene alkaloid(atisine계, 저독성) — 이 생약 성분 아님\n✔ palmatine → 황련의 isoquinoline alkaloid(protoberberine) (같은 성분: 칼룸바(Calumbae Radix))\n✗ pulsatillic acid → 백두옹(Pulsatillae Radix) triterpene saponin — 이 생약 성분 아님\n\n근거: 족보 2023-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 13주"
+  },
+  {
+   "id": 10,
+   "question": "[성분 · Ranunculaceae] Coptidis Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. worenine\nㄴ. coptisine\nㄷ. jateorrhizine\nㄹ. mesaconitine",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ·ㄴ·ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Coptidis Rhizoma = 황련 (미나리아재비과 Ranunculaceae)\n기원: 황련 Coptis japonica, 중국황련 Coptis chinensis, 삼각엽황련 Coptis deltoidea, 운련 Coptis teeta — 뿌리줄기(뿌리를 제거한 것)\n정답: ㄱ, ㄴ, ㄷ\n\n성분(자료 전체):\n· isoquinoline alkaloid(protoberberine) — berberine, palmatine, coptisine, jateorrhizine, worenine\n· lignan — woorenoside, pinoresinol\n· 기타 — magnoflorine, ferulic acid\n대표 성분(대표 성분 축): berberine\n\n보기 풀이\n○ ㄱ. worenine → 황련의 isoquinoline alkaloid(protoberberine)\n○ ㄴ. coptisine → 황련의 isoquinoline alkaloid(protoberberine)\n○ ㄷ. jateorrhizine → 황련의 isoquinoline alkaloid(protoberberine) (같은 성분: 칼룸바(Calumbae Radix))\n✗ ㄹ. mesaconitine → 부자(Aconiti Lateralis Radix Preparata) diterpene alkaloid(aconitine계, 맹독성)·천오(Aconiti Tuber) diterpene alkaloid(aconitine계)·초오(Aconiti Ciliare Tuber) diterpene alkaloid — 이 생약 성분 아님\n\n근거: 족보 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 13주"
+  }
+ ]
+}

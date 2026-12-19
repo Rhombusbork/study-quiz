@@ -1,0 +1,129 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-comp-26",
+ "subject": "생약학 족보",
+ "title": "② 성분 26 · 현삼과·꼭두서니과 (251~260)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분 · Scrophulariaceae] Rehmanniae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. rehmannioside A~D\nㄴ. melittoside\nㄷ. leonuride\nㄹ. licochalcone",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ·ㄴ·ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n기원: 지황 Rehmannia glutinosa — 뿌리\n정답: ㄱ, ㄴ, ㄷ\n\n성분(자료 전체):\n· iridoid — catalpol, aucubin, rehmannioside A~D, leonuride, melittoside\n· 당류 — stachyose, raffinose, sucrose, manninotriose\n· caffeoyl glycoside — acteoside(= verbascoside)\n· 기타 — mannitol\n대표 성분(대표 성분 축): catalpol\n\n보기 풀이\n○ ㄱ. rehmannioside A~D → 지황의 iridoid\n○ ㄴ. melittoside → 지황의 iridoid\n○ ㄷ. leonuride → 지황의 iridoid\n✗ ㄹ. licochalcone → 감초(Glycyrrhizae Radix et Rhizoma) chalcone — 이 생약 성분 아님\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 2,
+   "question": "[성분 · Scrophulariaceae] Rehmanniae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. dichotomin\nㄴ. mannitol\nㄷ. ligustilide\nㄹ. acteoside",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n기원: 지황 Rehmannia glutinosa — 뿌리\n정답: ㄴ, ㄹ\n\n성분(자료 전체):\n· iridoid — catalpol, aucubin, rehmannioside A~D, leonuride, melittoside\n· 당류 — stachyose, raffinose, sucrose, manninotriose\n· caffeoyl glycoside — acteoside(= verbascoside)\n· 기타 — mannitol\n대표 성분(대표 성분 축): catalpol\n\n보기 풀이\n✗ ㄱ. dichotomin → 은시호(Stellariae seu Gypsophilae Radix) cyclopeptide — 이 생약 성분 아님\n○ ㄴ. mannitol → 지황의 기타 (같은 성분: 천남성(Arisaematis Rhizoma))\n✗ ㄷ. ligustilide → 일당귀(Japonicae Angelicae Radix) phthalide·천궁(Cnidii Rhizoma) phthalide(정유) — 이 생약 성분 아님\n○ ㄹ. acteoside → 지황의 caffeoyl glycoside (같은 성분: 한속단(Phlomidis Radix)·차전자(Plantaginis Semen))\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Scrophulariaceae] Scrophulariae Radix 의 대표 성분은?",
+   "choices": [
+    "allicin",
+    "cyperene",
+    "reserpine",
+    "harpagide",
+    "trichosanthin"
+   ],
+   "answer": "harpagide",
+   "explanation": "Scrophulariae Radix = 현삼 (현삼과 Scrophulariaceae)\n기원: 현삼 Scrophularia buergeriana, 중국현삼 Scrophularia ningpoensis — 뿌리\n\n성분(자료 전체):\n· iridoid — harpagide, harpagoside, 8-O-(p-methoxycinnamoyl)harpagide\n· phenylpropanoid — p-methoxycinnamic acid, buergeriside A₁·B₁·C₁\n대표 성분(대표 성분 축): harpagide\n\n보기 풀이\n✗ allicin → 대산(Allii Bulbus) 황함유 화합물·총백(Allii Fistulosi Bulbus) 황함유 화합물 — 이 생약 성분 아님\n✗ cyperene → 향부자(Cyperi Rhizoma) sesquiterpenoid(정유) — 이 생약 성분 아님\n✗ reserpine → 인도사목(Rauwolfiae Radix) indole alkaloid — 이 생약 성분 아님\n✔ harpagide → 현삼의 iridoid\n✗ trichosanthin → 괄루근(Trichosanthis Radix) 단백질 — 이 생약 성분 아님\n\n근거: 족보 2023-1, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Scrophulariaceae] Scrophulariae Radix 의 phenylpropanoid 성분을 모두 쓰시오 (2개)",
+   "answer": "p-methoxycinnamic acid · buergeriside",
+   "keywords": [
+    "p-methoxycinnamic acid",
+    "buergeriside"
+   ],
+   "strict": true,
+   "explanation": "Scrophulariae Radix = 현삼 (현삼과 Scrophulariaceae)\n기원: 현삼 Scrophularia buergeriana, 중국현삼 Scrophularia ningpoensis — 뿌리\n\n성분(자료 전체):\n· iridoid — harpagide, harpagoside, 8-O-(p-methoxycinnamoyl)harpagide\n· phenylpropanoid — p-methoxycinnamic acid, buergeriside A₁·B₁·C₁\n대표 성분(대표 성분 축): harpagide\n\n정답 풀이 (phenylpropanoid 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ p-methoxycinnamic acid → 현삼의 phenylpropanoid (같은 성분: 세네가(Senegae Radix))\n✔ buergeriside A₁·B₁·C₁ → 현삼의 phenylpropanoid\n\n근거: 족보 2023-2, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Scrophulariaceae] Scrophulariae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. 8-O-(p-methoxycinnamoyl)harpagide\nㄴ. harpagoside\nㄷ. visnagin\nㄹ. lindestrene",
+   "answer": [
+    "ㄱㄴ",
+    "ㄱ,ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ·ㄴ"
+   ],
+   "strict": true,
+   "explanation": "Scrophulariae Radix = 현삼 (현삼과 Scrophulariaceae)\n기원: 현삼 Scrophularia buergeriana, 중국현삼 Scrophularia ningpoensis — 뿌리\n정답: ㄱ, ㄴ\n\n성분(자료 전체):\n· iridoid — harpagide, harpagoside, 8-O-(p-methoxycinnamoyl)harpagide\n· phenylpropanoid — p-methoxycinnamic acid, buergeriside A₁·B₁·C₁\n대표 성분(대표 성분 축): harpagide\n\n보기 풀이\n○ ㄱ. 8-O-(p-methoxycinnamoyl)harpagide → 현삼의 iridoid\n○ ㄴ. harpagoside → 현삼의 iridoid\n✗ ㄷ. visnagin → 승마(Cimicifugae Rhizoma) chromone — 이 생약 성분 아님\n✗ ㄹ. lindestrene → 오약(Linderae Radix) sesquiterpenoid — 이 생약 성분 아님\n\n근거: 족보 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Rubiaceae] Rubiae Radix 의 대표 성분은?",
+   "choices": [
+    "caffeine",
+    "sanguiin H-6",
+    "alizarin",
+    "karounidiol",
+    "emetine"
+   ],
+   "answer": "alizarin",
+   "explanation": "Rubiae Radix = 천초근 (꼭두서니과 Rubiaceae)\n기원: 꼭두서니 Rubia akane — 뿌리\n\n성분(자료 전체):\n· anthraquinone — alizarin, purpurin, pseudopurpurin, munjistin, rubiadin\n· naphthoquinone·naphthohydroquinone — mollugin, furomollugin, dehydro-α-lapachol\n· cyclic hexapeptide — RA-I~V·VII·RA-700\n· triterpene — rubifolic acid\n대표 성분(대표 성분 축): alizarin\n\n보기 풀이\n✗ caffeine → 커피두(Coffeae Semen) purine alkaloid — 이 생약 성분 아님\n✗ sanguiin H-6 → 지유(Sanguisorbae Radix) tannin(ellagitannin·gallotannin) — 이 생약 성분 아님\n✔ alizarin → 천초근의 anthraquinone\n✗ karounidiol → 괄루인(Trichosanthis Semen) multiflorane계 triterpenoid — 이 생약 성분 아님\n✗ emetine → 토근(Ipecacuanhae Radix et Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 11주"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Rubiaceae] 다음 중 Rubiae Radix 에 들어 있는 성분은?",
+   "choices": [
+    "cedrol",
+    "pulsatilloside A~C",
+    "theophylline",
+    "psychotrine",
+    "purpurin"
+   ],
+   "answer": "purpurin",
+   "explanation": "Rubiae Radix = 천초근 (꼭두서니과 Rubiaceae)\n기원: 꼭두서니 Rubia akane — 뿌리\n\n성분(자료 전체):\n· anthraquinone — alizarin, purpurin, pseudopurpurin, munjistin, rubiadin\n· naphthoquinone·naphthohydroquinone — mollugin, furomollugin, dehydro-α-lapachol\n· cyclic hexapeptide — RA-I~V·VII·RA-700\n· triterpene — rubifolic acid\n대표 성분(대표 성분 축): alizarin\n\n보기 풀이\n✗ cedrol → 백자인(Thujae Semen) sesquiterpenoid — 이 생약 성분 아님\n✗ pulsatilloside A~C → 백두옹(Pulsatillae Radix) triterpene saponin — 이 생약 성분 아님\n✗ theophylline → 커피두(Coffeae Semen) purine alkaloid — 이 생약 성분 아님\n✗ psychotrine → 토근(Ipecacuanhae Radix et Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n✔ purpurin → 천초근의 anthraquinone\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 11주"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Rubiaceae] Rubiae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. emetamine\nㄴ. cafestol\nㄷ. munjistin\nㄹ. pseudopurpurin",
+   "answer": [
+    "ㄷㄹ",
+    "ㄷ,ㄹ",
+    "ㄷ, ㄹ",
+    "ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Rubiae Radix = 천초근 (꼭두서니과 Rubiaceae)\n기원: 꼭두서니 Rubia akane — 뿌리\n정답: ㄷ, ㄹ\n\n성분(자료 전체):\n· anthraquinone — alizarin, purpurin, pseudopurpurin, munjistin, rubiadin\n· naphthoquinone·naphthohydroquinone — mollugin, furomollugin, dehydro-α-lapachol\n· cyclic hexapeptide — RA-I~V·VII·RA-700\n· triterpene — rubifolic acid\n대표 성분(대표 성분 축): alizarin\n\n보기 풀이\n✗ ㄱ. emetamine → 토근(Ipecacuanhae Radix et Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n✗ ㄴ. cafestol → 커피두(Coffeae Semen) 기타 — 이 생약 성분 아님\n○ ㄷ. munjistin → 천초근의 anthraquinone\n○ ㄹ. pseudopurpurin → 천초근의 anthraquinone\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 9,
+   "question": "[성분 · Rubiaceae] Rubiae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. mollugin\nㄴ. furomollugin\nㄷ. theobromine\nㄹ. rubiadin",
+   "answer": [
+    "ㄱㄴㄹ",
+    "ㄱ,ㄴ,ㄹ",
+    "ㄱ, ㄴ, ㄹ",
+    "ㄱ·ㄴ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Rubiae Radix = 천초근 (꼭두서니과 Rubiaceae)\n기원: 꼭두서니 Rubia akane — 뿌리\n정답: ㄱ, ㄴ, ㄹ\n\n성분(자료 전체):\n· anthraquinone — alizarin, purpurin, pseudopurpurin, munjistin, rubiadin\n· naphthoquinone·naphthohydroquinone — mollugin, furomollugin, dehydro-α-lapachol\n· cyclic hexapeptide — RA-I~V·VII·RA-700\n· triterpene — rubifolic acid\n대표 성분(대표 성분 축): alizarin\n\n보기 풀이\n○ ㄱ. mollugin → 천초근의 naphthoquinone·naphthohydroquinone\n○ ㄴ. furomollugin → 천초근의 naphthoquinone·naphthohydroquinone\n✗ ㄷ. theobromine → 커피두(Coffeae Semen) purine alkaloid — 이 생약 성분 아님\n○ ㄹ. rubiadin → 천초근의 anthraquinone\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 10,
+   "question": "[성분 · Rubiaceae] Rubiae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. dehydro-α-lapachol\nㄴ. rubifolic acid\nㄷ. alangiside\nㄹ. RA-I~V·VII·RA-700",
+   "answer": [
+    "ㄱㄴㄹ",
+    "ㄱ,ㄴ,ㄹ",
+    "ㄱ, ㄴ, ㄹ",
+    "ㄱ·ㄴ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Rubiae Radix = 천초근 (꼭두서니과 Rubiaceae)\n기원: 꼭두서니 Rubia akane — 뿌리\n정답: ㄱ, ㄴ, ㄹ\n\n성분(자료 전체):\n· anthraquinone — alizarin, purpurin, pseudopurpurin, munjistin, rubiadin\n· naphthoquinone·naphthohydroquinone — mollugin, furomollugin, dehydro-α-lapachol\n· cyclic hexapeptide — RA-I~V·VII·RA-700\n· triterpene — rubifolic acid\n대표 성분(대표 성분 축): alizarin\n\n보기 풀이\n○ ㄱ. dehydro-α-lapachol → 천초근의 naphthoquinone·naphthohydroquinone\n○ ㄴ. rubifolic acid → 천초근의 triterpene\n✗ ㄷ. alangiside → 토근(Ipecacuanhae Radix et Rhizoma) monoterpenoid-isoquinoline glycoside — 이 생약 성분 아님\n○ ㄹ. RA-I~V·VII·RA-700 → 천초근의 cyclic hexapeptide\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  }
+ ]
+}

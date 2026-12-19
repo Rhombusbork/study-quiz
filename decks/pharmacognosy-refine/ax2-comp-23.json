@@ -1,0 +1,132 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-comp-23",
+ "subject": "생약학 족보",
+ "title": "② 성분 23 · 석죽과·협죽도과·지치과 (221~230)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분 · Caryophyllaceae] Stellariae seu Gypsophilae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. α-spinasterol\nㄴ. gypsophin\nㄷ. tanshinone I·IV\nㄹ. 6,8-di-C-galactosyl apigenin",
+   "answer": [
+    "ㄱㄴㄹ",
+    "ㄱ,ㄴ,ㄹ",
+    "ㄱ, ㄴ, ㄹ",
+    "ㄱ·ㄴ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Stellariae seu Gypsophilae Radix = 은시호 (석죽과 Caryophyllaceae)\n기원: 은시호 Stellaria dichotoma var. lanceolata, 대나물 Gypsophila oldhamiana — 뿌리\n정답: ㄱ, ㄴ, ㄹ\n\n성분(자료 전체):\n· cyclopeptide — dichotomin, gypsophin\n· flavonoid — 6,8-di-C-galactosyl apigenin\n· triterpenoid saponin — gypsosaponin A~C, quillaic acid\n· steroid — α-spinasterol\n대표 성분(대표 성분 축): dichotomin\n\n보기 풀이\n○ ㄱ. α-spinasterol → 은시호의 steroid (같은 성분: 시호(Bupleuri Radix)·길경(Platycodi Radix))\n○ ㄴ. gypsophin → 은시호의 cyclopeptide\n✗ ㄷ. tanshinone I·IV → 단삼(Salviae Miltiorrhizae Radix) diterpenoid(abietane, quinone) — 이 생약 성분 아님\n○ ㄹ. 6,8-di-C-galactosyl apigenin → 은시호의 flavonoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 2,
+   "question": "[성분 · Apocynaceae] Rauwolfiae Radix 의 대표 성분은?",
+   "choices": [
+    "G-strophanthin",
+    "inokosterone",
+    "hamaudol",
+    "onjisaponin",
+    "reserpine"
+   ],
+   "answer": "reserpine",
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n기원: 인도사목 Rauwolfia serpentina — 뿌리\n\n성분(자료 전체):\n· indole alkaloid — reserpine, deserpidine, rescinnamine, ajmaline, ajmalicine, serpentine\n대표 성분(대표 성분 축): reserpine\n약전 지표: 총 alkaloid(reserpine으로서) 0.8% 이상\n\n보기 풀이\n✗ G-strophanthin → 스트로판투스(Strophanthi Semen) 강심배당체(cardenolide) — 이 생약 성분 아님\n✗ inokosterone → 우슬(Achyranthis Radix) ecdysteroid(곤충 탈피호르몬) — 이 생약 성분 아님\n✗ hamaudol → 방풍(Saposhnikoviae Radix) chromone — 이 생약 성분 아님\n✗ onjisaponin → 원지(Polygalae Radix) triterpenoid saponin — 이 생약 성분 아님\n✔ reserpine → 인도사목의 indole alkaloid\n\n근거: 족보 2021-2, 2022-2, 2023-1, 2023-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Apocynaceae] 다음 중 Rauwolfiae Radix 에 들어 있는 성분은?",
+   "choices": [
+    "cymarin",
+    "linderane",
+    "coixenolide",
+    "deserpidine",
+    "prunuside"
+   ],
+   "answer": "deserpidine",
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n기원: 인도사목 Rauwolfia serpentina — 뿌리\n\n성분(자료 전체):\n· indole alkaloid — reserpine, deserpidine, rescinnamine, ajmaline, ajmalicine, serpentine\n대표 성분(대표 성분 축): reserpine\n약전 지표: 총 alkaloid(reserpine으로서) 0.8% 이상\n\n보기 풀이\n✗ cymarin → 스트로판투스(Strophanthi Semen) 강심배당체(cardenolide) — 이 생약 성분 아님\n✗ linderane → 오약(Linderae Radix) sesquiterpenoid — 이 생약 성분 아님\n✗ coixenolide → 의이인(Coicis Semen) 지방산 ester — 이 생약 성분 아님\n✔ deserpidine → 인도사목의 indole alkaloid\n✗ prunuside → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Apocynaceae] Rauwolfiae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. serpentine\nㄴ. ajmalicine\nㄷ. rescinnamine\nㄹ. ajmaline",
+   "answer": [
+    "ㄱㄴㄷㄹ",
+    "ㄱ,ㄴ,ㄷ,ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ·ㄴ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n기원: 인도사목 Rauwolfia serpentina — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· indole alkaloid — reserpine, deserpidine, rescinnamine, ajmaline, ajmalicine, serpentine\n대표 성분(대표 성분 축): reserpine\n약전 지표: 총 alkaloid(reserpine으로서) 0.8% 이상\n\n보기 풀이\n○ ㄱ. serpentine → 인도사목의 indole alkaloid\n○ ㄴ. ajmalicine → 인도사목의 indole alkaloid\n○ ㄷ. rescinnamine → 인도사목의 indole alkaloid\n○ ㄹ. ajmaline → 인도사목의 indole alkaloid\n\n근거: 족보 2023-2, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Apocynaceae] Strophanthi Semen 의 대표 성분은?",
+   "choices": [
+    "emetine",
+    "reserpine",
+    "timosaponin A-III",
+    "G-strophanthin",
+    "saikosaponin a·d"
+   ],
+   "answer": "G-strophanthin",
+   "explanation": "Strophanthi Semen = 스트로판투스 (협죽도과 Apocynaceae)\n기원: 스트로판투스 Strophanthus kombe — 씨\n\n성분(자료 전체):\n· 강심배당체(cardenolide) — G-strophanthin(= ouabain), K-strophanthoside, K-strophanthin-β, cymarin\n대표 성분(대표 성분 축): G-strophanthin\n\n보기 풀이\n✗ emetine → 토근(Ipecacuanhae Radix et Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n✗ reserpine → 인도사목(Rauwolfiae Radix) indole alkaloid — 이 생약 성분 아님\n✗ timosaponin A-III → 지모(Anemarrhenae Rhizoma) steroidal saponin — 이 생약 성분 아님\n✔ G-strophanthin → 스트로판투스의 강심배당체(cardenolide)\n✗ saikosaponin a·d → 시호(Bupleuri Radix) triterpenoid saponin(oleanane) — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Apocynaceae] Strophanthi Semen 의 강심배당체(cardenolide) 성분을 모두 쓰시오 (4개) (α는 a, β는 b로 써도 됨)",
+   "answer": "G-strophanthin · K-strophanthoside · K-strophanthin-β · cymarin",
+   "keywords": [
+    "G-strophanthin",
+    "K-strophanthoside",
+    "K-strophanthin-β",
+    "cymarin"
+   ],
+   "strict": true,
+   "explanation": "Strophanthi Semen = 스트로판투스 (협죽도과 Apocynaceae)\n기원: 스트로판투스 Strophanthus kombe — 씨\n\n성분(자료 전체):\n· 강심배당체(cardenolide) — G-strophanthin(= ouabain), K-strophanthoside, K-strophanthin-β, cymarin\n대표 성분(대표 성분 축): G-strophanthin\n\n정답 풀이 (강심배당체(cardenolide) 4개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ G-strophanthin → 스트로판투스의 강심배당체(cardenolide)\n✔ K-strophanthoside → 스트로판투스의 강심배당체(cardenolide)\n✔ K-strophanthin-β → 스트로판투스의 강심배당체(cardenolide)\n✔ cymarin → 스트로판투스의 강심배당체(cardenolide)\n\n근거: 족보 2022-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Boraginaceae] Lithospermi Radix 의 대표 성분은?",
+   "choices": [
+    "shikonin",
+    "sinomenine",
+    "cyperene",
+    "strychnine",
+    "onjisaponin"
+   ],
+   "answer": "shikonin",
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\n기원: 지치 Lithospermum erythrorhizon — 뿌리\n\n성분(자료 전체):\n· naphthoquinone 색소 — shikonin, acetylshikonin, isobutylshikonin, alkannin, deoxyshikonin\n· phenol성 화합물 — lithospermic acid A·B, rosmarinic acid\n· glycan — lithosperman A~C\n대표 성분(대표 성분 축): shikonin\n\n보기 풀이\n✔ shikonin → 자근의 naphthoquinone 색소\n✗ sinomenine → 방기(Sinomeni Caulis et Rhizoma) phenanthrene(morphinan)계 alkaloid — 이 생약 성분 아님\n✗ cyperene → 향부자(Cyperi Rhizoma) sesquiterpenoid(정유) — 이 생약 성분 아님\n✗ strychnine → 호미카(Strychni Semen) indole alkaloid — 이 생약 성분 아님\n✗ onjisaponin → 원지(Polygalae Radix) triterpenoid saponin — 이 생약 성분 아님\n\n근거: 족보 2020-2, 2022-2, 2023-1, 2023-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 10주"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Boraginaceae] Lithospermi Radix 의 phenol성 화합물 성분을 모두 쓰시오 (2개)",
+   "answer": "lithospermic acid · rosmarinic acid",
+   "keywords": [
+    "lithospermic acid",
+    "rosmarinic acid"
+   ],
+   "strict": true,
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\n기원: 지치 Lithospermum erythrorhizon — 뿌리\n\n성분(자료 전체):\n· naphthoquinone 색소 — shikonin, acetylshikonin, isobutylshikonin, alkannin, deoxyshikonin\n· phenol성 화합물 — lithospermic acid A·B, rosmarinic acid\n· glycan — lithosperman A~C\n대표 성분(대표 성분 축): shikonin\n\n정답 풀이 (phenol성 화합물 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ lithospermic acid A·B → 자근의 phenol성 화합물 (같은 성분: 단삼(Salviae Miltiorrhizae Radix))\n✔ rosmarinic acid → 자근의 phenol성 화합물 (같은 성분: 단삼(Salviae Miltiorrhizae Radix))\n\n근거: 족보 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 9,
+   "question": "[성분 · Boraginaceae] 다음 중 Lithospermi Radix 에 들어 있는 성분은?",
+   "choices": [
+    "notoginsenoside R₁",
+    "nodakenin",
+    "acetylshikonin",
+    "myristicin",
+    "prunuside"
+   ],
+   "answer": "acetylshikonin",
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\n기원: 지치 Lithospermum erythrorhizon — 뿌리\n\n성분(자료 전체):\n· naphthoquinone 색소 — shikonin, acetylshikonin, isobutylshikonin, alkannin, deoxyshikonin\n· phenol성 화합물 — lithospermic acid A·B, rosmarinic acid\n· glycan — lithosperman A~C\n대표 성분(대표 성분 축): shikonin\n\n보기 풀이\n✗ notoginsenoside R₁ → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin — 이 생약 성분 아님\n✗ nodakenin → 강활(Osterici seu Notopterygii Radix et Rhizoma) coumarin(furanocoumarin)·당귀(Angelicae Gigantis Radix) coumarin·전호(Peucedani Radix) coumarin(pyranocoumarin, khellactone형) — 이 생약 성분 아님\n✔ acetylshikonin → 자근의 naphthoquinone 색소\n✗ myristicin → 육두구(Myristicae Semen) phenylpropene — 이 생약 성분 아님\n✗ prunuside → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1, 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 10주"
+  },
+  {
+   "id": 10,
+   "question": "[성분 · Boraginaceae] Lithospermi Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. alkannin\nㄴ. lithosperman A~C\nㄷ. deoxyshikonin\nㄹ. isobutylshikonin",
+   "answer": [
+    "ㄱㄴㄷㄹ",
+    "ㄱ,ㄴ,ㄷ,ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ·ㄴ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\n기원: 지치 Lithospermum erythrorhizon — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· naphthoquinone 색소 — shikonin, acetylshikonin, isobutylshikonin, alkannin, deoxyshikonin\n· phenol성 화합물 — lithospermic acid A·B, rosmarinic acid\n· glycan — lithosperman A~C\n대표 성분(대표 성분 축): shikonin\n\n보기 풀이\n○ ㄱ. alkannin → 자근의 naphthoquinone 색소\n○ ㄴ. lithosperman A~C → 자근의 glycan\n○ ㄷ. deoxyshikonin → 자근의 naphthoquinone 색소\n○ ㄹ. isobutylshikonin → 자근의 naphthoquinone 색소\n\n근거: 족보 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  }
+ ]
+}

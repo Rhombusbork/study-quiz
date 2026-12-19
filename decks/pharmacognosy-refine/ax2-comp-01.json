@@ -1,0 +1,132 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-comp-01",
+ "subject": "생약학 족보",
+ "title": "② 성분 01 · 콩과 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분 · Leguminosae] Puerariae Radix 의 대표 성분은?",
+   "choices": [
+    "matrine",
+    "puerarin",
+    "physostigmine",
+    "reserpine",
+    "rotenone"
+   ],
+   "answer": "puerarin",
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\n기원: 칡 Pueraria lobata — 뿌리(그대로 또는 주피를 제거한 것)\n\n성분(자료 전체):\n· isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin\n· triterpenoid saponin — soyasaponin I, kudzusaponin\n· 약리 줄(카드) — irisolidone\n대표 성분(대표 성분 축): puerarin\n약전 지표: puerarin 2.0% 이상, daidzin 0.3% 이상\n\n보기 풀이\n✗ matrine → 고삼(Sophorae Radix) alkaloid(quinolizidine) — 이 생약 성분 아님\n✔ puerarin → 갈근의 isoflavonoid\n✗ physostigmine → 카라발두(Physostigmatis Semen) indole alkaloid — 이 생약 성분 아님\n✗ reserpine → 인도사목(Rauwolfiae Radix) indole alkaloid — 이 생약 성분 아님\n✗ rotenone → 데리스근(Derridis Radix) homoisoflavonoid(rotenoid) — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 2,
+   "question": "[성분 · Leguminosae] Puerariae Radix 의 triterpenoid saponin 성분을 모두 쓰시오 (2개)",
+   "answer": "soyasaponin I · kudzusaponin",
+   "keywords": [
+    "soyasaponin I",
+    "kudzusaponin"
+   ],
+   "strict": true,
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\n기원: 칡 Pueraria lobata — 뿌리(그대로 또는 주피를 제거한 것)\n\n성분(자료 전체):\n· isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin\n· triterpenoid saponin — soyasaponin I, kudzusaponin\n· 약리 줄(카드) — irisolidone\n대표 성분(대표 성분 축): puerarin\n약전 지표: puerarin 2.0% 이상, daidzin 0.3% 이상\n\n정답 풀이 (triterpenoid saponin 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ soyasaponin I → 갈근의 triterpenoid saponin (같은 성분: 고삼(Sophorae Radix)·황기(Astragali Radix))\n✔ kudzusaponin → 갈근의 triterpenoid saponin\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Leguminosae] 다음 중 Puerariae Radix 에 들어 있는 성분은?",
+   "choices": [
+    "tectorigenin",
+    "torachrysone",
+    "daidzin",
+    "cedrol",
+    "toxicarol"
+   ],
+   "answer": "daidzin",
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\n기원: 칡 Pueraria lobata — 뿌리(그대로 또는 주피를 제거한 것)\n\n성분(자료 전체):\n· isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin\n· triterpenoid saponin — soyasaponin I, kudzusaponin\n· 약리 줄(카드) — irisolidone\n대표 성분(대표 성분 축): puerarin\n약전 지표: puerarin 2.0% 이상, daidzin 0.3% 이상\n\n보기 풀이\n✗ tectorigenin → 갈화(Puerariae Flos) isoflavonoid — 이 생약 성분 아님\n✗ torachrysone → 결명자(Cassiae Semen) naphthalene 유도체 — 이 생약 성분 아님\n✔ daidzin → 갈근의 isoflavonoid\n✗ cedrol → 백자인(Thujae Semen) sesquiterpenoid — 이 생약 성분 아님\n✗ toxicarol → 데리스근(Derridis Radix) homoisoflavonoid(rotenoid) — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Leguminosae] Puerariae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. daidzein\nㄴ. formononetin\nㄷ. genistein\nㄹ. irisolidone",
+   "answer": [
+    "ㄱㄴㄷㄹ",
+    "ㄱ,ㄴ,ㄷ,ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ·ㄴ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\n기원: 칡 Pueraria lobata — 뿌리(그대로 또는 주피를 제거한 것)\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin\n· triterpenoid saponin — soyasaponin I, kudzusaponin\n· 약리 줄(카드) — irisolidone\n대표 성분(대표 성분 축): puerarin\n약전 지표: puerarin 2.0% 이상, daidzin 0.3% 이상\n\n보기 풀이\n○ ㄱ. daidzein → 갈근의 isoflavonoid (같은 성분: 보골지(Psoraleae Semen))\n○ ㄴ. formononetin → 갈근의 isoflavonoid (같은 성분: 감초(Glycyrrhizae Radix et Rhizoma)·황기(Astragali Radix))\n○ ㄷ. genistein → 갈근의 isoflavonoid\n○ ㄹ. irisolidone → 갈근에 있음(약리 줄(카드)) — 카드 약리: H. pylori 억제 — 같은 칡의 꽃 갈화의 isoflavonoid로도 실림 (같은 성분: 갈화(Puerariae Flos))\n\n근거: 족보 2022-2, 2023-1, 2023-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Leguminosae] Puerariae Flos 의 대표 성분은?",
+   "choices": [
+    "rotenone",
+    "alizarin",
+    "puerarin",
+    "physostigmine",
+    "tectorigenin"
+   ],
+   "answer": "tectorigenin",
+   "explanation": "Puerariae Flos = 갈화 (콩과 Leguminosae)\n기원: 칡 Pueraria lobata — 꽃(꽃봉오리)\n\n성분(자료 전체):\n· isoflavonoid — tectorigenin, tectoridin, irisolidone, kakkalide\n· saponin — kaikasaponin I~III\n대표 성분(대표 성분 축): tectorigenin\n\n보기 풀이\n✗ rotenone → 데리스근(Derridis Radix) homoisoflavonoid(rotenoid) — 이 생약 성분 아님\n✗ alizarin → 천초근(Rubiae Radix) anthraquinone — 이 생약 성분 아님\n✗ puerarin → 갈근(Puerariae Radix) isoflavonoid — 이 생약 성분 아님\n✗ physostigmine → 카라발두(Physostigmatis Semen) indole alkaloid — 이 생약 성분 아님\n✔ tectorigenin → 갈화의 isoflavonoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Leguminosae] Puerariae Flos 의 isoflavonoid 성분을 모두 쓰시오 (4개)",
+   "answer": "tectorigenin · tectoridin · irisolidone · kakkalide",
+   "keywords": [
+    "tectorigenin",
+    "tectoridin",
+    "irisolidone",
+    "kakkalide"
+   ],
+   "strict": true,
+   "explanation": "Puerariae Flos = 갈화 (콩과 Leguminosae)\n기원: 칡 Pueraria lobata — 꽃(꽃봉오리)\n\n성분(자료 전체):\n· isoflavonoid — tectorigenin, tectoridin, irisolidone, kakkalide\n· saponin — kaikasaponin I~III\n대표 성분(대표 성분 축): tectorigenin\n\n정답 풀이 (isoflavonoid 4개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ tectorigenin → 갈화의 isoflavonoid\n✔ tectoridin → 갈화의 isoflavonoid\n✔ irisolidone → 갈화의 isoflavonoid (같은 성분: 갈근(Puerariae Radix))\n✔ kakkalide → 갈화의 isoflavonoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Leguminosae] 다음 중 Puerariae Flos 에 들어 있는 성분은?",
+   "choices": [
+    "matrine",
+    "elliptone",
+    "reserpine",
+    "isopsoralen",
+    "kaikasaponin I~III"
+   ],
+   "answer": "kaikasaponin I~III",
+   "explanation": "Puerariae Flos = 갈화 (콩과 Leguminosae)\n기원: 칡 Pueraria lobata — 꽃(꽃봉오리)\n\n성분(자료 전체):\n· isoflavonoid — tectorigenin, tectoridin, irisolidone, kakkalide\n· saponin — kaikasaponin I~III\n대표 성분(대표 성분 축): tectorigenin\n\n보기 풀이\n✗ matrine → 고삼(Sophorae Radix) alkaloid(quinolizidine) — 이 생약 성분 아님\n✗ elliptone → 데리스근(Derridis Radix) homoisoflavonoid(rotenoid) — 이 생약 성분 아님\n✗ reserpine → 인도사목(Rauwolfiae Radix) indole alkaloid — 이 생약 성분 아님\n✗ isopsoralen → 보골지(Psoraleae Semen) coumarin(furanocoumarin) — 이 생약 성분 아님\n✔ kaikasaponin I~III → 갈화의 saponin\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Leguminosae] Glycyrrhizae Radix et Rhizoma 의 대표 성분은?",
+   "choices": [
+    "glycyrrhizin",
+    "matrine",
+    "inokosterone",
+    "physostigmine",
+    "rotenone"
+   ],
+   "answer": "glycyrrhizin",
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\n기원: 감초 Glycyrrhiza uralensis, 광과감초 Glycyrrhiza glabra, 창과감초 Glycyrrhiza inflata — 뿌리 및 뿌리줄기(그대로 또는 주피를 제거한 것)\n\n성분(자료 전체):\n· triterpene glycoside(oleanane) — glycyrrhizin, glycyrrhetic acid\n· flavanone — liquiritin, liquiritigenin\n· chalcone — isoliquiritin, isoliquiritigenin, licochalcone\n· isoflavone·isoflavan — formononetin, glabridin\n대표 성분(대표 성분 축): glycyrrhizin\n약전 지표: glycyrrhizin 2.5%, liquiritigenin 0.7% 이상\n\n보기 풀이\n✔ glycyrrhizin → 감초의 triterpene glycoside(oleanane) — 감미 성분 3~7%, 가수분해 → glycyrrhetic acid + glucuronic acid 2분자\n✗ matrine → 고삼(Sophorae Radix) alkaloid(quinolizidine) — 이 생약 성분 아님\n✗ inokosterone → 우슬(Achyranthis Radix) ecdysteroid(곤충 탈피호르몬) — 이 생약 성분 아님\n✗ physostigmine → 카라발두(Physostigmatis Semen) indole alkaloid — 이 생약 성분 아님\n✗ rotenone → 데리스근(Derridis Radix) homoisoflavonoid(rotenoid) — 이 생약 성분 아님\n\n근거: 족보 2020-2, 2021-2, 2022-2, 2023-1, 2023-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주"
+  },
+  {
+   "id": 9,
+   "question": "[성분 · Leguminosae] Glycyrrhizae Radix et Rhizoma 의 flavanone 성분을 모두 쓰시오 (2개)",
+   "answer": "liquiritin · liquiritigenin",
+   "keywords": [
+    "liquiritin",
+    "liquiritigenin"
+   ],
+   "strict": true,
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\n기원: 감초 Glycyrrhiza uralensis, 광과감초 Glycyrrhiza glabra, 창과감초 Glycyrrhiza inflata — 뿌리 및 뿌리줄기(그대로 또는 주피를 제거한 것)\n\n성분(자료 전체):\n· triterpene glycoside(oleanane) — glycyrrhizin, glycyrrhetic acid\n· flavanone — liquiritin, liquiritigenin\n· chalcone — isoliquiritin, isoliquiritigenin, licochalcone\n· isoflavone·isoflavan — formononetin, glabridin\n대표 성분(대표 성분 축): glycyrrhizin\n약전 지표: glycyrrhizin 2.5%, liquiritigenin 0.7% 이상\n\n정답 풀이 (flavanone 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ liquiritin → 감초의 flavanone\n✔ liquiritigenin → 감초의 flavanone\n\n근거: 족보 2021-2, 2022-2, 2023-1, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 10,
+   "question": "[성분 · Leguminosae] 다음 중 Glycyrrhizae Radix et Rhizoma 에 들어 있는 성분은?",
+   "choices": [
+    "obtusifolin",
+    "gentiopicrin",
+    "angelicin",
+    "eseramine",
+    "glycyrrhetic acid"
+   ],
+   "answer": "glycyrrhetic acid",
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\n기원: 감초 Glycyrrhiza uralensis, 광과감초 Glycyrrhiza glabra, 창과감초 Glycyrrhiza inflata — 뿌리 및 뿌리줄기(그대로 또는 주피를 제거한 것)\n\n성분(자료 전체):\n· triterpene glycoside(oleanane) — glycyrrhizin, glycyrrhetic acid\n· flavanone — liquiritin, liquiritigenin\n· chalcone — isoliquiritin, isoliquiritigenin, licochalcone\n· isoflavone·isoflavan — formononetin, glabridin\n대표 성분(대표 성분 축): glycyrrhizin\n약전 지표: glycyrrhizin 2.5%, liquiritigenin 0.7% 이상\n\n보기 풀이\n✗ obtusifolin → 결명자(Cassiae Semen) anthraquinone — 이 생약 성분 아님\n✗ gentiopicrin → 용담(Gentianae Scabrae Radix et Rhizoma) secoiridoid glycoside(쓴맛)·겐티아나근(Gentianae Luteae Radix et Rhizoma) secoiridoid glycoside(고미배당체)·진교(Gentianae Macrophyllae Radix) secoiridoid glycoside — 이 생약 성분 아님\n✗ angelicin → 보골지(Psoraleae Semen) coumarin(furanocoumarin) — 이 생약 성분 아님\n✗ eseramine → 카라발두(Physostigmatis Semen) indole alkaloid — 이 생약 성분 아님\n✔ glycyrrhetic acid → 감초의 triterpene glycoside(oleanane) — glycyrrhizin의 aglycone\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  }
+ ]
+}

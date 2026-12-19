@@ -1,0 +1,130 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-comp-10",
+ "subject": "생약학 족보",
+ "title": "② 성분 10 · 마타리과·꿀풀과 (91~100)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분 · Valerianaceae] Valerianae Radix et Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. kessylglycol diacetate\nㄴ. kanokoside A~D\nㄷ. valerianine\nㄹ. chatinine",
+   "answer": [
+    "ㄱㄴㄷㄹ",
+    "ㄱ,ㄴ,ㄷ,ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ·ㄴ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Valerianae Radix et Rhizoma = 길초근 (마타리과 Valerianaceae)\n기원: 쥐오줌풀 Valeriana fauriei — 뿌리 및 뿌리줄기\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· monoterpenoid — bornyl isovalerate, bornyl acetate\n· sesquiterpenoid — α-kessyl alcohol, kessylglycol diacetate, valerenic acid\n· iridoid glycoside — kanokoside A~D\n· alkaloid — chatinine, valerianine\n대표 성분(대표 성분 축): valerenic acid\n\n보기 풀이\n○ ㄱ. kessylglycol diacetate → 길초근의 sesquiterpenoid\n○ ㄴ. kanokoside A~D → 길초근의 iridoid glycoside\n○ ㄷ. valerianine → 길초근의 alkaloid\n○ ㄹ. chatinine → 길초근의 alkaloid\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주"
+  },
+  {
+   "id": 2,
+   "question": "[성분 · Labiatae] Salviae Miltiorrhizae Radix 의 대표 성분은?",
+   "choices": [
+    "curcumin",
+    "baicalin",
+    "notoginsenoside R₁",
+    "helveticoside",
+    "tanshinone IIA"
+   ],
+   "answer": "tanshinone IIA",
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n기원: 단삼 Salvia miltiorrhiza — 뿌리\n\n성분(자료 전체):\n· diterpenoid(abietane, quinone) — tanshinone IIA, tanshinone I·IV, cryptotanshinone, dihydrotanshinone, miltirone\n· phenolic compound — rosmarinic acid, lithospermic acid A·B, salvianolic acid A·B\n· alkaloid — salviamiltamide\n· 약리 줄(카드) — salvianic acid A\n대표 성분(대표 성분 축): tanshinone IIA\n약전 지표: salvianolic acid 4.1% 이상\n\n보기 풀이\n✗ curcumin → 울금(Curcumae Radix) 황색 색소(diarylheptanoid)·아출(Curcumae Rhizoma) curcuminoid — 이 생약 성분 아님\n✗ baicalin → 황금(Scutellariae Radix) flavonoid(flavone) — 이 생약 성분 아님\n✗ notoginsenoside R₁ → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin — 이 생약 성분 아님\n✗ helveticoside → 정력자(Lepidii seu Descurainiae Semen) 강심배당체 — 이 생약 성분 아님\n✔ tanshinone IIA → 단삼의 diterpenoid(abietane, quinone)\n\n근거: 족보 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Labiatae] Salviae Miltiorrhizae Radix 의 phenolic compound 성분을 모두 쓰시오 (3개)",
+   "answer": "rosmarinic acid · lithospermic acid · salvianolic acid",
+   "keywords": [
+    "rosmarinic acid",
+    "lithospermic acid",
+    "salvianolic acid"
+   ],
+   "strict": true,
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n기원: 단삼 Salvia miltiorrhiza — 뿌리\n\n성분(자료 전체):\n· diterpenoid(abietane, quinone) — tanshinone IIA, tanshinone I·IV, cryptotanshinone, dihydrotanshinone, miltirone\n· phenolic compound — rosmarinic acid, lithospermic acid A·B, salvianolic acid A·B\n· alkaloid — salviamiltamide\n· 약리 줄(카드) — salvianic acid A\n대표 성분(대표 성분 축): tanshinone IIA\n약전 지표: salvianolic acid 4.1% 이상\n\n정답 풀이 (phenolic compound 3개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ rosmarinic acid → 단삼의 phenolic compound (같은 성분: 자근(Lithospermi Radix))\n✔ lithospermic acid A·B → 단삼의 phenolic compound (같은 성분: 자근(Lithospermi Radix))\n✔ salvianolic acid A·B → 단삼의 phenolic compound — 지표: salvianolic acid 4.1%↑\n\n근거: 족보 2021-2, 2022-2, 2023-1, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Labiatae] 다음 중 Salviae Miltiorrhizae Radix 에 들어 있는 성분은?",
+   "choices": [
+    "tanshinone I·IV",
+    "skullcapflavone I·II",
+    "nupharidine",
+    "nodakenin",
+    "costunolide"
+   ],
+   "answer": "tanshinone I·IV",
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n기원: 단삼 Salvia miltiorrhiza — 뿌리\n\n성분(자료 전체):\n· diterpenoid(abietane, quinone) — tanshinone IIA, tanshinone I·IV, cryptotanshinone, dihydrotanshinone, miltirone\n· phenolic compound — rosmarinic acid, lithospermic acid A·B, salvianolic acid A·B\n· alkaloid — salviamiltamide\n· 약리 줄(카드) — salvianic acid A\n대표 성분(대표 성분 축): tanshinone IIA\n약전 지표: salvianolic acid 4.1% 이상\n\n보기 풀이\n✔ tanshinone I·IV → 단삼의 diterpenoid(abietane, quinone)\n✗ skullcapflavone I·II → 황금(Scutellariae Radix) flavonoid(flavone) — 이 생약 성분 아님\n✗ nupharidine → 천골(Nupharis Rhizoma) quinolizidine alkaloid — 이 생약 성분 아님\n✗ nodakenin → 강활(Osterici seu Notopterygii Radix et Rhizoma) coumarin(furanocoumarin)·당귀(Angelicae Gigantis Radix) coumarin·전호(Peucedani Radix) coumarin(pyranocoumarin, khellactone형) — 이 생약 성분 아님\n✗ costunolide → 목향(Aucklandiae Radix) sesquiterpene lactone — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Labiatae] Salviae Miltiorrhizae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. oroxylin A\nㄴ. cryptotanshinone\nㄷ. dihydrotanshinone\nㄹ. dipsacus A",
+   "answer": [
+    "ㄴㄷ",
+    "ㄴ,ㄷ",
+    "ㄴ, ㄷ",
+    "ㄴ·ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n기원: 단삼 Salvia miltiorrhiza — 뿌리\n정답: ㄴ, ㄷ\n\n성분(자료 전체):\n· diterpenoid(abietane, quinone) — tanshinone IIA, tanshinone I·IV, cryptotanshinone, dihydrotanshinone, miltirone\n· phenolic compound — rosmarinic acid, lithospermic acid A·B, salvianolic acid A·B\n· alkaloid — salviamiltamide\n· 약리 줄(카드) — salvianic acid A\n대표 성분(대표 성분 축): tanshinone IIA\n약전 지표: salvianolic acid 4.1% 이상\n\n보기 풀이\n✗ ㄱ. oroxylin A → 황금(Scutellariae Radix) flavonoid(flavone) — 이 생약 성분 아님\n○ ㄴ. cryptotanshinone → 단삼의 diterpenoid(abietane, quinone)\n○ ㄷ. dihydrotanshinone → 단삼의 diterpenoid(abietane, quinone)\n✗ ㄹ. dipsacus A → 속단(Dipsaci Radix) iridoid — 이 생약 성분 아님\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Labiatae] Salviae Miltiorrhizae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. baicalein\nㄴ. miltirone\nㄷ. salviamiltamide\nㄹ. salvianic acid A",
+   "answer": [
+    "ㄴㄷㄹ",
+    "ㄴ,ㄷ,ㄹ",
+    "ㄴ, ㄷ, ㄹ",
+    "ㄴ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n기원: 단삼 Salvia miltiorrhiza — 뿌리\n정답: ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· diterpenoid(abietane, quinone) — tanshinone IIA, tanshinone I·IV, cryptotanshinone, dihydrotanshinone, miltirone\n· phenolic compound — rosmarinic acid, lithospermic acid A·B, salvianolic acid A·B\n· alkaloid — salviamiltamide\n· 약리 줄(카드) — salvianic acid A\n대표 성분(대표 성분 축): tanshinone IIA\n약전 지표: salvianolic acid 4.1% 이상\n\n보기 풀이\n✗ ㄱ. baicalein → 황금(Scutellariae Radix) flavonoid(flavone) — 이 생약 성분 아님\n○ ㄴ. miltirone → 단삼의 diterpenoid(abietane, quinone)\n○ ㄷ. salviamiltamide → 단삼의 alkaloid\n○ ㄹ. salvianic acid A → 단삼에 있음(약리 줄(카드)) — 카드 약리: 뇌세포 보호\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Labiatae] Phlomidis Radix 의 대표 성분은?",
+   "choices": [
+    "tanshinone IIA",
+    "reserpine",
+    "ingol",
+    "acteoside",
+    "baicalin"
+   ],
+   "answer": "acteoside",
+   "explanation": "Phlomidis Radix = 한속단 (꿀풀과 Labiatae)\n기원: 속단 Phlomis umbrosa — 뿌리\n\n성분(자료 전체):\n· phenylethanoid — acteoside(= verbascoside), isoacteoside, forsythoside B\n· iridoid — shanzhiside methyl ester, phloyoside\n· norterpenoid — phlomisone\n· terpenoid — oleanolic acid, hederagenin\n대표 성분(대표 성분 축): acteoside\n\n보기 풀이\n✗ tanshinone IIA → 단삼(Salviae Miltiorrhizae Radix) diterpenoid(abietane, quinone) — 이 생약 성분 아님\n✗ reserpine → 인도사목(Rauwolfiae Radix) indole alkaloid — 이 생약 성분 아님\n✗ ingol → 대극(Euphorbiae Pekinensis Radix) diterpenoid — 이 생약 성분 아님\n✔ acteoside → 한속단의 phenylethanoid (같은 성분: 지황(Rehmanniae Radix)·차전자(Plantaginis Semen))\n✗ baicalin → 황금(Scutellariae Radix) flavonoid(flavone) — 이 생약 성분 아님\n\n근거: 족보 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Labiatae] Phlomidis Radix 의 iridoid 성분을 모두 쓰시오 (2개)",
+   "answer": "shanzhiside methyl ester · phloyoside",
+   "keywords": [
+    "shanzhiside methyl ester",
+    "phloyoside"
+   ],
+   "strict": true,
+   "explanation": "Phlomidis Radix = 한속단 (꿀풀과 Labiatae)\n기원: 속단 Phlomis umbrosa — 뿌리\n\n성분(자료 전체):\n· phenylethanoid — acteoside(= verbascoside), isoacteoside, forsythoside B\n· iridoid — shanzhiside methyl ester, phloyoside\n· norterpenoid — phlomisone\n· terpenoid — oleanolic acid, hederagenin\n대표 성분(대표 성분 축): acteoside\n\n정답 풀이 (iridoid 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ shanzhiside methyl ester → 한속단의 iridoid\n✔ phloyoside → 한속단의 iridoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 9,
+   "question": "[성분 · Labiatae] 다음 중 Phlomidis Radix 에 들어 있는 성분은?",
+   "choices": [
+    "tectorigenin",
+    "scutebaicalin",
+    "cryptotanshinone",
+    "cylindrin",
+    "isoacteoside"
+   ],
+   "answer": "isoacteoside",
+   "explanation": "Phlomidis Radix = 한속단 (꿀풀과 Labiatae)\n기원: 속단 Phlomis umbrosa — 뿌리\n\n성분(자료 전체):\n· phenylethanoid — acteoside(= verbascoside), isoacteoside, forsythoside B\n· iridoid — shanzhiside methyl ester, phloyoside\n· norterpenoid — phlomisone\n· terpenoid — oleanolic acid, hederagenin\n대표 성분(대표 성분 축): acteoside\n\n보기 풀이\n✗ tectorigenin → 갈화(Puerariae Flos) isoflavonoid — 이 생약 성분 아님\n✗ scutebaicalin → 황금(Scutellariae Radix) diterpenoid — 이 생약 성분 아님\n✗ cryptotanshinone → 단삼(Salviae Miltiorrhizae Radix) diterpenoid(abietane, quinone) — 이 생약 성분 아님\n✗ cylindrin → 모근(Imperatae Rhizoma) triterpenoid — 이 생약 성분 아님\n✔ isoacteoside → 한속단의 phenylethanoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 10,
+   "question": "[성분 · Labiatae] Phlomidis Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. wogonin\nㄴ. forsythoside B\nㄷ. dihydrotanshinone\nㄹ. phlomisone",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Phlomidis Radix = 한속단 (꿀풀과 Labiatae)\n기원: 속단 Phlomis umbrosa — 뿌리\n정답: ㄴ, ㄹ\n\n성분(자료 전체):\n· phenylethanoid — acteoside(= verbascoside), isoacteoside, forsythoside B\n· iridoid — shanzhiside methyl ester, phloyoside\n· norterpenoid — phlomisone\n· terpenoid — oleanolic acid, hederagenin\n대표 성분(대표 성분 축): acteoside\n\n보기 풀이\n✗ ㄱ. wogonin → 황금(Scutellariae Radix) flavonoid(flavone) — 이 생약 성분 아님\n○ ㄴ. forsythoside B → 한속단의 phenylethanoid\n✗ ㄷ. dihydrotanshinone → 단삼(Salviae Miltiorrhizae Radix) diterpenoid(abietane, quinone) — 이 생약 성분 아님\n○ ㄹ. phlomisone → 한속단의 norterpenoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-comp-39",
+ "subject": "생약학 족보",
+ "title": "② 성분 39 · 이나무과·측백나무과·주목과·야자과 (381~390)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분 · Flacourtiaceae] Hydnocarpi Semen 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. chaulmoogric acid\nㄴ. lindestrene\nㄷ. gorlic acid\nㄹ. hydnocarpin",
+   "answer": [
+    "ㄱㄷㄹ",
+    "ㄱ,ㄷ,ㄹ",
+    "ㄱ, ㄷ, ㄹ",
+    "ㄱ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Hydnocarpi Semen = 대풍자 (이나무과 Flacourtiaceae)\n기원: 대풍자 Hydnocarpus anthelmintica — 씨\n정답: ㄱ, ㄷ, ㄹ\n\n성분(자료 전체):\n· 대풍자유 cyclopentenyl 지방산 — hydnocarpic acid, chaulmoogric acid, gorlic acid\n· flavolignan — hydnocarpin\n· flavonoid — apigenin, luteolin\n대표 성분(대표 성분 축): hydnocarpic acid\n\n보기 풀이\n○ ㄱ. chaulmoogric acid → 대풍자의 대풍자유 cyclopentenyl 지방산\n✗ ㄴ. lindestrene → 오약(Linderae Radix) sesquiterpenoid — 이 생약 성분 아님\n○ ㄷ. gorlic acid → 대풍자의 대풍자유 cyclopentenyl 지방산\n○ ㄹ. hydnocarpin → 대풍자의 flavolignan\n\n근거: 족보 2020-2, 2022-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 2,
+   "question": "[성분 · Cupressaceae] Thujae Semen 의 대표 성분은?",
+   "choices": [
+    "cedrol",
+    "palmatine",
+    "ingol",
+    "aconitine",
+    "physostigmine"
+   ],
+   "answer": "cedrol",
+   "explanation": "Thujae Semen = 백자인 (측백나무과 Cupressaceae)\n기원: 측백나무 Thuja orientalis — 씨\n\n성분(자료 전체):\n· sesquiterpenoid — cedrol, α-cuparenol\n· diterpenoid — pinusolide\n· 기타 — thujic acid\n대표 성분(대표 성분 축): cedrol\n\n보기 풀이\n✔ cedrol → 백자인의 sesquiterpenoid\n✗ palmatine → 황련(Coptidis Rhizoma) isoquinoline alkaloid(protoberberine)·칼룸바(Calumbae Radix) alkaloid(protoberberine) — 이 생약 성분 아님\n✗ ingol → 대극(Euphorbiae Pekinensis Radix) diterpenoid — 이 생약 성분 아님\n✗ aconitine → 부자(Aconiti Lateralis Radix Preparata) diterpene alkaloid(aconitine계, 맹독성)·천오(Aconiti Tuber) diterpene alkaloid(aconitine계)·초오(Aconiti Ciliare Tuber) diterpene alkaloid — 이 생약 성분 아님\n✗ physostigmine → 카라발두(Physostigmatis Semen) indole alkaloid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Cupressaceae] Thujae Semen 의 sesquiterpenoid 성분을 모두 쓰시오 (2개) (α는 a, β는 b로 써도 됨)",
+   "answer": "cedrol · α-cuparenol",
+   "keywords": [
+    "cedrol",
+    "α-cuparenol"
+   ],
+   "strict": true,
+   "explanation": "Thujae Semen = 백자인 (측백나무과 Cupressaceae)\n기원: 측백나무 Thuja orientalis — 씨\n\n성분(자료 전체):\n· sesquiterpenoid — cedrol, α-cuparenol\n· diterpenoid — pinusolide\n· 기타 — thujic acid\n대표 성분(대표 성분 축): cedrol\n\n정답 풀이 (sesquiterpenoid 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ cedrol → 백자인의 sesquiterpenoid\n✔ α-cuparenol → 백자인의 sesquiterpenoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Cupressaceae] Thujae Semen 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. thujic acid\nㄴ. pinusolide\nㄷ. roemerine\nㄹ. platycodin D",
+   "answer": [
+    "ㄱㄴ",
+    "ㄱ,ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ·ㄴ"
+   ],
+   "strict": true,
+   "explanation": "Thujae Semen = 백자인 (측백나무과 Cupressaceae)\n기원: 측백나무 Thuja orientalis — 씨\n정답: ㄱ, ㄴ\n\n성분(자료 전체):\n· sesquiterpenoid — cedrol, α-cuparenol\n· diterpenoid — pinusolide\n· 기타 — thujic acid\n대표 성분(대표 성분 축): cedrol\n\n보기 풀이\n○ ㄱ. thujic acid → 백자인의 기타\n○ ㄴ. pinusolide → 백자인의 diterpenoid\n✗ ㄷ. roemerine → 연자육(Nelumbinis Semen) alkaloid(benzylisoquinoline·aporphine) — 이 생약 성분 아님\n✗ ㄹ. platycodin D → 길경(Platycodi Radix) triterpenoid saponin — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Taxaceae] 다음 중 Torreyae Semen (씨)에 들어 있는 성분은?",
+   "choices": [
+    "linoleic acid",
+    "alizarin",
+    "cylindrin",
+    "linderane",
+    "lilioside"
+   ],
+   "answer": "linoleic acid",
+   "explanation": "Torreyae Semen = 비자 (주목과 Taxaceae)\n기원: 비자나무 Torreya nucifera — 씨\n\n성분(자료 전체):\n· 지방유(씨) — linoleic acid\n· 잎 정유(카드) — nuciferol, torreyol\n· 줄기 lignan(카드) — arctigenin, traxillagenin\n참고: 카드에 실린 성분 중 nuciferol·torreyol은 비자나무 잎 정유, arctigenin·traxillagenin은 줄기 lignan(씨 자체 성분 아님). 씨는 지방유 35%(linoleic acid 위주).\n\n보기 풀이\n✔ linoleic acid → 비자의 지방유(씨) (같은 성분: 내복자(Raphani Semen))\n✗ alizarin → 천초근(Rubiae Radix) anthraquinone — 이 생약 성분 아님\n✗ cylindrin → 모근(Imperatae Rhizoma) triterpenoid — 이 생약 성분 아님\n✗ linderane → 오약(Linderae Radix) sesquiterpenoid — 이 생약 성분 아님\n✗ lilioside → 백합(Lilii Bulbus) glycerol glycoside — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Taxaceae] 다음 중 Torreyae Semen 의 기원식물(비자나무)에서 카드에 실린 성분은? (씨 이외의 부위 포함)",
+   "choices": [
+    "nuciferol",
+    "monotropein",
+    "ingol",
+    "sennoside A",
+    "G-strophanthin"
+   ],
+   "answer": "nuciferol",
+   "explanation": "Torreyae Semen = 비자 (주목과 Taxaceae)\n기원: 비자나무 Torreya nucifera — 씨\n\n성분(자료 전체):\n· 지방유(씨) — linoleic acid\n· 잎 정유(카드) — nuciferol, torreyol\n· 줄기 lignan(카드) — arctigenin, traxillagenin\n참고: 카드에 실린 성분 중 nuciferol·torreyol은 비자나무 잎 정유, arctigenin·traxillagenin은 줄기 lignan(씨 자체 성분 아님). 씨는 지방유 35%(linoleic acid 위주).\n\n보기 풀이\n✔ nuciferol → 비자에 있음(잎 정유(카드))\n✗ monotropein → 파극천(Morindae Radix) iridoid — 이 생약 성분 아님\n✗ ingol → 대극(Euphorbiae Pekinensis Radix) diterpenoid — 이 생약 성분 아님\n✗ sennoside A → 대황(Rhei Radix et Rhizoma) dianthrone glycoside — 이 생약 성분 아님\n✗ G-strophanthin → 스트로판투스(Strophanthi Semen) 강심배당체(cardenolide) — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Taxaceae] Torreyae Semen 의 기원식물(비자나무)에서 카드에 실린 성분을 모두 고르시오. (씨 이외의 부위 포함) (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. psoralenol\nㄴ. torreyol\nㄷ. arctigenin\nㄹ. traxillagenin",
+   "answer": [
+    "ㄴㄷㄹ",
+    "ㄴ,ㄷ,ㄹ",
+    "ㄴ, ㄷ, ㄹ",
+    "ㄴ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Torreyae Semen = 비자 (주목과 Taxaceae)\n기원: 비자나무 Torreya nucifera — 씨\n정답: ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· 지방유(씨) — linoleic acid\n· 잎 정유(카드) — nuciferol, torreyol\n· 줄기 lignan(카드) — arctigenin, traxillagenin\n참고: 카드에 실린 성분 중 nuciferol·torreyol은 비자나무 잎 정유, arctigenin·traxillagenin은 줄기 lignan(씨 자체 성분 아님). 씨는 지방유 35%(linoleic acid 위주).\n\n보기 풀이\n✗ ㄱ. psoralenol → 보골지(Psoraleae Semen) isoflavone — 이 생약 성분 아님\n○ ㄴ. torreyol → 비자에 있음(잎 정유(카드))\n○ ㄷ. arctigenin → 비자에 있음(줄기 lignan(카드))\n○ ㄹ. traxillagenin → 비자에 있음(줄기 lignan(카드))\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Palmae] Arecae Semen 의 대표 성분은?",
+   "choices": [
+    "lilioside",
+    "platycodin D",
+    "ingol",
+    "arecoline",
+    "notoginsenoside R₁"
+   ],
+   "answer": "arecoline",
+   "explanation": "Arecae Semen = 빈랑자 (야자과 Palmae)\n기원: 빈랑 Areca catechu — 씨\n\n성분(자료 전체):\n· pyridine alkaloid — arecoline, arecaidine, guvacine, guvacoline\n· steroid — diosgenin\n· tannin — catechin, arecatannin\n대표 성분(대표 성분 축): arecoline\n\n보기 풀이\n✗ lilioside → 백합(Lilii Bulbus) glycerol glycoside — 이 생약 성분 아님\n✗ platycodin D → 길경(Platycodi Radix) triterpenoid saponin — 이 생약 성분 아님\n✗ ingol → 대극(Euphorbiae Pekinensis Radix) diterpenoid — 이 생약 성분 아님\n✔ arecoline → 빈랑자의 pyridine alkaloid\n✗ notoginsenoside R₁ → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 9,
+   "question": "[성분 · Palmae] Arecae Semen 의 tannin 성분을 모두 쓰시오 (2개)",
+   "answer": "catechin · arecatannin",
+   "keywords": [
+    "catechin",
+    "arecatannin"
+   ],
+   "strict": true,
+   "explanation": "Arecae Semen = 빈랑자 (야자과 Palmae)\n기원: 빈랑 Areca catechu — 씨\n\n성분(자료 전체):\n· pyridine alkaloid — arecoline, arecaidine, guvacine, guvacoline\n· steroid — diosgenin\n· tannin — catechin, arecatannin\n대표 성분(대표 성분 축): arecoline\n\n정답 풀이 (tannin 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ catechin → 빈랑자의 tannin (같은 성분: 지유(Sanguisorbae Radix))\n✔ arecatannin → 빈랑자의 tannin\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 10,
+   "question": "[성분 · Palmae] 다음 중 Arecae Semen 에 들어 있는 성분은?",
+   "choices": [
+    "arecaidine",
+    "sanguiin H-6",
+    "gastrodin",
+    "linderane",
+    "alliin"
+   ],
+   "answer": "arecaidine",
+   "explanation": "Arecae Semen = 빈랑자 (야자과 Palmae)\n기원: 빈랑 Areca catechu — 씨\n\n성분(자료 전체):\n· pyridine alkaloid — arecoline, arecaidine, guvacine, guvacoline\n· steroid — diosgenin\n· tannin — catechin, arecatannin\n대표 성분(대표 성분 축): arecoline\n\n보기 풀이\n✔ arecaidine → 빈랑자의 pyridine alkaloid\n✗ sanguiin H-6 → 지유(Sanguisorbae Radix) tannin(ellagitannin·gallotannin) — 이 생약 성분 아님\n✗ gastrodin → 천마(Gastrodiae Rhizoma) phenol 배당체 — 이 생약 성분 아님\n✗ linderane → 오약(Linderae Radix) sesquiterpenoid — 이 생약 성분 아님\n✗ alliin → 대산(Allii Bulbus) 황함유 화합물 — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  }
+ ]
+}

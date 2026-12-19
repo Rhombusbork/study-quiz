@@ -1,0 +1,130 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-comp-24",
+ "subject": "생약학 족보",
+ "title": "② 성분 24 · 작약과·장미과 (231~240)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[성분 · Paeoniaceae] Paeoniae Radix 의 대표 성분은?",
+   "choices": [
+    "dichotomin",
+    "alliin",
+    "paeoniflorin",
+    "reserpine",
+    "alizarin"
+   ],
+   "answer": "paeoniflorin",
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n기원: 작약 Paeonia lactiflora — 뿌리\n\n성분(자료 전체):\n· monoterpene glycoside(benzoate) — paeoniflorin, oxypaeoniflorin, benzoylpaeoniflorin, albiflorin\n· tannin — gallotannin, galloylpaeoniflorin, pentagalloylglucose\n· phenol — paeonol\n· 산성 다당류 — peonan PA·SB\n대표 성분(대표 성분 축): paeoniflorin\n약전 지표: albiflorin + paeoniflorin 2.3% 이상\n\n보기 풀이\n✗ dichotomin → 은시호(Stellariae seu Gypsophilae Radix) cyclopeptide — 이 생약 성분 아님\n✗ alliin → 대산(Allii Bulbus) 황함유 화합물 — 이 생약 성분 아님\n✔ paeoniflorin → 작약의 monoterpene glycoside(benzoate)\n✗ reserpine → 인도사목(Rauwolfiae Radix) indole alkaloid — 이 생약 성분 아님\n✗ alizarin → 천초근(Rubiae Radix) anthraquinone — 이 생약 성분 아님\n\n근거: 족보 2023-1, 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 11주"
+  },
+  {
+   "id": 2,
+   "question": "[성분 · Paeoniaceae] Paeoniae Radix 의 tannin 성분을 모두 쓰시오 (3개)",
+   "answer": "gallotannin · galloylpaeoniflorin · pentagalloylglucose",
+   "keywords": [
+    "gallotannin",
+    "galloylpaeoniflorin",
+    "pentagalloylglucose"
+   ],
+   "strict": true,
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n기원: 작약 Paeonia lactiflora — 뿌리\n\n성분(자료 전체):\n· monoterpene glycoside(benzoate) — paeoniflorin, oxypaeoniflorin, benzoylpaeoniflorin, albiflorin\n· tannin — gallotannin, galloylpaeoniflorin, pentagalloylglucose\n· phenol — paeonol\n· 산성 다당류 — peonan PA·SB\n대표 성분(대표 성분 축): paeoniflorin\n약전 지표: albiflorin + paeoniflorin 2.3% 이상\n\n정답 풀이 (tannin 3개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ gallotannin → 작약의 tannin\n✔ galloylpaeoniflorin → 작약의 tannin\n✔ pentagalloylglucose → 작약의 tannin (같은 성분: 대극(Euphorbiae Pekinensis Radix))\n\n근거: 족보 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Paeoniaceae] 다음 중 Paeoniae Radix 에 들어 있는 성분은?",
+   "choices": [
+    "colchicine",
+    "ingol",
+    "platycodin D",
+    "oxypaeoniflorin",
+    "inokosterone"
+   ],
+   "answer": "oxypaeoniflorin",
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n기원: 작약 Paeonia lactiflora — 뿌리\n\n성분(자료 전체):\n· monoterpene glycoside(benzoate) — paeoniflorin, oxypaeoniflorin, benzoylpaeoniflorin, albiflorin\n· tannin — gallotannin, galloylpaeoniflorin, pentagalloylglucose\n· phenol — paeonol\n· 산성 다당류 — peonan PA·SB\n대표 성분(대표 성분 축): paeoniflorin\n약전 지표: albiflorin + paeoniflorin 2.3% 이상\n\n보기 풀이\n✗ colchicine → 콜히쿰자(Colchici Semen) alkaloid(tropolone) — 이 생약 성분 아님\n✗ ingol → 대극(Euphorbiae Pekinensis Radix) diterpenoid — 이 생약 성분 아님\n✗ platycodin D → 길경(Platycodi Radix) triterpenoid saponin — 이 생약 성분 아님\n✔ oxypaeoniflorin → 작약의 monoterpene glycoside(benzoate)\n✗ inokosterone → 우슬(Achyranthis Radix) ecdysteroid(곤충 탈피호르몬) — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Paeoniaceae] Paeoniae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. peonan PA·SB\nㄴ. paeonol\nㄷ. albiflorin\nㄹ. benzoylpaeoniflorin",
+   "answer": [
+    "ㄱㄴㄷㄹ",
+    "ㄱ,ㄴ,ㄷ,ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ·ㄴ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n기원: 작약 Paeonia lactiflora — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· monoterpene glycoside(benzoate) — paeoniflorin, oxypaeoniflorin, benzoylpaeoniflorin, albiflorin\n· tannin — gallotannin, galloylpaeoniflorin, pentagalloylglucose\n· phenol — paeonol\n· 산성 다당류 — peonan PA·SB\n대표 성분(대표 성분 축): paeoniflorin\n약전 지표: albiflorin + paeoniflorin 2.3% 이상\n\n보기 풀이\n○ ㄱ. peonan PA·SB → 작약의 산성 다당류\n○ ㄴ. paeonol → 작약의 phenol\n○ ㄷ. albiflorin → 작약의 monoterpene glycoside(benzoate)\n○ ㄹ. benzoylpaeoniflorin → 작약의 monoterpene glycoside(benzoate)\n\n근거: 족보 2023-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 11주"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Rosaceae] Sanguisorbae Radix 의 대표 성분은?",
+   "choices": [
+    "prunuside",
+    "ingol",
+    "multiflorin A·B",
+    "estrone",
+    "sanguiin H-6"
+   ],
+   "answer": "sanguiin H-6",
+   "explanation": "Sanguisorbae Radix = 지유 (장미과 Rosaceae)\n기원: 오이풀 Sanguisorba officinalis — 뿌리\n\n성분(자료 전체):\n· tannin(ellagitannin·gallotannin) — sanguiin H-6, pedunculagin, gallic acid, catechin\n· triterpenoid — ziyuglycoside I·II, ursolic acid, sanguisoside A\n대표 성분(대표 성분 축): sanguiin H-6\n\n보기 풀이\n✗ prunuside → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n✗ ingol → 대극(Euphorbiae Pekinensis Radix) diterpenoid — 이 생약 성분 아님\n✗ multiflorin A·B → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n✗ estrone → 행인(Armeniacae Semen) steroid — 이 생약 성분 아님\n✔ sanguiin H-6 → 지유의 tannin(ellagitannin·gallotannin) — dimeric ellagitannin, 카드: sanguiin H-1~H-11\n\n근거: 족보 2023-1, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Rosaceae] Sanguisorbae Radix 의 triterpenoid 성분을 모두 쓰시오 (3개)",
+   "answer": "ziyuglycoside · ursolic acid · sanguisoside A",
+   "keywords": [
+    "ziyuglycoside",
+    "ursolic acid",
+    "sanguisoside A"
+   ],
+   "strict": true,
+   "explanation": "Sanguisorbae Radix = 지유 (장미과 Rosaceae)\n기원: 오이풀 Sanguisorba officinalis — 뿌리\n\n성분(자료 전체):\n· tannin(ellagitannin·gallotannin) — sanguiin H-6, pedunculagin, gallic acid, catechin\n· triterpenoid — ziyuglycoside I·II, ursolic acid, sanguisoside A\n대표 성분(대표 성분 축): sanguiin H-6\n\n정답 풀이 (triterpenoid 3개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ ziyuglycoside I·II → 지유의 triterpenoid\n✔ ursolic acid → 지유의 triterpenoid\n✔ sanguisoside A → 지유의 triterpenoid\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Rosaceae] Sanguisorbae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. gallic acid\nㄴ. pedunculagin\nㄷ. multiflorin B\nㄹ. catechin",
+   "answer": [
+    "ㄱㄴㄹ",
+    "ㄱ,ㄴ,ㄹ",
+    "ㄱ, ㄴ, ㄹ",
+    "ㄱ·ㄴ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Sanguisorbae Radix = 지유 (장미과 Rosaceae)\n기원: 오이풀 Sanguisorba officinalis — 뿌리\n정답: ㄱ, ㄴ, ㄹ\n\n성분(자료 전체):\n· tannin(ellagitannin·gallotannin) — sanguiin H-6, pedunculagin, gallic acid, catechin\n· triterpenoid — ziyuglycoside I·II, ursolic acid, sanguisoside A\n대표 성분(대표 성분 축): sanguiin H-6\n\n보기 풀이\n○ ㄱ. gallic acid → 지유의 tannin(ellagitannin·gallotannin) (같은 성분: 대극(Euphorbiae Pekinensis Radix))\n○ ㄴ. pedunculagin → 지유의 tannin(ellagitannin·gallotannin)\n✗ ㄷ. multiflorin B → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n○ ㄹ. catechin → 지유의 tannin(ellagitannin·gallotannin) (같은 성분: 빈랑자(Arecae Semen))\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Rosaceae] Armeniacae Semen 의 대표 성분은?",
+   "choices": [
+    "dichotomin",
+    "notoginsenoside R₁",
+    "cyperene",
+    "β-asarone",
+    "amygdalin"
+   ],
+   "answer": "amygdalin",
+   "explanation": "Armeniacae Semen = 행인 (장미과 Rosaceae)\n기원: 살구나무 Prunus armeniaca var. ansu, 개살구나무 Prunus mandshurica var. glabra, 시베리아살구 Prunus sibirica, 아르메니아살구 Prunus armeniaca — 잘 익은 씨\n\n성분(자료 전체):\n· 청산배당체 — amygdalin, prunasin\n· steroid — estrone, α-estradiol\n· 효소 — emulsin\n대표 성분(대표 성분 축): amygdalin\n\n보기 풀이\n✗ dichotomin → 은시호(Stellariae seu Gypsophilae Radix) cyclopeptide — 이 생약 성분 아님\n✗ notoginsenoside R₁ → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin — 이 생약 성분 아님\n✗ cyperene → 향부자(Cyperi Rhizoma) sesquiterpenoid(정유) — 이 생약 성분 아님\n✗ β-asarone → 석창포(Acori Graminei Rhizoma) 정유(phenylpropanoid) — 이 생약 성분 아님\n✔ amygdalin → 행인의 청산배당체 (같은 성분: 고편도(Amygdali Semen Amara)·도인(Persicae Semen)·욱리인(Pruni Japonicae Semen))\n\n근거: 족보 2022-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 9,
+   "question": "[성분 · Rosaceae] Armeniacae Semen 의 steroid 성분을 모두 쓰시오 (2개) (α는 a, β는 b로 써도 됨)",
+   "answer": "estrone · α-estradiol",
+   "keywords": [
+    "estrone",
+    "α-estradiol"
+   ],
+   "strict": true,
+   "explanation": "Armeniacae Semen = 행인 (장미과 Rosaceae)\n기원: 살구나무 Prunus armeniaca var. ansu, 개살구나무 Prunus mandshurica var. glabra, 시베리아살구 Prunus sibirica, 아르메니아살구 Prunus armeniaca — 잘 익은 씨\n\n성분(자료 전체):\n· 청산배당체 — amygdalin, prunasin\n· steroid — estrone, α-estradiol\n· 효소 — emulsin\n대표 성분(대표 성분 축): amygdalin\n\n정답 풀이 (steroid 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ estrone → 행인의 steroid\n✔ α-estradiol → 행인의 steroid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 10,
+   "question": "[성분 · Rosaceae] Armeniacae Semen 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. prunasin\nㄴ. emulsin\nㄷ. gentisic acid\nㄹ. jujuboside A~C",
+   "answer": [
+    "ㄱㄴ",
+    "ㄱ,ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ·ㄴ"
+   ],
+   "strict": true,
+   "explanation": "Armeniacae Semen = 행인 (장미과 Rosaceae)\n기원: 살구나무 Prunus armeniaca var. ansu, 개살구나무 Prunus mandshurica var. glabra, 시베리아살구 Prunus sibirica, 아르메니아살구 Prunus armeniaca — 잘 익은 씨\n정답: ㄱ, ㄴ\n\n성분(자료 전체):\n· 청산배당체 — amygdalin, prunasin\n· steroid — estrone, α-estradiol\n· 효소 — emulsin\n대표 성분(대표 성분 축): amygdalin\n\n보기 풀이\n○ ㄱ. prunasin → 행인의 청산배당체\n○ ㄴ. emulsin → 행인의 효소 (같은 성분: 고편도(Amygdali Semen Amara))\n✗ ㄷ. gentisic acid → 용담(Gentianae Scabrae Radix et Rhizoma) phenolic acid — 이 생약 성분 아님\n✗ ㄹ. jujuboside A~C → 산조인(Zizyphi Semen) dammarane glycoside — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  }
+ ]
+}
