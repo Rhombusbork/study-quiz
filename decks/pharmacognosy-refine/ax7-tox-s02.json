@@ -1,0 +1,70 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-tox-s02",
+ "subject": "생약학 족보",
+ "title": "★ ⑦ 법제·금기·독성 02 · 쥐방울덩굴과·백합과·아마과·육두구과 (11~15)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[법제·독성 · Aristolochiaceae] 전초(지상부)에 신장독성을 유발하는 발암성 물질이 있어 사용에 주의해야 하는 생약은?",
+   "choices": [
+    "Polygalae Radix",
+    "Clematidis Radix et Rhizoma",
+    "Asari Radix et Rhizoma",
+    "Achyranthis Radix",
+    "Gentianae Scabrae Radix et Rhizoma"
+   ],
+   "answer": "Asari Radix et Rhizoma",
+   "explanation": "Asari Radix et Rhizoma = 세신 (쥐방울덩굴과 Aristolochiaceae)\n세신: 뿌리·뿌리줄기를 쓰고, 지상부(잎·엽병)가 10% 이상 섞이지 않게 한다 — 지상부 aristolochic acid I = 신장독성. 정유 장기 투여 → 간암. 여로와 함께 쓰지 않음.\n\n보기 풀이\n✗ Polygalae Radix → 원지 — 거담\n✗ Clematidis Radix et Rhizoma → 위령선 — 거풍습·진통(물고기 가시)\n✔ Asari Radix et Rhizoma → 세신 — 지상부 aristolochic acid\n✗ Achyranthis Radix → 우슬 — 임부 금기\n✗ Gentianae Scabrae Radix et Rhizoma → 용담 — 고미건위(지황과 배합 금기)\n근거: 족보 2021-2 7번·2022-2 31번·2023-1 6번·2023-2 48번(4회) / 창작 해설(세신 카드)"
+  },
+  {
+   "id": 2,
+   "question": "[법제·독성 · Aristolochiaceae] Asari Radix et Rhizoma 의 지상부에 많아 신장독성을 일으키는 성분은? (주관식)",
+   "answer": [
+    "aristolochic acid",
+    "아리스톨로크산",
+    "aristolochic acid I"
+   ],
+   "strict": true,
+   "explanation": "Asari Radix et Rhizoma = 세신 (쥐방울덩굴과 Aristolochiaceae)\naristolochic acid(I) — 쥐방울덩굴과(Aristolochiaceae) 특유, 신장독성·발암.\n근거: 족보 2022-2 7번·2023-1 6번·2023-2 18번·2025-2 47번(4회) / 창작 해설(세신 카드)"
+  },
+  {
+   "id": 3,
+   "question": "[법제·독성 · Liliaceae] Fritillariae Thunbergii Bulbus 를 석회에 담갔다 말리는(법제) 동안 생겨 독성은 줄고 혈압강하는 늘어나는 성분은?",
+   "choices": [
+    "peimine N-oxide",
+    "6-shogaol",
+    "benzoylaconine",
+    "aconine",
+    "5-hydroxymethyl-2-furaldehyde"
+   ],
+   "answer": "peimine N-oxide",
+   "explanation": "Fritillariae Thunbergii Bulbus = 절패모 (백합과 Liliaceae)\n절패모: steroidal alkaloid verticine(=peimine)·verticinone(=peiminine)·peiminoside → 진해. 석회 법제 → peimine N-oxide(독성↓·혈압강하↑).\n'peimine·peiminoside 함유 생약 = 절패모'는 족보 5회 출제.\n\n보기 풀이\n✔ peimine N-oxide → 절패모 석회 법제 산물\n✗ 6-shogaol → 생강 건조 산물\n✗ benzoylaconine → 부자 법제 중간 산물\n✗ aconine → 부자 법제 산물\n✗ 5-hydroxymethyl-2-furaldehyde → 숙지황(찌기) 산물\n근거: 족보 2020-2 21번·2022-2 20번·2023-2 30번·2024-1 25번(peimine = 절패모) / 창작 해설(절패모 카드)"
+  },
+  {
+   "id": 4,
+   "question": "[법제·독성 · Linaceae] Lini Semen 의 독성 성분 linamarin 은 어느 계열인가?",
+   "choices": [
+    "iridoid glycoside",
+    "phenol glycoside",
+    "cyanogenic glycoside(청산배당체)",
+    "anthraquinone glycoside",
+    "cardiac glycoside"
+   ],
+   "answer": "cyanogenic glycoside(청산배당체)",
+   "explanation": "Lini Semen = 아마인 (아마과 Linaceae)\n청산배당체: 아마인 linamarin, 행인·고편도 amygdalin → 가수분해 → HCN(청산).\n\n보기 풀이\n✗ iridoid glycoside → 지황 catalpol·현삼 harpagide\n✗ phenol glycoside → 천마 gastrodin\n✔ cyanogenic glycoside(청산배당체) → 가수분해 → HCN\n✗ anthraquinone glycoside → 대황·하수오\n✗ cardiac glycoside → 강심배당체(스트로판투스 등)\n근거: 족보 2020-2 5번·2022-2 14번·2024-1 2번·2025-2 35번·84번(5회) / 창작 해설(금기·독성 축)"
+  },
+  {
+   "id": 5,
+   "question": "[법제·독성 · Myristicaceae] Myristicae Semen 에 약한 환각 작용을 일으키는 성분은?",
+   "choices": [
+    "isoeugenol",
+    "eugenol",
+    "myristicin",
+    "linalool",
+    "borneol"
+   ],
+   "answer": "myristicin",
+   "explanation": "Myristicae Semen = 육두구 (육두구과 Myristicaceae)\n육두구 myristicin → 환각(우려할 정도는 아님). 대풍자 성분 보기의 myristicin은 함정(육두구 것).\n\n보기 풀이\n✗ isoeugenol → 정유 성분\n✗ eugenol → 정유 성분\n✔ myristicin → 15 g 이상 → 환각·심계항진\n✗ linalool → 정유 성분\n✗ borneol → 정유 성분\n근거: 족보 2020-2 7번·2025-2 33번 / 창작 해설(금기·독성 축)"
+  }
+ ]
+}

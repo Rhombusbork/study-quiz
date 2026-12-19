@@ -1,0 +1,143 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-list-s01",
+ "subject": "생약학 족보",
+ "title": "★ ⑦ 묶음 암기 01 · 박과·원지과·초롱꽃과·대극과 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[묶음 · Umbelliferae] 범위 생약(122종) 중 Umbelliferae 에 속하는 생약을 모두 쓰시오 (9개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "강활 · 당귀 · 일당귀 · 방풍 · 백지 · 시호 · 전호 · 천궁 · 해방풍",
+   "keywords": [
+    "강활",
+    "당귀",
+    "일당귀",
+    "방풍",
+    "백지",
+    "시호",
+    "전호",
+    "천궁",
+    "해방풍"
+   ],
+   "strict": true,
+   "explanation": "Umbelliferae = 산형과\n· 강활 = Osterici seu Notopterygii Radix et Rhizoma\n· 당귀 = Angelicae Gigantis Radix\n· 일당귀 = Japonicae Angelicae Radix\n· 방풍 = Saposhnikoviae Radix\n· 백지 = Angelicae Dahuricae Radix\n· 시호 = Bupleuri Radix\n· 전호 = Peucedani Radix\n· 천궁 = Cnidii Rhizoma\n· 해방풍 = Glehniae Radix cum Rhizoma\n족보 2022-2 주1-2번: 미나리과(7개) = 강활·당귀·일당귀·방풍·백지·시호·천궁 / 2023-1 1-2번 해설엔 전호 포함(보기 범위 차이)\n근거: fam_order(과 자료) / 족보 과별 분류 문항"
+  },
+  {
+   "id": 2,
+   "question": "[묶음 · Cucurbitaceae] 범위 생약(122종) 중 Cucurbitaceae 에 속하는 생약을 모두 쓰시오 (2개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "괄루근 · 괄루인",
+   "keywords": [
+    "괄루근",
+    "괄루인"
+   ],
+   "strict": true,
+   "explanation": "Cucurbitaceae = 박과\n· 괄루근 = Trichosanthis Radix\n· 괄루인 = Trichosanthis Semen\n족보 2022-2 주1-3번·2024-1 주1-1번: 박과 = 괄루근·괄루인\n근거: fam_order(과 자료) / 족보 과별 분류 문항"
+  },
+  {
+   "id": 3,
+   "question": "[묶음 · Cucurbitaceae] 범위 생약 중 '임부 금기'로 정리된 생약을 모두 쓰시오 (10개, 한글 생약명). (주관식, 모두 쓰시오)",
+   "answer": "괄루근 · 길초근 · 대극 · 데리스근 · 부자 · 우슬 · 대황 · 삼릉 · 견우자 · 도인",
+   "keywords": [
+    "괄루근",
+    "길초근",
+    "대극",
+    "데리스근",
+    "부자",
+    "우슬",
+    "대황",
+    "삼릉",
+    "견우자",
+    "도인"
+   ],
+   "strict": true,
+   "explanation": "Trichosanthis Radix = 괄루근 (박과 Cucurbitaceae)\n괄루근(trichosanthin) · 길초근 · 대극(+감초 배합 독성↑) · 데리스근(rotenone 최기형성) · 부자 · 우슬(낙태 위험) · 대황(골반 충혈) · 삼릉(월경량 많을 때도) · 견우자 · 도인.\n족보 보기에 나온 홍화(Carthami Flos)도 임부 금기(범위 밖). 감초는 아님.\n근거: 창작 해설(금기·독성 축 '임부 금기 생약 전체') / 족보 2025-2 67번·2023-2 9·12번·2022-2 25번"
+  },
+  {
+   "id": 4,
+   "question": "[묶음 · Campanulaceae] 범위 생약(122종) 중 Campanulaceae 에 속하는 생약을 모두 쓰시오 (2개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "길경 · 당삼",
+   "keywords": [
+    "길경",
+    "당삼"
+   ],
+   "strict": true,
+   "explanation": "Campanulaceae = 초롱꽃과\n· 길경 = Platycodi Radix\n· 당삼 = Codonopsis Pilosulae Radix\n족보 2021-2 2-4번·2023-1 1-7번: 길경·당삼\n근거: fam_order(과 자료) / 족보 과별 분류 문항"
+  },
+  {
+   "id": 5,
+   "question": "[묶음 · Campanulaceae] 3대 거담 생약을 모두 쓰시오 (한글 생약명). (주관식, 모두 쓰시오)",
+   "answer": "세네가 · 원지 · 길경",
+   "keywords": [
+    "세네가",
+    "원지",
+    "길경"
+   ],
+   "strict": true,
+   "explanation": "Senegae Radix = 세네가 (원지과 Polygalaceae) / Polygalae Radix = 원지 (원지과 Polygalaceae) / Platycodi Radix = 길경 (초롱꽃과 Campanulaceae)\n3대 거담 생약 = 세네가(Senegae Radix, 원지과) · 원지(Polygalae Radix, 원지과) · 길경(Platycodi Radix, 초롱꽃과). 셋 다 triterpene saponin 거담.\n족보 오답 보기: 반하·감초·맥문동.\n근거: 족보 2020-2 17번·2021-2 12번·2022-2 주7번·2023-1 8번(4회, 원형 주관식)"
+  },
+  {
+   "id": 6,
+   "question": "[묶음 · Campanulaceae] 3대 거담 생약을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. Senegae Radix\nㄴ. Polygalae Radix\nㄷ. Platycodi Radix\nㄹ. Pinelliae Tuber",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Senegae Radix = 세네가 (원지과 Polygalaceae) / Polygalae Radix = 원지 (원지과 Polygalaceae) / Platycodi Radix = 길경 (초롱꽃과 Campanulaceae)\n3대 거담 = 세네가·원지·길경.\n정답: ㄱ, ㄴ, ㄷ\n\n보기 풀이\n✔ ㄱ. Senegae Radix → 세네가\n✔ ㄴ. Polygalae Radix → 원지 — 자극성 거담약(onjisaponin)\n✔ ㄷ. Platycodi Radix → 길경 — 거담, inulin 함유\n✗ ㄹ. Pinelliae Tuber → 반하 — 진토·진정·거담이지만 3대 거담 생약은 아님\n근거: 족보 2020-2 17번(반하 보기)·2021-2 12번(감초)·2022-2 주7번(맥문동)"
+  },
+  {
+   "id": 7,
+   "question": "[묶음 · Labiatae] 범위 생약(122종) 중 Labiatae 에 속하는 생약을 모두 쓰시오 (3개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "단삼 · 한속단 · 황금",
+   "keywords": [
+    "단삼",
+    "한속단",
+    "황금"
+   ],
+   "strict": true,
+   "explanation": "Labiatae = 꿀풀과\n· 단삼 = Salviae Miltiorrhizae Radix\n· 한속단 = Phlomidis Radix\n· 황금 = Scutellariae Radix\n족보 2022-2 주1-6번(2개: 단삼·황금)·2023-1 1-6번(단삼·황금·한속단)\n근거: fam_order(과 자료) / 족보 과별 분류 문항"
+  },
+  {
+   "id": 8,
+   "question": "[묶음 · Euphorbiaceae] 범위 생약(122종) 중 Euphorbiaceae 에 속하는 생약을 모두 쓰시오 (2개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "대극 · 파두",
+   "keywords": [
+    "대극",
+    "파두"
+   ],
+   "strict": true,
+   "explanation": "Euphorbiaceae = 대극과\n· 대극 = Euphorbiae Pekinensis Radix\n· 파두 = Crotonis Semen\n근거: fam_order(과 자료) / 창작 해설(과 축)"
+  },
+  {
+   "id": 9,
+   "question": "[묶음 · Araliaceae] 범위 생약(122종) 중 Araliaceae 에 속하는 생약을 모두 쓰시오 (4개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "독활 · 삼칠 · 인삼 · 홍삼",
+   "keywords": [
+    "독활",
+    "삼칠",
+    "인삼",
+    "홍삼"
+   ],
+   "strict": true,
+   "explanation": "Araliaceae = 두릅나무과\n· 독활 = Araliae Continentalis Radix\n· 삼칠 = Notoginseng Radix et Rhizoma\n· 인삼 = Ginseng Radix\n· 홍삼 = Ginseng Radix Rubra\n족보 2021-2 2-3번·2023-1 1-4번: 독활·인삼·홍삼·삼칠\n근거: fam_order(과 자료) / 족보 과별 분류 문항"
+  },
+  {
+   "id": 10,
+   "question": "[묶음 · Ranunculaceae] 범위 생약(122종) 중 Ranunculaceae 에 속하는 생약을 모두 쓰시오 (8개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "백두옹 · 부자 · 천오 · 초오 · 위령선 · 승마 · 황련 · 히드라스티스근",
+   "keywords": [
+    "백두옹",
+    "부자",
+    "천오",
+    "초오",
+    "위령선",
+    "승마",
+    "황련",
+    "히드라스티스근"
+   ],
+   "strict": true,
+   "explanation": "Ranunculaceae = 미나리아재비과\n· 백두옹 = Pulsatillae Radix\n· 부자 = Aconiti Lateralis Radix Preparata\n· 천오 = Aconiti Tuber\n· 초오 = Aconiti Ciliare Tuber\n· 위령선 = Clematidis Radix et Rhizoma\n· 승마 = Cimicifugae Rhizoma\n· 황련 = Coptidis Rhizoma\n· 히드라스티스근 = Hydrastidis Rhizoma\n족보 2021-2 2-5번·2023-1 1-3번(근류: 부자·천오·초오·백두옹·위령선)\n근거: fam_order(과 자료) / 족보 과별 분류 문항"
+  }
+ ]
+}

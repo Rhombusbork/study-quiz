@@ -1,0 +1,17 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-etc-s03",
+ "subject": "생약학 족보",
+ "title": "★ ⑦ 기타 족보 포인트 03 (21~21)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기타 · 총론] tryptophan 유래 tryptamine 과 geraniol 유래 secologanin 이 결합해 생기는, monoterpenoid indole alkaloid(corynanthe·iboga·aspidosperma type, vinca·quinoline alkaloid)의 공통 전구체는? (주관식)",
+   "answer": [
+    "strictosidine",
+    "스트릭토시딘"
+   ],
+   "strict": true,
+   "explanation": "총론: monoterpenoid indole alkaloid 생합성\ntryptamine + secologanin —(strictosidine synthase)→ strictosidine. → reserpine(인도사목), vinca alkaloid(일일초), quinine(키나), strychnine(호미카).\n카라발두 physostigmine은 indole이지만 이 경로가 아님.\n근거: 족보 2021-2 16번·2023-1 15번·2024-1 주8번(+22-2 중간) / 노트 9주"
+  }
+ ]
+}

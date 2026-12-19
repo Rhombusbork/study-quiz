@@ -1,0 +1,50 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-region-r01",
+ "subject": "생약학 족보",
+ "title": "⑦ 원산지 (드묾) 01 · 국화과·용담과·장미과 (1~4)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[원산지 · Compositae] 원산지(주산지)가 '인도·중국'인 생약은? (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "목향",
+    "Aucklandiae Radix"
+   ],
+   "strict": true,
+   "explanation": "Aucklandiae Radix = 목향 (국화과 Compositae)\n목향 → 인도·중국\n근거: 창작 해설(산지 축)"
+  },
+  {
+   "id": 2,
+   "question": "[원산지 · Gentianaceae] 원산지(주산지)가 '유럽'인 생약은? (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "겐티아나근",
+    "Gentianae Luteae Radix et Rhizoma",
+    "벨라돈나근",
+    "Belladonnae Radix"
+   ],
+   "strict": true,
+   "explanation": "Gentianae Luteae Radix et Rhizoma = 겐티아나근 (용담과 Gentianaceae) / Belladonnae Radix = 벨라돈나근 (가지과 Solanaceae)\n겐티아나근 → 유럽\n※ 벨라돈나근도 유럽 → 함께 인정.\n근거: 창작 해설(산지 축)"
+  },
+  {
+   "id": 3,
+   "question": "[원산지 · Gentianaceae] 원산지가 유럽인 생약을 범위 생약 중에서 모두 쓰시오 (2개, 한글 생약명). (주관식, 모두 쓰시오)",
+   "answer": "겐티아나근 · 벨라돈나근",
+   "keywords": [
+    "겐티아나근",
+    "벨라돈나근"
+   ],
+   "strict": true,
+   "explanation": "Gentianae Luteae Radix et Rhizoma = 겐티아나근 (용담과 Gentianaceae) / Belladonnae Radix = 벨라돈나근 (가지과 Solanaceae)\n겐티아나근(용담과, Gentiana lutea) · 벨라돈나근(가지과, Atropa belladonna).\n근거: 창작 해설(산지 축)"
+  },
+  {
+   "id": 4,
+   "question": "[원산지 · Rosaceae] 원산지(주산지)가 '이탈리아·프랑스'인 생약은? (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "고편도",
+    "Amygdali Semen Amara"
+   ],
+   "strict": true,
+   "explanation": "Amygdali Semen Amara = 고편도 (장미과 Rosaceae)\n고편도 → 이탈리아·프랑스\n근거: 창작 해설(산지 축)"
+  }
+ ]
+}

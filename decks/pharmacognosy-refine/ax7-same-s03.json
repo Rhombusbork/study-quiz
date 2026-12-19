@@ -1,0 +1,57 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-same-s03",
+ "subject": "생약학 족보",
+ "title": "★ ⑦ 같은 식물·가공 03 · 현삼과·백합과 (21~24)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[같은 식물 · Scrophulariaceae] Rehmanniae Radix Preparata 의 약전 지표성분은?",
+   "choices": [
+    "catalpol",
+    "rehmannioside A, D",
+    "stachyose",
+    "5-hydroxymethyl-2-furaldehyde",
+    "mannitol"
+   ],
+   "answer": "5-hydroxymethyl-2-furaldehyde",
+   "explanation": "Rehmanniae Radix Preparata = 숙지황 / Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n숙지황 지표 = 5-HMF 0.1% 이상. 숙지황 확인시험: 물 여액 + Fehling 가열 → 적자~적갈색 침전(환원당).\n\n보기 풀이\n✗ catalpol → 생지황의 대표 iridoid(숙지황에서는 감소)\n✗ rehmannioside A, D → 지황의 iridoid 배당체\n✗ stachyose → 생지황에 가장 많은 당\n✔ 5-hydroxymethyl-2-furaldehyde → 숙지황 지표 0.1%↑ — 찔 때 생김\n✗ mannitol → 지황의 기타 성분\n근거: 족보 2025-2 30번·2024-1 주2-6번·2023-1 4-5번 / 창작 해설(숙지황 카드)"
+  },
+  {
+   "id": 2,
+   "question": "[같은 식물 · Scrophulariaceae] Rehmanniae Radix Preparata 의 지표성분인 다음 구조의 이름을 풀어 쓰시오.\n[[smi:OCc1ccc(C=O)o1]] (주관식)",
+   "answer": [
+    "5-hydroxymethyl-2-furaldehyde",
+    "5-hydroxymethylfurfural",
+    "5-hydroxymethyl-2-furfural"
+   ],
+   "strict": true,
+   "explanation": "Rehmanniae Radix Preparata = 숙지황 (현삼과 Scrophulariaceae)\n5-HMF = 5-hydroxymethyl-2-furaldehyde(5-hydroxymethylfurfural). furan 고리 + CH₂OH + CHO. 지황을 찔 때(당 분해) 생겨 숙지황 지표(0.1%↑).\n근거: 족보 2020-2 4번·2022-2 주5번(같은 구조 2회) / 창작 해설(숙지황 카드)"
+  },
+  {
+   "id": 3,
+   "question": "[같은 식물 · Scrophulariaceae] Rehmanniae Radix Preparata 에만 있고 건지황·생지황에는 없는 약리 작용은?",
+   "choices": [
+    "뇌세포 보호(catalpol)",
+    "항알러지",
+    "말초혈관 순환 개선(적혈구 탄력성↑, 섬유소 분해 촉진)",
+    "혈당강하(catalpol)",
+    "간세포 보호(iridoid 배당체)"
+   ],
+   "answer": "말초혈관 순환 개선(적혈구 탄력성↑, 섬유소 분해 촉진)",
+   "explanation": "Rehmanniae Radix Preparata = 숙지황 / Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n지황: 강심·이뇨·혈당강하(catalpol), 뇌세포·간세포 보호 → 생지황 = 청열·양혈. 숙지황: 말초혈관 순환 개선 + 보혈·강장.\n\n보기 풀이\n✗ 뇌세포 보호(catalpol) → 생지황의 약리\n✗ 항알러지 → 지황·숙지황 모두에 있음\n✔ 말초혈관 순환 개선(적혈구 탄력성↑, 섬유소 분해 촉진) → 숙지황에만 — 건지황·생지황에는 없음\n✗ 혈당강하(catalpol) → 생지황의 약리\n✗ 간세포 보호(iridoid 배당체) → 생지황의 약리\n근거: 창작 해설(지황·숙지황 카드)"
+  },
+  {
+   "id": 4,
+   "question": "[같은 식물 · Liliaceae] Allii Bulbus 에서 실제로 자극성 강한 냄새를 내는 성분은?",
+   "choices": [
+    "allicin",
+    "6-gingerol",
+    "zingiberene",
+    "alliin",
+    "sinigrin"
+   ],
+   "answer": "allicin",
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\nalliin 자체는 냄새가 없고, 세포가 깨져 alliinase가 작용해야 allicin(냄새)이 생긴다.\n※ 자료마다 다름: 족보 원본 덱은 '냄새의 원인 성분을 모두 고르시오(allicin·alliin·zingiberene·gingerol)'에 allicin+alliin을 정답으로 두었지만(원 답 없음, 'allicin만 답일 수도' 메모), 노트는 '냄새 성분은 allicin 하나'.\n\n보기 풀이\n✔ allicin → alliinase가 만든 자극성 냄새 성분\n✗ 6-gingerol → 생강·건강의 신미 성분\n✗ zingiberene → 생강의 정유\n✗ alliin → 냄새 없는 전구체\n✗ sinigrin → 개자(십자화과)의 glucosinolate — myrosinase로 allyl isothiocyanate가 됨\n근거: 족보 2022-2 37번·2025-2 54번 / 노트 11주 / 창작 해설(대산 카드)"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-same-r01",
+ "subject": "생약학 족보",
+ "title": "⑦ 같은 식물·가공 (드묾) 01 · 콩과·산형과·미나리아재비과·생강과·백합과 (1~9)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[같은 식물 · Leguminosae] Puerariae Flos 에 특징적으로 들어 있는 isoflavonoid 는?",
+   "choices": [
+    "matrine · oxymatrine",
+    "tectorigenin · tectoridin",
+    "glycyrrhizin · liquiritigenin",
+    "puerarin · daidzin",
+    "rotenone · tephrosin"
+   ],
+   "answer": "tectorigenin · tectoridin",
+   "explanation": "Puerariae Radix = 갈근 / Puerariae Flos = 갈화 (콩과 Leguminosae)\n같은 칡이라도 부위마다 isoflavonoid가 다르다: 뿌리(갈근) = puerarin·daidzin(지표 puerarin 2.0%↑, daidzin 0.3%↑), 꽃(갈화) = tectorigenin·tectoridin·irisolidone·kakkalide.\n\n보기 풀이\n✗ matrine · oxymatrine → 고삼의 quinolizidine alkaloid\n✔ tectorigenin · tectoridin → 갈화(칡 꽃봉오리)의 isoflavonoid (+ irisolidone, kakkalide)\n✗ glycyrrhizin · liquiritigenin → 감초의 지표성분\n✗ puerarin · daidzin → 갈근(칡 뿌리)의 지표 isoflavonoid\n✗ rotenone · tephrosin → 데리스근의 rotenoid\n근거: 창작 해설(갈근·갈화 카드) / 족보 2023-1 2-1번(갈근 지표)"
+  },
+  {
+   "id": 2,
+   "question": "[같은 식물 · Umbelliferae] Angelicae Gigantis Radix 의 decursin 은 어떤 성분 계열인가?",
+   "choices": [
+    "phthalide",
+    "pyranocoumarin",
+    "furanocoumarin",
+    "chromone",
+    "polyacetylene"
+   ],
+   "answer": "pyranocoumarin",
+   "explanation": "Angelicae Gigantis Radix = 당귀 (산형과 Umbelliferae)\n참당귀(한국 당귀) = coumarin, 그중 decursin = pyranocoumarin. 일당귀·중국당귀 = phthalide.\n\n보기 풀이\n✗ phthalide → 일당귀·중국당귀·천궁의 ligustilide 계열\n✔ pyranocoumarin → coumarin에 고리가 하나 더 붙은 것 — 참당귀 decursin·decursinol angelate\n✗ furanocoumarin → 보골지 psoralen, 백지 imperatorin 계열\n✗ chromone → 방풍·승마의 cimifugin·visamminol 계열\n✗ polyacetylene → 일당귀 falcarindiol·falcarinol 계열\n근거: 노트 9주 / 족보 2025-2 56번 해설 / 창작 해설(당귀 카드)"
+  },
+  {
+   "id": 3,
+   "question": "[같은 식물 · Umbelliferae] phthalide 계열인 것을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. decursin\nㄴ. cnidilide\nㄷ. psoralen\nㄹ. ligustilide",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Angelicae Gigantis Radix = 당귀 / Japonicae Angelicae Radix = 일당귀 / Cnidii Rhizoma = 천궁 (산형과 Umbelliferae)\nphthalide = 천궁(ligustilide, cnidilide, senkyunolide)·일당귀·중국당귀(ligustilide). 참당귀에는 없다 → '참당귀 vs 일당귀·중국당귀' 구별 포인트.\n정답: ㄴ, ㄹ\n\n보기 풀이\n✗ ㄱ. decursin → 참당귀의 pyranocoumarin\n✔ ㄴ. cnidilide → 천궁의 phthalide(진경·진정)\n✗ ㄷ. psoralen → 보골지의 furanocoumarin\n✔ ㄹ. ligustilide → 일당귀·중국당귀·천궁의 phthalide\n근거: 족보 2025-2 56번 / 창작 해설(천궁·일당귀 카드)"
+  },
+  {
+   "id": 4,
+   "question": "[같은 식물 · Ranunculaceae] 같은 식물(Aconitum carmichaeli)에서 오는 Aconiti Lateralis Radix Preparata 와 Aconiti Tuber 의 약용부위를 바르게 짝지은 것은?",
+   "choices": [
+    "자근(곁뿌리)을 가공한 것 / 모근(덩이뿌리)",
+    "뿌리줄기 / 덩이줄기",
+    "덩이줄기 / 비늘줄기",
+    "자근을 가공한 것 / 꽃",
+    "모근(덩이뿌리) / 자근(곁뿌리)을 가공한 것"
+   ],
+   "answer": "자근(곁뿌리)을 가공한 것 / 모근(덩이뿌리)",
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 / Aconiti Tuber = 천오 (미나리아재비과 Ranunculaceae)\nLateralis = 곁(옆)의 → 곁뿌리(자근), Preparata = 가공(법제)한 것. 천오(Aconiti Tuber) = 오두의 모근. 초오(Aconiti Ciliare Tuber) = 놋젓가락나물·이삭바꽃의 덩이뿌리.\n\n보기 풀이\n✔ 자근(곁뿌리)을 가공한 것 / 모근(덩이뿌리) → 부자 / 천오(오두)\n✗ 뿌리줄기 / 덩이줄기 → Aconitum 생약은 뿌리(자근·모근)를 쓴다\n✗ 덩이줄기 / 비늘줄기 → Tuber·Bulbus 용어를 섞은 오답\n✗ 자근을 가공한 것 / 꽃 → 천오는 꽃이 아니라 모근\n✗ 모근(덩이뿌리) / 자근(곁뿌리)을 가공한 것 → 뒤바꾼 것\n근거: 족보 2022-2 6번 보기(부자 자근·오두 모근) / origin_data"
+  },
+  {
+   "id": 5,
+   "question": "[같은 식물 · Ranunculaceae] Aconiti Tuber 의 기원식물은?",
+   "choices": [
+    "Aconitum ciliare",
+    "Aconitum koreanum",
+    "Aconitum kusnezoffii",
+    "Aconitum carmichaeli",
+    "Quisqualis indica"
+   ],
+   "answer": "Aconitum carmichaeli",
+   "explanation": "Aconiti Tuber = 천오 / Aconiti Ciliare Tuber = 초오 (미나리아재비과 Ranunculaceae)\n천오·부자 = A. carmichaeli 한 식물, 초오 = A. ciliare·A. kusnezoffii.\n\n보기 풀이\n✗ Aconitum ciliare → 놋젓가락나물 — 초오 기원(라틴명 Aconiti Ciliare Tuber)\n✗ Aconitum koreanum → 백부자 기원\n✗ Aconitum kusnezoffii → 이삭바꽃 — 초오 기원\n✔ Aconitum carmichaeli → 오두 — 천오(모근)·부자(자근)의 기원\n✗ Quisqualis indica → Aconitum이 아님(사군자 기원)\n근거: 족보 2024-1 29번 / origin_data(DECOY)"
+  },
+  {
+   "id": 6,
+   "question": "[같은 식물 · Zingiberaceae] 덩이뿌리를 약용부위로 쓰는 것을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. 강황\nㄴ. Zingiberis Rhizoma Recens\nㄷ. Curcumae Rhizoma\nㄹ. Curcumae Radix",
+   "answer": [
+    "ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Curcumae Radix = 울금 / Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n같은 Curcuma 속이 겹친다: 울금(Curcumae Radix) = 강황 C. longa 등의 덩이뿌리, 아출(Curcumae Rhizoma) = 봉아출·광서아출·온울금의 뿌리줄기, 강황 = C. longa의 뿌리줄기.\nRadix vs Rhizoma가 곧 덩이뿌리 vs 뿌리줄기 구별.\n정답: ㄹ\n\n보기 풀이\n✗ ㄱ. 강황 → Curcuma longa의 뿌리줄기\n✗ ㄴ. Zingiberis Rhizoma Recens → 생강 — 뿌리줄기\n✗ ㄷ. Curcumae Rhizoma → 아출 — 뿌리줄기\n✔ ㄹ. Curcumae Radix → 울금 — 덩이뿌리\n근거: 족보 2023-2 10번(원문 '덩이줄기를 쓰는 것' — 교재상 울금은 덩이뿌리라 재구성된 문항) / origin_data"
+  },
+  {
+   "id": 7,
+   "question": "[같은 식물 · Zingiberaceae] Curcumae Radix 와 Curcumae Rhizoma 의 응용을 바르게 짝지은 것은?",
+   "choices": [
+    "Radix: 이담·방향성 건위(간장염·담석증·황달) / Rhizoma: 건위·구어혈·통경·진통",
+    "Radix: 건위·구어혈·통경·진통 / Rhizoma: 이담·방향성 건위(황달)",
+    "Radix: 해열·지갈 / Rhizoma: 진해·거담",
+    "Radix: 발한·진토 / Rhizoma: 온리(溫裏)",
+    "Radix: 해열·발한 / Rhizoma: 숙취"
+   ],
+   "answer": "Radix: 이담·방향성 건위(간장염·담석증·황달) / Rhizoma: 건위·구어혈·통경·진통",
+   "explanation": "Curcumae Radix = 울금 / Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n울금: curcumin(diarylheptanoid) → 담즙 분비 촉진 = 이담약, 지혈·통경약으로도. 아출: 정유 sesquiterpenoid(curzerenone·curcumol)·curcuminoid → 건위·구어혈·통경·진통.\n\n보기 풀이\n✔ Radix: 이담·방향성 건위(간장염·담석증·황달) / Rhizoma: 건위·구어혈·통경·진통 → 울금 / 아출\n✗ Radix: 건위·구어혈·통경·진통 / Rhizoma: 이담·방향성 건위(황달) → 뒤바꾼 것\n✗ Radix: 해열·지갈 / Rhizoma: 진해·거담 → 괄루근·괄루인의 짝\n✗ Radix: 발한·진토 / Rhizoma: 온리(溫裏) → 생강·건강 쪽 효능\n✗ Radix: 해열·발한 / Rhizoma: 숙취 → 갈근·갈화의 짝\n근거: 창작 해설(울금·아출 카드) / 족보 2025-2 12번(아출 = 건위·구어혈)"
+  },
+  {
+   "id": 8,
+   "question": "[같은 식물 · Liliaceae] Allii Bulbus 를 자르거나 빻아 세포가 깨질 때 alliin 을 allicin 으로 바꾸는 효소는? (주관식)",
+   "answer": [
+    "alliinase",
+    "알리이나제",
+    "알리나제"
+   ],
+   "strict": true,
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\nalliin(냄새 없는 전구체, S-allyl-L-cysteine sulfoxide) → alliinase → allicin(자극성 냄새) → diallyl disulfide.\nallicin + 비타민 B₁ → allithiamine.\n근거: 족보 2024-1 1번 / 노트 11주 / 창작 해설(대산 카드)"
+  },
+  {
+   "id": 9,
+   "question": "[같은 식물 · Liliaceae] Allii Bulbus 의 alliin 은 어떤 아미노산에서 유래하는가?",
+   "choices": [
+    "lysine",
+    "methionine",
+    "cysteine",
+    "tyrosine",
+    "tryptophan"
+   ],
+   "answer": "cysteine",
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\nalliin은 cysteine 유래 황 화합물. alliinase에 의해 allicin으로 바뀌어 마늘 특유의 냄새를 낸다.\n\n보기 풀이\n✗ lysine → piperidine·quinolizidine alkaloid 계열의 출발 물질\n✗ methionine → 황 함유 아미노산이지만 alliin의 모체가 아님\n✔ cysteine → alliin = S-allyl-L-cysteine sulfoxide\n✗ tyrosine → isoquinoline alkaloid 계열의 출발 물질\n✗ tryptophan → indole alkaloid(strictosidine 경로)의 출발 물질\n근거: 족보 2024-1 1번(보기 미복원 — 아미노산 보기로 재구성된 문항)"
+  }
+ ]
+}

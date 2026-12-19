@@ -1,0 +1,133 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-same-s01",
+ "subject": "생약학 족보",
+ "title": "★ ⑦ 같은 식물·가공 01 · 콩과·산형과·박과·두릅나무과·국화과 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[같은 식물 · Leguminosae] Puerariae Radix(칡의 뿌리)와 같은 식물의 꽃봉오리를 약용하는 생약의 라틴 생약명을 쓰시오. (주관식)",
+   "answer": [
+    "Puerariae Flos",
+    "Pueraria Flos"
+   ],
+   "strict": true,
+   "explanation": "Puerariae Radix = 갈근 / Puerariae Flos = 갈화 (콩과 Leguminosae)\n칡 Pueraria lobata 한 식물에서 두 생약: 뿌리 = 갈근 Puerariae Radix, 꽃봉오리(막 피기 시작한 꽃) = 갈화 Puerariae Flos.\n갈화: 갈증 해소·주독(酒毒) 풀기 → 숙취(갈화해성탕). 갈근: 해열·발한·진경 → 감기약(갈근탕).\nFlos = 꽃, Radix = 뿌리.\n근거: 족보 2020-2 14번·2021-2 13번·2023-1 10번·2024-1 주6번(같은 문항 4회) / 창작 해설(갈근·갈화 카드)"
+  },
+  {
+   "id": 2,
+   "question": "[같은 식물 · Leguminosae] Puerariae Radix 와 Puerariae Flos 의 응용을 바르게 짝지은 것은?",
+   "choices": [
+    "Radix: 해열·발한·진경(감기) / Flos: 주독 풀기(숙취)",
+    "Radix: 주독 풀기(숙취) / Flos: 해열·발한·진경(감기)",
+    "Radix: 이담·건위 / Flos: 건위·구어혈",
+    "Radix: 해열·지갈 / Flos: 진해·거담·완하",
+    "Radix: 통경·구어혈 / Flos: 숙취"
+   ],
+   "answer": "Radix: 해열·발한·진경(감기) / Flos: 주독 풀기(숙취)",
+   "explanation": "Puerariae Radix = 갈근 / Puerariae Flos = 갈화 (콩과 Leguminosae)\n칡 Pueraria lobata: 뿌리 = 갈근(해열·발한·진경, 갈근탕), 꽃봉오리 = 갈화(갈증 해소·주독 풀기, 갈화해성탕 → 숙취로 인한 구토·식욕부진).\n\n보기 풀이\n✔ Radix: 해열·발한·진경(감기) / Flos: 주독 풀기(숙취) → 갈근 = 갈근탕(감기), 갈화 = 갈화해성탕(숙취)\n✗ Radix: 주독 풀기(숙취) / Flos: 해열·발한·진경(감기) → 두 생약의 응용을 뒤바꾼 것\n✗ Radix: 이담·건위 / Flos: 건위·구어혈 → 울금(이담)·아출(건위·구어혈)의 짝\n✗ Radix: 해열·지갈 / Flos: 진해·거담·완하 → 괄루근(해열·지갈)·괄루인(진해·거담·완하)의 짝\n✗ Radix: 통경·구어혈 / Flos: 숙취 → 통경·구어혈은 삼릉의 효능\n근거: 족보 2025-2 51번(갈화해성탕 → 숙취 해소)·2023-1 10번 / 창작 해설(갈근·갈화 카드)"
+  },
+  {
+   "id": 3,
+   "question": "[같은 식물 · Umbelliferae] Japonicae Angelicae Radix(일본)·중국당귀(Angelica sinensis)에는 있고 Angelicae Gigantis Radix(Angelica gigas)에는 없는 성분 계열은?",
+   "choices": [
+    "flavonoid",
+    "phthalide",
+    "lignan",
+    "alkaloid",
+    "coumarin"
+   ],
+   "answer": "phthalide",
+   "explanation": "Angelicae Gigantis Radix = 당귀 / Japonicae Angelicae Radix = 일당귀 (산형과 Umbelliferae)\n당귀 = 참당귀 Angelica gigas(한국): decursin·decursinol angelate(pyranocoumarin), 지표 nodakenin+decursin+decursinol angelate 6.0%↑.\n일당귀 A. acutiloba(일본)·중국당귀 A. sinensis: phthalide(ligustilide 등) + polyacetylene(falcarindiol·falcarinol).\n\n보기 풀이\n✗ flavonoid → 당귀류의 주성분 계열이 아님\n✔ phthalide → 일당귀·중국당귀의 ligustilide·butylidenephthalide\n✗ lignan → 당귀류의 주성분 계열이 아님\n✗ alkaloid → 당귀류의 주성분 계열이 아님\n✗ coumarin → 셋 모두에 있다(참당귀 decursin = pyranocoumarin, 일당귀 scopoletin·umbelliferone) → 차이점이 아님\n근거: 족보 2022-2 8번·2023-2 19번·2024-1 46·47번·2025-2 10번(5회) / 노트 9주 / 창작 해설(당귀·일당귀 카드)"
+  },
+  {
+   "id": 4,
+   "question": "[같은 식물 · Cucurbitaceae] Trichosanthis Radix 와 Trichosanthis Semen 의 응용을 바르게 짝지은 것은?",
+   "choices": [
+    "Radix: 해열·지갈·소종 / Semen: 진해·거담·완하",
+    "Radix: 보혈·강장 / Semen: 진정",
+    "Radix: 이담·건위 / Semen: 건위·구어혈",
+    "Radix: 진해·거담·완하 / Semen: 해열·지갈·소종",
+    "Radix: 해열·발한·진경 / Semen: 숙취"
+   ],
+   "answer": "Radix: 해열·지갈·소종 / Semen: 진해·거담·완하",
+   "explanation": "Trichosanthis Radix = 괄루근 / Trichosanthis Semen = 괄루인 (박과 Cucurbitaceae)\n하늘타리 Trichosanthes kirilowii(또는 쌍변괄루 T. rosthornii) 한 식물에서 두 생약.\n괄루근(뿌리, 별명 천화분): trichosanthin(단백질, 임부 금기)·cucurbitacin·trichosan A~E(혈당강하) → 해열·지갈(구갈)·소종·인후 종통.\n괄루인(씨): multiflorane계 triterpenoid(karounidiol)·지방유 → 진해·거담·완하(마른기침·변비).\n\n보기 풀이\n✔ Radix: 해열·지갈·소종 / Semen: 진해·거담·완하 → 괄루근(뿌리) / 괄루인(씨)\n✗ Radix: 보혈·강장 / Semen: 진정 → 괄루근·괄루인의 응용이 아님\n✗ Radix: 이담·건위 / Semen: 건위·구어혈 → 울금·아출의 짝\n✗ Radix: 진해·거담·완하 / Semen: 해열·지갈·소종 → 두 생약을 뒤바꾼 것\n✗ Radix: 해열·발한·진경 / Semen: 숙취 → 갈근·갈화의 짝\n근거: 족보 2022-2 주1-3번·2024-1 주1-1번(박과 = 괄루근·괄루인) / 창작 해설(괄루근·괄루인 카드)"
+  },
+  {
+   "id": 5,
+   "question": "[같은 식물 · Cucurbitaceae] Trichosanthis Semen 의 성분으로 옳은 것은?",
+   "choices": [
+    "karounidiol(multiflorane계 triterpenoid)",
+    "tectorigenin",
+    "trichosan A~E",
+    "cucurbitacin I·II",
+    "trichosanthin"
+   ],
+   "answer": "karounidiol(multiflorane계 triterpenoid)",
+   "explanation": "Trichosanthis Radix = 괄루근 / Trichosanthis Semen = 괄루인 (박과 Cucurbitaceae)\n같은 하늘타리라도 뿌리(괄루근)는 단백질 trichosanthin·glycan trichosan·cucurbitacin, 씨(괄루인)는 karounidiol 같은 multiflorane계 triterpenoid와 지방유.\n\n보기 풀이\n✔ karounidiol(multiflorane계 triterpenoid) → 괄루인(씨) — 항암, + 지방유(완하)\n✗ tectorigenin → 갈화의 isoflavonoid\n✗ trichosan A~E → 괄루근의 glycan — 혈당강하\n✗ cucurbitacin I·II → 괄루근의 triterpenoid\n✗ trichosanthin → 괄루근(뿌리)의 단백질 — 유산 유발, 임부 금기\n근거: 창작 해설(괄루근·괄루인 카드)"
+  },
+  {
+   "id": 6,
+   "question": "[같은 식물 · Araliaceae] Ginseng Radix 를 쪄서 Ginseng Radix Rubra 로 만들 때 새로 생기는 특유 ginsenoside 를 하나 쓰시오. (주관식)",
+   "answer": [
+    "ginsenoside Rg3",
+    "Rg3",
+    "ginsenoside Rh2",
+    "Rh2",
+    "ginsenoside Rs1",
+    "Rs1",
+    "ginsenoside Rs2",
+    "Rs2"
+   ],
+   "strict": true,
+   "explanation": "Ginseng Radix = 인삼 / Ginseng Radix Rubra = 홍삼 (두릅나무과 Araliaceae)\n홍삼(Ginseng Radix Rubra) = 인삼 Panax ginseng 뿌리를 찐 것. 찌는 과정에서 생기는 홍삼 특유 ginsenoside: Rh₂, 20(S)-Rg₃, 20(R)-Rg₂, 20(R)-Rh₁, Rs₁, Rs₂.\n족보 대표 답 = Rg₃·Rh₂. 항암: Rh₂(종양세포 증식 억제), Rg₃(침윤·전이 억제, P-gp 다제내성 역전).\n반대로 malonyl-ginsenoside는 수삼·건삼 특유 → 홍삼 제조 중 변환된다.\n근거: 족보 2020-2 22번·2022-2 주6번·2023-1 9번(3회) / 창작 해설(홍삼 카드)"
+  },
+  {
+   "id": 7,
+   "question": "[같은 식물 · Araliaceae] Ginseng Radix Rubra 를 만들 때(찌는 과정) 생기는 특유 성분을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. ginsenoside Rg₃\nㄴ. ginsenoside Rh₂\nㄷ. ginsenoside Rb₁\nㄹ. malonyl-ginsenoside",
+   "answer": [
+    "ㄱㄴ",
+    "ㄱ,ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ ㄴ"
+   ],
+   "strict": true,
+   "explanation": "Ginseng Radix = 인삼 / Ginseng Radix Rubra = 홍삼 (두릅나무과 Araliaceae)\n인삼 → (찌기) → 홍삼: Rh₂·Rg₃·20(R)-Rg₂·Rs₁·Rs₂ 생성, malonyl-ginsenoside 변환.\n정답: ㄱ, ㄴ\n\n보기 풀이\n✔ ㄱ. ginsenoside Rg₃ → 홍삼 특유 — 침윤·전이 억제\n✔ ㄴ. ginsenoside Rh₂ → 홍삼 특유 — 종양세포 증식 억제\n✗ ㄷ. ginsenoside Rb₁ → 인삼·홍삼 공통 지표(0.20%↑) — 찌기 전부터 있다\n✗ ㄹ. malonyl-ginsenoside → 수삼·건삼 특유 — 홍삼 제조 중 오히려 변환되어 줄어든다\n근거: 족보 2020-2 22번·2022-2 주6번·2023-1 9번 / 창작 해설(인삼·홍삼 카드)"
+  },
+  {
+   "id": 8,
+   "question": "[같은 식물 · Araliaceae] 약전 지표성분이 ginsenoside Rg₁ 0.10% 이상, Rb₁ 0.20% 이상인 생약 두 가지를 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. Ginseng Radix\nㄴ. Ginseng Radix Rubra\nㄷ. Notoginseng Radix et Rhizoma\nㄹ. Codonopsis Pilosulae Radix",
+   "answer": [
+    "ㄱㄴ",
+    "ㄱ,ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ ㄴ"
+   ],
+   "strict": true,
+   "explanation": "Ginseng Radix = 인삼 / Ginseng Radix Rubra = 홍삼 (두릅나무과 Araliaceae)\n인삼과 홍삼은 같은 식물(Panax ginseng)이라 약전 지표 기준(Rg₁·Rb₁)이 같다. 차이는 홍삼 특유 성분(Rg₃·Rh₂ 등).\n정답: ㄱ, ㄴ\n\n보기 풀이\n✔ ㄱ. Ginseng Radix → 인삼 — Rg₁ 0.10%↑ + Rb₁ 0.20%↑\n✔ ㄴ. Ginseng Radix Rubra → 홍삼 — 인삼과 같은 기준\n✗ ㄷ. Notoginseng Radix et Rhizoma → 삼칠 — 활혈 성분 notoginsenoside(dammarane계)\n✗ ㄹ. Codonopsis Pilosulae Radix → 당삼(초롱꽃과) — 강장, 비위허약·설사\n근거: 족보 2022-2 주3-10번·2023-1 2-11번 / 창작 해설(지표성분 축)"
+  },
+  {
+   "id": 9,
+   "question": "[같은 식물 · Compositae] Atractylodis Rhizoma Alba 의 기원식물을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. Atractylodes macrocephala\nㄴ. Atractylodes lancea\nㄷ. Atractylodes japonica\nㄹ. Atractylodes chinensis",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Atractylodis Rhizoma Alba = 백출 / Atractylodis Rhizoma = 창출 (국화과 Compositae)\nAlba = 흰 것. 백출(Atractylodis Rhizoma Alba) = 삽주 A. japonica·백출 A. macrocephala, 창출(Atractylodis Rhizoma) = 모창출 A. lancea·북창출 A. chinensis.\n정답: ㄱ, ㄷ\n\n보기 풀이\n✔ ㄱ. Atractylodes macrocephala → 백출(큰꽃삽주·당백출) — 백출 기원\n✗ ㄴ. Atractylodes lancea → 모창출 — 창출 기원\n✔ ㄷ. Atractylodes japonica → 삽주 — 백출 기원\n✗ ㄹ. Atractylodes chinensis → 북창출 — 창출 기원\n근거: 족보 2020-2 3번·2025-2 42번 / origin_data"
+  },
+  {
+   "id": 10,
+   "question": "[같은 식물 · Compositae] Atractylodis Rhizoma 의 기원식물을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. 삽주\nㄴ. 당백출\nㄷ. 모창출\nㄹ. 북창출",
+   "answer": [
+    "ㄷㄹ",
+    "ㄷ,ㄹ",
+    "ㄷ, ㄹ",
+    "ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Atractylodis Rhizoma = 창출 / Atractylodis Rhizoma Alba = 백출 (국화과 Compositae)\n창출 = 모창출·북창출(이름에 '창출'), 백출 = 삽주·당백출.\n정답: ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 삽주 → 백출 기원(A. japonica)\n✗ ㄴ. 당백출 → 백출 기원(A. macrocephala)\n✔ ㄷ. 모창출 → 창출 기원(A. lancea)\n✔ ㄹ. 북창출 → 창출 기원(A. chinensis)\n근거: 족보 2022-2 1번·2023-2 2번·2024-1 52번·2025-2 43번(4회)"
+  }
+ ]
+}

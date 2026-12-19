@@ -1,0 +1,121 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-list-s02",
+ "subject": "생약학 족보",
+ "title": "★ ⑦ 묶음 암기 02 · 산형과·원지과·용담과·방기과·마디풀과·백합과… (11~19)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[묶음 · Ranunculaceae] protoberberine alkaloid 를 함유한 생약을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. Hydrastidis Rhizoma\nㄴ. Glehniae Radix cum Rhizoma\nㄷ. Coptidis Rhizoma\nㄹ. Brassicae Semen",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Coptidis Rhizoma = 황련 / Hydrastidis Rhizoma = 히드라스티스근 (미나리아재비과 Ranunculaceae)\nprotoberberine = 황련·히드라스티스근(둘 다 미나리아재비과).\n정답: ㄱ, ㄷ\n\n보기 풀이\n✔ ㄱ. Hydrastidis Rhizoma → 히드라스티스근 — berberine·hydrastine\n✗ ㄴ. Glehniae Radix cum Rhizoma → 해방풍 — polyacetylene(falcarindiol)·furanocoumarin\n✔ ㄷ. Coptidis Rhizoma → 황련 — berberine·palmatine·coptisine\n✗ ㄹ. Brassicae Semen → 개자 — glucosinolate(sinigrin)\n근거: 족보 2023-2 60번·2024-1 13번·2025-2 16번(3회) / 노트 13주"
+  },
+  {
+   "id": 2,
+   "question": "[묶음 · Polygalaceae] 범위 생약(122종) 중 Polygalaceae 에 속하는 생약을 모두 쓰시오 (2개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "세네가 · 원지",
+   "keywords": [
+    "세네가",
+    "원지"
+   ],
+   "strict": true,
+   "explanation": "Polygalaceae = 원지과\n· 세네가 = Senegae Radix\n· 원지 = Polygalae Radix\n족보 2021-2 2-7번·2023-1 1-12번: 원지·세네가\n근거: fam_order(과 자료) / 족보 과별 분류 문항"
+  },
+  {
+   "id": 3,
+   "question": "[묶음 · Gentianaceae] 범위 생약(122종) 중 Gentianaceae 에 속하는 생약을 모두 쓰시오 (3개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "용담 · 겐티아나근 · 진교",
+   "keywords": [
+    "용담",
+    "겐티아나근",
+    "진교"
+   ],
+   "strict": true,
+   "explanation": "Gentianaceae = 용담과\n· 용담 = Gentianae Scabrae Radix et Rhizoma\n· 겐티아나근 = Gentianae Luteae Radix et Rhizoma\n· 진교 = Gentianae Macrophyllae Radix\n족보 2022-2 주1-4번(2개: 용담·겐티아나근)·2023-1 1-5번(+진교)\n근거: fam_order(과 자료) / 족보 과별 분류 문항"
+  },
+  {
+   "id": 4,
+   "question": "[묶음 · Rubiaceae] 범위 생약(122종) 중 Rubiaceae 에 속하는 생약을 모두 쓰시오 (4개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "천초근 · 토근 · 파극천 · 커피두",
+   "keywords": [
+    "천초근",
+    "토근",
+    "파극천",
+    "커피두"
+   ],
+   "strict": true,
+   "explanation": "Rubiaceae = 꼭두서니과\n· 천초근 = Rubiae Radix\n· 토근 = Ipecacuanhae Radix et Rhizoma\n· 파극천 = Morindae Radix\n· 커피두 = Coffeae Semen\n족보 2022-2 13번(커피두)·2025-2 13번(천초근)\n근거: fam_order(과 자료) / 족보 과별 분류 문항"
+  },
+  {
+   "id": 5,
+   "question": "[묶음 · Menispermaceae] 범위 생약(122종) 중 Menispermaceae 에 속하는 생약을 모두 쓰시오 (2개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "칼룸바 · 방기",
+   "keywords": [
+    "칼룸바",
+    "방기"
+   ],
+   "strict": true,
+   "explanation": "Menispermaceae = 방기과\n· 칼룸바 = Calumbae Radix\n· 방기 = Sinomeni Caulis et Rhizoma\n근거: fam_order(과 자료) / 창작 해설(과 축)"
+  },
+  {
+   "id": 6,
+   "question": "[확인시험 · Polygonaceae] Bornträger 반응으로 확인하는 생약을 모두 쓰시오 (2개, 한글 생약명). (주관식, 모두 쓰시오)",
+   "answer": "대황 · 하수오",
+   "keywords": [
+    "대황",
+    "하수오"
+   ],
+   "strict": true,
+   "explanation": "Polygoni Multiflori Radix = 하수오 / Rhei Radix et Rhizoma = 대황 (마디풀과 Polygonaceae)\nBornträger = anthraquinone(KOH·암모니아 → 적색): 대황·하수오(둘 다 마디풀과).\n근거: 족보 2023-2 26번·2025-2 60·63번 / 노트 9주"
+  },
+  {
+   "id": 7,
+   "question": "[묶음 · Liliaceae] 범위 생약(122종) 중 Liliaceae 에 속하는 생약을 모두 쓰시오 (11개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "대산 · 총백 · 맥문동 · 백합 · 여로 · 절패모 · 지모 · 천문동 · 토복령 · 황정 · 콜히쿰자",
+   "keywords": [
+    "대산",
+    "총백",
+    "맥문동",
+    "백합",
+    "여로",
+    "절패모",
+    "지모",
+    "천문동",
+    "토복령",
+    "황정",
+    "콜히쿰자"
+   ],
+   "strict": true,
+   "explanation": "Liliaceae = 백합과\n· 대산 = Allii Bulbus\n· 총백 = Allii Fistulosi Bulbus\n· 맥문동 = Liriopis seu Ophiopogonis Tuber\n· 백합 = Lilii Bulbus\n· 여로 = Veratri Rhizoma\n· 절패모 = Fritillariae Thunbergii Bulbus\n· 지모 = Anemarrhenae Rhizoma\n· 천문동 = Asparagi Tuber\n· 토복령 = Smilacis Rhizoma\n· 황정 = Polygonati Rhizoma\n· 콜히쿰자 = Colchici Semen\n족보 2022-2 주1-8번(근류 2개: 지모·여로)·2025-2 80번(대산·맥문동)\n근거: fam_order(과 자료) / 족보 과별 분류 문항"
+  },
+  {
+   "id": 8,
+   "question": "[묶음 · Araceae] 범위 생약(122종) 중 Araceae 에 속하는 생약을 모두 쓰시오 (3개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "반하 · 석창포 · 천남성",
+   "keywords": [
+    "반하",
+    "석창포",
+    "천남성"
+   ],
+   "strict": true,
+   "explanation": "Araceae = 천남성과\n· 반하 = Pinelliae Tuber\n· 석창포 = Acori Graminei Rhizoma\n· 천남성 = Arisaematis Rhizoma\n근거: fam_order(과 자료) / 창작 해설(과 축)"
+  },
+  {
+   "id": 9,
+   "question": "[묶음 · Solanaceae] 부교감신경을 차단하여 평활근 진경제로 쓰는 것을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. Scopoliae Rhizoma\nㄴ. Sophorae Flos\nㄷ. Tuba Radix\nㄹ. Daturae Folium\nㅁ. Physostigmatis Semen",
+   "answer": [
+    "ㄱㄹ",
+    "ㄱ,ㄹ",
+    "ㄱ, ㄹ",
+    "ㄱ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Scopoliae Rhizoma = 스코폴리아근 / Daturae Folium = 다투라엽 (가지과 Solanaceae)\n가지과 tropane alkaloid(스코폴리아근·벨라돈나근·다투라엽·히요스엽) = 부교감 차단 → 진경. 카라발두는 반대(AChE 억제).\n정답: ㄱ, ㄹ\n\n보기 풀이\n✔ ㄱ. Scopoliae Rhizoma → 스코폴리아근 — tropane(hyoscyamine·scopolamine)\n✗ ㄴ. Sophorae Flos → 괴화(회화나무 꽃) — rutin, 지혈\n✗ ㄷ. Tuba Radix → 데리스근 — rotenone 살충\n✔ ㄹ. Daturae Folium → 다투라엽 — tropane\n✗ ㅁ. Physostigmatis Semen → 카라발두 — physostigmine = 부교감 '흥분'(반대)\n근거: 족보 2023-2 1번·2025-2 36번"
+  }
+ ]
+}

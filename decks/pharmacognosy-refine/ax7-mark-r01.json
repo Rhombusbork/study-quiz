@@ -1,0 +1,67 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-mark-r01",
+ "subject": "생약학 족보",
+ "title": "⑦ 지표성분 % (드묾) 01 · 콩과·꿀풀과·국화과·협죽도과·백합과·가지과 (1~6)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[지표 · Leguminosae] 대한약전 지표성분이 'puerarin 2.0% 이상 및 daidzin 0.3% 이상'인 생약을 쓰시오. (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "갈근",
+    "Puerariae Radix"
+   ],
+   "strict": true,
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\n지표: puerarin 2.0% 이상 및 daidzin 0.3% 이상\n칡 뿌리. 갈화(꽃)는 tectorigenin계라 다름.\n근거: 족보 2023-1 2-1번 / 창작 해설(지표성분 축·카드)"
+  },
+  {
+   "id": 2,
+   "question": "[지표 · Labiatae] 대한약전 지표성분이 'baicalin, baicalein 및 wogonin 합 10.0% 이상'인 생약을 쓰시오. (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "황금",
+    "Scutellariae Radix"
+   ],
+   "strict": true,
+   "explanation": "Scutellariae Radix = 황금 (꿀풀과 Labiatae)\n지표: baicalin, baicalein 및 wogonin 합 10.0% 이상\nflavone.\n근거: 족보 2023-1 2-15번 / 창작 해설(지표성분 축·카드)"
+  },
+  {
+   "id": 3,
+   "question": "[지표 · Compositae] 대한약전 지표성분이 'dehydrocostuslactone·costunolide 표준품(TLC 확인)'인 생약을 쓰시오. (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "목향",
+    "Aucklandiae Radix"
+   ],
+   "strict": true,
+   "explanation": "Aucklandiae Radix = 목향 (국화과 Compositae)\n지표: dehydrocostuslactone·costunolide 표준품(TLC 확인)\nsesquiterpene lactone.\n근거: 족보 2024-1 주2-4번 / 창작 해설(지표성분 축·카드)"
+  },
+  {
+   "id": 4,
+   "question": "[지표 · Apocynaceae] 대한약전 지표성분이 '총 alkaloid(reserpine으로서) 0.8% 이상'인 생약을 쓰시오. (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "인도사목",
+    "Rauwolfiae Radix"
+   ],
+   "strict": true,
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n지표: 총 alkaloid(reserpine으로서) 0.8% 이상\nreserpine = 혈압강하 indole alkaloid.\n근거: 족보 2023-1 2-10번 / 창작 해설(지표성분 축·카드)"
+  },
+  {
+   "id": 5,
+   "question": "[지표 · Liliaceae] 대한약전 지표성분이 'mangiferin 0.7% 이상'인 생약을 쓰시오. (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "지모",
+    "Anemarrhenae Rhizoma"
+   ],
+   "strict": true,
+   "explanation": "Anemarrhenae Rhizoma = 지모 (백합과 Liliaceae)\n지표: mangiferin 0.7% 이상\nxanthone C-glycoside. 혈당강하 = anemaran A(족보 2회).\n근거: 족보 2025-2 4번 / 창작 해설(지표성분 축·카드)"
+  },
+  {
+   "id": 6,
+   "question": "[지표 · Solanaceae] 대한약전 지표성분이 '총 alkaloid(hyoscyamine, scopolamine) 0.3% 이상'인 생약을 쓰시오. (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "스코폴리아근",
+    "Scopoliae Rhizoma"
+   ],
+   "strict": true,
+   "explanation": "Scopoliae Rhizoma = 스코폴리아근 (가지과 Solanaceae)\n지표: 총 alkaloid(hyoscyamine, scopolamine) 0.3% 이상\ntropane. ※ 자료마다 다름: 정리본·카드 0.29%↑, 족보 0.3%.\n근거: 족보 2025-2 5번 / 창작 해설(지표성분 축·카드)"
+  }
+ ]
+}

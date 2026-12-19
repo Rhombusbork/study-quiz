@@ -1,0 +1,47 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-mark-s02",
+ "subject": "생약학 족보",
+ "title": "★ ⑦ 지표성분 % 02 · 작약과·꼭두서니과·마디풀과 (11~14)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[지표 · Paeoniaceae] 대한약전 지표성분이 'albiflorin 및 paeoniflorin 합 2.3% 이상'인 생약을 쓰시오. (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "작약",
+    "Paeoniae Radix"
+   ],
+   "strict": true,
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n지표: albiflorin 및 paeoniflorin 합 2.3% 이상\nmonoterpene glycoside.\n근거: 족보 2023-1 2-12번·2025-2 3번 / 창작 해설(지표성분 축·카드)"
+  },
+  {
+   "id": 2,
+   "question": "[지표 · Rubiaceae] 대한약전 지표성분이 '총 alkaloid(emetine, cephaeline) 2.0% 이상'인 생약을 쓰시오. (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "토근",
+    "Ipecacuanhae Radix et Rhizoma"
+   ],
+   "strict": true,
+   "explanation": "Ipecacuanhae Radix et Rhizoma = 토근 (꼭두서니과 Rubiaceae)\n지표: 총 alkaloid(emetine, cephaeline) 2.0% 이상\nisoquinoline alkaloid. emetine = 거담·항아메바, cephaeline = 최토.\n근거: 족보 2023-1 2-13번·2025-2 7번 / 창작 해설(지표성분 축·카드)"
+  },
+  {
+   "id": 3,
+   "question": "[지표 · Polygonaceae] 대한약전 지표성분이 '2,3,5,4′-tetrahydroxystilbene-2-O-β-D-glucoside 0.75% 이상, emodin·physcion 합 0.10% 이상'인 생약을 쓰시오. (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "하수오",
+    "Polygoni Multiflori Radix"
+   ],
+   "strict": true,
+   "explanation": "Polygoni Multiflori Radix = 하수오 (마디풀과 Polygonaceae)\n지표: 2,3,5,4′-tetrahydroxystilbene-2-O-β-D-glucoside 0.75% 이상, emodin·physcion 합 0.10% 이상\nstilbene glucoside + anthraquinone(→ Bornträger).\n근거: 족보 2023-1 2-14번·2024-1 주2-5번 / 창작 해설(지표성분 축·카드)"
+  },
+  {
+   "id": 4,
+   "question": "[지표 · Polygonaceae] 대한약전 지표성분이 'sennoside A 및 anthraquinone(aloe-emodin·rhein·emodin·chrysophanol·physcion) 합 1.5% 이상'인 생약을 쓰시오. (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "대황",
+    "Rhei Radix et Rhizoma"
+   ],
+   "strict": true,
+   "explanation": "Rhei Radix et Rhizoma = 대황 (마디풀과 Polygonaceae)\n지표: sennoside A 및 anthraquinone(aloe-emodin·rhein·emodin·chrysophanol·physcion) 합 1.5% 이상\ndianthrone 배당체 + anthraquinone.\n근거: 창작 해설(지표성분 축) — 족보 직접 출제 기록 없음 / 창작 해설(지표성분 축·카드)"
+  }
+ ]
+}

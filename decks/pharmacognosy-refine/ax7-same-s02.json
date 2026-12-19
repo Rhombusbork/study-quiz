@@ -1,0 +1,129 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-same-s02",
+ "subject": "생약학 족보",
+ "title": "★ ⑦ 같은 식물·가공 02 · 국화과·미나리아재비과·생강과·현삼과 (11~20)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[같은 식물 · Compositae] vanillin·HCl 시액으로 Atractylodis Rhizoma Alba 와 Atractylodis Rhizoma 를 구별할 때 옳은 것은?",
+   "choices": [
+    "Alba: Mayer 침전 / Rhizoma: Dragendorff 침전",
+    "Alba: 1분 안에 적색이 나타나지 않음 / Rhizoma: 홍색~홍자색이 지속",
+    "둘 다 발연질산으로 적자색(Vitali)",
+    "Alba: 홍색~홍자색이 지속 / Rhizoma: 1분 안에 적색이 나타나지 않음",
+    "둘 다 10% KOH로 적색(Bornträger)"
+   ],
+   "answer": "Alba: 홍색~홍자색이 지속 / Rhizoma: 1분 안에 적색이 나타나지 않음",
+   "explanation": "Atractylodis Rhizoma Alba = 백출 / Atractylodis Rhizoma = 창출 (국화과 Compositae)\n백출: EtOH 온침액 + vanillin·HCl → 홍색~홍자색(지속). 창출: 1분 이내에 적색~적자색이 나타나지 않음.\n\n보기 풀이\n✗ Alba: Mayer 침전 / Rhizoma: Dragendorff 침전 → alkaloid 시약 — 백출·창출(sesquiterpenoid)과 무관\n✗ Alba: 1분 안에 적색이 나타나지 않음 / Rhizoma: 홍색~홍자색이 지속 → 뒤바꾼 것\n✗ 둘 다 발연질산으로 적자색(Vitali) → Vitali = tropane(스코폴리아근) 확인\n✔ Alba: 홍색~홍자색이 지속 / Rhizoma: 1분 안에 적색이 나타나지 않음 → 백출 양성, 창출 음성\n✗ 둘 다 10% KOH로 적색(Bornträger) → Bornträger = anthraquinone(대황·하수오) 확인\n근거: 창작 해설(백출·창출 카드)"
+  },
+  {
+   "id": 2,
+   "question": "[같은 식물 · Compositae] Atractylodis Rhizoma Alba 의 효능을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. 강압\nㄴ. 안태\nㄷ. 지혈\nㄹ. 방향성 건위",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Atractylodis Rhizoma Alba = 백출 / Atractylodis Rhizoma = 창출 (국화과 Compositae)\n백출: 방향성 건위·진정·이뇨·지한·자양·안태. 창출: 방향성 건위·정장·이뇨·발한(위내정수), 건위·이뇨 성분 β-eudesmol + hinesol.\n정답: ㄴ, ㄹ\n\n보기 풀이\n✗ ㄱ. 강압 → 백출 효능 아님\n✔ ㄴ. 안태 → 백출 — 진정·혈당강하·안태\n✗ ㄷ. 지혈 → 백출 효능 아님\n✔ ㄹ. 방향성 건위 → 백출·창출 공통(atractylon 건위)\n근거: 족보 2023-2 23번·2024-1 43번(안태)·59번(창출 = 방향성 건위제) / 창작 해설(백출·창출 카드)"
+  },
+  {
+   "id": 3,
+   "question": "[같은 식물 · Compositae] Atractylodis Rhizoma 의 건위·이뇨 작용 성분으로 옳은 것은?",
+   "choices": [
+    "costunolide",
+    "higenamine",
+    "β-eudesmol + hinesol",
+    "6-shogaol",
+    "atractan A~C"
+   ],
+   "answer": "β-eudesmol + hinesol",
+   "explanation": "Atractylodis Rhizoma = 창출 / Atractylodis Rhizoma Alba = 백출 (국화과 Compositae)\n같은 Atractylodes 속이라도 창출은 β-eudesmol·hinesol·atractylodin(polyacetylene), 백출은 atractylon·atractylenolide·atractan(다당체)이 특징.\n\n보기 풀이\n✗ costunolide → 목향의 sesquiterpene lactone\n✗ higenamine → 부자의 강심 성분\n✔ β-eudesmol + hinesol → 창출 — 건위·이뇨(β-eudesmol은 진경·진정도)\n✗ 6-shogaol → 건강의 신미 성분\n✗ atractan A~C → 백출의 다당체\n근거: 창작 해설(창출·백출 카드)"
+  },
+  {
+   "id": 4,
+   "question": "[같은 식물 · Ranunculaceae] Aconiti Lateralis Radix Preparata 와 Aconiti Tuber 에 대한 설명으로 틀린 것은?",
+   "choices": [
+    "Aconiti Lateralis Radix Preparata 는 자근, Aconiti Tuber 는 모근을 쓴다",
+    "aconitine 중독의 사망 원인은 심한 부정맥이다",
+    "Aconiti Lateralis Radix Preparata 는 소금으로 장시간 법제한 뒤 몇 가지 과정이 더 있고, Aconiti Tuber 는 감초·검은콩과 5시간 이상 끓인다",
+    "세 가지 Aconitum 생약(Aconiti Lateralis Radix Preparata·Aconiti Tuber·Aconiti Ciliare Tuber) 모두 Mayer 시약으로 확인할 수 있다",
+    "한방에서 Aconiti Lateralis Radix Preparata 는 찬 기운으로 인한 통증·저림에, Aconiti Tuber 는 양기 보충에 쓴다"
+   ],
+   "answer": "한방에서 Aconiti Lateralis Radix Preparata 는 찬 기운으로 인한 통증·저림에, Aconiti Tuber 는 양기 보충에 쓴다",
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 / Aconiti Tuber = 천오 (미나리아재비과 Ranunculaceae)\n같은 오두 Aconitum carmichaeli: 자근(곁뿌리)을 가공 = 부자(Lateralis = 곁의, Preparata = 가공), 모근 = 천오(오두).\n※ 확인시험: 천오·초오 카드는 Mayer, 부자 카드는 aconitine 한도 TLC(Dragendorff) — 족보 보기는 셋 다 Mayer 가능을 '맞음'으로 둠.\n\n보기 풀이\n✗ Aconiti Lateralis Radix Preparata 는 자근, Aconiti Tuber 는 모근을 쓴다 → 맞음 — 부자 = 자근(곁뿌리), 천오(오두) = 모근\n✗ aconitine 중독의 사망 원인은 심한 부정맥이다 → 맞음 — 혀끝 마비 → 부정맥(A-V node) → 24시간 내 사망\n✗ Aconiti Lateralis Radix Preparata 는 소금으로 장시간 법제한 뒤 몇 가지 과정이 더 있고, Aconiti Tuber 는 감초·검은콩과 5시간 이상 끓인다 → 맞음 — 염부자 등 / 천오 법제\n✗ 세 가지 Aconitum 생약(Aconiti Lateralis Radix Preparata·Aconiti Tuber·Aconiti Ciliare Tuber) 모두 Mayer 시약으로 확인할 수 있다 → 맞음 — diterpene alkaloid\n✔ 한방에서 Aconiti Lateralis Radix Preparata 는 찬 기운으로 인한 통증·저림에, Aconiti Tuber 는 양기 보충에 쓴다 → 틀림 — 뒤바뀜. 부자 = 양기 보충, 오두(천오) = 찬 기운으로 인한 통증·저림\n근거: 족보 2022-2 6번·2023-2 45번·2025-2 89번(3회) / 창작 해설(부자·천오·초오 카드) / 노트 9주"
+  },
+  {
+   "id": 5,
+   "question": "[같은 식물 · Zingiberaceae] Curcuma longa 뿌리줄기(강황)의 지표성분으로 가장 알맞은 것을 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. yakuchinone\nㄴ. turmerone\nㄷ. 6-gingerol\nㄹ. curcumin",
+   "answer": [
+    "ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Curcumae Radix = 울금 (생강과 Zingiberaceae)\n생강과 성분을 섞은 함정. 강황 지표 = curcumin.\n정답: ㄹ\n\n보기 풀이\n✗ ㄱ. yakuchinone → 익지인 성분(생강과)\n✗ ㄴ. turmerone → 강황·울금의 정유 성분 — 지표성분은 아님\n✗ ㄷ. 6-gingerol → 건강(생강)의 지표\n✔ ㄹ. curcumin → 노란 색소, diarylheptanoid(C6–C7–C6)\n근거: 족보 2023-2 15번·2024-1 50번 / 노트 10주"
+  },
+  {
+   "id": 6,
+   "question": "[같은 식물 · Zingiberaceae] Zingiberis Rhizoma(말린 것)와 Zingiberis Rhizoma Recens(신선한 것)에 대한 설명으로 옳지 않은 것은?",
+   "choices": [
+    "Zingiberis Rhizoma Recens 를 건조하는 과정에서 shogaol 의 양이 증가한다",
+    "담즙 분비 증가·구토 억제 효과가 있어 멀미, 수술 후나 임산부의 구토에 효과적이다",
+    "진정·진통·일과성 혈압강하 및 위운동 억제 작용이 있다",
+    "Zingiberis Rhizoma 가 Zingiberis Rhizoma Recens 보다 땀 배출로 인한 발한 효과가 더 크다",
+    "항암 효능을 가진다"
+   ],
+   "answer": "Zingiberis Rhizoma 가 Zingiberis Rhizoma Recens 보다 땀 배출로 인한 발한 효과가 더 크다",
+   "explanation": "Zingiberis Rhizoma = 건강 / Zingiberis Rhizoma Recens = 생강 (생강과 Zingiberaceae)\n같은 생강 Zingiber officinale 뿌리줄기: 생강 = 신선한 것(Recens), 건강 = 주피를 벗겨 쪄서 말린 것.\n생강 = 6-gingerol 위주(6-shogaol 거의 없음) → 발한 강함(해표약, 辛溫). 건강 = 6-shogaol 많음(온리약, 辛熱), 지표 6-gingerol 0.4%↑.\n\n보기 풀이\n✗ Zingiberis Rhizoma Recens 를 건조하는 과정에서 shogaol 의 양이 증가한다 → 맞음 — 6-gingerol이 탈수되어 6-shogaol\n✗ 담즙 분비 증가·구토 억제 효과가 있어 멀미, 수술 후나 임산부의 구토에 효과적이다 → 맞음 — 공통 건위·진토\n✗ 진정·진통·일과성 혈압강하 및 위운동 억제 작용이 있다 → 맞음 — 6-gingerol·6-shogaol 공통\n✔ Zingiberis Rhizoma 가 Zingiberis Rhizoma Recens 보다 땀 배출로 인한 발한 효과가 더 크다 → 틀림 — 발한은 생강 > 건강\n✗ 항암 효능을 가진다 → 맞음 — 6-gingerol, 4-shogaol\n근거: 족보 2024-1 22번·2025-2 22번 / 노트 11주 / 창작 해설(건강·생강 카드)"
+  },
+  {
+   "id": 7,
+   "question": "[같은 식물 · Zingiberaceae] Zingiberis Rhizoma Recens 를 말리고 가열하는 동안 6-gingerol 이 탈수되어 늘어나는 성분은? (주관식)",
+   "answer": [
+    "6-shogaol",
+    "shogaol",
+    "쇼가올",
+    "6-쇼가올"
+   ],
+   "strict": true,
+   "explanation": "Zingiberis Rhizoma = 건강 / Zingiberis Rhizoma Recens = 생강 (생강과 Zingiberaceae)\n생강(6-gingerol 위주) → 건조·가열 → 6-gingerol 탈수 → 6-shogaol 증가 = 건강. 그래서 발한은 생강 > 건강, 항염은 6-shogaol.\n근거: 노트 11주 / 족보 2024-1 22번·2025-2 22번 보기 / 창작 해설(건강 카드)"
+  },
+  {
+   "id": 8,
+   "question": "[같은 식물 · Zingiberaceae] 6-gingerol·6-shogaol 의 공통 약리로 옳은 것을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. 진정\nㄴ. 진통\nㄷ. 일과성 혈압강하\nㄹ. 위운동 촉진",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Zingiberis Rhizoma = 건강 / Zingiberis Rhizoma Recens = 생강 (생강과 Zingiberaceae)\n6-gingerol·6-shogaol 공통: 진정·진통·일과성 혈압강하·위운동 억제. 항암 = 6-gingerol·4-shogaol, 항염 = 6-shogaol, 담즙 분비↑ = 6-gingerol.\n※ 자료마다 다름: 족보 2023-2 25번·2024-1 21번(6-gingerol 생리활성: 진통·소염·해열·위운동 억제 → 모두 정답 처리)의 '해열'은 노트·카드 목록에 없다.\n정답: ㄱ, ㄴ, ㄷ\n\n보기 풀이\n✔ ㄱ. 진정 → 공통\n✔ ㄴ. 진통 → 공통\n✔ ㄷ. 일과성 혈압강하 → 공통\n✗ ㄹ. 위운동 촉진 → 반대 — 위운동 '억제'\n근거: 족보 2023-2 25번·2024-1 21번 / 노트 11주 / 창작 해설(건강 카드)"
+  },
+  {
+   "id": 9,
+   "question": "[같은 식물 · Scrophulariaceae] Rehmanniae Radix(생지황)에는 많으나 건지황과 Rehmanniae Radix Preparata 에는 상대적으로 적은 성분은?",
+   "choices": [
+    "manninotriose",
+    "raffinose",
+    "5-hydroxymethyl-2-furaldehyde",
+    "sucrose",
+    "stachyose"
+   ],
+   "answer": "stachyose",
+   "explanation": "Rehmanniae Radix = 지황 / Rehmanniae Radix Preparata = 숙지황 (현삼과 Scrophulariaceae)\n지황 Rehmannia glutinosa 뿌리: 신선한 것 = 생지황, 말린 것 = 건지황, 술 등과 찌고 말리기를 반복 = 숙지황(Preparata).\n가공할수록 stachyose·catalpol(iridoid)↓, manninotriose↑, 5-HMF 생성. (catalpol도 줄지만 족보 대표 답은 stachyose)\n\n보기 풀이\n✗ manninotriose → 반대 — 건지황·숙지황에 많아진다\n✗ raffinose → 족보 오답 보기(증감 방향은 자료에 없음)\n✗ 5-hydroxymethyl-2-furaldehyde → 반대 — 찔 때 생겨 숙지황 지표(0.1%↑)\n✗ sucrose → 족보 오답 보기(증감 방향은 자료에 없음)\n✔ stachyose → 생지황에 가장 많은 당 — 말리고 찌면 분해\n근거: 족보 2022-2 27번·2023-2 40번·2025-2 8번(3회) / 노트 11주 / 창작 해설(지황·숙지황 카드)"
+  },
+  {
+   "id": 10,
+   "question": "[같은 식물 · Scrophulariaceae] Rehmanniae Radix 를 쪄서 Rehmanniae Radix Preparata 로 만들 때 늘어나거나 새로 생기는 성분을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. 5-hydroxymethyl-2-furaldehyde(5-HMF)\nㄴ. manninotriose\nㄷ. stachyose\nㄹ. catalpol",
+   "answer": [
+    "ㄱㄴ",
+    "ㄱ,ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ ㄴ"
+   ],
+   "strict": true,
+   "explanation": "Rehmanniae Radix = 지황 / Rehmanniae Radix Preparata = 숙지황 (현삼과 Scrophulariaceae)\n생지황 → 숙지황: stachyose·catalpol↓ / manninotriose↑ / 5-HMF 생성.\n정답: ㄱ, ㄴ\n\n보기 풀이\n✔ ㄱ. 5-hydroxymethyl-2-furaldehyde(5-HMF) → 찔 때 생성 — 숙지황 지표\n✔ ㄴ. manninotriose → 숙지황에 많음\n✗ ㄷ. stachyose → 생지황에 가장 많고 가공하면 줄어듦\n✗ ㄹ. catalpol → 생지황보다 적어짐(iridoid 배당체 감소)\n근거: 족보 2022-2 27번(stachyose vs manninotriose)·2023-2 40번 / 노트 11주 / 창작 해설(숙지황 카드)"
+  }
+ ]
+}

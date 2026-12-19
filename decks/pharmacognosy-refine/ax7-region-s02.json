@@ -1,0 +1,39 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-region-s02",
+ "subject": "생약학 족보",
+ "title": "★ ⑦ 원산지 02 · 방기과·마디풀과·이나무과 (11~13)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[원산지 · Menispermaceae] 원산지가 아프리카인 생약을 범위 생약 중에서 모두 쓰시오 (3개, 한글 생약명). (주관식, 모두 쓰시오)",
+   "answer": "칼룸바 · 스트로판투스 · 카라발두",
+   "keywords": [
+    "칼룸바",
+    "스트로판투스",
+    "카라발두"
+   ],
+   "strict": true,
+   "explanation": "Calumbae Radix = 칼룸바 (방기과 Menispermaceae) / Strophanthi Semen = 스트로판투스 (협죽도과 Apocynaceae) / Physostigmatis Semen = 카라발두 (콩과 Leguminosae)\n칼룸바 = 동아프리카 모잠비크·마다가스카르 / 스트로판투스 = 동·서아프리카 늪지역 / 카라발두 = 서아프리카.\n근거: 족보 2023-1 3-4번·2024-1 주3-4번 / 창작 해설(산지 축)"
+  },
+  {
+   "id": 2,
+   "question": "[원산지 · Polygonaceae] 원산지(주산지)가 '중국 사천·청해·감숙·서장·티벳 고지'인 생약은? (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "대황",
+    "Rhei Radix et Rhizoma"
+   ],
+   "strict": true,
+   "explanation": "Rhei Radix et Rhizoma = 대황 (마디풀과 Polygonaceae)\n대황 → 중국 사천·청해·감숙·서장·티벳 고지\n장군풀(한국대황)은 백두산·관모봉.\n근거: 창작 해설(산지 축·대황 카드)"
+  },
+  {
+   "id": 3,
+   "question": "[원산지 · Flacourtiaceae] 원산지(주산지)가 '미얀마·인도(대만 재배)'인 생약은? (한글 생약명 또는 라틴 생약명) (주관식)",
+   "answer": [
+    "대풍자",
+    "Hydnocarpi Semen"
+   ],
+   "strict": true,
+   "explanation": "Hydnocarpi Semen = 대풍자 (이나무과 Flacourtiaceae)\n대풍자 → 미얀마·인도(대만 재배)\n근거: 창작 해설(산지 축)"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-list-r01",
+ "subject": "생약학 족보",
+ "title": "⑦ 묶음 암기 (드묾) 01 · 콩과·산형과·꿀풀과·두릅나무과·생강과 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[묶음 · Leguminosae] 범위 생약(122종) 중 Leguminosae 에 속하는 생약을 모두 쓰시오 (10개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "갈근 · 갈화 · 감초 · 고삼 · 데리스근 · 황기 · 결명자 · 백편두 · 보골지 · 카라발두",
+   "keywords": [
+    "갈근",
+    "갈화",
+    "감초",
+    "고삼",
+    "데리스근",
+    "황기",
+    "결명자",
+    "백편두",
+    "보골지",
+    "카라발두"
+   ],
+   "strict": true,
+   "explanation": "Leguminosae = 콩과\n· 갈근 = Puerariae Radix\n· 갈화 = Puerariae Flos\n· 감초 = Glycyrrhizae Radix et Rhizoma\n· 고삼 = Sophorae Radix\n· 데리스근 = Tuba Radix\n· 황기 = Astragali Radix\n· 결명자 = Cassiae Semen\n· 백편두 = Dolichos Semen\n· 보골지 = Psoraleae Semen\n· 카라발두 = Physostigmatis Semen\n족보 2022-2 주1-1번: 콩과(8개) = 갈근·감초·고삼·데리스근·황기·결명자·백편두·카라발두(그 시험 보기 범위)\n근거: fam_order(과 자료) / 족보 과별 분류 문항"
+  },
+  {
+   "id": 2,
+   "question": "[확인시험 · Leguminosae] Sophorae Radix 의 확인반응에 이용되는 시약은?",
+   "choices": [
+    "SbCl₃ 시액",
+    "Liebermann-Burchard 시액",
+    "Dragendorff 시액",
+    "Carr-Price 시액",
+    "FeCl₃ 시액"
+   ],
+   "answer": "Dragendorff 시액",
+   "explanation": "Sophorae Radix = 고삼 (콩과 Leguminosae)\nalkaloid 검출 = Dragendorff·Mayer.\n\n보기 풀이\n✗ SbCl₃ 시액 → 족보 오답 보기\n✗ Liebermann-Burchard 시액 → steroid·triterpene\n✔ Dragendorff 시액 → matrine(quinolizidine alkaloid) → 등황색 침전\n✗ Carr-Price 시액 → 족보 오답 보기\n✗ FeCl₃ 시액 → phenol·tannin\n근거: 족보 2023-2 57번 / 창작 해설(고삼 카드)"
+  },
+  {
+   "id": 3,
+   "question": "[묶음 · Umbelliferae] 사물탕의 구성 생약 4가지를 모두 쓰시오 (한글 생약명). (주관식, 모두 쓰시오)",
+   "answer": "당귀 · 천궁 · 숙지황 · 작약",
+   "keywords": [
+    "당귀",
+    "천궁",
+    "숙지황",
+    "작약"
+   ],
+   "strict": true,
+   "explanation": "Angelicae Gigantis Radix = 당귀 / Cnidii Rhizoma = 천궁 (산형과 Umbelliferae) / Rehmanniae Radix Preparata = 숙지황 (현삼과 Scrophulariaceae) / Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n사물탕 = 당귀 · 천궁 · 숙지황 · 작약.\n족보 오답 보기: 인삼·백출·천궁·감초 / 당귀·작약·생강·감초 / 천궁·숙지황·행인·감초 / 황기·인삼·백출·감초.\n근거: 족보 2022-2 21번"
+  },
+  {
+   "id": 4,
+   "question": "[묶음 · Umbelliferae] 사물탕의 조성으로 옳은 것은?",
+   "choices": [
+    "Astragali Radix · Ginseng Radix · Atractylodis Rhizoma Alba · Glycyrrhizae Radix et Rhizoma",
+    "Angelicae Gigantis Radix · Cnidii Rhizoma · Rehmanniae Radix Preparata · Paeoniae Radix",
+    "Cnidii Rhizoma · Rehmanniae Radix Preparata · Armeniacae Semen · Glycyrrhizae Radix et Rhizoma",
+    "Ginseng Radix · Atractylodis Rhizoma Alba · Cnidii Rhizoma · Glycyrrhizae Radix et Rhizoma",
+    "Angelicae Gigantis Radix · Paeoniae Radix · Zingiberis Rhizoma Recens · Glycyrrhizae Radix et Rhizoma"
+   ],
+   "answer": "Angelicae Gigantis Radix · Cnidii Rhizoma · Rehmanniae Radix Preparata · Paeoniae Radix",
+   "explanation": "Angelicae Gigantis Radix = 당귀 / Cnidii Rhizoma = 천궁 (산형과 Umbelliferae) / Rehmanniae Radix Preparata = 숙지황 (현삼과 Scrophulariaceae) / Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n사물탕 = 당귀·천궁·숙지황·작약(보혈).\n\n보기 풀이\n✗ Astragali Radix · Ginseng Radix · Atractylodis Rhizoma Alba · Glycyrrhizae Radix et Rhizoma → 황기·인삼·백출·감초\n✔ Angelicae Gigantis Radix · Cnidii Rhizoma · Rehmanniae Radix Preparata · Paeoniae Radix → 당귀·천궁·숙지황·작약\n✗ Cnidii Rhizoma · Rehmanniae Radix Preparata · Armeniacae Semen · Glycyrrhizae Radix et Rhizoma → 천궁·숙지황·행인·감초\n✗ Ginseng Radix · Atractylodis Rhizoma Alba · Cnidii Rhizoma · Glycyrrhizae Radix et Rhizoma → 인삼·백출·천궁·감초\n✗ Angelicae Gigantis Radix · Paeoniae Radix · Zingiberis Rhizoma Recens · Glycyrrhizae Radix et Rhizoma → 당귀·작약·생강·감초\n근거: 족보 2022-2 21번"
+  },
+  {
+   "id": 5,
+   "question": "[확인시험 · Labiatae] 정색반응 실습에서 Scutellariae Radix 의 flavonoid 를 확인할 때 염산과 함께 쓰는 것은?",
+   "choices": [
+    "sucrose",
+    "Zn",
+    "Mg",
+    "KOH",
+    "FeCl₃"
+   ],
+   "answer": "Mg",
+   "explanation": "Scutellariae Radix = 황금 (꿀풀과 Labiatae)\n실습 정색반응 표: 대황 + 10% KOH → Bornträger / alkaloid(방기·황백·현호색) → Dragendorff / 황금 flavonoid → Mg + HCl / 참기름 lignan + HCl·sucrose → Baudouin(적색).\n\n보기 풀이\n✗ sucrose → 염산 + sucrose = Baudouin(참기름 lignan)\n✗ Zn → 족보 오답 보기\n✔ Mg → Mg + HCl(Shinoda 반응) → flavonoid\n✗ KOH → 10% KOH = Bornträger(anthraquinone)\n✗ FeCl₃ → phenol·tannin 정색\n근거: 족보 2023-2 실습1-1·1-2·1-4·1-6번"
+  },
+  {
+   "id": 6,
+   "question": "[확인시험 · Araliaceae] Araliae Continentalis Radix 의 확인시험법으로 알맞은 것은?",
+   "choices": [
+    "Liebermann-Burchard 반응",
+    "Vitali 반응",
+    "Bornträger 반응",
+    "FeCl₃ 정색반응",
+    "Snelling 반응"
+   ],
+   "answer": "Liebermann-Burchard 반응",
+   "explanation": "Araliae Continentalis Radix = 독활 (두릅나무과 Araliaceae)\n독활: 접계면 적색, 위층 황적색\n\n보기 풀이\n✔ Liebermann-Burchard 반응 → steroid·triterpene saponin(산약·지모·맥문동·독활)\n✗ Vitali 반응 → tropane(스코폴리아근)\n✗ Bornträger 반응 → anthraquinone(대황·하수오)\n✗ FeCl₃ 정색반응 → phenol·tannin(하수오 물 여액 보라~파란색 등)\n✗ Snelling 반응 → 토근(emetine — 표백분 적색)\n근거: 족보 2025-2 65번(58~65 공통 보기) / 창작 해설(독활 카드)"
+  },
+  {
+   "id": 7,
+   "question": "[묶음 · Compositae] 범위 생약(122종) 중 Compositae 에 속하는 생약을 모두 쓰시오 (3개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "목향 · 백출 · 창출",
+   "keywords": [
+    "목향",
+    "백출",
+    "창출"
+   ],
+   "strict": true,
+   "explanation": "Compositae = 국화과\n· 목향 = Aucklandiae Radix\n· 백출 = Atractylodis Rhizoma Alba\n· 창출 = Atractylodis Rhizoma\n근거: fam_order(과 자료) / 창작 해설(과 축)"
+  },
+  {
+   "id": 8,
+   "question": "[묶음 · Zingiberaceae] 범위 생약(122종) 중 Zingiberaceae 에 속하는 생약을 모두 쓰시오 (4개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "울금 · 건강 · 생강 · 아출",
+   "keywords": [
+    "울금",
+    "건강",
+    "생강",
+    "아출"
+   ],
+   "strict": true,
+   "explanation": "Zingiberaceae = 생강과\n· 울금 = Curcumae Radix\n· 건강 = Zingiberis Rhizoma\n· 생강 = Zingiberis Rhizoma Recens\n· 아출 = Curcumae Rhizoma\n족보 2024-1 주1-7번: 울금·아출·건강·생강\n근거: fam_order(과 자료) / 족보 과별 분류 문항"
+  },
+  {
+   "id": 9,
+   "question": "[묶음 · Apocynaceae] 범위 생약(122종) 중 Apocynaceae 에 속하는 생약을 모두 쓰시오 (2개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "인도사목 · 스트로판투스",
+   "keywords": [
+    "인도사목",
+    "스트로판투스"
+   ],
+   "strict": true,
+   "explanation": "Apocynaceae = 협죽도과\n· 인도사목 = Rauwolfiae Radix\n· 스트로판투스 = Strophanthi Semen\n근거: fam_order(과 자료) / 창작 해설(과 축)"
+  },
+  {
+   "id": 10,
+   "question": "[묶음 · Rosaceae] 범위 생약(122종) 중 Rosaceae 에 속하는 생약을 모두 쓰시오 (5개, 한글 생약명) (주관식, 모두 쓰시오)",
+   "answer": "지유 · 행인 · 고편도 · 도인 · 욱리인",
+   "keywords": [
+    "지유",
+    "행인",
+    "고편도",
+    "도인",
+    "욱리인"
+   ],
+   "strict": true,
+   "explanation": "Rosaceae = 장미과\n· 지유 = Sanguisorbae Radix\n· 행인 = Armeniacae Semen\n· 고편도 = Amygdali Semen Amara\n· 도인 = Persicae Semen\n· 욱리인 = Pruni Japonicae Semen\n근거: fam_order(과 자료) / 창작 해설(과 축)"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-tox-s01",
+ "subject": "생약학 족보",
+ "title": "★ ⑦ 법제·금기·독성 01 · 콩과·박과·대극과·두릅나무과·미나리아재비과 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[법제·독성 · Leguminosae] Glycyrrhizae Radix et Rhizoma 의 성분으로, 감미를 내고 부신피질호르몬 유사 작용을 하며 과량 복용 시 부종·저칼륨혈증·고혈압(가성 알도스테론증)을 일으키는 물질은? (주관식)",
+   "answer": [
+    "glycyrrhizin",
+    "글리시리진",
+    "glycyrrhizic acid"
+   ],
+   "strict": true,
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\nglycyrrhizin(oleanane계 triterpene glycoside, 3~7%) → 가수분해: glycyrrhetic acid + glucuronic acid 2분자.\nglycyrrhetic acid가 11β-HSD 억제 → cortisol 비활성화↓ → 가성 알도스테론증. 고혈압·부신피질호르몬 치료 환자 주의.\n근거: 족보 2020-2 9번·2021-2 14번·2022-2 주8번·2025-2 55번(4회) / 창작 해설(감초 카드)"
+  },
+  {
+   "id": 2,
+   "question": "[법제·독성 · Cucurbitaceae] Trichosanthis Radix 는 임부 금기이다. 그 원인 성분은?",
+   "choices": [
+    "decursin",
+    "karasurin B",
+    "cucurbitacin I",
+    "trichosan A",
+    "trichosanthin"
+   ],
+   "answer": "trichosanthin",
+   "explanation": "Trichosanthis Radix = 괄루근 (박과 Cucurbitaceae)\n괄루근(천화분): 알코올 추출물이 유산 유발 → 임부 금기. 단, 전제(달인 것)는 단백질이 변성되어 무방.\n\n보기 풀이\n✗ decursin → 참당귀의 pyranocoumarin\n✗ karasurin B → 괄루근의 단백질(유산 원인으로는 trichosanthin)\n✗ cucurbitacin I → 괄루근의 triterpenoid — tyrosinase 저해\n✗ trichosan A → 괄루근의 glycan — 혈당강하\n✔ trichosanthin → 234 아미노산 단백질 — 태반 융모에 작용 → 유산\n근거: 족보 2021-2 6번·2022-2 25번·2023-2 36번·2025-2 68번(4회) / 창작 해설(괄루근 카드)"
+  },
+  {
+   "id": 3,
+   "question": "[법제·독성 · Euphorbiaceae] 임부 금기이며 Glycyrrhizae Radix et Rhizoma 와 함께 쓰면 독성이 더 세지는 생약은?",
+   "choices": [
+    "Euphorbiae Pekinensis Radix",
+    "Scutellariae Radix",
+    "Tuba Radix",
+    "Aconiti Lateralis Radix Preparata",
+    "Stemonae Radix"
+   ],
+   "answer": "Euphorbiae Pekinensis Radix",
+   "explanation": "Euphorbiae Pekinensis Radix = 대극 (대극과 Euphorbiaceae)\n대극: 사하·이뇨(준하약), 허약자는 토혈, 감초와 같이 쓰면 독성↑, 임부 금기.\n\n보기 풀이\n✔ Euphorbiae Pekinensis Radix → 대극 — 이뇨·준하약, 감초와 같이 쓰면 독성↑, 임부 금기\n✗ Scutellariae Radix → 황금 — 소염·해열\n✗ Tuba Radix → 데리스근 — 임부 금기지만 감초 배합 금기는 아님(rotenone 최기형성)\n✗ Aconiti Lateralis Radix Preparata → 부자 — 오히려 감초와 달이면 독성 감소\n✗ Stemonae Radix → 백부근\n근거: 족보 2022-2 4번·2023-2 9번·2024-1 51번(3회) / 창작 해설(대극 카드)"
+  },
+  {
+   "id": 4,
+   "question": "[법제·독성 · Euphorbiaceae] Crotonis Semen 의 성분 중 강력한 발암(촉진) 성분은?",
+   "choices": [
+    "sennoside A",
+    "phorbol ester",
+    "sesamin",
+    "ricinoleic acid",
+    "crotin"
+   ],
+   "answer": "phorbol ester",
+   "explanation": "Crotonis Semen = 파두 (대극과 Euphorbiaceae)\n파두: croton oil(준하·피부 자극), phorbol ester(발암 촉진), crotin(용혈). 견우자와 배합 금기.\n\n보기 풀이\n✗ sennoside A → 대황의 사하 배당체\n✔ phorbol ester → tigliane phorbol ester(TPA) — 발암 촉진\n✗ sesamin → 세신·참기름의 lignan\n✗ ricinoleic acid → 피마자유 성분\n✗ crotin → 파두의 독성 단백 — 용혈(발암 아님)\n근거: 족보 2020-2 20번·2022-2 22번·2025-2 27번(3회) / 창작 해설(파두 카드)"
+  },
+  {
+   "id": 5,
+   "question": "[법제·독성 · Araliaceae] Ginseng Radix 장기 복용 시 주의할 점으로 옳은 것은?",
+   "choices": [
+    "부신피질호르몬 유사 효과 → 하루 2 g 이하, 3개월 이상 연속 금지",
+    "반드시 생강·백반 법제",
+    "감초와 같이 쓰면 독성↑",
+    "씹는 습관 → 구강암",
+    "지상부 10% 이상 혼입 금지(신장독성)"
+   ],
+   "answer": "부신피질호르몬 유사 효과 → 하루 2 g 이하, 3개월 이상 연속 금지",
+   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n인삼: 음허·양항진·실열 금기, 장기 복용 → 부신피질호르몬 유사. 감초 glycyrrhizin의 가성 알도스테론증과 구별.\n\n보기 풀이\n✔ 부신피질호르몬 유사 효과 → 하루 2 g 이하, 3개월 이상 연속 금지 → 인삼 주의사항\n✗ 반드시 생강·백반 법제 → 반하\n✗ 감초와 같이 쓰면 독성↑ → 대극\n✗ 씹는 습관 → 구강암 → 빈랑자\n✗ 지상부 10% 이상 혼입 금지(신장독성) → 세신\n근거: 창작 해설(인삼 카드·금기·독성 축)"
+  },
+  {
+   "id": 6,
+   "question": "[법제·독성 · Ranunculaceae] Aconitum 생약의 aconitine 계열 alkaloid 를 진통 작용이 강한 순서대로 나열한 것은?",
+   "choices": [
+    "mesaconitine > aconitine > hypaconitine",
+    "aconitine > mesaconitine > hypaconitine",
+    "mesaconitine > hypaconitine > aconitine",
+    "hypaconitine > mesaconitine > aconitine",
+    "aconitine > hypaconitine > mesaconitine"
+   ],
+   "answer": "mesaconitine > aconitine > hypaconitine",
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 (미나리아재비과 Ranunculaceae)\n진통: mesaconitine > aconitine > hypaconitine. (부정맥 작용 순서는 beiwutine > mesaconitine > aconitine > hypaconitine)\n\n보기 풀이\n✔ mesaconitine > aconitine > hypaconitine → 메 > 아 > 하이포\n✗ aconitine > mesaconitine > hypaconitine → 순서 틀림\n✗ mesaconitine > hypaconitine > aconitine → 순서 틀림\n✗ hypaconitine > mesaconitine > aconitine → 순서 틀림\n✗ aconitine > hypaconitine > mesaconitine → 순서 틀림\n근거: 족보 2022-2 28번·2023-1 7번·2023-2 43번·2024-1 6번·2025-2 21번(5회) / 창작 해설(부자 카드)"
+  },
+  {
+   "id": 7,
+   "question": "[법제·독성 · Ranunculaceae] Aconiti Lateralis Radix Preparata 의 aconitine 을 가열·감압 처리(법제)할 때 생기는 저독성 물질은?",
+   "choices": [
+    "synephrine",
+    "mesaconitine",
+    "aconitine",
+    "aconine",
+    "higenamine"
+   ],
+   "answer": "aconine",
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 (미나리아재비과 Ranunculaceae)\n법제(가열) → ester 결합 가수분해: aconitine → benzoylaconine → aconine. 감초·생강·원지·황기·검은콩과 달이면 독성 감소.\n\n보기 풀이\n✗ synephrine → 부자 성분이 아님\n✗ mesaconitine → 진통이 가장 강한 aconitine계(맹독)\n✗ aconitine → 법제 전 맹독 성분 자체\n✔ aconine → aconitine → benzoylaconine → aconine(독성 1/2000~1/4000)\n✗ higenamine → 부자의 강심 성분(benzylisoquinoline)\n근거: 족보 2023-2 56번·2024-1 17번·2025-2 25번(3회) / 창작 해설(부자 카드)"
+  },
+  {
+   "id": 8,
+   "question": "[법제·독성 · Ranunculaceae] Aconiti Tuber 를 법제할 때 함께 5시간 이상 끓이는 두 가지는? (주관식, 모두 쓰시오)",
+   "answer": "감초 · 검은콩",
+   "keywords": [
+    "감초",
+    "검은콩"
+   ],
+   "strict": true,
+   "explanation": "Aconiti Tuber = 천오 (미나리아재비과 Ranunculaceae)\n천오(오두): 감초와 검은콩으로 5시간 이상 끓여 법제한 뒤 사용. 부자는 소금으로 장시간 법제(염부자) 후 추가 과정.\n근거: 족보 2022-2 6번·2023-2 45번·2025-2 89번 보기 / 창작 해설(천오 카드)"
+  },
+  {
+   "id": 9,
+   "question": "[법제·독성 · Ranunculaceae] Aconiti Lateralis Radix Preparata 의 성분 중 강심 효과를 갖는 benzylisoquinoline alkaloid 는?",
+   "choices": [
+    "higenamine",
+    "alliin",
+    "podophyllotoxin",
+    "acetylshikonin",
+    "baicalein"
+   ],
+   "answer": "higenamine",
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 (미나리아재비과 Ranunculaceae)\n같은 부자라도 독성·진통 = aconitine류(diterpene alkaloid), 강심 = higenamine·coryneine.\n\n보기 풀이\n✔ higenamine → 부자 강심 성분(β 수용체 작용약 유사) — diterpene alkaloid가 아님\n✗ alliin → 대산의 황 화합물\n✗ podophyllotoxin → 포도필린의 lignan\n✗ acetylshikonin → 자근의 naphthoquinone\n✗ baicalein → 황금의 flavone\n근거: 족보 2020-2 6번·2021-2 11번·2022-2 9번·주9번·2023-1 12번·2023-2 20번·2025-2 15번(7회) / 노트 10주 / 창작 해설(부자 카드)"
+  },
+  {
+   "id": 10,
+   "question": "[법제·독성 · Ranunculaceae] Pulsatillae Radix 의 성분 중 대량 복용 시 심장 정지를 일으키는 강력한 심장독은?",
+   "choices": [
+    "deoxypodophyllotoxin",
+    "pulsatillic acid",
+    "aconitine",
+    "higenamine",
+    "anemonin"
+   ],
+   "answer": "anemonin",
+   "explanation": "Pulsatillae Radix = 백두옹 (미나리아재비과 Ranunculaceae)\n같은 백두옹: 항암 = deoxypodophyllotoxin(족보), 심장독 = anemonin. 족보 '심장독성이 있는 생약' 주관식은 부자(aconitine 부정맥)·백두옹(anemonin) 둘 다 정답으로 처리됨.\n\n보기 풀이\n✗ deoxypodophyllotoxin → 백두옹의 lignan — 암세포 독성·혈관신생 억제(항암)\n✗ pulsatillic acid → 백두옹의 triterpene\n✗ aconitine → 부자·천오·초오의 diterpene alkaloid(부정맥)\n✗ higenamine → 부자의 강심 성분\n✔ anemonin → ranunculin → protoanemonin → anemonin\n근거: 족보 2023-2 39번·2024-1 주5번 / 창작 해설(백두옹 카드)"
+  }
+ ]
+}

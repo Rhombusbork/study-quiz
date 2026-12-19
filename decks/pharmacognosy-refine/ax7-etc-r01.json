@@ -1,0 +1,95 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-etc-r01",
+ "subject": "생약학 족보",
+ "title": "⑦ 기타 족보 포인트 (드묾) 01 · 산형과·꿀풀과·비름과·마디풀과·마과 (1~7)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기타 · Umbelliferae] Peucedani Radix 의 기원식물 학명을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. Angelica acutiloba\nㄴ. Angelica decursiva\nㄷ. Angelica koreana\nㄹ. Peucedanum praeruptorum",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Peucedani Radix = 전호 (산형과 Umbelliferae)\n전호 = 바디나물 A. decursiva·백화전호 P. praeruptorum.\n정답: ㄴ, ㄹ\n\n보기 풀이\n✗ ㄱ. Angelica acutiloba → 일당귀\n✔ ㄴ. Angelica decursiva → 바디나물\n✗ ㄷ. Angelica koreana → 강활 계열 이름\n✔ ㄹ. Peucedanum praeruptorum → 백화전호\n근거: 족보 2023-2 5번 / origin_data"
+  },
+  {
+   "id": 2,
+   "question": "[기타 · Labiatae] 다음 성상에 해당하는 생약은?\n바깥면은 황갈색 또는 진한 노란색, 질은 단단하나 절단하기 쉽고, 자른 면은 노란색·중심부 적갈색. 햇수가 오래된 것은 뿌리 가운데가 썩거나 비어 어두운 갈색~적갈색. 냄새는 거의 없고 맛은 약간 쓰다.",
+   "choices": [
+    "Scutellariae Radix",
+    "Sophorae Radix",
+    "Astragali Radix",
+    "Phellodendri Cortex",
+    "Coptidis Rhizoma"
+   ],
+   "answer": "Scutellariae Radix",
+   "explanation": "Scutellariae Radix = 황금 (꿀풀과 Labiatae)\n'뿌리의 가운데가 썩음/비어 있음'이 단서 → 황금.\n\n보기 풀이\n✔ Scutellariae Radix → 황금 — 오래되어 속이 빈 것 = 고금(枯芩)\n✗ Sophorae Radix → 고삼\n✗ Astragali Radix → 황기\n✗ Phellodendri Cortex → 황백\n✗ Coptidis Rhizoma → 황련\n근거: 족보 2025-2 87번"
+  },
+  {
+   "id": 3,
+   "question": "[기타 · Amaranthaceae] 다음 구조식의 성분을 함유한 생약은?\n[[smi:CC(C)(O)CCC(O)C(C)(O)C1CCC2(O)C3=CC(=O)C4CC(O)C(O)CC4(C)C3CCC12C]]",
+   "choices": [
+    "Achyranthis Radix",
+    "Ginseng Radix",
+    "Glycyrrhizae Radix et Rhizoma",
+    "Rehmanniae Radix",
+    "Astragali Radix"
+   ],
+   "answer": "Achyranthis Radix",
+   "explanation": "Achyranthis Radix = 우슬 (비름과 Amaranthaceae)\necdysterone = 우슬 지표.\n\n보기 풀이\n✔ Achyranthis Radix → ecdysterone(곤충 탈피호르몬형 steroid) → 우슬\n✗ Ginseng Radix → 인삼 — dammarane saponin\n✗ Glycyrrhizae Radix et Rhizoma → 감초 — oleanane saponin\n✗ Rehmanniae Radix → 지황 — iridoid\n✗ Astragali Radix → 황기 — cycloartane saponin\n근거: 족보 2023-1 4-13번"
+  },
+  {
+   "id": 4,
+   "question": "[기타 · Polygonaceae] 다음 중 Rhei Radix et Rhizoma 의 기원식물로 옳지 않은 것은?",
+   "choices": [
+    "Rheum ternata",
+    "Rheum coreanum",
+    "Rheum officinale",
+    "Rheum palmatum",
+    "Rheum tanguticum"
+   ],
+   "answer": "Rheum ternata",
+   "explanation": "Rhei Radix et Rhizoma = 대황 (마디풀과 Polygonaceae)\n약전 대황 = 장엽대황·탕구트대황·약용대황.\n\n보기 풀이\n✔ Rheum ternata → ternata는 반하(Pinellia ternata)의 종명 — 대황 기원 아님\n✗ Rheum coreanum → 장군풀 — 금문계(족보는 오답 처리 안 함)\n✗ Rheum officinale → 약용대황\n✗ Rheum palmatum → 장엽대황\n✗ Rheum tanguticum → 탕구트대황\n근거: 족보 2022-2 2번 / origin_data"
+  },
+  {
+   "id": 5,
+   "question": "[기타 · Dioscoreaceae] Dioscoreae Rhizoma 의 기원식물을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. Dioscorea batatas\nㄴ. Dioscorea tokoro\nㄷ. Dioscorea japonica\nㄹ. Dioscorea nipponica",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Dioscoreae Rhizoma = 산약 (마과 Dioscoreaceae)\n산약 = 마·참마의 뿌리줄기(담근체). dioscin → diosgenin(스테로이드 호르몬 원료).\n정답: ㄱ, ㄷ\n\n보기 풀이\n✔ ㄱ. Dioscorea batatas → 마\n✗ ㄴ. Dioscorea tokoro → 도꼬로마 — 기원 아님\n✔ ㄷ. Dioscorea japonica → 참마\n✗ ㄹ. Dioscorea nipponica → 부채마 — 기원 아님\n근거: 족보 2023-2 4번 / origin_data"
+  },
+  {
+   "id": 6,
+   "question": "[기타 · 총론] True alkaloid 는 식물 유래의 ( ① )을 띠는 질소 함유 이성환 화합물로, Dragendorff 시약과 ( ② ) 시약으로 검출한다. ②에 들어갈 시약은? (주관식)",
+   "answer": [
+    "Mayer",
+    "Mayer 시약",
+    "마이어",
+    "Mayer 시액"
+   ],
+   "strict": true,
+   "explanation": "총론: alkaloid 정의·검출 시약\n① 염기성(알칼리성), ② Mayer. Aconitum 생약(천오·초오) 확인시험도 Mayer 시액(황백색 침전).\n근거: 족보 2023-1 14번 / 창작 해설(천오·초오 카드)"
+  },
+  {
+   "id": 7,
+   "question": "[기타 · 총론] DPPH assay: 보라색 DPPH radical 이 항산화 물질과 반응하면 옅은 (  )으로 변하고, (  ) nm 에서 흡광도를 측정한다.",
+   "choices": [
+    "빨간색 – 595",
+    "노란색 – 517",
+    "무색 – 260",
+    "노란색 – 280",
+    "파란색 – 517"
+   ],
+   "answer": "노란색 – 517",
+   "explanation": "실습: DPPH 항산화 측정\n보라색 → 옅은 노란색, 517 nm.\n\n보기 풀이\n✗ 빨간색 – 595 → 둘 다 틀림\n✔ 노란색 – 517 → DPPH 실습\n✗ 무색 – 260 → 둘 다 틀림\n✗ 노란색 – 280 → 파장 틀림\n✗ 파란색 – 517 → 색 틀림\n근거: 족보 2023-2 실습2번"
+  }
+ ]
+}

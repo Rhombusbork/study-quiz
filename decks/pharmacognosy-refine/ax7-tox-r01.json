@@ -1,0 +1,130 @@
+{
+ "deckId": "pharmacognosy-refine-ax7-tox-r01",
+ "subject": "생약학 족보",
+ "title": "⑦ 법제·금기·독성 (드묾) 01 · 콩과·박과·미나리아재비과·쥐방울덩굴과·마디풀과·천남성과 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[법제·독성 · Leguminosae] Glycyrrhizae Radix et Rhizoma 의 glycyrrhizin 이 가수분해되어 생기는 비당체(aglycone)는?",
+   "choices": [
+    "hederagenin",
+    "oleanolic acid",
+    "glycyrrhetinic acid",
+    "diosgenin",
+    "ursolic acid"
+   ],
+   "answer": "glycyrrhetinic acid",
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\n족보 90~91번 연결 문항: 콩과 triterpene saponin, 설탕보다 수십 배 단맛 = glycyrrhizin → aglycone = glycyrrhetinic acid.\n\n보기 풀이\n✗ hederagenin → 다른 triterpene sapogenin\n✗ oleanolic acid → 독활 등의 triterpenoid\n✔ glycyrrhetinic acid → glycyrrhetic acid + glucuronic acid 2분자\n✗ diosgenin → 산약 dioscin의 비당체(스테로이드 원료)\n✗ ursolic acid → 다른 triterpene\n근거: 족보 2025-2 90·91번 / 창작 해설(감초 카드)"
+  },
+  {
+   "id": 2,
+   "question": "[법제·독성 · Leguminosae] 다음 중 임부에게 금기가 아닌 생약은?",
+   "choices": [
+    "Carthami Flos",
+    "Rhei Radix et Rhizoma",
+    "Aconiti Lateralis Radix Preparata",
+    "Glycyrrhizae Radix et Rhizoma",
+    "Achyranthis Radix"
+   ],
+   "answer": "Glycyrrhizae Radix et Rhizoma",
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\n족보 보기 5종: 부자·대황·홍화·우슬 = 임부 금기, 감초 = 아님.\n\n보기 풀이\n✗ Carthami Flos → 홍화 — 임부 금기(족보 보기)\n✗ Rhei Radix et Rhizoma → 대황 — 임부 금기(골반 충혈)\n✗ Aconiti Lateralis Radix Preparata → 부자 — 임부 금기\n✔ Glycyrrhizae Radix et Rhizoma → 감초 — 임부 금기 아님(주의: 가성 알도스테론증)\n✗ Achyranthis Radix → 우슬 — 임부 금기(낙태 위험, 월경과다 금기)\n근거: 족보 2025-2 67번 / 노트 9주 / 창작 해설(금기·독성 축)"
+  },
+  {
+   "id": 3,
+   "question": "[법제·독성 · Leguminosae] Tuba Radix 의 살충 성분이자 최기형성이 있어 임부 금기인 성분은?",
+   "choices": [
+    "roemerine",
+    "nuciferine",
+    "evomonoside",
+    "scopolamine",
+    "rotenone"
+   ],
+   "answer": "rotenone",
+   "explanation": "Tuba Radix = 데리스근 (콩과 Leguminosae)\n데리스근(Tuba Radix로도 표기): rotenone·tephrosin·toxicarol → 살충. rotenone 최기형성 → 임부 금기.\n\n보기 풀이\n✗ roemerine → 연자육 alkaloid\n✗ nuciferine → 연자육 alkaloid\n✗ evomonoside → 정력자 성분\n✗ scopolamine → 가지과 tropane\n✔ rotenone → rotenoid(homoisoflavonoid) — 살충, 최기형성\n근거: 족보 2025-2 83번 / 창작 해설(금기·독성 축)"
+  },
+  {
+   "id": 4,
+   "question": "[법제·독성 · Cucurbitaceae] 유산을 유발하는 단백질이 있어 임부에게 금기인 Trichosanthis Radix 의 독성 성분은? (주관식)",
+   "answer": [
+    "trichosanthin",
+    "트리코산틴"
+   ],
+   "strict": true,
+   "explanation": "Trichosanthis Radix = 괄루근 (박과 Cucurbitaceae)\ntrichosanthin: 리보솜 28S rRNA N-glycosidic 결합 절단(항암·항 HIV) + 태반 융모 → 유산·최기형성.\n근거: 족보 2021-2 6번(주관식) / 창작 해설(괄루근 카드)"
+  },
+  {
+   "id": 5,
+   "question": "[법제·독성 · Ranunculaceae] 다음 중 반드시 법제해서 써야 하는 생약을 모두 고르시오. (ㄱㄴㄷ… 로 모두 쓰시오)\nㄱ. Aconiti Lateralis Radix Preparata\nㄴ. Aconiti Tuber\nㄷ. Aconiti Ciliare Tuber\nㄹ. Asari Radix et Rhizoma",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 / Aconiti Tuber = 천오 / Aconiti Ciliare Tuber = 초오 (미나리아재비과 Ranunculaceae)\n법제 필수(aconitine) = 부자·천오·초오. 그 밖의 법제: 절패모(석회), 반하(생강·백반 / 석회수).\n정답: ㄱ, ㄴ, ㄷ\n\n보기 풀이\n✔ ㄱ. Aconiti Lateralis Radix Preparata → 부자 — aconitine, 소금물 법제(염부자) 등\n✔ ㄴ. Aconiti Tuber → 천오 — 감초·검은콩과 5시간 이상 끓임\n✔ ㄷ. Aconiti Ciliare Tuber → 초오 — 두통·손발저림 중독 → 반드시 법제\n✗ ㄹ. Asari Radix et Rhizoma → 세신 — 법제가 아니라 지상부(aristolochic acid) 혼입 제한\n근거: 족보 2021-2 3번(원형 주관식) / 창작 해설(금기·독성 축)"
+  },
+  {
+   "id": 6,
+   "question": "[법제·독성 · Ranunculaceae] aconitine 이 법제로 aconine 까지 가수분해될 때 중간에 생기는 물질은? (주관식)",
+   "answer": [
+    "benzoylaconine",
+    "벤조일아코닌"
+   ],
+   "strict": true,
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 (미나리아재비과 Ranunculaceae)\naconitine → benzoylaconine → aconine. 가공부자(가압·가열)는 benzoylaconine 단계.\n근거: 창작 해설(부자 카드) / 족보 2025-2 25번 해설"
+  },
+  {
+   "id": 7,
+   "question": "[법제·독성 · Aristolochiaceae] Asari Radix et Rhizoma 에 섞이는 비율을 10% 미만으로 제한하는 부위와 그 이유는?",
+   "choices": [
+    "지상부 — aconitine 부정맥",
+    "꽃 — 환각",
+    "씨 — HCN(청산)",
+    "지상부(잎·엽병) — aristolochic acid 신장독성",
+    "뿌리줄기 — methyleugenol 간독성"
+   ],
+   "answer": "지상부(잎·엽병) — aristolochic acid 신장독성",
+   "explanation": "Asari Radix et Rhizoma = 세신 (쥐방울덩굴과 Aristolochiaceae)\n세신 = 뿌리·뿌리줄기. 지상부에 aristolochic acid가 많아 10% 이상 섞이면 안 됨.\n\n보기 풀이\n✗ 지상부 — aconitine 부정맥 → aconitine은 Aconitum 생약\n✗ 꽃 — 환각 → 환각은 육두구 myristicin\n✗ 씨 — HCN(청산) → 청산배당체는 아마인·행인\n✔ 지상부(잎·엽병) — aristolochic acid 신장독성 → 세신 약전 순도 기준\n✗ 뿌리줄기 — methyleugenol 간독성 → 뿌리·뿌리줄기가 약용부위\n근거: 족보 2021-2 7번 / 창작 해설(세신 카드)"
+  },
+  {
+   "id": 8,
+   "question": "[법제·독성 · Polygonaceae] 신선한 Rhei Radix et Rhizoma 에서 복통을 일으켜 채취 후 1년 이상 묵혀 쓰게 하는 성분은?",
+   "choices": [
+    "catechin",
+    "sennoside A",
+    "rhaponticin",
+    "rhein anthrone(유리형 anthrone)",
+    "chrysophanol"
+   ],
+   "answer": "rhein anthrone(유리형 anthrone)",
+   "explanation": "Rhei Radix et Rhizoma = 대황 (마디풀과 Polygonaceae)\n대황: sennoside(배당체)는 흡수되지 않고 대장으로 → rhein anthrone → 사하. 신선한 대황엔 유리형 anthrone → 복통·구토 → 1년 이상 묵힘. 임부 금기(골반 충혈).\n\n보기 풀이\n✗ catechin → tannin 구성\n✗ sennoside A → 사하 배당체 — 대장에서 장내세균이 rhein anthrone으로 바꿈\n✗ rhaponticin → 토대황계(R. rhaponticum) 성분\n✔ rhein anthrone(유리형 anthrone) → 복통·구토 → 1년 이상 지난 대황 사용\n✗ chrysophanol → anthraquinone(Bornträger 양성)\n근거: 족보 2025-2 9번·77번 / 노트 12주 / 창작 해설(대황 카드)"
+  },
+  {
+   "id": 9,
+   "question": "[법제·독성 · Araceae] 독성이 있어 반드시 생강(·백반)으로 법제한 뒤 써야 하는 생약은?",
+   "choices": [
+    "Rhei Radix et Rhizoma",
+    "Sinomeni Caulis et Rhizoma",
+    "Allii Bulbus",
+    "Pinelliae Tuber",
+    "Liriopis seu Ophiopogonis Tuber"
+   ],
+   "answer": "Pinelliae Tuber",
+   "explanation": "Pinelliae Tuber = 반하 (천남성과 Araceae)\n반하: 생강·백반 법제(강반하), 석회수에 담갔다 햇빛에 말림(법반하). 법제한 반하는 자극 없이 구토 억제 → 진토·진정·거담.\n\n보기 풀이\n✗ Rhei Radix et Rhizoma → 대황 — 채취 후 1년 이상 묵혀 사용\n✗ Sinomeni Caulis et Rhizoma → 방기 — 소염 진통(sinomenine)\n✗ Allii Bulbus → 대산 — 생마늘 과량 → 위 손상\n✔ Pinelliae Tuber → 반하 — 법제하지 않으면 오히려 구토 유발\n✗ Liriopis seu Ophiopogonis Tuber → 맥문동 — 진해·거담\n근거: 족보 2025-2 79번(73~81 공통 보기) / 창작 해설(반하 카드)"
+  },
+  {
+   "id": 10,
+   "question": "[법제·독성 · Araceae] 석회수에 담갔다가 햇빛에 말려 법제하는 생약은?",
+   "choices": [
+    "Cnidii Rhizoma",
+    "Glycyrrhizae Radix et Rhizoma",
+    "Pinelliae Tuber",
+    "Aconiti Lateralis Radix Preparata",
+    "Coptidis Rhizoma"
+   ],
+   "answer": "Pinelliae Tuber",
+   "explanation": "Pinelliae Tuber = 반하 (천남성과 Araceae)\n석회 법제 = 반하(석회수 → 법반하)·절패모(석회 가루 → peimine N-oxide).\n\n보기 풀이\n✗ Cnidii Rhizoma → 천궁 — 끓는 물에 데친 것도 약용(석회 법제 아님)\n✗ Glycyrrhizae Radix et Rhizoma → 감초 — 법제 대상이 아니라 독성을 줄이는 배합약\n✔ Pinelliae Tuber → 반하 — 법반하\n✗ Aconiti Lateralis Radix Preparata → 부자 — 소금물(염부자)·감초·검정콩(포부자) 법제\n✗ Coptidis Rhizoma → 황련 — 석회 법제 기록 없음\n근거: 족보 2025-2 57번 / 창작 해설(반하·절패모 카드·금기·독성 축)"
+  }
+ ]
+}
