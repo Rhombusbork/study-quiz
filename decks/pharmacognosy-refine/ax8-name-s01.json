@@ -1,0 +1,77 @@
+{
+ "deckId": "pharmacognosy-refine-ax8-name-s01",
+ "subject": "생약학 족보",
+ "title": "★ ⑧ 라틴명→생약명 01 · 콩과·산형과 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[라틴명 · Leguminosae] Puerariae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "갈근",
+   "strict": true,
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\n기원: 칡 Pueraria lobata\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 2,
+   "question": "[라틴명 · Leguminosae] Puerariae Flos 의 한국어 생약명을 쓰시오.",
+   "answer": "갈화",
+   "strict": true,
+   "explanation": "Puerariae Flos = 갈화 (콩과 Leguminosae)\n기원: 칡 Pueraria lobata\n족보 등급 S (5개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 3,
+   "question": "[라틴명 · Leguminosae] Glycyrrhizae Radix et Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "감초",
+   "strict": true,
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\n기원: 감초 Glycyrrhiza uralensis, 광과감초 Glycyrrhiza glabra, 창과감초 Glycyrrhiza inflata\n족보 등급 S (7개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 4,
+   "question": "[라틴명 · Leguminosae] Sophorae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "고삼",
+   "strict": true,
+   "explanation": "Sophorae Radix = 고삼 (콩과 Leguminosae)\n기원: 고삼(도둑놈의지팡이) Sophora flavescens\n족보 등급 S (4개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 5,
+   "question": "[라틴명 · Leguminosae] Tuba Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "데리스근",
+   "strict": true,
+   "explanation": "Tuba Radix = 데리스근 (콩과 Leguminosae)\n기원: 데리스 Derris elliptica\n족보 등급 S (5개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 6,
+   "question": "[라틴명 · Leguminosae] Astragali Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "황기",
+   "strict": true,
+   "explanation": "Astragali Radix = 황기 (콩과 Leguminosae)\n기원: 황기 Astragalus membranaceus, 몽골황기 Astragalus membranaceus var. mongholicus\n족보 등급 S (4개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 7,
+   "question": "[라틴명 · Leguminosae] Psoraleae Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "보골지",
+   "strict": true,
+   "explanation": "Psoraleae Semen = 보골지 (콩과 Leguminosae)\n기원: 보골지 Psoralea corylifolia\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 8,
+   "question": "[라틴명 · Leguminosae] Physostigmatis Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "카라발두",
+   "strict": true,
+   "explanation": "Physostigmatis Semen = 카라발두 (콩과 Leguminosae)\n기원: 카라발두(Calabar bean) Physostigma venenosum\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 9,
+   "question": "[라틴명 · Umbelliferae] Osterici seu Notopterygii Radix et Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "강활",
+   "strict": true,
+   "explanation": "Osterici seu Notopterygii Radix et Rhizoma = 강활 (산형과 Umbelliferae)\n기원: 강활 Ostericum koreanum, 중국강활 Notopterygium incisum, 관엽강활 Notopterygium forbesii\n족보 등급 S (4개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 10,
+   "question": "[라틴명 · Umbelliferae] Angelicae Gigantis Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "당귀",
+   "strict": true,
+   "explanation": "Angelicae Gigantis Radix = 당귀 (산형과 Umbelliferae)\n기원: 참당귀 Angelica gigas\n족보 등급 S (4개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  }
+ ]
+}

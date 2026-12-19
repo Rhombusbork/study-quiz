@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax8-pick-s03",
+ "subject": "생약학 족보",
+ "title": "★ ⑧ 생약명→라틴명 고르기 03 · 꿀풀과·대극과·두릅나무과·국화과 (21~30)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[라틴명 고르기 · Labiatae] 단삼의 라틴 생약명은?",
+   "choices": [
+    "Salviae Miltiorrhizae Radix",
+    "Scutellariae Radix",
+    "Puerariae Flos",
+    "Phlomidis Radix",
+    "Sparganii Rhizoma"
+   ],
+   "answer": "Salviae Miltiorrhizae Radix",
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n족보 등급 S (5개 연도 출제)\n\n보기 풀이\n✔ Salviae Miltiorrhizae Radix → 단삼\n✗ Scutellariae Radix → 황금\n✗ Puerariae Flos → 갈화\n✗ Phlomidis Radix → 한속단\n✗ Sparganii Rhizoma → 삼릉"
+  },
+  {
+   "id": 2,
+   "question": "[라틴명 고르기 · Labiatae] 황금의 라틴 생약명은?",
+   "choices": [
+    "Osterici seu Notopterygii Radix et Rhizoma",
+    "Phlomidis Radix",
+    "Gentianae Luteae Radix et Rhizoma",
+    "Scutellariae Radix",
+    "Salviae Miltiorrhizae Radix"
+   ],
+   "answer": "Scutellariae Radix",
+   "explanation": "Scutellariae Radix = 황금 (꿀풀과 Labiatae)\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✗ Osterici seu Notopterygii Radix et Rhizoma → 강활\n✗ Phlomidis Radix → 한속단\n✗ Gentianae Luteae Radix et Rhizoma → 겐티아나근\n✔ Scutellariae Radix → 황금\n✗ Salviae Miltiorrhizae Radix → 단삼"
+  },
+  {
+   "id": 3,
+   "question": "[라틴명 고르기 · Euphorbiaceae] 대극의 라틴 생약명은?",
+   "choices": [
+    "Euphorbiae Pekinensis Radix",
+    "Crotonis Semen",
+    "Phlomidis Radix",
+    "Sanguisorbae Radix",
+    "Sophorae Radix"
+   ],
+   "answer": "Euphorbiae Pekinensis Radix",
+   "explanation": "Euphorbiae Pekinensis Radix = 대극 (대극과 Euphorbiaceae)\n족보 등급 A (3개 연도 출제)\n\n보기 풀이\n✔ Euphorbiae Pekinensis Radix → 대극\n✗ Crotonis Semen → 파두\n✗ Phlomidis Radix → 한속단\n✗ Sanguisorbae Radix → 지유\n✗ Sophorae Radix → 고삼"
+  },
+  {
+   "id": 4,
+   "question": "[라틴명 고르기 · Euphorbiaceae] 파두의 라틴 생약명은?",
+   "choices": [
+    "Senegae Radix",
+    "Crotonis Semen",
+    "Euphorbiae Pekinensis Radix",
+    "Rauwolfiae Radix",
+    "Ginseng Radix Rubra"
+   ],
+   "answer": "Crotonis Semen",
+   "explanation": "Crotonis Semen = 파두 (대극과 Euphorbiaceae)\n족보 등급 A (3개 연도 출제)\n\n보기 풀이\n✗ Senegae Radix → 세네가\n✔ Crotonis Semen → 파두\n✗ Euphorbiae Pekinensis Radix → 대극\n✗ Rauwolfiae Radix → 인도사목\n✗ Ginseng Radix Rubra → 홍삼"
+  },
+  {
+   "id": 5,
+   "question": "[라틴명 고르기 · Araliaceae] 독활의 라틴 생약명은?",
+   "choices": [
+    "Ginseng Radix",
+    "Notoginseng Radix et Rhizoma",
+    "Dioscoreae Rhizoma",
+    "Ginseng Radix Rubra",
+    "Araliae Continentalis Radix"
+   ],
+   "answer": "Araliae Continentalis Radix",
+   "explanation": "Araliae Continentalis Radix = 독활 (두릅나무과 Araliaceae)\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✗ Ginseng Radix → 인삼\n✗ Notoginseng Radix et Rhizoma → 삼칠\n✗ Dioscoreae Rhizoma → 산약\n✗ Ginseng Radix Rubra → 홍삼\n✔ Araliae Continentalis Radix → 독활"
+  },
+  {
+   "id": 6,
+   "question": "[라틴명 고르기 · Araliaceae] 삼칠의 라틴 생약명은?",
+   "choices": [
+    "Ginseng Radix",
+    "Sanguisorbae Radix",
+    "Ginseng Radix Rubra",
+    "Araliae Continentalis Radix",
+    "Notoginseng Radix et Rhizoma"
+   ],
+   "answer": "Notoginseng Radix et Rhizoma",
+   "explanation": "Notoginseng Radix et Rhizoma = 삼칠 (두릅나무과 Araliaceae)\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✗ Ginseng Radix → 인삼\n✗ Sanguisorbae Radix → 지유\n✗ Ginseng Radix Rubra → 홍삼\n✗ Araliae Continentalis Radix → 독활\n✔ Notoginseng Radix et Rhizoma → 삼칠"
+  },
+  {
+   "id": 7,
+   "question": "[라틴명 고르기 · Araliaceae] 인삼의 라틴 생약명은?",
+   "choices": [
+    "Notoginseng Radix et Rhizoma",
+    "Araliae Continentalis Radix",
+    "Ginseng Radix",
+    "Ginseng Radix Rubra",
+    "Fritillariae Thunbergii Bulbus"
+   ],
+   "answer": "Ginseng Radix",
+   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✗ Notoginseng Radix et Rhizoma → 삼칠\n✗ Araliae Continentalis Radix → 독활\n✔ Ginseng Radix → 인삼\n✗ Ginseng Radix Rubra → 홍삼\n✗ Fritillariae Thunbergii Bulbus → 절패모"
+  },
+  {
+   "id": 8,
+   "question": "[라틴명 고르기 · Araliaceae] 홍삼의 라틴 생약명은?",
+   "choices": [
+    "Sparganii Rhizoma",
+    "Araliae Continentalis Radix",
+    "Ginseng Radix Rubra",
+    "Notoginseng Radix et Rhizoma",
+    "Ginseng Radix"
+   ],
+   "answer": "Ginseng Radix Rubra",
+   "explanation": "Ginseng Radix Rubra = 홍삼 (두릅나무과 Araliaceae)\n족보 등급 A (3개 연도 출제)\n\n보기 풀이\n✗ Sparganii Rhizoma → 삼릉\n✗ Araliae Continentalis Radix → 독활\n✔ Ginseng Radix Rubra → 홍삼\n✗ Notoginseng Radix et Rhizoma → 삼칠\n✗ Ginseng Radix → 인삼"
+  },
+  {
+   "id": 9,
+   "question": "[라틴명 고르기 · Compositae] 백출의 라틴 생약명은?",
+   "choices": [
+    "Aucklandiae Radix",
+    "Atractylodis Rhizoma Alba",
+    "Colchici Semen",
+    "Astragali Radix",
+    "Atractylodis Rhizoma"
+   ],
+   "answer": "Atractylodis Rhizoma Alba",
+   "explanation": "Atractylodis Rhizoma Alba = 백출 (국화과 Compositae)\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✗ Aucklandiae Radix → 목향\n✔ Atractylodis Rhizoma Alba → 백출\n✗ Colchici Semen → 콜히쿰자\n✗ Astragali Radix → 황기\n✗ Atractylodis Rhizoma → 창출"
+  },
+  {
+   "id": 10,
+   "question": "[라틴명 고르기 · Compositae] 창출의 라틴 생약명은?",
+   "choices": [
+    "Hydrastidis Rhizoma",
+    "Stellariae seu Gypsophilae Radix",
+    "Atractylodis Rhizoma",
+    "Aucklandiae Radix",
+    "Atractylodis Rhizoma Alba"
+   ],
+   "answer": "Atractylodis Rhizoma",
+   "explanation": "Atractylodis Rhizoma = 창출 (국화과 Compositae)\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✗ Hydrastidis Rhizoma → 히드라스티스근\n✗ Stellariae seu Gypsophilae Radix → 은시호\n✔ Atractylodis Rhizoma → 창출\n✗ Aucklandiae Radix → 목향\n✗ Atractylodis Rhizoma Alba → 백출"
+  }
+ ]
+}

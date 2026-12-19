@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax8-use2drug-r02",
+ "subject": "생약학 족보",
+ "title": "⑧ 효능→생약 (드묾) 02 · 용담과·생강과·협죽도과·장미과·꼭두서니과 (11~20)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능→생약 · Gentianaceae] '고미건위(식욕부진·소화불량)'에 쓰는 생약은?",
+   "choices": [
+    "대풍자",
+    "토사자",
+    "겐티아나근",
+    "진교",
+    "감초"
+   ],
+   "answer": "겐티아나근",
+   "explanation": "Gentianae Luteae Radix et Rhizoma = 겐티아나근 (용담과 Gentianaceae)\n대표 효능: 고미건위(식욕부진·소화불량) — gentiopicrin\n참고: 위궤양·십이지장궤양에는 쓰지 않음\n족보 등급 C (출제 없음)\n\n보기 풀이\n✗ 대풍자 (Hydnocarpi Semen) → 한센병(나병)\n✗ 토사자 (Cuscutae Semen) → 자양강장(발기부전·유정)\n✔ 겐티아나근 (Gentianae Luteae Radix et Rhizoma) → 고미건위(식욕부진·소화불량)\n✗ 진교 (Gentianae Macrophyllae Radix) → 해열·진통·이뇨(급만성 관절류머티즘)\n✗ 감초 (Glycyrrhizae Radix et Rhizoma) → 해독·약효 조화\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 2,
+   "question": "[효능→생약 · Gentianaceae] '해열·진통·이뇨(급만성 관절류머티즘)'에 쓰는 생약은?",
+   "choices": [
+    "진교",
+    "인삼",
+    "겐티아나근",
+    "히드라스티스근",
+    "목향"
+   ],
+   "answer": "진교",
+   "explanation": "Gentianae Macrophyllae Radix = 진교 (용담과 Gentianaceae)\n대표 효능: 해열·진통·이뇨(급만성 관절류머티즘) — gentianine\n참고: 성분 축 대표 성분은 gentiopicroside(용담과 같음). 카드에서 효능과 이어지는 것은 gentianine\n족보 등급 C (출제 없음)\n\n보기 풀이\n✔ 진교 (Gentianae Macrophyllae Radix) → 해열·진통·이뇨(급만성 관절류머티즘)\n✗ 인삼 (Ginseng Radix) → 자양강장\n✗ 겐티아나근 (Gentianae Luteae Radix et Rhizoma) → 고미건위(식욕부진·소화불량)\n✗ 히드라스티스근 (Hydrastidis Rhizoma) → 자궁출혈·월경과다 지혈\n✗ 목향 (Aucklandiae Radix) → 방향성 건위\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 3,
+   "question": "[효능→생약 · Zingiberaceae] '건위·구어혈·통경'에 쓰는 생약은?",
+   "choices": [
+    "백합",
+    "아출",
+    "개자",
+    "스트로판투스",
+    "현호색"
+   ],
+   "answer": "아출",
+   "explanation": "Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n대표 효능: 건위·구어혈·통경 — curzerenone\n참고: 진해거담약 아님(족보 2025-2)\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✗ 백합 (Lilii Bulbus) → 진해·거담·진정\n✔ 아출 (Curcumae Rhizoma) → 건위·구어혈·통경\n✗ 개자 (Brassicae Semen) → 피부 자극 습포제(기관지염·신경통)\n✗ 스트로판투스 (Strophanthi Semen) → 급성 심부전(정맥주사 강심)\n✗ 현호색 (Corydalis Tuber) → 진통(월경통·위통·복통)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 4,
+   "question": "[효능→생약 · Apocynaceae] '급성 심부전(정맥주사 강심)'에 쓰는 생약은?",
+   "choices": [
+    "당귀",
+    "스트로판투스",
+    "총백",
+    "인도사목",
+    "보골지"
+   ],
+   "answer": "스트로판투스",
+   "explanation": "Strophanthi Semen = 스트로판투스 (협죽도과 Apocynaceae)\n대표 효능: 급성 심부전(정맥주사 강심) — G-strophanthin\n참고: digitalis보다 속효성, 체내 축적 낮음\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✗ 당귀 (Angelicae Gigantis Radix) → 구어혈·보혈(빈혈·월경통)\n✔ 스트로판투스 (Strophanthi Semen) → 급성 심부전(정맥주사 강심)\n✗ 총백 (Allii Fistulosi Bulbus) → 발한·해열(감기 초기)\n✗ 인도사목 (Rauwolfiae Radix) → 고혈압(혈압강하제)\n✗ 보골지 (Psoraleae Semen) → 백반증(멜라닌 생성 촉진)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 5,
+   "question": "[효능→생약 · Rosaceae] '진해·거담·평천'에 쓰는 생약은?",
+   "choices": [
+    "육두구",
+    "욱리인",
+    "당삼",
+    "지유",
+    "행인"
+   ],
+   "answer": "행인",
+   "explanation": "Armeniacae Semen = 행인 (장미과 Rosaceae)\n대표 효능: 진해·거담·평천 — amygdalin\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✗ 육두구 (Myristicae Semen) → 구풍(복부 팽만)\n✗ 욱리인 (Pruni Japonicae Semen) → 윤장·통변·이뇨(변비·부종)\n✗ 당삼 (Codonopsis Pilosulae Radix) → 강장(비위허약·설사·피로)\n✗ 지유 (Sanguisorbae Radix) → 지혈(초탄)·수렴\n✔ 행인 (Armeniacae Semen) → 진해·거담·평천\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 6,
+   "question": "[효능→생약 · Rosaceae] '진해·거담'에 쓰는 생약은?",
+   "choices": [
+    "현호색",
+    "욱리인",
+    "대황",
+    "지유",
+    "고편도"
+   ],
+   "answer": "고편도",
+   "explanation": "Amygdali Semen Amara = 고편도 (장미과 Rosaceae)\n대표 효능: 진해·거담 — amygdalin\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✗ 현호색 (Corydalis Tuber) → 진통(월경통·위통·복통)\n✗ 욱리인 (Pruni Japonicae Semen) → 윤장·통변·이뇨(변비·부종)\n✗ 대황 (Rhei Radix et Rhizoma) → 대장성 사하제\n✗ 지유 (Sanguisorbae Radix) → 지혈(초탄)·수렴\n✔ 고편도 (Amygdali Semen Amara) → 진해·거담(행인수 대용)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 7,
+   "question": "[효능→생약 · Rosaceae] '소염성 구어혈(월경불순·타박상)'에 쓰는 생약은?",
+   "choices": [
+    "고편도",
+    "지유",
+    "도인",
+    "행인",
+    "욱리인"
+   ],
+   "answer": "도인",
+   "explanation": "Persicae Semen = 도인 (장미과 Rosaceae)\n대표 효능: 소염성 구어혈(월경불순·타박상) — amygdalin\n족보 등급 C (출제 없음)\n\n보기 풀이\n✗ 고편도 (Amygdali Semen Amara) → 진해·거담(행인수 대용)\n✗ 지유 (Sanguisorbae Radix) → 지혈(초탄)·수렴\n✔ 도인 (Persicae Semen) → 소염성 구어혈(월경불순·타박상)\n✗ 행인 (Armeniacae Semen) → 진해·거담·평천\n✗ 욱리인 (Pruni Japonicae Semen) → 윤장·통변·이뇨(변비·부종)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 8,
+   "question": "[효능→생약 · Rosaceae] '윤장·통변·이뇨(변비·부종)'에 쓰는 생약은?",
+   "choices": [
+    "지유",
+    "고편도",
+    "방풍",
+    "욱리인",
+    "목향"
+   ],
+   "answer": "욱리인",
+   "explanation": "Pruni Japonicae Semen = 욱리인 (장미과 Rosaceae)\n대표 효능: 윤장·통변·이뇨(변비·부종) — prunuside\n족보 등급 C (출제 없음)\n\n보기 풀이\n✗ 지유 (Sanguisorbae Radix) → 지혈(초탄)·수렴\n✗ 고편도 (Amygdali Semen Amara) → 진해·거담(행인수 대용)\n✗ 방풍 (Saposhnikoviae Radix) → 발한·해열(감기 두통)\n✔ 욱리인 (Pruni Japonicae Semen) → 윤장·통변·이뇨(변비·부종)\n✗ 목향 (Aucklandiae Radix) → 방향성 건위\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 9,
+   "question": "[효능→생약 · Rubiaceae] '지혈(혈액응고시간 단축)'에 쓰는 생약은?",
+   "choices": [
+    "천초근",
+    "우슬",
+    "커피두",
+    "토근",
+    "파극천"
+   ],
+   "answer": "천초근",
+   "explanation": "Rubiae Radix = 천초근 (꼭두서니과 Rubiaceae)\n대표 효능: 지혈(혈액응고시간 단축) — alizarin\n참고: alizarin은 붉은 색소(염료). 지혈에 연결된 성분은 카드에 없음\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✔ 천초근 (Rubiae Radix) → 지혈(혈액응고시간 단축)\n✗ 우슬 (Achyranthis Radix) → 통경·구어혈(월경불순)\n✗ 커피두 (Coffeae Semen) → 각성(중추 흥분)\n✗ 토근 (Ipecacuanhae Radix et Rhizoma) → 아메바성 이질\n✗ 파극천 (Morindae Radix) → 보신·강장(임포텐스·불임)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 10,
+   "question": "[효능→생약 · Rubiaceae] '보신·강장(임포텐스·불임)'에 쓰는 생약은?",
+   "choices": [
+    "천초근",
+    "토근",
+    "커피두",
+    "반하",
+    "파극천"
+   ],
+   "answer": "파극천",
+   "explanation": "Morindae Radix = 파극천 (꼭두서니과 Rubiaceae)\n대표 효능: 보신·강장(임포텐스·불임) — monotropein\n족보 등급 C (출제 없음)\n\n보기 풀이\n✗ 천초근 (Rubiae Radix) → 지혈(혈액응고시간 단축)\n✗ 토근 (Ipecacuanhae Radix et Rhizoma) → 아메바성 이질\n✗ 커피두 (Coffeae Semen) → 각성(중추 흥분)\n✗ 반하 (Pinelliae Tuber) → 진토(구토 억제)\n✔ 파극천 (Morindae Radix) → 보신·강장(임포텐스·불임)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  }
+ ]
+}

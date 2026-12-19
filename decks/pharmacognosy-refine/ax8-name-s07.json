@@ -1,0 +1,77 @@
+{
+ "deckId": "pharmacognosy-refine-ax8-name-s07",
+ "subject": "생약학 족보",
+ "title": "★ ⑧ 라틴명→생약명 07 · 백합과·천남성과·마과·흑삼릉과·가지과 (61~70)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[라틴명 · Liliaceae] Allii Bulbus 의 한국어 생약명을 쓰시오.",
+   "answer": "대산",
+   "strict": true,
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\n기원: 마늘 Allium sativum\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 2,
+   "question": "[라틴명 · Liliaceae] Lilii Bulbus 의 한국어 생약명을 쓰시오.",
+   "answer": "백합",
+   "strict": true,
+   "explanation": "Lilii Bulbus = 백합 (백합과 Liliaceae)\n기원: 참나리 Lilium lancifolium, 당나리 Lilium brownii var. viridulum, 큰솔나리 Lilium pumilum\n족보 등급 A (2개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 3,
+   "question": "[라틴명 · Liliaceae] Fritillariae Thunbergii Bulbus 의 한국어 생약명을 쓰시오.",
+   "answer": "절패모",
+   "strict": true,
+   "explanation": "Fritillariae Thunbergii Bulbus = 절패모 (백합과 Liliaceae)\n기원: 절패모 Fritillaria thunbergii\n족보 등급 S (5개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 4,
+   "question": "[라틴명 · Liliaceae] Anemarrhenae Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "지모",
+   "strict": true,
+   "explanation": "Anemarrhenae Rhizoma = 지모 (백합과 Liliaceae)\n기원: 지모 Anemarrhena asphodeloides\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 5,
+   "question": "[라틴명 · Liliaceae] Polygonati Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "황정",
+   "strict": true,
+   "explanation": "Polygonati Rhizoma = 황정 (백합과 Liliaceae)\n기원: 층층갈고리둥굴레 Polygonatum sibiricum, 진황정 Polygonatum falcatum, 전황정 Polygonatum kingianum, 다화황정 Polygonatum cyrtonema\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 6,
+   "question": "[라틴명 · Araceae] Pinelliae Tuber 의 한국어 생약명을 쓰시오.",
+   "answer": "반하",
+   "strict": true,
+   "explanation": "Pinelliae Tuber = 반하 (천남성과 Araceae)\n기원: 반하 Pinellia ternata\n족보 등급 A (2개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 7,
+   "question": "[라틴명 · Araceae] Arisaematis Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "천남성",
+   "strict": true,
+   "explanation": "Arisaematis Rhizoma = 천남성 (천남성과 Araceae)\n기원: 천남성 Arisaema amurense var. serratum\n족보 등급 S (5개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 8,
+   "question": "[라틴명 · Dioscoreaceae] Dioscoreae Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "산약",
+   "strict": true,
+   "explanation": "Dioscoreae Rhizoma = 산약 (마과 Dioscoreaceae)\n기원: 마 Dioscorea batatas, 참마 Dioscorea japonica\n족보 등급 A (2개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 9,
+   "question": "[라틴명 · Sparganiaceae] Sparganii Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "삼릉",
+   "strict": true,
+   "explanation": "Sparganii Rhizoma = 삼릉 (흑삼릉과 Sparganiaceae)\n기원: 흑삼릉 Sparganium stoloniferum\n족보 등급 S (7개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 10,
+   "question": "[라틴명 · Solanaceae] Scopoliae Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "스코폴리아근",
+   "strict": true,
+   "explanation": "Scopoliae Rhizoma = 스코폴리아근 (가지과 Solanaceae)\n기원: 미치광이풀 Scopolia japonica, 서양미치광이풀 Scopolia carniolica\n족보 등급 A (2개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  }
+ ]
+}

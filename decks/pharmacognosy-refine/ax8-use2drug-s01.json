@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax8-use2drug-s01",
+ "subject": "생약학 족보",
+ "title": "★ ⑧ 효능→생약 01 · 콩과·산형과 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능→생약 · Leguminosae] '해열·발한·진경'에 쓰는 생약은?",
+   "choices": [
+    "황기",
+    "갈근",
+    "데리스근",
+    "카라발두",
+    "갈화"
+   ],
+   "answer": "갈근",
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\n대표 효능: 해열·발한·진경 — puerarin\n참고: puerarin = 갈근 대표·지표 성분(혈당강하·알코올섭취억제). 진경은 daidzein\n족보 등급 A (3개 연도 출제)\n\n보기 풀이\n✗ 황기 (Astragali Radix) → 지한(도한·자한)\n✔ 갈근 (Puerariae Radix) → 해열·발한·진경(감기약, 갈근탕)\n✗ 데리스근 (Tuba Radix) → 농업용 살충제\n✗ 카라발두 (Physostigmatis Semen) → 초기 녹내장(동공 수축·안압 저하)\n✗ 갈화 (Puerariae Flos) → 숙취(주독) 해소\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 2,
+   "question": "[효능→생약 · Leguminosae] '숙취(주독) 해소'에 쓰는 생약은?",
+   "choices": [
+    "황기",
+    "보골지",
+    "갈화",
+    "백편두",
+    "카라발두"
+   ],
+   "answer": "갈화",
+   "explanation": "Puerariae Flos = 갈화 (콩과 Leguminosae)\n대표 효능: 숙취(주독) 해소 — tectorigenin\n참고: 갈화해성탕 = 숙취 해소(족보 2025-2). 칡의 꽃 → tectorigenin, 칡의 뿌리(갈근) → puerarin\n족보 등급 S (5개 연도 출제)\n\n보기 풀이\n✗ 황기 (Astragali Radix) → 지한(도한·자한)\n✗ 보골지 (Psoraleae Semen) → 백반증(멜라닌 생성 촉진)\n✔ 갈화 (Puerariae Flos) → 숙취(주독) 해소\n✗ 백편두 (Dolichos Semen) → 식중독(조육 중독) 해독\n✗ 카라발두 (Physostigmatis Semen) → 초기 녹내장(동공 수축·안압 저하)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 3,
+   "question": "[효능→생약 · Leguminosae] '해독·약효 조화'에 쓰는 생약은?",
+   "choices": [
+    "황기",
+    "감초",
+    "갈화",
+    "보골지",
+    "결명자"
+   ],
+   "answer": "감초",
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\n대표 효능: 해독·약효 조화 — glycyrrhizin\n참고: 독성 약물의 독성을 줄이고 여러 생약의 약효를 조화. glycyrrhizin = 감미·부신피질호르몬 유사(족보)\n족보 등급 S (7개 연도 출제)\n\n보기 풀이\n✗ 황기 (Astragali Radix) → 지한(도한·자한)\n✔ 감초 (Glycyrrhizae Radix et Rhizoma) → 해독·약효 조화\n✗ 갈화 (Puerariae Flos) → 숙취(주독) 해소\n✗ 보골지 (Psoraleae Semen) → 백반증(멜라닌 생성 촉진)\n✗ 결명자 (Cassiae Semen) → 명목(눈을 밝게)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 4,
+   "question": "[효능→생약 · Leguminosae] '해열·고미건위'에 쓰는 생약은?",
+   "choices": [
+    "보골지",
+    "데리스근",
+    "고삼",
+    "백편두",
+    "감초"
+   ],
+   "answer": "고삼",
+   "explanation": "Sophorae Radix = 고삼 (콩과 Leguminosae)\n대표 효능: 해열·고미건위 — matrine\n참고: 족보 2023-2 '해열작용', 2024-1 '해열·고미건위'(진해·거담 아님). 효능 축은 살충·구충으로 분류\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✗ 보골지 (Psoraleae Semen) → 백반증(멜라닌 생성 촉진)\n✗ 데리스근 (Tuba Radix) → 농업용 살충제\n✔ 고삼 (Sophorae Radix) → 해열·고미건위\n✗ 백편두 (Dolichos Semen) → 식중독(조육 중독) 해독\n✗ 감초 (Glycyrrhizae Radix et Rhizoma) → 해독·약효 조화\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 5,
+   "question": "[효능→생약 · Leguminosae] '농업용 살충제'에 쓰는 생약은?",
+   "choices": [
+    "감초",
+    "황기",
+    "데리스근",
+    "갈화",
+    "백편두"
+   ],
+   "answer": "데리스근",
+   "explanation": "Tuba Radix = 데리스근 (콩과 Leguminosae)\n대표 효능: 농업용 살충제 — rotenone\n참고: rotenone이 접촉·흡입으로 작용 → 호흡중추 마비\n족보 등급 S (5개 연도 출제)\n\n보기 풀이\n✗ 감초 (Glycyrrhizae Radix et Rhizoma) → 해독·약효 조화\n✗ 황기 (Astragali Radix) → 지한(도한·자한)\n✔ 데리스근 (Tuba Radix) → 농업용 살충제\n✗ 갈화 (Puerariae Flos) → 숙취(주독) 해소\n✗ 백편두 (Dolichos Semen) → 식중독(조육 중독) 해독\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 6,
+   "question": "[효능→생약 · Leguminosae] '지한(도한·자한)'에 쓰는 생약은?",
+   "choices": [
+    "카라발두",
+    "황기",
+    "보골지",
+    "감초",
+    "백편두"
+   ],
+   "answer": "황기",
+   "explanation": "Astragali Radix = 황기 (콩과 Leguminosae)\n대표 효능: 지한(도한·자한) — formononetin\n참고: 족보: 소아 키 성장·노인 강장(보중익기탕), 급만성 신염 → Astragali Radix\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✗ 카라발두 (Physostigmatis Semen) → 초기 녹내장(동공 수축·안압 저하)\n✔ 황기 (Astragali Radix) → 지한(도한·자한)\n✗ 보골지 (Psoraleae Semen) → 백반증(멜라닌 생성 촉진)\n✗ 감초 (Glycyrrhizae Radix et Rhizoma) → 해독·약효 조화\n✗ 백편두 (Dolichos Semen) → 식중독(조육 중독) 해독\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 7,
+   "question": "[효능→생약 · Leguminosae] '백반증(멜라닌 생성 촉진)'에 쓰는 생약은?",
+   "choices": [
+    "갈근",
+    "고삼",
+    "보골지",
+    "황기",
+    "데리스근"
+   ],
+   "answer": "보골지",
+   "explanation": "Psoraleae Semen = 보골지 (콩과 Leguminosae)\n대표 효능: 백반증(멜라닌 생성 촉진) — psoralen\n참고: psoralen 광감작 → 멜라닌 생성 촉진(족보 2020-2·2022-2·2025-2)\n족보 등급 A (3개 연도 출제)\n\n보기 풀이\n✗ 갈근 (Puerariae Radix) → 해열·발한·진경(감기약, 갈근탕)\n✗ 고삼 (Sophorae Radix) → 해열·고미건위\n✔ 보골지 (Psoraleae Semen) → 백반증(멜라닌 생성 촉진)\n✗ 황기 (Astragali Radix) → 지한(도한·자한)\n✗ 데리스근 (Tuba Radix) → 농업용 살충제\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 8,
+   "question": "[효능→생약 · Leguminosae] '초기 녹내장(동공 수축·안압 저하)'에 쓰는 생약은?",
+   "choices": [
+    "갈화",
+    "고삼",
+    "황기",
+    "카라발두",
+    "보골지"
+   ],
+   "answer": "카라발두",
+   "explanation": "Physostigmatis Semen = 카라발두 (콩과 Leguminosae)\n대표 효능: 초기 녹내장(동공 수축·안압 저하) — physostigmine\n참고: physostigmine = 콜린에스터라제 억제 → 부교감신경 흥분\n족보 등급 A (3개 연도 출제)\n\n보기 풀이\n✗ 갈화 (Puerariae Flos) → 숙취(주독) 해소\n✗ 고삼 (Sophorae Radix) → 해열·고미건위\n✗ 황기 (Astragali Radix) → 지한(도한·자한)\n✔ 카라발두 (Physostigmatis Semen) → 초기 녹내장(동공 수축·안압 저하)\n✗ 보골지 (Psoraleae Semen) → 백반증(멜라닌 생성 촉진)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 9,
+   "question": "[효능→생약 · Umbelliferae] '감기 두통·몸살'에 쓰는 생약은?",
+   "choices": [
+    "강활",
+    "당귀",
+    "일당귀",
+    "감초",
+    "천궁"
+   ],
+   "answer": "강활",
+   "explanation": "Osterici seu Notopterygii Radix et Rhizoma = 강활 (산형과 Umbelliferae)\n대표 효능: 감기 두통·몸살 — nodakenin\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✔ 강활 (Osterici seu Notopterygii Radix et Rhizoma) → 감기 두통·몸살\n✗ 당귀 (Angelicae Gigantis Radix) → 구어혈·보혈(빈혈·월경통)\n✗ 일당귀 (Japonicae Angelicae Radix) → 보혈·강장·진통·진정\n✗ 감초 (Glycyrrhizae Radix et Rhizoma) → 해독·약효 조화\n✗ 천궁 (Cnidii Rhizoma) → 월경통·빈혈(부인과 질환)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 10,
+   "question": "[효능→생약 · Umbelliferae] '구어혈·보혈(빈혈·월경통)'에 쓰는 생약은?",
+   "choices": [
+    "전호",
+    "시호",
+    "해방풍",
+    "당귀",
+    "백지"
+   ],
+   "answer": "당귀",
+   "explanation": "Angelicae Gigantis Radix = 당귀 (산형과 Umbelliferae)\n대표 효능: 구어혈·보혈(빈혈·월경통) — decursin\n참고: 족보 2023-2·2024-1 당귀 적응증 = 구어혈. 참당귀 = decursin(pyranocoumarin)\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✗ 전호 (Peucedani Radix) → 거담·해열(감기 기침·천식)\n✗ 시호 (Bupleuri Radix) → 간세포 보호\n✗ 해방풍 (Glehniae Radix cum Rhizoma) → 발한·해열·진통·진해(방풍 대용)\n✔ 당귀 (Angelicae Gigantis Radix) → 구어혈·보혈(빈혈·월경통)\n✗ 백지 (Angelicae Dahuricae Radix) → 치통·두통(해열·진통)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax8-use2drug-r01",
+ "subject": "생약학 족보",
+ "title": "⑧ 효능→생약 (드묾) 01 · 콩과·산형과·꿀풀과·국화과·박주가리과·백부과… (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능→생약 · Leguminosae] '명목(눈을 밝게)'에 쓰는 생약은?",
+   "choices": [
+    "갈화",
+    "갈근",
+    "감초",
+    "결명자",
+    "고삼"
+   ],
+   "answer": "결명자",
+   "explanation": "Cassiae Semen = 결명자 (콩과 Leguminosae)\n대표 효능: 명목(눈을 밝게) — chrysophanol\n족보 등급 C (출제 없음)\n\n보기 풀이\n✗ 갈화 (Puerariae Flos) → 숙취(주독) 해소\n✗ 갈근 (Puerariae Radix) → 해열·발한·진경(감기약, 갈근탕)\n✗ 감초 (Glycyrrhizae Radix et Rhizoma) → 해독·약효 조화\n✔ 결명자 (Cassiae Semen) → 명목(눈을 밝게)\n✗ 고삼 (Sophorae Radix) → 해열·고미건위\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 2,
+   "question": "[효능→생약 · Leguminosae] '식중독(조육 중독) 해독'에 쓰는 생약은?",
+   "choices": [
+    "결명자",
+    "갈근",
+    "고삼",
+    "백편두",
+    "보골지"
+   ],
+   "answer": "백편두",
+   "explanation": "Dolichos Semen = 백편두 (콩과 Leguminosae)\n대표 효능: 식중독(조육 중독) 해독 — lablab saponin I\n참고: 대표 성분은 성분 축에 없어 카드 성분(lablab saponin I)을 씀\n족보 등급 C (출제 없음)\n\n보기 풀이\n✗ 결명자 (Cassiae Semen) → 명목(눈을 밝게)\n✗ 갈근 (Puerariae Radix) → 해열·발한·진경(감기약, 갈근탕)\n✗ 고삼 (Sophorae Radix) → 해열·고미건위\n✔ 백편두 (Dolichos Semen) → 식중독(조육 중독) 해독\n✗ 보골지 (Psoraleae Semen) → 백반증(멜라닌 생성 촉진)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 3,
+   "question": "[효능→생약 · Umbelliferae] '거담·해열(감기 기침·천식)'에 쓰는 생약은?",
+   "choices": [
+    "전호",
+    "당귀",
+    "부자",
+    "천궁",
+    "일당귀"
+   ],
+   "answer": "전호",
+   "explanation": "Peucedani Radix = 전호 (산형과 Umbelliferae)\n대표 효능: 거담·해열(감기 기침·천식) — praeruptorin A·B\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✔ 전호 (Peucedani Radix) → 거담·해열(감기 기침·천식)\n✗ 당귀 (Angelicae Gigantis Radix) → 구어혈·보혈(빈혈·월경통)\n✗ 부자 (Aconiti Lateralis Radix Preparata) → 진통·강심·강장(신진대사 항진)\n✗ 천궁 (Cnidii Rhizoma) → 월경통·빈혈(부인과 질환)\n✗ 일당귀 (Japonicae Angelicae Radix) → 보혈·강장·진통·진정\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 4,
+   "question": "[효능→생약 · Umbelliferae] '발한·해열·진통·진해'에 쓰는 생약은?",
+   "choices": [
+    "천궁",
+    "토복령",
+    "해방풍",
+    "천남성",
+    "욱리인"
+   ],
+   "answer": "해방풍",
+   "explanation": "Glehniae Radix cum Rhizoma = 해방풍 (산형과 Umbelliferae)\n대표 효능: 발한·해열·진통·진해 — falcarindiol\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✗ 천궁 (Cnidii Rhizoma) → 월경통·빈혈(부인과 질환)\n✗ 토복령 (Smilacis Rhizoma) → 매독·수은 중독(해독·이뇨)\n✔ 해방풍 (Glehniae Radix cum Rhizoma) → 발한·해열·진통·진해(방풍 대용)\n✗ 천남성 (Arisaematis Rhizoma) → 중풍·소아경기\n✗ 욱리인 (Pruni Japonicae Semen) → 윤장·통변·이뇨(변비·부종)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 5,
+   "question": "[효능→생약 · Labiatae] '강장·진통·소염(요통·타박·골절)'에 쓰는 생약은?",
+   "choices": [
+    "한속단",
+    "여로",
+    "카라발두",
+    "단삼",
+    "토사자"
+   ],
+   "answer": "한속단",
+   "explanation": "Phlomidis Radix = 한속단 (꿀풀과 Labiatae)\n대표 효능: 강장·진통·소염(요통·타박·골절) — acteoside\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✔ 한속단 (Phlomidis Radix) → 강장·진통·소염(요통·타박·골절)\n✗ 여로 (Veratri Rhizoma) → 혈압강하·살충\n✗ 카라발두 (Physostigmatis Semen) → 초기 녹내장(동공 수축·안압 저하)\n✗ 단삼 (Salviae Miltiorrhizae Radix) → 협심증(관상동맥 확장)\n✗ 토사자 (Cuscutae Semen) → 자양강장(발기부전·유정)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 6,
+   "question": "[효능→생약 · Compositae] '방향성 건위'에 쓰는 생약은?",
+   "choices": [
+    "지황",
+    "목향",
+    "스코폴리아근",
+    "대극",
+    "감초"
+   ],
+   "answer": "목향",
+   "explanation": "Aucklandiae Radix = 목향 (국화과 Compositae)\n대표 효능: 방향성 건위 — costunolide\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✗ 지황 (Rehmanniae Radix) → 청열·양혈(생지황)\n✔ 목향 (Aucklandiae Radix) → 방향성 건위\n✗ 스코폴리아근 (Scopoliae Rhizoma) → 진경(위경련·위산과다·십이지장궤양)\n✗ 대극 (Euphorbiae Pekinensis Radix) → 이뇨·준하(수종·흉만)\n✗ 감초 (Glycyrrhizae Radix et Rhizoma) → 해독·약효 조화\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 7,
+   "question": "[효능→생약 · Asclepiadaceae] '해열·이뇨(열병 발열·사지 부종)'에 쓰는 생약은?",
+   "choices": [
+    "황정",
+    "호미카",
+    "원지",
+    "현호색",
+    "백미"
+   ],
+   "answer": "백미",
+   "explanation": "Cynanchi Atrati Radix et Rhizoma = 백미 (박주가리과 Asclepiadaceae)\n대표 효능: 해열·이뇨(열병 발열·사지 부종) — atratoside\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✗ 황정 (Polygonati Rhizoma) → 자양강장(병후 허약)\n✗ 호미카 (Strychni Semen) → 고미건위(위장 아토니·소화불량)\n✗ 원지 (Polygalae Radix) → 자극성 거담(거담·진해)\n✗ 현호색 (Corydalis Tuber) → 진통(월경통·위통·복통)\n✔ 백미 (Cynanchi Atrati Radix et Rhizoma) → 해열·이뇨(열병 발열·사지 부종)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 8,
+   "question": "[효능→생약 · Stemonaceae] '진해·살충(백일해·폐결핵, 회충·요충)'에 쓰는 생약은?",
+   "choices": [
+    "갈화",
+    "감초",
+    "백부근",
+    "현삼",
+    "총백"
+   ],
+   "answer": "백부근",
+   "explanation": "Stemonae Radix = 백부근 (백부과 Stemonaceae)\n대표 효능: 진해·살충(백일해·폐결핵, 회충·요충) — stemonine\n족보 등급 C (출제 없음)\n\n보기 풀이\n✗ 갈화 (Puerariae Flos) → 숙취(주독) 해소\n✗ 감초 (Glycyrrhizae Radix et Rhizoma) → 해독·약효 조화\n✔ 백부근 (Stemonae Radix) → 진해·살충(백일해·폐결핵, 회충·요충)\n✗ 현삼 (Scrophulariae Radix) → 청열해독(부종)\n✗ 총백 (Allii Fistulosi Bulbus) → 발한·해열(감기 초기)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 9,
+   "question": "[효능→생약 · Lauraceae] '방향성 건위·진통(하복부 팽만 통증)'에 쓰는 생약은?",
+   "choices": [
+    "황금",
+    "단삼",
+    "오약",
+    "세네가",
+    "차전자"
+   ],
+   "answer": "오약",
+   "explanation": "Linderae Radix = 오약 (녹나무과 Lauraceae)\n대표 효능: 방향성 건위·진통(하복부 팽만 통증) — linderane\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✗ 황금 (Scutellariae Radix) → 소염·해열(습열성 황달·장염 등)\n✗ 단삼 (Salviae Miltiorrhizae Radix) → 협심증(관상동맥 확장)\n✔ 오약 (Linderae Radix) → 방향성 건위·진통(하복부 팽만 통증)\n✗ 세네가 (Senegae Radix) → 거담·진해(기관지염·폐렴)\n✗ 차전자 (Plantaginis Semen) → 완하(종피 점액질, 물리적)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 10,
+   "question": "[효능→생약 · Gentianaceae] '고미건위'에 쓰는 생약은?",
+   "choices": [
+    "삼릉",
+    "용담",
+    "진교",
+    "황금",
+    "의이인"
+   ],
+   "answer": "용담",
+   "explanation": "Gentianae Scabrae Radix et Rhizoma = 용담 (용담과 Gentianaceae)\n대표 효능: 고미건위 — gentiopicroside\n참고: 족보 2023-2 용담 약리 = 건위·해열·항염증(항부정맥 아님)\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✗ 삼릉 (Sparganii Rhizoma) → 통경·구어혈\n✔ 용담 (Gentianae Scabrae Radix et Rhizoma) → 고미건위\n✗ 진교 (Gentianae Macrophyllae Radix) → 해열·진통·이뇨(급만성 관절류머티즘)\n✗ 황금 (Scutellariae Radix) → 소염·해열(습열성 황달·장염 등)\n✗ 의이인 (Coicis Semen) → 항암·배농\n근거: ④ 효능 데이터(창작 해설·족보)"
+  }
+ ]
+}

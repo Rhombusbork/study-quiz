@@ -1,0 +1,77 @@
+{
+ "deckId": "pharmacognosy-refine-ax8-name-r02",
+ "subject": "생약학 족보",
+ "title": "⑧ 라틴명→생약명 (드묾) 02 · 용담과·생강과·협죽도과·장미과·꼭두서니과 (11~20)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[라틴명 · Gentianaceae] Gentianae Luteae Radix et Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "겐티아나근",
+   "strict": true,
+   "explanation": "Gentianae Luteae Radix et Rhizoma = 겐티아나근 (용담과 Gentianaceae)\n기원: 겐티아나 Gentiana lutea\n족보 등급 C (출제 없음)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 2,
+   "question": "[라틴명 · Gentianaceae] Gentianae Macrophyllae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "진교",
+   "strict": true,
+   "explanation": "Gentianae Macrophyllae Radix = 진교 (용담과 Gentianaceae)\n기원: 진교 Gentiana macrophylla\n족보 등급 C (출제 없음)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 3,
+   "question": "[라틴명 · Zingiberaceae] Curcumae Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "아출",
+   "strict": true,
+   "explanation": "Curcumae Rhizoma = 아출 (생강과 Zingiberaceae)\n기원: 봉아출 Curcuma phaeocaulis, 광서아출 Curcuma kwangsiensis, 온울금 Curcuma wenyujin\n족보 등급 B (1개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 4,
+   "question": "[라틴명 · Apocynaceae] Strophanthi Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "스트로판투스",
+   "strict": true,
+   "explanation": "Strophanthi Semen = 스트로판투스 (협죽도과 Apocynaceae)\n기원: 스트로판투스 Strophanthus kombe\n족보 등급 B (1개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 5,
+   "question": "[라틴명 · Rosaceae] Armeniacae Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "행인",
+   "strict": true,
+   "explanation": "Armeniacae Semen = 행인 (장미과 Rosaceae)\n기원: 살구나무 Prunus armeniaca var. ansu, 개살구나무 Prunus mandshurica var. glabra, 시베리아살구 Prunus sibirica, 아르메니아살구 Prunus armeniaca\n족보 등급 B (1개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 6,
+   "question": "[라틴명 · Rosaceae] Amygdali Semen Amara 의 한국어 생약명을 쓰시오.",
+   "answer": "고편도",
+   "strict": true,
+   "explanation": "Amygdali Semen Amara = 고편도 (장미과 Rosaceae)\n기원: 고편도 Prunus amygdalus var. amara\n족보 등급 B (1개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 7,
+   "question": "[라틴명 · Rosaceae] Persicae Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "도인",
+   "strict": true,
+   "explanation": "Persicae Semen = 도인 (장미과 Rosaceae)\n기원: 복숭아나무 Prunus persica, 산복사 Prunus davidiana\n족보 등급 C (출제 없음)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 8,
+   "question": "[라틴명 · Rosaceae] Pruni Japonicae Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "욱리인",
+   "strict": true,
+   "explanation": "Pruni Japonicae Semen = 욱리인 (장미과 Rosaceae)\n기원: 이스라지 Prunus japonica\n족보 등급 C (출제 없음)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 9,
+   "question": "[라틴명 · Rubiaceae] Rubiae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "천초근",
+   "strict": true,
+   "explanation": "Rubiae Radix = 천초근 (꼭두서니과 Rubiaceae)\n기원: 꼭두서니 Rubia akane\n족보 등급 B (1개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 10,
+   "question": "[라틴명 · Rubiaceae] Morindae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "파극천",
+   "strict": true,
+   "explanation": "Morindae Radix = 파극천 (꼭두서니과 Rubiaceae)\n기원: 파극천 Morinda officinalis\n족보 등급 C (출제 없음)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  }
+ ]
+}

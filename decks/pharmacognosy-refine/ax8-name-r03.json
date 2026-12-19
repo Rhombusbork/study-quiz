@@ -1,0 +1,77 @@
+{
+ "deckId": "pharmacognosy-refine-ax8-name-r03",
+ "subject": "생약학 족보",
+ "title": "⑧ 라틴명→생약명 (드묾) 03 · 꼭두서니과·벼과·백합과·천남성과 (21~30)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[라틴명 · Rubiaceae] Coffeae Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "커피두",
+   "strict": true,
+   "explanation": "Coffeae Semen = 커피두 (꼭두서니과 Rubiaceae)\n기원: 커피나무 Coffea arabica\n족보 등급 B (1개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 2,
+   "question": "[라틴명 · Gramineae] Phragmitis Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "노근",
+   "strict": true,
+   "explanation": "Phragmitis Rhizoma = 노근 (벼과 Gramineae)\n기원: 갈대 Phragmites communis\n족보 등급 C (출제 없음)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 3,
+   "question": "[라틴명 · Gramineae] Imperatae Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "모근",
+   "strict": true,
+   "explanation": "Imperatae Rhizoma = 모근 (벼과 Gramineae)\n기원: 띠 Imperata cylindrica var. koenigii\n족보 등급 C (출제 없음)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 4,
+   "question": "[라틴명 · Liliaceae] Allii Fistulosi Bulbus 의 한국어 생약명을 쓰시오.",
+   "answer": "총백",
+   "strict": true,
+   "explanation": "Allii Fistulosi Bulbus = 총백 (백합과 Liliaceae)\n기원: 파 Allium fistulosum\n족보 등급 C (출제 없음)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 5,
+   "question": "[라틴명 · Liliaceae] Liriopis seu Ophiopogonis Tuber 의 한국어 생약명을 쓰시오.",
+   "answer": "맥문동",
+   "strict": true,
+   "explanation": "Liriopis seu Ophiopogonis Tuber = 맥문동 (백합과 Liliaceae)\n기원: 맥문동 Liriope platyphylla, 소엽맥문동 Ophiopogon japonicus\n족보 등급 B (1개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 6,
+   "question": "[라틴명 · Liliaceae] Veratri Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "여로",
+   "strict": true,
+   "explanation": "Veratri Rhizoma = 여로 (백합과 Liliaceae)\n기원: 여로 Veratrum maackii var. japonicum\n족보 등급 C (출제 없음)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 7,
+   "question": "[라틴명 · Liliaceae] Asparagi Tuber 의 한국어 생약명을 쓰시오.",
+   "answer": "천문동",
+   "strict": true,
+   "explanation": "Asparagi Tuber = 천문동 (백합과 Liliaceae)\n기원: 천문동 Asparagus cochinchinensis\n족보 등급 C (출제 없음)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 8,
+   "question": "[라틴명 · Liliaceae] Smilacis Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "토복령",
+   "strict": true,
+   "explanation": "Smilacis Rhizoma = 토복령 (백합과 Liliaceae)\n기원: 청미래덩굴 Smilax china, 광엽발계 Smilax glabra\n족보 등급 B (1개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 9,
+   "question": "[라틴명 · Liliaceae] Colchici Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "콜히쿰자",
+   "strict": true,
+   "explanation": "Colchici Semen = 콜히쿰자 (백합과 Liliaceae)\n기원: 콜히쿰 Colchicum autumnale\n족보 등급 C (출제 없음)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 10,
+   "question": "[라틴명 · Araceae] Acori Graminei Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "석창포",
+   "strict": true,
+   "explanation": "Acori Graminei Rhizoma = 석창포 (천남성과 Araceae)\n기원: 석창포 Acorus gramineus\n족보 등급 C (출제 없음)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  }
+ ]
+}

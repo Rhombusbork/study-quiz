@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax8-pick-r01",
+ "subject": "생약학 족보",
+ "title": "⑧ 생약명→라틴명 고르기 (드묾) 01 · 콩과·산형과·꿀풀과·국화과·박주가리과·백부과… (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[라틴명 고르기 · Leguminosae] 결명자의 라틴 생약명은?",
+   "choices": [
+    "Puerariae Flos",
+    "Puerariae Radix",
+    "Psoraleae Semen",
+    "Cassiae Semen",
+    "Astragali Radix"
+   ],
+   "answer": "Cassiae Semen",
+   "explanation": "Cassiae Semen = 결명자 (콩과 Leguminosae)\n족보 등급 C (출제 없음)\n\n보기 풀이\n✗ Puerariae Flos → 갈화\n✗ Puerariae Radix → 갈근\n✗ Psoraleae Semen → 보골지\n✔ Cassiae Semen → 결명자\n✗ Astragali Radix → 황기"
+  },
+  {
+   "id": 2,
+   "question": "[라틴명 고르기 · Leguminosae] 백편두의 라틴 생약명은?",
+   "choices": [
+    "Dolichos Semen",
+    "Puerariae Flos",
+    "Puerariae Radix",
+    "Sophorae Radix",
+    "Astragali Radix"
+   ],
+   "answer": "Dolichos Semen",
+   "explanation": "Dolichos Semen = 백편두 (콩과 Leguminosae)\n족보 등급 C (출제 없음)\n\n보기 풀이\n✔ Dolichos Semen → 백편두\n✗ Puerariae Flos → 갈화\n✗ Puerariae Radix → 갈근\n✗ Sophorae Radix → 고삼\n✗ Astragali Radix → 황기"
+  },
+  {
+   "id": 3,
+   "question": "[라틴명 고르기 · Umbelliferae] 전호의 라틴 생약명은?",
+   "choices": [
+    "Saposhnikoviae Radix",
+    "Peucedani Radix",
+    "Cnidii Rhizoma",
+    "Angelicae Dahuricae Radix",
+    "Japonicae Angelicae Radix"
+   ],
+   "answer": "Peucedani Radix",
+   "explanation": "Peucedani Radix = 전호 (산형과 Umbelliferae)\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✗ Saposhnikoviae Radix → 방풍\n✔ Peucedani Radix → 전호\n✗ Cnidii Rhizoma → 천궁\n✗ Angelicae Dahuricae Radix → 백지\n✗ Japonicae Angelicae Radix → 일당귀"
+  },
+  {
+   "id": 4,
+   "question": "[라틴명 고르기 · Umbelliferae] 해방풍의 라틴 생약명은?",
+   "choices": [
+    "Glehniae Radix cum Rhizoma",
+    "Japonicae Angelicae Radix",
+    "Peucedani Radix",
+    "Bupleuri Radix",
+    "Angelicae Gigantis Radix"
+   ],
+   "answer": "Glehniae Radix cum Rhizoma",
+   "explanation": "Glehniae Radix cum Rhizoma = 해방풍 (산형과 Umbelliferae)\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✔ Glehniae Radix cum Rhizoma → 해방풍\n✗ Japonicae Angelicae Radix → 일당귀\n✗ Peucedani Radix → 전호\n✗ Bupleuri Radix → 시호\n✗ Angelicae Gigantis Radix → 당귀"
+  },
+  {
+   "id": 5,
+   "question": "[라틴명 고르기 · Labiatae] 한속단의 라틴 생약명은?",
+   "choices": [
+    "Rehmanniae Radix",
+    "Salviae Miltiorrhizae Radix",
+    "Scutellariae Radix",
+    "Brassicae Semen",
+    "Phlomidis Radix"
+   ],
+   "answer": "Phlomidis Radix",
+   "explanation": "Phlomidis Radix = 한속단 (꿀풀과 Labiatae)\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✗ Rehmanniae Radix → 지황\n✗ Salviae Miltiorrhizae Radix → 단삼\n✗ Scutellariae Radix → 황금\n✗ Brassicae Semen → 개자\n✔ Phlomidis Radix → 한속단"
+  },
+  {
+   "id": 6,
+   "question": "[라틴명 고르기 · Compositae] 목향의 라틴 생약명은?",
+   "choices": [
+    "Atractylodis Rhizoma",
+    "Atractylodis Rhizoma Alba",
+    "Thujae Semen",
+    "Aucklandiae Radix",
+    "Hydnocarpi Semen"
+   ],
+   "answer": "Aucklandiae Radix",
+   "explanation": "Aucklandiae Radix = 목향 (국화과 Compositae)\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✗ Atractylodis Rhizoma → 창출\n✗ Atractylodis Rhizoma Alba → 백출\n✗ Thujae Semen → 백자인\n✔ Aucklandiae Radix → 목향\n✗ Hydnocarpi Semen → 대풍자"
+  },
+  {
+   "id": 7,
+   "question": "[라틴명 고르기 · Asclepiadaceae] 백미의 라틴 생약명은?",
+   "choices": [
+    "Torreyae Semen",
+    "Armeniacae Semen",
+    "Brassicae Semen",
+    "Cynanchi Atrati Radix et Rhizoma",
+    "Atractylodis Rhizoma Alba"
+   ],
+   "answer": "Cynanchi Atrati Radix et Rhizoma",
+   "explanation": "Cynanchi Atrati Radix et Rhizoma = 백미 (박주가리과 Asclepiadaceae)\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✗ Torreyae Semen → 비자\n✗ Armeniacae Semen → 행인\n✗ Brassicae Semen → 개자\n✔ Cynanchi Atrati Radix et Rhizoma → 백미\n✗ Atractylodis Rhizoma Alba → 백출"
+  },
+  {
+   "id": 8,
+   "question": "[라틴명 고르기 · Stemonaceae] 백부근의 라틴 생약명은?",
+   "choices": [
+    "Cassiae Semen",
+    "Coicis Semen",
+    "Cnidii Rhizoma",
+    "Stemonae Radix",
+    "Psoraleae Semen"
+   ],
+   "answer": "Stemonae Radix",
+   "explanation": "Stemonae Radix = 백부근 (백부과 Stemonaceae)\n족보 등급 C (출제 없음)\n\n보기 풀이\n✗ Cassiae Semen → 결명자\n✗ Coicis Semen → 의이인\n✗ Cnidii Rhizoma → 천궁\n✔ Stemonae Radix → 백부근\n✗ Psoraleae Semen → 보골지"
+  },
+  {
+   "id": 9,
+   "question": "[라틴명 고르기 · Lauraceae] 오약의 라틴 생약명은?",
+   "choices": [
+    "Glehniae Radix cum Rhizoma",
+    "Cnidii Rhizoma",
+    "Linderae Radix",
+    "Coffeae Semen",
+    "Coptidis Rhizoma"
+   ],
+   "answer": "Linderae Radix",
+   "explanation": "Linderae Radix = 오약 (녹나무과 Lauraceae)\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✗ Glehniae Radix cum Rhizoma → 해방풍\n✗ Cnidii Rhizoma → 천궁\n✔ Linderae Radix → 오약\n✗ Coffeae Semen → 커피두\n✗ Coptidis Rhizoma → 황련"
+  },
+  {
+   "id": 10,
+   "question": "[라틴명 고르기 · Gentianaceae] 용담의 라틴 생약명은?",
+   "choices": [
+    "Gentianae Macrophyllae Radix",
+    "Valerianae Radix et Rhizoma",
+    "Gentianae Scabrae Radix et Rhizoma",
+    "Gentianae Luteae Radix et Rhizoma",
+    "Allii Fistulosi Bulbus"
+   ],
+   "answer": "Gentianae Scabrae Radix et Rhizoma",
+   "explanation": "Gentianae Scabrae Radix et Rhizoma = 용담 (용담과 Gentianaceae)\n족보 등급 B (1개 연도 출제)\n\n보기 풀이\n✗ Gentianae Macrophyllae Radix → 진교\n✗ Valerianae Radix et Rhizoma → 길초근\n✔ Gentianae Scabrae Radix et Rhizoma → 용담\n✗ Gentianae Luteae Radix et Rhizoma → 겐티아나근\n✗ Allii Fistulosi Bulbus → 총백"
+  }
+ ]
+}

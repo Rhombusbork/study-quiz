@@ -1,0 +1,77 @@
+{
+ "deckId": "pharmacognosy-refine-ax8-name-r01",
+ "subject": "생약학 족보",
+ "title": "⑧ 라틴명→생약명 (드묾) 01 · 콩과·산형과·꿀풀과·국화과·박주가리과·백부과… (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[라틴명 · Leguminosae] Cassiae Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "결명자",
+   "strict": true,
+   "explanation": "Cassiae Semen = 결명자 (콩과 Leguminosae)\n기원: 결명차 Cassia tora, 결명 Cassia obtusifolia\n족보 등급 C (출제 없음)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 2,
+   "question": "[라틴명 · Leguminosae] Dolichos Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "백편두",
+   "strict": true,
+   "explanation": "Dolichos Semen = 백편두 (콩과 Leguminosae)\n기원: 편두 Dolichos lablab\n족보 등급 C (출제 없음)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 3,
+   "question": "[라틴명 · Umbelliferae] Peucedani Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "전호",
+   "strict": true,
+   "explanation": "Peucedani Radix = 전호 (산형과 Umbelliferae)\n기원: 바디나물 Angelica decursiva, 백화전호 Peucedanum praeruptorum\n족보 등급 B (1개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 4,
+   "question": "[라틴명 · Umbelliferae] Glehniae Radix cum Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "해방풍",
+   "strict": true,
+   "explanation": "Glehniae Radix cum Rhizoma = 해방풍 (산형과 Umbelliferae)\n기원: 갯방풍 Glehnia littoralis\n족보 등급 B (1개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 5,
+   "question": "[라틴명 · Labiatae] Phlomidis Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "한속단",
+   "strict": true,
+   "explanation": "Phlomidis Radix = 한속단 (꿀풀과 Labiatae)\n기원: 속단 Phlomis umbrosa\n족보 등급 B (1개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 6,
+   "question": "[라틴명 · Compositae] Aucklandiae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "목향",
+   "strict": true,
+   "explanation": "Aucklandiae Radix = 목향 (국화과 Compositae)\n기원: 목향 Aucklandia lappa\n족보 등급 B (1개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 7,
+   "question": "[라틴명 · Asclepiadaceae] Cynanchi Atrati Radix et Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "백미",
+   "strict": true,
+   "explanation": "Cynanchi Atrati Radix et Rhizoma = 백미 (박주가리과 Asclepiadaceae)\n기원: 백미꽃 Cynanchum atratum, 만생백미 Cynanchum versicolor\n족보 등급 B (1개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 8,
+   "question": "[라틴명 · Stemonaceae] Stemonae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "백부근",
+   "strict": true,
+   "explanation": "Stemonae Radix = 백부근 (백부과 Stemonaceae)\n기원: 만생백부 Stemona japonica, 직립백부 Stemona sessilifolia, 대엽백부 Stemona tuberosa\n족보 등급 C (출제 없음)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 9,
+   "question": "[라틴명 · Lauraceae] Linderae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "오약",
+   "strict": true,
+   "explanation": "Linderae Radix = 오약 (녹나무과 Lauraceae)\n기원: 오약 Lindera strychnifolia\n족보 등급 B (1개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 10,
+   "question": "[라틴명 · Gentianaceae] Gentianae Scabrae Radix et Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "용담",
+   "strict": true,
+   "explanation": "Gentianae Scabrae Radix et Rhizoma = 용담 (용담과 Gentianaceae)\n기원: 용담 Gentiana scabra\n족보 등급 B (1개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  }
+ ]
+}

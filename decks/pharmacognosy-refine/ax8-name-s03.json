@@ -1,0 +1,77 @@
+{
+ "deckId": "pharmacognosy-refine-ax8-name-s03",
+ "subject": "생약학 족보",
+ "title": "★ ⑧ 라틴명→생약명 03 · 꿀풀과·대극과·두릅나무과·국화과 (21~30)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[라틴명 · Labiatae] Salviae Miltiorrhizae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "단삼",
+   "strict": true,
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n기원: 단삼 Salvia miltiorrhiza\n족보 등급 S (5개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 2,
+   "question": "[라틴명 · Labiatae] Scutellariae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "황금",
+   "strict": true,
+   "explanation": "Scutellariae Radix = 황금 (꿀풀과 Labiatae)\n기원: 황금 Scutellaria baicalensis\n족보 등급 S (4개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 3,
+   "question": "[라틴명 · Euphorbiaceae] Euphorbiae Pekinensis Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "대극",
+   "strict": true,
+   "explanation": "Euphorbiae Pekinensis Radix = 대극 (대극과 Euphorbiaceae)\n기원: 대극 Euphorbia pekinensis\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 4,
+   "question": "[라틴명 · Euphorbiaceae] Crotonis Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "파두",
+   "strict": true,
+   "explanation": "Crotonis Semen = 파두 (대극과 Euphorbiaceae)\n기원: 파두 Croton tiglium\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 5,
+   "question": "[라틴명 · Araliaceae] Araliae Continentalis Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "독활",
+   "strict": true,
+   "explanation": "Araliae Continentalis Radix = 독활 (두릅나무과 Araliaceae)\n기원: 독활(땅두릅) Aralia continentalis\n족보 등급 S (4개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 6,
+   "question": "[라틴명 · Araliaceae] Notoginseng Radix et Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "삼칠",
+   "strict": true,
+   "explanation": "Notoginseng Radix et Rhizoma = 삼칠 (두릅나무과 Araliaceae)\n기원: 삼칠 Panax notoginseng\n족보 등급 S (4개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 7,
+   "question": "[라틴명 · Araliaceae] Ginseng Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "인삼",
+   "strict": true,
+   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n기원: 인삼 Panax ginseng\n족보 등급 S (4개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 8,
+   "question": "[라틴명 · Araliaceae] Ginseng Radix Rubra 의 한국어 생약명을 쓰시오.",
+   "answer": "홍삼",
+   "strict": true,
+   "explanation": "Ginseng Radix Rubra = 홍삼 (두릅나무과 Araliaceae)\n기원: (같은 식물 가공품 — ⑦ 참고)\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 9,
+   "question": "[라틴명 · Compositae] Atractylodis Rhizoma Alba 의 한국어 생약명을 쓰시오.",
+   "answer": "백출",
+   "strict": true,
+   "explanation": "Atractylodis Rhizoma Alba = 백출 (국화과 Compositae)\n기원: 삽주 Atractylodes japonica, 큰꽃삽주(백출) Atractylodes macrocephala\n족보 등급 S (4개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 10,
+   "question": "[라틴명 · Compositae] Atractylodis Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "창출",
+   "strict": true,
+   "explanation": "Atractylodis Rhizoma = 창출 (국화과 Compositae)\n기원: 모창출 Atractylodes lancea, 북창출 Atractylodes chinensis\n족보 등급 S (4개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  }
+ ]
+}

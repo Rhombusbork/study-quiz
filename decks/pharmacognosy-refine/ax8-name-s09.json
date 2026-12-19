@@ -1,0 +1,28 @@
+{
+ "deckId": "pharmacognosy-refine-ax8-name-s09",
+ "subject": "생약학 족보",
+ "title": "★ ⑧ 라틴명→생약명 09 · 아마과·육두구과·마전과 (81~83)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[라틴명 · Linaceae] Lini Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "아마인",
+   "strict": true,
+   "explanation": "Lini Semen = 아마인 (아마과 Linaceae)\n기원: 아마 Linum usitatissimum\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 2,
+   "question": "[라틴명 · Myristicaceae] Myristicae Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "육두구",
+   "strict": true,
+   "explanation": "Myristicae Semen = 육두구 (육두구과 Myristicaceae)\n기원: 육두구 Myristica fragrans\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 3,
+   "question": "[라틴명 · Loganiaceae] Strychni Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "호미카",
+   "strict": true,
+   "explanation": "Strychni Semen = 호미카 (마전과 Loganiaceae)\n기원: 마전 Strychnos nux-vomica\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  }
+ ]
+}

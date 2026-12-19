@@ -1,0 +1,77 @@
+{
+ "deckId": "pharmacognosy-refine-ax8-name-s02",
+ "subject": "생약학 족보",
+ "title": "★ ⑧ 라틴명→생약명 02 · 산형과·박과·초롱꽃과·마타리과 (11~20)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[라틴명 · Umbelliferae] Japonicae Angelicae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "일당귀",
+   "strict": true,
+   "explanation": "Japonicae Angelicae Radix = 일당귀 (산형과 Umbelliferae)\n기원: 일당귀 Angelica acutiloba\n족보 등급 S (5개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 2,
+   "question": "[라틴명 · Umbelliferae] Saposhnikoviae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "방풍",
+   "strict": true,
+   "explanation": "Saposhnikoviae Radix = 방풍 (산형과 Umbelliferae)\n기원: 방풍 Saposhnikovia divaricata\n족보 등급 S (5개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 3,
+   "question": "[라틴명 · Umbelliferae] Angelicae Dahuricae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "백지",
+   "strict": true,
+   "explanation": "Angelicae Dahuricae Radix = 백지 (산형과 Umbelliferae)\n기원: 구릿대 Angelica dahurica, 항백지 Angelica dahurica var. formosana\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 4,
+   "question": "[라틴명 · Umbelliferae] Bupleuri Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "시호",
+   "strict": true,
+   "explanation": "Bupleuri Radix = 시호 (산형과 Umbelliferae)\n기원: 시호 Bupleurum falcatum\n족보 등급 S (4개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 5,
+   "question": "[라틴명 · Umbelliferae] Cnidii Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "천궁",
+   "strict": true,
+   "explanation": "Cnidii Rhizoma = 천궁 (산형과 Umbelliferae)\n기원: 천궁 Cnidium officinale, 중국천궁 Ligusticum chuanxiong\n족보 등급 S (4개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 6,
+   "question": "[라틴명 · Cucurbitaceae] Trichosanthis Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "괄루근",
+   "strict": true,
+   "explanation": "Trichosanthis Radix = 괄루근 (박과 Cucurbitaceae)\n기원: 하눌타리 Trichosanthes kirilowii, 쌍변괄루 Trichosanthes rosthornii\n족보 등급 S (5개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 7,
+   "question": "[라틴명 · Cucurbitaceae] Trichosanthis Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "괄루인",
+   "strict": true,
+   "explanation": "Trichosanthis Semen = 괄루인 (박과 Cucurbitaceae)\n기원: 하눌타리 Trichosanthes kirilowii, 쌍변괄루 Trichosanthes rosthornii\n족보 등급 S (5개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 8,
+   "question": "[라틴명 · Campanulaceae] Platycodi Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "길경",
+   "strict": true,
+   "explanation": "Platycodi Radix = 길경 (초롱꽃과 Campanulaceae)\n기원: 도라지 Platycodon grandiflorum\n족보 등급 S (5개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 9,
+   "question": "[라틴명 · Campanulaceae] Codonopsis Pilosulae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "당삼",
+   "strict": true,
+   "explanation": "Codonopsis Pilosulae Radix = 당삼 (초롱꽃과 Campanulaceae)\n기원: 당삼 Codonopsis pilosula\n족보 등급 S (4개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 10,
+   "question": "[라틴명 · Valerianaceae] Valerianae Radix et Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "길초근",
+   "strict": true,
+   "explanation": "Valerianae Radix et Rhizoma = 길초근 (마타리과 Valerianaceae)\n기원: 쥐오줌풀 Valeriana fauriei\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  }
+ ]
+}

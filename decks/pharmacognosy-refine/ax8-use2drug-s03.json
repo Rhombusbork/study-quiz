@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax8-use2drug-s03",
+ "subject": "생약학 족보",
+ "title": "★ ⑧ 효능→생약 03 · 꿀풀과·대극과·두릅나무과·국화과·미나리아재비과 (21~30)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능→생약 · Labiatae] '협심증(관상동맥 확장)'에 쓰는 생약은?",
+   "choices": [
+    "괄루인",
+    "파극천",
+    "단삼",
+    "한속단",
+    "황금"
+   ],
+   "answer": "단삼",
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n대표 효능: 협심증(관상동맥 확장) — tanshinone IIA\n참고: 족보 2025-2 단삼 적응증 = 협심증. 카드: 관상동맥 확장은 tanshinone I·IV·cryptotanshinone, tanshinone IIA는 뇌세포 보호(자료마다 다름: 성분 축 대표 성분은 tanshinone IIA)\n족보 등급 S (5개 연도 출제)\n\n보기 풀이\n✗ 괄루인 (Trichosanthis Semen) → 진해·거담·완하(마른기침·변비)\n✗ 파극천 (Morindae Radix) → 보신·강장(임포텐스·불임)\n✔ 단삼 (Salviae Miltiorrhizae Radix) → 협심증(관상동맥 확장)\n✗ 한속단 (Phlomidis Radix) → 강장·진통·소염(요통·타박·골절)\n✗ 황금 (Scutellariae Radix) → 소염·해열(습열성 황달·장염 등)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 2,
+   "question": "[효능→생약 · Labiatae] '소염·해열(습열성 황달·장염 등)'에 쓰는 생약은?",
+   "choices": [
+    "세네가",
+    "황금",
+    "정력자",
+    "콜히쿰자",
+    "단삼"
+   ],
+   "answer": "황금",
+   "explanation": "Scutellariae Radix = 황금 (꿀풀과 Labiatae)\n대표 효능: 소염·해열(습열성 황달·장염 등) — baicalin\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✗ 세네가 (Senegae Radix) → 거담·진해(기관지염·폐렴)\n✔ 황금 (Scutellariae Radix) → 소염·해열(습열성 황달·장염 등)\n✗ 정력자 (Lepidii seu Descurainiae Semen) → 진해·평천·이뇨\n✗ 콜히쿰자 (Colchici Semen) → 통풍 발작\n✗ 단삼 (Salviae Miltiorrhizae Radix) → 협심증(관상동맥 확장)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 3,
+   "question": "[효능→생약 · Euphorbiaceae] '이뇨·준하(수종·흉만)'에 쓰는 생약은?",
+   "choices": [
+    "세신",
+    "대극",
+    "현호색",
+    "히드라스티스근",
+    "황련"
+   ],
+   "answer": "대극",
+   "explanation": "Euphorbiae Pekinensis Radix = 대극 (대극과 Euphorbiaceae)\n대표 효능: 이뇨·준하(수종·흉만) — ingol\n참고: 감초와 같이 쓰면 독성↑, 임부 금기(족보 2022-2·2023-2·2024-1)\n족보 등급 A (3개 연도 출제)\n\n보기 풀이\n✗ 세신 (Asari Radix et Rhizoma) → 해열·진통·진해(감기·축농증)\n✔ 대극 (Euphorbiae Pekinensis Radix) → 이뇨·준하(수종·흉만)\n✗ 현호색 (Corydalis Tuber) → 진통(월경통·위통·복통)\n✗ 히드라스티스근 (Hydrastidis Rhizoma) → 자궁출혈·월경과다 지혈\n✗ 황련 (Coptidis Rhizoma) → 세균성 설사(지사)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 4,
+   "question": "[효능→생약 · Euphorbiaceae] '완고한 변비(준하제)'에 쓰는 생약은?",
+   "choices": [
+    "고삼",
+    "파두",
+    "천마",
+    "인삼",
+    "대극"
+   ],
+   "answer": "파두",
+   "explanation": "Crotonis Semen = 파두 (대극과 Euphorbiaceae)\n대표 효능: 완고한 변비(준하제) — phorbol ester\n참고: phorbol ester(TPA)는 발암 촉진제, 준하는 croton oil\n족보 등급 A (3개 연도 출제)\n\n보기 풀이\n✗ 고삼 (Sophorae Radix) → 해열·고미건위\n✔ 파두 (Crotonis Semen) → 완고한 변비(준하제)\n✗ 천마 (Gastrodiae Rhizoma) → 두통·현기증(진정·진경)\n✗ 인삼 (Ginseng Radix) → 자양강장\n✗ 대극 (Euphorbiae Pekinensis Radix) → 이뇨·준하(수종·흉만)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 5,
+   "question": "[효능→생약 · Araliaceae] '발한·구풍·진통(관절통)'에 쓰는 생약은?",
+   "choices": [
+    "히드라스티스근",
+    "감초",
+    "인삼",
+    "삼칠",
+    "독활"
+   ],
+   "answer": "독활",
+   "explanation": "Araliae Continentalis Radix = 독활 (두릅나무과 Araliaceae)\n대표 효능: 발한·구풍·진통(관절통) — kaurenoic acid\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✗ 히드라스티스근 (Hydrastidis Rhizoma) → 자궁출혈·월경과다 지혈\n✗ 감초 (Glycyrrhizae Radix et Rhizoma) → 해독·약효 조화\n✗ 인삼 (Ginseng Radix) → 자양강장\n✗ 삼칠 (Notoginseng Radix et Rhizoma) → 지혈\n✔ 독활 (Araliae Continentalis Radix) → 발한·구풍·진통(관절통)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 6,
+   "question": "[효능→생약 · Araliaceae] '지혈'에 쓰는 생약은?",
+   "choices": [
+    "창출",
+    "독활",
+    "길경",
+    "삼칠",
+    "인삼"
+   ],
+   "answer": "삼칠",
+   "explanation": "Notoginseng Radix et Rhizoma = 삼칠 (두릅나무과 Araliaceae)\n대표 효능: 지혈 — notoginsenoside R₁\n참고: 지혈은 알코올 추출물(성분 지정 없음). notoginsenoside R₁은 오히려 t-PA↑ 혈전용해\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✗ 창출 (Atractylodis Rhizoma) → 방향성 건위(위내정수)\n✗ 독활 (Araliae Continentalis Radix) → 발한·구풍·진통(관절통)\n✗ 길경 (Platycodi Radix) → 거담·진해(기침·기관지염)\n✔ 삼칠 (Notoginseng Radix et Rhizoma) → 지혈\n✗ 인삼 (Ginseng Radix) → 자양강장\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 7,
+   "question": "[효능→생약 · Araliaceae] '자양강장'에 쓰는 생약은?",
+   "choices": [
+    "인삼",
+    "작약",
+    "삼칠",
+    "독활",
+    "스코폴리아근"
+   ],
+   "answer": "인삼",
+   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n대표 효능: 자양강장 — ginsenoside Rb₁\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✔ 인삼 (Ginseng Radix) → 자양강장\n✗ 작약 (Paeoniae Radix) → 수렴·완화·진경·진통\n✗ 삼칠 (Notoginseng Radix et Rhizoma) → 지혈\n✗ 독활 (Araliae Continentalis Radix) → 발한·구풍·진통(관절통)\n✗ 스코폴리아근 (Scopoliae Rhizoma) → 진경(위경련·위산과다·십이지장궤양)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 8,
+   "question": "[효능→생약 · Compositae] '안태(임신 유지)'에 쓰는 생약은?",
+   "choices": [
+    "목향",
+    "감초",
+    "창출",
+    "백출",
+    "다투라엽"
+   ],
+   "answer": "백출",
+   "explanation": "Atractylodis Rhizoma Alba = 백출 (국화과 Compositae)\n대표 효능: 안태(임신 유지) — atractylon\n참고: 족보 2023-2·2024-1 백출 효능 = 안태·방향성 건위\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✗ 목향 (Aucklandiae Radix) → 방향성 건위\n✗ 감초 (Glycyrrhizae Radix et Rhizoma) → 해독·약효 조화\n✗ 창출 (Atractylodis Rhizoma) → 방향성 건위(위내정수)\n✔ 백출 (Atractylodis Rhizoma Alba) → 안태(임신 유지)\n✗ 다투라엽 (Daturae Folium) → 천식(흡연제)·진경\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 9,
+   "question": "[효능→생약 · Compositae] '방향성 건위(위내정수)'에 쓰는 생약은?",
+   "choices": [
+    "다투라엽",
+    "천남성",
+    "히드라스티스근",
+    "대극",
+    "창출"
+   ],
+   "answer": "창출",
+   "explanation": "Atractylodis Rhizoma = 창출 (국화과 Compositae)\n대표 효능: 방향성 건위(위내정수) — β-eudesmol\n참고: 족보 2024-1 창출 용도 = 방향성 건위제\n족보 등급 S (4개 연도 출제)\n\n보기 풀이\n✗ 다투라엽 (Daturae Folium) → 천식(흡연제)·진경\n✗ 천남성 (Arisaematis Rhizoma) → 중풍·소아경기\n✗ 히드라스티스근 (Hydrastidis Rhizoma) → 자궁출혈·월경과다 지혈\n✗ 대극 (Euphorbiae Pekinensis Radix) → 이뇨·준하(수종·흉만)\n✔ 창출 (Atractylodis Rhizoma) → 방향성 건위(위내정수)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  },
+  {
+   "id": 10,
+   "question": "[효능→생약 · Ranunculaceae] '열성 하리(이질)'에 쓰는 생약은?",
+   "choices": [
+    "천오",
+    "황련",
+    "초오",
+    "백두옹",
+    "위령선"
+   ],
+   "answer": "백두옹",
+   "explanation": "Pulsatillae Radix = 백두옹 (미나리아재비과 Ranunculaceae)\n대표 효능: 열성 하리(이질) — pulsatilloside A~C\n참고: 항원충 작용은 전제·saponin\n족보 등급 A (2개 연도 출제)\n\n보기 풀이\n✗ 천오 (Aconiti Tuber) → 진통·진경(찬 기운으로 인한 통증·저림)\n✗ 황련 (Coptidis Rhizoma) → 세균성 설사(지사)\n✗ 초오 (Aconiti Ciliare Tuber) → 진통·강심(부자와 같은 용도)\n✔ 백두옹 (Pulsatillae Radix) → 열성 하리(이질)\n✗ 위령선 (Clematidis Radix et Rhizoma) → 목에 걸린 생선가시(골연화)\n근거: ④ 효능 데이터(창작 해설·족보)"
+  }
+ ]
+}

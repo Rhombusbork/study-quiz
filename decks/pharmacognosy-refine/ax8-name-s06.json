@@ -1,0 +1,77 @@
+{
+ "deckId": "pharmacognosy-refine-ax8-name-s06",
+ "subject": "생약학 족보",
+ "title": "★ ⑧ 라틴명→생약명 06 · 장미과·현삼과·꼭두서니과·방기과·마디풀과·벼과 (51~60)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[라틴명 · Rosaceae] Sanguisorbae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "지유",
+   "strict": true,
+   "explanation": "Sanguisorbae Radix = 지유 (장미과 Rosaceae)\n기원: 오이풀 Sanguisorba officinalis\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 2,
+   "question": "[라틴명 · Scrophulariaceae] Rehmanniae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "지황",
+   "strict": true,
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\n기원: 지황 Rehmannia glutinosa\n족보 등급 S (5개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 3,
+   "question": "[라틴명 · Scrophulariaceae] Rehmanniae Radix Preparata 의 한국어 생약명을 쓰시오.",
+   "answer": "숙지황",
+   "strict": true,
+   "explanation": "Rehmanniae Radix Preparata = 숙지황 (현삼과 Scrophulariaceae)\n기원: (같은 식물 가공품 — ⑦ 참고)\n족보 등급 S (6개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 4,
+   "question": "[라틴명 · Scrophulariaceae] Scrophulariae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "현삼",
+   "strict": true,
+   "explanation": "Scrophulariae Radix = 현삼 (현삼과 Scrophulariaceae)\n기원: 현삼 Scrophularia buergeriana, 중국현삼 Scrophularia ningpoensis\n족보 등급 S (5개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 5,
+   "question": "[라틴명 · Rubiaceae] Ipecacuanhae Radix et Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "토근",
+   "strict": true,
+   "explanation": "Ipecacuanhae Radix et Rhizoma = 토근 (꼭두서니과 Rubiaceae)\n기원: 토근 Cephaelis ipecacuanha\n족보 등급 S (4개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 6,
+   "question": "[라틴명 · Menispermaceae] Calumbae Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "칼룸바",
+   "strict": true,
+   "explanation": "Calumbae Radix = 칼룸바 (방기과 Menispermaceae)\n기원: 칼룸바 Jateorhiza columba\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 7,
+   "question": "[라틴명 · Menispermaceae] Sinomeni Caulis et Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "방기",
+   "strict": true,
+   "explanation": "Sinomeni Caulis et Rhizoma = 방기 (방기과 Menispermaceae)\n기원: 방기(청풍등) Sinomenium acutum\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 8,
+   "question": "[라틴명 · Polygonaceae] Polygoni Multiflori Radix 의 한국어 생약명을 쓰시오.",
+   "answer": "하수오",
+   "strict": true,
+   "explanation": "Polygoni Multiflori Radix = 하수오 (마디풀과 Polygonaceae)\n기원: 하수오 Polygonum multiflorum\n족보 등급 S (4개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 9,
+   "question": "[라틴명 · Polygonaceae] Rhei Radix et Rhizoma 의 한국어 생약명을 쓰시오.",
+   "answer": "대황",
+   "strict": true,
+   "explanation": "Rhei Radix et Rhizoma = 대황 (마디풀과 Polygonaceae)\n기원: 장엽대황 Rheum palmatum, 탕구트대황 Rheum tanguticum, 약용대황 Rheum officinale\n족보 등급 A (3개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  },
+  {
+   "id": 10,
+   "question": "[라틴명 · Gramineae] Coicis Semen 의 한국어 생약명을 쓰시오.",
+   "answer": "의이인",
+   "strict": true,
+   "explanation": "Coicis Semen = 의이인 (벼과 Gramineae)\n기원: 율무 Coix lacryma-jobi var. mayuen\n족보 등급 A (2개 연도 출제)\n근거: 기존 이름 축·족보(라틴명), origin_data"
+  }
+ ]
+}
