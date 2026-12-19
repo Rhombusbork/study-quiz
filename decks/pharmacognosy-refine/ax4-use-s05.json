@@ -1,0 +1,131 @@
+{
+ "deckId": "pharmacognosy-refine-ax4-use-s05",
+ "subject": "생약학 족보",
+ "title": "★ ④ 효능 05 · 산형과 (41~50)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능 · Umbelliferae] Saposhnikoviae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 안태(임신 유지)\nㄴ. 자궁출혈 지혈\nㄷ. 혈소판 응집 억제\nㄹ. 항종양",
+   "answer": [
+    "ㄷㄹ",
+    "ㄷ,ㄹ",
+    "ㄷ, ㄹ",
+    "ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Saposhnikoviae Radix = 방풍 (산형과 Umbelliferae)\n정답: ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 안태(임신 유지) → 백출(Atractylodis Rhizoma Alba)의 효능\n✗ ㄴ. 자궁출혈 지혈 → 히드라스티스근(Hydrastidis Rhizoma)의 효능\n✔ ㄷ. 혈소판 응집 억제 → 방풍의 효능·약리\n✔ ㄹ. 항종양 → 방풍의 효능·약리 (panaxynol)\n\n📊 족보 등급 S (5개 연도에 정답·주제로 출제)\n★ 족보: 방풍 성분 = chromone / 방풍 ↔ 해방풍(갯방풍) 구별\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능 · Umbelliferae] Angelicae Dahuricae Radix 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "oxypeucedanin · 치통·두통(해열·진통)",
+    "oxypeucedanin · 월경통·빈혈(부인과 질환)",
+    "ligustilide · 월경통·빈혈(부인과 질환)",
+    "hamaudol · 발한·해열(감기 두통)",
+    "hamaudol · 치통·두통(해열·진통)"
+   ],
+   "answer": "oxypeucedanin · 치통·두통(해열·진통)",
+   "explanation": "Angelicae Dahuricae Radix = 백지 (산형과 Umbelliferae)\n정답: oxypeucedanin · 치통·두통(해열·진통)\n\n카드 약리·응용\n약리:\n· 해열·진통\n· 중추신경 흥분: phellopterin(benzodiazepine 수용체 결합 억제), angelic acid\n· 항염증: imperatorin(COX-2 억제), byakangelicol\n· 백반증 개선: psoralen·8-methoxypsoralen 광감각 → UVA 조사(PUVA)\n· 백내장 개선: byakangelicin(aldose reductase 저해)\n· 지방분해 촉진(furanocoumarin), 혈관확장(imperatorin)\n응용: 해열·진통약 — 치통·두통. 항미생물 → 유방염·여드름·구강청결제, 노화방지 화장품\n\n보기 풀이\n✔ oxypeucedanin · 치통·두통(해열·진통) → 백지의 성분·효능\n✗ oxypeucedanin · 월경통·빈혈(부인과 질환) → 함정: oxypeucedanin은(는) 백지의 성분이 맞지만 '월경통·빈혈(부인과 질환)'은(는) 천궁(Cnidii Rhizoma)의 효능\n✗ ligustilide · 월경통·빈혈(부인과 질환) → 천궁(Cnidii Rhizoma)의 성분·효능\n✗ hamaudol · 발한·해열(감기 두통) → 방풍(Saposhnikoviae Radix)의 성분·효능\n✗ hamaudol · 치통·두통(해열·진통) → 함정: '치통·두통(해열·진통)'은(는) 백지의 효능이 맞지만 hamaudol은(는) 방풍(Saposhnikoviae Radix)의 성분\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: oxypeucedanin·imperatorin 0.7% → 백지 / 구릿대 = 백지 / furanocoumarin → 광감작(백반증)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능 · Umbelliferae] Angelicae Dahuricae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 자궁출혈 지혈\nㄴ. 항염증(COX-2 억제)\nㄷ. 백내장 개선(aldose reductase 저해)\nㄹ. 백반증 개선(광감작, PUVA)",
+   "answer": [
+    "ㄴㄷㄹ",
+    "ㄴ,ㄷ,ㄹ",
+    "ㄴ, ㄷ, ㄹ",
+    "ㄴ ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Angelicae Dahuricae Radix = 백지 (산형과 Umbelliferae)\n정답: ㄴ, ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 자궁출혈 지혈 → 히드라스티스근(Hydrastidis Rhizoma)의 효능\n✔ ㄴ. 항염증(COX-2 억제) → 백지의 효능·약리 (imperatorin)\n✔ ㄷ. 백내장 개선(aldose reductase 저해) → 백지의 효능·약리 (byakangelicin)\n✔ ㄹ. 백반증 개선(광감작, PUVA) → 백지의 효능·약리 (psoralen·8-methoxypsoralen)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: oxypeucedanin·imperatorin 0.7% → 백지 / 구릿대 = 백지 / furanocoumarin → 광감작(백반증)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 4,
+   "question": "[효능 · Umbelliferae] Angelicae Dahuricae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 열성 이질(하리)\nㄴ. 고혈압(reserpine)\nㄷ. 유방염·여드름(항미생물)\nㄹ. 중추신경 흥분",
+   "answer": [
+    "ㄷㄹ",
+    "ㄷ,ㄹ",
+    "ㄷ, ㄹ",
+    "ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Angelicae Dahuricae Radix = 백지 (산형과 Umbelliferae)\n정답: ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 열성 이질(하리) → 백두옹(Pulsatillae Radix)의 효능\n✗ ㄴ. 고혈압(reserpine) → 인도사목(Rauwolfiae Radix)의 효능\n✔ ㄷ. 유방염·여드름(항미생물) → 백지의 효능·약리\n✔ ㄹ. 중추신경 흥분 → 백지의 효능·약리 (phellopterin)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: oxypeucedanin·imperatorin 0.7% → 백지 / 구릿대 = 백지 / furanocoumarin → 광감작(백반증)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능 · Umbelliferae] Bupleuri Radix 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "oxypeucedanin · 치통·두통(해열·진통)",
+    "saikosaponin a·d · 구어혈·보혈(빈혈·월경통)",
+    "saikosaponin a·d · 간세포 보호",
+    "oxypeucedanin · 간세포 보호",
+    "decursin · 구어혈·보혈(빈혈·월경통)"
+   ],
+   "answer": "saikosaponin a·d · 간세포 보호",
+   "explanation": "Bupleuri Radix = 시호 (산형과 Umbelliferae)\n정답: saikosaponin a·d · 간세포 보호\n연결: saikosaponin → CCl₄ 간독성 억제(간세포 보호)\n\n카드 약리·응용\n약리:\n· 해열·진통·항경련(발열중추 억제)\n· 간세포 보호(CCl₄ 간독성 억제, saikosaponin)\n· 항염증: saikosaponin a·d(강함), 가열 추출 중 b₁·b₂로 변해 효과↑\n· 중추억제: 강한 진통(saikosaponin b·c), 진정\n· 면역증강, 항궤양(bupleuran), 암세포독성(saikosaponin d > a)\n응용: 해열·해독·진통·진해·소염약 — 감기, 급만성 기관지염, 폐렴, 기침\n\n보기 풀이\n✗ oxypeucedanin · 치통·두통(해열·진통) → 백지(Angelicae Dahuricae Radix)의 성분·효능\n✗ saikosaponin a·d · 구어혈·보혈(빈혈·월경통) → 함정: saikosaponin a·d은(는) 시호의 성분이 맞지만 '구어혈·보혈(빈혈·월경통)'은(는) 당귀(Angelicae Gigantis Radix)의 효능\n✔ saikosaponin a·d · 간세포 보호 → 시호의 성분·효능\n✗ oxypeucedanin · 간세포 보호 → 함정: '간세포 보호'은(는) 시호의 효능이 맞지만 oxypeucedanin은(는) 백지(Angelicae Dahuricae Radix)의 성분\n✗ decursin · 구어혈·보혈(빈혈·월경통) → 당귀(Angelicae Gigantis Radix)의 성분·효능\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: saikosaponin a 0.3% → 시호 / 시호 약리 = 간세포 보호\n근거: 족보 2023-2·2024-1 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능 · Umbelliferae] [족보 원형] Bupleuri Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 해열\nㄴ. 진정·진통\nㄷ. 항염증·항궤양\nㄹ. 간세포 보호",
+   "answer": [
+    "ㄱㄴㄷㄹ",
+    "ㄱ,ㄴ,ㄷ,ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ ㄴ ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Bupleuri Radix = 시호 (산형과 Umbelliferae)\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n보기 풀이\n✔ ㄱ. 해열 → 시호의 효능 (족보 2023-2·2024-1)\n✔ ㄴ. 진정·진통 → 시호의 효능 (족보 2023-2·2024-1)\n✔ ㄷ. 항염증·항궤양 → 시호의 효능 (족보 2023-2·2024-1)\n✔ ㄹ. 간세포 보호 → 시호의 효능 (족보 2023-2·2024-1)\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: saikosaponin a 0.3% → 시호 / 시호 약리 = 간세포 보호\n근거: 족보 2023-2·2024-1 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 7,
+   "question": "[효능 · Umbelliferae] Bupleuri Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 항염증·항궤양\nㄴ. 진정·진통\nㄷ. 혈압 상승\nㄹ. 해열",
+   "answer": [
+    "ㄱㄴㄹ",
+    "ㄱ,ㄴ,ㄹ",
+    "ㄱ, ㄴ, ㄹ",
+    "ㄱ ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Bupleuri Radix = 시호 (산형과 Umbelliferae)\n정답: ㄱ, ㄴ, ㄹ\n\n보기 풀이\n✔ ㄱ. 항염증·항궤양 → 시호의 효능·약리 (saikosaponin a·d·bupleuran)\n✔ ㄴ. 진정·진통 → 시호의 효능·약리 (saikosaponin b·c(진통))\n✗ ㄷ. 혈압 상승 → 시호의 효능 아님(자료에 '효능 아님'으로 명시)\n✔ ㄹ. 해열 → 시호의 효능·약리\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: saikosaponin a 0.3% → 시호 / 시호 약리 = 간세포 보호\n근거: 족보 2023-2·2024-1 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 8,
+   "question": "[효능 · Umbelliferae] Bupleuri Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 지혈\nㄴ. 면역증강\nㄷ. 사하\nㄹ. 감기·기관지염·기침",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Bupleuri Radix = 시호 (산형과 Umbelliferae)\n정답: ㄴ, ㄹ\n\n보기 풀이\n✗ ㄱ. 지혈 → 시호의 효능 아님(자료에 '효능 아님'으로 명시)\n✔ ㄴ. 면역증강 → 시호의 효능·약리\n✗ ㄷ. 사하 → 시호의 효능 아님(자료에 '효능 아님'으로 명시)\n✔ ㄹ. 감기·기관지염·기침 → 시호의 효능·약리\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: saikosaponin a 0.3% → 시호 / 시호 약리 = 간세포 보호\n근거: 족보 2023-2·2024-1 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능 · Umbelliferae] Bupleuri Radix 의 효능·약리로 알맞지 않은 것은?",
+   "choices": [
+    "혈압 상승",
+    "항염증·항궤양",
+    "해열",
+    "간세포 보호",
+    "진정·진통"
+   ],
+   "answer": "혈압 상승",
+   "explanation": "Bupleuri Radix = 시호 (산형과 Umbelliferae)\n정답: 혈압 상승 — 시호의 효능이 아님\n\n보기 풀이\n✔ 혈압 상승 → 시호의 효능 아님\n✗ 항염증·항궤양 → 시호의 효능 맞음\n✗ 해열 → 시호의 효능 맞음\n✗ 간세포 보호 → 시호의 효능 맞음\n✗ 진정·진통 → 시호의 효능 맞음\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: saikosaponin a 0.3% → 시호 / 시호 약리 = 간세포 보호\n근거: 족보 2023-2·2024-1 / 창작 해설(효능 축·카드 덱) / 창작 해설(효능 아닌 것 축)"
+  },
+  {
+   "id": 10,
+   "question": "[효능 · Umbelliferae] Cnidii Rhizoma 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "ligustilide · 간세포 보호",
+    "saikosaponin a·d · 간세포 보호",
+    "nodakenin · 감기 두통·몸살",
+    "nodakenin · 월경통·빈혈(부인과 질환)",
+    "ligustilide · 월경통·빈혈(부인과 질환)"
+   ],
+   "answer": "ligustilide · 월경통·빈혈(부인과 질환)",
+   "explanation": "Cnidii Rhizoma = 천궁 (산형과 Umbelliferae)\n정답: ligustilide · 월경통·빈혈(부인과 질환)\n\n카드 약리·응용\n약리:\n· 진경·진정: ligustilide, cnidilide, senkyunolide\n· 혈관확장·혈압강하\n· 뇌세포 보호(falcarindiol), 면역증강(cnidirhan)\n· 진통, 항균\n응용: 진정·진경·진통·보혈강장·구어혈 — 부인과 질환(빈혈·월경통)\n\n보기 풀이\n✗ ligustilide · 간세포 보호 → 함정: ligustilide은(는) 천궁의 성분이 맞지만 '간세포 보호'은(는) 시호(Bupleuri Radix)의 효능\n✗ saikosaponin a·d · 간세포 보호 → 시호(Bupleuri Radix)의 성분·효능\n✗ nodakenin · 감기 두통·몸살 → 강활(Osterici seu Notopterygii Radix et Rhizoma)의 성분·효능\n✗ nodakenin · 월경통·빈혈(부인과 질환) → 함정: '월경통·빈혈(부인과 질환)'은(는) 천궁의 효능이 맞지만 nodakenin은(는) 강활(Osterici seu Notopterygii Radix et Rhizoma)의 성분\n✔ ligustilide · 월경통·빈혈(부인과 질환) → 천궁의 성분·효능\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: 천궁 효능 = 진경·진정·혈압강하·혈류개선 / phthalide(cnidilide·ligustilide) → 천궁 / 사물탕 구성 생약\n근거: 족보 2023-2·2024-1 / 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}

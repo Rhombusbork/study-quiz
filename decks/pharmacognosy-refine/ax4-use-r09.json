@@ -1,0 +1,131 @@
+{
+ "deckId": "pharmacognosy-refine-ax4-use-r09",
+ "subject": "생약학 족보",
+ "title": "④ 효능 (드묾) 09 · 십자화과·메꽃과·측백나무과·주목과·야자과 (81~90)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능 · Cruciferae] Lepidii seu Descurainiae Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 통풍 발작\nㄴ. 강심·이뇨\nㄷ. 갱년기 증상\nㄹ. 진해·평천·이뇨",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Lepidii seu Descurainiae Semen = 정력자 (십자화과 Cruciferae)\n정답: ㄴ, ㄹ\n\n보기 풀이\n✗ ㄱ. 통풍 발작 → 콜히쿰자(Colchici Semen)의 효능\n✔ ㄴ. 강심·이뇨 → 정력자의 효능·약리\n✗ ㄷ. 갱년기 증상 → 승마(Cimicifugae Rhizoma)의 효능\n✔ ㄹ. 진해·평천·이뇨 → 정력자의 효능·약리 (helveticoside)\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 카드(⚠ 해당 칸은 일반 지식 보충 표시 — 약전·교재 원문 미확인) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능 · Convolvulaceae] Cuscutae Semen 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "sinigrin · 자양강장(발기부전·유정)",
+    "sinigrin · 피부 자극 습포제(기관지염·신경통)",
+    "pharbitin · 준하(강한 사하)·이뇨",
+    "hyperoside · 자양강장(발기부전·유정)",
+    "hyperoside · 준하(강한 사하)·이뇨"
+   ],
+   "answer": "hyperoside · 자양강장(발기부전·유정)",
+   "explanation": "Cuscutae Semen = 토사자 (메꽃과 Convolvulaceae)\n정답: hyperoside · 자양강장(발기부전·유정)\n\n카드 약리·응용\n약리:\n· 보신·강정(한방)\n· 항산화\n응용: 자양강장 — 양위(발기부전), 유정, 요통, 빈뇨, 시력 감퇴\n\n보기 풀이\n✗ sinigrin · 자양강장(발기부전·유정) → 함정: '자양강장(발기부전·유정)'은(는) 토사자의 효능이 맞지만 sinigrin은(는) 개자(Brassicae Semen)의 성분\n✗ sinigrin · 피부 자극 습포제(기관지염·신경통) → 개자(Brassicae Semen)의 성분·효능\n✗ pharbitin · 준하(강한 사하)·이뇨 → 견우자(Pharbitidis Semen)의 성분·효능\n✔ hyperoside · 자양강장(발기부전·유정) → 토사자의 성분·효능\n✗ hyperoside · 준하(강한 사하)·이뇨 → 함정: hyperoside은(는) 토사자의 성분이 맞지만 '준하(강한 사하)·이뇨'은(는) 견우자(Pharbitidis Semen)의 효능\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n근거: 카드(⚠ 해당 칸은 일반 지식 보충 표시 — 약전·교재 원문 미확인) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능 · Convolvulaceae] Cuscutae Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 항산화\nㄴ. 보신·강정\nㄷ. 고혈압(reserpine)\nㄹ. 피부 자극 습포제",
+   "answer": [
+    "ㄱㄴ",
+    "ㄱ,ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ ㄴ"
+   ],
+   "strict": true,
+   "explanation": "Cuscutae Semen = 토사자 (메꽃과 Convolvulaceae)\n정답: ㄱ, ㄴ\n\n보기 풀이\n✔ ㄱ. 항산화 → 토사자의 효능·약리\n✔ ㄴ. 보신·강정 → 토사자의 효능·약리\n✗ ㄷ. 고혈압(reserpine) → 인도사목(Rauwolfiae Radix)의 효능\n✗ ㄹ. 피부 자극 습포제 → 개자(Brassicae Semen)의 효능\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n근거: 카드(⚠ 해당 칸은 일반 지식 보충 표시 — 약전·교재 원문 미확인) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 4,
+   "question": "[효능 · Cupressaceae] Thujae Semen 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "cedrol · 진정·자양·완하(불면·심계·변비)",
+    "cedrol · 한센병(나병)",
+    "linoleic acid · 촌충 구제(구충)",
+    "linoleic acid · 진정·자양·완하(불면·심계·변비)",
+    "hydnocarpic acid · 한센병(나병)"
+   ],
+   "answer": "cedrol · 진정·자양·완하(불면·심계·변비)",
+   "explanation": "Thujae Semen = 백자인 (측백나무과 Cupressaceae)\n정답: cedrol · 진정·자양·완하(불면·심계·변비)\n연결: 족보 2025-2 구충·살충 효능이 없는 것 = 백자인\n\n카드 약리·응용\n약리:\n· 진정·안신(한방)\n· 완하(지방유)\n응용: 진정·자양·완하 — 불면, 심계, 변비\n\n보기 풀이\n✔ cedrol · 진정·자양·완하(불면·심계·변비) → 백자인의 성분·효능\n✗ cedrol · 한센병(나병) → 함정: cedrol은(는) 백자인의 성분이 맞지만 '한센병(나병)'은(는) 대풍자(Hydnocarpi Semen)의 효능\n✗ linoleic acid · 촌충 구제(구충) → 비자(Torreyae Semen)의 성분·효능\n✗ linoleic acid · 진정·자양·완하(불면·심계·변비) → 함정: '진정·자양·완하(불면·심계·변비)'은(는) 백자인의 효능이 맞지만 linoleic acid은(는) 비자(Torreyae Semen)의 성분\n✗ hydnocarpic acid · 한센병(나병) → 대풍자(Hydnocarpi Semen)의 성분·효능\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n근거: 족보 2025-2 / 카드(⚠ 해당 칸은 일반 지식 보충 표시 — 약전·교재 원문 미확인) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능 · Cupressaceae] Thujae Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 진정·자양·완하(불면·심계·변비)\nㄴ. 구충·살충\nㄷ. 습진·화상 연고\nㄹ. 완하",
+   "answer": [
+    "ㄱㄹ",
+    "ㄱ,ㄹ",
+    "ㄱ, ㄹ",
+    "ㄱ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Thujae Semen = 백자인 (측백나무과 Cupressaceae)\n정답: ㄱ, ㄹ\n\n보기 풀이\n✔ ㄱ. 진정·자양·완하(불면·심계·변비) → 백자인의 효능·약리 (cedrol)\n✗ ㄴ. 구충·살충 → 백자인의 효능 아님(자료에 '효능 아님'으로 명시)\n✗ ㄷ. 습진·화상 연고 → 자근(Lithospermi Radix)의 효능\n✔ ㄹ. 완하 → 백자인의 효능·약리 (지방유)\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n근거: 족보 2025-2 / 카드(⚠ 해당 칸은 일반 지식 보충 표시 — 약전·교재 원문 미확인) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능 · Taxaceae] Torreyae Semen 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "cedrol · 진정·자양·완하(불면·심계·변비)",
+    "arecoline · 촌충 구제(구충)",
+    "arecoline · 조충 구제(구충)",
+    "linoleic acid · 진정·자양·완하(불면·심계·변비)",
+    "linoleic acid · 촌충 구제(구충)"
+   ],
+   "answer": "linoleic acid · 촌충 구제(구충)",
+   "explanation": "Torreyae Semen = 비자 (주목과 Taxaceae)\n정답: linoleic acid · 촌충 구제(구충)\n연결: 구충 성분은 카드에 이름 없음(페놀에 녹는 성분). 성분 축에 대표 성분이 없어 지방유 주성분 linoleic acid를 씀\n\n카드 약리·응용\n약리:\n· 구충: 고양이 촌충을 구제하는 성분(물·에테르·알코올에 녹지 않고 페놀에 녹음) — 구충병에 유효\n· 간세포·뇌세포 보호(lignan)\n응용: 구충 및 촌충 구제\n\n보기 풀이\n✗ cedrol · 진정·자양·완하(불면·심계·변비) → 백자인(Thujae Semen)의 성분·효능\n✗ arecoline · 촌충 구제(구충) → 함정: '촌충 구제(구충)'은(는) 비자의 효능이 맞지만 arecoline은(는) 빈랑자(Arecae Semen)의 성분\n✗ arecoline · 조충 구제(구충) → 빈랑자(Arecae Semen)의 성분·효능\n✗ linoleic acid · 진정·자양·완하(불면·심계·변비) → 함정: linoleic acid은(는) 비자의 성분이 맞지만 '진정·자양·완하(불면·심계·변비)'은(는) 백자인(Thujae Semen)의 효능\n✔ linoleic acid · 촌충 구제(구충) → 비자의 성분·효능\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n★ 족보: 구충·살충 생약: 비자·빈랑자·대풍자·여로·고삼·데리스근·백부근\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 7,
+   "question": "[효능 · Taxaceae] Torreyae Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 초기 녹내장\nㄴ. 간세포·뇌세포 보호\nㄷ. 구풍(복부 팽만)\nㄹ. 촌충 구제(구충)",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Torreyae Semen = 비자 (주목과 Taxaceae)\n정답: ㄴ, ㄹ\n\n보기 풀이\n✗ ㄱ. 초기 녹내장 → 카라발두(Physostigmatis Semen)의 효능\n✔ ㄴ. 간세포·뇌세포 보호 → 비자의 효능·약리 (lignan)\n✗ ㄷ. 구풍(복부 팽만) → 육두구(Myristicae Semen)의 효능\n✔ ㄹ. 촌충 구제(구충) → 비자의 효능·약리 (linoleic acid)\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n★ 족보: 구충·살충 생약: 비자·빈랑자·대풍자·여로·고삼·데리스근·백부근\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 8,
+   "question": "[효능 · Palmae] Arecae Semen 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "arecoline · 조충 구제(구충)",
+    "arecoline · 불면증(최면·진정)",
+    "linoleic acid · 촌충 구제(구충)",
+    "linoleic acid · 조충 구제(구충)",
+    "sanjoinine A · 불면증(최면·진정)"
+   ],
+   "answer": "arecoline · 조충 구제(구충)",
+   "explanation": "Arecae Semen = 빈랑자 (야자과 Palmae)\n정답: arecoline · 조충 구제(구충)\n\n카드 약리·응용\n약리:\n· 구충(조충)\n· 건위\n· 부교감신경 흥분(arecoline — muscarinic 작용약), 중추 흥분\n· 항바이러스·항진균\n응용: 건위·소화·수렴·구충약(조충 구제)\n\n보기 풀이\n✔ arecoline · 조충 구제(구충) → 빈랑자의 성분·효능\n✗ arecoline · 불면증(최면·진정) → 함정: arecoline은(는) 빈랑자의 성분이 맞지만 '불면증(최면·진정)'은(는) 산조인(Zizyphi Semen)의 효능\n✗ linoleic acid · 촌충 구제(구충) → 비자(Torreyae Semen)의 성분·효능\n✗ linoleic acid · 조충 구제(구충) → 함정: '조충 구제(구충)'은(는) 빈랑자의 효능이 맞지만 linoleic acid은(는) 비자(Torreyae Semen)의 성분\n✗ sanjoinine A · 불면증(최면·진정) → 산조인(Zizyphi Semen)의 성분·효능\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: 구충·살충 생약 → 빈랑자 / arecoline = pyridine alkaloid\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능 · Palmae] Arecae Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 최토\nㄴ. 건위·소화·수렴\nㄷ. 부교감신경 흥분(muscarinic 작용약)\nㄹ. 중풍·소아경기",
+   "answer": [
+    "ㄴㄷ",
+    "ㄴ,ㄷ",
+    "ㄴ, ㄷ",
+    "ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Arecae Semen = 빈랑자 (야자과 Palmae)\n정답: ㄴ, ㄷ\n\n보기 풀이\n✗ ㄱ. 최토 → 토근(Ipecacuanhae Radix et Rhizoma)의 효능\n✔ ㄴ. 건위·소화·수렴 → 빈랑자의 효능·약리\n✔ ㄷ. 부교감신경 흥분(muscarinic 작용약) → 빈랑자의 효능·약리 (arecoline)\n✗ ㄹ. 중풍·소아경기 → 천남성(Arisaematis Rhizoma)의 효능\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: 구충·살충 생약 → 빈랑자 / arecoline = pyridine alkaloid\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 10,
+   "question": "[효능 · Palmae] Arecae Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 자궁출혈 지혈\nㄴ. 중추 흥분\nㄷ. 항바이러스·항진균\nㄹ. 숙취(주독) 해소",
+   "answer": [
+    "ㄴㄷ",
+    "ㄴ,ㄷ",
+    "ㄴ, ㄷ",
+    "ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Arecae Semen = 빈랑자 (야자과 Palmae)\n정답: ㄴ, ㄷ\n\n보기 풀이\n✗ ㄱ. 자궁출혈 지혈 → 히드라스티스근(Hydrastidis Rhizoma)의 효능\n✔ ㄴ. 중추 흥분 → 빈랑자의 효능·약리\n✔ ㄷ. 항바이러스·항진균 → 빈랑자의 효능·약리\n✗ ㄹ. 숙취(주독) 해소 → 갈화(Puerariae Flos)의 효능\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: 구충·살충 생약 → 빈랑자 / arecoline = pyridine alkaloid\n근거: 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}

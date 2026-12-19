@@ -1,0 +1,130 @@
+{
+ "deckId": "pharmacognosy-refine-ax4-use-s19",
+ "subject": "생약학 족보",
+ "title": "★ ④ 효능 19 · 마디풀과·벼과·백합과 (181~190)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능 · Polygonaceae] Polygoni Multiflori Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 뇌세포 보호\nㄴ. 명목(눈을 밝게)\nㄷ. 조충 구제\nㄹ. 항산화",
+   "answer": [
+    "ㄱㄹ",
+    "ㄱ,ㄹ",
+    "ㄱ, ㄹ",
+    "ㄱ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Polygoni Multiflori Radix = 하수오 (마디풀과 Polygonaceae)\n정답: ㄱ, ㄹ\n\n보기 풀이\n✔ ㄱ. 뇌세포 보호 → 하수오의 효능·약리\n✗ ㄴ. 명목(눈을 밝게) → 결명자(Cassiae Semen)의 효능\n✗ ㄷ. 조충 구제 → 빈랑자(Arecae Semen)의 효능\n✔ ㄹ. 항산화 → 하수오의 효능·약리 (stilbene glucoside)\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: stilbene glucoside → 하수오(지표) / Bornträger 반응 → 하수오·대황(anthraquinone)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능 · Polygonaceae] Rhei Radix et Rhizoma 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "2,3,5,4′-tetrahydroxystilbene-2-O-β-D-glucoside · 사하·보혈·강장",
+    "asparagine · 해열·지갈·이뇨",
+    "sennoside A · 해열·지갈·이뇨",
+    "sennoside A · 대장성 사하제",
+    "2,3,5,4′-tetrahydroxystilbene-2-O-β-D-glucoside · 대장성 사하제"
+   ],
+   "answer": "sennoside A · 대장성 사하제",
+   "explanation": "Rhei Radix et Rhizoma = 대황 (마디풀과 Polygonaceae)\n정답: sennoside A · 대장성 사하제\n연결: sennoside → 장내세균 → rhein anthrone(대장성 사하). 채취 후 1년 이상 지난 것 사용\n\n카드 약리·응용\n약리:\n· 사하: sennoside(배당체)는 흡수되지 않고 대장으로 → 장내세균이 rhein anthrone으로 분해 → 장 연동↑·수분 흡수 억제\n· 유리형 anthrone이 있으면 복통·구토 → 채취 후 1년 이상 지난 것을 사용\n· 항미생물, 수렴(tannin), 건위(소량), 이담, 항염증\n응용: 대장성 사하제(대량), 소염성 건위약(소량), 변비에 의한 복통, 화농성 종창\n\n보기 풀이\n✗ 2,3,5,4′-tetrahydroxystilbene-2-O-β-D-glucoside · 사하·보혈·강장 → 하수오(Polygoni Multiflori Radix)의 성분·효능\n✗ asparagine · 해열·지갈·이뇨 → 노근(Phragmitis Rhizoma)의 성분·효능\n✗ sennoside A · 해열·지갈·이뇨 → 함정: sennoside A은(는) 대황의 성분이 맞지만 '해열·지갈·이뇨'은(는) 노근(Phragmitis Rhizoma)의 효능\n✔ sennoside A · 대장성 사하제 → 대황의 성분·효능\n✗ 2,3,5,4′-tetrahydroxystilbene-2-O-β-D-glucoside · 대장성 사하제 → 함정: '대장성 사하제'은(는) 대황의 효능이 맞지만 2,3,5,4′-tetrahydroxystilbene-2-O-β-D-glucoside은(는) 하수오(Polygoni Multiflori Radix)의 성분\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 신선한 대황 복통 성분 = (유리형) anthrone / 금문대황 아닌 것 = R. rhaponticum / 대황 라틴명 Rhei Radix et Rhizoma / Bornträger → 대황 / 임부 금기 → 대황\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능 · Polygonaceae] Rhei Radix et Rhizoma 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 불면증(최면)\nㄴ. 수렴\nㄷ. 소염성 건위(소량)\nㄹ. 초기 녹내장",
+   "answer": [
+    "ㄴㄷ",
+    "ㄴ,ㄷ",
+    "ㄴ, ㄷ",
+    "ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Rhei Radix et Rhizoma = 대황 (마디풀과 Polygonaceae)\n정답: ㄴ, ㄷ\n\n보기 풀이\n✗ ㄱ. 불면증(최면) → 산조인(Zizyphi Semen)의 효능\n✔ ㄴ. 수렴 → 대황의 효능·약리 (tannin)\n✔ ㄷ. 소염성 건위(소량) → 대황의 효능·약리\n✗ ㄹ. 초기 녹내장 → 카라발두(Physostigmatis Semen)의 효능\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 신선한 대황 복통 성분 = (유리형) anthrone / 금문대황 아닌 것 = R. rhaponticum / 대황 라틴명 Rhei Radix et Rhizoma / Bornträger → 대황 / 임부 금기 → 대황\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 4,
+   "question": "[효능 · Polygonaceae] Rhei Radix et Rhizoma 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 화농성 종창\nㄴ. 급성 심부전(정맥주사 강심)\nㄷ. 이담·항염증·항미생물\nㄹ. 자궁출혈 지혈",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Rhei Radix et Rhizoma = 대황 (마디풀과 Polygonaceae)\n정답: ㄱ, ㄷ\n\n보기 풀이\n✔ ㄱ. 화농성 종창 → 대황의 효능·약리\n✗ ㄴ. 급성 심부전(정맥주사 강심) → 스트로판투스(Strophanthi Semen)의 효능\n✔ ㄷ. 이담·항염증·항미생물 → 대황의 효능·약리\n✗ ㄹ. 자궁출혈 지혈 → 히드라스티스근(Hydrastidis Rhizoma)의 효능\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 신선한 대황 복통 성분 = (유리형) anthrone / 금문대황 아닌 것 = R. rhaponticum / 대황 라틴명 Rhei Radix et Rhizoma / Bornträger → 대황 / 임부 금기 → 대황\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능 · Gramineae] Coicis Semen 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "asparagine · 항암·배농",
+    "coixenolide · 대장성 사하제",
+    "asparagine · 해열·지갈·이뇨",
+    "sennoside A · 대장성 사하제",
+    "coixenolide · 항암·배농"
+   ],
+   "answer": "coixenolide · 항암·배농",
+   "explanation": "Coicis Semen = 의이인 (벼과 Gramineae)\n정답: coixenolide · 항암·배농\n연결: coixenolide = 항암 성분\n\n카드 약리·응용\n약리:\n· 항암: coixenolide\n· 혈당강하(coixan)\n· 소염·진통·진정\n응용: 배농·이뇨(부종·각기·방광결석)·소염·자양·강장·진통·진정\n\n보기 풀이\n✗ asparagine · 항암·배농 → 함정: '항암·배농'은(는) 의이인의 효능이 맞지만 asparagine은(는) 노근(Phragmitis Rhizoma)의 성분\n✗ coixenolide · 대장성 사하제 → 함정: coixenolide은(는) 의이인의 성분이 맞지만 '대장성 사하제'은(는) 대황(Rhei Radix et Rhizoma)의 효능\n✗ asparagine · 해열·지갈·이뇨 → 노근(Phragmitis Rhizoma)의 성분·효능\n✗ sennoside A · 대장성 사하제 → 대황(Rhei Radix et Rhizoma)의 성분·효능\n✔ coixenolide · 항암·배농 → 의이인의 성분·효능\n\n📊 족보 등급 A (2개 연도에 정답·주제로 출제)\n★ 족보: 의이인 항암 성분 = coixenolide\n근거: 카드(⚠ 해당 칸은 일반 지식 보충 표시 — 약전·교재 원문 미확인) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능 · Gramineae] Coicis Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 소염·진통·진정\nㄴ. 급성 심부전(정맥주사 강심)\nㄷ. 혈당강하\nㄹ. 대장성 사하제",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Coicis Semen = 의이인 (벼과 Gramineae)\n정답: ㄱ, ㄷ\n\n보기 풀이\n✔ ㄱ. 소염·진통·진정 → 의이인의 효능·약리\n✗ ㄴ. 급성 심부전(정맥주사 강심) → 스트로판투스(Strophanthi Semen)의 효능\n✔ ㄷ. 혈당강하 → 의이인의 효능·약리 (coixan)\n✗ ㄹ. 대장성 사하제 → 대황(Rhei Radix et Rhizoma)의 효능\n\n📊 족보 등급 A (2개 연도에 정답·주제로 출제)\n★ 족보: 의이인 항암 성분 = coixenolide\n근거: 카드(⚠ 해당 칸은 일반 지식 보충 표시 — 약전·교재 원문 미확인) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 7,
+   "question": "[효능 · Gramineae] Coicis Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 이뇨(부종·각기·방광결석)\nㄴ. 지한(땀을 멈춤)\nㄷ. 촌충 구제\nㄹ. 자양·강장",
+   "answer": [
+    "ㄱㄹ",
+    "ㄱ,ㄹ",
+    "ㄱ, ㄹ",
+    "ㄱ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Coicis Semen = 의이인 (벼과 Gramineae)\n정답: ㄱ, ㄹ\n\n보기 풀이\n✔ ㄱ. 이뇨(부종·각기·방광결석) → 의이인의 효능·약리\n✗ ㄴ. 지한(땀을 멈춤) → 황기(Astragali Radix)의 효능\n✗ ㄷ. 촌충 구제 → 비자(Torreyae Semen)의 효능\n✔ ㄹ. 자양·강장 → 의이인의 효능·약리\n\n📊 족보 등급 A (2개 연도에 정답·주제로 출제)\n★ 족보: 의이인 항암 성분 = coixenolide\n근거: 카드(⚠ 해당 칸은 일반 지식 보충 표시 — 약전·교재 원문 미확인) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 8,
+   "question": "[효능 · Liliaceae] Allii Bulbus 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "alliin · 건위·살균·구충(향신료)",
+    "sibiricoside · 건위·살균·구충(향신료)",
+    "sibiricoside · 자양강장(병후 허약)",
+    "lilioside · 진해·거담·진정",
+    "alliin · 진해·거담·진정"
+   ],
+   "answer": "alliin · 건위·살균·구충(향신료)",
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\n정답: alliin · 건위·살균·구충(향신료)\n연결: alliin(무취 전구체) → alliinase → allicin(냄새·항미생물)\n\n카드 약리·응용\n약리:\n· 항미생물: allicin이 효소의 thiol기와 반응 → 항세균·항진균(Candida)·항트리코모나스·구충\n· 순환계: 혈중 콜레스테롤·중성지방↓, 혈소판 응집 억제\n· 항암: S-allylcysteine, diallyl sulfide(CYP2E1 억제)\n· allicin + 비타민 B₁ → allithiamine(B₁ 분해효소에 안정, 흡수 잘 됨)\n응용: 건위·발한·이뇨·정장·살균·구충약, 향신료\n\n보기 풀이\n✔ alliin · 건위·살균·구충(향신료) → 대산의 성분·효능\n✗ sibiricoside · 건위·살균·구충(향신료) → 함정: '건위·살균·구충(향신료)'은(는) 대산의 효능이 맞지만 sibiricoside은(는) 황정(Polygonati Rhizoma)의 성분\n✗ sibiricoside · 자양강장(병후 허약) → 황정(Polygonati Rhizoma)의 성분·효능\n✗ lilioside · 진해·거담·진정 → 백합(Lilii Bulbus)의 성분·효능\n✗ alliin · 진해·거담·진정 → 함정: alliin은(는) 대산의 성분이 맞지만 '진해·거담·진정'은(는) 백합(Lilii Bulbus)의 효능\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 대산 = Allii Bulbus / 자극성 냄새 = allicin(alliin에서 alliinase로 생성)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능 · Liliaceae] Allii Bulbus 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 항암\nㄴ. 항세균·항진균·항트리코모나스\nㄷ. 고혈압(reserpine)\nㄹ. 콜레스테롤·중성지방 저하·혈소판 응집 억제",
+   "answer": [
+    "ㄱㄴㄹ",
+    "ㄱ,ㄴ,ㄹ",
+    "ㄱ, ㄴ, ㄹ",
+    "ㄱ ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\n정답: ㄱ, ㄴ, ㄹ\n\n보기 풀이\n✔ ㄱ. 항암 → 대산의 효능·약리 (S-allylcysteine·diallyl sulfide)\n✔ ㄴ. 항세균·항진균·항트리코모나스 → 대산의 효능·약리 (allicin)\n✗ ㄷ. 고혈압(reserpine) → 인도사목(Rauwolfiae Radix)의 효능\n✔ ㄹ. 콜레스테롤·중성지방 저하·혈소판 응집 억제 → 대산의 효능·약리\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 대산 = Allii Bulbus / 자극성 냄새 = allicin(alliin에서 alliinase로 생성)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 10,
+   "question": "[효능 · Liliaceae] Allii Bulbus 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 중풍·소아경기\nㄴ. allithiamine 생성(비타민 B₁ 흡수)\nㄷ. 각성(중추 흥분)\nㄹ. 발한·이뇨·정장",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\n정답: ㄴ, ㄹ\n\n보기 풀이\n✗ ㄱ. 중풍·소아경기 → 천남성(Arisaematis Rhizoma)의 효능\n✔ ㄴ. allithiamine 생성(비타민 B₁ 흡수) → 대산의 효능·약리 (allicin)\n✗ ㄷ. 각성(중추 흥분) → 커피두(Coffeae Semen)의 효능\n✔ ㄹ. 발한·이뇨·정장 → 대산의 효능·약리\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 대산 = Allii Bulbus / 자극성 냄새 = allicin(alliin에서 alliinase로 생성)\n근거: 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}

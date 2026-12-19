@@ -1,0 +1,131 @@
+{
+ "deckId": "pharmacognosy-refine-ax4-use-s11",
+ "subject": "생약학 족보",
+ "title": "★ ④ 효능 11 · 미나리아재비과 (101~110)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능 · Ranunculaceae] Pulsatillae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 항암\nㄴ. 최토\nㄷ. 아메바성 적리균 억제\nㄹ. 트리코모나스 살충",
+   "answer": [
+    "ㄱㄷㄹ",
+    "ㄱ,ㄷ,ㄹ",
+    "ㄱ, ㄷ, ㄹ",
+    "ㄱ ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Pulsatillae Radix = 백두옹 (미나리아재비과 Ranunculaceae)\n정답: ㄱ, ㄷ, ㄹ\n\n보기 풀이\n✔ ㄱ. 항암 → 백두옹의 효능·약리 (deoxypodophyllotoxin·pulsatilla saponin D)\n✗ ㄴ. 최토 → 토근(Ipecacuanhae Radix et Rhizoma)의 효능\n✔ ㄷ. 아메바성 적리균 억제 → 백두옹의 효능·약리 (전제·saponin)\n✔ ㄹ. 트리코모나스 살충 → 백두옹의 효능·약리\n\n📊 족보 등급 A (2개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능 · Ranunculaceae] Pulsatillae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 코피·치질 출혈\nㄴ. 간세포 보호\nㄷ. 기억력 개선\nㄹ. 안태(임신 유지)",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Pulsatillae Radix = 백두옹 (미나리아재비과 Ranunculaceae)\n정답: ㄱ, ㄷ\n\n보기 풀이\n✔ ㄱ. 코피·치질 출혈 → 백두옹의 효능·약리\n✗ ㄴ. 간세포 보호 → 시호(Bupleuri Radix)의 효능\n✔ ㄷ. 기억력 개선 → 백두옹의 효능·약리\n✗ ㄹ. 안태(임신 유지) → 백출(Atractylodis Rhizoma Alba)의 효능\n\n📊 족보 등급 A (2개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능 · Ranunculaceae] Aconiti Lateralis Radix Preparata 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "aconitine · 갱년기 증상",
+    "berberine · 세균성 설사(지사)",
+    "berberine · 진통·강심·강장(신진대사 항진)",
+    "cimigenol · 갱년기 증상",
+    "aconitine · 진통·강심·강장(신진대사 항진)"
+   ],
+   "answer": "aconitine · 진통·강심·강장(신진대사 항진)",
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 (미나리아재비과 Ranunculaceae)\n정답: aconitine · 진통·강심·강장(신진대사 항진)\n연결: 강심 = higenamine(족보 2022-2), 진통 = mesaconitine이 가장 강함\n\n카드 약리·응용\n약리:\n· 강심: higenamine(β-수용체 작용약 유사, diterpene alkaloid가 아님), coryneine\n· 진통: mesaconitine > aconitine > hypaconitine\n· 항염증: aconitine류, ignavine\n· 혈당강하: glycan aconitan A\n· 부정맥 작용: beiwutine > mesaconitine > aconitine > hypaconitine\n응용: 한방: 진통·강심·강장·흥분·신진대사 항진 — 사지관절 마비, 허약체질 복통·설사\n\n보기 풀이\n✗ aconitine · 갱년기 증상 → 함정: aconitine은(는) 부자의 성분이 맞지만 '갱년기 증상'은(는) 승마(Cimicifugae Rhizoma)의 효능\n✗ berberine · 세균성 설사(지사) → 황련(Coptidis Rhizoma)의 성분·효능\n✗ berberine · 진통·강심·강장(신진대사 항진) → 함정: '진통·강심·강장(신진대사 항진)'은(는) 부자의 효능이 맞지만 berberine은(는) 황련(Coptidis Rhizoma)의 성분\n✗ cimigenol · 갱년기 증상 → 승마(Cimicifugae Rhizoma)의 성분·효능\n✔ aconitine · 진통·강심·강장(신진대사 항진) → 부자의 성분·효능\n\n📊 족보 등급 S (7개 연도에 정답·주제로 출제)\n★ 족보: 진통 순서 mesaconitine > aconitine > hypaconitine / 강심 성분 higenamine / 법제 → aconine(저독성) / 법제 필수: 부자·천오·초오 / 임부 금기 → 부자\n근거: 족보 2022-2(higenamine 강심)·2024-1(해열 아님)·진통 순서 2022-2~2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 4,
+   "question": "[효능 · Ranunculaceae] Aconiti Lateralis Radix Preparata 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 진통(mesaconitine > aconitine > hypaconitine)\nㄴ. 항염증\nㄷ. 강심\nㄹ. 해열",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 (미나리아재비과 Ranunculaceae)\n정답: ㄱ, ㄴ, ㄷ\n\n보기 풀이\n✔ ㄱ. 진통(mesaconitine > aconitine > hypaconitine) → 부자의 효능·약리 (mesaconitine)\n✔ ㄴ. 항염증 → 부자의 효능·약리 (aconitine류·ignavine)\n✔ ㄷ. 강심 → 부자의 효능·약리 (higenamine·coryneine)\n✗ ㄹ. 해열 → 부자의 효능 아님(자료에 '효능 아님'으로 명시)\n\n📊 족보 등급 S (7개 연도에 정답·주제로 출제)\n★ 족보: 진통 순서 mesaconitine > aconitine > hypaconitine / 강심 성분 higenamine / 법제 → aconine(저독성) / 법제 필수: 부자·천오·초오 / 임부 금기 → 부자\n근거: 족보 2022-2(higenamine 강심)·2024-1(해열 아님)·진통 순서 2022-2~2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능 · Ranunculaceae] Aconiti Lateralis Radix Preparata 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 사하\nㄴ. 사지관절 마비·허약체질 복통·설사\nㄷ. 진해·거담\nㄹ. 혈당강하",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 (미나리아재비과 Ranunculaceae)\n정답: ㄴ, ㄹ\n\n보기 풀이\n✗ ㄱ. 사하 → 부자의 효능 아님(자료에 '효능 아님'으로 명시)\n✔ ㄴ. 사지관절 마비·허약체질 복통·설사 → 부자의 효능·약리\n✗ ㄷ. 진해·거담 → 부자의 효능 아님(자료에 '효능 아님'으로 명시)\n✔ ㄹ. 혈당강하 → 부자의 효능·약리 (aconitan A)\n\n📊 족보 등급 S (7개 연도에 정답·주제로 출제)\n★ 족보: 진통 순서 mesaconitine > aconitine > hypaconitine / 강심 성분 higenamine / 법제 → aconine(저독성) / 법제 필수: 부자·천오·초오 / 임부 금기 → 부자\n근거: 족보 2022-2(higenamine 강심)·2024-1(해열 아님)·진통 순서 2022-2~2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능 · Ranunculaceae] Aconiti Lateralis Radix Preparata 의 효능·약리로 알맞지 않은 것은?",
+   "choices": [
+    "진통·강심·강장(신진대사 항진)",
+    "항염증",
+    "강심",
+    "해열",
+    "혈당강하"
+   ],
+   "answer": "해열",
+   "explanation": "Aconiti Lateralis Radix Preparata = 부자 (미나리아재비과 Ranunculaceae)\n정답: 해열 — 부자의 효능이 아님\n\n보기 풀이\n✗ 진통·강심·강장(신진대사 항진) → 부자의 효능 맞음\n✗ 항염증 → 부자의 효능 맞음\n✗ 강심 → 부자의 효능 맞음\n✔ 해열 → 부자의 효능 아님\n✗ 혈당강하 → 부자의 효능 맞음\n\n📊 족보 등급 S (7개 연도에 정답·주제로 출제)\n★ 족보: 진통 순서 mesaconitine > aconitine > hypaconitine / 강심 성분 higenamine / 법제 → aconine(저독성) / 법제 필수: 부자·천오·초오 / 임부 금기 → 부자\n근거: 족보 2022-2(higenamine 강심)·2024-1(해열 아님)·진통 순서 2022-2~2025-2 / 창작 해설(효능 축·카드 덱) / 창작 해설(효능 아닌 것 축)"
+  },
+  {
+   "id": 7,
+   "question": "[효능 · Ranunculaceae] Aconiti Tuber 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "berberine · 진통·진경(찬 기운으로 인한 통증·저림)",
+    "aconitine · 진통·진경(찬 기운으로 인한 통증·저림)",
+    "pulsatilloside A~C · 열성 하리(이질)",
+    "berberine · 세균성 설사(지사)",
+    "aconitine · 열성 하리(이질)"
+   ],
+   "answer": "aconitine · 진통·진경(찬 기운으로 인한 통증·저림)",
+   "explanation": "Aconiti Tuber = 천오 (미나리아재비과 Ranunculaceae)\n정답: aconitine · 진통·진경(찬 기운으로 인한 통증·저림)\n\n카드 약리·응용\n약리:\n· (다른 생약)는 양기를 보충, 오두(천오)는 냉증 등 찬 기운으로 인한 통증·저림에\n· aconitine: 강심, 일시적 혈압강하\n· 부종 억제, κ-opioid receptor 활성 → 모르핀 의존 억제\n응용: 한방: 진통·진경·강장\n\n보기 풀이\n✗ berberine · 진통·진경(찬 기운으로 인한 통증·저림) → 함정: '진통·진경(찬 기운으로 인한 통증·저림)'은(는) 천오의 효능이 맞지만 berberine은(는) 황련(Coptidis Rhizoma)의 성분\n✔ aconitine · 진통·진경(찬 기운으로 인한 통증·저림) → 천오의 성분·효능\n✗ pulsatilloside A~C · 열성 하리(이질) → 백두옹(Pulsatillae Radix)의 성분·효능\n✗ berberine · 세균성 설사(지사) → 황련(Coptidis Rhizoma)의 성분·효능\n✗ aconitine · 열성 하리(이질) → 함정: aconitine은(는) 천오의 성분이 맞지만 '열성 하리(이질)'은(는) 백두옹(Pulsatillae Radix)의 효능\n\n📊 족보 등급 S (6개 연도에 정답·주제로 출제)\n★ 족보: 부자 = 자근, 천오 = 모근 / 오두는 감초·검은콩으로 법제\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 8,
+   "question": "[효능 · Ranunculaceae] Aconiti Tuber 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 강심·일시적 혈압강하\nㄴ. 부종 억제\nㄷ. 모르핀 의존 억제(κ-opioid receptor)\nㄹ. 조충 구제",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Aconiti Tuber = 천오 (미나리아재비과 Ranunculaceae)\n정답: ㄱ, ㄴ, ㄷ\n\n보기 풀이\n✔ ㄱ. 강심·일시적 혈압강하 → 천오의 효능·약리 (aconitine)\n✔ ㄴ. 부종 억제 → 천오의 효능·약리\n✔ ㄷ. 모르핀 의존 억제(κ-opioid receptor) → 천오의 효능·약리\n✗ ㄹ. 조충 구제 → 빈랑자(Arecae Semen)의 효능\n\n📊 족보 등급 S (6개 연도에 정답·주제로 출제)\n★ 족보: 부자 = 자근, 천오 = 모근 / 오두는 감초·검은콩으로 법제\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능 · Ranunculaceae] Aconiti Ciliare Tuber 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "hydrastine · 진통·강심(부자와 같은 용도)",
+    "hydrastine · 자궁출혈·월경과다 지혈",
+    "aconitine · 진통·강심(부자와 같은 용도)",
+    "aconitine · 열성 하리(이질)",
+    "pulsatilloside A~C · 열성 하리(이질)"
+   ],
+   "answer": "aconitine · 진통·강심(부자와 같은 용도)",
+   "explanation": "Aconiti Ciliare Tuber = 초오 (미나리아재비과 Ranunculaceae)\n정답: aconitine · 진통·강심(부자와 같은 용도)\n\n카드 약리·응용\n약리:\n· 발모 촉진(Wnt/β-catenin 활성)\n· 진통·강심((다른 생약) 참조)\n응용: (다른 생약)와 같으나 (다른 생약)만큼 쓰이지 않음\n\n보기 풀이\n✗ hydrastine · 진통·강심(부자와 같은 용도) → 함정: '진통·강심(부자와 같은 용도)'은(는) 초오의 효능이 맞지만 hydrastine은(는) 히드라스티스근(Hydrastidis Rhizoma)의 성분\n✗ hydrastine · 자궁출혈·월경과다 지혈 → 히드라스티스근(Hydrastidis Rhizoma)의 성분·효능\n✔ aconitine · 진통·강심(부자와 같은 용도) → 초오의 성분·효능\n✗ aconitine · 열성 하리(이질) → 함정: aconitine은(는) 초오의 성분이 맞지만 '열성 하리(이질)'은(는) 백두옹(Pulsatillae Radix)의 효능\n✗ pulsatilloside A~C · 열성 하리(이질) → 백두옹(Pulsatillae Radix)의 성분·효능\n\n📊 족보 등급 A (2개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 10,
+   "question": "[효능 · Ranunculaceae] Aconiti Ciliare Tuber 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 발모 촉진(Wnt/β-catenin)\nㄴ. 협심증(관상동맥 확장)\nㄷ. 진통·강심(부자와 같은 용도)\nㄹ. 이담(담즙 분비)",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Aconiti Ciliare Tuber = 초오 (미나리아재비과 Ranunculaceae)\n정답: ㄱ, ㄷ\n\n보기 풀이\n✔ ㄱ. 발모 촉진(Wnt/β-catenin) → 초오의 효능·약리\n✗ ㄴ. 협심증(관상동맥 확장) → 단삼(Salviae Miltiorrhizae Radix)의 효능\n✔ ㄷ. 진통·강심(부자와 같은 용도) → 초오의 효능·약리 (aconitine)\n✗ ㄹ. 이담(담즙 분비) → 울금(Curcumae Radix)의 효능\n\n📊 족보 등급 A (2개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}

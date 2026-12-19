@@ -1,0 +1,132 @@
+{
+ "deckId": "pharmacognosy-refine-ax4-use-r06",
+ "subject": "생약학 족보",
+ "title": "④ 효능 (드묾) 06 · 꼭두서니과·벼과·백합과 (51~60)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능 · Rubiaceae] Morindae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 초기 녹내장\nㄴ. 각성(중추 흥분)\nㄷ. 뼈 보호(파골세포 억제)\nㄹ. 항우울·스트레스 저항",
+   "answer": [
+    "ㄷㄹ",
+    "ㄷ,ㄹ",
+    "ㄷ, ㄹ",
+    "ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Morindae Radix = 파극천 (꼭두서니과 Rubiaceae)\n정답: ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 초기 녹내장 → 카라발두(Physostigmatis Semen)의 효능\n✗ ㄴ. 각성(중추 흥분) → 커피두(Coffeae Semen)의 효능\n✔ ㄷ. 뼈 보호(파골세포 억제) → 파극천의 효능·약리 (anthraquinone)\n✔ ㄹ. 항우울·스트레스 저항 → 파극천의 효능·약리 (oligosaccharide(MW-97·nystose))\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능 · Rubiaceae] Morindae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 류머티스·각기 통증\nㄴ. 농업용 살충제\nㄷ. 치통·두통\nㄹ. 혈당강하·항균·항염증",
+   "answer": [
+    "ㄱㄹ",
+    "ㄱ,ㄹ",
+    "ㄱ, ㄹ",
+    "ㄱ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Morindae Radix = 파극천 (꼭두서니과 Rubiaceae)\n정답: ㄱ, ㄹ\n\n보기 풀이\n✔ ㄱ. 류머티스·각기 통증 → 파극천의 효능·약리\n✗ ㄴ. 농업용 살충제 → 데리스근(Tuba Radix)의 효능\n✗ ㄷ. 치통·두통 → 백지(Angelicae Dahuricae Radix)의 효능\n✔ ㄹ. 혈당강하·항균·항염증 → 파극천의 효능·약리\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능 · Rubiaceae] Coffeae Semen 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "monotropein · 보신·강장(임포텐스·불임)",
+    "alizarin · 지혈(혈액응고시간 단축)",
+    "caffeine · 각성(중추 흥분)",
+    "caffeine · 지혈(혈액응고시간 단축)",
+    "monotropein · 각성(중추 흥분)"
+   ],
+   "answer": "caffeine · 각성(중추 흥분)",
+   "explanation": "Coffeae Semen = 커피두 (꼭두서니과 Rubiaceae)\n정답: caffeine · 각성(중추 흥분)\n\n카드 약리·응용\n약리:\n· 중추 흥분: 대뇌피질 → 졸음 제거\n· 강심·이뇨: caffeine(심근 수축력↑, 관상동맥 확장, 사구체 여과↑)\n· chlorogenic acid: 장 연동 촉진\n응용: 각성제, caffeine 제조 원료, 기호 음료\n\n보기 풀이\n✗ monotropein · 보신·강장(임포텐스·불임) → 파극천(Morindae Radix)의 성분·효능\n✗ alizarin · 지혈(혈액응고시간 단축) → 천초근(Rubiae Radix)의 성분·효능\n✔ caffeine · 각성(중추 흥분) → 커피두의 성분·효능\n✗ caffeine · 지혈(혈액응고시간 단축) → 함정: caffeine은(는) 커피두의 성분이 맞지만 '지혈(혈액응고시간 단축)'은(는) 천초근(Rubiae Radix)의 효능\n✗ monotropein · 각성(중추 흥분) → 함정: '각성(중추 흥분)'은(는) 커피두의 효능이 맞지만 monotropein은(는) 파극천(Morindae Radix)의 성분\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: 커피두 과명 = 꼭두서니과 Rubiaceae\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 4,
+   "question": "[효능 · Rubiaceae] Coffeae Semen 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 피부 자극 습포제\nㄴ. 장 연동 촉진\nㄷ. 강심·이뇨\nㄹ. caffeine 원료",
+   "answer": [
+    "ㄴㄷㄹ",
+    "ㄴ,ㄷ,ㄹ",
+    "ㄴ, ㄷ, ㄹ",
+    "ㄴ ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Coffeae Semen = 커피두 (꼭두서니과 Rubiaceae)\n정답: ㄴ, ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 피부 자극 습포제 → 개자(Brassicae Semen)의 효능\n✔ ㄴ. 장 연동 촉진 → 커피두의 효능·약리 (chlorogenic acid)\n✔ ㄷ. 강심·이뇨 → 커피두의 효능·약리 (caffeine)\n✔ ㄹ. caffeine 원료 → 커피두의 효능·약리\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: 커피두 과명 = 꼭두서니과 Rubiaceae\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능 · Gramineae] Phragmitis Rhizoma 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "cylindrin · 해열·지갈·이뇨",
+    "asparagine · 항암·배농",
+    "coixenolide · 항암·배농",
+    "asparagine · 해열·지갈·이뇨",
+    "cylindrin · 이뇨·지혈"
+   ],
+   "answer": "asparagine · 해열·지갈·이뇨",
+   "explanation": "Phragmitis Rhizoma = 노근 (벼과 Gramineae)\n정답: asparagine · 해열·지갈·이뇨\n연결: 한방에서 열을 내리는 것으로 봄(실험적 효능은 밝혀지지 않음)\n\n카드 약리·응용\n약리:\n· 한방에서 열을 내리는 것으로 봄(실험적 효능은 밝혀지지 않음)\n응용: 해열·지갈·이뇨약 — 소변불리, 소갈, 구역, 딸꾹질, 변비\n\n보기 풀이\n✗ cylindrin · 해열·지갈·이뇨 → 함정: '해열·지갈·이뇨'은(는) 노근의 효능이 맞지만 cylindrin은(는) 모근(Imperatae Rhizoma)의 성분\n✗ asparagine · 항암·배농 → 함정: asparagine은(는) 노근의 성분이 맞지만 '항암·배농'은(는) 의이인(Coicis Semen)의 효능\n✗ coixenolide · 항암·배농 → 의이인(Coicis Semen)의 성분·효능\n✔ asparagine · 해열·지갈·이뇨 → 노근의 성분·효능\n✗ cylindrin · 이뇨·지혈 → 모근(Imperatae Rhizoma)의 성분·효능\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능 · Gramineae] Phragmitis Rhizoma 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 해열·지갈·이뇨\nㄴ. 중풍·소아경기\nㄷ. 구역·딸꾹질·변비\nㄹ. 급성 심부전(정맥주사 강심)",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Phragmitis Rhizoma = 노근 (벼과 Gramineae)\n정답: ㄱ, ㄷ\n\n보기 풀이\n✔ ㄱ. 해열·지갈·이뇨 → 노근의 효능·약리 (asparagine)\n✗ ㄴ. 중풍·소아경기 → 천남성(Arisaematis Rhizoma)의 효능\n✔ ㄷ. 구역·딸꾹질·변비 → 노근의 효능·약리\n✗ ㄹ. 급성 심부전(정맥주사 강심) → 스트로판투스(Strophanthi Semen)의 효능\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 7,
+   "question": "[효능 · Gramineae] Imperatae Rhizoma 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "cylindrin · 항암·배농",
+    "coixenolide · 항암·배농",
+    "asparagine · 해열·지갈·이뇨",
+    "cylindrin · 이뇨·지혈",
+    "asparagine · 이뇨·지혈"
+   ],
+   "answer": "cylindrin · 이뇨·지혈",
+   "explanation": "Imperatae Rhizoma = 모근 (벼과 Gramineae)\n정답: cylindrin · 이뇨·지혈\n\n카드 약리·응용\n약리:\n· 이뇨(K⁺염)\n· 지혈, 항염증\n응용: 이뇨·지혈·해열약 — 소변불리, 부종, 토혈·코피\n\n보기 풀이\n✗ cylindrin · 항암·배농 → 함정: cylindrin은(는) 모근의 성분이 맞지만 '항암·배농'은(는) 의이인(Coicis Semen)의 효능\n✗ coixenolide · 항암·배농 → 의이인(Coicis Semen)의 성분·효능\n✗ asparagine · 해열·지갈·이뇨 → 노근(Phragmitis Rhizoma)의 성분·효능\n✔ cylindrin · 이뇨·지혈 → 모근의 성분·효능\n✗ asparagine · 이뇨·지혈 → 함정: '이뇨·지혈'은(는) 모근의 효능이 맞지만 asparagine은(는) 노근(Phragmitis Rhizoma)의 성분\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 카드(⚠ 해당 칸은 일반 지식 보충 표시 — 약전·교재 원문 미확인) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 8,
+   "question": "[효능 · Gramineae] Imperatae Rhizoma 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 급성 심부전(정맥주사 강심)\nㄴ. 통풍 발작\nㄷ. 이뇨\nㄹ. 해열",
+   "answer": [
+    "ㄷㄹ",
+    "ㄷ,ㄹ",
+    "ㄷ, ㄹ",
+    "ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Imperatae Rhizoma = 모근 (벼과 Gramineae)\n정답: ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 급성 심부전(정맥주사 강심) → 스트로판투스(Strophanthi Semen)의 효능\n✗ ㄴ. 통풍 발작 → 콜히쿰자(Colchici Semen)의 효능\n✔ ㄷ. 이뇨 → 모근의 효능·약리 (K⁺염)\n✔ ㄹ. 해열 → 모근의 효능·약리\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 카드(⚠ 해당 칸은 일반 지식 보충 표시 — 약전·교재 원문 미확인) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능 · Liliaceae] Allii Fistulosi Bulbus 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "allicin · 발한·해열(감기 초기)",
+    "alliin · 발한·해열(감기 초기)",
+    "allicin · 진해·거담·진정",
+    "lilioside · 진해·거담·진정",
+    "alliin · 건위·살균·구충(향신료)"
+   ],
+   "answer": "allicin · 발한·해열(감기 초기)",
+   "explanation": "Allii Fistulosi Bulbus = 총백 (백합과 Liliaceae)\n정답: allicin · 발한·해열(감기 초기)\n\n카드 약리·응용\n약리:\n· 발한·해표((다른 생약)의 동류 생약)\n응용: 발한·해열 — 감기 초기\n\n보기 풀이\n✔ allicin · 발한·해열(감기 초기) → 총백의 성분·효능\n✗ alliin · 발한·해열(감기 초기) → 함정: '발한·해열(감기 초기)'은(는) 총백의 효능이 맞지만 alliin은(는) 대산(Allii Bulbus)의 성분\n✗ allicin · 진해·거담·진정 → 함정: allicin은(는) 총백의 성분이 맞지만 '진해·거담·진정'은(는) 백합(Lilii Bulbus)의 효능\n✗ lilioside · 진해·거담·진정 → 백합(Lilii Bulbus)의 성분·효능\n✗ alliin · 건위·살균·구충(향신료) → 대산(Allii Bulbus)의 성분·효능\n\n📊 족보 등급 C (0개 연도에 정답·주제로 출제)\n근거: 카드(⚠ 해당 칸은 일반 지식 보충 표시 — 약전·교재 원문 미확인) / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 10,
+   "question": "[효능 · Liliaceae] Liriopis seu Ophiopogonis Tuber 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "ophiopogonin D · 통풍 발작",
+    "ophiopogonin D · 진해·거담·자양강장",
+    "allicin · 발한·해열(감기 초기)",
+    "colchicine · 통풍 발작",
+    "allicin · 진해·거담·자양강장"
+   ],
+   "answer": "ophiopogonin D · 진해·거담·자양강장",
+   "explanation": "Liriopis seu Ophiopogonis Tuber = 맥문동 (백합과 Liliaceae)\n정답: ophiopogonin D · 진해·거담·자양강장\n\n카드 약리·응용\n약리:\n· 해열·진해·거담\n· 항염증, 항과민(ophiopogonin D: IgM 억제)\n· 혈당강하, 뇌세포 보호(생맥산 = 인삼·맥문동·오미자)\n응용: 진해·거담·자양강장·이뇨·지갈, 점활성 소염\n\n보기 풀이\n✗ ophiopogonin D · 통풍 발작 → 함정: ophiopogonin D은(는) 맥문동의 성분이 맞지만 '통풍 발작'은(는) 콜히쿰자(Colchici Semen)의 효능\n✔ ophiopogonin D · 진해·거담·자양강장 → 맥문동의 성분·효능\n✗ allicin · 발한·해열(감기 초기) → 총백(Allii Fistulosi Bulbus)의 성분·효능\n✗ colchicine · 통풍 발작 → 콜히쿰자(Colchici Semen)의 성분·효능\n✗ allicin · 진해·거담·자양강장 → 함정: '진해·거담·자양강장'은(는) 맥문동의 효능이 맞지만 allicin은(는) 총백(Allii Fistulosi Bulbus)의 성분\n\n📊 족보 등급 B (1개 연도에 정답·주제로 출제)\n★ 족보: 맥문동 확인시험 = saponin(기포·LB) / 맥문동 라틴명 Liriopis seu Ophiopogonis Tuber\n근거: 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "deckId": "pharmacognosy-refine-ax4-use-s08",
+ "subject": "생약학 족보",
+ "title": "★ ④ 효능 08 · 꿀풀과·대극과 (71~80)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능 · Labiatae] Salviae Miltiorrhizae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 간세포 보호\nㄴ. 지한\nㄷ. 뇌세포 보호\nㄹ. 활혈·조경(월경부조)",
+   "answer": [
+    "ㄱㄷㄹ",
+    "ㄱ,ㄷ,ㄹ",
+    "ㄱ, ㄷ, ㄹ",
+    "ㄱ ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n정답: ㄱ, ㄷ, ㄹ\n\n보기 풀이\n✔ ㄱ. 간세포 보호 → 단삼의 효능·약리 (물추출물)\n✗ ㄴ. 지한 → 단삼의 효능 아님(자료에 '효능 아님'으로 명시)\n✔ ㄷ. 뇌세포 보호 → 단삼의 효능·약리 (salvianic acid A·tanshinone IIA)\n✔ ㄹ. 활혈·조경(월경부조) → 단삼의 효능·약리\n\n📊 족보 등급 S (5개 연도에 정답·주제로 출제)\n★ 족보: salvianolic acid 4.1% → 단삼 / tanshinone = diterpenoid → 단삼 / 단삼 → 협심증(관상동맥 확장)\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능 · Labiatae] Salviae Miltiorrhizae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 진해·거담\nㄴ. 항암\nㄷ. 알코올섭취억제\nㄹ. HIV-1 integrase 억제",
+   "answer": [
+    "ㄴㄷㄹ",
+    "ㄴ,ㄷ,ㄹ",
+    "ㄴ, ㄷ, ㄹ",
+    "ㄴ ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n정답: ㄴ, ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 진해·거담 → 단삼의 효능 아님(자료에 '효능 아님'으로 명시)\n✔ ㄴ. 항암 → 단삼의 효능·약리 (tanshinone 유도체)\n✔ ㄷ. 알코올섭취억제 → 단삼의 효능·약리 (miltirone)\n✔ ㄹ. HIV-1 integrase 억제 → 단삼의 효능·약리 (lithospermic acid)\n\n📊 족보 등급 S (5개 연도에 정답·주제로 출제)\n★ 족보: salvianolic acid 4.1% → 단삼 / tanshinone = diterpenoid → 단삼 / 단삼 → 협심증(관상동맥 확장)\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능 · Labiatae] Salviae Miltiorrhizae Radix 의 효능·약리로 알맞지 않은 것은?",
+   "choices": [
+    "협심증(관상동맥 확장)",
+    "간세포 보호",
+    "뇌세포 보호",
+    "지한",
+    "활혈·조경(월경부조)"
+   ],
+   "answer": "지한",
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n정답: 지한 — 단삼의 효능이 아님\n\n보기 풀이\n✗ 협심증(관상동맥 확장) → 단삼의 효능 맞음\n✗ 간세포 보호 → 단삼의 효능 맞음\n✗ 뇌세포 보호 → 단삼의 효능 맞음\n✔ 지한 → 단삼의 효능 아님\n✗ 활혈·조경(월경부조) → 단삼의 효능 맞음\n\n📊 족보 등급 S (5개 연도에 정답·주제로 출제)\n★ 족보: salvianolic acid 4.1% → 단삼 / tanshinone = diterpenoid → 단삼 / 단삼 → 협심증(관상동맥 확장)\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱) / 창작 해설(효능 아닌 것 축)"
+  },
+  {
+   "id": 4,
+   "question": "[효능 · Labiatae] Scutellariae Radix 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "baicalin · 소염·해열(습열성 황달·장염 등)",
+    "baicalin · 이뇨·준하(수종·흉만)",
+    "tanshinone IIA · 소염·해열(습열성 황달·장염 등)",
+    "ingol · 이뇨·준하(수종·흉만)",
+    "tanshinone IIA · 협심증(관상동맥 확장)"
+   ],
+   "answer": "baicalin · 소염·해열(습열성 황달·장염 등)",
+   "explanation": "Scutellariae Radix = 황금 (꿀풀과 Labiatae)\n정답: baicalin · 소염·해열(습열성 황달·장염 등)\n\n카드 약리·응용\n약리:\n· 해열: baicalein\n· 항염증: baicalein, baicalin, wogonin\n· 이담: baicalin, baicalein (wogonin은 없음)\n· 죽상동맥경화 방지·혈압강하: baicalein\n· 진정(benzodiazepine 수용체: oroxylin A, wogonin)·간세포 보호: wogonin\n· 신경세포 보호: wogonin, baicalein\n응용: 소염·해열약 — 염증·출혈·발열성 질병, 습열성 황달, 두통, 결막염, 태동불안, 호흡기 감염, 위염, 장염\n\n보기 풀이\n✔ baicalin · 소염·해열(습열성 황달·장염 등) → 황금의 성분·효능\n✗ baicalin · 이뇨·준하(수종·흉만) → 함정: baicalin은(는) 황금의 성분이 맞지만 '이뇨·준하(수종·흉만)'은(는) 대극(Euphorbiae Pekinensis Radix)의 효능\n✗ tanshinone IIA · 소염·해열(습열성 황달·장염 등) → 함정: '소염·해열(습열성 황달·장염 등)'은(는) 황금의 효능이 맞지만 tanshinone IIA은(는) 단삼(Salviae Miltiorrhizae Radix)의 성분\n✗ ingol · 이뇨·준하(수종·흉만) → 대극(Euphorbiae Pekinensis Radix)의 성분·효능\n✗ tanshinone IIA · 협심증(관상동맥 확장) → 단삼(Salviae Miltiorrhizae Radix)의 성분·효능\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: baicalin·baicalein → 황금 / baicalin 10% → 황금(지표)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능 · Labiatae] Scutellariae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 이담\nㄴ. 해열\nㄷ. 진정(benzodiazepine 수용체)\nㄹ. 중풍·소아경기",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Scutellariae Radix = 황금 (꿀풀과 Labiatae)\n정답: ㄱ, ㄴ, ㄷ\n\n보기 풀이\n✔ ㄱ. 이담 → 황금의 효능·약리 (baicalin·baicalein(wogonin은 없음))\n✔ ㄴ. 해열 → 황금의 효능·약리 (baicalein)\n✔ ㄷ. 진정(benzodiazepine 수용체) → 황금의 효능·약리 (oroxylin A·wogonin)\n✗ ㄹ. 중풍·소아경기 → 천남성(Arisaematis Rhizoma)의 효능\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: baicalin·baicalein → 황금 / baicalin 10% → 황금(지표)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능 · Labiatae] Scutellariae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 간세포 보호\nㄴ. 태동불안\nㄷ. 죽상동맥경화 방지·혈압강하\nㄹ. 각성(중추 흥분)",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Scutellariae Radix = 황금 (꿀풀과 Labiatae)\n정답: ㄱ, ㄴ, ㄷ\n\n보기 풀이\n✔ ㄱ. 간세포 보호 → 황금의 효능·약리 (wogonin)\n✔ ㄴ. 태동불안 → 황금의 효능·약리\n✔ ㄷ. 죽상동맥경화 방지·혈압강하 → 황금의 효능·약리 (baicalein)\n✗ ㄹ. 각성(중추 흥분) → 커피두(Coffeae Semen)의 효능\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: baicalin·baicalein → 황금 / baicalin 10% → 황금(지표)\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 7,
+   "question": "[효능 · Euphorbiaceae] Euphorbiae Pekinensis Radix 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "ingol · 이뇨·준하(수종·흉만)",
+    "phorbol ester · 이뇨·준하(수종·흉만)",
+    "phorbol ester · 완고한 변비(준하제)",
+    "ingol · 협심증(관상동맥 확장)",
+    "tanshinone IIA · 협심증(관상동맥 확장)"
+   ],
+   "answer": "ingol · 이뇨·준하(수종·흉만)",
+   "explanation": "Euphorbiae Pekinensis Radix = 대극 (대극과 Euphorbiaceae)\n정답: ingol · 이뇨·준하(수종·흉만)\n연결: 감초와 같이 쓰면 독성↑, 임부 금기(족보 2022-2·2023-2·2024-1)\n\n카드 약리·응용\n약리:\n· 사하(ether·열탕 추출물)\n· 이뇨(신장염 수종에 임상 효과)\n· HIV-1 integrase 억제(flavonol glycoside gallate), 암세포독성(diterpenoid), 항진균(tannin)\n응용: 이뇨·준하약(峻下藥) — 수종, 흉만, 흉통, 담음, 적취\n\n보기 풀이\n✔ ingol · 이뇨·준하(수종·흉만) → 대극의 성분·효능\n✗ phorbol ester · 이뇨·준하(수종·흉만) → 함정: '이뇨·준하(수종·흉만)'은(는) 대극의 효능이 맞지만 phorbol ester은(는) 파두(Crotonis Semen)의 성분\n✗ phorbol ester · 완고한 변비(준하제) → 파두(Crotonis Semen)의 성분·효능\n✗ ingol · 협심증(관상동맥 확장) → 함정: ingol은(는) 대극의 성분이 맞지만 '협심증(관상동맥 확장)'은(는) 단삼(Salviae Miltiorrhizae Radix)의 효능\n✗ tanshinone IIA · 협심증(관상동맥 확장) → 단삼(Salviae Miltiorrhizae Radix)의 성분·효능\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 감초와 함께 쓰면 독성↑ → 대극\n근거: 족보 2022-2·2023-2·2024-1 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 8,
+   "question": "[효능 · Euphorbiaceae] Euphorbiae Pekinensis Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 고혈압(reserpine)\nㄴ. 안태(임신 유지)\nㄷ. 사하\nㄹ. HIV-1 integrase 억제",
+   "answer": [
+    "ㄷㄹ",
+    "ㄷ,ㄹ",
+    "ㄷ, ㄹ",
+    "ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Euphorbiae Pekinensis Radix = 대극 (대극과 Euphorbiaceae)\n정답: ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 고혈압(reserpine) → 인도사목(Rauwolfiae Radix)의 효능\n✗ ㄴ. 안태(임신 유지) → 백출(Atractylodis Rhizoma Alba)의 효능\n✔ ㄷ. 사하 → 대극의 효능·약리 (ether·열탕 추출물)\n✔ ㄹ. HIV-1 integrase 억제 → 대극의 효능·약리 (flavonol glycoside gallate)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 감초와 함께 쓰면 독성↑ → 대극\n근거: 족보 2022-2·2023-2·2024-1 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능 · Euphorbiaceae] Euphorbiae Pekinensis Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 초기 녹내장\nㄴ. 암세포독성\nㄷ. 백반증(멜라닌 생성 촉진)\nㄹ. 항진균",
+   "answer": [
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Euphorbiae Pekinensis Radix = 대극 (대극과 Euphorbiaceae)\n정답: ㄴ, ㄹ\n\n보기 풀이\n✗ ㄱ. 초기 녹내장 → 카라발두(Physostigmatis Semen)의 효능\n✔ ㄴ. 암세포독성 → 대극의 효능·약리 (diterpenoid)\n✗ ㄷ. 백반증(멜라닌 생성 촉진) → 보골지(Psoraleae Semen)의 효능\n✔ ㄹ. 항진균 → 대극의 효능·약리 (tannin)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 감초와 함께 쓰면 독성↑ → 대극\n근거: 족보 2022-2·2023-2·2024-1 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 10,
+   "question": "[효능 · Euphorbiaceae] Crotonis Semen 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "phorbol ester · 협심증(관상동맥 확장)",
+    "ingol · 이뇨·준하(수종·흉만)",
+    "tanshinone IIA · 협심증(관상동맥 확장)",
+    "ingol · 완고한 변비(준하제)",
+    "phorbol ester · 완고한 변비(준하제)"
+   ],
+   "answer": "phorbol ester · 완고한 변비(준하제)",
+   "explanation": "Crotonis Semen = 파두 (대극과 Euphorbiaceae)\n정답: phorbol ester · 완고한 변비(준하제)\n연결: phorbol ester(TPA)는 발암 촉진제, 준하는 croton oil\n\n카드 약리·응용\n약리:\n· 준하: croton oil이 소장 평활근에 직접 작용\n· 피부 자극(croton oil)\n· phorbol ester(TPA)는 강력한 발암 촉진제, crotin은 용혈\n응용: 완고한 변비(준하제), 동상 예방(피부 자극약)\n\n보기 풀이\n✗ phorbol ester · 협심증(관상동맥 확장) → 함정: phorbol ester은(는) 파두의 성분이 맞지만 '협심증(관상동맥 확장)'은(는) 단삼(Salviae Miltiorrhizae Radix)의 효능\n✗ ingol · 이뇨·준하(수종·흉만) → 대극(Euphorbiae Pekinensis Radix)의 성분·효능\n✗ tanshinone IIA · 협심증(관상동맥 확장) → 단삼(Salviae Miltiorrhizae Radix)의 성분·효능\n✗ ingol · 완고한 변비(준하제) → 함정: '완고한 변비(준하제)'은(는) 파두의 효능이 맞지만 ingol은(는) 대극(Euphorbiae Pekinensis Radix)의 성분\n✔ phorbol ester · 완고한 변비(준하제) → 파두의 성분·효능\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: 파두 발암·독성 성분 = phorbol ester\n근거: 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}

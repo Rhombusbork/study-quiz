@@ -1,0 +1,132 @@
+{
+ "deckId": "pharmacognosy-refine-ax4-use-s16",
+ "subject": "생약학 족보",
+ "title": "★ ④ 효능 16 · 협죽도과·지치과·작약과·장미과 (151~160)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[효능 · Apocynaceae] Rauwolfiae Radix 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "reserpine · 급성 심부전(정맥주사 강심)",
+    "dichotomin · 해열·거담(진해거담약)",
+    "G-strophanthin · 급성 심부전(정맥주사 강심)",
+    "reserpine · 고혈압(혈압강하제)",
+    "dichotomin · 고혈압(혈압강하제)"
+   ],
+   "answer": "reserpine · 고혈압(혈압강하제)",
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n정답: reserpine · 고혈압(혈압강하제)\n연결: reserpine → catecholamine 고갈(족보 2025-2)\n\n카드 약리·응용\n약리:\n· 혈압강하·진정·최면: reserpine → 말초 catecholamine 고갈 → 지속적 혈압강하·심박수 감소, 중추 serotonin 고갈 → 진정\n· ajmalicine(= raubasine): α-수용체 차단, 뇌혈류 증가\n· ajmaline: 항부정맥(현재 판매 안 됨)\n응용: 혈압강하제, 정신안정제, reserpine 제조 원료(동맥성 고혈압, thiazide계 이뇨제와 병용)\n\n보기 풀이\n✗ reserpine · 급성 심부전(정맥주사 강심) → 함정: reserpine은(는) 인도사목의 성분이 맞지만 '급성 심부전(정맥주사 강심)'은(는) 스트로판투스(Strophanthi Semen)의 효능\n✗ dichotomin · 해열·거담(진해거담약) → 은시호(Stellariae seu Gypsophilae Radix)의 성분·효능\n✗ G-strophanthin · 급성 심부전(정맥주사 강심) → 스트로판투스(Strophanthi Semen)의 성분·효능\n✔ reserpine · 고혈압(혈압강하제) → 인도사목의 성분·효능\n✗ dichotomin · 고혈압(혈압강하제) → 함정: '고혈압(혈압강하제)'은(는) 인도사목의 효능이 맞지만 dichotomin은(는) 은시호(Stellariae seu Gypsophilae Radix)의 성분\n\n📊 족보 등급 S (6개 연도에 정답·주제로 출제)\n★ 족보: reserpine 0.8% → 인도사목 / 산지: 인도\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 2,
+   "question": "[효능 · Apocynaceae] Rauwolfiae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 진정·정신안정\nㄴ. α 차단·뇌혈류 증가\nㄷ. 항부정맥\nㄹ. 각성",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n정답: ㄱ, ㄴ, ㄷ\n\n보기 풀이\n✔ ㄱ. 진정·정신안정 → 인도사목의 효능·약리 (reserpine)\n✔ ㄴ. α 차단·뇌혈류 증가 → 인도사목의 효능·약리 (ajmalicine)\n✔ ㄷ. 항부정맥 → 인도사목의 효능·약리 (ajmaline)\n✗ ㄹ. 각성 → 인도사목의 효능 아님(자료에 '효능 아님'으로 명시)\n\n📊 족보 등급 S (6개 연도에 정답·주제로 출제)\n★ 족보: reserpine 0.8% → 인도사목 / 산지: 인도\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 3,
+   "question": "[효능 · Apocynaceae] Rauwolfiae Radix 의 효능·약리로 알맞지 않은 것은?",
+   "choices": [
+    "α 차단·뇌혈류 증가",
+    "항부정맥",
+    "각성",
+    "고혈압(혈압강하제)",
+    "진정·정신안정"
+   ],
+   "answer": "각성",
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\n정답: 각성 — 인도사목의 효능이 아님\n\n보기 풀이\n✗ α 차단·뇌혈류 증가 → 인도사목의 효능 맞음\n✗ 항부정맥 → 인도사목의 효능 맞음\n✔ 각성 → 인도사목의 효능 아님\n✗ 고혈압(혈압강하제) → 인도사목의 효능 맞음\n✗ 진정·정신안정 → 인도사목의 효능 맞음\n\n📊 족보 등급 S (6개 연도에 정답·주제로 출제)\n★ 족보: reserpine 0.8% → 인도사목 / 산지: 인도\n근거: 족보 2025-2 / 창작 해설(효능 축·카드 덱) / 창작 해설(효능 아닌 것 축)"
+  },
+  {
+   "id": 4,
+   "question": "[효능 · Boraginaceae] Lithospermi Radix 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "reserpine · 습진·화상(외용 소염)",
+    "reserpine · 고혈압(혈압강하제)",
+    "shikonin · 수렴·완화·진경·진통",
+    "paeoniflorin · 수렴·완화·진경·진통",
+    "shikonin · 습진·화상(외용 소염)"
+   ],
+   "answer": "shikonin · 습진·화상(외용 소염)",
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\n정답: shikonin · 습진·화상(외용 소염)\n연결: 족보 2023-2 항진균·육아형성 촉진 = shikonin\n\n카드 약리·응용\n약리:\n· 강심·해열·혈압강하\n· 항진균(Candida — acetylshikonin, shikonin), 항 HIV-1(chemokine 수용체 억제)\n· 항암: shikonin(혈관신생 억제, 세포사멸 촉진)\n· 항염증·육아형성 촉진(shikonin, acetylshikonin), 혈당강하(lithosperman)\n응용: 소염·해열·해독약 — 종양, 습진, 화상. 조직배양으로 shikonin 생산 → 화장품\n\n보기 풀이\n✗ reserpine · 습진·화상(외용 소염) → 함정: '습진·화상(외용 소염)'은(는) 자근의 효능이 맞지만 reserpine은(는) 인도사목(Rauwolfiae Radix)의 성분\n✗ reserpine · 고혈압(혈압강하제) → 인도사목(Rauwolfiae Radix)의 성분·효능\n✗ shikonin · 수렴·완화·진경·진통 → 함정: shikonin은(는) 자근의 성분이 맞지만 '수렴·완화·진경·진통'은(는) 작약(Paeoniae Radix)의 효능\n✗ paeoniflorin · 수렴·완화·진경·진통 → 작약(Paeoniae Radix)의 성분·효능\n✔ shikonin · 습진·화상(외용 소염) → 자근의 성분·효능\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: shikonin = naphthoquinone → 자근\n근거: 족보 2023-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 5,
+   "question": "[효능 · Boraginaceae] Lithospermi Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 항진균\nㄴ. 구풍(복부 팽만)\nㄷ. 육아형성 촉진·항염증\nㄹ. 항암",
+   "answer": [
+    "ㄱㄷㄹ",
+    "ㄱ,ㄷ,ㄹ",
+    "ㄱ, ㄷ, ㄹ",
+    "ㄱ ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\n정답: ㄱ, ㄷ, ㄹ\n\n보기 풀이\n✔ ㄱ. 항진균 → 자근의 효능·약리 (shikonin·acetylshikonin)\n✗ ㄴ. 구풍(복부 팽만) → 육두구(Myristicae Semen)의 효능\n✔ ㄷ. 육아형성 촉진·항염증 → 자근의 효능·약리 (shikonin·acetylshikonin)\n✔ ㄹ. 항암 → 자근의 효능·약리 (shikonin)\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: shikonin = naphthoquinone → 자근\n근거: 족보 2023-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 6,
+   "question": "[효능 · Boraginaceae] Lithospermi Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 백반증(멜라닌 생성 촉진)\nㄴ. 항 HIV-1\nㄷ. 혈당강하\nㄹ. 강심·해열·혈압강하",
+   "answer": [
+    "ㄴㄷㄹ",
+    "ㄴ,ㄷ,ㄹ",
+    "ㄴ, ㄷ, ㄹ",
+    "ㄴ ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\n정답: ㄴ, ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 백반증(멜라닌 생성 촉진) → 보골지(Psoraleae Semen)의 효능\n✔ ㄴ. 항 HIV-1 → 자근의 효능·약리\n✔ ㄷ. 혈당강하 → 자근의 효능·약리 (lithosperman)\n✔ ㄹ. 강심·해열·혈압강하 → 자근의 효능·약리\n\n📊 족보 등급 S (4개 연도에 정답·주제로 출제)\n★ 족보: shikonin = naphthoquinone → 자근\n근거: 족보 2023-2 / 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 7,
+   "question": "[효능 · Paeoniaceae] Paeoniae Radix 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "paeoniflorin · 수렴·완화·진경·진통",
+    "sanguiin H-6 · 지혈(초탄)·수렴",
+    "shikonin · 습진·화상(외용 소염)",
+    "paeoniflorin · 습진·화상(외용 소염)",
+    "sanguiin H-6 · 수렴·완화·진경·진통"
+   ],
+   "answer": "paeoniflorin · 수렴·완화·진경·진통",
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n정답: paeoniflorin · 수렴·완화·진경·진통\n\n카드 약리·응용\n약리:\n· 진경·진정: paeoniflorin(진정·진경·항콜린·항염증·혈압강하·평활근 이완) — 장내세균 대사산물 paeonimetaboline이 항경련\n· 혈소판 응집 억제·구어혈\n· 혈당강하(paeoniflorin), 항알러지(benzoylpaeoniflorin)\n· paeonol: 항균·중추억제·항염증·위액분비 억제\n응용: 수렴·완화·진경·진통약\n\n보기 풀이\n✔ paeoniflorin · 수렴·완화·진경·진통 → 작약의 성분·효능\n✗ sanguiin H-6 · 지혈(초탄)·수렴 → 지유(Sanguisorbae Radix)의 성분·효능\n✗ shikonin · 습진·화상(외용 소염) → 자근(Lithospermi Radix)의 성분·효능\n✗ paeoniflorin · 습진·화상(외용 소염) → 함정: paeoniflorin은(는) 작약의 성분이 맞지만 '습진·화상(외용 소염)'은(는) 자근(Lithospermi Radix)의 효능\n✗ sanguiin H-6 · 수렴·완화·진경·진통 → 함정: '수렴·완화·진경·진통'은(는) 작약의 효능이 맞지만 sanguiin H-6은(는) 지유(Sanguisorbae Radix)의 성분\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: paeoniflorin → 작약(지표) / 사물탕 구성 생약\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 8,
+   "question": "[효능 · Paeoniaceae] Paeoniae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 항경련\nㄴ. 진경·진정\nㄷ. 혈소판 응집 억제·구어혈\nㄹ. 지한(땀을 멈춤)",
+   "answer": [
+    "ㄱㄴㄷ",
+    "ㄱ,ㄴ,ㄷ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ ㄴ ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n정답: ㄱ, ㄴ, ㄷ\n\n보기 풀이\n✔ ㄱ. 항경련 → 작약의 효능·약리 (paeonimetaboline(장내세균 대사산물))\n✔ ㄴ. 진경·진정 → 작약의 효능·약리 (paeoniflorin)\n✔ ㄷ. 혈소판 응집 억제·구어혈 → 작약의 효능·약리\n✗ ㄹ. 지한(땀을 멈춤) → 황기(Astragali Radix)의 효능\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: paeoniflorin → 작약(지표) / 사물탕 구성 생약\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 9,
+   "question": "[효능 · Paeoniaceae] Paeoniae Radix 의 효능·약리로 옳은 것을 모두 고르시오.\nㄱ. 협심증(관상동맥 확장)\nㄴ. 항알러지\nㄷ. 혈당강하\nㄹ. 항균·위액분비 억제",
+   "answer": [
+    "ㄴㄷㄹ",
+    "ㄴ,ㄷ,ㄹ",
+    "ㄴ, ㄷ, ㄹ",
+    "ㄴ ㄷ ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Paeoniae Radix = 작약 (작약과 Paeoniaceae)\n정답: ㄴ, ㄷ, ㄹ\n\n보기 풀이\n✗ ㄱ. 협심증(관상동맥 확장) → 단삼(Salviae Miltiorrhizae Radix)의 효능\n✔ ㄴ. 항알러지 → 작약의 효능·약리 (benzoylpaeoniflorin)\n✔ ㄷ. 혈당강하 → 작약의 효능·약리 (paeoniflorin)\n✔ ㄹ. 항균·위액분비 억제 → 작약의 효능·약리 (paeonol)\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: paeoniflorin → 작약(지표) / 사물탕 구성 생약\n근거: 창작 해설(효능 축·카드 덱)"
+  },
+  {
+   "id": 10,
+   "question": "[효능 · Rosaceae] Sanguisorbae Radix 의 성분 · 효능 묶음으로 옳은 것은?",
+   "choices": [
+    "amygdalin · 진해·거담(행인수 대용)",
+    "sanguiin H-6 · 지혈(초탄)·수렴",
+    "sanguiin H-6 · 진해·거담(행인수 대용)",
+    "prunuside · 지혈(초탄)·수렴",
+    "prunuside · 윤장·통변·이뇨(변비·부종)"
+   ],
+   "answer": "sanguiin H-6 · 지혈(초탄)·수렴",
+   "explanation": "Sanguisorbae Radix = 지유 (장미과 Rosaceae)\n정답: sanguiin H-6 · 지혈(초탄)·수렴\n연결: 수렴·지혈은 tannin(sanguiin류 ellagitannin). 지혈에는 초탄하여 사용\n\n카드 약리·응용\n약리:\n· 수렴: tannin → 지사, 화상 분비물 감소, 어린이 설사\n· 피부 보호(UVB 주름·색소 침착 억제), 항세균\n· 항염증(sanguiin H-11), DNA topoisomerase 억제(sanguiin H-6), anti-thrombin\n응용: 수렴·지혈약 — 대변출혈, 월경과다, 하혈, 객혈, 치질, 외상출혈, 화상, 습진. 지혈에는 초탄(炒炭)하여 사용\n\n보기 풀이\n✗ amygdalin · 진해·거담(행인수 대용) → 고편도(Amygdali Semen Amara)의 성분·효능\n✔ sanguiin H-6 · 지혈(초탄)·수렴 → 지유의 성분·효능\n✗ sanguiin H-6 · 진해·거담(행인수 대용) → 함정: sanguiin H-6은(는) 지유의 성분이 맞지만 '진해·거담(행인수 대용)'은(는) 고편도(Amygdali Semen Amara)의 효능\n✗ prunuside · 지혈(초탄)·수렴 → 함정: '지혈(초탄)·수렴'은(는) 지유의 효능이 맞지만 prunuside은(는) 욱리인(Pruni Japonicae Semen)의 성분\n✗ prunuside · 윤장·통변·이뇨(변비·부종) → 욱리인(Pruni Japonicae Semen)의 성분·효능\n\n📊 족보 등급 A (3개 연도에 정답·주제로 출제)\n★ 족보: sanguiin H6 = tannin → 지유\n근거: 창작 해설(효능 축·카드 덱)"
+  }
+ ]
+}
