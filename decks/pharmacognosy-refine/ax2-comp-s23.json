@@ -5,67 +5,6 @@
  "questions": [
   {
    "id": 1,
-   "question": "[성분 · Liliaceae] Fritillariae Thunbergii Bulbus 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. S-allylmercapto-L-cysteine\nㄴ. veratramine\nㄷ. peimine N-oxide\nㄹ. trans-communol",
-   "answer": [
-    "ㄷㄹ",
-    "ㄷ,ㄹ",
-    "ㄷ, ㄹ",
-    "ㄷ·ㄹ"
-   ],
-   "strict": true,
-   "explanation": "Fritillariae Thunbergii Bulbus = 절패모 (백합과 Liliaceae)\n기원: 절패모 Fritillaria thunbergii — 비늘줄기\n정답: ㄷ, ㄹ\n\n성분(자료 전체):\n· steroidal alkaloid — peimine(= verticine), peiminine(= verticinone), peiminoside, fritilline\n· diterpenoid — trans-communol\n· 법제(카드) — peimine N-oxide\n대표 성분(대표 성분 축): peimine\n\n보기 풀이\n✗ ㄱ. S-allylmercapto-L-cysteine → 대산(Allii Bulbus) 기타 황화합물 — 이 생약 성분 아님\n✗ ㄴ. veratramine → 여로(Veratri Rhizoma) steroidal alkaloid(jeveratrum) — 이 생약 성분 아님\n○ ㄷ. peimine N-oxide → 절패모에 있음(법제(카드)) — 석회에 담갔다 말리면 생성 → 독성↓·혈압강하↑\n○ ㄹ. trans-communol → 절패모의 diterpenoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
-  },
-  {
-   "id": 2,
-   "question": "[성분 · Liliaceae] Anemarrhenae Rhizoma 의 대표 성분은?",
-   "choices": [
-    "alliin",
-    "linamarin",
-    "jervine",
-    "colchicine",
-    "timosaponin A-III"
-   ],
-   "answer": "timosaponin A-III",
-   "explanation": "Anemarrhenae Rhizoma = 지모 (백합과 Liliaceae)\n기원: 지모 Anemarrhena asphodeloides — 뿌리줄기\n\n성분(자료 전체):\n· steroidal saponin — timosaponin A-III, sarsasapogenin\n· xanthone C-glycoside — mangiferin, isomangiferin\n· lignan — nyasol\n· glycan — anemaran A~D\n대표 성분(대표 성분 축): timosaponin A-III\n약전 지표: mangiferin 0.7% 이상\n\n보기 풀이\n✗ alliin → 대산(Allii Bulbus) 황함유 화합물 — 이 생약 성분 아님\n✗ linamarin (다른 과: 아마과) → 아마인(Lini Semen) 청산배당체 — 이 생약 성분 아님\n✗ jervine → 여로(Veratri Rhizoma) steroidal alkaloid(jeveratrum) — 이 생약 성분 아님\n✗ colchicine → 콜히쿰자(Colchici Semen) alkaloid(tropolone) — 이 생약 성분 아님\n✔ timosaponin A-III → 지모의 steroidal saponin — 카드: timosaponin A-I~A-IV\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
-  },
-  {
-   "id": 3,
-   "question": "[성분 · Liliaceae] Anemarrhenae Rhizoma 의 steroidal saponin 성분을 모두 쓰시오 (2개)",
-   "answer": "timosaponin A-III · sarsasapogenin",
-   "keywords": [
-    "timosaponin A-III",
-    "sarsasapogenin"
-   ],
-   "strict": true,
-   "explanation": "Anemarrhenae Rhizoma = 지모 (백합과 Liliaceae)\n기원: 지모 Anemarrhena asphodeloides — 뿌리줄기\n\n성분(자료 전체):\n· steroidal saponin — timosaponin A-III, sarsasapogenin\n· xanthone C-glycoside — mangiferin, isomangiferin\n· lignan — nyasol\n· glycan — anemaran A~D\n대표 성분(대표 성분 축): timosaponin A-III\n약전 지표: mangiferin 0.7% 이상\n\n정답 풀이 (steroidal saponin 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ timosaponin A-III → 지모의 steroidal saponin — 카드: timosaponin A-I~A-IV\n✔ sarsasapogenin → 지모의 steroidal saponin — timosaponin의 aglycone\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
-  },
-  {
-   "id": 4,
-   "question": "[성분 · Liliaceae] 다음 중 Anemarrhenae Rhizoma 에 들어 있는 성분은?",
-   "choices": [
-    "lilioside",
-    "peimine",
-    "allicin",
-    "mangiferin",
-    "sanjoinine A"
-   ],
-   "answer": "mangiferin",
-   "explanation": "Anemarrhenae Rhizoma = 지모 (백합과 Liliaceae)\n기원: 지모 Anemarrhena asphodeloides — 뿌리줄기\n\n성분(자료 전체):\n· steroidal saponin — timosaponin A-III, sarsasapogenin\n· xanthone C-glycoside — mangiferin, isomangiferin\n· lignan — nyasol\n· glycan — anemaran A~D\n대표 성분(대표 성분 축): timosaponin A-III\n약전 지표: mangiferin 0.7% 이상\n\n보기 풀이\n✗ lilioside → 백합(Lilii Bulbus) glycerol glycoside — 이 생약 성분 아님\n✗ peimine → 절패모(Fritillariae Thunbergii Bulbus) steroidal alkaloid — 이 생약 성분 아님\n✗ allicin → 대산(Allii Bulbus) 황함유 화합물·총백(Allii Fistulosi Bulbus) 황함유 화합물 — 이 생약 성분 아님\n✔ mangiferin → 지모의 xanthone C-glycoside — 지표 0.7%↑\n✗ sanjoinine A (다른 과: 갈매나무과) → 산조인(Zizyphi Semen) cyclopeptide alkaloid — 이 생약 성분 아님\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 12주"
-  },
-  {
-   "id": 5,
-   "question": "[성분 · Liliaceae] Anemarrhenae Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. allivin\nㄴ. anemaran A~D\nㄷ. nyasol\nㄹ. isomangiferin",
-   "answer": [
-    "ㄴㄷㄹ",
-    "ㄴ,ㄷ,ㄹ",
-    "ㄴ, ㄷ, ㄹ",
-    "ㄴ·ㄷ·ㄹ"
-   ],
-   "strict": true,
-   "explanation": "Anemarrhenae Rhizoma = 지모 (백합과 Liliaceae)\n기원: 지모 Anemarrhena asphodeloides — 뿌리줄기\n정답: ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· steroidal saponin — timosaponin A-III, sarsasapogenin\n· xanthone C-glycoside — mangiferin, isomangiferin\n· lignan — nyasol\n· glycan — anemaran A~D\n대표 성분(대표 성분 축): timosaponin A-III\n약전 지표: mangiferin 0.7% 이상\n\n보기 풀이\n✗ ㄱ. allivin → 대산(Allii Bulbus) 단백질·saponin — 이 생약 성분 아님\n○ ㄴ. anemaran A~D → 지모의 glycan\n○ ㄷ. nyasol → 지모의 lignan (같은 성분: 천문동(Asparagi Tuber))\n○ ㄹ. isomangiferin → 지모의 xanthone C-glycoside\n\n근거: 족보 2023-2, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
-  },
-  {
-   "id": 6,
    "question": "[성분 · Liliaceae] Polygonati Rhizoma 의 대표 성분은?",
    "choices": [
     "alliin",
@@ -75,10 +14,10 @@
     "colchicine"
    ],
    "answer": "sibiricoside",
-   "explanation": "Polygonati Rhizoma = 황정 (백합과 Liliaceae)\n기원: 층층갈고리둥굴레 Polygonatum sibiricum, 진황정 Polygonatum falcatum, 전황정 Polygonatum kingianum, 다화황정 Polygonatum cyrtonema — 뿌리줄기\n\n성분(자료 전체):\n· steroidal saponin — sibiricoside, kingianoside, diosgenin\n· 기타 — polygonaquinone\n대표 성분(대표 성분 축): sibiricoside\n\n보기 풀이\n✗ alliin → 대산(Allii Bulbus) 황함유 화합물 — 이 생약 성분 아님\n✗ peimine → 절패모(Fritillariae Thunbergii Bulbus) steroidal alkaloid — 이 생약 성분 아님\n✗ phorbol ester (다른 과: 대극과) → 파두(Crotonis Semen) tigliane phorbol ester(croton resin) — 이 생약 성분 아님\n✔ sibiricoside → 황정의 steroidal saponin\n✗ colchicine → 콜히쿰자(Colchici Semen) alkaloid(tropolone) — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Polygonati Rhizoma = 황정 (백합과 Liliaceae)\n왜: 백합과 → 황정 주성분 계열 steroidal saponin\n기원: 층층갈고리둥굴레 Polygonatum sibiricum, 진황정 Polygonatum falcatum, 전황정 Polygonatum kingianum, 다화황정 Polygonatum cyrtonema — 뿌리줄기\n\n성분(자료 전체):\n· steroidal saponin — sibiricoside, kingianoside, diosgenin\n· 기타 — polygonaquinone\n대표 성분(대표 성분 축): sibiricoside\n\n보기 풀이\n✗ alliin → 대산(Allii Bulbus) 황함유 화합물 — 이 생약 성분 아님\n✗ peimine → 절패모(Fritillariae Thunbergii Bulbus) steroidal alkaloid — 이 생약 성분 아님\n✗ phorbol ester (다른 과: 대극과) → 파두(Crotonis Semen) tigliane phorbol ester(croton resin) — 이 생약 성분 아님\n✔ sibiricoside → 황정의 steroidal saponin\n✗ colchicine → 콜히쿰자(Colchici Semen) alkaloid(tropolone) — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
-   "id": 7,
+   "id": 2,
    "question": "[성분 · Liliaceae] Polygonati Rhizoma 의 steroidal saponin 성분을 모두 쓰시오 (3개)",
    "answer": "sibiricoside · kingianoside · diosgenin",
    "keywords": [
@@ -87,10 +26,10 @@
     "diosgenin"
    ],
    "strict": true,
-   "explanation": "Polygonati Rhizoma = 황정 (백합과 Liliaceae)\n기원: 층층갈고리둥굴레 Polygonatum sibiricum, 진황정 Polygonatum falcatum, 전황정 Polygonatum kingianum, 다화황정 Polygonatum cyrtonema — 뿌리줄기\n\n성분(자료 전체):\n· steroidal saponin — sibiricoside, kingianoside, diosgenin\n· 기타 — polygonaquinone\n대표 성분(대표 성분 축): sibiricoside\n\n정답 풀이 (steroidal saponin 3개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ sibiricoside → 황정의 steroidal saponin\n✔ kingianoside → 황정의 steroidal saponin\n✔ diosgenin → 황정의 steroidal saponin — PO-1~PO-9의 aglycone (같은 성분: 산약(Dioscoreae Rhizoma)·빈랑자(Arecae Semen))\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Polygonati Rhizoma = 황정 (백합과 Liliaceae)\n왜: 백합과 → 황정 주성분 계열 steroidal saponin\n기원: 층층갈고리둥굴레 Polygonatum sibiricum, 진황정 Polygonatum falcatum, 전황정 Polygonatum kingianum, 다화황정 Polygonatum cyrtonema — 뿌리줄기\n\n성분(자료 전체):\n· steroidal saponin — sibiricoside, kingianoside, diosgenin\n· 기타 — polygonaquinone\n대표 성분(대표 성분 축): sibiricoside\n\n정답 풀이 (steroidal saponin 3개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ sibiricoside → 황정의 steroidal saponin\n✔ kingianoside → 황정의 steroidal saponin\n✔ diosgenin → 황정의 steroidal saponin — PO-1~PO-9의 aglycone (같은 성분: 산약(Dioscoreae Rhizoma)·빈랑자(Arecae Semen))\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
-   "id": 8,
+   "id": 3,
    "question": "[성분 · Liliaceae] 다음 중 Polygonati Rhizoma 에 들어 있는 성분은?",
    "choices": [
     "jervine",
@@ -100,7 +39,68 @@
     "polygonaquinone"
    ],
    "answer": "polygonaquinone",
-   "explanation": "Polygonati Rhizoma = 황정 (백합과 Liliaceae)\n기원: 층층갈고리둥굴레 Polygonatum sibiricum, 진황정 Polygonatum falcatum, 전황정 Polygonatum kingianum, 다화황정 Polygonatum cyrtonema — 뿌리줄기\n\n성분(자료 전체):\n· steroidal saponin — sibiricoside, kingianoside, diosgenin\n· 기타 — polygonaquinone\n대표 성분(대표 성분 축): sibiricoside\n\n보기 풀이\n✗ jervine → 여로(Veratri Rhizoma) steroidal alkaloid(jeveratrum) — 이 생약 성분 아님\n✗ linderane (다른 과: 녹나무과) → 오약(Linderae Radix) sesquiterpenoid — 이 생약 성분 아님\n✗ allicin → 대산(Allii Bulbus) 황함유 화합물·총백(Allii Fistulosi Bulbus) 황함유 화합물 — 이 생약 성분 아님\n✗ lilioside → 백합(Lilii Bulbus) glycerol glycoside — 이 생약 성분 아님\n✔ polygonaquinone → 황정의 기타\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Polygonati Rhizoma = 황정 (백합과 Liliaceae)\n왜: 백합과 → 황정 주성분 계열 steroidal saponin / polygonaquinone ← Polygonatum(학명에서 온 이름)\n기원: 층층갈고리둥굴레 Polygonatum sibiricum, 진황정 Polygonatum falcatum, 전황정 Polygonatum kingianum, 다화황정 Polygonatum cyrtonema — 뿌리줄기\n\n성분(자료 전체):\n· steroidal saponin — sibiricoside, kingianoside, diosgenin\n· 기타 — polygonaquinone\n대표 성분(대표 성분 축): sibiricoside\n\n보기 풀이\n✗ jervine → 여로(Veratri Rhizoma) steroidal alkaloid(jeveratrum) — 이 생약 성분 아님\n✗ linderane (다른 과: 녹나무과) → 오약(Linderae Radix) sesquiterpenoid — 이 생약 성분 아님\n✗ allicin → 대산(Allii Bulbus) 황함유 화합물·총백(Allii Fistulosi Bulbus) 황함유 화합물 — 이 생약 성분 아님\n✗ lilioside → 백합(Lilii Bulbus) glycerol glycoside — 이 생약 성분 아님\n✔ polygonaquinone → 황정의 기타\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Liliaceae] Allii Bulbus 의 대표 성분은?",
+   "choices": [
+    "β-asarone",
+    "jervine",
+    "lilioside",
+    "alliin",
+    "timosaponin A-III"
+   ],
+   "answer": "alliin",
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\n왜: 백합과 → 대산 주성분 계열 황 함유 화합물 / alliin ← Allii(학명에서 온 이름)\n기원: 마늘 Allium sativum — 비늘줄기\n\n성분(자료 전체):\n· 황함유 화합물 — alliin, allicin, diallyl disulfide\n· 기타 황화합물 — S-allylcysteine, S-allylmercapto-L-cysteine\n· 단백질·saponin — allivin, voghieroside\n· 다당류 — scorodose\n· 약리 줄(카드) — diallyl sulfide\n대표 성분(대표 성분 축): alliin\n\n보기 풀이\n✗ β-asarone (다른 과: 천남성과) → 석창포(Acori Graminei Rhizoma) 정유(phenylpropanoid) — 이 생약 성분 아님\n✗ jervine → 여로(Veratri Rhizoma) steroidal alkaloid(jeveratrum) — 이 생약 성분 아님\n✗ lilioside → 백합(Lilii Bulbus) glycerol glycoside — 이 생약 성분 아님\n✔ alliin → 대산의 황함유 화합물 — 냄새 없는 전구체\n✗ timosaponin A-III → 지모(Anemarrhenae Rhizoma) steroidal saponin — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 10주, 11주"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Liliaceae] Allii Bulbus 의 단백질·saponin 성분을 모두 쓰시오 (2개)",
+   "answer": "allivin · voghieroside",
+   "keywords": [
+    "allivin",
+    "voghieroside"
+   ],
+   "strict": true,
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\n왜: 백합과 → 대산 주성분 계열 황 함유 화합물\n기원: 마늘 Allium sativum — 비늘줄기\n\n성분(자료 전체):\n· 황함유 화합물 — alliin, allicin, diallyl disulfide\n· 기타 황화합물 — S-allylcysteine, S-allylmercapto-L-cysteine\n· 단백질·saponin — allivin, voghieroside\n· 다당류 — scorodose\n· 약리 줄(카드) — diallyl sulfide\n대표 성분(대표 성분 축): alliin\n\n정답 풀이 (단백질·saponin 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ allivin → 대산의 단백질·saponin\n✔ voghieroside → 대산의 단백질·saponin\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Liliaceae] 다음 중 Allii Bulbus 에 들어 있는 성분은?",
+   "choices": [
+    "allicin",
+    "gastrodin",
+    "ophiopogonin D",
+    "colchicine",
+    "asparacoside"
+   ],
+   "answer": "allicin",
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\n왜: 백합과 → 대산 주성분 계열 황 함유 화합물\n기원: 마늘 Allium sativum — 비늘줄기\n\n성분(자료 전체):\n· 황함유 화합물 — alliin, allicin, diallyl disulfide\n· 기타 황화합물 — S-allylcysteine, S-allylmercapto-L-cysteine\n· 단백질·saponin — allivin, voghieroside\n· 다당류 — scorodose\n· 약리 줄(카드) — diallyl sulfide\n대표 성분(대표 성분 축): alliin\n\n보기 풀이\n✔ allicin → 대산의 황함유 화합물 — alliinase가 세포 파괴 시 alliin에서 만듦 — 자극성 냄새 (같은 성분: 총백(Allii Fistulosi Bulbus))\n✗ gastrodin (다른 과: 난초과) → 천마(Gastrodiae Rhizoma) phenol 배당체 — 이 생약 성분 아님\n✗ ophiopogonin D → 맥문동(Liriopis seu Ophiopogonis Tuber) steroidal saponin — 이 생약 성분 아님\n✗ colchicine → 콜히쿰자(Colchici Semen) alkaloid(tropolone) — 이 생약 성분 아님\n✗ asparacoside → 천문동(Asparagi Tuber) spirostanol glycoside — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 11주"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Liliaceae] Allii Bulbus 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. S-allylcysteine\nㄴ. peimine\nㄷ. cevine\nㄹ. diallyl disulfide",
+   "answer": [
+    "ㄱㄹ",
+    "ㄱ,ㄹ",
+    "ㄱ, ㄹ",
+    "ㄱ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\n왜: 백합과 → 대산 주성분 계열 황 함유 화합물\n기원: 마늘 Allium sativum — 비늘줄기\n정답: ㄱ, ㄹ\n\n성분(자료 전체):\n· 황함유 화합물 — alliin, allicin, diallyl disulfide\n· 기타 황화합물 — S-allylcysteine, S-allylmercapto-L-cysteine\n· 단백질·saponin — allivin, voghieroside\n· 다당류 — scorodose\n· 약리 줄(카드) — diallyl sulfide\n대표 성분(대표 성분 축): alliin\n\n보기 풀이\n○ ㄱ. S-allylcysteine → 대산의 기타 황화합물\n✗ ㄴ. peimine → 절패모(Fritillariae Thunbergii Bulbus) steroidal alkaloid — 이 생약 성분 아님\n✗ ㄷ. cevine → 여로(Veratri Rhizoma) steroidal alkaloid(ceveratrum) — 이 생약 성분 아님\n○ ㄹ. diallyl disulfide → 대산의 황함유 화합물\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Liliaceae] Allii Bulbus 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. diallyl sulfide\nㄴ. kingianoside\nㄷ. scorodose\nㄹ. S-allylmercapto-L-cysteine",
+   "answer": [
+    "ㄱㄷㄹ",
+    "ㄱ,ㄷ,ㄹ",
+    "ㄱ, ㄷ, ㄹ",
+    "ㄱ·ㄷ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\n왜: 백합과 → 대산 주성분 계열 황 함유 화합물\n기원: 마늘 Allium sativum — 비늘줄기\n정답: ㄱ, ㄷ, ㄹ\n\n성분(자료 전체):\n· 황함유 화합물 — alliin, allicin, diallyl disulfide\n· 기타 황화합물 — S-allylcysteine, S-allylmercapto-L-cysteine\n· 단백질·saponin — allivin, voghieroside\n· 다당류 — scorodose\n· 약리 줄(카드) — diallyl sulfide\n대표 성분(대표 성분 축): alliin\n\n보기 풀이\n○ ㄱ. diallyl sulfide → 대산에 있음(약리 줄(카드)) — 항암(CYP2E1 억제)\n✗ ㄴ. kingianoside → 황정(Polygonati Rhizoma) steroidal saponin — 이 생약 성분 아님\n○ ㄷ. scorodose → 대산의 다당류\n○ ㄹ. S-allylmercapto-L-cysteine → 대산의 기타 황화합물\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 9,
@@ -113,7 +113,7 @@
     "phorbol ester"
    ],
    "answer": "homogentisic acid",
-   "explanation": "Pinelliae Tuber = 반하 (천남성과 Araceae)\n기원: 반하 Pinellia ternata — 덩이줄기(주피를 제거한 것)\n\n성분(자료 전체):\n· phenol — homogentisic acid, 3,4-dihydroxybenzaldehyde\n· 다당류 — pinellian PA·G\n대표 성분(대표 성분 축): homogentisic acid\n\n보기 풀이\n✗ matrine (다른 과: 콩과) → 고삼(Sophorae Radix) alkaloid(quinolizidine) — 이 생약 성분 아님\n✗ β-asarone → 석창포(Acori Graminei Rhizoma) 정유(phenylpropanoid) — 이 생약 성분 아님\n✔ homogentisic acid → 반하의 phenol\n✗ coixenolide (다른 과: 벼과) → 의이인(Coicis Semen) 지방산 ester — 이 생약 성분 아님\n✗ phorbol ester (다른 과: 대극과) → 파두(Crotonis Semen) tigliane phorbol ester(croton resin) — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Pinelliae Tuber = 반하 (천남성과 Araceae)\n왜: 천남성과 → 반하 주성분 계열 phenol 화합물\n기원: 반하 Pinellia ternata — 덩이줄기(주피를 제거한 것)\n\n성분(자료 전체):\n· phenol — homogentisic acid, 3,4-dihydroxybenzaldehyde\n· 다당류 — pinellian PA·G\n대표 성분(대표 성분 축): homogentisic acid\n\n보기 풀이\n✗ matrine (다른 과: 콩과) → 고삼(Sophorae Radix) alkaloid(quinolizidine) — 이 생약 성분 아님\n✗ β-asarone → 석창포(Acori Graminei Rhizoma) 정유(phenylpropanoid) — 이 생약 성분 아님\n✔ homogentisic acid → 반하의 phenol\n✗ coixenolide (다른 과: 벼과) → 의이인(Coicis Semen) 지방산 ester — 이 생약 성분 아님\n✗ phorbol ester (다른 과: 대극과) → 파두(Crotonis Semen) tigliane phorbol ester(croton resin) — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 10,
@@ -124,7 +124,7 @@
     "3,4-dihydroxybenzaldehyde"
    ],
    "strict": true,
-   "explanation": "Pinelliae Tuber = 반하 (천남성과 Araceae)\n기원: 반하 Pinellia ternata — 덩이줄기(주피를 제거한 것)\n\n성분(자료 전체):\n· phenol — homogentisic acid, 3,4-dihydroxybenzaldehyde\n· 다당류 — pinellian PA·G\n대표 성분(대표 성분 축): homogentisic acid\n\n정답 풀이 (phenol 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ homogentisic acid → 반하의 phenol\n✔ 3,4-dihydroxybenzaldehyde → 반하의 phenol\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Pinelliae Tuber = 반하 (천남성과 Araceae)\n왜: 천남성과 → 반하 주성분 계열 phenol 화합물\n기원: 반하 Pinellia ternata — 덩이줄기(주피를 제거한 것)\n\n성분(자료 전체):\n· phenol — homogentisic acid, 3,4-dihydroxybenzaldehyde\n· 다당류 — pinellian PA·G\n대표 성분(대표 성분 축): homogentisic acid\n\n정답 풀이 (phenol 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ homogentisic acid → 반하의 phenol\n✔ 3,4-dihydroxybenzaldehyde → 반하의 phenol\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   }
  ]
 }

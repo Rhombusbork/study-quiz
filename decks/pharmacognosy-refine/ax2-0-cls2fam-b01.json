@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-0-cls2fam-b01",
+ "subject": "생약학",
+ "title": "② 틀 · 계열→과 01 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[틀 · 계열→과] alkaloid 계열 성분이 가장 많이 모인 과는?",
+   "choices": [
+    "미나리아재비과 Ranunculaceae",
+    "두릅나무과 Araliaceae",
+    "산형과 Umbelliferae",
+    "비름과 Amaranthaceae",
+    "십자화과 Cruciferae"
+   ],
+   "answer": "미나리아재비과 Ranunculaceae",
+   "explanation": "alkaloid 계열을 가진 생약이 가장 많은 과: 미나리아재비과 Ranunculaceae (5개 — 부자, 천오, 초오, 황련, 히드라스티스근)\n다른 과: 백합과 3, 가지과 3, 콩과 2, 용담과 2, 꼭두서니과 2, 방기과 2, 수련과 2, 초롱꽃과 1, 마타리과 1, 꿀풀과 1, 백부과 1, 쥐방울덩굴과 1, 녹나무과 1, 협죽도과 1, 사초과 1, 양귀비과 1, 야자과 1, 갈매나무과 1, 마전과 1"
+  },
+  {
+   "id": 2,
+   "question": "[틀 · 계열→과] coumarin 계열 성분이 가장 많이 모인 과는?",
+   "choices": [
+    "작약과 Paeoniaceae",
+    "두릅나무과 Araliaceae",
+    "백부과 Stemonaceae",
+    "이나무과 Flacourtiaceae",
+    "산형과 Umbelliferae"
+   ],
+   "answer": "산형과 Umbelliferae",
+   "explanation": "coumarin 계열을 가진 생약이 가장 많은 과: 산형과 Umbelliferae (7개 — 강활, 당귀, 일당귀, 방풍, 백지, 전호, 해방풍)\n다른 과: 콩과 1, 가지과 1"
+  },
+  {
+   "id": 3,
+   "question": "[틀 · 계열→과] flavonoid 계열 성분이 가장 많이 모인 과는?",
+   "choices": [
+    "콩과 Leguminosae",
+    "초롱꽃과 Campanulaceae",
+    "쥐방울덩굴과 Aristolochiaceae",
+    "원지과 Polygalaceae",
+    "꿀풀과 Labiatae"
+   ],
+   "answer": "콩과 Leguminosae",
+   "explanation": "flavonoid 계열을 가진 생약이 가장 많은 과: 콩과 Leguminosae (7개 — 갈근, 갈화, 감초, 고삼, 데리스근, 황기, 보골지)\n다른 과: 백합과 3, 용담과 2, 장미과 2, 산형과 1, 꿀풀과 1, 대극과 1, 석죽과 1, 메꽃과 1, 이나무과 1, 갈매나무과 1"
+  },
+  {
+   "id": 4,
+   "question": "[틀 · 계열→과] iridoid 계열 성분이 가장 많이 모인 과는?",
+   "choices": [
+    "산형과 Umbelliferae",
+    "마타리과 Valerianaceae",
+    "용담과 Gentianaceae",
+    "흑삼릉과 Sparganiaceae",
+    "백부과 Stemonaceae"
+   ],
+   "answer": "용담과 Gentianaceae",
+   "explanation": "iridoid 계열을 가진 생약이 가장 많은 과: 용담과 Gentianaceae (3개 — 용담, 겐티아나근, 진교)\n다른 과: 현삼과 2, 마타리과 1, 꿀풀과 1, 산토끼꽃과 1, 꼭두서니과 1, 질경이과 1, 마전과 1"
+  },
+  {
+   "id": 5,
+   "question": "[틀 · 계열→과] sesquiterpenoid 계열 성분이 가장 많이 모인 과는?",
+   "choices": [
+    "장미과 Rosaceae",
+    "방기과 Menispermaceae",
+    "국화과 Compositae",
+    "산토끼꽃과 Dipsacaceae",
+    "메꽃과 Convolvulaceae"
+   ],
+   "answer": "국화과 Compositae",
+   "explanation": "sesquiterpenoid 계열을 가진 생약이 가장 많은 과: 국화과 Compositae (3개 — 목향, 백출, 창출)\n다른 과: 초롱꽃과 1, 마타리과 1, 녹나무과 1, 생강과 1, 택사과 1, 사초과 1, 측백나무과 1"
+  },
+  {
+   "id": 6,
+   "question": "[틀 · 계열→과] 청산배당체 계열 성분이 가장 많이 모인 과는?",
+   "choices": [
+    "꼭두서니과 Rubiaceae",
+    "장미과 Rosaceae",
+    "박과 Cucurbitaceae",
+    "쥐방울덩굴과 Aristolochiaceae",
+    "메꽃과 Convolvulaceae"
+   ],
+   "answer": "장미과 Rosaceae",
+   "explanation": "청산배당체 계열을 가진 생약이 가장 많은 과: 장미과 Rosaceae (4개 — 행인, 고편도, 도인, 욱리인)\n다른 과: 아마과 1"
+  },
+  {
+   "id": 7,
+   "question": "[틀 · 계열→과] glucosinolate(황) 계열 성분이 가장 많이 모인 과는?",
+   "choices": [
+    "갈매나무과 Rhamnaceae",
+    "초롱꽃과 Campanulaceae",
+    "마전과 Loganiaceae",
+    "십자화과 Cruciferae",
+    "아마과 Linaceae"
+   ],
+   "answer": "십자화과 Cruciferae",
+   "explanation": "glucosinolate(황) 계열을 가진 생약이 가장 많은 과: 십자화과 Cruciferae (3개 — 개자, 내복자, 정력자)\n다른 과: "
+  },
+  {
+   "id": 8,
+   "question": "[틀 · 계열→과] phthalide 계열 성분이 가장 많이 모인 과는?",
+   "choices": [
+    "생강과 Zingiberaceae",
+    "꿀풀과 Labiatae",
+    "녹나무과 Lauraceae",
+    "국화과 Compositae",
+    "산형과 Umbelliferae"
+   ],
+   "answer": "산형과 Umbelliferae",
+   "explanation": "phthalide 계열을 가진 생약이 가장 많은 과: 산형과 Umbelliferae (2개 — 일당귀, 천궁)\n다른 과: 마디풀과 1"
+  },
+  {
+   "id": 9,
+   "question": "[틀 · 계열→과] polyacetylene 계열 성분이 가장 많이 모인 과는?",
+   "choices": [
+    "백부과 Stemonaceae",
+    "박과 Cucurbitaceae",
+    "마타리과 Valerianaceae",
+    "흑삼릉과 Sparganiaceae",
+    "산형과 Umbelliferae"
+   ],
+   "answer": "산형과 Umbelliferae",
+   "explanation": "polyacetylene 계열을 가진 생약이 가장 많은 과: 산형과 Umbelliferae (6개 — 강활, 일당귀, 방풍, 시호, 전호, 해방풍)\n다른 과: 두릅나무과 1, 국화과 1, 백합과 1"
+  },
+  {
+   "id": 10,
+   "question": "[틀 · 계열→과] diterpenoid 계열 성분이 가장 많이 모인 과는?",
+   "choices": [
+    "꿀풀과 Labiatae",
+    "갈매나무과 Rhamnaceae",
+    "생강과 Zingiberaceae",
+    "콩과 Leguminosae",
+    "산형과 Umbelliferae"
+   ],
+   "answer": "꿀풀과 Labiatae",
+   "explanation": "diterpenoid 계열을 가진 생약이 가장 많은 과: 꿀풀과 Labiatae (2개 — 단삼, 황금)\n다른 과: 대극과 1, 두릅나무과 1, 방기과 1, 백합과 1, 측백나무과 1"
+  }
+ ]
+}

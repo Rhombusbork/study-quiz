@@ -1,0 +1,72 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-0-fam2cls-b02",
+ "subject": "생약학",
+ "title": "② 틀 · 과→계열 02 (11~15)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[틀 · 과→계열] 방기과 Menispermaceae 생약에 공통으로 많은 성분 계열은?",
+   "choices": [
+    "flavonoid",
+    "alkaloid",
+    "청산배당체",
+    "coumarin",
+    "saponin"
+   ],
+   "answer": "alkaloid",
+   "explanation": "방기과 Menispermaceae: 생약 2개 중 2개가 alkaloid 계열 성분을 가짐\n가진 것: 칼룸바(protoberberine alkaloid), 방기(isoquinoline alkaloid)\n괄호 = 그 생약의 주성분 계열(⑥ 자료)\n왜: 같은 과는 성분을 만드는 효소(생합성 경로)를 물려받아 비슷한 계열을 만든다(화학분류학, 일반 지식). 다만 예외가 있으니 생약별로 확인."
+  },
+  {
+   "id": 2,
+   "question": "[틀 · 과→계열] 마디풀과 Polygonaceae 생약에 공통으로 많은 성분 계열은?",
+   "choices": [
+    "tannin",
+    "polyacetylene",
+    "anthraquinone",
+    "iridoid",
+    "coumarin"
+   ],
+   "answer": "anthraquinone",
+   "explanation": "마디풀과 Polygonaceae: 생약 2개 중 2개가 anthraquinone 계열 성분을 가짐\n가진 것: 하수오(stilbene), 대황(anthraquinone)\n괄호 = 그 생약의 주성분 계열(⑥ 자료)\n왜: 같은 과는 성분을 만드는 효소(생합성 경로)를 물려받아 비슷한 계열을 만든다(화학분류학, 일반 지식). 다만 예외가 있으니 생약별로 확인."
+  },
+  {
+   "id": 3,
+   "question": "[틀 · 과→계열] 가지과 Solanaceae 생약에 공통으로 많은 성분 계열은?",
+   "choices": [
+    "flavonoid",
+    "alkaloid",
+    "saponin",
+    "polyacetylene",
+    "tannin"
+   ],
+   "answer": "alkaloid",
+   "explanation": "가지과 Solanaceae: 생약 3개 중 3개가 alkaloid 계열 성분을 가짐\n가진 것: 스코폴리아근(tropane alkaloid), 벨라돈나근(tropane alkaloid), 다투라엽(tropane alkaloid)\n괄호 = 그 생약의 주성분 계열(⑥ 자료)\n왜: 같은 과는 성분을 만드는 효소(생합성 경로)를 물려받아 비슷한 계열을 만든다(화학분류학, 일반 지식). 다만 예외가 있으니 생약별로 확인."
+  },
+  {
+   "id": 4,
+   "question": "[틀 · 과→계열] 수련과 Nymphaeaceae 생약에 공통으로 많은 성분 계열은?",
+   "choices": [
+    "phthalide",
+    "alkaloid",
+    "청산배당체",
+    "강심배당체",
+    "coumarin"
+   ],
+   "answer": "alkaloid",
+   "explanation": "수련과 Nymphaeaceae: 생약 2개 중 2개가 alkaloid 계열 성분을 가짐\n가진 것: 천골(quinolizidine alkaloid), 연자육(isoquinoline alkaloid)\n괄호 = 그 생약의 주성분 계열(⑥ 자료)\n왜: 같은 과는 성분을 만드는 효소(생합성 경로)를 물려받아 비슷한 계열을 만든다(화학분류학, 일반 지식). 다만 예외가 있으니 생약별로 확인."
+  },
+  {
+   "id": 5,
+   "question": "[틀 · 과→계열] 십자화과 Cruciferae 생약에 공통으로 많은 성분 계열은?",
+   "choices": [
+    "glucosinolate(황)",
+    "flavonoid",
+    "polyacetylene",
+    "phthalide",
+    "sesquiterpenoid"
+   ],
+   "answer": "glucosinolate(황)",
+   "explanation": "십자화과 Cruciferae: 생약 3개 중 3개가 glucosinolate(황) 계열 성분을 가짐\n가진 것: 개자(glucosinolate), 내복자(glucosinolate), 정력자(강심배당체)\n괄호 = 그 생약의 주성분 계열(⑥ 자료)\n왜: 같은 과는 성분을 만드는 효소(생합성 경로)를 물려받아 비슷한 계열을 만든다(화학분류학, 일반 지식). 다만 예외가 있으니 생약별로 확인."
+  }
+ ]
+}

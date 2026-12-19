@@ -5,28 +5,27 @@
  "questions": [
   {
    "id": 1,
-   "question": "[성분 · Campanulaceae] 다음 중 Codonopsis Pilosulae Radix 에 들어 있는 성분은?",
-   "choices": [
-    "harpagide",
-    "8β-hydroxyasterolid",
-    "platycodin D",
-    "plantasan",
-    "alizarin"
+   "question": "[성분 · Campanulaceae] Platycodi Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. α-spinasterol\nㄴ. platycodigenin\nㄷ. polygalacin D\nㄹ. betulin",
+   "answer": [
+    "ㄱㄴㄷㄹ",
+    "ㄱ,ㄴ,ㄷ,ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ·ㄴ·ㄷ·ㄹ"
    ],
-   "answer": "8β-hydroxyasterolid",
-   "explanation": "Codonopsis Pilosulae Radix = 당삼 (초롱꽃과 Campanulaceae)\n기원: 당삼 Codonopsis pilosula — 뿌리\n\n성분(자료 전체):\n· sesquiterpenoid — 8β-hydroxyasterolid\n· alkaloid — perlolyrine\n· 기타 — 5-HMF(= 5-hydroxymethyl-2-furaldehyde)\n\n보기 풀이\n✗ harpagide (다른 과: 현삼과) → 현삼(Scrophulariae Radix) iridoid — 이 생약 성분 아님\n✔ 8β-hydroxyasterolid → 당삼의 sesquiterpenoid\n✗ platycodin D → 길경(Platycodi Radix) triterpenoid saponin — 이 생약 성분 아님\n✗ plantasan (다른 과: 질경이과) → 차전자(Plantaginis Semen) mucilage — 이 생약 성분 아님\n✗ alizarin (다른 과: 꼭두서니과) → 천초근(Rubiae Radix) anthraquinone — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "strict": true,
+   "explanation": "Platycodi Radix = 길경 (초롱꽃과 Campanulaceae)\n왜: 초롱꽃과 → 길경 주성분 계열 triterpenoid saponin\n기원: 도라지 Platycodon grandiflorum — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· triterpenoid saponin — platycodin D, platycodin A·C·D₂·D₃, platycodigenin, polygalacin D\n· lupane계 triterpenoid — betulin\n· phytosterol — α-spinasterol\n· 기타 — inulin, apiose\n대표 성분(대표 성분 축): platycodin D\n\n보기 풀이\n○ ㄱ. α-spinasterol → 길경의 phytosterol (같은 성분: 시호(Bupleuri Radix)·은시호(Stellariae seu Gypsophilae Radix))\n○ ㄴ. platycodigenin → 길경의 triterpenoid saponin — platycodin의 aglycone\n○ ㄷ. polygalacin D → 길경의 triterpenoid saponin\n○ ㄹ. betulin → 길경의 lupane계 triterpenoid (같은 성분: 삼릉(Sparganii Rhizoma))\n\n근거: 족보 2022-2, 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 2,
-   "question": "[성분 · Campanulaceae] Codonopsis Pilosulae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. 5-HMF\nㄴ. valerenic acid\nㄷ. perlolyrine\nㄹ. platycodin A·C·D₂·D₃",
+   "question": "[성분 · Campanulaceae] Platycodi Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. bupleuran 2IIb\nㄴ. inulin\nㄷ. psychotrine\nㄹ. apiose",
    "answer": [
-    "ㄱㄷ",
-    "ㄱ,ㄷ",
-    "ㄱ, ㄷ",
-    "ㄱ·ㄷ"
+    "ㄴㄹ",
+    "ㄴ,ㄹ",
+    "ㄴ, ㄹ",
+    "ㄴ·ㄹ"
    ],
    "strict": true,
-   "explanation": "Codonopsis Pilosulae Radix = 당삼 (초롱꽃과 Campanulaceae)\n기원: 당삼 Codonopsis pilosula — 뿌리\n정답: ㄱ, ㄷ\n\n성분(자료 전체):\n· sesquiterpenoid — 8β-hydroxyasterolid\n· alkaloid — perlolyrine\n· 기타 — 5-HMF(= 5-hydroxymethyl-2-furaldehyde)\n\n보기 풀이\n○ ㄱ. 5-HMF → 당삼의 기타\n✗ ㄴ. valerenic acid (다른 과: 마타리과) → 길초근(Valerianae Radix et Rhizoma) sesquiterpenoid — 이 생약 성분 아님\n○ ㄷ. perlolyrine → 당삼의 alkaloid\n✗ ㄹ. platycodin A·C·D₂·D₃ → 길경(Platycodi Radix) triterpenoid saponin — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Platycodi Radix = 길경 (초롱꽃과 Campanulaceae)\n왜: 초롱꽃과 → 길경 주성분 계열 triterpenoid saponin\n기원: 도라지 Platycodon grandiflorum — 뿌리\n정답: ㄴ, ㄹ\n\n성분(자료 전체):\n· triterpenoid saponin — platycodin D, platycodin A·C·D₂·D₃, platycodigenin, polygalacin D\n· lupane계 triterpenoid — betulin\n· phytosterol — α-spinasterol\n· 기타 — inulin, apiose\n대표 성분(대표 성분 축): platycodin D\n\n보기 풀이\n✗ ㄱ. bupleuran 2IIb (다른 과: 산형과) → 시호(Bupleuri Radix) 다당류 — 이 생약 성분 아님\n○ ㄴ. inulin → 길경의 기타\n✗ ㄷ. psychotrine (다른 과: 꼭두서니과) → 토근(Ipecacuanhae Radix et Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n○ ㄹ. apiose → 길경의 기타\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 3,
@@ -39,7 +38,7 @@
     "hamaudol"
    ],
    "answer": "valerenic acid",
-   "explanation": "Valerianae Radix et Rhizoma = 길초근 (마타리과 Valerianaceae)\n기원: 쥐오줌풀 Valeriana fauriei — 뿌리 및 뿌리줄기\n\n성분(자료 전체):\n· monoterpenoid — bornyl isovalerate, bornyl acetate\n· sesquiterpenoid — α-kessyl alcohol, kessylglycol diacetate, valerenic acid\n· iridoid glycoside — kanokoside A~D\n· alkaloid — chatinine, valerianine\n대표 성분(대표 성분 축): valerenic acid\n\n보기 풀이\n✗ glycyrrhizin (다른 과: 콩과) → 감초(Glycyrrhizae Radix et Rhizoma) triterpene glycoside(oleanane) — 이 생약 성분 아님\n✗ sulphoraphene (다른 과: 십자화과) → 내복자(Raphani Semen) 기타 — 이 생약 성분 아님\n✔ valerenic acid → 길초근의 sesquiterpenoid\n✗ lilioside (다른 과: 백합과) → 백합(Lilii Bulbus) glycerol glycoside — 이 생약 성분 아님\n✗ hamaudol (다른 과: 산형과) → 방풍(Saposhnikoviae Radix) chromone — 이 생약 성분 아님\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주"
+   "explanation": "Valerianae Radix et Rhizoma = 길초근 (마타리과 Valerianaceae)\n왜: 마타리과 → 길초근 주성분 계열 sesquiterpenoid / valerenic acid ← Valeriana(학명에서 온 이름)\n기원: 쥐오줌풀 Valeriana fauriei — 뿌리 및 뿌리줄기\n\n성분(자료 전체):\n· monoterpenoid — bornyl isovalerate, bornyl acetate\n· sesquiterpenoid — α-kessyl alcohol, kessylglycol diacetate, valerenic acid\n· iridoid glycoside — kanokoside A~D\n· alkaloid — chatinine, valerianine\n대표 성분(대표 성분 축): valerenic acid\n\n보기 풀이\n✗ glycyrrhizin (다른 과: 콩과) → 감초(Glycyrrhizae Radix et Rhizoma) triterpene glycoside(oleanane) — 이 생약 성분 아님\n✗ sulphoraphene (다른 과: 십자화과) → 내복자(Raphani Semen) 기타 — 이 생약 성분 아님\n✔ valerenic acid → 길초근의 sesquiterpenoid\n✗ lilioside (다른 과: 백합과) → 백합(Lilii Bulbus) glycerol glycoside — 이 생약 성분 아님\n✗ hamaudol (다른 과: 산형과) → 방풍(Saposhnikoviae Radix) chromone — 이 생약 성분 아님\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주"
   },
   {
    "id": 4,
@@ -50,7 +49,7 @@
     "bornyl acetate"
    ],
    "strict": true,
-   "explanation": "Valerianae Radix et Rhizoma = 길초근 (마타리과 Valerianaceae)\n기원: 쥐오줌풀 Valeriana fauriei — 뿌리 및 뿌리줄기\n\n성분(자료 전체):\n· monoterpenoid — bornyl isovalerate, bornyl acetate\n· sesquiterpenoid — α-kessyl alcohol, kessylglycol diacetate, valerenic acid\n· iridoid glycoside — kanokoside A~D\n· alkaloid — chatinine, valerianine\n대표 성분(대표 성분 축): valerenic acid\n\n정답 풀이 (monoterpenoid 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ bornyl isovalerate → 길초근의 monoterpenoid\n✔ bornyl acetate → 길초근의 monoterpenoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Valerianae Radix et Rhizoma = 길초근 (마타리과 Valerianaceae)\n왜: 마타리과 → 길초근 주성분 계열 sesquiterpenoid\n기원: 쥐오줌풀 Valeriana fauriei — 뿌리 및 뿌리줄기\n\n성분(자료 전체):\n· monoterpenoid — bornyl isovalerate, bornyl acetate\n· sesquiterpenoid — α-kessyl alcohol, kessylglycol diacetate, valerenic acid\n· iridoid glycoside — kanokoside A~D\n· alkaloid — chatinine, valerianine\n대표 성분(대표 성분 축): valerenic acid\n\n정답 풀이 (monoterpenoid 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ bornyl isovalerate → 길초근의 monoterpenoid\n✔ bornyl acetate → 길초근의 monoterpenoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 5,
@@ -63,7 +62,7 @@
     "α-kessyl alcohol"
    ],
    "answer": "α-kessyl alcohol",
-   "explanation": "Valerianae Radix et Rhizoma = 길초근 (마타리과 Valerianaceae)\n기원: 쥐오줌풀 Valeriana fauriei — 뿌리 및 뿌리줄기\n\n성분(자료 전체):\n· monoterpenoid — bornyl isovalerate, bornyl acetate\n· sesquiterpenoid — α-kessyl alcohol, kessylglycol diacetate, valerenic acid\n· iridoid glycoside — kanokoside A~D\n· alkaloid — chatinine, valerianine\n대표 성분(대표 성분 축): valerenic acid\n\n보기 풀이\n✗ emetine (다른 과: 꼭두서니과) → 토근(Ipecacuanhae Radix et Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n✗ coixenolide (다른 과: 벼과) → 의이인(Coicis Semen) 지방산 ester — 이 생약 성분 아님\n✗ dioscin (다른 과: 마과·백합과) → 토복령(Smilacis Rhizoma) steroidal saponin·산약(Dioscoreae Rhizoma) steroidal saponin — 이 생약 성분 아님\n✗ prunuside (다른 과: 장미과) → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n✔ α-kessyl alcohol → 길초근의 sesquiterpenoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Valerianae Radix et Rhizoma = 길초근 (마타리과 Valerianaceae)\n왜: 마타리과 → 길초근 주성분 계열 sesquiterpenoid\n기원: 쥐오줌풀 Valeriana fauriei — 뿌리 및 뿌리줄기\n\n성분(자료 전체):\n· monoterpenoid — bornyl isovalerate, bornyl acetate\n· sesquiterpenoid — α-kessyl alcohol, kessylglycol diacetate, valerenic acid\n· iridoid glycoside — kanokoside A~D\n· alkaloid — chatinine, valerianine\n대표 성분(대표 성분 축): valerenic acid\n\n보기 풀이\n✗ emetine (다른 과: 꼭두서니과) → 토근(Ipecacuanhae Radix et Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n✗ coixenolide (다른 과: 벼과) → 의이인(Coicis Semen) 지방산 ester — 이 생약 성분 아님\n✗ dioscin (다른 과: 마과·백합과) → 토복령(Smilacis Rhizoma) steroidal saponin·산약(Dioscoreae Rhizoma) steroidal saponin — 이 생약 성분 아님\n✗ prunuside (다른 과: 장미과) → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n✔ α-kessyl alcohol → 길초근의 sesquiterpenoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 6,
@@ -75,7 +74,7 @@
     "ㄱ·ㄴ·ㄷ·ㄹ"
    ],
    "strict": true,
-   "explanation": "Valerianae Radix et Rhizoma = 길초근 (마타리과 Valerianaceae)\n기원: 쥐오줌풀 Valeriana fauriei — 뿌리 및 뿌리줄기\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· monoterpenoid — bornyl isovalerate, bornyl acetate\n· sesquiterpenoid — α-kessyl alcohol, kessylglycol diacetate, valerenic acid\n· iridoid glycoside — kanokoside A~D\n· alkaloid — chatinine, valerianine\n대표 성분(대표 성분 축): valerenic acid\n\n보기 풀이\n○ ㄱ. kessylglycol diacetate → 길초근의 sesquiterpenoid\n○ ㄴ. kanokoside A~D → 길초근의 iridoid glycoside\n○ ㄷ. valerianine → 길초근의 alkaloid\n○ ㄹ. chatinine → 길초근의 alkaloid\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주"
+   "explanation": "Valerianae Radix et Rhizoma = 길초근 (마타리과 Valerianaceae)\n왜: 마타리과 → 길초근 주성분 계열 sesquiterpenoid\n기원: 쥐오줌풀 Valeriana fauriei — 뿌리 및 뿌리줄기\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· monoterpenoid — bornyl isovalerate, bornyl acetate\n· sesquiterpenoid — α-kessyl alcohol, kessylglycol diacetate, valerenic acid\n· iridoid glycoside — kanokoside A~D\n· alkaloid — chatinine, valerianine\n대표 성분(대표 성분 축): valerenic acid\n\n보기 풀이\n○ ㄱ. kessylglycol diacetate → 길초근의 sesquiterpenoid\n○ ㄴ. kanokoside A~D → 길초근의 iridoid glycoside\n○ ㄷ. valerianine → 길초근의 alkaloid\n○ ㄹ. chatinine → 길초근의 alkaloid\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주"
   },
   {
    "id": 7,
@@ -88,7 +87,7 @@
     "tanshinone IIA"
    ],
    "answer": "tanshinone IIA",
-   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n기원: 단삼 Salvia miltiorrhiza — 뿌리\n\n성분(자료 전체):\n· diterpenoid(abietane, quinone) — tanshinone IIA, tanshinone I·IV, cryptotanshinone, dihydrotanshinone, miltirone\n· phenolic compound — rosmarinic acid, lithospermic acid A·B, salvianolic acid A·B\n· alkaloid — salviamiltamide\n· 약리 줄(카드) — salvianic acid A\n대표 성분(대표 성분 축): tanshinone IIA\n약전 지표: salvianolic acid 4.1% 이상\n\n보기 풀이\n✗ curcumin (다른 과: 생강과) → 울금(Curcumae Radix) 황색 색소(diarylheptanoid)·아출(Curcumae Rhizoma) curcuminoid — 이 생약 성분 아님\n✗ baicalin → 황금(Scutellariae Radix) flavonoid(flavone) — 이 생약 성분 아님\n✗ notoginsenoside R₁ (다른 과: 두릅나무과) → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin — 이 생약 성분 아님\n✗ helveticoside (다른 과: 십자화과) → 정력자(Lepidii seu Descurainiae Semen) 강심배당체 — 이 생약 성분 아님\n✔ tanshinone IIA → 단삼의 diterpenoid(abietane, quinone)\n\n근거: 족보 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n왜: 꿀풀과 (과 경향 diterpenoid) → 단삼 주성분 계열 diterpenoid\n기원: 단삼 Salvia miltiorrhiza — 뿌리\n\n성분(자료 전체):\n· diterpenoid(abietane, quinone) — tanshinone IIA, tanshinone I·IV, cryptotanshinone, dihydrotanshinone, miltirone\n· phenolic compound — rosmarinic acid, lithospermic acid A·B, salvianolic acid A·B\n· alkaloid — salviamiltamide\n· 약리 줄(카드) — salvianic acid A\n대표 성분(대표 성분 축): tanshinone IIA\n약전 지표: salvianolic acid 4.1% 이상\n\n보기 풀이\n✗ curcumin (다른 과: 생강과) → 울금(Curcumae Radix) 황색 색소(diarylheptanoid)·아출(Curcumae Rhizoma) curcuminoid — 이 생약 성분 아님\n✗ baicalin → 황금(Scutellariae Radix) flavonoid(flavone) — 이 생약 성분 아님\n✗ notoginsenoside R₁ (다른 과: 두릅나무과) → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin — 이 생약 성분 아님\n✗ helveticoside (다른 과: 십자화과) → 정력자(Lepidii seu Descurainiae Semen) 강심배당체 — 이 생약 성분 아님\n✔ tanshinone IIA → 단삼의 diterpenoid(abietane, quinone)\n\n근거: 족보 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 8,
@@ -100,7 +99,7 @@
     "salvianolic acid"
    ],
    "strict": true,
-   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n기원: 단삼 Salvia miltiorrhiza — 뿌리\n\n성분(자료 전체):\n· diterpenoid(abietane, quinone) — tanshinone IIA, tanshinone I·IV, cryptotanshinone, dihydrotanshinone, miltirone\n· phenolic compound — rosmarinic acid, lithospermic acid A·B, salvianolic acid A·B\n· alkaloid — salviamiltamide\n· 약리 줄(카드) — salvianic acid A\n대표 성분(대표 성분 축): tanshinone IIA\n약전 지표: salvianolic acid 4.1% 이상\n\n정답 풀이 (phenolic compound 3개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ rosmarinic acid → 단삼의 phenolic compound (같은 성분: 자근(Lithospermi Radix))\n✔ lithospermic acid A·B → 단삼의 phenolic compound (같은 성분: 자근(Lithospermi Radix))\n✔ salvianolic acid A·B → 단삼의 phenolic compound — 지표: salvianolic acid 4.1%↑\n\n근거: 족보 2021-2, 2022-2, 2023-1, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n왜: 꿀풀과 (과 경향 diterpenoid) → 단삼 주성분 계열 diterpenoid\n기원: 단삼 Salvia miltiorrhiza — 뿌리\n\n성분(자료 전체):\n· diterpenoid(abietane, quinone) — tanshinone IIA, tanshinone I·IV, cryptotanshinone, dihydrotanshinone, miltirone\n· phenolic compound — rosmarinic acid, lithospermic acid A·B, salvianolic acid A·B\n· alkaloid — salviamiltamide\n· 약리 줄(카드) — salvianic acid A\n대표 성분(대표 성분 축): tanshinone IIA\n약전 지표: salvianolic acid 4.1% 이상\n\n정답 풀이 (phenolic compound 3개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ rosmarinic acid → 단삼의 phenolic compound (같은 성분: 자근(Lithospermi Radix))\n✔ lithospermic acid A·B → 단삼의 phenolic compound (같은 성분: 자근(Lithospermi Radix))\n✔ salvianolic acid A·B → 단삼의 phenolic compound — 지표: salvianolic acid 4.1%↑\n\n근거: 족보 2021-2, 2022-2, 2023-1, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 9,
@@ -113,7 +112,7 @@
     "costunolide"
    ],
    "answer": "tanshinone I·IV",
-   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n기원: 단삼 Salvia miltiorrhiza — 뿌리\n\n성분(자료 전체):\n· diterpenoid(abietane, quinone) — tanshinone IIA, tanshinone I·IV, cryptotanshinone, dihydrotanshinone, miltirone\n· phenolic compound — rosmarinic acid, lithospermic acid A·B, salvianolic acid A·B\n· alkaloid — salviamiltamide\n· 약리 줄(카드) — salvianic acid A\n대표 성분(대표 성분 축): tanshinone IIA\n약전 지표: salvianolic acid 4.1% 이상\n\n보기 풀이\n✔ tanshinone I·IV → 단삼의 diterpenoid(abietane, quinone)\n✗ skullcapflavone I·II → 황금(Scutellariae Radix) flavonoid(flavone) — 이 생약 성분 아님\n✗ nupharidine (다른 과: 수련과) → 천골(Nupharis Rhizoma) quinolizidine alkaloid — 이 생약 성분 아님\n✗ nodakenin (다른 과: 산형과) → 강활(Osterici seu Notopterygii Radix et Rhizoma) coumarin(furanocoumarin)·당귀(Angelicae Gigantis Radix) coumarin·전호(Peucedani Radix) coumarin(pyranocoumarin, khellactone형) — 이 생약 성분 아님\n✗ costunolide (다른 과: 국화과) → 목향(Aucklandiae Radix) sesquiterpene lactone — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n왜: 꿀풀과 (과 경향 diterpenoid) → 단삼 주성분 계열 diterpenoid\n기원: 단삼 Salvia miltiorrhiza — 뿌리\n\n성분(자료 전체):\n· diterpenoid(abietane, quinone) — tanshinone IIA, tanshinone I·IV, cryptotanshinone, dihydrotanshinone, miltirone\n· phenolic compound — rosmarinic acid, lithospermic acid A·B, salvianolic acid A·B\n· alkaloid — salviamiltamide\n· 약리 줄(카드) — salvianic acid A\n대표 성분(대표 성분 축): tanshinone IIA\n약전 지표: salvianolic acid 4.1% 이상\n\n보기 풀이\n✔ tanshinone I·IV → 단삼의 diterpenoid(abietane, quinone)\n✗ skullcapflavone I·II → 황금(Scutellariae Radix) flavonoid(flavone) — 이 생약 성분 아님\n✗ nupharidine (다른 과: 수련과) → 천골(Nupharis Rhizoma) quinolizidine alkaloid — 이 생약 성분 아님\n✗ nodakenin (다른 과: 산형과) → 강활(Osterici seu Notopterygii Radix et Rhizoma) coumarin(furanocoumarin)·당귀(Angelicae Gigantis Radix) coumarin·전호(Peucedani Radix) coumarin(pyranocoumarin, khellactone형) — 이 생약 성분 아님\n✗ costunolide (다른 과: 국화과) → 목향(Aucklandiae Radix) sesquiterpene lactone — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 10,
@@ -125,7 +124,7 @@
     "ㄴ·ㄷ"
    ],
    "strict": true,
-   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n기원: 단삼 Salvia miltiorrhiza — 뿌리\n정답: ㄴ, ㄷ\n\n성분(자료 전체):\n· diterpenoid(abietane, quinone) — tanshinone IIA, tanshinone I·IV, cryptotanshinone, dihydrotanshinone, miltirone\n· phenolic compound — rosmarinic acid, lithospermic acid A·B, salvianolic acid A·B\n· alkaloid — salviamiltamide\n· 약리 줄(카드) — salvianic acid A\n대표 성분(대표 성분 축): tanshinone IIA\n약전 지표: salvianolic acid 4.1% 이상\n\n보기 풀이\n✗ ㄱ. oroxylin A → 황금(Scutellariae Radix) flavonoid(flavone) — 이 생약 성분 아님\n○ ㄴ. cryptotanshinone → 단삼의 diterpenoid(abietane, quinone)\n○ ㄷ. dihydrotanshinone → 단삼의 diterpenoid(abietane, quinone)\n✗ ㄹ. dipsacus A (다른 과: 산토끼꽃과) → 속단(Dipsaci Radix) iridoid — 이 생약 성분 아님\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Salviae Miltiorrhizae Radix = 단삼 (꿀풀과 Labiatae)\n왜: 꿀풀과 (과 경향 diterpenoid) → 단삼 주성분 계열 diterpenoid\n기원: 단삼 Salvia miltiorrhiza — 뿌리\n정답: ㄴ, ㄷ\n\n성분(자료 전체):\n· diterpenoid(abietane, quinone) — tanshinone IIA, tanshinone I·IV, cryptotanshinone, dihydrotanshinone, miltirone\n· phenolic compound — rosmarinic acid, lithospermic acid A·B, salvianolic acid A·B\n· alkaloid — salviamiltamide\n· 약리 줄(카드) — salvianic acid A\n대표 성분(대표 성분 축): tanshinone IIA\n약전 지표: salvianolic acid 4.1% 이상\n\n보기 풀이\n✗ ㄱ. oroxylin A → 황금(Scutellariae Radix) flavonoid(flavone) — 이 생약 성분 아님\n○ ㄴ. cryptotanshinone → 단삼의 diterpenoid(abietane, quinone)\n○ ㄷ. dihydrotanshinone → 단삼의 diterpenoid(abietane, quinone)\n✗ ㄹ. dipsacus A (다른 과: 산토끼꽃과) → 속단(Dipsaci Radix) iridoid — 이 생약 성분 아님\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   }
  ]
 }

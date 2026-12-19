@@ -1,0 +1,137 @@
+{
+ "deckId": "pharmacognosy-refine-ax2-0-fam2cls-b01",
+ "subject": "생약학",
+ "title": "② 틀 · 과→계열 01 (1~10)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[틀 · 과→계열] 콩과 Leguminosae 생약에 공통으로 많은 성분 계열은?",
+   "choices": [
+    "phthalide",
+    "flavonoid",
+    "강심배당체",
+    "anthraquinone",
+    "iridoid"
+   ],
+   "answer": "flavonoid",
+   "explanation": "콩과 Leguminosae: 생약 10개 중 7개가 flavonoid 계열 성분을 가짐\n가진 것: 갈근(isoflavonoid), 갈화(isoflavonoid), 감초(triterpenoid saponin), 고삼(quinolizidine alkaloid), 데리스근(rotenoid), 황기(isoflavonoid), 보골지(furanocoumarin)\n예외: 결명자(anthraquinone), 백편두(saponin), 카라발두(indole alkaloid)\n괄호 = 그 생약의 주성분 계열(⑥ 자료)\n왜: 같은 과는 성분을 만드는 효소(생합성 경로)를 물려받아 비슷한 계열을 만든다(화학분류학, 일반 지식). 다만 예외가 있으니 생약별로 확인."
+  },
+  {
+   "id": 2,
+   "question": "[틀 · 과→계열] 산형과 Umbelliferae 생약에 공통으로 많은 성분 계열은?",
+   "choices": [
+    "alkaloid",
+    "강심배당체",
+    "coumarin",
+    "flavonoid",
+    "anthraquinone"
+   ],
+   "answer": "coumarin",
+   "explanation": "산형과 Umbelliferae: 생약 9개 중 7개가 coumarin 계열 성분을 가짐\n가진 것: 강활(furanocoumarin), 당귀(pyranocoumarin), 일당귀(phthalide), 방풍(chromone), 백지(furanocoumarin), 전호(pyranocoumarin), 해방풍(polyacetylene)\n예외: 시호(triterpenoid saponin), 천궁(phthalide)\n괄호 = 그 생약의 주성분 계열(⑥ 자료)\n왜: 같은 과는 성분을 만드는 효소(생합성 경로)를 물려받아 비슷한 계열을 만든다(화학분류학, 일반 지식). 다만 예외가 있으니 생약별로 확인."
+  },
+  {
+   "id": 3,
+   "question": "[틀 · 과→계열] 꿀풀과 Labiatae 생약에 공통으로 많은 성분 계열은?",
+   "choices": [
+    "polyacetylene",
+    "tannin",
+    "강심배당체",
+    "glucosinolate(황)",
+    "diterpenoid"
+   ],
+   "answer": "diterpenoid",
+   "explanation": "꿀풀과 Labiatae: 생약 3개 중 2개가 diterpenoid 계열 성분을 가짐\n가진 것: 단삼(diterpenoid), 황금(flavonoid)\n예외: 한속단(phenylethanoid glycoside)\n괄호 = 그 생약의 주성분 계열(⑥ 자료)\n왜: 같은 과는 성분을 만드는 효소(생합성 경로)를 물려받아 비슷한 계열을 만든다(화학분류학, 일반 지식). 다만 예외가 있으니 생약별로 확인."
+  },
+  {
+   "id": 4,
+   "question": "[틀 · 과→계열] 두릅나무과 Araliaceae 생약에 공통으로 많은 성분 계열은?",
+   "choices": [
+    "phthalide",
+    "coumarin",
+    "alkaloid",
+    "flavonoid",
+    "saponin"
+   ],
+   "answer": "saponin",
+   "explanation": "두릅나무과 Araliaceae: 생약 3개 중 2개가 saponin 계열 성분을 가짐\n가진 것: 삼칠(dammarane saponin), 인삼(dammarane saponin)\n예외: 독활(diterpenoid)\n괄호 = 그 생약의 주성분 계열(⑥ 자료)\n왜: 같은 과는 성분을 만드는 효소(생합성 경로)를 물려받아 비슷한 계열을 만든다(화학분류학, 일반 지식). 다만 예외가 있으니 생약별로 확인."
+  },
+  {
+   "id": 5,
+   "question": "[틀 · 과→계열] 국화과 Compositae 생약에 공통으로 많은 성분 계열은?",
+   "choices": [
+    "anthraquinone",
+    "phthalide",
+    "sesquiterpenoid",
+    "flavonoid",
+    "saponin"
+   ],
+   "answer": "sesquiterpenoid",
+   "explanation": "국화과 Compositae: 생약 3개 중 3개가 sesquiterpenoid 계열 성분을 가짐\n가진 것: 목향(sesquiterpene lactone), 백출(sesquiterpenoid), 창출(sesquiterpenoid)\n괄호 = 그 생약의 주성분 계열(⑥ 자료)\n왜: 같은 과는 성분을 만드는 효소(생합성 경로)를 물려받아 비슷한 계열을 만든다(화학분류학, 일반 지식). 다만 예외가 있으니 생약별로 확인."
+  },
+  {
+   "id": 6,
+   "question": "[틀 · 과→계열] 미나리아재비과 Ranunculaceae 생약에 공통으로 많은 성분 계열은?",
+   "choices": [
+    "polyacetylene",
+    "alkaloid",
+    "tannin",
+    "anthraquinone",
+    "coumarin"
+   ],
+   "answer": "alkaloid",
+   "explanation": "미나리아재비과 Ranunculaceae: 생약 8개 중 5개가 alkaloid 계열 성분을 가짐\n가진 것: 부자(diterpene alkaloid), 천오(diterpene alkaloid), 초오(diterpene alkaloid), 황련(protoberberine alkaloid), 히드라스티스근(protoberberine alkaloid)\n예외: 백두옹(triterpenoid saponin), 위령선(?), 승마(chromone)\n괄호 = 그 생약의 주성분 계열(⑥ 자료)\n왜: 같은 과는 성분을 만드는 효소(생합성 경로)를 물려받아 비슷한 계열을 만든다(화학분류학, 일반 지식). 다만 예외가 있으니 생약별로 확인."
+  },
+  {
+   "id": 7,
+   "question": "[틀 · 과→계열] 원지과 Polygalaceae 생약에 공통으로 많은 성분 계열은?",
+   "choices": [
+    "glucosinolate(황)",
+    "sesquiterpenoid",
+    "anthraquinone",
+    "diterpenoid",
+    "saponin"
+   ],
+   "answer": "saponin",
+   "explanation": "원지과 Polygalaceae: 생약 2개 중 2개가 saponin 계열 성분을 가짐\n가진 것: 세네가(triterpenoid saponin), 원지(triterpenoid saponin)\n괄호 = 그 생약의 주성분 계열(⑥ 자료)\n왜: 같은 과는 성분을 만드는 효소(생합성 경로)를 물려받아 비슷한 계열을 만든다(화학분류학, 일반 지식). 다만 예외가 있으니 생약별로 확인."
+  },
+  {
+   "id": 8,
+   "question": "[틀 · 과→계열] 용담과 Gentianaceae 생약에 공통으로 많은 성분 계열은?",
+   "choices": [
+    "glucosinolate(황)",
+    "청산배당체",
+    "diterpenoid",
+    "sesquiterpenoid",
+    "iridoid"
+   ],
+   "answer": "iridoid",
+   "explanation": "용담과 Gentianaceae: 생약 3개 중 3개가 iridoid 계열 성분을 가짐\n가진 것: 용담(secoiridoid), 겐티아나근(secoiridoid), 진교(secoiridoid)\n괄호 = 그 생약의 주성분 계열(⑥ 자료)\n왜: 같은 과는 성분을 만드는 효소(생합성 경로)를 물려받아 비슷한 계열을 만든다(화학분류학, 일반 지식). 다만 예외가 있으니 생약별로 확인."
+  },
+  {
+   "id": 9,
+   "question": "[틀 · 과→계열] 장미과 Rosaceae 생약에 공통으로 많은 성분 계열은?",
+   "choices": [
+    "sesquiterpenoid",
+    "청산배당체",
+    "phthalide",
+    "alkaloid",
+    "diterpenoid"
+   ],
+   "answer": "청산배당체",
+   "explanation": "장미과 Rosaceae: 생약 5개 중 4개가 청산배당체 계열 성분을 가짐\n가진 것: 행인(청산배당체), 고편도(청산배당체), 도인(청산배당체), 욱리인(flavonoid)\n예외: 지유(tannin)\n괄호 = 그 생약의 주성분 계열(⑥ 자료)\n왜: 같은 과는 성분을 만드는 효소(생합성 경로)를 물려받아 비슷한 계열을 만든다(화학분류학, 일반 지식). 다만 예외가 있으니 생약별로 확인."
+  },
+  {
+   "id": 10,
+   "question": "[틀 · 과→계열] 현삼과 Scrophulariaceae 생약에 공통으로 많은 성분 계열은?",
+   "choices": [
+    "강심배당체",
+    "sesquiterpenoid",
+    "coumarin",
+    "tannin",
+    "iridoid"
+   ],
+   "answer": "iridoid",
+   "explanation": "현삼과 Scrophulariaceae: 생약 2개 중 2개가 iridoid 계열 성분을 가짐\n가진 것: 지황(iridoid), 현삼(iridoid)\n괄호 = 그 생약의 주성분 계열(⑥ 자료)\n왜: 같은 과는 성분을 만드는 효소(생합성 경로)를 물려받아 비슷한 계열을 만든다(화학분류학, 일반 지식). 다만 예외가 있으니 생약별로 확인."
+  }
+ ]
+}

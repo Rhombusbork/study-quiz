@@ -5,28 +5,27 @@
  "questions": [
   {
    "id": 1,
-   "question": "[성분 · Leguminosae] Physostigmatis Semen 의 대표 성분은?",
-   "choices": [
-    "cyperene",
-    "physostigmine",
-    "matrine",
-    "glycyrrhizin",
-    "tectorigenin"
+   "question": "[성분 · Leguminosae] Glycyrrhizae Radix et Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. isoliquiritin\nㄴ. corylidin\nㄷ. licochalcone\nㄹ. isoliquiritigenin",
+   "answer": [
+    "ㄱㄷㄹ",
+    "ㄱ,ㄷ,ㄹ",
+    "ㄱ, ㄷ, ㄹ",
+    "ㄱ·ㄷ·ㄹ"
    ],
-   "answer": "physostigmine",
-   "explanation": "Physostigmatis Semen = 카라발두 (콩과 Leguminosae)\n기원: 카라발두(Calabar bean) Physostigma venenosum — 씨\n\n성분(자료 전체):\n· indole alkaloid — physostigmine(= eserine), norphysostigmine, eseramine, geneserine\n대표 성분(대표 성분 축): physostigmine\n\n보기 풀이\n✗ cyperene (다른 과: 사초과) → 향부자(Cyperi Rhizoma) sesquiterpenoid(정유) — 이 생약 성분 아님\n✔ physostigmine → 카라발두의 indole alkaloid\n✗ matrine → 고삼(Sophorae Radix) alkaloid(quinolizidine) — 이 생약 성분 아님\n✗ glycyrrhizin → 감초(Glycyrrhizae Radix et Rhizoma) triterpene glycoside(oleanane) — 이 생약 성분 아님\n✗ tectorigenin → 갈화(Puerariae Flos) isoflavonoid — 이 생약 성분 아님\n\n근거: 족보 2020-2, 2022-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주, 14주"
+   "strict": true,
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\n왜: 콩과 (과 경향 flavonoid) → 감초 주성분 계열 triterpenoid saponin\n기원: 감초 Glycyrrhiza uralensis, 광과감초 Glycyrrhiza glabra, 창과감초 Glycyrrhiza inflata — 뿌리 및 뿌리줄기(그대로 또는 주피를 제거한 것)\n정답: ㄱ, ㄷ, ㄹ\n\n성분(자료 전체):\n· triterpene glycoside(oleanane) — glycyrrhizin, glycyrrhetic acid\n· flavanone — liquiritin, liquiritigenin\n· chalcone — isoliquiritin, isoliquiritigenin, licochalcone\n· isoflavone·isoflavan — formononetin, glabridin\n대표 성분(대표 성분 축): glycyrrhizin\n약전 지표: glycyrrhizin 2.5%, liquiritigenin 0.7% 이상\n\n보기 풀이\n○ ㄱ. isoliquiritin → 감초의 chalcone\n✗ ㄴ. corylidin → 보골지(Psoraleae Semen) coumestan — 이 생약 성분 아님\n○ ㄷ. licochalcone → 감초의 chalcone\n○ ㄹ. isoliquiritigenin → 감초의 chalcone\n\n근거: 족보 2021-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 2,
-   "question": "[성분 · Leguminosae] Physostigmatis Semen 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. genistein\nㄴ. norphysostigmine\nㄷ. geneserine\nㄹ. eseramine",
+   "question": "[성분 · Leguminosae] Glycyrrhizae Radix et Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. oxymatrine\nㄴ. glabridin\nㄷ. formononetin\nㄹ. aurantio-obtusin",
    "answer": [
-    "ㄴㄷㄹ",
-    "ㄴ,ㄷ,ㄹ",
-    "ㄴ, ㄷ, ㄹ",
-    "ㄴ·ㄷ·ㄹ"
+    "ㄴㄷ",
+    "ㄴ,ㄷ",
+    "ㄴ, ㄷ",
+    "ㄴ·ㄷ"
    ],
    "strict": true,
-   "explanation": "Physostigmatis Semen = 카라발두 (콩과 Leguminosae)\n기원: 카라발두(Calabar bean) Physostigma venenosum — 씨\n정답: ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· indole alkaloid — physostigmine(= eserine), norphysostigmine, eseramine, geneserine\n대표 성분(대표 성분 축): physostigmine\n\n보기 풀이\n✗ ㄱ. genistein → 갈근(Puerariae Radix) isoflavonoid — 이 생약 성분 아님\n○ ㄴ. norphysostigmine → 카라발두의 indole alkaloid\n○ ㄷ. geneserine → 카라발두의 indole alkaloid\n○ ㄹ. eseramine → 카라발두의 indole alkaloid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\n왜: 콩과 (과 경향 flavonoid) → 감초 주성분 계열 triterpenoid saponin\n기원: 감초 Glycyrrhiza uralensis, 광과감초 Glycyrrhiza glabra, 창과감초 Glycyrrhiza inflata — 뿌리 및 뿌리줄기(그대로 또는 주피를 제거한 것)\n정답: ㄴ, ㄷ\n\n성분(자료 전체):\n· triterpene glycoside(oleanane) — glycyrrhizin, glycyrrhetic acid\n· flavanone — liquiritin, liquiritigenin\n· chalcone — isoliquiritin, isoliquiritigenin, licochalcone\n· isoflavone·isoflavan — formononetin, glabridin\n대표 성분(대표 성분 축): glycyrrhizin\n약전 지표: glycyrrhizin 2.5%, liquiritigenin 0.7% 이상\n\n보기 풀이\n✗ ㄱ. oxymatrine → 고삼(Sophorae Radix) alkaloid(quinolizidine) — 이 생약 성분 아님\n○ ㄴ. glabridin → 감초의 isoflavone·isoflavan\n○ ㄷ. formononetin → 감초의 isoflavone·isoflavan (같은 성분: 갈근(Puerariae Radix)·황기(Astragali Radix))\n✗ ㄹ. aurantio-obtusin → 결명자(Cassiae Semen) anthraquinone — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1, 2023-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 3,
@@ -39,7 +38,7 @@
     "decursin"
    ],
    "answer": "nodakenin",
-   "explanation": "Osterici seu Notopterygii Radix et Rhizoma = 강활 (산형과 Umbelliferae)\n기원: 강활 Ostericum koreanum, 중국강활 Notopterygium incisum, 관엽강활 Notopterygium forbesii — 강활은 뿌리, 중국강활·관엽강활은 뿌리줄기 및 뿌리\n\n성분(자료 전체):\n· coumarin(furanocoumarin) — nodakenin, notopterol, bergaptol, isoimperatorin, oxypeucedanin\n· polyacetylene — falcarindiol\n· phenylpropanoid — phenylethyl ferulate\n대표 성분(대표 성분 축): nodakenin\n\n보기 풀이\n✗ praeruptorin A·B → 전호(Peucedani Radix) coumarin(pyranocoumarin, khellactone형) — 이 생약 성분 아님\n✗ saikosaponin a·d → 시호(Bupleuri Radix) triterpenoid saponin(oleanane) — 이 생약 성분 아님\n✗ cyperene (다른 과: 사초과) → 향부자(Cyperi Rhizoma) sesquiterpenoid(정유) — 이 생약 성분 아님\n✔ nodakenin → 강활의 coumarin(furanocoumarin) (같은 성분: 당귀(Angelicae Gigantis Radix)·전호(Peucedani Radix))\n✗ decursin → 당귀(Angelicae Gigantis Radix) pyranocoumarin·전호(Peucedani Radix) coumarin(pyranocoumarin, khellactone형) — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Osterici seu Notopterygii Radix et Rhizoma = 강활 (산형과 Umbelliferae)\n왜: 산형과 (과 경향 coumarin) → 강활 주성분 계열 furanocoumarin\n기원: 강활 Ostericum koreanum, 중국강활 Notopterygium incisum, 관엽강활 Notopterygium forbesii — 강활은 뿌리, 중국강활·관엽강활은 뿌리줄기 및 뿌리\n\n성분(자료 전체):\n· coumarin(furanocoumarin) — nodakenin, notopterol, bergaptol, isoimperatorin, oxypeucedanin\n· polyacetylene — falcarindiol\n· phenylpropanoid — phenylethyl ferulate\n대표 성분(대표 성분 축): nodakenin\n\n보기 풀이\n✗ praeruptorin A·B → 전호(Peucedani Radix) coumarin(pyranocoumarin, khellactone형) — 이 생약 성분 아님\n✗ saikosaponin a·d → 시호(Bupleuri Radix) triterpenoid saponin(oleanane) — 이 생약 성분 아님\n✗ cyperene (다른 과: 사초과) → 향부자(Cyperi Rhizoma) sesquiterpenoid(정유) — 이 생약 성분 아님\n✔ nodakenin → 강활의 coumarin(furanocoumarin) (같은 성분: 당귀(Angelicae Gigantis Radix)·전호(Peucedani Radix))\n✗ decursin → 당귀(Angelicae Gigantis Radix) pyranocoumarin·전호(Peucedani Radix) coumarin(pyranocoumarin, khellactone형) — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 4,
@@ -52,7 +51,7 @@
     "cimifugin"
    ],
    "answer": "notopterol",
-   "explanation": "Osterici seu Notopterygii Radix et Rhizoma = 강활 (산형과 Umbelliferae)\n기원: 강활 Ostericum koreanum, 중국강활 Notopterygium incisum, 관엽강활 Notopterygium forbesii — 강활은 뿌리, 중국강활·관엽강활은 뿌리줄기 및 뿌리\n\n성분(자료 전체):\n· coumarin(furanocoumarin) — nodakenin, notopterol, bergaptol, isoimperatorin, oxypeucedanin\n· polyacetylene — falcarindiol\n· phenylpropanoid — phenylethyl ferulate\n대표 성분(대표 성분 축): nodakenin\n\n보기 풀이\n✗ bursehernin → 전호(Peucedani Radix) lignan — 이 생약 성분 아님\n✗ decursinol → 당귀(Angelicae Gigantis Radix) pyranocoumarin — 이 생약 성분 아님\n✔ notopterol → 강활의 coumarin(furanocoumarin)\n✗ tectorigenin (다른 과: 콩과) → 갈화(Puerariae Flos) isoflavonoid — 이 생약 성분 아님\n✗ cimifugin → 방풍(Saposhnikoviae Radix) chromone·승마(Cimicifugae Rhizoma) chromone — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Osterici seu Notopterygii Radix et Rhizoma = 강활 (산형과 Umbelliferae)\n왜: 산형과 (과 경향 coumarin) → 강활 주성분 계열 furanocoumarin / notopterol ← Notopterygium(학명에서 온 이름)\n기원: 강활 Ostericum koreanum, 중국강활 Notopterygium incisum, 관엽강활 Notopterygium forbesii — 강활은 뿌리, 중국강활·관엽강활은 뿌리줄기 및 뿌리\n\n성분(자료 전체):\n· coumarin(furanocoumarin) — nodakenin, notopterol, bergaptol, isoimperatorin, oxypeucedanin\n· polyacetylene — falcarindiol\n· phenylpropanoid — phenylethyl ferulate\n대표 성분(대표 성분 축): nodakenin\n\n보기 풀이\n✗ bursehernin → 전호(Peucedani Radix) lignan — 이 생약 성분 아님\n✗ decursinol → 당귀(Angelicae Gigantis Radix) pyranocoumarin — 이 생약 성분 아님\n✔ notopterol → 강활의 coumarin(furanocoumarin)\n✗ tectorigenin (다른 과: 콩과) → 갈화(Puerariae Flos) isoflavonoid — 이 생약 성분 아님\n✗ cimifugin → 방풍(Saposhnikoviae Radix) chromone·승마(Cimicifugae Rhizoma) chromone — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 5,
@@ -64,7 +63,7 @@
     "ㄱ·ㄷ·ㄹ"
    ],
    "strict": true,
-   "explanation": "Osterici seu Notopterygii Radix et Rhizoma = 강활 (산형과 Umbelliferae)\n기원: 강활 Ostericum koreanum, 중국강활 Notopterygium incisum, 관엽강활 Notopterygium forbesii — 강활은 뿌리, 중국강활·관엽강활은 뿌리줄기 및 뿌리\n정답: ㄱ, ㄷ, ㄹ\n\n성분(자료 전체):\n· coumarin(furanocoumarin) — nodakenin, notopterol, bergaptol, isoimperatorin, oxypeucedanin\n· polyacetylene — falcarindiol\n· phenylpropanoid — phenylethyl ferulate\n대표 성분(대표 성분 축): nodakenin\n\n보기 풀이\n○ ㄱ. isoimperatorin → 강활의 coumarin(furanocoumarin) (같은 성분: 당귀(Angelicae Gigantis Radix)·백지(Angelicae Dahuricae Radix))\n✗ ㄴ. decursinol angelate → 당귀(Angelicae Gigantis Radix) pyranocoumarin — 이 생약 성분 아님\n○ ㄷ. oxypeucedanin → 강활의 coumarin(furanocoumarin) (같은 성분: 백지(Angelicae Dahuricae Radix))\n○ ㄹ. bergaptol → 강활의 coumarin(furanocoumarin)\n\n근거: 족보 2022-2, 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Osterici seu Notopterygii Radix et Rhizoma = 강활 (산형과 Umbelliferae)\n왜: 산형과 (과 경향 coumarin) → 강활 주성분 계열 furanocoumarin\n기원: 강활 Ostericum koreanum, 중국강활 Notopterygium incisum, 관엽강활 Notopterygium forbesii — 강활은 뿌리, 중국강활·관엽강활은 뿌리줄기 및 뿌리\n정답: ㄱ, ㄷ, ㄹ\n\n성분(자료 전체):\n· coumarin(furanocoumarin) — nodakenin, notopterol, bergaptol, isoimperatorin, oxypeucedanin\n· polyacetylene — falcarindiol\n· phenylpropanoid — phenylethyl ferulate\n대표 성분(대표 성분 축): nodakenin\n\n보기 풀이\n○ ㄱ. isoimperatorin → 강활의 coumarin(furanocoumarin) (같은 성분: 당귀(Angelicae Gigantis Radix)·백지(Angelicae Dahuricae Radix))\n✗ ㄴ. decursinol angelate → 당귀(Angelicae Gigantis Radix) pyranocoumarin — 이 생약 성분 아님\n○ ㄷ. oxypeucedanin → 강활의 coumarin(furanocoumarin) (같은 성분: 백지(Angelicae Dahuricae Radix))\n○ ㄹ. bergaptol → 강활의 coumarin(furanocoumarin)\n\n근거: 족보 2022-2, 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 6,
@@ -76,37 +75,37 @@
     "ㄱ·ㄹ"
    ],
    "strict": true,
-   "explanation": "Osterici seu Notopterygii Radix et Rhizoma = 강활 (산형과 Umbelliferae)\n기원: 강활 Ostericum koreanum, 중국강활 Notopterygium incisum, 관엽강활 Notopterygium forbesii — 강활은 뿌리, 중국강활·관엽강활은 뿌리줄기 및 뿌리\n정답: ㄱ, ㄹ\n\n성분(자료 전체):\n· coumarin(furanocoumarin) — nodakenin, notopterol, bergaptol, isoimperatorin, oxypeucedanin\n· polyacetylene — falcarindiol\n· phenylpropanoid — phenylethyl ferulate\n대표 성분(대표 성분 축): nodakenin\n\n보기 풀이\n○ ㄱ. phenylethyl ferulate → 강활의 phenylpropanoid\n✗ ㄴ. 5-O-methylvisamminol → 방풍(Saposhnikoviae Radix) chromone — 이 생약 성분 아님\n✗ ㄷ. saikosaponin b·c·e·f·g → 시호(Bupleuri Radix) triterpenoid saponin(oleanane) — 이 생약 성분 아님\n○ ㄹ. falcarindiol → 강활의 polyacetylene (같은 성분: 일당귀(Japonicae Angelicae Radix)·전호(Peucedani Radix)·천궁(Cnidii Rhizoma)·해방풍(Glehniae Radix cum Rhizoma))\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Osterici seu Notopterygii Radix et Rhizoma = 강활 (산형과 Umbelliferae)\n왜: 산형과 (과 경향 coumarin) → 강활 주성분 계열 furanocoumarin\n기원: 강활 Ostericum koreanum, 중국강활 Notopterygium incisum, 관엽강활 Notopterygium forbesii — 강활은 뿌리, 중국강활·관엽강활은 뿌리줄기 및 뿌리\n정답: ㄱ, ㄹ\n\n성분(자료 전체):\n· coumarin(furanocoumarin) — nodakenin, notopterol, bergaptol, isoimperatorin, oxypeucedanin\n· polyacetylene — falcarindiol\n· phenylpropanoid — phenylethyl ferulate\n대표 성분(대표 성분 축): nodakenin\n\n보기 풀이\n○ ㄱ. phenylethyl ferulate → 강활의 phenylpropanoid\n✗ ㄴ. 5-O-methylvisamminol → 방풍(Saposhnikoviae Radix) chromone — 이 생약 성분 아님\n✗ ㄷ. saikosaponin b·c·e·f·g → 시호(Bupleuri Radix) triterpenoid saponin(oleanane) — 이 생약 성분 아님\n○ ㄹ. falcarindiol → 강활의 polyacetylene (같은 성분: 일당귀(Japonicae Angelicae Radix)·전호(Peucedani Radix)·천궁(Cnidii Rhizoma)·해방풍(Glehniae Radix cum Rhizoma))\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 7,
-   "question": "[성분 · Umbelliferae] Angelicae Gigantis Radix 의 대표 성분은?",
+   "question": "[성분 · Umbelliferae] Angelicae Dahuricae Radix 의 대표 성분은?",
    "choices": [
-    "decursin",
-    "armepavine",
-    "cimifugin",
+    "oxypeucedanin",
+    "sibiricoside",
     "saikosaponin a·d",
-    "ligustilide"
+    "hamaudol",
+    "praeruptorin A·B"
    ],
-   "answer": "decursin",
-   "explanation": "Angelicae Gigantis Radix = 당귀 (산형과 Umbelliferae)\n기원: 참당귀 Angelica gigas — 뿌리\n\n성분(자료 전체):\n· pyranocoumarin — decursin, decursinol, decursinol angelate\n· coumarin — nodakenin, umbelliferone, marmesin, xanthotoxin(= 8-methoxypsoralen), isoimperatorin\n대표 성분(대표 성분 축): decursin\n약전 지표: nodakenin + decursin + decursinol angelate 합 6.0% 이상\n참고: 참당귀(A. gigas) = pyranocoumarin(decursin). 일당귀·중국당귀에 있는 phthalide(ligustilide)는 참당귀에 없음(노트 09주).\n\n보기 풀이\n✔ decursin → 당귀의 pyranocoumarin (같은 성분: 전호(Peucedani Radix))\n✗ armepavine (다른 과: 수련과) → 연자육(Nelumbinis Semen) alkaloid(benzylisoquinoline·aporphine) — 이 생약 성분 아님\n✗ cimifugin → 방풍(Saposhnikoviae Radix) chromone·승마(Cimicifugae Rhizoma) chromone — 이 생약 성분 아님\n✗ saikosaponin a·d → 시호(Bupleuri Radix) triterpenoid saponin(oleanane) — 이 생약 성분 아님\n✗ ligustilide → 일당귀(Japonicae Angelicae Radix) phthalide·천궁(Cnidii Rhizoma) phthalide(정유) — 이 생약 성분 아님\n\n근거: 족보 2021-2, 2022-2, 2023-1, 2023-2, 2024-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주"
+   "answer": "oxypeucedanin",
+   "explanation": "Angelicae Dahuricae Radix = 백지 (산형과 Umbelliferae)\n왜: 산형과 (과 경향 coumarin) → 백지 주성분 계열 furanocoumarin\n기원: 구릿대 Angelica dahurica, 항백지 Angelica dahurica var. formosana — 뿌리\n\n성분(자료 전체):\n· furanocoumarin — oxypeucedanin, imperatorin, phellopterin, byakangelicin, byakangelicol, bergapten, psoralen, xanthotoxin(= 8-methoxypsoralen)\n· 지표(약전) — isoimperatorin\n· 약리 줄(카드) — angelic acid\n대표 성분(대표 성분 축): oxypeucedanin\n약전 지표: oxypeucedanin + imperatorin + isoimperatorin 합 0.7% 이상\n\n보기 풀이\n✔ oxypeucedanin → 백지의 furanocoumarin (같은 성분: 강활(Osterici seu Notopterygii Radix et Rhizoma))\n✗ sibiricoside (다른 과: 백합과) → 황정(Polygonati Rhizoma) steroidal saponin — 이 생약 성분 아님\n✗ saikosaponin a·d → 시호(Bupleuri Radix) triterpenoid saponin(oleanane) — 이 생약 성분 아님\n✗ hamaudol → 방풍(Saposhnikoviae Radix) chromone — 이 생약 성분 아님\n✗ praeruptorin A·B → 전호(Peucedani Radix) coumarin(pyranocoumarin, khellactone형) — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 8,
-   "question": "[성분 · Umbelliferae] 다음 중 Angelicae Gigantis Radix 에 들어 있는 성분은?",
+   "question": "[성분 · Umbelliferae] 다음 중 Angelicae Dahuricae Radix 에 들어 있는 성분은?",
    "choices": [
+    "cimifugin",
+    "curcumin",
     "bursehernin",
-    "saikosaponin b·c·e·f·g",
-    "stemonine",
-    "hamaudol",
-    "decursinol"
+    "imperatorin",
+    "bupleuran 2IIb"
    ],
-   "answer": "decursinol",
-   "explanation": "Angelicae Gigantis Radix = 당귀 (산형과 Umbelliferae)\n기원: 참당귀 Angelica gigas — 뿌리\n\n성분(자료 전체):\n· pyranocoumarin — decursin, decursinol, decursinol angelate\n· coumarin — nodakenin, umbelliferone, marmesin, xanthotoxin(= 8-methoxypsoralen), isoimperatorin\n대표 성분(대표 성분 축): decursin\n약전 지표: nodakenin + decursin + decursinol angelate 합 6.0% 이상\n참고: 참당귀(A. gigas) = pyranocoumarin(decursin). 일당귀·중국당귀에 있는 phthalide(ligustilide)는 참당귀에 없음(노트 09주).\n\n보기 풀이\n✗ bursehernin → 전호(Peucedani Radix) lignan — 이 생약 성분 아님\n✗ saikosaponin b·c·e·f·g → 시호(Bupleuri Radix) triterpenoid saponin(oleanane) — 이 생약 성분 아님\n✗ stemonine (다른 과: 백부과) → 백부근(Stemonae Radix) alkaloid(Stemona alkaloid) — 이 생약 성분 아님\n✗ hamaudol → 방풍(Saposhnikoviae Radix) chromone — 이 생약 성분 아님\n✔ decursinol → 당귀의 pyranocoumarin\n\n근거: 족보 2022-2, 2023-1, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주"
+   "answer": "imperatorin",
+   "explanation": "Angelicae Dahuricae Radix = 백지 (산형과 Umbelliferae)\n왜: 산형과 (과 경향 coumarin) → 백지 주성분 계열 furanocoumarin\n기원: 구릿대 Angelica dahurica, 항백지 Angelica dahurica var. formosana — 뿌리\n\n성분(자료 전체):\n· furanocoumarin — oxypeucedanin, imperatorin, phellopterin, byakangelicin, byakangelicol, bergapten, psoralen, xanthotoxin(= 8-methoxypsoralen)\n· 지표(약전) — isoimperatorin\n· 약리 줄(카드) — angelic acid\n대표 성분(대표 성분 축): oxypeucedanin\n약전 지표: oxypeucedanin + imperatorin + isoimperatorin 합 0.7% 이상\n\n보기 풀이\n✗ cimifugin → 방풍(Saposhnikoviae Radix) chromone·승마(Cimicifugae Rhizoma) chromone — 이 생약 성분 아님\n✗ curcumin (다른 과: 생강과) → 울금(Curcumae Radix) 황색 색소(diarylheptanoid)·아출(Curcumae Rhizoma) curcuminoid — 이 생약 성분 아님\n✗ bursehernin → 전호(Peucedani Radix) lignan — 이 생약 성분 아님\n✔ imperatorin → 백지의 furanocoumarin (같은 성분: 방풍(Saposhnikoviae Radix)·해방풍(Glehniae Radix cum Rhizoma))\n✗ bupleuran 2IIb → 시호(Bupleuri Radix) 다당류 — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 9,
-   "question": "[성분 · Umbelliferae] Angelicae Gigantis Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. decursinol angelate\nㄴ. umbelliferone\nㄷ. marmesin\nㄹ. nodakenin",
+   "question": "[성분 · Umbelliferae] Angelicae Dahuricae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. phellopterin\nㄴ. byakangelicol\nㄷ. byakangelicin\nㄹ. bergapten",
    "answer": [
     "ㄱㄴㄷㄹ",
     "ㄱ,ㄴ,ㄷ,ㄹ",
@@ -114,19 +113,19 @@
     "ㄱ·ㄴ·ㄷ·ㄹ"
    ],
    "strict": true,
-   "explanation": "Angelicae Gigantis Radix = 당귀 (산형과 Umbelliferae)\n기원: 참당귀 Angelica gigas — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· pyranocoumarin — decursin, decursinol, decursinol angelate\n· coumarin — nodakenin, umbelliferone, marmesin, xanthotoxin(= 8-methoxypsoralen), isoimperatorin\n대표 성분(대표 성분 축): decursin\n약전 지표: nodakenin + decursin + decursinol angelate 합 6.0% 이상\n참고: 참당귀(A. gigas) = pyranocoumarin(decursin). 일당귀·중국당귀에 있는 phthalide(ligustilide)는 참당귀에 없음(노트 09주).\n\n보기 풀이\n○ ㄱ. decursinol angelate → 당귀의 pyranocoumarin\n○ ㄴ. umbelliferone → 당귀의 coumarin (같은 성분: 일당귀(Japonicae Angelicae Radix))\n○ ㄷ. marmesin → 당귀의 coumarin\n○ ㄹ. nodakenin → 당귀의 coumarin (같은 성분: 강활(Osterici seu Notopterygii Radix et Rhizoma)·전호(Peucedani Radix))\n\n근거: 족보 2022-2, 2023-1, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주"
+   "explanation": "Angelicae Dahuricae Radix = 백지 (산형과 Umbelliferae)\n왜: 산형과 (과 경향 coumarin) → 백지 주성분 계열 furanocoumarin\n기원: 구릿대 Angelica dahurica, 항백지 Angelica dahurica var. formosana — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· furanocoumarin — oxypeucedanin, imperatorin, phellopterin, byakangelicin, byakangelicol, bergapten, psoralen, xanthotoxin(= 8-methoxypsoralen)\n· 지표(약전) — isoimperatorin\n· 약리 줄(카드) — angelic acid\n대표 성분(대표 성분 축): oxypeucedanin\n약전 지표: oxypeucedanin + imperatorin + isoimperatorin 합 0.7% 이상\n\n보기 풀이\n○ ㄱ. phellopterin → 백지의 furanocoumarin (같은 성분: 방풍(Saposhnikoviae Radix))\n○ ㄴ. byakangelicol → 백지의 furanocoumarin\n○ ㄷ. byakangelicin → 백지의 furanocoumarin\n○ ㄹ. bergapten → 백지의 furanocoumarin (같은 성분: 방풍(Saposhnikoviae Radix)·해방풍(Glehniae Radix cum Rhizoma))\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 10,
-   "question": "[성분 · Umbelliferae] Angelicae Gigantis Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. isoimperatorin\nㄴ. butylphthalide\nㄷ. xanthotoxin\nㄹ. bupleuran 2IIb",
+   "question": "[성분 · Umbelliferae] Angelicae Dahuricae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. xanthotoxin\nㄴ. angelic acid\nㄷ. isoimperatorin\nㄹ. psoralen",
    "answer": [
-    "ㄱㄷ",
-    "ㄱ,ㄷ",
-    "ㄱ, ㄷ",
-    "ㄱ·ㄷ"
+    "ㄱㄴㄷㄹ",
+    "ㄱ,ㄴ,ㄷ,ㄹ",
+    "ㄱ, ㄴ, ㄷ, ㄹ",
+    "ㄱ·ㄴ·ㄷ·ㄹ"
    ],
    "strict": true,
-   "explanation": "Angelicae Gigantis Radix = 당귀 (산형과 Umbelliferae)\n기원: 참당귀 Angelica gigas — 뿌리\n정답: ㄱ, ㄷ\n\n성분(자료 전체):\n· pyranocoumarin — decursin, decursinol, decursinol angelate\n· coumarin — nodakenin, umbelliferone, marmesin, xanthotoxin(= 8-methoxypsoralen), isoimperatorin\n대표 성분(대표 성분 축): decursin\n약전 지표: nodakenin + decursin + decursinol angelate 합 6.0% 이상\n참고: 참당귀(A. gigas) = pyranocoumarin(decursin). 일당귀·중국당귀에 있는 phthalide(ligustilide)는 참당귀에 없음(노트 09주).\n\n보기 풀이\n○ ㄱ. isoimperatorin → 당귀의 coumarin (같은 성분: 강활(Osterici seu Notopterygii Radix et Rhizoma)·백지(Angelicae Dahuricae Radix))\n✗ ㄴ. butylphthalide → 일당귀(Japonicae Angelicae Radix) phthalide·천궁(Cnidii Rhizoma) phthalide(정유) — 이 생약 성분 아님\n○ ㄷ. xanthotoxin → 당귀의 coumarin (같은 성분: 백지(Angelicae Dahuricae Radix))\n✗ ㄹ. bupleuran 2IIb → 시호(Bupleuri Radix) 다당류 — 이 생약 성분 아님\n\n근거: 족보 2022-2, 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Angelicae Dahuricae Radix = 백지 (산형과 Umbelliferae)\n왜: 산형과 (과 경향 coumarin) → 백지 주성분 계열 furanocoumarin\n기원: 구릿대 Angelica dahurica, 항백지 Angelica dahurica var. formosana — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· furanocoumarin — oxypeucedanin, imperatorin, phellopterin, byakangelicin, byakangelicol, bergapten, psoralen, xanthotoxin(= 8-methoxypsoralen)\n· 지표(약전) — isoimperatorin\n· 약리 줄(카드) — angelic acid\n대표 성분(대표 성분 축): oxypeucedanin\n약전 지표: oxypeucedanin + imperatorin + isoimperatorin 합 0.7% 이상\n\n보기 풀이\n○ ㄱ. xanthotoxin → 백지의 furanocoumarin (같은 성분: 당귀(Angelicae Gigantis Radix))\n○ ㄴ. angelic acid → 백지에 있음(약리 줄(카드)) — 카드 약리: 중추신경 흥분\n○ ㄷ. isoimperatorin → 백지에 있음(지표(약전)) — 지표 = oxypeucedanin + imperatorin + isoimperatorin 합 0.7%↑ (같은 성분: 강활(Osterici seu Notopterygii Radix et Rhizoma)·당귀(Angelicae Gigantis Radix))\n○ ㄹ. psoralen → 백지의 furanocoumarin (같은 성분: 보골지(Psoraleae Semen)·방풍(Saposhnikoviae Radix)·해방풍(Glehniae Radix cum Rhizoma))\n\n근거: 족보 2022-2, 2023-1, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   }
  ]
 }

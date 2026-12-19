@@ -5,42 +5,6 @@
  "questions": [
   {
    "id": 1,
-   "question": "[성분 · Araliaceae] Ginseng Radix 의 polyacetylene 성분을 모두 쓰시오 (2개)",
-   "answer": "panaxynol · panaxytriol",
-   "keywords": [
-    "panaxynol",
-    "panaxytriol"
-   ],
-   "strict": true,
-   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n기원: 인삼 Panax ginseng — 뿌리\n\n성분(자료 전체):\n· dammarane계 saponin(PPD) — ginsenoside Rb₁, ginsenoside Ra, ginsenoside Rb₂, ginsenoside Rc, ginsenoside Rd\n· dammarane계 saponin(PPT) — ginsenoside Rg₁, ginsenoside Re, ginsenoside Rf, ginsenoside Rg₂, ginsenoside Rh₁\n· oleanane계 saponin — ginsenoside Ro\n· polyacetylene — panaxynol, panaxytriol\n· 기타 — panacene, β-elemene, spinacine, panaxagin, panaxan\n· 수삼·건삼 특유(홍삼 카드) — malonyl-ginsenoside\n대표 성분(대표 성분 축): ginsenoside Rb₁\n약전 지표: ginsenoside Rg₁ 0.10% 이상 + Rb₁ 0.20% 이상\n참고: dammarane계 PPD : PPT = 3 : 1. ginsenoside Ro만 oleanane형. 홍삼 특유 ginsenoside(Rg₃·Rh₂ 등)는 찌는 과정에서 생김.\n\n정답 풀이 (polyacetylene 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ panaxynol → 인삼의 polyacetylene (같은 성분: 방풍(Saposhnikoviae Radix)·해방풍(Glehniae Radix cum Rhizoma)·삼칠(Notoginseng Radix et Rhizoma))\n✔ panaxytriol → 인삼의 polyacetylene\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
-  },
-  {
-   "id": 2,
-   "question": "[성분 · Araliaceae] 다음 중 Ginseng Radix 에 들어 있는 성분은?",
-   "choices": [
-    "allicin",
-    "7-oxo-sandaracopimaric acid",
-    "tectorigenin",
-    "ginsenoside Ra",
-    "pulsatilloside A~C"
-   ],
-   "answer": "ginsenoside Ra",
-   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n기원: 인삼 Panax ginseng — 뿌리\n\n성분(자료 전체):\n· dammarane계 saponin(PPD) — ginsenoside Rb₁, ginsenoside Ra, ginsenoside Rb₂, ginsenoside Rc, ginsenoside Rd\n· dammarane계 saponin(PPT) — ginsenoside Rg₁, ginsenoside Re, ginsenoside Rf, ginsenoside Rg₂, ginsenoside Rh₁\n· oleanane계 saponin — ginsenoside Ro\n· polyacetylene — panaxynol, panaxytriol\n· 기타 — panacene, β-elemene, spinacine, panaxagin, panaxan\n· 수삼·건삼 특유(홍삼 카드) — malonyl-ginsenoside\n대표 성분(대표 성분 축): ginsenoside Rb₁\n약전 지표: ginsenoside Rg₁ 0.10% 이상 + Rb₁ 0.20% 이상\n참고: dammarane계 PPD : PPT = 3 : 1. ginsenoside Ro만 oleanane형. 홍삼 특유 ginsenoside(Rg₃·Rh₂ 등)는 찌는 과정에서 생김.\n\n보기 풀이\n✗ allicin (다른 과: 백합과) → 대산(Allii Bulbus) 황함유 화합물·총백(Allii Fistulosi Bulbus) 황함유 화합물 — 이 생약 성분 아님\n✗ 7-oxo-sandaracopimaric acid → 독활(Araliae Continentalis Radix) diterpenoid(kaurane·pimarane) — 이 생약 성분 아님\n✗ tectorigenin (다른 과: 콩과) → 갈화(Puerariae Flos) isoflavonoid — 이 생약 성분 아님\n✔ ginsenoside Ra → 인삼의 dammarane계 saponin(PPD)\n✗ pulsatilloside A~C (다른 과: 미나리아재비과) → 백두옹(Pulsatillae Radix) triterpene saponin — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
-  },
-  {
-   "id": 3,
-   "question": "[성분 · Araliaceae] Ginseng Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. ginsenoside Rc\nㄴ. ginsenoside Rb₂\nㄷ. ginsenoside Rd\nㄹ. ginsenoside Rg₁",
-   "answer": [
-    "ㄱㄴㄷㄹ",
-    "ㄱ,ㄴ,ㄷ,ㄹ",
-    "ㄱ, ㄴ, ㄷ, ㄹ",
-    "ㄱ·ㄴ·ㄷ·ㄹ"
-   ],
-   "strict": true,
-   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n기원: 인삼 Panax ginseng — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· dammarane계 saponin(PPD) — ginsenoside Rb₁, ginsenoside Ra, ginsenoside Rb₂, ginsenoside Rc, ginsenoside Rd\n· dammarane계 saponin(PPT) — ginsenoside Rg₁, ginsenoside Re, ginsenoside Rf, ginsenoside Rg₂, ginsenoside Rh₁\n· oleanane계 saponin — ginsenoside Ro\n· polyacetylene — panaxynol, panaxytriol\n· 기타 — panacene, β-elemene, spinacine, panaxagin, panaxan\n· 수삼·건삼 특유(홍삼 카드) — malonyl-ginsenoside\n대표 성분(대표 성분 축): ginsenoside Rb₁\n약전 지표: ginsenoside Rg₁ 0.10% 이상 + Rb₁ 0.20% 이상\n참고: dammarane계 PPD : PPT = 3 : 1. ginsenoside Ro만 oleanane형. 홍삼 특유 ginsenoside(Rg₃·Rh₂ 등)는 찌는 과정에서 생김.\n\n보기 풀이\n○ ㄱ. ginsenoside Rc → 인삼의 dammarane계 saponin(PPD)\n○ ㄴ. ginsenoside Rb₂ → 인삼의 dammarane계 saponin(PPD)\n○ ㄷ. ginsenoside Rd → 인삼의 dammarane계 saponin(PPD) (같은 성분: 삼칠(Notoginseng Radix et Rhizoma))\n○ ㄹ. ginsenoside Rg₁ → 인삼의 dammarane계 saponin(PPT) (같은 성분: 삼칠(Notoginseng Radix et Rhizoma))\n\n근거: 족보 2022-2, 2023-1, 2023-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
-  },
-  {
-   "id": 4,
    "question": "[성분 · Araliaceae] Ginseng Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. ginsenoside Rf\nㄴ. fritilline\nㄷ. ginsenoside Re\nㄹ. nuciferol",
    "answer": [
     "ㄱㄷ",
@@ -49,10 +13,10 @@
     "ㄱ·ㄷ"
    ],
    "strict": true,
-   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n기원: 인삼 Panax ginseng — 뿌리\n정답: ㄱ, ㄷ\n\n성분(자료 전체):\n· dammarane계 saponin(PPD) — ginsenoside Rb₁, ginsenoside Ra, ginsenoside Rb₂, ginsenoside Rc, ginsenoside Rd\n· dammarane계 saponin(PPT) — ginsenoside Rg₁, ginsenoside Re, ginsenoside Rf, ginsenoside Rg₂, ginsenoside Rh₁\n· oleanane계 saponin — ginsenoside Ro\n· polyacetylene — panaxynol, panaxytriol\n· 기타 — panacene, β-elemene, spinacine, panaxagin, panaxan\n· 수삼·건삼 특유(홍삼 카드) — malonyl-ginsenoside\n대표 성분(대표 성분 축): ginsenoside Rb₁\n약전 지표: ginsenoside Rg₁ 0.10% 이상 + Rb₁ 0.20% 이상\n참고: dammarane계 PPD : PPT = 3 : 1. ginsenoside Ro만 oleanane형. 홍삼 특유 ginsenoside(Rg₃·Rh₂ 등)는 찌는 과정에서 생김.\n\n보기 풀이\n○ ㄱ. ginsenoside Rf → 인삼의 dammarane계 saponin(PPT)\n✗ ㄴ. fritilline (다른 과: 백합과) → 절패모(Fritillariae Thunbergii Bulbus) steroidal alkaloid — 이 생약 성분 아님\n○ ㄷ. ginsenoside Re → 인삼의 dammarane계 saponin(PPT) (같은 성분: 삼칠(Notoginseng Radix et Rhizoma))\n✗ ㄹ. nuciferol (다른 과: 주목과) → 비자(Torreyae Semen) 잎 정유(카드) — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n왜: 두릅나무과 (과 경향 saponin) → 인삼 주성분 계열 dammarane saponin\n기원: 인삼 Panax ginseng — 뿌리\n정답: ㄱ, ㄷ\n\n성분(자료 전체):\n· dammarane계 saponin(PPD) — ginsenoside Rb₁, ginsenoside Ra, ginsenoside Rb₂, ginsenoside Rc, ginsenoside Rd\n· dammarane계 saponin(PPT) — ginsenoside Rg₁, ginsenoside Re, ginsenoside Rf, ginsenoside Rg₂, ginsenoside Rh₁\n· oleanane계 saponin — ginsenoside Ro\n· polyacetylene — panaxynol, panaxytriol\n· 기타 — panacene, β-elemene, spinacine, panaxagin, panaxan\n· 수삼·건삼 특유(홍삼 카드) — malonyl-ginsenoside\n대표 성분(대표 성분 축): ginsenoside Rb₁\n약전 지표: ginsenoside Rg₁ 0.10% 이상 + Rb₁ 0.20% 이상\n참고: dammarane계 PPD : PPT = 3 : 1. ginsenoside Ro만 oleanane형. 홍삼 특유 ginsenoside(Rg₃·Rh₂ 등)는 찌는 과정에서 생김.\n\n보기 풀이\n○ ㄱ. ginsenoside Rf → 인삼의 dammarane계 saponin(PPT)\n✗ ㄴ. fritilline (다른 과: 백합과) → 절패모(Fritillariae Thunbergii Bulbus) steroidal alkaloid — 이 생약 성분 아님\n○ ㄷ. ginsenoside Re → 인삼의 dammarane계 saponin(PPT) (같은 성분: 삼칠(Notoginseng Radix et Rhizoma))\n✗ ㄹ. nuciferol (다른 과: 주목과) → 비자(Torreyae Semen) 잎 정유(카드) — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
-   "id": 5,
+   "id": 2,
    "question": "[성분 · Araliaceae] Ginseng Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. panacene\nㄴ. ginsenoside Ro\nㄷ. ginsenoside Rh₁\nㄹ. ginsenoside Rg₂",
    "answer": [
     "ㄱㄴㄷㄹ",
@@ -61,10 +25,10 @@
     "ㄱ·ㄴ·ㄷ·ㄹ"
    ],
    "strict": true,
-   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n기원: 인삼 Panax ginseng — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· dammarane계 saponin(PPD) — ginsenoside Rb₁, ginsenoside Ra, ginsenoside Rb₂, ginsenoside Rc, ginsenoside Rd\n· dammarane계 saponin(PPT) — ginsenoside Rg₁, ginsenoside Re, ginsenoside Rf, ginsenoside Rg₂, ginsenoside Rh₁\n· oleanane계 saponin — ginsenoside Ro\n· polyacetylene — panaxynol, panaxytriol\n· 기타 — panacene, β-elemene, spinacine, panaxagin, panaxan\n· 수삼·건삼 특유(홍삼 카드) — malonyl-ginsenoside\n대표 성분(대표 성분 축): ginsenoside Rb₁\n약전 지표: ginsenoside Rg₁ 0.10% 이상 + Rb₁ 0.20% 이상\n참고: dammarane계 PPD : PPT = 3 : 1. ginsenoside Ro만 oleanane형. 홍삼 특유 ginsenoside(Rg₃·Rh₂ 등)는 찌는 과정에서 생김.\n\n보기 풀이\n○ ㄱ. panacene → 인삼의 기타 — 정유\n○ ㄴ. ginsenoside Ro → 인삼의 oleanane계 saponin\n○ ㄷ. ginsenoside Rh₁ → 인삼의 dammarane계 saponin(PPT)\n○ ㄹ. ginsenoside Rg₂ → 인삼의 dammarane계 saponin(PPT)\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n왜: 두릅나무과 (과 경향 saponin) → 인삼 주성분 계열 dammarane saponin\n기원: 인삼 Panax ginseng — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· dammarane계 saponin(PPD) — ginsenoside Rb₁, ginsenoside Ra, ginsenoside Rb₂, ginsenoside Rc, ginsenoside Rd\n· dammarane계 saponin(PPT) — ginsenoside Rg₁, ginsenoside Re, ginsenoside Rf, ginsenoside Rg₂, ginsenoside Rh₁\n· oleanane계 saponin — ginsenoside Ro\n· polyacetylene — panaxynol, panaxytriol\n· 기타 — panacene, β-elemene, spinacine, panaxagin, panaxan\n· 수삼·건삼 특유(홍삼 카드) — malonyl-ginsenoside\n대표 성분(대표 성분 축): ginsenoside Rb₁\n약전 지표: ginsenoside Rg₁ 0.10% 이상 + Rb₁ 0.20% 이상\n참고: dammarane계 PPD : PPT = 3 : 1. ginsenoside Ro만 oleanane형. 홍삼 특유 ginsenoside(Rg₃·Rh₂ 등)는 찌는 과정에서 생김.\n\n보기 풀이\n○ ㄱ. panacene → 인삼의 기타 — 정유\n○ ㄴ. ginsenoside Ro → 인삼의 oleanane계 saponin\n○ ㄷ. ginsenoside Rh₁ → 인삼의 dammarane계 saponin(PPT)\n○ ㄹ. ginsenoside Rg₂ → 인삼의 dammarane계 saponin(PPT)\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
-   "id": 6,
+   "id": 3,
    "question": "[성분 · Araliaceae] Ginseng Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. β-elemene\nㄴ. timosaponin A-III\nㄷ. 8β-hydroxyasterolid\nㄹ. spinacine",
    "answer": [
     "ㄱㄹ",
@@ -73,10 +37,10 @@
     "ㄱ·ㄹ"
    ],
    "strict": true,
-   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n기원: 인삼 Panax ginseng — 뿌리\n정답: ㄱ, ㄹ\n\n성분(자료 전체):\n· dammarane계 saponin(PPD) — ginsenoside Rb₁, ginsenoside Ra, ginsenoside Rb₂, ginsenoside Rc, ginsenoside Rd\n· dammarane계 saponin(PPT) — ginsenoside Rg₁, ginsenoside Re, ginsenoside Rf, ginsenoside Rg₂, ginsenoside Rh₁\n· oleanane계 saponin — ginsenoside Ro\n· polyacetylene — panaxynol, panaxytriol\n· 기타 — panacene, β-elemene, spinacine, panaxagin, panaxan\n· 수삼·건삼 특유(홍삼 카드) — malonyl-ginsenoside\n대표 성분(대표 성분 축): ginsenoside Rb₁\n약전 지표: ginsenoside Rg₁ 0.10% 이상 + Rb₁ 0.20% 이상\n참고: dammarane계 PPD : PPT = 3 : 1. ginsenoside Ro만 oleanane형. 홍삼 특유 ginsenoside(Rg₃·Rh₂ 등)는 찌는 과정에서 생김.\n\n보기 풀이\n○ ㄱ. β-elemene → 인삼의 기타 — 정유\n✗ ㄴ. timosaponin A-III (다른 과: 백합과) → 지모(Anemarrhenae Rhizoma) steroidal saponin — 이 생약 성분 아님\n✗ ㄷ. 8β-hydroxyasterolid (다른 과: 초롱꽃과) → 당삼(Codonopsis Pilosulae Radix) sesquiterpenoid — 이 생약 성분 아님\n○ ㄹ. spinacine → 인삼의 기타 — alkaloid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n왜: 두릅나무과 (과 경향 saponin) → 인삼 주성분 계열 dammarane saponin\n기원: 인삼 Panax ginseng — 뿌리\n정답: ㄱ, ㄹ\n\n성분(자료 전체):\n· dammarane계 saponin(PPD) — ginsenoside Rb₁, ginsenoside Ra, ginsenoside Rb₂, ginsenoside Rc, ginsenoside Rd\n· dammarane계 saponin(PPT) — ginsenoside Rg₁, ginsenoside Re, ginsenoside Rf, ginsenoside Rg₂, ginsenoside Rh₁\n· oleanane계 saponin — ginsenoside Ro\n· polyacetylene — panaxynol, panaxytriol\n· 기타 — panacene, β-elemene, spinacine, panaxagin, panaxan\n· 수삼·건삼 특유(홍삼 카드) — malonyl-ginsenoside\n대표 성분(대표 성분 축): ginsenoside Rb₁\n약전 지표: ginsenoside Rg₁ 0.10% 이상 + Rb₁ 0.20% 이상\n참고: dammarane계 PPD : PPT = 3 : 1. ginsenoside Ro만 oleanane형. 홍삼 특유 ginsenoside(Rg₃·Rh₂ 등)는 찌는 과정에서 생김.\n\n보기 풀이\n○ ㄱ. β-elemene → 인삼의 기타 — 정유\n✗ ㄴ. timosaponin A-III (다른 과: 백합과) → 지모(Anemarrhenae Rhizoma) steroidal saponin — 이 생약 성분 아님\n✗ ㄷ. 8β-hydroxyasterolid (다른 과: 초롱꽃과) → 당삼(Codonopsis Pilosulae Radix) sesquiterpenoid — 이 생약 성분 아님\n○ ㄹ. spinacine → 인삼의 기타 — alkaloid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
-   "id": 7,
+   "id": 4,
    "question": "[성분 · Araliaceae] Ginseng Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. malonyl-ginsenoside\nㄴ. atractylenolide\nㄷ. panaxan\nㄹ. panaxagin",
    "answer": [
     "ㄱㄷㄹ",
@@ -85,7 +49,45 @@
     "ㄱ·ㄷ·ㄹ"
    ],
    "strict": true,
-   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n기원: 인삼 Panax ginseng — 뿌리\n정답: ㄱ, ㄷ, ㄹ\n\n성분(자료 전체):\n· dammarane계 saponin(PPD) — ginsenoside Rb₁, ginsenoside Ra, ginsenoside Rb₂, ginsenoside Rc, ginsenoside Rd\n· dammarane계 saponin(PPT) — ginsenoside Rg₁, ginsenoside Re, ginsenoside Rf, ginsenoside Rg₂, ginsenoside Rh₁\n· oleanane계 saponin — ginsenoside Ro\n· polyacetylene — panaxynol, panaxytriol\n· 기타 — panacene, β-elemene, spinacine, panaxagin, panaxan\n· 수삼·건삼 특유(홍삼 카드) — malonyl-ginsenoside\n대표 성분(대표 성분 축): ginsenoside Rb₁\n약전 지표: ginsenoside Rg₁ 0.10% 이상 + Rb₁ 0.20% 이상\n참고: dammarane계 PPD : PPT = 3 : 1. ginsenoside Ro만 oleanane형. 홍삼 특유 ginsenoside(Rg₃·Rh₂ 등)는 찌는 과정에서 생김.\n\n보기 풀이\n○ ㄱ. malonyl-ginsenoside → 인삼에 있음(수삼·건삼 특유(홍삼 카드)) — 홍삼 제조 중 변환\n✗ ㄴ. atractylenolide (다른 과: 국화과) → 백출(Atractylodis Rhizoma Alba) sesquiterpenoid·창출(Atractylodis Rhizoma) sesquiterpenoid — 이 생약 성분 아님\n○ ㄷ. panaxan → 인삼의 기타 — 다당류\n○ ㄹ. panaxagin → 인삼의 기타 — 단백질\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n왜: 두릅나무과 (과 경향 saponin) → 인삼 주성분 계열 dammarane saponin\n기원: 인삼 Panax ginseng — 뿌리\n정답: ㄱ, ㄷ, ㄹ\n\n성분(자료 전체):\n· dammarane계 saponin(PPD) — ginsenoside Rb₁, ginsenoside Ra, ginsenoside Rb₂, ginsenoside Rc, ginsenoside Rd\n· dammarane계 saponin(PPT) — ginsenoside Rg₁, ginsenoside Re, ginsenoside Rf, ginsenoside Rg₂, ginsenoside Rh₁\n· oleanane계 saponin — ginsenoside Ro\n· polyacetylene — panaxynol, panaxytriol\n· 기타 — panacene, β-elemene, spinacine, panaxagin, panaxan\n· 수삼·건삼 특유(홍삼 카드) — malonyl-ginsenoside\n대표 성분(대표 성분 축): ginsenoside Rb₁\n약전 지표: ginsenoside Rg₁ 0.10% 이상 + Rb₁ 0.20% 이상\n참고: dammarane계 PPD : PPT = 3 : 1. ginsenoside Ro만 oleanane형. 홍삼 특유 ginsenoside(Rg₃·Rh₂ 등)는 찌는 과정에서 생김.\n\n보기 풀이\n○ ㄱ. malonyl-ginsenoside → 인삼에 있음(수삼·건삼 특유(홍삼 카드)) — 홍삼 제조 중 변환\n✗ ㄴ. atractylenolide (다른 과: 국화과) → 백출(Atractylodis Rhizoma Alba) sesquiterpenoid·창출(Atractylodis Rhizoma) sesquiterpenoid — 이 생약 성분 아님\n○ ㄷ. panaxan → 인삼의 기타 — 다당류\n○ ㄹ. panaxagin → 인삼의 기타 — 단백질\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Araliaceae] Araliae Continentalis Radix 의 대표 성분은?",
+   "choices": [
+    "baicalin",
+    "kaurenoic acid",
+    "notoginsenoside R₁",
+    "ginsenoside Rh₁",
+    "atractylon"
+   ],
+   "answer": "kaurenoic acid",
+   "explanation": "Araliae Continentalis Radix = 독활 (두릅나무과 Araliaceae)\n왜: 두릅나무과 (과 경향 saponin — 이 생약은 예외) → 독활 주성분 계열 diterpenoid\n기원: 독활(땅두릅) Aralia continentalis — 뿌리\n\n성분(자료 전체):\n· diterpenoid(kaurane·pimarane) — kaurenoic acid, continentalic acid(= pimaradienoic acid), 7-oxo-sandaracopimaric acid\n· triterpenoid — oleanolic acid\n대표 성분(대표 성분 축): kaurenoic acid\n약전 지표: kaurenoic acid + continentalic acid 0.4% 이상\n\n보기 풀이\n✗ baicalin (다른 과: 꿀풀과) → 황금(Scutellariae Radix) flavonoid(flavone) — 이 생약 성분 아님\n✔ kaurenoic acid → 독활의 diterpenoid(kaurane·pimarane)\n✗ notoginsenoside R₁ → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin — 이 생약 성분 아님\n✗ ginsenoside Rh₁ → 인삼(Ginseng Radix) dammarane계 saponin(PPT) — 이 생약 성분 아님\n✗ atractylon (다른 과: 국화과) → 백출(Atractylodis Rhizoma Alba) sesquiterpenoid·창출(Atractylodis Rhizoma) sesquiterpenoid — 이 생약 성분 아님\n\n근거: 족보 2021-2, 2022-2, 2023-1, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Araliaceae] Araliae Continentalis Radix 의 diterpenoid(kaurane·pimarane) 성분을 모두 쓰시오 (3개)",
+   "answer": "kaurenoic acid · continentalic acid · 7-oxo-sandaracopimaric acid",
+   "keywords": [
+    "kaurenoic acid",
+    "continentalic acid",
+    "7-oxo-sandaracopimaric acid"
+   ],
+   "strict": true,
+   "explanation": "Araliae Continentalis Radix = 독활 (두릅나무과 Araliaceae)\n왜: 두릅나무과 (과 경향 saponin — 이 생약은 예외) → 독활 주성분 계열 diterpenoid\n기원: 독활(땅두릅) Aralia continentalis — 뿌리\n\n성분(자료 전체):\n· diterpenoid(kaurane·pimarane) — kaurenoic acid, continentalic acid(= pimaradienoic acid), 7-oxo-sandaracopimaric acid\n· triterpenoid — oleanolic acid\n대표 성분(대표 성분 축): kaurenoic acid\n약전 지표: kaurenoic acid + continentalic acid 0.4% 이상\n\n정답 풀이 (diterpenoid(kaurane·pimarane) 3개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ kaurenoic acid → 독활의 diterpenoid(kaurane·pimarane)\n✔ continentalic acid → 독활의 diterpenoid(kaurane·pimarane)\n✔ 7-oxo-sandaracopimaric acid → 독활의 diterpenoid(kaurane·pimarane)\n\n근거: 족보 2021-2, 2022-2, 2023-1, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축) / 노트 09주"
+  },
+  {
+   "id": 7,
+   "question": "[성분 · Araliaceae] 다음 중 Araliae Continentalis Radix 에 들어 있는 성분은?",
+   "choices": [
+    "panaxan",
+    "nupharidine",
+    "ginsenoside Rb₁",
+    "valerenic acid",
+    "oleanolic acid"
+   ],
+   "answer": "oleanolic acid",
+   "explanation": "Araliae Continentalis Radix = 독활 (두릅나무과 Araliaceae)\n왜: 두릅나무과 (과 경향 saponin — 이 생약은 예외) → 독활 주성분 계열 diterpenoid\n기원: 독활(땅두릅) Aralia continentalis — 뿌리\n\n성분(자료 전체):\n· diterpenoid(kaurane·pimarane) — kaurenoic acid, continentalic acid(= pimaradienoic acid), 7-oxo-sandaracopimaric acid\n· triterpenoid — oleanolic acid\n대표 성분(대표 성분 축): kaurenoic acid\n약전 지표: kaurenoic acid + continentalic acid 0.4% 이상\n\n보기 풀이\n✗ panaxan → 인삼(Ginseng Radix) 기타 — 이 생약 성분 아님\n✗ nupharidine (다른 과: 수련과) → 천골(Nupharis Rhizoma) quinolizidine alkaloid — 이 생약 성분 아님\n✗ ginsenoside Rb₁ → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin·인삼(Ginseng Radix) dammarane계 saponin(PPD) — 이 생약 성분 아님\n✗ valerenic acid (다른 과: 마타리과) → 길초근(Valerianae Radix et Rhizoma) sesquiterpenoid — 이 생약 성분 아님\n✔ oleanolic acid → 독활의 triterpenoid (같은 성분: 한속단(Phlomidis Radix)·향부자(Cyperi Rhizoma))\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 8,
@@ -98,7 +100,7 @@
     "berberine"
    ],
    "answer": "atractylon",
-   "explanation": "Atractylodis Rhizoma Alba = 백출 (국화과 Compositae)\n기원: 삽주 Atractylodes japonica, 큰꽃삽주(백출) Atractylodes macrocephala — 뿌리줄기(주피를 벗기기도 함)\n\n성분(자료 전체):\n· sesquiterpenoid — atractylon, atractylenolide I~III\n· sesquiterpene glycoside — atractyloside A·B\n· 다당체 — atractan A~C\n대표 성분(대표 성분 축): atractylon\n\n보기 풀이\n✗ β-eudesmol → 창출(Atractylodis Rhizoma) sesquiterpenoid — 이 생약 성분 아님\n✔ atractylon → 백출의 sesquiterpenoid (같은 성분: 창출(Atractylodis Rhizoma))\n✗ saussureamine A~E → 목향(Aucklandiae Radix) amino acid–sesquiterpene 결합체 — 이 생약 성분 아님\n✗ ginsenoside Rb₁ (다른 과: 두릅나무과) → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin·인삼(Ginseng Radix) dammarane계 saponin(PPD) — 이 생약 성분 아님\n✗ berberine (다른 과: 미나리아재비과) → 황련(Coptidis Rhizoma) isoquinoline alkaloid(protoberberine)·히드라스티스근(Hydrastidis Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n\n근거: 족보 2023-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Atractylodis Rhizoma Alba = 백출 (국화과 Compositae)\n왜: 국화과 (과 경향 sesquiterpenoid) → 백출 주성분 계열 sesquiterpenoid / atractylon ← Atractylodes(학명에서 온 이름)\n기원: 삽주 Atractylodes japonica, 큰꽃삽주(백출) Atractylodes macrocephala — 뿌리줄기(주피를 벗기기도 함)\n\n성분(자료 전체):\n· sesquiterpenoid — atractylon, atractylenolide I~III\n· sesquiterpene glycoside — atractyloside A·B\n· 다당체 — atractan A~C\n대표 성분(대표 성분 축): atractylon\n\n보기 풀이\n✗ β-eudesmol → 창출(Atractylodis Rhizoma) sesquiterpenoid — 이 생약 성분 아님\n✔ atractylon → 백출의 sesquiterpenoid (같은 성분: 창출(Atractylodis Rhizoma))\n✗ saussureamine A~E → 목향(Aucklandiae Radix) amino acid–sesquiterpene 결합체 — 이 생약 성분 아님\n✗ ginsenoside Rb₁ (다른 과: 두릅나무과) → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin·인삼(Ginseng Radix) dammarane계 saponin(PPD) — 이 생약 성분 아님\n✗ berberine (다른 과: 미나리아재비과) → 황련(Coptidis Rhizoma) isoquinoline alkaloid(protoberberine)·히드라스티스근(Hydrastidis Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n\n근거: 족보 2023-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 9,
@@ -109,7 +111,7 @@
     "atractylenolide"
    ],
    "strict": true,
-   "explanation": "Atractylodis Rhizoma Alba = 백출 (국화과 Compositae)\n기원: 삽주 Atractylodes japonica, 큰꽃삽주(백출) Atractylodes macrocephala — 뿌리줄기(주피를 벗기기도 함)\n\n성분(자료 전체):\n· sesquiterpenoid — atractylon, atractylenolide I~III\n· sesquiterpene glycoside — atractyloside A·B\n· 다당체 — atractan A~C\n대표 성분(대표 성분 축): atractylon\n\n정답 풀이 (sesquiterpenoid 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ atractylon → 백출의 sesquiterpenoid (같은 성분: 창출(Atractylodis Rhizoma))\n✔ atractylenolide I~III → 백출의 sesquiterpenoid (같은 성분: 창출(Atractylodis Rhizoma))\n\n근거: 족보 2023-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Atractylodis Rhizoma Alba = 백출 (국화과 Compositae)\n왜: 국화과 (과 경향 sesquiterpenoid) → 백출 주성분 계열 sesquiterpenoid / atractylon ← Atractylodes(학명에서 온 이름)\n기원: 삽주 Atractylodes japonica, 큰꽃삽주(백출) Atractylodes macrocephala — 뿌리줄기(주피를 벗기기도 함)\n\n성분(자료 전체):\n· sesquiterpenoid — atractylon, atractylenolide I~III\n· sesquiterpene glycoside — atractyloside A·B\n· 다당체 — atractan A~C\n대표 성분(대표 성분 축): atractylon\n\n정답 풀이 (sesquiterpenoid 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ atractylon → 백출의 sesquiterpenoid (같은 성분: 창출(Atractylodis Rhizoma))\n✔ atractylenolide I~III → 백출의 sesquiterpenoid (같은 성분: 창출(Atractylodis Rhizoma))\n\n근거: 족보 2023-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 10,
@@ -121,7 +123,7 @@
     "ㄱ·ㄷ"
    ],
    "strict": true,
-   "explanation": "Atractylodis Rhizoma Alba = 백출 (국화과 Compositae)\n기원: 삽주 Atractylodes japonica, 큰꽃삽주(백출) Atractylodes macrocephala — 뿌리줄기(주피를 벗기기도 함)\n정답: ㄱ, ㄷ\n\n성분(자료 전체):\n· sesquiterpenoid — atractylon, atractylenolide I~III\n· sesquiterpene glycoside — atractyloside A·B\n· 다당체 — atractan A~C\n대표 성분(대표 성분 축): atractylon\n\n보기 풀이\n○ ㄱ. atractyloside A·B → 백출의 sesquiterpene glycoside (같은 성분: 창출(Atractylodis Rhizoma))\n✗ ㄴ. hinesol → 창출(Atractylodis Rhizoma) sesquiterpenoid — 이 생약 성분 아님\n○ ㄷ. atractan A~C → 백출의 다당체\n✗ ㄹ. saussurealactone → 목향(Aucklandiae Radix) sesquiterpene lactone — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Atractylodis Rhizoma Alba = 백출 (국화과 Compositae)\n왜: 국화과 (과 경향 sesquiterpenoid) → 백출 주성분 계열 sesquiterpenoid\n기원: 삽주 Atractylodes japonica, 큰꽃삽주(백출) Atractylodes macrocephala — 뿌리줄기(주피를 벗기기도 함)\n정답: ㄱ, ㄷ\n\n성분(자료 전체):\n· sesquiterpenoid — atractylon, atractylenolide I~III\n· sesquiterpene glycoside — atractyloside A·B\n· 다당체 — atractan A~C\n대표 성분(대표 성분 축): atractylon\n\n보기 풀이\n○ ㄱ. atractyloside A·B → 백출의 sesquiterpene glycoside (같은 성분: 창출(Atractylodis Rhizoma))\n✗ ㄴ. hinesol → 창출(Atractylodis Rhizoma) sesquiterpenoid — 이 생약 성분 아님\n○ ㄷ. atractan A~C → 백출의 다당체\n✗ ㄹ. saussurealactone → 목향(Aucklandiae Radix) sesquiterpene lactone — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   }
  ]
 }

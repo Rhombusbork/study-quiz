@@ -5,54 +5,18 @@
  "questions": [
   {
    "id": 1,
-   "question": "[성분 · Umbelliferae] Cnidii Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. saikosaponin b·c·e·f·g\nㄴ. decursinol angelate\nㄷ. cnidirhan\nㄹ. ferulic acid",
+   "question": "[성분 · Umbelliferae] Bupleuri Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. 5-O-methylvisamminol\nㄴ. saikodiyne A~C\nㄷ. bupleuran 2IIb\nㄹ. 6-C-glycosyl tetrahydroxyflavone",
    "answer": [
-    "ㄷㄹ",
-    "ㄷ,ㄹ",
-    "ㄷ, ㄹ",
-    "ㄷ·ㄹ"
+    "ㄴㄷㄹ",
+    "ㄴ,ㄷ,ㄹ",
+    "ㄴ, ㄷ, ㄹ",
+    "ㄴ·ㄷ·ㄹ"
    ],
    "strict": true,
-   "explanation": "Cnidii Rhizoma = 천궁 (산형과 Umbelliferae)\n기원: 천궁 Cnidium officinale, 중국천궁 Ligusticum chuanxiong — 뿌리줄기(그대로 또는 끓는 물에 데친 것)\n정답: ㄷ, ㄹ\n\n성분(자료 전체):\n· phthalide(정유) — ligustilide, butylidenephthalide, butylphthalide, cnidilide, senkyunolide\n· 기타 — falcarindiol, ferulic acid, cnidirhan\n대표 성분(대표 성분 축): ligustilide\n\n보기 풀이\n✗ ㄱ. saikosaponin b·c·e·f·g → 시호(Bupleuri Radix) triterpenoid saponin(oleanane) — 이 생약 성분 아님\n✗ ㄴ. decursinol angelate → 당귀(Angelicae Gigantis Radix) pyranocoumarin — 이 생약 성분 아님\n○ ㄷ. cnidirhan → 천궁의 기타 — 다당류\n○ ㄹ. ferulic acid → 천궁의 기타 (같은 성분: 승마(Cimicifugae Rhizoma)·황련(Coptidis Rhizoma)·세네가(Senegae Radix))\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Bupleuri Radix = 시호 (산형과 Umbelliferae)\n왜: 산형과 (과 경향 coumarin — 이 생약은 예외) → 시호 주성분 계열 triterpenoid saponin\n기원: 시호 Bupleurum falcatum — 뿌리\n정답: ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· triterpenoid saponin(oleanane) — saikosaponin a·d(= saikosaponin a, saikosaponin d), saikosaponin b·c·e·f·g\n· polyacetylene — saikodiyne A~C\n· flavonoid — 6-C-glycosyl tetrahydroxyflavone\n· sterol — spinasterol, stigmasterol\n· 다당류 — bupleuran 2IIb\n대표 성분(대표 성분 축): saikosaponin a·d\n약전 지표: saikosaponin a 0.3% 이상\n\n보기 풀이\n✗ ㄱ. 5-O-methylvisamminol → 방풍(Saposhnikoviae Radix) chromone — 이 생약 성분 아님\n○ ㄴ. saikodiyne A~C → 시호의 polyacetylene\n○ ㄷ. bupleuran 2IIb → 시호의 다당류\n○ ㄹ. 6-C-glycosyl tetrahydroxyflavone → 시호의 flavonoid\n\n근거: 족보 2023-2, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 2,
-   "question": "[성분 · Cucurbitaceae] Trichosanthis Radix 의 대표 성분은?",
-   "choices": [
-    "nupharidine",
-    "costunolide",
-    "prunuside",
-    "trichosanthin",
-    "gastrodin"
-   ],
-   "answer": "trichosanthin",
-   "explanation": "Trichosanthis Radix = 괄루근 (박과 Cucurbitaceae)\n기원: 하눌타리 Trichosanthes kirilowii, 쌍변괄루 Trichosanthes rosthornii — 뿌리(피층을 제거한 것)\n\n성분(자료 전체):\n· 단백질 — trichosanthin, karasurin\n· triterpenoid — cucurbitacin I·II·B·D\n· glycan — trichosan A~E\n대표 성분(대표 성분 축): trichosanthin\n\n보기 풀이\n✗ nupharidine (다른 과: 수련과) → 천골(Nupharis Rhizoma) quinolizidine alkaloid — 이 생약 성분 아님\n✗ costunolide (다른 과: 국화과) → 목향(Aucklandiae Radix) sesquiterpene lactone — 이 생약 성분 아님\n✗ prunuside (다른 과: 장미과) → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n✔ trichosanthin → 괄루근의 단백질 — 234 아미노산, 임부 금기의 원인 성분\n✗ gastrodin (다른 과: 난초과) → 천마(Gastrodiae Rhizoma) phenol 배당체 — 이 생약 성분 아님\n\n근거: 족보 2021-2, 2022-2, 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
-  },
-  {
-   "id": 3,
-   "question": "[성분 · Cucurbitaceae] Trichosanthis Radix 의 단백질 성분을 모두 쓰시오 (2개)",
-   "answer": "trichosanthin · karasurin",
-   "keywords": [
-    "trichosanthin",
-    "karasurin"
-   ],
-   "strict": true,
-   "explanation": "Trichosanthis Radix = 괄루근 (박과 Cucurbitaceae)\n기원: 하눌타리 Trichosanthes kirilowii, 쌍변괄루 Trichosanthes rosthornii — 뿌리(피층을 제거한 것)\n\n성분(자료 전체):\n· 단백질 — trichosanthin, karasurin\n· triterpenoid — cucurbitacin I·II·B·D\n· glycan — trichosan A~E\n대표 성분(대표 성분 축): trichosanthin\n\n정답 풀이 (단백질 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ trichosanthin → 괄루근의 단백질 — 234 아미노산, 임부 금기의 원인 성분\n✔ karasurin → 괄루근의 단백질\n\n근거: 족보 2021-2, 2022-2, 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
-  },
-  {
-   "id": 4,
-   "question": "[성분 · Cucurbitaceae] Trichosanthis Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. cucurbitacin I·II·B·D\nㄴ. zederone\nㄷ. alisol A monoacetate\nㄹ. trichosan A~E",
-   "answer": [
-    "ㄱㄹ",
-    "ㄱ,ㄹ",
-    "ㄱ, ㄹ",
-    "ㄱ·ㄹ"
-   ],
-   "strict": true,
-   "explanation": "Trichosanthis Radix = 괄루근 (박과 Cucurbitaceae)\n기원: 하눌타리 Trichosanthes kirilowii, 쌍변괄루 Trichosanthes rosthornii — 뿌리(피층을 제거한 것)\n정답: ㄱ, ㄹ\n\n성분(자료 전체):\n· 단백질 — trichosanthin, karasurin\n· triterpenoid — cucurbitacin I·II·B·D\n· glycan — trichosan A~E\n대표 성분(대표 성분 축): trichosanthin\n\n보기 풀이\n○ ㄱ. cucurbitacin I·II·B·D → 괄루근의 triterpenoid\n✗ ㄴ. zederone (다른 과: 생강과) → 아출(Curcumae Rhizoma) 정유 sesquiterpenoid — 이 생약 성분 아님\n✗ ㄷ. alisol A monoacetate (다른 과: 택사과) → 택사(Alismatis Rhizoma) tetracyclic triterpenoid(protostane) — 이 생약 성분 아님\n○ ㄹ. trichosan A~E → 괄루근의 glycan — 혈당강하\n\n근거: 족보 2021-2, 2022-2, 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
-  },
-  {
-   "id": 5,
    "question": "[성분 · Cucurbitaceae] Trichosanthis Semen 의 대표 성분은?",
    "choices": [
     "alisol A·B",
@@ -62,10 +26,10 @@
     "karounidiol"
    ],
    "answer": "karounidiol",
-   "explanation": "Trichosanthis Semen = 괄루인 (박과 Cucurbitaceae)\n기원: 하눌타리 Trichosanthes kirilowii, 쌍변괄루 Trichosanthes rosthornii — 잘 익은 씨\n\n성분(자료 전체):\n· multiflorane계 triterpenoid — karounidiol, 7-oxoisomultiflorenol, bryonolol\n대표 성분(대표 성분 축): karounidiol\n\n보기 풀이\n✗ alisol A·B (다른 과: 택사과) → 택사(Alismatis Rhizoma) tetracyclic triterpenoid(protostane) — 이 생약 성분 아님\n✗ notoginsenoside R₁ (다른 과: 두릅나무과) → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin — 이 생약 성분 아님\n✗ atractylon (다른 과: 국화과) → 백출(Atractylodis Rhizoma Alba) sesquiterpenoid·창출(Atractylodis Rhizoma) sesquiterpenoid — 이 생약 성분 아님\n✗ colchicine (다른 과: 백합과) → 콜히쿰자(Colchici Semen) alkaloid(tropolone) — 이 생약 성분 아님\n✔ karounidiol → 괄루인의 multiflorane계 triterpenoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Trichosanthis Semen = 괄루인 (박과 Cucurbitaceae)\n왜: 박과 → 괄루인 주성분 계열 triterpenoid\n기원: 하눌타리 Trichosanthes kirilowii, 쌍변괄루 Trichosanthes rosthornii — 잘 익은 씨\n\n성분(자료 전체):\n· multiflorane계 triterpenoid — karounidiol, 7-oxoisomultiflorenol, bryonolol\n대표 성분(대표 성분 축): karounidiol\n\n보기 풀이\n✗ alisol A·B (다른 과: 택사과) → 택사(Alismatis Rhizoma) tetracyclic triterpenoid(protostane) — 이 생약 성분 아님\n✗ notoginsenoside R₁ (다른 과: 두릅나무과) → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin — 이 생약 성분 아님\n✗ atractylon (다른 과: 국화과) → 백출(Atractylodis Rhizoma Alba) sesquiterpenoid·창출(Atractylodis Rhizoma) sesquiterpenoid — 이 생약 성분 아님\n✗ colchicine (다른 과: 백합과) → 콜히쿰자(Colchici Semen) alkaloid(tropolone) — 이 생약 성분 아님\n✔ karounidiol → 괄루인의 multiflorane계 triterpenoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
-   "id": 6,
+   "id": 3,
    "question": "[성분 · Cucurbitaceae] Trichosanthis Semen 의 multiflorane계 triterpenoid 성분을 모두 쓰시오 (3개)",
    "answer": "karounidiol · 7-oxoisomultiflorenol · bryonolol",
    "keywords": [
@@ -74,10 +38,71 @@
     "bryonolol"
    ],
    "strict": true,
-   "explanation": "Trichosanthis Semen = 괄루인 (박과 Cucurbitaceae)\n기원: 하눌타리 Trichosanthes kirilowii, 쌍변괄루 Trichosanthes rosthornii — 잘 익은 씨\n\n성분(자료 전체):\n· multiflorane계 triterpenoid — karounidiol, 7-oxoisomultiflorenol, bryonolol\n대표 성분(대표 성분 축): karounidiol\n\n정답 풀이 (multiflorane계 triterpenoid 3개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ karounidiol → 괄루인의 multiflorane계 triterpenoid\n✔ 7-oxoisomultiflorenol → 괄루인의 multiflorane계 triterpenoid\n✔ bryonolol → 괄루인의 multiflorane계 triterpenoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Trichosanthis Semen = 괄루인 (박과 Cucurbitaceae)\n왜: 박과 → 괄루인 주성분 계열 triterpenoid\n기원: 하눌타리 Trichosanthes kirilowii, 쌍변괄루 Trichosanthes rosthornii — 잘 익은 씨\n\n성분(자료 전체):\n· multiflorane계 triterpenoid — karounidiol, 7-oxoisomultiflorenol, bryonolol\n대표 성분(대표 성분 축): karounidiol\n\n정답 풀이 (multiflorane계 triterpenoid 3개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ karounidiol → 괄루인의 multiflorane계 triterpenoid\n✔ 7-oxoisomultiflorenol → 괄루인의 multiflorane계 triterpenoid\n✔ bryonolol → 괄루인의 multiflorane계 triterpenoid\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 4,
+   "question": "[성분 · Cucurbitaceae] Trichosanthis Radix 의 대표 성분은?",
+   "choices": [
+    "nupharidine",
+    "costunolide",
+    "prunuside",
+    "trichosanthin",
+    "gastrodin"
+   ],
+   "answer": "trichosanthin",
+   "explanation": "Trichosanthis Radix = 괄루근 (박과 Cucurbitaceae)\n왜: 박과 → 괄루근 주성분 계열 단백질 / trichosanthin ← Trichosanthes(학명에서 온 이름)\n기원: 하눌타리 Trichosanthes kirilowii, 쌍변괄루 Trichosanthes rosthornii — 뿌리(피층을 제거한 것)\n\n성분(자료 전체):\n· 단백질 — trichosanthin, karasurin\n· triterpenoid — cucurbitacin I·II·B·D\n· glycan — trichosan A~E\n대표 성분(대표 성분 축): trichosanthin\n\n보기 풀이\n✗ nupharidine (다른 과: 수련과) → 천골(Nupharis Rhizoma) quinolizidine alkaloid — 이 생약 성분 아님\n✗ costunolide (다른 과: 국화과) → 목향(Aucklandiae Radix) sesquiterpene lactone — 이 생약 성분 아님\n✗ prunuside (다른 과: 장미과) → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n✔ trichosanthin → 괄루근의 단백질 — 234 아미노산, 임부 금기의 원인 성분\n✗ gastrodin (다른 과: 난초과) → 천마(Gastrodiae Rhizoma) phenol 배당체 — 이 생약 성분 아님\n\n근거: 족보 2021-2, 2022-2, 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 5,
+   "question": "[성분 · Cucurbitaceae] Trichosanthis Radix 의 단백질 성분을 모두 쓰시오 (2개)",
+   "answer": "trichosanthin · karasurin",
+   "keywords": [
+    "trichosanthin",
+    "karasurin"
+   ],
+   "strict": true,
+   "explanation": "Trichosanthis Radix = 괄루근 (박과 Cucurbitaceae)\n왜: 박과 → 괄루근 주성분 계열 단백질 / trichosanthin ← Trichosanthes(학명에서 온 이름)\n기원: 하눌타리 Trichosanthes kirilowii, 쌍변괄루 Trichosanthes rosthornii — 뿌리(피층을 제거한 것)\n\n성분(자료 전체):\n· 단백질 — trichosanthin, karasurin\n· triterpenoid — cucurbitacin I·II·B·D\n· glycan — trichosan A~E\n대표 성분(대표 성분 축): trichosanthin\n\n정답 풀이 (단백질 2개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ trichosanthin → 괄루근의 단백질 — 234 아미노산, 임부 금기의 원인 성분\n✔ karasurin → 괄루근의 단백질\n\n근거: 족보 2021-2, 2022-2, 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 6,
+   "question": "[성분 · Cucurbitaceae] Trichosanthis Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. cucurbitacin I·II·B·D\nㄴ. zederone\nㄷ. alisol A monoacetate\nㄹ. trichosan A~E",
+   "answer": [
+    "ㄱㄹ",
+    "ㄱ,ㄹ",
+    "ㄱ, ㄹ",
+    "ㄱ·ㄹ"
+   ],
+   "strict": true,
+   "explanation": "Trichosanthis Radix = 괄루근 (박과 Cucurbitaceae)\n왜: 박과 → 괄루근 주성분 계열 단백질\n기원: 하눌타리 Trichosanthes kirilowii, 쌍변괄루 Trichosanthes rosthornii — 뿌리(피층을 제거한 것)\n정답: ㄱ, ㄹ\n\n성분(자료 전체):\n· 단백질 — trichosanthin, karasurin\n· triterpenoid — cucurbitacin I·II·B·D\n· glycan — trichosan A~E\n대표 성분(대표 성분 축): trichosanthin\n\n보기 풀이\n○ ㄱ. cucurbitacin I·II·B·D → 괄루근의 triterpenoid\n✗ ㄴ. zederone (다른 과: 생강과) → 아출(Curcumae Rhizoma) 정유 sesquiterpenoid — 이 생약 성분 아님\n✗ ㄷ. alisol A monoacetate (다른 과: 택사과) → 택사(Alismatis Rhizoma) tetracyclic triterpenoid(protostane) — 이 생약 성분 아님\n○ ㄹ. trichosan A~E → 괄루근의 glycan — 혈당강하\n\n근거: 족보 2021-2, 2022-2, 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 7,
+   "question": "[성분 · Campanulaceae] 다음 중 Codonopsis Pilosulae Radix 에 들어 있는 성분은?",
+   "choices": [
+    "harpagide",
+    "8β-hydroxyasterolid",
+    "platycodin D",
+    "plantasan",
+    "alizarin"
+   ],
+   "answer": "8β-hydroxyasterolid",
+   "explanation": "Codonopsis Pilosulae Radix = 당삼 (초롱꽃과 Campanulaceae)\n왜: 초롱꽃과 → 당삼 주성분 계열 sesquiterpenoid\n기원: 당삼 Codonopsis pilosula — 뿌리\n\n성분(자료 전체):\n· sesquiterpenoid — 8β-hydroxyasterolid\n· alkaloid — perlolyrine\n· 기타 — 5-HMF(= 5-hydroxymethyl-2-furaldehyde)\n\n보기 풀이\n✗ harpagide (다른 과: 현삼과) → 현삼(Scrophulariae Radix) iridoid — 이 생약 성분 아님\n✔ 8β-hydroxyasterolid → 당삼의 sesquiterpenoid\n✗ platycodin D → 길경(Platycodi Radix) triterpenoid saponin — 이 생약 성분 아님\n✗ plantasan (다른 과: 질경이과) → 차전자(Plantaginis Semen) mucilage — 이 생약 성분 아님\n✗ alizarin (다른 과: 꼭두서니과) → 천초근(Rubiae Radix) anthraquinone — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 8,
+   "question": "[성분 · Campanulaceae] Codonopsis Pilosulae Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. 5-HMF\nㄴ. valerenic acid\nㄷ. perlolyrine\nㄹ. platycodin A·C·D₂·D₃",
+   "answer": [
+    "ㄱㄷ",
+    "ㄱ,ㄷ",
+    "ㄱ, ㄷ",
+    "ㄱ·ㄷ"
+   ],
+   "strict": true,
+   "explanation": "Codonopsis Pilosulae Radix = 당삼 (초롱꽃과 Campanulaceae)\n왜: 초롱꽃과 → 당삼 주성분 계열 sesquiterpenoid\n기원: 당삼 Codonopsis pilosula — 뿌리\n정답: ㄱ, ㄷ\n\n성분(자료 전체):\n· sesquiterpenoid — 8β-hydroxyasterolid\n· alkaloid — perlolyrine\n· 기타 — 5-HMF(= 5-hydroxymethyl-2-furaldehyde)\n\n보기 풀이\n○ ㄱ. 5-HMF → 당삼의 기타\n✗ ㄴ. valerenic acid (다른 과: 마타리과) → 길초근(Valerianae Radix et Rhizoma) sesquiterpenoid — 이 생약 성분 아님\n○ ㄷ. perlolyrine → 당삼의 alkaloid\n✗ ㄹ. platycodin A·C·D₂·D₃ → 길경(Platycodi Radix) triterpenoid saponin — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 9,
    "question": "[성분 · Campanulaceae] Platycodi Radix 의 대표 성분은?",
    "choices": [
     "platycodin D",
@@ -87,10 +112,10 @@
     "palmatine"
    ],
    "answer": "platycodin D",
-   "explanation": "Platycodi Radix = 길경 (초롱꽃과 Campanulaceae)\n기원: 도라지 Platycodon grandiflorum — 뿌리\n\n성분(자료 전체):\n· triterpenoid saponin — platycodin D, platycodin A·C·D₂·D₃, platycodigenin, polygalacin D\n· lupane계 triterpenoid — betulin\n· phytosterol — α-spinasterol\n· 기타 — inulin, apiose\n대표 성분(대표 성분 축): platycodin D\n\n보기 풀이\n✔ platycodin D → 길경의 triterpenoid saponin\n✗ peimine (다른 과: 백합과) → 절패모(Fritillariae Thunbergii Bulbus) steroidal alkaloid — 이 생약 성분 아님\n✗ valerenic acid (다른 과: 마타리과) → 길초근(Valerianae Radix et Rhizoma) sesquiterpenoid — 이 생약 성분 아님\n✗ perlolyrine → 당삼(Codonopsis Pilosulae Radix) alkaloid — 이 생약 성분 아님\n✗ palmatine (다른 과: 미나리아재비과·방기과) → 황련(Coptidis Rhizoma) isoquinoline alkaloid(protoberberine)·칼룸바(Calumbae Radix) alkaloid(protoberberine) — 이 생약 성분 아님\n\n근거: 족보 2023-2, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Platycodi Radix = 길경 (초롱꽃과 Campanulaceae)\n왜: 초롱꽃과 → 길경 주성분 계열 triterpenoid saponin / platycodin D ← Platycodon(학명에서 온 이름)\n기원: 도라지 Platycodon grandiflorum — 뿌리\n\n성분(자료 전체):\n· triterpenoid saponin — platycodin D, platycodin A·C·D₂·D₃, platycodigenin, polygalacin D\n· lupane계 triterpenoid — betulin\n· phytosterol — α-spinasterol\n· 기타 — inulin, apiose\n대표 성분(대표 성분 축): platycodin D\n\n보기 풀이\n✔ platycodin D → 길경의 triterpenoid saponin\n✗ peimine (다른 과: 백합과) → 절패모(Fritillariae Thunbergii Bulbus) steroidal alkaloid — 이 생약 성분 아님\n✗ valerenic acid (다른 과: 마타리과) → 길초근(Valerianae Radix et Rhizoma) sesquiterpenoid — 이 생약 성분 아님\n✗ perlolyrine → 당삼(Codonopsis Pilosulae Radix) alkaloid — 이 생약 성분 아님\n✗ palmatine (다른 과: 미나리아재비과·방기과) → 황련(Coptidis Rhizoma) isoquinoline alkaloid(protoberberine)·칼룸바(Calumbae Radix) alkaloid(protoberberine) — 이 생약 성분 아님\n\n근거: 족보 2023-2, 2024-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
-   "id": 8,
+   "id": 10,
    "question": "[성분 · Campanulaceae] 다음 중 Platycodi Radix 에 들어 있는 성분은?",
    "choices": [
     "cylindrin",
@@ -100,31 +125,7 @@
     "dioscin"
    ],
    "answer": "platycodin A·C·D₂·D₃",
-   "explanation": "Platycodi Radix = 길경 (초롱꽃과 Campanulaceae)\n기원: 도라지 Platycodon grandiflorum — 뿌리\n\n성분(자료 전체):\n· triterpenoid saponin — platycodin D, platycodin A·C·D₂·D₃, platycodigenin, polygalacin D\n· lupane계 triterpenoid — betulin\n· phytosterol — α-spinasterol\n· 기타 — inulin, apiose\n대표 성분(대표 성분 축): platycodin D\n\n보기 풀이\n✗ cylindrin (다른 과: 벼과) → 모근(Imperatae Rhizoma) triterpenoid — 이 생약 성분 아님\n✔ platycodin A·C·D₂·D₃ → 길경의 triterpenoid saponin\n✗ 8β-hydroxyasterolid → 당삼(Codonopsis Pilosulae Radix) sesquiterpenoid — 이 생약 성분 아님\n✗ prunuside (다른 과: 장미과) → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n✗ dioscin (다른 과: 마과·백합과) → 토복령(Smilacis Rhizoma) steroidal saponin·산약(Dioscoreae Rhizoma) steroidal saponin — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
-  },
-  {
-   "id": 9,
-   "question": "[성분 · Campanulaceae] Platycodi Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. α-spinasterol\nㄴ. platycodigenin\nㄷ. polygalacin D\nㄹ. betulin",
-   "answer": [
-    "ㄱㄴㄷㄹ",
-    "ㄱ,ㄴ,ㄷ,ㄹ",
-    "ㄱ, ㄴ, ㄷ, ㄹ",
-    "ㄱ·ㄴ·ㄷ·ㄹ"
-   ],
-   "strict": true,
-   "explanation": "Platycodi Radix = 길경 (초롱꽃과 Campanulaceae)\n기원: 도라지 Platycodon grandiflorum — 뿌리\n정답: ㄱ, ㄴ, ㄷ, ㄹ\n\n성분(자료 전체):\n· triterpenoid saponin — platycodin D, platycodin A·C·D₂·D₃, platycodigenin, polygalacin D\n· lupane계 triterpenoid — betulin\n· phytosterol — α-spinasterol\n· 기타 — inulin, apiose\n대표 성분(대표 성분 축): platycodin D\n\n보기 풀이\n○ ㄱ. α-spinasterol → 길경의 phytosterol (같은 성분: 시호(Bupleuri Radix)·은시호(Stellariae seu Gypsophilae Radix))\n○ ㄴ. platycodigenin → 길경의 triterpenoid saponin — platycodin의 aglycone\n○ ㄷ. polygalacin D → 길경의 triterpenoid saponin\n○ ㄹ. betulin → 길경의 lupane계 triterpenoid (같은 성분: 삼릉(Sparganii Rhizoma))\n\n근거: 족보 2022-2, 2023-1 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
-  },
-  {
-   "id": 10,
-   "question": "[성분 · Campanulaceae] Platycodi Radix 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. bupleuran 2IIb\nㄴ. inulin\nㄷ. psychotrine\nㄹ. apiose",
-   "answer": [
-    "ㄴㄹ",
-    "ㄴ,ㄹ",
-    "ㄴ, ㄹ",
-    "ㄴ·ㄹ"
-   ],
-   "strict": true,
-   "explanation": "Platycodi Radix = 길경 (초롱꽃과 Campanulaceae)\n기원: 도라지 Platycodon grandiflorum — 뿌리\n정답: ㄴ, ㄹ\n\n성분(자료 전체):\n· triterpenoid saponin — platycodin D, platycodin A·C·D₂·D₃, platycodigenin, polygalacin D\n· lupane계 triterpenoid — betulin\n· phytosterol — α-spinasterol\n· 기타 — inulin, apiose\n대표 성분(대표 성분 축): platycodin D\n\n보기 풀이\n✗ ㄱ. bupleuran 2IIb (다른 과: 산형과) → 시호(Bupleuri Radix) 다당류 — 이 생약 성분 아님\n○ ㄴ. inulin → 길경의 기타\n✗ ㄷ. psychotrine (다른 과: 꼭두서니과) → 토근(Ipecacuanhae Radix et Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n○ ㄹ. apiose → 길경의 기타\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Platycodi Radix = 길경 (초롱꽃과 Campanulaceae)\n왜: 초롱꽃과 → 길경 주성분 계열 triterpenoid saponin / platycodin A·C·D₂·D₃ ← Platycodon(학명에서 온 이름)\n기원: 도라지 Platycodon grandiflorum — 뿌리\n\n성분(자료 전체):\n· triterpenoid saponin — platycodin D, platycodin A·C·D₂·D₃, platycodigenin, polygalacin D\n· lupane계 triterpenoid — betulin\n· phytosterol — α-spinasterol\n· 기타 — inulin, apiose\n대표 성분(대표 성분 축): platycodin D\n\n보기 풀이\n✗ cylindrin (다른 과: 벼과) → 모근(Imperatae Rhizoma) triterpenoid — 이 생약 성분 아님\n✔ platycodin A·C·D₂·D₃ → 길경의 triterpenoid saponin\n✗ 8β-hydroxyasterolid → 당삼(Codonopsis Pilosulae Radix) sesquiterpenoid — 이 생약 성분 아님\n✗ prunuside (다른 과: 장미과) → 도인(Persicae Semen) flavonoid·욱리인(Pruni Japonicae Semen) flavonoid — 이 생약 성분 아님\n✗ dioscin (다른 과: 마과·백합과) → 토복령(Smilacis Rhizoma) steroidal saponin·산약(Dioscoreae Rhizoma) steroidal saponin — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   }
  ]
 }

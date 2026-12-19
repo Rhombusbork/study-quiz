@@ -5,18 +5,6 @@
  "questions": [
   {
    "id": 1,
-   "question": "[성분 · Liliaceae] Smilacis Rhizoma 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. oxyresveratrol\nㄴ. peimine N-oxide\nㄷ. resveratrol\nㄹ. dioscin",
-   "answer": [
-    "ㄱㄷㄹ",
-    "ㄱ,ㄷ,ㄹ",
-    "ㄱ, ㄷ, ㄹ",
-    "ㄱ·ㄷ·ㄹ"
-   ],
-   "strict": true,
-   "explanation": "Smilacis Rhizoma = 토복령 (백합과 Liliaceae)\n기원: 청미래덩굴 Smilax china, 광엽발계 Smilax glabra — 뿌리줄기\n정답: ㄱ, ㄷ, ㄹ\n\n성분(자료 전체):\n· steroidal saponin — smilax saponin, dioscin\n· flavonoid — astilbin, engeletin\n· stilbene — resveratrol, oxyresveratrol\n대표 성분(대표 성분 축): smilax saponin\n\n보기 풀이\n○ ㄱ. oxyresveratrol → 토복령의 stilbene\n✗ ㄴ. peimine N-oxide → 절패모(Fritillariae Thunbergii Bulbus) 법제(카드) — 이 생약 성분 아님\n○ ㄷ. resveratrol → 토복령의 stilbene\n○ ㄹ. dioscin → 토복령의 steroidal saponin (같은 성분: 산약(Dioscoreae Rhizoma))\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
-  },
-  {
-   "id": 2,
    "question": "[성분 · Liliaceae] Colchici Semen 의 대표 성분은?",
    "choices": [
     "sibiricoside",
@@ -26,10 +14,10 @@
     "peimine"
    ],
    "answer": "colchicine",
-   "explanation": "Colchici Semen = 콜히쿰자 (백합과 Liliaceae)\n기원: 콜히쿰 Colchicum autumnale — 씨\n\n성분(자료 전체):\n· alkaloid(tropolone) — colchicine, colchicoside, demecolcine, 3-demethylcolchicine\n대표 성분(대표 성분 축): colchicine\n\n보기 풀이\n✗ sibiricoside → 황정(Polygonati Rhizoma) steroidal saponin — 이 생약 성분 아님\n✗ ginsenoside Rb₁ (다른 과: 두릅나무과) → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin·인삼(Ginseng Radix) dammarane계 saponin(PPD) — 이 생약 성분 아님\n✔ colchicine → 콜히쿰자의 alkaloid(tropolone)\n✗ asparacoside → 천문동(Asparagi Tuber) spirostanol glycoside — 이 생약 성분 아님\n✗ peimine → 절패모(Fritillariae Thunbergii Bulbus) steroidal alkaloid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Colchici Semen = 콜히쿰자 (백합과 Liliaceae)\n왜: 백합과 → 콜히쿰자 주성분 계열 tropolone alkaloid / colchicine ← Colchicum(학명에서 온 이름)\n기원: 콜히쿰 Colchicum autumnale — 씨\n\n성분(자료 전체):\n· alkaloid(tropolone) — colchicine, colchicoside, demecolcine, 3-demethylcolchicine\n대표 성분(대표 성분 축): colchicine\n\n보기 풀이\n✗ sibiricoside → 황정(Polygonati Rhizoma) steroidal saponin — 이 생약 성분 아님\n✗ ginsenoside Rb₁ (다른 과: 두릅나무과) → 삼칠(Notoginseng Radix et Rhizoma) dammarane saponin·인삼(Ginseng Radix) dammarane계 saponin(PPD) — 이 생약 성분 아님\n✔ colchicine → 콜히쿰자의 alkaloid(tropolone)\n✗ asparacoside → 천문동(Asparagi Tuber) spirostanol glycoside — 이 생약 성분 아님\n✗ peimine → 절패모(Fritillariae Thunbergii Bulbus) steroidal alkaloid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
-   "id": 3,
+   "id": 2,
    "question": "[성분 · Liliaceae] Colchici Semen 에 들어 있는 성분을 모두 고르시오. (기호를 차례로 쓰시오. 예: ㄱㄷ)\nㄱ. 3-demethylcolchicine\nㄴ. ophiopogonone A·B\nㄷ. demecolcine\nㄹ. colchicoside",
    "answer": [
     "ㄱㄷㄹ",
@@ -38,7 +26,20 @@
     "ㄱ·ㄷ·ㄹ"
    ],
    "strict": true,
-   "explanation": "Colchici Semen = 콜히쿰자 (백합과 Liliaceae)\n기원: 콜히쿰 Colchicum autumnale — 씨\n정답: ㄱ, ㄷ, ㄹ\n\n성분(자료 전체):\n· alkaloid(tropolone) — colchicine, colchicoside, demecolcine, 3-demethylcolchicine\n대표 성분(대표 성분 축): colchicine\n\n보기 풀이\n○ ㄱ. 3-demethylcolchicine → 콜히쿰자의 alkaloid(tropolone)\n✗ ㄴ. ophiopogonone A·B → 맥문동(Liriopis seu Ophiopogonis Tuber) homoisoflavonoid — 이 생약 성분 아님\n○ ㄷ. demecolcine → 콜히쿰자의 alkaloid(tropolone)\n○ ㄹ. colchicoside → 콜히쿰자의 alkaloid(tropolone)\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Colchici Semen = 콜히쿰자 (백합과 Liliaceae)\n왜: 백합과 → 콜히쿰자 주성분 계열 tropolone alkaloid\n기원: 콜히쿰 Colchicum autumnale — 씨\n정답: ㄱ, ㄷ, ㄹ\n\n성분(자료 전체):\n· alkaloid(tropolone) — colchicine, colchicoside, demecolcine, 3-demethylcolchicine\n대표 성분(대표 성분 축): colchicine\n\n보기 풀이\n○ ㄱ. 3-demethylcolchicine → 콜히쿰자의 alkaloid(tropolone)\n✗ ㄴ. ophiopogonone A·B → 맥문동(Liriopis seu Ophiopogonis Tuber) homoisoflavonoid — 이 생약 성분 아님\n○ ㄷ. demecolcine → 콜히쿰자의 alkaloid(tropolone)\n○ ㄹ. colchicoside → 콜히쿰자의 alkaloid(tropolone)\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+  },
+  {
+   "id": 3,
+   "question": "[성분 · Liliaceae] Allii Fistulosi Bulbus 의 대표 성분은?",
+   "choices": [
+    "lilioside",
+    "gentiopicroside",
+    "allicin",
+    "dioscin",
+    "peimine"
+   ],
+   "answer": "allicin",
+   "explanation": "Allii Fistulosi Bulbus = 총백 (백합과 Liliaceae)\n왜: 백합과 → 총백 주성분 계열 황 함유 화합물\n기원: 파 Allium fistulosum — 비늘줄기\n\n성분(자료 전체):\n· 황함유 화합물 — allicin\n대표 성분(대표 성분 축): allicin\n\n보기 풀이\n✗ lilioside → 백합(Lilii Bulbus) glycerol glycoside — 이 생약 성분 아님\n✗ gentiopicroside (다른 과: 용담과) → 용담(Gentianae Scabrae Radix et Rhizoma) secoiridoid glycoside(쓴맛)·겐티아나근(Gentianae Luteae Radix et Rhizoma) secoiridoid glycoside(고미배당체)·진교(Gentianae Macrophyllae Radix) secoiridoid glycoside — 이 생약 성분 아님\n✔ allicin → 총백의 황함유 화합물 — 카드: allicin 계열 — 대산과 같은 황화합물 계열 (같은 성분: 대산(Allii Bulbus))\n✗ dioscin → 토복령(Smilacis Rhizoma) steroidal saponin·산약(Dioscoreae Rhizoma) steroidal saponin — 이 생약 성분 아님\n✗ peimine → 절패모(Fritillariae Thunbergii Bulbus) steroidal alkaloid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 4,
@@ -51,7 +52,7 @@
     "β-asarone"
    ],
    "answer": "β-asarone",
-   "explanation": "Acori Graminei Rhizoma = 석창포 (천남성과 Araceae)\n기원: 석창포 Acorus gramineus — 뿌리줄기\n\n성분(자료 전체):\n· 정유(phenylpropanoid) — β-asarone, α-asarone, caryophyllene, methyleugenol\n· lignan — acoradin\n대표 성분(대표 성분 축): β-asarone\n\n보기 풀이\n✗ cimifugin (다른 과: 산형과·미나리아재비과) → 방풍(Saposhnikoviae Radix) chromone·승마(Cimicifugae Rhizoma) chromone — 이 생약 성분 아님\n✗ gentiopicrin (다른 과: 용담과) → 용담(Gentianae Scabrae Radix et Rhizoma) secoiridoid glycoside(쓴맛)·겐티아나근(Gentianae Luteae Radix et Rhizoma) secoiridoid glycoside(고미배당체)·진교(Gentianae Macrophyllae Radix) secoiridoid glycoside — 이 생약 성분 아님\n✗ pinellian PA·G → 반하(Pinelliae Tuber) 다당류 — 이 생약 성분 아님\n✗ emetine (다른 과: 꼭두서니과) → 토근(Ipecacuanhae Radix et Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n✔ β-asarone → 석창포의 정유(phenylpropanoid) — 주성분\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Acori Graminei Rhizoma = 석창포 (천남성과 Araceae)\n왜: 천남성과 → 석창포 주성분 계열 phenylpropene\n기원: 석창포 Acorus gramineus — 뿌리줄기\n\n성분(자료 전체):\n· 정유(phenylpropanoid) — β-asarone, α-asarone, caryophyllene, methyleugenol\n· lignan — acoradin\n대표 성분(대표 성분 축): β-asarone\n\n보기 풀이\n✗ cimifugin (다른 과: 산형과·미나리아재비과) → 방풍(Saposhnikoviae Radix) chromone·승마(Cimicifugae Rhizoma) chromone — 이 생약 성분 아님\n✗ gentiopicrin (다른 과: 용담과) → 용담(Gentianae Scabrae Radix et Rhizoma) secoiridoid glycoside(쓴맛)·겐티아나근(Gentianae Luteae Radix et Rhizoma) secoiridoid glycoside(고미배당체)·진교(Gentianae Macrophyllae Radix) secoiridoid glycoside — 이 생약 성분 아님\n✗ pinellian PA·G → 반하(Pinelliae Tuber) 다당류 — 이 생약 성분 아님\n✗ emetine (다른 과: 꼭두서니과) → 토근(Ipecacuanhae Radix et Rhizoma) isoquinoline alkaloid — 이 생약 성분 아님\n✔ β-asarone → 석창포의 정유(phenylpropanoid) — 주성분\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 5,
@@ -64,7 +65,7 @@
     "methyleugenol"
    ],
    "strict": true,
-   "explanation": "Acori Graminei Rhizoma = 석창포 (천남성과 Araceae)\n기원: 석창포 Acorus gramineus — 뿌리줄기\n\n성분(자료 전체):\n· 정유(phenylpropanoid) — β-asarone, α-asarone, caryophyllene, methyleugenol\n· lignan — acoradin\n대표 성분(대표 성분 축): β-asarone\n\n정답 풀이 (정유(phenylpropanoid) 4개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ β-asarone → 석창포의 정유(phenylpropanoid) — 주성분\n✔ α-asarone → 석창포의 정유(phenylpropanoid)\n✔ caryophyllene → 석창포의 정유(phenylpropanoid)\n✔ methyleugenol → 석창포의 정유(phenylpropanoid) (같은 성분: 세신(Asari Radix et Rhizoma))\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Acori Graminei Rhizoma = 석창포 (천남성과 Araceae)\n왜: 천남성과 → 석창포 주성분 계열 phenylpropene\n기원: 석창포 Acorus gramineus — 뿌리줄기\n\n성분(자료 전체):\n· 정유(phenylpropanoid) — β-asarone, α-asarone, caryophyllene, methyleugenol\n· lignan — acoradin\n대표 성분(대표 성분 축): β-asarone\n\n정답 풀이 (정유(phenylpropanoid) 4개, 순서 무관 — 하나라도 빠지거나 다른 성분을 더 쓰면 오답)\n✔ β-asarone → 석창포의 정유(phenylpropanoid) — 주성분\n✔ α-asarone → 석창포의 정유(phenylpropanoid)\n✔ caryophyllene → 석창포의 정유(phenylpropanoid)\n✔ methyleugenol → 석창포의 정유(phenylpropanoid) (같은 성분: 세신(Asari Radix et Rhizoma))\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 6,
@@ -77,7 +78,7 @@
     "plantasan"
    ],
    "answer": "acoradin",
-   "explanation": "Acori Graminei Rhizoma = 석창포 (천남성과 Araceae)\n기원: 석창포 Acorus gramineus — 뿌리줄기\n\n성분(자료 전체):\n· 정유(phenylpropanoid) — β-asarone, α-asarone, caryophyllene, methyleugenol\n· lignan — acoradin\n대표 성분(대표 성분 축): β-asarone\n\n보기 풀이\n✗ alizarin (다른 과: 꼭두서니과) → 천초근(Rubiae Radix) anthraquinone — 이 생약 성분 아님\n✗ ophiopogonin D (다른 과: 백합과) → 맥문동(Liriopis seu Ophiopogonis Tuber) steroidal saponin — 이 생약 성분 아님\n✗ pulsatilloside A~C (다른 과: 미나리아재비과) → 백두옹(Pulsatillae Radix) triterpene saponin — 이 생약 성분 아님\n✔ acoradin → 석창포의 lignan\n✗ plantasan (다른 과: 질경이과) → 차전자(Plantaginis Semen) mucilage — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Acori Graminei Rhizoma = 석창포 (천남성과 Araceae)\n왜: 천남성과 → 석창포 주성분 계열 phenylpropene\n기원: 석창포 Acorus gramineus — 뿌리줄기\n\n성분(자료 전체):\n· 정유(phenylpropanoid) — β-asarone, α-asarone, caryophyllene, methyleugenol\n· lignan — acoradin\n대표 성분(대표 성분 축): β-asarone\n\n보기 풀이\n✗ alizarin (다른 과: 꼭두서니과) → 천초근(Rubiae Radix) anthraquinone — 이 생약 성분 아님\n✗ ophiopogonin D (다른 과: 백합과) → 맥문동(Liriopis seu Ophiopogonis Tuber) steroidal saponin — 이 생약 성분 아님\n✗ pulsatilloside A~C (다른 과: 미나리아재비과) → 백두옹(Pulsatillae Radix) triterpene saponin — 이 생약 성분 아님\n✔ acoradin → 석창포의 lignan\n✗ plantasan (다른 과: 질경이과) → 차전자(Plantaginis Semen) mucilage — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 7,
@@ -90,7 +91,7 @@
     "nupharidine"
    ],
    "answer": "armepavine",
-   "explanation": "Nelumbinis Semen = 연자육 (수련과 Nymphaeaceae)\n기원: 연꽃 Nelumbo nucifera — 잘 익은 씨\n\n성분(자료 전체):\n· alkaloid(benzylisoquinoline·aporphine) — armepavine, N-methylcoclaurine, roemerine, nuciferine, liriodenine, neferine\n대표 성분(대표 성분 축): armepavine\n\n보기 풀이\n✗ G-strophanthin (다른 과: 협죽도과) → 스트로판투스(Strophanthi Semen) 강심배당체(cardenolide) — 이 생약 성분 아님\n✔ armepavine → 연자육의 alkaloid(benzylisoquinoline·aporphine)\n✗ alizarin (다른 과: 꼭두서니과) → 천초근(Rubiae Radix) anthraquinone — 이 생약 성분 아님\n✗ sennoside A (다른 과: 마디풀과) → 대황(Rhei Radix et Rhizoma) dianthrone glycoside — 이 생약 성분 아님\n✗ nupharidine → 천골(Nupharis Rhizoma) quinolizidine alkaloid — 이 생약 성분 아님\n\n근거: 족보 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Nelumbinis Semen = 연자육 (수련과 Nymphaeaceae)\n왜: 수련과 (과 경향 alkaloid) → 연자육 주성분 계열 isoquinoline alkaloid\n기원: 연꽃 Nelumbo nucifera — 잘 익은 씨\n\n성분(자료 전체):\n· alkaloid(benzylisoquinoline·aporphine) — armepavine, N-methylcoclaurine, roemerine, nuciferine, liriodenine, neferine\n대표 성분(대표 성분 축): armepavine\n\n보기 풀이\n✗ G-strophanthin (다른 과: 협죽도과) → 스트로판투스(Strophanthi Semen) 강심배당체(cardenolide) — 이 생약 성분 아님\n✔ armepavine → 연자육의 alkaloid(benzylisoquinoline·aporphine)\n✗ alizarin (다른 과: 꼭두서니과) → 천초근(Rubiae Radix) anthraquinone — 이 생약 성분 아님\n✗ sennoside A (다른 과: 마디풀과) → 대황(Rhei Radix et Rhizoma) dianthrone glycoside — 이 생약 성분 아님\n✗ nupharidine → 천골(Nupharis Rhizoma) quinolizidine alkaloid — 이 생약 성분 아님\n\n근거: 족보 2023-2, 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 8,
@@ -103,7 +104,7 @@
     "harpagide"
    ],
    "answer": "N-methylcoclaurine",
-   "explanation": "Nelumbinis Semen = 연자육 (수련과 Nymphaeaceae)\n기원: 연꽃 Nelumbo nucifera — 잘 익은 씨\n\n성분(자료 전체):\n· alkaloid(benzylisoquinoline·aporphine) — armepavine, N-methylcoclaurine, roemerine, nuciferine, liriodenine, neferine\n대표 성분(대표 성분 축): armepavine\n\n보기 풀이\n✗ thiobinupharidine → 천골(Nupharis Rhizoma) dimeric sesquiterpene thioalkaloid — 이 생약 성분 아님\n✗ pharbitin (다른 과: 메꽃과) → 견우자(Pharbitidis Semen) resin glycoside(수지배당체) — 이 생약 성분 아님\n✔ N-methylcoclaurine → 연자육의 alkaloid(benzylisoquinoline·aporphine)\n✗ caffeine (다른 과: 꼭두서니과) → 커피두(Coffeae Semen) purine alkaloid — 이 생약 성분 아님\n✗ harpagide (다른 과: 현삼과) → 현삼(Scrophulariae Radix) iridoid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Nelumbinis Semen = 연자육 (수련과 Nymphaeaceae)\n왜: 수련과 (과 경향 alkaloid) → 연자육 주성분 계열 isoquinoline alkaloid\n기원: 연꽃 Nelumbo nucifera — 잘 익은 씨\n\n성분(자료 전체):\n· alkaloid(benzylisoquinoline·aporphine) — armepavine, N-methylcoclaurine, roemerine, nuciferine, liriodenine, neferine\n대표 성분(대표 성분 축): armepavine\n\n보기 풀이\n✗ thiobinupharidine → 천골(Nupharis Rhizoma) dimeric sesquiterpene thioalkaloid — 이 생약 성분 아님\n✗ pharbitin (다른 과: 메꽃과) → 견우자(Pharbitidis Semen) resin glycoside(수지배당체) — 이 생약 성분 아님\n✔ N-methylcoclaurine → 연자육의 alkaloid(benzylisoquinoline·aporphine)\n✗ caffeine (다른 과: 꼭두서니과) → 커피두(Coffeae Semen) purine alkaloid — 이 생약 성분 아님\n✗ harpagide (다른 과: 현삼과) → 현삼(Scrophulariae Radix) iridoid — 이 생약 성분 아님\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 9,
@@ -115,7 +116,7 @@
     "ㄱ·ㄷ"
    ],
    "strict": true,
-   "explanation": "Nelumbinis Semen = 연자육 (수련과 Nymphaeaceae)\n기원: 연꽃 Nelumbo nucifera — 잘 익은 씨\n정답: ㄱ, ㄷ\n\n성분(자료 전체):\n· alkaloid(benzylisoquinoline·aporphine) — armepavine, N-methylcoclaurine, roemerine, nuciferine, liriodenine, neferine\n대표 성분(대표 성분 축): armepavine\n\n보기 풀이\n○ ㄱ. roemerine → 연자육의 alkaloid(benzylisoquinoline·aporphine)\n✗ ㄴ. sophoranol (다른 과: 콩과) → 고삼(Sophorae Radix) alkaloid(quinolizidine) — 이 생약 성분 아님\n○ ㄷ. nuciferine → 연자육의 alkaloid(benzylisoquinoline·aporphine) (같은 성분: 산조인(Zizyphi Semen))\n✗ ㄹ. nupharin A·B → 천골(Nupharis Rhizoma) tannin — 이 생약 성분 아님\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Nelumbinis Semen = 연자육 (수련과 Nymphaeaceae)\n왜: 수련과 (과 경향 alkaloid) → 연자육 주성분 계열 isoquinoline alkaloid\n기원: 연꽃 Nelumbo nucifera — 잘 익은 씨\n정답: ㄱ, ㄷ\n\n성분(자료 전체):\n· alkaloid(benzylisoquinoline·aporphine) — armepavine, N-methylcoclaurine, roemerine, nuciferine, liriodenine, neferine\n대표 성분(대표 성분 축): armepavine\n\n보기 풀이\n○ ㄱ. roemerine → 연자육의 alkaloid(benzylisoquinoline·aporphine)\n✗ ㄴ. sophoranol (다른 과: 콩과) → 고삼(Sophorae Radix) alkaloid(quinolizidine) — 이 생약 성분 아님\n○ ㄷ. nuciferine → 연자육의 alkaloid(benzylisoquinoline·aporphine) (같은 성분: 산조인(Zizyphi Semen))\n✗ ㄹ. nupharin A·B → 천골(Nupharis Rhizoma) tannin — 이 생약 성분 아님\n\n근거: 족보 2025-2 / 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   },
   {
    "id": 10,
@@ -127,7 +128,7 @@
     "ㄷ·ㄹ"
    ],
    "strict": true,
-   "explanation": "Nelumbinis Semen = 연자육 (수련과 Nymphaeaceae)\n기원: 연꽃 Nelumbo nucifera — 잘 익은 씨\n정답: ㄷ, ㄹ\n\n성분(자료 전체):\n· alkaloid(benzylisoquinoline·aporphine) — armepavine, N-methylcoclaurine, roemerine, nuciferine, liriodenine, neferine\n대표 성분(대표 성분 축): armepavine\n\n보기 풀이\n✗ ㄱ. allivin (다른 과: 백합과) → 대산(Allii Bulbus) 단백질·saponin — 이 생약 성분 아님\n✗ ㄴ. deoxynupharidine → 천골(Nupharis Rhizoma) quinolizidine alkaloid — 이 생약 성분 아님\n○ ㄷ. liriodenine → 연자육의 alkaloid(benzylisoquinoline·aporphine)\n○ ㄹ. neferine → 연자육의 alkaloid(benzylisoquinoline·aporphine) — 연심\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
+   "explanation": "Nelumbinis Semen = 연자육 (수련과 Nymphaeaceae)\n왜: 수련과 (과 경향 alkaloid) → 연자육 주성분 계열 isoquinoline alkaloid\n기원: 연꽃 Nelumbo nucifera — 잘 익은 씨\n정답: ㄷ, ㄹ\n\n성분(자료 전체):\n· alkaloid(benzylisoquinoline·aporphine) — armepavine, N-methylcoclaurine, roemerine, nuciferine, liriodenine, neferine\n대표 성분(대표 성분 축): armepavine\n\n보기 풀이\n✗ ㄱ. allivin (다른 과: 백합과) → 대산(Allii Bulbus) 단백질·saponin — 이 생약 성분 아님\n✗ ㄴ. deoxynupharidine → 천골(Nupharis Rhizoma) quinolizidine alkaloid — 이 생약 성분 아님\n○ ㄷ. liriodenine → 연자육의 alkaloid(benzylisoquinoline·aporphine)\n○ ㄹ. neferine → 연자육의 alkaloid(benzylisoquinoline·aporphine) — 연심\n\n근거: 창작 해설(카드 성분·성분 계열·대표 성분 축)"
   }
  ]
 }
