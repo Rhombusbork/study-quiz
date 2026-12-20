@@ -1,48 +1,9 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-13",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 13 · 48~48번 (9문항)",
+ "title": "2025-2 기말 개념화 13 · 48~50번 (21문항)",
  "fixedOrder": true,
  "questions": [
-  {
-   "question": "[25-2 48번 · 구충] 조충 구제(arecoline)에 쓰는 생약은?",
-   "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
-   ],
-   "answer": "빈랑자",
-   "explanation": "야자과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 ✔ → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
-   "id": 1
-  },
-  {
-   "question": "[25-2 48번 · 구충] 살충(veratramine)에 쓰는 생약은?",
-   "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
-   ],
-   "answer": "여로",
-   "explanation": "백합과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 ✔ → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
-   "id": 2
-  },
-  {
-   "question": "[25-2 48번 · 구충] 한센병·살충에 쓰는 생약은?",
-   "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
-   ],
-   "answer": "대풍자",
-   "explanation": "chaulmoogric acid\n\n보기 풀이\n• 대풍자 ✔ → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
-   "id": 3
-  },
   {
    "question": "[25-2 48번 · 구충] 진정·완하(구충 아님)에 쓰는 생약은?",
    "choices": [
@@ -54,7 +15,7 @@
    ],
    "answer": "백자인",
    "explanation": "측백나무과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 ✔ → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
-   "id": 4
+   "id": 1
   },
   {
    "question": "[25-2 48번 · 구충] 촌충 구제에 쓰는 생약은?",
@@ -67,20 +28,46 @@
    ],
    "answer": "비자",
    "explanation": "주목과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 ✔ → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
-   "id": 5
+   "id": 2
   },
   {
-   "question": "[25-2 48번 · 구충] Hydnocarpi Semen의 생약명(기원식물)은?",
+   "question": "[25-2 48번 · 구충] 조충 구제(arecoline)에 쓰는 생약은?",
    "choices": [
     "대풍자",
-    "비자 (비자나무)",
-    "빈랑자 (빈랑)",
+    "비자",
+    "빈랑자",
     "여로",
-    "백자인 (측백나무)"
+    "백자인"
+   ],
+   "answer": "빈랑자",
+   "explanation": "야자과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 ✔ → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "id": 3
+  },
+  {
+   "question": "[25-2 48번 · 구충] 살충(veratramine)에 쓰는 생약은?",
+   "choices": [
+    "대풍자",
+    "비자",
+    "빈랑자",
+    "여로",
+    "백자인"
+   ],
+   "answer": "여로",
+   "explanation": "백합과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 ✔ → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "id": 4
+  },
+  {
+   "question": "[25-2 48번 · 구충] 한센병·살충에 쓰는 생약은?",
+   "choices": [
+    "대풍자",
+    "비자",
+    "빈랑자",
+    "여로",
+    "백자인"
    ],
    "answer": "대풍자",
-   "explanation": "Hydnocarpi Semen — 이나무과\n\n보기 풀이\n• 대풍자 ✔ → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Hydnocarpi Semen = 대풍자 (대풍자, 이나무과)",
-   "id": 6
+   "explanation": "chaulmoogric acid\n\n보기 풀이\n• 대풍자 ✔ → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "id": 5
   },
   {
    "question": "[25-2 48번 · 구충] Thujae Semen의 생약명(기원식물)은?",
@@ -93,7 +80,7 @@
    ],
    "answer": "백자인 (측백나무)",
    "explanation": "Thujae Semen — 측백나무과\n\n보기 풀이\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) ✔ → Thujae Semen — 측백나무과\n\n핵심: Thujae Semen = 백자인 (측백나무, 측백나무과)",
-   "id": 7
+   "id": 6
   },
   {
    "question": "[25-2 48번 · 구충] Veratri Rhizoma의 생약명(기원식물)은?",
@@ -106,7 +93,7 @@
    ],
    "answer": "여로",
    "explanation": "Veratri Rhizoma — 백합과\n\n보기 풀이\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 ✔ → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Veratri Rhizoma = 여로 (여로, 백합과)",
-   "id": 8
+   "id": 7
   },
   {
    "question": "[25-2 48번 · 구충] Torreyae Semen의 생약명(기원식물)은?",
@@ -119,7 +106,176 @@
    ],
    "answer": "비자 (비자나무)",
    "explanation": "Torreyae Semen — 주목과\n\n보기 풀이\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) ✔ → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Torreyae Semen = 비자 (비자나무, 주목과)",
+   "id": 8
+  },
+  {
+   "question": "[25-2 48번 · 구충] Hydnocarpi Semen의 생약명(기원식물)은?",
+   "choices": [
+    "대풍자",
+    "비자 (비자나무)",
+    "빈랑자 (빈랑)",
+    "여로",
+    "백자인 (측백나무)"
+   ],
+   "answer": "대풍자",
+   "explanation": "Hydnocarpi Semen — 이나무과\n\n보기 풀이\n• 대풍자 ✔ → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Hydnocarpi Semen = 대풍자 (대풍자, 이나무과)",
    "id": 9
+  },
+  {
+   "question": "[25-2 49번 · 산조인] 아마인·전호의 (deoxy)podophyllotoxin류의 성분군은?",
+   "choices": [
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
+   ],
+   "answer": "Lignan",
+   "explanation": "산조인 대표 성분 아님\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan ✔ → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
+   "id": 10
+  },
+  {
+   "question": "[25-2 49번 · 산조인] 행인 amygdalin·아마인 linamarin의 성분군은?",
+   "choices": [
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
+   ],
+   "answer": "청산배당체",
+   "explanation": "가수분해 → HCN\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 ✔ → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
+   "id": 11
+  },
+  {
+   "question": "[25-2 49번 · 산조인] 산조인의 sanjoinine A의 성분군은?",
+   "choices": [
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
+   ],
+   "answer": "Cyclopeptide alkaloid",
+   "explanation": "펩타이드 고리 알칼로이드\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid ✔ → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
+   "id": 12
+  },
+  {
+   "question": "[25-2 49번 · 산조인] 산조인의 jujuboside(dammarane saponin)의 성분군은?",
+   "choices": [
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
+   ],
+   "answer": "Triterpene",
+   "explanation": "saponin\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene ✔ → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
+   "id": 13
+  },
+  {
+   "question": "[25-2 49번 · 산조인] 산조인의 swertisin·spinosin(진정)의 성분군은?",
+   "choices": [
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
+   ],
+   "answer": "Flavonoid",
+   "explanation": "C-배당체 flavone\n\n보기 풀이\n• Flavonoid ✔ → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
+   "id": 14
+  },
+  {
+   "question": "[25-2 50번 · 적응증] 중풍·소아경기(진경·거담)에 쓰는 생약은?",
+   "choices": [
+    "천남성",
+    "파극천",
+    "토복령",
+    "길초근",
+    "대풍자"
+   ],
+   "answer": "천남성",
+   "explanation": "천남성과\n\n보기 풀이\n• 천남성 ✔ → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "id": 15
+  },
+  {
+   "question": "[25-2 50번 · 적응증] 한센병에 쓰는 생약은?",
+   "choices": [
+    "천남성",
+    "파극천",
+    "토복령",
+    "길초근",
+    "대풍자"
+   ],
+   "answer": "대풍자",
+   "explanation": "이나무과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 ✔ → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "id": 16
+  },
+  {
+   "question": "[25-2 50번 · 적응증] 매독에 쓰는 생약은?",
+   "choices": [
+    "천남성",
+    "파극천",
+    "토복령",
+    "길초근",
+    "대풍자"
+   ],
+   "answer": "토복령",
+   "explanation": "백합과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 ✔ → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "id": 17
+  },
+  {
+   "question": "[25-2 50번 · 적응증] 불면·불안(진정)에 쓰는 생약은?",
+   "choices": [
+    "천남성",
+    "파극천",
+    "토복령",
+    "길초근",
+    "대풍자"
+   ],
+   "answer": "길초근",
+   "explanation": "마타리과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 ✔ → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "id": 18
+  },
+  {
+   "question": "[25-2 50번 · 적응증] 각기·양위(강장)에 쓰는 생약은?",
+   "choices": [
+    "천남성",
+    "파극천",
+    "토복령",
+    "길초근",
+    "대풍자"
+   ],
+   "answer": "파극천",
+   "explanation": "꼭두서니과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 ✔ → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "id": 19
+  },
+  {
+   "question": "[25-2 50번 · 적응증] Pinelliae Tuber의 생약명(기원식물)은?",
+   "choices": [
+    "천남성",
+    "반하",
+    "파극천",
+    "토복령 (청미래덩굴)",
+    "대풍자"
+   ],
+   "answer": "반하",
+   "explanation": "Pinelliae Tuber — 천남성과\n\n보기 풀이\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 반하 ✔ → Pinelliae Tuber — 천남성과\n• 파극천 → Morindae Radix — 꼭두서니과\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n\n핵심: Pinelliae Tuber = 반하 (반하, 천남성과)",
+   "id": 20
+  },
+  {
+   "question": "[25-2 50번 · 적응증] Morindae Radix의 생약명(기원식물)은?",
+   "choices": [
+    "천남성",
+    "반하",
+    "파극천",
+    "토복령 (청미래덩굴)",
+    "대풍자"
+   ],
+   "answer": "파극천",
+   "explanation": "Morindae Radix — 꼭두서니과\n\n보기 풀이\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 반하 → Pinelliae Tuber — 천남성과\n• 파극천 ✔ → Morindae Radix — 꼭두서니과\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n\n핵심: Morindae Radix = 파극천 (파극천, 꼭두서니과)",
+   "id": 21
   }
  ]
 }

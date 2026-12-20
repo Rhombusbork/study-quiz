@@ -27,9 +27,11 @@ for d, lat, pl, fam in [
     ("생강", "Zingiberis Rhizoma Recens", "생강(신선한 뿌리줄기)", "생강과 Zingiberaceae"),
     ("중국당귀", "Angelicae Sinensis Radix", "중국당귀", "산형과 Umbelliferae"),
     ("히요스엽", "Hyoscyami Folium", "사리풀", "가지과 Solanaceae"),
+    ("홍화", "Carthami Flos", "잇꽃", "국화과 Compositae"),
+    ("고본", "Ligustici Rhizoma", "고본", "산형과 Umbelliferae"),
 ]:
     LAT.setdefault(d, lat); PLANT.setdefault(d, pl); fam_of.setdefault(d, fam)
-INFO = {"히요스엽", "고추냉이", "기나피", "벨라돈나엽", "디기탈리스엽", "중국당귀"}  # 교재 카드 밖
+INFO = {"홍화", "고본", "히요스엽", "고추냉이", "기나피", "벨라돈나엽", "디기탈리스엽", "중국당귀"}  # 교재 카드 밖
 
 def fl(d):  # 라틴 과명
     return fam_of[d].split()[1]
@@ -115,6 +117,18 @@ def fixed(tag, items, stem, core_of, key_of, shuffle=True):
     for a, target, _ in order:
         opts = [(c, c == a, why[c]) for c in choices]
         _q(key_of(target), tag, stem.format(target), opts, core_of(a, target))
+
+def not_rev(tag, stem, pos, neg, core, latin=False, why=None):
+    """'~이 아닌 것은?' 문항 → 정답이던 성질을 가진 쪽(pos)마다 '다음 중 ~인 것은?'.
+    보기 = pos 하나 + neg(성질 없는 것)에서 4개. why: 생약 → 풀이."""
+    why = why or {}
+    order = pos[:]; rng.shuffle(order)
+    for d in order:
+        wrong = rng.sample(neg, 4)
+        lab = (lambda x: LAT[x]) if latin else (lambda x: x)
+        opts = [(lab(x), False, f"{x} — {why.get(x, '해당 없음')}") for x in wrong]
+        opts.insert(rng.randrange(5), (lab(d), True, f"{d} — {why.get(d, '')}"))
+        _q(f"not:{stem}:{d}", tag, f"다음 중 {stem}인 것은?", opts, core)
 
 # ════════════════════════════════════════════════════════════
 Y = "25-2"
@@ -683,6 +697,13 @@ _q("physo-anti", T, "tropane 생약과 반대로 부교감신경을 흥분시키
     ("Hyoscyami Folium", False, "히요스엽 — tropane, 부교감 차단 ⓘ"),
     ("Physostigmatis Semen", True, "카라발두 physostigmine — AChE 억제 → 부교감 흥분"),
 ], "tropane(가지과: 다투라·벨라돈나·스코폴리아·히요스) = 부교감 차단·진경 / 카라발두 = 부교감 흥분")
+not_rev(T, "tropane 알칼로이드를 가져 부교감신경 차단·진경제로 쓰는 생약", ["다투라엽", "벨라돈나근", "스코폴리아근", "히요스엽"],
+        ["카라발두", "인도사목", "호미카", "토근", "커피두"],
+        "tropane(가지과: 다투라·벨라돈나·스코폴리아·히요스) = 부교감 차단·진경 / 카라발두 = 부교감 흥분", latin=True,
+        why={"다투라엽": "독말풀 잎 — hyoscyamine·scopolamine", "벨라돈나근": "hyoscyamine·atropine",
+             "스코폴리아근": "미치광이풀 — hyoscyamine·scopolamine", "히요스엽": "사리풀 잎 — tropane ⓘ",
+             "카라발두": "physostigmine — 부교감 흥분(반대)", "인도사목": "reserpine — 혈압강하",
+             "호미카": "strychnine — 경련", "토근": "emetine — 최토·거담", "커피두": "caffeine — 각성"})
 fam_members(T, "Solanaceae", ["다투라엽", "벨라돈나근", "스코폴리아근"], [d for d in D] ,
             "가지과(Solanaceae) = 다투라엽·벨라돈나근·스코폴리아근 → tropane(부교감 차단)")
 
@@ -817,6 +838,224 @@ fixed(T, [
 ], "{}에 쓰는 생약은?", lambda a, t: "구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
    lambda t: f"r48:{t[:6]}")
 latin_names(T, ["대풍자", "비자", "빈랑자", "여로", "백자인"])
+
+
+# ── 49번 산조인 ──
+group(Y, 49, "산조인 성분")
+T = "49번 · 산조인"
+fixed(T, [
+    ("Flavonoid", "산조인의 swertisin·spinosin(진정)", "C-배당체 flavone"),
+    ("Lignan", "아마인·전호의 (deoxy)podophyllotoxin류", "산조인 대표 성분 아님"),
+    ("Triterpene", "산조인의 jujuboside(dammarane saponin)", "saponin"),
+    ("Cyclopeptide alkaloid", "산조인의 sanjoinine A", "펩타이드 고리 알칼로이드"),
+    ("청산배당체", "행인 amygdalin·아마인 linamarin", "가수분해 → HCN"),
+], "{}의 성분군은?", lambda a, t: "산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
+   lambda t: f"r49:{t[:10]}")
+
+# ── 50번 천남성 ──
+group(Y, 50, "적응증 → 생약 3")
+T = "50번 · 적응증"
+fixed(T, [
+    ("천남성", "중풍·소아경기(진경·거담)", "천남성과"),
+    ("파극천", "각기·양위(강장)", "꼭두서니과"),
+    ("토복령", "매독", "백합과"),
+    ("길초근", "불면·불안(진정)", "마타리과"),
+    ("대풍자", "한센병", "이나무과"),
+], "{}에 쓰는 생약은?", lambda a, t: "천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   lambda t: f"r50:{t[:6]}")
+latin_names(T, ["천남성", "반하", "파극천", "토복령", "대풍자"])
+
+# ── 51번 갈화 ──
+group(Y, 51, "갈근 vs 갈화")
+T = "51번 · 갈화"
+fixed(T, [
+    ("갈화", "숙취 해소(주독 풀기, 갈화해성탕)", "칡의 꽃 — tectorigenin"),
+    ("갈근", "발한·해열(갈근탕)", "칡의 뿌리 — puerarin"),
+    ("황기", "지한·강장·이뇨", "콩과"),
+    ("당삼", "비위허약·식욕부진", "초롱꽃과"),
+    ("위령선", "목에 걸린 물고기 가시", "미나리아재비과"),
+], "{}에 쓰는 생약은?", lambda a, t: "칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   lambda t: f"r51:{t[:6]}")
+latin_names(T, ["갈화", "갈근", "황기", "당삼", "감초"])
+
+# ── 52번 당삼 ──
+group(Y, 52, "강장 생약 구별")
+T = "52번 · 강장"
+fixed(T, [
+    ("작약", "수렴·진경·진통", "작약과 — paeoniflorin"),
+    ("황기", "강장·지한·이뇨, 보중익기탕", "콩과"),
+    ("당삼", "비위허약 → 식욕부진·설사·사지무력", "초롱꽃과(만삼)"),
+    ("토사자", "자양강장(씨)", "메꽃과"),
+    ("파극천", "강장 → 양위·각기", "꼭두서니과"),
+], "효능이 '{}'인 생약은?", lambda a, t: "당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
+   lambda t: f"r52:{t[:6]}")
+
+# ── 53번 개자 라틴명 ──  (1번에서 이미 다룸 → 남는 것만)
+group(Y, 53, "Semen 라틴명")
+T = "53번 · 라틴명"
+latin_names(T, ["개자", "내복자", "정력자", "결명자", "차전자"])
+
+# ── 54번 대산 ──
+group(Y, 54, "대산 vs 생강 성분")
+T = "54번 · 대산"
+fixed(T, [
+    ("allicin", "마늘을 자르면 생기는 자극성 냄새 성분", "alliin → alliinase → allicin"),
+    ("alliin", "마늘의 냄새 없는 황 함유 전구체", "효소로 allicin이 됨"),
+    ("zingiberene", "생강 정유(향) 성분", "sesquiterpene"),
+    ("gingerol", "신선한 생강의 매운맛 성분", "건조 → shogaol"),
+    ("shogaol", "건강(말린 생강)에 많은 매운맛 성분", "gingerol 탈수"),
+], "{}은?", lambda a, t: "대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
+   lambda t: f"r54:{t[:10]}")
+
+# ── 55번 감초 ──
+group(Y, 55, "감초 성분")
+T = "55번 · 감초"
+fixed(T, [
+    ("Glycyrrhizin", "감미·부신피질호르몬 유사 → 과량 시 가성 알도스테론증", "triterpene 배당체 → aglycone glycyrrhetinic acid"),
+    ("Liquiritin", "감초의 flavanone 배당체(감미 아님)", "flavonoid"),
+    ("Isoliquiritigenin", "감초의 chalcone(진경)", "flavonoid"),
+    ("Glabridin", "감초의 isoflavan", "flavonoid"),
+    ("Formononetin", "감초·갈근·황기에 공통인 isoflavone", "콩과 공통"),
+], "{}은?", lambda a, t: "감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   lambda t: f"r55:{t[:10]}")
+
+# ── 56번 phthalide ──
+group(Y, 56, "phthalide vs coumarin")
+T = "56번 · phthalide"
+fixed(T, [
+    ("decursin", "참당귀의 pyranocoumarin", "coumarin"),
+    ("cnidilide", "천궁의 phthalide(이름이 Cnidium에서 옴)", "phthalide"),
+    ("psoralen", "보골지·백지의 furanocoumarin(광감작)", "coumarin"),
+    ("ligustilide", "천궁·일당귀·중국당귀 공통 phthalide", "phthalide"),
+    ("falcarindiol", "해방풍의 polyacetylene", "polyacetylene"),
+], "{}은?", lambda a, t: "phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
+   lambda t: f"r56:{t[:10]}")
+
+# ── 57번 법제 ──
+group(Y, 57, "법제 방법")
+T = "57번 · 법제"
+fixed(T, [
+    ("부자", "소금물에 장시간 담가 법제(염부자)", "aconitine → aconine"),
+    ("반하", "석회수에 담갔다 햇빛에 말림(법반하)·생강 법제", "독성(아린 맛) 제거"),
+    ("오두", "감초·검은콩과 함께 5시간 이상 끓임", "모근"),
+    ("천궁", "끓는 물에 데침", "산형과"),
+    ("숙지황", "지황을 술과 함께 찌고 말리기를 반복", "5-HMF 생성"),
+], "{}로 법제하는 것은?", lambda a, t: "반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   lambda t: f"r57:{t[:8]}")
+
+# ── 58~65번 확인시험 ──
+group(Y, "58~65", "확인시험")
+T = "58~65번 · 확인시험"
+TESTS = ["Liebermann-Burchard 반응", "Vitali 반응", "Bornträger 반응", "FeCl₃ 정색반응", "Snelling 반응"]
+TW = {"Liebermann-Burchard 반응": "steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼",
+      "Vitali 반응": "tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽",
+      "Bornträger 반응": "anthraquinone 검출(알칼리 → 적색) — 대황·하수오",
+      "FeCl₃ 정색반응": "phenol·tannin 검출(청자색) — 작약·지유",
+      "Snelling 반응": "emetine 검출(표백분 → 적색) — 토근"}
+order = [("벨라돈나근", "Vitali 반응"), ("다투라엽", "Vitali 반응"), ("작약", "FeCl₃ 정색반응"), ("지유", "FeCl₃ 정색반응"),
+         ("길경", "Liebermann-Burchard 반응"), ("원지", "Liebermann-Burchard 반응"), ("택사", "Liebermann-Burchard 반응"),
+         ("현삼", "Liebermann-Burchard 반응"), ("하수오", "Bornträger 반응"), ("토근", "Snelling 반응")]
+rng.shuffle(order)
+for d, a in order:
+    _q(f"test:{d}", T, f"{LAT[d]}({d})의 확인시험법은?", [(t, t == a, TW[t]) for t in TESTS],
+       "LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine")
+fixed(T, [
+    ("Liebermann-Burchard 반응", "steroid·triterpene(saponin·sterol)", "산약·지모·맥문동·독활"),
+    ("Vitali 반응", "tropane 알칼로이드(tropic acid 부분)", "가지과"),
+    ("Bornträger 반응", "anthraquinone(알칼리 → 적색)", "대황·하수오"),
+    ("FeCl₃ 정색반응", "phenol·tannin(청자색)", "작약·지유"),
+    ("Snelling 반응", "emetine(표백분 → 적색)", "토근"),
+], "{}을 검출하는 반응은?", lambda a, t: "LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   lambda t: f"testcls:{t[:10]}")
+
+# ── 66번 한센병 ──
+group(Y, 66, "Semen 생약 효능")
+T = "66번 · Semen"
+latin_names(T, ["백편두", "견우자", "대풍자", "호미카", "토사자"])
+fixed(T, [
+    ("Dolichos Semen", "식중독 해독", "백편두(콩과)"),
+    ("Pharbitidis Semen", "준하(강한 사하)", "견우자(메꽃과) — pharbitin"),
+    ("Hydnocarpi Semen", "한센병", "대풍자(이나무과) — chaulmoogric acid"),
+    ("Strychni Semen", "고미건위(소량)·과량 시 경련", "호미카(마전과) — strychnine"),
+    ("Cuscutae Semen", "자양강장", "토사자(메꽃과)"),
+], "{}에 쓰는 생약은?", lambda a, t: "백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   lambda t: f"r66:{t[:6]}")
+
+# ── 67번 임부 금기 ──
+group(Y, 67, "임부 금기")
+T = "67번 · 임부 금기"
+not_rev(T, "임부에게 금기", ["부자", "대황", "홍화", "우슬"],
+        ["감초", "황기", "당삼", "길경", "맥문동", "산약", "백편두"],
+        "임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님", latin=True,
+        why={"부자": "aconitine 독성 — 임부 금기", "대황": "사하·골반 충혈 — 임부 금기", "홍화": "통경·구어혈 — 임부 금기 ⓘ",
+             "우슬": "낙태 위험 — 임부 금기", "감초": "금기 아님", "황기": "금기 아님", "당삼": "금기 아님",
+             "길경": "금기 아님", "맥문동": "금기 아님", "산약": "금기 아님", "백편두": "금기 아님"})
+latin_names(T, ["부자", "대황", "홍화", "우슬", "감초"])
+
+# ── 68번 괄루근 ──
+group(Y, 68, "괄루근 성분")
+T = "68번 · 괄루근"
+fixed(T, [
+    ("trichosanthin", "괄루근의 단백질로 태반 융모에 작용 → 유산(임부 금기)", "단백질"),
+    ("decursin", "참당귀의 pyranocoumarin", "괄루근 아님"),
+    ("cucurbitacin", "괄루근의 triterpenoid로 tyrosinase 저해(미백)", "박과 공통 쓴맛 성분"),
+    ("trichosan A", "괄루근의 glycan으로 혈당강하", "다당"),
+    ("karasurin B", "괄루근의 또 다른 단백질(교재 임부 금기 성분은 아님)", "단백질"),
+], "{}은?", lambda a, t: "괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
+   lambda t: f"r68:{t[:10]}")
+
+# ── 69번 위령선 ──
+group(Y, 69, "효능 → 생약 4")
+T = "69번 · 효능"
+fixed(T, [
+    ("원지", "자극성 거담(triterpene saponin)", "원지과"),
+    ("감초", "여러 약을 조화·해독", "콩과"),
+    ("위령선", "식초 추출물로 목에 걸린 생선뼈를 연화", "미나리아재비과"),
+    ("괄루근", "해열·지갈", "박과"),
+    ("토복령", "매독·수은 중독", "백합과"),
+], "{}에 쓰는 생약은?", lambda a, t: "위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   lambda t: f"r69:{t[:6]}")
+latin_names(T, ["원지", "감초", "위령선", "괄루근", "세네가"])
+
+# ── 70번 해방풍 ──
+group(Y, 70, "성분 → 생약 4")
+T = "70번 · 성분"
+fixed(T, [
+    ("해방풍", "falcarindiol(polyacetylene)", "산형과(갯방풍)"),
+    ("황련", "berberine", "미나리아재비과"),
+    ("현호색", "corydaline", "양귀비과"),
+    ("향부자", "cyperene", "사초과"),
+    ("방풍", "visamminol(chromone)", "산형과"),
+], "{}을 가진 생약은?", lambda a, t: "해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
+   lambda t: f"r70:{t[:10]}")
+
+# ── 71번 백지 ──
+group(Y, 71, "산형과 뿌리 생약")
+T = "71번 · 산형과"
+latin_names(T, ["백지", "당귀", "고본", "시호", "천궁"])
+fixed(T, [
+    ("Angelicae Dahuricae Radix", "구릿대", "백지 — furanocoumarin"),
+    ("Angelicae Gigantis Radix", "참당귀", "당귀 — decursin"),
+    ("Ligustici Rhizoma", "고본", "고본 ⓘ"),
+    ("Bupleuri Radix", "시호", "시호 — saikosaponin"),
+    ("Cnidii Rhizoma", "천궁", "천궁 — ligustilide"),
+], "기원식물이 {}인 생약의 라틴명은?", lambda a, t: "구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
+   lambda t: f"plantlat:{t}")
+
+# ── 72번 살충·구충 ──
+group(Y, 72, "살충·구충")
+T = "72번 · 살충"
+not_rev(T, "살충·구충제로 쓰는 생약", ["여로", "고삼", "데리스근", "백부근"],
+        ["방풍", "백자인", "길경", "당삼", "갈근", "황기"],
+        "살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
+        why={"여로": "veratramine — 살충", "고삼": "matrine — 구충·살충", "데리스근": "rotenone — 살충",
+             "백부근": "Stemona 알칼로이드 — 이·회충", "방풍": "발한·해열·진통", "백자인": "진정·완하",
+             "길경": "거담", "당삼": "강장", "갈근": "발한·해열", "황기": "지한·강장"})
+fixed(T, [
+    ("여로", "veratramine", "백합과"), ("고삼", "matrine", "콩과"), ("데리스근", "rotenone", "콩과"),
+    ("백부근", "Stemona 알칼로이드", "백부과"), ("방풍", "chromone(cimifugin)", "산형과"),
+], "{}을 가진 생약은?", lambda a, t: "여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   lambda t: f"r72:{t[:10]}")
 
 # ════════════════════════════════════════════════════════════
 def build():
