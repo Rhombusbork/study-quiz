@@ -76,10 +76,27 @@ def group(year, no, label):
     cur = (year, f"{no}번 · {label}", [])
     GROUPS.append(cur)
 
+
+import re as _re
+def _josa(q):
+    def has(c): return (ord(c)-0xAC00)%28 if '가'<=c<='힣' else None
+    def sub(m):
+        c,p=m.group(1),m.group(2); j=has(c)
+        if j is None: return m.group(0)
+        pairs={'은':('는','은'),'는':('는','은'),'을':('를','을'),'를':('를','을'),'이':('가','이'),'가':('가','이')}
+        if p in pairs: return c+pairs[p][1 if j else 0]
+        if p in ('로','으로'): return c+('로' if j in (0,8) else '으로')
+        return m.group(0)
+    q=_re.sub(r'([가-힣])(은|는)(?=\?)',sub,q)
+    q=_re.sub(r'([가-힣])(을|를)(?= 가진| 함께| 함유)',sub,q)
+    q=_re.sub(r'([가-힣])(으로|로)(?= 법제| 쓰는)',sub,q)
+    return q
+
 def _q(key, tag, question, opts, core, note=""):
     """opts: [(보기, 정답?, 풀이)]. key가 이미 쓰였으면 건너뜀."""
     if key in USED: return
     USED.add(key)
+    question = _josa(question)
     ans = [o for o, ok, _ in opts if ok]
     assert len(ans) == 1, (key, ans)
     right = next(w for o, ok, w in opts if ok)
@@ -657,7 +674,7 @@ T = "29번 · 성분 계열"
 fixed(T, [
     ("Saponin", "길경 platycodin·지모 timosaponin", "거담(길경)·지모 steroidal saponin"),
     ("Tannin", "지유의 수렴·지혈 성분 sanguiin H-6", "ellagitannin"),
-    ("Lignan", "아마인·전호·백두옹의 (deoxy)podophyllotoxin 계열", "lignan"),
+    ("Lignan", "아마인 secoisolariciresinol·전호·백두옹 deoxypodophyllotoxin 계열", "lignan(아마인은 podophyllotoxin이 아니라 secoisolariciresinol)"),
     ("Phenolic Glycoside", "천마의 gastrodin(4-hydroxybenzyl alcohol 배당체)", "천마 = 난초과, 진경·진정"),
     ("Alkaloid", "현호색 corydaline·황련 berberine", "질소 염기"),
 ], "{}의 성분 계열은?", lambda a, t: "천마 gastrodin = phenol 배당체 / 지유 sanguiin = tannin / 길경·지모 = saponin",
@@ -899,7 +916,7 @@ group(Y, 49, "산조인 성분")
 T = "49번 · 산조인"
 fixed(T, [
     ("Flavonoid", "산조인의 swertisin·spinosin(진정)", "C-배당체 flavone"),
-    ("Lignan", "아마인·전호의 (deoxy)podophyllotoxin류", "산조인 대표 성분 아님"),
+    ("Lignan", "아마인 secoisolariciresinol·전호 deoxypodophyllotoxin류", "산조인 대표 성분 아님"),
     ("Triterpene", "산조인의 jujuboside(dammarane saponin)", "saponin"),
     ("Cyclopeptide alkaloid", "산조인의 sanjoinine A", "펩타이드 고리 알칼로이드"),
     ("청산배당체", "행인 amygdalin·아마인 linamarin", "가수분해 → HCN"),
@@ -1218,7 +1235,7 @@ for key, stem, ans, core_why in [
     ("aw2", "찬 기운으로 인한 통증·저림에 쓰는 것은?", "천오", "부자 = 양기 보충 / 오두 = 찬 기운 통증·저림"),
     ("aw3", "곁뿌리(자근)를 쓰는 것은?", "부자", "부자 = 자근(곁뿌리) / 오두 = 모근(원뿌리)"),
     ("aw4", "원뿌리(모근)를 쓰는 것은?", "천오", "부자 = 자근(곁뿌리) / 오두 = 모근(원뿌리)"),
-    ("aw5", "감초·검은콩과 함께 5시간 이상 끓여 법제하는 것은?", "천오", "부자 = 소금 법제 / 오두 = 감초 + 검은콩 끓임"),
+    ("aw5", "감초·검은콩과 함께 5시간 이상 끓여 법제하는 것은?", "천오", "부자 = 소금 법제(염부자) / 오두 = 감초 + 검은콩 끓임 (교재: 부자도 포부자는 감초·검은콩과 삶지만 족보 기준은 오두)"),
 ]:
     W = {"부자": "Aconiti Lateralis Radix Preparata — 자근, 소금 법제, 양기 보충",
          "천오": "Aconiti Tuber(오두) — 모근, 감초·검은콩 법제, 찬 기운 통증", "초오": "Aconiti Ciliare Tuber — 놋젓가락나물 등",
@@ -1306,7 +1323,7 @@ fixed(T, [
     ("천마", "gastrodin(phenol 배당체)", "난초과"),
     ("현삼", "harpagide·harpagoside(iridoid)", "현삼과 — 청열"),
     ("차전자", "aucubin(iridoid) + 점액질", "질경이과"),
-    ("지황", "catalpol(epoxide 고리가 있는 iridoid)", "현삼과"),
+    ("지황", "catalpol·rehmannioside(iridoid)", "현삼과 — catalpol은 차전자에도 있어서 rehmannioside로 구별"),
 ], "{}을 가진 생약은?", lambda a, t: "iridoid = 현삼 harpagide·지황 catalpol·차전자 aucubin / 빈랑자 arecoline / 천마 gastrodin",
    lambda t: f"r96:{t[:10]}")
 latin_names(T, ["빈랑자", "천마", "현삼", "차전자", "지황"])
