@@ -29,9 +29,11 @@ for d, lat, pl, fam in [
     ("히요스엽", "Hyoscyami Folium", "사리풀", "가지과 Solanaceae"),
     ("홍화", "Carthami Flos", "잇꽃", "국화과 Compositae"),
     ("고본", "Ligustici Rhizoma", "고본", "산형과 Umbelliferae"),
+    ("마황", "Ephedrae Herba", "마황", "마황과 Ephedraceae"),
+    ("황백", "Phellodendri Cortex", "황벽나무", "운향과 Rutaceae"),
 ]:
     LAT.setdefault(d, lat); PLANT.setdefault(d, pl); fam_of.setdefault(d, fam)
-INFO = {"홍화", "고본", "히요스엽", "고추냉이", "기나피", "벨라돈나엽", "디기탈리스엽", "중국당귀"}  # 교재 카드 밖
+INFO = {"마황", "황백", "홍화", "고본", "히요스엽", "고추냉이", "기나피", "벨라돈나엽", "디기탈리스엽", "중국당귀"}  # 교재 카드 밖
 
 def fl(d):  # 라틴 과명
     return fam_of[d].split()[1]
@@ -1056,6 +1058,206 @@ fixed(T, [
     ("백부근", "Stemona 알칼로이드", "백부과"), ("방풍", "chromone(cimifugin)", "산형과"),
 ], "{}을 가진 생약은?", lambda a, t: "여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
    lambda t: f"r72:{t[:10]}")
+
+
+# ── 73~81번 공통 보기 5개 ──
+group(Y, "73~81", "대산·반하·방기·대황·맥문동")
+T = "73~81번 · 공통 보기"
+fixed(T, [
+    ("대산", "allicin — 건위·살균·구충", "백합과(마늘)"),
+    ("반하", "소반하탕의 진토 — 생것은 아린 맛·구토 자극", "천남성과"),
+    ("방기", "sinomenine — 관절수종 소염진통·이뇨", "방기과"),
+    ("대황", "sennoside — 사하", "마디풀과"),
+    ("맥문동", "ophiopogonin(steroidal saponin) — 진해·거담", "백합과"),
+], "{}에 해당하는 생약은?", lambda a, t: "대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
+   lambda t: f"r73:{t[:8]}")
+fam_of_q(T, ["대산", "반하", "방기", "대황", "맥문동", "천남성"],
+         ["Liliaceae", "Araceae", "Menispermaceae", "Polygonaceae", "Ranunculaceae"])
+fam_members(T, "Liliaceae", ["대산", "맥문동", "천문동", "지모", "여로", "토복령"], [d for d in D],
+            "백합과(Liliaceae) = 대산·맥문동·천문동·지모·여로·토복령·황정·절패모·백합")
+
+# ── 82번 호미카 독성 ──
+group(Y, 82, "중독·사망 원인")
+T = "82번 · 중독"
+fixed(T, [
+    ("Aconiti Radix", "aconitine — A-V node 부정맥으로 사망", "부자·천오"),
+    ("Strychni Semen", "strychnine — 후궁반장 경련 → 질식", "호미카 — glycine 수용체 차단"),
+    ("Ephedrae Herba", "ephedrine — 교감신경 흥분 ⓘ", "마황"),
+    ("Rhei Radix et Rhizoma", "sennoside — 과량 시 설사(사하)", "대황"),
+    ("Pinelliae Tuber", "생것은 목·입 자극(아린 맛)·구토 → 생강 법제", "반하"),
+], "{}인 생약은?", lambda a, t: "호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
+   lambda t: f"r82:{t[:8]}")
+_q("strych-mech", T, "strychnine이 경련을 일으키는 원리는?", [
+    ("glycine 수용체 차단", True, "척수의 억제성 신경전달 차단 → 후궁반장 경련"),
+    ("AChE 억제", False, "카라발두 physostigmine"), ("Na⁺ 채널 열림 유지", False, "aconitine — 부정맥"),
+    ("catecholamine 고갈", False, "reserpine"), ("무스카린 수용체 차단", False, "atropine"),
+], "호미카 strychnine = glycine 수용체 차단 → 경련·질식 사망")
+
+# ── 83번 데리스근 ──
+group(Y, 83, "살충·알칼로이드 성분")
+T = "83번 · 성분"
+fixed(T, [
+    ("rotenone", "데리스근의 살충 성분(미토콘드리아 호흡 저해)", "isoflavonoid계"),
+    ("nuciferine", "연자육과 산조인에 함께 있는 aporphine 알칼로이드", "aporphine"),
+    ("evomonoside", "정력자의 강심배당체", "cardenolide"),
+    ("scopolamine", "가지과 tropane으로 부교감 차단·멀미약", "tropane"),
+], "{}은?", lambda a, t: "데리스근 rotenone(살충) / 정력자 evomonoside(강심) / 연자육 nuciferine·roemerine(aporphine)",
+   lambda t: f"r83:{t[:10]}")
+latin_names(T, ["데리스근", "연자육", "정력자", "스코폴리아근", "산조인"])
+
+# ── 84번 배당체 계열(영문) ──
+group(Y, 84, "성분 계열(영문 보기)")
+T = "84번 · 계열"
+fixed(T, [
+    ("Triterpenoid Saponin", "감초 glycyrrhizin·길경 platycodin", "triterpene"),
+    ("Cardiac Glycosides", "스트로판투스 ouabain·정력자 evomonoside", "강심"),
+    ("Cyanogenic Glycosides", "도인·고편도의 amygdalin", "→ HCN"),
+    ("Anthraquinone Derivatives", "하수오·결명자의 emodin 배당체", "사하"),
+    ("Alkaloid", "빈랑자 arecoline", "질소 염기"),
+], "{}의 계열은?", lambda a, t: "아마인 linamarin·행인 amygdalin = Cyanogenic / 정력자·스트로판투스 = Cardiac",
+   lambda t: f"r84:{t[:10]}")
+
+# ── 85번 황기 ──
+group(Y, 85, "Radix 생약 효능")
+T = "85번 · 효능"
+latin_names(T, ["현삼", "황금", "원지", "파극천", "황기"])
+fixed(T, [
+    ("Scrophulariae Radix", "청열해독", "현삼 — harpagide(iridoid)"),
+    ("Scutellariae Radix", "소염·해열(baicalin)", "황금"),
+    ("Polygalae Radix", "자극성 거담(onjisaponin)", "원지"),
+    ("Morindae Radix", "보신강장(임포텐스)", "파극천"),
+    ("Astragali Radix", "보중익기탕 — 지한·강장·이뇨·급만성 신염", "황기"),
+], "{}에 쓰는 생약은?", lambda a, t: "황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
+   lambda t: f"r85:{t[:6]}")
+
+# ── 86번 금문대황 ──
+group(Y, 86, "대황 기원")
+T = "86번 · 대황 기원"
+not_rev(T, "금문대황(약전 대황)의 기원식물", ["Rheum palmatum", "Rheum coreanum", "Rheum officinale"],
+        ["Rheum rhaponticum", "Rheum undulatum", "Polygonum multiflorum", "Rumex crispus"],
+        "금문대황 = R. palmatum(장엽)·R. officinale(약용)·R. coreanum(장군풀) / 토대황 = R. rhaponticum(rhaponticin)",
+        why={"Rheum palmatum": "장엽대황", "Rheum coreanum": "장군풀(한국대황)", "Rheum officinale": "약용대황",
+             "Rheum rhaponticum": "토대황계 — rhaponticin", "Rheum undulatum": "토대황계 ⓘ",
+             "Polygonum multiflorum": "하수오", "Rumex crispus": "소리쟁이 ⓘ"})
+_q("rhapon", T, "Rheum rhaponticum(토대황계)을 금문대황과 구별하는 성분은?", [
+    ("rhaponticin", True, "stilbene 배당체 — 토대황계에만"), ("sennoside A", False, "금문대황 사하 주성분"),
+    ("emodin", False, "대황류 공통 anthraquinone"), ("rhein anthrone", False, "신선 대황 복통 성분"),
+    ("catechin", False, "대황 tannin"),
+], "금문대황 = R. palmatum·R. officinale·R. coreanum / 토대황 = R. rhaponticum(rhaponticin)")
+
+# ── 87번 황금 성상 ──
+group(Y, 87, "노란 생약 5개 구별")
+T = "87번 · 성상"
+fixed(T, [
+    ("Scutellariae Radix", "오래되면 뿌리 가운데가 썩어 비는 것(고금 枯芩)", "황금 — baicalin"),
+    ("Coptidis Rhizoma", "berberine으로 매우 쓰고 노란 근경", "황련"),
+    ("Phellodendri Cortex", "berberine을 가진 노란 나무껍질(수피) ⓘ", "황백"),
+    ("Astragali Radix", "맛이 단 콩과 뿌리", "황기"),
+    ("Sophorae Radix", "이름처럼 매우 쓴 콩과 뿌리(matrine)", "고삼"),
+], "{}인 생약은?", lambda a, t: "황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
+   lambda t: f"r87:{t[:8]}")
+fam_of_q(T, ["황금", "황기", "고삼"], ["Labiatae", "Leguminosae", "Ranunculaceae", "Rutaceae", "Scrophulariaceae"])
+
+# ── 89번 부자 vs 오두 ──
+group(Y, 89, "부자 vs 오두(천오)")
+T = "89번 · 부자·오두"
+for key, stem, ans, core_why in [
+    ("aw1", "한방에서 양기 보충(회양)에 쓰는 것은?", "부자", "부자 = 양기 보충 / 오두 = 찬 기운 통증·저림"),
+    ("aw2", "찬 기운으로 인한 통증·저림에 쓰는 것은?", "천오", "부자 = 양기 보충 / 오두 = 찬 기운 통증·저림"),
+    ("aw3", "곁뿌리(자근)를 쓰는 것은?", "부자", "부자 = 자근(곁뿌리) / 오두 = 모근(원뿌리)"),
+    ("aw4", "원뿌리(모근)를 쓰는 것은?", "천오", "부자 = 자근(곁뿌리) / 오두 = 모근(원뿌리)"),
+    ("aw5", "감초·검은콩과 함께 5시간 이상 끓여 법제하는 것은?", "천오", "부자 = 소금 법제 / 오두 = 감초 + 검은콩 끓임"),
+]:
+    W = {"부자": "Aconiti Lateralis Radix Preparata — 자근, 소금 법제, 양기 보충",
+         "천오": "Aconiti Tuber(오두) — 모근, 감초·검은콩 법제, 찬 기운 통증", "초오": "Aconiti Ciliare Tuber — 놋젓가락나물 등",
+         "백부자": "Typhonium(천남성과) — 이름만 비슷 ⓘ", "반하": "천남성과 — 생강 법제"}
+    _q(key, T, stem, [(x, x == ans, W[x]) for x in ["부자", "천오", "초오", "백부자", "반하"]], core_why)
+_q("aw6", T, "aconitine 중독의 사망 원인은?", [
+    ("심한 부정맥", True, "Na⁺ 채널 열림 유지 → A-V node 부정맥"), ("호흡근 경련·질식", False, "strychnine"),
+    ("신장독성", False, "aristolochic acid"), ("간독성", False, "범위 생약 대표 아님"), ("저혈당", False, "해당 없음"),
+], "aconitine = Na⁺ 채널 → 부정맥 사망 / 부자·천오·초오 모두 Mayer 시액(alkaloid) 침전")
+_q("aw7", T, "부자·천오·초오에 공통으로 쓸 수 있는 확인 시약은?", [
+    ("Mayer 시액", True, "alkaloid → 침전"), ("Bornträger 반응", False, "anthraquinone"),
+    ("Liebermann-Burchard 반응", False, "saponin·sterol"), ("Snelling 반응", False, "emetine(토근)"),
+    ("FeCl₃ 정색반응", False, "phenol·tannin"),
+], "aconitine = Na⁺ 채널 → 부정맥 사망 / 부자·천오·초오 모두 Mayer 시액(alkaloid) 침전")
+latin_names(T, ["부자", "천오", "초오", "반하", "대황"])
+
+# ── 90~91번 감초 glycyrrhizin ──
+group(Y, "90~91", "감미 성분과 aglycone")
+T = "90~91번 · aglycone"
+fixed(T, [
+    ("Oleanolic acid", "독활·향부자의 oleanane 기본 aglycone", "oleanane"),
+    ("Ursolic acid", "지유의 ursane aglycone", "ursane"),
+    ("Glycyrrhetinic acid", "감초 glycyrrhizin의 aglycone", "glycyrrhizin = aglycone + glucuronic acid 2분자"),
+    ("Hederagenin", "속단·한속단 saponin의 aglycone", "oleanane"),
+    ("Diosgenin", "산약 dioscin의 steroid aglycone(스테로이드 호르몬 원료)", "steroid"),
+], "{}은?", lambda a, t: "glycyrrhizin → glycyrrhetinic acid / dioscin → diosgenin(호르몬 원료) / 지유 → ursolic acid",
+   lambda t: f"r91:{t[:10]}")
+_q("stevio", T, "국화과 스테비아의 diterpene 감미 배당체는? ⓘ", [
+    ("Catalpol", False, "지황 iridoid"), ("Glycyrrhizin", False, "감초 triterpene 감미"),
+    ("Reserpine", False, "인도사목 indole"), ("Stevioside", True, "스테비아 diterpene 감미 ⓘ"),
+    ("Liquiritin", False, "감초 flavanone(감미 아님)"),
+], "감미: 감초 glycyrrhizin(triterpene) / 스테비아 stevioside(diterpene)")
+
+# ── 92번 길경 ──
+group(Y, 92, "과 + 효능 → 생약")
+T = "92번 · 과·효능"
+fixed(T, [
+    ("길경", "초롱꽃과(Campanulaceae)이고 inulin을 가진 거담약", "도라지"),
+    ("천마", "난초과(Orchidaceae)이고 진정·진경약", "gastrodin"),
+    ("행인", "장미과(Rosaceae)이고 진해약(amygdalin)", "살구씨"),
+    ("택사", "택사과(Alismataceae)이고 이뇨약", "질경이택사"),
+    ("세네가", "원지과(Polygalaceae)이고 거담약", "senegin"),
+], "{}인 생약은?", lambda a, t: "길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
+   lambda t: f"r92:{t[:8]}")
+fam_of_q(T, ["길경", "당삼", "천마", "택사", "행인"],
+         ["Campanulaceae", "Orchidaceae", "Rosaceae", "Alismataceae", "Polygalaceae"])
+
+# ── 93~94번 기원식물 학명 ──
+group(Y, "93~94", "기원식물 학명 2")
+T = "93~94번 · 학명"
+fixed(T, [
+    ("시호", "Bupleurum falcatum", "산형과 — saikosaponin"),
+    ("울금", "Curcuma longa", "생강과 — curcumin"),
+    ("고삼", "Sophora flavescens", "콩과 — matrine (S. japonica는 회화나무 ⓘ)"),
+    ("황련", "Coptis japonica", "미나리아재비과 — berberine"),
+    ("지황", "Rehmannia glutinosa", "현삼과 — catalpol"),
+], "기원식물이 {}인 생약은?", lambda a, t: "시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
+   lambda t: f"plant:{t}")
+fixed(T, [
+    ("백지", "Angelica dahurica", "산형과 — furanocoumarin"),
+    ("원지", "Polygala tenuifolia", "원지과 — onjisaponin(triterpene) 거담"),
+    ("반하", "Pinellia ternata", "천남성과"),
+    ("겐티아나근", "Gentiana lutea", "용담과 — 고미 secoiridoid"),
+    ("대황", "Rheum palmatum", "마디풀과 — anthraquinone"),
+], "기원식물이 {}인 생약은?", lambda a, t: "원지 Polygala tenuifolia(triterpene saponin 거담) / 백지 Angelica dahurica",
+   lambda t: f"plant:{t}")
+
+# ── 95번 산약 ──
+group(Y, 95, "성분 → 생약(라틴)")
+T = "95번 · 성분"
+fixed(T, [
+    ("Angelicae Dahuricae Radix", "furanocoumarin(imperatorin 등)", "백지"),
+    ("Coptidis Rhizoma", "berberine", "황련"),
+    ("Dioscoreae Rhizoma", "dioscin → diosgenin(스테로이드 호르몬 원료)", "산약(마)"),
+    ("Paeoniae Radix", "paeoniflorin", "작약"),
+], "{}을 가진 생약은?", lambda a, t: "산약 dioscin → diosgenin = 스테로이드 호르몬 합성 원료",
+   lambda t: f"r95:{t[:10]}")
+latin_names(T, ["산약", "백지", "황련", "작약", "지모"])
+
+# ── 96~97번 구조식 ──
+group(Y, "96~97", "iridoid·pyridine 생약")
+T = "96~97번 · 성분"
+fixed(T, [
+    ("빈랑자", "arecoline(pyridine 알칼로이드)", "야자과 — 구충·부교감 흥분"),
+    ("천마", "gastrodin(phenol 배당체)", "난초과"),
+    ("현삼", "harpagide·harpagoside(iridoid)", "현삼과 — 청열"),
+    ("차전자", "aucubin(iridoid) + 점액질", "질경이과"),
+    ("지황", "catalpol(epoxide 고리가 있는 iridoid)", "현삼과"),
+], "{}을 가진 생약은?", lambda a, t: "iridoid = 현삼 harpagide·지황 catalpol·차전자 aucubin / 빈랑자 arecoline / 천마 gastrodin",
+   lambda t: f"r96:{t[:10]}")
+latin_names(T, ["빈랑자", "천마", "현삼", "차전자", "지황"])
 
 # ════════════════════════════════════════════════════════════
 def build():
