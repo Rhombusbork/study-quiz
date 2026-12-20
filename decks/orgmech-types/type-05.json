@@ -1,0 +1,28 @@
+{
+ "deckId": "orgmech-type-05",
+ "subject": "유기반응메커니즘",
+ "title": "유형 5. 제거 (E2 · E1cB · 호프만) (3)",
+ "questions": [
+  {
+   "id": 1,
+   "type": "selfcheck",
+   "question": "[유형 5-1 · 2-3 [3]] 당신의 응답에서 각 반응 스텝에 대한 메커니즘을 포함하시오.\n[[img:orgmech-types/images/2-3_3_q.webp|문제]]",
+   "answer": "[[img:orgmech-types/images/2-3_4.webp|2-3 단계 4]]\n[[img:orgmech-types/images/2-3_5.webp|2-3 단계 5]]",
+   "explanation": "유형 5. 제거 (E2 · E1cB · 호프만)\n알아보는 법: 결과물에 새 C=C, 이탈기(NMe₃, Cl, OC(=O)R)가 빠짐 + 염기·가열\n화살표 요령: E2: 염기 → β-H, C–H → C=C, C–X → X 동시 / E1cB: 산성 H 먼저 → 음이온이 이탈기를 밀어냄"
+  },
+  {
+   "id": 2,
+   "type": "selfcheck",
+   "question": "[유형 5-2 · 2-4 [2]] 당신의 응답에서 각 반응 스텝에 대한 메커니즘을 포함하시오.\n[[img:orgmech-types/images/2-4_2_q.webp|문제]]",
+   "answer": "[[img:orgmech-types/images/2-4_2.webp|2-4 단계 2]]\n[[img:orgmech-types/images/2-4_3.webp|2-4 단계 3]]",
+   "explanation": "유형 5. 제거 (E2 · E1cB · 호프만)\n알아보는 법: 결과물에 새 C=C, 이탈기(NMe₃, Cl, OC(=O)R)가 빠짐 + 염기·가열\n화살표 요령: E2: 염기 → β-H, C–H → C=C, C–X → X 동시 / E1cB: 산성 H 먼저 → 음이온이 이탈기를 밀어냄"
+  },
+  {
+   "id": 3,
+   "type": "selfcheck",
+   "question": "[유형 5-3 · 14-2 [4]] 당신의 응답에서 각 반응 스텝에 대한 메커니즘을 포함하시오.\n[[img:orgmech-types/images/14-2_4_q.webp|문제]]",
+   "answer": "[[img:orgmech-types/images/14-2_5.webp|14-2 단계 5]]\n[[img:orgmech-types/images/14-2_6.webp|14-2 단계 6]]",
+   "explanation": "⚠ 교안: SOCl₂/py로 R–Cl을 먼저 만든 뒤 그 R–Cl에서 E2\n\n유형 5. 제거 (E2 · E1cB · 호프만)\n알아보는 법: 결과물에 새 C=C, 이탈기(NMe₃, Cl, OC(=O)R)가 빠짐 + 염기·가열\n화살표 요령: E2: 염기 → β-H, C–H → C=C, C–X → X 동시 / E1cB: 산성 H 먼저 → 음이온이 이탈기를 밀어냄"
+  }
+ ]
+}
