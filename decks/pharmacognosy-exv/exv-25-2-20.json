@@ -69,7 +69,7 @@
    "id": 5
   },
   {
-   "question": "[25-2 42~43번 · 기원식물] 다음 중 대산에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 42~43번 · 기원식물] 대산의 기원식물로 옳은 것은?",
    "choices": [
     "Pinellia ternata",
     "Allium sativum",
@@ -82,7 +82,7 @@
    "id": 6
   },
   {
-   "question": "[25-2 42~43번 · 기원식물] 다음 중 백출에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 42~43번 · 기원식물] 백출의 기원식물로 옳은 것은?",
    "choices": [
     "Pinellia ternata",
     "Allium sativum",
@@ -95,7 +95,7 @@
    "id": 7
   },
   {
-   "question": "[25-2 42~43번 · 기원식물] 다음 중 황금에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 42~43번 · 기원식물] 황금의 기원식물로 옳은 것은?",
    "choices": [
     "Pinellia ternata",
     "Allium sativum",
@@ -108,7 +108,7 @@
    "id": 8
   },
   {
-   "question": "[25-2 42~43번 · 기원식물] 다음 중 여로에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 42~43번 · 기원식물] 여로의 기원식물로 옳은 것은?",
    "choices": [
     "Pinellia ternata",
     "Allium sativum",
@@ -121,7 +121,7 @@
    "id": 9
   },
   {
-   "question": "[25-2 42~43번 · 기원식물] 다음 중 반하에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 42~43번 · 기원식물] 반하의 기원식물로 옳은 것은?",
    "choices": [
     "Pinellia ternata",
     "Allium sativum",
@@ -160,19 +160,6 @@
    "id": 12
   },
   {
-   "question": "[25-2 42~43번 · 과명] 창출의 과명으로 옳은 것은?",
-   "choices": [
-    "Araceae",
-    "Liliaceae",
-    "Labiatae",
-    "Compositae",
-    "Araliaceae"
-   ],
-   "answer": "Compositae",
-   "explanation": "국화과 — 목향·백출·창출\n\n보기 풀이\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Compositae ✔ → 국화과 — 목향·백출·창출\n• Araliaceae → 두릅나무과 — 독활·삼칠·인삼·홍삼\n\n핵심: 창출 = 국화과 Compositae",
-   "id": 13
-  },
-  {
    "question": "[25-2 42~43번 · 과명] 백출의 과명으로 옳은 것은?",
    "choices": [
     "Araceae",
@@ -183,6 +170,19 @@
    ],
    "answer": "Compositae",
    "explanation": "국화과 — 목향·백출·창출\n\n보기 풀이\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Compositae ✔ → 국화과 — 목향·백출·창출\n• Araliaceae → 두릅나무과 — 독활·삼칠·인삼·홍삼\n\n핵심: 백출 = 국화과 Compositae",
+   "id": 13
+  },
+  {
+   "question": "[25-2 42~43번 · 과명] 창출의 과명으로 옳은 것은?",
+   "choices": [
+    "Araceae",
+    "Liliaceae",
+    "Labiatae",
+    "Compositae",
+    "Araliaceae"
+   ],
+   "answer": "Compositae",
+   "explanation": "국화과 — 목향·백출·창출\n\n보기 풀이\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Compositae ✔ → 국화과 — 목향·백출·창출\n• Araliaceae → 두릅나무과 — 독활·삼칠·인삼·홍삼\n\n핵심: 창출 = 국화과 Compositae",
    "id": 14
   },
   {

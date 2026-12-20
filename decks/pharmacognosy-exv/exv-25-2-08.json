@@ -212,6 +212,19 @@
    "id": 16
   },
   {
+   "question": "[25-2 14번 · 과명] 길초근의 과명으로 옳은 것은?",
+   "choices": [
+    "Valerianaceae",
+    "Leguminosae",
+    "Gentianaceae",
+    "Compositae",
+    "Umbelliferae"
+   ],
+   "answer": "Valerianaceae",
+   "explanation": "마타리과 — 길초근\n\n보기 풀이\n• Valerianaceae ✔ → 마타리과 — 길초근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Gentianaceae → 용담과 — 용담·겐티아나근·진교\n• Compositae → 국화과 — 목향·백출·창출\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n핵심: 길초근 = 마타리과 Valerianaceae",
+   "id": 17
+  },
+  {
    "question": "[25-2 14번 · 과명] 용담의 과명으로 옳은 것은?",
    "choices": [
     "Valerianaceae",
@@ -222,7 +235,7 @@
    ],
    "answer": "Gentianaceae",
    "explanation": "용담과 — 용담·겐티아나근·진교\n\n보기 풀이\n• Valerianaceae → 마타리과 — 길초근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Gentianaceae ✔ → 용담과 — 용담·겐티아나근·진교\n• Compositae → 국화과 — 목향·백출·창출\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n핵심: 용담 = 용담과 Gentianaceae",
-   "id": 17
+   "id": 18
   },
   {
    "question": "[25-2 14번 · 과명] 당귀의 과명으로 옳은 것은?",
@@ -235,19 +248,6 @@
    ],
    "answer": "Umbelliferae",
    "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Valerianaceae → 마타리과 — 길초근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Gentianaceae → 용담과 — 용담·겐티아나근·진교\n• Compositae → 국화과 — 목향·백출·창출\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n핵심: 당귀 = 산형과 Umbelliferae",
-   "id": 18
-  },
-  {
-   "question": "[25-2 14번 · 과명] 길초근의 과명으로 옳은 것은?",
-   "choices": [
-    "Valerianaceae",
-    "Leguminosae",
-    "Gentianaceae",
-    "Compositae",
-    "Umbelliferae"
-   ],
-   "answer": "Valerianaceae",
-   "explanation": "마타리과 — 길초근\n\n보기 풀이\n• Valerianaceae ✔ → 마타리과 — 길초근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Gentianaceae → 용담과 — 용담·겐티아나근·진교\n• Compositae → 국화과 — 목향·백출·창출\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n핵심: 길초근 = 마타리과 Valerianaceae",
    "id": 19
   }
  ]

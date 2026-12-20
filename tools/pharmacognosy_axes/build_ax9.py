@@ -125,7 +125,9 @@ def fixed(tag, items, stem, core_of, key_of, shuffle=True):
     isdrug = lambda x: x.strip() in fam_of or x in LAT_KO
     tgts = [t for _, t, _ in items]
     if len(set(tgts)) != len(tgts): return
-    if all(isdrug(a) for a, _, _ in items):        # 보기 = 생약 → '생약에 대한 설명' 고르기
+    if "기원식물" in stem and all(isdrug(a) for a, _, _ in items):
+        mk = lambda a: f"{a}의 기원식물로 옳은 것은?"
+    elif sum(isdrug(a) for a, _, _ in items) >= len(items) - 1:        # 보기 = 생약 → '생약에 대한 설명' 고르기
         mk = lambda a: f"다음 중 {a}에 대한 설명으로 옳은 것은?"
     elif all(isdrug(t) for t in tgts):              # 대상 = 생약 → '이 성질을 가진 생약' 고르기
         mk = lambda a: f"'{a}'에 해당하는 생약은?"
@@ -428,7 +430,7 @@ _q("hydr-comp", T, "Hydrastidis Rhizoma(히드라스티스근)의 성분이 아�
 ], "protoberberine = 황련·히드라스티스근(+칼룸바 palmatine)")
 fixed(T, [
     ("히드라스티스근", "hydrastine·berberine·canadine", "미나리아재비과, 북아메리카"),
-    ("해방풍", "falcarindiol(polyacetylene)·furanocoumarin", "산형과 — 알칼로이드 없음"),
+    ("해방풍", "falcarindiol(polyacetylene)", "산형과 — 알칼로이드 없음"),
     ("황련", "berberine·palmatine·coptisine", "미나리아재비과 — protoberberine"),
     ("개자", "sinigrin(glucosinolate)", "십자화과 — 황 화합물"),
     ("칼룸바", "palmatine·columbamine", "방기과 — protoberberine, 아프리카"),
@@ -654,7 +656,7 @@ latin_names(T, ["의이인", "행인", "도인", "스트로판투스", "아마�
 group(Y, 32, "현호색 알칼로이드")
 T = "32번 · 현호색"
 fixed(T, [
-    ("현호색", "corydaline·dehydrocorydaline·protopine", "양귀비과 — 진통(월경통)"),
+    ("현호색", "corydaline·protopine", "양귀비과 — 진통(월경통)"),
     ("황련", "berberine·coptisine", "미나리아재비과 — 지사"),
     ("칼룸바", "palmatine·columbamine(고미건위)", "방기과"),
     ("방기", "sinomenine(phenanthrene)", "방기과 — 관절 소염진통"),
@@ -766,7 +768,7 @@ latin_names(T, ["토복령", "지황", "울금", "위령선", "아출"])
 group(Y, 41, "대풍자")
 T = "41번 · 대풍자"
 fixed(T, [
-    ("대풍자", "hydnocarpic acid·chaulmoogric acid·gorlic acid", "cyclopentenyl 지방산 → 한센병"),
+    ("대풍자", "hydnocarpic·chaulmoogric acid", "cyclopentenyl 지방산 → 한센병"),
     ("육두구", "myristicin", "환각"),
     ("빈랑자", "arecoline", "구충·부교감 흥분"),
     ("의이인", "coixenolide", "항암"),
@@ -873,7 +875,7 @@ fixed(T, [
 group(Y, 50, "적응증 → 생약 3")
 T = "50번 · 적응증"
 fixed(T, [
-    ("천남성", "중풍·소아경기(진경·거담)", "천남성과"),
+    ("천남성", "중풍·소아경기", "천남성과"),
     ("파극천", "각기·양위(강장)", "꼭두서니과"),
     ("토복령", "매독", "백합과"),
     ("길초근", "불면·불안(진정)", "마타리과"),
@@ -886,7 +888,7 @@ latin_names(T, ["천남성", "반하", "파극천", "토복령", "대풍자"])
 group(Y, 51, "갈근 vs 갈화")
 T = "51번 · 갈화"
 fixed(T, [
-    ("갈화", "숙취 해소(주독 풀기, 갈화해성탕)", "칡의 꽃 — tectorigenin"),
+    ("갈화", "숙취 해소(갈화해성탕)", "칡의 꽃 — tectorigenin"),
     ("갈근", "발한·해열(갈근탕)", "칡의 뿌리 — puerarin"),
     ("황기", "지한·강장·이뇨", "콩과"),
     ("당삼", "비위허약·식욕부진", "초롱꽃과"),
@@ -993,7 +995,7 @@ fixed(T, [
     ("Dolichos Semen", "식중독 해독", "백편두(콩과)"),
     ("Pharbitidis Semen", "준하(강한 사하)", "견우자(메꽃과) — pharbitin"),
     ("Hydnocarpi Semen", "한센병", "대풍자(이나무과) — chaulmoogric acid"),
-    ("Strychni Semen", "고미건위(소량)·과량 시 경련", "호미카(마전과) — strychnine"),
+    ("Strychni Semen", "고미건위·과량 시 경련", "호미카(마전과) — strychnine"),
     ("Cuscutae Semen", "자양강장", "토사자(메꽃과)"),
 ], "{}에 쓰는 생약은?", lambda a, t: "백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
    lambda t: f"r66:{t[:6]}")
@@ -1070,7 +1072,7 @@ not_rev(T, "살충·구충제로 쓰는 생약", ["여로", "고삼", "데리스
              "길경": "거담", "당삼": "강장", "갈근": "발한·해열", "황기": "지한·강장"})
 fixed(T, [
     ("여로", "veratramine", "백합과"), ("고삼", "matrine", "콩과"), ("데리스근", "rotenone", "콩과"),
-    ("백부근", "Stemona 알칼로이드", "백부과"), ("방풍", "chromone(cimifugin)", "산형과"),
+    ("백부근", "Stemona 알칼로이드", "백부과"), ("방풍", "chromone", "산형과 — cimifugin"),
 ], "{}을 가진 생약은?", lambda a, t: "여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
    lambda t: f"r72:{t[:10]}")
 
@@ -1083,7 +1085,7 @@ fixed(T, [
     ("반하", "소반하탕의 진토 — 생것은 아린 맛·구토 자극", "천남성과"),
     ("방기", "sinomenine — 관절수종 소염진통·이뇨", "방기과"),
     ("대황", "sennoside — 사하", "마디풀과"),
-    ("맥문동", "ophiopogonin(steroidal saponin) — 진해·거담", "백합과"),
+    ("맥문동", "ophiopogonin — 진해·거담", "백합과"),
 ], "{}에 해당하는 생약은?", lambda a, t: "대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
    lambda t: f"r73:{t[:8]}")
 fam_of_q(T, ["대산", "반하", "방기", "대황", "맥문동", "천남성"],
@@ -1333,6 +1335,11 @@ REV = [  # 원 문항 반대 방향: 성분 → 생약
     (55, "glycyrrhizin(감미 triterpene 배당체)을 가진 생약은?", "감초", ["황기", "갈근", "길경", "원지"], "감초(콩과) = glycyrrhizin → 가성 알도스테론증"),
     (56, "cnidilide·ligustilide(phthalide)를 함께 가진 생약은?", "천궁", ["백지", "해방풍", "방풍", "시호"], "천궁 = phthalide(ligustilide·cnidilide)"),
     (68, "trichosanthin(임부 금기 단백질)을 가진 생약은?", "괄루근", ["지모", "맥문동", "산약", "길경"], "괄루근(박과) = trichosanthin"),
+    (27, "phorbol ester(발암 촉진)를 가진 생약은?", "파두", ["대극", "견우자", "대황", "결명자"], "파두(대극과) = phorbol ester(TPA)·강한 사하"),
+    (30, "catalpol·rehmannioside를 가진 생약은?", "지황", ["천마", "산약", "작약", "지모"], "지황(현삼과) = catalpol·rehmannioside(iridoid)·stachyose"),
+    (31, "ouabain(강심배당체)을 가진 생약은?", "스트로판투스", ["행인", "의이인", "아마인", "카라발두"], "스트로판투스(협죽도과) = ouabain(강심)"),
+    (47, "aristolochic acid(신장독성)를 가진 생약은?", "세신", ["방기", "괄루근", "자근", "부자"], "세신(쥐방울덩굴과) 지상부 = aristolochic acid"),
+    (83, "evomonoside(강심배당체)를 가진 십자화과 생약은?", "정력자", ["개자", "내복자", "견우자", "토사자"], "정력자 = 십자화과 + 강심배당체 evomonoside"),
     ("90~91", "glycyrrhetinic acid가 aglycone인 사포닌을 가진 생약은?", "감초", ["산약", "지유", "독활", "한속단"], "감초 glycyrrhizin → glycyrrhetinic acid / 산약 → diosgenin"),
 ]
 for no, stem, a, oth, core in REV:

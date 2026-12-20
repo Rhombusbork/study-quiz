@@ -1,7 +1,7 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-21",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 21 · 45~47번 (25문항)",
+ "title": "2025-2 기말 개념화 21 · 45~47번 (26문항)",
  "questions": [
   {
    "question": "[25-2 45번 · 생리활성] 향부자의 생리활성은?",
@@ -217,11 +217,11 @@
     "천초근",
     "지유",
     "단삼",
-    "자근",
-    "황금"
+    "황금",
+    "자근"
    ],
    "answer": "자근",
-   "explanation": "지치과\n\n보기 풀이\n• 천초근 → 꼭두서니과\n• 지유 → 장미과\n• 단삼 → 꿀풀과\n• 자근 ✔ → 지치과\n• 황금 → 꿀풀과\n\n핵심: 자근(지치과) = shikonin(항진균·육아)",
+   "explanation": "지치과\n\n보기 풀이\n• 천초근 → 꼭두서니과\n• 지유 → 장미과\n• 단삼 → 꿀풀과\n• 황금 → 꿀풀과\n• 자근 ✔ → 지치과\n\n핵심: 자근(지치과) = shikonin(항진균·육아)",
    "id": 17
   },
   {
@@ -323,6 +323,19 @@
    "answer": "Aristolochiaceae",
    "explanation": "쥐방울덩굴과 — 세신\n\n보기 풀이\n• Aristolochiaceae ✔ → 쥐방울덩굴과 — 세신\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n• Boraginaceae → 지치과 — 자근\n• Menispermaceae → 방기과 — 칼룸바·방기\n\n핵심: 세신 = 쥐방울덩굴과 Aristolochiaceae",
    "id": 25
+  },
+  {
+   "question": "[25-2 47번 · 반대 방향] aristolochic acid(신장독성)를 가진 생약은?",
+   "choices": [
+    "방기",
+    "괄루근",
+    "세신",
+    "자근",
+    "부자"
+   ],
+   "answer": "세신",
+   "explanation": "쥐방울덩굴과\n\n보기 풀이\n• 방기 → 방기과\n• 괄루근 → 박과\n• 세신 ✔ → 쥐방울덩굴과\n• 자근 → 지치과\n• 부자 → 미나리아재비과\n\n핵심: 세신(쥐방울덩굴과) 지상부 = aristolochic acid",
+   "id": 26
   }
  ]
 }
