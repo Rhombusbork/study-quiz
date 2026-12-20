@@ -1,371 +1,267 @@
 {
  "deckId": "pharmacognosy-exv-exv-24-1-05",
  "subject": "생약학 족보 개념화",
- "title": "2024-1 기말 개념화 05 · 주1~주3번 (28문항)",
+ "title": "2024-1 기말 개념화 05 · 43~53번 (20문항)",
  "questions": [
   {
-   "question": "[24-1 주1번 · 과] 다음 중 박과(Cucurbitaceae) 생약은?",
+   "question": "[24-1 43번 · 백출] 다음 중 백출의 효능인 것은?",
    "choices": [
-    "Linderae Radix",
-    "Bupleuri Radix",
-    "Sophorae Radix",
-    "Trichosanthis Radix",
-    "Gentianae Macrophyllae Radix"
+    "구충",
+    "최토",
+    "안태",
+    "사하",
+    "거담"
    ],
-   "answer": "Trichosanthis Radix",
-   "explanation": "괄루근 (하눌타리) — 박과\n\n보기 풀이\n• Linderae Radix → 오약 — 녹나무과\n• Bupleuri Radix → 시호 — 산형과\n• Sophorae Radix → 고삼 — 콩과\n• Trichosanthis Radix ✔ → 괄루근 (하눌타리) — 박과\n• Gentianae Macrophyllae Radix → 진교 — 용담과\n\n핵심: 박과(Cucurbitaceae) 근류 = 괄루근",
+   "answer": "안태",
+   "explanation": "안태 — 임신 유지 — 백출 특징\n\n보기 풀이\n• 구충 → 구충 — 빈랑자\n• 최토 → 최토 — 토근\n• 안태 ✔ → 안태 — 임신 유지 — 백출 특징\n• 사하 → 사하 — 대황\n• 거담 → 거담 — 길경\n\n핵심: 백출 = 방향성 건위·이뇨·지한·진정·혈당강하·안태",
    "id": 1
   },
   {
-   "question": "[24-1 주1번 · 과] 다음 중 비름과(Amaranthaceae) 생약은?",
+   "question": "[24-1 43번 · 백출] 다음 중 백출의 효능인 것은?",
    "choices": [
-    "Rubiae Radix",
-    "Angelicae Gigantis Radix",
-    "Morindae Radix",
-    "Achyranthis Radix",
-    "Puerariae Radix"
+    "사하",
+    "구충",
+    "이뇨",
+    "혈압상승",
+    "최토"
    ],
-   "answer": "Achyranthis Radix",
-   "explanation": "우슬 (쇠무릎) — 비름과\n\n보기 풀이\n• Rubiae Radix → 천초근 — 꼭두서니과\n• Angelicae Gigantis Radix → 당귀 — 산형과\n• Morindae Radix → 파극천 — 꼭두서니과\n• Achyranthis Radix ✔ → 우슬 (쇠무릎) — 비름과\n• Puerariae Radix → 갈근 — 콩과\n\n핵심: 비름과(Amaranthaceae) 근류 = 우슬",
+   "answer": "이뇨",
+   "explanation": "이뇨 — 맞음\n\n보기 풀이\n• 사하 → 사하 — 대황\n• 구충 → 구충 — 빈랑자\n• 이뇨 ✔ → 이뇨 — 맞음\n• 혈압상승 → 혈압상승 — 틀림\n• 최토 → 최토 — 토근\n\n핵심: 백출 = 방향성 건위·이뇨·지한·진정·혈당강하·안태",
    "id": 2
   },
   {
-   "question": "[24-1 주1번 · 과] 다음 중 마타리과(Valerianaceae) 생약은?",
+   "question": "[24-1 44·48번 · 우슬] 다음 중 우슬의 지표성분인 것은?",
    "choices": [
-    "Imperatae Rhizoma",
-    "Gastrodiae Rhizoma",
-    "Cnidii Rhizoma",
-    "Gentianae Scabrae Radix et Rhizoma",
-    "Valerianae Radix et Rhizoma"
+    "valerianone",
+    "ecdysterone",
+    "berberine",
+    "glycyrrhizin",
+    "paeoniflorin"
    ],
-   "answer": "Valerianae Radix et Rhizoma",
-   "explanation": "길초근 (쥐오줌풀) — 마타리과\n\n보기 풀이\n• Imperatae Rhizoma → 모근 — 벼과\n• Gastrodiae Rhizoma → 천마 — 난초과\n• Cnidii Rhizoma → 천궁 — 산형과\n• Gentianae Scabrae Radix et Rhizoma → 용담 — 용담과\n• Valerianae Radix et Rhizoma ✔ → 길초근 (쥐오줌풀) — 마타리과\n\n핵심: 마타리과(Valerianaceae) 근류 = 길초근",
+   "answer": "ecdysterone",
+   "explanation": "ecdysterone — 우슬 ecdysteroid(20-hydroxyecdysone)\n\n보기 풀이\n• valerianone → valerianone — 길초근 sesquiterpenoid ⓘ\n• ecdysterone ✔ → ecdysterone — 우슬 ecdysteroid(20-hydroxyecdysone)\n• berberine → berberine — 황련\n• glycyrrhizin → glycyrrhizin — 감초 saponin\n• paeoniflorin → paeoniflorin — 작약\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 우슬 지표 = inokosterone·ecdysterone(ecdysteroid)",
    "id": 3
   },
   {
-   "question": "[24-1 주1번 · 과] 다음 중 국화과(Compositae) 생약은?",
+   "question": "[24-1 44·48번 · 우슬] 다음 중 우슬의 지표성분인 것은?",
    "choices": [
-    "Salviae Miltiorrhizae Radix",
-    "Aucklandiae Radix",
-    "Rubiae Radix",
-    "Astragali Radix",
-    "Paeoniae Radix"
+    "valerianone",
+    "inokosterone",
+    "paeoniflorin",
+    "glycyrrhizin",
+    "liquiritin"
    ],
-   "answer": "Aucklandiae Radix",
-   "explanation": "목향 (목향) — 국화과\n\n보기 풀이\n• Salviae Miltiorrhizae Radix → 단삼 — 꿀풀과\n• Aucklandiae Radix ✔ → 목향 (목향) — 국화과\n• Rubiae Radix → 천초근 — 꼭두서니과\n• Astragali Radix → 황기 — 콩과\n• Paeoniae Radix → 작약 — 작약과\n\n핵심: 국화과(Compositae) 근류 = 목향·창출",
+   "answer": "inokosterone",
+   "explanation": "inokosterone — 우슬 ecdysteroid\n\n보기 풀이\n• valerianone → valerianone — 길초근 sesquiterpenoid ⓘ\n• inokosterone ✔ → inokosterone — 우슬 ecdysteroid\n• paeoniflorin → paeoniflorin — 작약\n• glycyrrhizin → glycyrrhizin — 감초 saponin\n• liquiritin → liquiritin — 감초 flavanone\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 우슬 지표 = inokosterone·ecdysterone(ecdysteroid)",
    "id": 4
   },
   {
-   "question": "[24-1 주1번 · 과] 다음 중 박주가리과(Asclepiadaceae) 생약은?",
+   "question": "[24-1 44·48번 · 우슬] 우슬의 inokosterone·ecdysterone은 어느 계열인가?",
    "choices": [
-    "Smilacis Rhizoma",
-    "Hydrastidis Rhizoma",
-    "Clematidis Radix et Rhizoma",
-    "Cynanchi Atrati Radix et Rhizoma",
-    "Imperatae Rhizoma"
+    "ecdysteroid",
+    "triterpene saponin",
+    "iridoid",
+    "flavanone",
+    "sesquiterpenoid"
    ],
-   "answer": "Cynanchi Atrati Radix et Rhizoma",
-   "explanation": "백미 (백미꽃) — 박주가리과\n\n보기 풀이\n• Smilacis Rhizoma → 토복령 — 백합과\n• Hydrastidis Rhizoma → 히드라스티스근 — 미나리아재비과\n• Clematidis Radix et Rhizoma → 위령선 — 미나리아재비과\n• Cynanchi Atrati Radix et Rhizoma ✔ → 백미 (백미꽃) — 박주가리과\n• Imperatae Rhizoma → 모근 — 벼과\n\n핵심: 박주가리과(Asclepiadaceae) 근류 = 백미",
+   "answer": "ecdysteroid",
+   "explanation": "곤충 탈피호르몬과 같은 steroid\n\n보기 풀이\n• ecdysteroid ✔ → 곤충 탈피호르몬과 같은 steroid\n• triterpene saponin → 감초·길경\n• iridoid → 지황·차전자\n• flavanone → 감초 liquiritin\n• sesquiterpenoid → 향부자·길초근\n\n핵심: 우슬(비름과 Amaranthaceae) = ecdysteroid(inokosterone·ecdysterone)",
    "id": 5
   },
   {
-   "question": "[24-1 주1번 · 과] 다음 중 산토끼꽃과(Dipsacaceae) 생약은?",
+   "question": "[24-1 44·48번 · 과명] 우슬의 과명으로 옳은 것은?",
    "choices": [
-    "Dipsaci Radix",
-    "Linderae Radix",
-    "Senegae Radix",
-    "Gentianae Macrophyllae Radix",
-    "Stellariae seu Gypsophilae Radix"
+    "Amaranthaceae",
+    "Boraginaceae",
+    "Polygonaceae",
+    "Flacourtiaceae",
+    "Polygalaceae"
    ],
-   "answer": "Dipsaci Radix",
-   "explanation": "속단 (천속단) — 산토끼꽃과\n\n보기 풀이\n• Dipsaci Radix ✔ → 속단 (천속단) — 산토끼꽃과\n• Linderae Radix → 오약 — 녹나무과\n• Senegae Radix → 세네가 — 원지과\n• Gentianae Macrophyllae Radix → 진교 — 용담과\n• Stellariae seu Gypsophilae Radix → 은시호 — 석죽과\n\n핵심: 산토끼꽃과(Dipsacaceae) 근류 = 속단",
+   "answer": "Amaranthaceae",
+   "explanation": "비름과 — 우슬\n\n보기 풀이\n• Amaranthaceae ✔ → 비름과 — 우슬\n• Boraginaceae → 지치과 — 자근\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Flacourtiaceae → 이나무과 — 대풍자\n• Polygalaceae → 원지과 — 세네가·원지\n\n핵심: 우슬 = 비름과 Amaranthaceae",
    "id": 6
   },
   {
-   "question": "[24-1 주1번 · 과] 다음 중 생강과(Zingiberaceae) 생약은?",
+   "question": "[24-1 50번 · 강황] 강황의 지표성분은?",
    "choices": [
-    "Angelicae Gigantis Radix",
-    "Codonopsis Pilosulae Radix",
-    "Platycodi Radix",
-    "Lithospermi Radix",
-    "Curcumae Radix"
+    "curcumin",
+    "turmerone",
+    "6-gingerol",
+    "yakuchinone",
+    "β-eudesmol"
    ],
-   "answer": "Curcumae Radix",
-   "explanation": "울금 (강황) — 생강과\n\n보기 풀이\n• Angelicae Gigantis Radix → 당귀 — 산형과\n• Codonopsis Pilosulae Radix → 당삼 — 초롱꽃과\n• Platycodi Radix → 길경 — 초롱꽃과\n• Lithospermi Radix → 자근 — 지치과\n• Curcumae Radix ✔ → 울금 (강황) — 생강과\n\n핵심: 생강과(Zingiberaceae) 근류 = 울금·아출",
+   "answer": "curcumin",
+   "explanation": "diarylheptanoid 노란 색소\n\n보기 풀이\n• curcumin ✔ → diarylheptanoid 노란 색소\n• turmerone → 강황 정유 — 지표 아님\n• 6-gingerol → 건강 지표\n• yakuchinone → 익지인 ⓘ\n• β-eudesmol → 창출\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 강황 지표 = curcumin / 건강 지표 = 6-gingerol",
    "id": 7
   },
   {
-   "question": "[24-1 주1번 · 과] 다음 중 생강과(Zingiberaceae) 생약은?",
+   "question": "[24-1 50번 · 강황] 건강의 지표성분은?",
    "choices": [
-    "Ipecacuanhae Radix et Rhizoma",
-    "Rhei Radix et Rhizoma",
-    "Sinomeni Caulis et Rhizoma",
-    "Curcumae Rhizoma",
-    "Cyperi Rhizoma"
+    "6-gingerol",
+    "curcumin",
+    "turmerone",
+    "allicin",
+    "yakuchinone"
    ],
-   "answer": "Curcumae Rhizoma",
-   "explanation": "아출 (봉아출) — 생강과\n\n보기 풀이\n• Ipecacuanhae Radix et Rhizoma → 토근 — 꼭두서니과\n• Rhei Radix et Rhizoma → 대황 — 마디풀과\n• Sinomeni Caulis et Rhizoma → 방기 — 방기과\n• Curcumae Rhizoma ✔ → 아출 (봉아출) — 생강과\n• Cyperi Rhizoma → 향부자 — 사초과\n\n핵심: 생강과(Zingiberaceae) 근류 = 울금·아출",
+   "answer": "6-gingerol",
+   "explanation": "건강 지표\n\n보기 풀이\n• 6-gingerol ✔ → 건강 지표\n• curcumin → 강황\n• turmerone → 강황 정유\n• allicin → 대산\n• yakuchinone → 익지인 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 강황 지표 = curcumin / 건강 지표 = 6-gingerol",
    "id": 8
   },
   {
-   "question": "[24-1 주1번 · 과] 다음 중 석죽과(Caryophyllaceae) 생약은?",
+   "question": "[24-1 50번 · 강황] curcumin의 화학 계열은?",
    "choices": [
-    "Japonicae Angelicae Radix",
-    "Euphorbiae Pekinensis Radix",
-    "Stemonae Radix",
-    "Stellariae seu Gypsophilae Radix",
-    "Linderae Radix"
+    "diarylheptanoid",
+    "anthraquinone",
+    "chromone",
+    "phthalide",
+    "flavone"
    ],
-   "answer": "Stellariae seu Gypsophilae Radix",
-   "explanation": "은시호 (은시호) — 석죽과\n\n보기 풀이\n• Japonicae Angelicae Radix → 일당귀 — 산형과\n• Euphorbiae Pekinensis Radix → 대극 — 대극과\n• Stemonae Radix → 백부근 — 백부과\n• Stellariae seu Gypsophilae Radix ✔ → 은시호 (은시호) — 석죽과\n• Linderae Radix → 오약 — 녹나무과\n\n핵심: 석죽과(Caryophyllaceae) 근류 = 은시호",
+   "answer": "diarylheptanoid",
+   "explanation": "두 개의 방향족 고리를 7탄소 사슬이 이음\n\n보기 풀이\n• diarylheptanoid ✔ → 두 개의 방향족 고리를 7탄소 사슬이 이음\n• anthraquinone → 대황\n• chromone → 방풍\n• phthalide → 천궁\n• flavone → 황금\n\n핵심: 강황 curcumin = diarylheptanoid(노란 색소)",
    "id": 9
   },
   {
-   "question": "[24-1 주1번 · 과] 다음 중 협죽도과(Apocynaceae) 생약은?",
+   "question": "[24-1 51번 · 대극] 임부 금기이고, 감초와 함께 쓰면 독성이 강해지는 생약은?",
    "choices": [
-    "Sanguisorbae Radix",
-    "Pulsatillae Radix",
-    "Polygoni Multiflori Radix",
-    "Rauwolfiae Radix",
-    "Morindae Radix"
+    "대극",
+    "부자",
+    "데리스근",
+    "백두옹",
+    "단삼"
    ],
-   "answer": "Rauwolfiae Radix",
-   "explanation": "인도사목 (인도사목) — 협죽도과\n\n보기 풀이\n• Sanguisorbae Radix → 지유 — 장미과\n• Pulsatillae Radix → 백두옹 — 미나리아재비과\n• Polygoni Multiflori Radix → 하수오 — 마디풀과\n• Rauwolfiae Radix ✔ → 인도사목 (인도사목) — 협죽도과\n• Morindae Radix → 파극천 — 꼭두서니과\n\n핵심: 협죽도과(Apocynaceae) 근류 = 인도사목",
+   "answer": "대극",
+   "explanation": "대극과 — 감초와 상반(독성↑) + 임부 금기\n\n보기 풀이\n• 대극 ✔ → 대극과 — 감초와 상반(독성↑) + 임부 금기\n• 부자 → 임부 금기지만 감초는 독성을 줄임\n• 데리스근 → rotenone\n• 백두옹 → anemonin\n• 단삼 → 활혈\n\n핵심: 감초 + 대극 = 독성↑ / 감초 + 부자 = 독성↓",
    "id": 10
   },
   {
-   "question": "[24-1 주1번 · 과] 다음 중 장미과(Rosaceae) 생약은?",
+   "question": "[24-1 51번 · 대극] 부자와 함께 써서 독성을 줄이는 생약은?",
    "choices": [
-    "Sanguisorbae Radix",
-    "Dipsaci Radix",
-    "Belladonnae Radix",
-    "Sophorae Radix",
-    "Achyranthis Radix"
+    "감초",
+    "대극",
+    "대황",
+    "황련",
+    "파두"
    ],
-   "answer": "Sanguisorbae Radix",
-   "explanation": "지유 (오이풀) — 장미과\n\n보기 풀이\n• Sanguisorbae Radix ✔ → 지유 (오이풀) — 장미과\n• Dipsaci Radix → 속단 — 산토끼꽃과\n• Belladonnae Radix → 벨라돈나근 — 가지과\n• Sophorae Radix → 고삼 — 콩과\n• Achyranthis Radix → 우슬 — 비름과\n\n핵심: 장미과(Rosaceae) 근류 = 지유",
+   "answer": "감초",
+   "explanation": "부자 독성 완화(조화·해독)\n\n보기 풀이\n• 감초 ✔ → 부자 독성 완화(조화·해독)\n• 대극 → 감초와 상반\n• 대황 → 사하\n• 황련 → berberine\n• 파두 → phorbol ester\n\n핵심: 감초 + 대극 = 독성↑ / 감초 + 부자 = 독성↓",
    "id": 11
   },
   {
-   "question": "[24-1 주1번 · 과] 다음 중 녹나무과(Lauraceae) 생약은?",
+   "question": "[24-1 53번 · 기원식물] 기원식물이 Gastrodia elata인 생약은?",
    "choices": [
-    "Angelicae Gigantis Radix",
-    "Linderae Radix",
-    "Platycodi Radix",
-    "Scutellariae Radix",
-    "Polygalae Radix"
+    "천남성",
+    "택사",
+    "세신",
+    "천마",
+    "천골"
    ],
-   "answer": "Linderae Radix",
-   "explanation": "오약 (오약) — 녹나무과\n\n보기 풀이\n• Angelicae Gigantis Radix → 당귀 — 산형과\n• Linderae Radix ✔ → 오약 (오약) — 녹나무과\n• Platycodi Radix → 길경 — 초롱꽃과\n• Scutellariae Radix → 황금 — 꿀풀과\n• Polygalae Radix → 원지 — 원지과\n\n핵심: 녹나무과(Lauraceae) 근류 = 오약",
+   "answer": "천마",
+   "explanation": "난초과\n\n보기 풀이\n• 천남성 → 천남성과\n• 택사 → 택사과(질경이택사)\n• 세신 → 쥐방울덩굴과\n• 천마 ✔ → 난초과\n• 천골 → 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
    "id": 12
   },
   {
-   "question": "[24-1 주1번 · 과] 다음 중 지치과(Boraginaceae) 생약은?",
+   "question": "[24-1 53번 · 기원식물] 기원식물이 Arisaema amurense인 생약은?",
    "choices": [
-    "Senegae Radix",
-    "Lithospermi Radix",
-    "Phlomidis Radix",
-    "Codonopsis Pilosulae Radix",
-    "Rubiae Radix"
+    "천남성",
+    "택사",
+    "세신",
+    "천마",
+    "천골"
    ],
-   "answer": "Lithospermi Radix",
-   "explanation": "자근 (지치) — 지치과\n\n보기 풀이\n• Senegae Radix → 세네가 — 원지과\n• Lithospermi Radix ✔ → 자근 (지치) — 지치과\n• Phlomidis Radix → 한속단 — 꿀풀과\n• Codonopsis Pilosulae Radix → 당삼 — 초롱꽃과\n• Rubiae Radix → 천초근 — 꼭두서니과\n\n핵심: 지치과(Boraginaceae) 근류 = 자근",
+   "answer": "천남성",
+   "explanation": "천남성과\n\n보기 풀이\n• 천남성 ✔ → 천남성과\n• 택사 → 택사과(질경이택사)\n• 세신 → 쥐방울덩굴과\n• 천마 → 난초과\n• 천골 → 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
    "id": 13
   },
   {
-   "question": "[24-1 주2번 · 지표성분] 당귀의 지표성분은?",
+   "question": "[24-1 53번 · 기원식물] 기원식물이 Nuphar japonicum인 생약은?",
    "choices": [
-    "kaurenoic acid·continentalic acid",
-    "nodakenin·decursin·decursinol angelate",
-    "salvianolic acid",
-    "dehydrocostuslactone·costunolide",
-    "stilbene 배당체(THSG)"
+    "천남성",
+    "택사",
+    "세신",
+    "천마",
+    "천골"
    ],
-   "answer": "nodakenin·decursin·decursinol angelate",
-   "explanation": "참당귀 — 합 6.0% 이상\n\n보기 풀이\n• kaurenoic acid·continentalic acid → 독활 — 0.4% 이상\n• nodakenin·decursin·decursinol angelate ✔ → 참당귀 — 합 6.0% 이상\n• salvianolic acid → 단삼 — 4.1% 이상\n• dehydrocostuslactone·costunolide → 목향 — TLC 표준품\n• stilbene 배당체(THSG) → 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
+   "answer": "천골",
+   "explanation": "수련과(개연꽃)\n\n보기 풀이\n• 천남성 → 천남성과\n• 택사 → 택사과(질경이택사)\n• 세신 → 쥐방울덩굴과\n• 천마 → 난초과\n• 천골 ✔ → 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
    "id": 14
   },
   {
-   "question": "[24-1 주2번 · 지표성분] 하수오의 지표성분은?",
+   "question": "[24-1 53번 · 기원식물] 기원식물이 Asarum heterotropoides인 생약은?",
    "choices": [
-    "kaurenoic acid·continentalic acid",
-    "nodakenin·decursin·decursinol angelate",
-    "salvianolic acid",
-    "dehydrocostuslactone·costunolide",
-    "stilbene 배당체(THSG)"
+    "천남성",
+    "택사",
+    "세신",
+    "천마",
+    "천골"
    ],
-   "answer": "stilbene 배당체(THSG)",
-   "explanation": "하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n보기 풀이\n• kaurenoic acid·continentalic acid → 독활 — 0.4% 이상\n• nodakenin·decursin·decursinol angelate → 참당귀 — 합 6.0% 이상\n• salvianolic acid → 단삼 — 4.1% 이상\n• dehydrocostuslactone·costunolide → 목향 — TLC 표준품\n• stilbene 배당체(THSG) ✔ → 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
+   "answer": "세신",
+   "explanation": "쥐방울덩굴과\n\n보기 풀이\n• 천남성 → 천남성과\n• 택사 → 택사과(질경이택사)\n• 세신 ✔ → 쥐방울덩굴과\n• 천마 → 난초과\n• 천골 → 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
    "id": 15
   },
   {
-   "question": "[24-1 주2번 · 지표성분] 독활의 지표성분은?",
+   "question": "[24-1 53번 · 기원식물] 기원식물이 Alisma orientale인 생약은?",
    "choices": [
-    "kaurenoic acid·continentalic acid",
-    "nodakenin·decursin·decursinol angelate",
-    "salvianolic acid",
-    "dehydrocostuslactone·costunolide",
-    "stilbene 배당체(THSG)"
+    "천남성",
+    "택사",
+    "세신",
+    "천마",
+    "천골"
    ],
-   "answer": "kaurenoic acid·continentalic acid",
-   "explanation": "독활 — 0.4% 이상\n\n보기 풀이\n• kaurenoic acid·continentalic acid ✔ → 독활 — 0.4% 이상\n• nodakenin·decursin·decursinol angelate → 참당귀 — 합 6.0% 이상\n• salvianolic acid → 단삼 — 4.1% 이상\n• dehydrocostuslactone·costunolide → 목향 — TLC 표준품\n• stilbene 배당체(THSG) → 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
+   "answer": "택사",
+   "explanation": "택사과(질경이택사)\n\n보기 풀이\n• 천남성 → 천남성과\n• 택사 ✔ → 택사과(질경이택사)\n• 세신 → 쥐방울덩굴과\n• 천마 → 난초과\n• 천골 → 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
    "id": 16
   },
   {
-   "question": "[24-1 주2번 · 지표성분] 단삼의 지표성분은?",
+   "question": "[24-1 53번 · 기원식물] 택사의 기원식물로 옳은 것은?",
    "choices": [
-    "kaurenoic acid·continentalic acid",
-    "nodakenin·decursin·decursinol angelate",
-    "salvianolic acid",
-    "dehydrocostuslactone·costunolide",
-    "stilbene 배당체(THSG)"
+    "Arisaema amurense",
+    "Alisma orientale",
+    "Asarum heterotropoides",
+    "Gastrodia elata",
+    "Nuphar japonicum"
    ],
-   "answer": "salvianolic acid",
-   "explanation": "단삼 — 4.1% 이상\n\n보기 풀이\n• kaurenoic acid·continentalic acid → 독활 — 0.4% 이상\n• nodakenin·decursin·decursinol angelate → 참당귀 — 합 6.0% 이상\n• salvianolic acid ✔ → 단삼 — 4.1% 이상\n• dehydrocostuslactone·costunolide → 목향 — TLC 표준품\n• stilbene 배당체(THSG) → 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
+   "answer": "Alisma orientale",
+   "explanation": "택사 — 택사과(질경이택사)\n\n보기 풀이\n• Arisaema amurense → 천남성 — 천남성과\n• Alisma orientale ✔ → 택사 — 택사과(질경이택사)\n• Asarum heterotropoides → 세신 — 쥐방울덩굴과\n• Gastrodia elata → 천마 — 난초과\n• Nuphar japonicum → 천골 — 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
    "id": 17
   },
   {
-   "question": "[24-1 주2번 · 지표성분] 목향의 지표성분은?",
+   "question": "[24-1 53번 · 기원식물] 천골의 기원식물로 옳은 것은?",
    "choices": [
-    "kaurenoic acid·continentalic acid",
-    "nodakenin·decursin·decursinol angelate",
-    "salvianolic acid",
-    "dehydrocostuslactone·costunolide",
-    "stilbene 배당체(THSG)"
+    "Arisaema amurense",
+    "Alisma orientale",
+    "Asarum heterotropoides",
+    "Gastrodia elata",
+    "Nuphar japonicum"
    ],
-   "answer": "dehydrocostuslactone·costunolide",
-   "explanation": "목향 — TLC 표준품\n\n보기 풀이\n• kaurenoic acid·continentalic acid → 독활 — 0.4% 이상\n• nodakenin·decursin·decursinol angelate → 참당귀 — 합 6.0% 이상\n• salvianolic acid → 단삼 — 4.1% 이상\n• dehydrocostuslactone·costunolide ✔ → 목향 — TLC 표준품\n• stilbene 배당체(THSG) → 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
+   "answer": "Nuphar japonicum",
+   "explanation": "천골 — 수련과(개연꽃)\n\n보기 풀이\n• Arisaema amurense → 천남성 — 천남성과\n• Alisma orientale → 택사 — 택사과(질경이택사)\n• Asarum heterotropoides → 세신 — 쥐방울덩굴과\n• Gastrodia elata → 천마 — 난초과\n• Nuphar japonicum ✔ → 천골 — 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
    "id": 18
   },
   {
-   "question": "[24-1 주2번 · 지표성분] 'dehydrocostuslactone·costunolide'에 해당하는 생약은?",
+   "question": "[24-1 53번 · 기원식물] 천남성의 기원식물로 옳은 것은?",
    "choices": [
-    "독활",
-    "당귀",
-    "단삼",
-    "목향",
-    "하수오"
+    "Arisaema amurense",
+    "Alisma orientale",
+    "Asarum heterotropoides",
+    "Gastrodia elata",
+    "Nuphar japonicum"
    ],
-   "answer": "목향",
-   "explanation": "dehydrocostuslactone·costunolide — 목향 — TLC 표준품\n\n보기 풀이\n• 독활 → kaurenoic acid·continentalic acid — 독활 — 0.4% 이상\n• 당귀 → nodakenin·decursin·decursinol angelate — 참당귀 — 합 6.0% 이상\n• 단삼 → salvianolic acid — 단삼 — 4.1% 이상\n• 목향 ✔ → dehydrocostuslactone·costunolide — 목향 — TLC 표준품\n• 하수오 → stilbene 배당체(THSG) — 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
+   "answer": "Arisaema amurense",
+   "explanation": "천남성 — 천남성과\n\n보기 풀이\n• Arisaema amurense ✔ → 천남성 — 천남성과\n• Alisma orientale → 택사 — 택사과(질경이택사)\n• Asarum heterotropoides → 세신 — 쥐방울덩굴과\n• Gastrodia elata → 천마 — 난초과\n• Nuphar japonicum → 천골 — 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
    "id": 19
   },
   {
-   "question": "[24-1 주2번 · 지표성분] 'kaurenoic acid·continentalic acid'에 해당하는 생약은?",
+   "question": "[24-1 53번 · 기원식물] 천마의 기원식물로 옳은 것은?",
    "choices": [
-    "독활",
-    "당귀",
-    "단삼",
-    "목향",
-    "하수오"
+    "Arisaema amurense",
+    "Alisma orientale",
+    "Asarum heterotropoides",
+    "Gastrodia elata",
+    "Nuphar japonicum"
    ],
-   "answer": "독활",
-   "explanation": "kaurenoic acid·continentalic acid — 독활 — 0.4% 이상\n\n보기 풀이\n• 독활 ✔ → kaurenoic acid·continentalic acid — 독활 — 0.4% 이상\n• 당귀 → nodakenin·decursin·decursinol angelate — 참당귀 — 합 6.0% 이상\n• 단삼 → salvianolic acid — 단삼 — 4.1% 이상\n• 목향 → dehydrocostuslactone·costunolide — 목향 — TLC 표준품\n• 하수오 → stilbene 배당체(THSG) — 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
+   "answer": "Gastrodia elata",
+   "explanation": "천마 — 난초과\n\n보기 풀이\n• Arisaema amurense → 천남성 — 천남성과\n• Alisma orientale → 택사 — 택사과(질경이택사)\n• Asarum heterotropoides → 세신 — 쥐방울덩굴과\n• Gastrodia elata ✔ → 천마 — 난초과\n• Nuphar japonicum → 천골 — 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
    "id": 20
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 'stilbene 배당체(THSG)'에 해당하는 생약은?",
-   "choices": [
-    "독활",
-    "당귀",
-    "단삼",
-    "목향",
-    "하수오"
-   ],
-   "answer": "하수오",
-   "explanation": "stilbene 배당체(THSG) — 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n보기 풀이\n• 독활 → kaurenoic acid·continentalic acid — 독활 — 0.4% 이상\n• 당귀 → nodakenin·decursin·decursinol angelate — 참당귀 — 합 6.0% 이상\n• 단삼 → salvianolic acid — 단삼 — 4.1% 이상\n• 목향 → dehydrocostuslactone·costunolide — 목향 — TLC 표준품\n• 하수오 ✔ → stilbene 배당체(THSG) — 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
-   "id": 21
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 'salvianolic acid'에 해당하는 생약은?",
-   "choices": [
-    "독활",
-    "당귀",
-    "단삼",
-    "목향",
-    "하수오"
-   ],
-   "answer": "단삼",
-   "explanation": "salvianolic acid — 단삼 — 4.1% 이상\n\n보기 풀이\n• 독활 → kaurenoic acid·continentalic acid — 독활 — 0.4% 이상\n• 당귀 → nodakenin·decursin·decursinol angelate — 참당귀 — 합 6.0% 이상\n• 단삼 ✔ → salvianolic acid — 단삼 — 4.1% 이상\n• 목향 → dehydrocostuslactone·costunolide — 목향 — TLC 표준품\n• 하수오 → stilbene 배당체(THSG) — 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
-   "id": 22
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 'nodakenin·decursin·decursinol angelate'에 해당하는 생약은?",
-   "choices": [
-    "독활",
-    "당귀",
-    "단삼",
-    "목향",
-    "하수오"
-   ],
-   "answer": "당귀",
-   "explanation": "nodakenin·decursin·decursinol angelate — 참당귀 — 합 6.0% 이상\n\n보기 풀이\n• 독활 → kaurenoic acid·continentalic acid — 독활 — 0.4% 이상\n• 당귀 ✔ → nodakenin·decursin·decursinol angelate — 참당귀 — 합 6.0% 이상\n• 단삼 → salvianolic acid — 단삼 — 4.1% 이상\n• 목향 → dehydrocostuslactone·costunolide — 목향 — TLC 표준품\n• 하수오 → stilbene 배당체(THSG) — 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
-   "id": 23
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 독활의 지표성분 기준 함량은?",
-   "choices": [
-    "0.4% 이상",
-    "4.1% 이상",
-    "6.0% 이상",
-    "2.3% 이상",
-    "0.7% 이상"
-   ],
-   "answer": "0.4% 이상",
-   "explanation": "독활\n\n보기 풀이\n• 0.4% 이상 ✔ → 독활\n• 4.1% 이상 → 단삼\n• 6.0% 이상 → 당귀(nodakenin+decursin+decursinol angelate)\n• 2.3% 이상 → 작약\n• 0.7% 이상 → 지모\n\n핵심: 독활 0.4 / 단삼 4.1 / 당귀 6.0 (작약 2.3 / 지모 0.7)",
-   "id": 24
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 단삼의 지표성분 기준 함량은?",
-   "choices": [
-    "0.4% 이상",
-    "4.1% 이상",
-    "6.0% 이상",
-    "2.3% 이상",
-    "0.7% 이상"
-   ],
-   "answer": "4.1% 이상",
-   "explanation": "단삼\n\n보기 풀이\n• 0.4% 이상 → 독활\n• 4.1% 이상 ✔ → 단삼\n• 6.0% 이상 → 당귀(nodakenin+decursin+decursinol angelate)\n• 2.3% 이상 → 작약\n• 0.7% 이상 → 지모\n\n핵심: 독활 0.4 / 단삼 4.1 / 당귀 6.0 (작약 2.3 / 지모 0.7)",
-   "id": 25
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 당귀의 지표성분 기준 함량은?",
-   "choices": [
-    "0.4% 이상",
-    "4.1% 이상",
-    "6.0% 이상",
-    "2.3% 이상",
-    "0.7% 이상"
-   ],
-   "answer": "6.0% 이상",
-   "explanation": "당귀(nodakenin+decursin+decursinol angelate)\n\n보기 풀이\n• 0.4% 이상 → 독활\n• 4.1% 이상 → 단삼\n• 6.0% 이상 ✔ → 당귀(nodakenin+decursin+decursinol angelate)\n• 2.3% 이상 → 작약\n• 0.7% 이상 → 지모\n\n핵심: 독활 0.4 / 단삼 4.1 / 당귀 6.0 (작약 2.3 / 지모 0.7)",
-   "id": 26
-  },
-  {
-   "question": "[24-1 주3번 · 산지] 인도사목의 주산지는?",
-   "choices": [
-    "브라질",
-    "인도·태국",
-    "동부 아프리카",
-    "유럽",
-    "북아메리카"
-   ],
-   "answer": "인도·태국",
-   "explanation": "인도사목\n\n보기 풀이\n• 브라질 → 토근\n• 인도·태국 ✔ → 인도사목\n• 동부 아프리카 → 칼룸바(모잠비크·마다가스카르)\n• 유럽 → 겐티아나근\n• 북아메리카 → 세네가·히드라스티스근\n\n핵심: 토근 브라질 / 인도사목 인도·태국 / 칼룸바 동부 아프리카 / 겐티아나 유럽 / 세네가 북아메리카",
-   "id": 27
-  },
-  {
-   "question": "[24-1 주3번 · 산지] 칼룸바의 주산지는?",
-   "choices": [
-    "브라질",
-    "인도·태국",
-    "동부 아프리카",
-    "유럽",
-    "북아메리카"
-   ],
-   "answer": "동부 아프리카",
-   "explanation": "칼룸바(모잠비크·마다가스카르)\n\n보기 풀이\n• 브라질 → 토근\n• 인도·태국 → 인도사목\n• 동부 아프리카 ✔ → 칼룸바(모잠비크·마다가스카르)\n• 유럽 → 겐티아나근\n• 북아메리카 → 세네가·히드라스티스근\n\n핵심: 토근 브라질 / 인도사목 인도·태국 / 칼룸바 동부 아프리카 / 겐티아나 유럽 / 세네가 북아메리카",
-   "id": 28
   }
  ]
 }

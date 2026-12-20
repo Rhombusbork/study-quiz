@@ -1,397 +1,267 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-17",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 17 · 36~38번 (30문항)",
+ "title": "2025-2 기말 개념화 17 · 31~34번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 36번 · tropane] Daturae Folium의 생약명(기원식물)은?",
+   "question": "[25-2 31번 · 과명] 스트로판투스의 과명으로 옳은 것은?",
    "choices": [
-    "다투라엽 (독말풀)",
-    "벨라돈나근 (벨라돈나)",
-    "스코폴리아근 (미치광이풀)",
-    "히요스엽 (사리풀)",
-    "카라발두"
+    "Gramineae",
+    "Linaceae",
+    "Euphorbiaceae",
+    "Apocynaceae",
+    "Liliaceae"
    ],
-   "answer": "다투라엽 (독말풀)",
-   "explanation": "Daturae Folium — 가지과\n\n보기 풀이\n• 다투라엽 (독말풀) ✔ → Daturae Folium — 가지과\n• 벨라돈나근 (벨라돈나) → Belladonnae Radix — 가지과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 히요스엽 (사리풀) → Hyoscyami Folium — 가지과 ⓘ\n• 카라발두 → Physostigmatis Semen — 콩과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Daturae Folium = 다투라엽 (독말풀(다투라), 가지과)",
+   "answer": "Apocynaceae",
+   "explanation": "협죽도과 — 인도사목·스트로판투스\n\n보기 풀이\n• Gramineae → 벼과 — 노근·모근·의이인\n• Linaceae → 아마과 — 아마인\n• Euphorbiaceae → 대극과 — 대극·파두\n• Apocynaceae ✔ → 협죽도과 — 인도사목·스트로판투스\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n핵심: 스트로판투스 = 협죽도과 Apocynaceae",
    "id": 1
   },
   {
-   "question": "[25-2 36번 · tropane] Belladonnae Radix의 생약명(기원식물)은?",
+   "question": "[25-2 31번 · 반대 방향] ouabain(강심배당체)을 가진 생약은?",
    "choices": [
-    "다투라엽 (독말풀)",
-    "벨라돈나근 (벨라돈나)",
-    "스코폴리아근 (미치광이풀)",
-    "히요스엽 (사리풀)",
+    "스트로판투스",
+    "행인",
+    "의이인",
+    "아마인",
     "카라발두"
    ],
-   "answer": "벨라돈나근 (벨라돈나)",
-   "explanation": "Belladonnae Radix — 가지과\n\n보기 풀이\n• 다투라엽 (독말풀) → Daturae Folium — 가지과\n• 벨라돈나근 (벨라돈나) ✔ → Belladonnae Radix — 가지과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 히요스엽 (사리풀) → Hyoscyami Folium — 가지과 ⓘ\n• 카라발두 → Physostigmatis Semen — 콩과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Belladonnae Radix = 벨라돈나근 (벨라돈나, 가지과)",
+   "answer": "스트로판투스",
+   "explanation": "협죽도과\n\n보기 풀이\n• 스트로판투스 ✔ → 협죽도과\n• 행인 → 장미과\n• 의이인 → 벼과\n• 아마인 → 아마과\n• 카라발두 → 콩과\n\n핵심: 스트로판투스(협죽도과) = ouabain(강심)",
    "id": 2
   },
   {
-   "question": "[25-2 36번 · tropane] Hyoscyami Folium의 생약명(기원식물)은?",
+   "question": "[25-2 32번 · 현호색] sinomenine(phenanthrene)을 가진 생약은?",
    "choices": [
-    "다투라엽 (독말풀)",
-    "벨라돈나근 (벨라돈나)",
-    "스코폴리아근 (미치광이풀)",
-    "히요스엽 (사리풀)",
-    "카라발두"
+    "현호색",
+    "황련",
+    "칼룸바",
+    "방기",
+    "부자"
    ],
-   "answer": "히요스엽 (사리풀)",
-   "explanation": "Hyoscyami Folium — 가지과 ⓘ\n\n보기 풀이\n• 다투라엽 (독말풀) → Daturae Folium — 가지과\n• 벨라돈나근 (벨라돈나) → Belladonnae Radix — 가지과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 히요스엽 (사리풀) ✔ → Hyoscyami Folium — 가지과 ⓘ\n• 카라발두 → Physostigmatis Semen — 콩과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Hyoscyami Folium = 히요스엽 (사리풀, 가지과)",
+   "answer": "방기",
+   "explanation": "방기과 — 관절 소염진통\n\n보기 풀이\n• 현호색 → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 → 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• 방기 ✔ → 방기과 — 관절 소염진통\n• 부자 → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
    "id": 3
   },
   {
-   "question": "[25-2 36번 · tropane] tropane 생약과 반대로 부교감신경을 흥분시키는 생약은?",
+   "question": "[25-2 32번 · 현호색] corydaline·protopine을 가진 생약은?",
    "choices": [
-    "Daturae Folium",
-    "Belladonnae Radix",
-    "Scopoliae Rhizoma",
-    "Hyoscyami Folium",
-    "Physostigmatis Semen"
+    "현호색",
+    "황련",
+    "칼룸바",
+    "방기",
+    "부자"
    ],
-   "answer": "Physostigmatis Semen",
-   "explanation": "카라발두 physostigmine — AChE 억제 → 부교감 흥분\n\n보기 풀이\n• Daturae Folium → 다투라엽 — tropane, 부교감 차단\n• Belladonnae Radix → 벨라돈나근 — tropane, 부교감 차단\n• Scopoliae Rhizoma → 스코폴리아근 — tropane, 부교감 차단\n• Hyoscyami Folium → 히요스엽 — tropane, 부교감 차단 ⓘ\n• Physostigmatis Semen ✔ → 카라발두 physostigmine — AChE 억제 → 부교감 흥분\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: tropane(가지과: 다투라·벨라돈나·스코폴리아·히요스) = 부교감 차단·진경 / 카라발두 = 부교감 흥분",
+   "answer": "현호색",
+   "explanation": "양귀비과 — 진통(월경통)\n\n보기 풀이\n• 현호색 ✔ → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 → 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• 방기 → 방기과 — 관절 소염진통\n• 부자 → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
    "id": 4
   },
   {
-   "question": "[25-2 36번 · tropane] 다음 중 tropane 알칼로이드를 가져 부교감신경 차단·진경제로 쓰는 생약인 것은?",
+   "question": "[25-2 32번 · 현호색] columbin·columbamine(고미건위)을 가진 생약은?",
    "choices": [
-    "Coffeae Semen",
-    "Physostigmatis Semen",
-    "Strychni Semen",
-    "Scopoliae Rhizoma",
-    "Ipecacuanhae Radix et Rhizoma"
+    "현호색",
+    "황련",
+    "칼룸바",
+    "방기",
+    "부자"
    ],
-   "answer": "Scopoliae Rhizoma",
-   "explanation": "스코폴리아근 — 미치광이풀 — hyoscyamine·scopolamine\n\n보기 풀이\n• Coffeae Semen → 커피두 — caffeine — 각성\n• Physostigmatis Semen → 카라발두 — physostigmine — 부교감 흥분(반대)\n• Strychni Semen → 호미카 — strychnine — 경련\n• Scopoliae Rhizoma ✔ → 스코폴리아근 — 미치광이풀 — hyoscyamine·scopolamine\n• Ipecacuanhae Radix et Rhizoma → 토근 — emetine — 최토·거담\n\n핵심: tropane(가지과: 다투라·벨라돈나·스코폴리아·히요스) = 부교감 차단·진경 / 카라발두 = 부교감 흥분",
+   "answer": "칼룸바",
+   "explanation": "방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n\n보기 풀이\n• 현호색 → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 ✔ → 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• 방기 → 방기과 — 관절 소염진통\n• 부자 → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
    "id": 5
   },
   {
-   "question": "[25-2 36번 · tropane] 다음 중 tropane 알칼로이드를 가져 부교감신경 차단·진경제로 쓰는 생약인 것은?",
+   "question": "[25-2 32번 · 현호색] berberine·coptisine을 가진 생약은?",
    "choices": [
-    "Belladonnae Radix",
-    "Strychni Semen",
-    "Ipecacuanhae Radix et Rhizoma",
-    "Physostigmatis Semen",
-    "Rauwolfiae Radix"
+    "현호색",
+    "황련",
+    "칼룸바",
+    "방기",
+    "부자"
    ],
-   "answer": "Belladonnae Radix",
-   "explanation": "벨라돈나근 — hyoscyamine·atropine\n\n보기 풀이\n• Belladonnae Radix ✔ → 벨라돈나근 — hyoscyamine·atropine\n• Strychni Semen → 호미카 — strychnine — 경련\n• Ipecacuanhae Radix et Rhizoma → 토근 — emetine — 최토·거담\n• Physostigmatis Semen → 카라발두 — physostigmine — 부교감 흥분(반대)\n• Rauwolfiae Radix → 인도사목 — reserpine — 혈압강하\n\n핵심: tropane(가지과: 다투라·벨라돈나·스코폴리아·히요스) = 부교감 차단·진경 / 카라발두 = 부교감 흥분",
+   "answer": "황련",
+   "explanation": "미나리아재비과 — 지사\n\n보기 풀이\n• 현호색 → 양귀비과 — 진통(월경통)\n• 황련 ✔ → 미나리아재비과 — 지사\n• 칼룸바 → 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• 방기 → 방기과 — 관절 소염진통\n• 부자 → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
    "id": 6
   },
   {
-   "question": "[25-2 36번 · tropane] 다음 중 tropane 알칼로이드를 가져 부교감신경 차단·진경제로 쓰는 생약인 것은?",
+   "question": "[25-2 32번 · 현호색] aconitine·higenamine을 가진 생약은?",
    "choices": [
-    "Ipecacuanhae Radix et Rhizoma",
-    "Physostigmatis Semen",
-    "Rauwolfiae Radix",
-    "Hyoscyami Folium",
-    "Coffeae Semen"
+    "현호색",
+    "황련",
+    "칼룸바",
+    "방기",
+    "부자"
    ],
-   "answer": "Hyoscyami Folium",
-   "explanation": "히요스엽 — 사리풀 잎 — tropane ⓘ\n\n보기 풀이\n• Ipecacuanhae Radix et Rhizoma → 토근 — emetine — 최토·거담\n• Physostigmatis Semen → 카라발두 — physostigmine — 부교감 흥분(반대)\n• Rauwolfiae Radix → 인도사목 — reserpine — 혈압강하\n• Hyoscyami Folium ✔ → 히요스엽 — 사리풀 잎 — tropane ⓘ\n• Coffeae Semen → 커피두 — caffeine — 각성\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: tropane(가지과: 다투라·벨라돈나·스코폴리아·히요스) = 부교감 차단·진경 / 카라발두 = 부교감 흥분",
+   "answer": "부자",
+   "explanation": "미나리아재비과\n\n보기 풀이\n• 현호색 → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 → 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• 방기 → 방기과 — 관절 소염진통\n• 부자 ✔ → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
    "id": 7
   },
   {
-   "question": "[25-2 36번 · tropane] 다음 중 tropane 알칼로이드를 가져 부교감신경 차단·진경제로 쓰는 생약인 것은?",
+   "question": "[25-2 32번 · 현호색] 다음 중 현호색에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Daturae Folium",
-    "Coffeae Semen",
-    "Ipecacuanhae Radix et Rhizoma",
-    "Strychni Semen",
-    "Rauwolfiae Radix"
+    "corydaline·protopine",
+    "berberine·coptisine",
+    "columbin·columbamine(고미건위)",
+    "sinomenine(phenanthrene)",
+    "aconitine·higenamine"
    ],
-   "answer": "Daturae Folium",
-   "explanation": "다투라엽 — 독말풀 잎 — hyoscyamine·scopolamine\n\n보기 풀이\n• Daturae Folium ✔ → 다투라엽 — 독말풀 잎 — hyoscyamine·scopolamine\n• Coffeae Semen → 커피두 — caffeine — 각성\n• Ipecacuanhae Radix et Rhizoma → 토근 — emetine — 최토·거담\n• Strychni Semen → 호미카 — strychnine — 경련\n• Rauwolfiae Radix → 인도사목 — reserpine — 혈압강하\n\n핵심: tropane(가지과: 다투라·벨라돈나·스코폴리아·히요스) = 부교감 차단·진경 / 카라발두 = 부교감 흥분",
+   "answer": "corydaline·protopine",
+   "explanation": "현호색 — 양귀비과 — 진통(월경통)\n\n보기 풀이\n• corydaline·protopine ✔ → 현호색 — 양귀비과 — 진통(월경통)\n• berberine·coptisine → 황련 — 미나리아재비과 — 지사\n• columbin·columbamine(고미건위) → 칼룸바 — 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• sinomenine(phenanthrene) → 방기 — 방기과 — 관절 소염진통\n• aconitine·higenamine → 부자 — 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
    "id": 8
   },
   {
-   "question": "[25-2 36번 · tropane] 다음 중 가지과(Solanaceae) 생약은?",
+   "question": "[25-2 32번 · 현호색] 다음 중 방기에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Acori Graminei Rhizoma",
-    "Scopoliae Rhizoma",
-    "Dioscoreae Rhizoma",
-    "Glycyrrhizae Radix et Rhizoma",
-    "Hydrastidis Rhizoma"
+    "corydaline·protopine",
+    "berberine·coptisine",
+    "columbin·columbamine(고미건위)",
+    "sinomenine(phenanthrene)",
+    "aconitine·higenamine"
    ],
-   "answer": "Scopoliae Rhizoma",
-   "explanation": "스코폴리아근 (미치광이풀) — 가지과\n\n보기 풀이\n• Acori Graminei Rhizoma → 석창포 — 천남성과\n• Scopoliae Rhizoma ✔ → 스코폴리아근 (미치광이풀) — 가지과\n• Dioscoreae Rhizoma → 산약 — 마과\n• Glycyrrhizae Radix et Rhizoma → 감초 — 콩과\n• Hydrastidis Rhizoma → 히드라스티스근 — 미나리아재비과\n\n핵심: 가지과(Solanaceae) = 다투라엽·벨라돈나근·스코폴리아근 → tropane(부교감 차단)",
+   "answer": "sinomenine(phenanthrene)",
+   "explanation": "방기 — 방기과 — 관절 소염진통\n\n보기 풀이\n• corydaline·protopine → 현호색 — 양귀비과 — 진통(월경통)\n• berberine·coptisine → 황련 — 미나리아재비과 — 지사\n• columbin·columbamine(고미건위) → 칼룸바 — 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• sinomenine(phenanthrene) ✔ → 방기 — 방기과 — 관절 소염진통\n• aconitine·higenamine → 부자 — 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
    "id": 9
   },
   {
-   "question": "[25-2 36번 · tropane] 다음 중 가지과(Solanaceae) 생약은?",
+   "question": "[25-2 32번 · 현호색] 다음 중 칼룸바에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Tuba Radix",
-    "Belladonnae Radix",
-    "Paeoniae Radix",
-    "Senegae Radix",
-    "Polygalae Radix"
+    "corydaline·protopine",
+    "berberine·coptisine",
+    "columbin·columbamine(고미건위)",
+    "sinomenine(phenanthrene)",
+    "aconitine·higenamine"
    ],
-   "answer": "Belladonnae Radix",
-   "explanation": "벨라돈나근 (벨라돈나) — 가지과\n\n보기 풀이\n• Tuba Radix → 데리스근 — 콩과\n• Belladonnae Radix ✔ → 벨라돈나근 (벨라돈나) — 가지과\n• Paeoniae Radix → 작약 — 작약과\n• Senegae Radix → 세네가 — 원지과\n• Polygalae Radix → 원지 — 원지과\n\n핵심: 가지과(Solanaceae) = 다투라엽·벨라돈나근·스코폴리아근 → tropane(부교감 차단)",
+   "answer": "columbin·columbamine(고미건위)",
+   "explanation": "칼룸바 — 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n\n보기 풀이\n• corydaline·protopine → 현호색 — 양귀비과 — 진통(월경통)\n• berberine·coptisine → 황련 — 미나리아재비과 — 지사\n• columbin·columbamine(고미건위) ✔ → 칼룸바 — 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• sinomenine(phenanthrene) → 방기 — 방기과 — 관절 소염진통\n• aconitine·higenamine → 부자 — 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
    "id": 10
   },
   {
-   "question": "[25-2 36번 · tropane] 다음 중 가지과(Solanaceae) 생약은?",
+   "question": "[25-2 32번 · 현호색] 다음 중 황련에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Arecae Semen",
-    "Stemonae Radix",
-    "Cynanchi Atrati Radix et Rhizoma",
-    "Angelicae Dahuricae Radix",
-    "Daturae Folium"
+    "corydaline·protopine",
+    "berberine·coptisine",
+    "columbin·columbamine(고미건위)",
+    "sinomenine(phenanthrene)",
+    "aconitine·higenamine"
    ],
-   "answer": "Daturae Folium",
-   "explanation": "다투라엽 (독말풀(다투라)) — 가지과\n\n보기 풀이\n• Arecae Semen → 빈랑자 — 야자과\n• Stemonae Radix → 백부근 — 백부과\n• Cynanchi Atrati Radix et Rhizoma → 백미 — 박주가리과\n• Angelicae Dahuricae Radix → 백지 — 산형과\n• Daturae Folium ✔ → 다투라엽 (독말풀(다투라)) — 가지과\n\n핵심: 가지과(Solanaceae) = 다투라엽·벨라돈나근·스코폴리아근 → tropane(부교감 차단)",
+   "answer": "berberine·coptisine",
+   "explanation": "황련 — 미나리아재비과 — 지사\n\n보기 풀이\n• corydaline·protopine → 현호색 — 양귀비과 — 진통(월경통)\n• berberine·coptisine ✔ → 황련 — 미나리아재비과 — 지사\n• columbin·columbamine(고미건위) → 칼룸바 — 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• sinomenine(phenanthrene) → 방기 — 방기과 — 관절 소염진통\n• aconitine·higenamine → 부자 — 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
    "id": 11
   },
   {
-   "question": "[25-2 37번 · 지유] 지유에서 수렴·지혈을 맡는 sanguiin H-6의 성분 계열은?",
+   "question": "[25-2 32번 · 현호색] 다음 중 부자에 대한 설명으로 옳은 것은?",
    "choices": [
-    "tannin",
-    "triterpene",
-    "alkaloid",
-    "lignan",
-    "coumarin"
+    "corydaline·protopine",
+    "berberine·coptisine",
+    "columbin·columbamine(고미건위)",
+    "sinomenine(phenanthrene)",
+    "aconitine·higenamine"
    ],
-   "answer": "tannin",
-   "explanation": "ellagitannin\n\n보기 풀이\n• tannin ✔ → ellagitannin\n• triterpene → triterpene saponin\n• alkaloid → 지유에는 없음\n• lignan → 지유에는 없음\n• coumarin → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
+   "answer": "aconitine·higenamine",
+   "explanation": "부자 — 미나리아재비과\n\n보기 풀이\n• corydaline·protopine → 현호색 — 양귀비과 — 진통(월경통)\n• berberine·coptisine → 황련 — 미나리아재비과 — 지사\n• columbin·columbamine(고미건위) → 칼룸바 — 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• sinomenine(phenanthrene) → 방기 — 방기과 — 관절 소염진통\n• aconitine·higenamine ✔ → 부자 — 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
    "id": 12
   },
   {
-   "question": "[25-2 37번 · 지유] 전호·백두옹의 deoxypodophyllotoxin의 성분 계열은?",
+   "question": "[25-2 32번 · 현호색] 현호색 tetrahydropalmatine의 주된 작용은?",
    "choices": [
-    "tannin",
-    "triterpene",
-    "alkaloid",
-    "lignan",
-    "coumarin"
+    "진통·진정",
+    "사하",
+    "강심",
+    "구충",
+    "발한"
    ],
-   "answer": "lignan",
-   "explanation": "지유에는 없음\n\n보기 풀이\n• tannin → ellagitannin\n• triterpene → triterpene saponin\n• alkaloid → 지유에는 없음\n• lignan ✔ → 지유에는 없음\n• coumarin → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
+   "answer": "진통·진정",
+   "explanation": "현호색 = 월경통·위통 진통\n\n보기 풀이\n• 진통·진정 ✔ → 현호색 = 월경통·위통 진통\n• 사하 → 대황·파두\n• 강심 → 부자 higenamine\n• 구충 → 빈랑자·비자\n• 발한 → 생강·마황 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 현호색 = corydaline·tetrahydropalmatine → 진통·진정",
    "id": 13
   },
   {
-   "question": "[25-2 37번 · 지유] 지유의 ziyuglycoside의 성분 계열은?",
+   "question": "[25-2 33번 · 육두구] 육두구의 구풍·건위·항염증 성분과 이성질체 관계인 향료 성분 ⓘ은?",
    "choices": [
-    "tannin",
-    "triterpene",
-    "alkaloid",
-    "lignan",
-    "coumarin"
+    "myristicin",
+    "eugenol",
+    "isoeugenol",
+    "linalool",
+    "borneol"
    ],
-   "answer": "triterpene",
-   "explanation": "triterpene saponin\n\n보기 풀이\n• tannin → ellagitannin\n• triterpene ✔ → triterpene saponin\n• alkaloid → 지유에는 없음\n• lignan → 지유에는 없음\n• coumarin → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
+   "answer": "isoeugenol",
+   "explanation": "eugenol의 이성질체\n\n보기 풀이\n• myristicin → 환각\n• eugenol → 환각 아님\n• isoeugenol ✔ → eugenol의 이성질체\n• linalool → 향 성분\n• borneol → 길초근과 연결\n\n핵심: 육두구: myristicin(환각) / eugenol(구풍·건위·항염증)",
    "id": 14
   },
   {
-   "question": "[25-2 37번 · 지유] 현호색 corydaline의 성분 계열은?",
+   "question": "[25-2 33번 · 육두구] 용뇌의 monoterpene 알코올로, 길초근 bornyl ester의 알코올 부분은?",
    "choices": [
-    "tannin",
-    "triterpene",
-    "alkaloid",
-    "lignan",
-    "coumarin"
+    "myristicin",
+    "eugenol",
+    "isoeugenol",
+    "linalool",
+    "borneol"
    ],
-   "answer": "alkaloid",
-   "explanation": "지유에는 없음\n\n보기 풀이\n• tannin → ellagitannin\n• triterpene → triterpene saponin\n• alkaloid ✔ → 지유에는 없음\n• lignan → 지유에는 없음\n• coumarin → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
+   "answer": "borneol",
+   "explanation": "길초근과 연결\n\n보기 풀이\n• myristicin → 환각\n• eugenol → 환각 아님\n• isoeugenol → eugenol의 이성질체\n• linalool → 향 성분\n• borneol ✔ → 길초근과 연결\n\n핵심: 육두구: myristicin(환각) / eugenol(구풍·건위·항염증)",
    "id": 15
   },
   {
-   "question": "[25-2 37번 · 지유] 참당귀의 decursin의 성분 계열은?",
+   "question": "[25-2 33번 · 육두구] 육두구에서 체내 MMDA류 amine으로 바뀌어 약한 환각을 내는 성분은?",
    "choices": [
-    "tannin",
-    "triterpene",
-    "alkaloid",
-    "lignan",
-    "coumarin"
+    "myristicin",
+    "eugenol",
+    "isoeugenol",
+    "linalool",
+    "borneol"
    ],
-   "answer": "coumarin",
-   "explanation": "지유에는 없음\n\n보기 풀이\n• tannin → ellagitannin\n• triterpene → triterpene saponin\n• alkaloid → 지유에는 없음\n• lignan → 지유에는 없음\n• coumarin ✔ → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
+   "answer": "myristicin",
+   "explanation": "환각\n\n보기 풀이\n• myristicin ✔ → 환각\n• eugenol → 환각 아님\n• isoeugenol → eugenol의 이성질체\n• linalool → 향 성분\n• borneol → 길초근과 연결\n\n핵심: 육두구: myristicin(환각) / eugenol(구풍·건위·항염증)",
    "id": 16
   },
   {
-   "question": "[25-2 37번 · 지유] Peucedani Radix의 생약명(기원식물)은?",
+   "question": "[25-2 33번 · 육두구] 라벤더 등에 있는 monoterpene 알코올 ⓘ은?",
    "choices": [
-    "지유 (오이풀)",
-    "현호색 (연호색)",
-    "전호 (바디나물)",
-    "당귀 (참당귀)",
-    "작약"
+    "myristicin",
+    "eugenol",
+    "isoeugenol",
+    "linalool",
+    "borneol"
    ],
-   "answer": "전호 (바디나물)",
-   "explanation": "Peucedani Radix — 산형과\n\n보기 풀이\n• 지유 (오이풀) → Sanguisorbae Radix — 장미과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 전호 (바디나물) ✔ → Peucedani Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 작약 → Paeoniae Radix — 작약과\n\n핵심: Peucedani Radix = 전호 (바디나물, 산형과)",
+   "answer": "linalool",
+   "explanation": "향 성분\n\n보기 풀이\n• myristicin → 환각\n• eugenol → 환각 아님\n• isoeugenol → eugenol의 이성질체\n• linalool ✔ → 향 성분\n• borneol → 길초근과 연결\n\n핵심: 육두구: myristicin(환각) / eugenol(구풍·건위·항염증)",
    "id": 17
   },
   {
-   "question": "[25-2 37번 · 지유] Sanguisorbae Radix의 생약명(기원식물)은?",
+   "question": "[25-2 33번 · 반대 방향] myristicin·eugenol을 가진 생약은?",
    "choices": [
-    "지유 (오이풀)",
-    "현호색 (연호색)",
-    "전호 (바디나물)",
-    "당귀 (참당귀)",
-    "작약"
+    "빈랑자",
+    "대풍자",
+    "육두구",
+    "의이인",
+    "비자"
    ],
-   "answer": "지유 (오이풀)",
-   "explanation": "Sanguisorbae Radix — 장미과\n\n보기 풀이\n• 지유 (오이풀) ✔ → Sanguisorbae Radix — 장미과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 전호 (바디나물) → Peucedani Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 작약 → Paeoniae Radix — 작약과\n\n핵심: Sanguisorbae Radix = 지유 (오이풀, 장미과)",
+   "answer": "육두구",
+   "explanation": "육두구과\n\n보기 풀이\n• 빈랑자 → 야자과\n• 대풍자 → 이나무과\n• 육두구 ✔ → 육두구과\n• 의이인 → 벼과\n• 비자 → 주목과\n\n핵심: 육두구 = myristicin(환각)·eugenol(구풍·건위)",
    "id": 18
   },
   {
-   "question": "[25-2 37번 · 과명] 전호의 과명으로 옳은 것은?",
+   "question": "[25-2 34번 · 약리] 카라발두의 약리작용으로 옳은 것은?",
    "choices": [
-    "Umbelliferae",
-    "Rosaceae",
-    "Papaveraceae",
-    "Linaceae",
-    "Campanulaceae"
+    "자궁수축 억제작용",
+    "교감신경 억제작용",
+    "부교감신경 흥분작용",
+    "강심작용",
+    "사하작용"
    ],
-   "answer": "Umbelliferae",
-   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Papaveraceae → 양귀비과 — 현호색\n• Linaceae → 아마과 — 아마인\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n\n핵심: 전호 = 산형과 Umbelliferae",
+   "answer": "부교감신경 흥분작용",
+   "explanation": "physostigmine — AChE 억제\n\n보기 풀이\n• 자궁수축 억제작용 → 향부자 — 자궁 이완·위통 경감·항염·항말라리아\n• 교감신경 억제작용 → reserpine — catecholamine 고갈\n• 부교감신경 흥분작용 ✔ → physostigmine — AChE 억제\n• 강심작용 → higenamine\n• 사하작용 → sennoside\n\n핵심: 향부자 = 자궁수축 억제·위통/복통 경감·항염·항말라리아 (교감신경 억제 ✗)",
    "id": 19
   },
   {
-   "question": "[25-2 37번 · 반대 방향] sanguiin H-6(tannin)·ziyuglycoside를 가진 생약은?",
+   "question": "[25-2 34번 · 약리] 향부자의 약리작용으로 옳은 것은?",
    "choices": [
-    "작약",
-    "지유",
-    "천초근",
-    "자근",
-    "현삼"
+    "자궁수축 억제작용",
+    "교감신경 억제작용",
+    "부교감신경 흥분작용",
+    "강심작용",
+    "사하작용"
    ],
-   "answer": "지유",
-   "explanation": "장미과\n\n보기 풀이\n• 작약 → 작약과\n• 지유 ✔ → 장미과\n• 천초근 → 꼭두서니과\n• 자근 → 지치과\n• 현삼 → 현삼과\n\n핵심: 지유(장미과) = sanguiin H-6(수렴·지혈)",
+   "answer": "자궁수축 억제작용",
+   "explanation": "향부자 — 자궁 이완·위통 경감·항염·항말라리아\n\n보기 풀이\n• 자궁수축 억제작용 ✔ → 향부자 — 자궁 이완·위통 경감·항염·항말라리아\n• 교감신경 억제작용 → reserpine — catecholamine 고갈\n• 부교감신경 흥분작용 → physostigmine — AChE 억제\n• 강심작용 → higenamine\n• 사하작용 → sennoside\n\n핵심: 향부자 = 자궁수축 억제·위통/복통 경감·항염·항말라리아 (교감신경 억제 ✗)",
    "id": 20
-  },
-  {
-   "question": "[25-2 37번 · 라틴명] Rubiae Radix의 생약명(기원식물)은?",
-   "choices": [
-    "지유 (오이풀)",
-    "작약",
-    "천초근 (꼭두서니)",
-    "자근 (지치)",
-    "현삼"
-   ],
-   "answer": "천초근 (꼭두서니)",
-   "explanation": "Rubiae Radix — 꼭두서니과\n\n보기 풀이\n• 지유 (오이풀) → Sanguisorbae Radix — 장미과\n• 작약 → Paeoniae Radix — 작약과\n• 천초근 (꼭두서니) ✔ → Rubiae Radix — 꼭두서니과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 현삼 → Scrophulariae Radix — 현삼과\n\n핵심: Rubiae Radix = 천초근 (꼭두서니, 꼭두서니과)",
-   "id": 21
-  },
-  {
-   "question": "[25-2 38번 · Rhizoma] Gastrodiae Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "천골 (개연꽃)",
-    "천문동",
-    "천마",
-    "천남성",
-    "택사 (질경이택사)"
-   ],
-   "answer": "천마",
-   "explanation": "Gastrodiae Rhizoma — 난초과\n\n보기 풀이\n• 천골 (개연꽃) → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 ✔ → Gastrodiae Rhizoma — 난초과\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) → Alismatis Rhizoma — 택사과\n\n핵심: Gastrodiae Rhizoma = 천마 (천마, 난초과)",
-   "id": 22
-  },
-  {
-   "question": "[25-2 38번 · Rhizoma] Alismatis Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "천골 (개연꽃)",
-    "천문동",
-    "천마",
-    "천남성",
-    "택사 (질경이택사)"
-   ],
-   "answer": "택사 (질경이택사)",
-   "explanation": "Alismatis Rhizoma — 택사과\n\n보기 풀이\n• 천골 (개연꽃) → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 → Gastrodiae Rhizoma — 난초과\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) ✔ → Alismatis Rhizoma — 택사과\n\n핵심: Alismatis Rhizoma = 택사 (질경이택사, 택사과)",
-   "id": 23
-  },
-  {
-   "question": "[25-2 38번 · Rhizoma] Arisaematis Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "천골 (개연꽃)",
-    "천문동",
-    "천마",
-    "천남성",
-    "택사 (질경이택사)"
-   ],
-   "answer": "천남성",
-   "explanation": "Arisaematis Rhizoma — 천남성과\n\n보기 풀이\n• 천골 (개연꽃) → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 → Gastrodiae Rhizoma — 난초과\n• 천남성 ✔ → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) → Alismatis Rhizoma — 택사과\n\n핵심: Arisaematis Rhizoma = 천남성 (천남성, 천남성과)",
-   "id": 24
-  },
-  {
-   "question": "[25-2 38번 · Rhizoma] Nupharis Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "천골 (개연꽃)",
-    "천문동",
-    "천마",
-    "천남성",
-    "택사 (질경이택사)"
-   ],
-   "answer": "천골 (개연꽃)",
-   "explanation": "Nupharis Rhizoma — 수련과\n\n보기 풀이\n• 천골 (개연꽃) ✔ → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 → Gastrodiae Rhizoma — 난초과\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) → Alismatis Rhizoma — 택사과\n\n핵심: Nupharis Rhizoma = 천골 (개연꽃, 수련과)",
-   "id": 25
-  },
-  {
-   "question": "[25-2 38번 · Rhizoma] 천문동의 과명으로 옳은 것은?",
-   "choices": [
-    "Nymphaeaceae",
-    "Orchidaceae",
-    "Cyperaceae",
-    "Plantaginaceae",
-    "Liliaceae"
-   ],
-   "answer": "Liliaceae",
-   "explanation": "백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n보기 풀이\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Orchidaceae → 난초과 — 천마\n• Cyperaceae → 사초과 — 향부자\n• Plantaginaceae → 질경이과 — 차전자\n• Liliaceae ✔ → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n핵심: 천문동 = 백합과 Liliaceae",
-   "id": 26
-  },
-  {
-   "question": "[25-2 38번 · Rhizoma] 택사의 과명으로 옳은 것은?",
-   "choices": [
-    "Liliaceae",
-    "Alismataceae",
-    "Araceae",
-    "Asclepiadaceae",
-    "Scrophulariaceae"
-   ],
-   "answer": "Alismataceae",
-   "explanation": "택사과 — 택사\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Alismataceae ✔ → 택사과 — 택사\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Asclepiadaceae → 박주가리과 — 백미\n• Scrophulariaceae → 현삼과 — 지황·숙지황·현삼\n\n핵심: 택사 = 택사과 Alismataceae",
-   "id": 27
-  },
-  {
-   "question": "[25-2 38번 · Rhizoma] 천골의 과명으로 옳은 것은?",
-   "choices": [
-    "Liliaceae",
-    "Alismataceae",
-    "Nymphaeaceae",
-    "Boraginaceae",
-    "Zingiberaceae"
-   ],
-   "answer": "Nymphaeaceae",
-   "explanation": "수련과 — 천골·연자육\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Alismataceae → 택사과 — 택사\n• Nymphaeaceae ✔ → 수련과 — 천골·연자육\n• Boraginaceae → 지치과 — 자근\n• Zingiberaceae → 생강과 — 울금·건강·생강·아출\n\n핵심: 천골 = 수련과 Nymphaeaceae",
-   "id": 28
-  },
-  {
-   "question": "[25-2 38번 · Rhizoma] 천마의 과명으로 옳은 것은?",
-   "choices": [
-    "Nymphaeaceae",
-    "Araceae",
-    "Cupressaceae",
-    "Orchidaceae",
-    "Campanulaceae"
-   ],
-   "answer": "Orchidaceae",
-   "explanation": "난초과 — 천마\n\n보기 풀이\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Cupressaceae → 측백나무과 — 백자인\n• Orchidaceae ✔ → 난초과 — 천마\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n\n핵심: 천마 = 난초과 Orchidaceae",
-   "id": 29
-  },
-  {
-   "question": "[25-2 38번 · Rhizoma] 천남성의 과명으로 옳은 것은?",
-   "choices": [
-    "Araceae",
-    "Orchidaceae",
-    "Alismataceae",
-    "Dioscoreaceae",
-    "Loganiaceae"
-   ],
-   "answer": "Araceae",
-   "explanation": "천남성과 — 반하·석창포·천남성\n\n보기 풀이\n• Araceae ✔ → 천남성과 — 반하·석창포·천남성\n• Orchidaceae → 난초과 — 천마\n• Alismataceae → 택사과 — 택사\n• Dioscoreaceae → 마과 — 산약\n• Loganiaceae → 마전과 — 호미카\n\n핵심: 천남성 = 천남성과 Araceae",
-   "id": 30
   }
  ]
 }

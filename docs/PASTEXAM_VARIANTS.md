@@ -47,7 +47,7 @@ Fixed seeds: `rng = Random(20261220)` (question order, answer position), `rng2 =
 | `fam_auto(tag, drugs)` + `FAMSETS {no: "drug drug …"}` | after all groups: family question for every option drug of that 족보 question; 5 family choices = the drugs' own families + `difflib` look-alike family names | `fam:` |
 | `pick()` + `REV [(no, stem, answer, 4 others, core)]` | after all groups: the 족보 question **in the opposite direction** (usually compound → drug), + `latin_names` and `fam_auto` over those 5 drugs | `rv:` |
 | `into(no)` | re-opens an earlier group to append (used by FAMSETS, REV, "thin group" boosts) | |
-| `build()` | deletes and rewrites `decks/pharmacognosy-exv/`; packs groups in order into decks of ≤ 30 (`MAXQ`), never splitting a group ≤ 30 across decks; title `20{yy} 기말 개념화 NN · a~b번 (n문항)`; ids 1..n per deck; prints `⚠ 긴 정답` (answer ≥ 8 chars and > 1.4× the longest wrong option, Latin-name questions exempt); updates `index.json` | |
+| `build()` | deletes and rewrites `decks/pharmacognosy-exv/`; cuts each year's questions, in group order, into decks of exactly 20 (`MAXQ`, user 2026-12-20; a group may continue in the next deck); title `20{yy} 기말 개념화 NN · a~b번 (n문항)`; ids 1..n per deck; prints `⚠ 긴 정답` (answer ≥ 8 chars and > 1.4× the longest wrong option, Latin-name questions exempt) and `⚠ 답 단어 노출` (`leak()`: an answer word — English ≥4 letters, Korean ≥2 — appears in the stem and in no wrong option, e.g. "timosaponin의 계열 → Saponin"); updates `index.json` | |
 
 ## 4. Recipe for one group (the "same kit", applied to every 족보 question)
 Read the 족보 question and its `보기 풀이`, then write, in this order:
@@ -64,6 +64,7 @@ Group label tags seen in output: concept name (`황 화합물`, `지표성분` �
 
 ## 5. Checks after every build (all were run each batch)
 1. `python3 tools/pharmacognosy_axes/build_ax9.py` → note `N decks, M questions, 긴 정답 경고 K`; shorten answers or lengthen wrong ones until only unavoidable ones remain (2025-2 ends at 13: 확인시험 names like `Liebermann-Burchard 반응`, long Latin names).
+1-1. `답 단어 노출` must be 0: reword the stem (drop the family name 'X과', the compound name, the formula name that contains the answer; ask by Latin name instead of a Korean name that contains the answer).
 2. Count variant kinds per group (script below). The tail must not be thinner than the head.
 3. Review content per deck: no option that is also true (overlaps found: 지황/차전자 both catalpol, 황련/칼룸바 both palmatine → 칼룸바 shown as columbin), wrong facts (아마인 ≠ podophyllotoxin), answer not guessable from the wrong options alone.
 4. `python3 .github/scripts/check_decks.py` → `✅`.

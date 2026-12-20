@@ -1,280 +1,267 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-27",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 27 · 69~70번 (21문항)",
+ "title": "2025-2 기말 개념화 27 · 51~54번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 69번 · 효능] 자극성 거담(triterpene saponin)에 쓰는 생약은?",
+   "question": "[25-2 51번 · 갈화] 다음 중 황기에 대한 설명으로 옳은 것은?",
    "choices": [
-    "원지",
-    "감초",
-    "위령선",
-    "괄루근",
-    "토복령"
+    "숙취 해소(술독 푸는 처방)",
+    "발한·해열(감기 초기 처방의 군약)",
+    "지한·강장·이뇨",
+    "비위허약·식욕부진",
+    "목에 걸린 물고기 가시"
    ],
-   "answer": "원지",
-   "explanation": "원지과\n\n보기 풀이\n• 원지 ✔ → 원지과\n• 감초 → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   "answer": "지한·강장·이뇨",
+   "explanation": "황기 — 콩과\n\n보기 풀이\n• 숙취 해소(술독 푸는 처방) → 갈화 — 칡의 꽃 — tectorigenin\n• 발한·해열(감기 초기 처방의 군약) → 갈근 — 칡의 뿌리 — puerarin\n• 지한·강장·이뇨 ✔ → 황기 — 콩과\n• 비위허약·식욕부진 → 당삼 — 초롱꽃과\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
    "id": 1
   },
   {
-   "question": "[25-2 69번 · 효능] 여러 약을 조화·해독에 쓰는 생약은?",
+   "question": "[25-2 51번 · 갈화] 다음 중 갈근에 대한 설명으로 옳은 것은?",
    "choices": [
-    "원지",
-    "감초",
-    "위령선",
-    "괄루근",
-    "토복령"
+    "숙취 해소(술독 푸는 처방)",
+    "발한·해열(감기 초기 처방의 군약)",
+    "지한·강장·이뇨",
+    "비위허약·식욕부진",
+    "목에 걸린 물고기 가시"
    ],
-   "answer": "감초",
-   "explanation": "콩과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 ✔ → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   "answer": "발한·해열(감기 초기 처방의 군약)",
+   "explanation": "갈근 — 칡의 뿌리 — puerarin\n\n보기 풀이\n• 숙취 해소(술독 푸는 처방) → 갈화 — 칡의 꽃 — tectorigenin\n• 발한·해열(감기 초기 처방의 군약) ✔ → 갈근 — 칡의 뿌리 — puerarin\n• 지한·강장·이뇨 → 황기 — 콩과\n• 비위허약·식욕부진 → 당삼 — 초롱꽃과\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
    "id": 2
   },
   {
-   "question": "[25-2 69번 · 효능] 해열·지갈에 쓰는 생약은?",
+   "question": "[25-2 51번 · 갈화] Puerariae Radix의 생약명(기원식물)은?",
    "choices": [
-    "원지",
-    "감초",
-    "위령선",
-    "괄루근",
-    "토복령"
+    "갈화 (칡)",
+    "갈근 (칡)",
+    "황기",
+    "당삼",
+    "감초"
    ],
-   "answer": "괄루근",
-   "explanation": "박과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 ✔ → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   "answer": "갈근 (칡)",
+   "explanation": "Puerariae Radix — 콩과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) ✔ → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Puerariae Radix = 갈근 (칡, 콩과)",
    "id": 3
   },
   {
-   "question": "[25-2 69번 · 효능] 매독·수은 중독에 쓰는 생약은?",
+   "question": "[25-2 51번 · 갈화] Puerariae Flos의 생약명(기원식물)은?",
    "choices": [
-    "원지",
-    "감초",
-    "위령선",
-    "괄루근",
-    "토복령"
+    "갈화 (칡)",
+    "갈근 (칡)",
+    "황기",
+    "당삼",
+    "감초"
    ],
-   "answer": "토복령",
-   "explanation": "백합과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 ✔ → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   "answer": "갈화 (칡)",
+   "explanation": "Puerariae Flos — 콩과\n\n보기 풀이\n• 갈화 (칡) ✔ → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Puerariae Flos = 갈화 (칡, 콩과)",
    "id": 4
   },
   {
-   "question": "[25-2 69번 · 효능] 식초 추출물로 목에 걸린 생선뼈를 연화에 쓰는 생약은?",
+   "question": "[25-2 51번 · 갈화] Glycyrrhizae Radix et Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "원지",
-    "감초",
-    "위령선",
-    "괄루근",
-    "토복령"
+    "갈화 (칡)",
+    "갈근 (칡)",
+    "황기",
+    "당삼",
+    "감초"
    ],
-   "answer": "위령선",
-   "explanation": "미나리아재비과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 → 콩과\n• 위령선 ✔ → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   "answer": "감초",
+   "explanation": "Glycyrrhizae Radix et Rhizoma — 콩과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 ✔ → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Glycyrrhizae Radix et Rhizoma = 감초 (감초, 콩과)",
    "id": 5
   },
   {
-   "question": "[25-2 69번 · 효능] 다음 중 원지에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 51번 · 갈화] Codonopsis Pilosulae Radix의 생약명(기원식물)은?",
    "choices": [
-    "자극성 거담(triterpene saponin)",
-    "여러 약을 조화·해독",
-    "식초 추출물로 목에 걸린 생선뼈를 연화",
-    "해열·지갈",
-    "매독·수은 중독"
+    "갈화 (칡)",
+    "갈근 (칡)",
+    "황기",
+    "당삼",
+    "감초"
    ],
-   "answer": "자극성 거담(triterpene saponin)",
-   "explanation": "원지 — 원지과\n\n보기 풀이\n• 자극성 거담(triterpene saponin) ✔ → 원지 — 원지과\n• 여러 약을 조화·해독 → 감초 — 콩과\n• 식초 추출물로 목에 걸린 생선뼈를 연화 → 위령선 — 미나리아재비과\n• 해열·지갈 → 괄루근 — 박과\n• 매독·수은 중독 → 토복령 — 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   "answer": "당삼",
+   "explanation": "Codonopsis Pilosulae Radix — 초롱꽃과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 ✔ → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Codonopsis Pilosulae Radix = 당삼 (당삼, 초롱꽃과)",
    "id": 6
   },
   {
-   "question": "[25-2 69번 · 효능] 다음 중 괄루근에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 51번 · 갈화] Astragali Radix의 생약명(기원식물)은?",
    "choices": [
-    "자극성 거담(triterpene saponin)",
-    "여러 약을 조화·해독",
-    "식초 추출물로 목에 걸린 생선뼈를 연화",
-    "해열·지갈",
-    "매독·수은 중독"
+    "갈화 (칡)",
+    "갈근 (칡)",
+    "황기",
+    "당삼",
+    "감초"
    ],
-   "answer": "해열·지갈",
-   "explanation": "괄루근 — 박과\n\n보기 풀이\n• 자극성 거담(triterpene saponin) → 원지 — 원지과\n• 여러 약을 조화·해독 → 감초 — 콩과\n• 식초 추출물로 목에 걸린 생선뼈를 연화 → 위령선 — 미나리아재비과\n• 해열·지갈 ✔ → 괄루근 — 박과\n• 매독·수은 중독 → 토복령 — 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   "answer": "황기",
+   "explanation": "Astragali Radix — 콩과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 ✔ → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Astragali Radix = 황기 (황기, 콩과)",
    "id": 7
   },
   {
-   "question": "[25-2 69번 · 효능] 다음 중 위령선에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 52번 · 강장] 효능이 '강장·지한·이뇨, 보중익기탕'인 생약은?",
    "choices": [
-    "자극성 거담(triterpene saponin)",
-    "여러 약을 조화·해독",
-    "식초 추출물로 목에 걸린 생선뼈를 연화",
-    "해열·지갈",
-    "매독·수은 중독"
+    "작약",
+    "황기",
+    "당삼",
+    "토사자",
+    "파극천"
    ],
-   "answer": "식초 추출물로 목에 걸린 생선뼈를 연화",
-   "explanation": "위령선 — 미나리아재비과\n\n보기 풀이\n• 자극성 거담(triterpene saponin) → 원지 — 원지과\n• 여러 약을 조화·해독 → 감초 — 콩과\n• 식초 추출물로 목에 걸린 생선뼈를 연화 ✔ → 위령선 — 미나리아재비과\n• 해열·지갈 → 괄루근 — 박과\n• 매독·수은 중독 → 토복령 — 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   "answer": "황기",
+   "explanation": "콩과\n\n보기 풀이\n• 작약 → 작약과 — paeoniflorin\n• 황기 ✔ → 콩과\n• 당삼 → 초롱꽃과(만삼)\n• 토사자 → 메꽃과\n• 파극천 → 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 8
   },
   {
-   "question": "[25-2 69번 · 효능] 다음 중 토복령에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 52번 · 강장] 효능이 '수렴·진경·진통'인 생약은?",
    "choices": [
-    "자극성 거담(triterpene saponin)",
-    "여러 약을 조화·해독",
-    "식초 추출물로 목에 걸린 생선뼈를 연화",
-    "해열·지갈",
-    "매독·수은 중독"
+    "작약",
+    "황기",
+    "당삼",
+    "토사자",
+    "파극천"
    ],
-   "answer": "매독·수은 중독",
-   "explanation": "토복령 — 백합과\n\n보기 풀이\n• 자극성 거담(triterpene saponin) → 원지 — 원지과\n• 여러 약을 조화·해독 → 감초 — 콩과\n• 식초 추출물로 목에 걸린 생선뼈를 연화 → 위령선 — 미나리아재비과\n• 해열·지갈 → 괄루근 — 박과\n• 매독·수은 중독 ✔ → 토복령 — 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   "answer": "작약",
+   "explanation": "작약과 — paeoniflorin\n\n보기 풀이\n• 작약 ✔ → 작약과 — paeoniflorin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과(만삼)\n• 토사자 → 메꽃과\n• 파극천 → 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 9
   },
   {
-   "question": "[25-2 69번 · 효능] 다음 중 감초에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 52번 · 강장] 효능이 '자양강장(씨)'인 생약은?",
    "choices": [
-    "자극성 거담(triterpene saponin)",
-    "여러 약을 조화·해독",
-    "식초 추출물로 목에 걸린 생선뼈를 연화",
-    "해열·지갈",
-    "매독·수은 중독"
+    "작약",
+    "황기",
+    "당삼",
+    "토사자",
+    "파극천"
    ],
-   "answer": "여러 약을 조화·해독",
-   "explanation": "감초 — 콩과\n\n보기 풀이\n• 자극성 거담(triterpene saponin) → 원지 — 원지과\n• 여러 약을 조화·해독 ✔ → 감초 — 콩과\n• 식초 추출물로 목에 걸린 생선뼈를 연화 → 위령선 — 미나리아재비과\n• 해열·지갈 → 괄루근 — 박과\n• 매독·수은 중독 → 토복령 — 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   "answer": "토사자",
+   "explanation": "메꽃과\n\n보기 풀이\n• 작약 → 작약과 — paeoniflorin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과(만삼)\n• 토사자 ✔ → 메꽃과\n• 파극천 → 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 10
   },
   {
-   "question": "[25-2 69번 · 효능] Polygalae Radix의 생약명(기원식물)은?",
+   "question": "[25-2 52번 · 강장] 효능이 '강장 → 양위·각기'인 생약은?",
    "choices": [
-    "원지",
-    "감초",
-    "위령선 (으아리)",
-    "괄루근 (하눌타리)",
-    "세네가"
+    "작약",
+    "황기",
+    "당삼",
+    "토사자",
+    "파극천"
    ],
-   "answer": "원지",
-   "explanation": "Polygalae Radix — 원지과\n\n보기 풀이\n• 원지 ✔ → Polygalae Radix — 원지과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n• 괄루근 (하눌타리) → Trichosanthis Radix — 박과\n• 세네가 → Senegae Radix — 원지과\n\n핵심: Polygalae Radix = 원지 (원지, 원지과)",
+   "answer": "파극천",
+   "explanation": "꼭두서니과\n\n보기 풀이\n• 작약 → 작약과 — paeoniflorin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과(만삼)\n• 토사자 → 메꽃과\n• 파극천 ✔ → 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 11
   },
   {
-   "question": "[25-2 70번 · 성분] berberine을 가진 생약은?",
+   "question": "[25-2 52번 · 강장] 효능이 '비위허약 → 식욕부진·설사·사지무력'인 생약은?",
    "choices": [
-    "해방풍",
-    "황련",
-    "현호색",
-    "향부자",
-    "방풍"
+    "작약",
+    "황기",
+    "당삼",
+    "토사자",
+    "파극천"
    ],
-   "answer": "황련",
-   "explanation": "미나리아재비과\n\n보기 풀이\n• 해방풍 → 산형과(갯방풍)\n• 황련 ✔ → 미나리아재비과\n• 현호색 → 양귀비과\n• 향부자 → 사초과\n• 방풍 → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
+   "answer": "당삼",
+   "explanation": "초롱꽃과(만삼)\n\n보기 풀이\n• 작약 → 작약과 — paeoniflorin\n• 황기 → 콩과\n• 당삼 ✔ → 초롱꽃과(만삼)\n• 토사자 → 메꽃과\n• 파극천 → 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 12
   },
   {
-   "question": "[25-2 70번 · 성분] visamminol(chromone)을 가진 생약은?",
+   "question": "[25-2 52번 · 강장] 다음 중 파극천에 대한 설명으로 옳은 것은?",
    "choices": [
-    "해방풍",
-    "황련",
-    "현호색",
-    "향부자",
-    "방풍"
+    "수렴·진경·진통",
+    "강장·지한·이뇨, 보중익기탕",
+    "비위허약 → 식욕부진·설사·사지무력",
+    "자양강장(씨)",
+    "강장 → 양위·각기"
    ],
-   "answer": "방풍",
-   "explanation": "산형과\n\n보기 풀이\n• 해방풍 → 산형과(갯방풍)\n• 황련 → 미나리아재비과\n• 현호색 → 양귀비과\n• 향부자 → 사초과\n• 방풍 ✔ → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
+   "answer": "강장 → 양위·각기",
+   "explanation": "파극천 — 꼭두서니과\n\n보기 풀이\n• 수렴·진경·진통 → 작약 — 작약과 — paeoniflorin\n• 강장·지한·이뇨, 보중익기탕 → 황기 — 콩과\n• 비위허약 → 식욕부진·설사·사지무력 → 당삼 — 초롱꽃과(만삼)\n• 자양강장(씨) → 토사자 — 메꽃과\n• 강장 → 양위·각기 ✔ → 파극천 — 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 13
   },
   {
-   "question": "[25-2 70번 · 성분] corydaline을 가진 생약은?",
+   "question": "[25-2 52번 · 강장] 다음 중 토사자에 대한 설명으로 옳은 것은?",
    "choices": [
-    "해방풍",
-    "황련",
-    "현호색",
-    "향부자",
-    "방풍"
+    "수렴·진경·진통",
+    "강장·지한·이뇨, 보중익기탕",
+    "비위허약 → 식욕부진·설사·사지무력",
+    "자양강장(씨)",
+    "강장 → 양위·각기"
    ],
-   "answer": "현호색",
-   "explanation": "양귀비과\n\n보기 풀이\n• 해방풍 → 산형과(갯방풍)\n• 황련 → 미나리아재비과\n• 현호색 ✔ → 양귀비과\n• 향부자 → 사초과\n• 방풍 → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
+   "answer": "자양강장(씨)",
+   "explanation": "토사자 — 메꽃과\n\n보기 풀이\n• 수렴·진경·진통 → 작약 — 작약과 — paeoniflorin\n• 강장·지한·이뇨, 보중익기탕 → 황기 — 콩과\n• 비위허약 → 식욕부진·설사·사지무력 → 당삼 — 초롱꽃과(만삼)\n• 자양강장(씨) ✔ → 토사자 — 메꽃과\n• 강장 → 양위·각기 → 파극천 — 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 14
   },
   {
-   "question": "[25-2 70번 · 성분] falcarindiol(polyacetylene)을 가진 생약은?",
+   "question": "[25-2 52번 · 강장] 다음 중 작약에 대한 설명으로 옳은 것은?",
    "choices": [
-    "해방풍",
-    "황련",
-    "현호색",
-    "향부자",
-    "방풍"
+    "수렴·진경·진통",
+    "강장·지한·이뇨, 보중익기탕",
+    "비위허약 → 식욕부진·설사·사지무력",
+    "자양강장(씨)",
+    "강장 → 양위·각기"
    ],
-   "answer": "해방풍",
-   "explanation": "산형과(갯방풍)\n\n보기 풀이\n• 해방풍 ✔ → 산형과(갯방풍)\n• 황련 → 미나리아재비과\n• 현호색 → 양귀비과\n• 향부자 → 사초과\n• 방풍 → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
+   "answer": "수렴·진경·진통",
+   "explanation": "작약 — 작약과 — paeoniflorin\n\n보기 풀이\n• 수렴·진경·진통 ✔ → 작약 — 작약과 — paeoniflorin\n• 강장·지한·이뇨, 보중익기탕 → 황기 — 콩과\n• 비위허약 → 식욕부진·설사·사지무력 → 당삼 — 초롱꽃과(만삼)\n• 자양강장(씨) → 토사자 — 메꽃과\n• 강장 → 양위·각기 → 파극천 — 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 15
   },
   {
-   "question": "[25-2 70번 · 성분] cyperene을 가진 생약은?",
+   "question": "[25-2 52번 · 강장] 다음 중 황기에 대한 설명으로 옳은 것은?",
    "choices": [
-    "해방풍",
-    "황련",
-    "현호색",
-    "향부자",
-    "방풍"
+    "수렴·진경·진통",
+    "강장·지한·이뇨, 보중익기탕",
+    "비위허약 → 식욕부진·설사·사지무력",
+    "자양강장(씨)",
+    "강장 → 양위·각기"
    ],
-   "answer": "향부자",
-   "explanation": "사초과\n\n보기 풀이\n• 해방풍 → 산형과(갯방풍)\n• 황련 → 미나리아재비과\n• 현호색 → 양귀비과\n• 향부자 ✔ → 사초과\n• 방풍 → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
+   "answer": "강장·지한·이뇨, 보중익기탕",
+   "explanation": "황기 — 콩과\n\n보기 풀이\n• 수렴·진경·진통 → 작약 — 작약과 — paeoniflorin\n• 강장·지한·이뇨, 보중익기탕 ✔ → 황기 — 콩과\n• 비위허약 → 식욕부진·설사·사지무력 → 당삼 — 초롱꽃과(만삼)\n• 자양강장(씨) → 토사자 — 메꽃과\n• 강장 → 양위·각기 → 파극천 — 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 16
   },
   {
-   "question": "[25-2 70번 · 성분] 다음 중 해방풍에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 52번 · 강장] 다음 중 당삼에 대한 설명으로 옳은 것은?",
    "choices": [
-    "falcarindiol(polyacetylene)",
-    "berberine",
-    "corydaline",
-    "cyperene",
-    "visamminol(chromone)"
+    "수렴·진경·진통",
+    "강장·지한·이뇨, 보중익기탕",
+    "비위허약 → 식욕부진·설사·사지무력",
+    "자양강장(씨)",
+    "강장 → 양위·각기"
    ],
-   "answer": "falcarindiol(polyacetylene)",
-   "explanation": "해방풍 — 산형과(갯방풍)\n\n보기 풀이\n• falcarindiol(polyacetylene) ✔ → 해방풍 — 산형과(갯방풍)\n• berberine → 황련 — 미나리아재비과\n• corydaline → 현호색 — 양귀비과\n• cyperene → 향부자 — 사초과\n• visamminol(chromone) → 방풍 — 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
+   "answer": "비위허약 → 식욕부진·설사·사지무력",
+   "explanation": "당삼 — 초롱꽃과(만삼)\n\n보기 풀이\n• 수렴·진경·진통 → 작약 — 작약과 — paeoniflorin\n• 강장·지한·이뇨, 보중익기탕 → 황기 — 콩과\n• 비위허약 → 식욕부진·설사·사지무력 ✔ → 당삼 — 초롱꽃과(만삼)\n• 자양강장(씨) → 토사자 — 메꽃과\n• 강장 → 양위·각기 → 파극천 — 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 17
   },
   {
-   "question": "[25-2 70번 · 성분] 다음 중 황련에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 52번 · 과명] 토사자의 과명으로 옳은 것은?",
    "choices": [
-    "falcarindiol(polyacetylene)",
-    "berberine",
-    "corydaline",
-    "cyperene",
-    "visamminol(chromone)"
+    "Convolvulaceae",
+    "Campanulaceae",
+    "Rubiaceae",
+    "Aristolochiaceae",
+    "Polygonaceae"
    ],
-   "answer": "berberine",
-   "explanation": "황련 — 미나리아재비과\n\n보기 풀이\n• falcarindiol(polyacetylene) → 해방풍 — 산형과(갯방풍)\n• berberine ✔ → 황련 — 미나리아재비과\n• corydaline → 현호색 — 양귀비과\n• cyperene → 향부자 — 사초과\n• visamminol(chromone) → 방풍 — 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
+   "answer": "Convolvulaceae",
+   "explanation": "메꽃과 — 견우자·토사자\n\n보기 풀이\n• Convolvulaceae ✔ → 메꽃과 — 견우자·토사자\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Aristolochiaceae → 쥐방울덩굴과 — 세신\n• Polygonaceae → 마디풀과 — 하수오·대황\n\n핵심: 토사자 = 메꽃과 Convolvulaceae",
    "id": 18
   },
   {
-   "question": "[25-2 70번 · 성분] 다음 중 방풍에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 54번 · 대산] 건강(말린 생강)에 많은 매운맛 성분은?",
    "choices": [
-    "falcarindiol(polyacetylene)",
-    "berberine",
-    "corydaline",
-    "cyperene",
-    "visamminol(chromone)"
+    "allicin",
+    "alliin",
+    "zingiberene",
+    "gingerol",
+    "shogaol"
    ],
-   "answer": "visamminol(chromone)",
-   "explanation": "방풍 — 산형과\n\n보기 풀이\n• falcarindiol(polyacetylene) → 해방풍 — 산형과(갯방풍)\n• berberine → 황련 — 미나리아재비과\n• corydaline → 현호색 — 양귀비과\n• cyperene → 향부자 — 사초과\n• visamminol(chromone) ✔ → 방풍 — 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
+   "answer": "shogaol",
+   "explanation": "gingerol 탈수\n\n보기 풀이\n• allicin → alliin → alliinase → allicin\n• alliin → 효소로 allicin이 됨\n• zingiberene → sesquiterpene\n• gingerol → 건조 → shogaol\n• shogaol ✔ → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
    "id": 19
   },
   {
-   "question": "[25-2 70번 · 성분] 다음 중 현호색에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 54번 · 대산] 마늘의 냄새 없는 황 함유 전구체는?",
    "choices": [
-    "falcarindiol(polyacetylene)",
-    "berberine",
-    "corydaline",
-    "cyperene",
-    "visamminol(chromone)"
+    "allicin",
+    "alliin",
+    "zingiberene",
+    "gingerol",
+    "shogaol"
    ],
-   "answer": "corydaline",
-   "explanation": "현호색 — 양귀비과\n\n보기 풀이\n• falcarindiol(polyacetylene) → 해방풍 — 산형과(갯방풍)\n• berberine → 황련 — 미나리아재비과\n• corydaline ✔ → 현호색 — 양귀비과\n• cyperene → 향부자 — 사초과\n• visamminol(chromone) → 방풍 — 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
+   "answer": "alliin",
+   "explanation": "효소로 allicin이 됨\n\n보기 풀이\n• allicin → alliin → alliinase → allicin\n• alliin ✔ → 효소로 allicin이 됨\n• zingiberene → sesquiterpene\n• gingerol → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
    "id": 20
-  },
-  {
-   "question": "[25-2 70번 · 성분] 다음 중 향부자에 대한 설명으로 옳은 것은?",
-   "choices": [
-    "falcarindiol(polyacetylene)",
-    "berberine",
-    "corydaline",
-    "cyperene",
-    "visamminol(chromone)"
-   ],
-   "answer": "cyperene",
-   "explanation": "향부자 — 사초과\n\n보기 풀이\n• falcarindiol(polyacetylene) → 해방풍 — 산형과(갯방풍)\n• berberine → 황련 — 미나리아재비과\n• corydaline → 현호색 — 양귀비과\n• cyperene ✔ → 향부자 — 사초과\n• visamminol(chromone) → 방풍 — 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
-   "id": 21
   }
  ]
 }

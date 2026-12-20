@@ -1,8 +1,86 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-08",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 08 · 14~14번 (19문항)",
+ "title": "2025-2 기말 개념화 08 · 13~14번 (20문항)",
  "questions": [
+  {
+   "question": "[25-2 13번 · 과명] 원지의 과명으로 옳은 것은?",
+   "choices": [
+    "Ranunculaceae",
+    "Rutaceae",
+    "Compositae",
+    "Campanulaceae",
+    "Polygalaceae"
+   ],
+   "answer": "Polygalaceae",
+   "explanation": "원지과 — 세네가·원지\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Compositae → 국화과 — 목향·백출·창출\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Polygalaceae ✔ → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 원지 = 원지과 Polygalaceae",
+   "id": 1
+  },
+  {
+   "question": "[25-2 13번 · 과명] 부자의 과명으로 옳은 것은?",
+   "choices": [
+    "Ranunculaceae",
+    "Rutaceae",
+    "Rubiaceae",
+    "Menispermaceae",
+    "Gramineae"
+   ],
+   "answer": "Ranunculaceae",
+   "explanation": "미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n보기 풀이\n• Ranunculaceae ✔ → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Gramineae → 벼과 — 노근·모근·의이인\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 = 미나리아재비과 Ranunculaceae",
+   "id": 2
+  },
+  {
+   "question": "[25-2 13번 · 과명] 승마의 과명으로 옳은 것은?",
+   "choices": [
+    "Rutaceae",
+    "Rubiaceae",
+    "Araceae",
+    "Cruciferae",
+    "Ranunculaceae"
+   ],
+   "answer": "Ranunculaceae",
+   "explanation": "미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n보기 풀이\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Ranunculaceae ✔ → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 승마 = 미나리아재비과 Ranunculaceae",
+   "id": 3
+  },
+  {
+   "question": "[25-2 13번 · 과명] 초오의 과명으로 옳은 것은?",
+   "choices": [
+    "Rutaceae",
+    "Rubiaceae",
+    "Liliaceae",
+    "Ranunculaceae",
+    "Aristolochiaceae"
+   ],
+   "answer": "Ranunculaceae",
+   "explanation": "미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n보기 풀이\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Ranunculaceae ✔ → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Aristolochiaceae → 쥐방울덩굴과 — 세신\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 초오 = 미나리아재비과 Ranunculaceae",
+   "id": 4
+  },
+  {
+   "question": "[25-2 13번 · 과명] 천오의 과명으로 옳은 것은?",
+   "choices": [
+    "Rutaceae",
+    "Rubiaceae",
+    "Valerianaceae",
+    "Ranunculaceae",
+    "Flacourtiaceae"
+   ],
+   "answer": "Ranunculaceae",
+   "explanation": "미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n보기 풀이\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Valerianaceae → 마타리과 — 길초근\n• Ranunculaceae ✔ → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Flacourtiaceae → 이나무과 — 대풍자\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 천오 = 미나리아재비과 Ranunculaceae",
+   "id": 5
+  },
+  {
+   "question": "[25-2 13번 · 과명] Rubiaceae와 Rutaceae의 한글 과명이 바르게 짝지어진 것은?",
+   "choices": [
+    "Rubiaceae 꼭두서니과 / Rutaceae 운향과",
+    "Rubiaceae 운향과 / Rutaceae 꼭두서니과",
+    "Rubiaceae 마디풀과 / Rutaceae 원지과",
+    "Rubiaceae 미나리아재비과 / Rutaceae 운향과",
+    "Rubiaceae 꼭두서니과 / Rutaceae 원지과"
+   ],
+   "answer": "Rubiaceae 꼭두서니과 / Rutaceae 운향과",
+   "explanation": "Rubia(꼭두서니) → Rubiaceae, Ruta(운향) → Rutaceae\n\n보기 풀이\n• Rubiaceae 꼭두서니과 / Rutaceae 운향과 ✔ → Rubia(꼭두서니) → Rubiaceae, Ruta(운향) → Rutaceae\n• Rubiaceae 운향과 / Rutaceae 꼭두서니과 → 거꾸로\n• Rubiaceae 마디풀과 / Rutaceae 원지과 → 마디풀과 = Polygonaceae, 원지과 = Polygalaceae\n• Rubiaceae 미나리아재비과 / Rutaceae 운향과 → 미나리아재비과 = Ranunculaceae\n• Rubiaceae 꼭두서니과 / Rutaceae 원지과 → 원지과 = Polygalaceae\n\n핵심: Rubiaceae 꼭두서니(천초근·토근·파극천·커피두) / Polygonaceae 마디풀(대황·하수오) / Polygalaceae 원지(원지·세네가)",
+   "id": 6
+  },
   {
    "question": "[25-2 14번 · 효능] 살충제로 쓰는 생약은?",
    "choices": [
@@ -14,7 +92,7 @@
    ],
    "answer": "데리스근",
    "explanation": "rotenone → 살충(여로도 살충)\n\n보기 풀이\n• 길초근 → kessylglycol diacetate·valerenic acid → 진정·항불안\n• 데리스근 ✔ → rotenone → 살충(여로도 살충)\n• 용담 → gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 목향 → 정유(costunolide 등) → 방향성 건위(백출·창출·오약도). 쓴 sesquiterpene lactone도 있지만 교재 분류는 방향성 — 고미건위 아님\n• 당귀 → 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
-   "id": 1
+   "id": 7
   },
   {
    "question": "[25-2 14번 · 효능] 진정제로 쓰는 생약은?",
@@ -27,7 +105,7 @@
    ],
    "answer": "길초근",
    "explanation": "kessylglycol diacetate·valerenic acid → 진정·항불안\n\n보기 풀이\n• 길초근 ✔ → kessylglycol diacetate·valerenic acid → 진정·항불안\n• 데리스근 → rotenone → 살충(여로도 살충)\n• 용담 → gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 목향 → 정유(costunolide 등) → 방향성 건위(백출·창출·오약도). 쓴 sesquiterpene lactone도 있지만 교재 분류는 방향성 — 고미건위 아님\n• 당귀 → 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
-   "id": 2
+   "id": 8
   },
   {
    "question": "[25-2 14번 · 효능] 고미건위제로 쓰는 생약은?",
@@ -40,7 +118,7 @@
    ],
    "answer": "용담",
    "explanation": "gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n\n보기 풀이\n• 길초근 → kessylglycol diacetate·valerenic acid → 진정·항불안\n• 데리스근 → rotenone → 살충(여로도 살충)\n• 용담 ✔ → gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 목향 → 정유(costunolide 등) → 방향성 건위(백출·창출·오약도). 쓴 sesquiterpene lactone도 있지만 교재 분류는 방향성 — 고미건위 아님\n• 당귀 → 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
-   "id": 3
+   "id": 9
   },
   {
    "question": "[25-2 14번 · 효능] 보혈제로 쓰는 생약은?",
@@ -53,7 +131,7 @@
    ],
    "answer": "당귀",
    "explanation": "보혈 → 월경불순·빈혈(숙지황도)\n\n보기 풀이\n• 길초근 → kessylglycol diacetate·valerenic acid → 진정·항불안\n• 데리스근 → rotenone → 살충(여로도 살충)\n• 용담 → gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 목향 → 정유(costunolide 등) → 방향성 건위(백출·창출·오약도). 쓴 sesquiterpene lactone도 있지만 교재 분류는 방향성 — 고미건위 아님\n• 당귀 ✔ → 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
-   "id": 4
+   "id": 10
   },
   {
    "question": "[25-2 14번 · 효능] 방향성 건위제로 쓰는 생약은?",
@@ -66,7 +144,7 @@
    ],
    "answer": "목향",
    "explanation": "정유(costunolide 등) → 방향성 건위(백출·창출·오약도). 쓴 sesquiterpene lactone도 있지만 교재 분류는 방향성 — 고미건위 아님\n\n보기 풀이\n• 길초근 → kessylglycol diacetate·valerenic acid → 진정·항불안\n• 데리스근 → rotenone → 살충(여로도 살충)\n• 용담 → gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 목향 ✔ → 정유(costunolide 등) → 방향성 건위(백출·창출·오약도). 쓴 sesquiterpene lactone도 있지만 교재 분류는 방향성 — 고미건위 아님\n• 당귀 → 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
-   "id": 5
+   "id": 11
   },
   {
    "question": "[25-2 14번 · 효능] 다음 중 용담에 대한 설명으로 옳은 것은?",
@@ -79,7 +157,7 @@
    ],
    "answer": "고미건위제",
    "explanation": "용담 — gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n\n보기 풀이\n• 진정제 → 길초근 — kessylglycol diacetate·valerenic acid → 진정·항불안\n• 살충제 → 데리스근 — rotenone → 살충(여로도 살충)\n• 고미건위제 ✔ → 용담 — gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 방향성 건위제 → 목향 — 정유(costunolide 등) → 방향성 건위(백출·창출·오약도). 쓴 sesquiterpene lactone도 있지만 교재 분류는 방향성 — 고미건위 아님\n• 보혈제 → 당귀 — 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
-   "id": 6
+   "id": 12
   },
   {
    "question": "[25-2 14번 · 효능] 다음 중 데리스근에 대한 설명으로 옳은 것은?",
@@ -92,7 +170,7 @@
    ],
    "answer": "살충제",
    "explanation": "데리스근 — rotenone → 살충(여로도 살충)\n\n보기 풀이\n• 진정제 → 길초근 — kessylglycol diacetate·valerenic acid → 진정·항불안\n• 살충제 ✔ → 데리스근 — rotenone → 살충(여로도 살충)\n• 고미건위제 → 용담 — gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 방향성 건위제 → 목향 — 정유(costunolide 등) → 방향성 건위(백출·창출·오약도). 쓴 sesquiterpene lactone도 있지만 교재 분류는 방향성 — 고미건위 아님\n• 보혈제 → 당귀 — 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
-   "id": 7
+   "id": 13
   },
   {
    "question": "[25-2 14번 · 효능] 다음 중 길초근에 대한 설명으로 옳은 것은?",
@@ -105,7 +183,7 @@
    ],
    "answer": "진정제",
    "explanation": "길초근 — kessylglycol diacetate·valerenic acid → 진정·항불안\n\n보기 풀이\n• 진정제 ✔ → 길초근 — kessylglycol diacetate·valerenic acid → 진정·항불안\n• 살충제 → 데리스근 — rotenone → 살충(여로도 살충)\n• 고미건위제 → 용담 — gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 방향성 건위제 → 목향 — 정유(costunolide 등) → 방향성 건위(백출·창출·오약도). 쓴 sesquiterpene lactone도 있지만 교재 분류는 방향성 — 고미건위 아님\n• 보혈제 → 당귀 — 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
-   "id": 8
+   "id": 14
   },
   {
    "question": "[25-2 14번 · 효능] 다음 중 목향에 대한 설명으로 옳은 것은?",
@@ -118,7 +196,7 @@
    ],
    "answer": "방향성 건위제",
    "explanation": "목향 — 정유(costunolide 등) → 방향성 건위(백출·창출·오약도). 쓴 sesquiterpene lactone도 있지만 교재 분류는 방향성 — 고미건위 아님\n\n보기 풀이\n• 진정제 → 길초근 — kessylglycol diacetate·valerenic acid → 진정·항불안\n• 살충제 → 데리스근 — rotenone → 살충(여로도 살충)\n• 고미건위제 → 용담 — gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 방향성 건위제 ✔ → 목향 — 정유(costunolide 등) → 방향성 건위(백출·창출·오약도). 쓴 sesquiterpene lactone도 있지만 교재 분류는 방향성 — 고미건위 아님\n• 보혈제 → 당귀 — 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
-   "id": 9
+   "id": 15
   },
   {
    "question": "[25-2 14번 · 효능] 다음 중 당귀에 대한 설명으로 옳은 것은?",
@@ -131,7 +209,7 @@
    ],
    "answer": "보혈제",
    "explanation": "당귀 — 보혈 → 월경불순·빈혈(숙지황도)\n\n보기 풀이\n• 진정제 → 길초근 — kessylglycol diacetate·valerenic acid → 진정·항불안\n• 살충제 → 데리스근 — rotenone → 살충(여로도 살충)\n• 고미건위제 → 용담 — gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 방향성 건위제 → 목향 — 정유(costunolide 등) → 방향성 건위(백출·창출·오약도). 쓴 sesquiterpene lactone도 있지만 교재 분류는 방향성 — 고미건위 아님\n• 보혈제 ✔ → 당귀 — 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
-   "id": 10
+   "id": 16
   },
   {
    "question": "[25-2 14번 · 효능] 길초근의 진정 성분은?",
@@ -144,7 +222,7 @@
    ],
    "answer": "valerenic acid",
    "explanation": "길초근 sesquiterpene — 진정·항불안(kessylglycol diacetate도)\n\n보기 풀이\n• valerenic acid ✔ → 길초근 sesquiterpene — 진정·항불안(kessylglycol diacetate도)\n• rotenone → 데리스근 — 살충\n• gentiopicroside → 용담 — 쓴맛, 고미건위\n• costunolide → 목향 sesquiterpene lactone — 방향성 건위\n• ligustilide → 당귀·천궁 phthalide\n\n핵심: 길초근 = 마타리과, valerenic acid → 진정",
-   "id": 11
+   "id": 17
   },
   {
    "question": "[25-2 14번 · 효능] Valerianae Radix et Rhizoma의 생약명(기원식물)은?",
@@ -157,7 +235,7 @@
    ],
    "answer": "길초근 (쥐오줌풀)",
    "explanation": "Valerianae Radix et Rhizoma — 마타리과\n\n보기 풀이\n• 길초근 (쥐오줌풀) ✔ → Valerianae Radix et Rhizoma — 마타리과\n• 데리스근 (데리스) → Tuba Radix — 콩과\n• 용담 → Gentianae Scabrae Radix et Rhizoma — 용담과\n• 목향 → Aucklandiae Radix — 국화과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n\n핵심: Valerianae Radix et Rhizoma = 길초근 (쥐오줌풀, 마타리과)",
-   "id": 12
+   "id": 18
   },
   {
    "question": "[25-2 14번 · 효능] Aucklandiae Radix의 생약명(기원식물)은?",
@@ -170,7 +248,7 @@
    ],
    "answer": "목향",
    "explanation": "Aucklandiae Radix — 국화과\n\n보기 풀이\n• 길초근 (쥐오줌풀) → Valerianae Radix et Rhizoma — 마타리과\n• 데리스근 (데리스) → Tuba Radix — 콩과\n• 용담 → Gentianae Scabrae Radix et Rhizoma — 용담과\n• 목향 ✔ → Aucklandiae Radix — 국화과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n\n핵심: Aucklandiae Radix = 목향 (목향, 국화과)",
-   "id": 13
+   "id": 19
   },
   {
    "question": "[25-2 14번 · 효능] Tuba Radix의 생약명(기원식물)은?",
@@ -183,72 +261,7 @@
    ],
    "answer": "데리스근 (데리스)",
    "explanation": "Tuba Radix — 콩과\n\n보기 풀이\n• 길초근 (쥐오줌풀) → Valerianae Radix et Rhizoma — 마타리과\n• 데리스근 (데리스) ✔ → Tuba Radix — 콩과\n• 용담 → Gentianae Scabrae Radix et Rhizoma — 용담과\n• 목향 → Aucklandiae Radix — 국화과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n\n핵심: Tuba Radix = 데리스근 (데리스, 콩과)",
-   "id": 14
-  },
-  {
-   "question": "[25-2 14번 · 효능] Gentianae Scabrae Radix et Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "길초근 (쥐오줌풀)",
-    "데리스근 (데리스)",
-    "용담",
-    "목향",
-    "당귀 (참당귀)"
-   ],
-   "answer": "용담",
-   "explanation": "Gentianae Scabrae Radix et Rhizoma — 용담과\n\n보기 풀이\n• 길초근 (쥐오줌풀) → Valerianae Radix et Rhizoma — 마타리과\n• 데리스근 (데리스) → Tuba Radix — 콩과\n• 용담 ✔ → Gentianae Scabrae Radix et Rhizoma — 용담과\n• 목향 → Aucklandiae Radix — 국화과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n\n핵심: Gentianae Scabrae Radix et Rhizoma = 용담 (용담, 용담과)",
-   "id": 15
-  },
-  {
-   "question": "[25-2 14번 · 과명] 목향의 과명으로 옳은 것은?",
-   "choices": [
-    "Leguminosae",
-    "Umbelliferae",
-    "Asclepiadaceae",
-    "Cruciferae",
-    "Compositae"
-   ],
-   "answer": "Compositae",
-   "explanation": "국화과 — 목향·백출·창출\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Asclepiadaceae → 박주가리과 — 백미\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Compositae ✔ → 국화과 — 목향·백출·창출\n\n핵심: 목향 = 국화과 Compositae",
-   "id": 16
-  },
-  {
-   "question": "[25-2 14번 · 과명] 길초근의 과명으로 옳은 것은?",
-   "choices": [
-    "Leguminosae",
-    "Valerianaceae",
-    "Compositae",
-    "Cucurbitaceae",
-    "Convolvulaceae"
-   ],
-   "answer": "Valerianaceae",
-   "explanation": "마타리과 — 길초근\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Valerianaceae ✔ → 마타리과 — 길초근\n• Compositae → 국화과 — 목향·백출·창출\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n• Convolvulaceae → 메꽃과 — 견우자·토사자\n\n핵심: 길초근 = 마타리과 Valerianaceae",
-   "id": 17
-  },
-  {
-   "question": "[25-2 14번 · 과명] 용담의 과명으로 옳은 것은?",
-   "choices": [
-    "Valerianaceae",
-    "Compositae",
-    "Linaceae",
-    "Gentianaceae",
-    "Nymphaeaceae"
-   ],
-   "answer": "Gentianaceae",
-   "explanation": "용담과 — 용담·겐티아나근·진교\n\n보기 풀이\n• Valerianaceae → 마타리과 — 길초근\n• Compositae → 국화과 — 목향·백출·창출\n• Linaceae → 아마과 — 아마인\n• Gentianaceae ✔ → 용담과 — 용담·겐티아나근·진교\n• Nymphaeaceae → 수련과 — 천골·연자육\n\n핵심: 용담 = 용담과 Gentianaceae",
-   "id": 18
-  },
-  {
-   "question": "[25-2 14번 · 과명] 당귀의 과명으로 옳은 것은?",
-   "choices": [
-    "Leguminosae",
-    "Gentianaceae",
-    "Rubiaceae",
-    "Apocynaceae",
-    "Umbelliferae"
-   ],
-   "answer": "Umbelliferae",
-   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Gentianaceae → 용담과 — 용담·겐티아나근·진교\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Apocynaceae → 협죽도과 — 인도사목·스트로판투스\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n핵심: 당귀 = 산형과 Umbelliferae",
-   "id": 19
+   "id": 20
   }
  ]
 }

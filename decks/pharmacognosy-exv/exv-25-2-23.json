@@ -1,358 +1,267 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-23",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 23 · 50~51번 (27문항)",
+ "title": "2025-2 기말 개념화 23 · 42~45번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 50번 · 적응증] 불면·불안(진정)에 쓰는 생약은?",
+   "question": "[25-2 42~43번 · 과명] 창출의 과명으로 옳은 것은?",
    "choices": [
-    "천남성",
-    "파극천",
-    "토복령",
-    "길초근",
-    "대풍자"
+    "Liliaceae",
+    "Araliaceae",
+    "Asclepiadaceae",
+    "Papaveraceae",
+    "Compositae"
    ],
-   "answer": "길초근",
-   "explanation": "마타리과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 ✔ → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "Compositae",
+   "explanation": "국화과 — 목향·백출·창출\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Araliaceae → 두릅나무과 — 독활·삼칠·인삼·홍삼\n• Asclepiadaceae → 박주가리과 — 백미\n• Papaveraceae → 양귀비과 — 현호색\n• Compositae ✔ → 국화과 — 목향·백출·창출\n\n핵심: 창출 = 국화과 Compositae",
    "id": 1
   },
   {
-   "question": "[25-2 50번 · 적응증] 중풍·소아경기에 쓰는 생약은?",
+   "question": "[25-2 44번 · 성분] chromone(cimifugin 등)을 가진 생약은?",
    "choices": [
-    "천남성",
-    "파극천",
-    "토복령",
-    "길초근",
-    "대풍자"
+    "방풍",
+    "해방풍",
+    "향부자",
+    "현호색",
+    "히드라스티스근"
    ],
-   "answer": "천남성",
-   "explanation": "천남성과\n\n보기 풀이\n• 천남성 ✔ → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "방풍",
+   "explanation": "산형과\n\n보기 풀이\n• 방풍 ✔ → 산형과\n• 해방풍 → 산형과(갯방풍)\n• 향부자 → 사초과 — 항말라리아·부인과\n• 현호색 → 양귀비과\n• 히드라스티스근 → 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 2
   },
   {
-   "question": "[25-2 50번 · 적응증] 한센병에 쓰는 생약은?",
+   "question": "[25-2 44번 · 성분] hydrastine을 가진 생약은?",
    "choices": [
-    "천남성",
-    "파극천",
-    "토복령",
-    "길초근",
-    "대풍자"
+    "방풍",
+    "해방풍",
+    "향부자",
+    "현호색",
+    "히드라스티스근"
    ],
-   "answer": "대풍자",
-   "explanation": "이나무과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 ✔ → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "히드라스티스근",
+   "explanation": "미나리아재비과\n\n보기 풀이\n• 방풍 → 산형과\n• 해방풍 → 산형과(갯방풍)\n• 향부자 → 사초과 — 항말라리아·부인과\n• 현호색 → 양귀비과\n• 히드라스티스근 ✔ → 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 3
   },
   {
-   "question": "[25-2 50번 · 적응증] 각기·양위(강장)에 쓰는 생약은?",
+   "question": "[25-2 44번 · 성분] polyacetylene(falcarindiol)을 가진 생약은?",
    "choices": [
-    "천남성",
-    "파극천",
-    "토복령",
-    "길초근",
-    "대풍자"
+    "방풍",
+    "해방풍",
+    "향부자",
+    "현호색",
+    "히드라스티스근"
    ],
-   "answer": "파극천",
-   "explanation": "꼭두서니과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 ✔ → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "해방풍",
+   "explanation": "산형과(갯방풍)\n\n보기 풀이\n• 방풍 → 산형과\n• 해방풍 ✔ → 산형과(갯방풍)\n• 향부자 → 사초과 — 항말라리아·부인과\n• 현호색 → 양귀비과\n• 히드라스티스근 → 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 4
   },
   {
-   "question": "[25-2 50번 · 적응증] 매독에 쓰는 생약은?",
+   "question": "[25-2 44번 · 성분] isoquinoline 알칼로이드 corydaline을 가진 생약은?",
    "choices": [
-    "천남성",
-    "파극천",
-    "토복령",
-    "길초근",
-    "대풍자"
+    "방풍",
+    "해방풍",
+    "향부자",
+    "현호색",
+    "히드라스티스근"
    ],
-   "answer": "토복령",
-   "explanation": "백합과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 ✔ → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "현호색",
+   "explanation": "양귀비과\n\n보기 풀이\n• 방풍 → 산형과\n• 해방풍 → 산형과(갯방풍)\n• 향부자 → 사초과 — 항말라리아·부인과\n• 현호색 ✔ → 양귀비과\n• 히드라스티스근 → 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 5
   },
   {
-   "question": "[25-2 50번 · 적응증] 다음 중 천남성에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 44번 · 성분] sesquiterpenoid cyperene·α-cyperone을 가진 생약은?",
    "choices": [
-    "중풍·소아경기",
-    "각기·양위(강장)",
-    "매독",
-    "불면·불안(진정)",
-    "한센병"
+    "방풍",
+    "해방풍",
+    "향부자",
+    "현호색",
+    "히드라스티스근"
    ],
-   "answer": "중풍·소아경기",
-   "explanation": "천남성 — 천남성과\n\n보기 풀이\n• 중풍·소아경기 ✔ → 천남성 — 천남성과\n• 각기·양위(강장) → 파극천 — 꼭두서니과\n• 매독 → 토복령 — 백합과\n• 불면·불안(진정) → 길초근 — 마타리과\n• 한센병 → 대풍자 — 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "향부자",
+   "explanation": "사초과 — 항말라리아·부인과\n\n보기 풀이\n• 방풍 → 산형과\n• 해방풍 → 산형과(갯방풍)\n• 향부자 ✔ → 사초과 — 항말라리아·부인과\n• 현호색 → 양귀비과\n• 히드라스티스근 → 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 6
   },
   {
-   "question": "[25-2 50번 · 적응증] 다음 중 토복령에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 44번 · 성분] 다음 중 향부자에 대한 설명으로 옳은 것은?",
    "choices": [
-    "중풍·소아경기",
-    "각기·양위(강장)",
-    "매독",
-    "불면·불안(진정)",
-    "한센병"
+    "chromone(cimifugin 등)",
+    "polyacetylene(falcarindiol)",
+    "sesquiterpenoid cyperene·α-cyperone",
+    "isoquinoline 알칼로이드 corydaline",
+    "hydrastine"
    ],
-   "answer": "매독",
-   "explanation": "토복령 — 백합과\n\n보기 풀이\n• 중풍·소아경기 → 천남성 — 천남성과\n• 각기·양위(강장) → 파극천 — 꼭두서니과\n• 매독 ✔ → 토복령 — 백합과\n• 불면·불안(진정) → 길초근 — 마타리과\n• 한센병 → 대풍자 — 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "sesquiterpenoid cyperene·α-cyperone",
+   "explanation": "향부자 — 사초과 — 항말라리아·부인과\n\n보기 풀이\n• chromone(cimifugin 등) → 방풍 — 산형과\n• polyacetylene(falcarindiol) → 해방풍 — 산형과(갯방풍)\n• sesquiterpenoid cyperene·α-cyperone ✔ → 향부자 — 사초과 — 항말라리아·부인과\n• isoquinoline 알칼로이드 corydaline → 현호색 — 양귀비과\n• hydrastine → 히드라스티스근 — 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 7
   },
   {
-   "question": "[25-2 50번 · 적응증] 다음 중 길초근에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 44번 · 성분] 다음 중 방풍에 대한 설명으로 옳은 것은?",
    "choices": [
-    "중풍·소아경기",
-    "각기·양위(강장)",
-    "매독",
-    "불면·불안(진정)",
-    "한센병"
+    "chromone(cimifugin 등)",
+    "polyacetylene(falcarindiol)",
+    "sesquiterpenoid cyperene·α-cyperone",
+    "isoquinoline 알칼로이드 corydaline",
+    "hydrastine"
    ],
-   "answer": "불면·불안(진정)",
-   "explanation": "길초근 — 마타리과\n\n보기 풀이\n• 중풍·소아경기 → 천남성 — 천남성과\n• 각기·양위(강장) → 파극천 — 꼭두서니과\n• 매독 → 토복령 — 백합과\n• 불면·불안(진정) ✔ → 길초근 — 마타리과\n• 한센병 → 대풍자 — 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "chromone(cimifugin 등)",
+   "explanation": "방풍 — 산형과\n\n보기 풀이\n• chromone(cimifugin 등) ✔ → 방풍 — 산형과\n• polyacetylene(falcarindiol) → 해방풍 — 산형과(갯방풍)\n• sesquiterpenoid cyperene·α-cyperone → 향부자 — 사초과 — 항말라리아·부인과\n• isoquinoline 알칼로이드 corydaline → 현호색 — 양귀비과\n• hydrastine → 히드라스티스근 — 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 8
   },
   {
-   "question": "[25-2 50번 · 적응증] 다음 중 파극천에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 44번 · 성분] 다음 중 현호색에 대한 설명으로 옳은 것은?",
    "choices": [
-    "중풍·소아경기",
-    "각기·양위(강장)",
-    "매독",
-    "불면·불안(진정)",
-    "한센병"
+    "chromone(cimifugin 등)",
+    "polyacetylene(falcarindiol)",
+    "sesquiterpenoid cyperene·α-cyperone",
+    "isoquinoline 알칼로이드 corydaline",
+    "hydrastine"
    ],
-   "answer": "각기·양위(강장)",
-   "explanation": "파극천 — 꼭두서니과\n\n보기 풀이\n• 중풍·소아경기 → 천남성 — 천남성과\n• 각기·양위(강장) ✔ → 파극천 — 꼭두서니과\n• 매독 → 토복령 — 백합과\n• 불면·불안(진정) → 길초근 — 마타리과\n• 한센병 → 대풍자 — 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "isoquinoline 알칼로이드 corydaline",
+   "explanation": "현호색 — 양귀비과\n\n보기 풀이\n• chromone(cimifugin 등) → 방풍 — 산형과\n• polyacetylene(falcarindiol) → 해방풍 — 산형과(갯방풍)\n• sesquiterpenoid cyperene·α-cyperone → 향부자 — 사초과 — 항말라리아·부인과\n• isoquinoline 알칼로이드 corydaline ✔ → 현호색 — 양귀비과\n• hydrastine → 히드라스티스근 — 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 9
   },
   {
-   "question": "[25-2 50번 · 적응증] 다음 중 대풍자에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 44번 · 성분] 다음 중 해방풍에 대한 설명으로 옳은 것은?",
    "choices": [
-    "중풍·소아경기",
-    "각기·양위(강장)",
-    "매독",
-    "불면·불안(진정)",
-    "한센병"
+    "chromone(cimifugin 등)",
+    "polyacetylene(falcarindiol)",
+    "sesquiterpenoid cyperene·α-cyperone",
+    "isoquinoline 알칼로이드 corydaline",
+    "hydrastine"
    ],
-   "answer": "한센병",
-   "explanation": "대풍자 — 이나무과\n\n보기 풀이\n• 중풍·소아경기 → 천남성 — 천남성과\n• 각기·양위(강장) → 파극천 — 꼭두서니과\n• 매독 → 토복령 — 백합과\n• 불면·불안(진정) → 길초근 — 마타리과\n• 한센병 ✔ → 대풍자 — 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "polyacetylene(falcarindiol)",
+   "explanation": "해방풍 — 산형과(갯방풍)\n\n보기 풀이\n• chromone(cimifugin 등) → 방풍 — 산형과\n• polyacetylene(falcarindiol) ✔ → 해방풍 — 산형과(갯방풍)\n• sesquiterpenoid cyperene·α-cyperone → 향부자 — 사초과 — 항말라리아·부인과\n• isoquinoline 알칼로이드 corydaline → 현호색 — 양귀비과\n• hydrastine → 히드라스티스근 — 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 10
   },
   {
-   "question": "[25-2 50번 · 적응증] Pinelliae Tuber의 생약명(기원식물)은?",
+   "question": "[25-2 44번 · 성분] 다음 중 히드라스티스근에 대한 설명으로 옳은 것은?",
    "choices": [
-    "천남성",
-    "반하",
-    "파극천",
-    "토복령 (청미래덩굴)",
-    "대풍자"
+    "chromone(cimifugin 등)",
+    "polyacetylene(falcarindiol)",
+    "sesquiterpenoid cyperene·α-cyperone",
+    "isoquinoline 알칼로이드 corydaline",
+    "hydrastine"
    ],
-   "answer": "반하",
-   "explanation": "Pinelliae Tuber — 천남성과\n\n보기 풀이\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 반하 ✔ → Pinelliae Tuber — 천남성과\n• 파극천 → Morindae Radix — 꼭두서니과\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n\n핵심: Pinelliae Tuber = 반하 (반하, 천남성과)",
+   "answer": "hydrastine",
+   "explanation": "히드라스티스근 — 미나리아재비과\n\n보기 풀이\n• chromone(cimifugin 등) → 방풍 — 산형과\n• polyacetylene(falcarindiol) → 해방풍 — 산형과(갯방풍)\n• sesquiterpenoid cyperene·α-cyperone → 향부자 — 사초과 — 항말라리아·부인과\n• isoquinoline 알칼로이드 corydaline → 현호색 — 양귀비과\n• hydrastine ✔ → 히드라스티스근 — 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 11
   },
   {
-   "question": "[25-2 50번 · 적응증] Morindae Radix의 생약명(기원식물)은?",
+   "question": "[25-2 44번 · 성분] Saposhnikoviae Radix의 생약명(기원식물)은?",
    "choices": [
-    "천남성",
-    "반하",
-    "파극천",
-    "토복령 (청미래덩굴)",
-    "대풍자"
+    "방풍",
+    "해방풍 (갯방풍)",
+    "향부자",
+    "현호색 (연호색)",
+    "히드라스티스근 (히드라스티스)"
    ],
-   "answer": "파극천",
-   "explanation": "Morindae Radix — 꼭두서니과\n\n보기 풀이\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 반하 → Pinelliae Tuber — 천남성과\n• 파극천 ✔ → Morindae Radix — 꼭두서니과\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n\n핵심: Morindae Radix = 파극천 (파극천, 꼭두서니과)",
+   "answer": "방풍",
+   "explanation": "Saposhnikoviae Radix — 산형과\n\n보기 풀이\n• 방풍 ✔ → Saposhnikoviae Radix — 산형과\n• 해방풍 (갯방풍) → Glehniae Radix cum Rhizoma — 산형과\n• 향부자 → Cyperi Rhizoma — 사초과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 히드라스티스근 (히드라스티스) → Hydrastidis Rhizoma — 미나리아재비과\n\n핵심: Saposhnikoviae Radix = 방풍 (방풍, 산형과)",
    "id": 12
   },
   {
-   "question": "[25-2 51번 · 갈화] 발한·해열(갈근탕)에 쓰는 생약은?",
+   "question": "[25-2 45번 · 생리활성] 향부자의 생리활성은?",
    "choices": [
-    "갈화",
-    "갈근",
-    "황기",
-    "당삼",
-    "위령선"
+    "진해거담",
+    "부교감신경 흥분작용",
+    "멜라닌 생성 촉진",
+    "신미성 건위제",
+    "항말라리아 작용"
    ],
-   "answer": "갈근",
-   "explanation": "칡의 뿌리 — puerarin\n\n보기 풀이\n• 갈화 → 칡의 꽃 — tectorigenin\n• 갈근 ✔ → 칡의 뿌리 — puerarin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "항말라리아 작용",
+   "explanation": "α-cyperone\n\n보기 풀이\n• 진해거담 → platycodin\n• 부교감신경 흥분작용 → arecoline(카라발두도)\n• 멜라닌 생성 촉진 → psoralen 광감작 → 백반증\n• 신미성 건위제 → gingerol·shogaol\n• 항말라리아 작용 ✔ → α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
    "id": 13
   },
   {
-   "question": "[25-2 51번 · 갈화] 숙취 해소(갈화해성탕)에 쓰는 생약은?",
+   "question": "[25-2 45번 · 생리활성] 빈랑자의 생리활성은?",
    "choices": [
-    "갈화",
-    "갈근",
-    "황기",
-    "당삼",
-    "위령선"
+    "진해거담",
+    "부교감신경 흥분작용",
+    "멜라닌 생성 촉진",
+    "신미성 건위제",
+    "항말라리아 작용"
    ],
-   "answer": "갈화",
-   "explanation": "칡의 꽃 — tectorigenin\n\n보기 풀이\n• 갈화 ✔ → 칡의 꽃 — tectorigenin\n• 갈근 → 칡의 뿌리 — puerarin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "부교감신경 흥분작용",
+   "explanation": "arecoline(카라발두도)\n\n보기 풀이\n• 진해거담 → platycodin\n• 부교감신경 흥분작용 ✔ → arecoline(카라발두도)\n• 멜라닌 생성 촉진 → psoralen 광감작 → 백반증\n• 신미성 건위제 → gingerol·shogaol\n• 항말라리아 작용 → α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
    "id": 14
   },
   {
-   "question": "[25-2 51번 · 갈화] 지한·강장·이뇨에 쓰는 생약은?",
+   "question": "[25-2 45번 · 생리활성] 건강의 생리활성은?",
    "choices": [
-    "갈화",
-    "갈근",
-    "황기",
-    "당삼",
-    "위령선"
+    "진해거담",
+    "부교감신경 흥분작용",
+    "멜라닌 생성 촉진",
+    "신미성 건위제",
+    "항말라리아 작용"
    ],
-   "answer": "황기",
-   "explanation": "콩과\n\n보기 풀이\n• 갈화 → 칡의 꽃 — tectorigenin\n• 갈근 → 칡의 뿌리 — puerarin\n• 황기 ✔ → 콩과\n• 당삼 → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "신미성 건위제",
+   "explanation": "gingerol·shogaol\n\n보기 풀이\n• 진해거담 → platycodin\n• 부교감신경 흥분작용 → arecoline(카라발두도)\n• 멜라닌 생성 촉진 → psoralen 광감작 → 백반증\n• 신미성 건위제 ✔ → gingerol·shogaol\n• 항말라리아 작용 → α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
    "id": 15
   },
   {
-   "question": "[25-2 51번 · 갈화] 비위허약·식욕부진에 쓰는 생약은?",
+   "question": "[25-2 45번 · 생리활성] 길경의 생리활성은?",
    "choices": [
-    "갈화",
-    "갈근",
-    "황기",
-    "당삼",
-    "위령선"
+    "진해거담",
+    "부교감신경 흥분작용",
+    "멜라닌 생성 촉진",
+    "신미성 건위제",
+    "항말라리아 작용"
    ],
-   "answer": "당삼",
-   "explanation": "초롱꽃과\n\n보기 풀이\n• 갈화 → 칡의 꽃 — tectorigenin\n• 갈근 → 칡의 뿌리 — puerarin\n• 황기 → 콩과\n• 당삼 ✔ → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "진해거담",
+   "explanation": "platycodin\n\n보기 풀이\n• 진해거담 ✔ → platycodin\n• 부교감신경 흥분작용 → arecoline(카라발두도)\n• 멜라닌 생성 촉진 → psoralen 광감작 → 백반증\n• 신미성 건위제 → gingerol·shogaol\n• 항말라리아 작용 → α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
    "id": 16
   },
   {
-   "question": "[25-2 51번 · 갈화] 목에 걸린 물고기 가시에 쓰는 생약은?",
+   "question": "[25-2 45번 · 생리활성] 보골지의 생리활성은?",
    "choices": [
-    "갈화",
-    "갈근",
-    "황기",
-    "당삼",
-    "위령선"
+    "진해거담",
+    "부교감신경 흥분작용",
+    "멜라닌 생성 촉진",
+    "신미성 건위제",
+    "항말라리아 작용"
    ],
-   "answer": "위령선",
-   "explanation": "미나리아재비과\n\n보기 풀이\n• 갈화 → 칡의 꽃 — tectorigenin\n• 갈근 → 칡의 뿌리 — puerarin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과\n• 위령선 ✔ → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "멜라닌 생성 촉진",
+   "explanation": "psoralen 광감작 → 백반증\n\n보기 풀이\n• 진해거담 → platycodin\n• 부교감신경 흥분작용 → arecoline(카라발두도)\n• 멜라닌 생성 촉진 ✔ → psoralen 광감작 → 백반증\n• 신미성 건위제 → gingerol·shogaol\n• 항말라리아 작용 → α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
    "id": 17
   },
   {
-   "question": "[25-2 51번 · 갈화] 다음 중 위령선에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 45번 · 생리활성] '멜라닌 생성 촉진'에 해당하는 생약은?",
    "choices": [
-    "숙취 해소(갈화해성탕)",
-    "발한·해열(갈근탕)",
-    "지한·강장·이뇨",
-    "비위허약·식욕부진",
-    "목에 걸린 물고기 가시"
+    "길경",
+    "빈랑자",
+    "보골지",
+    "건강",
+    "향부자"
    ],
-   "answer": "목에 걸린 물고기 가시",
-   "explanation": "위령선 — 미나리아재비과\n\n보기 풀이\n• 숙취 해소(갈화해성탕) → 갈화 — 칡의 꽃 — tectorigenin\n• 발한·해열(갈근탕) → 갈근 — 칡의 뿌리 — puerarin\n• 지한·강장·이뇨 → 황기 — 콩과\n• 비위허약·식욕부진 → 당삼 — 초롱꽃과\n• 목에 걸린 물고기 가시 ✔ → 위령선 — 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "보골지",
+   "explanation": "멜라닌 생성 촉진 — psoralen 광감작 → 백반증\n\n보기 풀이\n• 길경 → 진해거담 — platycodin\n• 빈랑자 → 부교감신경 흥분작용 — arecoline(카라발두도)\n• 보골지 ✔ → 멜라닌 생성 촉진 — psoralen 광감작 → 백반증\n• 건강 → 신미성 건위제 — gingerol·shogaol\n• 향부자 → 항말라리아 작용 — α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
    "id": 18
   },
   {
-   "question": "[25-2 51번 · 갈화] 다음 중 당삼에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 45번 · 생리활성] '부교감신경 흥분작용'에 해당하는 생약은?",
    "choices": [
-    "숙취 해소(갈화해성탕)",
-    "발한·해열(갈근탕)",
-    "지한·강장·이뇨",
-    "비위허약·식욕부진",
-    "목에 걸린 물고기 가시"
+    "길경",
+    "빈랑자",
+    "보골지",
+    "건강",
+    "향부자"
    ],
-   "answer": "비위허약·식욕부진",
-   "explanation": "당삼 — 초롱꽃과\n\n보기 풀이\n• 숙취 해소(갈화해성탕) → 갈화 — 칡의 꽃 — tectorigenin\n• 발한·해열(갈근탕) → 갈근 — 칡의 뿌리 — puerarin\n• 지한·강장·이뇨 → 황기 — 콩과\n• 비위허약·식욕부진 ✔ → 당삼 — 초롱꽃과\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "빈랑자",
+   "explanation": "부교감신경 흥분작용 — arecoline(카라발두도)\n\n보기 풀이\n• 길경 → 진해거담 — platycodin\n• 빈랑자 ✔ → 부교감신경 흥분작용 — arecoline(카라발두도)\n• 보골지 → 멜라닌 생성 촉진 — psoralen 광감작 → 백반증\n• 건강 → 신미성 건위제 — gingerol·shogaol\n• 향부자 → 항말라리아 작용 — α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
    "id": 19
   },
   {
-   "question": "[25-2 51번 · 갈화] 다음 중 갈화에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 45번 · 생리활성] '항말라리아 작용'에 해당하는 생약은?",
    "choices": [
-    "숙취 해소(갈화해성탕)",
-    "발한·해열(갈근탕)",
-    "지한·강장·이뇨",
-    "비위허약·식욕부진",
-    "목에 걸린 물고기 가시"
+    "길경",
+    "빈랑자",
+    "보골지",
+    "건강",
+    "향부자"
    ],
-   "answer": "숙취 해소(갈화해성탕)",
-   "explanation": "갈화 — 칡의 꽃 — tectorigenin\n\n보기 풀이\n• 숙취 해소(갈화해성탕) ✔ → 갈화 — 칡의 꽃 — tectorigenin\n• 발한·해열(갈근탕) → 갈근 — 칡의 뿌리 — puerarin\n• 지한·강장·이뇨 → 황기 — 콩과\n• 비위허약·식욕부진 → 당삼 — 초롱꽃과\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "향부자",
+   "explanation": "항말라리아 작용 — α-cyperone\n\n보기 풀이\n• 길경 → 진해거담 — platycodin\n• 빈랑자 → 부교감신경 흥분작용 — arecoline(카라발두도)\n• 보골지 → 멜라닌 생성 촉진 — psoralen 광감작 → 백반증\n• 건강 → 신미성 건위제 — gingerol·shogaol\n• 향부자 ✔ → 항말라리아 작용 — α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
    "id": 20
-  },
-  {
-   "question": "[25-2 51번 · 갈화] 다음 중 황기에 대한 설명으로 옳은 것은?",
-   "choices": [
-    "숙취 해소(갈화해성탕)",
-    "발한·해열(갈근탕)",
-    "지한·강장·이뇨",
-    "비위허약·식욕부진",
-    "목에 걸린 물고기 가시"
-   ],
-   "answer": "지한·강장·이뇨",
-   "explanation": "황기 — 콩과\n\n보기 풀이\n• 숙취 해소(갈화해성탕) → 갈화 — 칡의 꽃 — tectorigenin\n• 발한·해열(갈근탕) → 갈근 — 칡의 뿌리 — puerarin\n• 지한·강장·이뇨 ✔ → 황기 — 콩과\n• 비위허약·식욕부진 → 당삼 — 초롱꽃과\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
-   "id": 21
-  },
-  {
-   "question": "[25-2 51번 · 갈화] 다음 중 갈근에 대한 설명으로 옳은 것은?",
-   "choices": [
-    "숙취 해소(갈화해성탕)",
-    "발한·해열(갈근탕)",
-    "지한·강장·이뇨",
-    "비위허약·식욕부진",
-    "목에 걸린 물고기 가시"
-   ],
-   "answer": "발한·해열(갈근탕)",
-   "explanation": "갈근 — 칡의 뿌리 — puerarin\n\n보기 풀이\n• 숙취 해소(갈화해성탕) → 갈화 — 칡의 꽃 — tectorigenin\n• 발한·해열(갈근탕) ✔ → 갈근 — 칡의 뿌리 — puerarin\n• 지한·강장·이뇨 → 황기 — 콩과\n• 비위허약·식욕부진 → 당삼 — 초롱꽃과\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
-   "id": 22
-  },
-  {
-   "question": "[25-2 51번 · 갈화] Puerariae Radix의 생약명(기원식물)은?",
-   "choices": [
-    "갈화 (칡)",
-    "갈근 (칡)",
-    "황기",
-    "당삼",
-    "감초"
-   ],
-   "answer": "갈근 (칡)",
-   "explanation": "Puerariae Radix — 콩과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) ✔ → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Puerariae Radix = 갈근 (칡, 콩과)",
-   "id": 23
-  },
-  {
-   "question": "[25-2 51번 · 갈화] Puerariae Flos의 생약명(기원식물)은?",
-   "choices": [
-    "갈화 (칡)",
-    "갈근 (칡)",
-    "황기",
-    "당삼",
-    "감초"
-   ],
-   "answer": "갈화 (칡)",
-   "explanation": "Puerariae Flos — 콩과\n\n보기 풀이\n• 갈화 (칡) ✔ → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Puerariae Flos = 갈화 (칡, 콩과)",
-   "id": 24
-  },
-  {
-   "question": "[25-2 51번 · 갈화] Glycyrrhizae Radix et Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "갈화 (칡)",
-    "갈근 (칡)",
-    "황기",
-    "당삼",
-    "감초"
-   ],
-   "answer": "감초",
-   "explanation": "Glycyrrhizae Radix et Rhizoma — 콩과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 ✔ → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Glycyrrhizae Radix et Rhizoma = 감초 (감초, 콩과)",
-   "id": 25
-  },
-  {
-   "question": "[25-2 51번 · 갈화] Codonopsis Pilosulae Radix의 생약명(기원식물)은?",
-   "choices": [
-    "갈화 (칡)",
-    "갈근 (칡)",
-    "황기",
-    "당삼",
-    "감초"
-   ],
-   "answer": "당삼",
-   "explanation": "Codonopsis Pilosulae Radix — 초롱꽃과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 ✔ → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Codonopsis Pilosulae Radix = 당삼 (당삼, 초롱꽃과)",
-   "id": 26
-  },
-  {
-   "question": "[25-2 51번 · 갈화] Astragali Radix의 생약명(기원식물)은?",
-   "choices": [
-    "갈화 (칡)",
-    "갈근 (칡)",
-    "황기",
-    "당삼",
-    "감초"
-   ],
-   "answer": "황기",
-   "explanation": "Astragali Radix — 콩과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 ✔ → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Astragali Radix = 황기 (황기, 콩과)",
-   "id": 27
   }
  ]
 }

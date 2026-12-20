@@ -1,341 +1,259 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-21",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 21 · 45~47번 (26문항)",
+ "title": "2025-2 기말 개념화 21 · 39~41번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 45번 · 생리활성] 향부자의 생리활성은?",
+   "question": "[25-2 39번 · 과명] 괄루근의 과명으로 옳은 것은?",
    "choices": [
-    "진해거담",
-    "부교감신경 흥분작용",
-    "멜라닌 생성 촉진",
-    "신미성 건위제",
-    "항말라리아 작용"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Palmae",
+    "Cucurbitaceae",
+    "Solanaceae"
    ],
-   "answer": "항말라리아 작용",
-   "explanation": "α-cyperone\n\n보기 풀이\n• 진해거담 → platycodin\n• 부교감신경 흥분작용 → arecoline(카라발두도)\n• 멜라닌 생성 촉진 → psoralen 광감작 → 백반증\n• 신미성 건위제 → gingerol·shogaol\n• 항말라리아 작용 ✔ → α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
+   "answer": "Cucurbitaceae",
+   "explanation": "박과 — 괄루근·괄루인\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Palmae → 야자과 — 빈랑자\n• Cucurbitaceae ✔ → 박과 — 괄루근·괄루인\n• Solanaceae → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n\n핵심: 괄루근 = 박과 Cucurbitaceae",
    "id": 1
   },
   {
-   "question": "[25-2 45번 · 생리활성] 빈랑자의 생리활성은?",
+   "question": "[25-2 39번 · 과명] 황기의 과명으로 옳은 것은?",
    "choices": [
-    "진해거담",
-    "부교감신경 흥분작용",
-    "멜라닌 생성 촉진",
-    "신미성 건위제",
-    "항말라리아 작용"
+    "Leguminosae",
+    "Rhamnaceae",
+    "Rosaceae",
+    "Menispermaceae",
+    "Convolvulaceae"
    ],
-   "answer": "부교감신경 흥분작용",
-   "explanation": "arecoline(카라발두도)\n\n보기 풀이\n• 진해거담 → platycodin\n• 부교감신경 흥분작용 ✔ → arecoline(카라발두도)\n• 멜라닌 생성 촉진 → psoralen 광감작 → 백반증\n• 신미성 건위제 → gingerol·shogaol\n• 항말라리아 작용 → α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
+   "answer": "Leguminosae",
+   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Convolvulaceae → 메꽃과 — 견우자·토사자\n\n핵심: 황기 = 콩과 Leguminosae",
    "id": 2
   },
   {
-   "question": "[25-2 45번 · 생리활성] 건강의 생리활성은?",
+   "question": "[25-2 40번 · 적응증] 목에 걸린 물고기 가시에 쓰는 생약은?",
    "choices": [
-    "진해거담",
-    "부교감신경 흥분작용",
-    "멜라닌 생성 촉진",
-    "신미성 건위제",
-    "항말라리아 작용"
+    "토복령",
+    "지황",
+    "울금",
+    "위령선"
    ],
-   "answer": "신미성 건위제",
-   "explanation": "gingerol·shogaol\n\n보기 풀이\n• 진해거담 → platycodin\n• 부교감신경 흥분작용 → arecoline(카라발두도)\n• 멜라닌 생성 촉진 → psoralen 광감작 → 백반증\n• 신미성 건위제 ✔ → gingerol·shogaol\n• 항말라리아 작용 → α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
+   "answer": "위령선",
+   "explanation": "미나리아재비과 — 거풍습\n\n보기 풀이\n• 토복령 → 청미래덩굴 — 백합과\n• 지황 → 현삼과\n• 울금 → 생강과 — curcumin\n• 위령선 ✔ → 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
    "id": 3
   },
   {
-   "question": "[25-2 45번 · 생리활성] 길경의 생리활성은?",
+   "question": "[25-2 40번 · 적응증] 이담 → 황달·담석에 쓰는 생약은?",
    "choices": [
-    "진해거담",
-    "부교감신경 흥분작용",
-    "멜라닌 생성 촉진",
-    "신미성 건위제",
-    "항말라리아 작용"
+    "토복령",
+    "지황",
+    "울금",
+    "위령선"
    ],
-   "answer": "진해거담",
-   "explanation": "platycodin\n\n보기 풀이\n• 진해거담 ✔ → platycodin\n• 부교감신경 흥분작용 → arecoline(카라발두도)\n• 멜라닌 생성 촉진 → psoralen 광감작 → 백반증\n• 신미성 건위제 → gingerol·shogaol\n• 항말라리아 작용 → α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
+   "answer": "울금",
+   "explanation": "생강과 — curcumin\n\n보기 풀이\n• 토복령 → 청미래덩굴 — 백합과\n• 지황 → 현삼과\n• 울금 ✔ → 생강과 — curcumin\n• 위령선 → 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
    "id": 4
   },
   {
-   "question": "[25-2 45번 · 생리활성] 보골지의 생리활성은?",
+   "question": "[25-2 40번 · 적응증] 매독·수은 중독(해독·이뇨)에 쓰는 생약은?",
    "choices": [
-    "진해거담",
-    "부교감신경 흥분작용",
-    "멜라닌 생성 촉진",
-    "신미성 건위제",
-    "항말라리아 작용"
+    "토복령",
+    "지황",
+    "울금",
+    "위령선"
    ],
-   "answer": "멜라닌 생성 촉진",
-   "explanation": "psoralen 광감작 → 백반증\n\n보기 풀이\n• 진해거담 → platycodin\n• 부교감신경 흥분작용 → arecoline(카라발두도)\n• 멜라닌 생성 촉진 ✔ → psoralen 광감작 → 백반증\n• 신미성 건위제 → gingerol·shogaol\n• 항말라리아 작용 → α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
+   "answer": "토복령",
+   "explanation": "청미래덩굴 — 백합과\n\n보기 풀이\n• 토복령 ✔ → 청미래덩굴 — 백합과\n• 지황 → 현삼과\n• 울금 → 생강과 — curcumin\n• 위령선 → 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
    "id": 5
   },
   {
-   "question": "[25-2 45번 · 생리활성] '멜라닌 생성 촉진'에 해당하는 생약은?",
+   "question": "[25-2 40번 · 적응증] 청열·양혈에 쓰는 생약은?",
    "choices": [
-    "길경",
-    "빈랑자",
-    "보골지",
-    "건강",
-    "향부자"
+    "토복령",
+    "지황",
+    "울금",
+    "위령선"
    ],
-   "answer": "보골지",
-   "explanation": "멜라닌 생성 촉진 — psoralen 광감작 → 백반증\n\n보기 풀이\n• 길경 → 진해거담 — platycodin\n• 빈랑자 → 부교감신경 흥분작용 — arecoline(카라발두도)\n• 보골지 ✔ → 멜라닌 생성 촉진 — psoralen 광감작 → 백반증\n• 건강 → 신미성 건위제 — gingerol·shogaol\n• 향부자 → 항말라리아 작용 — α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
+   "answer": "지황",
+   "explanation": "현삼과\n\n보기 풀이\n• 토복령 → 청미래덩굴 — 백합과\n• 지황 ✔ → 현삼과\n• 울금 → 생강과 — curcumin\n• 위령선 → 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
    "id": 6
   },
   {
-   "question": "[25-2 45번 · 생리활성] '부교감신경 흥분작용'에 해당하는 생약은?",
+   "question": "[25-2 40번 · 적응증] 다음 중 위령선에 대한 설명으로 옳은 것은?",
    "choices": [
-    "길경",
-    "빈랑자",
-    "보골지",
-    "건강",
-    "향부자"
+    "매독·수은 중독(해독·이뇨)",
+    "청열·양혈",
+    "이담 → 황달·담석",
+    "목에 걸린 물고기 가시"
    ],
-   "answer": "빈랑자",
-   "explanation": "부교감신경 흥분작용 — arecoline(카라발두도)\n\n보기 풀이\n• 길경 → 진해거담 — platycodin\n• 빈랑자 ✔ → 부교감신경 흥분작용 — arecoline(카라발두도)\n• 보골지 → 멜라닌 생성 촉진 — psoralen 광감작 → 백반증\n• 건강 → 신미성 건위제 — gingerol·shogaol\n• 향부자 → 항말라리아 작용 — α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
+   "answer": "목에 걸린 물고기 가시",
+   "explanation": "위령선 — 미나리아재비과 — 거풍습\n\n보기 풀이\n• 매독·수은 중독(해독·이뇨) → 토복령 — 청미래덩굴 — 백합과\n• 청열·양혈 → 지황 — 현삼과\n• 이담 → 황달·담석 → 울금 — 생강과 — curcumin\n• 목에 걸린 물고기 가시 ✔ → 위령선 — 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
    "id": 7
   },
   {
-   "question": "[25-2 45번 · 생리활성] '항말라리아 작용'에 해당하는 생약은?",
+   "question": "[25-2 40번 · 적응증] 다음 중 토복령에 대한 설명으로 옳은 것은?",
    "choices": [
-    "길경",
-    "빈랑자",
-    "보골지",
-    "건강",
-    "향부자"
+    "매독·수은 중독(해독·이뇨)",
+    "청열·양혈",
+    "이담 → 황달·담석",
+    "목에 걸린 물고기 가시"
    ],
-   "answer": "향부자",
-   "explanation": "항말라리아 작용 — α-cyperone\n\n보기 풀이\n• 길경 → 진해거담 — platycodin\n• 빈랑자 → 부교감신경 흥분작용 — arecoline(카라발두도)\n• 보골지 → 멜라닌 생성 촉진 — psoralen 광감작 → 백반증\n• 건강 → 신미성 건위제 — gingerol·shogaol\n• 향부자 ✔ → 항말라리아 작용 — α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
+   "answer": "매독·수은 중독(해독·이뇨)",
+   "explanation": "토복령 — 청미래덩굴 — 백합과\n\n보기 풀이\n• 매독·수은 중독(해독·이뇨) ✔ → 토복령 — 청미래덩굴 — 백합과\n• 청열·양혈 → 지황 — 현삼과\n• 이담 → 황달·담석 → 울금 — 생강과 — curcumin\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
    "id": 8
   },
   {
-   "question": "[25-2 45번 · 생리활성] '진해거담'에 해당하는 생약은?",
+   "question": "[25-2 40번 · 적응증] 다음 중 지황에 대한 설명으로 옳은 것은?",
    "choices": [
-    "길경",
-    "빈랑자",
-    "보골지",
-    "건강",
-    "향부자"
+    "매독·수은 중독(해독·이뇨)",
+    "청열·양혈",
+    "이담 → 황달·담석",
+    "목에 걸린 물고기 가시"
    ],
-   "answer": "길경",
-   "explanation": "진해거담 — platycodin\n\n보기 풀이\n• 길경 ✔ → 진해거담 — platycodin\n• 빈랑자 → 부교감신경 흥분작용 — arecoline(카라발두도)\n• 보골지 → 멜라닌 생성 촉진 — psoralen 광감작 → 백반증\n• 건강 → 신미성 건위제 — gingerol·shogaol\n• 향부자 → 항말라리아 작용 — α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
+   "answer": "청열·양혈",
+   "explanation": "지황 — 현삼과\n\n보기 풀이\n• 매독·수은 중독(해독·이뇨) → 토복령 — 청미래덩굴 — 백합과\n• 청열·양혈 ✔ → 지황 — 현삼과\n• 이담 → 황달·담석 → 울금 — 생강과 — curcumin\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
    "id": 9
   },
   {
-   "question": "[25-2 45번 · 생리활성] '신미성 건위제'에 해당하는 생약은?",
+   "question": "[25-2 40번 · 적응증] 다음 중 울금에 대한 설명으로 옳은 것은?",
    "choices": [
-    "길경",
-    "빈랑자",
-    "보골지",
-    "건강",
-    "향부자"
+    "매독·수은 중독(해독·이뇨)",
+    "청열·양혈",
+    "이담 → 황달·담석",
+    "목에 걸린 물고기 가시"
    ],
-   "answer": "건강",
-   "explanation": "신미성 건위제 — gingerol·shogaol\n\n보기 풀이\n• 길경 → 진해거담 — platycodin\n• 빈랑자 → 부교감신경 흥분작용 — arecoline(카라발두도)\n• 보골지 → 멜라닌 생성 촉진 — psoralen 광감작 → 백반증\n• 건강 ✔ → 신미성 건위제 — gingerol·shogaol\n• 향부자 → 항말라리아 작용 — α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
+   "answer": "이담 → 황달·담석",
+   "explanation": "울금 — 생강과 — curcumin\n\n보기 풀이\n• 매독·수은 중독(해독·이뇨) → 토복령 — 청미래덩굴 — 백합과\n• 청열·양혈 → 지황 — 현삼과\n• 이담 → 황달·담석 ✔ → 울금 — 생강과 — curcumin\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
    "id": 10
   },
   {
-   "question": "[25-2 45번 · 생리활성] Psoraleae Semen의 생약명(기원식물)은?",
+   "question": "[25-2 40번 · 적응증] Rehmanniae Radix의 생약명(기원식물)은?",
    "choices": [
-    "길경 (도라지)",
-    "빈랑자 (빈랑)",
-    "보골지",
-    "건강 (생강)",
-    "향부자"
+    "토복령 (청미래덩굴)",
+    "지황",
+    "울금 (강황)",
+    "위령선 (으아리)",
+    "아출 (봉아출)"
    ],
-   "answer": "보골지",
-   "explanation": "Psoraleae Semen — 콩과\n\n보기 풀이\n• 길경 (도라지) → Platycodi Radix — 초롱꽃과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 보골지 ✔ → Psoraleae Semen — 콩과\n• 건강 (생강) → Zingiberis Rhizoma — 생강과\n• 향부자 → Cyperi Rhizoma — 사초과\n\n핵심: Psoraleae Semen = 보골지 (보골지, 콩과)",
+   "answer": "지황",
+   "explanation": "Rehmanniae Radix — 현삼과\n\n보기 풀이\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 지황 ✔ → Rehmanniae Radix — 현삼과\n• 울금 (강황) → Curcumae Radix — 생강과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n\n핵심: Rehmanniae Radix = 지황 (지황, 현삼과)",
    "id": 11
   },
   {
-   "question": "[25-2 46번 · 자근] 자근의 phenol성 산 성분(이름이 Lithospermum에서 옴)은?",
+   "question": "[25-2 40번 · 적응증] Smilacis Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "shikonin",
-    "lithospermic acid",
-    "lithosperman A",
-    "emodin",
-    "ligustilide"
+    "토복령 (청미래덩굴)",
+    "지황",
+    "울금 (강황)",
+    "위령선 (으아리)",
+    "아출 (봉아출)"
    ],
-   "answer": "lithospermic acid",
-   "explanation": "정답 성분 아님\n\n보기 풀이\n• shikonin → acetylshikonin도\n• lithospermic acid ✔ → 정답 성분 아님\n• lithosperman A → 다당\n• emodin → 자근 아님\n• ligustilide → 자근 아님\n\n핵심: 자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   "answer": "토복령 (청미래덩굴)",
+   "explanation": "Smilacis Rhizoma — 백합과\n\n보기 풀이\n• 토복령 (청미래덩굴) ✔ → Smilacis Rhizoma — 백합과\n• 지황 → Rehmanniae Radix — 현삼과\n• 울금 (강황) → Curcumae Radix — 생강과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n\n핵심: Smilacis Rhizoma = 토복령 (청미래덩굴, 백합과)",
    "id": 12
   },
   {
-   "question": "[25-2 46번 · 자근] 대황·하수오의 사하 anthraquinone은?",
+   "question": "[25-2 40번 · 적응증] Curcumae Radix의 생약명(기원식물)은?",
    "choices": [
-    "shikonin",
-    "lithospermic acid",
-    "lithosperman A",
-    "emodin",
-    "ligustilide"
+    "토복령 (청미래덩굴)",
+    "지황",
+    "울금 (강황)",
+    "위령선 (으아리)",
+    "아출 (봉아출)"
    ],
-   "answer": "emodin",
-   "explanation": "자근 아님\n\n보기 풀이\n• shikonin → acetylshikonin도\n• lithospermic acid → 정답 성분 아님\n• lithosperman A → 다당\n• emodin ✔ → 자근 아님\n• ligustilide → 자근 아님\n\n핵심: 자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   "answer": "울금 (강황)",
+   "explanation": "Curcumae Radix — 생강과\n\n보기 풀이\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 지황 → Rehmanniae Radix — 현삼과\n• 울금 (강황) ✔ → Curcumae Radix — 생강과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n\n핵심: Curcumae Radix = 울금 (강황, 생강과)",
    "id": 13
   },
   {
-   "question": "[25-2 46번 · 자근] 자근의 glycan으로 혈당강하는?",
+   "question": "[25-2 40번 · 과명] 울금의 과명으로 옳은 것은?",
    "choices": [
-    "shikonin",
-    "lithospermic acid",
-    "lithosperman A",
-    "emodin",
-    "ligustilide"
+    "Ranunculaceae",
+    "Linaceae",
+    "Amaranthaceae",
+    "Zingiberaceae",
+    "Dipsacaceae"
    ],
-   "answer": "lithosperman A",
-   "explanation": "다당\n\n보기 풀이\n• shikonin → acetylshikonin도\n• lithospermic acid → 정답 성분 아님\n• lithosperman A ✔ → 다당\n• emodin → 자근 아님\n• ligustilide → 자근 아님\n\n핵심: 자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   "answer": "Zingiberaceae",
+   "explanation": "생강과 — 울금·건강·생강·아출\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Linaceae → 아마과 — 아마인\n• Amaranthaceae → 비름과 — 우슬\n• Zingiberaceae ✔ → 생강과 — 울금·건강·생강·아출\n• Dipsacaceae → 산토끼꽃과 — 속단\n\n핵심: 울금 = 생강과 Zingiberaceae",
    "id": 14
   },
   {
-   "question": "[25-2 46번 · 자근] 자근의 naphthoquinone으로 항진균·육아 형성 촉진은?",
+   "question": "[25-2 40번 · 과명] 지황의 과명으로 옳은 것은?",
    "choices": [
-    "shikonin",
-    "lithospermic acid",
-    "lithosperman A",
-    "emodin",
-    "ligustilide"
+    "Liliaceae",
+    "Zingiberaceae",
+    "Labiatae",
+    "Caryophyllaceae",
+    "Scrophulariaceae"
    ],
-   "answer": "shikonin",
-   "explanation": "acetylshikonin도\n\n보기 풀이\n• shikonin ✔ → acetylshikonin도\n• lithospermic acid → 정답 성분 아님\n• lithosperman A → 다당\n• emodin → 자근 아님\n• ligustilide → 자근 아님\n\n핵심: 자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   "answer": "Scrophulariaceae",
+   "explanation": "현삼과 — 지황·숙지황·현삼\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Zingiberaceae → 생강과 — 울금·건강·생강·아출\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Caryophyllaceae → 석죽과 — 은시호\n• Scrophulariaceae ✔ → 현삼과 — 지황·숙지황·현삼\n\n핵심: 지황 = 현삼과 Scrophulariaceae",
    "id": 15
   },
   {
-   "question": "[25-2 46번 · 자근] 천궁·일당귀의 phthalide(진경)은?",
+   "question": "[25-2 40번 · 과명] 토복령의 과명으로 옳은 것은?",
    "choices": [
-    "shikonin",
-    "lithospermic acid",
-    "lithosperman A",
-    "emodin",
-    "ligustilide"
+    "Scrophulariaceae",
+    "Zingiberaceae",
+    "Rosaceae",
+    "Flacourtiaceae",
+    "Liliaceae"
    ],
-   "answer": "ligustilide",
-   "explanation": "자근 아님\n\n보기 풀이\n• shikonin → acetylshikonin도\n• lithospermic acid → 정답 성분 아님\n• lithosperman A → 다당\n• emodin → 자근 아님\n• ligustilide ✔ → 자근 아님\n\n핵심: 자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   "answer": "Liliaceae",
+   "explanation": "백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n보기 풀이\n• Scrophulariaceae → 현삼과 — 지황·숙지황·현삼\n• Zingiberaceae → 생강과 — 울금·건강·생강·아출\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Flacourtiaceae → 이나무과 — 대풍자\n• Liliaceae ✔ → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n핵심: 토복령 = 백합과 Liliaceae",
    "id": 16
   },
   {
-   "question": "[25-2 46번 · 반대 방향] shikonin·lithosperman A를 가진 생약은?",
+   "question": "[25-2 41번 · 대풍자] myristicin을 가진 생약은?",
    "choices": [
-    "천초근",
-    "지유",
-    "단삼",
-    "황금",
-    "자근"
+    "대풍자",
+    "육두구",
+    "빈랑자",
+    "의이인",
+    "아마인"
    ],
-   "answer": "자근",
-   "explanation": "지치과\n\n보기 풀이\n• 천초근 → 꼭두서니과\n• 지유 → 장미과\n• 단삼 → 꿀풀과\n• 황금 → 꿀풀과\n• 자근 ✔ → 지치과\n\n핵심: 자근(지치과) = shikonin(항진균·육아)",
+   "answer": "육두구",
+   "explanation": "환각\n\n보기 풀이\n• 대풍자 → cyclopentenyl 지방산 → 한센병\n• 육두구 ✔ → 환각\n• 빈랑자 → 구충·부교감 흥분\n• 의이인 → 항암\n• 아마인 → 청산배당체\n\n핵심: 대풍자 = cyclopentenyl 지방산(hydnocarpic·chaulmoogric·gorlic) → 한센병",
    "id": 17
   },
   {
-   "question": "[25-2 47번 · 독성] 세신 지상부에서 신장독성을 일으키는 것(지상부 10% 이상 금지)은?",
+   "question": "[25-2 41번 · 대풍자] linamarin을 가진 생약은?",
    "choices": [
-    "aristolochic acid",
-    "higenamine",
-    "aconitine",
-    "trichosanthin"
+    "대풍자",
+    "육두구",
+    "빈랑자",
+    "의이인",
+    "아마인"
    ],
-   "answer": "aristolochic acid",
-   "explanation": "쥐방울덩굴과\n\n보기 풀이\n• aristolochic acid ✔ → 쥐방울덩굴과\n• higenamine → benzylisoquinoline\n• aconitine → 법제로 aconine\n• trichosanthin → 박과\n\n핵심: 세신 aristolochic acid(신장독) / 괄루근 trichosanthin(임부 금기) / 부자 aconitine(부정맥)",
+   "answer": "아마인",
+   "explanation": "청산배당체\n\n보기 풀이\n• 대풍자 → cyclopentenyl 지방산 → 한센병\n• 육두구 → 환각\n• 빈랑자 → 구충·부교감 흥분\n• 의이인 → 항암\n• 아마인 ✔ → 청산배당체\n\n핵심: 대풍자 = cyclopentenyl 지방산(hydnocarpic·chaulmoogric·gorlic) → 한센병",
    "id": 18
   },
   {
-   "question": "[25-2 47번 · 독성] 부자의 맹독 성분으로 부정맥·사망 원인은?",
+   "question": "[25-2 41번 · 대풍자] coixenolide을 가진 생약은?",
    "choices": [
-    "aristolochic acid",
-    "higenamine",
-    "aconitine",
-    "trichosanthin"
+    "대풍자",
+    "육두구",
+    "빈랑자",
+    "의이인",
+    "아마인"
    ],
-   "answer": "aconitine",
-   "explanation": "법제로 aconine\n\n보기 풀이\n• aristolochic acid → 쥐방울덩굴과\n• higenamine → benzylisoquinoline\n• aconitine ✔ → 법제로 aconine\n• trichosanthin → 박과\n\n핵심: 세신 aristolochic acid(신장독) / 괄루근 trichosanthin(임부 금기) / 부자 aconitine(부정맥)",
+   "answer": "의이인",
+   "explanation": "항암\n\n보기 풀이\n• 대풍자 → cyclopentenyl 지방산 → 한센병\n• 육두구 → 환각\n• 빈랑자 → 구충·부교감 흥분\n• 의이인 ✔ → 항암\n• 아마인 → 청산배당체\n\n핵심: 대풍자 = cyclopentenyl 지방산(hydnocarpic·chaulmoogric·gorlic) → 한센병",
    "id": 19
   },
   {
-   "question": "[25-2 47번 · 독성] 괄루근의 단백질로 유산 위험(임부 금기)은?",
+   "question": "[25-2 41번 · 대풍자] arecoline을 가진 생약은?",
    "choices": [
-    "aristolochic acid",
-    "higenamine",
-    "aconitine",
-    "trichosanthin"
+    "대풍자",
+    "육두구",
+    "빈랑자",
+    "의이인",
+    "아마인"
    ],
-   "answer": "trichosanthin",
-   "explanation": "박과\n\n보기 풀이\n• aristolochic acid → 쥐방울덩굴과\n• higenamine → benzylisoquinoline\n• aconitine → 법제로 aconine\n• trichosanthin ✔ → 박과\n\n핵심: 세신 aristolochic acid(신장독) / 괄루근 trichosanthin(임부 금기) / 부자 aconitine(부정맥)",
+   "answer": "빈랑자",
+   "explanation": "구충·부교감 흥분\n\n보기 풀이\n• 대풍자 → cyclopentenyl 지방산 → 한센병\n• 육두구 → 환각\n• 빈랑자 ✔ → 구충·부교감 흥분\n• 의이인 → 항암\n• 아마인 → 청산배당체\n\n핵심: 대풍자 = cyclopentenyl 지방산(hydnocarpic·chaulmoogric·gorlic) → 한센병",
    "id": 20
-  },
-  {
-   "question": "[25-2 47번 · 독성] 부자의 강심 성분이면서 세신에도 있는 것은?",
-   "choices": [
-    "aristolochic acid",
-    "higenamine",
-    "aconitine",
-    "trichosanthin"
-   ],
-   "answer": "higenamine",
-   "explanation": "benzylisoquinoline\n\n보기 풀이\n• aristolochic acid → 쥐방울덩굴과\n• higenamine ✔ → benzylisoquinoline\n• aconitine → 법제로 aconine\n• trichosanthin → 박과\n\n핵심: 세신 aristolochic acid(신장독) / 괄루근 trichosanthin(임부 금기) / 부자 aconitine(부정맥)",
-   "id": 21
-  },
-  {
-   "question": "[25-2 47번 · 독성] Sinomeni Caulis et Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "세신 (민족도리풀)",
-    "부자 (오두)",
-    "괄루근 (하눌타리)",
-    "자근 (지치)",
-    "방기"
-   ],
-   "answer": "방기",
-   "explanation": "Sinomeni Caulis et Rhizoma — 방기과\n\n보기 풀이\n• 세신 (민족도리풀) → Asari Radix et Rhizoma — 쥐방울덩굴과\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 괄루근 (하눌타리) → Trichosanthis Radix — 박과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 방기 ✔ → Sinomeni Caulis et Rhizoma — 방기과\n\n핵심: Sinomeni Caulis et Rhizoma = 방기 (방기(청풍등), 방기과)",
-   "id": 22
-  },
-  {
-   "question": "[25-2 47번 · 독성] Trichosanthis Radix의 생약명(기원식물)은?",
-   "choices": [
-    "세신 (민족도리풀)",
-    "부자 (오두)",
-    "괄루근 (하눌타리)",
-    "자근 (지치)",
-    "방기"
-   ],
-   "answer": "괄루근 (하눌타리)",
-   "explanation": "Trichosanthis Radix — 박과\n\n보기 풀이\n• 세신 (민족도리풀) → Asari Radix et Rhizoma — 쥐방울덩굴과\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 괄루근 (하눌타리) ✔ → Trichosanthis Radix — 박과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 방기 → Sinomeni Caulis et Rhizoma — 방기과\n\n핵심: Trichosanthis Radix = 괄루근 (하눌타리, 박과)",
-   "id": 23
-  },
-  {
-   "question": "[25-2 47번 · 독성] Asari Radix et Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "세신 (민족도리풀)",
-    "부자 (오두)",
-    "괄루근 (하눌타리)",
-    "자근 (지치)",
-    "방기"
-   ],
-   "answer": "세신 (민족도리풀)",
-   "explanation": "Asari Radix et Rhizoma — 쥐방울덩굴과\n\n보기 풀이\n• 세신 (민족도리풀) ✔ → Asari Radix et Rhizoma — 쥐방울덩굴과\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 괄루근 (하눌타리) → Trichosanthis Radix — 박과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 방기 → Sinomeni Caulis et Rhizoma — 방기과\n\n핵심: Asari Radix et Rhizoma = 세신 (민족도리풀, 쥐방울덩굴과)",
-   "id": 24
-  },
-  {
-   "question": "[25-2 47번 · 과명] 세신의 과명으로 옳은 것은?",
-   "choices": [
-    "Ranunculaceae",
-    "Aristolochiaceae",
-    "Menispermaceae",
-    "Palmae",
-    "Araceae"
-   ],
-   "answer": "Aristolochiaceae",
-   "explanation": "쥐방울덩굴과 — 세신\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Aristolochiaceae ✔ → 쥐방울덩굴과 — 세신\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Palmae → 야자과 — 빈랑자\n• Araceae → 천남성과 — 반하·석창포·천남성\n\n핵심: 세신 = 쥐방울덩굴과 Aristolochiaceae",
-   "id": 25
-  },
-  {
-   "question": "[25-2 47번 · 반대 방향] aristolochic acid(신장독성)를 가진 생약은?",
-   "choices": [
-    "방기",
-    "괄루근",
-    "세신",
-    "자근",
-    "부자"
-   ],
-   "answer": "세신",
-   "explanation": "쥐방울덩굴과\n\n보기 풀이\n• 방기 → 방기과\n• 괄루근 → 박과\n• 세신 ✔ → 쥐방울덩굴과\n• 자근 → 지치과\n• 부자 → 미나리아재비과\n\n핵심: 세신(쥐방울덩굴과) 지상부 = aristolochic acid",
-   "id": 26
   }
  ]
 }

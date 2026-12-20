@@ -1,397 +1,267 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-34",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 34 · 92~94번 (30문항)",
+ "title": "2025-2 기말 개념화 34 · 73~82번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 92번 · 과·효능] 난초과(Orchidaceae)이고 진정·진경약인 생약은?",
+   "question": "[25-2 73~81번 · 공통 보기] 구토를 멎게 하는 처방의 진토약 — 생것은 아린 맛·구토 자극에 해당하는 생약은?",
    "choices": [
-    "길경",
-    "천마",
-    "행인",
-    "택사",
-    "세네가"
+    "대산",
+    "반하",
+    "방기",
+    "대황",
+    "맥문동"
    ],
-   "answer": "천마",
-   "explanation": "gastrodin\n\n보기 풀이\n• 길경 → 도라지\n• 천마 ✔ → gastrodin\n• 행인 → 살구씨\n• 택사 → 질경이택사\n• 세네가 → senegin\n\n핵심: 길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
+   "answer": "반하",
+   "explanation": "천남성과\n\n보기 풀이\n• 대산 → 백합과(마늘)\n• 반하 ✔ → 천남성과\n• 방기 → 방기과\n• 대황 → 마디풀과\n• 맥문동 → 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
    "id": 1
   },
   {
-   "question": "[25-2 92번 · 과·효능] 원지과(Polygalaceae)이고 거담약인 생약은?",
+   "question": "[25-2 73~81번 · 공통 보기] sinomenine — 관절수종 소염진통·이뇨에 해당하는 생약은?",
    "choices": [
-    "길경",
-    "천마",
-    "행인",
-    "택사",
-    "세네가"
+    "대산",
+    "반하",
+    "방기",
+    "대황",
+    "맥문동"
    ],
-   "answer": "세네가",
-   "explanation": "senegin\n\n보기 풀이\n• 길경 → 도라지\n• 천마 → gastrodin\n• 행인 → 살구씨\n• 택사 → 질경이택사\n• 세네가 ✔ → senegin\n\n핵심: 길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
+   "answer": "방기",
+   "explanation": "방기과\n\n보기 풀이\n• 대산 → 백합과(마늘)\n• 반하 → 천남성과\n• 방기 ✔ → 방기과\n• 대황 → 마디풀과\n• 맥문동 → 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
    "id": 2
   },
   {
-   "question": "[25-2 92번 · 과·효능] 택사과(Alismataceae)이고 이뇨약인 생약은?",
+   "question": "[25-2 73~81번 · 공통 보기] 다음 중 대산에 대한 설명으로 옳은 것은?",
    "choices": [
-    "길경",
-    "천마",
-    "행인",
-    "택사",
-    "세네가"
+    "allicin — 건위·살균·구충",
+    "구토를 멎게 하는 처방의 진토약 — 생것은 아린 맛·구토 자극",
+    "sinomenine — 관절수종 소염진통·이뇨",
+    "sennoside — 사하",
+    "ophiopogonin — 진해·거담"
    ],
-   "answer": "택사",
-   "explanation": "질경이택사\n\n보기 풀이\n• 길경 → 도라지\n• 천마 → gastrodin\n• 행인 → 살구씨\n• 택사 ✔ → 질경이택사\n• 세네가 → senegin\n\n핵심: 길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
+   "answer": "allicin — 건위·살균·구충",
+   "explanation": "대산 — 백합과(마늘)\n\n보기 풀이\n• allicin — 건위·살균·구충 ✔ → 대산 — 백합과(마늘)\n• 구토를 멎게 하는 처방의 진토약 — 생것은 아린 맛·구토 자극 → 반하 — 천남성과\n• sinomenine — 관절수종 소염진통·이뇨 → 방기 — 방기과\n• sennoside — 사하 → 대황 — 마디풀과\n• ophiopogonin — 진해·거담 → 맥문동 — 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
    "id": 3
   },
   {
-   "question": "[25-2 92번 · 과·효능] 장미과(Rosaceae)이고 진해약(amygdalin)인 생약은?",
+   "question": "[25-2 73~81번 · 공통 보기] 다음 중 대황에 대한 설명으로 옳은 것은?",
    "choices": [
-    "길경",
-    "천마",
-    "행인",
-    "택사",
-    "세네가"
+    "allicin — 건위·살균·구충",
+    "구토를 멎게 하는 처방의 진토약 — 생것은 아린 맛·구토 자극",
+    "sinomenine — 관절수종 소염진통·이뇨",
+    "sennoside — 사하",
+    "ophiopogonin — 진해·거담"
    ],
-   "answer": "행인",
-   "explanation": "살구씨\n\n보기 풀이\n• 길경 → 도라지\n• 천마 → gastrodin\n• 행인 ✔ → 살구씨\n• 택사 → 질경이택사\n• 세네가 → senegin\n\n핵심: 길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
+   "answer": "sennoside — 사하",
+   "explanation": "대황 — 마디풀과\n\n보기 풀이\n• allicin — 건위·살균·구충 → 대산 — 백합과(마늘)\n• 구토를 멎게 하는 처방의 진토약 — 생것은 아린 맛·구토 자극 → 반하 — 천남성과\n• sinomenine — 관절수종 소염진통·이뇨 → 방기 — 방기과\n• sennoside — 사하 ✔ → 대황 — 마디풀과\n• ophiopogonin — 진해·거담 → 맥문동 — 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
    "id": 4
   },
   {
-   "question": "[25-2 92번 · 과·효능] 초롱꽃과(Campanulaceae)이고 inulin을 가진 거담약인 생약은?",
+   "question": "[25-2 73~81번 · 공통 보기] 다음 중 반하에 대한 설명으로 옳은 것은?",
    "choices": [
-    "길경",
-    "천마",
-    "행인",
-    "택사",
-    "세네가"
+    "allicin — 건위·살균·구충",
+    "구토를 멎게 하는 처방의 진토약 — 생것은 아린 맛·구토 자극",
+    "sinomenine — 관절수종 소염진통·이뇨",
+    "sennoside — 사하",
+    "ophiopogonin — 진해·거담"
    ],
-   "answer": "길경",
-   "explanation": "도라지\n\n보기 풀이\n• 길경 ✔ → 도라지\n• 천마 → gastrodin\n• 행인 → 살구씨\n• 택사 → 질경이택사\n• 세네가 → senegin\n\n핵심: 길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
+   "answer": "구토를 멎게 하는 처방의 진토약 — 생것은 아린 맛·구토 자극",
+   "explanation": "반하 — 천남성과\n\n보기 풀이\n• allicin — 건위·살균·구충 → 대산 — 백합과(마늘)\n• 구토를 멎게 하는 처방의 진토약 — 생것은 아린 맛·구토 자극 ✔ → 반하 — 천남성과\n• sinomenine — 관절수종 소염진통·이뇨 → 방기 — 방기과\n• sennoside — 사하 → 대황 — 마디풀과\n• ophiopogonin — 진해·거담 → 맥문동 — 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
    "id": 5
   },
   {
-   "question": "[25-2 92번 · 과·효능] 다음 중 세네가에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 73~81번 · 공통 보기] 다음 중 맥문동에 대한 설명으로 옳은 것은?",
    "choices": [
-    "초롱꽃과(Campanulaceae)이고 inulin을 가진 거담약",
-    "난초과(Orchidaceae)이고 진정·진경약",
-    "장미과(Rosaceae)이고 진해약(amygdalin)",
-    "택사과(Alismataceae)이고 이뇨약",
-    "원지과(Polygalaceae)이고 거담약"
+    "allicin — 건위·살균·구충",
+    "구토를 멎게 하는 처방의 진토약 — 생것은 아린 맛·구토 자극",
+    "sinomenine — 관절수종 소염진통·이뇨",
+    "sennoside — 사하",
+    "ophiopogonin — 진해·거담"
    ],
-   "answer": "원지과(Polygalaceae)이고 거담약",
-   "explanation": "세네가 — senegin\n\n보기 풀이\n• 초롱꽃과(Campanulaceae)이고 inulin을 가진 거담약 → 길경 — 도라지\n• 난초과(Orchidaceae)이고 진정·진경약 → 천마 — gastrodin\n• 장미과(Rosaceae)이고 진해약(amygdalin) → 행인 — 살구씨\n• 택사과(Alismataceae)이고 이뇨약 → 택사 — 질경이택사\n• 원지과(Polygalaceae)이고 거담약 ✔ → 세네가 — senegin\n\n핵심: 길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
+   "answer": "ophiopogonin — 진해·거담",
+   "explanation": "맥문동 — 백합과\n\n보기 풀이\n• allicin — 건위·살균·구충 → 대산 — 백합과(마늘)\n• 구토를 멎게 하는 처방의 진토약 — 생것은 아린 맛·구토 자극 → 반하 — 천남성과\n• sinomenine — 관절수종 소염진통·이뇨 → 방기 — 방기과\n• sennoside — 사하 → 대황 — 마디풀과\n• ophiopogonin — 진해·거담 ✔ → 맥문동 — 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
    "id": 6
   },
   {
-   "question": "[25-2 92번 · 과·효능] 다음 중 길경에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 73~81번 · 공통 보기] 다음 중 방기에 대한 설명으로 옳은 것은?",
    "choices": [
-    "초롱꽃과(Campanulaceae)이고 inulin을 가진 거담약",
-    "난초과(Orchidaceae)이고 진정·진경약",
-    "장미과(Rosaceae)이고 진해약(amygdalin)",
-    "택사과(Alismataceae)이고 이뇨약",
-    "원지과(Polygalaceae)이고 거담약"
+    "allicin — 건위·살균·구충",
+    "구토를 멎게 하는 처방의 진토약 — 생것은 아린 맛·구토 자극",
+    "sinomenine — 관절수종 소염진통·이뇨",
+    "sennoside — 사하",
+    "ophiopogonin — 진해·거담"
    ],
-   "answer": "초롱꽃과(Campanulaceae)이고 inulin을 가진 거담약",
-   "explanation": "길경 — 도라지\n\n보기 풀이\n• 초롱꽃과(Campanulaceae)이고 inulin을 가진 거담약 ✔ → 길경 — 도라지\n• 난초과(Orchidaceae)이고 진정·진경약 → 천마 — gastrodin\n• 장미과(Rosaceae)이고 진해약(amygdalin) → 행인 — 살구씨\n• 택사과(Alismataceae)이고 이뇨약 → 택사 — 질경이택사\n• 원지과(Polygalaceae)이고 거담약 → 세네가 — senegin\n\n핵심: 길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
+   "answer": "sinomenine — 관절수종 소염진통·이뇨",
+   "explanation": "방기 — 방기과\n\n보기 풀이\n• allicin — 건위·살균·구충 → 대산 — 백합과(마늘)\n• 구토를 멎게 하는 처방의 진토약 — 생것은 아린 맛·구토 자극 → 반하 — 천남성과\n• sinomenine — 관절수종 소염진통·이뇨 ✔ → 방기 — 방기과\n• sennoside — 사하 → 대황 — 마디풀과\n• ophiopogonin — 진해·거담 → 맥문동 — 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
    "id": 7
   },
   {
-   "question": "[25-2 92번 · 과·효능] 다음 중 택사에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 73~81번 · 공통 보기] 맥문동의 과명으로 옳은 것은?",
    "choices": [
-    "초롱꽃과(Campanulaceae)이고 inulin을 가진 거담약",
-    "난초과(Orchidaceae)이고 진정·진경약",
-    "장미과(Rosaceae)이고 진해약(amygdalin)",
-    "택사과(Alismataceae)이고 이뇨약",
-    "원지과(Polygalaceae)이고 거담약"
+    "Liliaceae",
+    "Araceae",
+    "Menispermaceae",
+    "Scrophulariaceae",
+    "Dioscoreaceae"
    ],
-   "answer": "택사과(Alismataceae)이고 이뇨약",
-   "explanation": "택사 — 질경이택사\n\n보기 풀이\n• 초롱꽃과(Campanulaceae)이고 inulin을 가진 거담약 → 길경 — 도라지\n• 난초과(Orchidaceae)이고 진정·진경약 → 천마 — gastrodin\n• 장미과(Rosaceae)이고 진해약(amygdalin) → 행인 — 살구씨\n• 택사과(Alismataceae)이고 이뇨약 ✔ → 택사 — 질경이택사\n• 원지과(Polygalaceae)이고 거담약 → 세네가 — senegin\n\n핵심: 길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
+   "answer": "Liliaceae",
+   "explanation": "백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n보기 풀이\n• Liliaceae ✔ → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Scrophulariaceae → 현삼과 — 지황·숙지황·현삼\n• Dioscoreaceae → 마과 — 산약\n\n핵심: 맥문동 = 백합과 Liliaceae",
    "id": 8
   },
   {
-   "question": "[25-2 92번 · 과·효능] 다음 중 행인에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 73~81번 · 공통 보기] 대산의 과명으로 옳은 것은?",
    "choices": [
-    "초롱꽃과(Campanulaceae)이고 inulin을 가진 거담약",
-    "난초과(Orchidaceae)이고 진정·진경약",
-    "장미과(Rosaceae)이고 진해약(amygdalin)",
-    "택사과(Alismataceae)이고 이뇨약",
-    "원지과(Polygalaceae)이고 거담약"
+    "Araceae",
+    "Polygonaceae",
+    "Liliaceae",
+    "Euphorbiaceae",
+    "Loganiaceae"
    ],
-   "answer": "장미과(Rosaceae)이고 진해약(amygdalin)",
-   "explanation": "행인 — 살구씨\n\n보기 풀이\n• 초롱꽃과(Campanulaceae)이고 inulin을 가진 거담약 → 길경 — 도라지\n• 난초과(Orchidaceae)이고 진정·진경약 → 천마 — gastrodin\n• 장미과(Rosaceae)이고 진해약(amygdalin) ✔ → 행인 — 살구씨\n• 택사과(Alismataceae)이고 이뇨약 → 택사 — 질경이택사\n• 원지과(Polygalaceae)이고 거담약 → 세네가 — senegin\n\n핵심: 길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
+   "answer": "Liliaceae",
+   "explanation": "백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n보기 풀이\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Liliaceae ✔ → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Euphorbiaceae → 대극과 — 대극·파두\n• Loganiaceae → 마전과 — 호미카\n\n핵심: 대산 = 백합과 Liliaceae",
    "id": 9
   },
   {
-   "question": "[25-2 92번 · 과·효능] 다음 중 천마에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 73~81번 · 공통 보기] 반하의 과명으로 옳은 것은?",
    "choices": [
-    "초롱꽃과(Campanulaceae)이고 inulin을 가진 거담약",
-    "난초과(Orchidaceae)이고 진정·진경약",
-    "장미과(Rosaceae)이고 진해약(amygdalin)",
-    "택사과(Alismataceae)이고 이뇨약",
-    "원지과(Polygalaceae)이고 거담약"
+    "Liliaceae",
+    "Menispermaceae",
+    "Araceae",
+    "Leguminosae",
+    "Cucurbitaceae"
    ],
-   "answer": "난초과(Orchidaceae)이고 진정·진경약",
-   "explanation": "천마 — gastrodin\n\n보기 풀이\n• 초롱꽃과(Campanulaceae)이고 inulin을 가진 거담약 → 길경 — 도라지\n• 난초과(Orchidaceae)이고 진정·진경약 ✔ → 천마 — gastrodin\n• 장미과(Rosaceae)이고 진해약(amygdalin) → 행인 — 살구씨\n• 택사과(Alismataceae)이고 이뇨약 → 택사 — 질경이택사\n• 원지과(Polygalaceae)이고 거담약 → 세네가 — senegin\n\n핵심: 길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
+   "answer": "Araceae",
+   "explanation": "천남성과 — 반하·석창포·천남성\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Araceae ✔ → 천남성과 — 반하·석창포·천남성\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 반하 = 천남성과 Araceae",
    "id": 10
   },
   {
-   "question": "[25-2 92번 · 과·효능] 길경의 과명으로 옳은 것은?",
+   "question": "[25-2 73~81번 · 공통 보기] 다음 중 백합과(Liliaceae) 생약은?",
    "choices": [
-    "Orchidaceae",
-    "Rosaceae",
-    "Gentianaceae",
-    "Myristicaceae",
-    "Campanulaceae"
+    "Corydalis Tuber",
+    "Aconiti Tuber",
+    "Liriopis seu Ophiopogonis Tuber",
+    "Pinelliae Tuber",
+    "Aconiti Ciliare Tuber"
    ],
-   "answer": "Campanulaceae",
-   "explanation": "초롱꽃과 — 길경·당삼\n\n보기 풀이\n• Orchidaceae → 난초과 — 천마\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Gentianaceae → 용담과 — 용담·겐티아나근·진교\n• Myristicaceae → 육두구과 — 육두구\n• Campanulaceae ✔ → 초롱꽃과 — 길경·당삼\n\n핵심: 길경 = 초롱꽃과 Campanulaceae",
+   "answer": "Liriopis seu Ophiopogonis Tuber",
+   "explanation": "맥문동 (맥문동) — 백합과\n\n보기 풀이\n• Corydalis Tuber → 현호색 — 양귀비과\n• Aconiti Tuber → 천오 — 미나리아재비과\n• Liriopis seu Ophiopogonis Tuber ✔ → 맥문동 (맥문동) — 백합과\n• Pinelliae Tuber → 반하 — 천남성과\n• Aconiti Ciliare Tuber → 초오 — 미나리아재비과\n\n핵심: 백합과(Liliaceae) = 대산·맥문동·천문동·지모·여로·토복령·황정·절패모·백합",
    "id": 11
   },
   {
-   "question": "[25-2 92번 · 과·효능] 당삼의 과명으로 옳은 것은?",
+   "question": "[25-2 73~81번 · 공통 보기] 다음 중 백합과(Liliaceae) 생약은?",
    "choices": [
-    "Orchidaceae",
-    "Polygalaceae",
-    "Liliaceae",
-    "Palmae",
-    "Campanulaceae"
+    "Smilacis Rhizoma",
+    "Scopoliae Rhizoma",
+    "Gastrodiae Rhizoma",
+    "Phragmitis Rhizoma",
+    "Atractylodis Rhizoma"
    ],
-   "answer": "Campanulaceae",
-   "explanation": "초롱꽃과 — 길경·당삼\n\n보기 풀이\n• Orchidaceae → 난초과 — 천마\n• Polygalaceae → 원지과 — 세네가·원지\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Palmae → 야자과 — 빈랑자\n• Campanulaceae ✔ → 초롱꽃과 — 길경·당삼\n\n핵심: 당삼 = 초롱꽃과 Campanulaceae",
+   "answer": "Smilacis Rhizoma",
+   "explanation": "토복령 (청미래덩굴) — 백합과\n\n보기 풀이\n• Smilacis Rhizoma ✔ → 토복령 (청미래덩굴) — 백합과\n• Scopoliae Rhizoma → 스코폴리아근 — 가지과\n• Gastrodiae Rhizoma → 천마 — 난초과\n• Phragmitis Rhizoma → 노근 — 벼과\n• Atractylodis Rhizoma → 창출 — 국화과\n\n핵심: 백합과(Liliaceae) = 대산·맥문동·천문동·지모·여로·토복령·황정·절패모·백합",
    "id": 12
   },
   {
-   "question": "[25-2 93~94번 · 학명] 기원식물이 Curcuma longa인 생약은?",
+   "question": "[25-2 73~81번 · 공통 보기] 다음 중 백합과(Liliaceae) 생약은?",
    "choices": [
-    "시호",
-    "울금",
-    "고삼",
-    "황련",
-    "지황"
+    "Ipecacuanhae Radix et Rhizoma",
+    "Nupharis Rhizoma",
+    "Acori Graminei Rhizoma",
+    "Glycyrrhizae Radix et Rhizoma",
+    "Anemarrhenae Rhizoma"
    ],
-   "answer": "울금",
-   "explanation": "생강과 — curcumin\n\n보기 풀이\n• 시호 → 산형과 — saikosaponin\n• 울금 ✔ → 생강과 — curcumin\n• 고삼 → 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n• 황련 → 미나리아재비과 — berberine\n• 지황 → 현삼과 — catalpol\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
+   "answer": "Anemarrhenae Rhizoma",
+   "explanation": "지모 (지모) — 백합과\n\n보기 풀이\n• Ipecacuanhae Radix et Rhizoma → 토근 — 꼭두서니과\n• Nupharis Rhizoma → 천골 — 수련과\n• Acori Graminei Rhizoma → 석창포 — 천남성과\n• Glycyrrhizae Radix et Rhizoma → 감초 — 콩과\n• Anemarrhenae Rhizoma ✔ → 지모 (지모) — 백합과\n\n핵심: 백합과(Liliaceae) = 대산·맥문동·천문동·지모·여로·토복령·황정·절패모·백합",
    "id": 13
   },
   {
-   "question": "[25-2 93~94번 · 학명] 기원식물이 Sophora flavescens인 생약은?",
+   "question": "[25-2 73~81번 · 공통 보기] 다음 중 백합과(Liliaceae) 생약은?",
    "choices": [
-    "시호",
-    "울금",
-    "고삼",
-    "황련",
-    "지황"
+    "Arecae Semen",
+    "Belladonnae Radix",
+    "Allii Bulbus",
+    "Asari Radix et Rhizoma",
+    "Nelumbinis Semen"
    ],
-   "answer": "고삼",
-   "explanation": "콩과 — matrine (S. japonica는 회화나무 ⓘ)\n\n보기 풀이\n• 시호 → 산형과 — saikosaponin\n• 울금 → 생강과 — curcumin\n• 고삼 ✔ → 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n• 황련 → 미나리아재비과 — berberine\n• 지황 → 현삼과 — catalpol\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
+   "answer": "Allii Bulbus",
+   "explanation": "대산 (마늘) — 백합과\n\n보기 풀이\n• Arecae Semen → 빈랑자 — 야자과\n• Belladonnae Radix → 벨라돈나근 — 가지과\n• Allii Bulbus ✔ → 대산 (마늘) — 백합과\n• Asari Radix et Rhizoma → 세신 — 쥐방울덩굴과\n• Nelumbinis Semen → 연자육 — 수련과\n\n핵심: 백합과(Liliaceae) = 대산·맥문동·천문동·지모·여로·토복령·황정·절패모·백합",
    "id": 14
   },
   {
-   "question": "[25-2 93~94번 · 학명] 기원식물이 Bupleurum falcatum인 생약은?",
+   "question": "[25-2 73~81번 · 공통 보기] 다음 중 백합과(Liliaceae) 생약은?",
    "choices": [
-    "시호",
-    "울금",
-    "고삼",
-    "황련",
-    "지황"
+    "Corydalis Tuber",
+    "Asparagi Tuber",
+    "Pinelliae Tuber",
+    "Coffeae Semen",
+    "Torreyae Semen"
    ],
-   "answer": "시호",
-   "explanation": "산형과 — saikosaponin\n\n보기 풀이\n• 시호 ✔ → 산형과 — saikosaponin\n• 울금 → 생강과 — curcumin\n• 고삼 → 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n• 황련 → 미나리아재비과 — berberine\n• 지황 → 현삼과 — catalpol\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
+   "answer": "Asparagi Tuber",
+   "explanation": "천문동 (천문동) — 백합과\n\n보기 풀이\n• Corydalis Tuber → 현호색 — 양귀비과\n• Asparagi Tuber ✔ → 천문동 (천문동) — 백합과\n• Pinelliae Tuber → 반하 — 천남성과\n• Coffeae Semen → 커피두 — 꼭두서니과\n• Torreyae Semen → 비자 — 주목과\n\n핵심: 백합과(Liliaceae) = 대산·맥문동·천문동·지모·여로·토복령·황정·절패모·백합",
    "id": 15
   },
   {
-   "question": "[25-2 93~94번 · 학명] 기원식물이 Coptis japonica인 생약은?",
+   "question": "[25-2 73~81번 · 공통 보기] 다음 중 백합과(Liliaceae) 생약은?",
    "choices": [
-    "시호",
-    "울금",
-    "고삼",
-    "황련",
-    "지황"
+    "Alismatis Rhizoma",
+    "Sparganii Rhizoma",
+    "Veratri Rhizoma",
+    "Cynanchi Atrati Radix et Rhizoma",
+    "Valerianae Radix et Rhizoma"
    ],
-   "answer": "황련",
-   "explanation": "미나리아재비과 — berberine\n\n보기 풀이\n• 시호 → 산형과 — saikosaponin\n• 울금 → 생강과 — curcumin\n• 고삼 → 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n• 황련 ✔ → 미나리아재비과 — berberine\n• 지황 → 현삼과 — catalpol\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
+   "answer": "Veratri Rhizoma",
+   "explanation": "여로 (여로) — 백합과\n\n보기 풀이\n• Alismatis Rhizoma → 택사 — 택사과\n• Sparganii Rhizoma → 삼릉 — 흑삼릉과\n• Veratri Rhizoma ✔ → 여로 (여로) — 백합과\n• Cynanchi Atrati Radix et Rhizoma → 백미 — 박주가리과\n• Valerianae Radix et Rhizoma → 길초근 — 마타리과\n\n핵심: 백합과(Liliaceae) = 대산·맥문동·천문동·지모·여로·토복령·황정·절패모·백합",
    "id": 16
   },
   {
-   "question": "[25-2 93~94번 · 학명] 기원식물이 Rehmannia glutinosa인 생약은?",
+   "question": "[25-2 82번 · 중독] Na⁺ 채널을 열어 둬 A-V node 부정맥으로 사망인 생약은?",
    "choices": [
-    "시호",
-    "울금",
-    "고삼",
-    "황련",
-    "지황"
+    "Aconiti Radix",
+    "Strychni Semen",
+    "Ephedrae Herba",
+    "Rhei Radix et Rhizoma",
+    "Pinelliae Tuber"
    ],
-   "answer": "지황",
-   "explanation": "현삼과 — catalpol\n\n보기 풀이\n• 시호 → 산형과 — saikosaponin\n• 울금 → 생강과 — curcumin\n• 고삼 → 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n• 황련 → 미나리아재비과 — berberine\n• 지황 ✔ → 현삼과 — catalpol\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
+   "answer": "Aconiti Radix",
+   "explanation": "부자·천오\n\n보기 풀이\n• Aconiti Radix ✔ → 부자·천오\n• Strychni Semen → 호미카 — glycine 수용체 차단\n• Ephedrae Herba → 마황\n• Rhei Radix et Rhizoma → 대황\n• Pinelliae Tuber → 반하\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
    "id": 17
   },
   {
-   "question": "[25-2 93~94번 · 학명] 황련의 기원식물로 옳은 것은?",
+   "question": "[25-2 82번 · 중독] sennoside — 과량 시 설사(사하)인 생약은?",
    "choices": [
-    "Bupleurum falcatum",
-    "Curcuma longa",
-    "Sophora flavescens",
-    "Coptis japonica",
-    "Rehmannia glutinosa"
+    "Aconiti Radix",
+    "Strychni Semen",
+    "Ephedrae Herba",
+    "Rhei Radix et Rhizoma",
+    "Pinelliae Tuber"
    ],
-   "answer": "Coptis japonica",
-   "explanation": "황련 — 미나리아재비과 — berberine\n\n보기 풀이\n• Bupleurum falcatum → 시호 — 산형과 — saikosaponin\n• Curcuma longa → 울금 — 생강과 — curcumin\n• Sophora flavescens → 고삼 — 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n• Coptis japonica ✔ → 황련 — 미나리아재비과 — berberine\n• Rehmannia glutinosa → 지황 — 현삼과 — catalpol\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
+   "answer": "Rhei Radix et Rhizoma",
+   "explanation": "대황\n\n보기 풀이\n• Aconiti Radix → 부자·천오\n• Strychni Semen → 호미카 — glycine 수용체 차단\n• Ephedrae Herba → 마황\n• Rhei Radix et Rhizoma ✔ → 대황\n• Pinelliae Tuber → 반하\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
    "id": 18
   },
   {
-   "question": "[25-2 93~94번 · 학명] 시호의 기원식물로 옳은 것은?",
+   "question": "[25-2 82번 · 중독] 생것은 목·입 자극(아린 맛)·구토 → 생강 법제인 생약은?",
    "choices": [
-    "Bupleurum falcatum",
-    "Curcuma longa",
-    "Sophora flavescens",
-    "Coptis japonica",
-    "Rehmannia glutinosa"
+    "Aconiti Radix",
+    "Strychni Semen",
+    "Ephedrae Herba",
+    "Rhei Radix et Rhizoma",
+    "Pinelliae Tuber"
    ],
-   "answer": "Bupleurum falcatum",
-   "explanation": "시호 — 산형과 — saikosaponin\n\n보기 풀이\n• Bupleurum falcatum ✔ → 시호 — 산형과 — saikosaponin\n• Curcuma longa → 울금 — 생강과 — curcumin\n• Sophora flavescens → 고삼 — 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n• Coptis japonica → 황련 — 미나리아재비과 — berberine\n• Rehmannia glutinosa → 지황 — 현삼과 — catalpol\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
+   "answer": "Pinelliae Tuber",
+   "explanation": "반하\n\n보기 풀이\n• Aconiti Radix → 부자·천오\n• Strychni Semen → 호미카 — glycine 수용체 차단\n• Ephedrae Herba → 마황\n• Rhei Radix et Rhizoma → 대황\n• Pinelliae Tuber ✔ → 반하\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
    "id": 19
   },
   {
-   "question": "[25-2 93~94번 · 학명] 지황의 기원식물로 옳은 것은?",
+   "question": "[25-2 82번 · 중독] ephedrine — 교감신경 흥분 ⓘ인 생약은?",
    "choices": [
-    "Bupleurum falcatum",
-    "Curcuma longa",
-    "Sophora flavescens",
-    "Coptis japonica",
-    "Rehmannia glutinosa"
+    "Aconiti Radix",
+    "Strychni Semen",
+    "Ephedrae Herba",
+    "Rhei Radix et Rhizoma",
+    "Pinelliae Tuber"
    ],
-   "answer": "Rehmannia glutinosa",
-   "explanation": "지황 — 현삼과 — catalpol\n\n보기 풀이\n• Bupleurum falcatum → 시호 — 산형과 — saikosaponin\n• Curcuma longa → 울금 — 생강과 — curcumin\n• Sophora flavescens → 고삼 — 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n• Coptis japonica → 황련 — 미나리아재비과 — berberine\n• Rehmannia glutinosa ✔ → 지황 — 현삼과 — catalpol\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
+   "answer": "Ephedrae Herba",
+   "explanation": "마황\n\n보기 풀이\n• Aconiti Radix → 부자·천오\n• Strychni Semen → 호미카 — glycine 수용체 차단\n• Ephedrae Herba ✔ → 마황\n• Rhei Radix et Rhizoma → 대황\n• Pinelliae Tuber → 반하\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
    "id": 20
-  },
-  {
-   "question": "[25-2 93~94번 · 학명] 고삼의 기원식물로 옳은 것은?",
-   "choices": [
-    "Bupleurum falcatum",
-    "Curcuma longa",
-    "Sophora flavescens",
-    "Coptis japonica",
-    "Rehmannia glutinosa"
-   ],
-   "answer": "Sophora flavescens",
-   "explanation": "고삼 — 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n\n보기 풀이\n• Bupleurum falcatum → 시호 — 산형과 — saikosaponin\n• Curcuma longa → 울금 — 생강과 — curcumin\n• Sophora flavescens ✔ → 고삼 — 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n• Coptis japonica → 황련 — 미나리아재비과 — berberine\n• Rehmannia glutinosa → 지황 — 현삼과 — catalpol\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
-   "id": 21
-  },
-  {
-   "question": "[25-2 93~94번 · 학명] 울금의 기원식물로 옳은 것은?",
-   "choices": [
-    "Bupleurum falcatum",
-    "Curcuma longa",
-    "Sophora flavescens",
-    "Coptis japonica",
-    "Rehmannia glutinosa"
-   ],
-   "answer": "Curcuma longa",
-   "explanation": "울금 — 생강과 — curcumin\n\n보기 풀이\n• Bupleurum falcatum → 시호 — 산형과 — saikosaponin\n• Curcuma longa ✔ → 울금 — 생강과 — curcumin\n• Sophora flavescens → 고삼 — 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n• Coptis japonica → 황련 — 미나리아재비과 — berberine\n• Rehmannia glutinosa → 지황 — 현삼과 — catalpol\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
-   "id": 22
-  },
-  {
-   "question": "[25-2 93~94번 · 학명] 기원식물이 Polygala tenuifolia인 생약은?",
-   "choices": [
-    "백지",
-    "원지",
-    "반하",
-    "겐티아나근",
-    "대황"
-   ],
-   "answer": "원지",
-   "explanation": "원지과 — onjisaponin(triterpene) 거담\n\n보기 풀이\n• 백지 → 산형과 — furanocoumarin\n• 원지 ✔ → 원지과 — onjisaponin(triterpene) 거담\n• 반하 → 천남성과\n• 겐티아나근 → 용담과 — 고미 secoiridoid\n• 대황 → 마디풀과 — anthraquinone\n\n핵심: 원지 Polygala tenuifolia(triterpene saponin 거담) / 백지 Angelica dahurica",
-   "id": 23
-  },
-  {
-   "question": "[25-2 93~94번 · 학명] 기원식물이 Gentiana lutea인 생약은?",
-   "choices": [
-    "백지",
-    "원지",
-    "반하",
-    "겐티아나근",
-    "대황"
-   ],
-   "answer": "겐티아나근",
-   "explanation": "용담과 — 고미 secoiridoid\n\n보기 풀이\n• 백지 → 산형과 — furanocoumarin\n• 원지 → 원지과 — onjisaponin(triterpene) 거담\n• 반하 → 천남성과\n• 겐티아나근 ✔ → 용담과 — 고미 secoiridoid\n• 대황 → 마디풀과 — anthraquinone\n\n핵심: 원지 Polygala tenuifolia(triterpene saponin 거담) / 백지 Angelica dahurica",
-   "id": 24
-  },
-  {
-   "question": "[25-2 93~94번 · 학명] 기원식물이 Rheum palmatum인 생약은?",
-   "choices": [
-    "백지",
-    "원지",
-    "반하",
-    "겐티아나근",
-    "대황"
-   ],
-   "answer": "대황",
-   "explanation": "마디풀과 — anthraquinone\n\n보기 풀이\n• 백지 → 산형과 — furanocoumarin\n• 원지 → 원지과 — onjisaponin(triterpene) 거담\n• 반하 → 천남성과\n• 겐티아나근 → 용담과 — 고미 secoiridoid\n• 대황 ✔ → 마디풀과 — anthraquinone\n\n핵심: 원지 Polygala tenuifolia(triterpene saponin 거담) / 백지 Angelica dahurica",
-   "id": 25
-  },
-  {
-   "question": "[25-2 93~94번 · 학명] 기원식물이 Angelica dahurica인 생약은?",
-   "choices": [
-    "백지",
-    "원지",
-    "반하",
-    "겐티아나근",
-    "대황"
-   ],
-   "answer": "백지",
-   "explanation": "산형과 — furanocoumarin\n\n보기 풀이\n• 백지 ✔ → 산형과 — furanocoumarin\n• 원지 → 원지과 — onjisaponin(triterpene) 거담\n• 반하 → 천남성과\n• 겐티아나근 → 용담과 — 고미 secoiridoid\n• 대황 → 마디풀과 — anthraquinone\n\n핵심: 원지 Polygala tenuifolia(triterpene saponin 거담) / 백지 Angelica dahurica",
-   "id": 26
-  },
-  {
-   "question": "[25-2 93~94번 · 학명] 대황의 기원식물로 옳은 것은?",
-   "choices": [
-    "Angelica dahurica",
-    "Polygala tenuifolia",
-    "Pinellia ternata",
-    "Gentiana lutea",
-    "Rheum palmatum"
-   ],
-   "answer": "Rheum palmatum",
-   "explanation": "대황 — 마디풀과 — anthraquinone\n\n보기 풀이\n• Angelica dahurica → 백지 — 산형과 — furanocoumarin\n• Polygala tenuifolia → 원지 — 원지과 — onjisaponin(triterpene) 거담\n• Pinellia ternata → 반하 — 천남성과\n• Gentiana lutea → 겐티아나근 — 용담과 — 고미 secoiridoid\n• Rheum palmatum ✔ → 대황 — 마디풀과 — anthraquinone\n\n핵심: 원지 Polygala tenuifolia(triterpene saponin 거담) / 백지 Angelica dahurica",
-   "id": 27
-  },
-  {
-   "question": "[25-2 93~94번 · 학명] 겐티아나근의 기원식물로 옳은 것은?",
-   "choices": [
-    "Angelica dahurica",
-    "Polygala tenuifolia",
-    "Pinellia ternata",
-    "Gentiana lutea",
-    "Rheum palmatum"
-   ],
-   "answer": "Gentiana lutea",
-   "explanation": "겐티아나근 — 용담과 — 고미 secoiridoid\n\n보기 풀이\n• Angelica dahurica → 백지 — 산형과 — furanocoumarin\n• Polygala tenuifolia → 원지 — 원지과 — onjisaponin(triterpene) 거담\n• Pinellia ternata → 반하 — 천남성과\n• Gentiana lutea ✔ → 겐티아나근 — 용담과 — 고미 secoiridoid\n• Rheum palmatum → 대황 — 마디풀과 — anthraquinone\n\n핵심: 원지 Polygala tenuifolia(triterpene saponin 거담) / 백지 Angelica dahurica",
-   "id": 28
-  },
-  {
-   "question": "[25-2 93~94번 · 학명] 원지의 기원식물로 옳은 것은?",
-   "choices": [
-    "Angelica dahurica",
-    "Polygala tenuifolia",
-    "Pinellia ternata",
-    "Gentiana lutea",
-    "Rheum palmatum"
-   ],
-   "answer": "Polygala tenuifolia",
-   "explanation": "원지 — 원지과 — onjisaponin(triterpene) 거담\n\n보기 풀이\n• Angelica dahurica → 백지 — 산형과 — furanocoumarin\n• Polygala tenuifolia ✔ → 원지 — 원지과 — onjisaponin(triterpene) 거담\n• Pinellia ternata → 반하 — 천남성과\n• Gentiana lutea → 겐티아나근 — 용담과 — 고미 secoiridoid\n• Rheum palmatum → 대황 — 마디풀과 — anthraquinone\n\n핵심: 원지 Polygala tenuifolia(triterpene saponin 거담) / 백지 Angelica dahurica",
-   "id": 29
-  },
-  {
-   "question": "[25-2 93~94번 · 학명] 백지의 기원식물로 옳은 것은?",
-   "choices": [
-    "Angelica dahurica",
-    "Polygala tenuifolia",
-    "Pinellia ternata",
-    "Gentiana lutea",
-    "Rheum palmatum"
-   ],
-   "answer": "Angelica dahurica",
-   "explanation": "백지 — 산형과 — furanocoumarin\n\n보기 풀이\n• Angelica dahurica ✔ → 백지 — 산형과 — furanocoumarin\n• Polygala tenuifolia → 원지 — 원지과 — onjisaponin(triterpene) 거담\n• Pinellia ternata → 반하 — 천남성과\n• Gentiana lutea → 겐티아나근 — 용담과 — 고미 secoiridoid\n• Rheum palmatum → 대황 — 마디풀과 — anthraquinone\n\n핵심: 원지 Polygala tenuifolia(triterpene saponin 거담) / 백지 Angelica dahurica",
-   "id": 30
   }
  ]
 }

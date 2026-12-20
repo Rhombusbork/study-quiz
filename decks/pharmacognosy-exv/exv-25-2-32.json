@@ -1,330 +1,267 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-32",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 32 · 85~87번 (25문항)",
+ "title": "2025-2 기말 개념화 32 · 70~71번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 85번 · 효능] Scrophulariae Radix의 생약명(기원식물)은?",
+   "question": "[25-2 70번 · 성분] cyperene을 가진 생약은?",
    "choices": [
-    "현삼",
-    "황금",
-    "원지",
-    "파극천",
-    "황기"
+    "해방풍",
+    "황련",
+    "현호색",
+    "향부자",
+    "방풍"
    ],
-   "answer": "현삼",
-   "explanation": "Scrophulariae Radix — 현삼과\n\n보기 풀이\n• 현삼 ✔ → Scrophulariae Radix — 현삼과\n• 황금 → Scutellariae Radix — 꿀풀과\n• 원지 → Polygalae Radix — 원지과\n• 파극천 → Morindae Radix — 꼭두서니과\n• 황기 → Astragali Radix — 콩과\n\n핵심: Scrophulariae Radix = 현삼 (현삼, 현삼과)",
+   "answer": "향부자",
+   "explanation": "사초과\n\n보기 풀이\n• 해방풍 → 산형과(갯방풍)\n• 황련 → 미나리아재비과\n• 현호색 → 양귀비과\n• 향부자 ✔ → 사초과\n• 방풍 → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
    "id": 1
   },
   {
-   "question": "[25-2 85번 · 효능] 소염·해열(baicalin)에 쓰는 생약은?",
+   "question": "[25-2 70번 · 성분] 다음 중 해방풍에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Scrophulariae Radix",
-    "Scutellariae Radix",
-    "Polygalae Radix",
-    "Morindae Radix",
-    "Astragali Radix"
+    "falcarindiol(polyacetylene)",
+    "berberine",
+    "corydaline",
+    "cyperene",
+    "visamminol(chromone)"
    ],
-   "answer": "Scutellariae Radix",
-   "explanation": "황금\n\n보기 풀이\n• Scrophulariae Radix → 현삼 — harpagide(iridoid)\n• Scutellariae Radix ✔ → 황금\n• Polygalae Radix → 원지\n• Morindae Radix → 파극천\n• Astragali Radix → 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
+   "answer": "falcarindiol(polyacetylene)",
+   "explanation": "해방풍 — 산형과(갯방풍)\n\n보기 풀이\n• falcarindiol(polyacetylene) ✔ → 해방풍 — 산형과(갯방풍)\n• berberine → 황련 — 미나리아재비과\n• corydaline → 현호색 — 양귀비과\n• cyperene → 향부자 — 사초과\n• visamminol(chromone) → 방풍 — 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
    "id": 2
   },
   {
-   "question": "[25-2 85번 · 효능] 청열해독에 쓰는 생약은?",
+   "question": "[25-2 70번 · 성분] 다음 중 황련에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Scrophulariae Radix",
-    "Scutellariae Radix",
-    "Polygalae Radix",
-    "Morindae Radix",
-    "Astragali Radix"
+    "falcarindiol(polyacetylene)",
+    "berberine",
+    "corydaline",
+    "cyperene",
+    "visamminol(chromone)"
    ],
-   "answer": "Scrophulariae Radix",
-   "explanation": "현삼 — harpagide(iridoid)\n\n보기 풀이\n• Scrophulariae Radix ✔ → 현삼 — harpagide(iridoid)\n• Scutellariae Radix → 황금\n• Polygalae Radix → 원지\n• Morindae Radix → 파극천\n• Astragali Radix → 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
+   "answer": "berberine",
+   "explanation": "황련 — 미나리아재비과\n\n보기 풀이\n• falcarindiol(polyacetylene) → 해방풍 — 산형과(갯방풍)\n• berberine ✔ → 황련 — 미나리아재비과\n• corydaline → 현호색 — 양귀비과\n• cyperene → 향부자 — 사초과\n• visamminol(chromone) → 방풍 — 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
    "id": 3
   },
   {
-   "question": "[25-2 85번 · 효능] 보신강장(임포텐스)에 쓰는 생약은?",
+   "question": "[25-2 70번 · 성분] 다음 중 방풍에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Scrophulariae Radix",
-    "Scutellariae Radix",
-    "Polygalae Radix",
-    "Morindae Radix",
-    "Astragali Radix"
+    "falcarindiol(polyacetylene)",
+    "berberine",
+    "corydaline",
+    "cyperene",
+    "visamminol(chromone)"
    ],
-   "answer": "Morindae Radix",
-   "explanation": "파극천\n\n보기 풀이\n• Scrophulariae Radix → 현삼 — harpagide(iridoid)\n• Scutellariae Radix → 황금\n• Polygalae Radix → 원지\n• Morindae Radix ✔ → 파극천\n• Astragali Radix → 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
+   "answer": "visamminol(chromone)",
+   "explanation": "방풍 — 산형과\n\n보기 풀이\n• falcarindiol(polyacetylene) → 해방풍 — 산형과(갯방풍)\n• berberine → 황련 — 미나리아재비과\n• corydaline → 현호색 — 양귀비과\n• cyperene → 향부자 — 사초과\n• visamminol(chromone) ✔ → 방풍 — 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
    "id": 4
   },
   {
-   "question": "[25-2 85번 · 효능] 자극성 거담(onjisaponin)에 쓰는 생약은?",
+   "question": "[25-2 70번 · 성분] 다음 중 현호색에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Scrophulariae Radix",
-    "Scutellariae Radix",
-    "Polygalae Radix",
-    "Morindae Radix",
-    "Astragali Radix"
+    "falcarindiol(polyacetylene)",
+    "berberine",
+    "corydaline",
+    "cyperene",
+    "visamminol(chromone)"
    ],
-   "answer": "Polygalae Radix",
-   "explanation": "원지\n\n보기 풀이\n• Scrophulariae Radix → 현삼 — harpagide(iridoid)\n• Scutellariae Radix → 황금\n• Polygalae Radix ✔ → 원지\n• Morindae Radix → 파극천\n• Astragali Radix → 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
+   "answer": "corydaline",
+   "explanation": "현호색 — 양귀비과\n\n보기 풀이\n• falcarindiol(polyacetylene) → 해방풍 — 산형과(갯방풍)\n• berberine → 황련 — 미나리아재비과\n• corydaline ✔ → 현호색 — 양귀비과\n• cyperene → 향부자 — 사초과\n• visamminol(chromone) → 방풍 — 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
    "id": 5
   },
   {
-   "question": "[25-2 85번 · 효능] 보중익기탕 — 지한·강장·이뇨·급만성 신염에 쓰는 생약은?",
+   "question": "[25-2 70번 · 성분] 다음 중 향부자에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Scrophulariae Radix",
-    "Scutellariae Radix",
-    "Polygalae Radix",
-    "Morindae Radix",
-    "Astragali Radix"
+    "falcarindiol(polyacetylene)",
+    "berberine",
+    "corydaline",
+    "cyperene",
+    "visamminol(chromone)"
    ],
-   "answer": "Astragali Radix",
-   "explanation": "황기\n\n보기 풀이\n• Scrophulariae Radix → 현삼 — harpagide(iridoid)\n• Scutellariae Radix → 황금\n• Polygalae Radix → 원지\n• Morindae Radix → 파극천\n• Astragali Radix ✔ → 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
+   "answer": "cyperene",
+   "explanation": "향부자 — 사초과\n\n보기 풀이\n• falcarindiol(polyacetylene) → 해방풍 — 산형과(갯방풍)\n• berberine → 황련 — 미나리아재비과\n• corydaline → 현호색 — 양귀비과\n• cyperene ✔ → 향부자 — 사초과\n• visamminol(chromone) → 방풍 — 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
    "id": 6
   },
   {
-   "question": "[25-2 85번 · 효능] 다음 중 Polygalae Radix에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 71번 · 산형과] Bupleuri Radix의 생약명(기원식물)은?",
    "choices": [
-    "청열해독",
-    "소염·해열(baicalin)",
-    "자극성 거담(onjisaponin)",
-    "보신강장(임포텐스)",
-    "보중익기탕 — 지한·강장·이뇨·급만성 신염"
+    "백지 (구릿대)",
+    "당귀 (참당귀)",
+    "고본",
+    "시호",
+    "천궁"
    ],
-   "answer": "자극성 거담(onjisaponin)",
-   "explanation": "Polygalae Radix — 원지\n\n보기 풀이\n• 청열해독 → Scrophulariae Radix — 현삼 — harpagide(iridoid)\n• 소염·해열(baicalin) → Scutellariae Radix — 황금\n• 자극성 거담(onjisaponin) ✔ → Polygalae Radix — 원지\n• 보신강장(임포텐스) → Morindae Radix — 파극천\n• 보중익기탕 — 지한·강장·이뇨·급만성 신염 → Astragali Radix — 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
+   "answer": "시호",
+   "explanation": "Bupleuri Radix — 산형과\n\n보기 풀이\n• 백지 (구릿대) → Angelicae Dahuricae Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 고본 → Ligustici Rhizoma — 산형과 ⓘ\n• 시호 ✔ → Bupleuri Radix — 산형과\n• 천궁 → Cnidii Rhizoma — 산형과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Bupleuri Radix = 시호 (시호, 산형과)",
    "id": 7
   },
   {
-   "question": "[25-2 85번 · 효능] 다음 중 Scrophulariae Radix에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 71번 · 산형과] Angelicae Dahuricae Radix의 생약명(기원식물)은?",
    "choices": [
-    "청열해독",
-    "소염·해열(baicalin)",
-    "자극성 거담(onjisaponin)",
-    "보신강장(임포텐스)",
-    "보중익기탕 — 지한·강장·이뇨·급만성 신염"
+    "백지 (구릿대)",
+    "당귀 (참당귀)",
+    "고본",
+    "시호",
+    "천궁"
    ],
-   "answer": "청열해독",
-   "explanation": "Scrophulariae Radix — 현삼 — harpagide(iridoid)\n\n보기 풀이\n• 청열해독 ✔ → Scrophulariae Radix — 현삼 — harpagide(iridoid)\n• 소염·해열(baicalin) → Scutellariae Radix — 황금\n• 자극성 거담(onjisaponin) → Polygalae Radix — 원지\n• 보신강장(임포텐스) → Morindae Radix — 파극천\n• 보중익기탕 — 지한·강장·이뇨·급만성 신염 → Astragali Radix — 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
+   "answer": "백지 (구릿대)",
+   "explanation": "Angelicae Dahuricae Radix — 산형과\n\n보기 풀이\n• 백지 (구릿대) ✔ → Angelicae Dahuricae Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 고본 → Ligustici Rhizoma — 산형과 ⓘ\n• 시호 → Bupleuri Radix — 산형과\n• 천궁 → Cnidii Rhizoma — 산형과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Angelicae Dahuricae Radix = 백지 (구릿대, 산형과)",
    "id": 8
   },
   {
-   "question": "[25-2 85번 · 효능] 다음 중 Scutellariae Radix에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 71번 · 산형과] Ligustici Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "청열해독",
-    "소염·해열(baicalin)",
-    "자극성 거담(onjisaponin)",
-    "보신강장(임포텐스)",
-    "보중익기탕 — 지한·강장·이뇨·급만성 신염"
+    "백지 (구릿대)",
+    "당귀 (참당귀)",
+    "고본",
+    "시호",
+    "천궁"
    ],
-   "answer": "소염·해열(baicalin)",
-   "explanation": "Scutellariae Radix — 황금\n\n보기 풀이\n• 청열해독 → Scrophulariae Radix — 현삼 — harpagide(iridoid)\n• 소염·해열(baicalin) ✔ → Scutellariae Radix — 황금\n• 자극성 거담(onjisaponin) → Polygalae Radix — 원지\n• 보신강장(임포텐스) → Morindae Radix — 파극천\n• 보중익기탕 — 지한·강장·이뇨·급만성 신염 → Astragali Radix — 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
+   "answer": "고본",
+   "explanation": "Ligustici Rhizoma — 산형과 ⓘ\n\n보기 풀이\n• 백지 (구릿대) → Angelicae Dahuricae Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 고본 ✔ → Ligustici Rhizoma — 산형과 ⓘ\n• 시호 → Bupleuri Radix — 산형과\n• 천궁 → Cnidii Rhizoma — 산형과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Ligustici Rhizoma = 고본 (고본, 산형과)",
    "id": 9
   },
   {
-   "question": "[25-2 85번 · 효능] 다음 중 Astragali Radix에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 71번 · 산형과] 기원식물이 참당귀인 생약의 라틴명은?",
    "choices": [
-    "청열해독",
-    "소염·해열(baicalin)",
-    "자극성 거담(onjisaponin)",
-    "보신강장(임포텐스)",
-    "보중익기탕 — 지한·강장·이뇨·급만성 신염"
+    "Angelicae Dahuricae Radix",
+    "Angelicae Gigantis Radix",
+    "Ligustici Rhizoma",
+    "Bupleuri Radix",
+    "Cnidii Rhizoma"
    ],
-   "answer": "보중익기탕 — 지한·강장·이뇨·급만성 신염",
-   "explanation": "Astragali Radix — 황기\n\n보기 풀이\n• 청열해독 → Scrophulariae Radix — 현삼 — harpagide(iridoid)\n• 소염·해열(baicalin) → Scutellariae Radix — 황금\n• 자극성 거담(onjisaponin) → Polygalae Radix — 원지\n• 보신강장(임포텐스) → Morindae Radix — 파극천\n• 보중익기탕 — 지한·강장·이뇨·급만성 신염 ✔ → Astragali Radix — 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
+   "answer": "Angelicae Gigantis Radix",
+   "explanation": "당귀 — decursin\n\n보기 풀이\n• Angelicae Dahuricae Radix → 백지 — furanocoumarin\n• Angelicae Gigantis Radix ✔ → 당귀 — decursin\n• Ligustici Rhizoma → 고본 ⓘ\n• Bupleuri Radix → 시호 — saikosaponin\n• Cnidii Rhizoma → 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
    "id": 10
   },
   {
-   "question": "[25-2 85번 · 효능] 다음 중 Morindae Radix에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 71번 · 산형과] 기원식물이 구릿대인 생약의 라틴명은?",
    "choices": [
-    "청열해독",
-    "소염·해열(baicalin)",
-    "자극성 거담(onjisaponin)",
-    "보신강장(임포텐스)",
-    "보중익기탕 — 지한·강장·이뇨·급만성 신염"
+    "Angelicae Dahuricae Radix",
+    "Angelicae Gigantis Radix",
+    "Ligustici Rhizoma",
+    "Bupleuri Radix",
+    "Cnidii Rhizoma"
    ],
-   "answer": "보신강장(임포텐스)",
-   "explanation": "Morindae Radix — 파극천\n\n보기 풀이\n• 청열해독 → Scrophulariae Radix — 현삼 — harpagide(iridoid)\n• 소염·해열(baicalin) → Scutellariae Radix — 황금\n• 자극성 거담(onjisaponin) → Polygalae Radix — 원지\n• 보신강장(임포텐스) ✔ → Morindae Radix — 파극천\n• 보중익기탕 — 지한·강장·이뇨·급만성 신염 → Astragali Radix — 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
+   "answer": "Angelicae Dahuricae Radix",
+   "explanation": "백지 — furanocoumarin\n\n보기 풀이\n• Angelicae Dahuricae Radix ✔ → 백지 — furanocoumarin\n• Angelicae Gigantis Radix → 당귀 — decursin\n• Ligustici Rhizoma → 고본 ⓘ\n• Bupleuri Radix → 시호 — saikosaponin\n• Cnidii Rhizoma → 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
    "id": 11
   },
   {
-   "question": "[25-2 85번 · 과명] 현삼의 과명으로 옳은 것은?",
+   "question": "[25-2 71번 · 산형과] 기원식물이 고본인 생약의 라틴명은?",
    "choices": [
-    "Labiatae",
-    "Polygalaceae",
-    "Scrophulariaceae",
-    "Polygonaceae",
-    "Menispermaceae"
+    "Angelicae Dahuricae Radix",
+    "Angelicae Gigantis Radix",
+    "Ligustici Rhizoma",
+    "Bupleuri Radix",
+    "Cnidii Rhizoma"
    ],
-   "answer": "Scrophulariaceae",
-   "explanation": "현삼과 — 지황·숙지황·현삼\n\n보기 풀이\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Polygalaceae → 원지과 — 세네가·원지\n• Scrophulariaceae ✔ → 현삼과 — 지황·숙지황·현삼\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Menispermaceae → 방기과 — 칼룸바·방기\n\n핵심: 현삼 = 현삼과 Scrophulariaceae",
+   "answer": "Ligustici Rhizoma",
+   "explanation": "고본 ⓘ\n\n보기 풀이\n• Angelicae Dahuricae Radix → 백지 — furanocoumarin\n• Angelicae Gigantis Radix → 당귀 — decursin\n• Ligustici Rhizoma ✔ → 고본 ⓘ\n• Bupleuri Radix → 시호 — saikosaponin\n• Cnidii Rhizoma → 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
    "id": 12
   },
   {
-   "question": "[25-2 86번 · 대황 기원] 다음 중 금문대황(약전 대황)의 기원식물인 것은?",
+   "question": "[25-2 71번 · 산형과] 기원식물이 시호인 생약의 라틴명은?",
    "choices": [
-    "Polygonum multiflorum",
-    "Rumex crispus",
-    "Rheum undulatum",
-    "Rheum rhaponticum",
-    "Rheum palmatum"
+    "Angelicae Dahuricae Radix",
+    "Angelicae Gigantis Radix",
+    "Ligustici Rhizoma",
+    "Bupleuri Radix",
+    "Cnidii Rhizoma"
    ],
-   "answer": "Rheum palmatum",
-   "explanation": "Rheum palmatum — 장엽대황\n\n보기 풀이\n• Polygonum multiflorum → Polygonum multiflorum — 하수오\n• Rumex crispus → Rumex crispus — 소리쟁이 ⓘ\n• Rheum undulatum → Rheum undulatum — 토대황계 ⓘ\n• Rheum rhaponticum → Rheum rhaponticum — 토대황계 — rhaponticin\n• Rheum palmatum ✔ → Rheum palmatum — 장엽대황\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 금문대황 = R. palmatum(장엽)·R. officinale(약용)·R. coreanum(장군풀) / 토대황 = R. rhaponticum(rhaponticin)",
+   "answer": "Bupleuri Radix",
+   "explanation": "시호 — saikosaponin\n\n보기 풀이\n• Angelicae Dahuricae Radix → 백지 — furanocoumarin\n• Angelicae Gigantis Radix → 당귀 — decursin\n• Ligustici Rhizoma → 고본 ⓘ\n• Bupleuri Radix ✔ → 시호 — saikosaponin\n• Cnidii Rhizoma → 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
    "id": 13
   },
   {
-   "question": "[25-2 86번 · 대황 기원] 다음 중 금문대황(약전 대황)의 기원식물인 것은?",
+   "question": "[25-2 71번 · 산형과] 기원식물이 천궁인 생약의 라틴명은?",
    "choices": [
-    "Rheum coreanum",
-    "Rheum rhaponticum",
-    "Rheum undulatum",
-    "Polygonum multiflorum"
+    "Angelicae Dahuricae Radix",
+    "Angelicae Gigantis Radix",
+    "Ligustici Rhizoma",
+    "Bupleuri Radix",
+    "Cnidii Rhizoma"
    ],
-   "answer": "Rheum coreanum",
-   "explanation": "Rheum coreanum — 장군풀(한국대황)\n\n보기 풀이\n• Rheum coreanum ✔ → Rheum coreanum — 장군풀(한국대황)\n• Rheum rhaponticum → Rheum rhaponticum — 토대황계 — rhaponticin\n• Rheum undulatum → Rheum undulatum — 토대황계 ⓘ\n• Polygonum multiflorum → Polygonum multiflorum — 하수오\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 금문대황 = R. palmatum(장엽)·R. officinale(약용)·R. coreanum(장군풀) / 토대황 = R. rhaponticum(rhaponticin)",
+   "answer": "Cnidii Rhizoma",
+   "explanation": "천궁 — ligustilide\n\n보기 풀이\n• Angelicae Dahuricae Radix → 백지 — furanocoumarin\n• Angelicae Gigantis Radix → 당귀 — decursin\n• Ligustici Rhizoma → 고본 ⓘ\n• Bupleuri Radix → 시호 — saikosaponin\n• Cnidii Rhizoma ✔ → 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
    "id": 14
   },
   {
-   "question": "[25-2 86번 · 대황 기원] 다음 중 금문대황(약전 대황)의 기원식물인 것은?",
+   "question": "[25-2 71번 · 산형과] Bupleuri Radix의 기원식물로 옳은 것은?",
    "choices": [
-    "Polygonum multiflorum",
-    "Rumex crispus",
-    "Rheum rhaponticum",
-    "Rheum officinale"
+    "구릿대",
+    "참당귀",
+    "고본",
+    "시호",
+    "천궁"
    ],
-   "answer": "Rheum officinale",
-   "explanation": "Rheum officinale — 약용대황\n\n보기 풀이\n• Polygonum multiflorum → Polygonum multiflorum — 하수오\n• Rumex crispus → Rumex crispus — 소리쟁이 ⓘ\n• Rheum rhaponticum → Rheum rhaponticum — 토대황계 — rhaponticin\n• Rheum officinale ✔ → Rheum officinale — 약용대황\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 금문대황 = R. palmatum(장엽)·R. officinale(약용)·R. coreanum(장군풀) / 토대황 = R. rhaponticum(rhaponticin)",
+   "answer": "시호",
+   "explanation": "Bupleuri Radix — 시호 — saikosaponin\n\n보기 풀이\n• 구릿대 → Angelicae Dahuricae Radix — 백지 — furanocoumarin\n• 참당귀 → Angelicae Gigantis Radix — 당귀 — decursin\n• 고본 → Ligustici Rhizoma — 고본 ⓘ\n• 시호 ✔ → Bupleuri Radix — 시호 — saikosaponin\n• 천궁 → Cnidii Rhizoma — 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
    "id": 15
   },
   {
-   "question": "[25-2 86번 · 대황 기원] Rheum rhaponticum(토대황계)을 금문대황과 구별하는 성분은?",
+   "question": "[25-2 71번 · 산형과] Ligustici Rhizoma의 기원식물로 옳은 것은?",
    "choices": [
-    "rhaponticin",
-    "sennoside A",
-    "emodin",
-    "rhein anthrone",
-    "catechin"
+    "구릿대",
+    "참당귀",
+    "고본",
+    "시호",
+    "천궁"
    ],
-   "answer": "rhaponticin",
-   "explanation": "stilbene 배당체 — 토대황계에만\n\n보기 풀이\n• rhaponticin ✔ → stilbene 배당체 — 토대황계에만\n• sennoside A → 금문대황 사하 주성분\n• emodin → 대황류 공통 anthraquinone\n• rhein anthrone → 신선 대황 복통 성분\n• catechin → 대황 tannin\n\n핵심: 금문대황 = R. palmatum·R. officinale·R. coreanum / 토대황 = R. rhaponticum(rhaponticin)",
+   "answer": "고본",
+   "explanation": "Ligustici Rhizoma — 고본 ⓘ\n\n보기 풀이\n• 구릿대 → Angelicae Dahuricae Radix — 백지 — furanocoumarin\n• 참당귀 → Angelicae Gigantis Radix — 당귀 — decursin\n• 고본 ✔ → Ligustici Rhizoma — 고본 ⓘ\n• 시호 → Bupleuri Radix — 시호 — saikosaponin\n• 천궁 → Cnidii Rhizoma — 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
    "id": 16
   },
   {
-   "question": "[25-2 87번 · 성상] 맛이 단 콩과 뿌리인 생약은?",
+   "question": "[25-2 71번 · 산형과] Angelicae Dahuricae Radix의 기원식물로 옳은 것은?",
    "choices": [
-    "Scutellariae Radix",
-    "Coptidis Rhizoma",
-    "Phellodendri Cortex",
-    "Astragali Radix",
-    "Sophorae Radix"
+    "구릿대",
+    "참당귀",
+    "고본",
+    "시호",
+    "천궁"
    ],
-   "answer": "Astragali Radix",
-   "explanation": "황기\n\n보기 풀이\n• Scutellariae Radix → 황금 — baicalin\n• Coptidis Rhizoma → 황련\n• Phellodendri Cortex → 황백\n• Astragali Radix ✔ → 황기\n• Sophorae Radix → 고삼\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
+   "answer": "구릿대",
+   "explanation": "Angelicae Dahuricae Radix — 백지 — furanocoumarin\n\n보기 풀이\n• 구릿대 ✔ → Angelicae Dahuricae Radix — 백지 — furanocoumarin\n• 참당귀 → Angelicae Gigantis Radix — 당귀 — decursin\n• 고본 → Ligustici Rhizoma — 고본 ⓘ\n• 시호 → Bupleuri Radix — 시호 — saikosaponin\n• 천궁 → Cnidii Rhizoma — 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
    "id": 17
   },
   {
-   "question": "[25-2 87번 · 성상] berberine을 가진 노란 나무껍질(수피) ⓘ인 생약은?",
+   "question": "[25-2 71번 · 산형과] Cnidii Rhizoma의 기원식물로 옳은 것은?",
    "choices": [
-    "Scutellariae Radix",
-    "Coptidis Rhizoma",
-    "Phellodendri Cortex",
-    "Astragali Radix",
-    "Sophorae Radix"
+    "구릿대",
+    "참당귀",
+    "고본",
+    "시호",
+    "천궁"
    ],
-   "answer": "Phellodendri Cortex",
-   "explanation": "황백\n\n보기 풀이\n• Scutellariae Radix → 황금 — baicalin\n• Coptidis Rhizoma → 황련\n• Phellodendri Cortex ✔ → 황백\n• Astragali Radix → 황기\n• Sophorae Radix → 고삼\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
+   "answer": "천궁",
+   "explanation": "Cnidii Rhizoma — 천궁 — ligustilide\n\n보기 풀이\n• 구릿대 → Angelicae Dahuricae Radix — 백지 — furanocoumarin\n• 참당귀 → Angelicae Gigantis Radix — 당귀 — decursin\n• 고본 → Ligustici Rhizoma — 고본 ⓘ\n• 시호 → Bupleuri Radix — 시호 — saikosaponin\n• 천궁 ✔ → Cnidii Rhizoma — 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
    "id": 18
   },
   {
-   "question": "[25-2 87번 · 성상] 오래되면 뿌리 가운데가 썩어 비는 것(고금 枯芩)인 생약은?",
+   "question": "[25-2 71번 · 산형과] Angelicae Gigantis Radix의 기원식물로 옳은 것은?",
    "choices": [
-    "Scutellariae Radix",
-    "Coptidis Rhizoma",
-    "Phellodendri Cortex",
-    "Astragali Radix",
-    "Sophorae Radix"
+    "구릿대",
+    "참당귀",
+    "고본",
+    "시호",
+    "천궁"
    ],
-   "answer": "Scutellariae Radix",
-   "explanation": "황금 — baicalin\n\n보기 풀이\n• Scutellariae Radix ✔ → 황금 — baicalin\n• Coptidis Rhizoma → 황련\n• Phellodendri Cortex → 황백\n• Astragali Radix → 황기\n• Sophorae Radix → 고삼\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
+   "answer": "참당귀",
+   "explanation": "Angelicae Gigantis Radix — 당귀 — decursin\n\n보기 풀이\n• 구릿대 → Angelicae Dahuricae Radix — 백지 — furanocoumarin\n• 참당귀 ✔ → Angelicae Gigantis Radix — 당귀 — decursin\n• 고본 → Ligustici Rhizoma — 고본 ⓘ\n• 시호 → Bupleuri Radix — 시호 — saikosaponin\n• 천궁 → Cnidii Rhizoma — 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
    "id": 19
   },
   {
-   "question": "[25-2 87번 · 성상] 이름처럼 매우 쓴 콩과 뿌리(matrine)인 생약은?",
+   "question": "[25-2 71번 · 과명] 시호의 과명으로 옳은 것은?",
    "choices": [
-    "Scutellariae Radix",
-    "Coptidis Rhizoma",
-    "Phellodendri Cortex",
-    "Astragali Radix",
-    "Sophorae Radix"
-   ],
-   "answer": "Sophorae Radix",
-   "explanation": "고삼\n\n보기 풀이\n• Scutellariae Radix → 황금 — baicalin\n• Coptidis Rhizoma → 황련\n• Phellodendri Cortex → 황백\n• Astragali Radix → 황기\n• Sophorae Radix ✔ → 고삼\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
-   "id": 20
-  },
-  {
-   "question": "[25-2 87번 · 성상] 다음 중 Astragali Radix에 대한 설명으로 옳은 것은?",
-   "choices": [
-    "오래되면 뿌리 가운데가 썩어 비는 것(고금 枯芩)",
-    "berberine으로 매우 쓰고 노란 근경",
-    "berberine을 가진 노란 나무껍질(수피) ⓘ",
-    "맛이 단 콩과 뿌리",
-    "이름처럼 매우 쓴 콩과 뿌리(matrine)"
-   ],
-   "answer": "맛이 단 콩과 뿌리",
-   "explanation": "Astragali Radix — 황기\n\n보기 풀이\n• 오래되면 뿌리 가운데가 썩어 비는 것(고금 枯芩) → Scutellariae Radix — 황금 — baicalin\n• berberine으로 매우 쓰고 노란 근경 → Coptidis Rhizoma — 황련\n• berberine을 가진 노란 나무껍질(수피) ⓘ → Phellodendri Cortex — 황백\n• 맛이 단 콩과 뿌리 ✔ → Astragali Radix — 황기\n• 이름처럼 매우 쓴 콩과 뿌리(matrine) → Sophorae Radix — 고삼\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
-   "id": 21
-  },
-  {
-   "question": "[25-2 87번 · 성상] 다음 중 Coptidis Rhizoma에 대한 설명으로 옳은 것은?",
-   "choices": [
-    "오래되면 뿌리 가운데가 썩어 비는 것(고금 枯芩)",
-    "berberine으로 매우 쓰고 노란 근경",
-    "berberine을 가진 노란 나무껍질(수피) ⓘ",
-    "맛이 단 콩과 뿌리",
-    "이름처럼 매우 쓴 콩과 뿌리(matrine)"
-   ],
-   "answer": "berberine으로 매우 쓰고 노란 근경",
-   "explanation": "Coptidis Rhizoma — 황련\n\n보기 풀이\n• 오래되면 뿌리 가운데가 썩어 비는 것(고금 枯芩) → Scutellariae Radix — 황금 — baicalin\n• berberine으로 매우 쓰고 노란 근경 ✔ → Coptidis Rhizoma — 황련\n• berberine을 가진 노란 나무껍질(수피) ⓘ → Phellodendri Cortex — 황백\n• 맛이 단 콩과 뿌리 → Astragali Radix — 황기\n• 이름처럼 매우 쓴 콩과 뿌리(matrine) → Sophorae Radix — 고삼\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
-   "id": 22
-  },
-  {
-   "question": "[25-2 87번 · 성상] 다음 중 Sophorae Radix에 대한 설명으로 옳은 것은?",
-   "choices": [
-    "오래되면 뿌리 가운데가 썩어 비는 것(고금 枯芩)",
-    "berberine으로 매우 쓰고 노란 근경",
-    "berberine을 가진 노란 나무껍질(수피) ⓘ",
-    "맛이 단 콩과 뿌리",
-    "이름처럼 매우 쓴 콩과 뿌리(matrine)"
-   ],
-   "answer": "이름처럼 매우 쓴 콩과 뿌리(matrine)",
-   "explanation": "Sophorae Radix — 고삼\n\n보기 풀이\n• 오래되면 뿌리 가운데가 썩어 비는 것(고금 枯芩) → Scutellariae Radix — 황금 — baicalin\n• berberine으로 매우 쓰고 노란 근경 → Coptidis Rhizoma — 황련\n• berberine을 가진 노란 나무껍질(수피) ⓘ → Phellodendri Cortex — 황백\n• 맛이 단 콩과 뿌리 → Astragali Radix — 황기\n• 이름처럼 매우 쓴 콩과 뿌리(matrine) ✔ → Sophorae Radix — 고삼\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
-   "id": 23
-  },
-  {
-   "question": "[25-2 87번 · 성상] 다음 중 Scutellariae Radix에 대한 설명으로 옳은 것은?",
-   "choices": [
-    "오래되면 뿌리 가운데가 썩어 비는 것(고금 枯芩)",
-    "berberine으로 매우 쓰고 노란 근경",
-    "berberine을 가진 노란 나무껍질(수피) ⓘ",
-    "맛이 단 콩과 뿌리",
-    "이름처럼 매우 쓴 콩과 뿌리(matrine)"
-   ],
-   "answer": "오래되면 뿌리 가운데가 썩어 비는 것(고금 枯芩)",
-   "explanation": "Scutellariae Radix — 황금 — baicalin\n\n보기 풀이\n• 오래되면 뿌리 가운데가 썩어 비는 것(고금 枯芩) ✔ → Scutellariae Radix — 황금 — baicalin\n• berberine으로 매우 쓰고 노란 근경 → Coptidis Rhizoma — 황련\n• berberine을 가진 노란 나무껍질(수피) ⓘ → Phellodendri Cortex — 황백\n• 맛이 단 콩과 뿌리 → Astragali Radix — 황기\n• 이름처럼 매우 쓴 콩과 뿌리(matrine) → Sophorae Radix — 고삼\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
-   "id": 24
-  },
-  {
-   "question": "[25-2 87번 · 성상] 황금의 과명으로 옳은 것은?",
-   "choices": [
+    "Cruciferae",
     "Leguminosae",
-    "Labiatae",
-    "Rutaceae",
-    "Menispermaceae",
-    "Flacourtiaceae"
+    "Myristicaceae",
+    "Umbelliferae",
+    "Orchidaceae"
    ],
-   "answer": "Labiatae",
-   "explanation": "꿀풀과 — 단삼·한속단·황금\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Labiatae ✔ → 꿀풀과 — 단삼·한속단·황금\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Flacourtiaceae → 이나무과 — 대풍자\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 황금 = 꿀풀과 Labiatae",
-   "id": 25
+   "answer": "Umbelliferae",
+   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Myristicaceae → 육두구과 — 육두구\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Orchidaceae → 난초과 — 천마\n\n핵심: 시호 = 산형과 Umbelliferae",
+   "id": 20
   }
  ]
 }

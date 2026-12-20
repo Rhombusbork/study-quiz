@@ -1,7 +1,7 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-10",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 10 · 16~16번 (16문항)",
+ "title": "2025-2 기말 개념화 10 · 16~17번 (20문항)",
  "questions": [
   {
    "question": "[25-2 16번 · protoberberine] Hydrastidis Rhizoma(히드라스티스근)의 성분이 아닌 것은?",
@@ -209,6 +209,58 @@
    "answer": "Cruciferae",
    "explanation": "십자화과 — 개자·내복자·정력자\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rhamnaceae → 갈매나무과 — 산조인\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Cruciferae ✔ → 십자화과 — 개자·내복자·정력자\n• Loganiaceae → 마전과 — 호미카\n\n핵심: 개자 = 십자화과 Cruciferae",
    "id": 16
+  },
+  {
+   "question": "[25-2 17번 · Semen] Plantaginis Semen의 생약명(기원식물)은?",
+   "choices": [
+    "커피두 (커피나무)",
+    "차전자 (질경이)",
+    "의이인 (율무)",
+    "카라발두",
+    "육두구"
+   ],
+   "answer": "차전자 (질경이)",
+   "explanation": "Plantaginis Semen — 질경이과\n\n보기 풀이\n• 커피두 (커피나무) → Coffeae Semen — 꼭두서니과\n• 차전자 (질경이) ✔ → Plantaginis Semen — 질경이과\n• 의이인 (율무) → Coicis Semen — 벼과\n• 카라발두 → Physostigmatis Semen — 콩과\n• 육두구 → Myristicae Semen — 육두구과\n\n핵심: Plantaginis Semen = 차전자 (질경이, 질경이과)",
+   "id": 17
+  },
+  {
+   "question": "[25-2 17번 · Semen] Coicis Semen의 생약명(기원식물)은?",
+   "choices": [
+    "커피두 (커피나무)",
+    "차전자 (질경이)",
+    "의이인 (율무)",
+    "카라발두",
+    "육두구"
+   ],
+   "answer": "의이인 (율무)",
+   "explanation": "Coicis Semen — 벼과\n\n보기 풀이\n• 커피두 (커피나무) → Coffeae Semen — 꼭두서니과\n• 차전자 (질경이) → Plantaginis Semen — 질경이과\n• 의이인 (율무) ✔ → Coicis Semen — 벼과\n• 카라발두 → Physostigmatis Semen — 콩과\n• 육두구 → Myristicae Semen — 육두구과\n\n핵심: Coicis Semen = 의이인 (율무, 벼과)",
+   "id": 18
+  },
+  {
+   "question": "[25-2 17번 · Semen] Myristicae Semen의 생약명(기원식물)은?",
+   "choices": [
+    "커피두 (커피나무)",
+    "차전자 (질경이)",
+    "의이인 (율무)",
+    "카라발두",
+    "육두구"
+   ],
+   "answer": "육두구",
+   "explanation": "Myristicae Semen — 육두구과\n\n보기 풀이\n• 커피두 (커피나무) → Coffeae Semen — 꼭두서니과\n• 차전자 (질경이) → Plantaginis Semen — 질경이과\n• 의이인 (율무) → Coicis Semen — 벼과\n• 카라발두 → Physostigmatis Semen — 콩과\n• 육두구 ✔ → Myristicae Semen — 육두구과\n\n핵심: Myristicae Semen = 육두구 (육두구, 육두구과)",
+   "id": 19
+  },
+  {
+   "question": "[25-2 17번 · Semen] Physostigmatis Semen의 생약명(기원식물)은?",
+   "choices": [
+    "커피두 (커피나무)",
+    "차전자 (질경이)",
+    "의이인 (율무)",
+    "카라발두",
+    "육두구"
+   ],
+   "answer": "카라발두",
+   "explanation": "Physostigmatis Semen — 콩과\n\n보기 풀이\n• 커피두 (커피나무) → Coffeae Semen — 꼭두서니과\n• 차전자 (질경이) → Plantaginis Semen — 질경이과\n• 의이인 (율무) → Coicis Semen — 벼과\n• 카라발두 ✔ → Physostigmatis Semen — 콩과\n• 육두구 → Myristicae Semen — 육두구과\n\n핵심: Physostigmatis Semen = 카라발두 (카라발두(Calabar bean), 콩과)",
+   "id": 20
   }
  ]
 }

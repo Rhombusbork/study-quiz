@@ -1,7 +1,7 @@
 {
  "deckId": "pharmacognosy-exv-exv-24-1-01",
  "subject": "생약학 족보 개념화",
- "title": "2024-1 기말 개념화 01 · 1~8번 (26문항)",
+ "title": "2024-1 기말 개념화 01 · 1~7번 (20문항)",
  "questions": [
   {
    "question": "[24-1 1번 · 출발 아미노산] indole 알칼로이드(reserpine·strychnine)의 출발 아미노산은?",
@@ -262,84 +262,6 @@
    "answer": "platycodin D",
    "explanation": "초롱꽃과\n\n보기 풀이\n• p-methoxycinnamic acid → 세네가 aromatic acid(현삼에도 있음)\n• senegin → 세네가 사포닌\n• gentianine → 용담과\n• platycodin D ✔ → 초롱꽃과\n• catalpol → 현삼과\n\n핵심: 세네가 UV 317 nm = p-methoxycinnamic acid / 세네가 거담 = senegin",
    "id": 20
-  },
-  {
-   "question": "[24-1 7번 · 세네가] 세네가 물 추출액이 317 nm에서 흡수 극대를 보이는 원인에 해당하는 성분은?",
-   "choices": [
-    "p-methoxycinnamic acid",
-    "senegin",
-    "gentianine",
-    "platycodin D",
-    "catalpol"
-   ],
-   "answer": "p-methoxycinnamic acid",
-   "explanation": "세네가 aromatic acid(현삼에도 있음)\n\n보기 풀이\n• p-methoxycinnamic acid ✔ → 세네가 aromatic acid(현삼에도 있음)\n• senegin → 세네가 사포닌\n• gentianine → 용담과\n• platycodin D → 초롱꽃과\n• catalpol → 현삼과\n\n핵심: 세네가 UV 317 nm = p-methoxycinnamic acid / 세네가 거담 = senegin",
-   "id": 21
-  },
-  {
-   "question": "[24-1 7번 · 세네가] 세네가 외에 p-methoxycinnamic acid를 가진 현삼과 생약은?",
-   "choices": [
-    "현삼",
-    "지황",
-    "길경",
-    "용담",
-    "차전자"
-   ],
-   "answer": "현삼",
-   "explanation": "현삼과 — harpagide(iridoid) + p-methoxycinnamic acid\n\n보기 풀이\n• 현삼 ✔ → 현삼과 — harpagide(iridoid) + p-methoxycinnamic acid\n• 지황 → 현삼과지만 catalpol·rehmannioside\n• 길경 → platycodin\n• 용담 → gentiopicroside·gentianine\n• 차전자 → aucubin·점액질\n\n핵심: p-methoxycinnamic acid(UV 317 nm) = 세네가·현삼",
-   "id": 22
-  },
-  {
-   "question": "[24-1 8번 · 부자] 다음 중 부자의 약리작용인 것은?",
-   "choices": [
-    "진해",
-    "혈당강하",
-    "사하",
-    "해열",
-    "구충"
-   ],
-   "answer": "혈당강하",
-   "explanation": "혈당강하 — 교재 약리\n\n보기 풀이\n• 진해 → 진해 — 백부근\n• 혈당강하 ✔ → 혈당강하 — 교재 약리\n• 사하 → 사하 — 대황\n• 해열 → 해열 — 부자는 몸을 덥히는 약 — 해열 아님\n• 구충 → 구충 — 빈랑자·비자\n\n핵심: 부자 = 강심·진통·항염증·혈당강하, 몸을 덥히는 약 → 해열 ✗",
-   "id": 23
-  },
-  {
-   "question": "[24-1 8번 · 부자] 다음 중 부자의 약리작용인 것은?",
-   "choices": [
-    "진통",
-    "구충",
-    "지혈",
-    "진해",
-    "사하"
-   ],
-   "answer": "진통",
-   "explanation": "진통 — mesaconitine > aconitine > hypaconitine\n\n보기 풀이\n• 진통 ✔ → 진통 — mesaconitine > aconitine > hypaconitine\n• 구충 → 구충 — 빈랑자·비자\n• 지혈 → 지혈 — 지유·삼칠\n• 진해 → 진해 — 백부근\n• 사하 → 사하 — 대황\n\n핵심: 부자 = 강심·진통·항염증·혈당강하, 몸을 덥히는 약 → 해열 ✗",
-   "id": 24
-  },
-  {
-   "question": "[24-1 8번 · 부자] 다음 중 부자의 약리작용인 것은?",
-   "choices": [
-    "항염증",
-    "진해",
-    "사하",
-    "지혈",
-    "해열"
-   ],
-   "answer": "항염증",
-   "explanation": "항염증 — aconitine류·ignavine\n\n보기 풀이\n• 항염증 ✔ → 항염증 — aconitine류·ignavine\n• 진해 → 진해 — 백부근\n• 사하 → 사하 — 대황\n• 지혈 → 지혈 — 지유·삼칠\n• 해열 → 해열 — 부자는 몸을 덥히는 약 — 해열 아님\n\n핵심: 부자 = 강심·진통·항염증·혈당강하, 몸을 덥히는 약 → 해열 ✗",
-   "id": 25
-  },
-  {
-   "question": "[24-1 8번 · 부자] 다음 중 부자의 약리작용인 것은?",
-   "choices": [
-    "사하",
-    "해열",
-    "지혈",
-    "구충",
-    "강심"
-   ],
-   "answer": "강심",
-   "explanation": "강심 — higenamine\n\n보기 풀이\n• 사하 → 사하 — 대황\n• 해열 → 해열 — 부자는 몸을 덥히는 약 — 해열 아님\n• 지혈 → 지혈 — 지유·삼칠\n• 구충 → 구충 — 빈랑자·비자\n• 강심 ✔ → 강심 — higenamine\n\n핵심: 부자 = 강심·진통·항염증·혈당강하, 몸을 덥히는 약 → 해열 ✗",
-   "id": 26
   }
  ]
 }

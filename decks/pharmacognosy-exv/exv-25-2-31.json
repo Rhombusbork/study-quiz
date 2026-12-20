@@ -1,341 +1,267 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-31",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 31 · 82~84번 (26문항)",
+ "title": "2025-2 기말 개념화 31 · 68~70번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 82번 · 중독] aconitine — A-V node 부정맥으로 사망인 생약은?",
+   "question": "[25-2 68번 · 괄루근] 괄루근의 단백질로 태반 융모에 작용 → 유산(임부 금기)은?",
    "choices": [
-    "Aconiti Radix",
-    "Strychni Semen",
-    "Ephedrae Herba",
-    "Rhei Radix et Rhizoma",
-    "Pinelliae Tuber"
+    "trichosanthin",
+    "decursin",
+    "cucurbitacin",
+    "trichosan A",
+    "karasurin B"
    ],
-   "answer": "Aconiti Radix",
-   "explanation": "부자·천오\n\n보기 풀이\n• Aconiti Radix ✔ → 부자·천오\n• Strychni Semen → 호미카 — glycine 수용체 차단\n• Ephedrae Herba → 마황\n• Rhei Radix et Rhizoma → 대황\n• Pinelliae Tuber → 반하\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
+   "answer": "trichosanthin",
+   "explanation": "단백질\n\n보기 풀이\n• trichosanthin ✔ → 단백질\n• decursin → 괄루근 아님\n• cucurbitacin → 박과 공통 쓴맛 성분\n• trichosan A → 다당\n• karasurin B → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
    "id": 1
   },
   {
-   "question": "[25-2 82번 · 중독] sennoside — 과량 시 설사(사하)인 생약은?",
+   "question": "[25-2 68번 · 괄루근] 괄루근의 triterpenoid로 tyrosinase 저해(미백)은?",
    "choices": [
-    "Aconiti Radix",
-    "Strychni Semen",
-    "Ephedrae Herba",
-    "Rhei Radix et Rhizoma",
-    "Pinelliae Tuber"
+    "trichosanthin",
+    "decursin",
+    "cucurbitacin",
+    "trichosan A",
+    "karasurin B"
    ],
-   "answer": "Rhei Radix et Rhizoma",
-   "explanation": "대황\n\n보기 풀이\n• Aconiti Radix → 부자·천오\n• Strychni Semen → 호미카 — glycine 수용체 차단\n• Ephedrae Herba → 마황\n• Rhei Radix et Rhizoma ✔ → 대황\n• Pinelliae Tuber → 반하\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
+   "answer": "cucurbitacin",
+   "explanation": "박과 공통 쓴맛 성분\n\n보기 풀이\n• trichosanthin → 단백질\n• decursin → 괄루근 아님\n• cucurbitacin ✔ → 박과 공통 쓴맛 성분\n• trichosan A → 다당\n• karasurin B → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
    "id": 2
   },
   {
-   "question": "[25-2 82번 · 중독] 생것은 목·입 자극(아린 맛)·구토 → 생강 법제인 생약은?",
+   "question": "[25-2 68번 · 괄루근] 괄루근의 glycan으로 혈당강하는?",
    "choices": [
-    "Aconiti Radix",
-    "Strychni Semen",
-    "Ephedrae Herba",
-    "Rhei Radix et Rhizoma",
-    "Pinelliae Tuber"
+    "trichosanthin",
+    "decursin",
+    "cucurbitacin",
+    "trichosan A",
+    "karasurin B"
    ],
-   "answer": "Pinelliae Tuber",
-   "explanation": "반하\n\n보기 풀이\n• Aconiti Radix → 부자·천오\n• Strychni Semen → 호미카 — glycine 수용체 차단\n• Ephedrae Herba → 마황\n• Rhei Radix et Rhizoma → 대황\n• Pinelliae Tuber ✔ → 반하\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
+   "answer": "trichosan A",
+   "explanation": "다당\n\n보기 풀이\n• trichosanthin → 단백질\n• decursin → 괄루근 아님\n• cucurbitacin → 박과 공통 쓴맛 성분\n• trichosan A ✔ → 다당\n• karasurin B → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
    "id": 3
   },
   {
-   "question": "[25-2 82번 · 중독] ephedrine — 교감신경 흥분 ⓘ인 생약은?",
+   "question": "[25-2 68번 · 괄루근] 괄루근의 또 다른 단백질(교재 임부 금기 성분은 아님)은?",
    "choices": [
-    "Aconiti Radix",
-    "Strychni Semen",
-    "Ephedrae Herba",
-    "Rhei Radix et Rhizoma",
-    "Pinelliae Tuber"
+    "trichosanthin",
+    "decursin",
+    "cucurbitacin",
+    "trichosan A",
+    "karasurin B"
    ],
-   "answer": "Ephedrae Herba",
-   "explanation": "마황\n\n보기 풀이\n• Aconiti Radix → 부자·천오\n• Strychni Semen → 호미카 — glycine 수용체 차단\n• Ephedrae Herba ✔ → 마황\n• Rhei Radix et Rhizoma → 대황\n• Pinelliae Tuber → 반하\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
+   "answer": "karasurin B",
+   "explanation": "단백질\n\n보기 풀이\n• trichosanthin → 단백질\n• decursin → 괄루근 아님\n• cucurbitacin → 박과 공통 쓴맛 성분\n• trichosan A → 다당\n• karasurin B ✔ → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
    "id": 4
   },
   {
-   "question": "[25-2 82번 · 중독] strychnine — 후궁반장 경련 → 질식인 생약은?",
+   "question": "[25-2 68번 · 반대 방향] trichosanthin(임부 금기 단백질)을 가진 생약은?",
    "choices": [
-    "Aconiti Radix",
-    "Strychni Semen",
-    "Ephedrae Herba",
-    "Rhei Radix et Rhizoma",
-    "Pinelliae Tuber"
+    "지모",
+    "괄루근",
+    "맥문동",
+    "산약",
+    "길경"
    ],
-   "answer": "Strychni Semen",
-   "explanation": "호미카 — glycine 수용체 차단\n\n보기 풀이\n• Aconiti Radix → 부자·천오\n• Strychni Semen ✔ → 호미카 — glycine 수용체 차단\n• Ephedrae Herba → 마황\n• Rhei Radix et Rhizoma → 대황\n• Pinelliae Tuber → 반하\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
+   "answer": "괄루근",
+   "explanation": "박과\n\n보기 풀이\n• 지모 → 백합과\n• 괄루근 ✔ → 박과\n• 맥문동 → 백합과\n• 산약 → 마과\n• 길경 → 초롱꽃과\n\n핵심: 괄루근(박과) = trichosanthin",
    "id": 5
   },
   {
-   "question": "[25-2 82번 · 중독] 다음 중 Rhei Radix et Rhizoma에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 69번 · 효능] 자극성 거담(triterpene saponin)에 쓰는 생약은?",
    "choices": [
-    "aconitine — A-V node 부정맥으로 사망",
-    "strychnine — 후궁반장 경련 → 질식",
-    "ephedrine — 교감신경 흥분 ⓘ",
-    "sennoside — 과량 시 설사(사하)",
-    "생것은 목·입 자극(아린 맛)·구토 → 생강 법제"
+    "원지",
+    "감초",
+    "위령선",
+    "괄루근",
+    "토복령"
    ],
-   "answer": "sennoside — 과량 시 설사(사하)",
-   "explanation": "Rhei Radix et Rhizoma — 대황\n\n보기 풀이\n• aconitine — A-V node 부정맥으로 사망 → Aconiti Radix — 부자·천오\n• strychnine — 후궁반장 경련 → 질식 → Strychni Semen — 호미카 — glycine 수용체 차단\n• ephedrine — 교감신경 흥분 ⓘ → Ephedrae Herba — 마황\n• sennoside — 과량 시 설사(사하) ✔ → Rhei Radix et Rhizoma — 대황\n• 생것은 목·입 자극(아린 맛)·구토 → 생강 법제 → Pinelliae Tuber — 반하\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
+   "answer": "원지",
+   "explanation": "원지과\n\n보기 풀이\n• 원지 ✔ → 원지과\n• 감초 → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 6
   },
   {
-   "question": "[25-2 82번 · 중독] 다음 중 Strychni Semen에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 69번 · 효능] 여러 약을 조화·해독에 쓰는 생약은?",
    "choices": [
-    "aconitine — A-V node 부정맥으로 사망",
-    "strychnine — 후궁반장 경련 → 질식",
-    "ephedrine — 교감신경 흥분 ⓘ",
-    "sennoside — 과량 시 설사(사하)",
-    "생것은 목·입 자극(아린 맛)·구토 → 생강 법제"
+    "원지",
+    "감초",
+    "위령선",
+    "괄루근",
+    "토복령"
    ],
-   "answer": "strychnine — 후궁반장 경련 → 질식",
-   "explanation": "Strychni Semen — 호미카 — glycine 수용체 차단\n\n보기 풀이\n• aconitine — A-V node 부정맥으로 사망 → Aconiti Radix — 부자·천오\n• strychnine — 후궁반장 경련 → 질식 ✔ → Strychni Semen — 호미카 — glycine 수용체 차단\n• ephedrine — 교감신경 흥분 ⓘ → Ephedrae Herba — 마황\n• sennoside — 과량 시 설사(사하) → Rhei Radix et Rhizoma — 대황\n• 생것은 목·입 자극(아린 맛)·구토 → 생강 법제 → Pinelliae Tuber — 반하\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
+   "answer": "감초",
+   "explanation": "콩과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 ✔ → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 7
   },
   {
-   "question": "[25-2 82번 · 중독] 다음 중 Aconiti Radix에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 69번 · 효능] 해열·지갈에 쓰는 생약은?",
    "choices": [
-    "aconitine — A-V node 부정맥으로 사망",
-    "strychnine — 후궁반장 경련 → 질식",
-    "ephedrine — 교감신경 흥분 ⓘ",
-    "sennoside — 과량 시 설사(사하)",
-    "생것은 목·입 자극(아린 맛)·구토 → 생강 법제"
+    "원지",
+    "감초",
+    "위령선",
+    "괄루근",
+    "토복령"
    ],
-   "answer": "aconitine — A-V node 부정맥으로 사망",
-   "explanation": "Aconiti Radix — 부자·천오\n\n보기 풀이\n• aconitine — A-V node 부정맥으로 사망 ✔ → Aconiti Radix — 부자·천오\n• strychnine — 후궁반장 경련 → 질식 → Strychni Semen — 호미카 — glycine 수용체 차단\n• ephedrine — 교감신경 흥분 ⓘ → Ephedrae Herba — 마황\n• sennoside — 과량 시 설사(사하) → Rhei Radix et Rhizoma — 대황\n• 생것은 목·입 자극(아린 맛)·구토 → 생강 법제 → Pinelliae Tuber — 반하\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
+   "answer": "괄루근",
+   "explanation": "박과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 ✔ → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 8
   },
   {
-   "question": "[25-2 82번 · 중독] 다음 중 Pinelliae Tuber에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 69번 · 효능] 매독·수은 중독에 쓰는 생약은?",
    "choices": [
-    "aconitine — A-V node 부정맥으로 사망",
-    "strychnine — 후궁반장 경련 → 질식",
-    "ephedrine — 교감신경 흥분 ⓘ",
-    "sennoside — 과량 시 설사(사하)",
-    "생것은 목·입 자극(아린 맛)·구토 → 생강 법제"
+    "원지",
+    "감초",
+    "위령선",
+    "괄루근",
+    "토복령"
    ],
-   "answer": "생것은 목·입 자극(아린 맛)·구토 → 생강 법제",
-   "explanation": "Pinelliae Tuber — 반하\n\n보기 풀이\n• aconitine — A-V node 부정맥으로 사망 → Aconiti Radix — 부자·천오\n• strychnine — 후궁반장 경련 → 질식 → Strychni Semen — 호미카 — glycine 수용체 차단\n• ephedrine — 교감신경 흥분 ⓘ → Ephedrae Herba — 마황\n• sennoside — 과량 시 설사(사하) → Rhei Radix et Rhizoma — 대황\n• 생것은 목·입 자극(아린 맛)·구토 → 생강 법제 ✔ → Pinelliae Tuber — 반하\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
+   "answer": "토복령",
+   "explanation": "백합과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 ✔ → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 9
   },
   {
-   "question": "[25-2 82번 · 중독] 다음 중 Ephedrae Herba에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 69번 · 효능] 식초 추출물로 목에 걸린 생선뼈를 연화에 쓰는 생약은?",
    "choices": [
-    "aconitine — A-V node 부정맥으로 사망",
-    "strychnine — 후궁반장 경련 → 질식",
-    "ephedrine — 교감신경 흥분 ⓘ",
-    "sennoside — 과량 시 설사(사하)",
-    "생것은 목·입 자극(아린 맛)·구토 → 생강 법제"
+    "원지",
+    "감초",
+    "위령선",
+    "괄루근",
+    "토복령"
    ],
-   "answer": "ephedrine — 교감신경 흥분 ⓘ",
-   "explanation": "Ephedrae Herba — 마황\n\n보기 풀이\n• aconitine — A-V node 부정맥으로 사망 → Aconiti Radix — 부자·천오\n• strychnine — 후궁반장 경련 → 질식 → Strychni Semen — 호미카 — glycine 수용체 차단\n• ephedrine — 교감신경 흥분 ⓘ ✔ → Ephedrae Herba — 마황\n• sennoside — 과량 시 설사(사하) → Rhei Radix et Rhizoma — 대황\n• 생것은 목·입 자극(아린 맛)·구토 → 생강 법제 → Pinelliae Tuber — 반하\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
+   "answer": "위령선",
+   "explanation": "미나리아재비과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 → 콩과\n• 위령선 ✔ → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 10
   },
   {
-   "question": "[25-2 82번 · 중독] strychnine이 경련을 일으키는 원리는?",
+   "question": "[25-2 69번 · 효능] 다음 중 원지에 대한 설명으로 옳은 것은?",
    "choices": [
-    "glycine 수용체 차단",
-    "AChE 억제",
-    "Na⁺ 채널 열림 유지",
-    "catecholamine 고갈",
-    "무스카린 수용체 차단"
+    "자극성 거담(triterpene saponin)",
+    "여러 약을 조화·해독",
+    "식초 추출물로 목에 걸린 생선뼈를 연화",
+    "해열·지갈",
+    "매독·수은 중독"
    ],
-   "answer": "glycine 수용체 차단",
-   "explanation": "척수의 억제성 신경전달 차단 → 후궁반장 경련\n\n보기 풀이\n• glycine 수용체 차단 ✔ → 척수의 억제성 신경전달 차단 → 후궁반장 경련\n• AChE 억제 → 카라발두 physostigmine\n• Na⁺ 채널 열림 유지 → aconitine — 부정맥\n• catecholamine 고갈 → reserpine\n• 무스카린 수용체 차단 → atropine\n\n핵심: 호미카 strychnine = glycine 수용체 차단 → 경련·질식 사망",
+   "answer": "자극성 거담(triterpene saponin)",
+   "explanation": "원지 — 원지과\n\n보기 풀이\n• 자극성 거담(triterpene saponin) ✔ → 원지 — 원지과\n• 여러 약을 조화·해독 → 감초 — 콩과\n• 식초 추출물로 목에 걸린 생선뼈를 연화 → 위령선 — 미나리아재비과\n• 해열·지갈 → 괄루근 — 박과\n• 매독·수은 중독 → 토복령 — 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 11
   },
   {
-   "question": "[25-2 82번 · 과명] 마황의 과명으로 옳은 것은?",
+   "question": "[25-2 69번 · 효능] 다음 중 괄루근에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Polygonaceae",
-    "Ranunculaceae",
-    "Ephedraceae",
-    "Apocynaceae",
-    "Dipsacaceae"
+    "자극성 거담(triterpene saponin)",
+    "여러 약을 조화·해독",
+    "식초 추출물로 목에 걸린 생선뼈를 연화",
+    "해열·지갈",
+    "매독·수은 중독"
    ],
-   "answer": "Ephedraceae",
-   "explanation": "\n\n보기 풀이\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Ephedraceae ✔ → \n• Apocynaceae → 협죽도과 — 인도사목·스트로판투스\n• Dipsacaceae → 산토끼꽃과 — 속단\n\n핵심: 마황 = 마황과 Ephedraceae",
+   "answer": "해열·지갈",
+   "explanation": "괄루근 — 박과\n\n보기 풀이\n• 자극성 거담(triterpene saponin) → 원지 — 원지과\n• 여러 약을 조화·해독 → 감초 — 콩과\n• 식초 추출물로 목에 걸린 생선뼈를 연화 → 위령선 — 미나리아재비과\n• 해열·지갈 ✔ → 괄루근 — 박과\n• 매독·수은 중독 → 토복령 — 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 12
   },
   {
-   "question": "[25-2 83번 · 성분] 정력자의 강심배당체는?",
+   "question": "[25-2 69번 · 효능] 다음 중 위령선에 대한 설명으로 옳은 것은?",
    "choices": [
-    "rotenone",
-    "nuciferine",
-    "evomonoside",
-    "scopolamine"
+    "자극성 거담(triterpene saponin)",
+    "여러 약을 조화·해독",
+    "식초 추출물로 목에 걸린 생선뼈를 연화",
+    "해열·지갈",
+    "매독·수은 중독"
    ],
-   "answer": "evomonoside",
-   "explanation": "cardenolide\n\n보기 풀이\n• rotenone → isoflavonoid계\n• nuciferine → aporphine\n• evomonoside ✔ → cardenolide\n• scopolamine → tropane\n\n핵심: 데리스근 rotenone(살충) / 정력자 evomonoside(강심) / 연자육 nuciferine·roemerine(aporphine)",
+   "answer": "식초 추출물로 목에 걸린 생선뼈를 연화",
+   "explanation": "위령선 — 미나리아재비과\n\n보기 풀이\n• 자극성 거담(triterpene saponin) → 원지 — 원지과\n• 여러 약을 조화·해독 → 감초 — 콩과\n• 식초 추출물로 목에 걸린 생선뼈를 연화 ✔ → 위령선 — 미나리아재비과\n• 해열·지갈 → 괄루근 — 박과\n• 매독·수은 중독 → 토복령 — 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 13
   },
   {
-   "question": "[25-2 83번 · 성분] 연자육과 산조인에 함께 있는 aporphine 알칼로이드는?",
+   "question": "[25-2 69번 · 효능] 다음 중 토복령에 대한 설명으로 옳은 것은?",
    "choices": [
-    "rotenone",
-    "nuciferine",
-    "evomonoside",
-    "scopolamine"
+    "자극성 거담(triterpene saponin)",
+    "여러 약을 조화·해독",
+    "식초 추출물로 목에 걸린 생선뼈를 연화",
+    "해열·지갈",
+    "매독·수은 중독"
    ],
-   "answer": "nuciferine",
-   "explanation": "aporphine\n\n보기 풀이\n• rotenone → isoflavonoid계\n• nuciferine ✔ → aporphine\n• evomonoside → cardenolide\n• scopolamine → tropane\n\n핵심: 데리스근 rotenone(살충) / 정력자 evomonoside(강심) / 연자육 nuciferine·roemerine(aporphine)",
+   "answer": "매독·수은 중독",
+   "explanation": "토복령 — 백합과\n\n보기 풀이\n• 자극성 거담(triterpene saponin) → 원지 — 원지과\n• 여러 약을 조화·해독 → 감초 — 콩과\n• 식초 추출물로 목에 걸린 생선뼈를 연화 → 위령선 — 미나리아재비과\n• 해열·지갈 → 괄루근 — 박과\n• 매독·수은 중독 ✔ → 토복령 — 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 14
   },
   {
-   "question": "[25-2 83번 · 성분] 데리스근의 살충 성분(미토콘드리아 호흡 저해)은?",
+   "question": "[25-2 69번 · 효능] 다음 중 감초에 대한 설명으로 옳은 것은?",
    "choices": [
-    "rotenone",
-    "nuciferine",
-    "evomonoside",
-    "scopolamine"
+    "자극성 거담(triterpene saponin)",
+    "여러 약을 조화·해독",
+    "식초 추출물로 목에 걸린 생선뼈를 연화",
+    "해열·지갈",
+    "매독·수은 중독"
    ],
-   "answer": "rotenone",
-   "explanation": "isoflavonoid계\n\n보기 풀이\n• rotenone ✔ → isoflavonoid계\n• nuciferine → aporphine\n• evomonoside → cardenolide\n• scopolamine → tropane\n\n핵심: 데리스근 rotenone(살충) / 정력자 evomonoside(강심) / 연자육 nuciferine·roemerine(aporphine)",
+   "answer": "여러 약을 조화·해독",
+   "explanation": "감초 — 콩과\n\n보기 풀이\n• 자극성 거담(triterpene saponin) → 원지 — 원지과\n• 여러 약을 조화·해독 ✔ → 감초 — 콩과\n• 식초 추출물로 목에 걸린 생선뼈를 연화 → 위령선 — 미나리아재비과\n• 해열·지갈 → 괄루근 — 박과\n• 매독·수은 중독 → 토복령 — 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 15
   },
   {
-   "question": "[25-2 83번 · 성분] 가지과 tropane으로 부교감 차단·멀미약은?",
+   "question": "[25-2 69번 · 효능] Polygalae Radix의 생약명(기원식물)은?",
    "choices": [
-    "rotenone",
-    "nuciferine",
-    "evomonoside",
-    "scopolamine"
+    "원지",
+    "감초",
+    "위령선 (으아리)",
+    "괄루근 (하눌타리)",
+    "세네가"
    ],
-   "answer": "scopolamine",
-   "explanation": "tropane\n\n보기 풀이\n• rotenone → isoflavonoid계\n• nuciferine → aporphine\n• evomonoside → cardenolide\n• scopolamine ✔ → tropane\n\n핵심: 데리스근 rotenone(살충) / 정력자 evomonoside(강심) / 연자육 nuciferine·roemerine(aporphine)",
+   "answer": "원지",
+   "explanation": "Polygalae Radix — 원지과\n\n보기 풀이\n• 원지 ✔ → Polygalae Radix — 원지과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n• 괄루근 (하눌타리) → Trichosanthis Radix — 박과\n• 세네가 → Senegae Radix — 원지과\n\n핵심: Polygalae Radix = 원지 (원지, 원지과)",
    "id": 16
   },
   {
-   "question": "[25-2 83번 · 성분] Zizyphi Semen의 생약명(기원식물)은?",
+   "question": "[25-2 70번 · 성분] berberine을 가진 생약은?",
    "choices": [
-    "데리스근 (데리스)",
-    "연자육 (연꽃)",
-    "정력자 (다닥냉이)",
-    "스코폴리아근 (미치광이풀)",
-    "산조인 (묏대추나무)"
+    "해방풍",
+    "황련",
+    "현호색",
+    "향부자",
+    "방풍"
    ],
-   "answer": "산조인 (묏대추나무)",
-   "explanation": "Zizyphi Semen — 갈매나무과\n\n보기 풀이\n• 데리스근 (데리스) → Tuba Radix — 콩과\n• 연자육 (연꽃) → Nelumbinis Semen — 수련과\n• 정력자 (다닥냉이) → Lepidii seu Descurainiae Semen — 십자화과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 산조인 (묏대추나무) ✔ → Zizyphi Semen — 갈매나무과\n\n핵심: Zizyphi Semen = 산조인 (묏대추나무, 갈매나무과)",
+   "answer": "황련",
+   "explanation": "미나리아재비과\n\n보기 풀이\n• 해방풍 → 산형과(갯방풍)\n• 황련 ✔ → 미나리아재비과\n• 현호색 → 양귀비과\n• 향부자 → 사초과\n• 방풍 → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
    "id": 17
   },
   {
-   "question": "[25-2 83번 · 성분] Nelumbinis Semen의 생약명(기원식물)은?",
+   "question": "[25-2 70번 · 성분] visamminol(chromone)을 가진 생약은?",
    "choices": [
-    "데리스근 (데리스)",
-    "연자육 (연꽃)",
-    "정력자 (다닥냉이)",
-    "스코폴리아근 (미치광이풀)",
-    "산조인 (묏대추나무)"
+    "해방풍",
+    "황련",
+    "현호색",
+    "향부자",
+    "방풍"
    ],
-   "answer": "연자육 (연꽃)",
-   "explanation": "Nelumbinis Semen — 수련과\n\n보기 풀이\n• 데리스근 (데리스) → Tuba Radix — 콩과\n• 연자육 (연꽃) ✔ → Nelumbinis Semen — 수련과\n• 정력자 (다닥냉이) → Lepidii seu Descurainiae Semen — 십자화과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 산조인 (묏대추나무) → Zizyphi Semen — 갈매나무과\n\n핵심: Nelumbinis Semen = 연자육 (연꽃, 수련과)",
+   "answer": "방풍",
+   "explanation": "산형과\n\n보기 풀이\n• 해방풍 → 산형과(갯방풍)\n• 황련 → 미나리아재비과\n• 현호색 → 양귀비과\n• 향부자 → 사초과\n• 방풍 ✔ → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
    "id": 18
   },
   {
-   "question": "[25-2 83번 · 과명] 연자육의 과명으로 옳은 것은?",
+   "question": "[25-2 70번 · 성분] corydaline을 가진 생약은?",
    "choices": [
-    "Nymphaeaceae",
-    "Leguminosae",
-    "Cruciferae",
-    "Umbelliferae",
-    "Araliaceae"
+    "해방풍",
+    "황련",
+    "현호색",
+    "향부자",
+    "방풍"
    ],
-   "answer": "Nymphaeaceae",
-   "explanation": "수련과 — 천골·연자육\n\n보기 풀이\n• Nymphaeaceae ✔ → 수련과 — 천골·연자육\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Araliaceae → 두릅나무과 — 독활·삼칠·인삼·홍삼\n\n핵심: 연자육 = 수련과 Nymphaeaceae",
+   "answer": "현호색",
+   "explanation": "양귀비과\n\n보기 풀이\n• 해방풍 → 산형과(갯방풍)\n• 황련 → 미나리아재비과\n• 현호색 ✔ → 양귀비과\n• 향부자 → 사초과\n• 방풍 → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
    "id": 19
   },
   {
-   "question": "[25-2 83번 · 과명] 정력자의 과명으로 옳은 것은?",
+   "question": "[25-2 70번 · 성분] falcarindiol(polyacetylene)을 가진 생약은?",
    "choices": [
-    "Solanaceae",
-    "Rhamnaceae",
-    "Cupressaceae",
-    "Boraginaceae",
-    "Cruciferae"
+    "해방풍",
+    "황련",
+    "현호색",
+    "향부자",
+    "방풍"
    ],
-   "answer": "Cruciferae",
-   "explanation": "십자화과 — 개자·내복자·정력자\n\n보기 풀이\n• Solanaceae → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Rhamnaceae → 갈매나무과 — 산조인\n• Cupressaceae → 측백나무과 — 백자인\n• Boraginaceae → 지치과 — 자근\n• Cruciferae ✔ → 십자화과 — 개자·내복자·정력자\n\n핵심: 정력자 = 십자화과 Cruciferae",
+   "answer": "해방풍",
+   "explanation": "산형과(갯방풍)\n\n보기 풀이\n• 해방풍 ✔ → 산형과(갯방풍)\n• 황련 → 미나리아재비과\n• 현호색 → 양귀비과\n• 향부자 → 사초과\n• 방풍 → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
    "id": 20
-  },
-  {
-   "question": "[25-2 83번 · 반대 방향] evomonoside(강심배당체)를 가진 십자화과 생약은?",
-   "choices": [
-    "개자",
-    "내복자",
-    "정력자",
-    "견우자",
-    "토사자"
-   ],
-   "answer": "정력자",
-   "explanation": "십자화과\n\n보기 풀이\n• 개자 → 십자화과\n• 내복자 → 십자화과\n• 정력자 ✔ → 십자화과\n• 견우자 → 메꽃과\n• 토사자 → 메꽃과\n\n핵심: 정력자 = 십자화과 + 강심배당체 evomonoside",
-   "id": 21
-  },
-  {
-   "question": "[25-2 84번 · 계열] 도인·고편도의 amygdalin의 계열은?",
-   "choices": [
-    "Triterpenoid Saponin",
-    "Cardiac Glycosides",
-    "Cyanogenic Glycosides",
-    "Anthraquinone Derivatives",
-    "Alkaloid"
-   ],
-   "answer": "Cyanogenic Glycosides",
-   "explanation": "→ HCN\n\n보기 풀이\n• Triterpenoid Saponin → triterpene\n• Cardiac Glycosides → 강심\n• Cyanogenic Glycosides ✔ → → HCN\n• Anthraquinone Derivatives → 사하\n• Alkaloid → 질소 염기\n\n핵심: 아마인 linamarin·행인 amygdalin = Cyanogenic / 정력자·스트로판투스 = Cardiac",
-   "id": 22
-  },
-  {
-   "question": "[25-2 84번 · 계열] 스트로판투스 ouabain·정력자 evomonoside의 계열은?",
-   "choices": [
-    "Triterpenoid Saponin",
-    "Cardiac Glycosides",
-    "Cyanogenic Glycosides",
-    "Anthraquinone Derivatives",
-    "Alkaloid"
-   ],
-   "answer": "Cardiac Glycosides",
-   "explanation": "강심\n\n보기 풀이\n• Triterpenoid Saponin → triterpene\n• Cardiac Glycosides ✔ → 강심\n• Cyanogenic Glycosides → → HCN\n• Anthraquinone Derivatives → 사하\n• Alkaloid → 질소 염기\n\n핵심: 아마인 linamarin·행인 amygdalin = Cyanogenic / 정력자·스트로판투스 = Cardiac",
-   "id": 23
-  },
-  {
-   "question": "[25-2 84번 · 계열] 빈랑자 arecoline의 계열은?",
-   "choices": [
-    "Triterpenoid Saponin",
-    "Cardiac Glycosides",
-    "Cyanogenic Glycosides",
-    "Anthraquinone Derivatives",
-    "Alkaloid"
-   ],
-   "answer": "Alkaloid",
-   "explanation": "질소 염기\n\n보기 풀이\n• Triterpenoid Saponin → triterpene\n• Cardiac Glycosides → 강심\n• Cyanogenic Glycosides → → HCN\n• Anthraquinone Derivatives → 사하\n• Alkaloid ✔ → 질소 염기\n\n핵심: 아마인 linamarin·행인 amygdalin = Cyanogenic / 정력자·스트로판투스 = Cardiac",
-   "id": 24
-  },
-  {
-   "question": "[25-2 84번 · 계열] 하수오·결명자의 emodin 배당체의 계열은?",
-   "choices": [
-    "Triterpenoid Saponin",
-    "Cardiac Glycosides",
-    "Cyanogenic Glycosides",
-    "Anthraquinone Derivatives",
-    "Alkaloid"
-   ],
-   "answer": "Anthraquinone Derivatives",
-   "explanation": "사하\n\n보기 풀이\n• Triterpenoid Saponin → triterpene\n• Cardiac Glycosides → 강심\n• Cyanogenic Glycosides → → HCN\n• Anthraquinone Derivatives ✔ → 사하\n• Alkaloid → 질소 염기\n\n핵심: 아마인 linamarin·행인 amygdalin = Cyanogenic / 정력자·스트로판투스 = Cardiac",
-   "id": 25
-  },
-  {
-   "question": "[25-2 84번 · 계열] 감초 glycyrrhizin·길경 platycodin의 계열은?",
-   "choices": [
-    "Triterpenoid Saponin",
-    "Cardiac Glycosides",
-    "Cyanogenic Glycosides",
-    "Anthraquinone Derivatives",
-    "Alkaloid"
-   ],
-   "answer": "Triterpenoid Saponin",
-   "explanation": "triterpene\n\n보기 풀이\n• Triterpenoid Saponin ✔ → triterpene\n• Cardiac Glycosides → 강심\n• Cyanogenic Glycosides → → HCN\n• Anthraquinone Derivatives → 사하\n• Alkaloid → 질소 염기\n\n핵심: 아마인 linamarin·행인 amygdalin = Cyanogenic / 정력자·스트로판투스 = Cardiac",
-   "id": 26
   }
  ]
 }

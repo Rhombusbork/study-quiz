@@ -11,7 +11,7 @@ QUIZ = os.path.abspath(os.path.join(HERE, "..", ".."))
 FOLDER = "pharmacognosy-exv"
 OUT = os.path.join(QUIZ, "decks", FOLDER)
 SUBJECT = "생약학 족보 개념화"
-MAXQ = 30
+MAXQ = 20
 
 FAM = json.load(open(os.path.join(HERE, "fam_order.json")))
 fam_of = {d: f for d, f in FAM}
@@ -367,7 +367,7 @@ T = "10번 · 당귀"
 fixed(T, [
     ("한국", "참당귀", "참당귀(Angelica gigas) — 한국"),
     ("일본", "일당귀", "일당귀(A. acutiloba) — 일본"),
-    ("중국", "중국당귀", "중국당귀(A. sinensis) — 중국"),
+    ("중국", "Angelicae Sinensis Radix", "중국당귀(A. sinensis) — 중국"),
     ("브라질", "토근", "토근 — 브라질(Rio 토근)"),
     ("유럽", "겐티아나근", "겐티아나근·벨라돈나근 — 유럽"),
 ], "{}의 주산지는?", lambda a, t: "참당귀 한국 / 일당귀 일본 / 중국당귀 중국 (토근 브라질, 겐티아나 유럽)",
@@ -625,7 +625,7 @@ fixed(T, [
     ("mesaconitine", "부자의 법제 전 맹독 알칼로이드 중 진통이 가장 센 것", "진통 1등(메 > 아 > 하이포)"),
     ("higenamine", "부자에서 강심 작용을 하는 benzylisoquinoline", "β 작용약 유사 — 법제 산물 아님"),
     ("synephrine", "지실·진피의 교감신경 흥분 amine ⓘ", "부자 성분 아님"),
-    ("aconine", "부자를 법제할 때 aconitine → benzoylaconine을 거쳐 생기는 저독성 물질", "독성 약 1/2000"),
+    ("aconine", "부자를 법제할 때 aconitine이 두 번 가수분해되어(벤조일·아세틸 제거) 생기는 저독성 물질", "독성 약 1/2000"),
 ], "{}은?", lambda a, t: "aconitine →(법제) benzoylaconine → aconine(저독) / higenamine = 강심",
    lambda t: f"r25:{t[:10]}")
 
@@ -649,7 +649,7 @@ fixed(T, [
     ("Phorbol ester", "파두의 tigliane 에스터로 강력한 발암 촉진제(TPA)", "파두 = 대극과, 강한 사하·발암 촉진"),
     ("Emodin", "대황·하수오·결명자에 공통으로 있는 유리형 anthraquinone", "사하 계열"),
     ("Sennoside A", "장내세균에 의해 rhein anthrone으로 바뀌어 사하 작용하는 대황 배당체", "dianthrone 배당체"),
-    ("Berberine", "황련·히드라스티스근의 protoberberine 지사 성분", "항균·정장지사"),
+    ("Berberine", "황련·히드라스티스근의 노란 지사 알칼로이드", "항균·정장지사"),
 ], "{}은?", lambda a, t: "파두 phorbol ester(발암 촉진) / 대황 sennoside → rhein anthrone / emodin anthraquinone",
    lambda t: f"r27:{t[:10]}")
 fam_of_q(T, ["파두", "대극"], ["Euphorbiaceae", "Rubiaceae", "Leguminosae", "Rosaceae", "Polygonaceae"])
@@ -672,7 +672,7 @@ fam_of_q(T, ["승마", "방풍", "방기"], ["Ranunculaceae", "Umbelliferae", "M
 group(Y, 29, "성분 계열(배당체·사포닌 등)")
 T = "29번 · 성분 계열"
 fixed(T, [
-    ("Saponin", "길경 platycodin·지모 timosaponin", "거담(길경)·지모 steroidal saponin"),
+    ("Saponin", "길경 platycodin D·감초 glycyrrhizin", "길경 거담·감초 감미 — 둘 다 triterpene saponin"),
     ("Tannin", "지유의 수렴·지혈 성분 sanguiin H-6", "ellagitannin"),
     ("Lignan", "아마인 secoisolariciresinol·전호·백두옹 deoxypodophyllotoxin 계열", "lignan(아마인은 podophyllotoxin이 아니라 secoisolariciresinol)"),
     ("Phenolic Glycoside", "천마의 gastrodin(4-hydroxybenzyl alcohol 배당체)", "천마 = 난초과, 진경·진정"),
@@ -940,8 +940,8 @@ latin_names(T, ["천남성", "반하", "파극천", "토복령", "대풍자"])
 group(Y, 51, "갈근 vs 갈화")
 T = "51번 · 갈화"
 fixed(T, [
-    ("갈화", "숙취 해소(갈화해성탕)", "칡의 꽃 — tectorigenin"),
-    ("갈근", "발한·해열(갈근탕)", "칡의 뿌리 — puerarin"),
+    ("갈화", "숙취 해소(술독 푸는 처방)", "칡의 꽃 — tectorigenin"),
+    ("갈근", "발한·해열(감기 초기 처방의 군약)", "칡의 뿌리 — puerarin"),
     ("황기", "지한·강장·이뇨", "콩과"),
     ("당삼", "비위허약·식욕부진", "초롱꽃과"),
     ("위령선", "목에 걸린 물고기 가시", "미나리아재비과"),
@@ -1006,8 +1006,8 @@ fixed(T, [
 group(Y, 57, "법제 방법")
 T = "57번 · 법제"
 fixed(T, [
-    ("부자", "소금물에 장시간 담가 법제(염부자)", "aconitine → aconine"),
-    ("반하", "석회수에 담갔다 햇빛에 말림(법반하)·생강 법제", "독성(아린 맛) 제거"),
+    ("부자", "소금물에 장시간 담가 법제", "aconitine → aconine"),
+    ("반하", "석회수에 담갔다 햇빛에 말림·생강 법제", "독성(아린 맛) 제거"),
     ("오두", "감초·검은콩과 함께 5시간 이상 끓임", "모근"),
     ("천궁", "끓는 물에 데침", "산형과"),
     ("숙지황", "지황을 술과 함께 찌고 말리기를 반복", "5-HMF 생성"),
@@ -1134,7 +1134,7 @@ group(Y, "73~81", "대산·반하·방기·대황·맥문동")
 T = "73~81번 · 공통 보기"
 fixed(T, [
     ("대산", "allicin — 건위·살균·구충", "백합과(마늘)"),
-    ("반하", "소반하탕의 진토 — 생것은 아린 맛·구토 자극", "천남성과"),
+    ("반하", "구토를 멎게 하는 처방의 진토약 — 생것은 아린 맛·구토 자극", "천남성과"),
     ("방기", "sinomenine — 관절수종 소염진통·이뇨", "방기과"),
     ("대황", "sennoside — 사하", "마디풀과"),
     ("맥문동", "ophiopogonin — 진해·거담", "백합과"),
@@ -1149,8 +1149,8 @@ fam_members(T, "Liliaceae", ["대산", "맥문동", "천문동", "지모", "여�
 group(Y, 82, "중독·사망 원인")
 T = "82번 · 중독"
 fixed(T, [
-    ("Aconiti Radix", "aconitine — A-V node 부정맥으로 사망", "부자·천오"),
-    ("Strychni Semen", "strychnine — 후궁반장 경련 → 질식", "호미카 — glycine 수용체 차단"),
+    ("Aconiti Radix", "Na⁺ 채널을 열어 둬 A-V node 부정맥으로 사망", "부자·천오"),
+    ("Strychni Semen", "glycine 수용체 차단 → 후궁반장 경련 → 질식", "호미카 — glycine 수용체 차단"),
     ("Ephedrae Herba", "ephedrine — 교감신경 흥분 ⓘ", "마황"),
     ("Rhei Radix et Rhizoma", "sennoside — 과량 시 설사(사하)", "대황"),
     ("Pinelliae Tuber", "생것은 목·입 자극(아린 맛)·구토 → 생강 법제", "반하"),
@@ -1273,11 +1273,11 @@ _q("stevio", T, "국화과 스테비아의 diterpene 감미 배당체는? ⓘ", 
 group(Y, 92, "과 + 효능 → 생약")
 T = "92번 · 과·효능"
 fixed(T, [
-    ("길경", "초롱꽃과(Campanulaceae)이고 inulin을 가진 거담약", "도라지"),
-    ("천마", "난초과(Orchidaceae)이고 진정·진경약", "gastrodin"),
-    ("행인", "장미과(Rosaceae)이고 진해약(amygdalin)", "살구씨"),
-    ("택사", "택사과(Alismataceae)이고 이뇨약", "질경이택사"),
-    ("세네가", "원지과(Polygalaceae)이고 거담약", "senegin"),
+    ("길경", "Campanulaceae이고 inulin을 가진 거담약", "도라지"),
+    ("천마", "Orchidaceae이고 진정·진경약", "gastrodin"),
+    ("행인", "Rosaceae이고 진해약(amygdalin)", "살구씨"),
+    ("택사", "Alismataceae이고 이뇨약", "질경이택사"),
+    ("세네가", "Polygalaceae이고 거담약", "senegin"),
 ], "{}인 생약은?", lambda a, t: "길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
    lambda t: f"r92:{t[:8]}")
 fam_of_q(T, ["길경", "당삼", "천마", "택사", "행인"],
@@ -1481,7 +1481,7 @@ fixed(T, [
     ("catalpol", "지황의 iridoid 배당체", "현삼과"),
 ], "{}에 해당하는 성분은?", lambda a, t: "세네가 UV 317 nm = p-methoxycinnamic acid / 세네가 거담 = senegin",
    lambda t: f"sen7:{t[:12]}")
-_q("pmca-hyunsam", T, "세네가 외에 p-methoxycinnamic acid를 가진 현삼과 생약은?", [
+_q("pmca-hyunsam", T, "세네가 외에 p-methoxycinnamic acid를 가지고, harpagide(iridoid)도 있는 생약은?", [
     ("현삼", True, "현삼과 — harpagide(iridoid) + p-methoxycinnamic acid"),
     ("지황", False, "현삼과지만 catalpol·rehmannioside"),
     ("길경", False, "platycodin"), ("용담", False, "gentiopicroside·gentianine"), ("차전자", False, "aucubin·점액질"),
@@ -1547,7 +1547,7 @@ not_rev(T, "6-gingerol·6-shogaol의 작용", ["해열", "진통", "위운동 �
         why={"해열": "맞음", "진통": "맞음(진정·진통)", "위운동 억제": "맞음", "혈압강하": "맞음(일과성)",
              "사하": "대황", "강심": "부자", "지혈": "지유", "거담": "길경", "최토": "토근 — 생강은 반대로 구토 억제"})
 _q("balhan", T, "생강과 건강 중 발한 작용이 더 큰 것은?", [
-    ("생강(신선한 뿌리줄기)", True, "생강 > 건강 — 발한·구토 억제"), ("건강(말린 뿌리줄기)", False, "말리면 shogaol↑, 발한은 줄어듦"),
+    ("신선한 생강", True, "생강 > 건강 — 발한·구토 억제"), ("말린 생강(건강)", False, "말리면 shogaol↑, 발한은 줄어듦"),
     ("둘이 같다", False, "다름"), ("둘 다 발한 작용 없음", False, "생강은 발한"),
 ], "발한: 생강 > 건강 / 말리면 gingerol → shogaol")
 
@@ -1571,7 +1571,7 @@ fam_auto("26번 · 과명", ["승마", "백자인", "산약", "스코폴리아�
 # ── 27번 삼릉 ──
 group(Y, 27, "삼릉 통경·구어혈")
 T = "27번 · 삼릉"
-_q("samreung", T, "통경·구어혈에 쓰고, 식초로 법제하면 효과가 세지는 흑삼릉과 생약은?", [
+_q("samreung", T, "통경·구어혈에 쓰고, 식초로 법제하면 효과가 세지는 생약은?", [
     ("삼릉", True, "흑삼릉과 Sparganiaceae — 통경·구어혈"), ("파극천", False, "강정·강장"), ("백지", False, "해열·진통"),
     ("길경", False, "진해·거담"), ("차전자", False, "소염·이뇨"),
 ], "삼릉 = 통경·구어혈(식초 법제 ↑)")
@@ -1609,7 +1609,7 @@ _q("acsp:초오", T, "기원식물이 Aconitum kusnezoffii(이삭바꽃)인 생�
 
 group(Y, 30, "백합 용도·건위 종류")
 T = "30번 · 백합"
-_q("baekhap", T, "기침·천식·정신불안(진해·거담·진정)에 쓰는 백합과 비늘줄기 생약은?", [
+_q("baekhap", T, "기침·천식·정신불안(진해·거담·진정)에 쓰는 비늘줄기 생약은?", [
     ("백합", True, "참나리 비늘줄기 — 진해·거담·진정"), ("대산", False, "마늘 — alliin·allicin"),
     ("절패모", False, "진해·거담(peimine) — 진정은 아님"), ("맥문동", False, "덩이뿌리 — 자양·진해"), ("지모", False, "뿌리줄기 — 해열·혈당강하"),
 ], "백합 = 진해·거담·진정")
@@ -1758,7 +1758,7 @@ group(Y, "주3", "산지")
 T = "주3번 · 산지"
 REG = {"브라질": "토근", "인도·태국": "인도사목", "동부 아프리카": "칼룸바(모잠비크·마다가스카르)", "유럽": "겐티아나근", "북아메리카": "세네가·히드라스티스근"}
 for d, a in [("인도사목", "인도·태국"), ("칼룸바", "동부 아프리카")]:
-    _q(f"src24:{d}", T, f"{d}의 주산지는?", [(k, k == a, v) for k, v in REG.items()],
+    _q(f"src24:{d}", T, f"{LAT[d]}의 주산지는?", [(k, k == a, v) for k, v in REG.items()],
        "토근 브라질 / 인도사목 인도·태국 / 칼룸바 동부 아프리카 / 겐티아나 유럽 / 세네가 북아메리카")
 
 group(Y, "주4", "구조식 성분 → 생약")
@@ -1788,6 +1788,15 @@ _q("anemonin", T, "강한 심장독 anemonin을 가진 미나리아재비과 생
 latin_names(T, ["백두옹", "세신", "괄루근", "황련", "자근"])
 
 # ════════════════════════════════════════════════════════════
+# 답 단어 노출 (2026-12-20 사용자: "timosaponin의 계열 → Saponin"처럼 답 단어가 지문에 있으면 안 됨).
+# 답의 단어(영문 4자+, 한글 2자+)가 지문에 들어 있고 어느 오답에도 없으면 경고 → 지문을 고친다.
+LEAK_STOP = {"생약", "성분", "계열", "작용", "배당체", "glycoside", "alkaloid", "이상", "없음", "같은", "모두", "으로"}
+def leak(q):
+    stem = _re.sub(r"^\[[^\]]*\] ", "", q["question"]).lower()
+    a = q["answer"]; wr = [c.lower() for c in q["choices"] if c != a]
+    ts = {t.lower().strip("-") for t in _re.findall(r"[A-Za-z][A-Za-z\-]{3,}|[가-힣]{2,}", a)} - LEAK_STOP
+    return [t for t in ts if t in stem and not any(t in w for w in wr)]
+
 def build():
     import shutil
     if os.path.isdir(OUT): shutil.rmtree(OUT)
@@ -1796,25 +1805,20 @@ def build():
     by_year = {}
     for yr, lab, qs in GROUPS:
         if qs: by_year.setdefault(yr, []).append((lab, qs))
-    warn = 0
+    warn = 0; leaks = 0
     for yr, groups in by_year.items():
-        decks, cur_d = [], []
-        for lab, qs in groups:
-            while qs:
-                room = MAXQ - sum(len(q) for _, q in cur_d)
-                if room <= 0 or (len(qs) <= MAXQ and len(qs) > room and cur_d):
-                    decks.append(cur_d); cur_d = []; continue
-                cur_d.append((lab, qs[:room])); qs = qs[room:]
-        if cur_d: decks.append(cur_d)
+        flat = [(lab, q) for lab, qs in groups for q in qs]
+        decks = [flat[i:i + MAXQ] for i in range(0, len(flat), MAXQ)]   # 덱 = 20문항 고정 (2026-12-20 사용자)
         for i, dk in enumerate(decks, 1):
-            qs = []
-            for lab, g in dk: qs += g
+            qs = [q for _, q in dk]
             for n, q in enumerate(qs, 1):
                 q["id"] = n
                 a = q["answer"]; others = [c for c in q["choices"] if c != a]
                 if not q["question"].endswith("생약명(기원식물)은?") and len(a) >= 8 and len(a) > 1.4 * max(len(c) for c in others):
                     warn += 1; print("⚠ 긴 정답:", q["question"][:50], "|", a)
-            nos = [lab.split("번")[0] for lab, _ in dk]
+                lk = leak(q)
+                if lk: leaks += 1; print("⚠ 답 단어 노출:", q["question"][:60], "|", a, "|", lk)
+            nos = [lab.split("번")[0] for lab, _ in (dk[0], dk[-1])]
             nos = [nos[0].split("~")[0], nos[-1].split("~")[-1]]
             name = f"exv-{yr}-{i:02d}.json"
             deck = {"deckId": f"{FOLDER}-{name[:-5]}", "subject": SUBJECT,
@@ -1827,6 +1831,6 @@ def build():
     idx["decks"] = paths + [p for p in idx["decks"] if not p.startswith(FOLDER + "/")]
     if FOLDER not in idx["pinned"]: idx["pinned"].insert(0, FOLDER)
     json.dump(idx, open(idx_p, "w"), ensure_ascii=False, indent=2)
-    print(len(paths), "decks,", sum(len(q) for _, _, q in GROUPS), "questions, 긴 정답 경고", warn)
+    print(len(paths), "decks,", sum(len(q) for _, _, q in GROUPS), "questions, 긴 정답 경고", warn, "· 답 단어 노출", leaks)
 
 build()

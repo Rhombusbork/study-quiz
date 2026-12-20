@@ -1,258 +1,262 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-35",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 35 · 95~97번 (20문항)",
+ "title": "2025-2 기말 개념화 35 · 82~84번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 95번 · 성분] paeoniflorin을 가진 생약은?",
+   "question": "[25-2 82번 · 중독] glycine 수용체 차단 → 후궁반장 경련 → 질식인 생약은?",
    "choices": [
-    "Angelicae Dahuricae Radix",
-    "Coptidis Rhizoma",
-    "Dioscoreae Rhizoma",
-    "Paeoniae Radix"
+    "Aconiti Radix",
+    "Strychni Semen",
+    "Ephedrae Herba",
+    "Rhei Radix et Rhizoma",
+    "Pinelliae Tuber"
    ],
-   "answer": "Paeoniae Radix",
-   "explanation": "작약\n\n보기 풀이\n• Angelicae Dahuricae Radix → 백지\n• Coptidis Rhizoma → 황련\n• Dioscoreae Rhizoma → 산약(마)\n• Paeoniae Radix ✔ → 작약\n\n핵심: 산약 dioscin → diosgenin = 스테로이드 호르몬 합성 원료",
+   "answer": "Strychni Semen",
+   "explanation": "호미카 — glycine 수용체 차단\n\n보기 풀이\n• Aconiti Radix → 부자·천오\n• Strychni Semen ✔ → 호미카 — glycine 수용체 차단\n• Ephedrae Herba → 마황\n• Rhei Radix et Rhizoma → 대황\n• Pinelliae Tuber → 반하\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
    "id": 1
   },
   {
-   "question": "[25-2 95번 · 성분] dioscin → diosgenin(스테로이드 호르몬 원료)을 가진 생약은?",
+   "question": "[25-2 82번 · 중독] 다음 중 Rhei Radix et Rhizoma에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Angelicae Dahuricae Radix",
-    "Coptidis Rhizoma",
-    "Dioscoreae Rhizoma",
-    "Paeoniae Radix"
+    "Na⁺ 채널을 열어 둬 A-V node 부정맥으로 사망",
+    "glycine 수용체 차단 → 후궁반장 경련 → 질식",
+    "ephedrine — 교감신경 흥분 ⓘ",
+    "sennoside — 과량 시 설사(사하)",
+    "생것은 목·입 자극(아린 맛)·구토 → 생강 법제"
    ],
-   "answer": "Dioscoreae Rhizoma",
-   "explanation": "산약(마)\n\n보기 풀이\n• Angelicae Dahuricae Radix → 백지\n• Coptidis Rhizoma → 황련\n• Dioscoreae Rhizoma ✔ → 산약(마)\n• Paeoniae Radix → 작약\n\n핵심: 산약 dioscin → diosgenin = 스테로이드 호르몬 합성 원료",
+   "answer": "sennoside — 과량 시 설사(사하)",
+   "explanation": "Rhei Radix et Rhizoma — 대황\n\n보기 풀이\n• Na⁺ 채널을 열어 둬 A-V node 부정맥으로 사망 → Aconiti Radix — 부자·천오\n• glycine 수용체 차단 → 후궁반장 경련 → 질식 → Strychni Semen — 호미카 — glycine 수용체 차단\n• ephedrine — 교감신경 흥분 ⓘ → Ephedrae Herba — 마황\n• sennoside — 과량 시 설사(사하) ✔ → Rhei Radix et Rhizoma — 대황\n• 생것은 목·입 자극(아린 맛)·구토 → 생강 법제 → Pinelliae Tuber — 반하\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
    "id": 2
   },
   {
-   "question": "[25-2 95번 · 성분] furanocoumarin(imperatorin 등)을 가진 생약은?",
+   "question": "[25-2 82번 · 중독] 다음 중 Strychni Semen에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Angelicae Dahuricae Radix",
-    "Coptidis Rhizoma",
-    "Dioscoreae Rhizoma",
-    "Paeoniae Radix"
+    "Na⁺ 채널을 열어 둬 A-V node 부정맥으로 사망",
+    "glycine 수용체 차단 → 후궁반장 경련 → 질식",
+    "ephedrine — 교감신경 흥분 ⓘ",
+    "sennoside — 과량 시 설사(사하)",
+    "생것은 목·입 자극(아린 맛)·구토 → 생강 법제"
    ],
-   "answer": "Angelicae Dahuricae Radix",
-   "explanation": "백지\n\n보기 풀이\n• Angelicae Dahuricae Radix ✔ → 백지\n• Coptidis Rhizoma → 황련\n• Dioscoreae Rhizoma → 산약(마)\n• Paeoniae Radix → 작약\n\n핵심: 산약 dioscin → diosgenin = 스테로이드 호르몬 합성 원료",
+   "answer": "glycine 수용체 차단 → 후궁반장 경련 → 질식",
+   "explanation": "Strychni Semen — 호미카 — glycine 수용체 차단\n\n보기 풀이\n• Na⁺ 채널을 열어 둬 A-V node 부정맥으로 사망 → Aconiti Radix — 부자·천오\n• glycine 수용체 차단 → 후궁반장 경련 → 질식 ✔ → Strychni Semen — 호미카 — glycine 수용체 차단\n• ephedrine — 교감신경 흥분 ⓘ → Ephedrae Herba — 마황\n• sennoside — 과량 시 설사(사하) → Rhei Radix et Rhizoma — 대황\n• 생것은 목·입 자극(아린 맛)·구토 → 생강 법제 → Pinelliae Tuber — 반하\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
    "id": 3
   },
   {
-   "question": "[25-2 95번 · 성분] berberine을 가진 생약은?",
+   "question": "[25-2 82번 · 중독] 다음 중 Aconiti Radix에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Angelicae Dahuricae Radix",
-    "Coptidis Rhizoma",
-    "Dioscoreae Rhizoma",
-    "Paeoniae Radix"
+    "Na⁺ 채널을 열어 둬 A-V node 부정맥으로 사망",
+    "glycine 수용체 차단 → 후궁반장 경련 → 질식",
+    "ephedrine — 교감신경 흥분 ⓘ",
+    "sennoside — 과량 시 설사(사하)",
+    "생것은 목·입 자극(아린 맛)·구토 → 생강 법제"
    ],
-   "answer": "Coptidis Rhizoma",
-   "explanation": "황련\n\n보기 풀이\n• Angelicae Dahuricae Radix → 백지\n• Coptidis Rhizoma ✔ → 황련\n• Dioscoreae Rhizoma → 산약(마)\n• Paeoniae Radix → 작약\n\n핵심: 산약 dioscin → diosgenin = 스테로이드 호르몬 합성 원료",
+   "answer": "Na⁺ 채널을 열어 둬 A-V node 부정맥으로 사망",
+   "explanation": "Aconiti Radix — 부자·천오\n\n보기 풀이\n• Na⁺ 채널을 열어 둬 A-V node 부정맥으로 사망 ✔ → Aconiti Radix — 부자·천오\n• glycine 수용체 차단 → 후궁반장 경련 → 질식 → Strychni Semen — 호미카 — glycine 수용체 차단\n• ephedrine — 교감신경 흥분 ⓘ → Ephedrae Herba — 마황\n• sennoside — 과량 시 설사(사하) → Rhei Radix et Rhizoma — 대황\n• 생것은 목·입 자극(아린 맛)·구토 → 생강 법제 → Pinelliae Tuber — 반하\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
    "id": 4
   },
   {
-   "question": "[25-2 95번 · 성분] 다음 중 Coptidis Rhizoma에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 82번 · 중독] 다음 중 Pinelliae Tuber에 대한 설명으로 옳은 것은?",
    "choices": [
-    "furanocoumarin(imperatorin 등)",
-    "berberine",
-    "dioscin → diosgenin(스테로이드 호르몬 원료)",
-    "paeoniflorin"
+    "Na⁺ 채널을 열어 둬 A-V node 부정맥으로 사망",
+    "glycine 수용체 차단 → 후궁반장 경련 → 질식",
+    "ephedrine — 교감신경 흥분 ⓘ",
+    "sennoside — 과량 시 설사(사하)",
+    "생것은 목·입 자극(아린 맛)·구토 → 생강 법제"
    ],
-   "answer": "berberine",
-   "explanation": "Coptidis Rhizoma — 황련\n\n보기 풀이\n• furanocoumarin(imperatorin 등) → Angelicae Dahuricae Radix — 백지\n• berberine ✔ → Coptidis Rhizoma — 황련\n• dioscin → diosgenin(스테로이드 호르몬 원료) → Dioscoreae Rhizoma — 산약(마)\n• paeoniflorin → Paeoniae Radix — 작약\n\n핵심: 산약 dioscin → diosgenin = 스테로이드 호르몬 합성 원료",
+   "answer": "생것은 목·입 자극(아린 맛)·구토 → 생강 법제",
+   "explanation": "Pinelliae Tuber — 반하\n\n보기 풀이\n• Na⁺ 채널을 열어 둬 A-V node 부정맥으로 사망 → Aconiti Radix — 부자·천오\n• glycine 수용체 차단 → 후궁반장 경련 → 질식 → Strychni Semen — 호미카 — glycine 수용체 차단\n• ephedrine — 교감신경 흥분 ⓘ → Ephedrae Herba — 마황\n• sennoside — 과량 시 설사(사하) → Rhei Radix et Rhizoma — 대황\n• 생것은 목·입 자극(아린 맛)·구토 → 생강 법제 ✔ → Pinelliae Tuber — 반하\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
    "id": 5
   },
   {
-   "question": "[25-2 95번 · 성분] 다음 중 Dioscoreae Rhizoma에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 82번 · 중독] 다음 중 Ephedrae Herba에 대한 설명으로 옳은 것은?",
    "choices": [
-    "furanocoumarin(imperatorin 등)",
-    "berberine",
-    "dioscin → diosgenin(스테로이드 호르몬 원료)",
-    "paeoniflorin"
+    "Na⁺ 채널을 열어 둬 A-V node 부정맥으로 사망",
+    "glycine 수용체 차단 → 후궁반장 경련 → 질식",
+    "ephedrine — 교감신경 흥분 ⓘ",
+    "sennoside — 과량 시 설사(사하)",
+    "생것은 목·입 자극(아린 맛)·구토 → 생강 법제"
    ],
-   "answer": "dioscin → diosgenin(스테로이드 호르몬 원료)",
-   "explanation": "Dioscoreae Rhizoma — 산약(마)\n\n보기 풀이\n• furanocoumarin(imperatorin 등) → Angelicae Dahuricae Radix — 백지\n• berberine → Coptidis Rhizoma — 황련\n• dioscin → diosgenin(스테로이드 호르몬 원료) ✔ → Dioscoreae Rhizoma — 산약(마)\n• paeoniflorin → Paeoniae Radix — 작약\n\n핵심: 산약 dioscin → diosgenin = 스테로이드 호르몬 합성 원료",
+   "answer": "ephedrine — 교감신경 흥분 ⓘ",
+   "explanation": "Ephedrae Herba — 마황\n\n보기 풀이\n• Na⁺ 채널을 열어 둬 A-V node 부정맥으로 사망 → Aconiti Radix — 부자·천오\n• glycine 수용체 차단 → 후궁반장 경련 → 질식 → Strychni Semen — 호미카 — glycine 수용체 차단\n• ephedrine — 교감신경 흥분 ⓘ ✔ → Ephedrae Herba — 마황\n• sennoside — 과량 시 설사(사하) → Rhei Radix et Rhizoma — 대황\n• 생것은 목·입 자극(아린 맛)·구토 → 생강 법제 → Pinelliae Tuber — 반하\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
    "id": 6
   },
   {
-   "question": "[25-2 95번 · 성분] 다음 중 Angelicae Dahuricae Radix에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 82번 · 중독] strychnine이 경련을 일으키는 원리는?",
    "choices": [
-    "furanocoumarin(imperatorin 등)",
-    "berberine",
-    "dioscin → diosgenin(스테로이드 호르몬 원료)",
-    "paeoniflorin"
+    "glycine 수용체 차단",
+    "AChE 억제",
+    "Na⁺ 채널 열림 유지",
+    "catecholamine 고갈",
+    "무스카린 수용체 차단"
    ],
-   "answer": "furanocoumarin(imperatorin 등)",
-   "explanation": "Angelicae Dahuricae Radix — 백지\n\n보기 풀이\n• furanocoumarin(imperatorin 등) ✔ → Angelicae Dahuricae Radix — 백지\n• berberine → Coptidis Rhizoma — 황련\n• dioscin → diosgenin(스테로이드 호르몬 원료) → Dioscoreae Rhizoma — 산약(마)\n• paeoniflorin → Paeoniae Radix — 작약\n\n핵심: 산약 dioscin → diosgenin = 스테로이드 호르몬 합성 원료",
+   "answer": "glycine 수용체 차단",
+   "explanation": "척수의 억제성 신경전달 차단 → 후궁반장 경련\n\n보기 풀이\n• glycine 수용체 차단 ✔ → 척수의 억제성 신경전달 차단 → 후궁반장 경련\n• AChE 억제 → 카라발두 physostigmine\n• Na⁺ 채널 열림 유지 → aconitine — 부정맥\n• catecholamine 고갈 → reserpine\n• 무스카린 수용체 차단 → atropine\n\n핵심: 호미카 strychnine = glycine 수용체 차단 → 경련·질식 사망",
    "id": 7
   },
   {
-   "question": "[25-2 95번 · 성분] 다음 중 Paeoniae Radix에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 82번 · 과명] 마황의 과명으로 옳은 것은?",
    "choices": [
-    "furanocoumarin(imperatorin 등)",
-    "berberine",
-    "dioscin → diosgenin(스테로이드 호르몬 원료)",
-    "paeoniflorin"
+    "Polygonaceae",
+    "Ranunculaceae",
+    "Ephedraceae",
+    "Apocynaceae",
+    "Dipsacaceae"
    ],
-   "answer": "paeoniflorin",
-   "explanation": "Paeoniae Radix — 작약\n\n보기 풀이\n• furanocoumarin(imperatorin 등) → Angelicae Dahuricae Radix — 백지\n• berberine → Coptidis Rhizoma — 황련\n• dioscin → diosgenin(스테로이드 호르몬 원료) → Dioscoreae Rhizoma — 산약(마)\n• paeoniflorin ✔ → Paeoniae Radix — 작약\n\n핵심: 산약 dioscin → diosgenin = 스테로이드 호르몬 합성 원료",
+   "answer": "Ephedraceae",
+   "explanation": "\n\n보기 풀이\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Ephedraceae ✔ → \n• Apocynaceae → 협죽도과 — 인도사목·스트로판투스\n• Dipsacaceae → 산토끼꽃과 — 속단\n\n핵심: 마황 = 마황과 Ephedraceae",
    "id": 8
   },
   {
-   "question": "[25-2 95번 · 성분] Dioscoreae Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 83번 · 성분] 정력자의 강심배당체는?",
    "choices": [
-    "산약 (마)",
-    "백지 (구릿대)",
-    "황련",
-    "작약",
-    "지모"
+    "rotenone",
+    "nuciferine",
+    "evomonoside",
+    "scopolamine"
    ],
-   "answer": "산약 (마)",
-   "explanation": "Dioscoreae Rhizoma — 마과\n\n보기 풀이\n• 산약 (마) ✔ → Dioscoreae Rhizoma — 마과\n• 백지 (구릿대) → Angelicae Dahuricae Radix — 산형과\n• 황련 → Coptidis Rhizoma — 미나리아재비과\n• 작약 → Paeoniae Radix — 작약과\n• 지모 → Anemarrhenae Rhizoma — 백합과\n\n핵심: Dioscoreae Rhizoma = 산약 (마, 마과)",
+   "answer": "evomonoside",
+   "explanation": "cardenolide\n\n보기 풀이\n• rotenone → isoflavonoid계\n• nuciferine → aporphine\n• evomonoside ✔ → cardenolide\n• scopolamine → tropane\n\n핵심: 데리스근 rotenone(살충) / 정력자 evomonoside(강심) / 연자육 nuciferine·roemerine(aporphine)",
    "id": 9
   },
   {
-   "question": "[25-2 95번 · 과명] 산약의 과명으로 옳은 것은?",
+   "question": "[25-2 83번 · 성분] 연자육과 산조인에 함께 있는 aporphine 알칼로이드는?",
    "choices": [
-    "Umbelliferae",
-    "Ranunculaceae",
-    "Convolvulaceae",
-    "Orchidaceae",
-    "Dioscoreaceae"
+    "rotenone",
+    "nuciferine",
+    "evomonoside",
+    "scopolamine"
    ],
-   "answer": "Dioscoreaceae",
-   "explanation": "마과 — 산약\n\n보기 풀이\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Convolvulaceae → 메꽃과 — 견우자·토사자\n• Orchidaceae → 난초과 — 천마\n• Dioscoreaceae ✔ → 마과 — 산약\n\n핵심: 산약 = 마과 Dioscoreaceae",
+   "answer": "nuciferine",
+   "explanation": "aporphine\n\n보기 풀이\n• rotenone → isoflavonoid계\n• nuciferine ✔ → aporphine\n• evomonoside → cardenolide\n• scopolamine → tropane\n\n핵심: 데리스근 rotenone(살충) / 정력자 evomonoside(강심) / 연자육 nuciferine·roemerine(aporphine)",
    "id": 10
   },
   {
-   "question": "[25-2 96~97번 · 성분] arecoline(pyridine 알칼로이드)을 가진 생약은?",
+   "question": "[25-2 83번 · 성분] 데리스근의 살충 성분(미토콘드리아 호흡 저해)은?",
    "choices": [
-    "빈랑자",
-    "천마",
-    "현삼",
-    "차전자",
-    "지황"
+    "rotenone",
+    "nuciferine",
+    "evomonoside",
+    "scopolamine"
    ],
-   "answer": "빈랑자",
-   "explanation": "야자과 — 구충·부교감 흥분\n\n보기 풀이\n• 빈랑자 ✔ → 야자과 — 구충·부교감 흥분\n• 천마 → 난초과\n• 현삼 → 현삼과 — 청열\n• 차전자 → 질경이과\n• 지황 → 현삼과 — catalpol은 차전자에도 있어서 rehmannioside로 구별\n\n핵심: iridoid = 현삼 harpagide·지황 catalpol·차전자 aucubin / 빈랑자 arecoline / 천마 gastrodin",
+   "answer": "rotenone",
+   "explanation": "isoflavonoid계\n\n보기 풀이\n• rotenone ✔ → isoflavonoid계\n• nuciferine → aporphine\n• evomonoside → cardenolide\n• scopolamine → tropane\n\n핵심: 데리스근 rotenone(살충) / 정력자 evomonoside(강심) / 연자육 nuciferine·roemerine(aporphine)",
    "id": 11
   },
   {
-   "question": "[25-2 96~97번 · 성분] gastrodin(phenol 배당체)을 가진 생약은?",
+   "question": "[25-2 83번 · 성분] 가지과 tropane으로 부교감 차단·멀미약은?",
    "choices": [
-    "빈랑자",
-    "천마",
-    "현삼",
-    "차전자",
-    "지황"
+    "rotenone",
+    "nuciferine",
+    "evomonoside",
+    "scopolamine"
    ],
-   "answer": "천마",
-   "explanation": "난초과\n\n보기 풀이\n• 빈랑자 → 야자과 — 구충·부교감 흥분\n• 천마 ✔ → 난초과\n• 현삼 → 현삼과 — 청열\n• 차전자 → 질경이과\n• 지황 → 현삼과 — catalpol은 차전자에도 있어서 rehmannioside로 구별\n\n핵심: iridoid = 현삼 harpagide·지황 catalpol·차전자 aucubin / 빈랑자 arecoline / 천마 gastrodin",
+   "answer": "scopolamine",
+   "explanation": "tropane\n\n보기 풀이\n• rotenone → isoflavonoid계\n• nuciferine → aporphine\n• evomonoside → cardenolide\n• scopolamine ✔ → tropane\n\n핵심: 데리스근 rotenone(살충) / 정력자 evomonoside(강심) / 연자육 nuciferine·roemerine(aporphine)",
    "id": 12
   },
   {
-   "question": "[25-2 96~97번 · 성분] catalpol·rehmannioside(iridoid)을 가진 생약은?",
+   "question": "[25-2 83번 · 성분] Zizyphi Semen의 생약명(기원식물)은?",
    "choices": [
-    "빈랑자",
-    "천마",
-    "현삼",
-    "차전자",
-    "지황"
+    "데리스근 (데리스)",
+    "연자육 (연꽃)",
+    "정력자 (다닥냉이)",
+    "스코폴리아근 (미치광이풀)",
+    "산조인 (묏대추나무)"
    ],
-   "answer": "지황",
-   "explanation": "현삼과 — catalpol은 차전자에도 있어서 rehmannioside로 구별\n\n보기 풀이\n• 빈랑자 → 야자과 — 구충·부교감 흥분\n• 천마 → 난초과\n• 현삼 → 현삼과 — 청열\n• 차전자 → 질경이과\n• 지황 ✔ → 현삼과 — catalpol은 차전자에도 있어서 rehmannioside로 구별\n\n핵심: iridoid = 현삼 harpagide·지황 catalpol·차전자 aucubin / 빈랑자 arecoline / 천마 gastrodin",
+   "answer": "산조인 (묏대추나무)",
+   "explanation": "Zizyphi Semen — 갈매나무과\n\n보기 풀이\n• 데리스근 (데리스) → Tuba Radix — 콩과\n• 연자육 (연꽃) → Nelumbinis Semen — 수련과\n• 정력자 (다닥냉이) → Lepidii seu Descurainiae Semen — 십자화과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 산조인 (묏대추나무) ✔ → Zizyphi Semen — 갈매나무과\n\n핵심: Zizyphi Semen = 산조인 (묏대추나무, 갈매나무과)",
    "id": 13
   },
   {
-   "question": "[25-2 96~97번 · 성분] harpagide·harpagoside(iridoid)을 가진 생약은?",
+   "question": "[25-2 83번 · 성분] Nelumbinis Semen의 생약명(기원식물)은?",
    "choices": [
-    "빈랑자",
-    "천마",
-    "현삼",
-    "차전자",
-    "지황"
+    "데리스근 (데리스)",
+    "연자육 (연꽃)",
+    "정력자 (다닥냉이)",
+    "스코폴리아근 (미치광이풀)",
+    "산조인 (묏대추나무)"
    ],
-   "answer": "현삼",
-   "explanation": "현삼과 — 청열\n\n보기 풀이\n• 빈랑자 → 야자과 — 구충·부교감 흥분\n• 천마 → 난초과\n• 현삼 ✔ → 현삼과 — 청열\n• 차전자 → 질경이과\n• 지황 → 현삼과 — catalpol은 차전자에도 있어서 rehmannioside로 구별\n\n핵심: iridoid = 현삼 harpagide·지황 catalpol·차전자 aucubin / 빈랑자 arecoline / 천마 gastrodin",
+   "answer": "연자육 (연꽃)",
+   "explanation": "Nelumbinis Semen — 수련과\n\n보기 풀이\n• 데리스근 (데리스) → Tuba Radix — 콩과\n• 연자육 (연꽃) ✔ → Nelumbinis Semen — 수련과\n• 정력자 (다닥냉이) → Lepidii seu Descurainiae Semen — 십자화과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 산조인 (묏대추나무) → Zizyphi Semen — 갈매나무과\n\n핵심: Nelumbinis Semen = 연자육 (연꽃, 수련과)",
    "id": 14
   },
   {
-   "question": "[25-2 96~97번 · 성분] aucubin(iridoid) + 점액질을 가진 생약은?",
+   "question": "[25-2 83번 · 과명] 연자육의 과명으로 옳은 것은?",
    "choices": [
-    "빈랑자",
-    "천마",
-    "현삼",
-    "차전자",
-    "지황"
+    "Nymphaeaceae",
+    "Leguminosae",
+    "Cruciferae",
+    "Umbelliferae",
+    "Araliaceae"
    ],
-   "answer": "차전자",
-   "explanation": "질경이과\n\n보기 풀이\n• 빈랑자 → 야자과 — 구충·부교감 흥분\n• 천마 → 난초과\n• 현삼 → 현삼과 — 청열\n• 차전자 ✔ → 질경이과\n• 지황 → 현삼과 — catalpol은 차전자에도 있어서 rehmannioside로 구별\n\n핵심: iridoid = 현삼 harpagide·지황 catalpol·차전자 aucubin / 빈랑자 arecoline / 천마 gastrodin",
+   "answer": "Nymphaeaceae",
+   "explanation": "수련과 — 천골·연자육\n\n보기 풀이\n• Nymphaeaceae ✔ → 수련과 — 천골·연자육\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Araliaceae → 두릅나무과 — 독활·삼칠·인삼·홍삼\n\n핵심: 연자육 = 수련과 Nymphaeaceae",
    "id": 15
   },
   {
-   "question": "[25-2 96~97번 · 성분] 다음 중 현삼에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 83번 · 과명] 정력자의 과명으로 옳은 것은?",
    "choices": [
-    "arecoline(pyridine 알칼로이드)",
-    "gastrodin(phenol 배당체)",
-    "harpagide·harpagoside(iridoid)",
-    "aucubin(iridoid) + 점액질",
-    "catalpol·rehmannioside(iridoid)"
+    "Solanaceae",
+    "Rhamnaceae",
+    "Cupressaceae",
+    "Boraginaceae",
+    "Cruciferae"
    ],
-   "answer": "harpagide·harpagoside(iridoid)",
-   "explanation": "현삼 — 현삼과 — 청열\n\n보기 풀이\n• arecoline(pyridine 알칼로이드) → 빈랑자 — 야자과 — 구충·부교감 흥분\n• gastrodin(phenol 배당체) → 천마 — 난초과\n• harpagide·harpagoside(iridoid) ✔ → 현삼 — 현삼과 — 청열\n• aucubin(iridoid) + 점액질 → 차전자 — 질경이과\n• catalpol·rehmannioside(iridoid) → 지황 — 현삼과 — catalpol은 차전자에도 있어서 rehmannioside로 구별\n\n핵심: iridoid = 현삼 harpagide·지황 catalpol·차전자 aucubin / 빈랑자 arecoline / 천마 gastrodin",
+   "answer": "Cruciferae",
+   "explanation": "십자화과 — 개자·내복자·정력자\n\n보기 풀이\n• Solanaceae → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Rhamnaceae → 갈매나무과 — 산조인\n• Cupressaceae → 측백나무과 — 백자인\n• Boraginaceae → 지치과 — 자근\n• Cruciferae ✔ → 십자화과 — 개자·내복자·정력자\n\n핵심: 정력자 = 십자화과 Cruciferae",
    "id": 16
   },
   {
-   "question": "[25-2 96~97번 · 성분] 다음 중 빈랑자에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 83번 · 반대 방향] evomonoside(강심배당체)를 가진 십자화과 생약은?",
    "choices": [
-    "arecoline(pyridine 알칼로이드)",
-    "gastrodin(phenol 배당체)",
-    "harpagide·harpagoside(iridoid)",
-    "aucubin(iridoid) + 점액질",
-    "catalpol·rehmannioside(iridoid)"
+    "개자",
+    "내복자",
+    "정력자",
+    "견우자",
+    "토사자"
    ],
-   "answer": "arecoline(pyridine 알칼로이드)",
-   "explanation": "빈랑자 — 야자과 — 구충·부교감 흥분\n\n보기 풀이\n• arecoline(pyridine 알칼로이드) ✔ → 빈랑자 — 야자과 — 구충·부교감 흥분\n• gastrodin(phenol 배당체) → 천마 — 난초과\n• harpagide·harpagoside(iridoid) → 현삼 — 현삼과 — 청열\n• aucubin(iridoid) + 점액질 → 차전자 — 질경이과\n• catalpol·rehmannioside(iridoid) → 지황 — 현삼과 — catalpol은 차전자에도 있어서 rehmannioside로 구별\n\n핵심: iridoid = 현삼 harpagide·지황 catalpol·차전자 aucubin / 빈랑자 arecoline / 천마 gastrodin",
+   "answer": "정력자",
+   "explanation": "십자화과\n\n보기 풀이\n• 개자 → 십자화과\n• 내복자 → 십자화과\n• 정력자 ✔ → 십자화과\n• 견우자 → 메꽃과\n• 토사자 → 메꽃과\n\n핵심: 정력자 = 십자화과 + 강심배당체 evomonoside",
    "id": 17
   },
   {
-   "question": "[25-2 96~97번 · 성분] 다음 중 지황에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 84번 · 계열] 도인·고편도의 amygdalin의 계열은?",
    "choices": [
-    "arecoline(pyridine 알칼로이드)",
-    "gastrodin(phenol 배당체)",
-    "harpagide·harpagoside(iridoid)",
-    "aucubin(iridoid) + 점액질",
-    "catalpol·rehmannioside(iridoid)"
+    "Triterpenoid Saponin",
+    "Cardiac Glycosides",
+    "Cyanogenic Glycosides",
+    "Anthraquinone Derivatives",
+    "Alkaloid"
    ],
-   "answer": "catalpol·rehmannioside(iridoid)",
-   "explanation": "지황 — 현삼과 — catalpol은 차전자에도 있어서 rehmannioside로 구별\n\n보기 풀이\n• arecoline(pyridine 알칼로이드) → 빈랑자 — 야자과 — 구충·부교감 흥분\n• gastrodin(phenol 배당체) → 천마 — 난초과\n• harpagide·harpagoside(iridoid) → 현삼 — 현삼과 — 청열\n• aucubin(iridoid) + 점액질 → 차전자 — 질경이과\n• catalpol·rehmannioside(iridoid) ✔ → 지황 — 현삼과 — catalpol은 차전자에도 있어서 rehmannioside로 구별\n\n핵심: iridoid = 현삼 harpagide·지황 catalpol·차전자 aucubin / 빈랑자 arecoline / 천마 gastrodin",
+   "answer": "Cyanogenic Glycosides",
+   "explanation": "→ HCN\n\n보기 풀이\n• Triterpenoid Saponin → triterpene\n• Cardiac Glycosides → 강심\n• Cyanogenic Glycosides ✔ → → HCN\n• Anthraquinone Derivatives → 사하\n• Alkaloid → 질소 염기\n\n핵심: 아마인 linamarin·행인 amygdalin = Cyanogenic / 정력자·스트로판투스 = Cardiac",
    "id": 18
   },
   {
-   "question": "[25-2 96~97번 · 성분] 다음 중 천마에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 84번 · 계열] 스트로판투스 ouabain·정력자 evomonoside의 계열은?",
    "choices": [
-    "arecoline(pyridine 알칼로이드)",
-    "gastrodin(phenol 배당체)",
-    "harpagide·harpagoside(iridoid)",
-    "aucubin(iridoid) + 점액질",
-    "catalpol·rehmannioside(iridoid)"
+    "Triterpenoid Saponin",
+    "Cardiac Glycosides",
+    "Cyanogenic Glycosides",
+    "Anthraquinone Derivatives",
+    "Alkaloid"
    ],
-   "answer": "gastrodin(phenol 배당체)",
-   "explanation": "천마 — 난초과\n\n보기 풀이\n• arecoline(pyridine 알칼로이드) → 빈랑자 — 야자과 — 구충·부교감 흥분\n• gastrodin(phenol 배당체) ✔ → 천마 — 난초과\n• harpagide·harpagoside(iridoid) → 현삼 — 현삼과 — 청열\n• aucubin(iridoid) + 점액질 → 차전자 — 질경이과\n• catalpol·rehmannioside(iridoid) → 지황 — 현삼과 — catalpol은 차전자에도 있어서 rehmannioside로 구별\n\n핵심: iridoid = 현삼 harpagide·지황 catalpol·차전자 aucubin / 빈랑자 arecoline / 천마 gastrodin",
+   "answer": "Cardiac Glycosides",
+   "explanation": "강심\n\n보기 풀이\n• Triterpenoid Saponin → triterpene\n• Cardiac Glycosides ✔ → 강심\n• Cyanogenic Glycosides → → HCN\n• Anthraquinone Derivatives → 사하\n• Alkaloid → 질소 염기\n\n핵심: 아마인 linamarin·행인 amygdalin = Cyanogenic / 정력자·스트로판투스 = Cardiac",
    "id": 19
   },
   {
-   "question": "[25-2 96~97번 · 성분] 다음 중 차전자에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 84번 · 계열] 빈랑자 arecoline의 계열은?",
    "choices": [
-    "arecoline(pyridine 알칼로이드)",
-    "gastrodin(phenol 배당체)",
-    "harpagide·harpagoside(iridoid)",
-    "aucubin(iridoid) + 점액질",
-    "catalpol·rehmannioside(iridoid)"
+    "Triterpenoid Saponin",
+    "Cardiac Glycosides",
+    "Cyanogenic Glycosides",
+    "Anthraquinone Derivatives",
+    "Alkaloid"
    ],
-   "answer": "aucubin(iridoid) + 점액질",
-   "explanation": "차전자 — 질경이과\n\n보기 풀이\n• arecoline(pyridine 알칼로이드) → 빈랑자 — 야자과 — 구충·부교감 흥분\n• gastrodin(phenol 배당체) → 천마 — 난초과\n• harpagide·harpagoside(iridoid) → 현삼 — 현삼과 — 청열\n• aucubin(iridoid) + 점액질 ✔ → 차전자 — 질경이과\n• catalpol·rehmannioside(iridoid) → 지황 — 현삼과 — catalpol은 차전자에도 있어서 rehmannioside로 구별\n\n핵심: iridoid = 현삼 harpagide·지황 catalpol·차전자 aucubin / 빈랑자 arecoline / 천마 gastrodin",
+   "answer": "Alkaloid",
+   "explanation": "질소 염기\n\n보기 풀이\n• Triterpenoid Saponin → triterpene\n• Cardiac Glycosides → 강심\n• Cyanogenic Glycosides → → HCN\n• Anthraquinone Derivatives → 사하\n• Alkaloid ✔ → 질소 염기\n\n핵심: 아마인 linamarin·행인 amygdalin = Cyanogenic / 정력자·스트로판투스 = Cardiac",
    "id": 20
   }
  ]

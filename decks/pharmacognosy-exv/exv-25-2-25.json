@@ -1,332 +1,267 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-25",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 25 · 57~65번 (25문항)",
+ "title": "2025-2 기말 개념화 25 · 48~49번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 57번 · 법제] 지황을 술과 함께 찌고 말리기를 반복으로 법제하는 것은?",
+   "question": "[25-2 48번 · 구충] 진정·완하(구충 아님)에 쓰는 생약은?",
    "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
+    "대풍자",
+    "비자",
+    "빈랑자",
+    "여로",
+    "백자인"
    ],
-   "answer": "숙지황",
-   "explanation": "5-HMF 생성\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 → 산형과\n• 숙지황 ✔ → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "백자인",
+   "explanation": "측백나무과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 ✔ → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
    "id": 1
   },
   {
-   "question": "[25-2 57번 · 법제] 감초·검은콩과 함께 5시간 이상 끓임으로 법제하는 것은?",
+   "question": "[25-2 48번 · 구충] 촌충 구제에 쓰는 생약은?",
    "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
+    "대풍자",
+    "비자",
+    "빈랑자",
+    "여로",
+    "백자인"
    ],
-   "answer": "오두",
-   "explanation": "모근\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 ✔ → 모근\n• 천궁 → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "비자",
+   "explanation": "주목과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 ✔ → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
    "id": 2
   },
   {
-   "question": "[25-2 57번 · 법제] 끓는 물에 데침으로 법제하는 것은?",
+   "question": "[25-2 48번 · 구충] 조충 구제(arecoline)에 쓰는 생약은?",
    "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
+    "대풍자",
+    "비자",
+    "빈랑자",
+    "여로",
+    "백자인"
    ],
-   "answer": "천궁",
-   "explanation": "산형과\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 ✔ → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "빈랑자",
+   "explanation": "야자과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 ✔ → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
    "id": 3
   },
   {
-   "question": "[25-2 57번 · 법제] 석회수에 담갔다 햇빛에 말림(법반하)·생강 법제로 법제하는 것은?",
+   "question": "[25-2 48번 · 구충] 다음 중 비자에 대한 설명으로 옳은 것은?",
    "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
+    "한센병·살충",
+    "촌충 구제",
+    "조충 구제(arecoline)",
+    "살충(veratramine)",
+    "진정·완하(구충 아님)"
    ],
-   "answer": "반하",
-   "explanation": "독성(아린 맛) 제거\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 ✔ → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "촌충 구제",
+   "explanation": "비자 — 주목과\n\n보기 풀이\n• 한센병·살충 → 대풍자 — chaulmoogric acid\n• 촌충 구제 ✔ → 비자 — 주목과\n• 조충 구제(arecoline) → 빈랑자 — 야자과\n• 살충(veratramine) → 여로 — 백합과\n• 진정·완하(구충 아님) → 백자인 — 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
    "id": 4
   },
   {
-   "question": "[25-2 57번 · 법제] 소금물에 장시간 담가 법제(염부자)로 법제하는 것은?",
+   "question": "[25-2 48번 · 구충] 다음 중 백자인에 대한 설명으로 옳은 것은?",
    "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
+    "한센병·살충",
+    "촌충 구제",
+    "조충 구제(arecoline)",
+    "살충(veratramine)",
+    "진정·완하(구충 아님)"
    ],
-   "answer": "부자",
-   "explanation": "aconitine → aconine\n\n보기 풀이\n• 부자 ✔ → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "진정·완하(구충 아님)",
+   "explanation": "백자인 — 측백나무과\n\n보기 풀이\n• 한센병·살충 → 대풍자 — chaulmoogric acid\n• 촌충 구제 → 비자 — 주목과\n• 조충 구제(arecoline) → 빈랑자 — 야자과\n• 살충(veratramine) → 여로 — 백합과\n• 진정·완하(구충 아님) ✔ → 백자인 — 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
    "id": 5
   },
   {
-   "question": "[25-2 57번 · 법제] 다음 중 숙지황에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 48번 · 구충] 다음 중 대풍자에 대한 설명으로 옳은 것은?",
    "choices": [
-    "소금물에 장시간 담가 법제(염부자)",
-    "석회수에 담갔다 햇빛에 말림(법반하)·생강 법제",
-    "감초·검은콩과 함께 5시간 이상 끓임",
-    "끓는 물에 데침",
-    "지황을 술과 함께 찌고 말리기를 반복"
+    "한센병·살충",
+    "촌충 구제",
+    "조충 구제(arecoline)",
+    "살충(veratramine)",
+    "진정·완하(구충 아님)"
    ],
-   "answer": "지황을 술과 함께 찌고 말리기를 반복",
-   "explanation": "숙지황 — 5-HMF 생성\n\n보기 풀이\n• 소금물에 장시간 담가 법제(염부자) → 부자 — aconitine → aconine\n• 석회수에 담갔다 햇빛에 말림(법반하)·생강 법제 → 반하 — 독성(아린 맛) 제거\n• 감초·검은콩과 함께 5시간 이상 끓임 → 오두 — 모근\n• 끓는 물에 데침 → 천궁 — 산형과\n• 지황을 술과 함께 찌고 말리기를 반복 ✔ → 숙지황 — 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "한센병·살충",
+   "explanation": "대풍자 — chaulmoogric acid\n\n보기 풀이\n• 한센병·살충 ✔ → 대풍자 — chaulmoogric acid\n• 촌충 구제 → 비자 — 주목과\n• 조충 구제(arecoline) → 빈랑자 — 야자과\n• 살충(veratramine) → 여로 — 백합과\n• 진정·완하(구충 아님) → 백자인 — 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
    "id": 6
   },
   {
-   "question": "[25-2 57번 · 법제] 다음 중 오두에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 48번 · 구충] 다음 중 빈랑자에 대한 설명으로 옳은 것은?",
    "choices": [
-    "소금물에 장시간 담가 법제(염부자)",
-    "석회수에 담갔다 햇빛에 말림(법반하)·생강 법제",
-    "감초·검은콩과 함께 5시간 이상 끓임",
-    "끓는 물에 데침",
-    "지황을 술과 함께 찌고 말리기를 반복"
+    "한센병·살충",
+    "촌충 구제",
+    "조충 구제(arecoline)",
+    "살충(veratramine)",
+    "진정·완하(구충 아님)"
    ],
-   "answer": "감초·검은콩과 함께 5시간 이상 끓임",
-   "explanation": "오두 — 모근\n\n보기 풀이\n• 소금물에 장시간 담가 법제(염부자) → 부자 — aconitine → aconine\n• 석회수에 담갔다 햇빛에 말림(법반하)·생강 법제 → 반하 — 독성(아린 맛) 제거\n• 감초·검은콩과 함께 5시간 이상 끓임 ✔ → 오두 — 모근\n• 끓는 물에 데침 → 천궁 — 산형과\n• 지황을 술과 함께 찌고 말리기를 반복 → 숙지황 — 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "조충 구제(arecoline)",
+   "explanation": "빈랑자 — 야자과\n\n보기 풀이\n• 한센병·살충 → 대풍자 — chaulmoogric acid\n• 촌충 구제 → 비자 — 주목과\n• 조충 구제(arecoline) ✔ → 빈랑자 — 야자과\n• 살충(veratramine) → 여로 — 백합과\n• 진정·완하(구충 아님) → 백자인 — 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
    "id": 7
   },
   {
-   "question": "[25-2 57번 · 법제] 다음 중 천궁에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 48번 · 구충] 다음 중 여로에 대한 설명으로 옳은 것은?",
    "choices": [
-    "소금물에 장시간 담가 법제(염부자)",
-    "석회수에 담갔다 햇빛에 말림(법반하)·생강 법제",
-    "감초·검은콩과 함께 5시간 이상 끓임",
-    "끓는 물에 데침",
-    "지황을 술과 함께 찌고 말리기를 반복"
+    "한센병·살충",
+    "촌충 구제",
+    "조충 구제(arecoline)",
+    "살충(veratramine)",
+    "진정·완하(구충 아님)"
    ],
-   "answer": "끓는 물에 데침",
-   "explanation": "천궁 — 산형과\n\n보기 풀이\n• 소금물에 장시간 담가 법제(염부자) → 부자 — aconitine → aconine\n• 석회수에 담갔다 햇빛에 말림(법반하)·생강 법제 → 반하 — 독성(아린 맛) 제거\n• 감초·검은콩과 함께 5시간 이상 끓임 → 오두 — 모근\n• 끓는 물에 데침 ✔ → 천궁 — 산형과\n• 지황을 술과 함께 찌고 말리기를 반복 → 숙지황 — 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "살충(veratramine)",
+   "explanation": "여로 — 백합과\n\n보기 풀이\n• 한센병·살충 → 대풍자 — chaulmoogric acid\n• 촌충 구제 → 비자 — 주목과\n• 조충 구제(arecoline) → 빈랑자 — 야자과\n• 살충(veratramine) ✔ → 여로 — 백합과\n• 진정·완하(구충 아님) → 백자인 — 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
    "id": 8
   },
   {
-   "question": "[25-2 57번 · 법제] 다음 중 부자에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 48번 · 구충] Hydnocarpi Semen의 생약명(기원식물)은?",
    "choices": [
-    "소금물에 장시간 담가 법제(염부자)",
-    "석회수에 담갔다 햇빛에 말림(법반하)·생강 법제",
-    "감초·검은콩과 함께 5시간 이상 끓임",
-    "끓는 물에 데침",
-    "지황을 술과 함께 찌고 말리기를 반복"
+    "대풍자",
+    "비자 (비자나무)",
+    "빈랑자 (빈랑)",
+    "여로",
+    "백자인 (측백나무)"
    ],
-   "answer": "소금물에 장시간 담가 법제(염부자)",
-   "explanation": "부자 — aconitine → aconine\n\n보기 풀이\n• 소금물에 장시간 담가 법제(염부자) ✔ → 부자 — aconitine → aconine\n• 석회수에 담갔다 햇빛에 말림(법반하)·생강 법제 → 반하 — 독성(아린 맛) 제거\n• 감초·검은콩과 함께 5시간 이상 끓임 → 오두 — 모근\n• 끓는 물에 데침 → 천궁 — 산형과\n• 지황을 술과 함께 찌고 말리기를 반복 → 숙지황 — 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "대풍자",
+   "explanation": "Hydnocarpi Semen — 이나무과\n\n보기 풀이\n• 대풍자 ✔ → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Hydnocarpi Semen = 대풍자 (대풍자, 이나무과)",
    "id": 9
   },
   {
-   "question": "[25-2 57번 · 법제] 다음 중 반하에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 48번 · 구충] Veratri Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "소금물에 장시간 담가 법제(염부자)",
-    "석회수에 담갔다 햇빛에 말림(법반하)·생강 법제",
-    "감초·검은콩과 함께 5시간 이상 끓임",
-    "끓는 물에 데침",
-    "지황을 술과 함께 찌고 말리기를 반복"
+    "대풍자",
+    "비자 (비자나무)",
+    "빈랑자 (빈랑)",
+    "여로",
+    "백자인 (측백나무)"
    ],
-   "answer": "석회수에 담갔다 햇빛에 말림(법반하)·생강 법제",
-   "explanation": "반하 — 독성(아린 맛) 제거\n\n보기 풀이\n• 소금물에 장시간 담가 법제(염부자) → 부자 — aconitine → aconine\n• 석회수에 담갔다 햇빛에 말림(법반하)·생강 법제 ✔ → 반하 — 독성(아린 맛) 제거\n• 감초·검은콩과 함께 5시간 이상 끓임 → 오두 — 모근\n• 끓는 물에 데침 → 천궁 — 산형과\n• 지황을 술과 함께 찌고 말리기를 반복 → 숙지황 — 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "여로",
+   "explanation": "Veratri Rhizoma — 백합과\n\n보기 풀이\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 ✔ → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Veratri Rhizoma = 여로 (여로, 백합과)",
    "id": 10
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Sanguisorbae Radix(지유)의 확인시험법은?",
+   "question": "[25-2 48번 · 구충] Torreyae Semen의 생약명(기원식물)은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "대풍자",
+    "비자 (비자나무)",
+    "빈랑자 (빈랑)",
+    "여로",
+    "백자인 (측백나무)"
    ],
-   "answer": "FeCl₃ 정색반응",
-   "explanation": "phenol·tannin 검출(청자색) — 작약·지유\n\n보기 풀이\n• Liebermann-Burchard 반응 → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 ✔ → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "비자 (비자나무)",
+   "explanation": "Torreyae Semen — 주목과\n\n보기 풀이\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) ✔ → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Torreyae Semen = 비자 (비자나무, 주목과)",
    "id": 11
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Alismatis Rhizoma(택사)의 확인시험법은?",
+   "question": "[25-2 48번 · 구충] Thujae Semen의 생약명(기원식물)은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "대풍자",
+    "비자 (비자나무)",
+    "빈랑자 (빈랑)",
+    "여로",
+    "백자인 (측백나무)"
    ],
-   "answer": "Liebermann-Burchard 반응",
-   "explanation": "steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n\n보기 풀이\n• Liebermann-Burchard 반응 ✔ → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "백자인 (측백나무)",
+   "explanation": "Thujae Semen — 측백나무과\n\n보기 풀이\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) ✔ → Thujae Semen — 측백나무과\n\n핵심: Thujae Semen = 백자인 (측백나무, 측백나무과)",
    "id": 12
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Platycodi Radix(길경)의 확인시험법은?",
+   "question": "[25-2 48번 · 과명] 백자인의 과명으로 옳은 것은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Flacourtiaceae",
+    "Palmae",
+    "Cupressaceae",
+    "Cruciferae",
+    "Ranunculaceae"
    ],
-   "answer": "Liebermann-Burchard 반응",
-   "explanation": "steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n\n보기 풀이\n• Liebermann-Burchard 반응 ✔ → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Cupressaceae",
+   "explanation": "측백나무과 — 백자인\n\n보기 풀이\n• Flacourtiaceae → 이나무과 — 대풍자\n• Palmae → 야자과 — 빈랑자\n• Cupressaceae ✔ → 측백나무과 — 백자인\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n핵심: 백자인 = 측백나무과 Cupressaceae",
    "id": 13
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Ipecacuanhae Radix et Rhizoma(토근)의 확인시험법은?",
+   "question": "[25-2 48번 · 과명] 비자의 과명으로 옳은 것은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Palmae",
+    "Liliaceae",
+    "Gramineae",
+    "Menispermaceae",
+    "Taxaceae"
    ],
-   "answer": "Snelling 반응",
-   "explanation": "emetine 검출(표백분 → 적색) — 토근\n\n보기 풀이\n• Liebermann-Burchard 반응 → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 ✔ → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Taxaceae",
+   "explanation": "주목과 — 비자\n\n보기 풀이\n• Palmae → 야자과 — 빈랑자\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Gramineae → 벼과 — 노근·모근·의이인\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Taxaceae ✔ → 주목과 — 비자\n\n핵심: 비자 = 주목과 Taxaceae",
    "id": 14
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Polygoni Multiflori Radix(하수오)의 확인시험법은?",
+   "question": "[25-2 49번 · 산조인] 행인 amygdalin·아마인 linamarin의 성분군은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
    ],
-   "answer": "Bornträger 반응",
-   "explanation": "anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n\n보기 풀이\n• Liebermann-Burchard 반응 → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 ✔ → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "청산배당체",
+   "explanation": "가수분해 → HCN\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 ✔ → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
    "id": 15
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Polygalae Radix(원지)의 확인시험법은?",
+   "question": "[25-2 49번 · 산조인] 산조인의 sanjoinine A의 성분군은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
    ],
-   "answer": "Liebermann-Burchard 반응",
-   "explanation": "steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n\n보기 풀이\n• Liebermann-Burchard 반응 ✔ → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Cyclopeptide alkaloid",
+   "explanation": "펩타이드 고리 알칼로이드\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid ✔ → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
    "id": 16
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Paeoniae Radix(작약)의 확인시험법은?",
+   "question": "[25-2 49번 · 산조인] 아마인 secoisolariciresinol·전호 deoxypodophyllotoxin류의 성분군은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
    ],
-   "answer": "FeCl₃ 정색반응",
-   "explanation": "phenol·tannin 검출(청자색) — 작약·지유\n\n보기 풀이\n• Liebermann-Burchard 반응 → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 ✔ → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Lignan",
+   "explanation": "산조인 대표 성분 아님\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan ✔ → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
    "id": 17
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Belladonnae Radix(벨라돈나근)의 확인시험법은?",
+   "question": "[25-2 49번 · 산조인] 산조인의 swertisin·spinosin(진정)의 성분군은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
    ],
-   "answer": "Vitali 반응",
-   "explanation": "tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n\n보기 풀이\n• Liebermann-Burchard 반응 → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 ✔ → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Flavonoid",
+   "explanation": "C-배당체 flavone\n\n보기 풀이\n• Flavonoid ✔ → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
    "id": 18
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Scrophulariae Radix(현삼)의 확인시험법은?",
+   "question": "[25-2 49번 · 산조인] 산조인의 jujuboside(dammarane saponin)의 성분군은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
    ],
-   "answer": "Liebermann-Burchard 반응",
-   "explanation": "steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n\n보기 풀이\n• Liebermann-Burchard 반응 ✔ → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Triterpene",
+   "explanation": "saponin\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene ✔ → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
    "id": 19
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Daturae Folium(다투라엽)의 확인시험법은?",
+   "question": "[25-2 49번 · 반대 방향] sanjoinine A·jujuboside를 가진 생약은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "백자인",
+    "연자육",
+    "의이인",
+    "산조인",
+    "행인"
    ],
-   "answer": "Vitali 반응",
-   "explanation": "tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n\n보기 풀이\n• Liebermann-Burchard 반응 → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 ✔ → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "산조인",
+   "explanation": "갈매나무과\n\n보기 풀이\n• 백자인 → 측백나무과\n• 연자육 → 수련과\n• 의이인 → 벼과\n• 산조인 ✔ → 갈매나무과\n• 행인 → 장미과\n\n핵심: 산조인(갈매나무과) = sanjoinine·jujuboside → 진정",
    "id": 20
-  },
-  {
-   "question": "[25-2 58~65번 · 확인시험] emetine(표백분 → 적색)을 검출하는 반응은?",
-   "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
-   ],
-   "answer": "Snelling 반응",
-   "explanation": "토근\n\n보기 풀이\n• Liebermann-Burchard 반응 → 산약·지모·맥문동·독활\n• Vitali 반응 → 가지과\n• Bornträger 반응 → 대황·하수오\n• FeCl₃ 정색반응 → 작약·지유\n• Snelling 반응 ✔ → 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
-   "id": 21
-  },
-  {
-   "question": "[25-2 58~65번 · 확인시험] steroid·triterpene(saponin·sterol)을 검출하는 반응은?",
-   "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
-   ],
-   "answer": "Liebermann-Burchard 반응",
-   "explanation": "산약·지모·맥문동·독활\n\n보기 풀이\n• Liebermann-Burchard 반응 ✔ → 산약·지모·맥문동·독활\n• Vitali 반응 → 가지과\n• Bornträger 반응 → 대황·하수오\n• FeCl₃ 정색반응 → 작약·지유\n• Snelling 반응 → 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
-   "id": 22
-  },
-  {
-   "question": "[25-2 58~65번 · 확인시험] anthraquinone(알칼리 → 적색)을 검출하는 반응은?",
-   "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
-   ],
-   "answer": "Bornträger 반응",
-   "explanation": "대황·하수오\n\n보기 풀이\n• Liebermann-Burchard 반응 → 산약·지모·맥문동·독활\n• Vitali 반응 → 가지과\n• Bornträger 반응 ✔ → 대황·하수오\n• FeCl₃ 정색반응 → 작약·지유\n• Snelling 반응 → 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
-   "id": 23
-  },
-  {
-   "question": "[25-2 58~65번 · 확인시험] tropane 알칼로이드(tropic acid 부분)을 검출하는 반응은?",
-   "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
-   ],
-   "answer": "Vitali 반응",
-   "explanation": "가지과\n\n보기 풀이\n• Liebermann-Burchard 반응 → 산약·지모·맥문동·독활\n• Vitali 반응 ✔ → 가지과\n• Bornträger 반응 → 대황·하수오\n• FeCl₃ 정색반응 → 작약·지유\n• Snelling 반응 → 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
-   "id": 24
-  },
-  {
-   "question": "[25-2 58~65번 · 확인시험] phenol·tannin(청자색)을 검출하는 반응은?",
-   "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
-   ],
-   "answer": "FeCl₃ 정색반응",
-   "explanation": "작약·지유\n\n보기 풀이\n• Liebermann-Burchard 반응 → 산약·지모·맥문동·독활\n• Vitali 반응 → 가지과\n• Bornträger 반응 → 대황·하수오\n• FeCl₃ 정색반응 ✔ → 작약·지유\n• Snelling 반응 → 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
-   "id": 25
   }
  ]
 }
