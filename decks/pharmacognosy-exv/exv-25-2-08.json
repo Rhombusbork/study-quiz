@@ -201,53 +201,53 @@
   {
    "question": "[25-2 14번 · 과명] 목향의 과명으로 옳은 것은?",
    "choices": [
-    "Valerianaceae",
     "Leguminosae",
-    "Gentianaceae",
-    "Compositae",
-    "Umbelliferae"
+    "Umbelliferae",
+    "Asclepiadaceae",
+    "Cruciferae",
+    "Compositae"
    ],
    "answer": "Compositae",
-   "explanation": "국화과 — 목향·백출·창출\n\n보기 풀이\n• Valerianaceae → 마타리과 — 길초근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Gentianaceae → 용담과 — 용담·겐티아나근·진교\n• Compositae ✔ → 국화과 — 목향·백출·창출\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n핵심: 목향 = 국화과 Compositae",
+   "explanation": "국화과 — 목향·백출·창출\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Asclepiadaceae → 박주가리과 — 백미\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Compositae ✔ → 국화과 — 목향·백출·창출\n\n핵심: 목향 = 국화과 Compositae",
    "id": 16
   },
   {
    "question": "[25-2 14번 · 과명] 길초근의 과명으로 옳은 것은?",
    "choices": [
-    "Valerianaceae",
     "Leguminosae",
-    "Gentianaceae",
+    "Valerianaceae",
     "Compositae",
-    "Umbelliferae"
+    "Cucurbitaceae",
+    "Convolvulaceae"
    ],
    "answer": "Valerianaceae",
-   "explanation": "마타리과 — 길초근\n\n보기 풀이\n• Valerianaceae ✔ → 마타리과 — 길초근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Gentianaceae → 용담과 — 용담·겐티아나근·진교\n• Compositae → 국화과 — 목향·백출·창출\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n핵심: 길초근 = 마타리과 Valerianaceae",
+   "explanation": "마타리과 — 길초근\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Valerianaceae ✔ → 마타리과 — 길초근\n• Compositae → 국화과 — 목향·백출·창출\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n• Convolvulaceae → 메꽃과 — 견우자·토사자\n\n핵심: 길초근 = 마타리과 Valerianaceae",
    "id": 17
   },
   {
    "question": "[25-2 14번 · 과명] 용담의 과명으로 옳은 것은?",
    "choices": [
     "Valerianaceae",
-    "Leguminosae",
-    "Gentianaceae",
     "Compositae",
-    "Umbelliferae"
+    "Linaceae",
+    "Gentianaceae",
+    "Nymphaeaceae"
    ],
    "answer": "Gentianaceae",
-   "explanation": "용담과 — 용담·겐티아나근·진교\n\n보기 풀이\n• Valerianaceae → 마타리과 — 길초근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Gentianaceae ✔ → 용담과 — 용담·겐티아나근·진교\n• Compositae → 국화과 — 목향·백출·창출\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n핵심: 용담 = 용담과 Gentianaceae",
+   "explanation": "용담과 — 용담·겐티아나근·진교\n\n보기 풀이\n• Valerianaceae → 마타리과 — 길초근\n• Compositae → 국화과 — 목향·백출·창출\n• Linaceae → 아마과 — 아마인\n• Gentianaceae ✔ → 용담과 — 용담·겐티아나근·진교\n• Nymphaeaceae → 수련과 — 천골·연자육\n\n핵심: 용담 = 용담과 Gentianaceae",
    "id": 18
   },
   {
    "question": "[25-2 14번 · 과명] 당귀의 과명으로 옳은 것은?",
    "choices": [
-    "Valerianaceae",
     "Leguminosae",
     "Gentianaceae",
-    "Compositae",
+    "Rubiaceae",
+    "Apocynaceae",
     "Umbelliferae"
    ],
    "answer": "Umbelliferae",
-   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Valerianaceae → 마타리과 — 길초근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Gentianaceae → 용담과 — 용담·겐티아나근·진교\n• Compositae → 국화과 — 목향·백출·창출\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n핵심: 당귀 = 산형과 Umbelliferae",
+   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Gentianaceae → 용담과 — 용담·겐티아나근·진교\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Apocynaceae → 협죽도과 — 인도사목·스트로판투스\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n핵심: 당귀 = 산형과 Umbelliferae",
    "id": 19
   }
  ]

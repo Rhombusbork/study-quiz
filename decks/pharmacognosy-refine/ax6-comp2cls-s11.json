@@ -46,14 +46,14 @@
    "id": 4,
    "question": "[성분→계열 · Liliaceae] allicin 의 계열은?",
    "choices": [
-    "glycerol glycoside",
     "steroidal saponin",
-    "steroidal alkaloid",
-    "xanthone",
+    "glycerol glycoside",
+    "flavonoid",
+    "tropolone alkaloid",
     "황 함유 화합물"
    ],
    "answer": "황 함유 화합물",
-   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\nAllii Fistulosi Bulbus = 총백 (백합과 Liliaceae)\nallicin → 황 함유 화합물\n카드 성분 줄: 대산 — 황함유 화합물 — alliin → (alliinase, 세포 파괴 시) → allicin(자극성 냄새) → diallyl disulfide / 총백 — 황함유 화합물 — allicin 계열(□□과 같은 황화합물 계열)\n(alliin = 냄새 없는 전구체 → alliinase → allicin = 냄새 성분, 노트 11주)\n\n보기 풀이\n✗ glycerol glycoside → 백합\n✗ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ steroidal alkaloid → 여로·절패모\n✗ xanthone → 지모(mangiferin)\n✔ 황 함유 화합물 → 대산·총백\n\n근거: 족보 2022-2·2024-1·2025-2 / 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Allii Bulbus = 대산 (백합과 Liliaceae)\nAllii Fistulosi Bulbus = 총백 (백합과 Liliaceae)\nallicin → 황 함유 화합물\n카드 성분 줄: 대산 — 황함유 화합물 — alliin → (alliinase, 세포 파괴 시) → allicin(자극성 냄새) → diallyl disulfide / 총백 — 황함유 화합물 — allicin 계열(□□과 같은 황화합물 계열)\n(alliin = 냄새 없는 전구체 → alliinase → allicin = 냄새 성분, 노트 11주)\n\n보기 풀이\n✗ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ glycerol glycoside → 백합\n✗ flavonoid (다른 과: 메꽃과·장미과·꿀풀과) → 황금·욱리인·토사자\n✗ tropolone alkaloid → 콜히쿰자\n✔ 황 함유 화합물 → 대산·총백\n\n근거: 족보 2022-2·2024-1·2025-2 / 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 5,
@@ -85,14 +85,14 @@
    "id": 7,
    "question": "[성분→계열 · Liliaceae] peiminine 의 계열은?",
    "choices": [
-    "xanthone",
+    "황 함유 화합물",
     "steroidal alkaloid",
     "steroidal saponin",
-    "glycerol glycoside",
-    "황 함유 화합물"
+    "flavonoid",
+    "tropolone alkaloid"
    ],
    "answer": "steroidal alkaloid",
-   "explanation": "Fritillariae Thunbergii Bulbus = 절패모 (백합과 Liliaceae)\npeiminine → steroidal alkaloid\n카드 성분 줄: 절패모 — steroidal alkaloid — verticine(= peimine), verticinone(= peiminine), peiminosi…\n\n보기 풀이\n✗ xanthone → 지모(mangiferin)\n✔ steroidal alkaloid → 여로·절패모\n✗ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ glycerol glycoside → 백합\n✗ 황 함유 화합물 → 대산·총백\n\n근거: 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Fritillariae Thunbergii Bulbus = 절패모 (백합과 Liliaceae)\npeiminine → steroidal alkaloid\n카드 성분 줄: 절패모 — steroidal alkaloid — verticine(= peimine), verticinone(= peiminine), peiminosi…\n\n보기 풀이\n✗ 황 함유 화합물 → 대산·총백\n✔ steroidal alkaloid → 여로·절패모\n✗ steroidal saponin → 맥문동·지모·천문동·토복령·황정·산약\n✗ flavonoid (다른 과: 메꽃과·장미과·꿀풀과) → 황금·욱리인·토사자\n✗ tropolone alkaloid → 콜히쿰자\n\n근거: 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 8,

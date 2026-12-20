@@ -149,14 +149,14 @@
   {
    "question": "[25-2 85번 · 과명] 현삼의 과명으로 옳은 것은?",
    "choices": [
-    "Scrophulariaceae",
     "Labiatae",
     "Polygalaceae",
-    "Rubiaceae",
-    "Leguminosae"
+    "Scrophulariaceae",
+    "Polygonaceae",
+    "Menispermaceae"
    ],
    "answer": "Scrophulariaceae",
-   "explanation": "현삼과 — 지황·숙지황·현삼\n\n보기 풀이\n• Scrophulariaceae ✔ → 현삼과 — 지황·숙지황·현삼\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Polygalaceae → 원지과 — 세네가·원지\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n핵심: 현삼 = 현삼과 Scrophulariaceae",
+   "explanation": "현삼과 — 지황·숙지황·현삼\n\n보기 풀이\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Polygalaceae → 원지과 — 세네가·원지\n• Scrophulariaceae ✔ → 현삼과 — 지황·숙지황·현삼\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Menispermaceae → 방기과 — 칼룸바·방기\n\n핵심: 현삼 = 현삼과 Scrophulariaceae",
    "id": 12
   },
   {
@@ -178,11 +178,10 @@
     "Rheum coreanum",
     "Rheum rhaponticum",
     "Rheum undulatum",
-    "Polygonum multiflorum",
-    "Rumex crispus"
+    "Polygonum multiflorum"
    ],
    "answer": "Rheum coreanum",
-   "explanation": "Rheum coreanum — 장군풀(한국대황)\n\n보기 풀이\n• Rheum coreanum ✔ → Rheum coreanum — 장군풀(한국대황)\n• Rheum rhaponticum → Rheum rhaponticum — 토대황계 — rhaponticin\n• Rheum undulatum → Rheum undulatum — 토대황계 ⓘ\n• Polygonum multiflorum → Polygonum multiflorum — 하수오\n• Rumex crispus → Rumex crispus — 소리쟁이 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 금문대황 = R. palmatum(장엽)·R. officinale(약용)·R. coreanum(장군풀) / 토대황 = R. rhaponticum(rhaponticin)",
+   "explanation": "Rheum coreanum — 장군풀(한국대황)\n\n보기 풀이\n• Rheum coreanum ✔ → Rheum coreanum — 장군풀(한국대황)\n• Rheum rhaponticum → Rheum rhaponticum — 토대황계 — rhaponticin\n• Rheum undulatum → Rheum undulatum — 토대황계 ⓘ\n• Polygonum multiflorum → Polygonum multiflorum — 하수오\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 금문대황 = R. palmatum(장엽)·R. officinale(약용)·R. coreanum(장군풀) / 토대황 = R. rhaponticum(rhaponticin)",
    "id": 14
   },
   {
@@ -191,11 +190,10 @@
     "Polygonum multiflorum",
     "Rumex crispus",
     "Rheum rhaponticum",
-    "Rheum officinale",
-    "Rheum undulatum"
+    "Rheum officinale"
    ],
    "answer": "Rheum officinale",
-   "explanation": "Rheum officinale — 약용대황\n\n보기 풀이\n• Polygonum multiflorum → Polygonum multiflorum — 하수오\n• Rumex crispus → Rumex crispus — 소리쟁이 ⓘ\n• Rheum rhaponticum → Rheum rhaponticum — 토대황계 — rhaponticin\n• Rheum officinale ✔ → Rheum officinale — 약용대황\n• Rheum undulatum → Rheum undulatum — 토대황계 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 금문대황 = R. palmatum(장엽)·R. officinale(약용)·R. coreanum(장군풀) / 토대황 = R. rhaponticum(rhaponticin)",
+   "explanation": "Rheum officinale — 약용대황\n\n보기 풀이\n• Polygonum multiflorum → Polygonum multiflorum — 하수오\n• Rumex crispus → Rumex crispus — 소리쟁이 ⓘ\n• Rheum rhaponticum → Rheum rhaponticum — 토대황계 — rhaponticin\n• Rheum officinale ✔ → Rheum officinale — 약용대황\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 금문대황 = R. palmatum(장엽)·R. officinale(약용)·R. coreanum(장군풀) / 토대황 = R. rhaponticum(rhaponticin)",
    "id": 15
   },
   {
@@ -318,14 +316,14 @@
   {
    "question": "[25-2 87번 · 성상] 황금의 과명으로 옳은 것은?",
    "choices": [
-    "Labiatae",
     "Leguminosae",
-    "Ranunculaceae",
+    "Labiatae",
     "Rutaceae",
-    "Scrophulariaceae"
+    "Menispermaceae",
+    "Flacourtiaceae"
    ],
    "answer": "Labiatae",
-   "explanation": "꿀풀과 — 단삼·한속단·황금\n\n보기 풀이\n• Labiatae ✔ → 꿀풀과 — 단삼·한속단·황금\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Scrophulariaceae → 현삼과 — 지황·숙지황·현삼\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 황금 = 꿀풀과 Labiatae",
+   "explanation": "꿀풀과 — 단삼·한속단·황금\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Labiatae ✔ → 꿀풀과 — 단삼·한속단·황금\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Flacourtiaceae → 이나무과 — 대풍자\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 황금 = 꿀풀과 Labiatae",
    "id": 25
   }
  ]

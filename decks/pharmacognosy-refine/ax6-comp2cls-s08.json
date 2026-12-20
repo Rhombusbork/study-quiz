@@ -33,14 +33,14 @@
    "id": 3,
    "question": "[성분→계열 · Dipsacaceae] sweroside 의 계열은?",
    "choices": [
-    "Stemona alkaloid",
+    "phenylpropene",
     "sesquiterpenoid",
     "iridoid",
-    "phenylpropene",
-    "triterpenoid saponin"
+    "ecdysteroid",
+    "pregnane glycoside"
    ],
    "answer": "iridoid",
-   "explanation": "Dipsaci Radix = 속단 (산토끼꽃과 Dipsacaceae)\nsweroside → iridoid\n카드 성분 줄: 속단 — iridoid — sweroside, loganin, dipsacus A, cantleyoside / 용담 — secoiridoid glycoside(쓴맛) — gentiopicroside(= gentiopicrin, 7~10%), swertiamar… / 겐티아나근 — secoiridoid glycoside(고미배당체) — gentiopicrin(약 2%), sweroside, swertiamarin, am…\n카드에서 함께 나오는 생약: 용담·겐티아나근·진교\n\n보기 풀이\n✗ Stemona alkaloid (다른 과: 백부과) → 백부근\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ phenylpropene (다른 과: 천남성과·육두구과·쥐방울덩굴과) → 세신·석창포·육두구\n✗ triterpenoid saponin (다른 과: 미나리아재비과·원지과·콩과·초롱꽃과·산형과) → 감초·시호·길경·백두옹·세네가·원지\n\n근거: 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Dipsaci Radix = 속단 (산토끼꽃과 Dipsacaceae)\nsweroside → iridoid\n카드 성분 줄: 속단 — iridoid — sweroside, loganin, dipsacus A, cantleyoside / 용담 — secoiridoid glycoside(쓴맛) — gentiopicroside(= gentiopicrin, 7~10%), swertiamar… / 겐티아나근 — secoiridoid glycoside(고미배당체) — gentiopicrin(약 2%), sweroside, swertiamarin, am…\n카드에서 함께 나오는 생약: 용담·겐티아나근·진교\n\n보기 풀이\n✗ phenylpropene (다른 과: 천남성과·육두구과·쥐방울덩굴과) → 세신·석창포·육두구\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ ecdysteroid (다른 과: 비름과) → 우슬\n✗ pregnane glycoside (다른 과: 박주가리과) → 백미\n\n근거: 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 4,
@@ -72,14 +72,14 @@
    "id": 6,
    "question": "[성분→계열 · Amaranthaceae] ecdysterone 의 계열은?",
    "choices": [
-    "diarylheptanoid",
     "secoiridoid",
-    "cyclopeptide",
-    "sesquiterpenoid",
+    "diarylheptanoid",
+    "iridoid",
+    "triterpenoid saponin",
     "ecdysteroid"
    ],
    "answer": "ecdysteroid",
-   "explanation": "Achyranthis Radix = 우슬 (비름과 Amaranthaceae)\necdysterone → ecdysteroid\n카드 성분 줄: 우슬 — ecdysteroid(곤충 탈피호르몬) — inokosterone, ecdysterone(20-hydroxyecdysone), ponaste…\n\n보기 풀이\n✗ diarylheptanoid (다른 과: 생강과) → 울금\n✗ secoiridoid (다른 과: 용담과) → 용담·겐티아나근·진교\n✗ cyclopeptide (다른 과: 석죽과) → 은시호\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✔ ecdysteroid → 우슬\n\n근거: 족보 2022-2·2023-2·2024-1 / 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Achyranthis Radix = 우슬 (비름과 Amaranthaceae)\necdysterone → ecdysteroid\n카드 성분 줄: 우슬 — ecdysteroid(곤충 탈피호르몬) — inokosterone, ecdysterone(20-hydroxyecdysone), ponaste…\n\n보기 풀이\n✗ secoiridoid (다른 과: 용담과) → 용담·겐티아나근·진교\n✗ diarylheptanoid (다른 과: 생강과) → 울금\n✗ iridoid (다른 과: 현삼과·꼭두서니과·산토끼꽃과) → 속단·지황·숙지황·현삼·파극천\n✗ triterpenoid saponin (다른 과: 미나리아재비과·원지과·콩과·초롱꽃과·산형과) → 감초·시호·길경·백두옹·세네가·원지\n✔ ecdysteroid → 우슬\n\n근거: 족보 2022-2·2023-2·2024-1 / 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 7,
@@ -111,14 +111,14 @@
    "id": 9,
    "question": "[성분→계열 · Caryophyllaceae] gypsophin 의 계열은?",
    "choices": [
-    "indole alkaloid",
     "diarylheptanoid",
+    "sesquiterpenoid",
     "cyclopeptide",
-    "강심배당체",
-    "sesquiterpenoid"
+    "ecdysteroid",
+    "naphthoquinone"
    ],
    "answer": "cyclopeptide",
-   "explanation": "Stellariae seu Gypsophilae Radix = 은시호 (석죽과 Caryophyllaceae)\ngypsophin → cyclopeptide\n카드 성분 줄: 은시호 — cyclopeptide — dichotomin A~I, gypsophin\n\n보기 풀이\n✗ indole alkaloid (다른 과: 협죽도과·콩과·마전과) → 카라발두·인도사목·호미카\n✗ diarylheptanoid (다른 과: 생강과) → 울금\n✔ cyclopeptide → 은시호\n✗ 강심배당체 (다른 과: 협죽도과·십자화과) → 스트로판투스·정력자\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n\n근거: 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Stellariae seu Gypsophilae Radix = 은시호 (석죽과 Caryophyllaceae)\ngypsophin → cyclopeptide\n카드 성분 줄: 은시호 — cyclopeptide — dichotomin A~I, gypsophin\n\n보기 풀이\n✗ diarylheptanoid (다른 과: 생강과) → 울금\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✔ cyclopeptide → 은시호\n✗ ecdysteroid (다른 과: 비름과) → 우슬\n✗ naphthoquinone (다른 과: 지치과) → 자근\n\n근거: 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 10,

@@ -149,14 +149,14 @@
   {
    "question": "[25-2 82번 · 과명] 마황의 과명으로 옳은 것은?",
    "choices": [
-    "Loganiaceae",
-    "Ephedraceae",
-    "Araceae",
     "Polygonaceae",
-    "Ranunculaceae"
+    "Ranunculaceae",
+    "Ephedraceae",
+    "Apocynaceae",
+    "Dipsacaceae"
    ],
    "answer": "Ephedraceae",
-   "explanation": "\n\n보기 풀이\n• Loganiaceae → 마전과 — 호미카\n• Ephedraceae ✔ → \n• Araceae → 천남성과 — 반하·석창포·천남성\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n핵심: 마황 = 마황과 Ephedraceae",
+   "explanation": "\n\n보기 풀이\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Ephedraceae ✔ → \n• Apocynaceae → 협죽도과 — 인도사목·스트로판투스\n• Dipsacaceae → 산토끼꽃과 — 속단\n\n핵심: 마황 = 마황과 Ephedraceae",
    "id": 12
   },
   {
@@ -236,27 +236,27 @@
   {
    "question": "[25-2 83번 · 과명] 연자육의 과명으로 옳은 것은?",
    "choices": [
-    "Leguminosae",
     "Nymphaeaceae",
+    "Leguminosae",
     "Cruciferae",
-    "Solanaceae",
-    "Rhamnaceae"
+    "Umbelliferae",
+    "Araliaceae"
    ],
    "answer": "Nymphaeaceae",
-   "explanation": "수련과 — 천골·연자육\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Nymphaeaceae ✔ → 수련과 — 천골·연자육\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Solanaceae → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Rhamnaceae → 갈매나무과 — 산조인\n\n핵심: 연자육 = 수련과 Nymphaeaceae",
+   "explanation": "수련과 — 천골·연자육\n\n보기 풀이\n• Nymphaeaceae ✔ → 수련과 — 천골·연자육\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Araliaceae → 두릅나무과 — 독활·삼칠·인삼·홍삼\n\n핵심: 연자육 = 수련과 Nymphaeaceae",
    "id": 19
   },
   {
    "question": "[25-2 83번 · 과명] 정력자의 과명으로 옳은 것은?",
    "choices": [
-    "Leguminosae",
-    "Nymphaeaceae",
-    "Cruciferae",
     "Solanaceae",
-    "Rhamnaceae"
+    "Rhamnaceae",
+    "Cupressaceae",
+    "Boraginaceae",
+    "Cruciferae"
    ],
    "answer": "Cruciferae",
-   "explanation": "십자화과 — 개자·내복자·정력자\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Cruciferae ✔ → 십자화과 — 개자·내복자·정력자\n• Solanaceae → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Rhamnaceae → 갈매나무과 — 산조인\n\n핵심: 정력자 = 십자화과 Cruciferae",
+   "explanation": "십자화과 — 개자·내복자·정력자\n\n보기 풀이\n• Solanaceae → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Rhamnaceae → 갈매나무과 — 산조인\n• Cupressaceae → 측백나무과 — 백자인\n• Boraginaceae → 지치과 — 자근\n• Cruciferae ✔ → 십자화과 — 개자·내복자·정력자\n\n핵심: 정력자 = 십자화과 Cruciferae",
    "id": 20
   },
   {

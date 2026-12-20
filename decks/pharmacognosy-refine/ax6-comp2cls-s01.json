@@ -20,27 +20,27 @@
    "id": 2,
    "question": "[성분→계열 · Leguminosae] daidzin 의 계열은?",
    "choices": [
-    "anthraquinone",
+    "triterpenoid saponin",
     "quinolizidine alkaloid",
     "isoflavonoid",
-    "saponin",
-    "triterpenoid saponin"
+    "furanocoumarin",
+    "indole alkaloid"
    ],
    "answer": "isoflavonoid",
-   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\ndaidzin → isoflavonoid\n카드 성분 줄: 갈근 — isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin\n\n보기 풀이\n✗ anthraquinone → 결명자·천초근·대황\n✗ quinolizidine alkaloid → 고삼·천골\n✔ isoflavonoid → 갈근·갈화·황기\n✗ saponin → 백편두\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n\n근거: 족보 2023-1 / 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\ndaidzin → isoflavonoid\n카드 성분 줄: 갈근 — isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin\n\n보기 풀이\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ quinolizidine alkaloid → 고삼·천골\n✔ isoflavonoid → 갈근·갈화·황기\n✗ furanocoumarin → 보골지·강활·백지\n✗ indole alkaloid → 카라발두·인도사목·호미카\n\n근거: 족보 2023-1 / 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 3,
    "question": "[성분→계열 · Leguminosae] formononetin 의 계열은?",
    "choices": [
-    "quinolizidine alkaloid",
-    "saponin",
-    "triterpenoid saponin",
     "anthraquinone",
+    "saponin",
+    "pyranocoumarin",
+    "phthalide",
     "isoflavonoid"
    ],
    "answer": "isoflavonoid",
-   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\nAstragali Radix = 황기 (콩과 Leguminosae)\nformononetin → isoflavonoid\n카드 성분 줄: 갈근 — isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin / 감초 — isoflavone·isoflavan — formononetin, glabridin / 황기 — isoflavonoid — formononetin, calycosin, astraisoflavan, astrapterocarpan\n카드에서 함께 나오는 생약: 감초\n\n보기 풀이\n✗ quinolizidine alkaloid → 고삼·천골\n✗ saponin → 백편두\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ anthraquinone → 결명자·천초근·대황\n✔ isoflavonoid → 갈근·갈화·황기\n\n근거: 족보 2023-2·2024-1·2025-2 / 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\nAstragali Radix = 황기 (콩과 Leguminosae)\nformononetin → isoflavonoid\n카드 성분 줄: 갈근 — isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin / 감초 — isoflavone·isoflavan — formononetin, glabridin / 황기 — isoflavonoid — formononetin, calycosin, astraisoflavan, astrapterocarpan\n카드에서 함께 나오는 생약: 감초\n\n보기 풀이\n✗ anthraquinone → 결명자·천초근·대황\n✗ saponin → 백편두\n✗ pyranocoumarin (다른 과: 산형과) → 당귀·전호\n✗ phthalide (다른 과: 산형과) → 일당귀·천궁\n✔ isoflavonoid → 갈근·갈화·황기\n\n근거: 족보 2023-2·2024-1·2025-2 / 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 4,
@@ -48,51 +48,51 @@
    "choices": [
     "isoflavonoid",
     "triterpenoid saponin",
-    "saponin",
-    "anthraquinone",
-    "quinolizidine alkaloid"
+    "furanocoumarin",
+    "chromone",
+    "polyacetylene"
    ],
    "answer": "isoflavonoid",
-   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\ndaidzein → isoflavonoid\n카드 성분 줄: 갈근 — isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin / 보골지 — isoflavone — psoralenol, corylin, daidzein\n카드에서 함께 나오는 생약: 보골지\n\n보기 풀이\n✔ isoflavonoid → 갈근·갈화·황기\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ saponin → 백편두\n✗ anthraquinone → 결명자·천초근·대황\n✗ quinolizidine alkaloid → 고삼·천골\n\n근거: 족보 2023-2·2024-1 / 카드"
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\ndaidzein → isoflavonoid\n카드 성분 줄: 갈근 — isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin / 보골지 — isoflavone — psoralenol, corylin, daidzein\n카드에서 함께 나오는 생약: 보골지\n\n보기 풀이\n✔ isoflavonoid → 갈근·갈화·황기\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ furanocoumarin → 보골지·강활·백지\n✗ chromone (다른 과: 산형과·미나리아재비과) → 방풍·승마\n✗ polyacetylene (다른 과: 산형과) → 해방풍\n\n근거: 족보 2023-2·2024-1 / 카드"
   },
   {
    "id": 5,
    "question": "[성분→계열 · Leguminosae] genistein 의 계열은?",
    "choices": [
-    "triterpenoid saponin",
-    "isoflavonoid",
     "quinolizidine alkaloid",
-    "saponin",
-    "anthraquinone"
+    "isoflavonoid",
+    "anthraquinone",
+    "indole alkaloid",
+    "pyranocoumarin"
    ],
    "answer": "isoflavonoid",
-   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\ngenistein → isoflavonoid\n카드 성분 줄: 갈근 — isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin\n\n보기 풀이\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✔ isoflavonoid → 갈근·갈화·황기\n✗ quinolizidine alkaloid → 고삼·천골\n✗ saponin → 백편두\n✗ anthraquinone → 결명자·천초근·대황\n\n근거: 족보 2023-2·2024-1 / 카드"
+   "explanation": "Puerariae Radix = 갈근 (콩과 Leguminosae)\ngenistein → isoflavonoid\n카드 성분 줄: 갈근 — isoflavonoid — puerarin, daidzin, daidzein, genistein, formononetin\n\n보기 풀이\n✗ quinolizidine alkaloid → 고삼·천골\n✔ isoflavonoid → 갈근·갈화·황기\n✗ anthraquinone → 결명자·천초근·대황\n✗ indole alkaloid → 카라발두·인도사목·호미카\n✗ pyranocoumarin (다른 과: 산형과) → 당귀·전호\n\n근거: 족보 2023-2·2024-1 / 카드"
   },
   {
    "id": 6,
    "question": "[성분→계열 · Leguminosae] tectorigenin 의 계열은?",
    "choices": [
-    "anthraquinone",
-    "quinolizidine alkaloid",
     "triterpenoid saponin",
     "saponin",
+    "furanocoumarin",
+    "phthalide",
     "isoflavonoid"
    ],
    "answer": "isoflavonoid",
-   "explanation": "Puerariae Flos = 갈화 (콩과 Leguminosae)\ntectorigenin → isoflavonoid\n카드 성분 줄: 갈화 — isoflavonoid — tectorigenin, tectoridin, irisolidone, kakkalide\n\n보기 풀이\n✗ anthraquinone → 결명자·천초근·대황\n✗ quinolizidine alkaloid → 고삼·천골\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ saponin → 백편두\n✔ isoflavonoid → 갈근·갈화·황기\n\n근거: 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Puerariae Flos = 갈화 (콩과 Leguminosae)\ntectorigenin → isoflavonoid\n카드 성분 줄: 갈화 — isoflavonoid — tectorigenin, tectoridin, irisolidone, kakkalide\n\n보기 풀이\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ saponin → 백편두\n✗ furanocoumarin → 보골지·강활·백지\n✗ phthalide (다른 과: 산형과) → 일당귀·천궁\n✔ isoflavonoid → 갈근·갈화·황기\n\n근거: 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 7,
    "question": "[성분→계열 · Leguminosae] tectoridin 의 계열은?",
    "choices": [
-    "saponin",
-    "isoflavonoid",
     "quinolizidine alkaloid",
-    "triterpenoid saponin",
-    "anthraquinone"
+    "isoflavonoid",
+    "indole alkaloid",
+    "chromone",
+    "polyacetylene"
    ],
    "answer": "isoflavonoid",
-   "explanation": "Puerariae Flos = 갈화 (콩과 Leguminosae)\ntectoridin → isoflavonoid\n카드 성분 줄: 갈화 — isoflavonoid — tectorigenin, tectoridin, irisolidone, kakkalide\n\n보기 풀이\n✗ saponin → 백편두\n✔ isoflavonoid → 갈근·갈화·황기\n✗ quinolizidine alkaloid → 고삼·천골\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ anthraquinone → 결명자·천초근·대황\n\n근거: 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Puerariae Flos = 갈화 (콩과 Leguminosae)\ntectoridin → isoflavonoid\n카드 성분 줄: 갈화 — isoflavonoid — tectorigenin, tectoridin, irisolidone, kakkalide\n\n보기 풀이\n✗ quinolizidine alkaloid → 고삼·천골\n✔ isoflavonoid → 갈근·갈화·황기\n✗ indole alkaloid → 카라발두·인도사목·호미카\n✗ chromone (다른 과: 산형과·미나리아재비과) → 방풍·승마\n✗ polyacetylene (다른 과: 산형과) → 해방풍\n\n근거: 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 8,
@@ -111,14 +111,14 @@
    "id": 9,
    "question": "[성분→계열 · Leguminosae] liquiritin 의 계열은?",
    "choices": [
-    "anthraquinone",
-    "triterpenoid saponin",
-    "saponin",
     "quinolizidine alkaloid",
+    "triterpenoid saponin",
+    "anthraquinone",
+    "furanocoumarin",
     "flavonoid"
    ],
    "answer": "flavonoid",
-   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\nliquiritin → flavonoid\n카드 성분 줄: 감초 — flavanone — liquiritin, liquiritigenin / 감초 — chalcone — isoliquiritin, isoliquiritigenin, licochalcone\n\n보기 풀이\n✗ anthraquinone → 결명자·천초근·대황\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ saponin → 백편두\n✗ quinolizidine alkaloid → 고삼·천골\n✔ flavonoid → 황금·욱리인·토사자\n\n근거: 족보 2024-1·2025-2 / 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\nliquiritin → flavonoid\n카드 성분 줄: 감초 — flavanone — liquiritin, liquiritigenin / 감초 — chalcone — isoliquiritin, isoliquiritigenin, licochalcone\n\n보기 풀이\n✗ quinolizidine alkaloid → 고삼·천골\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ anthraquinone → 결명자·천초근·대황\n✗ furanocoumarin → 보골지·강활·백지\n✔ flavonoid → 황금·욱리인·토사자\n\n근거: 족보 2024-1·2025-2 / 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 10,

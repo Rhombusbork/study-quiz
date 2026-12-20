@@ -116,6 +116,7 @@ Missing material (PPT, problem books, recordings), unclear scope, choices the us
 ### 2-2. Short-answer options (names, components, structures): pick from "confusable neighbors"
 - No random wrong options. Only ones **with a real reason to confuse**: same class (family, series, reaction type), similar name/spelling, paired items (same group, related), one step short/too far, opposite direction.
 - Write a **wrong-option code table** per subject in the plan (e.g. organic chemistry X1–X7, 생약학 "이웃 규칙표").
+- **Variants must not reuse one wrong set** (user, 2026-12-20: berberine·coptisine·canadine all had the same 4 wrong options → answer = the only new option). Within a deck, questions on one concept share at most half their wrong options with each other and never the identical set; rotate in other confusable neighbours. If the pool is too small, drop to 4 options and rotate which wrong is left out. Exception: 공통 보기 (the same full option list, answer included, for every question). Generators: `build_ax9.py` `vary()`; existing 생약학 ⑥·② decks: `tools/pharmacognosy_axes/vary_wrongs.py` (run after rebuilding, then `mark_otherfam.py`).
 
 ### 2-3. Explanations
 - Evidence for the answer + **which misconception each wrong option targets**.

@@ -20,14 +20,14 @@
    "id": 2,
    "question": "[성분→계열 · Papaveraceae] tetrahydropalmatine 의 계열은?",
    "choices": [
-    "triterpenoid",
+    "sesquiterpenoid",
     "protoberberine alkaloid",
-    "강심배당체",
     "glucosinolate",
-    "sesquiterpenoid"
+    "수지배당체",
+    "flavonoid"
    ],
    "answer": "protoberberine alkaloid",
-   "explanation": "Corydalis Tuber = 현호색 (양귀비과 Papaveraceae)\ntetrahydropalmatine → protoberberine alkaloid\n카드 성분 줄: 현호색 — isoquinoline alkaloid(protoberberine 등) — corydaline, tetrahydropalmatine, tet…\n\n보기 풀이\n✗ triterpenoid (다른 과: 박과·벼과·흑삼릉과·택사과) → 괄루인·모근·삼릉·택사\n✔ protoberberine alkaloid → 황련·히드라스티스근·칼룸바·현호색\n✗ 강심배당체 (다른 과: 협죽도과·십자화과) → 스트로판투스·정력자\n✗ glucosinolate (다른 과: 십자화과) → 개자·내복자\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Corydalis Tuber = 현호색 (양귀비과 Papaveraceae)\ntetrahydropalmatine → protoberberine alkaloid\n카드 성분 줄: 현호색 — isoquinoline alkaloid(protoberberine 등) — corydaline, tetrahydropalmatine, tet…\n\n보기 풀이\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✔ protoberberine alkaloid → 황련·히드라스티스근·칼룸바·현호색\n✗ glucosinolate (다른 과: 십자화과) → 개자·내복자\n✗ 수지배당체 (다른 과: 메꽃과) → 견우자\n✗ flavonoid (다른 과: 메꽃과·장미과·꿀풀과) → 황금·욱리인·토사자\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 3,
@@ -60,26 +60,26 @@
    "question": "[성분→계열 · Flacourtiaceae] hydnocarpic acid 의 계열은?",
    "choices": [
     "cyclopentenyl 지방산",
-    "sesquiterpenoid",
-    "glucosinolate",
+    "수지배당체",
     "flavonoid",
-    "수지배당체"
+    "sesquiterpenoid",
+    "강심배당체"
    ],
    "answer": "cyclopentenyl 지방산",
-   "explanation": "Hydnocarpi Semen = 대풍자 (이나무과 Flacourtiaceae)\nhydnocarpic acid → cyclopentenyl 지방산\n카드 성분 줄: 대풍자 — ○○유(59%) — cyclopentenyl 지방산 — hydnocarpic acid, chaulmoogric acid, gorlic acid\n\n보기 풀이\n✔ cyclopentenyl 지방산 → 대풍자\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ glucosinolate (다른 과: 십자화과) → 개자·내복자\n✗ flavonoid (다른 과: 메꽃과·장미과·꿀풀과) → 황금·욱리인·토사자\n✗ 수지배당체 (다른 과: 메꽃과) → 견우자\n\n근거: 족보 2020-2·2025-2 / 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Hydnocarpi Semen = 대풍자 (이나무과 Flacourtiaceae)\nhydnocarpic acid → cyclopentenyl 지방산\n카드 성분 줄: 대풍자 — ○○유(59%) — cyclopentenyl 지방산 — hydnocarpic acid, chaulmoogric acid, gorlic acid\n\n보기 풀이\n✔ cyclopentenyl 지방산 → 대풍자\n✗ 수지배당체 (다른 과: 메꽃과) → 견우자\n✗ flavonoid (다른 과: 메꽃과·장미과·꿀풀과) → 황금·욱리인·토사자\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ 강심배당체 (다른 과: 협죽도과·십자화과) → 스트로판투스·정력자\n\n근거: 족보 2020-2·2025-2 / 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 6,
    "question": "[성분→계열 · Flacourtiaceae] chaulmoogric acid 의 계열은?",
    "choices": [
+    "수지배당체",
     "flavonoid",
     "glucosinolate",
-    "수지배당체",
     "cyclopentenyl 지방산",
-    "sesquiterpenoid"
+    "protoberberine alkaloid"
    ],
    "answer": "cyclopentenyl 지방산",
-   "explanation": "Hydnocarpi Semen = 대풍자 (이나무과 Flacourtiaceae)\nchaulmoogric acid → cyclopentenyl 지방산\n카드 성분 줄: 대풍자 — ○○유(59%) — cyclopentenyl 지방산 — hydnocarpic acid, chaulmoogric acid, gorlic acid\n\n보기 풀이\n✗ flavonoid (다른 과: 메꽃과·장미과·꿀풀과) → 황금·욱리인·토사자\n✗ glucosinolate (다른 과: 십자화과) → 개자·내복자\n✗ 수지배당체 (다른 과: 메꽃과) → 견우자\n✔ cyclopentenyl 지방산 → 대풍자\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n\n근거: 족보 2020-2·2022-2·2025-2 / 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Hydnocarpi Semen = 대풍자 (이나무과 Flacourtiaceae)\nchaulmoogric acid → cyclopentenyl 지방산\n카드 성분 줄: 대풍자 — ○○유(59%) — cyclopentenyl 지방산 — hydnocarpic acid, chaulmoogric acid, gorlic acid\n\n보기 풀이\n✗ 수지배당체 (다른 과: 메꽃과) → 견우자\n✗ flavonoid (다른 과: 메꽃과·장미과·꿀풀과) → 황금·욱리인·토사자\n✗ glucosinolate (다른 과: 십자화과) → 개자·내복자\n✔ cyclopentenyl 지방산 → 대풍자\n✗ protoberberine alkaloid (다른 과: 미나리아재비과·방기과·양귀비과) → 황련·히드라스티스근·칼룸바·현호색\n\n근거: 족보 2020-2·2022-2·2025-2 / 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 7,

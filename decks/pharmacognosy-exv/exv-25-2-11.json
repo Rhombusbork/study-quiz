@@ -202,39 +202,39 @@
    "question": "[25-2 17번 · Semen] 육두구의 과명으로 옳은 것은?",
    "choices": [
     "Leguminosae",
-    "Rubiaceae",
-    "Gramineae",
     "Myristicaceae",
-    "Plantaginaceae"
+    "Rubiaceae",
+    "Liliaceae",
+    "Sparganiaceae"
    ],
    "answer": "Myristicaceae",
-   "explanation": "육두구과 — 육두구\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Gramineae → 벼과 — 노근·모근·의이인\n• Myristicaceae ✔ → 육두구과 — 육두구\n• Plantaginaceae → 질경이과 — 차전자\n\n핵심: 육두구 = 육두구과 Myristicaceae",
+   "explanation": "육두구과 — 육두구\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Myristicaceae ✔ → 육두구과 — 육두구\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Sparganiaceae → 흑삼릉과 — 삼릉\n\n핵심: 육두구 = 육두구과 Myristicaceae",
    "id": 16
   },
   {
    "question": "[25-2 17번 · Semen] 의이인의 과명으로 옳은 것은?",
    "choices": [
-    "Leguminosae",
-    "Rubiaceae",
     "Gramineae",
     "Myristicaceae",
-    "Plantaginaceae"
+    "Plantaginaceae",
+    "Dioscoreaceae",
+    "Asclepiadaceae"
    ],
    "answer": "Gramineae",
-   "explanation": "벼과 — 노근·모근·의이인\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Gramineae ✔ → 벼과 — 노근·모근·의이인\n• Myristicaceae → 육두구과 — 육두구\n• Plantaginaceae → 질경이과 — 차전자\n\n핵심: 의이인 = 벼과 Gramineae",
+   "explanation": "벼과 — 노근·모근·의이인\n\n보기 풀이\n• Gramineae ✔ → 벼과 — 노근·모근·의이인\n• Myristicaceae → 육두구과 — 육두구\n• Plantaginaceae → 질경이과 — 차전자\n• Dioscoreaceae → 마과 — 산약\n• Asclepiadaceae → 박주가리과 — 백미\n\n핵심: 의이인 = 벼과 Gramineae",
    "id": 17
   },
   {
    "question": "[25-2 17번 · Semen] 차전자의 과명으로 옳은 것은?",
    "choices": [
-    "Leguminosae",
     "Rubiaceae",
     "Gramineae",
-    "Myristicaceae",
+    "Apocynaceae",
+    "Campanulaceae",
     "Plantaginaceae"
    ],
    "answer": "Plantaginaceae",
-   "explanation": "질경이과 — 차전자\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Gramineae → 벼과 — 노근·모근·의이인\n• Myristicaceae → 육두구과 — 육두구\n• Plantaginaceae ✔ → 질경이과 — 차전자\n\n핵심: 차전자 = 질경이과 Plantaginaceae",
+   "explanation": "질경이과 — 차전자\n\n보기 풀이\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Gramineae → 벼과 — 노근·모근·의이인\n• Apocynaceae → 협죽도과 — 인도사목·스트로판투스\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Plantaginaceae ✔ → 질경이과 — 차전자\n\n핵심: 차전자 = 질경이과 Plantaginaceae",
    "id": 18
   },
   {
@@ -242,12 +242,12 @@
    "choices": [
     "Leguminosae",
     "Rubiaceae",
-    "Gramineae",
     "Myristicaceae",
-    "Plantaginaceae"
+    "Orchidaceae",
+    "Araceae"
    ],
    "answer": "Leguminosae",
-   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Gramineae → 벼과 — 노근·모근·의이인\n• Myristicaceae → 육두구과 — 육두구\n• Plantaginaceae → 질경이과 — 차전자\n\n핵심: 카라발두 = 콩과 Leguminosae",
+   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Myristicaceae → 육두구과 — 육두구\n• Orchidaceae → 난초과 — 천마\n• Araceae → 천남성과 — 반하·석창포·천남성\n\n핵심: 카라발두 = 콩과 Leguminosae",
    "id": 19
   },
   {

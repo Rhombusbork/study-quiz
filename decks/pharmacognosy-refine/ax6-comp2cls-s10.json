@@ -21,13 +21,13 @@
    "question": "[성분→계열 · Scrophulariaceae] harpagoside 의 계열은?",
    "choices": [
     "furan 알데하이드",
-    "청산배당체",
-    "iridoid",
     "tannin",
-    "flavonoid"
+    "iridoid",
+    "anthraquinone",
+    "isoquinoline alkaloid"
    ],
    "answer": "iridoid",
-   "explanation": "Scrophulariae Radix = 현삼 (현삼과 Scrophulariaceae)\nharpagoside → iridoid\n카드 성분 줄: 현삼 — iridoid — harpagide, harpagoside, 8-O-(p-methoxycinnamoyl)harpagide\n\n보기 풀이\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ 청산배당체 (다른 과: 아마과·장미과) → 행인·고편도·도인·아마인\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ tannin (다른 과: 장미과) → 지유\n✗ flavonoid (다른 과: 메꽃과·장미과·꿀풀과) → 황금·욱리인·토사자\n\n근거: 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Scrophulariae Radix = 현삼 (현삼과 Scrophulariaceae)\nharpagoside → iridoid\n카드 성분 줄: 현삼 — iridoid — harpagide, harpagoside, 8-O-(p-methoxycinnamoyl)harpagide\n\n보기 풀이\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ tannin (다른 과: 장미과) → 지유\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ anthraquinone (다른 과: 꼭두서니과·콩과·마디풀과) → 결명자·천초근·대황\n✗ isoquinoline alkaloid (다른 과: 수련과·꼭두서니과·방기과) → 토근·방기·연자육\n\n근거: 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 3,
@@ -46,14 +46,14 @@
    "id": 4,
    "question": "[성분→계열 · Rubiaceae] cephaeline 의 계열은?",
    "choices": [
-    "furan 알데하이드",
     "anthraquinone",
-    "purine alkaloid",
     "iridoid",
+    "tannin",
+    "청산배당체",
     "isoquinoline alkaloid"
    ],
    "answer": "isoquinoline alkaloid",
-   "explanation": "Ipecacuanhae Radix et Rhizoma = 토근 (꼭두서니과 Rubiaceae)\ncephaeline → isoquinoline alkaloid\n카드 성분 줄: 토근 — isoquinoline alkaloid(2~3%) — emetine, cephaeline, emetamine, psychotrine, pro…\n\n보기 풀이\n✗ furan 알데하이드 (다른 과: 현삼과) → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ anthraquinone → 결명자·천초근·대황\n✗ purine alkaloid → 커피두\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✔ isoquinoline alkaloid → 토근·방기·연자육\n\n근거: 족보 2023-1·2023-2 / 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Ipecacuanhae Radix et Rhizoma = 토근 (꼭두서니과 Rubiaceae)\ncephaeline → isoquinoline alkaloid\n카드 성분 줄: 토근 — isoquinoline alkaloid(2~3%) — emetine, cephaeline, emetamine, psychotrine, pro…\n\n보기 풀이\n✗ anthraquinone → 결명자·천초근·대황\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ tannin (다른 과: 장미과) → 지유\n✗ 청산배당체 (다른 과: 아마과·장미과) → 행인·고편도·도인·아마인\n✔ isoquinoline alkaloid → 토근·방기·연자육\n\n근거: 족보 2023-1·2023-2 / 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 5,
@@ -73,13 +73,13 @@
    "question": "[성분→계열 · Menispermaceae] jateorrhizine 의 계열은?",
    "choices": [
     "protoberberine alkaloid",
-    "purine alkaloid",
     "anthraquinone",
     "iridoid",
-    "stilbene"
+    "furan 알데하이드",
+    "아미노산·단백질"
    ],
    "answer": "protoberberine alkaloid",
-   "explanation": "Calumbae Radix = 칼룸바 (방기과 Menispermaceae)\njateorrhizine → protoberberine alkaloid\n카드 성분 줄: 황련 — isoquinoline alkaloid(protoberberine) — berberine, palmatine, coptisine, jateo… / 칼룸바 — alkaloid(protoberberine, 2~3%) — palmatine, jateorrhizine, columbamine\n카드에서 함께 나오는 생약: 황련\n\n보기 풀이\n✔ protoberberine alkaloid → 황련·히드라스티스근·칼룸바·현호색\n✗ purine alkaloid (다른 과: 꼭두서니과) → 커피두\n✗ anthraquinone (다른 과: 꼭두서니과·콩과·마디풀과) → 결명자·천초근·대황\n✗ iridoid (다른 과: 현삼과·꼭두서니과·산토끼꽃과) → 속단·지황·숙지황·현삼·파극천\n✗ stilbene (다른 과: 마디풀과) → 하수오\n\n근거: 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Calumbae Radix = 칼룸바 (방기과 Menispermaceae)\njateorrhizine → protoberberine alkaloid\n카드 성분 줄: 황련 — isoquinoline alkaloid(protoberberine) — berberine, palmatine, coptisine, jateo… / 칼룸바 — alkaloid(protoberberine, 2~3%) — palmatine, jateorrhizine, columbamine\n카드에서 함께 나오는 생약: 황련\n\n보기 풀이\n✔ protoberberine alkaloid → 황련·히드라스티스근·칼룸바·현호색\n✗ anthraquinone (다른 과: 꼭두서니과·콩과·마디풀과) → 결명자·천초근·대황\n✗ iridoid (다른 과: 현삼과·꼭두서니과·산토끼꽃과) → 속단·지황·숙지황·현삼·파극천\n✗ furan 알데하이드 (다른 과: 현삼과) → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ 아미노산·단백질 (다른 과: 벼과) → 노근\n\n근거: 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 7,
@@ -87,12 +87,12 @@
    "choices": [
     "purine alkaloid",
     "stilbene",
-    "anthraquinone",
+    "아미노산·단백질",
     "isoquinoline alkaloid",
-    "iridoid"
+    "triterpenoid"
    ],
    "answer": "isoquinoline alkaloid",
-   "explanation": "Sinomeni Caulis et Rhizoma = 방기 (방기과 Menispermaceae)\nsinomenine → isoquinoline alkaloid\n카드 성분 줄: 방기 — phenanthrene(morphinan)계 alkaloid — sinomenine, disinomenine, isosinomenine\n\n보기 풀이\n✗ purine alkaloid (다른 과: 꼭두서니과) → 커피두\n✗ stilbene (다른 과: 마디풀과) → 하수오\n✗ anthraquinone (다른 과: 꼭두서니과·콩과·마디풀과) → 결명자·천초근·대황\n✔ isoquinoline alkaloid → 토근·방기·연자육\n✗ iridoid (다른 과: 현삼과·꼭두서니과·산토끼꽃과) → 속단·지황·숙지황·현삼·파극천\n\n근거: 족보 2023-2·2024-1 / 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Sinomeni Caulis et Rhizoma = 방기 (방기과 Menispermaceae)\nsinomenine → isoquinoline alkaloid\n카드 성분 줄: 방기 — phenanthrene(morphinan)계 alkaloid — sinomenine, disinomenine, isosinomenine\n\n보기 풀이\n✗ purine alkaloid (다른 과: 꼭두서니과) → 커피두\n✗ stilbene (다른 과: 마디풀과) → 하수오\n✗ 아미노산·단백질 (다른 과: 벼과) → 노근\n✔ isoquinoline alkaloid → 토근·방기·연자육\n✗ triterpenoid (다른 과: 박과·벼과·흑삼릉과·택사과) → 괄루인·모근·삼릉·택사\n\n근거: 족보 2023-2·2024-1 / 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 8,
@@ -124,14 +124,14 @@
    "id": 10,
    "question": "[성분→계열 · Polygonaceae] rhein 의 계열은?",
    "choices": [
-    "protoberberine alkaloid",
+    "stilbene",
     "anthraquinone",
-    "아미노산·단백질",
-    "isoquinoline alkaloid",
-    "stilbene"
+    "protoberberine alkaloid",
+    "triterpenoid",
+    "지방산 ester"
    ],
    "answer": "anthraquinone",
-   "explanation": "Rhei Radix et Rhizoma = 대황 (마디풀과 Polygonaceae)\nrhein → anthraquinone\n카드 성분 줄: 하수오 — anthraquinone — chrysophanol, emodin, rhein, physcion / 대황 — anthraquinone — chrysophanol, emodin, aloe-emodin, rhein, physcion\n카드에서 함께 나오는 생약: 하수오\n\n보기 풀이\n✗ protoberberine alkaloid (다른 과: 미나리아재비과·방기과·양귀비과) → 황련·히드라스티스근·칼룸바·현호색\n✔ anthraquinone → 결명자·천초근·대황\n✗ 아미노산·단백질 (다른 과: 벼과) → 노근\n✗ isoquinoline alkaloid (다른 과: 수련과·꼭두서니과·방기과) → 토근·방기·연자육\n✗ stilbene → 하수오\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Rhei Radix et Rhizoma = 대황 (마디풀과 Polygonaceae)\nrhein → anthraquinone\n카드 성분 줄: 하수오 — anthraquinone — chrysophanol, emodin, rhein, physcion / 대황 — anthraquinone — chrysophanol, emodin, aloe-emodin, rhein, physcion\n카드에서 함께 나오는 생약: 하수오\n\n보기 풀이\n✗ stilbene → 하수오\n✔ anthraquinone → 결명자·천초근·대황\n✗ protoberberine alkaloid (다른 과: 미나리아재비과·방기과·양귀비과) → 황련·히드라스티스근·칼룸바·현호색\n✗ triterpenoid (다른 과: 박과·벼과·흑삼릉과·택사과) → 괄루인·모근·삼릉·택사\n✗ 지방산 ester (다른 과: 벼과) → 의이인\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축) / 카드"
   }
  ]
 }

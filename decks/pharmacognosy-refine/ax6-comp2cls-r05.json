@@ -46,14 +46,14 @@
    "id": 4,
    "question": "[성분→계열 · Cruciferae] brassinin 의 계열은?",
    "choices": [
-    "수지배당체",
-    "protoberberine alkaloid",
     "강심배당체",
-    "flavonoid",
+    "protoberberine alkaloid",
+    "sesquiterpenoid",
+    "cyclopentenyl 지방산",
     "glucosinolate"
    ],
    "answer": "glucosinolate",
-   "explanation": "Raphani Semen = 내복자 (십자화과 Cruciferae)\nbrassinin → glucosinolate\n카드 성분 줄: 개자 — phytoalexin — brassinin, cyclobrassinin / 내복자 — 황 함유 stress metabolite — spirobrassinin, brassinin\n카드에서 함께 나오는 생약: 개자\n\n보기 풀이\n✗ 수지배당체 (다른 과: 메꽃과) → 견우자\n✗ protoberberine alkaloid (다른 과: 미나리아재비과·방기과·양귀비과) → 황련·히드라스티스근·칼룸바·현호색\n✗ 강심배당체 → 스트로판투스·정력자\n✗ flavonoid (다른 과: 메꽃과·장미과·꿀풀과) → 황금·욱리인·토사자\n✔ glucosinolate → 개자·내복자\n\n근거: 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Raphani Semen = 내복자 (십자화과 Cruciferae)\nbrassinin → glucosinolate\n카드 성분 줄: 개자 — phytoalexin — brassinin, cyclobrassinin / 내복자 — 황 함유 stress metabolite — spirobrassinin, brassinin\n카드에서 함께 나오는 생약: 개자\n\n보기 풀이\n✗ 강심배당체 → 스트로판투스·정력자\n✗ protoberberine alkaloid (다른 과: 미나리아재비과·방기과·양귀비과) → 황련·히드라스티스근·칼룸바·현호색\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ cyclopentenyl 지방산 (다른 과: 이나무과) → 대풍자\n✔ glucosinolate → 개자·내복자\n\n근거: 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 5,
@@ -73,13 +73,13 @@
    "question": "[성분→계열 · Cruciferae] evomonoside 의 계열은?",
    "choices": [
     "glucosinolate",
-    "flavonoid",
-    "수지배당체",
+    "protoberberine alkaloid",
+    "sesquiterpenoid",
     "강심배당체",
-    "protoberberine alkaloid"
+    "cyclopentenyl 지방산"
    ],
    "answer": "강심배당체",
-   "explanation": "Lepidii seu Descurainiae Semen = 정력자 (십자화과 Cruciferae)\nevomonoside → 강심배당체\n카드 성분 줄: 정력자 — 강심배당체 — helveticoside, evomonoside\n\n보기 풀이\n✗ glucosinolate → 개자·내복자\n✗ flavonoid (다른 과: 메꽃과·장미과·꿀풀과) → 황금·욱리인·토사자\n✗ 수지배당체 (다른 과: 메꽃과) → 견우자\n✔ 강심배당체 → 스트로판투스·정력자\n✗ protoberberine alkaloid (다른 과: 미나리아재비과·방기과·양귀비과) → 황련·히드라스티스근·칼룸바·현호색\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Lepidii seu Descurainiae Semen = 정력자 (십자화과 Cruciferae)\nevomonoside → 강심배당체\n카드 성분 줄: 정력자 — 강심배당체 — helveticoside, evomonoside\n\n보기 풀이\n✗ glucosinolate → 개자·내복자\n✗ protoberberine alkaloid (다른 과: 미나리아재비과·방기과·양귀비과) → 황련·히드라스티스근·칼룸바·현호색\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✔ 강심배당체 → 스트로판투스·정력자\n✗ cyclopentenyl 지방산 (다른 과: 이나무과) → 대풍자\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 7,
@@ -99,13 +99,13 @@
    "question": "[성분→계열 · Convolvulaceae] quercetin 의 계열은?",
    "choices": [
     "수지배당체",
-    "강심배당체",
     "glucosinolate",
-    "cyclopentenyl 지방산",
+    "protoberberine alkaloid",
+    "sesquiterpenoid",
     "flavonoid"
    ],
    "answer": "flavonoid",
-   "explanation": "Cuscutae Semen = 토사자 (메꽃과 Convolvulaceae)\nquercetin → flavonoid\n카드 성분 줄: 대극 — flavonoid — quercetin, kaempferol, rutin / 토사자 — flavonoid — hyperoside, quercetin, kaempferol\n카드에서 함께 나오는 생약: 대극\n\n보기 풀이\n✗ 수지배당체 → 견우자\n✗ 강심배당체 (다른 과: 협죽도과·십자화과) → 스트로판투스·정력자\n✗ glucosinolate (다른 과: 십자화과) → 개자·내복자\n✗ cyclopentenyl 지방산 (다른 과: 이나무과) → 대풍자\n✔ flavonoid → 황금·욱리인·토사자\n\n근거: 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Cuscutae Semen = 토사자 (메꽃과 Convolvulaceae)\nquercetin → flavonoid\n카드 성분 줄: 대극 — flavonoid — quercetin, kaempferol, rutin / 토사자 — flavonoid — hyperoside, quercetin, kaempferol\n카드에서 함께 나오는 생약: 대극\n\n보기 풀이\n✗ 수지배당체 → 견우자\n✗ glucosinolate (다른 과: 십자화과) → 개자·내복자\n✗ protoberberine alkaloid (다른 과: 미나리아재비과·방기과·양귀비과) → 황련·히드라스티스근·칼룸바·현호색\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✔ flavonoid → 황금·욱리인·토사자\n\n근거: 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 9,

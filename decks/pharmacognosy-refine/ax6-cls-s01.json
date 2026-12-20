@@ -20,27 +20,27 @@
    "id": 2,
    "question": "[계열 · Leguminosae] Puerariae Flos 의 주성분 계열은?",
    "choices": [
-    "indole alkaloid",
     "quinolizidine alkaloid",
-    "furanocoumarin",
     "anthraquinone",
+    "pyranocoumarin",
+    "phthalide",
     "isoflavonoid"
    ],
    "answer": "isoflavonoid",
-   "explanation": "Puerariae Flos = 갈화 (콩과 Leguminosae)\n주성분 계열: isoflavonoid — tectorigenin, tectoridin\n카드 성분 목록: isoflavonoid — tectorigenin, tectoridin, irisolidone, kakkalide / saponin — kaikasaponin I~III\n같은 계열 생약: 갈근·황기\n\n보기 풀이\n✗ indole alkaloid → 카라발두·인도사목·호미카\n✗ quinolizidine alkaloid → 고삼·천골\n✗ furanocoumarin → 보골지·강활·백지\n✗ anthraquinone → 결명자·천초근·대황\n✔ isoflavonoid → 갈근·갈화·황기\n\n근거: 창작 해설(성분 계열 축), 족보 등급 S · 5년 출제 / 카드"
+   "explanation": "Puerariae Flos = 갈화 (콩과 Leguminosae)\n주성분 계열: isoflavonoid — tectorigenin, tectoridin\n카드 성분 목록: isoflavonoid — tectorigenin, tectoridin, irisolidone, kakkalide / saponin — kaikasaponin I~III\n같은 계열 생약: 갈근·황기\n\n보기 풀이\n✗ quinolizidine alkaloid → 고삼·천골\n✗ anthraquinone → 결명자·천초근·대황\n✗ pyranocoumarin (다른 과: 산형과) → 당귀·전호\n✗ phthalide (다른 과: 산형과) → 일당귀·천궁\n✔ isoflavonoid → 갈근·갈화·황기\n\n근거: 창작 해설(성분 계열 축), 족보 등급 S · 5년 출제 / 카드"
   },
   {
    "id": 3,
    "question": "[계열 · Leguminosae] Glycyrrhizae Radix et Rhizoma 의 주성분 계열은?",
    "choices": [
-    "indole alkaloid",
     "quinolizidine alkaloid",
+    "anthraquinone",
     "triterpenoid saponin",
     "furanocoumarin",
-    "anthraquinone"
+    "pyranocoumarin"
    ],
    "answer": "triterpenoid saponin",
-   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\n주성분 계열: triterpenoid saponin — glycyrrhizin\n(flavonoid(liquiritin)도 있음)\n카드 성분 목록: triterpene glycoside(oleanane) — glycyrrhizin(감미 성분, 3~7%) → 가수분해: g… / flavanone — liquiritin, liquiritigenin / chalcone — isoliquiritin, isoliquiritigenin, licochalcone / isoflavone·isoflavan — formononetin, glabridin\n같은 계열 생약: 시호·길경·백두옹·세네가·원지\n\n보기 풀이\n✗ indole alkaloid → 카라발두·인도사목·호미카\n✗ quinolizidine alkaloid → 고삼·천골\n✔ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ furanocoumarin → 보골지·강활·백지\n✗ anthraquinone → 결명자·천초근·대황\n\n근거: 족보 2023-1·2023-2·2024-1·2025-2 / 창작 해설(성분 계열 축), 족보 등급 S · 7년 출제 / 카드"
+   "explanation": "Glycyrrhizae Radix et Rhizoma = 감초 (콩과 Leguminosae)\n주성분 계열: triterpenoid saponin — glycyrrhizin\n(flavonoid(liquiritin)도 있음)\n카드 성분 목록: triterpene glycoside(oleanane) — glycyrrhizin(감미 성분, 3~7%) → 가수분해: g… / flavanone — liquiritin, liquiritigenin / chalcone — isoliquiritin, isoliquiritigenin, licochalcone / isoflavone·isoflavan — formononetin, glabridin\n같은 계열 생약: 시호·길경·백두옹·세네가·원지\n\n보기 풀이\n✗ quinolizidine alkaloid → 고삼·천골\n✗ anthraquinone → 결명자·천초근·대황\n✔ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✗ furanocoumarin → 보골지·강활·백지\n✗ pyranocoumarin (다른 과: 산형과) → 당귀·전호\n\n근거: 족보 2023-1·2023-2·2024-1·2025-2 / 창작 해설(성분 계열 축), 족보 등급 S · 7년 출제 / 카드"
   },
   {
    "id": 4,
@@ -72,27 +72,27 @@
    "id": 6,
    "question": "[계열 · Leguminosae] Astragali Radix 의 주성분 계열은?",
    "choices": [
-    "quinolizidine alkaloid",
-    "isoflavonoid",
     "furanocoumarin",
+    "isoflavonoid",
     "indole alkaloid",
-    "anthraquinone"
+    "chromone",
+    "polyacetylene"
    ],
    "answer": "isoflavonoid",
-   "explanation": "Astragali Radix = 황기 (콩과 Leguminosae)\n주성분 계열: isoflavonoid — formononetin, calycosin\n(saponin(astragaloside)도 있음)\n카드 성분 목록: isoflavonoid — formononetin, calycosin, astraisoflavan, astrapteroca… / triterpene saponin — astragaloside I~IV(cycloartane형), soyasaponin I… / 기타 — canavanine, GABA\n같은 계열 생약: 갈근·갈화\n\n보기 풀이\n✗ quinolizidine alkaloid → 고삼·천골\n✔ isoflavonoid → 갈근·갈화·황기\n✗ furanocoumarin → 보골지·강활·백지\n✗ indole alkaloid → 카라발두·인도사목·호미카\n✗ anthraquinone → 결명자·천초근·대황\n\n근거: 족보 2023-1·2023-2·2024-1 / 창작 해설(성분 계열 축), 족보 등급 S · 4년 출제 / 카드"
+   "explanation": "Astragali Radix = 황기 (콩과 Leguminosae)\n주성분 계열: isoflavonoid — formononetin, calycosin\n(saponin(astragaloside)도 있음)\n카드 성분 목록: isoflavonoid — formononetin, calycosin, astraisoflavan, astrapteroca… / triterpene saponin — astragaloside I~IV(cycloartane형), soyasaponin I… / 기타 — canavanine, GABA\n같은 계열 생약: 갈근·갈화\n\n보기 풀이\n✗ furanocoumarin → 보골지·강활·백지\n✔ isoflavonoid → 갈근·갈화·황기\n✗ indole alkaloid → 카라발두·인도사목·호미카\n✗ chromone (다른 과: 산형과·미나리아재비과) → 방풍·승마\n✗ polyacetylene (다른 과: 산형과) → 해방풍\n\n근거: 족보 2023-1·2023-2·2024-1 / 창작 해설(성분 계열 축), 족보 등급 S · 4년 출제 / 카드"
   },
   {
    "id": 7,
    "question": "[계열 · Leguminosae] Psoraleae Semen 의 주성분 계열은?",
    "choices": [
-    "quinolizidine alkaloid",
+    "triterpenoid saponin",
     "furanocoumarin",
+    "quinolizidine alkaloid",
     "anthraquinone",
-    "saponin",
-    "triterpenoid saponin"
+    "indole alkaloid"
    ],
    "answer": "furanocoumarin",
-   "explanation": "Psoraleae Semen = 보골지 (콩과 Leguminosae)\n주성분 계열: furanocoumarin — psoralen, angelicin\n카드 성분 목록: coumarin(furanocoumarin) — psoralen, angelicin, isopsoralen, bakuchi… / terpene phenylpropanoid — bakuchiol / coumestan — corylidin, psoralidin / isoflavone — psoralenol, corylin, daidzein\n같은 계열 생약: 강활·백지\n\n보기 풀이\n✗ quinolizidine alkaloid → 고삼·천골\n✔ furanocoumarin → 보골지·강활·백지\n✗ anthraquinone → 결명자·천초근·대황\n✗ saponin → 백편두\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축), 족보 등급 A · 3년 출제 / 카드"
+   "explanation": "Psoraleae Semen = 보골지 (콩과 Leguminosae)\n주성분 계열: furanocoumarin — psoralen, angelicin\n카드 성분 목록: coumarin(furanocoumarin) — psoralen, angelicin, isopsoralen, bakuchi… / terpene phenylpropanoid — bakuchiol / coumestan — corylidin, psoralidin / isoflavone — psoralenol, corylin, daidzein\n같은 계열 생약: 강활·백지\n\n보기 풀이\n✗ triterpenoid saponin → 감초·시호·길경·백두옹·세네가·원지\n✔ furanocoumarin → 보골지·강활·백지\n✗ quinolizidine alkaloid → 고삼·천골\n✗ anthraquinone → 결명자·천초근·대황\n✗ indole alkaloid → 카라발두·인도사목·호미카\n\n근거: 족보 2025-2 / 창작 해설(성분 계열 축), 족보 등급 A · 3년 출제 / 카드"
   },
   {
    "id": 8,

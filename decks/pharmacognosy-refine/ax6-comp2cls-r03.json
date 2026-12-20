@@ -46,14 +46,14 @@
    "id": 4,
    "question": "[성분→계열 · Rubiaceae] purpurin 의 계열은?",
    "choices": [
-    "furan 알데하이드",
+    "isoquinoline alkaloid",
     "iridoid",
     "anthraquinone",
-    "purine alkaloid",
-    "isoquinoline alkaloid"
+    "protoberberine alkaloid",
+    "tannin"
    ],
    "answer": "anthraquinone",
-   "explanation": "Rubiae Radix = 천초근 (꼭두서니과 Rubiaceae)\npurpurin → anthraquinone\n카드 성분 줄: 천초근 — anthraquinone — alizarin, purpurin, pseudopurpurin, munjistin, rubiadin\n\n보기 풀이\n✗ furan 알데하이드 (다른 과: 현삼과) → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✔ anthraquinone → 결명자·천초근·대황\n✗ purine alkaloid → 커피두\n✗ isoquinoline alkaloid → 토근·방기·연자육\n\n근거: 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Rubiae Radix = 천초근 (꼭두서니과 Rubiaceae)\npurpurin → anthraquinone\n카드 성분 줄: 천초근 — anthraquinone — alizarin, purpurin, pseudopurpurin, munjistin, rubiadin\n\n보기 풀이\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✗ iridoid → 속단·지황·숙지황·현삼·파극천\n✔ anthraquinone → 결명자·천초근·대황\n✗ protoberberine alkaloid (다른 과: 미나리아재비과·방기과·양귀비과) → 황련·히드라스티스근·칼룸바·현호색\n✗ tannin (다른 과: 장미과) → 지유\n\n근거: 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 5,
@@ -72,14 +72,14 @@
    "id": 6,
    "question": "[성분→계열 · Rubiaceae] asperuloside 의 계열은?",
    "choices": [
-    "furan 알데하이드",
-    "purine alkaloid",
+    "anthraquinone",
     "isoquinoline alkaloid",
+    "protoberberine alkaloid",
     "iridoid",
-    "anthraquinone"
+    "tannin"
    ],
    "answer": "iridoid",
-   "explanation": "Morindae Radix = 파극천 (꼭두서니과 Rubiaceae)\nasperuloside → iridoid\n카드 성분 줄: 파극천 — iridoid — morindolide, monotropein, asperuloside\n\n보기 풀이\n✗ furan 알데하이드 (다른 과: 현삼과) → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ purine alkaloid → 커피두\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ anthraquinone → 결명자·천초근·대황\n\n근거: 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Morindae Radix = 파극천 (꼭두서니과 Rubiaceae)\nasperuloside → iridoid\n카드 성분 줄: 파극천 — iridoid — morindolide, monotropein, asperuloside\n\n보기 풀이\n✗ anthraquinone → 결명자·천초근·대황\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✗ protoberberine alkaloid (다른 과: 미나리아재비과·방기과·양귀비과) → 황련·히드라스티스근·칼룸바·현호색\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ tannin (다른 과: 장미과) → 지유\n\n근거: 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 7,
@@ -113,12 +113,12 @@
    "choices": [
     "아미노산·단백질",
     "triterpenoid",
-    "stilbene",
     "지방산 ester",
-    "anthraquinone"
+    "황 함유 화합물",
+    "steroidal saponin"
    ],
    "answer": "triterpenoid",
-   "explanation": "Imperatae Rhizoma = 모근 (벼과 Gramineae)\narundoin → triterpenoid\n카드 성분 줄: 모근 — triterpenoid — cylindrin, arundoin, fernenol\n\n보기 풀이\n✗ 아미노산·단백질 → 노근\n✔ triterpenoid → 괄루인·모근·삼릉·택사\n✗ stilbene (다른 과: 마디풀과) → 하수오\n✗ 지방산 ester → 의이인\n✗ anthraquinone (다른 과: 꼭두서니과·콩과·마디풀과) → 결명자·천초근·대황\n\n근거: 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Imperatae Rhizoma = 모근 (벼과 Gramineae)\narundoin → triterpenoid\n카드 성분 줄: 모근 — triterpenoid — cylindrin, arundoin, fernenol\n\n보기 풀이\n✗ 아미노산·단백질 → 노근\n✔ triterpenoid → 괄루인·모근·삼릉·택사\n✗ 지방산 ester → 의이인\n✗ 황 함유 화합물 (다른 과: 백합과) → 대산·총백\n✗ steroidal saponin (다른 과: 백합과·마과) → 맥문동·지모·천문동·토복령·황정·산약\n\n근거: 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 10,

@@ -85,14 +85,14 @@
    "id": 7,
    "question": "[계열 · Araliaceae] Ginseng Radix 의 주성분 계열은?",
    "choices": [
-    "sesquiterpenoid",
-    "sesquiterpene lactone",
-    "phorbol ester",
     "diterpenoid",
+    "phorbol ester",
+    "phenylethanoid glycoside",
+    "flavonoid",
     "dammarane saponin"
    ],
    "answer": "dammarane saponin",
-   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n주성분 계열: dammarane saponin — ginsenoside Rb₁, Rg₁\n(Ro만 oleanane형)\n카드 성분 목록: dammarane계 saponin — protopanaxadiol(PPD): ginsenoside Ra, Rb₁, Rb₂,… / oleanane계 saponin — ginsenoside Ro / polyacetylene — panaxynol, panaxytriol / 기타 — 정유(panacene, β-elemene), alkaloid spinacine, 단백질 panaxagin, 다당류…\n같은 계열 생약: 삼칠·홍삼\n\n보기 풀이\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ sesquiterpene lactone (다른 과: 국화과) → 목향\n✗ phorbol ester (다른 과: 대극과) → 파두\n✗ diterpenoid → 단삼·대극·독활\n✔ dammarane saponin → 삼칠·인삼·홍삼\n\n근거: 족보 2022-2·2023-1 / 창작 해설(성분 계열 축), 족보 등급 S · 4년 출제 / 카드"
+   "explanation": "Ginseng Radix = 인삼 (두릅나무과 Araliaceae)\n주성분 계열: dammarane saponin — ginsenoside Rb₁, Rg₁\n(Ro만 oleanane형)\n카드 성분 목록: dammarane계 saponin — protopanaxadiol(PPD): ginsenoside Ra, Rb₁, Rb₂,… / oleanane계 saponin — ginsenoside Ro / polyacetylene — panaxynol, panaxytriol / 기타 — 정유(panacene, β-elemene), alkaloid spinacine, 단백질 panaxagin, 다당류…\n같은 계열 생약: 삼칠·홍삼\n\n보기 풀이\n✗ diterpenoid → 단삼·대극·독활\n✗ phorbol ester (다른 과: 대극과) → 파두\n✗ phenylethanoid glycoside (다른 과: 꿀풀과) → 한속단\n✗ flavonoid (다른 과: 메꽃과·장미과·꿀풀과) → 황금·욱리인·토사자\n✔ dammarane saponin → 삼칠·인삼·홍삼\n\n근거: 족보 2022-2·2023-1 / 창작 해설(성분 계열 축), 족보 등급 S · 4년 출제 / 카드"
   },
   {
    "id": 8,
@@ -100,12 +100,12 @@
    "choices": [
     "dammarane saponin",
     "sesquiterpene lactone",
-    "diterpenoid",
-    "phorbol ester",
-    "sesquiterpenoid"
+    "sesquiterpenoid",
+    "diterpene alkaloid",
+    "chromone"
    ],
    "answer": "dammarane saponin",
-   "explanation": "Ginseng Radix Rubra = 홍삼 (두릅나무과 Araliaceae)\n주성분 계열: dammarane saponin — ginsenoside Rg₃, Rh₂\n(찔 때 생기는 ginsenoside)\n카드 성분 목록: ○○ 특유 ginsenoside(찌는 과정에서 생성) — ginsenoside Rh₂, 20(R)-Rg₂, 20(S)-Rg… / 수삼·건삼 특유 → ○○ 제조 중 변환 — malonyl-ginsenoside\n같은 계열 생약: 삼칠·인삼\n\n보기 풀이\n✔ dammarane saponin → 삼칠·인삼·홍삼\n✗ sesquiterpene lactone (다른 과: 국화과) → 목향\n✗ diterpenoid → 단삼·대극·독활\n✗ phorbol ester (다른 과: 대극과) → 파두\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n\n근거: 창작 해설(성분 계열 축), 족보 등급 A · 3년 출제 / 카드"
+   "explanation": "Ginseng Radix Rubra = 홍삼 (두릅나무과 Araliaceae)\n주성분 계열: dammarane saponin — ginsenoside Rg₃, Rh₂\n(찔 때 생기는 ginsenoside)\n카드 성분 목록: ○○ 특유 ginsenoside(찌는 과정에서 생성) — ginsenoside Rh₂, 20(R)-Rg₂, 20(S)-Rg… / 수삼·건삼 특유 → ○○ 제조 중 변환 — malonyl-ginsenoside\n같은 계열 생약: 삼칠·인삼\n\n보기 풀이\n✔ dammarane saponin → 삼칠·인삼·홍삼\n✗ sesquiterpene lactone (다른 과: 국화과) → 목향\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ diterpene alkaloid (다른 과: 미나리아재비과) → 부자·천오·초오\n✗ chromone (다른 과: 산형과·미나리아재비과) → 방풍·승마\n\n근거: 창작 해설(성분 계열 축), 족보 등급 A · 3년 출제 / 카드"
   },
   {
    "id": 9,
@@ -124,14 +124,14 @@
    "id": 10,
    "question": "[계열 · Compositae] Atractylodis Rhizoma 의 주성분 계열은?",
    "choices": [
-    "triterpenoid saponin",
-    "diterpene alkaloid",
     "diterpenoid",
+    "dammarane saponin",
+    "chromone",
     "sesquiterpenoid",
-    "dammarane saponin"
+    "protoberberine alkaloid"
    ],
    "answer": "sesquiterpenoid",
-   "explanation": "Atractylodis Rhizoma = 창출 (국화과 Compositae)\n주성분 계열: sesquiterpenoid — β-eudesmol, hinesol\n카드 성분 목록: sesquiterpenoid — β-eudesmol, hinesol, atractylon, atractylenolide / sesquiterpene glycoside — atractyloside A~I / polyacetylene — atractylodin\n같은 계열 생약: 당삼·길초근·백출·오약·아출·향부자·백자인\n\n보기 풀이\n✗ triterpenoid saponin (다른 과: 미나리아재비과·원지과·콩과·초롱꽃과·산형과) → 감초·시호·길경·백두옹·세네가·원지\n✗ diterpene alkaloid (다른 과: 미나리아재비과) → 부자·천오·초오\n✗ diterpenoid (다른 과: 꿀풀과·대극과·두릅나무과) → 단삼·대극·독활\n✔ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ dammarane saponin (다른 과: 두릅나무과) → 삼칠·인삼·홍삼\n\n근거: 창작 해설(성분 계열 축), 족보 등급 S · 4년 출제 / 카드"
+   "explanation": "Atractylodis Rhizoma = 창출 (국화과 Compositae)\n주성분 계열: sesquiterpenoid — β-eudesmol, hinesol\n카드 성분 목록: sesquiterpenoid — β-eudesmol, hinesol, atractylon, atractylenolide / sesquiterpene glycoside — atractyloside A~I / polyacetylene — atractylodin\n같은 계열 생약: 당삼·길초근·백출·오약·아출·향부자·백자인\n\n보기 풀이\n✗ diterpenoid (다른 과: 꿀풀과·대극과·두릅나무과) → 단삼·대극·독활\n✗ dammarane saponin (다른 과: 두릅나무과) → 삼칠·인삼·홍삼\n✗ chromone (다른 과: 산형과·미나리아재비과) → 방풍·승마\n✔ sesquiterpenoid → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ protoberberine alkaloid (다른 과: 미나리아재비과·방기과·양귀비과) → 황련·히드라스티스근·칼룸바·현호색\n\n근거: 창작 해설(성분 계열 축), 족보 등급 S · 4년 출제 / 카드"
   }
  ]
 }

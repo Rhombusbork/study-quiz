@@ -97,27 +97,27 @@
   {
    "question": "[25-2 27번 · 파두] 파두의 과명으로 옳은 것은?",
    "choices": [
-    "Euphorbiaceae",
     "Rubiaceae",
     "Leguminosae",
-    "Rosaceae",
-    "Polygonaceae"
+    "Euphorbiaceae",
+    "Zingiberaceae",
+    "Cyperaceae"
    ],
    "answer": "Euphorbiaceae",
-   "explanation": "대극과 — 대극·파두\n\n보기 풀이\n• Euphorbiaceae ✔ → 대극과 — 대극·파두\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Polygonaceae → 마디풀과 — 하수오·대황\n\n핵심: 파두 = 대극과 Euphorbiaceae",
+   "explanation": "대극과 — 대극·파두\n\n보기 풀이\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Euphorbiaceae ✔ → 대극과 — 대극·파두\n• Zingiberaceae → 생강과 — 울금·건강·생강·아출\n• Cyperaceae → 사초과 — 향부자\n\n핵심: 파두 = 대극과 Euphorbiaceae",
    "id": 8
   },
   {
    "question": "[25-2 27번 · 파두] 대극의 과명으로 옳은 것은?",
    "choices": [
-    "Euphorbiaceae",
-    "Rubiaceae",
-    "Leguminosae",
     "Rosaceae",
-    "Polygonaceae"
+    "Polygonaceae",
+    "Taxaceae",
+    "Alismataceae",
+    "Euphorbiaceae"
    ],
    "answer": "Euphorbiaceae",
-   "explanation": "대극과 — 대극·파두\n\n보기 풀이\n• Euphorbiaceae ✔ → 대극과 — 대극·파두\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Polygonaceae → 마디풀과 — 하수오·대황\n\n핵심: 대극 = 대극과 Euphorbiaceae",
+   "explanation": "대극과 — 대극·파두\n\n보기 풀이\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Taxaceae → 주목과 — 비자\n• Alismataceae → 택사과 — 택사\n• Euphorbiaceae ✔ → 대극과 — 대극·파두\n\n핵심: 대극 = 대극과 Euphorbiaceae",
    "id": 9
   },
   {
@@ -254,26 +254,26 @@
    "question": "[25-2 28번 · 성분 계열] 방기의 과명으로 옳은 것은?",
    "choices": [
     "Ranunculaceae",
-    "Umbelliferae",
     "Menispermaceae",
-    "Nymphaeaceae",
-    "Rubiaceae"
+    "Umbelliferae",
+    "Taxaceae",
+    "Sparganiaceae"
    ],
    "answer": "Menispermaceae",
-   "explanation": "방기과 — 칼룸바·방기\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Menispermaceae ✔ → 방기과 — 칼룸바·방기\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n\n핵심: 방기 = 방기과 Menispermaceae",
+   "explanation": "방기과 — 칼룸바·방기\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Menispermaceae ✔ → 방기과 — 칼룸바·방기\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Taxaceae → 주목과 — 비자\n• Sparganiaceae → 흑삼릉과 — 삼릉\n\n핵심: 방기 = 방기과 Menispermaceae",
    "id": 20
   },
   {
    "question": "[25-2 28번 · 성분 계열] 방풍의 과명으로 옳은 것은?",
    "choices": [
-    "Ranunculaceae",
-    "Umbelliferae",
     "Menispermaceae",
+    "Umbelliferae",
     "Nymphaeaceae",
-    "Rubiaceae"
+    "Cupressaceae",
+    "Convolvulaceae"
    ],
    "answer": "Umbelliferae",
-   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n\n핵심: 방풍 = 산형과 Umbelliferae",
+   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Cupressaceae → 측백나무과 — 백자인\n• Convolvulaceae → 메꽃과 — 견우자·토사자\n\n핵심: 방풍 = 산형과 Umbelliferae",
    "id": 21
   },
   {

@@ -20,14 +20,14 @@
    "id": 2,
    "question": "[성분→계열 · Apocynaceae] rescinnamine 의 계열은?",
    "choices": [
-    "diarylheptanoid",
-    "naphthoquinone",
     "강심배당체",
     "cyclopeptide",
+    "sesquiterpenoid",
+    "monoterpene glycoside",
     "indole alkaloid"
    ],
    "answer": "indole alkaloid",
-   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\nrescinnamine → indole alkaloid\n카드 성분 줄: 인도사목 — indole alkaloid(0.8~1.3%) — reserpine, deserpidine, rescinnamine, ajmaline, aj…\n\n보기 풀이\n✗ diarylheptanoid (다른 과: 생강과) → 울금\n✗ naphthoquinone (다른 과: 지치과) → 자근\n✗ 강심배당체 → 스트로판투스·정력자\n✗ cyclopeptide (다른 과: 석죽과) → 은시호\n✔ indole alkaloid → 카라발두·인도사목·호미카\n\n근거: 족보 2023-2·2024-1 / 족보(β-carboline ester alkaloid) / 카드"
+   "explanation": "Rauwolfiae Radix = 인도사목 (협죽도과 Apocynaceae)\nrescinnamine → indole alkaloid\n카드 성분 줄: 인도사목 — indole alkaloid(0.8~1.3%) — reserpine, deserpidine, rescinnamine, ajmaline, aj…\n\n보기 풀이\n✗ 강심배당체 → 스트로판투스·정력자\n✗ cyclopeptide (다른 과: 석죽과) → 은시호\n✗ sesquiterpenoid (다른 과: 마타리과·사초과·측백나무과·초롱꽃과·녹나무과·국화과·생강과) → 당삼·길초근·백출·창출·오약·아출·향부자·백자인\n✗ monoterpene glycoside (다른 과: 작약과) → 작약\n✔ indole alkaloid → 카라발두·인도사목·호미카\n\n근거: 족보 2023-2·2024-1 / 족보(β-carboline ester alkaloid) / 카드"
   },
   {
    "id": 3,
@@ -46,14 +46,14 @@
    "id": 4,
    "question": "[성분→계열 · Boraginaceae] acetylshikonin 의 계열은?",
    "choices": [
-    "monoterpene glycoside",
+    "indole alkaloid",
     "강심배당체",
-    "cyclopeptide",
+    "tannin",
     "naphthoquinone",
-    "indole alkaloid"
+    "청산배당체"
    ],
    "answer": "naphthoquinone",
-   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\nacetylshikonin → naphthoquinone\n카드 성분 줄: 자근 — naphthoquinone 색소 — shikonin, acetylshikonin, isobutylshikonin, alkannin, deox…\n\n보기 풀이\n✗ monoterpene glycoside (다른 과: 작약과) → 작약\n✗ 강심배당체 (다른 과: 협죽도과·십자화과) → 스트로판투스·정력자\n✗ cyclopeptide (다른 과: 석죽과) → 은시호\n✔ naphthoquinone → 자근\n✗ indole alkaloid (다른 과: 협죽도과·콩과·마전과) → 카라발두·인도사목·호미카\n\n근거: 족보 2022-2·2023-1·2023-2·2025-2 / 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Lithospermi Radix = 자근 (지치과 Boraginaceae)\nacetylshikonin → naphthoquinone\n카드 성분 줄: 자근 — naphthoquinone 색소 — shikonin, acetylshikonin, isobutylshikonin, alkannin, deox…\n\n보기 풀이\n✗ indole alkaloid (다른 과: 협죽도과·콩과·마전과) → 카라발두·인도사목·호미카\n✗ 강심배당체 (다른 과: 협죽도과·십자화과) → 스트로판투스·정력자\n✗ tannin (다른 과: 장미과) → 지유\n✔ naphthoquinone → 자근\n✗ 청산배당체 (다른 과: 아마과·장미과) → 행인·고편도·도인·아마인\n\n근거: 족보 2022-2·2023-1·2023-2·2025-2 / 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 5,
@@ -112,13 +112,13 @@
    "question": "[성분→계열 · Scrophulariaceae] aucubin 의 계열은?",
    "choices": [
     "iridoid",
-    "flavonoid",
-    "청산배당체",
+    "furan 알데하이드",
     "tannin",
-    "furan 알데하이드"
+    "anthraquinone",
+    "isoquinoline alkaloid"
    ],
    "answer": "iridoid",
-   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\nPlantaginis Semen = 차전자 (질경이과 Plantaginaceae)\naucubin → iridoid\n카드 성분 줄: 지황 — iridoid — catalpol, aucubin, rehmannioside A~D, leonuride, melittoside / 차전자 — iridoid — aucubin, catalpol\n\n보기 풀이\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ flavonoid (다른 과: 메꽃과·장미과·꿀풀과) → 황금·욱리인·토사자\n✗ 청산배당체 (다른 과: 아마과·장미과) → 행인·고편도·도인·아마인\n✗ tannin (다른 과: 장미과) → 지유\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n\n근거: 창작 해설(성분 계열 축) / 카드"
+   "explanation": "Rehmanniae Radix = 지황 (현삼과 Scrophulariaceae)\nPlantaginis Semen = 차전자 (질경이과 Plantaginaceae)\naucubin → iridoid\n카드 성분 줄: 지황 — iridoid — catalpol, aucubin, rehmannioside A~D, leonuride, melittoside / 차전자 — iridoid — aucubin, catalpol\n\n보기 풀이\n✔ iridoid → 속단·지황·숙지황·현삼·파극천\n✗ furan 알데하이드 → 숙지황(5-HMF(5-hydroxymethyl-2-furaldehyde))\n✗ tannin (다른 과: 장미과) → 지유\n✗ anthraquinone (다른 과: 꼭두서니과·콩과·마디풀과) → 결명자·천초근·대황\n✗ isoquinoline alkaloid (다른 과: 수련과·꼭두서니과·방기과) → 토근·방기·연자육\n\n근거: 창작 해설(성분 계열 축) / 카드"
   },
   {
    "id": 10,

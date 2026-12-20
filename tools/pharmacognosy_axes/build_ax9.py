@@ -41,6 +41,32 @@ def fk(d):  # 한글 과명
     return fam_of[d].split()[0]
 
 rng = random.Random(20261220)
+rng2 = random.Random(1220)   # 오답 고르기 전용 — 기존 rng 소비를 바꾸지 않아 문항 순서·정답 위치는 그대로
+
+# 변형 문항들이 똑같은 오답 묶음을 쓰면 오답만 보고 정답을 고를 수 있다 (2026-12-20 사용자 지적).
+# 묶음(gk) 안에서: 같은 비교 대상(ak)의 앞 묶음과는 최대 k//2개만 겹치고, 어떤 앞 묶음과도 똑같지 않게.
+# 덜 쓴 것 → 앞(가까운) 것 우선. 후보가 모자라 다 같아질 수밖에 없으면 보기를 하나 줄여 돌려 가며 뺀다.
+from collections import Counter, defaultdict
+from itertools import combinations
+WUSE = defaultdict(Counter); WSETS = defaultdict(list)
+def vary(gk, ak, pool, k=4):
+    pool = list(dict.fromkeys(pool))
+    allsets = [s for a in WSETS if a[0] == gk for s in WSETS[a]]
+    same = WSETS[(gk, ak)]
+    if len(pool) <= k:
+        k = len(pool) - 1 if frozenset(pool) in allsets and len(pool) >= 3 else len(pool)
+    cand = pool[:10]; use = WUSE[gk]; best = None
+    for strict in (True, False):
+        for combo in combinations(range(len(cand)), k):
+            ws = frozenset(cand[i] for i in combo)
+            if ws in allsets: continue
+            if strict and any(len(ws & p) > k // 2 for p in same): continue
+            sc = sum(use[cand[i]] * 4 + i for i in combo) + rng2.random()
+            if best is None or sc < best[0]: best = (sc, [cand[i] for i in combo])
+        if best: break
+    got = best[1] if best else cand[:k]
+    WSETS[(gk, ak)].append(frozenset(got)); use.update(got)
+    return got
 USED = set()          # 이미 낸 개념 key
 GROUPS = []           # (year, label, [q])
 cur = None
@@ -90,7 +116,13 @@ def fam_of_q(tag, drugs, fams, extra=""):
         def why(f):
             mem = "·".join(MEM.get(f, [])[:6])
             return FK.get(f, "") + (f" — {mem}" if mem else "")
-        opts = [(f, f == fl(d), why(f)) for f in fams]
+        # 보기: 족보 과 5개 중 2개(헷갈리는 짝) + 다른 과에서 2개를 문항마다 바꿔 가며 (2026-12-20)
+        exam = [f for f in fams if f != fl(d)]
+        other = sorted({f.split()[1] for _, f in FAM} - set(fams)); rng2.shuffle(other)
+        ex2 = vary(tag + ":exam", fl(d), exam, 2)
+        ot2 = vary(tag + ":other", fl(d), other, 2)
+        ch = ex2 + ot2; ch.insert(rng2.randrange(5), fl(d))
+        opts = [(f, f == fl(d), why(f)) for f in ch]
         _q(f"fam:{d}", tag, f"{d}의 과명으로 옳은 것은?", opts, f"{d} = {fk(d)} {fl(d)}" + extra)
 
 LAT_KO = {v: k for k, v in LAT.items()}
@@ -107,6 +139,8 @@ def fam_members(tag, fam_l, members, pool, core):
         cand = [x for x in pool if fam_of.get(x) and fl(x) != fam_l]
         same = [x for x in cand if LAT[x].split()[-1] == part] or cand
         wrong = rng.sample(same, 4) if len(same) >= 4 else (same + rng.sample([c for c in cand if c not in same], 4 - len(same)))
+        rest = [c for c in cand if c not in same]; rng2.shuffle(rest)
+        wrong = vary(tag + fam_l, None, wrong + [c for c in same if c not in wrong] + rest)
         opts = [(LAT[x], False, f"{x} — {fk(x)}{i_(x)}") for x in wrong]
         opts.insert(rng.randrange(5), (LAT[d], True, f"{d} ({PLANT[d]}) — {fk(d)}{i_(d)}"))
         _q(f"mem:{d}", tag, f"다음 중 {FK[fam_l]}({fam_l}) 생약은?", opts, core)
@@ -144,6 +178,7 @@ def not_rev(tag, stem, pos, neg, core, latin=False, why=None):
     order = pos[:]; rng.shuffle(order)
     for d in order:
         wrong = rng.sample(neg, 4)
+        wrong = vary(tag + stem, None, wrong + [x for x in neg if x not in wrong])
         lab = (lambda x: LAT[x]) if latin else (lambda x: x)
         opts = [(lab(x), False, f"{x} — {why.get(x, '해당 없음')}") for x in wrong]
         opts.insert(rng.randrange(5), (lab(d), True, f"{d} — {why.get(d, '')}"))
