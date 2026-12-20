@@ -205,7 +205,8 @@ export function renderQuiz(container, entry, onFinish) {
     srcNote.textContent = q.sourceTitle ? `출처: ${q.sourceTitle}` : "";
     updatePrevBtn();
     const renderFn = getRenderer(detectType(q));
-    renderFn(q, qBox, (answer) => {
+    // 선지 섞기는 풀이 중 🔀 버튼 상태를 따른다: 문제를 섞으면 선지도 섞는다 (2026-12-20).
+    renderFn({ ...q, shuffleChoices: !q.fixedOrder && session.shuffled }, qBox, (answer) => {
       const ok = record(answer);
       nextBtn.hidden = false;
       retryBtn.hidden = false; // 맞아도 다시 풀 수 있다 (2026-12-13)

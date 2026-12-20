@@ -23,8 +23,9 @@ export function render(question, container, onAnswer) {
   renderRichText(qText, question.question);
   container.appendChild(qText);
 
-  // 전체 설정이 "랜덤 섞기: 켬"일 때만 선지를 섞는다. 끔이면 덱에 적힌 순서 그대로. (2026-12-11)
-  const choices = getSetting("shuffle") && !question.fixedOrder ? shuffleArray(question.choices) : [...question.choices];
+  // 풀이 화면이 넘긴 shuffleChoices(🔀 섞기 상태)를 따른다. 없으면 전체 설정 "랜덤 섞기". (2026-12-11, 12-20)
+  const doShuffle = question.shuffleChoices ?? (getSetting("shuffle") && !question.fixedOrder);
+  const choices = doShuffle ? shuffleArray(question.choices) : [...question.choices];
   const list = document.createElement("div");
   list.className = "choice-list";
   container.appendChild(list);
