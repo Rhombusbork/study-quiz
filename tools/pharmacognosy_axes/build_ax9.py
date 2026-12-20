@@ -2040,6 +2040,54 @@ _q("mayer", T, "Dragendorff와 함께 alkaloid를 침전으로 검출하는 것�
     ("Shinoda 반응", False, "flavonoid"), ("Liebermann-Burchard 반응", False, "steroid·triterpene"), ("Baudouin 반응", False, "참기름 lignan"),
 ], "alkaloid 검출 = Dragendorff(등황) · Mayer(흰색)")
 
+Y = "22-2"
+group(Y, "3", "카라발두 별명")
+T = "3번 · 카라발두"
+_q("ordeal", T, "'Ordeal bean(시죄두)'이라 불리는 생약의 기원식물은?", [
+    ("Physostigma venenosum", True, "카라발두 — physostigmine(AChE 억제)"), ("Strychnos nux-vomica", False, "호미카 — strychnine"),
+    ("Myristica fragrans", False, "육두구"), ("Coffea arabica", False, "커피두"), ("Areca catechu", False, "빈랑자 — arecoline"),
+], "Ordeal bean = 카라발두(Physostigma venenosum) — physostigmine")
+group(Y, "16", "대풍자 성분")
+T = "16번 · 대풍자"
+not_rev(T, "대풍자의 성분", ["hydnocarpin", "gorlic acid"], ["palmitic acid", "myristicin", "ricinoleic acid", "coixenolide", "linamarin"],
+        "대풍자 = cyclopentenyl 지방산(hydnocarpic·chaulmoogric·gorlic acid) + flavolignan hydnocarpin",
+        why={"hydnocarpin": "flavolignan", "gorlic acid": "cyclopentenyl 지방산", "palmitic acid": "흔한 포화지방산 — 대풍자 특유 아님",
+             "myristicin": "육두구 환각", "ricinoleic acid": "피마자유 ⓘ", "coixenolide": "의이인 항암", "linamarin": "아마인 청산배당체"})
+group(Y, "22", "파두 독성 단백")
+T = "22번 · 파두"
+_q("crotin", T, "파두의 용혈성 독성 단백질은?", [
+    ("crotin", True, "용혈 독성 단백 — 발암 성분은 phorbol ester"), ("ricin", False, "피마자 독성 단백 ⓘ"),
+    ("trichosanthin", False, "괄루근 유산 유발 단백"), ("abrin", False, "상사자 ⓘ"), ("phorbol ester", False, "파두 발암 촉진제 — 단백질 아님"),
+], "파두: crotin = 용혈 단백 / phorbol ester = 발암 촉진")
+group(Y, "35", "황기 용도")
+T = "35번 · 황기"
+_q("hwanggi-use", T, "소아 키 성장과 노인 강장약에 주로 쓰는 콩과 생약은?", [
+    ("황기", True, "보기(補氣)·지한 — 보중익기탕"), ("갈근", False, "해열·해기"), ("감초", False, "완화·조화"),
+    ("고삼", False, "청열·조습"), ("우슬", False, "비름과 — 활혈·강근골"),
+], "황기 = 보기·강장(소아 성장·노인) / astragaloside·formononetin")
+
+Y = "21-2"
+group(Y, "3", "법제 필수")
+T = "3번 · 법제"
+_q("beopje-must", T, "다음 중 반드시 법제해서 써야 하는 생약이 아닌 것은?", [
+    ("세신", True, "법제 대상 아님 — 지상부(aristolochic acid) 혼입이 주의점"), ("부자", False, "소금으로 법제"),
+    ("천오", False, "감초·검은콩과 5시간 이상 끓임"), ("초오", False, "반드시 법제"), ("반하", False, "생강·백반으로 법제 ⓘ"),
+], "법제 필수 = 부자·천오·초오(aconitine 가수분해) / 세신은 지상부 제거")
+group(Y, "8", "polyacetylene")
+T = "8번 · polyacetylene"
+_q("polyacetylene", T, "이중결합과 삼중결합이 반복되며 인진호 capillin·일당귀 falcarindiol이 속하는 계열은?", [
+    ("polyacetylene", True, "국화과·미나리과·두릅나무과에 많음"), ("phthalide", False, "일당귀 ligustilide — 삼중결합 반복 아님"),
+    ("coumarin", False, "참당귀 decursin"), ("sesquiterpene lactone", False, "목향 costunolide"), ("chromone", False, "방풍·승마"),
+], "polyacetylene = C≡C 반복 — 인진호 capillin · 일당귀 falcarindiol · 해방풍")
+
+Y = "20-2"
+group(Y, "23", "한자명")
+T = "23번 · 한자명"
+_q("hanja:보골지", T, "보골지(Psoraleae Semen)의 한자명은?", [
+    ("補骨脂", True, "보골지 — 뼈를 보한다"), ("骨碎補", False, "골쇄보 ⓘ"), ("地骨皮", False, "지골피(구기자 뿌리껍질) ⓘ"),
+    ("白芷", False, "백지"), ("決明子", False, "결명자"),
+], "Psoraleae Semen = 補骨脂(보골지)")
+
 # 답 단어 노출 (2026-12-20 사용자: "timosaponin의 계열 → Saponin"처럼 답 단어가 지문에 있으면 안 됨).
 # 답의 단어(영문 4자+, 한글 2자+)가 지문에 들어 있고 어느 오답에도 없으면 경고 → 지문을 고친다.
 LEAK_STOP = {"생약", "성분", "계열", "작용", "배당체", "glycoside", "alkaloid", "이상", "없음", "같은", "모두", "으로"}
@@ -2084,6 +2132,7 @@ def dedupe():
         qs[:] = keep
     print("겹침 제거", dropped)
 
+MERGE = {"22-2": "20-22", "21-2": "20-22", "20-2": "20-22"}   # 남은 개념이 몇 문항뿐인 연도는 한 덱으로 (2026-12-21)
 def build():
     import shutil
     if os.path.isdir(OUT): shutil.rmtree(OUT)
@@ -2091,7 +2140,7 @@ def build():
     paths = []
     by_year = {}
     for yr, lab, qs in GROUPS:
-        if qs: by_year.setdefault(yr, []).append((lab, qs))
+        if qs: by_year.setdefault(MERGE.get(yr, yr), []).append((lab, qs))
     dedupe()
     warn = 0; leaks = 0
     for yr, groups in by_year.items():
@@ -2110,7 +2159,8 @@ def build():
             nos = [nos[0].split("~")[0], nos[-1].split("~")[-1]]
             name = f"exv-{yr}-{i:02d}.json"
             deck = {"deckId": f"{FOLDER}-{name[:-5]}", "subject": SUBJECT,
-                    "title": f"20{yr} 기말 개념화 {i:02d} · {nos[0]}~{nos[-1]}번 ({len(qs)}문항)",
+                    "title": (f"20{yr} 기말 개념화 {i:02d} · {nos[0]}~{nos[-1]}번 ({len(qs)}문항)" if yr not in MERGE.values()
+                              else f"2020~2022 기말 개념화 {i:02d} ({len(qs)}문항)"),
                     "questions": qs}
             json.dump(deck, open(os.path.join(OUT, name), "w"), ensure_ascii=False, indent=1)
             paths.append(f"{FOLDER}/{name}")
