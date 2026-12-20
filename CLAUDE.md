@@ -7,6 +7,7 @@ Deployed with GitHub Pages: pushing to the exam branch makes main's workflow dep
 | Task | Read |
 |---|---|
 | Building exam-prep decks | `docs/QUIZ_PLANNING_METHOD.md` (plan → approval → build) |
+| 족보 개념화 (past-exam → variant groups) | `docs/PASTEXAM_VARIANTS.md` |
 | Refinery decks (`*-refine`) | `~/study/system/method/퀴즈_변환.md` (sheet → `sheet2deck.py`, never hand-written JSON) |
 | Deck JSON format, fields, images | `docs/덱_형식.md`; structures/reactions `docs/FORMAT.md` |
 | Changing app code | `docs/앱_구조.md` (design principles, renderers, engine, storage); log in `docs/DEVLOG.md` afterwards |

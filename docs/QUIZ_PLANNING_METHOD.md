@@ -75,6 +75,7 @@ Plan file: `docs/<과목>_<시험>_PLAN.md`. Fill every section below, then **sh
    'answers clearly longer than the rest (1.4× the longest wrong option and ≥ 8 characters)'; shorten the answer or give wrong options plausible reasons until there are 0.
 
 ### 1-3-3. Past-exam conceptualization decks (족보 개념화, user instruction 2026-12-20; 생약학 = `tools/pharmacognosy_axes/build_ax9.py`)
+- Full procedure, generator map, checks, history and status: `docs/PASTEXAM_VARIANTS.md` (read it before continuing or reproducing this work).
 - Each past-exam question → one group of variants, in exam order, newest year first. Variants of one question stay together (no shuffling between groups); inside a "same choices, many targets" set (e.g. family names) the targets are shuffled, the choices stay fixed.
 - **Every option becomes the answer of its own question** (보기 역문제), using that option's line from the explanation as the stem. If the stem would name another option ("eugenol의 이성질체"), describe that option by what it does instead ("육두구의 구풍·건위·항염증 성분의 이성질체").
 - "~이 아닌 것은?" (4 options share a property): don't reverse it as "다음 중 ~인 것은?" over the same 5. Instead, for each of the 4, ask "다음 중 ~인 것은?" with that one + 4 options lacking the property (`not_rev`). E.g. 임부 금기: 부자·대황·홍화·우슬 each vs 감초·황기·당삼·길경….
