@@ -1,357 +1,254 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-08",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 08 · 20~24번 (27문항)",
+ "title": "2025-2 기말 개념화 08 · 14~14번 (19문항)",
  "questions": [
   {
-   "question": "[25-2 20번 · 한자명] 한자명이 郁李仁인 생약은?",
+   "question": "[25-2 14번 · 효능] 살충제로 쓰는 생약은?",
    "choices": [
-    "내복자",
-    "견우자",
-    "욱리인",
-    "맥문동",
-    "오미자"
+    "길초근",
+    "데리스근",
+    "용담",
+    "목향",
+    "당귀"
    ],
-   "answer": "욱리인",
-   "explanation": "郁李仁 — 이스라지 씨\n\n보기 풀이\n• 내복자 → 萊菔子 — 무 씨\n• 견우자 → 牽牛子 — 나팔꽃 씨(소를 끌고 가 바꾼 약)\n• 욱리인 ✔ → 郁李仁 — 이스라지 씨\n• 맥문동 → 麥門冬\n• 오미자 → 五味子 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 萊菔子 내복자 / 牽牛子 견우자 / 郁李仁 욱리인 / 麥門冬 맥문동",
+   "answer": "데리스근",
+   "explanation": "rotenone → 살충(여로도 살충)\n\n보기 풀이\n• 길초근 → kessylglycol diacetate·valerenic acid → 진정·항불안\n• 데리스근 ✔ → rotenone → 살충(여로도 살충)\n• 용담 → gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 목향 → 정유(costunolide 등) → 방향성 건위(백출·창출·오약도)\n• 당귀 → 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
    "id": 1
   },
   {
-   "question": "[25-2 20번 · 한자명] 한자명이 牽牛子인 생약은?",
+   "question": "[25-2 14번 · 효능] 진정제로 쓰는 생약은?",
    "choices": [
-    "내복자",
-    "견우자",
-    "욱리인",
-    "맥문동",
-    "오미자"
+    "길초근",
+    "데리스근",
+    "용담",
+    "목향",
+    "당귀"
    ],
-   "answer": "견우자",
-   "explanation": "牽牛子 — 나팔꽃 씨(소를 끌고 가 바꾼 약)\n\n보기 풀이\n• 내복자 → 萊菔子 — 무 씨\n• 견우자 ✔ → 牽牛子 — 나팔꽃 씨(소를 끌고 가 바꾼 약)\n• 욱리인 → 郁李仁 — 이스라지 씨\n• 맥문동 → 麥門冬\n• 오미자 → 五味子 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 萊菔子 내복자 / 牽牛子 견우자 / 郁李仁 욱리인 / 麥門冬 맥문동",
+   "answer": "길초근",
+   "explanation": "kessylglycol diacetate·valerenic acid → 진정·항불안\n\n보기 풀이\n• 길초근 ✔ → kessylglycol diacetate·valerenic acid → 진정·항불안\n• 데리스근 → rotenone → 살충(여로도 살충)\n• 용담 → gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 목향 → 정유(costunolide 등) → 방향성 건위(백출·창출·오약도)\n• 당귀 → 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
    "id": 2
   },
   {
-   "question": "[25-2 20번 · 한자명] 한자명이 麥門冬인 생약은?",
+   "question": "[25-2 14번 · 효능] 고미건위제로 쓰는 생약은?",
    "choices": [
-    "내복자",
-    "견우자",
-    "욱리인",
-    "맥문동",
-    "오미자"
+    "길초근",
+    "데리스근",
+    "용담",
+    "목향",
+    "당귀"
    ],
-   "answer": "맥문동",
-   "explanation": "麥門冬\n\n보기 풀이\n• 내복자 → 萊菔子 — 무 씨\n• 견우자 → 牽牛子 — 나팔꽃 씨(소를 끌고 가 바꾼 약)\n• 욱리인 → 郁李仁 — 이스라지 씨\n• 맥문동 ✔ → 麥門冬\n• 오미자 → 五味子 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 萊菔子 내복자 / 牽牛子 견우자 / 郁李仁 욱리인 / 麥門冬 맥문동",
+   "answer": "용담",
+   "explanation": "gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n\n보기 풀이\n• 길초근 → kessylglycol diacetate·valerenic acid → 진정·항불안\n• 데리스근 → rotenone → 살충(여로도 살충)\n• 용담 ✔ → gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 목향 → 정유(costunolide 등) → 방향성 건위(백출·창출·오약도)\n• 당귀 → 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
    "id": 3
   },
   {
-   "question": "[25-2 20번 · 한자명] 한자명이 萊菔子인 생약은?",
+   "question": "[25-2 14번 · 효능] 보혈제로 쓰는 생약은?",
    "choices": [
-    "내복자",
-    "견우자",
-    "욱리인",
-    "맥문동",
-    "오미자"
+    "길초근",
+    "데리스근",
+    "용담",
+    "목향",
+    "당귀"
    ],
-   "answer": "내복자",
-   "explanation": "萊菔子 — 무 씨\n\n보기 풀이\n• 내복자 ✔ → 萊菔子 — 무 씨\n• 견우자 → 牽牛子 — 나팔꽃 씨(소를 끌고 가 바꾼 약)\n• 욱리인 → 郁李仁 — 이스라지 씨\n• 맥문동 → 麥門冬\n• 오미자 → 五味子 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 萊菔子 내복자 / 牽牛子 견우자 / 郁李仁 욱리인 / 麥門冬 맥문동",
+   "answer": "당귀",
+   "explanation": "보혈 → 월경불순·빈혈(숙지황도)\n\n보기 풀이\n• 길초근 → kessylglycol diacetate·valerenic acid → 진정·항불안\n• 데리스근 → rotenone → 살충(여로도 살충)\n• 용담 → gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 목향 → 정유(costunolide 등) → 방향성 건위(백출·창출·오약도)\n• 당귀 ✔ → 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
    "id": 4
   },
   {
-   "question": "[25-2 20번 · 한자명] 한자명이 五味子인 생약은?",
+   "question": "[25-2 14번 · 효능] 방향성 건위제로 쓰는 생약은?",
    "choices": [
-    "내복자",
-    "견우자",
-    "욱리인",
-    "맥문동",
-    "오미자"
+    "길초근",
+    "데리스근",
+    "용담",
+    "목향",
+    "당귀"
    ],
-   "answer": "오미자",
-   "explanation": "五味子 ⓘ\n\n보기 풀이\n• 내복자 → 萊菔子 — 무 씨\n• 견우자 → 牽牛子 — 나팔꽃 씨(소를 끌고 가 바꾼 약)\n• 욱리인 → 郁李仁 — 이스라지 씨\n• 맥문동 → 麥門冬\n• 오미자 ✔ → 五味子 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 萊菔子 내복자 / 牽牛子 견우자 / 郁李仁 욱리인 / 麥門冬 맥문동",
+   "answer": "목향",
+   "explanation": "정유(costunolide 등) → 방향성 건위(백출·창출·오약도)\n\n보기 풀이\n• 길초근 → kessylglycol diacetate·valerenic acid → 진정·항불안\n• 데리스근 → rotenone → 살충(여로도 살충)\n• 용담 → gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 목향 ✔ → 정유(costunolide 등) → 방향성 건위(백출·창출·오약도)\n• 당귀 → 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
    "id": 5
   },
   {
-   "question": "[25-2 20번 · 한자명] Pruni Japonicae Semen의 생약명(기원식물)은?",
+   "question": "[25-2 14번 · 효능] 다음 중 용담에 대한 설명으로 옳은 것은?",
    "choices": [
-    "내복자 (무)",
-    "견우자 (나팔꽃)",
-    "욱리인 (이스라지)",
-    "맥문동",
-    "개자 (겨자)"
+    "진정제",
+    "살충제",
+    "고미건위제",
+    "방향성 건위제",
+    "보혈제"
    ],
-   "answer": "욱리인 (이스라지)",
-   "explanation": "Pruni Japonicae Semen — 장미과\n\n보기 풀이\n• 내복자 (무) → Raphani Semen — 십자화과\n• 견우자 (나팔꽃) → Pharbitidis Semen — 메꽃과\n• 욱리인 (이스라지) ✔ → Pruni Japonicae Semen — 장미과\n• 맥문동 → Liriopis seu Ophiopogonis Tuber — 백합과\n• 개자 (겨자) → Brassicae Semen — 십자화과\n\n핵심: Pruni Japonicae Semen = 욱리인 (이스라지, 장미과)",
+   "answer": "고미건위제",
+   "explanation": "용담 — gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n\n보기 풀이\n• 진정제 → 길초근 — kessylglycol diacetate·valerenic acid → 진정·항불안\n• 살충제 → 데리스근 — rotenone → 살충(여로도 살충)\n• 고미건위제 ✔ → 용담 — gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 방향성 건위제 → 목향 — 정유(costunolide 등) → 방향성 건위(백출·창출·오약도)\n• 보혈제 → 당귀 — 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
    "id": 6
   },
   {
-   "question": "[25-2 20번 · 과명] 견우자의 과명으로 옳은 것은?",
+   "question": "[25-2 14번 · 효능] 다음 중 데리스근에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Cruciferae",
-    "Convolvulaceae",
-    "Rosaceae",
-    "Liliaceae",
-    "Orchidaceae"
+    "진정제",
+    "살충제",
+    "고미건위제",
+    "방향성 건위제",
+    "보혈제"
    ],
-   "answer": "Convolvulaceae",
-   "explanation": "메꽃과 — 견우자·토사자\n\n보기 풀이\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Convolvulaceae ✔ → 메꽃과 — 견우자·토사자\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Orchidaceae → 난초과 — 천마\n\n핵심: 견우자 = 메꽃과 Convolvulaceae",
+   "answer": "살충제",
+   "explanation": "데리스근 — rotenone → 살충(여로도 살충)\n\n보기 풀이\n• 진정제 → 길초근 — kessylglycol diacetate·valerenic acid → 진정·항불안\n• 살충제 ✔ → 데리스근 — rotenone → 살충(여로도 살충)\n• 고미건위제 → 용담 — gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 방향성 건위제 → 목향 — 정유(costunolide 등) → 방향성 건위(백출·창출·오약도)\n• 보혈제 → 당귀 — 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
    "id": 7
   },
   {
-   "question": "[25-2 20번 · 과명] 내복자의 과명으로 옳은 것은?",
+   "question": "[25-2 14번 · 효능] 다음 중 길초근에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Cruciferae",
-    "Convolvulaceae",
-    "Rosaceae",
-    "Liliaceae",
-    "Orchidaceae"
+    "진정제",
+    "살충제",
+    "고미건위제",
+    "방향성 건위제",
+    "보혈제"
    ],
-   "answer": "Cruciferae",
-   "explanation": "십자화과 — 개자·내복자·정력자\n\n보기 풀이\n• Cruciferae ✔ → 십자화과 — 개자·내복자·정력자\n• Convolvulaceae → 메꽃과 — 견우자·토사자\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Orchidaceae → 난초과 — 천마\n\n핵심: 내복자 = 십자화과 Cruciferae",
+   "answer": "진정제",
+   "explanation": "길초근 — kessylglycol diacetate·valerenic acid → 진정·항불안\n\n보기 풀이\n• 진정제 ✔ → 길초근 — kessylglycol diacetate·valerenic acid → 진정·항불안\n• 살충제 → 데리스근 — rotenone → 살충(여로도 살충)\n• 고미건위제 → 용담 — gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 방향성 건위제 → 목향 — 정유(costunolide 등) → 방향성 건위(백출·창출·오약도)\n• 보혈제 → 당귀 — 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
    "id": 8
   },
   {
-   "question": "[25-2 21번 · aconitine] 부자 aconitine류 중 진통 작용이 가장 강한 것은?",
+   "question": "[25-2 14번 · 효능] 다음 중 목향에 대한 설명으로 옳은 것은?",
    "choices": [
-    "aconitine",
-    "mesaconitine",
-    "hypaconitine",
-    "aconine",
-    "higenamine"
+    "진정제",
+    "살충제",
+    "고미건위제",
+    "방향성 건위제",
+    "보혈제"
    ],
-   "answer": "mesaconitine",
-   "explanation": "1등\n\n보기 풀이\n• aconitine → 2등\n• mesaconitine ✔ → 1등\n• hypaconitine → 꼴찌\n• aconine → 법제(가수분해)로 생긴 저독성 산물 — 진통 비교 대상 아님\n• higenamine → 강심 성분(benzylisoquinoline)\n\n핵심: 진통 세기: mesaconitine > aconitine > hypaconitine (메 > 아 > 하이포)",
+   "answer": "방향성 건위제",
+   "explanation": "목향 — 정유(costunolide 등) → 방향성 건위(백출·창출·오약도)\n\n보기 풀이\n• 진정제 → 길초근 — kessylglycol diacetate·valerenic acid → 진정·항불안\n• 살충제 → 데리스근 — rotenone → 살충(여로도 살충)\n• 고미건위제 → 용담 — gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 방향성 건위제 ✔ → 목향 — 정유(costunolide 등) → 방향성 건위(백출·창출·오약도)\n• 보혈제 → 당귀 — 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
    "id": 9
   },
   {
-   "question": "[25-2 21번 · aconitine] 부자 aconitine류 3가지 중 진통 작용이 가장 약한 것은?",
+   "question": "[25-2 14번 · 효능] 다음 중 당귀에 대한 설명으로 옳은 것은?",
    "choices": [
-    "aconitine",
-    "mesaconitine",
-    "hypaconitine",
-    "benzoylaconine",
-    "aconine"
+    "진정제",
+    "살충제",
+    "고미건위제",
+    "방향성 건위제",
+    "보혈제"
    ],
-   "answer": "hypaconitine",
-   "explanation": "꼴찌\n\n보기 풀이\n• aconitine → 2등\n• mesaconitine → 1등\n• hypaconitine ✔ → 꼴찌\n• benzoylaconine → 법제 중간 산물 ⓘ\n• aconine → 법제 최종 저독성 산물\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 진통 세기: mesaconitine > aconitine > hypaconitine (메 > 아 > 하이포)",
+   "answer": "보혈제",
+   "explanation": "당귀 — 보혈 → 월경불순·빈혈(숙지황도)\n\n보기 풀이\n• 진정제 → 길초근 — kessylglycol diacetate·valerenic acid → 진정·항불안\n• 살충제 → 데리스근 — rotenone → 살충(여로도 살충)\n• 고미건위제 → 용담 — gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)\n• 방향성 건위제 → 목향 — 정유(costunolide 등) → 방향성 건위(백출·창출·오약도)\n• 보혈제 ✔ → 당귀 — 보혈 → 월경불순·빈혈(숙지황도)\n\n핵심: 진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
    "id": 10
   },
   {
-   "question": "[25-2 21번 · aconitine] 부자 알칼로이드 중 hypaconitine보다 진통이 강하고 mesaconitine보다 약한 것은?",
+   "question": "[25-2 14번 · 효능] 길초근의 진정 성분은?",
    "choices": [
-    "aconitine",
-    "mesaconitine",
-    "hypaconitine",
-    "aconine",
-    "higenamine"
+    "valerenic acid",
+    "rotenone",
+    "gentiopicroside",
+    "costunolide",
+    "ligustilide"
    ],
-   "answer": "aconitine",
-   "explanation": "2등\n\n보기 풀이\n• aconitine ✔ → 2등\n• mesaconitine → 1등\n• hypaconitine → 꼴찌\n• aconine → 법제 산물(저독)\n• higenamine → 강심 성분\n\n핵심: 진통 세기: mesaconitine > aconitine > hypaconitine (메 > 아 > 하이포)",
+   "answer": "valerenic acid",
+   "explanation": "길초근 sesquiterpene — 진정·항불안(kessylglycol diacetate도)\n\n보기 풀이\n• valerenic acid ✔ → 길초근 sesquiterpene — 진정·항불안(kessylglycol diacetate도)\n• rotenone → 데리스근 — 살충\n• gentiopicroside → 용담 — 쓴맛, 고미건위\n• costunolide → 목향 sesquiterpene lactone — 방향성 건위\n• ligustilide → 당귀·천궁 phthalide\n\n핵심: 길초근 = 마타리과, valerenic acid → 진정",
    "id": 11
   },
   {
-   "question": "[25-2 22번 · 생강·건강] 생강·건강의 설명으로 옳은 것은?",
+   "question": "[25-2 14번 · 효능] Valerianae Radix et Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "건강이 생강보다 발한 효과가 크다",
-    "말리면 shogaol이 줄고 gingerol이 늘어난다",
-    "6-gingerol은 구토를 억제해 멀미·임신 구토에 쓴다",
-    "생강과 건강은 라틴 생약명이 같다",
-    "gingerol은 혈압을 지속적으로 크게 올린다"
+    "길초근 (쥐오줌풀)",
+    "데리스근 (데리스)",
+    "용담",
+    "목향",
+    "당귀 (참당귀)"
    ],
-   "answer": "6-gingerol은 구토를 억제해 멀미·임신 구토에 쓴다",
-   "explanation": "담즙 분비↑·구토 억제\n\n보기 풀이\n• 건강이 생강보다 발한 효과가 크다 → 반대 — 발한은 생강 > 건강\n• 말리면 shogaol이 줄고 gingerol이 늘어난다 → 반대 — 말리면 gingerol → shogaol\n• 6-gingerol은 구토를 억제해 멀미·임신 구토에 쓴다 ✔ → 담즙 분비↑·구토 억제\n• 생강과 건강은 라틴 생약명이 같다 → 생강 Zingiberis Rhizoma Recens / 건강 Zingiberis Rhizoma\n• gingerol은 혈압을 지속적으로 크게 올린다 → 일과성 혈압강하\n\n핵심: 발한 생강 > 건강 / 건조 → gingerol → shogaol / 6-gingerol 구토 억제",
+   "answer": "길초근 (쥐오줌풀)",
+   "explanation": "Valerianae Radix et Rhizoma — 마타리과\n\n보기 풀이\n• 길초근 (쥐오줌풀) ✔ → Valerianae Radix et Rhizoma — 마타리과\n• 데리스근 (데리스) → Tuba Radix — 콩과\n• 용담 → Gentianae Scabrae Radix et Rhizoma — 용담과\n• 목향 → Aucklandiae Radix — 국화과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n\n핵심: Valerianae Radix et Rhizoma = 길초근 (쥐오줌풀, 마타리과)",
    "id": 12
   },
   {
-   "question": "[25-2 22번 · 생강·건강] 생강을 건조해 건강을 만들 때 늘어나는 매운맛 성분은?",
+   "question": "[25-2 14번 · 효능] Aucklandiae Radix의 생약명(기원식물)은?",
    "choices": [
-    "gingerol",
-    "shogaol",
-    "zingiberene",
-    "curcumin",
-    "capsaicin"
+    "길초근 (쥐오줌풀)",
+    "데리스근 (데리스)",
+    "용담",
+    "목향",
+    "당귀 (참당귀)"
    ],
-   "answer": "shogaol",
-   "explanation": "gingerol이 탈수되어 생김 → 건강에 많음\n\n보기 풀이\n• gingerol → 신선한 생강에 많음 → 건조하면 탈수되어 줄어듦\n• shogaol ✔ → gingerol이 탈수되어 생김 → 건강에 많음\n• zingiberene → 정유(향) 성분\n• curcumin → 울금·강황 색소\n• capsaicin → 고추 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 발한 생강 > 건강 / 건조 → gingerol → shogaol / 6-gingerol 구토 억제",
+   "answer": "목향",
+   "explanation": "Aucklandiae Radix — 국화과\n\n보기 풀이\n• 길초근 (쥐오줌풀) → Valerianae Radix et Rhizoma — 마타리과\n• 데리스근 (데리스) → Tuba Radix — 콩과\n• 용담 → Gentianae Scabrae Radix et Rhizoma — 용담과\n• 목향 ✔ → Aucklandiae Radix — 국화과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n\n핵심: Aucklandiae Radix = 목향 (목향, 국화과)",
    "id": 13
   },
   {
-   "question": "[25-2 22번 · 생강·건강] Zingiberis Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 14번 · 효능] Tuba Radix의 생약명(기원식물)은?",
    "choices": [
-    "생강",
-    "건강 (생강)",
-    "아출 (봉아출)",
-    "현호색 (연호색)",
-    "향부자"
+    "길초근 (쥐오줌풀)",
+    "데리스근 (데리스)",
+    "용담",
+    "목향",
+    "당귀 (참당귀)"
    ],
-   "answer": "건강 (생강)",
-   "explanation": "Zingiberis Rhizoma — 생강과\n\n보기 풀이\n• 생강 → Zingiberis Rhizoma Recens — 생강과\n• 건강 (생강) ✔ → Zingiberis Rhizoma — 생강과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 향부자 → Cyperi Rhizoma — 사초과\n\n핵심: Zingiberis Rhizoma = 건강 (생강(말린 뿌리줄기), 생강과)",
+   "answer": "데리스근 (데리스)",
+   "explanation": "Tuba Radix — 콩과\n\n보기 풀이\n• 길초근 (쥐오줌풀) → Valerianae Radix et Rhizoma — 마타리과\n• 데리스근 (데리스) ✔ → Tuba Radix — 콩과\n• 용담 → Gentianae Scabrae Radix et Rhizoma — 용담과\n• 목향 → Aucklandiae Radix — 국화과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n\n핵심: Tuba Radix = 데리스근 (데리스, 콩과)",
    "id": 14
   },
   {
-   "question": "[25-2 22번 · 생강·건강] Zingiberis Rhizoma Recens의 생약명(기원식물)은?",
+   "question": "[25-2 14번 · 효능] Gentianae Scabrae Radix et Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "생강",
-    "건강 (생강)",
-    "아출 (봉아출)",
-    "현호색 (연호색)",
-    "향부자"
+    "길초근 (쥐오줌풀)",
+    "데리스근 (데리스)",
+    "용담",
+    "목향",
+    "당귀 (참당귀)"
    ],
-   "answer": "생강",
-   "explanation": "Zingiberis Rhizoma Recens — 생강과\n\n보기 풀이\n• 생강 ✔ → Zingiberis Rhizoma Recens — 생강과\n• 건강 (생강) → Zingiberis Rhizoma — 생강과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 향부자 → Cyperi Rhizoma — 사초과\n\n핵심: Zingiberis Rhizoma Recens = 생강 (생강(신선한 뿌리줄기), 생강과)",
+   "answer": "용담",
+   "explanation": "Gentianae Scabrae Radix et Rhizoma — 용담과\n\n보기 풀이\n• 길초근 (쥐오줌풀) → Valerianae Radix et Rhizoma — 마타리과\n• 데리스근 (데리스) → Tuba Radix — 콩과\n• 용담 ✔ → Gentianae Scabrae Radix et Rhizoma — 용담과\n• 목향 → Aucklandiae Radix — 국화과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n\n핵심: Gentianae Scabrae Radix et Rhizoma = 용담 (용담, 용담과)",
    "id": 15
   },
   {
-   "question": "[25-2 22번 · 과명] 생강의 과명으로 옳은 것은?",
+   "question": "[25-2 14번 · 과명] 목향의 과명으로 옳은 것은?",
    "choices": [
-    "Zingiberaceae",
-    "Papaveraceae",
-    "Cyperaceae",
-    "Menispermaceae",
-    "Linaceae"
+    "Valerianaceae",
+    "Leguminosae",
+    "Gentianaceae",
+    "Compositae",
+    "Umbelliferae"
    ],
-   "answer": "Zingiberaceae",
-   "explanation": "생강과 — 울금·건강·생강·아출\n\n보기 풀이\n• Zingiberaceae ✔ → 생강과 — 울금·건강·생강·아출\n• Papaveraceae → 양귀비과 — 현호색\n• Cyperaceae → 사초과 — 향부자\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Linaceae → 아마과 — 아마인\n\n핵심: 생강 = 생강과 Zingiberaceae",
+   "answer": "Compositae",
+   "explanation": "국화과 — 목향·백출·창출\n\n보기 풀이\n• Valerianaceae → 마타리과 — 길초근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Gentianaceae → 용담과 — 용담·겐티아나근·진교\n• Compositae ✔ → 국화과 — 목향·백출·창출\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n핵심: 목향 = 국화과 Compositae",
    "id": 16
   },
   {
-   "question": "[25-2 22번 · 과명] 건강의 과명으로 옳은 것은?",
+   "question": "[25-2 14번 · 과명] 용담의 과명으로 옳은 것은?",
    "choices": [
-    "Zingiberaceae",
-    "Papaveraceae",
-    "Cyperaceae",
-    "Menispermaceae",
-    "Linaceae"
+    "Valerianaceae",
+    "Leguminosae",
+    "Gentianaceae",
+    "Compositae",
+    "Umbelliferae"
    ],
-   "answer": "Zingiberaceae",
-   "explanation": "생강과 — 울금·건강·생강·아출\n\n보기 풀이\n• Zingiberaceae ✔ → 생강과 — 울금·건강·생강·아출\n• Papaveraceae → 양귀비과 — 현호색\n• Cyperaceae → 사초과 — 향부자\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Linaceae → 아마과 — 아마인\n\n핵심: 건강 = 생강과 Zingiberaceae",
+   "answer": "Gentianaceae",
+   "explanation": "용담과 — 용담·겐티아나근·진교\n\n보기 풀이\n• Valerianaceae → 마타리과 — 길초근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Gentianaceae ✔ → 용담과 — 용담·겐티아나근·진교\n• Compositae → 국화과 — 목향·백출·창출\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n핵심: 용담 = 용담과 Gentianaceae",
    "id": 17
   },
   {
-   "question": "[25-2 23번 · reserpine] reserpine이 혈압을 내리는 원리는?",
+   "question": "[25-2 14번 · 과명] 당귀의 과명으로 옳은 것은?",
    "choices": [
-    "catecholamine 고갈",
-    "AChE 억제",
-    "부교감신경 차단",
-    "β 수용체 자극",
-    "Na⁺-K⁺ ATPase 억제"
+    "Valerianaceae",
+    "Leguminosae",
+    "Gentianaceae",
+    "Compositae",
+    "Umbelliferae"
    ],
-   "answer": "catecholamine 고갈",
-   "explanation": "신경 말단 저장 소포의 catecholamine을 비움\n\n보기 풀이\n• catecholamine 고갈 ✔ → 신경 말단 저장 소포의 catecholamine을 비움\n• AChE 억제 → 카라발두 physostigmine\n• 부교감신경 차단 → 가지과 atropine·scopolamine\n• β 수용체 자극 → 부자 higenamine(강심)\n• Na⁺-K⁺ ATPase 억제 → 강심배당체(디기탈리스·스트로판투스)\n\n핵심: 인도사목 reserpine(indole) → catecholamine 고갈 → 혈압강하",
+   "answer": "Umbelliferae",
+   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Valerianaceae → 마타리과 — 길초근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Gentianaceae → 용담과 — 용담·겐티아나근·진교\n• Compositae → 국화과 — 목향·백출·창출\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n핵심: 당귀 = 산형과 Umbelliferae",
    "id": 18
   },
   {
-   "question": "[25-2 23번 · reserpine] strychnine (indole)을 가진 생약은?",
+   "question": "[25-2 14번 · 과명] 길초근의 과명으로 옳은 것은?",
    "choices": [
-    "인도사목",
-    "벨라돈나근",
-    "커피두",
-    "호미카",
-    "카라발두"
+    "Valerianaceae",
+    "Leguminosae",
+    "Gentianaceae",
+    "Compositae",
+    "Umbelliferae"
    ],
-   "answer": "호미카",
-   "explanation": "마전과 — 경련\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 ✔ → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
+   "answer": "Valerianaceae",
+   "explanation": "마타리과 — 길초근\n\n보기 풀이\n• Valerianaceae ✔ → 마타리과 — 길초근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Gentianaceae → 용담과 — 용담·겐티아나근·진교\n• Compositae → 국화과 — 목향·백출·창출\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n핵심: 길초근 = 마타리과 Valerianaceae",
    "id": 19
-  },
-  {
-   "question": "[25-2 23번 · reserpine] caffeine (purine)을 가진 생약은?",
-   "choices": [
-    "인도사목",
-    "벨라돈나근",
-    "커피두",
-    "호미카",
-    "카라발두"
-   ],
-   "answer": "커피두",
-   "explanation": "꼭두서니과 — 각성\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 ✔ → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
-   "id": 20
-  },
-  {
-   "question": "[25-2 23번 · reserpine] atropine (tropane)을 가진 생약은?",
-   "choices": [
-    "인도사목",
-    "벨라돈나근",
-    "커피두",
-    "호미카",
-    "카라발두"
-   ],
-   "answer": "벨라돈나근",
-   "explanation": "가지과 — 부교감 차단\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 ✔ → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
-   "id": 21
-  },
-  {
-   "question": "[25-2 23번 · reserpine] physostigmine (indole)을 가진 생약은?",
-   "choices": [
-    "인도사목",
-    "벨라돈나근",
-    "커피두",
-    "호미카",
-    "카라발두"
-   ],
-   "answer": "카라발두",
-   "explanation": "콩과 — AChE 억제\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 ✔ → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
-   "id": 22
-  },
-  {
-   "question": "[25-2 23번 · reserpine] reserpine (indole)을 가진 생약은?",
-   "choices": [
-    "인도사목",
-    "벨라돈나근",
-    "커피두",
-    "호미카",
-    "카라발두"
-   ],
-   "answer": "인도사목",
-   "explanation": "협죽도과 — 혈압강하\n\n보기 풀이\n• 인도사목 ✔ → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
-   "id": 23
-  },
-  {
-   "question": "[25-2 23번 · reserpine] 인도사목의 과명으로 옳은 것은?",
-   "choices": [
-    "Apocynaceae",
-    "Solanaceae",
-    "Loganiaceae",
-    "Rubiaceae",
-    "Leguminosae"
-   ],
-   "answer": "Apocynaceae",
-   "explanation": "협죽도과 — 인도사목·스트로판투스\n\n보기 풀이\n• Apocynaceae ✔ → 협죽도과 — 인도사목·스트로판투스\n• Solanaceae → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Loganiaceae → 마전과 — 호미카\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n핵심: 인도사목 = 협죽도과 Apocynaceae",
-   "id": 24
-  },
-  {
-   "question": "[25-2 24번 · 카라발두] 카라발두 physostigmine의 작용 기전은?",
-   "choices": [
-    "AChE 억제 → ACh 증가",
-    "무스카린 수용체 차단",
-    "catecholamine 고갈",
-    "Na⁺ 채널 활성화 유지",
-    "glycine 수용체 차단"
-   ],
-   "answer": "AChE 억제 → ACh 증가",
-   "explanation": "→ 동공 수축(녹내장)·근력 개선(근무력증)·장운동(장마비)\n\n보기 풀이\n• AChE 억제 → ACh 증가 ✔ → → 동공 수축(녹내장)·근력 개선(근무력증)·장운동(장마비)\n• 무스카린 수용체 차단 → atropine — 반대 작용\n• catecholamine 고갈 → reserpine\n• Na⁺ 채널 활성화 유지 → aconitine(부자 독성)\n• glycine 수용체 차단 → strychnine(호미카) — 경련\n\n핵심: physostigmine = AChE 억제 → 녹내장·근무력증·수술 후 장마비 (뇌졸중 ✗)",
-   "id": 25
-  },
-  {
-   "question": "[25-2 24번 · 카라발두] 카라발두의 적응증이 아닌 것은?",
-   "choices": [
-    "초기 녹내장",
-    "근무력증",
-    "수술 후 장마비",
-    "뇌졸중"
-   ],
-   "answer": "뇌졸중",
-   "explanation": "적응증 아님(족보 함정)\n\n보기 풀이\n• 초기 녹내장 → 동공 수축 → 안압 저하\n• 근무력증 → ACh↑ → 근력 개선\n• 수술 후 장마비 → 장운동 촉진\n• 뇌졸중 ✔ → 적응증 아님(족보 함정)\n\n핵심: physostigmine = AChE 억제 → 녹내장·근무력증·수술 후 장마비 (뇌졸중 ✗)",
-   "id": 26
-  },
-  {
-   "question": "[25-2 24번 · 반대 방향] 근무력증·초기 녹내장·수술 후 장마비에 쓰는 생약은?",
-   "choices": [
-    "벨라돈나근",
-    "인도사목",
-    "호미카",
-    "카라발두",
-    "토근"
-   ],
-   "answer": "카라발두",
-   "explanation": "콩과 — physostigmine\n\n보기 풀이\n• 벨라돈나근 → 가지과 — atropine — 반대(부교감 차단)\n• 인도사목 → 협죽도과 — reserpine — 혈압강하\n• 호미카 → 마전과 — strychnine — 경련\n• 카라발두 ✔ → 콩과 — physostigmine\n• 토근 → 꼭두서니과 — emetine — 최토\n\n핵심: 카라발두 physostigmine(AChE 억제) → 녹내장·근무력증·장마비",
-   "id": 27
   }
  ]
 }

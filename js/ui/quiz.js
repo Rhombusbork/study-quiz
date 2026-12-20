@@ -1,7 +1,7 @@
 // 풀이 화면: 진행도 표시, 문제를 해당 유형 렌더러에 넘기기, 다음 버튼/Enter 처리.
 
 import { createQuizSession } from "../engine.js";
-import { getSetting } from "../storage.js";
+import { getSetting, setSetting } from "../storage.js";
 import { getRenderer, detectType, hasRenderer } from "../renderers/registry.js";
 import { fingerprint } from "../recentWrong.js";
 
@@ -54,6 +54,8 @@ export function renderQuiz(container, entry, onFinish) {
     label();
     shuffleBtn.addEventListener("click", () => {
       session.setShuffled(!session.shuffled);
+      // 누른 상태를 전체 설정에 저장 → 다음 덱·다음 방문에도 그대로 (2026-12-20)
+      setSetting("shuffle", session.shuffled);
       label();
       shuffleBtn.blur(); // Enter 키가 이 버튼을 다시 누르지 않게
     });

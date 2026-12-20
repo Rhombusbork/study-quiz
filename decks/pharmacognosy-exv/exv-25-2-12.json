@@ -1,241 +1,358 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-12",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 12 · 37~38번 (18문항)",
+ "title": "2025-2 기말 개념화 12 · 19~21번 (27문항)",
  "questions": [
   {
-   "question": "[25-2 37번 · 지유] 참당귀의 decursin의 성분 계열은?",
+   "question": "[25-2 19번 · 부인과] 월경불순·월경통(α-cyperone)에 쓰는 생약은?",
    "choices": [
-    "tannin",
-    "triterpene",
-    "alkaloid",
-    "lignan",
-    "coumarin"
+    "현호색",
+    "천궁",
+    "향부자",
+    "위령선",
+    "당귀"
    ],
-   "answer": "coumarin",
-   "explanation": "지유에는 없음\n\n보기 풀이\n• tannin → ellagitannin\n• triterpene → triterpene saponin\n• alkaloid → 지유에는 없음\n• lignan → 지유에는 없음\n• coumarin ✔ → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
+   "answer": "향부자",
+   "explanation": "향부자 — 사초과, 부인과 요약\n\n보기 풀이\n• 현호색 → 현호색 — corydaline·tetrahydropalmatine 진통\n• 천궁 → 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 향부자 ✔ → 향부자 — 사초과, 부인과 요약\n• 위령선 → 위령선 — 부인과 아님\n• 당귀 → 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
    "id": 1
   },
   {
-   "question": "[25-2 37번 · 지유] 지유에서 수렴·지혈을 맡는 sanguiin H-6의 성분 계열은?",
+   "question": "[25-2 19번 · 부인과] 정혈·진통 → 월경통에 쓰는 생약은?",
    "choices": [
-    "tannin",
-    "triterpene",
-    "alkaloid",
-    "lignan",
-    "coumarin"
+    "현호색",
+    "천궁",
+    "향부자",
+    "위령선",
+    "당귀"
    ],
-   "answer": "tannin",
-   "explanation": "ellagitannin\n\n보기 풀이\n• tannin ✔ → ellagitannin\n• triterpene → triterpene saponin\n• alkaloid → 지유에는 없음\n• lignan → 지유에는 없음\n• coumarin → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
+   "answer": "현호색",
+   "explanation": "현호색 — corydaline·tetrahydropalmatine 진통\n\n보기 풀이\n• 현호색 ✔ → 현호색 — corydaline·tetrahydropalmatine 진통\n• 천궁 → 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 향부자 → 향부자 — 사초과, 부인과 요약\n• 위령선 → 위령선 — 부인과 아님\n• 당귀 → 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
    "id": 2
   },
   {
-   "question": "[25-2 37번 · 지유] 전호·백두옹의 deoxypodophyllotoxin의 성분 계열은?",
+   "question": "[25-2 19번 · 부인과] 진경·보혈 → 사물탕의 구성에 쓰는 생약은?",
    "choices": [
-    "tannin",
-    "triterpene",
-    "alkaloid",
-    "lignan",
-    "coumarin"
+    "현호색",
+    "천궁",
+    "향부자",
+    "위령선",
+    "당귀"
    ],
-   "answer": "lignan",
-   "explanation": "지유에는 없음\n\n보기 풀이\n• tannin → ellagitannin\n• triterpene → triterpene saponin\n• alkaloid → 지유에는 없음\n• lignan ✔ → 지유에는 없음\n• coumarin → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
+   "answer": "천궁",
+   "explanation": "천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n\n보기 풀이\n• 현호색 → 현호색 — corydaline·tetrahydropalmatine 진통\n• 천궁 ✔ → 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 향부자 → 향부자 — 사초과, 부인과 요약\n• 위령선 → 위령선 — 부인과 아님\n• 당귀 → 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
    "id": 3
   },
   {
-   "question": "[25-2 37번 · 지유] 지유의 ziyuglycoside의 성분 계열은?",
+   "question": "[25-2 19번 · 부인과] 거풍습·진통, 목에 걸린 물고기 가시에 쓰는 생약은?",
    "choices": [
-    "tannin",
-    "triterpene",
-    "alkaloid",
-    "lignan",
-    "coumarin"
+    "현호색",
+    "천궁",
+    "향부자",
+    "위령선",
+    "당귀"
    ],
-   "answer": "triterpene",
-   "explanation": "triterpene saponin\n\n보기 풀이\n• tannin → ellagitannin\n• triterpene ✔ → triterpene saponin\n• alkaloid → 지유에는 없음\n• lignan → 지유에는 없음\n• coumarin → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
+   "answer": "위령선",
+   "explanation": "위령선 — 부인과 아님\n\n보기 풀이\n• 현호색 → 현호색 — corydaline·tetrahydropalmatine 진통\n• 천궁 → 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 향부자 → 향부자 — 사초과, 부인과 요약\n• 위령선 ✔ → 위령선 — 부인과 아님\n• 당귀 → 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
    "id": 4
   },
   {
-   "question": "[25-2 37번 · 지유] 현호색 corydaline의 성분 계열은?",
+   "question": "[25-2 19번 · 부인과] 보혈 → 월경불순, 사물탕의 군약에 쓰는 생약은?",
    "choices": [
-    "tannin",
-    "triterpene",
-    "alkaloid",
-    "lignan",
-    "coumarin"
+    "현호색",
+    "천궁",
+    "향부자",
+    "위령선",
+    "당귀"
    ],
-   "answer": "alkaloid",
-   "explanation": "지유에는 없음\n\n보기 풀이\n• tannin → ellagitannin\n• triterpene → triterpene saponin\n• alkaloid ✔ → 지유에는 없음\n• lignan → 지유에는 없음\n• coumarin → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
+   "answer": "당귀",
+   "explanation": "당귀 — 보혈\n\n보기 풀이\n• 현호색 → 현호색 — corydaline·tetrahydropalmatine 진통\n• 천궁 → 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 향부자 → 향부자 — 사초과, 부인과 요약\n• 위령선 → 위령선 — 부인과 아님\n• 당귀 ✔ → 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
    "id": 5
   },
   {
-   "question": "[25-2 37번 · 지유] Sanguisorbae Radix의 생약명(기원식물)은?",
+   "question": "[25-2 19번 · 부인과] 다음 중 천궁에 대한 설명으로 옳은 것은?",
    "choices": [
-    "지유 (오이풀)",
-    "현호색 (연호색)",
-    "전호 (바디나물)",
-    "당귀 (참당귀)",
-    "작약"
+    "정혈·진통 → 월경통",
+    "진경·보혈 → 사물탕의 구성",
+    "월경불순·월경통(α-cyperone)",
+    "거풍습·진통, 목에 걸린 물고기 가시",
+    "보혈 → 월경불순, 사물탕의 군약"
    ],
-   "answer": "지유 (오이풀)",
-   "explanation": "Sanguisorbae Radix — 장미과\n\n보기 풀이\n• 지유 (오이풀) ✔ → Sanguisorbae Radix — 장미과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 전호 (바디나물) → Peucedani Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 작약 → Paeoniae Radix — 작약과\n\n핵심: Sanguisorbae Radix = 지유 (오이풀, 장미과)",
+   "answer": "진경·보혈 → 사물탕의 구성",
+   "explanation": "천궁 — 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n\n보기 풀이\n• 정혈·진통 → 월경통 → 현호색 — 현호색 — corydaline·tetrahydropalmatine 진통\n• 진경·보혈 → 사물탕의 구성 ✔ → 천궁 — 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 월경불순·월경통(α-cyperone) → 향부자 — 향부자 — 사초과, 부인과 요약\n• 거풍습·진통, 목에 걸린 물고기 가시 → 위령선 — 위령선 — 부인과 아님\n• 보혈 → 월경불순, 사물탕의 군약 → 당귀 — 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
    "id": 6
   },
   {
-   "question": "[25-2 37번 · 지유] Peucedani Radix의 생약명(기원식물)은?",
+   "question": "[25-2 19번 · 부인과] 다음 중 당귀에 대한 설명으로 옳은 것은?",
    "choices": [
-    "지유 (오이풀)",
-    "현호색 (연호색)",
-    "전호 (바디나물)",
-    "당귀 (참당귀)",
-    "작약"
+    "정혈·진통 → 월경통",
+    "진경·보혈 → 사물탕의 구성",
+    "월경불순·월경통(α-cyperone)",
+    "거풍습·진통, 목에 걸린 물고기 가시",
+    "보혈 → 월경불순, 사물탕의 군약"
    ],
-   "answer": "전호 (바디나물)",
-   "explanation": "Peucedani Radix — 산형과\n\n보기 풀이\n• 지유 (오이풀) → Sanguisorbae Radix — 장미과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 전호 (바디나물) ✔ → Peucedani Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 작약 → Paeoniae Radix — 작약과\n\n핵심: Peucedani Radix = 전호 (바디나물, 산형과)",
+   "answer": "보혈 → 월경불순, 사물탕의 군약",
+   "explanation": "당귀 — 당귀 — 보혈\n\n보기 풀이\n• 정혈·진통 → 월경통 → 현호색 — 현호색 — corydaline·tetrahydropalmatine 진통\n• 진경·보혈 → 사물탕의 구성 → 천궁 — 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 월경불순·월경통(α-cyperone) → 향부자 — 향부자 — 사초과, 부인과 요약\n• 거풍습·진통, 목에 걸린 물고기 가시 → 위령선 — 위령선 — 부인과 아님\n• 보혈 → 월경불순, 사물탕의 군약 ✔ → 당귀 — 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
    "id": 7
   },
   {
-   "question": "[25-2 37번 · 과명] 전호의 과명으로 옳은 것은?",
+   "question": "[25-2 19번 · 부인과] 다음 중 향부자에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Rosaceae",
-    "Papaveraceae",
-    "Umbelliferae",
-    "Paeoniaceae",
-    "Rutaceae"
+    "정혈·진통 → 월경통",
+    "진경·보혈 → 사물탕의 구성",
+    "월경불순·월경통(α-cyperone)",
+    "거풍습·진통, 목에 걸린 물고기 가시",
+    "보혈 → 월경불순, 사물탕의 군약"
    ],
-   "answer": "Umbelliferae",
-   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Papaveraceae → 양귀비과 — 현호색\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Paeoniaceae → 작약과 — 작약\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 전호 = 산형과 Umbelliferae",
+   "answer": "월경불순·월경통(α-cyperone)",
+   "explanation": "향부자 — 향부자 — 사초과, 부인과 요약\n\n보기 풀이\n• 정혈·진통 → 월경통 → 현호색 — 현호색 — corydaline·tetrahydropalmatine 진통\n• 진경·보혈 → 사물탕의 구성 → 천궁 — 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 월경불순·월경통(α-cyperone) ✔ → 향부자 — 향부자 — 사초과, 부인과 요약\n• 거풍습·진통, 목에 걸린 물고기 가시 → 위령선 — 위령선 — 부인과 아님\n• 보혈 → 월경불순, 사물탕의 군약 → 당귀 — 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
    "id": 8
   },
   {
-   "question": "[25-2 37번 · 반대 방향] sanguiin H-6(tannin)·ziyuglycoside를 가진 생약은?",
+   "question": "[25-2 19번 · 부인과] 다음 중 위령선에 대한 설명으로 옳은 것은?",
    "choices": [
-    "작약",
-    "지유",
-    "천초근",
-    "자근",
-    "현삼"
+    "정혈·진통 → 월경통",
+    "진경·보혈 → 사물탕의 구성",
+    "월경불순·월경통(α-cyperone)",
+    "거풍습·진통, 목에 걸린 물고기 가시",
+    "보혈 → 월경불순, 사물탕의 군약"
    ],
-   "answer": "지유",
-   "explanation": "장미과\n\n보기 풀이\n• 작약 → 작약과\n• 지유 ✔ → 장미과\n• 천초근 → 꼭두서니과\n• 자근 → 지치과\n• 현삼 → 현삼과\n\n핵심: 지유(장미과) = sanguiin H-6(수렴·지혈)",
+   "answer": "거풍습·진통, 목에 걸린 물고기 가시",
+   "explanation": "위령선 — 위령선 — 부인과 아님\n\n보기 풀이\n• 정혈·진통 → 월경통 → 현호색 — 현호색 — corydaline·tetrahydropalmatine 진통\n• 진경·보혈 → 사물탕의 구성 → 천궁 — 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 월경불순·월경통(α-cyperone) → 향부자 — 향부자 — 사초과, 부인과 요약\n• 거풍습·진통, 목에 걸린 물고기 가시 ✔ → 위령선 — 위령선 — 부인과 아님\n• 보혈 → 월경불순, 사물탕의 군약 → 당귀 — 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
    "id": 9
   },
   {
-   "question": "[25-2 38번 · Rhizoma] Alismatis Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 19번 · 부인과] 다음 중 현호색에 대한 설명으로 옳은 것은?",
    "choices": [
-    "천골 (개연꽃)",
-    "천문동",
-    "천마",
-    "천남성",
-    "택사 (질경이택사)"
+    "정혈·진통 → 월경통",
+    "진경·보혈 → 사물탕의 구성",
+    "월경불순·월경통(α-cyperone)",
+    "거풍습·진통, 목에 걸린 물고기 가시",
+    "보혈 → 월경불순, 사물탕의 군약"
    ],
-   "answer": "택사 (질경이택사)",
-   "explanation": "Alismatis Rhizoma — 택사과\n\n보기 풀이\n• 천골 (개연꽃) → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 → Gastrodiae Rhizoma — 난초과\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) ✔ → Alismatis Rhizoma — 택사과\n\n핵심: Alismatis Rhizoma = 택사 (질경이택사, 택사과)",
+   "answer": "정혈·진통 → 월경통",
+   "explanation": "현호색 — 현호색 — corydaline·tetrahydropalmatine 진통\n\n보기 풀이\n• 정혈·진통 → 월경통 ✔ → 현호색 — 현호색 — corydaline·tetrahydropalmatine 진통\n• 진경·보혈 → 사물탕의 구성 → 천궁 — 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 월경불순·월경통(α-cyperone) → 향부자 — 향부자 — 사초과, 부인과 요약\n• 거풍습·진통, 목에 걸린 물고기 가시 → 위령선 — 위령선 — 부인과 아님\n• 보혈 → 월경불순, 사물탕의 군약 → 당귀 — 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
    "id": 10
   },
   {
-   "question": "[25-2 38번 · Rhizoma] Nupharis Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 19번 · 부인과] Cyperi Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "천골 (개연꽃)",
-    "천문동",
-    "천마",
-    "천남성",
-    "택사 (질경이택사)"
+    "현호색 (연호색)",
+    "천궁",
+    "당귀 (참당귀)",
+    "향부자",
+    "위령선 (으아리)"
    ],
-   "answer": "천골 (개연꽃)",
-   "explanation": "Nupharis Rhizoma — 수련과\n\n보기 풀이\n• 천골 (개연꽃) ✔ → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 → Gastrodiae Rhizoma — 난초과\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) → Alismatis Rhizoma — 택사과\n\n핵심: Nupharis Rhizoma = 천골 (개연꽃, 수련과)",
+   "answer": "향부자",
+   "explanation": "Cyperi Rhizoma — 사초과\n\n보기 풀이\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 천궁 → Cnidii Rhizoma — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 향부자 ✔ → Cyperi Rhizoma — 사초과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n\n핵심: Cyperi Rhizoma = 향부자 (향부자, 사초과)",
    "id": 11
   },
   {
-   "question": "[25-2 38번 · Rhizoma] Arisaematis Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 19번 · 부인과] Corydalis Tuber의 생약명(기원식물)은?",
    "choices": [
-    "천골 (개연꽃)",
-    "천문동",
-    "천마",
-    "천남성",
-    "택사 (질경이택사)"
+    "현호색 (연호색)",
+    "천궁",
+    "당귀 (참당귀)",
+    "향부자",
+    "위령선 (으아리)"
    ],
-   "answer": "천남성",
-   "explanation": "Arisaematis Rhizoma — 천남성과\n\n보기 풀이\n• 천골 (개연꽃) → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 → Gastrodiae Rhizoma — 난초과\n• 천남성 ✔ → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) → Alismatis Rhizoma — 택사과\n\n핵심: Arisaematis Rhizoma = 천남성 (천남성, 천남성과)",
+   "answer": "현호색 (연호색)",
+   "explanation": "Corydalis Tuber — 양귀비과\n\n보기 풀이\n• 현호색 (연호색) ✔ → Corydalis Tuber — 양귀비과\n• 천궁 → Cnidii Rhizoma — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 향부자 → Cyperi Rhizoma — 사초과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n\n핵심: Corydalis Tuber = 현호색 (연호색, 양귀비과)",
    "id": 12
   },
   {
-   "question": "[25-2 38번 · Rhizoma] Gastrodiae Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 19번 · 부인과] Clematidis Radix et Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "천골 (개연꽃)",
-    "천문동",
-    "천마",
-    "천남성",
-    "택사 (질경이택사)"
+    "현호색 (연호색)",
+    "천궁",
+    "당귀 (참당귀)",
+    "향부자",
+    "위령선 (으아리)"
    ],
-   "answer": "천마",
-   "explanation": "Gastrodiae Rhizoma — 난초과\n\n보기 풀이\n• 천골 (개연꽃) → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 ✔ → Gastrodiae Rhizoma — 난초과\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) → Alismatis Rhizoma — 택사과\n\n핵심: Gastrodiae Rhizoma = 천마 (천마, 난초과)",
+   "answer": "위령선 (으아리)",
+   "explanation": "Clematidis Radix et Rhizoma — 미나리아재비과\n\n보기 풀이\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 천궁 → Cnidii Rhizoma — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 향부자 → Cyperi Rhizoma — 사초과\n• 위령선 (으아리) ✔ → Clematidis Radix et Rhizoma — 미나리아재비과\n\n핵심: Clematidis Radix et Rhizoma = 위령선 (으아리, 미나리아재비과)",
    "id": 13
   },
   {
-   "question": "[25-2 38번 · Rhizoma] 천골의 과명으로 옳은 것은?",
+   "question": "[25-2 19번 · 과명] 천궁의 과명으로 옳은 것은?",
    "choices": [
-    "Nymphaeaceae",
-    "Liliaceae",
-    "Orchidaceae",
-    "Araceae",
-    "Alismataceae"
+    "Papaveraceae",
+    "Umbelliferae",
+    "Cyperaceae",
+    "Ranunculaceae",
+    "Paeoniaceae"
    ],
-   "answer": "Nymphaeaceae",
-   "explanation": "수련과 — 천골·연자육\n\n보기 풀이\n• Nymphaeaceae ✔ → 수련과 — 천골·연자육\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Orchidaceae → 난초과 — 천마\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Alismataceae → 택사과 — 택사\n\n핵심: 천골 = 수련과 Nymphaeaceae",
+   "answer": "Umbelliferae",
+   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Papaveraceae → 양귀비과 — 현호색\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Cyperaceae → 사초과 — 향부자\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Paeoniaceae → 작약과 — 작약\n\n핵심: 천궁 = 산형과 Umbelliferae",
    "id": 14
   },
   {
-   "question": "[25-2 38번 · Rhizoma] 천마의 과명으로 옳은 것은?",
+   "question": "[25-2 19번 · 과명] 현호색의 과명으로 옳은 것은?",
    "choices": [
-    "Nymphaeaceae",
-    "Liliaceae",
-    "Orchidaceae",
-    "Araceae",
-    "Alismataceae"
+    "Papaveraceae",
+    "Umbelliferae",
+    "Cyperaceae",
+    "Ranunculaceae",
+    "Paeoniaceae"
    ],
-   "answer": "Orchidaceae",
-   "explanation": "난초과 — 천마\n\n보기 풀이\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Orchidaceae ✔ → 난초과 — 천마\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Alismataceae → 택사과 — 택사\n\n핵심: 천마 = 난초과 Orchidaceae",
+   "answer": "Papaveraceae",
+   "explanation": "양귀비과 — 현호색\n\n보기 풀이\n• Papaveraceae ✔ → 양귀비과 — 현호색\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Cyperaceae → 사초과 — 향부자\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Paeoniaceae → 작약과 — 작약\n\n핵심: 현호색 = 양귀비과 Papaveraceae",
    "id": 15
   },
   {
-   "question": "[25-2 38번 · Rhizoma] 택사의 과명으로 옳은 것은?",
+   "question": "[25-2 19번 · 과명] 향부자의 과명으로 옳은 것은?",
    "choices": [
-    "Nymphaeaceae",
-    "Liliaceae",
-    "Orchidaceae",
-    "Araceae",
-    "Alismataceae"
+    "Papaveraceae",
+    "Umbelliferae",
+    "Cyperaceae",
+    "Ranunculaceae",
+    "Paeoniaceae"
    ],
-   "answer": "Alismataceae",
-   "explanation": "택사과 — 택사\n\n보기 풀이\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Orchidaceae → 난초과 — 천마\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Alismataceae ✔ → 택사과 — 택사\n\n핵심: 택사 = 택사과 Alismataceae",
+   "answer": "Cyperaceae",
+   "explanation": "사초과 — 향부자\n\n보기 풀이\n• Papaveraceae → 양귀비과 — 현호색\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Cyperaceae ✔ → 사초과 — 향부자\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Paeoniaceae → 작약과 — 작약\n\n핵심: 향부자 = 사초과 Cyperaceae",
    "id": 16
   },
   {
-   "question": "[25-2 38번 · Rhizoma] 천문동의 과명으로 옳은 것은?",
+   "question": "[25-2 20번 · 한자명] 한자명이 麥門冬인 생약은?",
    "choices": [
-    "Nymphaeaceae",
-    "Liliaceae",
-    "Orchidaceae",
-    "Araceae",
-    "Alismataceae"
+    "내복자",
+    "견우자",
+    "욱리인",
+    "맥문동",
+    "오미자"
    ],
-   "answer": "Liliaceae",
-   "explanation": "백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n보기 풀이\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Liliaceae ✔ → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Orchidaceae → 난초과 — 천마\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Alismataceae → 택사과 — 택사\n\n핵심: 천문동 = 백합과 Liliaceae",
+   "answer": "맥문동",
+   "explanation": "麥門冬\n\n보기 풀이\n• 내복자 → 萊菔子 — 무 씨\n• 견우자 → 牽牛子 — 나팔꽃 씨(소를 끌고 가 바꾼 약)\n• 욱리인 → 郁李仁 — 이스라지 씨\n• 맥문동 ✔ → 麥門冬\n• 오미자 → 五味子 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 萊菔子 내복자 / 牽牛子 견우자 / 郁李仁 욱리인 / 麥門冬 맥문동",
    "id": 17
   },
   {
-   "question": "[25-2 38번 · Rhizoma] 천남성의 과명으로 옳은 것은?",
+   "question": "[25-2 20번 · 한자명] 한자명이 郁李仁인 생약은?",
    "choices": [
-    "Nymphaeaceae",
-    "Liliaceae",
-    "Orchidaceae",
-    "Araceae",
-    "Alismataceae"
+    "내복자",
+    "견우자",
+    "욱리인",
+    "맥문동",
+    "오미자"
    ],
-   "answer": "Araceae",
-   "explanation": "천남성과 — 반하·석창포·천남성\n\n보기 풀이\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Orchidaceae → 난초과 — 천마\n• Araceae ✔ → 천남성과 — 반하·석창포·천남성\n• Alismataceae → 택사과 — 택사\n\n핵심: 천남성 = 천남성과 Araceae",
+   "answer": "욱리인",
+   "explanation": "郁李仁 — 이스라지 씨\n\n보기 풀이\n• 내복자 → 萊菔子 — 무 씨\n• 견우자 → 牽牛子 — 나팔꽃 씨(소를 끌고 가 바꾼 약)\n• 욱리인 ✔ → 郁李仁 — 이스라지 씨\n• 맥문동 → 麥門冬\n• 오미자 → 五味子 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 萊菔子 내복자 / 牽牛子 견우자 / 郁李仁 욱리인 / 麥門冬 맥문동",
    "id": 18
+  },
+  {
+   "question": "[25-2 20번 · 한자명] 한자명이 五味子인 생약은?",
+   "choices": [
+    "내복자",
+    "견우자",
+    "욱리인",
+    "맥문동",
+    "오미자"
+   ],
+   "answer": "오미자",
+   "explanation": "五味子 ⓘ\n\n보기 풀이\n• 내복자 → 萊菔子 — 무 씨\n• 견우자 → 牽牛子 — 나팔꽃 씨(소를 끌고 가 바꾼 약)\n• 욱리인 → 郁李仁 — 이스라지 씨\n• 맥문동 → 麥門冬\n• 오미자 ✔ → 五味子 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 萊菔子 내복자 / 牽牛子 견우자 / 郁李仁 욱리인 / 麥門冬 맥문동",
+   "id": 19
+  },
+  {
+   "question": "[25-2 20번 · 한자명] 한자명이 牽牛子인 생약은?",
+   "choices": [
+    "내복자",
+    "견우자",
+    "욱리인",
+    "맥문동",
+    "오미자"
+   ],
+   "answer": "견우자",
+   "explanation": "牽牛子 — 나팔꽃 씨(소를 끌고 가 바꾼 약)\n\n보기 풀이\n• 내복자 → 萊菔子 — 무 씨\n• 견우자 ✔ → 牽牛子 — 나팔꽃 씨(소를 끌고 가 바꾼 약)\n• 욱리인 → 郁李仁 — 이스라지 씨\n• 맥문동 → 麥門冬\n• 오미자 → 五味子 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 萊菔子 내복자 / 牽牛子 견우자 / 郁李仁 욱리인 / 麥門冬 맥문동",
+   "id": 20
+  },
+  {
+   "question": "[25-2 20번 · 한자명] 한자명이 萊菔子인 생약은?",
+   "choices": [
+    "내복자",
+    "견우자",
+    "욱리인",
+    "맥문동",
+    "오미자"
+   ],
+   "answer": "내복자",
+   "explanation": "萊菔子 — 무 씨\n\n보기 풀이\n• 내복자 ✔ → 萊菔子 — 무 씨\n• 견우자 → 牽牛子 — 나팔꽃 씨(소를 끌고 가 바꾼 약)\n• 욱리인 → 郁李仁 — 이스라지 씨\n• 맥문동 → 麥門冬\n• 오미자 → 五味子 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 萊菔子 내복자 / 牽牛子 견우자 / 郁李仁 욱리인 / 麥門冬 맥문동",
+   "id": 21
+  },
+  {
+   "question": "[25-2 20번 · 한자명] Pruni Japonicae Semen의 생약명(기원식물)은?",
+   "choices": [
+    "내복자 (무)",
+    "견우자 (나팔꽃)",
+    "욱리인 (이스라지)",
+    "맥문동",
+    "개자 (겨자)"
+   ],
+   "answer": "욱리인 (이스라지)",
+   "explanation": "Pruni Japonicae Semen — 장미과\n\n보기 풀이\n• 내복자 (무) → Raphani Semen — 십자화과\n• 견우자 (나팔꽃) → Pharbitidis Semen — 메꽃과\n• 욱리인 (이스라지) ✔ → Pruni Japonicae Semen — 장미과\n• 맥문동 → Liriopis seu Ophiopogonis Tuber — 백합과\n• 개자 (겨자) → Brassicae Semen — 십자화과\n\n핵심: Pruni Japonicae Semen = 욱리인 (이스라지, 장미과)",
+   "id": 22
+  },
+  {
+   "question": "[25-2 20번 · 과명] 견우자의 과명으로 옳은 것은?",
+   "choices": [
+    "Cruciferae",
+    "Convolvulaceae",
+    "Rosaceae",
+    "Liliaceae",
+    "Orchidaceae"
+   ],
+   "answer": "Convolvulaceae",
+   "explanation": "메꽃과 — 견우자·토사자\n\n보기 풀이\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Convolvulaceae ✔ → 메꽃과 — 견우자·토사자\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Orchidaceae → 난초과 — 천마\n\n핵심: 견우자 = 메꽃과 Convolvulaceae",
+   "id": 23
+  },
+  {
+   "question": "[25-2 20번 · 과명] 내복자의 과명으로 옳은 것은?",
+   "choices": [
+    "Cruciferae",
+    "Convolvulaceae",
+    "Rosaceae",
+    "Liliaceae",
+    "Orchidaceae"
+   ],
+   "answer": "Cruciferae",
+   "explanation": "십자화과 — 개자·내복자·정력자\n\n보기 풀이\n• Cruciferae ✔ → 십자화과 — 개자·내복자·정력자\n• Convolvulaceae → 메꽃과 — 견우자·토사자\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Orchidaceae → 난초과 — 천마\n\n핵심: 내복자 = 십자화과 Cruciferae",
+   "id": 24
+  },
+  {
+   "question": "[25-2 21번 · aconitine] 부자 aconitine류 중 진통 작용이 가장 강한 것은?",
+   "choices": [
+    "aconitine",
+    "mesaconitine",
+    "hypaconitine",
+    "aconine",
+    "higenamine"
+   ],
+   "answer": "mesaconitine",
+   "explanation": "1등\n\n보기 풀이\n• aconitine → 2등\n• mesaconitine ✔ → 1등\n• hypaconitine → 꼴찌\n• aconine → 법제(가수분해)로 생긴 저독성 산물 — 진통 비교 대상 아님\n• higenamine → 강심 성분(benzylisoquinoline)\n\n핵심: 진통 세기: mesaconitine > aconitine > hypaconitine (메 > 아 > 하이포)",
+   "id": 25
+  },
+  {
+   "question": "[25-2 21번 · aconitine] 부자 aconitine류 3가지 중 진통 작용이 가장 약한 것은?",
+   "choices": [
+    "aconitine",
+    "mesaconitine",
+    "hypaconitine",
+    "benzoylaconine",
+    "aconine"
+   ],
+   "answer": "hypaconitine",
+   "explanation": "꼴찌\n\n보기 풀이\n• aconitine → 2등\n• mesaconitine → 1등\n• hypaconitine ✔ → 꼴찌\n• benzoylaconine → 법제 중간 산물 ⓘ\n• aconine → 법제 최종 저독성 산물\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 진통 세기: mesaconitine > aconitine > hypaconitine (메 > 아 > 하이포)",
+   "id": 26
+  },
+  {
+   "question": "[25-2 21번 · aconitine] 부자 알칼로이드 중 hypaconitine보다 진통이 강하고 mesaconitine보다 약한 것은?",
+   "choices": [
+    "aconitine",
+    "mesaconitine",
+    "hypaconitine",
+    "aconine",
+    "higenamine"
+   ],
+   "answer": "aconitine",
+   "explanation": "2등\n\n보기 풀이\n• aconitine ✔ → 2등\n• mesaconitine → 1등\n• hypaconitine → 꼴찌\n• aconine → 법제 산물(저독)\n• higenamine → 강심 성분\n\n핵심: 진통 세기: mesaconitine > aconitine > hypaconitine (메 > 아 > 하이포)",
+   "id": 27
   }
  ]
 }

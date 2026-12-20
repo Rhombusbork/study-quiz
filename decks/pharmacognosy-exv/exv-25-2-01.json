@@ -1,7 +1,7 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-01",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 01 · 1~1번 (19문항)",
+ "title": "2025-2 기말 개념화 01 · 1~1번 (24문항)",
  "questions": [
   {
    "question": "[25-2 1번 · 황 화합물] Pharbitidis Semen의 생약명(기원식물)은?",
@@ -225,17 +225,69 @@
    "id": 17
   },
   {
-   "question": "[25-2 1번 · 황 화합물] 다음 중 메꽃과(Convolvulaceae) 생약은?",
+   "question": "[25-2 1번 · 황 화합물] 다음 중 고추냉이에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Strychni Semen",
-    "Trichosanthis Semen",
-    "Cuscutae Semen",
-    "Cassiae Semen",
-    "Dolichos Semen"
+    "sinigrin을 가진 겨자 씨",
+    "황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하)",
+    "다닥냉이·재쑥의 씨로 glucosinolate를 가진 것",
+    "뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ",
+    "sulphoraphene·brassinin을 가진 무 씨"
    ],
-   "answer": "Cuscutae Semen",
-   "explanation": "토사자 (새삼) — 메꽃과\n\n보기 풀이\n• Strychni Semen → 호미카 — 마전과\n• Trichosanthis Semen → 괄루인 — 박과\n• Cuscutae Semen ✔ → 토사자 (새삼) — 메꽃과\n• Cassiae Semen → 결명자 — 콩과\n• Dolichos Semen → 백편두 — 콩과\n\n핵심: 메꽃과(Convolvulaceae) = 견우자(나팔꽃 씨)·토사자(새삼 씨)",
+   "answer": "뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ",
+   "explanation": "고추냉이 — 고추냉이 — 십자화과(Wasabiae Radix)\n\n보기 풀이\n• sinigrin을 가진 겨자 씨 → 개자 — 개자 — 십자화과, sinigrin → allyl isothiocyanate\n• 황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하) → 견우자 — 견우자 — 메꽃과, 황 없음\n• 다닥냉이·재쑥의 씨로 glucosinolate를 가진 것 → 정력자 — 정력자 — 십자화과\n• 뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ ✔ → 고추냉이 — 고추냉이 — 십자화과(Wasabiae Radix)\n• sulphoraphene·brassinin을 가진 무 씨 → 내복자 — 내복자 — 십자화과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 십자화과(개자·내복자·정력자·고추냉이) = 황(glucosinolate) / 견우자 = 메꽃과 pharbitin",
    "id": 18
+  },
+  {
+   "question": "[25-2 1번 · 황 화합물] 다음 중 정력자에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "sinigrin을 가진 겨자 씨",
+    "황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하)",
+    "다닥냉이·재쑥의 씨로 glucosinolate를 가진 것",
+    "뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ",
+    "sulphoraphene·brassinin을 가진 무 씨"
+   ],
+   "answer": "다닥냉이·재쑥의 씨로 glucosinolate를 가진 것",
+   "explanation": "정력자 — 정력자 — 십자화과\n\n보기 풀이\n• sinigrin을 가진 겨자 씨 → 개자 — 개자 — 십자화과, sinigrin → allyl isothiocyanate\n• 황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하) → 견우자 — 견우자 — 메꽃과, 황 없음\n• 다닥냉이·재쑥의 씨로 glucosinolate를 가진 것 ✔ → 정력자 — 정력자 — 십자화과\n• 뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ → 고추냉이 — 고추냉이 — 십자화과(Wasabiae Radix)\n• sulphoraphene·brassinin을 가진 무 씨 → 내복자 — 내복자 — 십자화과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 십자화과(개자·내복자·정력자·고추냉이) = 황(glucosinolate) / 견우자 = 메꽃과 pharbitin",
+   "id": 19
+  },
+  {
+   "question": "[25-2 1번 · 황 화합물] 다음 중 개자에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "sinigrin을 가진 겨자 씨",
+    "황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하)",
+    "다닥냉이·재쑥의 씨로 glucosinolate를 가진 것",
+    "뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ",
+    "sulphoraphene·brassinin을 가진 무 씨"
+   ],
+   "answer": "sinigrin을 가진 겨자 씨",
+   "explanation": "개자 — 개자 — 십자화과, sinigrin → allyl isothiocyanate\n\n보기 풀이\n• sinigrin을 가진 겨자 씨 ✔ → 개자 — 개자 — 십자화과, sinigrin → allyl isothiocyanate\n• 황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하) → 견우자 — 견우자 — 메꽃과, 황 없음\n• 다닥냉이·재쑥의 씨로 glucosinolate를 가진 것 → 정력자 — 정력자 — 십자화과\n• 뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ → 고추냉이 — 고추냉이 — 십자화과(Wasabiae Radix)\n• sulphoraphene·brassinin을 가진 무 씨 → 내복자 — 내복자 — 십자화과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 십자화과(개자·내복자·정력자·고추냉이) = 황(glucosinolate) / 견우자 = 메꽃과 pharbitin",
+   "id": 20
+  },
+  {
+   "question": "[25-2 1번 · 황 화합물] 다음 중 내복자에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "sinigrin을 가진 겨자 씨",
+    "황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하)",
+    "다닥냉이·재쑥의 씨로 glucosinolate를 가진 것",
+    "뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ",
+    "sulphoraphene·brassinin을 가진 무 씨"
+   ],
+   "answer": "sulphoraphene·brassinin을 가진 무 씨",
+   "explanation": "내복자 — 내복자 — 십자화과\n\n보기 풀이\n• sinigrin을 가진 겨자 씨 → 개자 — 개자 — 십자화과, sinigrin → allyl isothiocyanate\n• 황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하) → 견우자 — 견우자 — 메꽃과, 황 없음\n• 다닥냉이·재쑥의 씨로 glucosinolate를 가진 것 → 정력자 — 정력자 — 십자화과\n• 뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ → 고추냉이 — 고추냉이 — 십자화과(Wasabiae Radix)\n• sulphoraphene·brassinin을 가진 무 씨 ✔ → 내복자 — 내복자 — 십자화과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 십자화과(개자·내복자·정력자·고추냉이) = 황(glucosinolate) / 견우자 = 메꽃과 pharbitin",
+   "id": 21
+  },
+  {
+   "question": "[25-2 1번 · 황 화합물] 다음 중 견우자에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "sinigrin을 가진 겨자 씨",
+    "황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하)",
+    "다닥냉이·재쑥의 씨로 glucosinolate를 가진 것",
+    "뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ",
+    "sulphoraphene·brassinin을 가진 무 씨"
+   ],
+   "answer": "황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하)",
+   "explanation": "견우자 — 견우자 — 메꽃과, 황 없음\n\n보기 풀이\n• sinigrin을 가진 겨자 씨 → 개자 — 개자 — 십자화과, sinigrin → allyl isothiocyanate\n• 황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하) ✔ → 견우자 — 견우자 — 메꽃과, 황 없음\n• 다닥냉이·재쑥의 씨로 glucosinolate를 가진 것 → 정력자 — 정력자 — 십자화과\n• 뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ → 고추냉이 — 고추냉이 — 십자화과(Wasabiae Radix)\n• sulphoraphene·brassinin을 가진 무 씨 → 내복자 — 내복자 — 십자화과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 십자화과(개자·내복자·정력자·고추냉이) = 황(glucosinolate) / 견우자 = 메꽃과 pharbitin",
+   "id": 22
   },
   {
    "question": "[25-2 1번 · 황 화합물] 다음 중 메꽃과(Convolvulaceae) 생약은?",
@@ -248,7 +300,20 @@
    ],
    "answer": "Pharbitidis Semen",
    "explanation": "견우자 (나팔꽃) — 메꽃과\n\n보기 풀이\n• Raphani Semen → 내복자 — 십자화과\n• Pharbitidis Semen ✔ → 견우자 (나팔꽃) — 메꽃과\n• Psoraleae Semen → 보골지 — 콩과\n• Strophanthi Semen → 스트로판투스 — 협죽도과\n• Dolichos Semen → 백편두 — 콩과\n\n핵심: 메꽃과(Convolvulaceae) = 견우자(나팔꽃 씨)·토사자(새삼 씨)",
-   "id": 19
+   "id": 23
+  },
+  {
+   "question": "[25-2 1번 · 황 화합물] 다음 중 메꽃과(Convolvulaceae) 생약은?",
+   "choices": [
+    "Persicae Semen",
+    "Plantaginis Semen",
+    "Cuscutae Semen",
+    "Dolichos Semen",
+    "Coicis Semen"
+   ],
+   "answer": "Cuscutae Semen",
+   "explanation": "토사자 (새삼) — 메꽃과\n\n보기 풀이\n• Persicae Semen → 도인 — 장미과\n• Plantaginis Semen → 차전자 — 질경이과\n• Cuscutae Semen ✔ → 토사자 (새삼) — 메꽃과\n• Dolichos Semen → 백편두 — 콩과\n• Coicis Semen → 의이인 — 벼과\n\n핵심: 메꽃과(Convolvulaceae) = 견우자(나팔꽃 씨)·토사자(새삼 씨)",
+   "id": 24
   }
  ]
 }

@@ -1,328 +1,341 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-15",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 15 · 46~48번 (25문항)",
+ "title": "2025-2 기말 개념화 15 · 31~33번 (26문항)",
  "questions": [
   {
-   "question": "[25-2 46번 · 자근] 천궁·일당귀의 phthalide(진경)은?",
+   "question": "[25-2 31번 · 의이인] 스트로판투스의 강심배당체은?",
    "choices": [
-    "shikonin",
-    "lithospermic acid",
-    "lithosperman A",
-    "emodin",
-    "ligustilide"
+    "Coix",
+    "Coixenolide",
+    "Amygdalin",
+    "Ouabain"
    ],
-   "answer": "ligustilide",
-   "explanation": "자근 아님\n\n보기 풀이\n• shikonin → acetylshikonin도\n• lithospermic acid → 정답 성분 아님\n• lithosperman A → 다당\n• emodin → 자근 아님\n• ligustilide ✔ → 자근 아님\n\n핵심: 자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   "answer": "Ouabain",
+   "explanation": "Na⁺-K⁺ ATPase 억제\n\n보기 풀이\n• Coix → Coix lacryma-jobi — 성분 이름 아님\n• Coixenolide → 의이인 = 벼과\n• Amygdalin → 가수분해 → HCN\n• Ouabain ✔ → Na⁺-K⁺ ATPase 억제\n\n핵심: 의이인 coixenolide(항암) / 행인 amygdalin(청산) / 스트로판투스 ouabain(강심)",
    "id": 1
   },
   {
-   "question": "[25-2 46번 · 자근] 대황·하수오의 사하 anthraquinone은?",
+   "question": "[25-2 31번 · 의이인] 의이인의 항암 지방산 ester은?",
    "choices": [
-    "shikonin",
-    "lithospermic acid",
-    "lithosperman A",
-    "emodin",
-    "ligustilide"
+    "Coix",
+    "Coixenolide",
+    "Amygdalin",
+    "Ouabain"
    ],
-   "answer": "emodin",
-   "explanation": "자근 아님\n\n보기 풀이\n• shikonin → acetylshikonin도\n• lithospermic acid → 정답 성분 아님\n• lithosperman A → 다당\n• emodin ✔ → 자근 아님\n• ligustilide → 자근 아님\n\n핵심: 자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   "answer": "Coixenolide",
+   "explanation": "의이인 = 벼과\n\n보기 풀이\n• Coix → Coix lacryma-jobi — 성분 이름 아님\n• Coixenolide ✔ → 의이인 = 벼과\n• Amygdalin → 가수분해 → HCN\n• Ouabain → Na⁺-K⁺ ATPase 억제\n\n핵심: 의이인 coixenolide(항암) / 행인 amygdalin(청산) / 스트로판투스 ouabain(강심)",
    "id": 2
   },
   {
-   "question": "[25-2 46번 · 자근] 자근의 phenol성 산 성분(이름이 Lithospermum에서 옴)은?",
+   "question": "[25-2 31번 · 의이인] 율무(의이인 기원식물)의 속명은?",
    "choices": [
-    "shikonin",
-    "lithospermic acid",
-    "lithosperman A",
-    "emodin",
-    "ligustilide"
+    "Coix",
+    "Coixenolide",
+    "Amygdalin",
+    "Ouabain"
    ],
-   "answer": "lithospermic acid",
-   "explanation": "정답 성분 아님\n\n보기 풀이\n• shikonin → acetylshikonin도\n• lithospermic acid ✔ → 정답 성분 아님\n• lithosperman A → 다당\n• emodin → 자근 아님\n• ligustilide → 자근 아님\n\n핵심: 자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   "answer": "Coix",
+   "explanation": "Coix lacryma-jobi — 성분 이름 아님\n\n보기 풀이\n• Coix ✔ → Coix lacryma-jobi — 성분 이름 아님\n• Coixenolide → 의이인 = 벼과\n• Amygdalin → 가수분해 → HCN\n• Ouabain → Na⁺-K⁺ ATPase 억제\n\n핵심: 의이인 coixenolide(항암) / 행인 amygdalin(청산) / 스트로판투스 ouabain(강심)",
    "id": 3
   },
   {
-   "question": "[25-2 46번 · 자근] 자근의 glycan으로 혈당강하은?",
+   "question": "[25-2 31번 · 의이인] 행인·도인·고편도의 청산배당체은?",
    "choices": [
-    "shikonin",
-    "lithospermic acid",
-    "lithosperman A",
-    "emodin",
-    "ligustilide"
+    "Coix",
+    "Coixenolide",
+    "Amygdalin",
+    "Ouabain"
    ],
-   "answer": "lithosperman A",
-   "explanation": "다당\n\n보기 풀이\n• shikonin → acetylshikonin도\n• lithospermic acid → 정답 성분 아님\n• lithosperman A ✔ → 다당\n• emodin → 자근 아님\n• ligustilide → 자근 아님\n\n핵심: 자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   "answer": "Amygdalin",
+   "explanation": "가수분해 → HCN\n\n보기 풀이\n• Coix → Coix lacryma-jobi — 성분 이름 아님\n• Coixenolide → 의이인 = 벼과\n• Amygdalin ✔ → 가수분해 → HCN\n• Ouabain → Na⁺-K⁺ ATPase 억제\n\n핵심: 의이인 coixenolide(항암) / 행인 amygdalin(청산) / 스트로판투스 ouabain(강심)",
    "id": 4
   },
   {
-   "question": "[25-2 46번 · 자근] 자근의 naphthoquinone으로 항진균·육아 형성 촉진은?",
+   "question": "[25-2 31번 · 의이인] Strophanthi Semen의 생약명(기원식물)은?",
    "choices": [
-    "shikonin",
-    "lithospermic acid",
-    "lithosperman A",
-    "emodin",
-    "ligustilide"
+    "의이인 (율무)",
+    "행인 (살구나무)",
+    "도인 (복숭아나무)",
+    "스트로판투스",
+    "아마인 (아마)"
    ],
-   "answer": "shikonin",
-   "explanation": "acetylshikonin도\n\n보기 풀이\n• shikonin ✔ → acetylshikonin도\n• lithospermic acid → 정답 성분 아님\n• lithosperman A → 다당\n• emodin → 자근 아님\n• ligustilide → 자근 아님\n\n핵심: 자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   "answer": "스트로판투스",
+   "explanation": "Strophanthi Semen — 협죽도과\n\n보기 풀이\n• 의이인 (율무) → Coicis Semen — 벼과\n• 행인 (살구나무) → Armeniacae Semen — 장미과\n• 도인 (복숭아나무) → Persicae Semen — 장미과\n• 스트로판투스 ✔ → Strophanthi Semen — 협죽도과\n• 아마인 (아마) → Lini Semen — 아마과\n\n핵심: Strophanthi Semen = 스트로판투스 (스트로판투스, 협죽도과)",
    "id": 5
   },
   {
-   "question": "[25-2 46번 · 반대 방향] shikonin·lithosperman A를 가진 생약은?",
+   "question": "[25-2 31번 · 의이인] Lini Semen의 생약명(기원식물)은?",
    "choices": [
-    "천초근",
-    "지유",
-    "단삼",
-    "자근",
-    "황금"
+    "의이인 (율무)",
+    "행인 (살구나무)",
+    "도인 (복숭아나무)",
+    "스트로판투스",
+    "아마인 (아마)"
    ],
-   "answer": "자근",
-   "explanation": "지치과\n\n보기 풀이\n• 천초근 → 꼭두서니과\n• 지유 → 장미과\n• 단삼 → 꿀풀과\n• 자근 ✔ → 지치과\n• 황금 → 꿀풀과\n\n핵심: 자근(지치과) = shikonin(항진균·육아)",
+   "answer": "아마인 (아마)",
+   "explanation": "Lini Semen — 아마과\n\n보기 풀이\n• 의이인 (율무) → Coicis Semen — 벼과\n• 행인 (살구나무) → Armeniacae Semen — 장미과\n• 도인 (복숭아나무) → Persicae Semen — 장미과\n• 스트로판투스 → Strophanthi Semen — 협죽도과\n• 아마인 (아마) ✔ → Lini Semen — 아마과\n\n핵심: Lini Semen = 아마인 (아마, 아마과)",
    "id": 6
   },
   {
-   "question": "[25-2 47번 · 독성] 괄루근의 단백질로 유산 위험(임부 금기)은?",
+   "question": "[25-2 31번 · 의이인] Persicae Semen의 생약명(기원식물)은?",
    "choices": [
-    "aristolochic acid",
-    "higenamine",
-    "aconitine",
-    "trichosanthin"
+    "의이인 (율무)",
+    "행인 (살구나무)",
+    "도인 (복숭아나무)",
+    "스트로판투스",
+    "아마인 (아마)"
    ],
-   "answer": "trichosanthin",
-   "explanation": "박과\n\n보기 풀이\n• aristolochic acid → 쥐방울덩굴과\n• higenamine → benzylisoquinoline\n• aconitine → 법제로 aconine\n• trichosanthin ✔ → 박과\n\n핵심: 세신 aristolochic acid(신장독) / 괄루근 trichosanthin(임부 금기) / 부자 aconitine(부정맥)",
+   "answer": "도인 (복숭아나무)",
+   "explanation": "Persicae Semen — 장미과\n\n보기 풀이\n• 의이인 (율무) → Coicis Semen — 벼과\n• 행인 (살구나무) → Armeniacae Semen — 장미과\n• 도인 (복숭아나무) ✔ → Persicae Semen — 장미과\n• 스트로판투스 → Strophanthi Semen — 협죽도과\n• 아마인 (아마) → Lini Semen — 아마과\n\n핵심: Persicae Semen = 도인 (복숭아나무, 장미과)",
    "id": 7
   },
   {
-   "question": "[25-2 47번 · 독성] 부자의 맹독 성분으로 부정맥·사망 원인은?",
+   "question": "[25-2 31번 · 의이인] Armeniacae Semen의 생약명(기원식물)은?",
    "choices": [
-    "aristolochic acid",
-    "higenamine",
-    "aconitine",
-    "trichosanthin"
+    "의이인 (율무)",
+    "행인 (살구나무)",
+    "도인 (복숭아나무)",
+    "스트로판투스",
+    "아마인 (아마)"
    ],
-   "answer": "aconitine",
-   "explanation": "법제로 aconine\n\n보기 풀이\n• aristolochic acid → 쥐방울덩굴과\n• higenamine → benzylisoquinoline\n• aconitine ✔ → 법제로 aconine\n• trichosanthin → 박과\n\n핵심: 세신 aristolochic acid(신장독) / 괄루근 trichosanthin(임부 금기) / 부자 aconitine(부정맥)",
+   "answer": "행인 (살구나무)",
+   "explanation": "Armeniacae Semen — 장미과\n\n보기 풀이\n• 의이인 (율무) → Coicis Semen — 벼과\n• 행인 (살구나무) ✔ → Armeniacae Semen — 장미과\n• 도인 (복숭아나무) → Persicae Semen — 장미과\n• 스트로판투스 → Strophanthi Semen — 협죽도과\n• 아마인 (아마) → Lini Semen — 아마과\n\n핵심: Armeniacae Semen = 행인 (살구나무, 장미과)",
    "id": 8
   },
   {
-   "question": "[25-2 47번 · 독성] 부자의 강심 성분이면서 세신에도 있는 것은?",
+   "question": "[25-2 31번 · 과명] 아마인의 과명으로 옳은 것은?",
    "choices": [
-    "aristolochic acid",
-    "higenamine",
-    "aconitine",
-    "trichosanthin"
+    "Gramineae",
+    "Rosaceae",
+    "Apocynaceae",
+    "Linaceae",
+    "Boraginaceae"
    ],
-   "answer": "higenamine",
-   "explanation": "benzylisoquinoline\n\n보기 풀이\n• aristolochic acid → 쥐방울덩굴과\n• higenamine ✔ → benzylisoquinoline\n• aconitine → 법제로 aconine\n• trichosanthin → 박과\n\n핵심: 세신 aristolochic acid(신장독) / 괄루근 trichosanthin(임부 금기) / 부자 aconitine(부정맥)",
+   "answer": "Linaceae",
+   "explanation": "아마과 — 아마인\n\n보기 풀이\n• Gramineae → 벼과 — 노근·모근·의이인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Apocynaceae → 협죽도과 — 인도사목·스트로판투스\n• Linaceae ✔ → 아마과 — 아마인\n• Boraginaceae → 지치과 — 자근\n\n핵심: 아마인 = 아마과 Linaceae",
    "id": 9
   },
   {
-   "question": "[25-2 47번 · 독성] 세신 지상부에서 신장독성을 일으키는 것(지상부 10% 이상 금지)은?",
+   "question": "[25-2 31번 · 과명] 스트로판투스의 과명으로 옳은 것은?",
    "choices": [
-    "aristolochic acid",
-    "higenamine",
-    "aconitine",
-    "trichosanthin"
+    "Gramineae",
+    "Rosaceae",
+    "Apocynaceae",
+    "Linaceae",
+    "Boraginaceae"
    ],
-   "answer": "aristolochic acid",
-   "explanation": "쥐방울덩굴과\n\n보기 풀이\n• aristolochic acid ✔ → 쥐방울덩굴과\n• higenamine → benzylisoquinoline\n• aconitine → 법제로 aconine\n• trichosanthin → 박과\n\n핵심: 세신 aristolochic acid(신장독) / 괄루근 trichosanthin(임부 금기) / 부자 aconitine(부정맥)",
+   "answer": "Apocynaceae",
+   "explanation": "협죽도과 — 인도사목·스트로판투스\n\n보기 풀이\n• Gramineae → 벼과 — 노근·모근·의이인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Apocynaceae ✔ → 협죽도과 — 인도사목·스트로판투스\n• Linaceae → 아마과 — 아마인\n• Boraginaceae → 지치과 — 자근\n\n핵심: 스트로판투스 = 협죽도과 Apocynaceae",
    "id": 10
   },
   {
-   "question": "[25-2 47번 · 독성] Sinomeni Caulis et Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 32번 · 현호색] sinomenine(phenanthrene)을 가진 생약은?",
    "choices": [
-    "세신 (민족도리풀)",
-    "부자 (오두)",
-    "괄루근 (하눌타리)",
-    "자근 (지치)",
-    "방기"
+    "현호색",
+    "황련",
+    "칼룸바",
+    "방기",
+    "부자"
    ],
    "answer": "방기",
-   "explanation": "Sinomeni Caulis et Rhizoma — 방기과\n\n보기 풀이\n• 세신 (민족도리풀) → Asari Radix et Rhizoma — 쥐방울덩굴과\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 괄루근 (하눌타리) → Trichosanthis Radix — 박과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 방기 ✔ → Sinomeni Caulis et Rhizoma — 방기과\n\n핵심: Sinomeni Caulis et Rhizoma = 방기 (방기(청풍등), 방기과)",
+   "explanation": "방기과 — 관절 소염진통\n\n보기 풀이\n• 현호색 → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 → 방기과\n• 방기 ✔ → 방기과 — 관절 소염진통\n• 부자 → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
    "id": 11
   },
   {
-   "question": "[25-2 47번 · 독성] Trichosanthis Radix의 생약명(기원식물)은?",
+   "question": "[25-2 32번 · 현호색] corydaline·dehydrocorydaline·protopine을 가진 생약은?",
    "choices": [
-    "세신 (민족도리풀)",
-    "부자 (오두)",
-    "괄루근 (하눌타리)",
-    "자근 (지치)",
-    "방기"
+    "현호색",
+    "황련",
+    "칼룸바",
+    "방기",
+    "부자"
    ],
-   "answer": "괄루근 (하눌타리)",
-   "explanation": "Trichosanthis Radix — 박과\n\n보기 풀이\n• 세신 (민족도리풀) → Asari Radix et Rhizoma — 쥐방울덩굴과\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 괄루근 (하눌타리) ✔ → Trichosanthis Radix — 박과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 방기 → Sinomeni Caulis et Rhizoma — 방기과\n\n핵심: Trichosanthis Radix = 괄루근 (하눌타리, 박과)",
+   "answer": "현호색",
+   "explanation": "양귀비과 — 진통(월경통)\n\n보기 풀이\n• 현호색 ✔ → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 → 방기과\n• 방기 → 방기과 — 관절 소염진통\n• 부자 → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
    "id": 12
   },
   {
-   "question": "[25-2 47번 · 독성] Asari Radix et Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 32번 · 현호색] palmatine·columbamine(고미건위)을 가진 생약은?",
    "choices": [
-    "세신 (민족도리풀)",
-    "부자 (오두)",
-    "괄루근 (하눌타리)",
-    "자근 (지치)",
-    "방기"
+    "현호색",
+    "황련",
+    "칼룸바",
+    "방기",
+    "부자"
    ],
-   "answer": "세신 (민족도리풀)",
-   "explanation": "Asari Radix et Rhizoma — 쥐방울덩굴과\n\n보기 풀이\n• 세신 (민족도리풀) ✔ → Asari Radix et Rhizoma — 쥐방울덩굴과\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 괄루근 (하눌타리) → Trichosanthis Radix — 박과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 방기 → Sinomeni Caulis et Rhizoma — 방기과\n\n핵심: Asari Radix et Rhizoma = 세신 (민족도리풀, 쥐방울덩굴과)",
+   "answer": "칼룸바",
+   "explanation": "방기과\n\n보기 풀이\n• 현호색 → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 ✔ → 방기과\n• 방기 → 방기과 — 관절 소염진통\n• 부자 → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
    "id": 13
   },
   {
-   "question": "[25-2 47번 · 과명] 세신의 과명으로 옳은 것은?",
+   "question": "[25-2 32번 · 현호색] berberine·coptisine을 가진 생약은?",
    "choices": [
-    "Aristolochiaceae",
-    "Ranunculaceae",
-    "Cucurbitaceae",
-    "Boraginaceae",
-    "Menispermaceae"
+    "현호색",
+    "황련",
+    "칼룸바",
+    "방기",
+    "부자"
    ],
-   "answer": "Aristolochiaceae",
-   "explanation": "쥐방울덩굴과 — 세신\n\n보기 풀이\n• Aristolochiaceae ✔ → 쥐방울덩굴과 — 세신\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n• Boraginaceae → 지치과 — 자근\n• Menispermaceae → 방기과 — 칼룸바·방기\n\n핵심: 세신 = 쥐방울덩굴과 Aristolochiaceae",
+   "answer": "황련",
+   "explanation": "미나리아재비과 — 지사\n\n보기 풀이\n• 현호색 → 양귀비과 — 진통(월경통)\n• 황련 ✔ → 미나리아재비과 — 지사\n• 칼룸바 → 방기과\n• 방기 → 방기과 — 관절 소염진통\n• 부자 → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
    "id": 14
   },
   {
-   "question": "[25-2 48번 · 구충] 진정·완하(구충 아님)에 쓰는 생약은?",
+   "question": "[25-2 32번 · 현호색] aconitine·higenamine을 가진 생약은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "현호색",
+    "황련",
+    "칼룸바",
+    "방기",
+    "부자"
    ],
-   "answer": "백자인",
-   "explanation": "측백나무과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 ✔ → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "부자",
+   "explanation": "미나리아재비과\n\n보기 풀이\n• 현호색 → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 → 방기과\n• 방기 → 방기과 — 관절 소염진통\n• 부자 ✔ → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
    "id": 15
   },
   {
-   "question": "[25-2 48번 · 구충] 촌충 구제에 쓰는 생약은?",
+   "question": "[25-2 32번 · 현호색] 다음 중 현호색에 대한 설명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "corydaline·dehydrocorydaline·protopine",
+    "berberine·coptisine",
+    "palmatine·columbamine(고미건위)",
+    "sinomenine(phenanthrene)",
+    "aconitine·higenamine"
    ],
-   "answer": "비자",
-   "explanation": "주목과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 ✔ → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "corydaline·dehydrocorydaline·protopine",
+   "explanation": "현호색 — 양귀비과 — 진통(월경통)\n\n보기 풀이\n• corydaline·dehydrocorydaline·protopine ✔ → 현호색 — 양귀비과 — 진통(월경통)\n• berberine·coptisine → 황련 — 미나리아재비과 — 지사\n• palmatine·columbamine(고미건위) → 칼룸바 — 방기과\n• sinomenine(phenanthrene) → 방기 — 방기과 — 관절 소염진통\n• aconitine·higenamine → 부자 — 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
    "id": 16
   },
   {
-   "question": "[25-2 48번 · 구충] 조충 구제(arecoline)에 쓰는 생약은?",
+   "question": "[25-2 32번 · 현호색] 다음 중 방기에 대한 설명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "corydaline·dehydrocorydaline·protopine",
+    "berberine·coptisine",
+    "palmatine·columbamine(고미건위)",
+    "sinomenine(phenanthrene)",
+    "aconitine·higenamine"
    ],
-   "answer": "빈랑자",
-   "explanation": "야자과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 ✔ → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "sinomenine(phenanthrene)",
+   "explanation": "방기 — 방기과 — 관절 소염진통\n\n보기 풀이\n• corydaline·dehydrocorydaline·protopine → 현호색 — 양귀비과 — 진통(월경통)\n• berberine·coptisine → 황련 — 미나리아재비과 — 지사\n• palmatine·columbamine(고미건위) → 칼룸바 — 방기과\n• sinomenine(phenanthrene) ✔ → 방기 — 방기과 — 관절 소염진통\n• aconitine·higenamine → 부자 — 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
    "id": 17
   },
   {
-   "question": "[25-2 48번 · 구충] 살충(veratramine)에 쓰는 생약은?",
+   "question": "[25-2 32번 · 현호색] 다음 중 칼룸바에 대한 설명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "corydaline·dehydrocorydaline·protopine",
+    "berberine·coptisine",
+    "palmatine·columbamine(고미건위)",
+    "sinomenine(phenanthrene)",
+    "aconitine·higenamine"
    ],
-   "answer": "여로",
-   "explanation": "백합과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 ✔ → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "palmatine·columbamine(고미건위)",
+   "explanation": "칼룸바 — 방기과\n\n보기 풀이\n• corydaline·dehydrocorydaline·protopine → 현호색 — 양귀비과 — 진통(월경통)\n• berberine·coptisine → 황련 — 미나리아재비과 — 지사\n• palmatine·columbamine(고미건위) ✔ → 칼룸바 — 방기과\n• sinomenine(phenanthrene) → 방기 — 방기과 — 관절 소염진통\n• aconitine·higenamine → 부자 — 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
    "id": 18
   },
   {
-   "question": "[25-2 48번 · 구충] 한센병·살충에 쓰는 생약은?",
+   "question": "[25-2 32번 · 현호색] 다음 중 황련에 대한 설명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "corydaline·dehydrocorydaline·protopine",
+    "berberine·coptisine",
+    "palmatine·columbamine(고미건위)",
+    "sinomenine(phenanthrene)",
+    "aconitine·higenamine"
    ],
-   "answer": "대풍자",
-   "explanation": "chaulmoogric acid\n\n보기 풀이\n• 대풍자 ✔ → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "berberine·coptisine",
+   "explanation": "황련 — 미나리아재비과 — 지사\n\n보기 풀이\n• corydaline·dehydrocorydaline·protopine → 현호색 — 양귀비과 — 진통(월경통)\n• berberine·coptisine ✔ → 황련 — 미나리아재비과 — 지사\n• palmatine·columbamine(고미건위) → 칼룸바 — 방기과\n• sinomenine(phenanthrene) → 방기 — 방기과 — 관절 소염진통\n• aconitine·higenamine → 부자 — 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
    "id": 19
   },
   {
-   "question": "[25-2 48번 · 구충] Thujae Semen의 생약명(기원식물)은?",
+   "question": "[25-2 32번 · 현호색] 다음 중 부자에 대한 설명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자 (비자나무)",
-    "빈랑자 (빈랑)",
-    "여로",
-    "백자인 (측백나무)"
+    "corydaline·dehydrocorydaline·protopine",
+    "berberine·coptisine",
+    "palmatine·columbamine(고미건위)",
+    "sinomenine(phenanthrene)",
+    "aconitine·higenamine"
    ],
-   "answer": "백자인 (측백나무)",
-   "explanation": "Thujae Semen — 측백나무과\n\n보기 풀이\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) ✔ → Thujae Semen — 측백나무과\n\n핵심: Thujae Semen = 백자인 (측백나무, 측백나무과)",
+   "answer": "aconitine·higenamine",
+   "explanation": "부자 — 미나리아재비과\n\n보기 풀이\n• corydaline·dehydrocorydaline·protopine → 현호색 — 양귀비과 — 진통(월경통)\n• berberine·coptisine → 황련 — 미나리아재비과 — 지사\n• palmatine·columbamine(고미건위) → 칼룸바 — 방기과\n• sinomenine(phenanthrene) → 방기 — 방기과 — 관절 소염진통\n• aconitine·higenamine ✔ → 부자 — 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
    "id": 20
   },
   {
-   "question": "[25-2 48번 · 구충] Veratri Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 32번 · 현호색] 현호색 tetrahydropalmatine의 주된 작용은?",
    "choices": [
-    "대풍자",
-    "비자 (비자나무)",
-    "빈랑자 (빈랑)",
-    "여로",
-    "백자인 (측백나무)"
+    "진통·진정",
+    "사하",
+    "강심",
+    "구충",
+    "발한"
    ],
-   "answer": "여로",
-   "explanation": "Veratri Rhizoma — 백합과\n\n보기 풀이\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 ✔ → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Veratri Rhizoma = 여로 (여로, 백합과)",
+   "answer": "진통·진정",
+   "explanation": "현호색 = 월경통·위통 진통\n\n보기 풀이\n• 진통·진정 ✔ → 현호색 = 월경통·위통 진통\n• 사하 → 대황·파두\n• 강심 → 부자 higenamine\n• 구충 → 빈랑자·비자\n• 발한 → 생강·마황 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 현호색 = corydaline·tetrahydropalmatine → 진통·진정",
    "id": 21
   },
   {
-   "question": "[25-2 48번 · 구충] Torreyae Semen의 생약명(기원식물)은?",
+   "question": "[25-2 33번 · 육두구] 육두구의 구풍·건위·항염증 성분과 이성질체 관계인 향료 성분 ⓘ은?",
    "choices": [
-    "대풍자",
-    "비자 (비자나무)",
-    "빈랑자 (빈랑)",
-    "여로",
-    "백자인 (측백나무)"
+    "myristicin",
+    "eugenol",
+    "isoeugenol",
+    "linalool",
+    "borneol"
    ],
-   "answer": "비자 (비자나무)",
-   "explanation": "Torreyae Semen — 주목과\n\n보기 풀이\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) ✔ → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Torreyae Semen = 비자 (비자나무, 주목과)",
+   "answer": "isoeugenol",
+   "explanation": "eugenol의 이성질체\n\n보기 풀이\n• myristicin → 환각\n• eugenol → 환각 아님\n• isoeugenol ✔ → eugenol의 이성질체\n• linalool → 향 성분\n• borneol → 길초근과 연결\n\n핵심: 육두구: myristicin(환각) / eugenol(구풍·건위·항염증)",
    "id": 22
   },
   {
-   "question": "[25-2 48번 · 구충] Hydnocarpi Semen의 생약명(기원식물)은?",
+   "question": "[25-2 33번 · 육두구] 용뇌의 monoterpene 알코올로, 길초근 bornyl ester의 알코올 부분은?",
    "choices": [
-    "대풍자",
-    "비자 (비자나무)",
-    "빈랑자 (빈랑)",
-    "여로",
-    "백자인 (측백나무)"
+    "myristicin",
+    "eugenol",
+    "isoeugenol",
+    "linalool",
+    "borneol"
    ],
-   "answer": "대풍자",
-   "explanation": "Hydnocarpi Semen — 이나무과\n\n보기 풀이\n• 대풍자 ✔ → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Hydnocarpi Semen = 대풍자 (대풍자, 이나무과)",
+   "answer": "borneol",
+   "explanation": "길초근과 연결\n\n보기 풀이\n• myristicin → 환각\n• eugenol → 환각 아님\n• isoeugenol → eugenol의 이성질체\n• linalool → 향 성분\n• borneol ✔ → 길초근과 연결\n\n핵심: 육두구: myristicin(환각) / eugenol(구풍·건위·항염증)",
    "id": 23
   },
   {
-   "question": "[25-2 48번 · 과명] 비자의 과명으로 옳은 것은?",
+   "question": "[25-2 33번 · 육두구] 육두구에서 체내 MMDA류 amine으로 바뀌어 약한 환각을 내는 성분은?",
    "choices": [
-    "Flacourtiaceae",
-    "Taxaceae",
-    "Palmae",
-    "Liliaceae",
-    "Cupressaceae"
+    "myristicin",
+    "eugenol",
+    "isoeugenol",
+    "linalool",
+    "borneol"
    ],
-   "answer": "Taxaceae",
-   "explanation": "주목과 — 비자\n\n보기 풀이\n• Flacourtiaceae → 이나무과 — 대풍자\n• Taxaceae ✔ → 주목과 — 비자\n• Palmae → 야자과 — 빈랑자\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Cupressaceae → 측백나무과 — 백자인\n\n핵심: 비자 = 주목과 Taxaceae",
+   "answer": "myristicin",
+   "explanation": "환각\n\n보기 풀이\n• myristicin ✔ → 환각\n• eugenol → 환각 아님\n• isoeugenol → eugenol의 이성질체\n• linalool → 향 성분\n• borneol → 길초근과 연결\n\n핵심: 육두구: myristicin(환각) / eugenol(구풍·건위·항염증)",
    "id": 24
   },
   {
-   "question": "[25-2 48번 · 과명] 백자인의 과명으로 옳은 것은?",
+   "question": "[25-2 33번 · 육두구] 라벤더 등에 있는 monoterpene 알코올 ⓘ은?",
    "choices": [
-    "Flacourtiaceae",
-    "Taxaceae",
-    "Palmae",
-    "Liliaceae",
-    "Cupressaceae"
+    "myristicin",
+    "eugenol",
+    "isoeugenol",
+    "linalool",
+    "borneol"
    ],
-   "answer": "Cupressaceae",
-   "explanation": "측백나무과 — 백자인\n\n보기 풀이\n• Flacourtiaceae → 이나무과 — 대풍자\n• Taxaceae → 주목과 — 비자\n• Palmae → 야자과 — 빈랑자\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Cupressaceae ✔ → 측백나무과 — 백자인\n\n핵심: 백자인 = 측백나무과 Cupressaceae",
+   "answer": "linalool",
+   "explanation": "향 성분\n\n보기 풀이\n• myristicin → 환각\n• eugenol → 환각 아님\n• isoeugenol → eugenol의 이성질체\n• linalool ✔ → 향 성분\n• borneol → 길초근과 연결\n\n핵심: 육두구: myristicin(환각) / eugenol(구풍·건위·항염증)",
    "id": 25
+  },
+  {
+   "question": "[25-2 33번 · 반대 방향] myristicin·eugenol을 가진 생약은?",
+   "choices": [
+    "빈랑자",
+    "대풍자",
+    "의이인",
+    "비자",
+    "육두구"
+   ],
+   "answer": "육두구",
+   "explanation": "육두구과\n\n보기 풀이\n• 빈랑자 → 야자과\n• 대풍자 → 이나무과\n• 의이인 → 벼과\n• 비자 → 주목과\n• 육두구 ✔ → 육두구과\n\n핵심: 육두구 = myristicin(환각)·eugenol(구풍·건위)",
+   "id": 26
   }
  ]
 }

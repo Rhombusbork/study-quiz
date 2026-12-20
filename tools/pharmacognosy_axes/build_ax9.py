@@ -93,6 +93,7 @@ def fam_of_q(tag, drugs, fams, extra=""):
         opts = [(f, f == fl(d), why(f)) for f in fams]
         _q(f"fam:{d}", tag, f"{d}의 과명으로 옳은 것은?", opts, f"{d} = {fk(d)} {fl(d)}" + extra)
 
+LAT_KO = {v: k for k, v in LAT.items()}
 FK = {}; MEM = {}
 for d, f in FAM:
     k, l = f.split(); FK[l] = k; MEM.setdefault(l, []).append(d)
@@ -119,6 +120,20 @@ def fixed(tag, items, stem, core_of, key_of, shuffle=True):
     for a, target, _ in order:
         opts = [(c, c == a, why[c]) for c in choices]
         _q(key_of(target), tag, stem.format(target), opts, core_of(a, target))
+    # 반대 방향(2026-12-20 점검): 생약 ↔ 성질을 뒤집어 한 번 더. 4개 이상, 한쪽이 전부 생약일 때만.
+    if len(items) < 4: return
+    isdrug = lambda x: x.strip() in fam_of or x in LAT_KO
+    tgts = [t for _, t, _ in items]
+    if len(set(tgts)) != len(tgts): return
+    if all(isdrug(a) for a, _, _ in items):        # 보기 = 생약 → '생약에 대한 설명' 고르기
+        mk = lambda a: f"다음 중 {a}에 대한 설명으로 옳은 것은?"
+    elif all(isdrug(t) for t in tgts):              # 대상 = 생약 → '이 성질을 가진 생약' 고르기
+        mk = lambda a: f"'{a}'에 해당하는 생약은?"
+    else: return
+    o2 = items[:]; rng.shuffle(o2)
+    for a, target, w in o2:
+        opts = [(t, t == target, f"{a2} — {w2}") for a2, t, w2 in items]
+        _q(f"opp:{key_of(target)}", tag, mk(a), opts, core_of(a, target))
 
 def not_rev(tag, stem, pos, neg, core, latin=False, why=None):
     """'~이 아닌 것은?' 문항 → 정답이던 성질을 가진 쪽(pos)마다 '다음 중 ~인 것은?'.
@@ -1323,6 +1338,8 @@ REV = [  # 원 문항 반대 방향: 성분 → 생약
 for no, stem, a, oth, core in REV:
     lab = into(no)
     pick(f"{lab.split(' · ')[0]} · 반대 방향", f"rv:{no}", stem, a, oth, core)
+    latin_names(f"{lab.split(' · ')[0]} · 라틴명", [a] + oth)
+    fam_auto(f"{lab.split(' · ')[0]} · 과명", [a] + oth)
 
 
 # 얇은 앞쪽 묶음 보강

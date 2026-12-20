@@ -1,332 +1,202 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-09",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 09 · 25~28번 (25문항)",
+ "title": "2025-2 기말 개념화 09 · 15~15번 (15문항)",
  "questions": [
   {
-   "question": "[25-2 25번 · 부자 법제] 부자를 법제할 때 aconitine → benzoylaconine을 거쳐 생기는 저독성 물질은?",
+   "question": "[25-2 15번 · 성분] baicalein(flavone)을 가진 생약은?",
    "choices": [
-    "aconitine",
-    "mesaconitine",
-    "higenamine",
-    "synephrine",
-    "aconine"
+    "부자",
+    "자근",
+    "백두옹",
+    "대산",
+    "황금"
    ],
-   "answer": "aconine",
-   "explanation": "독성 약 1/2000\n\n보기 풀이\n• aconitine → 법제 전 원래 성분, 진통 mesa > aconitine > hypa\n• mesaconitine → 진통 1등(메 > 아 > 하이포)\n• higenamine → β 작용약 유사 — 법제 산물 아님\n• synephrine → 부자 성분 아님\n• aconine ✔ → 독성 약 1/2000\n\n핵심: aconitine →(법제) benzoylaconine → aconine(저독) / higenamine = 강심",
+   "answer": "황금",
+   "explanation": "황금 — baicalin·baicalein\n\n보기 풀이\n• 부자 → 부자 — higenamine(β 작용약 유사), aconitine류(독성)\n• 자근 → 자근 — shikonin류 색소\n• 백두옹 → 백두옹 — lignan(전호에도) ⓘ\n• 대산 → 대산(마늘) — alliin → allicin\n• 황금 ✔ → 황금 — baicalin·baicalein\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 higenamine / 자근 shikonin / 대산 alliin / 황금 baicalein",
    "id": 1
   },
   {
-   "question": "[25-2 25번 · 부자 법제] 부자에서 강심 작용을 하는 benzylisoquinoline은?",
+   "question": "[25-2 15번 · 성분] deoxypodophyllotoxin(lignan)을 가진 생약은?",
    "choices": [
-    "aconitine",
-    "mesaconitine",
-    "higenamine",
-    "synephrine",
-    "aconine"
+    "부자",
+    "자근",
+    "백두옹",
+    "대산",
+    "황금"
    ],
-   "answer": "higenamine",
-   "explanation": "β 작용약 유사 — 법제 산물 아님\n\n보기 풀이\n• aconitine → 법제 전 원래 성분, 진통 mesa > aconitine > hypa\n• mesaconitine → 진통 1등(메 > 아 > 하이포)\n• higenamine ✔ → β 작용약 유사 — 법제 산물 아님\n• synephrine → 부자 성분 아님\n• aconine → 독성 약 1/2000\n\n핵심: aconitine →(법제) benzoylaconine → aconine(저독) / higenamine = 강심",
+   "answer": "백두옹",
+   "explanation": "백두옹 — lignan(전호에도) ⓘ\n\n보기 풀이\n• 부자 → 부자 — higenamine(β 작용약 유사), aconitine류(독성)\n• 자근 → 자근 — shikonin류 색소\n• 백두옹 ✔ → 백두옹 — lignan(전호에도) ⓘ\n• 대산 → 대산(마늘) — alliin → allicin\n• 황금 → 황금 — baicalin·baicalein\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 higenamine / 자근 shikonin / 대산 alliin / 황금 baicalein",
    "id": 2
   },
   {
-   "question": "[25-2 25번 · 부자 법제] 지실·진피의 교감신경 흥분 amine ⓘ은?",
+   "question": "[25-2 15번 · 성분] higenamine(강심, benzylisoquinoline)을 가진 생약은?",
    "choices": [
-    "aconitine",
-    "mesaconitine",
-    "higenamine",
-    "synephrine",
-    "aconine"
+    "부자",
+    "자근",
+    "백두옹",
+    "대산",
+    "황금"
    ],
-   "answer": "synephrine",
-   "explanation": "부자 성분 아님\n\n보기 풀이\n• aconitine → 법제 전 원래 성분, 진통 mesa > aconitine > hypa\n• mesaconitine → 진통 1등(메 > 아 > 하이포)\n• higenamine → β 작용약 유사 — 법제 산물 아님\n• synephrine ✔ → 부자 성분 아님\n• aconine → 독성 약 1/2000\n\n핵심: aconitine →(법제) benzoylaconine → aconine(저독) / higenamine = 강심",
+   "answer": "부자",
+   "explanation": "부자 — higenamine(β 작용약 유사), aconitine류(독성)\n\n보기 풀이\n• 부자 ✔ → 부자 — higenamine(β 작용약 유사), aconitine류(독성)\n• 자근 → 자근 — shikonin류 색소\n• 백두옹 → 백두옹 — lignan(전호에도) ⓘ\n• 대산 → 대산(마늘) — alliin → allicin\n• 황금 → 황금 — baicalin·baicalein\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 higenamine / 자근 shikonin / 대산 alliin / 황금 baicalein",
    "id": 3
   },
   {
-   "question": "[25-2 25번 · 부자 법제] 부자의 법제 전 맹독 diterpenoid 알칼로이드 중 진통 세기 2등인 것은?",
+   "question": "[25-2 15번 · 성분] alliin(황 함유)을 가진 생약은?",
    "choices": [
-    "aconitine",
-    "mesaconitine",
-    "higenamine",
-    "synephrine",
-    "aconine"
+    "부자",
+    "자근",
+    "백두옹",
+    "대산",
+    "황금"
    ],
-   "answer": "aconitine",
-   "explanation": "법제 전 원래 성분, 진통 mesa > aconitine > hypa\n\n보기 풀이\n• aconitine ✔ → 법제 전 원래 성분, 진통 mesa > aconitine > hypa\n• mesaconitine → 진통 1등(메 > 아 > 하이포)\n• higenamine → β 작용약 유사 — 법제 산물 아님\n• synephrine → 부자 성분 아님\n• aconine → 독성 약 1/2000\n\n핵심: aconitine →(법제) benzoylaconine → aconine(저독) / higenamine = 강심",
+   "answer": "대산",
+   "explanation": "대산(마늘) — alliin → allicin\n\n보기 풀이\n• 부자 → 부자 — higenamine(β 작용약 유사), aconitine류(독성)\n• 자근 → 자근 — shikonin류 색소\n• 백두옹 → 백두옹 — lignan(전호에도) ⓘ\n• 대산 ✔ → 대산(마늘) — alliin → allicin\n• 황금 → 황금 — baicalin·baicalein\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 higenamine / 자근 shikonin / 대산 alliin / 황금 baicalein",
    "id": 4
   },
   {
-   "question": "[25-2 25번 · 반대 방향] 법제하면 aconitine이 aconine으로 바뀌는, 곁뿌리(자근)를 쓰는 생약은?",
+   "question": "[25-2 15번 · 성분] acetylshikonin(naphthoquinone)을 가진 생약은?",
    "choices": [
-    "반하",
     "부자",
-    "천남성",
-    "위령선",
-    "황련"
+    "자근",
+    "백두옹",
+    "대산",
+    "황금"
    ],
-   "answer": "부자",
-   "explanation": "미나리아재비과\n\n보기 풀이\n• 반하 → 천남성과\n• 부자 ✔ → 미나리아재비과\n• 천남성 → 천남성과\n• 위령선 → 미나리아재비과\n• 황련 → 미나리아재비과\n\n핵심: 부자 = 자근, 법제 → aconine(저독)",
+   "answer": "자근",
+   "explanation": "자근 — shikonin류 색소\n\n보기 풀이\n• 부자 → 부자 — higenamine(β 작용약 유사), aconitine류(독성)\n• 자근 ✔ → 자근 — shikonin류 색소\n• 백두옹 → 백두옹 — lignan(전호에도) ⓘ\n• 대산 → 대산(마늘) — alliin → allicin\n• 황금 → 황금 — baicalin·baicalein\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 higenamine / 자근 shikonin / 대산 alliin / 황금 baicalein",
    "id": 5
   },
   {
-   "question": "[25-2 26번 · 산지] 세네가의 주산지는?",
+   "question": "[25-2 15번 · 성분] 다음 중 백두옹에 대한 설명으로 옳은 것은?",
    "choices": [
-    "브라질",
-    "일본",
-    "중국",
-    "유럽",
-    "북아메리카"
+    "higenamine(강심, benzylisoquinoline)",
+    "acetylshikonin(naphthoquinone)",
+    "deoxypodophyllotoxin(lignan)",
+    "alliin(황 함유)",
+    "baicalein(flavone)"
    ],
-   "answer": "북아메리카",
-   "explanation": "세네가·히드라스티스근 = 북아메리카\n\n보기 풀이\n• 브라질 → Matto Grosso 주\n• 일본 → 참당귀 = 한국, 중국당귀 = 중국\n• 중국 → 중국 = 대황·삼칠·중국당귀\n• 유럽 → 겐티아나근·벨라돈나근 = 유럽\n• 북아메리카 ✔ → 세네가·히드라스티스근 = 북아메리카\n\n핵심: 토근 브라질 / 일당귀 일본 / 대황 중국 / 겐티아나 유럽 / 세네가·히드라스티스 북미",
+   "answer": "deoxypodophyllotoxin(lignan)",
+   "explanation": "백두옹 — 백두옹 — lignan(전호에도) ⓘ\n\n보기 풀이\n• higenamine(강심, benzylisoquinoline) → 부자 — 부자 — higenamine(β 작용약 유사), aconitine류(독성)\n• acetylshikonin(naphthoquinone) → 자근 — 자근 — shikonin류 색소\n• deoxypodophyllotoxin(lignan) ✔ → 백두옹 — 백두옹 — lignan(전호에도) ⓘ\n• alliin(황 함유) → 대산 — 대산(마늘) — alliin → allicin\n• baicalein(flavone) → 황금 — 황금 — baicalin·baicalein\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 higenamine / 자근 shikonin / 대산 alliin / 황금 baicalein",
    "id": 6
   },
   {
-   "question": "[25-2 26번 · 산지] 대황(사천·청해 고지)의 주산지는?",
+   "question": "[25-2 15번 · 성분] 다음 중 자근에 대한 설명으로 옳은 것은?",
    "choices": [
-    "브라질",
-    "일본",
-    "중국",
-    "유럽",
-    "북아메리카"
+    "higenamine(강심, benzylisoquinoline)",
+    "acetylshikonin(naphthoquinone)",
+    "deoxypodophyllotoxin(lignan)",
+    "alliin(황 함유)",
+    "baicalein(flavone)"
    ],
-   "answer": "중국",
-   "explanation": "중국 = 대황·삼칠·중국당귀\n\n보기 풀이\n• 브라질 → Matto Grosso 주\n• 일본 → 참당귀 = 한국, 중국당귀 = 중국\n• 중국 ✔ → 중국 = 대황·삼칠·중국당귀\n• 유럽 → 겐티아나근·벨라돈나근 = 유럽\n• 북아메리카 → 세네가·히드라스티스근 = 북아메리카\n\n핵심: 토근 브라질 / 일당귀 일본 / 대황 중국 / 겐티아나 유럽 / 세네가·히드라스티스 북미",
+   "answer": "acetylshikonin(naphthoquinone)",
+   "explanation": "자근 — 자근 — shikonin류 색소\n\n보기 풀이\n• higenamine(강심, benzylisoquinoline) → 부자 — 부자 — higenamine(β 작용약 유사), aconitine류(독성)\n• acetylshikonin(naphthoquinone) ✔ → 자근 — 자근 — shikonin류 색소\n• deoxypodophyllotoxin(lignan) → 백두옹 — 백두옹 — lignan(전호에도) ⓘ\n• alliin(황 함유) → 대산 — 대산(마늘) — alliin → allicin\n• baicalein(flavone) → 황금 — 황금 — baicalin·baicalein\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 higenamine / 자근 shikonin / 대산 alliin / 황금 baicalein",
    "id": 7
   },
   {
-   "question": "[25-2 27번 · 파두] 파두의 tigliane 에스터로 강력한 발암 촉진제(TPA)은?",
+   "question": "[25-2 15번 · 성분] 다음 중 황금에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Crocin",
-    "Phorbol ester",
-    "Emodin",
-    "Sennoside A",
-    "Berberine"
+    "higenamine(강심, benzylisoquinoline)",
+    "acetylshikonin(naphthoquinone)",
+    "deoxypodophyllotoxin(lignan)",
+    "alliin(황 함유)",
+    "baicalein(flavone)"
    ],
-   "answer": "Phorbol ester",
-   "explanation": "파두 = 대극과, 강한 사하·발암 촉진\n\n보기 풀이\n• Crocin → 파두와 무관\n• Phorbol ester ✔ → 파두 = 대극과, 강한 사하·발암 촉진\n• Emodin → 사하 계열\n• Sennoside A → dianthrone 배당체\n• Berberine → 항균·정장지사\n\n핵심: 파두 phorbol ester(발암 촉진) / 대황 sennoside → rhein anthrone / emodin anthraquinone",
+   "answer": "baicalein(flavone)",
+   "explanation": "황금 — 황금 — baicalin·baicalein\n\n보기 풀이\n• higenamine(강심, benzylisoquinoline) → 부자 — 부자 — higenamine(β 작용약 유사), aconitine류(독성)\n• acetylshikonin(naphthoquinone) → 자근 — 자근 — shikonin류 색소\n• deoxypodophyllotoxin(lignan) → 백두옹 — 백두옹 — lignan(전호에도) ⓘ\n• alliin(황 함유) → 대산 — 대산(마늘) — alliin → allicin\n• baicalein(flavone) ✔ → 황금 — 황금 — baicalin·baicalein\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 higenamine / 자근 shikonin / 대산 alliin / 황금 baicalein",
    "id": 8
   },
   {
-   "question": "[25-2 27번 · 파두] 황련·히드라스티스근의 protoberberine 지사 성분은?",
+   "question": "[25-2 15번 · 성분] 다음 중 대산에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Crocin",
-    "Phorbol ester",
-    "Emodin",
-    "Sennoside A",
-    "Berberine"
+    "higenamine(강심, benzylisoquinoline)",
+    "acetylshikonin(naphthoquinone)",
+    "deoxypodophyllotoxin(lignan)",
+    "alliin(황 함유)",
+    "baicalein(flavone)"
    ],
-   "answer": "Berberine",
-   "explanation": "항균·정장지사\n\n보기 풀이\n• Crocin → 파두와 무관\n• Phorbol ester → 파두 = 대극과, 강한 사하·발암 촉진\n• Emodin → 사하 계열\n• Sennoside A → dianthrone 배당체\n• Berberine ✔ → 항균·정장지사\n\n핵심: 파두 phorbol ester(발암 촉진) / 대황 sennoside → rhein anthrone / emodin anthraquinone",
+   "answer": "alliin(황 함유)",
+   "explanation": "대산 — 대산(마늘) — alliin → allicin\n\n보기 풀이\n• higenamine(강심, benzylisoquinoline) → 부자 — 부자 — higenamine(β 작용약 유사), aconitine류(독성)\n• acetylshikonin(naphthoquinone) → 자근 — 자근 — shikonin류 색소\n• deoxypodophyllotoxin(lignan) → 백두옹 — 백두옹 — lignan(전호에도) ⓘ\n• alliin(황 함유) ✔ → 대산 — 대산(마늘) — alliin → allicin\n• baicalein(flavone) → 황금 — 황금 — baicalin·baicalein\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 higenamine / 자근 shikonin / 대산 alliin / 황금 baicalein",
    "id": 9
   },
   {
-   "question": "[25-2 27번 · 파두] 대황·하수오·결명자에 공통으로 있는 유리형 anthraquinone은?",
+   "question": "[25-2 15번 · 성분] 다음 중 부자에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Crocin",
-    "Phorbol ester",
-    "Emodin",
-    "Sennoside A",
-    "Berberine"
+    "higenamine(강심, benzylisoquinoline)",
+    "acetylshikonin(naphthoquinone)",
+    "deoxypodophyllotoxin(lignan)",
+    "alliin(황 함유)",
+    "baicalein(flavone)"
    ],
-   "answer": "Emodin",
-   "explanation": "사하 계열\n\n보기 풀이\n• Crocin → 파두와 무관\n• Phorbol ester → 파두 = 대극과, 강한 사하·발암 촉진\n• Emodin ✔ → 사하 계열\n• Sennoside A → dianthrone 배당체\n• Berberine → 항균·정장지사\n\n핵심: 파두 phorbol ester(발암 촉진) / 대황 sennoside → rhein anthrone / emodin anthraquinone",
+   "answer": "higenamine(강심, benzylisoquinoline)",
+   "explanation": "부자 — 부자 — higenamine(β 작용약 유사), aconitine류(독성)\n\n보기 풀이\n• higenamine(강심, benzylisoquinoline) ✔ → 부자 — 부자 — higenamine(β 작용약 유사), aconitine류(독성)\n• acetylshikonin(naphthoquinone) → 자근 — 자근 — shikonin류 색소\n• deoxypodophyllotoxin(lignan) → 백두옹 — 백두옹 — lignan(전호에도) ⓘ\n• alliin(황 함유) → 대산 — 대산(마늘) — alliin → allicin\n• baicalein(flavone) → 황금 — 황금 — baicalin·baicalein\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 higenamine / 자근 shikonin / 대산 alliin / 황금 baicalein",
    "id": 10
   },
   {
-   "question": "[25-2 27번 · 파두] 장내세균에 의해 rhein anthrone으로 바뀌어 사하 작용하는 대황 배당체은?",
+   "question": "[25-2 15번 · 성분] 부자 higenamine의 성분 계열과 작용이 맞는 것은?",
    "choices": [
-    "Crocin",
-    "Phorbol ester",
-    "Emodin",
-    "Sennoside A",
-    "Berberine"
+    "benzylisoquinoline — 강심(β 작용약 유사)",
+    "diterpenoid alkaloid — 강심",
+    "protoberberine — 지사",
+    "tropane — 부교감신경 차단",
+    "indole — 혈압강하"
    ],
-   "answer": "Sennoside A",
-   "explanation": "dianthrone 배당체\n\n보기 풀이\n• Crocin → 파두와 무관\n• Phorbol ester → 파두 = 대극과, 강한 사하·발암 촉진\n• Emodin → 사하 계열\n• Sennoside A ✔ → dianthrone 배당체\n• Berberine → 항균·정장지사\n\n핵심: 파두 phorbol ester(발암 촉진) / 대황 sennoside → rhein anthrone / emodin anthraquinone",
+   "answer": "benzylisoquinoline — 강심(β 작용약 유사)",
+   "explanation": "부자의 강심 성분\n\n보기 풀이\n• benzylisoquinoline — 강심(β 작용약 유사) ✔ → 부자의 강심 성분\n• diterpenoid alkaloid — 강심 → aconitine류는 diterpenoid지만 독성·진통 성분\n• protoberberine — 지사 → 황련 berberine\n• tropane — 부교감신경 차단 → 가지과 atropine\n• indole — 혈압강하 → 인도사목 reserpine\n\n핵심: 부자: higenamine(benzylisoquinoline) = 강심 / aconitine류(diterpenoid) = 독성·진통",
    "id": 11
   },
   {
-   "question": "[25-2 27번 · 파두] 사프란·치자의 노란 carotenoid 색소 ⓘ은?",
+   "question": "[25-2 15번 · 성분] Pulsatillae Radix의 생약명(기원식물)은?",
    "choices": [
-    "Crocin",
-    "Phorbol ester",
-    "Emodin",
-    "Sennoside A",
-    "Berberine"
+    "부자 (오두)",
+    "자근 (지치)",
+    "백두옹 (할미꽃)",
+    "대산 (마늘)",
+    "황금"
    ],
-   "answer": "Crocin",
-   "explanation": "파두와 무관\n\n보기 풀이\n• Crocin ✔ → 파두와 무관\n• Phorbol ester → 파두 = 대극과, 강한 사하·발암 촉진\n• Emodin → 사하 계열\n• Sennoside A → dianthrone 배당체\n• Berberine → 항균·정장지사\n\n핵심: 파두 phorbol ester(발암 촉진) / 대황 sennoside → rhein anthrone / emodin anthraquinone",
+   "answer": "백두옹 (할미꽃)",
+   "explanation": "Pulsatillae Radix — 미나리아재비과\n\n보기 풀이\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 백두옹 (할미꽃) ✔ → Pulsatillae Radix — 미나리아재비과\n• 대산 (마늘) → Allii Bulbus — 백합과\n• 황금 → Scutellariae Radix — 꿀풀과\n\n핵심: Pulsatillae Radix = 백두옹 (할미꽃, 미나리아재비과)",
    "id": 12
   },
   {
-   "question": "[25-2 27번 · 파두] 대극의 과명으로 옳은 것은?",
+   "question": "[25-2 15번 · 성분] Allii Bulbus의 생약명(기원식물)은?",
    "choices": [
-    "Euphorbiaceae",
-    "Rubiaceae",
-    "Leguminosae",
-    "Rosaceae",
-    "Polygonaceae"
+    "부자 (오두)",
+    "자근 (지치)",
+    "백두옹 (할미꽃)",
+    "대산 (마늘)",
+    "황금"
    ],
-   "answer": "Euphorbiaceae",
-   "explanation": "대극과 — 대극·파두\n\n보기 풀이\n• Euphorbiaceae ✔ → 대극과 — 대극·파두\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Polygonaceae → 마디풀과 — 하수오·대황\n\n핵심: 대극 = 대극과 Euphorbiaceae",
+   "answer": "대산 (마늘)",
+   "explanation": "Allii Bulbus — 백합과\n\n보기 풀이\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 백두옹 (할미꽃) → Pulsatillae Radix — 미나리아재비과\n• 대산 (마늘) ✔ → Allii Bulbus — 백합과\n• 황금 → Scutellariae Radix — 꿀풀과\n\n핵심: Allii Bulbus = 대산 (마늘, 백합과)",
    "id": 13
   },
   {
-   "question": "[25-2 27번 · 파두] 파두의 과명으로 옳은 것은?",
+   "question": "[25-2 15번 · 성분] Aconiti Lateralis Radix Preparata의 생약명(기원식물)은?",
    "choices": [
-    "Euphorbiaceae",
-    "Rubiaceae",
-    "Leguminosae",
-    "Rosaceae",
-    "Polygonaceae"
+    "부자 (오두)",
+    "자근 (지치)",
+    "백두옹 (할미꽃)",
+    "대산 (마늘)",
+    "황금"
    ],
-   "answer": "Euphorbiaceae",
-   "explanation": "대극과 — 대극·파두\n\n보기 풀이\n• Euphorbiaceae ✔ → 대극과 — 대극·파두\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Polygonaceae → 마디풀과 — 하수오·대황\n\n핵심: 파두 = 대극과 Euphorbiaceae",
+   "answer": "부자 (오두)",
+   "explanation": "Aconiti Lateralis Radix Preparata — 미나리아재비과\n\n보기 풀이\n• 부자 (오두) ✔ → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 백두옹 (할미꽃) → Pulsatillae Radix — 미나리아재비과\n• 대산 (마늘) → Allii Bulbus — 백합과\n• 황금 → Scutellariae Radix — 꿀풀과\n\n핵심: Aconiti Lateralis Radix Preparata = 부자 (오두, 미나리아재비과)",
    "id": 14
   },
   {
-   "question": "[25-2 27번 · 파두] Crotonis Semen의 생약명(기원식물)은?",
+   "question": "[25-2 15번 · 성분] Scutellariae Radix의 생약명(기원식물)은?",
    "choices": [
-    "파두",
-    "대황 (장엽대황)",
-    "하수오",
-    "결명자 (결명차)",
-    "황련"
+    "부자 (오두)",
+    "자근 (지치)",
+    "백두옹 (할미꽃)",
+    "대산 (마늘)",
+    "황금"
    ],
-   "answer": "파두",
-   "explanation": "Crotonis Semen — 대극과\n\n보기 풀이\n• 파두 ✔ → Crotonis Semen — 대극과\n• 대황 (장엽대황) → Rhei Radix et Rhizoma — 마디풀과\n• 하수오 → Polygoni Multiflori Radix — 마디풀과\n• 결명자 (결명차) → Cassiae Semen — 콩과\n• 황련 → Coptidis Rhizoma — 미나리아재비과\n\n핵심: Crotonis Semen = 파두 (파두, 대극과)",
+   "answer": "황금",
+   "explanation": "Scutellariae Radix — 꿀풀과\n\n보기 풀이\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 백두옹 (할미꽃) → Pulsatillae Radix — 미나리아재비과\n• 대산 (마늘) → Allii Bulbus — 백합과\n• 황금 ✔ → Scutellariae Radix — 꿀풀과\n\n핵심: Scutellariae Radix = 황금 (황금, 꿀풀과)",
    "id": 15
-  },
-  {
-   "question": "[25-2 27번 · 파두] Rhei Radix et Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "파두",
-    "대황 (장엽대황)",
-    "하수오",
-    "결명자 (결명차)",
-    "황련"
-   ],
-   "answer": "대황 (장엽대황)",
-   "explanation": "Rhei Radix et Rhizoma — 마디풀과\n\n보기 풀이\n• 파두 → Crotonis Semen — 대극과\n• 대황 (장엽대황) ✔ → Rhei Radix et Rhizoma — 마디풀과\n• 하수오 → Polygoni Multiflori Radix — 마디풀과\n• 결명자 (결명차) → Cassiae Semen — 콩과\n• 황련 → Coptidis Rhizoma — 미나리아재비과\n\n핵심: Rhei Radix et Rhizoma = 대황 (장엽대황, 마디풀과)",
-   "id": 16
-  },
-  {
-   "question": "[25-2 27번 · 파두] Polygoni Multiflori Radix의 생약명(기원식물)은?",
-   "choices": [
-    "파두",
-    "대황 (장엽대황)",
-    "하수오",
-    "결명자 (결명차)",
-    "황련"
-   ],
-   "answer": "하수오",
-   "explanation": "Polygoni Multiflori Radix — 마디풀과\n\n보기 풀이\n• 파두 → Crotonis Semen — 대극과\n• 대황 (장엽대황) → Rhei Radix et Rhizoma — 마디풀과\n• 하수오 ✔ → Polygoni Multiflori Radix — 마디풀과\n• 결명자 (결명차) → Cassiae Semen — 콩과\n• 황련 → Coptidis Rhizoma — 미나리아재비과\n\n핵심: Polygoni Multiflori Radix = 하수오 (하수오, 마디풀과)",
-   "id": 17
-  },
-  {
-   "question": "[25-2 28번 · 성분 계열] 방풍의 cimifugin·5-O-methylvisamminoside의 성분 계열은?",
-   "choices": [
-    "benzylisoquinoline alk.",
-    "chromone",
-    "phenanthrene alk.",
-    "protoberberine alk.",
-    "β-carboline alk."
-   ],
-   "answer": "chromone",
-   "explanation": "승마·방풍 = chromone\n\n보기 풀이\n• benzylisoquinoline alk. → 강심(higenamine)\n• chromone ✔ → 승마·방풍 = chromone\n• phenanthrene alk. → 방기 — 소염·진통(관절수종)\n• protoberberine alk. → 지사·항균\n• β-carboline alk. → 범위 생약과 무관\n\n핵심: chromone = 승마·방풍 / protoberberine = 황련계 / benzylisoquinoline = higenamine / phenanthrene = sinomenine",
-   "id": 18
-  },
-  {
-   "question": "[25-2 28번 · 성분 계열] 황련·히드라스티스근·칼룸바의 berberine·palmatine의 성분 계열은?",
-   "choices": [
-    "benzylisoquinoline alk.",
-    "chromone",
-    "phenanthrene alk.",
-    "protoberberine alk.",
-    "β-carboline alk."
-   ],
-   "answer": "protoberberine alk.",
-   "explanation": "지사·항균\n\n보기 풀이\n• benzylisoquinoline alk. → 강심(higenamine)\n• chromone → 승마·방풍 = chromone\n• phenanthrene alk. → 방기 — 소염·진통(관절수종)\n• protoberberine alk. ✔ → 지사·항균\n• β-carboline alk. → 범위 생약과 무관\n\n핵심: chromone = 승마·방풍 / protoberberine = 황련계 / benzylisoquinoline = higenamine / phenanthrene = sinomenine",
-   "id": 19
-  },
-  {
-   "question": "[25-2 28번 · 성분 계열] indole 고리에 pyridine 고리가 붙은 알칼로이드(harmine 등) ⓘ의 성분 계열은?",
-   "choices": [
-    "benzylisoquinoline alk.",
-    "chromone",
-    "phenanthrene alk.",
-    "protoberberine alk.",
-    "β-carboline alk."
-   ],
-   "answer": "β-carboline alk.",
-   "explanation": "범위 생약과 무관\n\n보기 풀이\n• benzylisoquinoline alk. → 강심(higenamine)\n• chromone → 승마·방풍 = chromone\n• phenanthrene alk. → 방기 — 소염·진통(관절수종)\n• protoberberine alk. → 지사·항균\n• β-carboline alk. ✔ → 범위 생약과 무관\n\n핵심: chromone = 승마·방풍 / protoberberine = 황련계 / benzylisoquinoline = higenamine / phenanthrene = sinomenine",
-   "id": 20
-  },
-  {
-   "question": "[25-2 28번 · 성분 계열] 부자 higenamine·연자육 armepavine의 성분 계열은?",
-   "choices": [
-    "benzylisoquinoline alk.",
-    "chromone",
-    "phenanthrene alk.",
-    "protoberberine alk.",
-    "β-carboline alk."
-   ],
-   "answer": "benzylisoquinoline alk.",
-   "explanation": "강심(higenamine)\n\n보기 풀이\n• benzylisoquinoline alk. ✔ → 강심(higenamine)\n• chromone → 승마·방풍 = chromone\n• phenanthrene alk. → 방기 — 소염·진통(관절수종)\n• protoberberine alk. → 지사·항균\n• β-carboline alk. → 범위 생약과 무관\n\n핵심: chromone = 승마·방풍 / protoberberine = 황련계 / benzylisoquinoline = higenamine / phenanthrene = sinomenine",
-   "id": 21
-  },
-  {
-   "question": "[25-2 28번 · 성분 계열] 방기 sinomenine(morphinan 골격)의 성분 계열은?",
-   "choices": [
-    "benzylisoquinoline alk.",
-    "chromone",
-    "phenanthrene alk.",
-    "protoberberine alk.",
-    "β-carboline alk."
-   ],
-   "answer": "phenanthrene alk.",
-   "explanation": "방기 — 소염·진통(관절수종)\n\n보기 풀이\n• benzylisoquinoline alk. → 강심(higenamine)\n• chromone → 승마·방풍 = chromone\n• phenanthrene alk. ✔ → 방기 — 소염·진통(관절수종)\n• protoberberine alk. → 지사·항균\n• β-carboline alk. → 범위 생약과 무관\n\n핵심: chromone = 승마·방풍 / protoberberine = 황련계 / benzylisoquinoline = higenamine / phenanthrene = sinomenine",
-   "id": 22
-  },
-  {
-   "question": "[25-2 28번 · 성분 계열] 방풍의 과명으로 옳은 것은?",
-   "choices": [
-    "Ranunculaceae",
-    "Umbelliferae",
-    "Menispermaceae",
-    "Nymphaeaceae",
-    "Rubiaceae"
-   ],
-   "answer": "Umbelliferae",
-   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n\n핵심: 방풍 = 산형과 Umbelliferae",
-   "id": 23
-  },
-  {
-   "question": "[25-2 28번 · 성분 계열] 방기의 과명으로 옳은 것은?",
-   "choices": [
-    "Ranunculaceae",
-    "Umbelliferae",
-    "Menispermaceae",
-    "Nymphaeaceae",
-    "Rubiaceae"
-   ],
-   "answer": "Menispermaceae",
-   "explanation": "방기과 — 칼룸바·방기\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Menispermaceae ✔ → 방기과 — 칼룸바·방기\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n\n핵심: 방기 = 방기과 Menispermaceae",
-   "id": 24
-  },
-  {
-   "question": "[25-2 28번 · 반대 방향] visnagin·cimifugin·visamminol(chromone)을 가진 미나리아재비과 생약은?",
-   "choices": [
-    "승마",
-    "황련",
-    "위령선",
-    "백두옹",
-    "히드라스티스근"
-   ],
-   "answer": "승마",
-   "explanation": "미나리아재비과\n\n보기 풀이\n• 승마 ✔ → 미나리아재비과\n• 황련 → 미나리아재비과\n• 위령선 → 미나리아재비과\n• 백두옹 → 미나리아재비과\n• 히드라스티스근 → 미나리아재비과\n\n핵심: 승마 = 미나리아재비과인데 chromone(방풍과 같은 계열)",
-   "id": 25
   }
  ]
 }

@@ -1,319 +1,332 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-20",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 20 · 72~81번 (24문항)",
+ "title": "2025-2 기말 개념화 20 · 42~44번 (25문항)",
  "questions": [
   {
-   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
+   "question": "[25-2 42~43번 · 기원식물] 기원식물이 Scutellaria baicalensis인 생약은?",
    "choices": [
-    "길경",
-    "백부근",
-    "황기",
-    "백자인",
-    "당삼"
+    "반하",
+    "대산",
+    "황금",
+    "백출",
+    "여로"
    ],
-   "answer": "백부근",
-   "explanation": "백부근 — Stemona 알칼로이드 — 이·회충\n\n보기 풀이\n• 길경 → 길경 — 거담\n• 백부근 ✔ → 백부근 — Stemona 알칼로이드 — 이·회충\n• 황기 → 황기 — 지한·강장\n• 백자인 → 백자인 — 진정·완하\n• 당삼 → 당삼 — 강장\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
+   "answer": "황금",
+   "explanation": "꿀풀과\n\n보기 풀이\n• 반하 → 천남성과\n• 대산 → 백합과(마늘)\n• 황금 ✔ → 꿀풀과\n• 백출 → 국화과(삽주) — A. macrocephala도 백출\n• 여로 → 백합과 — 살충\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 1
   },
   {
-   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
+   "question": "[25-2 42~43번 · 기원식물] 기원식물이 Atractylodes japonica인 생약은?",
    "choices": [
-    "방풍",
-    "여로",
-    "당삼",
-    "백자인",
-    "황기"
+    "반하",
+    "대산",
+    "황금",
+    "백출",
+    "여로"
    ],
-   "answer": "여로",
-   "explanation": "여로 — veratramine — 살충\n\n보기 풀이\n• 방풍 → 방풍 — 발한·해열·진통\n• 여로 ✔ → 여로 — veratramine — 살충\n• 당삼 → 당삼 — 강장\n• 백자인 → 백자인 — 진정·완하\n• 황기 → 황기 — 지한·강장\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
+   "answer": "백출",
+   "explanation": "국화과(삽주) — A. macrocephala도 백출\n\n보기 풀이\n• 반하 → 천남성과\n• 대산 → 백합과(마늘)\n• 황금 → 꿀풀과\n• 백출 ✔ → 국화과(삽주) — A. macrocephala도 백출\n• 여로 → 백합과 — 살충\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 2
   },
   {
-   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
+   "question": "[25-2 42~43번 · 기원식물] 기원식물이 Pinellia ternata인 생약은?",
    "choices": [
-    "당삼",
-    "황기",
-    "고삼",
-    "방풍",
-    "길경"
+    "반하",
+    "대산",
+    "황금",
+    "백출",
+    "여로"
    ],
-   "answer": "고삼",
-   "explanation": "고삼 — matrine — 구충·살충\n\n보기 풀이\n• 당삼 → 당삼 — 강장\n• 황기 → 황기 — 지한·강장\n• 고삼 ✔ → 고삼 — matrine — 구충·살충\n• 방풍 → 방풍 — 발한·해열·진통\n• 길경 → 길경 — 거담\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
+   "answer": "반하",
+   "explanation": "천남성과\n\n보기 풀이\n• 반하 ✔ → 천남성과\n• 대산 → 백합과(마늘)\n• 황금 → 꿀풀과\n• 백출 → 국화과(삽주) — A. macrocephala도 백출\n• 여로 → 백합과 — 살충\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 3
   },
   {
-   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
+   "question": "[25-2 42~43번 · 기원식물] 기원식물이 Veratrum nigrum인 생약은?",
    "choices": [
-    "방풍",
-    "데리스근",
-    "황기",
-    "갈근",
-    "당삼"
+    "반하",
+    "대산",
+    "황금",
+    "백출",
+    "여로"
    ],
-   "answer": "데리스근",
-   "explanation": "데리스근 — rotenone — 살충\n\n보기 풀이\n• 방풍 → 방풍 — 발한·해열·진통\n• 데리스근 ✔ → 데리스근 — rotenone — 살충\n• 황기 → 황기 — 지한·강장\n• 갈근 → 갈근 — 발한·해열\n• 당삼 → 당삼 — 강장\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
+   "answer": "여로",
+   "explanation": "백합과 — 살충\n\n보기 풀이\n• 반하 → 천남성과\n• 대산 → 백합과(마늘)\n• 황금 → 꿀풀과\n• 백출 → 국화과(삽주) — A. macrocephala도 백출\n• 여로 ✔ → 백합과 — 살충\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 4
   },
   {
-   "question": "[25-2 72번 · 살충] chromone(cimifugin)을 가진 생약은?",
+   "question": "[25-2 42~43번 · 기원식물] 기원식물이 Allium sativum인 생약은?",
    "choices": [
-    "여로",
-    "고삼",
-    "데리스근",
-    "백부근",
-    "방풍"
+    "반하",
+    "대산",
+    "황금",
+    "백출",
+    "여로"
    ],
-   "answer": "방풍",
-   "explanation": "산형과\n\n보기 풀이\n• 여로 → 백합과\n• 고삼 → 콩과\n• 데리스근 → 콩과\n• 백부근 → 백부과\n• 방풍 ✔ → 산형과\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   "answer": "대산",
+   "explanation": "백합과(마늘)\n\n보기 풀이\n• 반하 → 천남성과\n• 대산 ✔ → 백합과(마늘)\n• 황금 → 꿀풀과\n• 백출 → 국화과(삽주) — A. macrocephala도 백출\n• 여로 → 백합과 — 살충\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 5
   },
   {
-   "question": "[25-2 72번 · 살충] rotenone을 가진 생약은?",
+   "question": "[25-2 42~43번 · 기원식물] 다음 중 대산에 대한 설명으로 옳은 것은?",
    "choices": [
-    "여로",
-    "고삼",
-    "데리스근",
-    "백부근",
-    "방풍"
+    "Pinellia ternata",
+    "Allium sativum",
+    "Scutellaria baicalensis",
+    "Atractylodes japonica",
+    "Veratrum nigrum"
    ],
-   "answer": "데리스근",
-   "explanation": "콩과\n\n보기 풀이\n• 여로 → 백합과\n• 고삼 → 콩과\n• 데리스근 ✔ → 콩과\n• 백부근 → 백부과\n• 방풍 → 산형과\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   "answer": "Allium sativum",
+   "explanation": "대산 — 백합과(마늘)\n\n보기 풀이\n• Pinellia ternata → 반하 — 천남성과\n• Allium sativum ✔ → 대산 — 백합과(마늘)\n• Scutellaria baicalensis → 황금 — 꿀풀과\n• Atractylodes japonica → 백출 — 국화과(삽주) — A. macrocephala도 백출\n• Veratrum nigrum → 여로 — 백합과 — 살충\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 6
   },
   {
-   "question": "[25-2 72번 · 살충] Stemona 알칼로이드을 가진 생약은?",
+   "question": "[25-2 42~43번 · 기원식물] 다음 중 백출에 대한 설명으로 옳은 것은?",
    "choices": [
-    "여로",
-    "고삼",
-    "데리스근",
-    "백부근",
-    "방풍"
+    "Pinellia ternata",
+    "Allium sativum",
+    "Scutellaria baicalensis",
+    "Atractylodes japonica",
+    "Veratrum nigrum"
    ],
-   "answer": "백부근",
-   "explanation": "백부과\n\n보기 풀이\n• 여로 → 백합과\n• 고삼 → 콩과\n• 데리스근 → 콩과\n• 백부근 ✔ → 백부과\n• 방풍 → 산형과\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   "answer": "Atractylodes japonica",
+   "explanation": "백출 — 국화과(삽주) — A. macrocephala도 백출\n\n보기 풀이\n• Pinellia ternata → 반하 — 천남성과\n• Allium sativum → 대산 — 백합과(마늘)\n• Scutellaria baicalensis → 황금 — 꿀풀과\n• Atractylodes japonica ✔ → 백출 — 국화과(삽주) — A. macrocephala도 백출\n• Veratrum nigrum → 여로 — 백합과 — 살충\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 7
   },
   {
-   "question": "[25-2 72번 · 살충] veratramine을 가진 생약은?",
+   "question": "[25-2 42~43번 · 기원식물] 다음 중 황금에 대한 설명으로 옳은 것은?",
    "choices": [
-    "여로",
-    "고삼",
-    "데리스근",
-    "백부근",
-    "방풍"
+    "Pinellia ternata",
+    "Allium sativum",
+    "Scutellaria baicalensis",
+    "Atractylodes japonica",
+    "Veratrum nigrum"
    ],
-   "answer": "여로",
-   "explanation": "백합과\n\n보기 풀이\n• 여로 ✔ → 백합과\n• 고삼 → 콩과\n• 데리스근 → 콩과\n• 백부근 → 백부과\n• 방풍 → 산형과\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   "answer": "Scutellaria baicalensis",
+   "explanation": "황금 — 꿀풀과\n\n보기 풀이\n• Pinellia ternata → 반하 — 천남성과\n• Allium sativum → 대산 — 백합과(마늘)\n• Scutellaria baicalensis ✔ → 황금 — 꿀풀과\n• Atractylodes japonica → 백출 — 국화과(삽주) — A. macrocephala도 백출\n• Veratrum nigrum → 여로 — 백합과 — 살충\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 8
   },
   {
-   "question": "[25-2 72번 · 살충] matrine을 가진 생약은?",
+   "question": "[25-2 42~43번 · 기원식물] 다음 중 여로에 대한 설명으로 옳은 것은?",
    "choices": [
-    "여로",
-    "고삼",
-    "데리스근",
-    "백부근",
-    "방풍"
+    "Pinellia ternata",
+    "Allium sativum",
+    "Scutellaria baicalensis",
+    "Atractylodes japonica",
+    "Veratrum nigrum"
    ],
-   "answer": "고삼",
-   "explanation": "콩과\n\n보기 풀이\n• 여로 → 백합과\n• 고삼 ✔ → 콩과\n• 데리스근 → 콩과\n• 백부근 → 백부과\n• 방풍 → 산형과\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   "answer": "Veratrum nigrum",
+   "explanation": "여로 — 백합과 — 살충\n\n보기 풀이\n• Pinellia ternata → 반하 — 천남성과\n• Allium sativum → 대산 — 백합과(마늘)\n• Scutellaria baicalensis → 황금 — 꿀풀과\n• Atractylodes japonica → 백출 — 국화과(삽주) — A. macrocephala도 백출\n• Veratrum nigrum ✔ → 여로 — 백합과 — 살충\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 9
   },
   {
-   "question": "[25-2 72번 · 과명] 백부근의 과명으로 옳은 것은?",
+   "question": "[25-2 42~43번 · 기원식물] 다음 중 반하에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Liliaceae",
-    "Leguminosae",
-    "Stemonaceae",
-    "Umbelliferae",
-    "Linaceae"
+    "Pinellia ternata",
+    "Allium sativum",
+    "Scutellaria baicalensis",
+    "Atractylodes japonica",
+    "Veratrum nigrum"
    ],
-   "answer": "Stemonaceae",
-   "explanation": "백부과 — 백부근\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Stemonaceae ✔ → 백부과 — 백부근\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Linaceae → 아마과 — 아마인\n\n핵심: 백부근 = 백부과 Stemonaceae",
+   "answer": "Pinellia ternata",
+   "explanation": "반하 — 천남성과\n\n보기 풀이\n• Pinellia ternata ✔ → 반하 — 천남성과\n• Allium sativum → 대산 — 백합과(마늘)\n• Scutellaria baicalensis → 황금 — 꿀풀과\n• Atractylodes japonica → 백출 — 국화과(삽주) — A. macrocephala도 백출\n• Veratrum nigrum → 여로 — 백합과 — 살충\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 10
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] sinomenine — 관절수종 소염진통·이뇨에 해당하는 생약은?",
+   "question": "[25-2 42~43번 · 기원식물] 창출(Atractylodis Rhizoma)의 기원식물 2개로 옳은 것은?",
    "choices": [
-    "대산",
-    "반하",
-    "방기",
-    "대황",
-    "맥문동"
+    "A. lancea · A. chinensis",
+    "A. japonica · A. macrocephala",
+    "A. lancea · A. japonica",
+    "A. chinensis · A. macrocephala",
+    "A. japonica · A. chinensis"
    ],
-   "answer": "방기",
-   "explanation": "방기과\n\n보기 풀이\n• 대산 → 백합과(마늘)\n• 반하 → 천남성과\n• 방기 ✔ → 방기과\n• 대황 → 마디풀과\n• 맥문동 → 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
+   "answer": "A. lancea · A. chinensis",
+   "explanation": "모창출 · 북창출\n\n보기 풀이\n• A. lancea · A. chinensis ✔ → 모창출 · 북창출\n• A. japonica · A. macrocephala → 둘 다 백출\n• A. lancea · A. japonica → A. japonica는 백출(삽주)\n• A. chinensis · A. macrocephala → A. macrocephala는 백출\n• A. japonica · A. chinensis → A. japonica는 백출(삽주)\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 11
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] allicin — 건위·살균·구충에 해당하는 생약은?",
+   "question": "[25-2 42~43번 · 과명] 여로의 과명으로 옳은 것은?",
    "choices": [
-    "대산",
-    "반하",
-    "방기",
-    "대황",
-    "맥문동"
+    "Araceae",
+    "Liliaceae",
+    "Labiatae",
+    "Compositae",
+    "Araliaceae"
    ],
-   "answer": "대산",
-   "explanation": "백합과(마늘)\n\n보기 풀이\n• 대산 ✔ → 백합과(마늘)\n• 반하 → 천남성과\n• 방기 → 방기과\n• 대황 → 마디풀과\n• 맥문동 → 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
+   "answer": "Liliaceae",
+   "explanation": "백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n보기 풀이\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Liliaceae ✔ → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Compositae → 국화과 — 목향·백출·창출\n• Araliaceae → 두릅나무과 — 독활·삼칠·인삼·홍삼\n\n핵심: 여로 = 백합과 Liliaceae",
    "id": 12
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] ophiopogonin(steroidal saponin) — 진해·거담에 해당하는 생약은?",
+   "question": "[25-2 42~43번 · 과명] 창출의 과명으로 옳은 것은?",
    "choices": [
-    "대산",
-    "반하",
-    "방기",
-    "대황",
-    "맥문동"
+    "Araceae",
+    "Liliaceae",
+    "Labiatae",
+    "Compositae",
+    "Araliaceae"
    ],
-   "answer": "맥문동",
-   "explanation": "백합과\n\n보기 풀이\n• 대산 → 백합과(마늘)\n• 반하 → 천남성과\n• 방기 → 방기과\n• 대황 → 마디풀과\n• 맥문동 ✔ → 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
+   "answer": "Compositae",
+   "explanation": "국화과 — 목향·백출·창출\n\n보기 풀이\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Compositae ✔ → 국화과 — 목향·백출·창출\n• Araliaceae → 두릅나무과 — 독활·삼칠·인삼·홍삼\n\n핵심: 창출 = 국화과 Compositae",
    "id": 13
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] sennoside — 사하에 해당하는 생약은?",
+   "question": "[25-2 42~43번 · 과명] 백출의 과명으로 옳은 것은?",
    "choices": [
-    "대산",
-    "반하",
-    "방기",
-    "대황",
-    "맥문동"
+    "Araceae",
+    "Liliaceae",
+    "Labiatae",
+    "Compositae",
+    "Araliaceae"
    ],
-   "answer": "대황",
-   "explanation": "마디풀과\n\n보기 풀이\n• 대산 → 백합과(마늘)\n• 반하 → 천남성과\n• 방기 → 방기과\n• 대황 ✔ → 마디풀과\n• 맥문동 → 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
+   "answer": "Compositae",
+   "explanation": "국화과 — 목향·백출·창출\n\n보기 풀이\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Compositae ✔ → 국화과 — 목향·백출·창출\n• Araliaceae → 두릅나무과 — 독활·삼칠·인삼·홍삼\n\n핵심: 백출 = 국화과 Compositae",
    "id": 14
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] 소반하탕의 진토 — 생것은 아린 맛·구토 자극에 해당하는 생약은?",
+   "question": "[25-2 44번 · 성분] chromone(cimifugin 등)을 가진 생약은?",
    "choices": [
-    "대산",
-    "반하",
-    "방기",
-    "대황",
-    "맥문동"
+    "방풍",
+    "해방풍",
+    "향부자",
+    "현호색",
+    "히드라스티스근"
    ],
-   "answer": "반하",
-   "explanation": "천남성과\n\n보기 풀이\n• 대산 → 백합과(마늘)\n• 반하 ✔ → 천남성과\n• 방기 → 방기과\n• 대황 → 마디풀과\n• 맥문동 → 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
+   "answer": "방풍",
+   "explanation": "산형과\n\n보기 풀이\n• 방풍 ✔ → 산형과\n• 해방풍 → 산형과(갯방풍)\n• 향부자 → 사초과 — 항말라리아·부인과\n• 현호색 → 양귀비과\n• 히드라스티스근 → 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 15
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] 반하의 과명으로 옳은 것은?",
+   "question": "[25-2 44번 · 성분] hydrastine을 가진 생약은?",
    "choices": [
-    "Liliaceae",
-    "Araceae",
-    "Menispermaceae",
-    "Polygonaceae",
-    "Ranunculaceae"
+    "방풍",
+    "해방풍",
+    "향부자",
+    "현호색",
+    "히드라스티스근"
    ],
-   "answer": "Araceae",
-   "explanation": "천남성과 — 반하·석창포·천남성\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Araceae ✔ → 천남성과 — 반하·석창포·천남성\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n핵심: 반하 = 천남성과 Araceae",
+   "answer": "히드라스티스근",
+   "explanation": "미나리아재비과\n\n보기 풀이\n• 방풍 → 산형과\n• 해방풍 → 산형과(갯방풍)\n• 향부자 → 사초과 — 항말라리아·부인과\n• 현호색 → 양귀비과\n• 히드라스티스근 ✔ → 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 16
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] 맥문동의 과명으로 옳은 것은?",
+   "question": "[25-2 44번 · 성분] polyacetylene(falcarindiol)을 가진 생약은?",
    "choices": [
-    "Liliaceae",
-    "Araceae",
-    "Menispermaceae",
-    "Polygonaceae",
-    "Ranunculaceae"
+    "방풍",
+    "해방풍",
+    "향부자",
+    "현호색",
+    "히드라스티스근"
    ],
-   "answer": "Liliaceae",
-   "explanation": "백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n보기 풀이\n• Liliaceae ✔ → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n핵심: 맥문동 = 백합과 Liliaceae",
+   "answer": "해방풍",
+   "explanation": "산형과(갯방풍)\n\n보기 풀이\n• 방풍 → 산형과\n• 해방풍 ✔ → 산형과(갯방풍)\n• 향부자 → 사초과 — 항말라리아·부인과\n• 현호색 → 양귀비과\n• 히드라스티스근 → 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 17
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] 대산의 과명으로 옳은 것은?",
+   "question": "[25-2 44번 · 성분] isoquinoline 알칼로이드 corydaline을 가진 생약은?",
    "choices": [
-    "Liliaceae",
-    "Araceae",
-    "Menispermaceae",
-    "Polygonaceae",
-    "Ranunculaceae"
+    "방풍",
+    "해방풍",
+    "향부자",
+    "현호색",
+    "히드라스티스근"
    ],
-   "answer": "Liliaceae",
-   "explanation": "백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n보기 풀이\n• Liliaceae ✔ → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n핵심: 대산 = 백합과 Liliaceae",
+   "answer": "현호색",
+   "explanation": "양귀비과\n\n보기 풀이\n• 방풍 → 산형과\n• 해방풍 → 산형과(갯방풍)\n• 향부자 → 사초과 — 항말라리아·부인과\n• 현호색 ✔ → 양귀비과\n• 히드라스티스근 → 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 18
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] 다음 중 백합과(Liliaceae) 생약은?",
+   "question": "[25-2 44번 · 성분] sesquiterpenoid cyperene·α-cyperone을 가진 생약은?",
    "choices": [
-    "Aconiti Tuber",
-    "Aconiti Ciliare Tuber",
-    "Corydalis Tuber",
-    "Liriopis seu Ophiopogonis Tuber",
-    "Pinelliae Tuber"
+    "방풍",
+    "해방풍",
+    "향부자",
+    "현호색",
+    "히드라스티스근"
    ],
-   "answer": "Liriopis seu Ophiopogonis Tuber",
-   "explanation": "맥문동 (맥문동) — 백합과\n\n보기 풀이\n• Aconiti Tuber → 천오 — 미나리아재비과\n• Aconiti Ciliare Tuber → 초오 — 미나리아재비과\n• Corydalis Tuber → 현호색 — 양귀비과\n• Liriopis seu Ophiopogonis Tuber ✔ → 맥문동 (맥문동) — 백합과\n• Pinelliae Tuber → 반하 — 천남성과\n\n핵심: 백합과(Liliaceae) = 대산·맥문동·천문동·지모·여로·토복령·황정·절패모·백합",
+   "answer": "향부자",
+   "explanation": "사초과 — 항말라리아·부인과\n\n보기 풀이\n• 방풍 → 산형과\n• 해방풍 → 산형과(갯방풍)\n• 향부자 ✔ → 사초과 — 항말라리아·부인과\n• 현호색 → 양귀비과\n• 히드라스티스근 → 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 19
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] 다음 중 백합과(Liliaceae) 생약은?",
+   "question": "[25-2 44번 · 성분] 다음 중 향부자에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Glehniae Radix cum Rhizoma",
-    "Veratri Rhizoma",
-    "Gentianae Luteae Radix et Rhizoma",
-    "Asari Radix et Rhizoma",
-    "Hydrastidis Rhizoma"
+    "chromone(cimifugin 등)",
+    "polyacetylene(falcarindiol)",
+    "sesquiterpenoid cyperene·α-cyperone",
+    "isoquinoline 알칼로이드 corydaline",
+    "hydrastine"
    ],
-   "answer": "Veratri Rhizoma",
-   "explanation": "여로 (여로) — 백합과\n\n보기 풀이\n• Glehniae Radix cum Rhizoma → 해방풍 — 산형과\n• Veratri Rhizoma ✔ → 여로 (여로) — 백합과\n• Gentianae Luteae Radix et Rhizoma → 겐티아나근 — 용담과\n• Asari Radix et Rhizoma → 세신 — 쥐방울덩굴과\n• Hydrastidis Rhizoma → 히드라스티스근 — 미나리아재비과\n\n핵심: 백합과(Liliaceae) = 대산·맥문동·천문동·지모·여로·토복령·황정·절패모·백합",
+   "answer": "sesquiterpenoid cyperene·α-cyperone",
+   "explanation": "향부자 — 사초과 — 항말라리아·부인과\n\n보기 풀이\n• chromone(cimifugin 등) → 방풍 — 산형과\n• polyacetylene(falcarindiol) → 해방풍 — 산형과(갯방풍)\n• sesquiterpenoid cyperene·α-cyperone ✔ → 향부자 — 사초과 — 항말라리아·부인과\n• isoquinoline 알칼로이드 corydaline → 현호색 — 양귀비과\n• hydrastine → 히드라스티스근 — 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 20
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] 다음 중 백합과(Liliaceae) 생약은?",
+   "question": "[25-2 44번 · 성분] 다음 중 방풍에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Anemarrhenae Rhizoma",
-    "Sinomeni Caulis et Rhizoma",
-    "Valerianae Radix et Rhizoma",
-    "Cnidii Rhizoma",
-    "Glehniae Radix cum Rhizoma"
+    "chromone(cimifugin 등)",
+    "polyacetylene(falcarindiol)",
+    "sesquiterpenoid cyperene·α-cyperone",
+    "isoquinoline 알칼로이드 corydaline",
+    "hydrastine"
    ],
-   "answer": "Anemarrhenae Rhizoma",
-   "explanation": "지모 (지모) — 백합과\n\n보기 풀이\n• Anemarrhenae Rhizoma ✔ → 지모 (지모) — 백합과\n• Sinomeni Caulis et Rhizoma → 방기 — 방기과\n• Valerianae Radix et Rhizoma → 길초근 — 마타리과\n• Cnidii Rhizoma → 천궁 — 산형과\n• Glehniae Radix cum Rhizoma → 해방풍 — 산형과\n\n핵심: 백합과(Liliaceae) = 대산·맥문동·천문동·지모·여로·토복령·황정·절패모·백합",
+   "answer": "chromone(cimifugin 등)",
+   "explanation": "방풍 — 산형과\n\n보기 풀이\n• chromone(cimifugin 등) ✔ → 방풍 — 산형과\n• polyacetylene(falcarindiol) → 해방풍 — 산형과(갯방풍)\n• sesquiterpenoid cyperene·α-cyperone → 향부자 — 사초과 — 항말라리아·부인과\n• isoquinoline 알칼로이드 corydaline → 현호색 — 양귀비과\n• hydrastine → 히드라스티스근 — 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 21
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] 다음 중 백합과(Liliaceae) 생약은?",
+   "question": "[25-2 44번 · 성분] 다음 중 현호색에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Atractylodis Rhizoma",
-    "Smilacis Rhizoma",
-    "Cimicifugae Rhizoma",
-    "Sinomeni Caulis et Rhizoma",
-    "Cnidii Rhizoma"
+    "chromone(cimifugin 등)",
+    "polyacetylene(falcarindiol)",
+    "sesquiterpenoid cyperene·α-cyperone",
+    "isoquinoline 알칼로이드 corydaline",
+    "hydrastine"
    ],
-   "answer": "Smilacis Rhizoma",
-   "explanation": "토복령 (청미래덩굴) — 백합과\n\n보기 풀이\n• Atractylodis Rhizoma → 창출 — 국화과\n• Smilacis Rhizoma ✔ → 토복령 (청미래덩굴) — 백합과\n• Cimicifugae Rhizoma → 승마 — 미나리아재비과\n• Sinomeni Caulis et Rhizoma → 방기 — 방기과\n• Cnidii Rhizoma → 천궁 — 산형과\n\n핵심: 백합과(Liliaceae) = 대산·맥문동·천문동·지모·여로·토복령·황정·절패모·백합",
+   "answer": "isoquinoline 알칼로이드 corydaline",
+   "explanation": "현호색 — 양귀비과\n\n보기 풀이\n• chromone(cimifugin 등) → 방풍 — 산형과\n• polyacetylene(falcarindiol) → 해방풍 — 산형과(갯방풍)\n• sesquiterpenoid cyperene·α-cyperone → 향부자 — 사초과 — 항말라리아·부인과\n• isoquinoline 알칼로이드 corydaline ✔ → 현호색 — 양귀비과\n• hydrastine → 히드라스티스근 — 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 22
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] 다음 중 백합과(Liliaceae) 생약은?",
+   "question": "[25-2 44번 · 성분] 다음 중 해방풍에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Asparagi Tuber",
-    "Aconiti Tuber",
-    "Aconiti Ciliare Tuber",
-    "Pinelliae Tuber",
-    "Corydalis Tuber"
+    "chromone(cimifugin 등)",
+    "polyacetylene(falcarindiol)",
+    "sesquiterpenoid cyperene·α-cyperone",
+    "isoquinoline 알칼로이드 corydaline",
+    "hydrastine"
    ],
-   "answer": "Asparagi Tuber",
-   "explanation": "천문동 (천문동) — 백합과\n\n보기 풀이\n• Asparagi Tuber ✔ → 천문동 (천문동) — 백합과\n• Aconiti Tuber → 천오 — 미나리아재비과\n• Aconiti Ciliare Tuber → 초오 — 미나리아재비과\n• Pinelliae Tuber → 반하 — 천남성과\n• Corydalis Tuber → 현호색 — 양귀비과\n\n핵심: 백합과(Liliaceae) = 대산·맥문동·천문동·지모·여로·토복령·황정·절패모·백합",
+   "answer": "polyacetylene(falcarindiol)",
+   "explanation": "해방풍 — 산형과(갯방풍)\n\n보기 풀이\n• chromone(cimifugin 등) → 방풍 — 산형과\n• polyacetylene(falcarindiol) ✔ → 해방풍 — 산형과(갯방풍)\n• sesquiterpenoid cyperene·α-cyperone → 향부자 — 사초과 — 항말라리아·부인과\n• isoquinoline 알칼로이드 corydaline → 현호색 — 양귀비과\n• hydrastine → 히드라스티스근 — 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 23
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] 다음 중 백합과(Liliaceae) 생약은?",
+   "question": "[25-2 44번 · 성분] 다음 중 히드라스티스근에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Ginseng Radix",
-    "Aconiti Ciliare Tuber",
-    "Peucedani Radix",
-    "Allii Bulbus",
-    "Glycyrrhizae Radix et Rhizoma"
+    "chromone(cimifugin 등)",
+    "polyacetylene(falcarindiol)",
+    "sesquiterpenoid cyperene·α-cyperone",
+    "isoquinoline 알칼로이드 corydaline",
+    "hydrastine"
    ],
-   "answer": "Allii Bulbus",
-   "explanation": "대산 (마늘) — 백합과\n\n보기 풀이\n• Ginseng Radix → 인삼 — 두릅나무과\n• Aconiti Ciliare Tuber → 초오 — 미나리아재비과\n• Peucedani Radix → 전호 — 산형과\n• Allii Bulbus ✔ → 대산 (마늘) — 백합과\n• Glycyrrhizae Radix et Rhizoma → 감초 — 콩과\n\n핵심: 백합과(Liliaceae) = 대산·맥문동·천문동·지모·여로·토복령·황정·절패모·백합",
+   "answer": "hydrastine",
+   "explanation": "히드라스티스근 — 미나리아재비과\n\n보기 풀이\n• chromone(cimifugin 등) → 방풍 — 산형과\n• polyacetylene(falcarindiol) → 해방풍 — 산형과(갯방풍)\n• sesquiterpenoid cyperene·α-cyperone → 향부자 — 사초과 — 항말라리아·부인과\n• isoquinoline 알칼로이드 corydaline → 현호색 — 양귀비과\n• hydrastine ✔ → 히드라스티스근 — 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 24
+  },
+  {
+   "question": "[25-2 44번 · 성분] Saposhnikoviae Radix의 생약명(기원식물)은?",
+   "choices": [
+    "방풍",
+    "해방풍 (갯방풍)",
+    "향부자",
+    "현호색 (연호색)",
+    "히드라스티스근 (히드라스티스)"
+   ],
+   "answer": "방풍",
+   "explanation": "Saposhnikoviae Radix — 산형과\n\n보기 풀이\n• 방풍 ✔ → Saposhnikoviae Radix — 산형과\n• 해방풍 (갯방풍) → Glehniae Radix cum Rhizoma — 산형과\n• 향부자 → Cyperi Rhizoma — 사초과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 히드라스티스근 (히드라스티스) → Hydrastidis Rhizoma — 미나리아재비과\n\n핵심: Saposhnikoviae Radix = 방풍 (방풍, 산형과)",
+   "id": 25
   }
  ]
 }

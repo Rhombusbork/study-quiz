@@ -1,354 +1,214 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-10",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 10 · 29~32번 (27문항)",
+ "title": "2025-2 기말 개념화 10 · 16~16번 (16문항)",
  "questions": [
   {
-   "question": "[25-2 29번 · 성분 계열] 천마의 gastrodin(4-hydroxybenzyl alcohol 배당체)의 성분 계열은?",
+   "question": "[25-2 16번 · protoberberine] Hydrastidis Rhizoma(히드라스티스근)의 성분이 아닌 것은?",
    "choices": [
-    "Saponin",
-    "Tannin",
-    "Lignan",
-    "Phenolic Glycoside",
-    "Alkaloid"
+    "hydrastine",
+    "berberine",
+    "canadine",
+    "falcarindiol"
    ],
-   "answer": "Phenolic Glycoside",
-   "explanation": "천마 = 난초과, 진경·진정\n\n보기 풀이\n• Saponin → 거담(길경)·지모 steroidal saponin\n• Tannin → ellagitannin\n• Lignan → lignan\n• Phenolic Glycoside ✔ → 천마 = 난초과, 진경·진정\n• Alkaloid → 질소 염기\n\n핵심: 천마 gastrodin = phenol 배당체 / 지유 sanguiin = tannin / 길경·지모 = saponin",
+   "answer": "falcarindiol",
+   "explanation": "해방풍 polyacetylene — 히드라스티스근 아님\n\n보기 풀이\n• hydrastine → 히드라스티스근 대표 알칼로이드\n• berberine → 히드라스티스근에도 있음(protoberberine)\n• canadine → 히드라스티스근 protoberberine\n• falcarindiol ✔ → 해방풍 polyacetylene — 히드라스티스근 아님\n\n핵심: protoberberine = 황련·히드라스티스근(+칼룸바 palmatine)",
    "id": 1
   },
   {
-   "question": "[25-2 29번 · 성분 계열] 현호색 corydaline·황련 berberine의 성분 계열은?",
+   "question": "[25-2 16번 · protoberberine] 성분이 berberine·palmatine·coptisine인 생약은?",
    "choices": [
-    "Saponin",
-    "Tannin",
-    "Lignan",
-    "Phenolic Glycoside",
-    "Alkaloid"
+    "히드라스티스근",
+    "해방풍",
+    "황련",
+    "개자",
+    "칼룸바"
    ],
-   "answer": "Alkaloid",
-   "explanation": "질소 염기\n\n보기 풀이\n• Saponin → 거담(길경)·지모 steroidal saponin\n• Tannin → ellagitannin\n• Lignan → lignan\n• Phenolic Glycoside → 천마 = 난초과, 진경·진정\n• Alkaloid ✔ → 질소 염기\n\n핵심: 천마 gastrodin = phenol 배당체 / 지유 sanguiin = tannin / 길경·지모 = saponin",
+   "answer": "황련",
+   "explanation": "미나리아재비과 — protoberberine\n\n보기 풀이\n• 히드라스티스근 → 미나리아재비과, 북아메리카\n• 해방풍 → 산형과 — 알칼로이드 없음\n• 황련 ✔ → 미나리아재비과 — protoberberine\n• 개자 → 십자화과 — 황 화합물\n• 칼룸바 → 방기과 — protoberberine, 아프리카\n\n핵심: protoberberine = 황련·히드라스티스근·칼룸바 / 해방풍 polyacetylene / 개자 glucosinolate",
    "id": 2
   },
   {
-   "question": "[25-2 29번 · 성분 계열] 아마인·전호·백두옹의 (deoxy)podophyllotoxin 계열의 성분 계열은?",
+   "question": "[25-2 16번 · protoberberine] 성분이 sinigrin(glucosinolate)인 생약은?",
    "choices": [
-    "Saponin",
-    "Tannin",
-    "Lignan",
-    "Phenolic Glycoside",
-    "Alkaloid"
+    "히드라스티스근",
+    "해방풍",
+    "황련",
+    "개자",
+    "칼룸바"
    ],
-   "answer": "Lignan",
-   "explanation": "lignan\n\n보기 풀이\n• Saponin → 거담(길경)·지모 steroidal saponin\n• Tannin → ellagitannin\n• Lignan ✔ → lignan\n• Phenolic Glycoside → 천마 = 난초과, 진경·진정\n• Alkaloid → 질소 염기\n\n핵심: 천마 gastrodin = phenol 배당체 / 지유 sanguiin = tannin / 길경·지모 = saponin",
+   "answer": "개자",
+   "explanation": "십자화과 — 황 화합물\n\n보기 풀이\n• 히드라스티스근 → 미나리아재비과, 북아메리카\n• 해방풍 → 산형과 — 알칼로이드 없음\n• 황련 → 미나리아재비과 — protoberberine\n• 개자 ✔ → 십자화과 — 황 화합물\n• 칼룸바 → 방기과 — protoberberine, 아프리카\n\n핵심: protoberberine = 황련·히드라스티스근·칼룸바 / 해방풍 polyacetylene / 개자 glucosinolate",
    "id": 3
   },
   {
-   "question": "[25-2 29번 · 성분 계열] 지유의 수렴·지혈 성분 sanguiin H-6의 성분 계열은?",
+   "question": "[25-2 16번 · protoberberine] 성분이 hydrastine·berberine·canadine인 생약은?",
    "choices": [
-    "Saponin",
-    "Tannin",
-    "Lignan",
-    "Phenolic Glycoside",
-    "Alkaloid"
+    "히드라스티스근",
+    "해방풍",
+    "황련",
+    "개자",
+    "칼룸바"
    ],
-   "answer": "Tannin",
-   "explanation": "ellagitannin\n\n보기 풀이\n• Saponin → 거담(길경)·지모 steroidal saponin\n• Tannin ✔ → ellagitannin\n• Lignan → lignan\n• Phenolic Glycoside → 천마 = 난초과, 진경·진정\n• Alkaloid → 질소 염기\n\n핵심: 천마 gastrodin = phenol 배당체 / 지유 sanguiin = tannin / 길경·지모 = saponin",
+   "answer": "히드라스티스근",
+   "explanation": "미나리아재비과, 북아메리카\n\n보기 풀이\n• 히드라스티스근 ✔ → 미나리아재비과, 북아메리카\n• 해방풍 → 산형과 — 알칼로이드 없음\n• 황련 → 미나리아재비과 — protoberberine\n• 개자 → 십자화과 — 황 화합물\n• 칼룸바 → 방기과 — protoberberine, 아프리카\n\n핵심: protoberberine = 황련·히드라스티스근·칼룸바 / 해방풍 polyacetylene / 개자 glucosinolate",
    "id": 4
   },
   {
-   "question": "[25-2 29번 · 성분 계열] 길경 platycodin·지모 timosaponin의 성분 계열은?",
+   "question": "[25-2 16번 · protoberberine] 성분이 falcarindiol(polyacetylene)·furanocoumarin인 생약은?",
    "choices": [
-    "Saponin",
-    "Tannin",
-    "Lignan",
-    "Phenolic Glycoside",
-    "Alkaloid"
+    "히드라스티스근",
+    "해방풍",
+    "황련",
+    "개자",
+    "칼룸바"
    ],
-   "answer": "Saponin",
-   "explanation": "거담(길경)·지모 steroidal saponin\n\n보기 풀이\n• Saponin ✔ → 거담(길경)·지모 steroidal saponin\n• Tannin → ellagitannin\n• Lignan → lignan\n• Phenolic Glycoside → 천마 = 난초과, 진경·진정\n• Alkaloid → 질소 염기\n\n핵심: 천마 gastrodin = phenol 배당체 / 지유 sanguiin = tannin / 길경·지모 = saponin",
+   "answer": "해방풍",
+   "explanation": "산형과 — 알칼로이드 없음\n\n보기 풀이\n• 히드라스티스근 → 미나리아재비과, 북아메리카\n• 해방풍 ✔ → 산형과 — 알칼로이드 없음\n• 황련 → 미나리아재비과 — protoberberine\n• 개자 → 십자화과 — 황 화합물\n• 칼룸바 → 방기과 — protoberberine, 아프리카\n\n핵심: protoberberine = 황련·히드라스티스근·칼룸바 / 해방풍 polyacetylene / 개자 glucosinolate",
    "id": 5
   },
   {
-   "question": "[25-2 29번 · 반대 방향] gastrodin(phenol 배당체)을 가진 생약은?",
+   "question": "[25-2 16번 · protoberberine] 성분이 palmatine·columbamine인 생약은?",
    "choices": [
-    "택사",
-    "천문동",
-    "천남성",
-    "천골",
-    "천마"
+    "히드라스티스근",
+    "해방풍",
+    "황련",
+    "개자",
+    "칼룸바"
    ],
-   "answer": "천마",
-   "explanation": "난초과\n\n보기 풀이\n• 택사 → 택사과\n• 천문동 → 백합과\n• 천남성 → 천남성과\n• 천골 → 수련과\n• 천마 ✔ → 난초과\n\n핵심: 천마(난초과) = gastrodin → 진정·진경",
+   "answer": "칼룸바",
+   "explanation": "방기과 — protoberberine, 아프리카\n\n보기 풀이\n• 히드라스티스근 → 미나리아재비과, 북아메리카\n• 해방풍 → 산형과 — 알칼로이드 없음\n• 황련 → 미나리아재비과 — protoberberine\n• 개자 → 십자화과 — 황 화합물\n• 칼룸바 ✔ → 방기과 — protoberberine, 아프리카\n\n핵심: protoberberine = 황련·히드라스티스근·칼룸바 / 해방풍 polyacetylene / 개자 glucosinolate",
    "id": 6
   },
   {
-   "question": "[25-2 30번 · 지황] 생지황에 가장 많은 당(4당류)은?",
+   "question": "[25-2 16번 · protoberberine] 다음 중 해방풍에 대한 설명으로 옳은 것은?",
    "choices": [
-    "mannitol",
-    "rehmannioside A, D",
-    "catalpol",
-    "stachyose",
-    "5-HMF"
+    "hydrastine·berberine·canadine",
+    "falcarindiol(polyacetylene)·furanocoumarin",
+    "berberine·palmatine·coptisine",
+    "sinigrin(glucosinolate)",
+    "palmatine·columbamine"
    ],
-   "answer": "stachyose",
-   "explanation": "찌면 분해되어 줄어듦\n\n보기 풀이\n• mannitol → 당알코올\n• rehmannioside A, D → iridoid 배당체 — 지표 아님\n• catalpol → 생지황 쪽 대표\n• stachyose ✔ → 찌면 분해되어 줄어듦\n• 5-HMF → 찔 때 당이 분해되어 생김\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표 0.1%)",
+   "answer": "falcarindiol(polyacetylene)·furanocoumarin",
+   "explanation": "해방풍 — 산형과 — 알칼로이드 없음\n\n보기 풀이\n• hydrastine·berberine·canadine → 히드라스티스근 — 미나리아재비과, 북아메리카\n• falcarindiol(polyacetylene)·furanocoumarin ✔ → 해방풍 — 산형과 — 알칼로이드 없음\n• berberine·palmatine·coptisine → 황련 — 미나리아재비과 — protoberberine\n• sinigrin(glucosinolate) → 개자 — 십자화과 — 황 화합물\n• palmatine·columbamine → 칼룸바 — 방기과 — protoberberine, 아프리카\n\n핵심: protoberberine = 황련·히드라스티스근·칼룸바 / 해방풍 polyacetylene / 개자 glucosinolate",
    "id": 7
   },
   {
-   "question": "[25-2 30번 · 지황] 생지황에 많고 찌면 줄어드는 대표 iridoid은?",
+   "question": "[25-2 16번 · protoberberine] 다음 중 개자에 대한 설명으로 옳은 것은?",
    "choices": [
-    "mannitol",
-    "rehmannioside A, D",
-    "catalpol",
-    "stachyose",
-    "5-HMF"
+    "hydrastine·berberine·canadine",
+    "falcarindiol(polyacetylene)·furanocoumarin",
+    "berberine·palmatine·coptisine",
+    "sinigrin(glucosinolate)",
+    "palmatine·columbamine"
    ],
-   "answer": "catalpol",
-   "explanation": "생지황 쪽 대표\n\n보기 풀이\n• mannitol → 당알코올\n• rehmannioside A, D → iridoid 배당체 — 지표 아님\n• catalpol ✔ → 생지황 쪽 대표\n• stachyose → 찌면 분해되어 줄어듦\n• 5-HMF → 찔 때 당이 분해되어 생김\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표 0.1%)",
+   "answer": "sinigrin(glucosinolate)",
+   "explanation": "개자 — 십자화과 — 황 화합물\n\n보기 풀이\n• hydrastine·berberine·canadine → 히드라스티스근 — 미나리아재비과, 북아메리카\n• falcarindiol(polyacetylene)·furanocoumarin → 해방풍 — 산형과 — 알칼로이드 없음\n• berberine·palmatine·coptisine → 황련 — 미나리아재비과 — protoberberine\n• sinigrin(glucosinolate) ✔ → 개자 — 십자화과 — 황 화합물\n• palmatine·columbamine → 칼룸바 — 방기과 — protoberberine, 아프리카\n\n핵심: protoberberine = 황련·히드라스티스근·칼룸바 / 해방풍 polyacetylene / 개자 glucosinolate",
    "id": 8
   },
   {
-   "question": "[25-2 30번 · 지황] 숙지황의 지표성분(0.1% 이상)은?",
+   "question": "[25-2 16번 · protoberberine] 다음 중 황련에 대한 설명으로 옳은 것은?",
    "choices": [
-    "mannitol",
-    "rehmannioside A, D",
-    "catalpol",
-    "stachyose",
-    "5-HMF"
+    "hydrastine·berberine·canadine",
+    "falcarindiol(polyacetylene)·furanocoumarin",
+    "berberine·palmatine·coptisine",
+    "sinigrin(glucosinolate)",
+    "palmatine·columbamine"
    ],
-   "answer": "5-HMF",
-   "explanation": "찔 때 당이 분해되어 생김\n\n보기 풀이\n• mannitol → 당알코올\n• rehmannioside A, D → iridoid 배당체 — 지표 아님\n• catalpol → 생지황 쪽 대표\n• stachyose → 찌면 분해되어 줄어듦\n• 5-HMF ✔ → 찔 때 당이 분해되어 생김\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표 0.1%)",
+   "answer": "berberine·palmatine·coptisine",
+   "explanation": "황련 — 미나리아재비과 — protoberberine\n\n보기 풀이\n• hydrastine·berberine·canadine → 히드라스티스근 — 미나리아재비과, 북아메리카\n• falcarindiol(polyacetylene)·furanocoumarin → 해방풍 — 산형과 — 알칼로이드 없음\n• berberine·palmatine·coptisine ✔ → 황련 — 미나리아재비과 — protoberberine\n• sinigrin(glucosinolate) → 개자 — 십자화과 — 황 화합물\n• palmatine·columbamine → 칼룸바 — 방기과 — protoberberine, 아프리카\n\n핵심: protoberberine = 황련·히드라스티스근·칼룸바 / 해방풍 polyacetylene / 개자 glucosinolate",
    "id": 9
   },
   {
-   "question": "[25-2 30번 · 지황] 지황의 iridoid 배당체 중 이름이 Rehmannia에서 온 것은?",
+   "question": "[25-2 16번 · protoberberine] 다음 중 히드라스티스근에 대한 설명으로 옳은 것은?",
    "choices": [
-    "mannitol",
-    "rehmannioside A, D",
-    "catalpol",
-    "stachyose",
-    "5-HMF"
+    "hydrastine·berberine·canadine",
+    "falcarindiol(polyacetylene)·furanocoumarin",
+    "berberine·palmatine·coptisine",
+    "sinigrin(glucosinolate)",
+    "palmatine·columbamine"
    ],
-   "answer": "rehmannioside A, D",
-   "explanation": "iridoid 배당체 — 지표 아님\n\n보기 풀이\n• mannitol → 당알코올\n• rehmannioside A, D ✔ → iridoid 배당체 — 지표 아님\n• catalpol → 생지황 쪽 대표\n• stachyose → 찌면 분해되어 줄어듦\n• 5-HMF → 찔 때 당이 분해되어 생김\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표 0.1%)",
+   "answer": "hydrastine·berberine·canadine",
+   "explanation": "히드라스티스근 — 미나리아재비과, 북아메리카\n\n보기 풀이\n• hydrastine·berberine·canadine ✔ → 히드라스티스근 — 미나리아재비과, 북아메리카\n• falcarindiol(polyacetylene)·furanocoumarin → 해방풍 — 산형과 — 알칼로이드 없음\n• berberine·palmatine·coptisine → 황련 — 미나리아재비과 — protoberberine\n• sinigrin(glucosinolate) → 개자 — 십자화과 — 황 화합물\n• palmatine·columbamine → 칼룸바 — 방기과 — protoberberine, 아프리카\n\n핵심: protoberberine = 황련·히드라스티스근·칼룸바 / 해방풍 polyacetylene / 개자 glucosinolate",
    "id": 10
   },
   {
-   "question": "[25-2 30번 · 지황] 지황에 있는 당알코올(지표 아님)은?",
+   "question": "[25-2 16번 · protoberberine] 다음 중 칼룸바에 대한 설명으로 옳은 것은?",
    "choices": [
-    "mannitol",
-    "rehmannioside A, D",
-    "catalpol",
-    "stachyose",
-    "5-HMF"
+    "hydrastine·berberine·canadine",
+    "falcarindiol(polyacetylene)·furanocoumarin",
+    "berberine·palmatine·coptisine",
+    "sinigrin(glucosinolate)",
+    "palmatine·columbamine"
    ],
-   "answer": "mannitol",
-   "explanation": "당알코올\n\n보기 풀이\n• mannitol ✔ → 당알코올\n• rehmannioside A, D → iridoid 배당체 — 지표 아님\n• catalpol → 생지황 쪽 대표\n• stachyose → 찌면 분해되어 줄어듦\n• 5-HMF → 찔 때 당이 분해되어 생김\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표 0.1%)",
+   "answer": "palmatine·columbamine",
+   "explanation": "칼룸바 — 방기과 — protoberberine, 아프리카\n\n보기 풀이\n• hydrastine·berberine·canadine → 히드라스티스근 — 미나리아재비과, 북아메리카\n• falcarindiol(polyacetylene)·furanocoumarin → 해방풍 — 산형과 — 알칼로이드 없음\n• berberine·palmatine·coptisine → 황련 — 미나리아재비과 — protoberberine\n• sinigrin(glucosinolate) → 개자 — 십자화과 — 황 화합물\n• palmatine·columbamine ✔ → 칼룸바 — 방기과 — protoberberine, 아프리카\n\n핵심: protoberberine = 황련·히드라스티스근·칼룸바 / 해방풍 polyacetylene / 개자 glucosinolate",
    "id": 11
   },
   {
-   "question": "[25-2 31번 · 의이인] 의이인의 항암 지방산 ester은?",
+   "question": "[25-2 16번 · protoberberine] Calumbae Radix의 생약명(기원식물)은?",
    "choices": [
-    "Coix",
-    "Coixenolide",
-    "Amygdalin",
-    "Ouabain"
+    "히드라스티스근 (히드라스티스)",
+    "해방풍 (갯방풍)",
+    "황련",
+    "개자 (겨자)",
+    "칼룸바"
    ],
-   "answer": "Coixenolide",
-   "explanation": "의이인 = 벼과\n\n보기 풀이\n• Coix → Coix lacryma-jobi — 성분 이름 아님\n• Coixenolide ✔ → 의이인 = 벼과\n• Amygdalin → 가수분해 → HCN\n• Ouabain → Na⁺-K⁺ ATPase 억제\n\n핵심: 의이인 coixenolide(항암) / 행인 amygdalin(청산) / 스트로판투스 ouabain(강심)",
+   "answer": "칼룸바",
+   "explanation": "Calumbae Radix — 방기과\n\n보기 풀이\n• 히드라스티스근 (히드라스티스) → Hydrastidis Rhizoma — 미나리아재비과\n• 해방풍 (갯방풍) → Glehniae Radix cum Rhizoma — 산형과\n• 황련 → Coptidis Rhizoma — 미나리아재비과\n• 개자 (겨자) → Brassicae Semen — 십자화과\n• 칼룸바 ✔ → Calumbae Radix — 방기과\n\n핵심: Calumbae Radix = 칼룸바 (칼룸바, 방기과)",
    "id": 12
   },
   {
-   "question": "[25-2 31번 · 의이인] 스트로판투스의 강심배당체은?",
+   "question": "[25-2 16번 · protoberberine] Hydrastidis Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "Coix",
-    "Coixenolide",
-    "Amygdalin",
-    "Ouabain"
+    "히드라스티스근 (히드라스티스)",
+    "해방풍 (갯방풍)",
+    "황련",
+    "개자 (겨자)",
+    "칼룸바"
    ],
-   "answer": "Ouabain",
-   "explanation": "Na⁺-K⁺ ATPase 억제\n\n보기 풀이\n• Coix → Coix lacryma-jobi — 성분 이름 아님\n• Coixenolide → 의이인 = 벼과\n• Amygdalin → 가수분해 → HCN\n• Ouabain ✔ → Na⁺-K⁺ ATPase 억제\n\n핵심: 의이인 coixenolide(항암) / 행인 amygdalin(청산) / 스트로판투스 ouabain(강심)",
+   "answer": "히드라스티스근 (히드라스티스)",
+   "explanation": "Hydrastidis Rhizoma — 미나리아재비과\n\n보기 풀이\n• 히드라스티스근 (히드라스티스) ✔ → Hydrastidis Rhizoma — 미나리아재비과\n• 해방풍 (갯방풍) → Glehniae Radix cum Rhizoma — 산형과\n• 황련 → Coptidis Rhizoma — 미나리아재비과\n• 개자 (겨자) → Brassicae Semen — 십자화과\n• 칼룸바 → Calumbae Radix — 방기과\n\n핵심: Hydrastidis Rhizoma = 히드라스티스근 (히드라스티스, 미나리아재비과)",
    "id": 13
   },
   {
-   "question": "[25-2 31번 · 의이인] 율무(의이인 기원식물)의 속명은?",
+   "question": "[25-2 16번 · 과명] 해방풍의 과명으로 옳은 것은?",
    "choices": [
-    "Coix",
-    "Coixenolide",
-    "Amygdalin",
-    "Ouabain"
+    "Ranunculaceae",
+    "Umbelliferae",
+    "Cruciferae",
+    "Menispermaceae",
+    "Rhamnaceae"
    ],
-   "answer": "Coix",
-   "explanation": "Coix lacryma-jobi — 성분 이름 아님\n\n보기 풀이\n• Coix ✔ → Coix lacryma-jobi — 성분 이름 아님\n• Coixenolide → 의이인 = 벼과\n• Amygdalin → 가수분해 → HCN\n• Ouabain → Na⁺-K⁺ ATPase 억제\n\n핵심: 의이인 coixenolide(항암) / 행인 amygdalin(청산) / 스트로판투스 ouabain(강심)",
+   "answer": "Umbelliferae",
+   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Rhamnaceae → 갈매나무과 — 산조인\n\n핵심: 해방풍 = 산형과 Umbelliferae",
    "id": 14
   },
   {
-   "question": "[25-2 31번 · 의이인] 행인·도인·고편도의 청산배당체은?",
+   "question": "[25-2 16번 · 과명] 개자의 과명으로 옳은 것은?",
    "choices": [
-    "Coix",
-    "Coixenolide",
-    "Amygdalin",
-    "Ouabain"
+    "Ranunculaceae",
+    "Umbelliferae",
+    "Cruciferae",
+    "Menispermaceae",
+    "Rhamnaceae"
    ],
-   "answer": "Amygdalin",
-   "explanation": "가수분해 → HCN\n\n보기 풀이\n• Coix → Coix lacryma-jobi — 성분 이름 아님\n• Coixenolide → 의이인 = 벼과\n• Amygdalin ✔ → 가수분해 → HCN\n• Ouabain → Na⁺-K⁺ ATPase 억제\n\n핵심: 의이인 coixenolide(항암) / 행인 amygdalin(청산) / 스트로판투스 ouabain(강심)",
+   "answer": "Cruciferae",
+   "explanation": "십자화과 — 개자·내복자·정력자\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Cruciferae ✔ → 십자화과 — 개자·내복자·정력자\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Rhamnaceae → 갈매나무과 — 산조인\n\n핵심: 개자 = 십자화과 Cruciferae",
    "id": 15
   },
   {
-   "question": "[25-2 31번 · 의이인] Armeniacae Semen의 생약명(기원식물)은?",
+   "question": "[25-2 16번 · 과명] 칼룸바의 과명으로 옳은 것은?",
    "choices": [
-    "의이인 (율무)",
-    "행인 (살구나무)",
-    "도인 (복숭아나무)",
-    "스트로판투스",
-    "아마인 (아마)"
+    "Ranunculaceae",
+    "Umbelliferae",
+    "Cruciferae",
+    "Menispermaceae",
+    "Rhamnaceae"
    ],
-   "answer": "행인 (살구나무)",
-   "explanation": "Armeniacae Semen — 장미과\n\n보기 풀이\n• 의이인 (율무) → Coicis Semen — 벼과\n• 행인 (살구나무) ✔ → Armeniacae Semen — 장미과\n• 도인 (복숭아나무) → Persicae Semen — 장미과\n• 스트로판투스 → Strophanthi Semen — 협죽도과\n• 아마인 (아마) → Lini Semen — 아마과\n\n핵심: Armeniacae Semen = 행인 (살구나무, 장미과)",
+   "answer": "Menispermaceae",
+   "explanation": "방기과 — 칼룸바·방기\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Menispermaceae ✔ → 방기과 — 칼룸바·방기\n• Rhamnaceae → 갈매나무과 — 산조인\n\n핵심: 칼룸바 = 방기과 Menispermaceae",
    "id": 16
-  },
-  {
-   "question": "[25-2 31번 · 의이인] Persicae Semen의 생약명(기원식물)은?",
-   "choices": [
-    "의이인 (율무)",
-    "행인 (살구나무)",
-    "도인 (복숭아나무)",
-    "스트로판투스",
-    "아마인 (아마)"
-   ],
-   "answer": "도인 (복숭아나무)",
-   "explanation": "Persicae Semen — 장미과\n\n보기 풀이\n• 의이인 (율무) → Coicis Semen — 벼과\n• 행인 (살구나무) → Armeniacae Semen — 장미과\n• 도인 (복숭아나무) ✔ → Persicae Semen — 장미과\n• 스트로판투스 → Strophanthi Semen — 협죽도과\n• 아마인 (아마) → Lini Semen — 아마과\n\n핵심: Persicae Semen = 도인 (복숭아나무, 장미과)",
-   "id": 17
-  },
-  {
-   "question": "[25-2 31번 · 의이인] Strophanthi Semen의 생약명(기원식물)은?",
-   "choices": [
-    "의이인 (율무)",
-    "행인 (살구나무)",
-    "도인 (복숭아나무)",
-    "스트로판투스",
-    "아마인 (아마)"
-   ],
-   "answer": "스트로판투스",
-   "explanation": "Strophanthi Semen — 협죽도과\n\n보기 풀이\n• 의이인 (율무) → Coicis Semen — 벼과\n• 행인 (살구나무) → Armeniacae Semen — 장미과\n• 도인 (복숭아나무) → Persicae Semen — 장미과\n• 스트로판투스 ✔ → Strophanthi Semen — 협죽도과\n• 아마인 (아마) → Lini Semen — 아마과\n\n핵심: Strophanthi Semen = 스트로판투스 (스트로판투스, 협죽도과)",
-   "id": 18
-  },
-  {
-   "question": "[25-2 31번 · 의이인] Lini Semen의 생약명(기원식물)은?",
-   "choices": [
-    "의이인 (율무)",
-    "행인 (살구나무)",
-    "도인 (복숭아나무)",
-    "스트로판투스",
-    "아마인 (아마)"
-   ],
-   "answer": "아마인 (아마)",
-   "explanation": "Lini Semen — 아마과\n\n보기 풀이\n• 의이인 (율무) → Coicis Semen — 벼과\n• 행인 (살구나무) → Armeniacae Semen — 장미과\n• 도인 (복숭아나무) → Persicae Semen — 장미과\n• 스트로판투스 → Strophanthi Semen — 협죽도과\n• 아마인 (아마) ✔ → Lini Semen — 아마과\n\n핵심: Lini Semen = 아마인 (아마, 아마과)",
-   "id": 19
-  },
-  {
-   "question": "[25-2 31번 · 과명] 아마인의 과명으로 옳은 것은?",
-   "choices": [
-    "Gramineae",
-    "Rosaceae",
-    "Apocynaceae",
-    "Linaceae",
-    "Boraginaceae"
-   ],
-   "answer": "Linaceae",
-   "explanation": "아마과 — 아마인\n\n보기 풀이\n• Gramineae → 벼과 — 노근·모근·의이인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Apocynaceae → 협죽도과 — 인도사목·스트로판투스\n• Linaceae ✔ → 아마과 — 아마인\n• Boraginaceae → 지치과 — 자근\n\n핵심: 아마인 = 아마과 Linaceae",
-   "id": 20
-  },
-  {
-   "question": "[25-2 31번 · 과명] 스트로판투스의 과명으로 옳은 것은?",
-   "choices": [
-    "Gramineae",
-    "Rosaceae",
-    "Apocynaceae",
-    "Linaceae",
-    "Boraginaceae"
-   ],
-   "answer": "Apocynaceae",
-   "explanation": "협죽도과 — 인도사목·스트로판투스\n\n보기 풀이\n• Gramineae → 벼과 — 노근·모근·의이인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Apocynaceae ✔ → 협죽도과 — 인도사목·스트로판투스\n• Linaceae → 아마과 — 아마인\n• Boraginaceae → 지치과 — 자근\n\n핵심: 스트로판투스 = 협죽도과 Apocynaceae",
-   "id": 21
-  },
-  {
-   "question": "[25-2 32번 · 현호색] palmatine·columbamine(고미건위)을 가진 생약은?",
-   "choices": [
-    "현호색",
-    "황련",
-    "칼룸바",
-    "방기",
-    "부자"
-   ],
-   "answer": "칼룸바",
-   "explanation": "방기과\n\n보기 풀이\n• 현호색 → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 ✔ → 방기과\n• 방기 → 방기과 — 관절 소염진통\n• 부자 → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
-   "id": 22
-  },
-  {
-   "question": "[25-2 32번 · 현호색] aconitine·higenamine을 가진 생약은?",
-   "choices": [
-    "현호색",
-    "황련",
-    "칼룸바",
-    "방기",
-    "부자"
-   ],
-   "answer": "부자",
-   "explanation": "미나리아재비과\n\n보기 풀이\n• 현호색 → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 → 방기과\n• 방기 → 방기과 — 관절 소염진통\n• 부자 ✔ → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
-   "id": 23
-  },
-  {
-   "question": "[25-2 32번 · 현호색] corydaline·dehydrocorydaline·protopine을 가진 생약은?",
-   "choices": [
-    "현호색",
-    "황련",
-    "칼룸바",
-    "방기",
-    "부자"
-   ],
-   "answer": "현호색",
-   "explanation": "양귀비과 — 진통(월경통)\n\n보기 풀이\n• 현호색 ✔ → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 → 방기과\n• 방기 → 방기과 — 관절 소염진통\n• 부자 → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
-   "id": 24
-  },
-  {
-   "question": "[25-2 32번 · 현호색] berberine·coptisine을 가진 생약은?",
-   "choices": [
-    "현호색",
-    "황련",
-    "칼룸바",
-    "방기",
-    "부자"
-   ],
-   "answer": "황련",
-   "explanation": "미나리아재비과 — 지사\n\n보기 풀이\n• 현호색 → 양귀비과 — 진통(월경통)\n• 황련 ✔ → 미나리아재비과 — 지사\n• 칼룸바 → 방기과\n• 방기 → 방기과 — 관절 소염진통\n• 부자 → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
-   "id": 25
-  },
-  {
-   "question": "[25-2 32번 · 현호색] sinomenine(phenanthrene)을 가진 생약은?",
-   "choices": [
-    "현호색",
-    "황련",
-    "칼룸바",
-    "방기",
-    "부자"
-   ],
-   "answer": "방기",
-   "explanation": "방기과 — 관절 소염진통\n\n보기 풀이\n• 현호색 → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 → 방기과\n• 방기 ✔ → 방기과 — 관절 소염진통\n• 부자 → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
-   "id": 26
-  },
-  {
-   "question": "[25-2 32번 · 현호색] 현호색 tetrahydropalmatine의 주된 작용은?",
-   "choices": [
-    "진통·진정",
-    "사하",
-    "강심",
-    "구충",
-    "발한"
-   ],
-   "answer": "진통·진정",
-   "explanation": "현호색 = 월경통·위통 진통\n\n보기 풀이\n• 진통·진정 ✔ → 현호색 = 월경통·위통 진통\n• 사하 → 대황·파두\n• 강심 → 부자 higenamine\n• 구충 → 빈랑자·비자\n• 발한 → 생강·마황 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 현호색 = corydaline·tetrahydropalmatine → 진통·진정",
-   "id": 27
   }
  ]
 }

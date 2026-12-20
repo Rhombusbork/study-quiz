@@ -1,306 +1,254 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-17",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 17 · 54~57번 (23문항)",
+ "title": "2025-2 기말 개념화 17 · 37~38번 (19문항)",
  "questions": [
   {
-   "question": "[25-2 54번 · 대산] 건강(말린 생강)에 많은 매운맛 성분은?",
+   "question": "[25-2 37번 · 지유] 지유에서 수렴·지혈을 맡는 sanguiin H-6의 성분 계열은?",
    "choices": [
-    "allicin",
-    "alliin",
-    "zingiberene",
-    "gingerol",
-    "shogaol"
+    "tannin",
+    "triterpene",
+    "alkaloid",
+    "lignan",
+    "coumarin"
    ],
-   "answer": "shogaol",
-   "explanation": "gingerol 탈수\n\n보기 풀이\n• allicin → alliin → alliinase → allicin\n• alliin → 효소로 allicin이 됨\n• zingiberene → sesquiterpene\n• gingerol → 건조 → shogaol\n• shogaol ✔ → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
+   "answer": "tannin",
+   "explanation": "ellagitannin\n\n보기 풀이\n• tannin ✔ → ellagitannin\n• triterpene → triterpene saponin\n• alkaloid → 지유에는 없음\n• lignan → 지유에는 없음\n• coumarin → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
    "id": 1
   },
   {
-   "question": "[25-2 54번 · 대산] 신선한 생강의 매운맛 성분은?",
+   "question": "[25-2 37번 · 지유] 전호·백두옹의 deoxypodophyllotoxin의 성분 계열은?",
    "choices": [
-    "allicin",
-    "alliin",
-    "zingiberene",
-    "gingerol",
-    "shogaol"
+    "tannin",
+    "triterpene",
+    "alkaloid",
+    "lignan",
+    "coumarin"
    ],
-   "answer": "gingerol",
-   "explanation": "건조 → shogaol\n\n보기 풀이\n• allicin → alliin → alliinase → allicin\n• alliin → 효소로 allicin이 됨\n• zingiberene → sesquiterpene\n• gingerol ✔ → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
+   "answer": "lignan",
+   "explanation": "지유에는 없음\n\n보기 풀이\n• tannin → ellagitannin\n• triterpene → triterpene saponin\n• alkaloid → 지유에는 없음\n• lignan ✔ → 지유에는 없음\n• coumarin → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
    "id": 2
   },
   {
-   "question": "[25-2 54번 · 대산] 마늘을 자르면 생기는 자극성 냄새 성분은?",
+   "question": "[25-2 37번 · 지유] 지유의 ziyuglycoside의 성분 계열은?",
    "choices": [
-    "allicin",
-    "alliin",
-    "zingiberene",
-    "gingerol",
-    "shogaol"
+    "tannin",
+    "triterpene",
+    "alkaloid",
+    "lignan",
+    "coumarin"
    ],
-   "answer": "allicin",
-   "explanation": "alliin → alliinase → allicin\n\n보기 풀이\n• allicin ✔ → alliin → alliinase → allicin\n• alliin → 효소로 allicin이 됨\n• zingiberene → sesquiterpene\n• gingerol → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
+   "answer": "triterpene",
+   "explanation": "triterpene saponin\n\n보기 풀이\n• tannin → ellagitannin\n• triterpene ✔ → triterpene saponin\n• alkaloid → 지유에는 없음\n• lignan → 지유에는 없음\n• coumarin → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
    "id": 3
   },
   {
-   "question": "[25-2 54번 · 대산] 생강 정유(향) 성분은?",
+   "question": "[25-2 37번 · 지유] 현호색 corydaline의 성분 계열은?",
    "choices": [
-    "allicin",
-    "alliin",
-    "zingiberene",
-    "gingerol",
-    "shogaol"
+    "tannin",
+    "triterpene",
+    "alkaloid",
+    "lignan",
+    "coumarin"
    ],
-   "answer": "zingiberene",
-   "explanation": "sesquiterpene\n\n보기 풀이\n• allicin → alliin → alliinase → allicin\n• alliin → 효소로 allicin이 됨\n• zingiberene ✔ → sesquiterpene\n• gingerol → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
+   "answer": "alkaloid",
+   "explanation": "지유에는 없음\n\n보기 풀이\n• tannin → ellagitannin\n• triterpene → triterpene saponin\n• alkaloid ✔ → 지유에는 없음\n• lignan → 지유에는 없음\n• coumarin → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
    "id": 4
   },
   {
-   "question": "[25-2 54번 · 대산] 마늘의 냄새 없는 황 함유 전구체은?",
+   "question": "[25-2 37번 · 지유] 참당귀의 decursin의 성분 계열은?",
    "choices": [
-    "allicin",
-    "alliin",
-    "zingiberene",
-    "gingerol",
-    "shogaol"
+    "tannin",
+    "triterpene",
+    "alkaloid",
+    "lignan",
+    "coumarin"
    ],
-   "answer": "alliin",
-   "explanation": "효소로 allicin이 됨\n\n보기 풀이\n• allicin → alliin → alliinase → allicin\n• alliin ✔ → 효소로 allicin이 됨\n• zingiberene → sesquiterpene\n• gingerol → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
+   "answer": "coumarin",
+   "explanation": "지유에는 없음\n\n보기 풀이\n• tannin → ellagitannin\n• triterpene → triterpene saponin\n• alkaloid → 지유에는 없음\n• lignan → 지유에는 없음\n• coumarin ✔ → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
    "id": 5
   },
   {
-   "question": "[25-2 54번 · 반대 방향] alliin → allicin을 가진 생약은?",
+   "question": "[25-2 37번 · 지유] Peucedani Radix의 생약명(기원식물)은?",
    "choices": [
-    "생강",
-    "건강",
-    "대산",
-    "반하",
-    "맥문동"
+    "지유 (오이풀)",
+    "현호색 (연호색)",
+    "전호 (바디나물)",
+    "당귀 (참당귀)",
+    "작약"
    ],
-   "answer": "대산",
-   "explanation": "백합과\n\n보기 풀이\n• 생강 → 생강과\n• 건강 → 생강과\n• 대산 ✔ → 백합과\n• 반하 → 천남성과\n• 맥문동 → 백합과\n\n핵심: 대산(백합과) = alliin → allicin",
+   "answer": "전호 (바디나물)",
+   "explanation": "Peucedani Radix — 산형과\n\n보기 풀이\n• 지유 (오이풀) → Sanguisorbae Radix — 장미과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 전호 (바디나물) ✔ → Peucedani Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 작약 → Paeoniae Radix — 작약과\n\n핵심: Peucedani Radix = 전호 (바디나물, 산형과)",
    "id": 6
   },
   {
-   "question": "[25-2 55번 · 감초] 감초의 chalcone(진경)은?",
+   "question": "[25-2 37번 · 지유] Sanguisorbae Radix의 생약명(기원식물)은?",
    "choices": [
-    "Glycyrrhizin",
-    "Liquiritin",
-    "Isoliquiritigenin",
-    "Glabridin",
-    "Formononetin"
+    "지유 (오이풀)",
+    "현호색 (연호색)",
+    "전호 (바디나물)",
+    "당귀 (참당귀)",
+    "작약"
    ],
-   "answer": "Isoliquiritigenin",
-   "explanation": "flavonoid\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin ✔ → flavonoid\n• Glabridin → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   "answer": "지유 (오이풀)",
+   "explanation": "Sanguisorbae Radix — 장미과\n\n보기 풀이\n• 지유 (오이풀) ✔ → Sanguisorbae Radix — 장미과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 전호 (바디나물) → Peucedani Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 작약 → Paeoniae Radix — 작약과\n\n핵심: Sanguisorbae Radix = 지유 (오이풀, 장미과)",
    "id": 7
   },
   {
-   "question": "[25-2 55번 · 감초] 감초의 isoflavan은?",
+   "question": "[25-2 37번 · 과명] 전호의 과명으로 옳은 것은?",
    "choices": [
-    "Glycyrrhizin",
-    "Liquiritin",
-    "Isoliquiritigenin",
-    "Glabridin",
-    "Formononetin"
+    "Rosaceae",
+    "Papaveraceae",
+    "Umbelliferae",
+    "Paeoniaceae",
+    "Rutaceae"
    ],
-   "answer": "Glabridin",
-   "explanation": "flavonoid\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin ✔ → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   "answer": "Umbelliferae",
+   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Papaveraceae → 양귀비과 — 현호색\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Paeoniaceae → 작약과 — 작약\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 전호 = 산형과 Umbelliferae",
    "id": 8
   },
   {
-   "question": "[25-2 55번 · 감초] 감미·부신피질호르몬 유사 → 과량 시 가성 알도스테론증은?",
+   "question": "[25-2 37번 · 반대 방향] sanguiin H-6(tannin)·ziyuglycoside를 가진 생약은?",
    "choices": [
-    "Glycyrrhizin",
-    "Liquiritin",
-    "Isoliquiritigenin",
-    "Glabridin",
-    "Formononetin"
+    "작약",
+    "천초근",
+    "자근",
+    "지유",
+    "현삼"
    ],
-   "answer": "Glycyrrhizin",
-   "explanation": "triterpene 배당체 → aglycone glycyrrhetinic acid\n\n보기 풀이\n• Glycyrrhizin ✔ → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   "answer": "지유",
+   "explanation": "장미과\n\n보기 풀이\n• 작약 → 작약과\n• 천초근 → 꼭두서니과\n• 자근 → 지치과\n• 지유 ✔ → 장미과\n• 현삼 → 현삼과\n\n핵심: 지유(장미과) = sanguiin H-6(수렴·지혈)",
    "id": 9
   },
   {
-   "question": "[25-2 55번 · 감초] 감초·갈근·황기에 공통인 isoflavone은?",
+   "question": "[25-2 37번 · 라틴명] Rubiae Radix의 생약명(기원식물)은?",
    "choices": [
-    "Glycyrrhizin",
-    "Liquiritin",
-    "Isoliquiritigenin",
-    "Glabridin",
-    "Formononetin"
+    "지유 (오이풀)",
+    "작약",
+    "천초근 (꼭두서니)",
+    "자근 (지치)",
+    "현삼"
    ],
-   "answer": "Formononetin",
-   "explanation": "콩과 공통\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin → flavonoid\n• Formononetin ✔ → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   "answer": "천초근 (꼭두서니)",
+   "explanation": "Rubiae Radix — 꼭두서니과\n\n보기 풀이\n• 지유 (오이풀) → Sanguisorbae Radix — 장미과\n• 작약 → Paeoniae Radix — 작약과\n• 천초근 (꼭두서니) ✔ → Rubiae Radix — 꼭두서니과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 현삼 → Scrophulariae Radix — 현삼과\n\n핵심: Rubiae Radix = 천초근 (꼭두서니, 꼭두서니과)",
    "id": 10
   },
   {
-   "question": "[25-2 55번 · 감초] 감초의 flavanone 배당체(감미 아님)은?",
+   "question": "[25-2 38번 · Rhizoma] Gastrodiae Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "Glycyrrhizin",
-    "Liquiritin",
-    "Isoliquiritigenin",
-    "Glabridin",
-    "Formononetin"
+    "천골 (개연꽃)",
+    "천문동",
+    "천마",
+    "천남성",
+    "택사 (질경이택사)"
    ],
-   "answer": "Liquiritin",
-   "explanation": "flavonoid\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin ✔ → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   "answer": "천마",
+   "explanation": "Gastrodiae Rhizoma — 난초과\n\n보기 풀이\n• 천골 (개연꽃) → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 ✔ → Gastrodiae Rhizoma — 난초과\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) → Alismatis Rhizoma — 택사과\n\n핵심: Gastrodiae Rhizoma = 천마 (천마, 난초과)",
    "id": 11
   },
   {
-   "question": "[25-2 55번 · 반대 방향] glycyrrhizin(감미 triterpene 배당체)을 가진 생약은?",
+   "question": "[25-2 38번 · Rhizoma] Alismatis Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "황기",
-    "갈근",
-    "길경",
-    "원지",
-    "감초"
+    "천골 (개연꽃)",
+    "천문동",
+    "천마",
+    "천남성",
+    "택사 (질경이택사)"
    ],
-   "answer": "감초",
-   "explanation": "콩과\n\n보기 풀이\n• 황기 → 콩과\n• 갈근 → 콩과\n• 길경 → 초롱꽃과\n• 원지 → 원지과\n• 감초 ✔ → 콩과\n\n핵심: 감초(콩과) = glycyrrhizin → 가성 알도스테론증",
+   "answer": "택사 (질경이택사)",
+   "explanation": "Alismatis Rhizoma — 택사과\n\n보기 풀이\n• 천골 (개연꽃) → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 → Gastrodiae Rhizoma — 난초과\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) ✔ → Alismatis Rhizoma — 택사과\n\n핵심: Alismatis Rhizoma = 택사 (질경이택사, 택사과)",
    "id": 12
   },
   {
-   "question": "[25-2 56번 · phthalide] 천궁의 phthalide(이름이 Cnidium에서 옴)은?",
+   "question": "[25-2 38번 · Rhizoma] Arisaematis Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "decursin",
-    "cnidilide",
-    "psoralen",
-    "ligustilide",
-    "falcarindiol"
+    "천골 (개연꽃)",
+    "천문동",
+    "천마",
+    "천남성",
+    "택사 (질경이택사)"
    ],
-   "answer": "cnidilide",
-   "explanation": "phthalide\n\n보기 풀이\n• decursin → coumarin\n• cnidilide ✔ → phthalide\n• psoralen → coumarin\n• ligustilide → phthalide\n• falcarindiol → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
+   "answer": "천남성",
+   "explanation": "Arisaematis Rhizoma — 천남성과\n\n보기 풀이\n• 천골 (개연꽃) → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 → Gastrodiae Rhizoma — 난초과\n• 천남성 ✔ → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) → Alismatis Rhizoma — 택사과\n\n핵심: Arisaematis Rhizoma = 천남성 (천남성, 천남성과)",
    "id": 13
   },
   {
-   "question": "[25-2 56번 · phthalide] 천궁·일당귀·중국당귀 공통 phthalide은?",
+   "question": "[25-2 38번 · Rhizoma] Nupharis Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "decursin",
-    "cnidilide",
-    "psoralen",
-    "ligustilide",
-    "falcarindiol"
+    "천골 (개연꽃)",
+    "천문동",
+    "천마",
+    "천남성",
+    "택사 (질경이택사)"
    ],
-   "answer": "ligustilide",
-   "explanation": "phthalide\n\n보기 풀이\n• decursin → coumarin\n• cnidilide → phthalide\n• psoralen → coumarin\n• ligustilide ✔ → phthalide\n• falcarindiol → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
+   "answer": "천골 (개연꽃)",
+   "explanation": "Nupharis Rhizoma — 수련과\n\n보기 풀이\n• 천골 (개연꽃) ✔ → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 → Gastrodiae Rhizoma — 난초과\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) → Alismatis Rhizoma — 택사과\n\n핵심: Nupharis Rhizoma = 천골 (개연꽃, 수련과)",
    "id": 14
   },
   {
-   "question": "[25-2 56번 · phthalide] 보골지·백지의 furanocoumarin(광감작)은?",
+   "question": "[25-2 38번 · Rhizoma] 천문동의 과명으로 옳은 것은?",
    "choices": [
-    "decursin",
-    "cnidilide",
-    "psoralen",
-    "ligustilide",
-    "falcarindiol"
+    "Nymphaeaceae",
+    "Liliaceae",
+    "Orchidaceae",
+    "Araceae",
+    "Alismataceae"
    ],
-   "answer": "psoralen",
-   "explanation": "coumarin\n\n보기 풀이\n• decursin → coumarin\n• cnidilide → phthalide\n• psoralen ✔ → coumarin\n• ligustilide → phthalide\n• falcarindiol → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
+   "answer": "Liliaceae",
+   "explanation": "백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n보기 풀이\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Liliaceae ✔ → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Orchidaceae → 난초과 — 천마\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Alismataceae → 택사과 — 택사\n\n핵심: 천문동 = 백합과 Liliaceae",
    "id": 15
   },
   {
-   "question": "[25-2 56번 · phthalide] 해방풍의 polyacetylene은?",
+   "question": "[25-2 38번 · Rhizoma] 택사의 과명으로 옳은 것은?",
    "choices": [
-    "decursin",
-    "cnidilide",
-    "psoralen",
-    "ligustilide",
-    "falcarindiol"
+    "Nymphaeaceae",
+    "Liliaceae",
+    "Orchidaceae",
+    "Araceae",
+    "Alismataceae"
    ],
-   "answer": "falcarindiol",
-   "explanation": "polyacetylene\n\n보기 풀이\n• decursin → coumarin\n• cnidilide → phthalide\n• psoralen → coumarin\n• ligustilide → phthalide\n• falcarindiol ✔ → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
+   "answer": "Alismataceae",
+   "explanation": "택사과 — 택사\n\n보기 풀이\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Orchidaceae → 난초과 — 천마\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Alismataceae ✔ → 택사과 — 택사\n\n핵심: 택사 = 택사과 Alismataceae",
    "id": 16
   },
   {
-   "question": "[25-2 56번 · phthalide] 참당귀의 pyranocoumarin은?",
+   "question": "[25-2 38번 · Rhizoma] 천골의 과명으로 옳은 것은?",
    "choices": [
-    "decursin",
-    "cnidilide",
-    "psoralen",
-    "ligustilide",
-    "falcarindiol"
+    "Nymphaeaceae",
+    "Liliaceae",
+    "Orchidaceae",
+    "Araceae",
+    "Alismataceae"
    ],
-   "answer": "decursin",
-   "explanation": "coumarin\n\n보기 풀이\n• decursin ✔ → coumarin\n• cnidilide → phthalide\n• psoralen → coumarin\n• ligustilide → phthalide\n• falcarindiol → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
+   "answer": "Nymphaeaceae",
+   "explanation": "수련과 — 천골·연자육\n\n보기 풀이\n• Nymphaeaceae ✔ → 수련과 — 천골·연자육\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Orchidaceae → 난초과 — 천마\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Alismataceae → 택사과 — 택사\n\n핵심: 천골 = 수련과 Nymphaeaceae",
    "id": 17
   },
   {
-   "question": "[25-2 56번 · 반대 방향] cnidilide·ligustilide(phthalide)를 함께 가진 생약은?",
+   "question": "[25-2 38번 · Rhizoma] 천마의 과명으로 옳은 것은?",
    "choices": [
-    "백지",
-    "해방풍",
-    "천궁",
-    "방풍",
-    "시호"
+    "Nymphaeaceae",
+    "Liliaceae",
+    "Orchidaceae",
+    "Araceae",
+    "Alismataceae"
    ],
-   "answer": "천궁",
-   "explanation": "산형과\n\n보기 풀이\n• 백지 → 산형과\n• 해방풍 → 산형과\n• 천궁 ✔ → 산형과\n• 방풍 → 산형과\n• 시호 → 산형과\n\n핵심: 천궁 = phthalide(ligustilide·cnidilide)",
+   "answer": "Orchidaceae",
+   "explanation": "난초과 — 천마\n\n보기 풀이\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Orchidaceae ✔ → 난초과 — 천마\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Alismataceae → 택사과 — 택사\n\n핵심: 천마 = 난초과 Orchidaceae",
    "id": 18
   },
   {
-   "question": "[25-2 57번 · 법제] 소금물에 장시간 담가 법제(염부자)로 법제하는 것은?",
+   "question": "[25-2 38번 · Rhizoma] 천남성의 과명으로 옳은 것은?",
    "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
+    "Nymphaeaceae",
+    "Liliaceae",
+    "Orchidaceae",
+    "Araceae",
+    "Alismataceae"
    ],
-   "answer": "부자",
-   "explanation": "aconitine → aconine\n\n보기 풀이\n• 부자 ✔ → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "Araceae",
+   "explanation": "천남성과 — 반하·석창포·천남성\n\n보기 풀이\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Orchidaceae → 난초과 — 천마\n• Araceae ✔ → 천남성과 — 반하·석창포·천남성\n• Alismataceae → 택사과 — 택사\n\n핵심: 천남성 = 천남성과 Araceae",
    "id": 19
-  },
-  {
-   "question": "[25-2 57번 · 법제] 지황을 술과 함께 찌고 말리기를 반복로 법제하는 것은?",
-   "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
-   ],
-   "answer": "숙지황",
-   "explanation": "5-HMF 생성\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 → 산형과\n• 숙지황 ✔ → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
-   "id": 20
-  },
-  {
-   "question": "[25-2 57번 · 법제] 석회수에 담갔다 햇빛에 말림(법반하)·생강 법제로 법제하는 것은?",
-   "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
-   ],
-   "answer": "반하",
-   "explanation": "독성(아린 맛) 제거\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 ✔ → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
-   "id": 21
-  },
-  {
-   "question": "[25-2 57번 · 법제] 끓는 물에 데침로 법제하는 것은?",
-   "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
-   ],
-   "answer": "천궁",
-   "explanation": "산형과\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 ✔ → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
-   "id": 22
-  },
-  {
-   "question": "[25-2 57번 · 법제] 감초·검은콩과 함께 5시간 이상 끓임로 법제하는 것은?",
-   "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
-   ],
-   "answer": "오두",
-   "explanation": "모근\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 ✔ → 모근\n• 천궁 → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
-   "id": 23
   }
  ]
 }

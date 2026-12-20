@@ -1,371 +1,215 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-07",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 07 · 17~19번 (28문항)",
+ "title": "2025-2 기말 개념화 07 · 13~13번 (16문항)",
  "questions": [
   {
-   "question": "[25-2 17번 · Semen] Myristicae Semen의 생약명(기원식물)은?",
+   "question": "[25-2 13번 · 과명] 천초근의 과명으로 옳은 것은?",
    "choices": [
-    "커피두 (커피나무)",
-    "차전자 (질경이)",
-    "의이인 (율무)",
-    "카라발두",
-    "육두구"
+    "Ranunculaceae",
+    "Rutaceae",
+    "Rubiaceae",
+    "Polygonaceae",
+    "Polygalaceae"
    ],
-   "answer": "육두구",
-   "explanation": "Myristicae Semen — 육두구과\n\n보기 풀이\n• 커피두 (커피나무) → Coffeae Semen — 꼭두서니과\n• 차전자 (질경이) → Plantaginis Semen — 질경이과\n• 의이인 (율무) → Coicis Semen — 벼과\n• 카라발두 → Physostigmatis Semen — 콩과\n• 육두구 ✔ → Myristicae Semen — 육두구과\n\n핵심: Myristicae Semen = 육두구 (육두구, 육두구과)",
+   "answer": "Rubiaceae",
+   "explanation": "꼭두서니과 — 천초근·토근·파극천·커피두\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae ✔ → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Polygalaceae → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 천초근 = 꼭두서니과 Rubiaceae",
    "id": 1
   },
   {
-   "question": "[25-2 17번 · Semen] Plantaginis Semen의 생약명(기원식물)은?",
+   "question": "[25-2 13번 · 과명] 대황의 과명으로 옳은 것은?",
    "choices": [
-    "커피두 (커피나무)",
-    "차전자 (질경이)",
-    "의이인 (율무)",
-    "카라발두",
-    "육두구"
+    "Ranunculaceae",
+    "Rutaceae",
+    "Rubiaceae",
+    "Polygonaceae",
+    "Polygalaceae"
    ],
-   "answer": "차전자 (질경이)",
-   "explanation": "Plantaginis Semen — 질경이과\n\n보기 풀이\n• 커피두 (커피나무) → Coffeae Semen — 꼭두서니과\n• 차전자 (질경이) ✔ → Plantaginis Semen — 질경이과\n• 의이인 (율무) → Coicis Semen — 벼과\n• 카라발두 → Physostigmatis Semen — 콩과\n• 육두구 → Myristicae Semen — 육두구과\n\n핵심: Plantaginis Semen = 차전자 (질경이, 질경이과)",
+   "answer": "Polygonaceae",
+   "explanation": "마디풀과 — 하수오·대황\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Polygonaceae ✔ → 마디풀과 — 하수오·대황\n• Polygalaceae → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 대황 = 마디풀과 Polygonaceae",
    "id": 2
   },
   {
-   "question": "[25-2 17번 · Semen] Coicis Semen의 생약명(기원식물)은?",
+   "question": "[25-2 13번 · 과명] 커피두의 과명으로 옳은 것은?",
    "choices": [
-    "커피두 (커피나무)",
-    "차전자 (질경이)",
-    "의이인 (율무)",
-    "카라발두",
-    "육두구"
+    "Ranunculaceae",
+    "Rutaceae",
+    "Rubiaceae",
+    "Polygonaceae",
+    "Polygalaceae"
    ],
-   "answer": "의이인 (율무)",
-   "explanation": "Coicis Semen — 벼과\n\n보기 풀이\n• 커피두 (커피나무) → Coffeae Semen — 꼭두서니과\n• 차전자 (질경이) → Plantaginis Semen — 질경이과\n• 의이인 (율무) ✔ → Coicis Semen — 벼과\n• 카라발두 → Physostigmatis Semen — 콩과\n• 육두구 → Myristicae Semen — 육두구과\n\n핵심: Coicis Semen = 의이인 (율무, 벼과)",
+   "answer": "Rubiaceae",
+   "explanation": "꼭두서니과 — 천초근·토근·파극천·커피두\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae ✔ → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Polygalaceae → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 커피두 = 꼭두서니과 Rubiaceae",
    "id": 3
   },
   {
-   "question": "[25-2 17번 · Semen] Coffeae Semen의 생약명(기원식물)은?",
+   "question": "[25-2 13번 · 과명] 파극천의 과명으로 옳은 것은?",
    "choices": [
-    "커피두 (커피나무)",
-    "차전자 (질경이)",
-    "의이인 (율무)",
-    "카라발두",
-    "육두구"
+    "Ranunculaceae",
+    "Rutaceae",
+    "Rubiaceae",
+    "Polygonaceae",
+    "Polygalaceae"
    ],
-   "answer": "커피두 (커피나무)",
-   "explanation": "Coffeae Semen — 꼭두서니과\n\n보기 풀이\n• 커피두 (커피나무) ✔ → Coffeae Semen — 꼭두서니과\n• 차전자 (질경이) → Plantaginis Semen — 질경이과\n• 의이인 (율무) → Coicis Semen — 벼과\n• 카라발두 → Physostigmatis Semen — 콩과\n• 육두구 → Myristicae Semen — 육두구과\n\n핵심: Coffeae Semen = 커피두 (커피나무, 꼭두서니과)",
+   "answer": "Rubiaceae",
+   "explanation": "꼭두서니과 — 천초근·토근·파극천·커피두\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae ✔ → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Polygalaceae → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 파극천 = 꼭두서니과 Rubiaceae",
    "id": 4
   },
   {
-   "question": "[25-2 17번 · Semen] Physostigmatis Semen의 생약명(기원식물)은?",
+   "question": "[25-2 13번 · 과명] 히드라스티스근의 과명으로 옳은 것은?",
    "choices": [
-    "커피두 (커피나무)",
-    "차전자 (질경이)",
-    "의이인 (율무)",
-    "카라발두",
-    "육두구"
+    "Ranunculaceae",
+    "Rutaceae",
+    "Rubiaceae",
+    "Polygonaceae",
+    "Polygalaceae"
    ],
-   "answer": "카라발두",
-   "explanation": "Physostigmatis Semen — 콩과\n\n보기 풀이\n• 커피두 (커피나무) → Coffeae Semen — 꼭두서니과\n• 차전자 (질경이) → Plantaginis Semen — 질경이과\n• 의이인 (율무) → Coicis Semen — 벼과\n• 카라발두 ✔ → Physostigmatis Semen — 콩과\n• 육두구 → Myristicae Semen — 육두구과\n\n핵심: Physostigmatis Semen = 카라발두 (카라발두(Calabar bean), 콩과)",
+   "answer": "Ranunculaceae",
+   "explanation": "미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n보기 풀이\n• Ranunculaceae ✔ → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Polygalaceae → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 히드라스티스근 = 미나리아재비과 Ranunculaceae",
    "id": 5
   },
   {
-   "question": "[25-2 17번 · Semen] aucubin·점액질을 가진 생약은?",
+   "question": "[25-2 13번 · 과명] 위령선의 과명으로 옳은 것은?",
    "choices": [
-    "카라발두",
-    "커피두",
-    "의이인",
-    "육두구",
-    "차전자"
+    "Ranunculaceae",
+    "Rutaceae",
+    "Rubiaceae",
+    "Polygonaceae",
+    "Polygalaceae"
    ],
-   "answer": "차전자",
-   "explanation": "차전자(질경이) — iridoid, 이뇨·완하\n\n보기 풀이\n• 카라발두 → 카라발두(Ordeal bean, 시죄콩) — AChE 억제\n• 커피두 → 커피두 — purine 알칼로이드, 각성\n• 의이인 → 의이인(율무) — 항암\n• 육두구 → 육두구 — 약한 환각\n• 차전자 ✔ → 차전자(질경이) — iridoid, 이뇨·완하\n\n핵심: 카라발두 physostigmine / 커피두 caffeine / 의이인 coixenolide / 육두구 myristicin / 차전자 aucubin",
+   "answer": "Ranunculaceae",
+   "explanation": "미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n보기 풀이\n• Ranunculaceae ✔ → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Polygalaceae → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 위령선 = 미나리아재비과 Ranunculaceae",
    "id": 6
   },
   {
-   "question": "[25-2 17번 · Semen] myristicin을 가진 생약은?",
+   "question": "[25-2 13번 · 과명] 하수오의 과명으로 옳은 것은?",
    "choices": [
-    "카라발두",
-    "커피두",
-    "의이인",
-    "육두구",
-    "차전자"
+    "Ranunculaceae",
+    "Rutaceae",
+    "Rubiaceae",
+    "Polygonaceae",
+    "Polygalaceae"
    ],
-   "answer": "육두구",
-   "explanation": "육두구 — 약한 환각\n\n보기 풀이\n• 카라발두 → 카라발두(Ordeal bean, 시죄콩) — AChE 억제\n• 커피두 → 커피두 — purine 알칼로이드, 각성\n• 의이인 → 의이인(율무) — 항암\n• 육두구 ✔ → 육두구 — 약한 환각\n• 차전자 → 차전자(질경이) — iridoid, 이뇨·완하\n\n핵심: 카라발두 physostigmine / 커피두 caffeine / 의이인 coixenolide / 육두구 myristicin / 차전자 aucubin",
+   "answer": "Polygonaceae",
+   "explanation": "마디풀과 — 하수오·대황\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Polygonaceae ✔ → 마디풀과 — 하수오·대황\n• Polygalaceae → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 하수오 = 마디풀과 Polygonaceae",
    "id": 7
   },
   {
-   "question": "[25-2 17번 · Semen] caffeine을 가진 생약은?",
+   "question": "[25-2 13번 · 과명] 백두옹의 과명으로 옳은 것은?",
    "choices": [
-    "카라발두",
-    "커피두",
-    "의이인",
-    "육두구",
-    "차전자"
+    "Ranunculaceae",
+    "Rutaceae",
+    "Rubiaceae",
+    "Polygonaceae",
+    "Polygalaceae"
    ],
-   "answer": "커피두",
-   "explanation": "커피두 — purine 알칼로이드, 각성\n\n보기 풀이\n• 카라발두 → 카라발두(Ordeal bean, 시죄콩) — AChE 억제\n• 커피두 ✔ → 커피두 — purine 알칼로이드, 각성\n• 의이인 → 의이인(율무) — 항암\n• 육두구 → 육두구 — 약한 환각\n• 차전자 → 차전자(질경이) — iridoid, 이뇨·완하\n\n핵심: 카라발두 physostigmine / 커피두 caffeine / 의이인 coixenolide / 육두구 myristicin / 차전자 aucubin",
+   "answer": "Ranunculaceae",
+   "explanation": "미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n보기 풀이\n• Ranunculaceae ✔ → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Polygalaceae → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 백두옹 = 미나리아재비과 Ranunculaceae",
    "id": 8
   },
   {
-   "question": "[25-2 17번 · Semen] coixenolide을 가진 생약은?",
+   "question": "[25-2 13번 · 과명] 황련의 과명으로 옳은 것은?",
    "choices": [
-    "카라발두",
-    "커피두",
-    "의이인",
-    "육두구",
-    "차전자"
+    "Ranunculaceae",
+    "Rutaceae",
+    "Rubiaceae",
+    "Polygonaceae",
+    "Polygalaceae"
    ],
-   "answer": "의이인",
-   "explanation": "의이인(율무) — 항암\n\n보기 풀이\n• 카라발두 → 카라발두(Ordeal bean, 시죄콩) — AChE 억제\n• 커피두 → 커피두 — purine 알칼로이드, 각성\n• 의이인 ✔ → 의이인(율무) — 항암\n• 육두구 → 육두구 — 약한 환각\n• 차전자 → 차전자(질경이) — iridoid, 이뇨·완하\n\n핵심: 카라발두 physostigmine / 커피두 caffeine / 의이인 coixenolide / 육두구 myristicin / 차전자 aucubin",
+   "answer": "Ranunculaceae",
+   "explanation": "미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n보기 풀이\n• Ranunculaceae ✔ → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Polygalaceae → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 황련 = 미나리아재비과 Ranunculaceae",
    "id": 9
   },
   {
-   "question": "[25-2 17번 · Semen] physostigmine을 가진 생약은?",
+   "question": "[25-2 13번 · 과명] 세네가의 과명으로 옳은 것은?",
    "choices": [
-    "카라발두",
-    "커피두",
-    "의이인",
-    "육두구",
-    "차전자"
+    "Ranunculaceae",
+    "Rutaceae",
+    "Rubiaceae",
+    "Polygonaceae",
+    "Polygalaceae"
    ],
-   "answer": "카라발두",
-   "explanation": "카라발두(Ordeal bean, 시죄콩) — AChE 억제\n\n보기 풀이\n• 카라발두 ✔ → 카라발두(Ordeal bean, 시죄콩) — AChE 억제\n• 커피두 → 커피두 — purine 알칼로이드, 각성\n• 의이인 → 의이인(율무) — 항암\n• 육두구 → 육두구 — 약한 환각\n• 차전자 → 차전자(질경이) — iridoid, 이뇨·완하\n\n핵심: 카라발두 physostigmine / 커피두 caffeine / 의이인 coixenolide / 육두구 myristicin / 차전자 aucubin",
+   "answer": "Polygalaceae",
+   "explanation": "원지과 — 세네가·원지\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Polygalaceae ✔ → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 세네가 = 원지과 Polygalaceae",
    "id": 10
   },
   {
-   "question": "[25-2 17번 · Semen] 육두구의 과명으로 옳은 것은?",
+   "question": "[25-2 13번 · 과명] 원지의 과명으로 옳은 것은?",
    "choices": [
-    "Leguminosae",
+    "Ranunculaceae",
+    "Rutaceae",
     "Rubiaceae",
-    "Gramineae",
-    "Myristicaceae",
-    "Plantaginaceae"
+    "Polygonaceae",
+    "Polygalaceae"
    ],
-   "answer": "Myristicaceae",
-   "explanation": "육두구과 — 육두구\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Gramineae → 벼과 — 노근·모근·의이인\n• Myristicaceae ✔ → 육두구과 — 육두구\n• Plantaginaceae → 질경이과 — 차전자\n\n핵심: 육두구 = 육두구과 Myristicaceae",
+   "answer": "Polygalaceae",
+   "explanation": "원지과 — 세네가·원지\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Polygalaceae ✔ → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 원지 = 원지과 Polygalaceae",
    "id": 11
   },
   {
-   "question": "[25-2 17번 · Semen] 카라발두의 과명으로 옳은 것은?",
+   "question": "[25-2 13번 · 과명] 부자의 과명으로 옳은 것은?",
    "choices": [
-    "Leguminosae",
+    "Ranunculaceae",
+    "Rutaceae",
     "Rubiaceae",
-    "Gramineae",
-    "Myristicaceae",
-    "Plantaginaceae"
+    "Polygonaceae",
+    "Polygalaceae"
    ],
-   "answer": "Leguminosae",
-   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Gramineae → 벼과 — 노근·모근·의이인\n• Myristicaceae → 육두구과 — 육두구\n• Plantaginaceae → 질경이과 — 차전자\n\n핵심: 카라발두 = 콩과 Leguminosae",
+   "answer": "Ranunculaceae",
+   "explanation": "미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n보기 풀이\n• Ranunculaceae ✔ → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Polygalaceae → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 = 미나리아재비과 Ranunculaceae",
    "id": 12
   },
   {
-   "question": "[25-2 17번 · Semen] 차전자의 과명으로 옳은 것은?",
+   "question": "[25-2 13번 · 과명] 승마의 과명으로 옳은 것은?",
    "choices": [
-    "Leguminosae",
+    "Ranunculaceae",
+    "Rutaceae",
     "Rubiaceae",
-    "Gramineae",
-    "Myristicaceae",
-    "Plantaginaceae"
+    "Polygonaceae",
+    "Polygalaceae"
    ],
-   "answer": "Plantaginaceae",
-   "explanation": "질경이과 — 차전자\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Gramineae → 벼과 — 노근·모근·의이인\n• Myristicaceae → 육두구과 — 육두구\n• Plantaginaceae ✔ → 질경이과 — 차전자\n\n핵심: 차전자 = 질경이과 Plantaginaceae",
+   "answer": "Ranunculaceae",
+   "explanation": "미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n보기 풀이\n• Ranunculaceae ✔ → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Polygalaceae → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 승마 = 미나리아재비과 Ranunculaceae",
    "id": 13
   },
   {
-   "question": "[25-2 17번 · Semen] 의이인의 과명으로 옳은 것은?",
+   "question": "[25-2 13번 · 과명] 초오의 과명으로 옳은 것은?",
    "choices": [
-    "Leguminosae",
+    "Ranunculaceae",
+    "Rutaceae",
     "Rubiaceae",
-    "Gramineae",
-    "Myristicaceae",
-    "Plantaginaceae"
+    "Polygonaceae",
+    "Polygalaceae"
    ],
-   "answer": "Gramineae",
-   "explanation": "벼과 — 노근·모근·의이인\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Gramineae ✔ → 벼과 — 노근·모근·의이인\n• Myristicaceae → 육두구과 — 육두구\n• Plantaginaceae → 질경이과 — 차전자\n\n핵심: 의이인 = 벼과 Gramineae",
+   "answer": "Ranunculaceae",
+   "explanation": "미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n보기 풀이\n• Ranunculaceae ✔ → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Polygalaceae → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 초오 = 미나리아재비과 Ranunculaceae",
    "id": 14
   },
   {
-   "question": "[25-2 18번 · 황련] 황련의 성분이 아닌 것은?",
+   "question": "[25-2 13번 · 과명] 천오의 과명으로 옳은 것은?",
    "choices": [
-    "berberine",
-    "palmatine",
-    "coptisine",
-    "hydrastine",
-    "magnoflorine"
+    "Ranunculaceae",
+    "Rutaceae",
+    "Rubiaceae",
+    "Polygonaceae",
+    "Polygalaceae"
    ],
-   "answer": "hydrastine",
-   "explanation": "히드라스티스근의 알칼로이드\n\n보기 풀이\n• berberine → 황련 대표 protoberberine\n• palmatine → 황련 protoberberine(칼룸바에도)\n• coptisine → 황련 protoberberine — 이름이 Coptis에서 옴\n• hydrastine ✔ → 히드라스티스근의 알칼로이드\n• magnoflorine → 황련에도 있는 aporphine ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 황련 = berberine·palmatine·coptisine (모두 protoberberine)",
+   "answer": "Ranunculaceae",
+   "explanation": "미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n보기 풀이\n• Ranunculaceae ✔ → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Polygalaceae → 원지과 — 세네가·원지\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 천오 = 미나리아재비과 Ranunculaceae",
    "id": 15
   },
   {
-   "question": "[25-2 18번 · 황련] 황련(Coptidis Rhizoma)의 기원식물 속(genus)은?",
+   "question": "[25-2 13번 · 과명] Rubiaceae와 Rutaceae의 한글 과명이 바르게 짝지어진 것은?",
    "choices": [
-    "Coptis",
-    "Hydrastis",
-    "Phellodendron",
-    "Scutellaria",
-    "Jateorhiza"
+    "Rubiaceae 꼭두서니과 / Rutaceae 운향과",
+    "Rubiaceae 운향과 / Rutaceae 꼭두서니과",
+    "Rubiaceae 마디풀과 / Rutaceae 원지과",
+    "Rubiaceae 미나리아재비과 / Rutaceae 운향과",
+    "Rubiaceae 꼭두서니과 / Rutaceae 원지과"
    ],
-   "answer": "Coptis",
-   "explanation": "Coptis japonica 등 — 미나리아재비과\n\n보기 풀이\n• Coptis ✔ → Coptis japonica 등 — 미나리아재비과\n• Hydrastis → 히드라스티스근\n• Phellodendron → 황백(운향과) — berberine 있지만 황련 아님 ⓘ\n• Scutellaria → 황금(꿀풀과)\n• Jateorhiza → 칼룸바(방기과)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 황련 = Coptis japonica 등(미나리아재비과), berberine",
+   "answer": "Rubiaceae 꼭두서니과 / Rutaceae 운향과",
+   "explanation": "Rubia(꼭두서니) → Rubiaceae, Ruta(운향) → Rutaceae\n\n보기 풀이\n• Rubiaceae 꼭두서니과 / Rutaceae 운향과 ✔ → Rubia(꼭두서니) → Rubiaceae, Ruta(운향) → Rutaceae\n• Rubiaceae 운향과 / Rutaceae 꼭두서니과 → 거꾸로\n• Rubiaceae 마디풀과 / Rutaceae 원지과 → 마디풀과 = Polygonaceae, 원지과 = Polygalaceae\n• Rubiaceae 미나리아재비과 / Rutaceae 운향과 → 미나리아재비과 = Ranunculaceae\n• Rubiaceae 꼭두서니과 / Rutaceae 원지과 → 원지과 = Polygalaceae\n\n핵심: Rubiaceae 꼭두서니(천초근·토근·파극천·커피두) / Polygonaceae 마디풀(대황·하수오) / Polygalaceae 원지(원지·세네가)",
    "id": 16
-  },
-  {
-   "question": "[25-2 18번 · 반대 방향] berberine·palmatine·coptisine을 모두 가진 생약은?",
-   "choices": [
-    "황련",
-    "칼룸바",
-    "히드라스티스근",
-    "현호색",
-    "방기"
-   ],
-   "answer": "황련",
-   "explanation": "미나리아재비과\n\n보기 풀이\n• 황련 ✔ → 미나리아재비과\n• 칼룸바 → 방기과\n• 히드라스티스근 → 미나리아재비과\n• 현호색 → 양귀비과\n• 방기 → 방기과\n\n핵심: 황련 = berberine·palmatine·coptisine / 칼룸바 = palmatine / 히드라스티스근 = hydrastine·berberine",
-   "id": 17
-  },
-  {
-   "question": "[25-2 19번 · 부인과] 거풍습·진통, 목에 걸린 물고기 가시에 쓰는 생약은?",
-   "choices": [
-    "현호색",
-    "천궁",
-    "향부자",
-    "위령선",
-    "당귀"
-   ],
-   "answer": "위령선",
-   "explanation": "위령선 — 부인과 아님\n\n보기 풀이\n• 현호색 → 현호색 — corydaline·tetrahydropalmatine 진통\n• 천궁 → 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 향부자 → 향부자 — 사초과, 부인과 요약\n• 위령선 ✔ → 위령선 — 부인과 아님\n• 당귀 → 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
-   "id": 18
-  },
-  {
-   "question": "[25-2 19번 · 부인과] 보혈 → 월경불순, 사물탕의 군약에 쓰는 생약은?",
-   "choices": [
-    "현호색",
-    "천궁",
-    "향부자",
-    "위령선",
-    "당귀"
-   ],
-   "answer": "당귀",
-   "explanation": "당귀 — 보혈\n\n보기 풀이\n• 현호색 → 현호색 — corydaline·tetrahydropalmatine 진통\n• 천궁 → 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 향부자 → 향부자 — 사초과, 부인과 요약\n• 위령선 → 위령선 — 부인과 아님\n• 당귀 ✔ → 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
-   "id": 19
-  },
-  {
-   "question": "[25-2 19번 · 부인과] 월경불순·월경통(α-cyperone)에 쓰는 생약은?",
-   "choices": [
-    "현호색",
-    "천궁",
-    "향부자",
-    "위령선",
-    "당귀"
-   ],
-   "answer": "향부자",
-   "explanation": "향부자 — 사초과, 부인과 요약\n\n보기 풀이\n• 현호색 → 현호색 — corydaline·tetrahydropalmatine 진통\n• 천궁 → 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 향부자 ✔ → 향부자 — 사초과, 부인과 요약\n• 위령선 → 위령선 — 부인과 아님\n• 당귀 → 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
-   "id": 20
-  },
-  {
-   "question": "[25-2 19번 · 부인과] 진경·보혈 → 사물탕의 구성에 쓰는 생약은?",
-   "choices": [
-    "현호색",
-    "천궁",
-    "향부자",
-    "위령선",
-    "당귀"
-   ],
-   "answer": "천궁",
-   "explanation": "천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n\n보기 풀이\n• 현호색 → 현호색 — corydaline·tetrahydropalmatine 진통\n• 천궁 ✔ → 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 향부자 → 향부자 — 사초과, 부인과 요약\n• 위령선 → 위령선 — 부인과 아님\n• 당귀 → 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
-   "id": 21
-  },
-  {
-   "question": "[25-2 19번 · 부인과] 정혈·진통 → 월경통에 쓰는 생약은?",
-   "choices": [
-    "현호색",
-    "천궁",
-    "향부자",
-    "위령선",
-    "당귀"
-   ],
-   "answer": "현호색",
-   "explanation": "현호색 — corydaline·tetrahydropalmatine 진통\n\n보기 풀이\n• 현호색 ✔ → 현호색 — corydaline·tetrahydropalmatine 진통\n• 천궁 → 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 향부자 → 향부자 — 사초과, 부인과 요약\n• 위령선 → 위령선 — 부인과 아님\n• 당귀 → 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
-   "id": 22
-  },
-  {
-   "question": "[25-2 19번 · 부인과] Corydalis Tuber의 생약명(기원식물)은?",
-   "choices": [
-    "현호색 (연호색)",
-    "천궁",
-    "당귀 (참당귀)",
-    "향부자",
-    "위령선 (으아리)"
-   ],
-   "answer": "현호색 (연호색)",
-   "explanation": "Corydalis Tuber — 양귀비과\n\n보기 풀이\n• 현호색 (연호색) ✔ → Corydalis Tuber — 양귀비과\n• 천궁 → Cnidii Rhizoma — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 향부자 → Cyperi Rhizoma — 사초과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n\n핵심: Corydalis Tuber = 현호색 (연호색, 양귀비과)",
-   "id": 23
-  },
-  {
-   "question": "[25-2 19번 · 부인과] Cyperi Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "현호색 (연호색)",
-    "천궁",
-    "당귀 (참당귀)",
-    "향부자",
-    "위령선 (으아리)"
-   ],
-   "answer": "향부자",
-   "explanation": "Cyperi Rhizoma — 사초과\n\n보기 풀이\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 천궁 → Cnidii Rhizoma — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 향부자 ✔ → Cyperi Rhizoma — 사초과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n\n핵심: Cyperi Rhizoma = 향부자 (향부자, 사초과)",
-   "id": 24
-  },
-  {
-   "question": "[25-2 19번 · 부인과] Clematidis Radix et Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "현호색 (연호색)",
-    "천궁",
-    "당귀 (참당귀)",
-    "향부자",
-    "위령선 (으아리)"
-   ],
-   "answer": "위령선 (으아리)",
-   "explanation": "Clematidis Radix et Rhizoma — 미나리아재비과\n\n보기 풀이\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 천궁 → Cnidii Rhizoma — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 향부자 → Cyperi Rhizoma — 사초과\n• 위령선 (으아리) ✔ → Clematidis Radix et Rhizoma — 미나리아재비과\n\n핵심: Clematidis Radix et Rhizoma = 위령선 (으아리, 미나리아재비과)",
-   "id": 25
-  },
-  {
-   "question": "[25-2 19번 · 과명] 현호색의 과명으로 옳은 것은?",
-   "choices": [
-    "Papaveraceae",
-    "Umbelliferae",
-    "Cyperaceae",
-    "Ranunculaceae",
-    "Paeoniaceae"
-   ],
-   "answer": "Papaveraceae",
-   "explanation": "양귀비과 — 현호색\n\n보기 풀이\n• Papaveraceae ✔ → 양귀비과 — 현호색\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Cyperaceae → 사초과 — 향부자\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Paeoniaceae → 작약과 — 작약\n\n핵심: 현호색 = 양귀비과 Papaveraceae",
-   "id": 26
-  },
-  {
-   "question": "[25-2 19번 · 과명] 천궁의 과명으로 옳은 것은?",
-   "choices": [
-    "Papaveraceae",
-    "Umbelliferae",
-    "Cyperaceae",
-    "Ranunculaceae",
-    "Paeoniaceae"
-   ],
-   "answer": "Umbelliferae",
-   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Papaveraceae → 양귀비과 — 현호색\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Cyperaceae → 사초과 — 향부자\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Paeoniaceae → 작약과 — 작약\n\n핵심: 천궁 = 산형과 Umbelliferae",
-   "id": 27
-  },
-  {
-   "question": "[25-2 19번 · 과명] 향부자의 과명으로 옳은 것은?",
-   "choices": [
-    "Papaveraceae",
-    "Umbelliferae",
-    "Cyperaceae",
-    "Ranunculaceae",
-    "Paeoniaceae"
-   ],
-   "answer": "Cyperaceae",
-   "explanation": "사초과 — 향부자\n\n보기 풀이\n• Papaveraceae → 양귀비과 — 현호색\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Cyperaceae ✔ → 사초과 — 향부자\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Paeoniaceae → 작약과 — 작약\n\n핵심: 향부자 = 사초과 Cyperaceae",
-   "id": 28
   }
  ]
 }

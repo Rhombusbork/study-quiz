@@ -1,7 +1,7 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-02",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 02 · 2~5번 (28문항)",
+ "title": "2025-2 기말 개념화 02 · 2~2번 (19문항)",
  "questions": [
   {
    "question": "[25-2 2번 · 적응증] 진해거담에 쓰는 생약은?",
@@ -30,19 +30,6 @@
    "id": 2
   },
   {
-   "question": "[25-2 2번 · 적응증] 습진(외용)에 쓰는 생약은?",
-   "choices": [
-    "단삼",
-    "자근",
-    "결명자",
-    "길경",
-    "빈랑자"
-   ],
-   "answer": "자근",
-   "explanation": "shikonin — 항염·육아 형성 → 습진·화상 외용\n\n보기 풀이\n• 단삼 → tanshinone·cryptotanshinone → 관상동맥 확장 → 협심증\n• 자근 ✔ → shikonin — 항염·육아 형성 → 습진·화상 외용\n• 결명자 → anthraquinone — 항진균(위령선도 항진균)\n• 길경 → platycodin(saponin) — 3대 거담 생약(길경·원지·세네가)\n• 빈랑자 → arecoline — 구충(비자·대풍자·여로·고삼도 구충·살충)\n\n핵심: 단삼 = 협심증 / 자근 = 습진 / 결명자 = 피부진균 / 길경 = 거담 / 빈랑자 = 구충",
-   "id": 3
-  },
-  {
    "question": "[25-2 2번 · 적응증] 협심증에 쓰는 생약은?",
    "choices": [
     "단삼",
@@ -53,7 +40,7 @@
    ],
    "answer": "단삼",
    "explanation": "tanshinone·cryptotanshinone → 관상동맥 확장 → 협심증\n\n보기 풀이\n• 단삼 ✔ → tanshinone·cryptotanshinone → 관상동맥 확장 → 협심증\n• 자근 → shikonin — 항염·육아 형성 → 습진·화상 외용\n• 결명자 → anthraquinone — 항진균(위령선도 항진균)\n• 길경 → platycodin(saponin) — 3대 거담 생약(길경·원지·세네가)\n• 빈랑자 → arecoline — 구충(비자·대풍자·여로·고삼도 구충·살충)\n\n핵심: 단삼 = 협심증 / 자근 = 습진 / 결명자 = 피부진균 / 길경 = 거담 / 빈랑자 = 구충",
-   "id": 4
+   "id": 3
   },
   {
    "question": "[25-2 2번 · 적응증] 피부진균증에 쓰는 생약은?",
@@ -66,7 +53,85 @@
    ],
    "answer": "결명자",
    "explanation": "anthraquinone — 항진균(위령선도 항진균)\n\n보기 풀이\n• 단삼 → tanshinone·cryptotanshinone → 관상동맥 확장 → 협심증\n• 자근 → shikonin — 항염·육아 형성 → 습진·화상 외용\n• 결명자 ✔ → anthraquinone — 항진균(위령선도 항진균)\n• 길경 → platycodin(saponin) — 3대 거담 생약(길경·원지·세네가)\n• 빈랑자 → arecoline — 구충(비자·대풍자·여로·고삼도 구충·살충)\n\n핵심: 단삼 = 협심증 / 자근 = 습진 / 결명자 = 피부진균 / 길경 = 거담 / 빈랑자 = 구충",
+   "id": 4
+  },
+  {
+   "question": "[25-2 2번 · 적응증] 습진(외용)에 쓰는 생약은?",
+   "choices": [
+    "단삼",
+    "자근",
+    "결명자",
+    "길경",
+    "빈랑자"
+   ],
+   "answer": "자근",
+   "explanation": "shikonin — 항염·육아 형성 → 습진·화상 외용\n\n보기 풀이\n• 단삼 → tanshinone·cryptotanshinone → 관상동맥 확장 → 협심증\n• 자근 ✔ → shikonin — 항염·육아 형성 → 습진·화상 외용\n• 결명자 → anthraquinone — 항진균(위령선도 항진균)\n• 길경 → platycodin(saponin) — 3대 거담 생약(길경·원지·세네가)\n• 빈랑자 → arecoline — 구충(비자·대풍자·여로·고삼도 구충·살충)\n\n핵심: 단삼 = 협심증 / 자근 = 습진 / 결명자 = 피부진균 / 길경 = 거담 / 빈랑자 = 구충",
    "id": 5
+  },
+  {
+   "question": "[25-2 2번 · 적응증] 다음 중 자근에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "협심증",
+    "습진(외용)",
+    "피부진균증",
+    "진해거담",
+    "구충"
+   ],
+   "answer": "습진(외용)",
+   "explanation": "자근 — shikonin — 항염·육아 형성 → 습진·화상 외용\n\n보기 풀이\n• 협심증 → 단삼 — tanshinone·cryptotanshinone → 관상동맥 확장 → 협심증\n• 습진(외용) ✔ → 자근 — shikonin — 항염·육아 형성 → 습진·화상 외용\n• 피부진균증 → 결명자 — anthraquinone — 항진균(위령선도 항진균)\n• 진해거담 → 길경 — platycodin(saponin) — 3대 거담 생약(길경·원지·세네가)\n• 구충 → 빈랑자 — arecoline — 구충(비자·대풍자·여로·고삼도 구충·살충)\n\n핵심: 단삼 = 협심증 / 자근 = 습진 / 결명자 = 피부진균 / 길경 = 거담 / 빈랑자 = 구충",
+   "id": 6
+  },
+  {
+   "question": "[25-2 2번 · 적응증] 다음 중 빈랑자에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "협심증",
+    "습진(외용)",
+    "피부진균증",
+    "진해거담",
+    "구충"
+   ],
+   "answer": "구충",
+   "explanation": "빈랑자 — arecoline — 구충(비자·대풍자·여로·고삼도 구충·살충)\n\n보기 풀이\n• 협심증 → 단삼 — tanshinone·cryptotanshinone → 관상동맥 확장 → 협심증\n• 습진(외용) → 자근 — shikonin — 항염·육아 형성 → 습진·화상 외용\n• 피부진균증 → 결명자 — anthraquinone — 항진균(위령선도 항진균)\n• 진해거담 → 길경 — platycodin(saponin) — 3대 거담 생약(길경·원지·세네가)\n• 구충 ✔ → 빈랑자 — arecoline — 구충(비자·대풍자·여로·고삼도 구충·살충)\n\n핵심: 단삼 = 협심증 / 자근 = 습진 / 결명자 = 피부진균 / 길경 = 거담 / 빈랑자 = 구충",
+   "id": 7
+  },
+  {
+   "question": "[25-2 2번 · 적응증] 다음 중 결명자에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "협심증",
+    "습진(외용)",
+    "피부진균증",
+    "진해거담",
+    "구충"
+   ],
+   "answer": "피부진균증",
+   "explanation": "결명자 — anthraquinone — 항진균(위령선도 항진균)\n\n보기 풀이\n• 협심증 → 단삼 — tanshinone·cryptotanshinone → 관상동맥 확장 → 협심증\n• 습진(외용) → 자근 — shikonin — 항염·육아 형성 → 습진·화상 외용\n• 피부진균증 ✔ → 결명자 — anthraquinone — 항진균(위령선도 항진균)\n• 진해거담 → 길경 — platycodin(saponin) — 3대 거담 생약(길경·원지·세네가)\n• 구충 → 빈랑자 — arecoline — 구충(비자·대풍자·여로·고삼도 구충·살충)\n\n핵심: 단삼 = 협심증 / 자근 = 습진 / 결명자 = 피부진균 / 길경 = 거담 / 빈랑자 = 구충",
+   "id": 8
+  },
+  {
+   "question": "[25-2 2번 · 적응증] 다음 중 길경에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "협심증",
+    "습진(외용)",
+    "피부진균증",
+    "진해거담",
+    "구충"
+   ],
+   "answer": "진해거담",
+   "explanation": "길경 — platycodin(saponin) — 3대 거담 생약(길경·원지·세네가)\n\n보기 풀이\n• 협심증 → 단삼 — tanshinone·cryptotanshinone → 관상동맥 확장 → 협심증\n• 습진(외용) → 자근 — shikonin — 항염·육아 형성 → 습진·화상 외용\n• 피부진균증 → 결명자 — anthraquinone — 항진균(위령선도 항진균)\n• 진해거담 ✔ → 길경 — platycodin(saponin) — 3대 거담 생약(길경·원지·세네가)\n• 구충 → 빈랑자 — arecoline — 구충(비자·대풍자·여로·고삼도 구충·살충)\n\n핵심: 단삼 = 협심증 / 자근 = 습진 / 결명자 = 피부진균 / 길경 = 거담 / 빈랑자 = 구충",
+   "id": 9
+  },
+  {
+   "question": "[25-2 2번 · 적응증] 다음 중 단삼에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "협심증",
+    "습진(외용)",
+    "피부진균증",
+    "진해거담",
+    "구충"
+   ],
+   "answer": "협심증",
+   "explanation": "단삼 — tanshinone·cryptotanshinone → 관상동맥 확장 → 협심증\n\n보기 풀이\n• 협심증 ✔ → 단삼 — tanshinone·cryptotanshinone → 관상동맥 확장 → 협심증\n• 습진(외용) → 자근 — shikonin — 항염·육아 형성 → 습진·화상 외용\n• 피부진균증 → 결명자 — anthraquinone — 항진균(위령선도 항진균)\n• 진해거담 → 길경 — platycodin(saponin) — 3대 거담 생약(길경·원지·세네가)\n• 구충 → 빈랑자 — arecoline — 구충(비자·대풍자·여로·고삼도 구충·살충)\n\n핵심: 단삼 = 협심증 / 자근 = 습진 / 결명자 = 피부진균 / 길경 = 거담 / 빈랑자 = 구충",
+   "id": 10
   },
   {
    "question": "[25-2 2번 · 적응증] 단삼이 협심증에 쓰이는 근거 성분은?",
@@ -79,46 +144,7 @@
    ],
    "answer": "tanshinone",
    "explanation": "단삼 diterpenoid quinone → 관상동맥 확장\n\n보기 풀이\n• shikonin → 자근 naphthoquinone — 습진·화상 외용\n• tanshinone ✔ → 단삼 diterpenoid quinone → 관상동맥 확장\n• platycodin D → 길경 saponin — 거담\n• berberine → 황련 protoberberine — 지사·항균\n• puerarin → 갈근 isoflavonoid — 갈근도 협심증에 쓰지만 단삼 성분 아님\n\n핵심: 단삼 tanshinone → 관상동맥 확장 → 협심증",
-   "id": 6
-  },
-  {
-   "question": "[25-2 2번 · 적응증] Platycodi Radix의 생약명(기원식물)은?",
-   "choices": [
-    "단삼",
-    "자근 (지치)",
-    "결명자 (결명차)",
-    "길경 (도라지)",
-    "빈랑자 (빈랑)"
-   ],
-   "answer": "길경 (도라지)",
-   "explanation": "Platycodi Radix — 초롱꽃과\n\n보기 풀이\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 결명자 (결명차) → Cassiae Semen — 콩과\n• 길경 (도라지) ✔ → Platycodi Radix — 초롱꽃과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n\n핵심: Platycodi Radix = 길경 (도라지, 초롱꽃과)",
-   "id": 7
-  },
-  {
-   "question": "[25-2 2번 · 적응증] Arecae Semen의 생약명(기원식물)은?",
-   "choices": [
-    "단삼",
-    "자근 (지치)",
-    "결명자 (결명차)",
-    "길경 (도라지)",
-    "빈랑자 (빈랑)"
-   ],
-   "answer": "빈랑자 (빈랑)",
-   "explanation": "Arecae Semen — 야자과\n\n보기 풀이\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 결명자 (결명차) → Cassiae Semen — 콩과\n• 길경 (도라지) → Platycodi Radix — 초롱꽃과\n• 빈랑자 (빈랑) ✔ → Arecae Semen — 야자과\n\n핵심: Arecae Semen = 빈랑자 (빈랑, 야자과)",
-   "id": 8
-  },
-  {
-   "question": "[25-2 2번 · 적응증] Salviae Miltiorrhizae Radix의 생약명(기원식물)은?",
-   "choices": [
-    "단삼",
-    "자근 (지치)",
-    "결명자 (결명차)",
-    "길경 (도라지)",
-    "빈랑자 (빈랑)"
-   ],
-   "answer": "단삼",
-   "explanation": "Salviae Miltiorrhizae Radix — 꿀풀과\n\n보기 풀이\n• 단삼 ✔ → Salviae Miltiorrhizae Radix — 꿀풀과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 결명자 (결명차) → Cassiae Semen — 콩과\n• 길경 (도라지) → Platycodi Radix — 초롱꽃과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n\n핵심: Salviae Miltiorrhizae Radix = 단삼 (단삼, 꿀풀과)",
-   "id": 9
+   "id": 11
   },
   {
    "question": "[25-2 2번 · 적응증] Cassiae Semen의 생약명(기원식물)은?",
@@ -131,7 +157,7 @@
    ],
    "answer": "결명자 (결명차)",
    "explanation": "Cassiae Semen — 콩과\n\n보기 풀이\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 결명자 (결명차) ✔ → Cassiae Semen — 콩과\n• 길경 (도라지) → Platycodi Radix — 초롱꽃과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n\n핵심: Cassiae Semen = 결명자 (결명차, 콩과)",
-   "id": 10
+   "id": 12
   },
   {
    "question": "[25-2 2번 · 적응증] Lithospermi Radix의 생약명(기원식물)은?",
@@ -144,7 +170,46 @@
    ],
    "answer": "자근 (지치)",
    "explanation": "Lithospermi Radix — 지치과\n\n보기 풀이\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n• 자근 (지치) ✔ → Lithospermi Radix — 지치과\n• 결명자 (결명차) → Cassiae Semen — 콩과\n• 길경 (도라지) → Platycodi Radix — 초롱꽃과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n\n핵심: Lithospermi Radix = 자근 (지치, 지치과)",
-   "id": 11
+   "id": 13
+  },
+  {
+   "question": "[25-2 2번 · 적응증] Arecae Semen의 생약명(기원식물)은?",
+   "choices": [
+    "단삼",
+    "자근 (지치)",
+    "결명자 (결명차)",
+    "길경 (도라지)",
+    "빈랑자 (빈랑)"
+   ],
+   "answer": "빈랑자 (빈랑)",
+   "explanation": "Arecae Semen — 야자과\n\n보기 풀이\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 결명자 (결명차) → Cassiae Semen — 콩과\n• 길경 (도라지) → Platycodi Radix — 초롱꽃과\n• 빈랑자 (빈랑) ✔ → Arecae Semen — 야자과\n\n핵심: Arecae Semen = 빈랑자 (빈랑, 야자과)",
+   "id": 14
+  },
+  {
+   "question": "[25-2 2번 · 적응증] Salviae Miltiorrhizae Radix의 생약명(기원식물)은?",
+   "choices": [
+    "단삼",
+    "자근 (지치)",
+    "결명자 (결명차)",
+    "길경 (도라지)",
+    "빈랑자 (빈랑)"
+   ],
+   "answer": "단삼",
+   "explanation": "Salviae Miltiorrhizae Radix — 꿀풀과\n\n보기 풀이\n• 단삼 ✔ → Salviae Miltiorrhizae Radix — 꿀풀과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 결명자 (결명차) → Cassiae Semen — 콩과\n• 길경 (도라지) → Platycodi Radix — 초롱꽃과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n\n핵심: Salviae Miltiorrhizae Radix = 단삼 (단삼, 꿀풀과)",
+   "id": 15
+  },
+  {
+   "question": "[25-2 2번 · 적응증] Platycodi Radix의 생약명(기원식물)은?",
+   "choices": [
+    "단삼",
+    "자근 (지치)",
+    "결명자 (결명차)",
+    "길경 (도라지)",
+    "빈랑자 (빈랑)"
+   ],
+   "answer": "길경 (도라지)",
+   "explanation": "Platycodi Radix — 초롱꽃과\n\n보기 풀이\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 결명자 (결명차) → Cassiae Semen — 콩과\n• 길경 (도라지) ✔ → Platycodi Radix — 초롱꽃과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n\n핵심: Platycodi Radix = 길경 (도라지, 초롱꽃과)",
+   "id": 16
   },
   {
    "question": "[25-2 2번 · 과명] 빈랑자의 과명으로 옳은 것은?",
@@ -157,20 +222,7 @@
    ],
    "answer": "Palmae",
    "explanation": "야자과 — 빈랑자\n\n보기 풀이\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Boraginaceae → 지치과 — 자근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Palmae ✔ → 야자과 — 빈랑자\n\n핵심: 빈랑자 = 야자과 Palmae",
-   "id": 12
-  },
-  {
-   "question": "[25-2 2번 · 과명] 단삼의 과명으로 옳은 것은?",
-   "choices": [
-    "Labiatae",
-    "Boraginaceae",
-    "Leguminosae",
-    "Campanulaceae",
-    "Palmae"
-   ],
-   "answer": "Labiatae",
-   "explanation": "꿀풀과 — 단삼·한속단·황금\n\n보기 풀이\n• Labiatae ✔ → 꿀풀과 — 단삼·한속단·황금\n• Boraginaceae → 지치과 — 자근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Palmae → 야자과 — 빈랑자\n\n핵심: 단삼 = 꿀풀과 Labiatae",
-   "id": 13
+   "id": 17
   },
   {
    "question": "[25-2 2번 · 과명] 자근의 과명으로 옳은 것은?",
@@ -183,189 +235,20 @@
    ],
    "answer": "Boraginaceae",
    "explanation": "지치과 — 자근\n\n보기 풀이\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Boraginaceae ✔ → 지치과 — 자근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Palmae → 야자과 — 빈랑자\n\n핵심: 자근 = 지치과 Boraginaceae",
-   "id": 14
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] 지모의 지표성분은?",
-   "choices": [
-    "paeoniflorin",
-    "mangiferin",
-    "hyoscyamine + scopolamine",
-    "emetine + cephaeline",
-    "5-HMF"
-   ],
-   "answer": "mangiferin",
-   "explanation": "지모 — mangiferin 0.7% 이상(xanthone C-배당체)\n\n보기 풀이\n• paeoniflorin → 작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n• mangiferin ✔ → 지모 — mangiferin 0.7% 이상(xanthone C-배당체)\n• hyoscyamine + scopolamine → 스코폴리아근 — 총 알칼로이드 0.3% 이상(tropane)\n• emetine + cephaeline → 토근 — 2.0% 이상(isoquinoline)\n• 5-HMF → 숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n핵심: 작약 paeoniflorin 2.3 / 지모 mangiferin 0.7 / 스코폴리아근 tropane 0.3 / 토근 emetine 2.0 / 숙지황 5-HMF 0.1",
-   "id": 15
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] 숙지황의 지표성분은?",
-   "choices": [
-    "paeoniflorin",
-    "mangiferin",
-    "hyoscyamine + scopolamine",
-    "emetine + cephaeline",
-    "5-HMF"
-   ],
-   "answer": "5-HMF",
-   "explanation": "숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n보기 풀이\n• paeoniflorin → 작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n• mangiferin → 지모 — mangiferin 0.7% 이상(xanthone C-배당체)\n• hyoscyamine + scopolamine → 스코폴리아근 — 총 알칼로이드 0.3% 이상(tropane)\n• emetine + cephaeline → 토근 — 2.0% 이상(isoquinoline)\n• 5-HMF ✔ → 숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n핵심: 작약 paeoniflorin 2.3 / 지모 mangiferin 0.7 / 스코폴리아근 tropane 0.3 / 토근 emetine 2.0 / 숙지황 5-HMF 0.1",
-   "id": 16
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] 스코폴리아근의 지표성분은?",
-   "choices": [
-    "paeoniflorin",
-    "mangiferin",
-    "hyoscyamine + scopolamine",
-    "emetine + cephaeline",
-    "5-HMF"
-   ],
-   "answer": "hyoscyamine + scopolamine",
-   "explanation": "스코폴리아근 — 총 알칼로이드 0.3% 이상(tropane)\n\n보기 풀이\n• paeoniflorin → 작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n• mangiferin → 지모 — mangiferin 0.7% 이상(xanthone C-배당체)\n• hyoscyamine + scopolamine ✔ → 스코폴리아근 — 총 알칼로이드 0.3% 이상(tropane)\n• emetine + cephaeline → 토근 — 2.0% 이상(isoquinoline)\n• 5-HMF → 숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n핵심: 작약 paeoniflorin 2.3 / 지모 mangiferin 0.7 / 스코폴리아근 tropane 0.3 / 토근 emetine 2.0 / 숙지황 5-HMF 0.1",
-   "id": 17
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] 토근의 지표성분은?",
-   "choices": [
-    "paeoniflorin",
-    "mangiferin",
-    "hyoscyamine + scopolamine",
-    "emetine + cephaeline",
-    "5-HMF"
-   ],
-   "answer": "emetine + cephaeline",
-   "explanation": "토근 — 2.0% 이상(isoquinoline)\n\n보기 풀이\n• paeoniflorin → 작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n• mangiferin → 지모 — mangiferin 0.7% 이상(xanthone C-배당체)\n• hyoscyamine + scopolamine → 스코폴리아근 — 총 알칼로이드 0.3% 이상(tropane)\n• emetine + cephaeline ✔ → 토근 — 2.0% 이상(isoquinoline)\n• 5-HMF → 숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n핵심: 작약 paeoniflorin 2.3 / 지모 mangiferin 0.7 / 스코폴리아근 tropane 0.3 / 토근 emetine 2.0 / 숙지황 5-HMF 0.1",
    "id": 18
   },
   {
-   "question": "[25-2 3~5번 · 지표성분] 작약의 지표성분은?",
+   "question": "[25-2 2번 · 과명] 단삼의 과명으로 옳은 것은?",
    "choices": [
-    "paeoniflorin",
-    "mangiferin",
-    "hyoscyamine + scopolamine",
-    "emetine + cephaeline",
-    "5-HMF"
+    "Labiatae",
+    "Boraginaceae",
+    "Leguminosae",
+    "Campanulaceae",
+    "Palmae"
    ],
-   "answer": "paeoniflorin",
-   "explanation": "작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n\n보기 풀이\n• paeoniflorin ✔ → 작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n• mangiferin → 지모 — mangiferin 0.7% 이상(xanthone C-배당체)\n• hyoscyamine + scopolamine → 스코폴리아근 — 총 알칼로이드 0.3% 이상(tropane)\n• emetine + cephaeline → 토근 — 2.0% 이상(isoquinoline)\n• 5-HMF → 숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n핵심: 작약 paeoniflorin 2.3 / 지모 mangiferin 0.7 / 스코폴리아근 tropane 0.3 / 토근 emetine 2.0 / 숙지황 5-HMF 0.1",
+   "answer": "Labiatae",
+   "explanation": "꿀풀과 — 단삼·한속단·황금\n\n보기 풀이\n• Labiatae ✔ → 꿀풀과 — 단삼·한속단·황금\n• Boraginaceae → 지치과 — 자근\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Palmae → 야자과 — 빈랑자\n\n핵심: 단삼 = 꿀풀과 Labiatae",
    "id": 19
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] 작약(Paeoniae Radix)의 지표성분 기준 함량은? (albiflorin + paeoniflorin)",
-   "choices": [
-    "0.1% 이상",
-    "0.3% 이상",
-    "0.7% 이상",
-    "2.0% 이상",
-    "2.3% 이상"
-   ],
-   "answer": "2.3% 이상",
-   "explanation": "작약 albiflorin + paeoniflorin\n\n보기 풀이\n• 0.1% 이상 → 숙지황 5-HMF\n• 0.3% 이상 → 스코폴리아근 총 알칼로이드\n• 0.7% 이상 → 지모 mangiferin\n• 2.0% 이상 → 토근 emetine + cephaeline\n• 2.3% 이상 ✔ → 작약 albiflorin + paeoniflorin\n\n핵심: 작약 2.3 / 토근 2.0 / 지모 0.7 / 스코폴리아근 0.3 / 숙지황 0.1",
-   "id": 20
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] 지모의 지표성분 mangiferin의 계열은?",
-   "choices": [
-    "xanthone C-배당체",
-    "monoterpene 배당체",
-    "tropane alkaloid",
-    "steroidal saponin",
-    "iridoid 배당체"
-   ],
-   "answer": "xanthone C-배당체",
-   "explanation": "지모 mangiferin — C-배당체라 산 가수분해에 잘 안 끊김\n\n보기 풀이\n• xanthone C-배당체 ✔ → 지모 mangiferin — C-배당체라 산 가수분해에 잘 안 끊김\n• monoterpene 배당체 → 작약 paeoniflorin\n• tropane alkaloid → 스코폴리아근 hyoscyamine·scopolamine\n• steroidal saponin → 지모의 또 다른 성분 timosaponin — 지표성분은 아님\n• iridoid 배당체 → 지황 catalpol\n\n핵심: 지모 지표 = mangiferin(xanthone C-배당체) 0.7%, 사포닌은 timosaponin",
-   "id": 21
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] 스코폴리아근의 과명으로 옳은 것은?",
-   "choices": [
-    "Liliaceae",
-    "Paeoniaceae",
-    "Solanaceae",
-    "Ranunculaceae",
-    "Labiatae"
-   ],
-   "answer": "Solanaceae",
-   "explanation": "가지과 — 스코폴리아근·벨라돈나근·다투라엽\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Paeoniaceae → 작약과 — 작약\n• Solanaceae ✔ → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n\n핵심: 스코폴리아근 = 가지과 Solanaceae",
-   "id": 22
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] 지모의 과명으로 옳은 것은?",
-   "choices": [
-    "Liliaceae",
-    "Paeoniaceae",
-    "Solanaceae",
-    "Ranunculaceae",
-    "Labiatae"
-   ],
-   "answer": "Liliaceae",
-   "explanation": "백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n보기 풀이\n• Liliaceae ✔ → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Paeoniaceae → 작약과 — 작약\n• Solanaceae → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n\n핵심: 지모 = 백합과 Liliaceae",
-   "id": 23
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] 작약의 과명으로 옳은 것은?",
-   "choices": [
-    "Liliaceae",
-    "Paeoniaceae",
-    "Solanaceae",
-    "Ranunculaceae",
-    "Labiatae"
-   ],
-   "answer": "Paeoniaceae",
-   "explanation": "작약과 — 작약\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Paeoniaceae ✔ → 작약과 — 작약\n• Solanaceae → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n\n핵심: 작약 = 작약과 Paeoniaceae",
-   "id": 24
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] Paeoniae Radix의 생약명(기원식물)은?",
-   "choices": [
-    "지모",
-    "작약",
-    "스코폴리아근 (미치광이풀)",
-    "황련",
-    "단삼"
-   ],
-   "answer": "작약",
-   "explanation": "Paeoniae Radix — 작약과\n\n보기 풀이\n• 지모 → Anemarrhenae Rhizoma — 백합과\n• 작약 ✔ → Paeoniae Radix — 작약과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 황련 → Coptidis Rhizoma — 미나리아재비과\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n\n핵심: Paeoniae Radix = 작약 (작약, 작약과)",
-   "id": 25
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] Coptidis Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "지모",
-    "작약",
-    "스코폴리아근 (미치광이풀)",
-    "황련",
-    "단삼"
-   ],
-   "answer": "황련",
-   "explanation": "Coptidis Rhizoma — 미나리아재비과\n\n보기 풀이\n• 지모 → Anemarrhenae Rhizoma — 백합과\n• 작약 → Paeoniae Radix — 작약과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 황련 ✔ → Coptidis Rhizoma — 미나리아재비과\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n\n핵심: Coptidis Rhizoma = 황련 (황련, 미나리아재비과)",
-   "id": 26
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] Scopoliae Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "지모",
-    "작약",
-    "스코폴리아근 (미치광이풀)",
-    "황련",
-    "단삼"
-   ],
-   "answer": "스코폴리아근 (미치광이풀)",
-   "explanation": "Scopoliae Rhizoma — 가지과\n\n보기 풀이\n• 지모 → Anemarrhenae Rhizoma — 백합과\n• 작약 → Paeoniae Radix — 작약과\n• 스코폴리아근 (미치광이풀) ✔ → Scopoliae Rhizoma — 가지과\n• 황련 → Coptidis Rhizoma — 미나리아재비과\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n\n핵심: Scopoliae Rhizoma = 스코폴리아근 (미치광이풀, 가지과)",
-   "id": 27
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] Anemarrhenae Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "지모",
-    "작약",
-    "스코폴리아근 (미치광이풀)",
-    "황련",
-    "단삼"
-   ],
-   "answer": "지모",
-   "explanation": "Anemarrhenae Rhizoma — 백합과\n\n보기 풀이\n• 지모 ✔ → Anemarrhenae Rhizoma — 백합과\n• 작약 → Paeoniae Radix — 작약과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 황련 → Coptidis Rhizoma — 미나리아재비과\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n\n핵심: Anemarrhenae Rhizoma = 지모 (지모, 백합과)",
-   "id": 28
   }
  ]
 }
