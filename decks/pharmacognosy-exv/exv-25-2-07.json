@@ -1,0 +1,202 @@
+{
+ "deckId": "pharmacognosy-exv-exv-25-2-07",
+ "subject": "생약학 족보 개념화",
+ "title": "2025-2 기말 개념화 07 · 21~24번 (15문항)",
+ "fixedOrder": true,
+ "questions": [
+  {
+   "question": "[25-2 21번 · aconitine] 부자 aconitine류 중 진통 작용이 가장 강한 것은?",
+   "choices": [
+    "aconitine",
+    "mesaconitine",
+    "hypaconitine",
+    "aconine",
+    "higenamine"
+   ],
+   "answer": "mesaconitine",
+   "explanation": "1등\n\n보기 풀이\n• aconitine → 2등\n• mesaconitine ✔ → 1등\n• hypaconitine → 꼴찌\n• aconine → 법제(가수분해)로 생긴 저독성 산물 — 진통 비교 대상 아님\n• higenamine → 강심 성분(benzylisoquinoline)\n\n핵심: 진통 세기: mesaconitine > aconitine > hypaconitine (메 > 아 > 하이포)",
+   "id": 1
+  },
+  {
+   "question": "[25-2 21번 · aconitine] 부자 aconitine류 3가지 중 진통 작용이 가장 약한 것은?",
+   "choices": [
+    "aconitine",
+    "mesaconitine",
+    "hypaconitine",
+    "benzoylaconine",
+    "aconine"
+   ],
+   "answer": "hypaconitine",
+   "explanation": "꼴찌\n\n보기 풀이\n• aconitine → 2등\n• mesaconitine → 1등\n• hypaconitine ✔ → 꼴찌\n• benzoylaconine → 법제 중간 산물 ⓘ\n• aconine → 법제 최종 저독성 산물\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 진통 세기: mesaconitine > aconitine > hypaconitine (메 > 아 > 하이포)",
+   "id": 2
+  },
+  {
+   "question": "[25-2 22번 · 생강·건강] 생강·건강의 설명으로 옳은 것은?",
+   "choices": [
+    "건강이 생강보다 발한 효과가 크다",
+    "말리면 shogaol이 줄고 gingerol이 늘어난다",
+    "6-gingerol은 구토를 억제해 멀미·임신 구토에 쓴다",
+    "생강과 건강은 라틴 생약명이 같다",
+    "gingerol은 혈압을 지속적으로 크게 올린다"
+   ],
+   "answer": "6-gingerol은 구토를 억제해 멀미·임신 구토에 쓴다",
+   "explanation": "담즙 분비↑·구토 억제\n\n보기 풀이\n• 건강이 생강보다 발한 효과가 크다 → 반대 — 발한은 생강 > 건강\n• 말리면 shogaol이 줄고 gingerol이 늘어난다 → 반대 — 말리면 gingerol → shogaol\n• 6-gingerol은 구토를 억제해 멀미·임신 구토에 쓴다 ✔ → 담즙 분비↑·구토 억제\n• 생강과 건강은 라틴 생약명이 같다 → 생강 Zingiberis Rhizoma Recens / 건강 Zingiberis Rhizoma\n• gingerol은 혈압을 지속적으로 크게 올린다 → 일과성 혈압강하\n\n핵심: 발한 생강 > 건강 / 건조 → gingerol → shogaol / 6-gingerol 구토 억제",
+   "id": 3
+  },
+  {
+   "question": "[25-2 22번 · 생강·건강] 생강을 건조해 건강을 만들 때 늘어나는 매운맛 성분은?",
+   "choices": [
+    "gingerol",
+    "shogaol",
+    "zingiberene",
+    "curcumin",
+    "capsaicin"
+   ],
+   "answer": "shogaol",
+   "explanation": "gingerol이 탈수되어 생김 → 건강에 많음\n\n보기 풀이\n• gingerol → 신선한 생강에 많음 → 건조하면 탈수되어 줄어듦\n• shogaol ✔ → gingerol이 탈수되어 생김 → 건강에 많음\n• zingiberene → 정유(향) 성분\n• curcumin → 울금·강황 색소\n• capsaicin → 고추 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 발한 생강 > 건강 / 건조 → gingerol → shogaol / 6-gingerol 구토 억제",
+   "id": 4
+  },
+  {
+   "question": "[25-2 22번 · 생강·건강] Zingiberis Rhizoma Recens의 생약명(기원식물)은?",
+   "choices": [
+    "생강",
+    "건강 (생강)",
+    "아출 (봉아출)",
+    "현호색 (연호색)",
+    "향부자"
+   ],
+   "answer": "생강",
+   "explanation": "Zingiberis Rhizoma Recens — 생강과\n\n보기 풀이\n• 생강 ✔ → Zingiberis Rhizoma Recens — 생강과\n• 건강 (생강) → Zingiberis Rhizoma — 생강과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 향부자 → Cyperi Rhizoma — 사초과\n\n핵심: Zingiberis Rhizoma Recens = 생강 (생강(신선한 뿌리줄기), 생강과)",
+   "id": 5
+  },
+  {
+   "question": "[25-2 22번 · 생강·건강] Zingiberis Rhizoma의 생약명(기원식물)은?",
+   "choices": [
+    "생강",
+    "건강 (생강)",
+    "아출 (봉아출)",
+    "현호색 (연호색)",
+    "향부자"
+   ],
+   "answer": "건강 (생강)",
+   "explanation": "Zingiberis Rhizoma — 생강과\n\n보기 풀이\n• 생강 → Zingiberis Rhizoma Recens — 생강과\n• 건강 (생강) ✔ → Zingiberis Rhizoma — 생강과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 향부자 → Cyperi Rhizoma — 사초과\n\n핵심: Zingiberis Rhizoma = 건강 (생강(말린 뿌리줄기), 생강과)",
+   "id": 6
+  },
+  {
+   "question": "[25-2 23번 · reserpine] reserpine이 혈압을 내리는 원리는?",
+   "choices": [
+    "catecholamine 고갈",
+    "AChE 억제",
+    "부교감신경 차단",
+    "β 수용체 자극",
+    "Na⁺-K⁺ ATPase 억제"
+   ],
+   "answer": "catecholamine 고갈",
+   "explanation": "신경 말단 저장 소포의 catecholamine을 비움\n\n보기 풀이\n• catecholamine 고갈 ✔ → 신경 말단 저장 소포의 catecholamine을 비움\n• AChE 억제 → 카라발두 physostigmine\n• 부교감신경 차단 → 가지과 atropine·scopolamine\n• β 수용체 자극 → 부자 higenamine(강심)\n• Na⁺-K⁺ ATPase 억제 → 강심배당체(디기탈리스·스트로판투스)\n\n핵심: 인도사목 reserpine(indole) → catecholamine 고갈 → 혈압강하",
+   "id": 7
+  },
+  {
+   "question": "[25-2 23번 · reserpine] atropine (tropane)을 가진 생약은?",
+   "choices": [
+    "인도사목",
+    "벨라돈나근",
+    "커피두",
+    "호미카",
+    "카라발두"
+   ],
+   "answer": "벨라돈나근",
+   "explanation": "가지과 — 부교감 차단\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 ✔ → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
+   "id": 8
+  },
+  {
+   "question": "[25-2 23번 · reserpine] strychnine (indole)을 가진 생약은?",
+   "choices": [
+    "인도사목",
+    "벨라돈나근",
+    "커피두",
+    "호미카",
+    "카라발두"
+   ],
+   "answer": "호미카",
+   "explanation": "마전과 — 경련\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 ✔ → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
+   "id": 9
+  },
+  {
+   "question": "[25-2 23번 · reserpine] caffeine (purine)을 가진 생약은?",
+   "choices": [
+    "인도사목",
+    "벨라돈나근",
+    "커피두",
+    "호미카",
+    "카라발두"
+   ],
+   "answer": "커피두",
+   "explanation": "꼭두서니과 — 각성\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 ✔ → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
+   "id": 10
+  },
+  {
+   "question": "[25-2 23번 · reserpine] reserpine (indole)을 가진 생약은?",
+   "choices": [
+    "인도사목",
+    "벨라돈나근",
+    "커피두",
+    "호미카",
+    "카라발두"
+   ],
+   "answer": "인도사목",
+   "explanation": "협죽도과 — 혈압강하\n\n보기 풀이\n• 인도사목 ✔ → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
+   "id": 11
+  },
+  {
+   "question": "[25-2 23번 · reserpine] physostigmine (indole)을 가진 생약은?",
+   "choices": [
+    "인도사목",
+    "벨라돈나근",
+    "커피두",
+    "호미카",
+    "카라발두"
+   ],
+   "answer": "카라발두",
+   "explanation": "콩과 — AChE 억제\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 ✔ → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
+   "id": 12
+  },
+  {
+   "question": "[25-2 23번 · reserpine] 인도사목의 과명으로 옳은 것은?",
+   "choices": [
+    "Apocynaceae",
+    "Solanaceae",
+    "Loganiaceae",
+    "Rubiaceae",
+    "Leguminosae"
+   ],
+   "answer": "Apocynaceae",
+   "explanation": "협죽도과 — 인도사목·스트로판투스\n\n보기 풀이\n• Apocynaceae ✔ → 협죽도과 — 인도사목·스트로판투스\n• Solanaceae → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Loganiaceae → 마전과 — 호미카\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n핵심: 인도사목 = 협죽도과 Apocynaceae",
+   "id": 13
+  },
+  {
+   "question": "[25-2 24번 · 카라발두] 카라발두 physostigmine의 작용 기전은?",
+   "choices": [
+    "AChE 억제 → ACh 증가",
+    "무스카린 수용체 차단",
+    "catecholamine 고갈",
+    "Na⁺ 채널 활성화 유지",
+    "glycine 수용체 차단"
+   ],
+   "answer": "AChE 억제 → ACh 증가",
+   "explanation": "→ 동공 수축(녹내장)·근력 개선(근무력증)·장운동(장마비)\n\n보기 풀이\n• AChE 억제 → ACh 증가 ✔ → → 동공 수축(녹내장)·근력 개선(근무력증)·장운동(장마비)\n• 무스카린 수용체 차단 → atropine — 반대 작용\n• catecholamine 고갈 → reserpine\n• Na⁺ 채널 활성화 유지 → aconitine(부자 독성)\n• glycine 수용체 차단 → strychnine(호미카) — 경련\n\n핵심: physostigmine = AChE 억제 → 녹내장·근무력증·수술 후 장마비 (뇌졸중 ✗)",
+   "id": 14
+  },
+  {
+   "question": "[25-2 24번 · 카라발두] 카라발두의 적응증이 아닌 것은?",
+   "choices": [
+    "초기 녹내장",
+    "근무력증",
+    "수술 후 장마비",
+    "뇌졸중"
+   ],
+   "answer": "뇌졸중",
+   "explanation": "적응증 아님(족보 함정)\n\n보기 풀이\n• 초기 녹내장 → 동공 수축 → 안압 저하\n• 근무력증 → ACh↑ → 근력 개선\n• 수술 후 장마비 → 장운동 촉진\n• 뇌졸중 ✔ → 적응증 아님(족보 함정)\n\n핵심: physostigmine = AChE 억제 → 녹내장·근무력증·수술 후 장마비 (뇌졸중 ✗)",
+   "id": 15
+  }
+ ]
+}
