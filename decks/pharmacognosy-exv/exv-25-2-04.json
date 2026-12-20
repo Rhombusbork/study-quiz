@@ -1,215 +1,20 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-04",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 04 · 3~7번 (20문항)",
+ "title": "2025-2 기말 개념화 04 · 7~10번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 3~5번 · 지표성분] Paeoniae Radix의 생약명(기원식물)은?",
-   "choices": [
-    "지모",
-    "작약",
-    "스코폴리아근 (미치광이풀)",
-    "황련",
-    "단삼"
-   ],
-   "answer": "작약",
-   "explanation": "Paeoniae Radix — 작약과\n\n보기 풀이\n• 지모 → Anemarrhenae Rhizoma — 백합과\n• 작약 ✔ → Paeoniae Radix — 작약과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 황련 → Coptidis Rhizoma — 미나리아재비과\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n\n핵심: Paeoniae Radix = 작약 (작약, 작약과)",
-   "id": 1
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] Scopoliae Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "지모",
-    "작약",
-    "스코폴리아근 (미치광이풀)",
-    "황련",
-    "단삼"
-   ],
-   "answer": "스코폴리아근 (미치광이풀)",
-   "explanation": "Scopoliae Rhizoma — 가지과\n\n보기 풀이\n• 지모 → Anemarrhenae Rhizoma — 백합과\n• 작약 → Paeoniae Radix — 작약과\n• 스코폴리아근 (미치광이풀) ✔ → Scopoliae Rhizoma — 가지과\n• 황련 → Coptidis Rhizoma — 미나리아재비과\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n\n핵심: Scopoliae Rhizoma = 스코폴리아근 (미치광이풀, 가지과)",
-   "id": 2
-  },
-  {
-   "question": "[25-2 6번 · berberine] 황련 berberine의 약리작용으로 옳은 것은?",
-   "choices": [
-    "항말라리아작용",
-    "정장지사작용",
-    "강심작용",
-    "부교감신경 차단작용",
-    "사하작용"
-   ],
-   "answer": "정장지사작용",
-   "explanation": "berberine — 세균성 설사 지사(항균 + 정장)\n\n보기 풀이\n• 항말라리아작용 → 향부자 α-cyperone(·기나피 quinine ⓘ)\n• 정장지사작용 ✔ → berberine — 세균성 설사 지사(항균 + 정장)\n• 강심작용 → 부자 higenamine, 디기탈리스 강심배당체\n• 부교감신경 차단작용 → 가지과 tropane(atropine·scopolamine)\n• 사하작용 → 대황 sennoside, 견우자 pharbitin\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: berberine = 항균·정장지사·항염·중추 억제 (항말라리아 ✗)",
-   "id": 3
-  },
-  {
-   "question": "[25-2 6번 · berberine] 족보에서 '항말라리아작용'이 정답이었던 생약 성분은?",
-   "choices": [
-    "berberine (황련)",
-    "α-cyperone (향부자)",
-    "tanshinone (단삼)",
-    "paeoniflorin (작약)",
-    "glycyrrhizin (감초)"
-   ],
-   "answer": "α-cyperone (향부자)",
-   "explanation": "향부자 sesquiterpenoid — 항말라리아·자궁수축 억제\n\n보기 풀이\n• berberine (황련) → 항균·지사 — 항말라리아 아님\n• α-cyperone (향부자) ✔ → 향부자 sesquiterpenoid — 항말라리아·자궁수축 억제\n• tanshinone (단삼) → 관상동맥 확장 → 협심증\n• paeoniflorin (작약) → 진경·진통\n• glycyrrhizin (감초) → 감미·항염, 과량 시 가성 알도스테론증\n\n핵심: 항말라리아 = 향부자 α-cyperone (berberine 아님)",
-   "id": 4
-  },
-  {
-   "question": "[25-2 6번 · berberine] berberine의 작용이 아닌 것은?",
-   "choices": [
-    "항균작용",
-    "항염증작용",
-    "중추신경 억제작용",
-    "교감신경 흥분작용",
-    "정장지사작용"
-   ],
-   "answer": "교감신경 흥분작용",
-   "explanation": "berberine 작용 아님 — 마황 ephedrine ⓘ\n\n보기 풀이\n• 항균작용 → berberine 작용 맞음 — 적리균·콜레라균\n• 항염증작용 → berberine 작용 맞음\n• 중추신경 억제작용 → berberine 작용 맞음(황련 약리)\n• 교감신경 흥분작용 ✔ → berberine 작용 아님 — 마황 ephedrine ⓘ\n• 정장지사작용 → berberine 작용 맞음\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: berberine = 항균·정장지사·항염·중추 억제",
-   "id": 5
-  },
-  {
-   "question": "[25-2 6번 · berberine] 다음 중 황련 berberine의 약리작용인 것은?",
-   "choices": [
-    "강심작용",
-    "발한작용",
-    "항염증작용",
-    "항말라리아작용",
-    "부교감신경 차단작용"
-   ],
-   "answer": "항염증작용",
-   "explanation": "항염증작용 — berberine 작용 맞음\n\n보기 풀이\n• 강심작용 → 강심작용 — 부자 higenamine\n• 발한작용 → 발한작용 — 생강 ⓘ\n• 항염증작용 ✔ → 항염증작용 — berberine 작용 맞음\n• 항말라리아작용 → 항말라리아작용 — 향부자 α-cyperone\n• 부교감신경 차단작용 → 부교감신경 차단작용 — 가지과 tropane\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: berberine = 항균·정장지사·항염·중추 억제 (항말라리아 ✗)",
-   "id": 6
-  },
-  {
-   "question": "[25-2 6번 · berberine] 다음 중 황련 berberine의 약리작용인 것은?",
-   "choices": [
-    "부교감신경 차단작용",
-    "중추신경 억제작용",
-    "발한작용",
-    "강심작용",
-    "사하작용"
-   ],
-   "answer": "중추신경 억제작용",
-   "explanation": "중추신경 억제작용 — berberine 작용 맞음\n\n보기 풀이\n• 부교감신경 차단작용 → 부교감신경 차단작용 — 가지과 tropane\n• 중추신경 억제작용 ✔ → 중추신경 억제작용 — berberine 작용 맞음\n• 발한작용 → 발한작용 — 생강 ⓘ\n• 강심작용 → 강심작용 — 부자 higenamine\n• 사하작용 → 사하작용 — 대황 sennoside\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: berberine = 항균·정장지사·항염·중추 억제 (항말라리아 ✗)",
-   "id": 7
-  },
-  {
-   "question": "[25-2 6번 · berberine] 다음 중 황련 berberine의 약리작용인 것은?",
-   "choices": [
-    "항균작용",
-    "발한작용",
-    "강심작용",
-    "사하작용",
-    "항말라리아작용"
-   ],
-   "answer": "항균작용",
-   "explanation": "항균작용 — berberine 작용 맞음\n\n보기 풀이\n• 항균작용 ✔ → 항균작용 — berberine 작용 맞음\n• 발한작용 → 발한작용 — 생강 ⓘ\n• 강심작용 → 강심작용 — 부자 higenamine\n• 사하작용 → 사하작용 — 대황 sennoside\n• 항말라리아작용 → 항말라리아작용 — 향부자 α-cyperone\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: berberine = 항균·정장지사·항염·중추 억제 (항말라리아 ✗)",
-   "id": 8
-  },
-  {
-   "question": "[25-2 6번 · berberine] 다음 중 황련 berberine의 약리작용인 것은?",
-   "choices": [
-    "정장지사작용",
-    "부교감신경 차단작용",
-    "사하작용",
-    "항말라리아작용",
-    "발한작용"
-   ],
-   "answer": "정장지사작용",
-   "explanation": "정장지사작용 — berberine 작용 맞음\n\n보기 풀이\n• 정장지사작용 ✔ → 정장지사작용 — berberine 작용 맞음\n• 부교감신경 차단작용 → 부교감신경 차단작용 — 가지과 tropane\n• 사하작용 → 사하작용 — 대황 sennoside\n• 항말라리아작용 → 항말라리아작용 — 향부자 α-cyperone\n• 발한작용 → 발한작용 — 생강 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: berberine = 항균·정장지사·항염·중추 억제 (항말라리아 ✗)",
-   "id": 9
-  },
-  {
-   "question": "[25-2 7번 · emetine] Strychni Semen의 생약명(기원식물)은?",
+   "question": "[25-2 7번 · emetine] 주성분이 emetine·cephaeline인 생약은?",
    "choices": [
     "토근",
-    "호미카 (마전)",
-    "기나피 (기나나무)",
-    "벨라돈나엽 (벨라돈나)",
-    "디기탈리스엽 (디기탈리스)"
-   ],
-   "answer": "호미카 (마전)",
-   "explanation": "Strychni Semen — 마전과\n\n보기 풀이\n• 토근 → Ipecacuanhae Radix et Rhizoma — 꼭두서니과\n• 호미카 (마전) ✔ → Strychni Semen — 마전과\n• 기나피 (기나나무) → Cinchonae Cortex — 꼭두서니과 ⓘ\n• 벨라돈나엽 (벨라돈나) → Belladonnae Folium — 가지과 ⓘ\n• 디기탈리스엽 (디기탈리스) → Digitalis Folium — 현삼과 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Strychni Semen = 호미카 (마전, 마전과)",
-   "id": 10
-  },
-  {
-   "question": "[25-2 7번 · emetine] Belladonnae Folium의 생약명(기원식물)은?",
-   "choices": [
-    "토근",
-    "호미카 (마전)",
-    "기나피 (기나나무)",
-    "벨라돈나엽 (벨라돈나)",
-    "디기탈리스엽 (디기탈리스)"
-   ],
-   "answer": "벨라돈나엽 (벨라돈나)",
-   "explanation": "Belladonnae Folium — 가지과 ⓘ\n\n보기 풀이\n• 토근 → Ipecacuanhae Radix et Rhizoma — 꼭두서니과\n• 호미카 (마전) → Strychni Semen — 마전과\n• 기나피 (기나나무) → Cinchonae Cortex — 꼭두서니과 ⓘ\n• 벨라돈나엽 (벨라돈나) ✔ → Belladonnae Folium — 가지과 ⓘ\n• 디기탈리스엽 (디기탈리스) → Digitalis Folium — 현삼과 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Belladonnae Folium = 벨라돈나엽 (벨라돈나, 가지과)",
-   "id": 11
-  },
-  {
-   "question": "[25-2 7번 · emetine] Digitalis Folium의 생약명(기원식물)은?",
-   "choices": [
-    "토근",
-    "호미카 (마전)",
-    "기나피 (기나나무)",
-    "벨라돈나엽 (벨라돈나)",
-    "디기탈리스엽 (디기탈리스)"
-   ],
-   "answer": "디기탈리스엽 (디기탈리스)",
-   "explanation": "Digitalis Folium — 현삼과 ⓘ\n\n보기 풀이\n• 토근 → Ipecacuanhae Radix et Rhizoma — 꼭두서니과\n• 호미카 (마전) → Strychni Semen — 마전과\n• 기나피 (기나나무) → Cinchonae Cortex — 꼭두서니과 ⓘ\n• 벨라돈나엽 (벨라돈나) → Belladonnae Folium — 가지과 ⓘ\n• 디기탈리스엽 (디기탈리스) ✔ → Digitalis Folium — 현삼과 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Digitalis Folium = 디기탈리스엽 (디기탈리스, 현삼과)",
-   "id": 12
-  },
-  {
-   "question": "[25-2 7번 · emetine] Ipecacuanhae Radix et Rhizoma의 생약명(기원식물)은?",
-   "choices": [
-    "토근",
-    "호미카 (마전)",
-    "기나피 (기나나무)",
-    "벨라돈나엽 (벨라돈나)",
-    "디기탈리스엽 (디기탈리스)"
+    "호미카",
+    "기나피",
+    "벨라돈나엽",
+    "디기탈리스엽"
    ],
    "answer": "토근",
-   "explanation": "Ipecacuanhae Radix et Rhizoma — 꼭두서니과\n\n보기 풀이\n• 토근 ✔ → Ipecacuanhae Radix et Rhizoma — 꼭두서니과\n• 호미카 (마전) → Strychni Semen — 마전과\n• 기나피 (기나나무) → Cinchonae Cortex — 꼭두서니과 ⓘ\n• 벨라돈나엽 (벨라돈나) → Belladonnae Folium — 가지과 ⓘ\n• 디기탈리스엽 (디기탈리스) → Digitalis Folium — 현삼과 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Ipecacuanhae Radix et Rhizoma = 토근 (토근, 꼭두서니과)",
-   "id": 13
-  },
-  {
-   "question": "[25-2 7번 · emetine] Cinchonae Cortex의 생약명(기원식물)은?",
-   "choices": [
-    "토근",
-    "호미카 (마전)",
-    "기나피 (기나나무)",
-    "벨라돈나엽 (벨라돈나)",
-    "디기탈리스엽 (디기탈리스)"
-   ],
-   "answer": "기나피 (기나나무)",
-   "explanation": "Cinchonae Cortex — 꼭두서니과 ⓘ\n\n보기 풀이\n• 토근 → Ipecacuanhae Radix et Rhizoma — 꼭두서니과\n• 호미카 (마전) → Strychni Semen — 마전과\n• 기나피 (기나나무) ✔ → Cinchonae Cortex — 꼭두서니과 ⓘ\n• 벨라돈나엽 (벨라돈나) → Belladonnae Folium — 가지과 ⓘ\n• 디기탈리스엽 (디기탈리스) → Digitalis Folium — 현삼과 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Cinchonae Cortex = 기나피 (기나나무, 꼭두서니과)",
-   "id": 14
-  },
-  {
-   "question": "[25-2 7번 · emetine] 주성분이 hyoscyamine·atropine인 생약은?",
-   "choices": [
-    "토근",
-    "호미카",
-    "기나피",
-    "벨라돈나엽",
-    "디기탈리스엽"
-   ],
-   "answer": "벨라돈나엽",
-   "explanation": "벨라돈나 — tropane, 부교감신경 차단\n\n보기 풀이\n• 토근 → 토근 — isoquinoline, 최토·거담·아메바 적리\n• 호미카 → 호미카 — indole 알칼로이드, 과량 시 경련\n• 기나피 → 기나피 — quinoline, 항말라리아 ⓘ\n• 벨라돈나엽 ✔ → 벨라돈나 — tropane, 부교감신경 차단\n• 디기탈리스엽 → 디기탈리스 — 강심배당체 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 토근 emetine / 호미카 strychnine / 기나피 quinine / 벨라돈나 atropine / 디기탈리스 digitoxin",
-   "id": 15
-  },
-  {
-   "question": "[25-2 7번 · emetine] 주성분이 digitoxin인 생약은?",
-   "choices": [
-    "토근",
-    "호미카",
-    "기나피",
-    "벨라돈나엽",
-    "디기탈리스엽"
-   ],
-   "answer": "디기탈리스엽",
-   "explanation": "디기탈리스 — 강심배당체 ⓘ\n\n보기 풀이\n• 토근 → 토근 — isoquinoline, 최토·거담·아메바 적리\n• 호미카 → 호미카 — indole 알칼로이드, 과량 시 경련\n• 기나피 → 기나피 — quinoline, 항말라리아 ⓘ\n• 벨라돈나엽 → 벨라돈나 — tropane, 부교감신경 차단\n• 디기탈리스엽 ✔ → 디기탈리스 — 강심배당체 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 토근 emetine / 호미카 strychnine / 기나피 quinine / 벨라돈나 atropine / 디기탈리스 digitoxin",
-   "id": 16
+   "explanation": "토근 — isoquinoline, 최토·거담·아메바 적리\n\n보기 풀이\n• 토근 ✔ → 토근 — isoquinoline, 최토·거담·아메바 적리\n• 호미카 → 호미카 — indole 알칼로이드, 과량 시 경련\n• 기나피 → 기나피 — quinoline, 항말라리아 ⓘ\n• 벨라돈나엽 → 벨라돈나 — tropane, 부교감신경 차단\n• 디기탈리스엽 → 디기탈리스 — 강심배당체 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 토근 emetine / 호미카 strychnine / 기나피 quinine / 벨라돈나 atropine / 디기탈리스 digitoxin",
+   "id": 1
   },
   {
    "question": "[25-2 7번 · emetine] 주성분이 strychnine·brucine인 생약은?",
@@ -222,7 +27,7 @@
    ],
    "answer": "호미카",
    "explanation": "호미카 — indole 알칼로이드, 과량 시 경련\n\n보기 풀이\n• 토근 → 토근 — isoquinoline, 최토·거담·아메바 적리\n• 호미카 ✔ → 호미카 — indole 알칼로이드, 과량 시 경련\n• 기나피 → 기나피 — quinoline, 항말라리아 ⓘ\n• 벨라돈나엽 → 벨라돈나 — tropane, 부교감신경 차단\n• 디기탈리스엽 → 디기탈리스 — 강심배당체 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 토근 emetine / 호미카 strychnine / 기나피 quinine / 벨라돈나 atropine / 디기탈리스 digitoxin",
-   "id": 17
+   "id": 2
   },
   {
    "question": "[25-2 7번 · emetine] 주성분이 quinine인 생약은?",
@@ -235,32 +40,223 @@
    ],
    "answer": "기나피",
    "explanation": "기나피 — quinoline, 항말라리아 ⓘ\n\n보기 풀이\n• 토근 → 토근 — isoquinoline, 최토·거담·아메바 적리\n• 호미카 → 호미카 — indole 알칼로이드, 과량 시 경련\n• 기나피 ✔ → 기나피 — quinoline, 항말라리아 ⓘ\n• 벨라돈나엽 → 벨라돈나 — tropane, 부교감신경 차단\n• 디기탈리스엽 → 디기탈리스 — 강심배당체 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 토근 emetine / 호미카 strychnine / 기나피 quinine / 벨라돈나 atropine / 디기탈리스 digitoxin",
+   "id": 3
+  },
+  {
+   "question": "[25-2 7번 · emetine] 벨라돈나근의 과명으로 옳은 것은?",
+   "choices": [
+    "Rubiaceae",
+    "Solanaceae",
+    "Loganiaceae",
+    "Menispermaceae",
+    "Polygalaceae"
+   ],
+   "answer": "Solanaceae",
+   "explanation": "가지과 — 스코폴리아근·벨라돈나근·다투라엽\n\n보기 풀이\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Solanaceae ✔ → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Loganiaceae → 마전과 — 호미카\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Polygalaceae → 원지과 — 세네가·원지\n\n핵심: 벨라돈나근 = 가지과 Solanaceae",
+   "id": 4
+  },
+  {
+   "question": "[25-2 7번 · emetine] 토근의 과명으로 옳은 것은?",
+   "choices": [
+    "Solanaceae",
+    "Rutaceae",
+    "Rubiaceae",
+    "Rosaceae",
+    "Umbelliferae"
+   ],
+   "answer": "Rubiaceae",
+   "explanation": "꼭두서니과 — 천초근·토근·파극천·커피두\n\n보기 풀이\n• Solanaceae → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Rubiaceae ✔ → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 토근 = 꼭두서니과 Rubiaceae",
+   "id": 5
+  },
+  {
+   "question": "[25-2 7번 · emetine] 호미카의 과명으로 옳은 것은?",
+   "choices": [
+    "Loganiaceae",
+    "Rubiaceae",
+    "Ranunculaceae",
+    "Cyperaceae",
+    "Rhamnaceae"
+   ],
+   "answer": "Loganiaceae",
+   "explanation": "마전과 — 호미카\n\n보기 풀이\n• Loganiaceae ✔ → 마전과 — 호미카\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cyperaceae → 사초과 — 향부자\n• Rhamnaceae → 갈매나무과 — 산조인\n\n핵심: 호미카 = 마전과 Loganiaceae",
+   "id": 6
+  },
+  {
+   "question": "[25-2 8번 · 지황] 숙지황에 많고 생지황에는 거의 없는 성분은?",
+   "choices": [
+    "stachyose",
+    "raffinose",
+    "5-HMF",
+    "catalpol",
+    "sucrose"
+   ],
+   "answer": "5-HMF",
+   "explanation": "찌는 동안 당이 분해되어 생김 → 숙지황 지표(0.1%)\n\n보기 풀이\n• stachyose → 반대 — 생지황에 가장 많고 찌면 분해됨\n• raffinose → 지황의 당류 — 가공으로 생기는 성분 아님\n• 5-HMF ✔ → 찌는 동안 당이 분해되어 생김 → 숙지황 지표(0.1%)\n• catalpol → 생지황의 iridoid — 가공하면 줄어듦\n• sucrose → 지황의 당류 — 가공으로 생기는 성분 아님\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표)",
+   "id": 7
+  },
+  {
+   "question": "[25-2 8번 · 지황] 지황을 찌고 말려 숙지황을 만들 때 stachyose 양의 변화는?",
+   "choices": [
+    "늘어난다",
+    "줄어든다",
+    "변화 없다",
+    "5-HMF로 이름만 바뀐다",
+    "catalpol로 바뀐다"
+   ],
+   "answer": "줄어든다",
+   "explanation": "stachyose가 분해됨 → 생지황 > 건지황·숙지황\n\n보기 풀이\n• 늘어난다 → 늘어나는 것은 5-HMF\n• 줄어든다 ✔ → stachyose가 분해됨 → 생지황 > 건지황·숙지황\n• 변화 없다 → 가공으로 당 조성이 바뀜\n• 5-HMF로 이름만 바뀐다 → 5-HMF는 당 분해 산물이지만 stachyose 그대로가 아님\n• catalpol로 바뀐다 → catalpol은 iridoid — 당에서 생기지 않음\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표)",
+   "id": 8
+  },
+  {
+   "question": "[25-2 9번 · 대황] 대황 지표 합산에 들어가는 유리형 anthraquinone은?",
+   "choices": [
+    "rhein anthrone",
+    "sennoside A",
+    "rhaponticin",
+    "catechin",
+    "chrysophanol"
+   ],
+   "answer": "chrysophanol",
+   "explanation": "유리형 anthraquinone(emodin·rhein 등과 함께)\n\n보기 풀이\n• rhein anthrone → 유리형 anthrone — 그래서 채취 후 1년 이상 묵혀 씀\n• sennoside A → 장내세균이 rhein anthrone으로 바꿔 대장에서 작용\n• rhaponticin → 토대황계 — 금문대황 구별 ⓘ\n• catechin → tannin 계열 — 사하와 반대로 수렴\n• chrysophanol ✔ → 유리형 anthraquinone(emodin·rhein 등과 함께)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 대황: sennoside(사하) → rhein anthrone(신선 시 복통 → 1년 묵힘), catechin(수렴), rhaponticin(토대황)",
+   "id": 9
+  },
+  {
+   "question": "[25-2 9번 · 대황] 토대황(R. rhaponticum)을 금문대황과 구별하는 stilbene 배당체는?",
+   "choices": [
+    "rhein anthrone",
+    "sennoside A",
+    "rhaponticin",
+    "catechin",
+    "chrysophanol"
+   ],
+   "answer": "rhaponticin",
+   "explanation": "토대황계 — 금문대황 구별 ⓘ\n\n보기 풀이\n• rhein anthrone → 유리형 anthrone — 그래서 채취 후 1년 이상 묵혀 씀\n• sennoside A → 장내세균이 rhein anthrone으로 바꿔 대장에서 작용\n• rhaponticin ✔ → 토대황계 — 금문대황 구별 ⓘ\n• catechin → tannin 계열 — 사하와 반대로 수렴\n• chrysophanol → 유리형 anthraquinone(emodin·rhein 등과 함께)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 대황: sennoside(사하) → rhein anthrone(신선 시 복통 → 1년 묵힘), catechin(수렴), rhaponticin(토대황)",
+   "id": 10
+  },
+  {
+   "question": "[25-2 9번 · 대황] 신선한 대황에서 복통·구토를 일으키는 성분은?",
+   "choices": [
+    "rhein anthrone",
+    "sennoside A",
+    "rhaponticin",
+    "catechin",
+    "chrysophanol"
+   ],
+   "answer": "rhein anthrone",
+   "explanation": "유리형 anthrone — 그래서 채취 후 1년 이상 묵혀 씀\n\n보기 풀이\n• rhein anthrone ✔ → 유리형 anthrone — 그래서 채취 후 1년 이상 묵혀 씀\n• sennoside A → 장내세균이 rhein anthrone으로 바꿔 대장에서 작용\n• rhaponticin → 토대황계 — 금문대황 구별 ⓘ\n• catechin → tannin 계열 — 사하와 반대로 수렴\n• chrysophanol → 유리형 anthraquinone(emodin·rhein 등과 함께)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 대황: sennoside(사하) → rhein anthrone(신선 시 복통 → 1년 묵힘), catechin(수렴), rhaponticin(토대황)",
+   "id": 11
+  },
+  {
+   "question": "[25-2 9번 · 대황] 대황의 수렴(지사 쪽) 작용 tannin 성분은?",
+   "choices": [
+    "rhein anthrone",
+    "sennoside A",
+    "rhaponticin",
+    "catechin",
+    "chrysophanol"
+   ],
+   "answer": "catechin",
+   "explanation": "tannin 계열 — 사하와 반대로 수렴\n\n보기 풀이\n• rhein anthrone → 유리형 anthrone — 그래서 채취 후 1년 이상 묵혀 씀\n• sennoside A → 장내세균이 rhein anthrone으로 바꿔 대장에서 작용\n• rhaponticin → 토대황계 — 금문대황 구별 ⓘ\n• catechin ✔ → tannin 계열 — 사하와 반대로 수렴\n• chrysophanol → 유리형 anthraquinone(emodin·rhein 등과 함께)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 대황: sennoside(사하) → rhein anthrone(신선 시 복통 → 1년 묵힘), catechin(수렴), rhaponticin(토대황)",
+   "id": 12
+  },
+  {
+   "question": "[25-2 9번 · 대황] 대황의 사하 주성분(배당체)은?",
+   "choices": [
+    "rhein anthrone",
+    "sennoside A",
+    "rhaponticin",
+    "catechin",
+    "chrysophanol"
+   ],
+   "answer": "sennoside A",
+   "explanation": "장내세균이 rhein anthrone으로 바꿔 대장에서 작용\n\n보기 풀이\n• rhein anthrone → 유리형 anthrone — 그래서 채취 후 1년 이상 묵혀 씀\n• sennoside A ✔ → 장내세균이 rhein anthrone으로 바꿔 대장에서 작용\n• rhaponticin → 토대황계 — 금문대황 구별 ⓘ\n• catechin → tannin 계열 — 사하와 반대로 수렴\n• chrysophanol → 유리형 anthraquinone(emodin·rhein 등과 함께)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 대황: sennoside(사하) → rhein anthrone(신선 시 복통 → 1년 묵힘), catechin(수렴), rhaponticin(토대황)",
+   "id": 13
+  },
+  {
+   "question": "[25-2 10번 · 당귀] 토근의 주산지는?",
+   "choices": [
+    "한국",
+    "일본",
+    "중국",
+    "브라질",
+    "유럽"
+   ],
+   "answer": "브라질",
+   "explanation": "토근 — 브라질(Rio 토근)\n\n보기 풀이\n• 한국 → 참당귀(Angelica gigas) — 한국\n• 일본 → 일당귀(A. acutiloba) — 일본\n• 중국 → 중국당귀(A. sinensis) — 중국\n• 브라질 ✔ → 토근 — 브라질(Rio 토근)\n• 유럽 → 겐티아나근·벨라돈나근 — 유럽\n\n핵심: 참당귀 한국 / 일당귀 일본 / 중국당귀 중국 (토근 브라질, 겐티아나 유럽)",
+   "id": 14
+  },
+  {
+   "question": "[25-2 10번 · 당귀] 일당귀의 주산지는?",
+   "choices": [
+    "한국",
+    "일본",
+    "중국",
+    "브라질",
+    "유럽"
+   ],
+   "answer": "일본",
+   "explanation": "일당귀(A. acutiloba) — 일본\n\n보기 풀이\n• 한국 → 참당귀(Angelica gigas) — 한국\n• 일본 ✔ → 일당귀(A. acutiloba) — 일본\n• 중국 → 중국당귀(A. sinensis) — 중국\n• 브라질 → 토근 — 브라질(Rio 토근)\n• 유럽 → 겐티아나근·벨라돈나근 — 유럽\n\n핵심: 참당귀 한국 / 일당귀 일본 / 중국당귀 중국 (토근 브라질, 겐티아나 유럽)",
+   "id": 15
+  },
+  {
+   "question": "[25-2 10번 · 당귀] 참당귀의 주산지는?",
+   "choices": [
+    "한국",
+    "일본",
+    "중국",
+    "브라질",
+    "유럽"
+   ],
+   "answer": "한국",
+   "explanation": "참당귀(Angelica gigas) — 한국\n\n보기 풀이\n• 한국 ✔ → 참당귀(Angelica gigas) — 한국\n• 일본 → 일당귀(A. acutiloba) — 일본\n• 중국 → 중국당귀(A. sinensis) — 중국\n• 브라질 → 토근 — 브라질(Rio 토근)\n• 유럽 → 겐티아나근·벨라돈나근 — 유럽\n\n핵심: 참당귀 한국 / 일당귀 일본 / 중국당귀 중국 (토근 브라질, 겐티아나 유럽)",
+   "id": 16
+  },
+  {
+   "question": "[25-2 10번 · 당귀] Angelicae Sinensis Radix의 주산지는?",
+   "choices": [
+    "한국",
+    "일본",
+    "중국",
+    "브라질",
+    "유럽"
+   ],
+   "answer": "중국",
+   "explanation": "중국당귀(A. sinensis) — 중국\n\n보기 풀이\n• 한국 → 참당귀(Angelica gigas) — 한국\n• 일본 → 일당귀(A. acutiloba) — 일본\n• 중국 ✔ → 중국당귀(A. sinensis) — 중국\n• 브라질 → 토근 — 브라질(Rio 토근)\n• 유럽 → 겐티아나근·벨라돈나근 — 유럽\n\n핵심: 참당귀 한국 / 일당귀 일본 / 중국당귀 중국 (토근 브라질, 겐티아나 유럽)",
+   "id": 17
+  },
+  {
+   "question": "[25-2 10번 · 당귀] 겐티아나근의 주산지는?",
+   "choices": [
+    "한국",
+    "일본",
+    "중국",
+    "브라질",
+    "유럽"
+   ],
+   "answer": "유럽",
+   "explanation": "겐티아나근·벨라돈나근 — 유럽\n\n보기 풀이\n• 한국 → 참당귀(Angelica gigas) — 한국\n• 일본 → 일당귀(A. acutiloba) — 일본\n• 중국 → 중국당귀(A. sinensis) — 중국\n• 브라질 → 토근 — 브라질(Rio 토근)\n• 유럽 ✔ → 겐티아나근·벨라돈나근 — 유럽\n\n핵심: 참당귀 한국 / 일당귀 일본 / 중국당귀 중국 (토근 브라질, 겐티아나 유럽)",
    "id": 18
   },
   {
-   "question": "[25-2 7번 · emetine] 다음 중 벨라돈나엽에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 10번 · 당귀] ligustilide(phthalide)가 있고, 중국산인 당귀는?",
    "choices": [
-    "emetine·cephaeline",
-    "strychnine·brucine",
-    "quinine",
-    "hyoscyamine·atropine",
-    "digitoxin"
+    "참당귀",
+    "일당귀",
+    "중국당귀"
    ],
-   "answer": "hyoscyamine·atropine",
-   "explanation": "벨라돈나엽 — 벨라돈나 — tropane, 부교감신경 차단\n\n보기 풀이\n• emetine·cephaeline → 토근 — 토근 — isoquinoline, 최토·거담·아메바 적리\n• strychnine·brucine → 호미카 — 호미카 — indole 알칼로이드, 과량 시 경련\n• quinine → 기나피 — 기나피 — quinoline, 항말라리아 ⓘ\n• hyoscyamine·atropine ✔ → 벨라돈나엽 — 벨라돈나 — tropane, 부교감신경 차단\n• digitoxin → 디기탈리스엽 — 디기탈리스 — 강심배당체 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 토근 emetine / 호미카 strychnine / 기나피 quinine / 벨라돈나 atropine / 디기탈리스 digitoxin",
+   "answer": "중국당귀",
+   "explanation": "중국당귀 — phthalide(ligustilide), 중국\n\n보기 풀이\n• 참당귀 → 참당귀 — coumarin(decursin·decursinol angelate)\n• 일당귀 → 일당귀 — phthalide(ligustilide), 일본\n• 중국당귀 ✔ → 중국당귀 — phthalide(ligustilide), 중국\n\n핵심: 참당귀 = coumarin(decursin) / 일당귀·중국당귀 = phthalide(ligustilide)",
    "id": 19
   },
   {
-   "question": "[25-2 7번 · emetine] 다음 중 토근에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 10번 · 당귀] decursin(pyranocoumarin)이 주성분인 당귀는?",
    "choices": [
-    "emetine·cephaeline",
-    "strychnine·brucine",
-    "quinine",
-    "hyoscyamine·atropine",
-    "digitoxin"
+    "참당귀",
+    "일당귀",
+    "중국당귀"
    ],
-   "answer": "emetine·cephaeline",
-   "explanation": "토근 — 토근 — isoquinoline, 최토·거담·아메바 적리\n\n보기 풀이\n• emetine·cephaeline ✔ → 토근 — 토근 — isoquinoline, 최토·거담·아메바 적리\n• strychnine·brucine → 호미카 — 호미카 — indole 알칼로이드, 과량 시 경련\n• quinine → 기나피 — 기나피 — quinoline, 항말라리아 ⓘ\n• hyoscyamine·atropine → 벨라돈나엽 — 벨라돈나 — tropane, 부교감신경 차단\n• digitoxin → 디기탈리스엽 — 디기탈리스 — 강심배당체 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 토근 emetine / 호미카 strychnine / 기나피 quinine / 벨라돈나 atropine / 디기탈리스 digitoxin",
+   "answer": "참당귀",
+   "explanation": "참당귀 — coumarin(decursin·decursinol angelate)\n\n보기 풀이\n• 참당귀 ✔ → 참당귀 — coumarin(decursin·decursinol angelate)\n• 일당귀 → 일당귀 — phthalide(ligustilide), 일본\n• 중국당귀 → 중국당귀 — phthalide(ligustilide), 중국\n\n핵심: 참당귀 = coumarin(decursin) / 일당귀·중국당귀 = phthalide(ligustilide)",
    "id": 20
   }
  ]

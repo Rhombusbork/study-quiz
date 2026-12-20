@@ -1,260 +1,266 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-20",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 20 · 39~41번 (20문항)",
+ "title": "2025-2 기말 개념화 20 · 51~55번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 39번 · 과명] 지유의 과명으로 옳은 것은?",
+   "question": "[25-2 51번 · 갈화] Puerariae Flos의 생약명(기원식물)은?",
    "choices": [
-    "Rhamnaceae",
-    "Rosaceae",
-    "Leguminosae",
-    "Caryophyllaceae",
-    "Plantaginaceae"
+    "갈화 (칡)",
+    "갈근 (칡)",
+    "황기",
+    "당삼",
+    "감초"
    ],
-   "answer": "Rosaceae",
-   "explanation": "장미과 — 지유·행인·고편도·도인·욱리인\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae ✔ → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Caryophyllaceae → 석죽과 — 은시호\n• Plantaginaceae → 질경이과 — 차전자\n\n핵심: 지유 = 장미과 Rosaceae",
+   "answer": "갈화 (칡)",
+   "explanation": "Puerariae Flos — 콩과\n\n보기 풀이\n• 갈화 (칡) ✔ → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Puerariae Flos = 갈화 (칡, 콩과)",
    "id": 1
   },
   {
-   "question": "[25-2 39번 · 과명] 고편도의 과명으로 옳은 것은?",
+   "question": "[25-2 51번 · 갈화] Glycyrrhizae Radix et Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "Rhamnaceae",
-    "Leguminosae",
-    "Rosaceae",
-    "Plantaginaceae",
-    "Campanulaceae"
+    "갈화 (칡)",
+    "갈근 (칡)",
+    "황기",
+    "당삼",
+    "감초"
    ],
-   "answer": "Rosaceae",
-   "explanation": "장미과 — 지유·행인·고편도·도인·욱리인\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rosaceae ✔ → 장미과 — 지유·행인·고편도·도인·욱리인\n• Plantaginaceae → 질경이과 — 차전자\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n\n핵심: 고편도 = 장미과 Rosaceae",
+   "answer": "감초",
+   "explanation": "Glycyrrhizae Radix et Rhizoma — 콩과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 ✔ → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Glycyrrhizae Radix et Rhizoma = 감초 (감초, 콩과)",
    "id": 2
   },
   {
-   "question": "[25-2 39번 · 과명] 괄루근의 과명으로 옳은 것은?",
+   "question": "[25-2 51번 · 갈화] Codonopsis Pilosulae Radix의 생약명(기원식물)은?",
    "choices": [
-    "Rhamnaceae",
-    "Rosaceae",
-    "Palmae",
-    "Cucurbitaceae",
-    "Solanaceae"
+    "갈화 (칡)",
+    "갈근 (칡)",
+    "황기",
+    "당삼",
+    "감초"
    ],
-   "answer": "Cucurbitaceae",
-   "explanation": "박과 — 괄루근·괄루인\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Palmae → 야자과 — 빈랑자\n• Cucurbitaceae ✔ → 박과 — 괄루근·괄루인\n• Solanaceae → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n\n핵심: 괄루근 = 박과 Cucurbitaceae",
+   "answer": "당삼",
+   "explanation": "Codonopsis Pilosulae Radix — 초롱꽃과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 ✔ → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Codonopsis Pilosulae Radix = 당삼 (당삼, 초롱꽃과)",
    "id": 3
   },
   {
-   "question": "[25-2 39번 · 과명] 황기의 과명으로 옳은 것은?",
+   "question": "[25-2 51번 · 갈화] Astragali Radix의 생약명(기원식물)은?",
    "choices": [
-    "Leguminosae",
-    "Rhamnaceae",
-    "Rosaceae",
-    "Menispermaceae",
-    "Convolvulaceae"
+    "갈화 (칡)",
+    "갈근 (칡)",
+    "황기",
+    "당삼",
+    "감초"
    ],
-   "answer": "Leguminosae",
-   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Convolvulaceae → 메꽃과 — 견우자·토사자\n\n핵심: 황기 = 콩과 Leguminosae",
+   "answer": "황기",
+   "explanation": "Astragali Radix — 콩과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 ✔ → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Astragali Radix = 황기 (황기, 콩과)",
    "id": 4
   },
   {
-   "question": "[25-2 40번 · 적응증] 이담 → 황달·담석에 쓰는 생약은?",
+   "question": "[25-2 52번 · 강장] 효능이 '수렴·진경·진통'인 생약은?",
    "choices": [
-    "토복령",
-    "지황",
-    "울금",
-    "위령선"
+    "작약",
+    "황기",
+    "당삼",
+    "토사자",
+    "파극천"
    ],
-   "answer": "울금",
-   "explanation": "생강과 — curcumin\n\n보기 풀이\n• 토복령 → 청미래덩굴 — 백합과\n• 지황 → 현삼과\n• 울금 ✔ → 생강과 — curcumin\n• 위령선 → 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
+   "answer": "작약",
+   "explanation": "작약과 — paeoniflorin\n\n보기 풀이\n• 작약 ✔ → 작약과 — paeoniflorin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과(만삼)\n• 토사자 → 메꽃과\n• 파극천 → 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 5
   },
   {
-   "question": "[25-2 40번 · 적응증] 매독·수은 중독(해독·이뇨)에 쓰는 생약은?",
+   "question": "[25-2 52번 · 강장] 효능이 '자양강장(씨)'인 생약은?",
    "choices": [
-    "토복령",
-    "지황",
-    "울금",
-    "위령선"
+    "작약",
+    "황기",
+    "당삼",
+    "토사자",
+    "파극천"
    ],
-   "answer": "토복령",
-   "explanation": "청미래덩굴 — 백합과\n\n보기 풀이\n• 토복령 ✔ → 청미래덩굴 — 백합과\n• 지황 → 현삼과\n• 울금 → 생강과 — curcumin\n• 위령선 → 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
+   "answer": "토사자",
+   "explanation": "메꽃과\n\n보기 풀이\n• 작약 → 작약과 — paeoniflorin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과(만삼)\n• 토사자 ✔ → 메꽃과\n• 파극천 → 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 6
   },
   {
-   "question": "[25-2 40번 · 적응증] 청열·양혈에 쓰는 생약은?",
+   "question": "[25-2 52번 · 강장] 다음 중 파극천에 대한 설명으로 옳은 것은?",
    "choices": [
-    "토복령",
-    "지황",
-    "울금",
-    "위령선"
+    "수렴·진경·진통",
+    "강장·지한·이뇨, 보중익기탕",
+    "비위허약 → 식욕부진·설사·사지무력",
+    "자양강장(씨)",
+    "강장 → 양위·각기"
    ],
-   "answer": "지황",
-   "explanation": "현삼과\n\n보기 풀이\n• 토복령 → 청미래덩굴 — 백합과\n• 지황 ✔ → 현삼과\n• 울금 → 생강과 — curcumin\n• 위령선 → 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
+   "answer": "강장 → 양위·각기",
+   "explanation": "파극천 — 꼭두서니과\n\n보기 풀이\n• 수렴·진경·진통 → 작약 — 작약과 — paeoniflorin\n• 강장·지한·이뇨, 보중익기탕 → 황기 — 콩과\n• 비위허약 → 식욕부진·설사·사지무력 → 당삼 — 초롱꽃과(만삼)\n• 자양강장(씨) → 토사자 — 메꽃과\n• 강장 → 양위·각기 ✔ → 파극천 — 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 7
   },
   {
-   "question": "[25-2 40번 · 적응증] 다음 중 토복령에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 52번 · 강장] 다음 중 황기에 대한 설명으로 옳은 것은?",
    "choices": [
-    "매독·수은 중독(해독·이뇨)",
-    "청열·양혈",
-    "이담 → 황달·담석",
-    "목에 걸린 물고기 가시"
+    "수렴·진경·진통",
+    "강장·지한·이뇨, 보중익기탕",
+    "비위허약 → 식욕부진·설사·사지무력",
+    "자양강장(씨)",
+    "강장 → 양위·각기"
    ],
-   "answer": "매독·수은 중독(해독·이뇨)",
-   "explanation": "토복령 — 청미래덩굴 — 백합과\n\n보기 풀이\n• 매독·수은 중독(해독·이뇨) ✔ → 토복령 — 청미래덩굴 — 백합과\n• 청열·양혈 → 지황 — 현삼과\n• 이담 → 황달·담석 → 울금 — 생강과 — curcumin\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
+   "answer": "강장·지한·이뇨, 보중익기탕",
+   "explanation": "황기 — 콩과\n\n보기 풀이\n• 수렴·진경·진통 → 작약 — 작약과 — paeoniflorin\n• 강장·지한·이뇨, 보중익기탕 ✔ → 황기 — 콩과\n• 비위허약 → 식욕부진·설사·사지무력 → 당삼 — 초롱꽃과(만삼)\n• 자양강장(씨) → 토사자 — 메꽃과\n• 강장 → 양위·각기 → 파극천 — 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 8
   },
   {
-   "question": "[25-2 40번 · 적응증] 다음 중 지황에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 52번 · 강장] 다음 중 당삼에 대한 설명으로 옳은 것은?",
    "choices": [
-    "매독·수은 중독(해독·이뇨)",
-    "청열·양혈",
-    "이담 → 황달·담석",
-    "목에 걸린 물고기 가시"
+    "수렴·진경·진통",
+    "강장·지한·이뇨, 보중익기탕",
+    "비위허약 → 식욕부진·설사·사지무력",
+    "자양강장(씨)",
+    "강장 → 양위·각기"
    ],
-   "answer": "청열·양혈",
-   "explanation": "지황 — 현삼과\n\n보기 풀이\n• 매독·수은 중독(해독·이뇨) → 토복령 — 청미래덩굴 — 백합과\n• 청열·양혈 ✔ → 지황 — 현삼과\n• 이담 → 황달·담석 → 울금 — 생강과 — curcumin\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
+   "answer": "비위허약 → 식욕부진·설사·사지무력",
+   "explanation": "당삼 — 초롱꽃과(만삼)\n\n보기 풀이\n• 수렴·진경·진통 → 작약 — 작약과 — paeoniflorin\n• 강장·지한·이뇨, 보중익기탕 → 황기 — 콩과\n• 비위허약 → 식욕부진·설사·사지무력 ✔ → 당삼 — 초롱꽃과(만삼)\n• 자양강장(씨) → 토사자 — 메꽃과\n• 강장 → 양위·각기 → 파극천 — 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 9
   },
   {
-   "question": "[25-2 40번 · 적응증] 다음 중 울금에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 52번 · 과명] 토사자의 과명으로 옳은 것은?",
    "choices": [
-    "매독·수은 중독(해독·이뇨)",
-    "청열·양혈",
-    "이담 → 황달·담석",
-    "목에 걸린 물고기 가시"
+    "Convolvulaceae",
+    "Campanulaceae",
+    "Rubiaceae",
+    "Aristolochiaceae",
+    "Polygonaceae"
    ],
-   "answer": "이담 → 황달·담석",
-   "explanation": "울금 — 생강과 — curcumin\n\n보기 풀이\n• 매독·수은 중독(해독·이뇨) → 토복령 — 청미래덩굴 — 백합과\n• 청열·양혈 → 지황 — 현삼과\n• 이담 → 황달·담석 ✔ → 울금 — 생강과 — curcumin\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
+   "answer": "Convolvulaceae",
+   "explanation": "메꽃과 — 견우자·토사자\n\n보기 풀이\n• Convolvulaceae ✔ → 메꽃과 — 견우자·토사자\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Aristolochiaceae → 쥐방울덩굴과 — 세신\n• Polygonaceae → 마디풀과 — 하수오·대황\n\n핵심: 토사자 = 메꽃과 Convolvulaceae",
    "id": 10
   },
   {
-   "question": "[25-2 40번 · 적응증] Rehmanniae Radix의 생약명(기원식물)은?",
+   "question": "[25-2 54번 · 대산] 마늘의 냄새 없는 황 함유 전구체는?",
    "choices": [
-    "토복령 (청미래덩굴)",
-    "지황",
-    "울금 (강황)",
-    "위령선 (으아리)",
-    "아출 (봉아출)"
+    "allicin",
+    "alliin",
+    "zingiberene",
+    "gingerol",
+    "shogaol"
    ],
-   "answer": "지황",
-   "explanation": "Rehmanniae Radix — 현삼과\n\n보기 풀이\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 지황 ✔ → Rehmanniae Radix — 현삼과\n• 울금 (강황) → Curcumae Radix — 생강과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n\n핵심: Rehmanniae Radix = 지황 (지황, 현삼과)",
+   "answer": "alliin",
+   "explanation": "효소로 allicin이 됨\n\n보기 풀이\n• allicin → alliin → alliinase → allicin\n• alliin ✔ → 효소로 allicin이 됨\n• zingiberene → sesquiterpene\n• gingerol → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
    "id": 11
   },
   {
-   "question": "[25-2 40번 · 적응증] Smilacis Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 54번 · 대산] 생강 정유(향) 성분은?",
    "choices": [
-    "토복령 (청미래덩굴)",
-    "지황",
-    "울금 (강황)",
-    "위령선 (으아리)",
-    "아출 (봉아출)"
+    "allicin",
+    "alliin",
+    "zingiberene",
+    "gingerol",
+    "shogaol"
    ],
-   "answer": "토복령 (청미래덩굴)",
-   "explanation": "Smilacis Rhizoma — 백합과\n\n보기 풀이\n• 토복령 (청미래덩굴) ✔ → Smilacis Rhizoma — 백합과\n• 지황 → Rehmanniae Radix — 현삼과\n• 울금 (강황) → Curcumae Radix — 생강과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n\n핵심: Smilacis Rhizoma = 토복령 (청미래덩굴, 백합과)",
+   "answer": "zingiberene",
+   "explanation": "sesquiterpene\n\n보기 풀이\n• allicin → alliin → alliinase → allicin\n• alliin → 효소로 allicin이 됨\n• zingiberene ✔ → sesquiterpene\n• gingerol → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
    "id": 12
   },
   {
-   "question": "[25-2 40번 · 적응증] Curcumae Radix의 생약명(기원식물)은?",
+   "question": "[25-2 54번 · 대산] 마늘을 자르면 생기는 자극성 냄새 성분은?",
    "choices": [
-    "토복령 (청미래덩굴)",
-    "지황",
-    "울금 (강황)",
-    "위령선 (으아리)",
-    "아출 (봉아출)"
+    "allicin",
+    "alliin",
+    "zingiberene",
+    "gingerol",
+    "shogaol"
    ],
-   "answer": "울금 (강황)",
-   "explanation": "Curcumae Radix — 생강과\n\n보기 풀이\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 지황 → Rehmanniae Radix — 현삼과\n• 울금 (강황) ✔ → Curcumae Radix — 생강과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n\n핵심: Curcumae Radix = 울금 (강황, 생강과)",
+   "answer": "allicin",
+   "explanation": "alliin → alliinase → allicin\n\n보기 풀이\n• allicin ✔ → alliin → alliinase → allicin\n• alliin → 효소로 allicin이 됨\n• zingiberene → sesquiterpene\n• gingerol → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
    "id": 13
   },
   {
-   "question": "[25-2 40번 · 과명] 울금의 과명으로 옳은 것은?",
+   "question": "[25-2 54번 · 대산] 신선한 생강의 매운맛 성분은?",
    "choices": [
-    "Ranunculaceae",
-    "Linaceae",
-    "Amaranthaceae",
-    "Zingiberaceae",
-    "Dipsacaceae"
+    "allicin",
+    "alliin",
+    "zingiberene",
+    "gingerol",
+    "shogaol"
    ],
-   "answer": "Zingiberaceae",
-   "explanation": "생강과 — 울금·건강·생강·아출\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Linaceae → 아마과 — 아마인\n• Amaranthaceae → 비름과 — 우슬\n• Zingiberaceae ✔ → 생강과 — 울금·건강·생강·아출\n• Dipsacaceae → 산토끼꽃과 — 속단\n\n핵심: 울금 = 생강과 Zingiberaceae",
+   "answer": "gingerol",
+   "explanation": "건조 → shogaol\n\n보기 풀이\n• allicin → alliin → alliinase → allicin\n• alliin → 효소로 allicin이 됨\n• zingiberene → sesquiterpene\n• gingerol ✔ → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
    "id": 14
   },
   {
-   "question": "[25-2 40번 · 과명] 지황의 과명으로 옳은 것은?",
+   "question": "[25-2 54번 · 반대 방향] alliin → allicin을 가진 생약은?",
    "choices": [
-    "Liliaceae",
-    "Zingiberaceae",
-    "Labiatae",
-    "Caryophyllaceae",
-    "Scrophulariaceae"
+    "생강",
+    "대산",
+    "건강",
+    "반하",
+    "맥문동"
    ],
-   "answer": "Scrophulariaceae",
-   "explanation": "현삼과 — 지황·숙지황·현삼\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Zingiberaceae → 생강과 — 울금·건강·생강·아출\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Caryophyllaceae → 석죽과 — 은시호\n• Scrophulariaceae ✔ → 현삼과 — 지황·숙지황·현삼\n\n핵심: 지황 = 현삼과 Scrophulariaceae",
+   "answer": "대산",
+   "explanation": "백합과\n\n보기 풀이\n• 생강 → 생강과\n• 대산 ✔ → 백합과\n• 건강 → 생강과\n• 반하 → 천남성과\n• 맥문동 → 백합과\n\n핵심: 대산(백합과) = alliin → allicin",
    "id": 15
   },
   {
-   "question": "[25-2 40번 · 과명] 토복령의 과명으로 옳은 것은?",
+   "question": "[25-2 55번 · 감초] 감초의 flavanone 배당체(감미 아님)은?",
    "choices": [
-    "Scrophulariaceae",
-    "Zingiberaceae",
-    "Rosaceae",
-    "Flacourtiaceae",
-    "Liliaceae"
+    "Glycyrrhizin",
+    "Liquiritin",
+    "Isoliquiritigenin",
+    "Glabridin",
+    "Formononetin"
    ],
-   "answer": "Liliaceae",
-   "explanation": "백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n보기 풀이\n• Scrophulariaceae → 현삼과 — 지황·숙지황·현삼\n• Zingiberaceae → 생강과 — 울금·건강·생강·아출\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Flacourtiaceae → 이나무과 — 대풍자\n• Liliaceae ✔ → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n핵심: 토복령 = 백합과 Liliaceae",
+   "answer": "Liquiritin",
+   "explanation": "flavonoid\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin ✔ → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
    "id": 16
   },
   {
-   "question": "[25-2 41번 · 대풍자] arecoline을 가진 생약은?",
+   "question": "[25-2 55번 · 감초] 감초의 chalcone(진경)은?",
    "choices": [
-    "대풍자",
-    "육두구",
-    "빈랑자",
-    "의이인",
-    "아마인"
+    "Glycyrrhizin",
+    "Liquiritin",
+    "Isoliquiritigenin",
+    "Glabridin",
+    "Formononetin"
    ],
-   "answer": "빈랑자",
-   "explanation": "구충·부교감 흥분\n\n보기 풀이\n• 대풍자 → cyclopentenyl 지방산 → 한센병\n• 육두구 → 환각\n• 빈랑자 ✔ → 구충·부교감 흥분\n• 의이인 → 항암\n• 아마인 → 청산배당체\n\n핵심: 대풍자 = cyclopentenyl 지방산(hydnocarpic·chaulmoogric·gorlic) → 한센병",
+   "answer": "Isoliquiritigenin",
+   "explanation": "flavonoid\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin ✔ → flavonoid\n• Glabridin → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
    "id": 17
   },
   {
-   "question": "[25-2 41번 · 대풍자] hydnocarpic·chaulmoogric acid을 가진 생약은?",
+   "question": "[25-2 55번 · 감초] 감초의 isoflavan은?",
    "choices": [
-    "대풍자",
-    "육두구",
-    "빈랑자",
-    "의이인",
-    "아마인"
+    "Glycyrrhizin",
+    "Liquiritin",
+    "Isoliquiritigenin",
+    "Glabridin",
+    "Formononetin"
    ],
-   "answer": "대풍자",
-   "explanation": "cyclopentenyl 지방산 → 한센병\n\n보기 풀이\n• 대풍자 ✔ → cyclopentenyl 지방산 → 한센병\n• 육두구 → 환각\n• 빈랑자 → 구충·부교감 흥분\n• 의이인 → 항암\n• 아마인 → 청산배당체\n\n핵심: 대풍자 = cyclopentenyl 지방산(hydnocarpic·chaulmoogric·gorlic) → 한센병",
+   "answer": "Glabridin",
+   "explanation": "flavonoid\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin ✔ → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
    "id": 18
   },
   {
-   "question": "[25-2 41번 · 대풍자] 다음 중 아마인에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 55번 · 감초] 감초·갈근·황기에 공통인 isoflavone은?",
    "choices": [
-    "hydnocarpic·chaulmoogric acid",
-    "myristicin",
-    "arecoline",
-    "coixenolide",
-    "linamarin"
+    "Glycyrrhizin",
+    "Liquiritin",
+    "Isoliquiritigenin",
+    "Glabridin",
+    "Formononetin"
    ],
-   "answer": "linamarin",
-   "explanation": "아마인 — 청산배당체\n\n보기 풀이\n• hydnocarpic·chaulmoogric acid → 대풍자 — cyclopentenyl 지방산 → 한센병\n• myristicin → 육두구 — 환각\n• arecoline → 빈랑자 — 구충·부교감 흥분\n• coixenolide → 의이인 — 항암\n• linamarin ✔ → 아마인 — 청산배당체\n\n핵심: 대풍자 = cyclopentenyl 지방산(hydnocarpic·chaulmoogric·gorlic) → 한센병",
+   "answer": "Formononetin",
+   "explanation": "콩과 공통\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin → flavonoid\n• Formononetin ✔ → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
    "id": 19
   },
   {
-   "question": "[25-2 41번 · 대풍자] 다음 중 대풍자에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 55번 · 감초] 감미·부신피질호르몬 유사 → 과량 시 가성 알도스테론증은?",
    "choices": [
-    "hydnocarpic·chaulmoogric acid",
-    "myristicin",
-    "arecoline",
-    "coixenolide",
-    "linamarin"
+    "Glycyrrhizin",
+    "Liquiritin",
+    "Isoliquiritigenin",
+    "Glabridin",
+    "Formononetin"
    ],
-   "answer": "hydnocarpic·chaulmoogric acid",
-   "explanation": "대풍자 — cyclopentenyl 지방산 → 한센병\n\n보기 풀이\n• hydnocarpic·chaulmoogric acid ✔ → 대풍자 — cyclopentenyl 지방산 → 한센병\n• myristicin → 육두구 — 환각\n• arecoline → 빈랑자 — 구충·부교감 흥분\n• coixenolide → 의이인 — 항암\n• linamarin → 아마인 — 청산배당체\n\n핵심: 대풍자 = cyclopentenyl 지방산(hydnocarpic·chaulmoogric·gorlic) → 한센병",
+   "answer": "Glycyrrhizin",
+   "explanation": "triterpene 배당체 → aglycone glycyrrhetinic acid\n\n보기 풀이\n• Glycyrrhizin ✔ → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
    "id": 20
   }
  ]

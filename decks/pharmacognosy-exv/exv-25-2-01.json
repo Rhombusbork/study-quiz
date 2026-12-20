@@ -1,7 +1,7 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-01",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 01 · 1~1번 (20문항)",
+ "title": "2025-2 기말 개념화 01 · 1~2번 (20문항)",
  "questions": [
   {
    "question": "[25-2 1번 · 황 화합물] Pharbitidis Semen의 생약명(기원식물)은?",
@@ -225,42 +225,42 @@
    "id": 17
   },
   {
-   "question": "[25-2 1번 · 황 화합물] 다음 중 고추냉이에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 1번 · 황 화합물] 다음 중 메꽃과(Convolvulaceae) 생약은?",
    "choices": [
-    "sinigrin을 가진 겨자 씨",
-    "황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하)",
-    "다닥냉이·재쑥의 씨로 glucosinolate를 가진 것",
-    "뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ",
-    "sulphoraphene·brassinin을 가진 무 씨"
+    "Raphani Semen",
+    "Pharbitidis Semen",
+    "Psoraleae Semen",
+    "Strophanthi Semen",
+    "Dolichos Semen"
    ],
-   "answer": "뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ",
-   "explanation": "고추냉이 — 고추냉이 — 십자화과(Wasabiae Radix)\n\n보기 풀이\n• sinigrin을 가진 겨자 씨 → 개자 — 개자 — 십자화과, sinigrin → allyl isothiocyanate\n• 황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하) → 견우자 — 견우자 — 메꽃과, 황 없음\n• 다닥냉이·재쑥의 씨로 glucosinolate를 가진 것 → 정력자 — 정력자 — 십자화과\n• 뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ ✔ → 고추냉이 — 고추냉이 — 십자화과(Wasabiae Radix)\n• sulphoraphene·brassinin을 가진 무 씨 → 내복자 — 내복자 — 십자화과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 십자화과(개자·내복자·정력자·고추냉이) = 황(glucosinolate) / 견우자 = 메꽃과 pharbitin",
+   "answer": "Pharbitidis Semen",
+   "explanation": "견우자 (나팔꽃) — 메꽃과\n\n보기 풀이\n• Raphani Semen → 내복자 — 십자화과\n• Pharbitidis Semen ✔ → 견우자 (나팔꽃) — 메꽃과\n• Psoraleae Semen → 보골지 — 콩과\n• Strophanthi Semen → 스트로판투스 — 협죽도과\n• Dolichos Semen → 백편두 — 콩과\n\n핵심: 메꽃과(Convolvulaceae) = 견우자(나팔꽃 씨)·토사자(새삼 씨)",
    "id": 18
   },
   {
-   "question": "[25-2 1번 · 황 화합물] 다음 중 정력자에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 1번 · 황 화합물] 다음 중 메꽃과(Convolvulaceae) 생약은?",
    "choices": [
-    "sinigrin을 가진 겨자 씨",
-    "황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하)",
-    "다닥냉이·재쑥의 씨로 glucosinolate를 가진 것",
-    "뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ",
-    "sulphoraphene·brassinin을 가진 무 씨"
+    "Persicae Semen",
+    "Plantaginis Semen",
+    "Cuscutae Semen",
+    "Coicis Semen",
+    "Cassiae Semen"
    ],
-   "answer": "다닥냉이·재쑥의 씨로 glucosinolate를 가진 것",
-   "explanation": "정력자 — 정력자 — 십자화과\n\n보기 풀이\n• sinigrin을 가진 겨자 씨 → 개자 — 개자 — 십자화과, sinigrin → allyl isothiocyanate\n• 황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하) → 견우자 — 견우자 — 메꽃과, 황 없음\n• 다닥냉이·재쑥의 씨로 glucosinolate를 가진 것 ✔ → 정력자 — 정력자 — 십자화과\n• 뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ → 고추냉이 — 고추냉이 — 십자화과(Wasabiae Radix)\n• sulphoraphene·brassinin을 가진 무 씨 → 내복자 — 내복자 — 십자화과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 십자화과(개자·내복자·정력자·고추냉이) = 황(glucosinolate) / 견우자 = 메꽃과 pharbitin",
+   "answer": "Cuscutae Semen",
+   "explanation": "토사자 (새삼) — 메꽃과\n\n보기 풀이\n• Persicae Semen → 도인 — 장미과\n• Plantaginis Semen → 차전자 — 질경이과\n• Cuscutae Semen ✔ → 토사자 (새삼) — 메꽃과\n• Coicis Semen → 의이인 — 벼과\n• Cassiae Semen → 결명자 — 콩과\n\n핵심: 메꽃과(Convolvulaceae) = 견우자(나팔꽃 씨)·토사자(새삼 씨)",
    "id": 19
   },
   {
-   "question": "[25-2 1번 · 황 화합물] 다음 중 개자에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 2번 · 적응증] 진해거담에 쓰는 생약은?",
    "choices": [
-    "sinigrin을 가진 겨자 씨",
-    "황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하)",
-    "다닥냉이·재쑥의 씨로 glucosinolate를 가진 것",
-    "뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ",
-    "sulphoraphene·brassinin을 가진 무 씨"
+    "단삼",
+    "자근",
+    "결명자",
+    "길경",
+    "빈랑자"
    ],
-   "answer": "sinigrin을 가진 겨자 씨",
-   "explanation": "개자 — 개자 — 십자화과, sinigrin → allyl isothiocyanate\n\n보기 풀이\n• sinigrin을 가진 겨자 씨 ✔ → 개자 — 개자 — 십자화과, sinigrin → allyl isothiocyanate\n• 황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하) → 견우자 — 견우자 — 메꽃과, 황 없음\n• 다닥냉이·재쑥의 씨로 glucosinolate를 가진 것 → 정력자 — 정력자 — 십자화과\n• 뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ → 고추냉이 — 고추냉이 — 십자화과(Wasabiae Radix)\n• sulphoraphene·brassinin을 가진 무 씨 → 내복자 — 내복자 — 십자화과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 십자화과(개자·내복자·정력자·고추냉이) = 황(glucosinolate) / 견우자 = 메꽃과 pharbitin",
+   "answer": "길경",
+   "explanation": "platycodin(saponin) — 3대 거담 생약(길경·원지·세네가)\n\n보기 풀이\n• 단삼 → tanshinone·cryptotanshinone → 관상동맥 확장 → 협심증\n• 자근 → shikonin — 항염·육아 형성 → 습진·화상 외용\n• 결명자 → anthraquinone — 항진균(위령선도 항진균)\n• 길경 ✔ → platycodin(saponin) — 3대 거담 생약(길경·원지·세네가)\n• 빈랑자 → arecoline — 구충(비자·대풍자·여로·고삼도 구충·살충)\n\n핵심: 단삼 = 협심증 / 자근 = 습진 / 결명자 = 피부진균 / 길경 = 거담 / 빈랑자 = 구충",
    "id": 20
   }
  ]

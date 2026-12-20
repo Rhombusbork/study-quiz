@@ -1,267 +1,198 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-28",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 28 · 66~69번 (20문항)",
+ "title": "2025-2 기말 개념화 28 · 93~97번 (15문항)",
  "questions": [
   {
-   "question": "[25-2 66번 · Semen] 고미건위·과량 시 경련에 쓰는 생약은?",
+   "question": "[25-2 93~94번 · 학명] 기원식물이 Sophora flavescens인 생약은?",
    "choices": [
-    "Dolichos Semen",
-    "Pharbitidis Semen",
-    "Hydnocarpi Semen",
-    "Strychni Semen",
-    "Cuscutae Semen"
+    "시호",
+    "울금",
+    "고삼",
+    "황련",
+    "지황"
    ],
-   "answer": "Strychni Semen",
-   "explanation": "호미카(마전과) — strychnine\n\n보기 풀이\n• Dolichos Semen → 백편두(콩과)\n• Pharbitidis Semen → 견우자(메꽃과) — pharbitin\n• Hydnocarpi Semen → 대풍자(이나무과) — chaulmoogric acid\n• Strychni Semen ✔ → 호미카(마전과) — strychnine\n• Cuscutae Semen → 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "고삼",
+   "explanation": "콩과 — matrine (S. japonica는 회화나무 ⓘ)\n\n보기 풀이\n• 시호 → 산형과 — saikosaponin\n• 울금 → 생강과 — curcumin\n• 고삼 ✔ → 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n• 황련 → 미나리아재비과 — berberine\n• 지황 → 현삼과 — catalpol\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
    "id": 1
   },
   {
-   "question": "[25-2 66번 · Semen] 다음 중 Pharbitidis Semen에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 93~94번 · 학명] 기원식물이 Bupleurum falcatum인 생약은?",
    "choices": [
-    "식중독 해독",
-    "준하(강한 사하)",
-    "한센병",
-    "고미건위·과량 시 경련",
-    "자양강장"
+    "시호",
+    "울금",
+    "고삼",
+    "황련",
+    "지황"
    ],
-   "answer": "준하(강한 사하)",
-   "explanation": "Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n\n보기 풀이\n• 식중독 해독 → Dolichos Semen — 백편두(콩과)\n• 준하(강한 사하) ✔ → Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n• 한센병 → Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n• 고미건위·과량 시 경련 → Strychni Semen — 호미카(마전과) — strychnine\n• 자양강장 → Cuscutae Semen — 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "시호",
+   "explanation": "산형과 — saikosaponin\n\n보기 풀이\n• 시호 ✔ → 산형과 — saikosaponin\n• 울금 → 생강과 — curcumin\n• 고삼 → 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n• 황련 → 미나리아재비과 — berberine\n• 지황 → 현삼과 — catalpol\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
    "id": 2
   },
   {
-   "question": "[25-2 66번 · Semen] 다음 중 Hydnocarpi Semen에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 93~94번 · 학명] 기원식물이 Coptis japonica인 생약은?",
    "choices": [
-    "식중독 해독",
-    "준하(강한 사하)",
-    "한센병",
-    "고미건위·과량 시 경련",
-    "자양강장"
+    "시호",
+    "울금",
+    "고삼",
+    "황련",
+    "지황"
    ],
-   "answer": "한센병",
-   "explanation": "Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n\n보기 풀이\n• 식중독 해독 → Dolichos Semen — 백편두(콩과)\n• 준하(강한 사하) → Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n• 한센병 ✔ → Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n• 고미건위·과량 시 경련 → Strychni Semen — 호미카(마전과) — strychnine\n• 자양강장 → Cuscutae Semen — 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "황련",
+   "explanation": "미나리아재비과 — berberine\n\n보기 풀이\n• 시호 → 산형과 — saikosaponin\n• 울금 → 생강과 — curcumin\n• 고삼 → 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n• 황련 ✔ → 미나리아재비과 — berberine\n• 지황 → 현삼과 — catalpol\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
    "id": 3
   },
   {
-   "question": "[25-2 66번 · Semen] 다음 중 Strychni Semen에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 93~94번 · 학명] 기원식물이 Rehmannia glutinosa인 생약은?",
    "choices": [
-    "식중독 해독",
-    "준하(강한 사하)",
-    "한센병",
-    "고미건위·과량 시 경련",
-    "자양강장"
+    "시호",
+    "울금",
+    "고삼",
+    "황련",
+    "지황"
    ],
-   "answer": "고미건위·과량 시 경련",
-   "explanation": "Strychni Semen — 호미카(마전과) — strychnine\n\n보기 풀이\n• 식중독 해독 → Dolichos Semen — 백편두(콩과)\n• 준하(강한 사하) → Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n• 한센병 → Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n• 고미건위·과량 시 경련 ✔ → Strychni Semen — 호미카(마전과) — strychnine\n• 자양강장 → Cuscutae Semen — 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "지황",
+   "explanation": "현삼과 — catalpol\n\n보기 풀이\n• 시호 → 산형과 — saikosaponin\n• 울금 → 생강과 — curcumin\n• 고삼 → 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n• 황련 → 미나리아재비과 — berberine\n• 지황 ✔ → 현삼과 — catalpol\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
    "id": 4
   },
   {
-   "question": "[25-2 66번 · Semen] 다음 중 Cuscutae Semen에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 93~94번 · 학명] 기원식물이 Polygala tenuifolia인 생약은?",
    "choices": [
-    "식중독 해독",
-    "준하(강한 사하)",
-    "한센병",
-    "고미건위·과량 시 경련",
-    "자양강장"
+    "백지",
+    "원지",
+    "반하",
+    "겐티아나근",
+    "대황"
    ],
-   "answer": "자양강장",
-   "explanation": "Cuscutae Semen — 토사자(메꽃과)\n\n보기 풀이\n• 식중독 해독 → Dolichos Semen — 백편두(콩과)\n• 준하(강한 사하) → Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n• 한센병 → Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n• 고미건위·과량 시 경련 → Strychni Semen — 호미카(마전과) — strychnine\n• 자양강장 ✔ → Cuscutae Semen — 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "원지",
+   "explanation": "원지과 — onjisaponin(triterpene) 거담\n\n보기 풀이\n• 백지 → 산형과 — furanocoumarin\n• 원지 ✔ → 원지과 — onjisaponin(triterpene) 거담\n• 반하 → 천남성과\n• 겐티아나근 → 용담과 — 고미 secoiridoid\n• 대황 → 마디풀과 — anthraquinone\n\n핵심: 원지 Polygala tenuifolia(triterpene saponin 거담) / 백지 Angelica dahurica",
    "id": 5
   },
   {
-   "question": "[25-2 66번 · Semen] 다음 중 Dolichos Semen에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 93~94번 · 학명] 기원식물이 Gentiana lutea인 생약은?",
    "choices": [
-    "식중독 해독",
-    "준하(강한 사하)",
-    "한센병",
-    "고미건위·과량 시 경련",
-    "자양강장"
+    "백지",
+    "원지",
+    "반하",
+    "겐티아나근",
+    "대황"
    ],
-   "answer": "식중독 해독",
-   "explanation": "Dolichos Semen — 백편두(콩과)\n\n보기 풀이\n• 식중독 해독 ✔ → Dolichos Semen — 백편두(콩과)\n• 준하(강한 사하) → Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n• 한센병 → Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n• 고미건위·과량 시 경련 → Strychni Semen — 호미카(마전과) — strychnine\n• 자양강장 → Cuscutae Semen — 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "겐티아나근",
+   "explanation": "용담과 — 고미 secoiridoid\n\n보기 풀이\n• 백지 → 산형과 — furanocoumarin\n• 원지 → 원지과 — onjisaponin(triterpene) 거담\n• 반하 → 천남성과\n• 겐티아나근 ✔ → 용담과 — 고미 secoiridoid\n• 대황 → 마디풀과 — anthraquinone\n\n핵심: 원지 Polygala tenuifolia(triterpene saponin 거담) / 백지 Angelica dahurica",
    "id": 6
   },
   {
-   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
+   "question": "[25-2 93~94번 · 학명] 기원식물이 Angelica dahurica인 생약은?",
    "choices": [
-    "Dioscoreae Rhizoma",
-    "Astragali Radix",
-    "Glycyrrhizae Radix et Rhizoma",
-    "Carthami Flos",
-    "Codonopsis Pilosulae Radix"
+    "백지",
+    "원지",
+    "반하",
+    "겐티아나근",
+    "대황"
    ],
-   "answer": "Carthami Flos",
-   "explanation": "홍화 — 통경·구어혈 — 임부 금기 ⓘ\n\n보기 풀이\n• Dioscoreae Rhizoma → 산약 — 금기 아님\n• Astragali Radix → 황기 — 금기 아님\n• Glycyrrhizae Radix et Rhizoma → 감초 — 금기 아님\n• Carthami Flos ✔ → 홍화 — 통경·구어혈 — 임부 금기 ⓘ\n• Codonopsis Pilosulae Radix → 당삼 — 금기 아님\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
+   "answer": "백지",
+   "explanation": "산형과 — furanocoumarin\n\n보기 풀이\n• 백지 ✔ → 산형과 — furanocoumarin\n• 원지 → 원지과 — onjisaponin(triterpene) 거담\n• 반하 → 천남성과\n• 겐티아나근 → 용담과 — 고미 secoiridoid\n• 대황 → 마디풀과 — anthraquinone\n\n핵심: 원지 Polygala tenuifolia(triterpene saponin 거담) / 백지 Angelica dahurica",
    "id": 7
   },
   {
-   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
+   "question": "[25-2 95번 · 성분] paeoniflorin을 가진 생약은?",
    "choices": [
-    "Astragali Radix",
-    "Aconiti Lateralis Radix Preparata",
-    "Glycyrrhizae Radix et Rhizoma",
-    "Dolichos Semen",
-    "Platycodi Radix"
+    "Angelicae Dahuricae Radix",
+    "Coptidis Rhizoma",
+    "Dioscoreae Rhizoma",
+    "Paeoniae Radix"
    ],
-   "answer": "Aconiti Lateralis Radix Preparata",
-   "explanation": "부자 — aconitine 독성 — 임부 금기\n\n보기 풀이\n• Astragali Radix → 황기 — 금기 아님\n• Aconiti Lateralis Radix Preparata ✔ → 부자 — aconitine 독성 — 임부 금기\n• Glycyrrhizae Radix et Rhizoma → 감초 — 금기 아님\n• Dolichos Semen → 백편두 — 금기 아님\n• Platycodi Radix → 길경 — 금기 아님\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
+   "answer": "Paeoniae Radix",
+   "explanation": "작약\n\n보기 풀이\n• Angelicae Dahuricae Radix → 백지\n• Coptidis Rhizoma → 황련\n• Dioscoreae Rhizoma → 산약(마)\n• Paeoniae Radix ✔ → 작약\n\n핵심: 산약 dioscin → diosgenin = 스테로이드 호르몬 합성 원료",
    "id": 8
   },
   {
-   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
+   "question": "[25-2 95번 · 성분] dioscin → diosgenin(스테로이드 호르몬 원료)을 가진 생약은?",
    "choices": [
-    "Platycodi Radix",
-    "Dolichos Semen",
-    "Codonopsis Pilosulae Radix",
-    "Achyranthis Radix",
-    "Liriopis seu Ophiopogonis Tuber"
+    "Angelicae Dahuricae Radix",
+    "Coptidis Rhizoma",
+    "Dioscoreae Rhizoma",
+    "Paeoniae Radix"
    ],
-   "answer": "Achyranthis Radix",
-   "explanation": "우슬 — 낙태 위험 — 임부 금기\n\n보기 풀이\n• Platycodi Radix → 길경 — 금기 아님\n• Dolichos Semen → 백편두 — 금기 아님\n• Codonopsis Pilosulae Radix → 당삼 — 금기 아님\n• Achyranthis Radix ✔ → 우슬 — 낙태 위험 — 임부 금기\n• Liriopis seu Ophiopogonis Tuber → 맥문동 — 금기 아님\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
+   "answer": "Dioscoreae Rhizoma",
+   "explanation": "산약(마)\n\n보기 풀이\n• Angelicae Dahuricae Radix → 백지\n• Coptidis Rhizoma → 황련\n• Dioscoreae Rhizoma ✔ → 산약(마)\n• Paeoniae Radix → 작약\n\n핵심: 산약 dioscin → diosgenin = 스테로이드 호르몬 합성 원료",
    "id": 9
   },
   {
-   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
+   "question": "[25-2 95번 · 성분] furanocoumarin(imperatorin 등)을 가진 생약은?",
    "choices": [
-    "Astragali Radix",
-    "Dolichos Semen",
+    "Angelicae Dahuricae Radix",
+    "Coptidis Rhizoma",
     "Dioscoreae Rhizoma",
-    "Rhei Radix et Rhizoma",
-    "Liriopis seu Ophiopogonis Tuber"
+    "Paeoniae Radix"
    ],
-   "answer": "Rhei Radix et Rhizoma",
-   "explanation": "대황 — 사하·골반 충혈 — 임부 금기\n\n보기 풀이\n• Astragali Radix → 황기 — 금기 아님\n• Dolichos Semen → 백편두 — 금기 아님\n• Dioscoreae Rhizoma → 산약 — 금기 아님\n• Rhei Radix et Rhizoma ✔ → 대황 — 사하·골반 충혈 — 임부 금기\n• Liriopis seu Ophiopogonis Tuber → 맥문동 — 금기 아님\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
+   "answer": "Angelicae Dahuricae Radix",
+   "explanation": "백지\n\n보기 풀이\n• Angelicae Dahuricae Radix ✔ → 백지\n• Coptidis Rhizoma → 황련\n• Dioscoreae Rhizoma → 산약(마)\n• Paeoniae Radix → 작약\n\n핵심: 산약 dioscin → diosgenin = 스테로이드 호르몬 합성 원료",
    "id": 10
   },
   {
-   "question": "[25-2 67번 · 임부 금기] Achyranthis Radix의 생약명(기원식물)은?",
+   "question": "[25-2 95번 · 성분] berberine을 가진 생약은?",
    "choices": [
-    "부자 (오두)",
-    "대황 (장엽대황)",
-    "홍화 (잇꽃)",
-    "우슬 (쇠무릎)",
-    "감초"
+    "Angelicae Dahuricae Radix",
+    "Coptidis Rhizoma",
+    "Dioscoreae Rhizoma",
+    "Paeoniae Radix"
    ],
-   "answer": "우슬 (쇠무릎)",
-   "explanation": "Achyranthis Radix — 비름과\n\n보기 풀이\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 대황 (장엽대황) → Rhei Radix et Rhizoma — 마디풀과\n• 홍화 (잇꽃) → Carthami Flos — 국화과 ⓘ\n• 우슬 (쇠무릎) ✔ → Achyranthis Radix — 비름과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Achyranthis Radix = 우슬 (쇠무릎, 비름과)",
+   "answer": "Coptidis Rhizoma",
+   "explanation": "황련\n\n보기 풀이\n• Angelicae Dahuricae Radix → 백지\n• Coptidis Rhizoma ✔ → 황련\n• Dioscoreae Rhizoma → 산약(마)\n• Paeoniae Radix → 작약\n\n핵심: 산약 dioscin → diosgenin = 스테로이드 호르몬 합성 원료",
    "id": 11
   },
   {
-   "question": "[25-2 67번 · 임부 금기] Carthami Flos의 생약명(기원식물)은?",
+   "question": "[25-2 95번 · 성분] Dioscoreae Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "부자 (오두)",
-    "대황 (장엽대황)",
-    "홍화 (잇꽃)",
-    "우슬 (쇠무릎)",
-    "감초"
+    "산약 (마)",
+    "백지 (구릿대)",
+    "황련",
+    "작약",
+    "지모"
    ],
-   "answer": "홍화 (잇꽃)",
-   "explanation": "Carthami Flos — 국화과 ⓘ\n\n보기 풀이\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 대황 (장엽대황) → Rhei Radix et Rhizoma — 마디풀과\n• 홍화 (잇꽃) ✔ → Carthami Flos — 국화과 ⓘ\n• 우슬 (쇠무릎) → Achyranthis Radix — 비름과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Carthami Flos = 홍화 (잇꽃, 국화과)",
+   "answer": "산약 (마)",
+   "explanation": "Dioscoreae Rhizoma — 마과\n\n보기 풀이\n• 산약 (마) ✔ → Dioscoreae Rhizoma — 마과\n• 백지 (구릿대) → Angelicae Dahuricae Radix — 산형과\n• 황련 → Coptidis Rhizoma — 미나리아재비과\n• 작약 → Paeoniae Radix — 작약과\n• 지모 → Anemarrhenae Rhizoma — 백합과\n\n핵심: Dioscoreae Rhizoma = 산약 (마, 마과)",
    "id": 12
   },
   {
-   "question": "[25-2 68번 · 괄루근] 괄루근의 triterpenoid로 tyrosinase 저해(미백)은?",
+   "question": "[25-2 95번 · 과명] 산약의 과명으로 옳은 것은?",
    "choices": [
-    "trichosanthin",
-    "decursin",
-    "cucurbitacin",
-    "trichosan A",
-    "karasurin B"
+    "Umbelliferae",
+    "Ranunculaceae",
+    "Convolvulaceae",
+    "Orchidaceae",
+    "Dioscoreaceae"
    ],
-   "answer": "cucurbitacin",
-   "explanation": "박과 공통 쓴맛 성분\n\n보기 풀이\n• trichosanthin → 단백질\n• decursin → 괄루근 아님\n• cucurbitacin ✔ → 박과 공통 쓴맛 성분\n• trichosan A → 다당\n• karasurin B → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
+   "answer": "Dioscoreaceae",
+   "explanation": "마과 — 산약\n\n보기 풀이\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Convolvulaceae → 메꽃과 — 견우자·토사자\n• Orchidaceae → 난초과 — 천마\n• Dioscoreaceae ✔ → 마과 — 산약\n\n핵심: 산약 = 마과 Dioscoreaceae",
    "id": 13
   },
   {
-   "question": "[25-2 68번 · 괄루근] 괄루근의 glycan으로 혈당강하는?",
+   "question": "[25-2 96~97번 · 성분] harpagide·harpagoside(iridoid)을 가진 생약은?",
    "choices": [
-    "trichosanthin",
-    "decursin",
-    "cucurbitacin",
-    "trichosan A",
-    "karasurin B"
+    "빈랑자",
+    "천마",
+    "현삼",
+    "차전자",
+    "지황"
    ],
-   "answer": "trichosan A",
-   "explanation": "다당\n\n보기 풀이\n• trichosanthin → 단백질\n• decursin → 괄루근 아님\n• cucurbitacin → 박과 공통 쓴맛 성분\n• trichosan A ✔ → 다당\n• karasurin B → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
+   "answer": "현삼",
+   "explanation": "현삼과 — 청열\n\n보기 풀이\n• 빈랑자 → 야자과 — 구충·부교감 흥분\n• 천마 → 난초과\n• 현삼 ✔ → 현삼과 — 청열\n• 차전자 → 질경이과\n• 지황 → 현삼과 — catalpol은 차전자에도 있어서 rehmannioside로 구별\n\n핵심: iridoid = 현삼 harpagide·지황 catalpol·차전자 aucubin / 빈랑자 arecoline / 천마 gastrodin",
    "id": 14
   },
   {
-   "question": "[25-2 68번 · 괄루근] 괄루근의 또 다른 단백질(교재 임부 금기 성분은 아님)은?",
+   "question": "[25-2 96~97번 · 성분] 다음 중 차전자에 대한 설명으로 옳은 것은?",
    "choices": [
-    "trichosanthin",
-    "decursin",
-    "cucurbitacin",
-    "trichosan A",
-    "karasurin B"
+    "arecoline(pyridine 알칼로이드)",
+    "gastrodin(phenol 배당체)",
+    "harpagide·harpagoside(iridoid)",
+    "aucubin(iridoid) + 점액질",
+    "catalpol·rehmannioside(iridoid)"
    ],
-   "answer": "karasurin B",
-   "explanation": "단백질\n\n보기 풀이\n• trichosanthin → 단백질\n• decursin → 괄루근 아님\n• cucurbitacin → 박과 공통 쓴맛 성분\n• trichosan A → 다당\n• karasurin B ✔ → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
+   "answer": "aucubin(iridoid) + 점액질",
+   "explanation": "차전자 — 질경이과\n\n보기 풀이\n• arecoline(pyridine 알칼로이드) → 빈랑자 — 야자과 — 구충·부교감 흥분\n• gastrodin(phenol 배당체) → 천마 — 난초과\n• harpagide·harpagoside(iridoid) → 현삼 — 현삼과 — 청열\n• aucubin(iridoid) + 점액질 ✔ → 차전자 — 질경이과\n• catalpol·rehmannioside(iridoid) → 지황 — 현삼과 — catalpol은 차전자에도 있어서 rehmannioside로 구별\n\n핵심: iridoid = 현삼 harpagide·지황 catalpol·차전자 aucubin / 빈랑자 arecoline / 천마 gastrodin",
    "id": 15
-  },
-  {
-   "question": "[25-2 69번 · 효능] 자극성 거담(triterpene saponin)에 쓰는 생약은?",
-   "choices": [
-    "원지",
-    "감초",
-    "위령선",
-    "괄루근",
-    "토복령"
-   ],
-   "answer": "원지",
-   "explanation": "원지과\n\n보기 풀이\n• 원지 ✔ → 원지과\n• 감초 → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
-   "id": 16
-  },
-  {
-   "question": "[25-2 69번 · 효능] 여러 약을 조화·해독에 쓰는 생약은?",
-   "choices": [
-    "원지",
-    "감초",
-    "위령선",
-    "괄루근",
-    "토복령"
-   ],
-   "answer": "감초",
-   "explanation": "콩과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 ✔ → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
-   "id": 17
-  },
-  {
-   "question": "[25-2 69번 · 효능] 해열·지갈에 쓰는 생약은?",
-   "choices": [
-    "원지",
-    "감초",
-    "위령선",
-    "괄루근",
-    "토복령"
-   ],
-   "answer": "괄루근",
-   "explanation": "박과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 ✔ → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
-   "id": 18
-  },
-  {
-   "question": "[25-2 69번 · 효능] 식초 추출물로 목에 걸린 생선뼈를 연화에 쓰는 생약은?",
-   "choices": [
-    "원지",
-    "감초",
-    "위령선",
-    "괄루근",
-    "토복령"
-   ],
-   "answer": "위령선",
-   "explanation": "미나리아재비과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 → 콩과\n• 위령선 ✔ → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
-   "id": 19
-  },
-  {
-   "question": "[25-2 69번 · 효능] 다음 중 원지에 대한 설명으로 옳은 것은?",
-   "choices": [
-    "자극성 거담(triterpene saponin)",
-    "여러 약을 조화·해독",
-    "식초 추출물로 목에 걸린 생선뼈를 연화",
-    "해열·지갈",
-    "매독·수은 중독"
-   ],
-   "answer": "자극성 거담(triterpene saponin)",
-   "explanation": "원지 — 원지과\n\n보기 풀이\n• 자극성 거담(triterpene saponin) ✔ → 원지 — 원지과\n• 여러 약을 조화·해독 → 감초 — 콩과\n• 식초 추출물로 목에 걸린 생선뼈를 연화 → 위령선 — 미나리아재비과\n• 해열·지갈 → 괄루근 — 박과\n• 매독·수은 중독 → 토복령 — 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
-   "id": 20
   }
  ]
 }

@@ -1,266 +1,263 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-25",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 25 · 51~55번 (20문항)",
+ "title": "2025-2 기말 개념화 25 · 82~85번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 51번 · 갈화] 다음 중 갈근에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 82번 · 중독] 생것은 목·입 자극(아린 맛)·구토 → 생강 법제인 생약은?",
    "choices": [
-    "숙취 해소(술독 푸는 처방)",
-    "발한·해열(감기 초기 처방의 군약)",
-    "지한·강장·이뇨",
-    "비위허약·식욕부진",
-    "목에 걸린 물고기 가시"
+    "Aconiti Radix",
+    "Strychni Semen",
+    "Ephedrae Herba",
+    "Rhei Radix et Rhizoma",
+    "Pinelliae Tuber"
    ],
-   "answer": "발한·해열(감기 초기 처방의 군약)",
-   "explanation": "갈근 — 칡의 뿌리 — puerarin\n\n보기 풀이\n• 숙취 해소(술독 푸는 처방) → 갈화 — 칡의 꽃 — tectorigenin\n• 발한·해열(감기 초기 처방의 군약) ✔ → 갈근 — 칡의 뿌리 — puerarin\n• 지한·강장·이뇨 → 황기 — 콩과\n• 비위허약·식욕부진 → 당삼 — 초롱꽃과\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "Pinelliae Tuber",
+   "explanation": "반하\n\n보기 풀이\n• Aconiti Radix → 부자·천오\n• Strychni Semen → 호미카 — glycine 수용체 차단\n• Ephedrae Herba → 마황\n• Rhei Radix et Rhizoma → 대황\n• Pinelliae Tuber ✔ → 반하\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
    "id": 1
   },
   {
-   "question": "[25-2 51번 · 갈화] Puerariae Radix의 생약명(기원식물)은?",
+   "question": "[25-2 82번 · 중독] ephedrine — 교감신경 흥분 ⓘ인 생약은?",
    "choices": [
-    "갈화 (칡)",
-    "갈근 (칡)",
-    "황기",
-    "당삼",
-    "감초"
+    "Aconiti Radix",
+    "Strychni Semen",
+    "Ephedrae Herba",
+    "Rhei Radix et Rhizoma",
+    "Pinelliae Tuber"
    ],
-   "answer": "갈근 (칡)",
-   "explanation": "Puerariae Radix — 콩과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) ✔ → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Puerariae Radix = 갈근 (칡, 콩과)",
+   "answer": "Ephedrae Herba",
+   "explanation": "마황\n\n보기 풀이\n• Aconiti Radix → 부자·천오\n• Strychni Semen → 호미카 — glycine 수용체 차단\n• Ephedrae Herba ✔ → 마황\n• Rhei Radix et Rhizoma → 대황\n• Pinelliae Tuber → 반하\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
    "id": 2
   },
   {
-   "question": "[25-2 51번 · 갈화] Puerariae Flos의 생약명(기원식물)은?",
+   "question": "[25-2 82번 · 중독] glycine 수용체 차단 → 후궁반장 경련 → 질식인 생약은?",
    "choices": [
-    "갈화 (칡)",
-    "갈근 (칡)",
-    "황기",
-    "당삼",
-    "감초"
+    "Aconiti Radix",
+    "Strychni Semen",
+    "Ephedrae Herba",
+    "Rhei Radix et Rhizoma",
+    "Pinelliae Tuber"
    ],
-   "answer": "갈화 (칡)",
-   "explanation": "Puerariae Flos — 콩과\n\n보기 풀이\n• 갈화 (칡) ✔ → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Puerariae Flos = 갈화 (칡, 콩과)",
+   "answer": "Strychni Semen",
+   "explanation": "호미카 — glycine 수용체 차단\n\n보기 풀이\n• Aconiti Radix → 부자·천오\n• Strychni Semen ✔ → 호미카 — glycine 수용체 차단\n• Ephedrae Herba → 마황\n• Rhei Radix et Rhizoma → 대황\n• Pinelliae Tuber → 반하\n\n핵심: 호미카 strychnine = 경련·질식 / 부자 aconitine = 부정맥 사망",
    "id": 3
   },
   {
-   "question": "[25-2 51번 · 갈화] Glycyrrhizae Radix et Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 82번 · 중독] strychnine이 경련을 일으키는 원리는?",
    "choices": [
-    "갈화 (칡)",
-    "갈근 (칡)",
-    "황기",
-    "당삼",
-    "감초"
+    "glycine 수용체 차단",
+    "AChE 억제",
+    "Na⁺ 채널 열림 유지",
+    "catecholamine 고갈",
+    "무스카린 수용체 차단"
    ],
-   "answer": "감초",
-   "explanation": "Glycyrrhizae Radix et Rhizoma — 콩과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 ✔ → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Glycyrrhizae Radix et Rhizoma = 감초 (감초, 콩과)",
+   "answer": "glycine 수용체 차단",
+   "explanation": "척수의 억제성 신경전달 차단 → 후궁반장 경련\n\n보기 풀이\n• glycine 수용체 차단 ✔ → 척수의 억제성 신경전달 차단 → 후궁반장 경련\n• AChE 억제 → 카라발두 physostigmine\n• Na⁺ 채널 열림 유지 → aconitine — 부정맥\n• catecholamine 고갈 → reserpine\n• 무스카린 수용체 차단 → atropine\n\n핵심: 호미카 strychnine = glycine 수용체 차단 → 경련·질식 사망",
    "id": 4
   },
   {
-   "question": "[25-2 51번 · 갈화] Codonopsis Pilosulae Radix의 생약명(기원식물)은?",
+   "question": "[25-2 82번 · 과명] 마황의 과명으로 옳은 것은?",
    "choices": [
-    "갈화 (칡)",
-    "갈근 (칡)",
-    "황기",
-    "당삼",
-    "감초"
+    "Polygonaceae",
+    "Ranunculaceae",
+    "Ephedraceae",
+    "Apocynaceae",
+    "Dipsacaceae"
    ],
-   "answer": "당삼",
-   "explanation": "Codonopsis Pilosulae Radix — 초롱꽃과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 ✔ → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Codonopsis Pilosulae Radix = 당삼 (당삼, 초롱꽃과)",
+   "answer": "Ephedraceae",
+   "explanation": "\n\n보기 풀이\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Ephedraceae ✔ → \n• Apocynaceae → 협죽도과 — 인도사목·스트로판투스\n• Dipsacaceae → 산토끼꽃과 — 속단\n\n핵심: 마황 = 마황과 Ephedraceae",
    "id": 5
   },
   {
-   "question": "[25-2 51번 · 갈화] Astragali Radix의 생약명(기원식물)은?",
+   "question": "[25-2 83번 · 성분] 정력자의 강심배당체는?",
    "choices": [
-    "갈화 (칡)",
-    "갈근 (칡)",
-    "황기",
-    "당삼",
-    "감초"
+    "rotenone",
+    "nuciferine",
+    "evomonoside",
+    "scopolamine"
    ],
-   "answer": "황기",
-   "explanation": "Astragali Radix — 콩과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 ✔ → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Astragali Radix = 황기 (황기, 콩과)",
+   "answer": "evomonoside",
+   "explanation": "cardenolide\n\n보기 풀이\n• rotenone → isoflavonoid계\n• nuciferine → aporphine\n• evomonoside ✔ → cardenolide\n• scopolamine → tropane\n\n핵심: 데리스근 rotenone(살충) / 정력자 evomonoside(강심) / 연자육 nuciferine·roemerine(aporphine)",
    "id": 6
   },
   {
-   "question": "[25-2 52번 · 강장] 효능이 '수렴·진경·진통'인 생약은?",
+   "question": "[25-2 83번 · 성분] 연자육과 산조인에 함께 있는 aporphine 알칼로이드는?",
    "choices": [
-    "작약",
-    "황기",
-    "당삼",
-    "토사자",
-    "파극천"
+    "rotenone",
+    "nuciferine",
+    "evomonoside",
+    "scopolamine"
    ],
-   "answer": "작약",
-   "explanation": "작약과 — paeoniflorin\n\n보기 풀이\n• 작약 ✔ → 작약과 — paeoniflorin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과(만삼)\n• 토사자 → 메꽃과\n• 파극천 → 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
+   "answer": "nuciferine",
+   "explanation": "aporphine\n\n보기 풀이\n• rotenone → isoflavonoid계\n• nuciferine ✔ → aporphine\n• evomonoside → cardenolide\n• scopolamine → tropane\n\n핵심: 데리스근 rotenone(살충) / 정력자 evomonoside(강심) / 연자육 nuciferine·roemerine(aporphine)",
    "id": 7
   },
   {
-   "question": "[25-2 52번 · 강장] 효능이 '자양강장(씨)'인 생약은?",
+   "question": "[25-2 83번 · 성분] 가지과 tropane으로 부교감 차단·멀미약은?",
    "choices": [
-    "작약",
-    "황기",
-    "당삼",
-    "토사자",
-    "파극천"
+    "rotenone",
+    "nuciferine",
+    "evomonoside",
+    "scopolamine"
    ],
-   "answer": "토사자",
-   "explanation": "메꽃과\n\n보기 풀이\n• 작약 → 작약과 — paeoniflorin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과(만삼)\n• 토사자 ✔ → 메꽃과\n• 파극천 → 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
+   "answer": "scopolamine",
+   "explanation": "tropane\n\n보기 풀이\n• rotenone → isoflavonoid계\n• nuciferine → aporphine\n• evomonoside → cardenolide\n• scopolamine ✔ → tropane\n\n핵심: 데리스근 rotenone(살충) / 정력자 evomonoside(강심) / 연자육 nuciferine·roemerine(aporphine)",
    "id": 8
   },
   {
-   "question": "[25-2 52번 · 강장] 다음 중 파극천에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 83번 · 성분] Zizyphi Semen의 생약명(기원식물)은?",
    "choices": [
-    "수렴·진경·진통",
-    "강장·지한·이뇨, 보중익기탕",
-    "비위허약 → 식욕부진·설사·사지무력",
-    "자양강장(씨)",
-    "강장 → 양위·각기"
+    "데리스근 (데리스)",
+    "연자육 (연꽃)",
+    "정력자 (다닥냉이)",
+    "스코폴리아근 (미치광이풀)",
+    "산조인 (묏대추나무)"
    ],
-   "answer": "강장 → 양위·각기",
-   "explanation": "파극천 — 꼭두서니과\n\n보기 풀이\n• 수렴·진경·진통 → 작약 — 작약과 — paeoniflorin\n• 강장·지한·이뇨, 보중익기탕 → 황기 — 콩과\n• 비위허약 → 식욕부진·설사·사지무력 → 당삼 — 초롱꽃과(만삼)\n• 자양강장(씨) → 토사자 — 메꽃과\n• 강장 → 양위·각기 ✔ → 파극천 — 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
+   "answer": "산조인 (묏대추나무)",
+   "explanation": "Zizyphi Semen — 갈매나무과\n\n보기 풀이\n• 데리스근 (데리스) → Tuba Radix — 콩과\n• 연자육 (연꽃) → Nelumbinis Semen — 수련과\n• 정력자 (다닥냉이) → Lepidii seu Descurainiae Semen — 십자화과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 산조인 (묏대추나무) ✔ → Zizyphi Semen — 갈매나무과\n\n핵심: Zizyphi Semen = 산조인 (묏대추나무, 갈매나무과)",
    "id": 9
   },
   {
-   "question": "[25-2 52번 · 강장] 다음 중 토사자에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 83번 · 성분] Nelumbinis Semen의 생약명(기원식물)은?",
    "choices": [
-    "수렴·진경·진통",
-    "강장·지한·이뇨, 보중익기탕",
-    "비위허약 → 식욕부진·설사·사지무력",
-    "자양강장(씨)",
-    "강장 → 양위·각기"
+    "데리스근 (데리스)",
+    "연자육 (연꽃)",
+    "정력자 (다닥냉이)",
+    "스코폴리아근 (미치광이풀)",
+    "산조인 (묏대추나무)"
    ],
-   "answer": "자양강장(씨)",
-   "explanation": "토사자 — 메꽃과\n\n보기 풀이\n• 수렴·진경·진통 → 작약 — 작약과 — paeoniflorin\n• 강장·지한·이뇨, 보중익기탕 → 황기 — 콩과\n• 비위허약 → 식욕부진·설사·사지무력 → 당삼 — 초롱꽃과(만삼)\n• 자양강장(씨) ✔ → 토사자 — 메꽃과\n• 강장 → 양위·각기 → 파극천 — 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
+   "answer": "연자육 (연꽃)",
+   "explanation": "Nelumbinis Semen — 수련과\n\n보기 풀이\n• 데리스근 (데리스) → Tuba Radix — 콩과\n• 연자육 (연꽃) ✔ → Nelumbinis Semen — 수련과\n• 정력자 (다닥냉이) → Lepidii seu Descurainiae Semen — 십자화과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 산조인 (묏대추나무) → Zizyphi Semen — 갈매나무과\n\n핵심: Nelumbinis Semen = 연자육 (연꽃, 수련과)",
    "id": 10
   },
   {
-   "question": "[25-2 52번 · 강장] 다음 중 작약에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 83번 · 과명] 연자육의 과명으로 옳은 것은?",
    "choices": [
-    "수렴·진경·진통",
-    "강장·지한·이뇨, 보중익기탕",
-    "비위허약 → 식욕부진·설사·사지무력",
-    "자양강장(씨)",
-    "강장 → 양위·각기"
+    "Nymphaeaceae",
+    "Leguminosae",
+    "Cruciferae",
+    "Umbelliferae",
+    "Araliaceae"
    ],
-   "answer": "수렴·진경·진통",
-   "explanation": "작약 — 작약과 — paeoniflorin\n\n보기 풀이\n• 수렴·진경·진통 ✔ → 작약 — 작약과 — paeoniflorin\n• 강장·지한·이뇨, 보중익기탕 → 황기 — 콩과\n• 비위허약 → 식욕부진·설사·사지무력 → 당삼 — 초롱꽃과(만삼)\n• 자양강장(씨) → 토사자 — 메꽃과\n• 강장 → 양위·각기 → 파극천 — 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
+   "answer": "Nymphaeaceae",
+   "explanation": "수련과 — 천골·연자육\n\n보기 풀이\n• Nymphaeaceae ✔ → 수련과 — 천골·연자육\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Araliaceae → 두릅나무과 — 독활·삼칠·인삼·홍삼\n\n핵심: 연자육 = 수련과 Nymphaeaceae",
    "id": 11
   },
   {
-   "question": "[25-2 52번 · 강장] 다음 중 황기에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 83번 · 과명] 정력자의 과명으로 옳은 것은?",
    "choices": [
-    "수렴·진경·진통",
-    "강장·지한·이뇨, 보중익기탕",
-    "비위허약 → 식욕부진·설사·사지무력",
-    "자양강장(씨)",
-    "강장 → 양위·각기"
+    "Solanaceae",
+    "Rhamnaceae",
+    "Cupressaceae",
+    "Boraginaceae",
+    "Cruciferae"
    ],
-   "answer": "강장·지한·이뇨, 보중익기탕",
-   "explanation": "황기 — 콩과\n\n보기 풀이\n• 수렴·진경·진통 → 작약 — 작약과 — paeoniflorin\n• 강장·지한·이뇨, 보중익기탕 ✔ → 황기 — 콩과\n• 비위허약 → 식욕부진·설사·사지무력 → 당삼 — 초롱꽃과(만삼)\n• 자양강장(씨) → 토사자 — 메꽃과\n• 강장 → 양위·각기 → 파극천 — 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
+   "answer": "Cruciferae",
+   "explanation": "십자화과 — 개자·내복자·정력자\n\n보기 풀이\n• Solanaceae → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Rhamnaceae → 갈매나무과 — 산조인\n• Cupressaceae → 측백나무과 — 백자인\n• Boraginaceae → 지치과 — 자근\n• Cruciferae ✔ → 십자화과 — 개자·내복자·정력자\n\n핵심: 정력자 = 십자화과 Cruciferae",
    "id": 12
   },
   {
-   "question": "[25-2 52번 · 강장] 다음 중 당삼에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 84번 · 계열] 도인·고편도의 amygdalin의 계열은?",
    "choices": [
-    "수렴·진경·진통",
-    "강장·지한·이뇨, 보중익기탕",
-    "비위허약 → 식욕부진·설사·사지무력",
-    "자양강장(씨)",
-    "강장 → 양위·각기"
+    "Triterpenoid Saponin",
+    "Cardiac Glycosides",
+    "Cyanogenic Glycosides",
+    "Anthraquinone Derivatives",
+    "Alkaloid"
    ],
-   "answer": "비위허약 → 식욕부진·설사·사지무력",
-   "explanation": "당삼 — 초롱꽃과(만삼)\n\n보기 풀이\n• 수렴·진경·진통 → 작약 — 작약과 — paeoniflorin\n• 강장·지한·이뇨, 보중익기탕 → 황기 — 콩과\n• 비위허약 → 식욕부진·설사·사지무력 ✔ → 당삼 — 초롱꽃과(만삼)\n• 자양강장(씨) → 토사자 — 메꽃과\n• 강장 → 양위·각기 → 파극천 — 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
+   "answer": "Cyanogenic Glycosides",
+   "explanation": "→ HCN\n\n보기 풀이\n• Triterpenoid Saponin → triterpene\n• Cardiac Glycosides → 강심\n• Cyanogenic Glycosides ✔ → → HCN\n• Anthraquinone Derivatives → 사하\n• Alkaloid → 질소 염기\n\n핵심: 아마인 linamarin·행인 amygdalin = Cyanogenic / 정력자·스트로판투스 = Cardiac",
    "id": 13
   },
   {
-   "question": "[25-2 52번 · 과명] 토사자의 과명으로 옳은 것은?",
+   "question": "[25-2 84번 · 계열] 스트로판투스 ouabain·정력자 evomonoside의 계열은?",
    "choices": [
-    "Convolvulaceae",
-    "Campanulaceae",
-    "Rubiaceae",
-    "Aristolochiaceae",
-    "Polygonaceae"
+    "Triterpenoid Saponin",
+    "Cardiac Glycosides",
+    "Cyanogenic Glycosides",
+    "Anthraquinone Derivatives",
+    "Alkaloid"
    ],
-   "answer": "Convolvulaceae",
-   "explanation": "메꽃과 — 견우자·토사자\n\n보기 풀이\n• Convolvulaceae ✔ → 메꽃과 — 견우자·토사자\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Aristolochiaceae → 쥐방울덩굴과 — 세신\n• Polygonaceae → 마디풀과 — 하수오·대황\n\n핵심: 토사자 = 메꽃과 Convolvulaceae",
+   "answer": "Cardiac Glycosides",
+   "explanation": "강심\n\n보기 풀이\n• Triterpenoid Saponin → triterpene\n• Cardiac Glycosides ✔ → 강심\n• Cyanogenic Glycosides → → HCN\n• Anthraquinone Derivatives → 사하\n• Alkaloid → 질소 염기\n\n핵심: 아마인 linamarin·행인 amygdalin = Cyanogenic / 정력자·스트로판투스 = Cardiac",
    "id": 14
   },
   {
-   "question": "[25-2 54번 · 대산] 마늘의 냄새 없는 황 함유 전구체는?",
+   "question": "[25-2 84번 · 계열] 빈랑자 arecoline의 계열은?",
    "choices": [
-    "allicin",
-    "alliin",
-    "zingiberene",
-    "gingerol",
-    "shogaol"
+    "Triterpenoid Saponin",
+    "Cardiac Glycosides",
+    "Cyanogenic Glycosides",
+    "Anthraquinone Derivatives",
+    "Alkaloid"
    ],
-   "answer": "alliin",
-   "explanation": "효소로 allicin이 됨\n\n보기 풀이\n• allicin → alliin → alliinase → allicin\n• alliin ✔ → 효소로 allicin이 됨\n• zingiberene → sesquiterpene\n• gingerol → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
+   "answer": "Alkaloid",
+   "explanation": "질소 염기\n\n보기 풀이\n• Triterpenoid Saponin → triterpene\n• Cardiac Glycosides → 강심\n• Cyanogenic Glycosides → → HCN\n• Anthraquinone Derivatives → 사하\n• Alkaloid ✔ → 질소 염기\n\n핵심: 아마인 linamarin·행인 amygdalin = Cyanogenic / 정력자·스트로판투스 = Cardiac",
    "id": 15
   },
   {
-   "question": "[25-2 54번 · 대산] 생강 정유(향) 성분은?",
+   "question": "[25-2 84번 · 계열] 하수오·결명자의 emodin 배당체의 계열은?",
    "choices": [
-    "allicin",
-    "alliin",
-    "zingiberene",
-    "gingerol",
-    "shogaol"
+    "Triterpenoid Saponin",
+    "Cardiac Glycosides",
+    "Cyanogenic Glycosides",
+    "Anthraquinone Derivatives",
+    "Alkaloid"
    ],
-   "answer": "zingiberene",
-   "explanation": "sesquiterpene\n\n보기 풀이\n• allicin → alliin → alliinase → allicin\n• alliin → 효소로 allicin이 됨\n• zingiberene ✔ → sesquiterpene\n• gingerol → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
+   "answer": "Anthraquinone Derivatives",
+   "explanation": "사하\n\n보기 풀이\n• Triterpenoid Saponin → triterpene\n• Cardiac Glycosides → 강심\n• Cyanogenic Glycosides → → HCN\n• Anthraquinone Derivatives ✔ → 사하\n• Alkaloid → 질소 염기\n\n핵심: 아마인 linamarin·행인 amygdalin = Cyanogenic / 정력자·스트로판투스 = Cardiac",
    "id": 16
   },
   {
-   "question": "[25-2 54번 · 대산] 마늘을 자르면 생기는 자극성 냄새 성분은?",
+   "question": "[25-2 84번 · 계열] 감초 glycyrrhizin·길경 platycodin의 계열은?",
    "choices": [
-    "allicin",
-    "alliin",
-    "zingiberene",
-    "gingerol",
-    "shogaol"
+    "Triterpenoid Saponin",
+    "Cardiac Glycosides",
+    "Cyanogenic Glycosides",
+    "Anthraquinone Derivatives",
+    "Alkaloid"
    ],
-   "answer": "allicin",
-   "explanation": "alliin → alliinase → allicin\n\n보기 풀이\n• allicin ✔ → alliin → alliinase → allicin\n• alliin → 효소로 allicin이 됨\n• zingiberene → sesquiterpene\n• gingerol → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
+   "answer": "Triterpenoid Saponin",
+   "explanation": "triterpene\n\n보기 풀이\n• Triterpenoid Saponin ✔ → triterpene\n• Cardiac Glycosides → 강심\n• Cyanogenic Glycosides → → HCN\n• Anthraquinone Derivatives → 사하\n• Alkaloid → 질소 염기\n\n핵심: 아마인 linamarin·행인 amygdalin = Cyanogenic / 정력자·스트로판투스 = Cardiac",
    "id": 17
   },
   {
-   "question": "[25-2 54번 · 대산] 신선한 생강의 매운맛 성분은?",
+   "question": "[25-2 85번 · 효능] Scrophulariae Radix의 생약명(기원식물)은?",
    "choices": [
-    "allicin",
-    "alliin",
-    "zingiberene",
-    "gingerol",
-    "shogaol"
+    "현삼",
+    "황금",
+    "원지",
+    "파극천",
+    "황기"
    ],
-   "answer": "gingerol",
-   "explanation": "건조 → shogaol\n\n보기 풀이\n• allicin → alliin → alliinase → allicin\n• alliin → 효소로 allicin이 됨\n• zingiberene → sesquiterpene\n• gingerol ✔ → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
+   "answer": "현삼",
+   "explanation": "Scrophulariae Radix — 현삼과\n\n보기 풀이\n• 현삼 ✔ → Scrophulariae Radix — 현삼과\n• 황금 → Scutellariae Radix — 꿀풀과\n• 원지 → Polygalae Radix — 원지과\n• 파극천 → Morindae Radix — 꼭두서니과\n• 황기 → Astragali Radix — 콩과\n\n핵심: Scrophulariae Radix = 현삼 (현삼, 현삼과)",
    "id": 18
   },
   {
-   "question": "[25-2 54번 · 반대 방향] alliin → allicin을 가진 생약은?",
+   "question": "[25-2 85번 · 효능] 소염·해열(baicalin)에 쓰는 생약은?",
    "choices": [
-    "생강",
-    "대산",
-    "건강",
-    "반하",
-    "맥문동"
+    "Scrophulariae Radix",
+    "Scutellariae Radix",
+    "Polygalae Radix",
+    "Morindae Radix",
+    "Astragali Radix"
    ],
-   "answer": "대산",
-   "explanation": "백합과\n\n보기 풀이\n• 생강 → 생강과\n• 대산 ✔ → 백합과\n• 건강 → 생강과\n• 반하 → 천남성과\n• 맥문동 → 백합과\n\n핵심: 대산(백합과) = alliin → allicin",
+   "answer": "Scutellariae Radix",
+   "explanation": "황금\n\n보기 풀이\n• Scrophulariae Radix → 현삼 — harpagide(iridoid)\n• Scutellariae Radix ✔ → 황금\n• Polygalae Radix → 원지\n• Morindae Radix → 파극천\n• Astragali Radix → 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
    "id": 19
   },
   {
-   "question": "[25-2 55번 · 감초] 감초의 flavanone 배당체(감미 아님)은?",
+   "question": "[25-2 85번 · 효능] 청열해독에 쓰는 생약은?",
    "choices": [
-    "Glycyrrhizin",
-    "Liquiritin",
-    "Isoliquiritigenin",
-    "Glabridin",
-    "Formononetin"
+    "Scrophulariae Radix",
+    "Scutellariae Radix",
+    "Polygalae Radix",
+    "Morindae Radix",
+    "Astragali Radix"
    ],
-   "answer": "Liquiritin",
-   "explanation": "flavonoid\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin ✔ → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   "answer": "Scrophulariae Radix",
+   "explanation": "현삼 — harpagide(iridoid)\n\n보기 풀이\n• Scrophulariae Radix ✔ → 현삼 — harpagide(iridoid)\n• Scutellariae Radix → 황금\n• Polygalae Radix → 원지\n• Morindae Radix → 파극천\n• Astragali Radix → 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
    "id": 20
   }
  ]

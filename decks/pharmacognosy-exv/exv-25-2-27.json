@@ -1,266 +1,266 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-27",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 27 · 58~66번 (20문항)",
+ "title": "2025-2 기말 개념화 27 · 89~94번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 58~65번 · 확인시험] Alismatis Rhizoma(택사)의 확인시험법은?",
+   "question": "[25-2 89번 · 부자·오두] Aconiti Tuber의 생약명(기원식물)은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "부자 (오두)",
+    "천오 (오두)",
+    "초오 (놋젓가락나물)",
+    "반하",
+    "대황 (장엽대황)"
    ],
-   "answer": "Liebermann-Burchard 반응",
-   "explanation": "steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n\n보기 풀이\n• Liebermann-Burchard 반응 ✔ → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "천오 (오두)",
+   "explanation": "Aconiti Tuber — 미나리아재비과\n\n보기 풀이\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 천오 (오두) ✔ → Aconiti Tuber — 미나리아재비과\n• 초오 (놋젓가락나물) → Aconiti Ciliare Tuber — 미나리아재비과\n• 반하 → Pinelliae Tuber — 천남성과\n• 대황 (장엽대황) → Rhei Radix et Rhizoma — 마디풀과\n\n핵심: Aconiti Tuber = 천오 (오두, 미나리아재비과)",
    "id": 1
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Platycodi Radix(길경)의 확인시험법은?",
+   "question": "[25-2 89번 · 부자·오두] Aconiti Ciliare Tuber의 생약명(기원식물)은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "부자 (오두)",
+    "천오 (오두)",
+    "초오 (놋젓가락나물)",
+    "반하",
+    "대황 (장엽대황)"
    ],
-   "answer": "Liebermann-Burchard 반응",
-   "explanation": "steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n\n보기 풀이\n• Liebermann-Burchard 반응 ✔ → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "초오 (놋젓가락나물)",
+   "explanation": "Aconiti Ciliare Tuber — 미나리아재비과\n\n보기 풀이\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 천오 (오두) → Aconiti Tuber — 미나리아재비과\n• 초오 (놋젓가락나물) ✔ → Aconiti Ciliare Tuber — 미나리아재비과\n• 반하 → Pinelliae Tuber — 천남성과\n• 대황 (장엽대황) → Rhei Radix et Rhizoma — 마디풀과\n\n핵심: Aconiti Ciliare Tuber = 초오 (놋젓가락나물, 미나리아재비과)",
    "id": 2
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Ipecacuanhae Radix et Rhizoma(토근)의 확인시험법은?",
+   "question": "[25-2 90~91번 · aglycone] 지유의 ursane aglycone은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Oleanolic acid",
+    "Ursolic acid",
+    "Glycyrrhetinic acid",
+    "Hederagenin",
+    "Diosgenin"
    ],
-   "answer": "Snelling 반응",
-   "explanation": "emetine 검출(표백분 → 적색) — 토근\n\n보기 풀이\n• Liebermann-Burchard 반응 → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 ✔ → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Ursolic acid",
+   "explanation": "ursane\n\n보기 풀이\n• Oleanolic acid → oleanane\n• Ursolic acid ✔ → ursane\n• Glycyrrhetinic acid → glycyrrhizin = aglycone + glucuronic acid 2분자\n• Hederagenin → oleanane\n• Diosgenin → steroid\n\n핵심: glycyrrhizin → glycyrrhetinic acid / dioscin → diosgenin(호르몬 원료) / 지유 → ursolic acid",
    "id": 3
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Polygoni Multiflori Radix(하수오)의 확인시험법은?",
+   "question": "[25-2 90~91번 · aglycone] 감초 glycyrrhizin의 aglycone은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Oleanolic acid",
+    "Ursolic acid",
+    "Glycyrrhetinic acid",
+    "Hederagenin",
+    "Diosgenin"
    ],
-   "answer": "Bornträger 반응",
-   "explanation": "anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n\n보기 풀이\n• Liebermann-Burchard 반응 → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 ✔ → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Glycyrrhetinic acid",
+   "explanation": "glycyrrhizin = aglycone + glucuronic acid 2분자\n\n보기 풀이\n• Oleanolic acid → oleanane\n• Ursolic acid → ursane\n• Glycyrrhetinic acid ✔ → glycyrrhizin = aglycone + glucuronic acid 2분자\n• Hederagenin → oleanane\n• Diosgenin → steroid\n\n핵심: glycyrrhizin → glycyrrhetinic acid / dioscin → diosgenin(호르몬 원료) / 지유 → ursolic acid",
    "id": 4
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Polygalae Radix(원지)의 확인시험법은?",
+   "question": "[25-2 90~91번 · aglycone] 독활·향부자의 oleanane 기본 aglycone은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Oleanolic acid",
+    "Ursolic acid",
+    "Glycyrrhetinic acid",
+    "Hederagenin",
+    "Diosgenin"
    ],
-   "answer": "Liebermann-Burchard 반응",
-   "explanation": "steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n\n보기 풀이\n• Liebermann-Burchard 반응 ✔ → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Oleanolic acid",
+   "explanation": "oleanane\n\n보기 풀이\n• Oleanolic acid ✔ → oleanane\n• Ursolic acid → ursane\n• Glycyrrhetinic acid → glycyrrhizin = aglycone + glucuronic acid 2분자\n• Hederagenin → oleanane\n• Diosgenin → steroid\n\n핵심: glycyrrhizin → glycyrrhetinic acid / dioscin → diosgenin(호르몬 원료) / 지유 → ursolic acid",
    "id": 5
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Paeoniae Radix(작약)의 확인시험법은?",
+   "question": "[25-2 90~91번 · aglycone] 산약 dioscin의 steroid aglycone(스테로이드 호르몬 원료)은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Oleanolic acid",
+    "Ursolic acid",
+    "Glycyrrhetinic acid",
+    "Hederagenin",
+    "Diosgenin"
    ],
-   "answer": "FeCl₃ 정색반응",
-   "explanation": "phenol·tannin 검출(청자색) — 작약·지유\n\n보기 풀이\n• Liebermann-Burchard 반응 → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 ✔ → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Diosgenin",
+   "explanation": "steroid\n\n보기 풀이\n• Oleanolic acid → oleanane\n• Ursolic acid → ursane\n• Glycyrrhetinic acid → glycyrrhizin = aglycone + glucuronic acid 2분자\n• Hederagenin → oleanane\n• Diosgenin ✔ → steroid\n\n핵심: glycyrrhizin → glycyrrhetinic acid / dioscin → diosgenin(호르몬 원료) / 지유 → ursolic acid",
    "id": 6
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Belladonnae Radix(벨라돈나근)의 확인시험법은?",
+   "question": "[25-2 90~91번 · aglycone] 속단·한속단 saponin의 aglycone은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Oleanolic acid",
+    "Ursolic acid",
+    "Glycyrrhetinic acid",
+    "Hederagenin",
+    "Diosgenin"
    ],
-   "answer": "Vitali 반응",
-   "explanation": "tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n\n보기 풀이\n• Liebermann-Burchard 반응 → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 ✔ → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Hederagenin",
+   "explanation": "oleanane\n\n보기 풀이\n• Oleanolic acid → oleanane\n• Ursolic acid → ursane\n• Glycyrrhetinic acid → glycyrrhizin = aglycone + glucuronic acid 2분자\n• Hederagenin ✔ → oleanane\n• Diosgenin → steroid\n\n핵심: glycyrrhizin → glycyrrhetinic acid / dioscin → diosgenin(호르몬 원료) / 지유 → ursolic acid",
    "id": 7
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Scrophulariae Radix(현삼)의 확인시험법은?",
+   "question": "[25-2 90~91번 · aglycone] 국화과 스테비아의 diterpene 감미 배당체는? ⓘ",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Catalpol",
+    "Glycyrrhizin",
+    "Reserpine",
+    "Stevioside",
+    "Liquiritin"
    ],
-   "answer": "Liebermann-Burchard 반응",
-   "explanation": "steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n\n보기 풀이\n• Liebermann-Burchard 반응 ✔ → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Stevioside",
+   "explanation": "스테비아 diterpene 감미 ⓘ\n\n보기 풀이\n• Catalpol → 지황 iridoid\n• Glycyrrhizin → 감초 triterpene 감미\n• Reserpine → 인도사목 indole\n• Stevioside ✔ → 스테비아 diterpene 감미 ⓘ\n• Liquiritin → 감초 flavanone(감미 아님)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 감미: 감초 glycyrrhizin(triterpene) / 스테비아 stevioside(diterpene)",
    "id": 8
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Daturae Folium(다투라엽)의 확인시험법은?",
+   "question": "[25-2 90~91번 · 라틴명] Araliae Continentalis Radix의 생약명(기원식물)은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "감초",
+    "산약 (마)",
+    "지유 (오이풀)",
+    "독활",
+    "한속단 (속단)"
    ],
-   "answer": "Vitali 반응",
-   "explanation": "tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n\n보기 풀이\n• Liebermann-Burchard 반응 → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 ✔ → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "독활",
+   "explanation": "Araliae Continentalis Radix — 두릅나무과\n\n보기 풀이\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n• 산약 (마) → Dioscoreae Rhizoma — 마과\n• 지유 (오이풀) → Sanguisorbae Radix — 장미과\n• 독활 ✔ → Araliae Continentalis Radix — 두릅나무과\n• 한속단 (속단) → Phlomidis Radix — 꿀풀과\n\n핵심: Araliae Continentalis Radix = 독활 (독활(땅두릅), 두릅나무과)",
    "id": 9
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] emetine(표백분 → 적색)을 검출하는 반응은?",
+   "question": "[25-2 90~91번 · 라틴명] Phlomidis Radix의 생약명(기원식물)은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "감초",
+    "산약 (마)",
+    "지유 (오이풀)",
+    "독활",
+    "한속단 (속단)"
    ],
-   "answer": "Snelling 반응",
-   "explanation": "토근\n\n보기 풀이\n• Liebermann-Burchard 반응 → 산약·지모·맥문동·독활\n• Vitali 반응 → 가지과\n• Bornträger 반응 → 대황·하수오\n• FeCl₃ 정색반응 → 작약·지유\n• Snelling 반응 ✔ → 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "한속단 (속단)",
+   "explanation": "Phlomidis Radix — 꿀풀과\n\n보기 풀이\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n• 산약 (마) → Dioscoreae Rhizoma — 마과\n• 지유 (오이풀) → Sanguisorbae Radix — 장미과\n• 독활 → Araliae Continentalis Radix — 두릅나무과\n• 한속단 (속단) ✔ → Phlomidis Radix — 꿀풀과\n\n핵심: Phlomidis Radix = 한속단 (속단, 꿀풀과)",
    "id": 10
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] steroid·triterpene(saponin·sterol)을 검출하는 반응은?",
+   "question": "[25-2 90~91번 · 과명] 독활의 과명으로 옳은 것은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Dioscoreaceae",
+    "Araliaceae",
+    "Labiatae",
+    "Cucurbitaceae",
+    "Papaveraceae"
    ],
-   "answer": "Liebermann-Burchard 반응",
-   "explanation": "산약·지모·맥문동·독활\n\n보기 풀이\n• Liebermann-Burchard 반응 ✔ → 산약·지모·맥문동·독활\n• Vitali 반응 → 가지과\n• Bornträger 반응 → 대황·하수오\n• FeCl₃ 정색반응 → 작약·지유\n• Snelling 반응 → 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Araliaceae",
+   "explanation": "두릅나무과 — 독활·삼칠·인삼·홍삼\n\n보기 풀이\n• Dioscoreaceae → 마과 — 산약\n• Araliaceae ✔ → 두릅나무과 — 독활·삼칠·인삼·홍삼\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n• Papaveraceae → 양귀비과 — 현호색\n\n핵심: 독활 = 두릅나무과 Araliaceae",
    "id": 11
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] anthraquinone(알칼리 → 적색)을 검출하는 반응은?",
+   "question": "[25-2 90~91번 · 과명] 한속단의 과명으로 옳은 것은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Leguminosae",
+    "Labiatae",
+    "Araliaceae",
+    "Flacourtiaceae",
+    "Sparganiaceae"
    ],
-   "answer": "Bornträger 반응",
-   "explanation": "대황·하수오\n\n보기 풀이\n• Liebermann-Burchard 반응 → 산약·지모·맥문동·독활\n• Vitali 반응 → 가지과\n• Bornträger 반응 ✔ → 대황·하수오\n• FeCl₃ 정색반응 → 작약·지유\n• Snelling 반응 → 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Labiatae",
+   "explanation": "꿀풀과 — 단삼·한속단·황금\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Labiatae ✔ → 꿀풀과 — 단삼·한속단·황금\n• Araliaceae → 두릅나무과 — 독활·삼칠·인삼·홍삼\n• Flacourtiaceae → 이나무과 — 대풍자\n• Sparganiaceae → 흑삼릉과 — 삼릉\n\n핵심: 한속단 = 꿀풀과 Labiatae",
    "id": 12
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] tropane 알칼로이드(tropic acid 부분)을 검출하는 반응은?",
+   "question": "[25-2 92번 · 과·효능] Orchidaceae이고 진정·진경약인 생약은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "길경",
+    "천마",
+    "행인",
+    "택사",
+    "세네가"
    ],
-   "answer": "Vitali 반응",
-   "explanation": "가지과\n\n보기 풀이\n• Liebermann-Burchard 반응 → 산약·지모·맥문동·독활\n• Vitali 반응 ✔ → 가지과\n• Bornträger 반응 → 대황·하수오\n• FeCl₃ 정색반응 → 작약·지유\n• Snelling 반응 → 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "천마",
+   "explanation": "gastrodin\n\n보기 풀이\n• 길경 → 도라지\n• 천마 ✔ → gastrodin\n• 행인 → 살구씨\n• 택사 → 질경이택사\n• 세네가 → senegin\n\n핵심: 길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
    "id": 13
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] phenol·tannin(청자색)을 검출하는 반응은?",
+   "question": "[25-2 92번 · 과·효능] Polygalaceae이고 거담약인 생약은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "길경",
+    "천마",
+    "행인",
+    "택사",
+    "세네가"
    ],
-   "answer": "FeCl₃ 정색반응",
-   "explanation": "작약·지유\n\n보기 풀이\n• Liebermann-Burchard 반응 → 산약·지모·맥문동·독활\n• Vitali 반응 → 가지과\n• Bornträger 반응 → 대황·하수오\n• FeCl₃ 정색반응 ✔ → 작약·지유\n• Snelling 반응 → 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "세네가",
+   "explanation": "senegin\n\n보기 풀이\n• 길경 → 도라지\n• 천마 → gastrodin\n• 행인 → 살구씨\n• 택사 → 질경이택사\n• 세네가 ✔ → senegin\n\n핵심: 길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
    "id": 14
   },
   {
-   "question": "[25-2 66번 · Semen] Cuscutae Semen의 생약명(기원식물)은?",
+   "question": "[25-2 92번 · 과·효능] Alismataceae이고 이뇨약인 생약은?",
    "choices": [
-    "백편두 (편두)",
-    "견우자 (나팔꽃)",
-    "대풍자",
-    "호미카 (마전)",
-    "토사자 (새삼)"
+    "길경",
+    "천마",
+    "행인",
+    "택사",
+    "세네가"
    ],
-   "answer": "토사자 (새삼)",
-   "explanation": "Cuscutae Semen — 메꽃과\n\n보기 풀이\n• 백편두 (편두) → Dolichos Semen — 콩과\n• 견우자 (나팔꽃) → Pharbitidis Semen — 메꽃과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 호미카 (마전) → Strychni Semen — 마전과\n• 토사자 (새삼) ✔ → Cuscutae Semen — 메꽃과\n\n핵심: Cuscutae Semen = 토사자 (새삼, 메꽃과)",
+   "answer": "택사",
+   "explanation": "질경이택사\n\n보기 풀이\n• 길경 → 도라지\n• 천마 → gastrodin\n• 행인 → 살구씨\n• 택사 ✔ → 질경이택사\n• 세네가 → senegin\n\n핵심: 길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
    "id": 15
   },
   {
-   "question": "[25-2 66번 · Semen] Dolichos Semen의 생약명(기원식물)은?",
+   "question": "[25-2 92번 · 과·효능] Rosaceae이고 진해약(amygdalin)인 생약은?",
    "choices": [
-    "백편두 (편두)",
-    "견우자 (나팔꽃)",
-    "대풍자",
-    "호미카 (마전)",
-    "토사자 (새삼)"
+    "길경",
+    "천마",
+    "행인",
+    "택사",
+    "세네가"
    ],
-   "answer": "백편두 (편두)",
-   "explanation": "Dolichos Semen — 콩과\n\n보기 풀이\n• 백편두 (편두) ✔ → Dolichos Semen — 콩과\n• 견우자 (나팔꽃) → Pharbitidis Semen — 메꽃과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 호미카 (마전) → Strychni Semen — 마전과\n• 토사자 (새삼) → Cuscutae Semen — 메꽃과\n\n핵심: Dolichos Semen = 백편두 (편두, 콩과)",
+   "answer": "행인",
+   "explanation": "살구씨\n\n보기 풀이\n• 길경 → 도라지\n• 천마 → gastrodin\n• 행인 ✔ → 살구씨\n• 택사 → 질경이택사\n• 세네가 → senegin\n\n핵심: 길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
    "id": 16
   },
   {
-   "question": "[25-2 66번 · Semen] 준하(강한 사하)에 쓰는 생약은?",
+   "question": "[25-2 92번 · 과·효능] Campanulaceae이고 inulin을 가진 거담약인 생약은?",
    "choices": [
-    "Dolichos Semen",
-    "Pharbitidis Semen",
-    "Hydnocarpi Semen",
-    "Strychni Semen",
-    "Cuscutae Semen"
+    "길경",
+    "천마",
+    "행인",
+    "택사",
+    "세네가"
    ],
-   "answer": "Pharbitidis Semen",
-   "explanation": "견우자(메꽃과) — pharbitin\n\n보기 풀이\n• Dolichos Semen → 백편두(콩과)\n• Pharbitidis Semen ✔ → 견우자(메꽃과) — pharbitin\n• Hydnocarpi Semen → 대풍자(이나무과) — chaulmoogric acid\n• Strychni Semen → 호미카(마전과) — strychnine\n• Cuscutae Semen → 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "길경",
+   "explanation": "도라지\n\n보기 풀이\n• 길경 ✔ → 도라지\n• 천마 → gastrodin\n• 행인 → 살구씨\n• 택사 → 질경이택사\n• 세네가 → senegin\n\n핵심: 길경 초롱꽃과 거담·inulin / 세네가 원지과 거담 / 천마 진정 / 행인 진해 / 택사 이뇨",
    "id": 17
   },
   {
-   "question": "[25-2 66번 · Semen] 자양강장에 쓰는 생약은?",
+   "question": "[25-2 92번 · 과·효능] 길경의 과명으로 옳은 것은?",
    "choices": [
-    "Dolichos Semen",
-    "Pharbitidis Semen",
-    "Hydnocarpi Semen",
-    "Strychni Semen",
-    "Cuscutae Semen"
+    "Orchidaceae",
+    "Rosaceae",
+    "Gentianaceae",
+    "Myristicaceae",
+    "Campanulaceae"
    ],
-   "answer": "Cuscutae Semen",
-   "explanation": "토사자(메꽃과)\n\n보기 풀이\n• Dolichos Semen → 백편두(콩과)\n• Pharbitidis Semen → 견우자(메꽃과) — pharbitin\n• Hydnocarpi Semen → 대풍자(이나무과) — chaulmoogric acid\n• Strychni Semen → 호미카(마전과) — strychnine\n• Cuscutae Semen ✔ → 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "Campanulaceae",
+   "explanation": "초롱꽃과 — 길경·당삼\n\n보기 풀이\n• Orchidaceae → 난초과 — 천마\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Gentianaceae → 용담과 — 용담·겐티아나근·진교\n• Myristicaceae → 육두구과 — 육두구\n• Campanulaceae ✔ → 초롱꽃과 — 길경·당삼\n\n핵심: 길경 = 초롱꽃과 Campanulaceae",
    "id": 18
   },
   {
-   "question": "[25-2 66번 · Semen] 식중독 해독에 쓰는 생약은?",
+   "question": "[25-2 92번 · 과·효능] 당삼의 과명으로 옳은 것은?",
    "choices": [
-    "Dolichos Semen",
-    "Pharbitidis Semen",
-    "Hydnocarpi Semen",
-    "Strychni Semen",
-    "Cuscutae Semen"
+    "Orchidaceae",
+    "Polygalaceae",
+    "Liliaceae",
+    "Palmae",
+    "Campanulaceae"
    ],
-   "answer": "Dolichos Semen",
-   "explanation": "백편두(콩과)\n\n보기 풀이\n• Dolichos Semen ✔ → 백편두(콩과)\n• Pharbitidis Semen → 견우자(메꽃과) — pharbitin\n• Hydnocarpi Semen → 대풍자(이나무과) — chaulmoogric acid\n• Strychni Semen → 호미카(마전과) — strychnine\n• Cuscutae Semen → 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "Campanulaceae",
+   "explanation": "초롱꽃과 — 길경·당삼\n\n보기 풀이\n• Orchidaceae → 난초과 — 천마\n• Polygalaceae → 원지과 — 세네가·원지\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Palmae → 야자과 — 빈랑자\n• Campanulaceae ✔ → 초롱꽃과 — 길경·당삼\n\n핵심: 당삼 = 초롱꽃과 Campanulaceae",
    "id": 19
   },
   {
-   "question": "[25-2 66번 · Semen] 한센병에 쓰는 생약은?",
+   "question": "[25-2 93~94번 · 학명] 기원식물이 Curcuma longa인 생약은?",
    "choices": [
-    "Dolichos Semen",
-    "Pharbitidis Semen",
-    "Hydnocarpi Semen",
-    "Strychni Semen",
-    "Cuscutae Semen"
+    "시호",
+    "울금",
+    "고삼",
+    "황련",
+    "지황"
    ],
-   "answer": "Hydnocarpi Semen",
-   "explanation": "대풍자(이나무과) — chaulmoogric acid\n\n보기 풀이\n• Dolichos Semen → 백편두(콩과)\n• Pharbitidis Semen → 견우자(메꽃과) — pharbitin\n• Hydnocarpi Semen ✔ → 대풍자(이나무과) — chaulmoogric acid\n• Strychni Semen → 호미카(마전과) — strychnine\n• Cuscutae Semen → 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "울금",
+   "explanation": "생강과 — curcumin\n\n보기 풀이\n• 시호 → 산형과 — saikosaponin\n• 울금 ✔ → 생강과 — curcumin\n• 고삼 → 콩과 — matrine (S. japonica는 회화나무 ⓘ)\n• 황련 → 미나리아재비과 — berberine\n• 지황 → 현삼과 — catalpol\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 시호 Bupleurum / 울금 Curcuma / 고삼 Sophora flavescens / 황련 Coptis / 지황 Rehmannia",
    "id": 20
   }
  ]

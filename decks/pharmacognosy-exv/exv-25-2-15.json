@@ -1,266 +1,266 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-15",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 15 · 27~30번 (20문항)",
+ "title": "2025-2 기말 개념화 15 · 36~39번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 27번 · 라틴명] Euphorbiae Pekinensis Radix의 생약명(기원식물)은?",
+   "question": "[25-2 36번 · tropane] 다음 중 가지과(Solanaceae) 생약은?",
    "choices": [
-    "파두",
-    "대극",
-    "견우자 (나팔꽃)",
-    "대황 (장엽대황)",
-    "결명자 (결명차)"
+    "Tuba Radix",
+    "Belladonnae Radix",
+    "Paeoniae Radix",
+    "Senegae Radix",
+    "Polygalae Radix"
    ],
-   "answer": "대극",
-   "explanation": "Euphorbiae Pekinensis Radix — 대극과\n\n보기 풀이\n• 파두 → Crotonis Semen — 대극과\n• 대극 ✔ → Euphorbiae Pekinensis Radix — 대극과\n• 견우자 (나팔꽃) → Pharbitidis Semen — 메꽃과\n• 대황 (장엽대황) → Rhei Radix et Rhizoma — 마디풀과\n• 결명자 (결명차) → Cassiae Semen — 콩과\n\n핵심: Euphorbiae Pekinensis Radix = 대극 (대극, 대극과)",
+   "answer": "Belladonnae Radix",
+   "explanation": "벨라돈나근 (벨라돈나) — 가지과\n\n보기 풀이\n• Tuba Radix → 데리스근 — 콩과\n• Belladonnae Radix ✔ → 벨라돈나근 (벨라돈나) — 가지과\n• Paeoniae Radix → 작약 — 작약과\n• Senegae Radix → 세네가 — 원지과\n• Polygalae Radix → 원지 — 원지과\n\n핵심: 가지과(Solanaceae) = 다투라엽·벨라돈나근·스코폴리아근 → tropane(부교감 차단)",
    "id": 1
   },
   {
-   "question": "[25-2 28번 · 성분 계열] indole 고리에 pyridine 고리가 붙은 알칼로이드(harmine 등) ⓘ의 성분 계열은?",
+   "question": "[25-2 36번 · tropane] 다음 중 가지과(Solanaceae) 생약은?",
    "choices": [
-    "benzylisoquinoline alk.",
-    "chromone",
-    "phenanthrene alk.",
-    "protoberberine alk.",
-    "β-carboline alk."
+    "Arecae Semen",
+    "Stemonae Radix",
+    "Cynanchi Atrati Radix et Rhizoma",
+    "Angelicae Dahuricae Radix",
+    "Daturae Folium"
    ],
-   "answer": "β-carboline alk.",
-   "explanation": "범위 생약과 무관\n\n보기 풀이\n• benzylisoquinoline alk. → 강심(higenamine)\n• chromone → 승마·방풍 = chromone\n• phenanthrene alk. → 방기 — 소염·진통(관절수종)\n• protoberberine alk. → 지사·항균\n• β-carboline alk. ✔ → 범위 생약과 무관\n\n핵심: chromone = 승마·방풍 / protoberberine = 황련계 / benzylisoquinoline = higenamine / phenanthrene = sinomenine",
+   "answer": "Daturae Folium",
+   "explanation": "다투라엽 (독말풀(다투라)) — 가지과\n\n보기 풀이\n• Arecae Semen → 빈랑자 — 야자과\n• Stemonae Radix → 백부근 — 백부과\n• Cynanchi Atrati Radix et Rhizoma → 백미 — 박주가리과\n• Angelicae Dahuricae Radix → 백지 — 산형과\n• Daturae Folium ✔ → 다투라엽 (독말풀(다투라)) — 가지과\n\n핵심: 가지과(Solanaceae) = 다투라엽·벨라돈나근·스코폴리아근 → tropane(부교감 차단)",
    "id": 2
   },
   {
-   "question": "[25-2 28번 · 성분 계열] 방풍의 cimifugin·5-O-methylvisamminoside의 성분 계열은?",
+   "question": "[25-2 37번 · 지유] 지유의 ziyuglycoside의 성분 계열은?",
    "choices": [
-    "benzylisoquinoline alk.",
-    "chromone",
-    "phenanthrene alk.",
-    "protoberberine alk.",
-    "β-carboline alk."
+    "tannin",
+    "triterpene",
+    "alkaloid",
+    "lignan",
+    "coumarin"
    ],
-   "answer": "chromone",
-   "explanation": "승마·방풍 = chromone\n\n보기 풀이\n• benzylisoquinoline alk. → 강심(higenamine)\n• chromone ✔ → 승마·방풍 = chromone\n• phenanthrene alk. → 방기 — 소염·진통(관절수종)\n• protoberberine alk. → 지사·항균\n• β-carboline alk. → 범위 생약과 무관\n\n핵심: chromone = 승마·방풍 / protoberberine = 황련계 / benzylisoquinoline = higenamine / phenanthrene = sinomenine",
+   "answer": "triterpene",
+   "explanation": "triterpene saponin\n\n보기 풀이\n• tannin → ellagitannin\n• triterpene ✔ → triterpene saponin\n• alkaloid → 지유에는 없음\n• lignan → 지유에는 없음\n• coumarin → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
    "id": 3
   },
   {
-   "question": "[25-2 28번 · 성분 계열] 황련·히드라스티스근·칼룸바의 berberine·palmatine의 성분 계열은?",
+   "question": "[25-2 37번 · 지유] 참당귀의 decursin의 성분 계열은?",
    "choices": [
-    "benzylisoquinoline alk.",
-    "chromone",
-    "phenanthrene alk.",
-    "protoberberine alk.",
-    "β-carboline alk."
+    "tannin",
+    "triterpene",
+    "alkaloid",
+    "lignan",
+    "coumarin"
    ],
-   "answer": "protoberberine alk.",
-   "explanation": "지사·항균\n\n보기 풀이\n• benzylisoquinoline alk. → 강심(higenamine)\n• chromone → 승마·방풍 = chromone\n• phenanthrene alk. → 방기 — 소염·진통(관절수종)\n• protoberberine alk. ✔ → 지사·항균\n• β-carboline alk. → 범위 생약과 무관\n\n핵심: chromone = 승마·방풍 / protoberberine = 황련계 / benzylisoquinoline = higenamine / phenanthrene = sinomenine",
+   "answer": "coumarin",
+   "explanation": "지유에는 없음\n\n보기 풀이\n• tannin → ellagitannin\n• triterpene → triterpene saponin\n• alkaloid → 지유에는 없음\n• lignan → 지유에는 없음\n• coumarin ✔ → 지유에는 없음\n\n핵심: 지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
    "id": 4
   },
   {
-   "question": "[25-2 28번 · 성분 계열] 부자 higenamine·연자육 armepavine의 성분 계열은?",
+   "question": "[25-2 37번 · 지유] Peucedani Radix의 생약명(기원식물)은?",
    "choices": [
-    "benzylisoquinoline alk.",
-    "chromone",
-    "phenanthrene alk.",
-    "protoberberine alk.",
-    "β-carboline alk."
+    "지유 (오이풀)",
+    "현호색 (연호색)",
+    "전호 (바디나물)",
+    "당귀 (참당귀)",
+    "작약"
    ],
-   "answer": "benzylisoquinoline alk.",
-   "explanation": "강심(higenamine)\n\n보기 풀이\n• benzylisoquinoline alk. ✔ → 강심(higenamine)\n• chromone → 승마·방풍 = chromone\n• phenanthrene alk. → 방기 — 소염·진통(관절수종)\n• protoberberine alk. → 지사·항균\n• β-carboline alk. → 범위 생약과 무관\n\n핵심: chromone = 승마·방풍 / protoberberine = 황련계 / benzylisoquinoline = higenamine / phenanthrene = sinomenine",
+   "answer": "전호 (바디나물)",
+   "explanation": "Peucedani Radix — 산형과\n\n보기 풀이\n• 지유 (오이풀) → Sanguisorbae Radix — 장미과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 전호 (바디나물) ✔ → Peucedani Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 작약 → Paeoniae Radix — 작약과\n\n핵심: Peucedani Radix = 전호 (바디나물, 산형과)",
    "id": 5
   },
   {
-   "question": "[25-2 28번 · 성분 계열] 방기 sinomenine(morphinan 골격)의 성분 계열은?",
+   "question": "[25-2 37번 · 지유] Sanguisorbae Radix의 생약명(기원식물)은?",
    "choices": [
-    "benzylisoquinoline alk.",
-    "chromone",
-    "phenanthrene alk.",
-    "protoberberine alk.",
-    "β-carboline alk."
+    "지유 (오이풀)",
+    "현호색 (연호색)",
+    "전호 (바디나물)",
+    "당귀 (참당귀)",
+    "작약"
    ],
-   "answer": "phenanthrene alk.",
-   "explanation": "방기 — 소염·진통(관절수종)\n\n보기 풀이\n• benzylisoquinoline alk. → 강심(higenamine)\n• chromone → 승마·방풍 = chromone\n• phenanthrene alk. ✔ → 방기 — 소염·진통(관절수종)\n• protoberberine alk. → 지사·항균\n• β-carboline alk. → 범위 생약과 무관\n\n핵심: chromone = 승마·방풍 / protoberberine = 황련계 / benzylisoquinoline = higenamine / phenanthrene = sinomenine",
+   "answer": "지유 (오이풀)",
+   "explanation": "Sanguisorbae Radix — 장미과\n\n보기 풀이\n• 지유 (오이풀) ✔ → Sanguisorbae Radix — 장미과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 전호 (바디나물) → Peucedani Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 작약 → Paeoniae Radix — 작약과\n\n핵심: Sanguisorbae Radix = 지유 (오이풀, 장미과)",
    "id": 6
   },
   {
-   "question": "[25-2 28번 · 성분 계열] 방기의 과명으로 옳은 것은?",
+   "question": "[25-2 37번 · 과명] 전호의 과명으로 옳은 것은?",
    "choices": [
-    "Ranunculaceae",
-    "Menispermaceae",
     "Umbelliferae",
-    "Taxaceae",
-    "Sparganiaceae"
+    "Rosaceae",
+    "Papaveraceae",
+    "Linaceae",
+    "Campanulaceae"
    ],
-   "answer": "Menispermaceae",
-   "explanation": "방기과 — 칼룸바·방기\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Menispermaceae ✔ → 방기과 — 칼룸바·방기\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Taxaceae → 주목과 — 비자\n• Sparganiaceae → 흑삼릉과 — 삼릉\n\n핵심: 방기 = 방기과 Menispermaceae",
+   "answer": "Umbelliferae",
+   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Papaveraceae → 양귀비과 — 현호색\n• Linaceae → 아마과 — 아마인\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n\n핵심: 전호 = 산형과 Umbelliferae",
    "id": 7
   },
   {
-   "question": "[25-2 28번 · 성분 계열] 방풍의 과명으로 옳은 것은?",
+   "question": "[25-2 37번 · 라틴명] Rubiae Radix의 생약명(기원식물)은?",
    "choices": [
-    "Menispermaceae",
-    "Umbelliferae",
-    "Nymphaeaceae",
-    "Cupressaceae",
-    "Convolvulaceae"
+    "지유 (오이풀)",
+    "작약",
+    "천초근 (꼭두서니)",
+    "자근 (지치)",
+    "현삼"
    ],
-   "answer": "Umbelliferae",
-   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Cupressaceae → 측백나무과 — 백자인\n• Convolvulaceae → 메꽃과 — 견우자·토사자\n\n핵심: 방풍 = 산형과 Umbelliferae",
+   "answer": "천초근 (꼭두서니)",
+   "explanation": "Rubiae Radix — 꼭두서니과\n\n보기 풀이\n• 지유 (오이풀) → Sanguisorbae Radix — 장미과\n• 작약 → Paeoniae Radix — 작약과\n• 천초근 (꼭두서니) ✔ → Rubiae Radix — 꼭두서니과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 현삼 → Scrophulariae Radix — 현삼과\n\n핵심: Rubiae Radix = 천초근 (꼭두서니, 꼭두서니과)",
    "id": 8
   },
   {
-   "question": "[25-2 28번 · 반대 방향] visnagin·cimifugin·visamminol(chromone)을 가진 미나리아재비과 생약은?",
+   "question": "[25-2 38번 · Rhizoma] Gastrodiae Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "승마",
-    "황련",
-    "위령선",
-    "백두옹",
-    "히드라스티스근"
+    "천골 (개연꽃)",
+    "천문동",
+    "천마",
+    "천남성",
+    "택사 (질경이택사)"
    ],
-   "answer": "승마",
-   "explanation": "미나리아재비과\n\n보기 풀이\n• 승마 ✔ → 미나리아재비과\n• 황련 → 미나리아재비과\n• 위령선 → 미나리아재비과\n• 백두옹 → 미나리아재비과\n• 히드라스티스근 → 미나리아재비과\n\n핵심: 승마 = 미나리아재비과인데 chromone(방풍과 같은 계열)",
+   "answer": "천마",
+   "explanation": "Gastrodiae Rhizoma — 난초과\n\n보기 풀이\n• 천골 (개연꽃) → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 ✔ → Gastrodiae Rhizoma — 난초과\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) → Alismatis Rhizoma — 택사과\n\n핵심: Gastrodiae Rhizoma = 천마 (천마, 난초과)",
    "id": 9
   },
   {
-   "question": "[25-2 28번 · 라틴명] Cimicifugae Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 38번 · Rhizoma] Alismatis Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "승마 (눈빛승마)",
-    "황련",
-    "위령선 (으아리)",
-    "백두옹 (할미꽃)",
-    "히드라스티스근 (히드라스티스)"
+    "천골 (개연꽃)",
+    "천문동",
+    "천마",
+    "천남성",
+    "택사 (질경이택사)"
    ],
-   "answer": "승마 (눈빛승마)",
-   "explanation": "Cimicifugae Rhizoma — 미나리아재비과\n\n보기 풀이\n• 승마 (눈빛승마) ✔ → Cimicifugae Rhizoma — 미나리아재비과\n• 황련 → Coptidis Rhizoma — 미나리아재비과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n• 백두옹 (할미꽃) → Pulsatillae Radix — 미나리아재비과\n• 히드라스티스근 (히드라스티스) → Hydrastidis Rhizoma — 미나리아재비과\n\n핵심: Cimicifugae Rhizoma = 승마 (눈빛승마, 미나리아재비과)",
+   "answer": "택사 (질경이택사)",
+   "explanation": "Alismatis Rhizoma — 택사과\n\n보기 풀이\n• 천골 (개연꽃) → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 → Gastrodiae Rhizoma — 난초과\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) ✔ → Alismatis Rhizoma — 택사과\n\n핵심: Alismatis Rhizoma = 택사 (질경이택사, 택사과)",
    "id": 10
   },
   {
-   "question": "[25-2 29번 · 성분 계열] 현호색 corydaline·황련 berberine의 성분 계열은?",
+   "question": "[25-2 38번 · Rhizoma] Arisaematis Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "Saponin",
-    "Tannin",
-    "Lignan",
-    "Phenolic Glycoside",
-    "Alkaloid"
+    "천골 (개연꽃)",
+    "천문동",
+    "천마",
+    "천남성",
+    "택사 (질경이택사)"
    ],
-   "answer": "Alkaloid",
-   "explanation": "질소 염기\n\n보기 풀이\n• Saponin → 길경 거담·감초 감미 — 둘 다 triterpene saponin\n• Tannin → ellagitannin\n• Lignan → lignan(아마인은 podophyllotoxin이 아니라 secoisolariciresinol)\n• Phenolic Glycoside → 천마 = 난초과, 진경·진정\n• Alkaloid ✔ → 질소 염기\n\n핵심: 천마 gastrodin = phenol 배당체 / 지유 sanguiin = tannin / 길경·지모 = saponin",
+   "answer": "천남성",
+   "explanation": "Arisaematis Rhizoma — 천남성과\n\n보기 풀이\n• 천골 (개연꽃) → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 → Gastrodiae Rhizoma — 난초과\n• 천남성 ✔ → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) → Alismatis Rhizoma — 택사과\n\n핵심: Arisaematis Rhizoma = 천남성 (천남성, 천남성과)",
    "id": 11
   },
   {
-   "question": "[25-2 29번 · 성분 계열] 지유의 수렴·지혈 성분 sanguiin H-6의 성분 계열은?",
+   "question": "[25-2 38번 · Rhizoma] Nupharis Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "Saponin",
-    "Tannin",
-    "Lignan",
-    "Phenolic Glycoside",
-    "Alkaloid"
+    "천골 (개연꽃)",
+    "천문동",
+    "천마",
+    "천남성",
+    "택사 (질경이택사)"
    ],
-   "answer": "Tannin",
-   "explanation": "ellagitannin\n\n보기 풀이\n• Saponin → 길경 거담·감초 감미 — 둘 다 triterpene saponin\n• Tannin ✔ → ellagitannin\n• Lignan → lignan(아마인은 podophyllotoxin이 아니라 secoisolariciresinol)\n• Phenolic Glycoside → 천마 = 난초과, 진경·진정\n• Alkaloid → 질소 염기\n\n핵심: 천마 gastrodin = phenol 배당체 / 지유 sanguiin = tannin / 길경·지모 = saponin",
+   "answer": "천골 (개연꽃)",
+   "explanation": "Nupharis Rhizoma — 수련과\n\n보기 풀이\n• 천골 (개연꽃) ✔ → Nupharis Rhizoma — 수련과\n• 천문동 → Asparagi Tuber — 백합과\n• 천마 → Gastrodiae Rhizoma — 난초과\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 택사 (질경이택사) → Alismatis Rhizoma — 택사과\n\n핵심: Nupharis Rhizoma = 천골 (개연꽃, 수련과)",
    "id": 12
   },
   {
-   "question": "[25-2 29번 · 성분 계열] 천마의 gastrodin(4-hydroxybenzyl alcohol 배당체)의 성분 계열은?",
+   "question": "[25-2 38번 · Rhizoma] 천문동의 과명으로 옳은 것은?",
    "choices": [
-    "Saponin",
-    "Tannin",
-    "Lignan",
-    "Phenolic Glycoside",
-    "Alkaloid"
+    "Nymphaeaceae",
+    "Orchidaceae",
+    "Cyperaceae",
+    "Plantaginaceae",
+    "Liliaceae"
    ],
-   "answer": "Phenolic Glycoside",
-   "explanation": "천마 = 난초과, 진경·진정\n\n보기 풀이\n• Saponin → 길경 거담·감초 감미 — 둘 다 triterpene saponin\n• Tannin → ellagitannin\n• Lignan → lignan(아마인은 podophyllotoxin이 아니라 secoisolariciresinol)\n• Phenolic Glycoside ✔ → 천마 = 난초과, 진경·진정\n• Alkaloid → 질소 염기\n\n핵심: 천마 gastrodin = phenol 배당체 / 지유 sanguiin = tannin / 길경·지모 = saponin",
+   "answer": "Liliaceae",
+   "explanation": "백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n보기 풀이\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Orchidaceae → 난초과 — 천마\n• Cyperaceae → 사초과 — 향부자\n• Plantaginaceae → 질경이과 — 차전자\n• Liliaceae ✔ → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n핵심: 천문동 = 백합과 Liliaceae",
    "id": 13
   },
   {
-   "question": "[25-2 29번 · 성분 계열] 길경 platycodin D·감초 glycyrrhizin의 성분 계열은?",
+   "question": "[25-2 38번 · Rhizoma] 택사의 과명으로 옳은 것은?",
    "choices": [
-    "Saponin",
-    "Tannin",
-    "Lignan",
-    "Phenolic Glycoside",
-    "Alkaloid"
+    "Liliaceae",
+    "Alismataceae",
+    "Araceae",
+    "Asclepiadaceae",
+    "Scrophulariaceae"
    ],
-   "answer": "Saponin",
-   "explanation": "길경 거담·감초 감미 — 둘 다 triterpene saponin\n\n보기 풀이\n• Saponin ✔ → 길경 거담·감초 감미 — 둘 다 triterpene saponin\n• Tannin → ellagitannin\n• Lignan → lignan(아마인은 podophyllotoxin이 아니라 secoisolariciresinol)\n• Phenolic Glycoside → 천마 = 난초과, 진경·진정\n• Alkaloid → 질소 염기\n\n핵심: 천마 gastrodin = phenol 배당체 / 지유 sanguiin = tannin / 길경·지모 = saponin",
+   "answer": "Alismataceae",
+   "explanation": "택사과 — 택사\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Alismataceae ✔ → 택사과 — 택사\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Asclepiadaceae → 박주가리과 — 백미\n• Scrophulariaceae → 현삼과 — 지황·숙지황·현삼\n\n핵심: 택사 = 택사과 Alismataceae",
    "id": 14
   },
   {
-   "question": "[25-2 29번 · 반대 방향] gastrodin(phenol 배당체)을 가진 생약은?",
+   "question": "[25-2 38번 · Rhizoma] 천골의 과명으로 옳은 것은?",
    "choices": [
-    "택사",
-    "천문동",
-    "천남성",
-    "천마",
-    "천골"
+    "Liliaceae",
+    "Alismataceae",
+    "Nymphaeaceae",
+    "Boraginaceae",
+    "Zingiberaceae"
    ],
-   "answer": "천마",
-   "explanation": "난초과\n\n보기 풀이\n• 택사 → 택사과\n• 천문동 → 백합과\n• 천남성 → 천남성과\n• 천마 ✔ → 난초과\n• 천골 → 수련과\n\n핵심: 천마(난초과) = gastrodin → 진정·진경",
+   "answer": "Nymphaeaceae",
+   "explanation": "수련과 — 천골·연자육\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Alismataceae → 택사과 — 택사\n• Nymphaeaceae ✔ → 수련과 — 천골·연자육\n• Boraginaceae → 지치과 — 자근\n• Zingiberaceae → 생강과 — 울금·건강·생강·아출\n\n핵심: 천골 = 수련과 Nymphaeaceae",
    "id": 15
   },
   {
-   "question": "[25-2 30번 · 지황] 지황의 iridoid 배당체 중 이름이 Rehmannia에서 온 것은?",
+   "question": "[25-2 38번 · Rhizoma] 천마의 과명으로 옳은 것은?",
    "choices": [
-    "mannitol",
-    "rehmannioside A, D",
-    "catalpol",
-    "stachyose",
-    "5-HMF"
+    "Nymphaeaceae",
+    "Araceae",
+    "Cupressaceae",
+    "Orchidaceae",
+    "Campanulaceae"
    ],
-   "answer": "rehmannioside A, D",
-   "explanation": "iridoid 배당체 — 지표 아님\n\n보기 풀이\n• mannitol → 당알코올\n• rehmannioside A, D ✔ → iridoid 배당체 — 지표 아님\n• catalpol → 생지황 쪽 대표\n• stachyose → 찌면 분해되어 줄어듦\n• 5-HMF → 찔 때 당이 분해되어 생김\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표 0.1%)",
+   "answer": "Orchidaceae",
+   "explanation": "난초과 — 천마\n\n보기 풀이\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Cupressaceae → 측백나무과 — 백자인\n• Orchidaceae ✔ → 난초과 — 천마\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n\n핵심: 천마 = 난초과 Orchidaceae",
    "id": 16
   },
   {
-   "question": "[25-2 30번 · 지황] 지황에 있는 당알코올(지표 아님)은?",
+   "question": "[25-2 38번 · Rhizoma] 천남성의 과명으로 옳은 것은?",
    "choices": [
-    "mannitol",
-    "rehmannioside A, D",
-    "catalpol",
-    "stachyose",
-    "5-HMF"
+    "Araceae",
+    "Orchidaceae",
+    "Alismataceae",
+    "Dioscoreaceae",
+    "Loganiaceae"
    ],
-   "answer": "mannitol",
-   "explanation": "당알코올\n\n보기 풀이\n• mannitol ✔ → 당알코올\n• rehmannioside A, D → iridoid 배당체 — 지표 아님\n• catalpol → 생지황 쪽 대표\n• stachyose → 찌면 분해되어 줄어듦\n• 5-HMF → 찔 때 당이 분해되어 생김\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표 0.1%)",
+   "answer": "Araceae",
+   "explanation": "천남성과 — 반하·석창포·천남성\n\n보기 풀이\n• Araceae ✔ → 천남성과 — 반하·석창포·천남성\n• Orchidaceae → 난초과 — 천마\n• Alismataceae → 택사과 — 택사\n• Dioscoreaceae → 마과 — 산약\n• Loganiaceae → 마전과 — 호미카\n\n핵심: 천남성 = 천남성과 Araceae",
    "id": 17
   },
   {
-   "question": "[25-2 30번 · 지황] 생지황에 가장 많은 당(4당류)은?",
+   "question": "[25-2 39번 · 과명] 고삼의 과명으로 옳은 것은?",
    "choices": [
-    "mannitol",
-    "rehmannioside A, D",
-    "catalpol",
-    "stachyose",
-    "5-HMF"
+    "Ranunculaceae",
+    "Cucurbitaceae",
+    "Leguminosae",
+    "Araliaceae",
+    "Cupressaceae"
    ],
-   "answer": "stachyose",
-   "explanation": "찌면 분해되어 줄어듦\n\n보기 풀이\n• mannitol → 당알코올\n• rehmannioside A, D → iridoid 배당체 — 지표 아님\n• catalpol → 생지황 쪽 대표\n• stachyose ✔ → 찌면 분해되어 줄어듦\n• 5-HMF → 찔 때 당이 분해되어 생김\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표 0.1%)",
+   "answer": "Leguminosae",
+   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Araliaceae → 두릅나무과 — 독활·삼칠·인삼·홍삼\n• Cupressaceae → 측백나무과 — 백자인\n\n핵심: 고삼 = 콩과 Leguminosae",
    "id": 18
   },
   {
-   "question": "[25-2 30번 · 지황] 생지황에 많고 찌면 줄어드는 대표 iridoid은?",
+   "question": "[25-2 39번 · 과명] 결명자의 과명으로 옳은 것은?",
    "choices": [
-    "mannitol",
-    "rehmannioside A, D",
-    "catalpol",
-    "stachyose",
-    "5-HMF"
+    "Rhamnaceae",
+    "Ranunculaceae",
+    "Araceae",
+    "Sparganiaceae",
+    "Leguminosae"
    ],
-   "answer": "catalpol",
-   "explanation": "생지황 쪽 대표\n\n보기 풀이\n• mannitol → 당알코올\n• rehmannioside A, D → iridoid 배당체 — 지표 아님\n• catalpol ✔ → 생지황 쪽 대표\n• stachyose → 찌면 분해되어 줄어듦\n• 5-HMF → 찔 때 당이 분해되어 생김\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표 0.1%)",
+   "answer": "Leguminosae",
+   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Sparganiaceae → 흑삼릉과 — 삼릉\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n핵심: 결명자 = 콩과 Leguminosae",
    "id": 19
   },
   {
-   "question": "[25-2 30번 · 반대 방향] catalpol·rehmannioside를 가진 생약은?",
+   "question": "[25-2 39번 · 과명] 갈근의 과명으로 옳은 것은?",
    "choices": [
-    "천마",
-    "지황",
-    "산약",
-    "작약",
-    "지모"
+    "Rosaceae",
+    "Leguminosae",
+    "Cucurbitaceae",
+    "Asclepiadaceae",
+    "Caryophyllaceae"
    ],
-   "answer": "지황",
-   "explanation": "현삼과\n\n보기 풀이\n• 천마 → 난초과\n• 지황 ✔ → 현삼과\n• 산약 → 마과\n• 작약 → 작약과\n• 지모 → 백합과\n\n핵심: 지황(현삼과) = catalpol·rehmannioside(iridoid)·stachyose",
+   "answer": "Leguminosae",
+   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n• Asclepiadaceae → 박주가리과 — 백미\n• Caryophyllaceae → 석죽과 — 은시호\n\n핵심: 갈근 = 콩과 Leguminosae",
    "id": 20
   }
  ]

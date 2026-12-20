@@ -1,7 +1,7 @@
 {
  "deckId": "pharmacognosy-exv-exv-23-2-01",
  "subject": "생약학 족보 개념화",
- "title": "2023-2 기말 개념화 01 · 4·5~17번 (20문항)",
+ "title": "2023-2 기말 개념화 01 · 4·5~27·40번 (20문항)",
  "questions": [
   {
    "question": "[23-2 4·5번 · 기원식물] 산약(Dioscoreae Rhizoma)의 기원식물 2개로 옳은 것은?",
@@ -82,58 +82,6 @@
    "id": 6
   },
   {
-   "question": "[23-2 4·5번 · 기원식물] 당귀의 기원식물로 옳은 것은?",
-   "choices": [
-    "Peucedanum praeruptorum",
-    "Angelica acutiloba",
-    "Ostericum koreanum",
-    "Angelica dahurica",
-    "Angelica gigas"
-   ],
-   "answer": "Angelica gigas",
-   "explanation": "당귀 — 산형과(참당귀)\n\n보기 풀이\n• Peucedanum praeruptorum → 전호 — 산형과(백화전호)\n• Angelica acutiloba → 일당귀 — 산형과\n• Ostericum koreanum → 강활 — 산형과\n• Angelica dahurica → 백지 — 산형과(구릿대)\n• Angelica gigas ✔ → 당귀 — 산형과(참당귀)\n\n핵심: 전호 A. decursiva·P. praeruptorum / 일당귀 A. acutiloba / 강활 Ostericum / 백지 A. dahurica / 당귀 A. gigas",
-   "id": 7
-  },
-  {
-   "question": "[23-2 4·5번 · 기원식물] 일당귀의 기원식물로 옳은 것은?",
-   "choices": [
-    "Peucedanum praeruptorum",
-    "Angelica acutiloba",
-    "Ostericum koreanum",
-    "Angelica dahurica",
-    "Angelica gigas"
-   ],
-   "answer": "Angelica acutiloba",
-   "explanation": "일당귀 — 산형과\n\n보기 풀이\n• Peucedanum praeruptorum → 전호 — 산형과(백화전호)\n• Angelica acutiloba ✔ → 일당귀 — 산형과\n• Ostericum koreanum → 강활 — 산형과\n• Angelica dahurica → 백지 — 산형과(구릿대)\n• Angelica gigas → 당귀 — 산형과(참당귀)\n\n핵심: 전호 A. decursiva·P. praeruptorum / 일당귀 A. acutiloba / 강활 Ostericum / 백지 A. dahurica / 당귀 A. gigas",
-   "id": 8
-  },
-  {
-   "question": "[23-2 4·5번 · 기원식물] 강활의 기원식물로 옳은 것은?",
-   "choices": [
-    "Peucedanum praeruptorum",
-    "Angelica acutiloba",
-    "Ostericum koreanum",
-    "Angelica dahurica",
-    "Angelica gigas"
-   ],
-   "answer": "Ostericum koreanum",
-   "explanation": "강활 — 산형과\n\n보기 풀이\n• Peucedanum praeruptorum → 전호 — 산형과(백화전호)\n• Angelica acutiloba → 일당귀 — 산형과\n• Ostericum koreanum ✔ → 강활 — 산형과\n• Angelica dahurica → 백지 — 산형과(구릿대)\n• Angelica gigas → 당귀 — 산형과(참당귀)\n\n핵심: 전호 A. decursiva·P. praeruptorum / 일당귀 A. acutiloba / 강활 Ostericum / 백지 A. dahurica / 당귀 A. gigas",
-   "id": 9
-  },
-  {
-   "question": "[23-2 4·5번 · 기원식물] 전호의 기원식물로 옳은 것은?",
-   "choices": [
-    "Peucedanum praeruptorum",
-    "Angelica acutiloba",
-    "Ostericum koreanum",
-    "Angelica dahurica",
-    "Angelica gigas"
-   ],
-   "answer": "Peucedanum praeruptorum",
-   "explanation": "전호 — 산형과(백화전호)\n\n보기 풀이\n• Peucedanum praeruptorum ✔ → 전호 — 산형과(백화전호)\n• Angelica acutiloba → 일당귀 — 산형과\n• Ostericum koreanum → 강활 — 산형과\n• Angelica dahurica → 백지 — 산형과(구릿대)\n• Angelica gigas → 당귀 — 산형과(참당귀)\n\n핵심: 전호 A. decursiva·P. praeruptorum / 일당귀 A. acutiloba / 강활 Ostericum / 백지 A. dahurica / 당귀 A. gigas",
-   "id": 10
-  },
-  {
    "question": "[23-2 10번 · 약용부위] Curcuma longa에서 덩이뿌리(괴근)를 약용 부위로 쓰는 생약은?",
    "choices": [
     "울금",
@@ -144,7 +92,7 @@
    ],
    "answer": "울금",
    "explanation": "덩이뿌리\n\n보기 풀이\n• 울금 ✔ → 덩이뿌리\n• 강황 → 같은 C. longa의 뿌리줄기\n• 아출 → 봉아출 뿌리줄기\n• 생강 → 뿌리줄기\n• 건강 → 말린 뿌리줄기\n\n핵심: 울금 = 덩이뿌리 / 강황·아출·생강 = 뿌리줄기",
-   "id": 11
+   "id": 7
   },
   {
    "question": "[23-2 12번 · 삼릉] 임부와 월경량이 많은 가임기 여성에게 금기인 생약은?",
@@ -157,7 +105,7 @@
    ],
    "answer": "삼릉",
    "explanation": "통경·구어혈 → 출혈↑\n\n보기 풀이\n• 삼릉 ✔ → 통경·구어혈 → 출혈↑\n• 갈근 → 장기 복용해도 비교적 안전\n• 천화분 → 괄루근 가루 — 임부 금기(trichosanthin)지만 월경량과는 무관\n• 울금 → 임부 주의 — 금기까지는 아님\n• 백출 → 안태 — 오히려 임신 유지\n\n핵심: 삼릉 = 통경·구어혈 → 임부·월경과다 금기 / 백출 = 안태",
-   "id": 12
+   "id": 8
   },
   {
    "question": "[23-2 16번 · 삼칠] 원지의 거담 saponin은?",
@@ -169,7 +117,7 @@
    ],
    "answer": "onjisaponin",
    "explanation": "oleanane 계열\n\n보기 풀이\n• notoginsenoside → t-PA↑ → 혈전용해\n• dencichine → dammarane 아님\n• cimifugin → chromone\n• onjisaponin ✔ → oleanane 계열\n\n핵심: 삼칠: 활혈 notoginsenoside(dammarane) / 지혈 dencichine",
-   "id": 13
+   "id": 9
   },
   {
    "question": "[23-2 16번 · 삼칠] 삼칠의 활혈(혈전용해) dammarane saponin은?",
@@ -181,7 +129,7 @@
    ],
    "answer": "notoginsenoside",
    "explanation": "t-PA↑ → 혈전용해\n\n보기 풀이\n• notoginsenoside ✔ → t-PA↑ → 혈전용해\n• dencichine → dammarane 아님\n• cimifugin → chromone\n• onjisaponin → oleanane 계열\n\n핵심: 삼칠: 활혈 notoginsenoside(dammarane) / 지혈 dencichine",
-   "id": 14
+   "id": 10
   },
   {
    "question": "[23-2 16번 · 삼칠] 삼칠의 지혈 아미노산 ⓘ은?",
@@ -193,7 +141,7 @@
    ],
    "answer": "dencichine",
    "explanation": "dammarane 아님\n\n보기 풀이\n• notoginsenoside → t-PA↑ → 혈전용해\n• dencichine ✔ → dammarane 아님\n• cimifugin → chromone\n• onjisaponin → oleanane 계열\n\n핵심: 삼칠: 활혈 notoginsenoside(dammarane) / 지혈 dencichine",
-   "id": 15
+   "id": 11
   },
   {
    "question": "[23-2 16번 · 삼칠] 삼칠 notoginsenoside·인삼 ginsenoside의 aglycone 골격은?",
@@ -206,7 +154,7 @@
    ],
    "answer": "dammarane",
    "explanation": "4환 triterpene — 인삼·삼칠(두릅나무과)\n\n보기 풀이\n• dammarane ✔ → 4환 triterpene — 인삼·삼칠(두릅나무과)\n• oleanane → 감초 glycyrrhetinic acid·원지\n• spirostane → 산약 diosgenin(steroid)\n• abietane → 단삼 tanshinone(diterpene)\n• cycloartane → 승마\n\n핵심: 두릅나무과 인삼·삼칠 = dammarane saponin",
-   "id": 16
+   "id": 12
   },
   {
    "question": "[23-2 17번 · 강황] 다음 중 강황 curcumin의 작용인 것은?",
@@ -219,7 +167,7 @@
    ],
    "answer": "간세포 보호",
    "explanation": "간세포 보호 — curcumin\n\n보기 풀이\n• 최토 → 최토 — 토근\n• 사하 → 사하 — 대황\n• 간세포 보호 ✔ → 간세포 보호 — curcumin\n• 진해 → 진해 — 백부근\n• 강심 → 강심 — 부자\n\n핵심: curcumin = 이담·간보호·항염증(COX-2)·항혈소판",
-   "id": 17
+   "id": 13
   },
   {
    "question": "[23-2 17번 · 강황] 다음 중 강황 curcumin의 작용인 것은?",
@@ -232,7 +180,7 @@
    ],
    "answer": "소염",
    "explanation": "소염 — NF-κB·COX-2 억제\n\n보기 풀이\n• 발한 → 발한 — 생강\n• 소염 ✔ → 소염 — NF-κB·COX-2 억제\n• 강심 → 강심 — 부자\n• 진해 → 진해 — 백부근\n• 최토 → 최토 — 토근\n\n핵심: curcumin = 이담·간보호·항염증(COX-2)·항혈소판",
-   "id": 18
+   "id": 14
   },
   {
    "question": "[23-2 17번 · 강황] 다음 중 강황 curcumin의 작용인 것은?",
@@ -245,7 +193,7 @@
    ],
    "answer": "항혈소판",
    "explanation": "항혈소판 — curcumin — 혈소판 응집 억제 ⓘ\n\n보기 풀이\n• 발한 → 발한 — 생강\n• 최토 → 최토 — 토근\n• 항혈소판 ✔ → 항혈소판 — curcumin — 혈소판 응집 억제 ⓘ\n• 진해 → 진해 — 백부근\n• 사하 → 사하 — 대황\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: curcumin = 이담·간보호·항염증(COX-2)·항혈소판",
-   "id": 19
+   "id": 15
   },
   {
    "question": "[23-2 17번 · 강황] 다음 중 강황 curcumin의 작용인 것은?",
@@ -258,6 +206,58 @@
    ],
    "answer": "이담",
    "explanation": "이담 — 담즙 분비 촉진\n\n보기 풀이\n• 이담 ✔ → 이담 — 담즙 분비 촉진\n• 최토 → 최토 — 토근\n• 강심 → 강심 — 부자\n• 사하 → 사하 — 대황\n• 발한 → 발한 — 생강\n\n핵심: curcumin = 이담·간보호·항염증(COX-2)·항혈소판",
+   "id": 16
+  },
+  {
+   "question": "[23-2 23번 · 백출] 백출의 방향성 건위 정유 성분으로 교재에 나온 것은?",
+   "choices": [
+    "atractylon",
+    "gentiopicroside",
+    "6-shogaol",
+    "costunolide",
+    "curcumin"
+   ],
+   "answer": "atractylon",
+   "explanation": "백출 정유(창출에도 있음) — 방향성 건위\n\n보기 풀이\n• atractylon ✔ → 백출 정유(창출에도 있음) — 방향성 건위\n• gentiopicroside → 용담 — 고미건위\n• 6-shogaol → 건강 — 매운맛\n• costunolide → 목향 sesquiterpene lactone\n• curcumin → 강황 색소\n\n핵심: 백출 = atractylon(방향성 건위)·안태 / 창출 = β-eudesmol·hinesol",
+   "id": 17
+  },
+  {
+   "question": "[23-2 27·40번 · 성분] 다음 중 하수오의 성분인 것은?",
+   "choices": [
+    "emetine",
+    "physcion",
+    "astragaloside",
+    "aconitine",
+    "catalpol"
+   ],
+   "answer": "physcion",
+   "explanation": "physcion — anthraquinone\n\n보기 풀이\n• emetine → emetine — 토근\n• physcion ✔ → physcion — anthraquinone\n• astragaloside → astragaloside — 황기\n• aconitine → aconitine — 부자\n• catalpol → catalpol — 지황\n\n핵심: 하수오 = anthraquinone(physcion·emodin) + lecithin 3.7% + THSG(지표)",
+   "id": 18
+  },
+  {
+   "question": "[23-2 27·40번 · 성분] 다음 중 하수오의 성분인 것은?",
+   "choices": [
+    "aconitine",
+    "lecithin",
+    "emetine",
+    "catalpol",
+    "berberine"
+   ],
+   "answer": "lecithin",
+   "explanation": "lecithin — 3.7% — 신경 강장\n\n보기 풀이\n• aconitine → aconitine — 부자\n• lecithin ✔ → lecithin — 3.7% — 신경 강장\n• emetine → emetine — 토근\n• catalpol → catalpol — 지황\n• berberine → berberine — 황련\n\n핵심: 하수오 = anthraquinone(physcion·emodin) + lecithin 3.7% + THSG(지표)",
+   "id": 19
+  },
+  {
+   "question": "[23-2 27·40번 · 성분] 다음 중 하수오의 성분인 것은?",
+   "choices": [
+    "catalpol",
+    "THSG(stilbene 배당체)",
+    "emetine",
+    "astragaloside",
+    "berberine"
+   ],
+   "answer": "THSG(stilbene 배당체)",
+   "explanation": "THSG(stilbene 배당체) — 지표성분\n\n보기 풀이\n• catalpol → catalpol — 지황\n• THSG(stilbene 배당체) ✔ → THSG(stilbene 배당체) — 지표성분\n• emetine → emetine — 토근\n• astragaloside → astragaloside — 황기\n• berberine → berberine — 황련\n\n핵심: 하수오 = anthraquinone(physcion·emodin) + lecithin 3.7% + THSG(지표)",
    "id": 20
   }
  ]

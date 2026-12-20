@@ -1,266 +1,264 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-26",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 26 · 55~65번 (20문항)",
+ "title": "2025-2 기말 개념화 26 · 85~89번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 55번 · 감초] 감초의 chalcone(진경)은?",
+   "question": "[25-2 85번 · 효능] 보신강장(임포텐스)에 쓰는 생약은?",
    "choices": [
-    "Glycyrrhizin",
-    "Liquiritin",
-    "Isoliquiritigenin",
-    "Glabridin",
-    "Formononetin"
+    "Scrophulariae Radix",
+    "Scutellariae Radix",
+    "Polygalae Radix",
+    "Morindae Radix",
+    "Astragali Radix"
    ],
-   "answer": "Isoliquiritigenin",
-   "explanation": "flavonoid\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin ✔ → flavonoid\n• Glabridin → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   "answer": "Morindae Radix",
+   "explanation": "파극천\n\n보기 풀이\n• Scrophulariae Radix → 현삼 — harpagide(iridoid)\n• Scutellariae Radix → 황금\n• Polygalae Radix → 원지\n• Morindae Radix ✔ → 파극천\n• Astragali Radix → 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
    "id": 1
   },
   {
-   "question": "[25-2 55번 · 감초] 감초의 isoflavan은?",
+   "question": "[25-2 85번 · 효능] 자극성 거담(onjisaponin)에 쓰는 생약은?",
    "choices": [
-    "Glycyrrhizin",
-    "Liquiritin",
-    "Isoliquiritigenin",
-    "Glabridin",
-    "Formononetin"
+    "Scrophulariae Radix",
+    "Scutellariae Radix",
+    "Polygalae Radix",
+    "Morindae Radix",
+    "Astragali Radix"
    ],
-   "answer": "Glabridin",
-   "explanation": "flavonoid\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin ✔ → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   "answer": "Polygalae Radix",
+   "explanation": "원지\n\n보기 풀이\n• Scrophulariae Radix → 현삼 — harpagide(iridoid)\n• Scutellariae Radix → 황금\n• Polygalae Radix ✔ → 원지\n• Morindae Radix → 파극천\n• Astragali Radix → 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
    "id": 2
   },
   {
-   "question": "[25-2 55번 · 감초] 감초·갈근·황기에 공통인 isoflavone은?",
+   "question": "[25-2 85번 · 효능] 보중익기탕 — 지한·강장·이뇨·급만성 신염에 쓰는 생약은?",
    "choices": [
-    "Glycyrrhizin",
-    "Liquiritin",
-    "Isoliquiritigenin",
-    "Glabridin",
-    "Formononetin"
+    "Scrophulariae Radix",
+    "Scutellariae Radix",
+    "Polygalae Radix",
+    "Morindae Radix",
+    "Astragali Radix"
    ],
-   "answer": "Formononetin",
-   "explanation": "콩과 공통\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin → flavonoid\n• Formononetin ✔ → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   "answer": "Astragali Radix",
+   "explanation": "황기\n\n보기 풀이\n• Scrophulariae Radix → 현삼 — harpagide(iridoid)\n• Scutellariae Radix → 황금\n• Polygalae Radix → 원지\n• Morindae Radix → 파극천\n• Astragali Radix ✔ → 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
    "id": 3
   },
   {
-   "question": "[25-2 55번 · 감초] 감미·부신피질호르몬 유사 → 과량 시 가성 알도스테론증은?",
+   "question": "[25-2 85번 · 과명] 현삼의 과명으로 옳은 것은?",
    "choices": [
-    "Glycyrrhizin",
-    "Liquiritin",
-    "Isoliquiritigenin",
-    "Glabridin",
-    "Formononetin"
+    "Labiatae",
+    "Polygalaceae",
+    "Scrophulariaceae",
+    "Polygonaceae",
+    "Menispermaceae"
    ],
-   "answer": "Glycyrrhizin",
-   "explanation": "triterpene 배당체 → aglycone glycyrrhetinic acid\n\n보기 풀이\n• Glycyrrhizin ✔ → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   "answer": "Scrophulariaceae",
+   "explanation": "현삼과 — 지황·숙지황·현삼\n\n보기 풀이\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Polygalaceae → 원지과 — 세네가·원지\n• Scrophulariaceae ✔ → 현삼과 — 지황·숙지황·현삼\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Menispermaceae → 방기과 — 칼룸바·방기\n\n핵심: 현삼 = 현삼과 Scrophulariaceae",
    "id": 4
   },
   {
-   "question": "[25-2 55번 · 반대 방향] glycyrrhizin(감미 triterpene 배당체)을 가진 생약은?",
+   "question": "[25-2 86번 · 대황 기원] 다음 중 금문대황(약전 대황)의 기원식물인 것은?",
    "choices": [
-    "황기",
-    "갈근",
-    "감초",
-    "길경",
-    "원지"
+    "Polygonum multiflorum",
+    "Rumex crispus",
+    "Rheum undulatum",
+    "Rheum rhaponticum",
+    "Rheum palmatum"
    ],
-   "answer": "감초",
-   "explanation": "콩과\n\n보기 풀이\n• 황기 → 콩과\n• 갈근 → 콩과\n• 감초 ✔ → 콩과\n• 길경 → 초롱꽃과\n• 원지 → 원지과\n\n핵심: 감초(콩과) = glycyrrhizin → 가성 알도스테론증",
+   "answer": "Rheum palmatum",
+   "explanation": "Rheum palmatum — 장엽대황\n\n보기 풀이\n• Polygonum multiflorum → Polygonum multiflorum — 하수오\n• Rumex crispus → Rumex crispus — 소리쟁이 ⓘ\n• Rheum undulatum → Rheum undulatum — 토대황계 ⓘ\n• Rheum rhaponticum → Rheum rhaponticum — 토대황계 — rhaponticin\n• Rheum palmatum ✔ → Rheum palmatum — 장엽대황\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 금문대황 = R. palmatum(장엽)·R. officinale(약용)·R. coreanum(장군풀) / 토대황 = R. rhaponticum(rhaponticin)",
    "id": 5
   },
   {
-   "question": "[25-2 56번 · phthalide] 천궁·일당귀·중국당귀 공통 phthalide은?",
+   "question": "[25-2 86번 · 대황 기원] 다음 중 금문대황(약전 대황)의 기원식물인 것은?",
    "choices": [
-    "decursin",
-    "cnidilide",
-    "psoralen",
-    "ligustilide",
-    "falcarindiol"
+    "Rheum coreanum",
+    "Rheum rhaponticum",
+    "Rheum undulatum",
+    "Polygonum multiflorum"
    ],
-   "answer": "ligustilide",
-   "explanation": "phthalide\n\n보기 풀이\n• decursin → coumarin\n• cnidilide → phthalide\n• psoralen → coumarin\n• ligustilide ✔ → phthalide\n• falcarindiol → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
+   "answer": "Rheum coreanum",
+   "explanation": "Rheum coreanum — 장군풀(한국대황)\n\n보기 풀이\n• Rheum coreanum ✔ → Rheum coreanum — 장군풀(한국대황)\n• Rheum rhaponticum → Rheum rhaponticum — 토대황계 — rhaponticin\n• Rheum undulatum → Rheum undulatum — 토대황계 ⓘ\n• Polygonum multiflorum → Polygonum multiflorum — 하수오\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 금문대황 = R. palmatum(장엽)·R. officinale(약용)·R. coreanum(장군풀) / 토대황 = R. rhaponticum(rhaponticin)",
    "id": 6
   },
   {
-   "question": "[25-2 56번 · phthalide] 보골지·백지의 furanocoumarin(광감작)은?",
+   "question": "[25-2 86번 · 대황 기원] 다음 중 금문대황(약전 대황)의 기원식물인 것은?",
    "choices": [
-    "decursin",
-    "cnidilide",
-    "psoralen",
-    "ligustilide",
-    "falcarindiol"
+    "Polygonum multiflorum",
+    "Rumex crispus",
+    "Rheum rhaponticum",
+    "Rheum officinale"
    ],
-   "answer": "psoralen",
-   "explanation": "coumarin\n\n보기 풀이\n• decursin → coumarin\n• cnidilide → phthalide\n• psoralen ✔ → coumarin\n• ligustilide → phthalide\n• falcarindiol → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
+   "answer": "Rheum officinale",
+   "explanation": "Rheum officinale — 약용대황\n\n보기 풀이\n• Polygonum multiflorum → Polygonum multiflorum — 하수오\n• Rumex crispus → Rumex crispus — 소리쟁이 ⓘ\n• Rheum rhaponticum → Rheum rhaponticum — 토대황계 — rhaponticin\n• Rheum officinale ✔ → Rheum officinale — 약용대황\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 금문대황 = R. palmatum(장엽)·R. officinale(약용)·R. coreanum(장군풀) / 토대황 = R. rhaponticum(rhaponticin)",
    "id": 7
   },
   {
-   "question": "[25-2 56번 · phthalide] 천궁의 phthalide(이름이 Cnidium에서 옴)은?",
+   "question": "[25-2 86번 · 대황 기원] Rheum rhaponticum(토대황계)을 금문대황과 구별하는 성분은?",
    "choices": [
-    "decursin",
-    "cnidilide",
-    "psoralen",
-    "ligustilide",
-    "falcarindiol"
+    "rhaponticin",
+    "sennoside A",
+    "emodin",
+    "rhein anthrone",
+    "catechin"
    ],
-   "answer": "cnidilide",
-   "explanation": "phthalide\n\n보기 풀이\n• decursin → coumarin\n• cnidilide ✔ → phthalide\n• psoralen → coumarin\n• ligustilide → phthalide\n• falcarindiol → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
+   "answer": "rhaponticin",
+   "explanation": "stilbene 배당체 — 토대황계에만\n\n보기 풀이\n• rhaponticin ✔ → stilbene 배당체 — 토대황계에만\n• sennoside A → 금문대황 사하 주성분\n• emodin → 대황류 공통 anthraquinone\n• rhein anthrone → 신선 대황 복통 성분\n• catechin → 대황 tannin\n\n핵심: 금문대황 = R. palmatum·R. officinale·R. coreanum / 토대황 = R. rhaponticum(rhaponticin)",
    "id": 8
   },
   {
-   "question": "[25-2 56번 · 반대 방향] cnidilide·ligustilide(phthalide)를 함께 가진 생약은?",
+   "question": "[25-2 87번 · 성상] 맛이 단 콩과 뿌리인 생약은?",
    "choices": [
-    "천궁",
-    "백지",
-    "해방풍",
-    "방풍",
-    "시호"
+    "Scutellariae Radix",
+    "Coptidis Rhizoma",
+    "Phellodendri Cortex",
+    "Astragali Radix",
+    "Sophorae Radix"
    ],
-   "answer": "천궁",
-   "explanation": "산형과\n\n보기 풀이\n• 천궁 ✔ → 산형과\n• 백지 → 산형과\n• 해방풍 → 산형과\n• 방풍 → 산형과\n• 시호 → 산형과\n\n핵심: 천궁 = phthalide(ligustilide·cnidilide)",
+   "answer": "Astragali Radix",
+   "explanation": "황기\n\n보기 풀이\n• Scutellariae Radix → 황금 — baicalin\n• Coptidis Rhizoma → 황련\n• Phellodendri Cortex → 황백\n• Astragali Radix ✔ → 황기\n• Sophorae Radix → 고삼\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
    "id": 9
   },
   {
-   "question": "[25-2 57번 · 법제] 지황을 술과 함께 찌고 말리기를 반복으로 법제하는 것은?",
+   "question": "[25-2 87번 · 성상] berberine을 가진 노란 나무껍질(수피) ⓘ인 생약은?",
    "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
+    "Scutellariae Radix",
+    "Coptidis Rhizoma",
+    "Phellodendri Cortex",
+    "Astragali Radix",
+    "Sophorae Radix"
    ],
-   "answer": "숙지황",
-   "explanation": "5-HMF 생성\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 → 산형과\n• 숙지황 ✔ → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "Phellodendri Cortex",
+   "explanation": "황백\n\n보기 풀이\n• Scutellariae Radix → 황금 — baicalin\n• Coptidis Rhizoma → 황련\n• Phellodendri Cortex ✔ → 황백\n• Astragali Radix → 황기\n• Sophorae Radix → 고삼\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
    "id": 10
   },
   {
-   "question": "[25-2 57번 · 법제] 감초·검은콩과 함께 5시간 이상 끓임으로 법제하는 것은?",
+   "question": "[25-2 87번 · 성상] 오래되면 뿌리 가운데가 썩어 비는 것(고금 枯芩)인 생약은?",
    "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
+    "Scutellariae Radix",
+    "Coptidis Rhizoma",
+    "Phellodendri Cortex",
+    "Astragali Radix",
+    "Sophorae Radix"
    ],
-   "answer": "오두",
-   "explanation": "모근\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 ✔ → 모근\n• 천궁 → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "Scutellariae Radix",
+   "explanation": "황금 — baicalin\n\n보기 풀이\n• Scutellariae Radix ✔ → 황금 — baicalin\n• Coptidis Rhizoma → 황련\n• Phellodendri Cortex → 황백\n• Astragali Radix → 황기\n• Sophorae Radix → 고삼\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
    "id": 11
   },
   {
-   "question": "[25-2 57번 · 법제] 끓는 물에 데침으로 법제하는 것은?",
+   "question": "[25-2 87번 · 성상] 이름처럼 매우 쓴 콩과 뿌리(matrine)인 생약은?",
    "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
+    "Scutellariae Radix",
+    "Coptidis Rhizoma",
+    "Phellodendri Cortex",
+    "Astragali Radix",
+    "Sophorae Radix"
    ],
-   "answer": "천궁",
-   "explanation": "산형과\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 ✔ → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "Sophorae Radix",
+   "explanation": "고삼\n\n보기 풀이\n• Scutellariae Radix → 황금 — baicalin\n• Coptidis Rhizoma → 황련\n• Phellodendri Cortex → 황백\n• Astragali Radix → 황기\n• Sophorae Radix ✔ → 고삼\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
    "id": 12
   },
   {
-   "question": "[25-2 57번 · 법제] 석회수에 담갔다 햇빛에 말림·생강 법제로 법제하는 것은?",
+   "question": "[25-2 87번 · 성상] 다음 중 Coptidis Rhizoma에 대한 설명으로 옳은 것은?",
    "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
+    "오래되면 뿌리 가운데가 썩어 비는 것(고금 枯芩)",
+    "berberine으로 매우 쓰고 노란 근경",
+    "berberine을 가진 노란 나무껍질(수피) ⓘ",
+    "맛이 단 콩과 뿌리",
+    "이름처럼 매우 쓴 콩과 뿌리(matrine)"
    ],
-   "answer": "반하",
-   "explanation": "독성(아린 맛) 제거\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 ✔ → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "berberine으로 매우 쓰고 노란 근경",
+   "explanation": "Coptidis Rhizoma — 황련\n\n보기 풀이\n• 오래되면 뿌리 가운데가 썩어 비는 것(고금 枯芩) → Scutellariae Radix — 황금 — baicalin\n• berberine으로 매우 쓰고 노란 근경 ✔ → Coptidis Rhizoma — 황련\n• berberine을 가진 노란 나무껍질(수피) ⓘ → Phellodendri Cortex — 황백\n• 맛이 단 콩과 뿌리 → Astragali Radix — 황기\n• 이름처럼 매우 쓴 콩과 뿌리(matrine) → Sophorae Radix — 고삼\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
    "id": 13
   },
   {
-   "question": "[25-2 57번 · 법제] 소금물에 장시간 담가 법제로 법제하는 것은?",
+   "question": "[25-2 87번 · 성상] 황금의 과명으로 옳은 것은?",
    "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
+    "Leguminosae",
+    "Labiatae",
+    "Rutaceae",
+    "Menispermaceae",
+    "Flacourtiaceae"
    ],
-   "answer": "부자",
-   "explanation": "aconitine → aconine\n\n보기 풀이\n• 부자 ✔ → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "Labiatae",
+   "explanation": "꿀풀과 — 단삼·한속단·황금\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Labiatae ✔ → 꿀풀과 — 단삼·한속단·황금\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Flacourtiaceae → 이나무과 — 대풍자\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 황금 = 꿀풀과 Labiatae",
    "id": 14
   },
   {
-   "question": "[25-2 57번 · 법제] 다음 중 숙지황에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 89번 · 부자·오두] 한방에서 양기 보충(회양)에 쓰는 것은?",
    "choices": [
-    "소금물에 장시간 담가 법제",
-    "석회수에 담갔다 햇빛에 말림·생강 법제",
-    "감초·검은콩과 함께 5시간 이상 끓임",
-    "끓는 물에 데침",
-    "지황을 술과 함께 찌고 말리기를 반복"
+    "부자",
+    "천오",
+    "초오",
+    "백부자",
+    "반하"
    ],
-   "answer": "지황을 술과 함께 찌고 말리기를 반복",
-   "explanation": "숙지황 — 5-HMF 생성\n\n보기 풀이\n• 소금물에 장시간 담가 법제 → 부자 — aconitine → aconine\n• 석회수에 담갔다 햇빛에 말림·생강 법제 → 반하 — 독성(아린 맛) 제거\n• 감초·검은콩과 함께 5시간 이상 끓임 → 오두 — 모근\n• 끓는 물에 데침 → 천궁 — 산형과\n• 지황을 술과 함께 찌고 말리기를 반복 ✔ → 숙지황 — 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "부자",
+   "explanation": "Aconiti Lateralis Radix Preparata — 자근, 소금 법제, 양기 보충\n\n보기 풀이\n• 부자 ✔ → Aconiti Lateralis Radix Preparata — 자근, 소금 법제, 양기 보충\n• 천오 → Aconiti Tuber(오두) — 모근, 감초·검은콩 법제, 찬 기운 통증\n• 초오 → Aconiti Ciliare Tuber — 놋젓가락나물 등\n• 백부자 → Typhonium(천남성과) — 이름만 비슷 ⓘ\n• 반하 → 천남성과 — 생강 법제\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 = 양기 보충 / 오두 = 찬 기운 통증·저림",
    "id": 15
   },
   {
-   "question": "[25-2 57번 · 법제] 다음 중 오두에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 89번 · 부자·오두] 찬 기운으로 인한 통증·저림에 쓰는 것은?",
    "choices": [
-    "소금물에 장시간 담가 법제",
-    "석회수에 담갔다 햇빛에 말림·생강 법제",
-    "감초·검은콩과 함께 5시간 이상 끓임",
-    "끓는 물에 데침",
-    "지황을 술과 함께 찌고 말리기를 반복"
+    "부자",
+    "천오",
+    "초오",
+    "백부자",
+    "반하"
    ],
-   "answer": "감초·검은콩과 함께 5시간 이상 끓임",
-   "explanation": "오두 — 모근\n\n보기 풀이\n• 소금물에 장시간 담가 법제 → 부자 — aconitine → aconine\n• 석회수에 담갔다 햇빛에 말림·생강 법제 → 반하 — 독성(아린 맛) 제거\n• 감초·검은콩과 함께 5시간 이상 끓임 ✔ → 오두 — 모근\n• 끓는 물에 데침 → 천궁 — 산형과\n• 지황을 술과 함께 찌고 말리기를 반복 → 숙지황 — 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "천오",
+   "explanation": "Aconiti Tuber(오두) — 모근, 감초·검은콩 법제, 찬 기운 통증\n\n보기 풀이\n• 부자 → Aconiti Lateralis Radix Preparata — 자근, 소금 법제, 양기 보충\n• 천오 ✔ → Aconiti Tuber(오두) — 모근, 감초·검은콩 법제, 찬 기운 통증\n• 초오 → Aconiti Ciliare Tuber — 놋젓가락나물 등\n• 백부자 → Typhonium(천남성과) — 이름만 비슷 ⓘ\n• 반하 → 천남성과 — 생강 법제\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 = 양기 보충 / 오두 = 찬 기운 통증·저림",
    "id": 16
   },
   {
-   "question": "[25-2 57번 · 법제] 다음 중 천궁에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 89번 · 부자·오두] 원뿌리(모근)를 쓰는 것은?",
    "choices": [
-    "소금물에 장시간 담가 법제",
-    "석회수에 담갔다 햇빛에 말림·생강 법제",
-    "감초·검은콩과 함께 5시간 이상 끓임",
-    "끓는 물에 데침",
-    "지황을 술과 함께 찌고 말리기를 반복"
+    "부자",
+    "천오",
+    "초오",
+    "백부자",
+    "반하"
    ],
-   "answer": "끓는 물에 데침",
-   "explanation": "천궁 — 산형과\n\n보기 풀이\n• 소금물에 장시간 담가 법제 → 부자 — aconitine → aconine\n• 석회수에 담갔다 햇빛에 말림·생강 법제 → 반하 — 독성(아린 맛) 제거\n• 감초·검은콩과 함께 5시간 이상 끓임 → 오두 — 모근\n• 끓는 물에 데침 ✔ → 천궁 — 산형과\n• 지황을 술과 함께 찌고 말리기를 반복 → 숙지황 — 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "천오",
+   "explanation": "Aconiti Tuber(오두) — 모근, 감초·검은콩 법제, 찬 기운 통증\n\n보기 풀이\n• 부자 → Aconiti Lateralis Radix Preparata — 자근, 소금 법제, 양기 보충\n• 천오 ✔ → Aconiti Tuber(오두) — 모근, 감초·검은콩 법제, 찬 기운 통증\n• 초오 → Aconiti Ciliare Tuber — 놋젓가락나물 등\n• 백부자 → Typhonium(천남성과) — 이름만 비슷 ⓘ\n• 반하 → 천남성과 — 생강 법제\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 = 자근(곁뿌리) / 오두 = 모근(원뿌리)",
    "id": 17
   },
   {
-   "question": "[25-2 57번 · 법제] 다음 중 부자에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 89번 · 부자·오두] 감초·검은콩과 함께 5시간 이상 끓여 법제하는 것은?",
    "choices": [
-    "소금물에 장시간 담가 법제",
-    "석회수에 담갔다 햇빛에 말림·생강 법제",
-    "감초·검은콩과 함께 5시간 이상 끓임",
-    "끓는 물에 데침",
-    "지황을 술과 함께 찌고 말리기를 반복"
+    "부자",
+    "천오",
+    "초오",
+    "백부자",
+    "반하"
    ],
-   "answer": "소금물에 장시간 담가 법제",
-   "explanation": "부자 — aconitine → aconine\n\n보기 풀이\n• 소금물에 장시간 담가 법제 ✔ → 부자 — aconitine → aconine\n• 석회수에 담갔다 햇빛에 말림·생강 법제 → 반하 — 독성(아린 맛) 제거\n• 감초·검은콩과 함께 5시간 이상 끓임 → 오두 — 모근\n• 끓는 물에 데침 → 천궁 — 산형과\n• 지황을 술과 함께 찌고 말리기를 반복 → 숙지황 — 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "천오",
+   "explanation": "Aconiti Tuber(오두) — 모근, 감초·검은콩 법제, 찬 기운 통증\n\n보기 풀이\n• 부자 → Aconiti Lateralis Radix Preparata — 자근, 소금 법제, 양기 보충\n• 천오 ✔ → Aconiti Tuber(오두) — 모근, 감초·검은콩 법제, 찬 기운 통증\n• 초오 → Aconiti Ciliare Tuber — 놋젓가락나물 등\n• 백부자 → Typhonium(천남성과) — 이름만 비슷 ⓘ\n• 반하 → 천남성과 — 생강 법제\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 부자 = 소금 법제(염부자) / 오두 = 감초 + 검은콩 끓임 (교재: 부자도 포부자는 감초·검은콩과 삶지만 족보 기준은 오두)",
    "id": 18
   },
   {
-   "question": "[25-2 57번 · 법제] 다음 중 반하에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 89번 · 부자·오두] aconitine 중독의 사망 원인은?",
    "choices": [
-    "소금물에 장시간 담가 법제",
-    "석회수에 담갔다 햇빛에 말림·생강 법제",
-    "감초·검은콩과 함께 5시간 이상 끓임",
-    "끓는 물에 데침",
-    "지황을 술과 함께 찌고 말리기를 반복"
+    "심한 부정맥",
+    "호흡근 경련·질식",
+    "신장독성",
+    "간독성",
+    "저혈당"
    ],
-   "answer": "석회수에 담갔다 햇빛에 말림·생강 법제",
-   "explanation": "반하 — 독성(아린 맛) 제거\n\n보기 풀이\n• 소금물에 장시간 담가 법제 → 부자 — aconitine → aconine\n• 석회수에 담갔다 햇빛에 말림·생강 법제 ✔ → 반하 — 독성(아린 맛) 제거\n• 감초·검은콩과 함께 5시간 이상 끓임 → 오두 — 모근\n• 끓는 물에 데침 → 천궁 — 산형과\n• 지황을 술과 함께 찌고 말리기를 반복 → 숙지황 — 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "심한 부정맥",
+   "explanation": "Na⁺ 채널 열림 유지 → A-V node 부정맥\n\n보기 풀이\n• 심한 부정맥 ✔ → Na⁺ 채널 열림 유지 → A-V node 부정맥\n• 호흡근 경련·질식 → strychnine\n• 신장독성 → aristolochic acid\n• 간독성 → 범위 생약 대표 아님\n• 저혈당 → 해당 없음\n\n핵심: aconitine = Na⁺ 채널 → 부정맥 사망 / 부자·천오·초오 모두 Mayer 시액(alkaloid) 침전",
    "id": 19
   },
   {
-   "question": "[25-2 58~65번 · 확인시험] Sanguisorbae Radix(지유)의 확인시험법은?",
+   "question": "[25-2 89번 · 부자·오두] 부자·천오·초오에 공통으로 쓸 수 있는 확인 시약은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
+    "Mayer 시액",
     "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Liebermann-Burchard 반응",
+    "Snelling 반응",
+    "FeCl₃ 정색반응"
    ],
-   "answer": "FeCl₃ 정색반응",
-   "explanation": "phenol·tannin 검출(청자색) — 작약·지유\n\n보기 풀이\n• Liebermann-Burchard 반응 → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 ✔ → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Mayer 시액",
+   "explanation": "alkaloid → 침전\n\n보기 풀이\n• Mayer 시액 ✔ → alkaloid → 침전\n• Bornträger 반응 → anthraquinone\n• Liebermann-Burchard 반응 → saponin·sterol\n• Snelling 반응 → emetine(토근)\n• FeCl₃ 정색반응 → phenol·tannin\n\n핵심: aconitine = Na⁺ 채널 → 부정맥 사망 / 부자·천오·초오 모두 Mayer 시액(alkaloid) 침전",
    "id": 20
   }
  ]

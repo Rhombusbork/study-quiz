@@ -1,7 +1,7 @@
 {
  "deckId": "pharmacognosy-exv-exv-24-1-01",
  "subject": "생약학 족보 개념화",
- "title": "2024-1 기말 개념화 01 · 1~8번 (20문항)",
+ "title": "2024-1 기말 개념화 01 · 1~9번 (20문항)",
  "questions": [
   {
    "question": "[24-1 1번 · 출발 아미노산] indole 알칼로이드(reserpine·strychnine)의 출발 아미노산은?",
@@ -160,19 +160,6 @@
    "id": 12
   },
   {
-   "question": "[24-1 4번 · 고삼] 고삼(苦參)의 '苦'가 가리키는 효능은?",
-   "choices": [
-    "고미건위",
-    "진해",
-    "거담",
-    "강장",
-    "사하"
-   ],
-   "answer": "고미건위",
-   "explanation": "쓴맛 → 위액 분비 → 건위\n\n보기 풀이\n• 고미건위 ✔ → 쓴맛 → 위액 분비 → 건위\n• 진해 → 백부근·절패모\n• 거담 → 길경·원지·세네가\n• 강장 → 인삼·황기\n• 사하 → 대황\n\n핵심: 고삼 = 쓴맛 → 고미건위 (진해·거담 아님)",
-   "id": 13
-  },
-  {
    "question": "[24-1 7번 · 세네가] 지황의 iridoid 배당체에 해당하는 성분은?",
    "choices": [
     "p-methoxycinnamic acid",
@@ -183,7 +170,7 @@
    ],
    "answer": "catalpol",
    "explanation": "현삼과\n\n보기 풀이\n• p-methoxycinnamic acid → 세네가 aromatic acid(현삼에도 있음)\n• senegin → 세네가 사포닌\n• gentianine → 용담과\n• platycodin D → 초롱꽃과\n• catalpol ✔ → 현삼과\n\n핵심: 세네가 UV 317 nm = p-methoxycinnamic acid / 세네가 거담 = senegin",
-   "id": 14
+   "id": 13
   },
   {
    "question": "[24-1 7번 · 세네가] 세네가의 자극성 거담 triterpene saponin에 해당하는 성분은?",
@@ -196,7 +183,7 @@
    ],
    "answer": "senegin",
    "explanation": "세네가 사포닌\n\n보기 풀이\n• p-methoxycinnamic acid → 세네가 aromatic acid(현삼에도 있음)\n• senegin ✔ → 세네가 사포닌\n• gentianine → 용담과\n• platycodin D → 초롱꽃과\n• catalpol → 현삼과\n\n핵심: 세네가 UV 317 nm = p-methoxycinnamic acid / 세네가 거담 = senegin",
-   "id": 15
+   "id": 14
   },
   {
    "question": "[24-1 7번 · 세네가] 용담·진교의 알칼로이드에 해당하는 성분은?",
@@ -209,20 +196,7 @@
    ],
    "answer": "gentianine",
    "explanation": "용담과\n\n보기 풀이\n• p-methoxycinnamic acid → 세네가 aromatic acid(현삼에도 있음)\n• senegin → 세네가 사포닌\n• gentianine ✔ → 용담과\n• platycodin D → 초롱꽃과\n• catalpol → 현삼과\n\n핵심: 세네가 UV 317 nm = p-methoxycinnamic acid / 세네가 거담 = senegin",
-   "id": 16
-  },
-  {
-   "question": "[24-1 7번 · 세네가] 길경의 거담 saponin에 해당하는 성분은?",
-   "choices": [
-    "p-methoxycinnamic acid",
-    "senegin",
-    "gentianine",
-    "platycodin D",
-    "catalpol"
-   ],
-   "answer": "platycodin D",
-   "explanation": "초롱꽃과\n\n보기 풀이\n• p-methoxycinnamic acid → 세네가 aromatic acid(현삼에도 있음)\n• senegin → 세네가 사포닌\n• gentianine → 용담과\n• platycodin D ✔ → 초롱꽃과\n• catalpol → 현삼과\n\n핵심: 세네가 UV 317 nm = p-methoxycinnamic acid / 세네가 거담 = senegin",
-   "id": 17
+   "id": 15
   },
   {
    "question": "[24-1 7번 · 세네가] 세네가 물 추출액이 317 nm에서 흡수 극대를 보이는 원인에 해당하는 성분은?",
@@ -235,7 +209,7 @@
    ],
    "answer": "p-methoxycinnamic acid",
    "explanation": "세네가 aromatic acid(현삼에도 있음)\n\n보기 풀이\n• p-methoxycinnamic acid ✔ → 세네가 aromatic acid(현삼에도 있음)\n• senegin → 세네가 사포닌\n• gentianine → 용담과\n• platycodin D → 초롱꽃과\n• catalpol → 현삼과\n\n핵심: 세네가 UV 317 nm = p-methoxycinnamic acid / 세네가 거담 = senegin",
-   "id": 18
+   "id": 16
   },
   {
    "question": "[24-1 8번 · 부자] 다음 중 부자의 약리작용인 것은?",
@@ -248,7 +222,7 @@
    ],
    "answer": "혈당강하",
    "explanation": "혈당강하 — 교재 약리\n\n보기 풀이\n• 진해 → 진해 — 백부근\n• 혈당강하 ✔ → 혈당강하 — 교재 약리\n• 사하 → 사하 — 대황\n• 해열 → 해열 — 부자는 몸을 덥히는 약 — 해열 아님\n• 구충 → 구충 — 빈랑자·비자\n\n핵심: 부자 = 강심·진통·항염증·혈당강하, 몸을 덥히는 약 → 해열 ✗",
-   "id": 19
+   "id": 17
   },
   {
    "question": "[24-1 8번 · 부자] 다음 중 부자의 약리작용인 것은?",
@@ -261,6 +235,32 @@
    ],
    "answer": "진통",
    "explanation": "진통 — mesaconitine > aconitine > hypaconitine\n\n보기 풀이\n• 진통 ✔ → 진통 — mesaconitine > aconitine > hypaconitine\n• 구충 → 구충 — 빈랑자·비자\n• 지혈 → 지혈 — 지유·삼칠\n• 진해 → 진해 — 백부근\n• 사하 → 사하 — 대황\n\n핵심: 부자 = 강심·진통·항염증·혈당강하, 몸을 덥히는 약 → 해열 ✗",
+   "id": 18
+  },
+  {
+   "question": "[24-1 8번 · 부자] 다음 중 부자의 약리작용인 것은?",
+   "choices": [
+    "항염증",
+    "진해",
+    "사하",
+    "지혈",
+    "해열"
+   ],
+   "answer": "항염증",
+   "explanation": "항염증 — aconitine류·ignavine\n\n보기 풀이\n• 항염증 ✔ → 항염증 — aconitine류·ignavine\n• 진해 → 진해 — 백부근\n• 사하 → 사하 — 대황\n• 지혈 → 지혈 — 지유·삼칠\n• 해열 → 해열 — 부자는 몸을 덥히는 약 — 해열 아님\n\n핵심: 부자 = 강심·진통·항염증·혈당강하, 몸을 덥히는 약 → 해열 ✗",
+   "id": 19
+  },
+  {
+   "question": "[24-1 9번 · 시호] 다음 중 시호의 약리작용인 것은?",
+   "choices": [
+    "사하",
+    "해열",
+    "강심",
+    "구충",
+    "지혈"
+   ],
+   "answer": "해열",
+   "explanation": "해열 — 발열중추 억제\n\n보기 풀이\n• 사하 → 사하 — 대황\n• 해열 ✔ → 해열 — 발열중추 억제\n• 강심 → 강심 — 부자\n• 구충 → 구충 — 빈랑자\n• 지혈 → 지혈 — 지유\n\n핵심: 시호 = saikosaponin → 해열·진정진통·항염증·간보호, bupleuran → 항궤양",
    "id": 20
   }
  ]

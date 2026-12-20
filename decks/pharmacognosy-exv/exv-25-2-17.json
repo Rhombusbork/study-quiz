@@ -1,266 +1,266 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-17",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 17 · 32~35번 (20문항)",
+ "title": "2025-2 기말 개념화 17 · 40~45번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 32번 · 현호색] 현호색 tetrahydropalmatine의 주된 작용은?",
+   "question": "[25-2 40번 · 과명] 울금의 과명으로 옳은 것은?",
    "choices": [
-    "진통·진정",
-    "사하",
-    "강심",
-    "구충",
-    "발한"
+    "Ranunculaceae",
+    "Linaceae",
+    "Amaranthaceae",
+    "Zingiberaceae",
+    "Dipsacaceae"
    ],
-   "answer": "진통·진정",
-   "explanation": "현호색 = 월경통·위통 진통\n\n보기 풀이\n• 진통·진정 ✔ → 현호색 = 월경통·위통 진통\n• 사하 → 대황·파두\n• 강심 → 부자 higenamine\n• 구충 → 빈랑자·비자\n• 발한 → 생강·마황 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 현호색 = corydaline·tetrahydropalmatine → 진통·진정",
+   "answer": "Zingiberaceae",
+   "explanation": "생강과 — 울금·건강·생강·아출\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Linaceae → 아마과 — 아마인\n• Amaranthaceae → 비름과 — 우슬\n• Zingiberaceae ✔ → 생강과 — 울금·건강·생강·아출\n• Dipsacaceae → 산토끼꽃과 — 속단\n\n핵심: 울금 = 생강과 Zingiberaceae",
    "id": 1
   },
   {
-   "question": "[25-2 33번 · 육두구] 육두구의 구풍·건위·항염증 성분과 이성질체 관계인 향료 성분 ⓘ은?",
+   "question": "[25-2 40번 · 과명] 지황의 과명으로 옳은 것은?",
    "choices": [
-    "myristicin",
-    "eugenol",
-    "isoeugenol",
-    "linalool",
-    "borneol"
+    "Liliaceae",
+    "Zingiberaceae",
+    "Labiatae",
+    "Caryophyllaceae",
+    "Scrophulariaceae"
    ],
-   "answer": "isoeugenol",
-   "explanation": "eugenol의 이성질체\n\n보기 풀이\n• myristicin → 환각\n• eugenol → 환각 아님\n• isoeugenol ✔ → eugenol의 이성질체\n• linalool → 향 성분\n• borneol → 길초근과 연결\n\n핵심: 육두구: myristicin(환각) / eugenol(구풍·건위·항염증)",
+   "answer": "Scrophulariaceae",
+   "explanation": "현삼과 — 지황·숙지황·현삼\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Zingiberaceae → 생강과 — 울금·건강·생강·아출\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Caryophyllaceae → 석죽과 — 은시호\n• Scrophulariaceae ✔ → 현삼과 — 지황·숙지황·현삼\n\n핵심: 지황 = 현삼과 Scrophulariaceae",
    "id": 2
   },
   {
-   "question": "[25-2 33번 · 육두구] 용뇌의 monoterpene 알코올로, 길초근 bornyl ester의 알코올 부분은?",
+   "question": "[25-2 40번 · 과명] 토복령의 과명으로 옳은 것은?",
    "choices": [
-    "myristicin",
-    "eugenol",
-    "isoeugenol",
-    "linalool",
-    "borneol"
+    "Scrophulariaceae",
+    "Zingiberaceae",
+    "Rosaceae",
+    "Flacourtiaceae",
+    "Liliaceae"
    ],
-   "answer": "borneol",
-   "explanation": "길초근과 연결\n\n보기 풀이\n• myristicin → 환각\n• eugenol → 환각 아님\n• isoeugenol → eugenol의 이성질체\n• linalool → 향 성분\n• borneol ✔ → 길초근과 연결\n\n핵심: 육두구: myristicin(환각) / eugenol(구풍·건위·항염증)",
+   "answer": "Liliaceae",
+   "explanation": "백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n보기 풀이\n• Scrophulariaceae → 현삼과 — 지황·숙지황·현삼\n• Zingiberaceae → 생강과 — 울금·건강·생강·아출\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Flacourtiaceae → 이나무과 — 대풍자\n• Liliaceae ✔ → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n핵심: 토복령 = 백합과 Liliaceae",
    "id": 3
   },
   {
-   "question": "[25-2 33번 · 육두구] 라벤더 등에 있는 monoterpene 알코올 ⓘ은?",
+   "question": "[25-2 41번 · 대풍자] arecoline을 가진 생약은?",
    "choices": [
-    "myristicin",
-    "eugenol",
-    "isoeugenol",
-    "linalool",
-    "borneol"
+    "대풍자",
+    "육두구",
+    "빈랑자",
+    "의이인",
+    "아마인"
    ],
-   "answer": "linalool",
-   "explanation": "향 성분\n\n보기 풀이\n• myristicin → 환각\n• eugenol → 환각 아님\n• isoeugenol → eugenol의 이성질체\n• linalool ✔ → 향 성분\n• borneol → 길초근과 연결\n\n핵심: 육두구: myristicin(환각) / eugenol(구풍·건위·항염증)",
+   "answer": "빈랑자",
+   "explanation": "구충·부교감 흥분\n\n보기 풀이\n• 대풍자 → cyclopentenyl 지방산 → 한센병\n• 육두구 → 환각\n• 빈랑자 ✔ → 구충·부교감 흥분\n• 의이인 → 항암\n• 아마인 → 청산배당체\n\n핵심: 대풍자 = cyclopentenyl 지방산(hydnocarpic·chaulmoogric·gorlic) → 한센병",
    "id": 4
   },
   {
-   "question": "[25-2 34번 · 약리] 카라발두의 약리작용으로 옳은 것은?",
+   "question": "[25-2 41번 · 대풍자] hydnocarpic·chaulmoogric acid을 가진 생약은?",
    "choices": [
-    "자궁수축 억제작용",
-    "교감신경 억제작용",
-    "부교감신경 흥분작용",
-    "강심작용",
-    "사하작용"
+    "대풍자",
+    "육두구",
+    "빈랑자",
+    "의이인",
+    "아마인"
    ],
-   "answer": "부교감신경 흥분작용",
-   "explanation": "physostigmine — AChE 억제\n\n보기 풀이\n• 자궁수축 억제작용 → 향부자 — 자궁 이완·위통 경감·항염·항말라리아\n• 교감신경 억제작용 → reserpine — catecholamine 고갈\n• 부교감신경 흥분작용 ✔ → physostigmine — AChE 억제\n• 강심작용 → higenamine\n• 사하작용 → sennoside\n\n핵심: 향부자 = 자궁수축 억제·위통/복통 경감·항염·항말라리아 (교감신경 억제 ✗)",
+   "answer": "대풍자",
+   "explanation": "cyclopentenyl 지방산 → 한센병\n\n보기 풀이\n• 대풍자 ✔ → cyclopentenyl 지방산 → 한센병\n• 육두구 → 환각\n• 빈랑자 → 구충·부교감 흥분\n• 의이인 → 항암\n• 아마인 → 청산배당체\n\n핵심: 대풍자 = cyclopentenyl 지방산(hydnocarpic·chaulmoogric·gorlic) → 한센병",
    "id": 5
   },
   {
-   "question": "[25-2 34번 · 약리] 향부자의 약리작용으로 옳은 것은?",
+   "question": "[25-2 41번 · 과명] 대풍자의 과명으로 옳은 것은?",
    "choices": [
-    "자궁수축 억제작용",
-    "교감신경 억제작용",
-    "부교감신경 흥분작용",
-    "강심작용",
-    "사하작용"
+    "Flacourtiaceae",
+    "Myristicaceae",
+    "Gramineae",
+    "Polygonaceae",
+    "Papaveraceae"
    ],
-   "answer": "자궁수축 억제작용",
-   "explanation": "향부자 — 자궁 이완·위통 경감·항염·항말라리아\n\n보기 풀이\n• 자궁수축 억제작용 ✔ → 향부자 — 자궁 이완·위통 경감·항염·항말라리아\n• 교감신경 억제작용 → reserpine — catecholamine 고갈\n• 부교감신경 흥분작용 → physostigmine — AChE 억제\n• 강심작용 → higenamine\n• 사하작용 → sennoside\n\n핵심: 향부자 = 자궁수축 억제·위통/복통 경감·항염·항말라리아 (교감신경 억제 ✗)",
+   "answer": "Flacourtiaceae",
+   "explanation": "이나무과 — 대풍자\n\n보기 풀이\n• Flacourtiaceae ✔ → 이나무과 — 대풍자\n• Myristicaceae → 육두구과 — 육두구\n• Gramineae → 벼과 — 노근·모근·의이인\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Papaveraceae → 양귀비과 — 현호색\n\n핵심: 대풍자 = 이나무과 Flacourtiaceae",
    "id": 6
   },
   {
-   "question": "[25-2 34번 · 약리] 대황의 약리작용으로 옳은 것은?",
+   "question": "[25-2 42~43번 · 기원식물] 기원식물이 Scutellaria baicalensis인 생약은?",
    "choices": [
-    "자궁수축 억제작용",
-    "교감신경 억제작용",
-    "부교감신경 흥분작용",
-    "강심작용",
-    "사하작용"
+    "반하",
+    "대산",
+    "황금",
+    "백출",
+    "여로"
    ],
-   "answer": "사하작용",
-   "explanation": "sennoside\n\n보기 풀이\n• 자궁수축 억제작용 → 향부자 — 자궁 이완·위통 경감·항염·항말라리아\n• 교감신경 억제작용 → reserpine — catecholamine 고갈\n• 부교감신경 흥분작용 → physostigmine — AChE 억제\n• 강심작용 → higenamine\n• 사하작용 ✔ → sennoside\n\n핵심: 향부자 = 자궁수축 억제·위통/복통 경감·항염·항말라리아 (교감신경 억제 ✗)",
+   "answer": "황금",
+   "explanation": "꿀풀과\n\n보기 풀이\n• 반하 → 천남성과\n• 대산 → 백합과(마늘)\n• 황금 ✔ → 꿀풀과\n• 백출 → 국화과(삽주) — A. macrocephala도 백출\n• 여로 → 백합과 — 살충\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 7
   },
   {
-   "question": "[25-2 34번 · 약리] 인도사목의 약리작용으로 옳은 것은?",
+   "question": "[25-2 42~43번 · 기원식물] 기원식물이 Atractylodes japonica인 생약은?",
    "choices": [
-    "자궁수축 억제작용",
-    "교감신경 억제작용",
-    "부교감신경 흥분작용",
-    "강심작용",
-    "사하작용"
+    "반하",
+    "대산",
+    "황금",
+    "백출",
+    "여로"
    ],
-   "answer": "교감신경 억제작용",
-   "explanation": "reserpine — catecholamine 고갈\n\n보기 풀이\n• 자궁수축 억제작용 → 향부자 — 자궁 이완·위통 경감·항염·항말라리아\n• 교감신경 억제작용 ✔ → reserpine — catecholamine 고갈\n• 부교감신경 흥분작용 → physostigmine — AChE 억제\n• 강심작용 → higenamine\n• 사하작용 → sennoside\n\n핵심: 향부자 = 자궁수축 억제·위통/복통 경감·항염·항말라리아 (교감신경 억제 ✗)",
+   "answer": "백출",
+   "explanation": "국화과(삽주) — A. macrocephala도 백출\n\n보기 풀이\n• 반하 → 천남성과\n• 대산 → 백합과(마늘)\n• 황금 → 꿀풀과\n• 백출 ✔ → 국화과(삽주) — A. macrocephala도 백출\n• 여로 → 백합과 — 살충\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 8
   },
   {
-   "question": "[25-2 34번 · 약리] 부자의 약리작용으로 옳은 것은?",
+   "question": "[25-2 42~43번 · 기원식물] 기원식물이 Pinellia ternata인 생약은?",
    "choices": [
-    "자궁수축 억제작용",
-    "교감신경 억제작용",
-    "부교감신경 흥분작용",
-    "강심작용",
-    "사하작용"
+    "반하",
+    "대산",
+    "황금",
+    "백출",
+    "여로"
    ],
-   "answer": "강심작용",
-   "explanation": "higenamine\n\n보기 풀이\n• 자궁수축 억제작용 → 향부자 — 자궁 이완·위통 경감·항염·항말라리아\n• 교감신경 억제작용 → reserpine — catecholamine 고갈\n• 부교감신경 흥분작용 → physostigmine — AChE 억제\n• 강심작용 ✔ → higenamine\n• 사하작용 → sennoside\n\n핵심: 향부자 = 자궁수축 억제·위통/복통 경감·항염·항말라리아 (교감신경 억제 ✗)",
+   "answer": "반하",
+   "explanation": "천남성과\n\n보기 풀이\n• 반하 ✔ → 천남성과\n• 대산 → 백합과(마늘)\n• 황금 → 꿀풀과\n• 백출 → 국화과(삽주) — A. macrocephala도 백출\n• 여로 → 백합과 — 살충\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 9
   },
   {
-   "question": "[25-2 34번 · 약리] '자궁수축 억제작용'에 해당하는 생약은?",
+   "question": "[25-2 42~43번 · 기원식물] 기원식물이 Veratrum nigrum인 생약은?",
    "choices": [
-    "향부자",
-    "인도사목",
-    "카라발두",
-    "부자",
-    "대황"
+    "반하",
+    "대산",
+    "황금",
+    "백출",
+    "여로"
    ],
-   "answer": "향부자",
-   "explanation": "자궁수축 억제작용 — 향부자 — 자궁 이완·위통 경감·항염·항말라리아\n\n보기 풀이\n• 향부자 ✔ → 자궁수축 억제작용 — 향부자 — 자궁 이완·위통 경감·항염·항말라리아\n• 인도사목 → 교감신경 억제작용 — reserpine — catecholamine 고갈\n• 카라발두 → 부교감신경 흥분작용 — physostigmine — AChE 억제\n• 부자 → 강심작용 — higenamine\n• 대황 → 사하작용 — sennoside\n\n핵심: 향부자 = 자궁수축 억제·위통/복통 경감·항염·항말라리아 (교감신경 억제 ✗)",
+   "answer": "여로",
+   "explanation": "백합과 — 살충\n\n보기 풀이\n• 반하 → 천남성과\n• 대산 → 백합과(마늘)\n• 황금 → 꿀풀과\n• 백출 → 국화과(삽주) — A. macrocephala도 백출\n• 여로 ✔ → 백합과 — 살충\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 10
   },
   {
-   "question": "[25-2 34번 · 약리] '부교감신경 흥분작용'에 해당하는 생약은?",
+   "question": "[25-2 42~43번 · 기원식물] 기원식물이 Allium sativum인 생약은?",
    "choices": [
-    "향부자",
-    "인도사목",
-    "카라발두",
-    "부자",
-    "대황"
+    "반하",
+    "대산",
+    "황금",
+    "백출",
+    "여로"
    ],
-   "answer": "카라발두",
-   "explanation": "부교감신경 흥분작용 — physostigmine — AChE 억제\n\n보기 풀이\n• 향부자 → 자궁수축 억제작용 — 향부자 — 자궁 이완·위통 경감·항염·항말라리아\n• 인도사목 → 교감신경 억제작용 — reserpine — catecholamine 고갈\n• 카라발두 ✔ → 부교감신경 흥분작용 — physostigmine — AChE 억제\n• 부자 → 강심작용 — higenamine\n• 대황 → 사하작용 — sennoside\n\n핵심: 향부자 = 자궁수축 억제·위통/복통 경감·항염·항말라리아 (교감신경 억제 ✗)",
+   "answer": "대산",
+   "explanation": "백합과(마늘)\n\n보기 풀이\n• 반하 → 천남성과\n• 대산 ✔ → 백합과(마늘)\n• 황금 → 꿀풀과\n• 백출 → 국화과(삽주) — A. macrocephala도 백출\n• 여로 → 백합과 — 살충\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 11
   },
   {
-   "question": "[25-2 34번 · 약리] '사하작용'에 해당하는 생약은?",
+   "question": "[25-2 42~43번 · 기원식물] 창출(Atractylodis Rhizoma)의 기원식물 2개로 옳은 것은?",
    "choices": [
-    "향부자",
-    "인도사목",
-    "카라발두",
-    "부자",
-    "대황"
+    "A. lancea · A. chinensis",
+    "A. japonica · A. macrocephala",
+    "A. lancea · A. japonica",
+    "A. chinensis · A. macrocephala",
+    "A. japonica · A. chinensis"
    ],
-   "answer": "대황",
-   "explanation": "사하작용 — sennoside\n\n보기 풀이\n• 향부자 → 자궁수축 억제작용 — 향부자 — 자궁 이완·위통 경감·항염·항말라리아\n• 인도사목 → 교감신경 억제작용 — reserpine — catecholamine 고갈\n• 카라발두 → 부교감신경 흥분작용 — physostigmine — AChE 억제\n• 부자 → 강심작용 — higenamine\n• 대황 ✔ → 사하작용 — sennoside\n\n핵심: 향부자 = 자궁수축 억제·위통/복통 경감·항염·항말라리아 (교감신경 억제 ✗)",
+   "answer": "A. lancea · A. chinensis",
+   "explanation": "모창출 · 북창출\n\n보기 풀이\n• A. lancea · A. chinensis ✔ → 모창출 · 북창출\n• A. japonica · A. macrocephala → 둘 다 백출\n• A. lancea · A. japonica → A. japonica는 백출(삽주)\n• A. chinensis · A. macrocephala → A. macrocephala는 백출\n• A. japonica · A. chinensis → A. japonica는 백출(삽주)\n\n핵심: 백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
    "id": 12
   },
   {
-   "question": "[25-2 34번 · 약리] '교감신경 억제작용'에 해당하는 생약은?",
+   "question": "[25-2 42~43번 · 과명] 여로의 과명으로 옳은 것은?",
    "choices": [
-    "향부자",
-    "인도사목",
-    "카라발두",
-    "부자",
-    "대황"
+    "Araceae",
+    "Liliaceae",
+    "Labiatae",
+    "Euphorbiaceae",
+    "Loganiaceae"
    ],
-   "answer": "인도사목",
-   "explanation": "교감신경 억제작용 — reserpine — catecholamine 고갈\n\n보기 풀이\n• 향부자 → 자궁수축 억제작용 — 향부자 — 자궁 이완·위통 경감·항염·항말라리아\n• 인도사목 ✔ → 교감신경 억제작용 — reserpine — catecholamine 고갈\n• 카라발두 → 부교감신경 흥분작용 — physostigmine — AChE 억제\n• 부자 → 강심작용 — higenamine\n• 대황 → 사하작용 — sennoside\n\n핵심: 향부자 = 자궁수축 억제·위통/복통 경감·항염·항말라리아 (교감신경 억제 ✗)",
+   "answer": "Liliaceae",
+   "explanation": "백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n보기 풀이\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Liliaceae ✔ → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Euphorbiaceae → 대극과 — 대극·파두\n• Loganiaceae → 마전과 — 호미카\n\n핵심: 여로 = 백합과 Liliaceae",
    "id": 13
   },
   {
-   "question": "[25-2 34번 · 약리] '강심작용'에 해당하는 생약은?",
+   "question": "[25-2 42~43번 · 과명] 백출의 과명으로 옳은 것은?",
    "choices": [
-    "향부자",
-    "인도사목",
-    "카라발두",
-    "부자",
-    "대황"
+    "Araceae",
+    "Araliaceae",
+    "Taxaceae",
+    "Compositae",
+    "Myristicaceae"
    ],
-   "answer": "부자",
-   "explanation": "강심작용 — higenamine\n\n보기 풀이\n• 향부자 → 자궁수축 억제작용 — 향부자 — 자궁 이완·위통 경감·항염·항말라리아\n• 인도사목 → 교감신경 억제작용 — reserpine — catecholamine 고갈\n• 카라발두 → 부교감신경 흥분작용 — physostigmine — AChE 억제\n• 부자 ✔ → 강심작용 — higenamine\n• 대황 → 사하작용 — sennoside\n\n핵심: 향부자 = 자궁수축 억제·위통/복통 경감·항염·항말라리아 (교감신경 억제 ✗)",
+   "answer": "Compositae",
+   "explanation": "국화과 — 목향·백출·창출\n\n보기 풀이\n• Araceae → 천남성과 — 반하·석창포·천남성\n• Araliaceae → 두릅나무과 — 독활·삼칠·인삼·홍삼\n• Taxaceae → 주목과 — 비자\n• Compositae ✔ → 국화과 — 목향·백출·창출\n• Myristicaceae → 육두구과 — 육두구\n\n핵심: 백출 = 국화과 Compositae",
    "id": 14
   },
   {
-   "question": "[25-2 34번 · 약리] Rauwolfiae Radix의 생약명(기원식물)은?",
+   "question": "[25-2 42~43번 · 과명] 창출의 과명으로 옳은 것은?",
    "choices": [
-    "향부자",
-    "인도사목",
-    "카라발두",
-    "부자 (오두)",
-    "대황 (장엽대황)"
+    "Liliaceae",
+    "Araliaceae",
+    "Asclepiadaceae",
+    "Papaveraceae",
+    "Compositae"
    ],
-   "answer": "인도사목",
-   "explanation": "Rauwolfiae Radix — 협죽도과\n\n보기 풀이\n• 향부자 → Cyperi Rhizoma — 사초과\n• 인도사목 ✔ → Rauwolfiae Radix — 협죽도과\n• 카라발두 → Physostigmatis Semen — 콩과\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 대황 (장엽대황) → Rhei Radix et Rhizoma — 마디풀과\n\n핵심: Rauwolfiae Radix = 인도사목 (인도사목, 협죽도과)",
+   "answer": "Compositae",
+   "explanation": "국화과 — 목향·백출·창출\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Araliaceae → 두릅나무과 — 독활·삼칠·인삼·홍삼\n• Asclepiadaceae → 박주가리과 — 백미\n• Papaveraceae → 양귀비과 — 현호색\n• Compositae ✔ → 국화과 — 목향·백출·창출\n\n핵심: 창출 = 국화과 Compositae",
    "id": 15
   },
   {
-   "question": "[25-2 35번 · 배당체] 지모 timosaponin·맥문동 ophiopogonin의 화학적 계열은?",
+   "question": "[25-2 44번 · 성분] isoquinoline 알칼로이드 corydaline을 가진 생약은?",
    "choices": [
-    "시아노배당체(청산배당체)",
-    "안트라퀴논 배당체",
-    "이리도이드 배당체",
-    "플라보노이드",
-    "스테로이드 사포닌"
+    "방풍",
+    "해방풍",
+    "향부자",
+    "현호색",
+    "히드라스티스근"
    ],
-   "answer": "스테로이드 사포닌",
-   "explanation": "steroidal saponin\n\n보기 풀이\n• 시아노배당체(청산배당체) → 가수분해 → HCN(아마인 linamarin도)\n• 안트라퀴논 배당체 → 사하\n• 이리도이드 배당체 → iridoid\n• 플라보노이드 → flavone\n• 스테로이드 사포닌 ✔ → steroidal saponin\n\n핵심: 청산배당체 = 행인·도인·고편도·아마인(linamarin) / iridoid = 지황·차전자·현삼",
+   "answer": "현호색",
+   "explanation": "양귀비과\n\n보기 풀이\n• 방풍 → 산형과\n• 해방풍 → 산형과(갯방풍)\n• 향부자 → 사초과 — 항말라리아·부인과\n• 현호색 ✔ → 양귀비과\n• 히드라스티스근 → 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 16
   },
   {
-   "question": "[25-2 35번 · 배당체] 대황의 sennoside·결명자의 배당체의 화학적 계열은?",
+   "question": "[25-2 44번 · 성분] sesquiterpenoid cyperene·α-cyperone을 가진 생약은?",
    "choices": [
-    "시아노배당체(청산배당체)",
-    "안트라퀴논 배당체",
-    "이리도이드 배당체",
-    "플라보노이드",
-    "스테로이드 사포닌"
+    "방풍",
+    "해방풍",
+    "향부자",
+    "현호색",
+    "히드라스티스근"
    ],
-   "answer": "안트라퀴논 배당체",
-   "explanation": "사하\n\n보기 풀이\n• 시아노배당체(청산배당체) → 가수분해 → HCN(아마인 linamarin도)\n• 안트라퀴논 배당체 ✔ → 사하\n• 이리도이드 배당체 → iridoid\n• 플라보노이드 → flavone\n• 스테로이드 사포닌 → steroidal saponin\n\n핵심: 청산배당체 = 행인·도인·고편도·아마인(linamarin) / iridoid = 지황·차전자·현삼",
+   "answer": "향부자",
+   "explanation": "사초과 — 항말라리아·부인과\n\n보기 풀이\n• 방풍 → 산형과\n• 해방풍 → 산형과(갯방풍)\n• 향부자 ✔ → 사초과 — 항말라리아·부인과\n• 현호색 → 양귀비과\n• 히드라스티스근 → 미나리아재비과\n\n핵심: 방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
    "id": 17
   },
   {
-   "question": "[25-2 35번 · 배당체] 행인의 amygdalin의 화학적 계열은?",
+   "question": "[25-2 44번 · 성분] Saposhnikoviae Radix의 생약명(기원식물)은?",
    "choices": [
-    "시아노배당체(청산배당체)",
-    "안트라퀴논 배당체",
-    "이리도이드 배당체",
-    "플라보노이드",
-    "스테로이드 사포닌"
+    "방풍",
+    "해방풍 (갯방풍)",
+    "향부자",
+    "현호색 (연호색)",
+    "히드라스티스근 (히드라스티스)"
    ],
-   "answer": "시아노배당체(청산배당체)",
-   "explanation": "가수분해 → HCN(아마인 linamarin도)\n\n보기 풀이\n• 시아노배당체(청산배당체) ✔ → 가수분해 → HCN(아마인 linamarin도)\n• 안트라퀴논 배당체 → 사하\n• 이리도이드 배당체 → iridoid\n• 플라보노이드 → flavone\n• 스테로이드 사포닌 → steroidal saponin\n\n핵심: 청산배당체 = 행인·도인·고편도·아마인(linamarin) / iridoid = 지황·차전자·현삼",
+   "answer": "방풍",
+   "explanation": "Saposhnikoviae Radix — 산형과\n\n보기 풀이\n• 방풍 ✔ → Saposhnikoviae Radix — 산형과\n• 해방풍 (갯방풍) → Glehniae Radix cum Rhizoma — 산형과\n• 향부자 → Cyperi Rhizoma — 사초과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 히드라스티스근 (히드라스티스) → Hydrastidis Rhizoma — 미나리아재비과\n\n핵심: Saposhnikoviae Radix = 방풍 (방풍, 산형과)",
    "id": 18
   },
   {
-   "question": "[25-2 35번 · 배당체] 황금 baicalin의 화학적 계열은?",
+   "question": "[25-2 45번 · 생리활성] 향부자의 생리활성은?",
    "choices": [
-    "시아노배당체(청산배당체)",
-    "안트라퀴논 배당체",
-    "이리도이드 배당체",
-    "플라보노이드",
-    "스테로이드 사포닌"
+    "진해거담",
+    "부교감신경 흥분작용",
+    "멜라닌 생성 촉진",
+    "신미성 건위제",
+    "항말라리아 작용"
    ],
-   "answer": "플라보노이드",
-   "explanation": "flavone\n\n보기 풀이\n• 시아노배당체(청산배당체) → 가수분해 → HCN(아마인 linamarin도)\n• 안트라퀴논 배당체 → 사하\n• 이리도이드 배당체 → iridoid\n• 플라보노이드 ✔ → flavone\n• 스테로이드 사포닌 → steroidal saponin\n\n핵심: 청산배당체 = 행인·도인·고편도·아마인(linamarin) / iridoid = 지황·차전자·현삼",
+   "answer": "항말라리아 작용",
+   "explanation": "α-cyperone\n\n보기 풀이\n• 진해거담 → platycodin\n• 부교감신경 흥분작용 → arecoline(카라발두도)\n• 멜라닌 생성 촉진 → psoralen 광감작 → 백반증\n• 신미성 건위제 → gingerol·shogaol\n• 항말라리아 작용 ✔ → α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
    "id": 19
   },
   {
-   "question": "[25-2 35번 · 배당체] 차전자 aucubin·지황 catalpol의 화학적 계열은?",
+   "question": "[25-2 45번 · 생리활성] 빈랑자의 생리활성은?",
    "choices": [
-    "시아노배당체(청산배당체)",
-    "안트라퀴논 배당체",
-    "이리도이드 배당체",
-    "플라보노이드",
-    "스테로이드 사포닌"
+    "진해거담",
+    "부교감신경 흥분작용",
+    "멜라닌 생성 촉진",
+    "신미성 건위제",
+    "항말라리아 작용"
    ],
-   "answer": "이리도이드 배당체",
-   "explanation": "iridoid\n\n보기 풀이\n• 시아노배당체(청산배당체) → 가수분해 → HCN(아마인 linamarin도)\n• 안트라퀴논 배당체 → 사하\n• 이리도이드 배당체 ✔ → iridoid\n• 플라보노이드 → flavone\n• 스테로이드 사포닌 → steroidal saponin\n\n핵심: 청산배당체 = 행인·도인·고편도·아마인(linamarin) / iridoid = 지황·차전자·현삼",
+   "answer": "부교감신경 흥분작용",
+   "explanation": "arecoline(카라발두도)\n\n보기 풀이\n• 진해거담 → platycodin\n• 부교감신경 흥분작용 ✔ → arecoline(카라발두도)\n• 멜라닌 생성 촉진 → psoralen 광감작 → 백반증\n• 신미성 건위제 → gingerol·shogaol\n• 항말라리아 작용 → α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
    "id": 20
   }
  ]

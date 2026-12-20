@@ -1,266 +1,266 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-23",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 23 · 47~49번 (20문항)",
+ "title": "2025-2 기말 개념화 23 · 68~72번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 47번 · 독성] Asari Radix et Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 68번 · 괄루근] 괄루근의 또 다른 단백질(교재 임부 금기 성분은 아님)은?",
    "choices": [
-    "세신 (민족도리풀)",
-    "부자 (오두)",
-    "괄루근 (하눌타리)",
-    "자근 (지치)",
-    "방기"
+    "trichosanthin",
+    "decursin",
+    "cucurbitacin",
+    "trichosan A",
+    "karasurin B"
    ],
-   "answer": "세신 (민족도리풀)",
-   "explanation": "Asari Radix et Rhizoma — 쥐방울덩굴과\n\n보기 풀이\n• 세신 (민족도리풀) ✔ → Asari Radix et Rhizoma — 쥐방울덩굴과\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 괄루근 (하눌타리) → Trichosanthis Radix — 박과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 방기 → Sinomeni Caulis et Rhizoma — 방기과\n\n핵심: Asari Radix et Rhizoma = 세신 (민족도리풀, 쥐방울덩굴과)",
+   "answer": "karasurin B",
+   "explanation": "단백질\n\n보기 풀이\n• trichosanthin → 단백질\n• decursin → 괄루근 아님\n• cucurbitacin → 박과 공통 쓴맛 성분\n• trichosan A → 다당\n• karasurin B ✔ → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
    "id": 1
   },
   {
-   "question": "[25-2 47번 · 과명] 세신의 과명으로 옳은 것은?",
+   "question": "[25-2 69번 · 효능] 자극성 거담(triterpene saponin)에 쓰는 생약은?",
    "choices": [
-    "Ranunculaceae",
-    "Aristolochiaceae",
-    "Menispermaceae",
-    "Palmae",
-    "Araceae"
+    "원지",
+    "감초",
+    "위령선",
+    "괄루근",
+    "토복령"
    ],
-   "answer": "Aristolochiaceae",
-   "explanation": "쥐방울덩굴과 — 세신\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Aristolochiaceae ✔ → 쥐방울덩굴과 — 세신\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Palmae → 야자과 — 빈랑자\n• Araceae → 천남성과 — 반하·석창포·천남성\n\n핵심: 세신 = 쥐방울덩굴과 Aristolochiaceae",
+   "answer": "원지",
+   "explanation": "원지과\n\n보기 풀이\n• 원지 ✔ → 원지과\n• 감초 → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 2
   },
   {
-   "question": "[25-2 47번 · 반대 방향] aristolochic acid(신장독성)를 가진 생약은?",
+   "question": "[25-2 69번 · 효능] 여러 약을 조화·해독에 쓰는 생약은?",
    "choices": [
-    "방기",
+    "원지",
+    "감초",
+    "위령선",
     "괄루근",
-    "세신",
-    "자근",
-    "부자"
+    "토복령"
    ],
-   "answer": "세신",
-   "explanation": "쥐방울덩굴과\n\n보기 풀이\n• 방기 → 방기과\n• 괄루근 → 박과\n• 세신 ✔ → 쥐방울덩굴과\n• 자근 → 지치과\n• 부자 → 미나리아재비과\n\n핵심: 세신(쥐방울덩굴과) 지상부 = aristolochic acid",
+   "answer": "감초",
+   "explanation": "콩과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 ✔ → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 3
   },
   {
-   "question": "[25-2 48번 · 구충] 한센병·살충에 쓰는 생약은?",
+   "question": "[25-2 69번 · 효능] 해열·지갈에 쓰는 생약은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "원지",
+    "감초",
+    "위령선",
+    "괄루근",
+    "토복령"
    ],
-   "answer": "대풍자",
-   "explanation": "chaulmoogric acid\n\n보기 풀이\n• 대풍자 ✔ → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "괄루근",
+   "explanation": "박과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 ✔ → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 4
   },
   {
-   "question": "[25-2 48번 · 구충] 살충(veratramine)에 쓰는 생약은?",
+   "question": "[25-2 69번 · 효능] 식초 추출물로 목에 걸린 생선뼈를 연화에 쓰는 생약은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "원지",
+    "감초",
+    "위령선",
+    "괄루근",
+    "토복령"
    ],
-   "answer": "여로",
-   "explanation": "백합과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 ✔ → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "위령선",
+   "explanation": "미나리아재비과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 → 콩과\n• 위령선 ✔ → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 5
   },
   {
-   "question": "[25-2 48번 · 구충] 진정·완하(구충 아님)에 쓰는 생약은?",
+   "question": "[25-2 69번 · 효능] Polygalae Radix의 생약명(기원식물)은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "원지",
+    "감초",
+    "위령선 (으아리)",
+    "괄루근 (하눌타리)",
+    "세네가"
    ],
-   "answer": "백자인",
-   "explanation": "측백나무과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 ✔ → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "원지",
+   "explanation": "Polygalae Radix — 원지과\n\n보기 풀이\n• 원지 ✔ → Polygalae Radix — 원지과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n• 괄루근 (하눌타리) → Trichosanthis Radix — 박과\n• 세네가 → Senegae Radix — 원지과\n\n핵심: Polygalae Radix = 원지 (원지, 원지과)",
    "id": 6
   },
   {
-   "question": "[25-2 48번 · 구충] 촌충 구제에 쓰는 생약은?",
+   "question": "[25-2 70번 · 성분] visamminol(chromone)을 가진 생약은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "해방풍",
+    "황련",
+    "현호색",
+    "향부자",
+    "방풍"
    ],
-   "answer": "비자",
-   "explanation": "주목과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 ✔ → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "방풍",
+   "explanation": "산형과\n\n보기 풀이\n• 해방풍 → 산형과(갯방풍)\n• 황련 → 미나리아재비과\n• 현호색 → 양귀비과\n• 향부자 → 사초과\n• 방풍 ✔ → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
    "id": 7
   },
   {
-   "question": "[25-2 48번 · 구충] 다음 중 비자에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 71번 · 산형과] Bupleuri Radix의 생약명(기원식물)은?",
    "choices": [
-    "한센병·살충",
-    "촌충 구제",
-    "조충 구제(arecoline)",
-    "살충(veratramine)",
-    "진정·완하(구충 아님)"
+    "백지 (구릿대)",
+    "당귀 (참당귀)",
+    "고본",
+    "시호",
+    "천궁"
    ],
-   "answer": "촌충 구제",
-   "explanation": "비자 — 주목과\n\n보기 풀이\n• 한센병·살충 → 대풍자 — chaulmoogric acid\n• 촌충 구제 ✔ → 비자 — 주목과\n• 조충 구제(arecoline) → 빈랑자 — 야자과\n• 살충(veratramine) → 여로 — 백합과\n• 진정·완하(구충 아님) → 백자인 — 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "시호",
+   "explanation": "Bupleuri Radix — 산형과\n\n보기 풀이\n• 백지 (구릿대) → Angelicae Dahuricae Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 고본 → Ligustici Rhizoma — 산형과 ⓘ\n• 시호 ✔ → Bupleuri Radix — 산형과\n• 천궁 → Cnidii Rhizoma — 산형과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Bupleuri Radix = 시호 (시호, 산형과)",
    "id": 8
   },
   {
-   "question": "[25-2 48번 · 구충] 다음 중 백자인에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 71번 · 산형과] Angelicae Dahuricae Radix의 생약명(기원식물)은?",
    "choices": [
-    "한센병·살충",
-    "촌충 구제",
-    "조충 구제(arecoline)",
-    "살충(veratramine)",
-    "진정·완하(구충 아님)"
+    "백지 (구릿대)",
+    "당귀 (참당귀)",
+    "고본",
+    "시호",
+    "천궁"
    ],
-   "answer": "진정·완하(구충 아님)",
-   "explanation": "백자인 — 측백나무과\n\n보기 풀이\n• 한센병·살충 → 대풍자 — chaulmoogric acid\n• 촌충 구제 → 비자 — 주목과\n• 조충 구제(arecoline) → 빈랑자 — 야자과\n• 살충(veratramine) → 여로 — 백합과\n• 진정·완하(구충 아님) ✔ → 백자인 — 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "백지 (구릿대)",
+   "explanation": "Angelicae Dahuricae Radix — 산형과\n\n보기 풀이\n• 백지 (구릿대) ✔ → Angelicae Dahuricae Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 고본 → Ligustici Rhizoma — 산형과 ⓘ\n• 시호 → Bupleuri Radix — 산형과\n• 천궁 → Cnidii Rhizoma — 산형과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Angelicae Dahuricae Radix = 백지 (구릿대, 산형과)",
    "id": 9
   },
   {
-   "question": "[25-2 48번 · 구충] 다음 중 대풍자에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 71번 · 산형과] Ligustici Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "한센병·살충",
-    "촌충 구제",
-    "조충 구제(arecoline)",
-    "살충(veratramine)",
-    "진정·완하(구충 아님)"
+    "백지 (구릿대)",
+    "당귀 (참당귀)",
+    "고본",
+    "시호",
+    "천궁"
    ],
-   "answer": "한센병·살충",
-   "explanation": "대풍자 — chaulmoogric acid\n\n보기 풀이\n• 한센병·살충 ✔ → 대풍자 — chaulmoogric acid\n• 촌충 구제 → 비자 — 주목과\n• 조충 구제(arecoline) → 빈랑자 — 야자과\n• 살충(veratramine) → 여로 — 백합과\n• 진정·완하(구충 아님) → 백자인 — 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "고본",
+   "explanation": "Ligustici Rhizoma — 산형과 ⓘ\n\n보기 풀이\n• 백지 (구릿대) → Angelicae Dahuricae Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 고본 ✔ → Ligustici Rhizoma — 산형과 ⓘ\n• 시호 → Bupleuri Radix — 산형과\n• 천궁 → Cnidii Rhizoma — 산형과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Ligustici Rhizoma = 고본 (고본, 산형과)",
    "id": 10
   },
   {
-   "question": "[25-2 48번 · 구충] 다음 중 빈랑자에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 71번 · 산형과] 기원식물이 구릿대인 생약의 라틴명은?",
    "choices": [
-    "한센병·살충",
-    "촌충 구제",
-    "조충 구제(arecoline)",
-    "살충(veratramine)",
-    "진정·완하(구충 아님)"
+    "Angelicae Dahuricae Radix",
+    "Angelicae Gigantis Radix",
+    "Ligustici Rhizoma",
+    "Bupleuri Radix",
+    "Cnidii Rhizoma"
    ],
-   "answer": "조충 구제(arecoline)",
-   "explanation": "빈랑자 — 야자과\n\n보기 풀이\n• 한센병·살충 → 대풍자 — chaulmoogric acid\n• 촌충 구제 → 비자 — 주목과\n• 조충 구제(arecoline) ✔ → 빈랑자 — 야자과\n• 살충(veratramine) → 여로 — 백합과\n• 진정·완하(구충 아님) → 백자인 — 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "Angelicae Dahuricae Radix",
+   "explanation": "백지 — furanocoumarin\n\n보기 풀이\n• Angelicae Dahuricae Radix ✔ → 백지 — furanocoumarin\n• Angelicae Gigantis Radix → 당귀 — decursin\n• Ligustici Rhizoma → 고본 ⓘ\n• Bupleuri Radix → 시호 — saikosaponin\n• Cnidii Rhizoma → 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
    "id": 11
   },
   {
-   "question": "[25-2 48번 · 구충] 다음 중 여로에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 71번 · 산형과] Angelicae Gigantis Radix의 기원식물로 옳은 것은?",
    "choices": [
-    "한센병·살충",
-    "촌충 구제",
-    "조충 구제(arecoline)",
-    "살충(veratramine)",
-    "진정·완하(구충 아님)"
+    "구릿대",
+    "참당귀",
+    "고본",
+    "시호",
+    "천궁"
    ],
-   "answer": "살충(veratramine)",
-   "explanation": "여로 — 백합과\n\n보기 풀이\n• 한센병·살충 → 대풍자 — chaulmoogric acid\n• 촌충 구제 → 비자 — 주목과\n• 조충 구제(arecoline) → 빈랑자 — 야자과\n• 살충(veratramine) ✔ → 여로 — 백합과\n• 진정·완하(구충 아님) → 백자인 — 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "참당귀",
+   "explanation": "Angelicae Gigantis Radix — 당귀 — decursin\n\n보기 풀이\n• 구릿대 → Angelicae Dahuricae Radix — 백지 — furanocoumarin\n• 참당귀 ✔ → Angelicae Gigantis Radix — 당귀 — decursin\n• 고본 → Ligustici Rhizoma — 고본 ⓘ\n• 시호 → Bupleuri Radix — 시호 — saikosaponin\n• 천궁 → Cnidii Rhizoma — 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
    "id": 12
   },
   {
-   "question": "[25-2 48번 · 구충] Hydnocarpi Semen의 생약명(기원식물)은?",
+   "question": "[25-2 71번 · 과명] 시호의 과명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자 (비자나무)",
-    "빈랑자 (빈랑)",
-    "여로",
-    "백자인 (측백나무)"
+    "Cruciferae",
+    "Leguminosae",
+    "Myristicaceae",
+    "Umbelliferae",
+    "Orchidaceae"
    ],
-   "answer": "대풍자",
-   "explanation": "Hydnocarpi Semen — 이나무과\n\n보기 풀이\n• 대풍자 ✔ → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Hydnocarpi Semen = 대풍자 (대풍자, 이나무과)",
+   "answer": "Umbelliferae",
+   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Myristicaceae → 육두구과 — 육두구\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Orchidaceae → 난초과 — 천마\n\n핵심: 시호 = 산형과 Umbelliferae",
    "id": 13
   },
   {
-   "question": "[25-2 48번 · 구충] Veratri Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 71번 · 과명] 고본의 과명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자 (비자나무)",
-    "빈랑자 (빈랑)",
-    "여로",
-    "백자인 (측백나무)"
+    "Cucurbitaceae",
+    "Umbelliferae",
+    "Campanulaceae",
+    "Dioscoreaceae",
+    "Nymphaeaceae"
    ],
-   "answer": "여로",
-   "explanation": "Veratri Rhizoma — 백합과\n\n보기 풀이\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 ✔ → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Veratri Rhizoma = 여로 (여로, 백합과)",
+   "answer": "Umbelliferae",
+   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Dioscoreaceae → 마과 — 산약\n• Nymphaeaceae → 수련과 — 천골·연자육\n\n핵심: 고본 = 산형과 Umbelliferae",
    "id": 14
   },
   {
-   "question": "[25-2 48번 · 구충] Torreyae Semen의 생약명(기원식물)은?",
+   "question": "[25-2 71번 · 과명] 백지의 과명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자 (비자나무)",
-    "빈랑자 (빈랑)",
-    "여로",
-    "백자인 (측백나무)"
+    "Umbelliferae",
+    "Cruciferae",
+    "Campanulaceae",
+    "Apocynaceae",
+    "Polygalaceae"
    ],
-   "answer": "비자 (비자나무)",
-   "explanation": "Torreyae Semen — 주목과\n\n보기 풀이\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) ✔ → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Torreyae Semen = 비자 (비자나무, 주목과)",
+   "answer": "Umbelliferae",
+   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Apocynaceae → 협죽도과 — 인도사목·스트로판투스\n• Polygalaceae → 원지과 — 세네가·원지\n\n핵심: 백지 = 산형과 Umbelliferae",
    "id": 15
   },
   {
-   "question": "[25-2 48번 · 구충] Thujae Semen의 생약명(기원식물)은?",
+   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
    "choices": [
-    "대풍자",
-    "비자 (비자나무)",
-    "빈랑자 (빈랑)",
-    "여로",
-    "백자인 (측백나무)"
+    "당삼",
+    "황기",
+    "백부근",
+    "길경",
+    "방풍"
    ],
-   "answer": "백자인 (측백나무)",
-   "explanation": "Thujae Semen — 측백나무과\n\n보기 풀이\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) ✔ → Thujae Semen — 측백나무과\n\n핵심: Thujae Semen = 백자인 (측백나무, 측백나무과)",
+   "answer": "백부근",
+   "explanation": "백부근 — Stemona 알칼로이드 — 이·회충\n\n보기 풀이\n• 당삼 → 당삼 — 강장\n• 황기 → 황기 — 지한·강장\n• 백부근 ✔ → 백부근 — Stemona 알칼로이드 — 이·회충\n• 길경 → 길경 — 거담\n• 방풍 → 방풍 — 발한·해열·진통\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
    "id": 16
   },
   {
-   "question": "[25-2 48번 · 과명] 백자인의 과명으로 옳은 것은?",
+   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
    "choices": [
-    "Flacourtiaceae",
-    "Palmae",
-    "Cupressaceae",
-    "Cruciferae",
-    "Ranunculaceae"
+    "여로",
+    "당삼",
+    "황기",
+    "갈근",
+    "백자인"
    ],
-   "answer": "Cupressaceae",
-   "explanation": "측백나무과 — 백자인\n\n보기 풀이\n• Flacourtiaceae → 이나무과 — 대풍자\n• Palmae → 야자과 — 빈랑자\n• Cupressaceae ✔ → 측백나무과 — 백자인\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n\n핵심: 백자인 = 측백나무과 Cupressaceae",
+   "answer": "여로",
+   "explanation": "여로 — veratramine — 살충\n\n보기 풀이\n• 여로 ✔ → 여로 — veratramine — 살충\n• 당삼 → 당삼 — 강장\n• 황기 → 황기 — 지한·강장\n• 갈근 → 갈근 — 발한·해열\n• 백자인 → 백자인 — 진정·완하\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
    "id": 17
   },
   {
-   "question": "[25-2 48번 · 과명] 비자의 과명으로 옳은 것은?",
+   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
    "choices": [
-    "Palmae",
-    "Liliaceae",
-    "Gramineae",
-    "Menispermaceae",
-    "Taxaceae"
+    "방풍",
+    "길경",
+    "백자인",
+    "데리스근",
+    "갈근"
    ],
-   "answer": "Taxaceae",
-   "explanation": "주목과 — 비자\n\n보기 풀이\n• Palmae → 야자과 — 빈랑자\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Gramineae → 벼과 — 노근·모근·의이인\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Taxaceae ✔ → 주목과 — 비자\n\n핵심: 비자 = 주목과 Taxaceae",
+   "answer": "데리스근",
+   "explanation": "데리스근 — rotenone — 살충\n\n보기 풀이\n• 방풍 → 방풍 — 발한·해열·진통\n• 길경 → 길경 — 거담\n• 백자인 → 백자인 — 진정·완하\n• 데리스근 ✔ → 데리스근 — rotenone — 살충\n• 갈근 → 갈근 — 발한·해열\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
    "id": 18
   },
   {
-   "question": "[25-2 49번 · 산조인] 산조인의 sanjoinine A의 성분군은?",
+   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
    "choices": [
-    "Flavonoid",
-    "Lignan",
-    "Triterpene",
-    "Cyclopeptide alkaloid",
-    "청산배당체"
+    "방풍",
+    "길경",
+    "고삼",
+    "당삼",
+    "백자인"
    ],
-   "answer": "Cyclopeptide alkaloid",
-   "explanation": "펩타이드 고리 알칼로이드\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid ✔ → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
+   "answer": "고삼",
+   "explanation": "고삼 — matrine — 구충·살충\n\n보기 풀이\n• 방풍 → 방풍 — 발한·해열·진통\n• 길경 → 길경 — 거담\n• 고삼 ✔ → 고삼 — matrine — 구충·살충\n• 당삼 → 당삼 — 강장\n• 백자인 → 백자인 — 진정·완하\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
    "id": 19
   },
   {
-   "question": "[25-2 49번 · 산조인] 아마인 secoisolariciresinol·전호 deoxypodophyllotoxin류의 성분군은?",
+   "question": "[25-2 72번 · 살충] veratramine을 가진 생약은?",
    "choices": [
-    "Flavonoid",
-    "Lignan",
-    "Triterpene",
-    "Cyclopeptide alkaloid",
-    "청산배당체"
+    "여로",
+    "고삼",
+    "데리스근",
+    "백부근",
+    "방풍"
    ],
-   "answer": "Lignan",
-   "explanation": "산조인 대표 성분 아님\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan ✔ → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
+   "answer": "여로",
+   "explanation": "백합과\n\n보기 풀이\n• 여로 ✔ → 백합과\n• 고삼 → 콩과\n• 데리스근 → 콩과\n• 백부근 → 백부과\n• 방풍 → 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
    "id": 20
   }
  ]

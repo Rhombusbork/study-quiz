@@ -1965,8 +1965,8 @@ def leak(q):
 
 # 겹침 제거 (2026-12-20 사용자: "겹치는 내용들은 다 빼줘"). 같은 사실 {생약, 성질}을 다른 족보 문항(연도+번호) 묶음에서
 # 이미 물었으면 뒤의 것을 뺀다 — 같은 방향(정답 같고 지문 단어 75%+ 겹침)이든 반대 방향(서로의 답이 서로의 지문에)이든.
-# 같은 족보 문항 안의 반대 방향 변형은 의도된 세트라 남긴다. 자동 판정이 틀린 것은 DUP_KEEP(지문 일부)에 적는다.
-DUP_STOP = set("다음 중 것은 옳은 생약 생약은 생약의 성분 성분은 계열 계열은 대한 설명으로 해당하는 가진 쓰는 기원식물 기원식물은 기원식물로 효능 효능은 작용 약리작용 아닌".split())
+# 같은 족보 문항 묶음 안의 반대 방향 변형도 뺀다(2026-12-20 사용자: "중복 다 지워줘도 될듯"). 자동 판정이 틀린 것은 DUP_KEEP(지문 일부)에 적는다.
+DUP_STOP = set("다음 중 것은 옳은 생약 생약은 생약의 성분 성분은 계열 계열은 대한 설명 설명으로 해당하는 해당하 주성분 주성분이 한자명이 가진 쓰는 기원식물 기원식물은 기원식물로 효능 효능은 작용 약리작용 아닌".split())
 DUP_KEEP = ["덩이뿌리(괴근)를 약용 부위로"]   # 울금: 기원식물(25-2)과 다른 사실(약용부위)
 def _dtoks(x):
     x = _re.sub(r"^\[[^\]]*\] ", "", x); out = set()
@@ -1975,6 +1975,7 @@ def _dtoks(x):
         if len(t) >= 2 and t not in DUP_STOP: out.add(t)
     return out
 _dnorm = lambda x: _re.sub(r"\s*\(.*?\)", "", x).strip().lower()
+OPP_RE = _re.compile(r"\] 다음 중 (.+)에 대한 설명으로 옳은 것은\?$|\] '(.*)'에 해당하는 생약은\?$|\] (.+)의 기원식물로 옳은 것은\?$")
 def dedupe():
     kept, dropped = [], 0
     for yr, lab, qs in GROUPS:
@@ -1983,11 +1984,15 @@ def dedupe():
             tk = _dtoks(q["question"]) | _dtoks(q["answer"]); a = _dnorm(q["answer"]); st = q["question"].lower()
             dup = None
             if not any(k in q["question"] for k in DUP_KEEP):
-                for g2, tk2, a2, st2, q2 in kept:
-                    if g2 == gid: continue
-                    inter = tk & tk2
-                    if len(inter) < 2 or len(inter) / min(len(tk), len(tk2)) < 0.75: continue
-                    if a == a2 or (a in st2 and a2 in st): dup = q2; break
+                m = OPP_RE.search(q["question"])
+                if m:   # 반대 방향 문형: 대상(생약 등)을 답으로 하고 이 문항의 답이 지문에 있는 문항이 이미 있으면 중복
+                    tgt = _dnorm(next(x for x in m.groups() if x))
+                    dup = next((q2 for _, _, a2, st2, q2 in kept if a2 == tgt and a[:10] in st2), None)
+                if not dup:
+                    for g2, tk2, a2, st2, q2 in kept:
+                        inter = tk & tk2
+                        if len(inter) < 2 or len(inter) / min(len(tk), len(tk2)) < 0.75: continue
+                        if a == a2 or (a in st2 and a2 in st): dup = q2; break
             if dup: dropped += 1; print("✂ 겹침:", q["question"][:60], "→", q["answer"][:20], "‖", dup["question"][:50])
             else: keep.append(q); kept.append((gid, tk, a, st, q))
         qs[:] = keep
