@@ -485,7 +485,7 @@ fixed(T, [
     ("해방풍", "falcarindiol(polyacetylene)", "산형과 — 알칼로이드 없음"),
     ("황련", "berberine·palmatine·coptisine", "미나리아재비과 — protoberberine"),
     ("개자", "sinigrin(glucosinolate)", "십자화과 — 황 화합물"),
-    ("칼룸바", "palmatine·columbamine", "방기과 — protoberberine, 아프리카"),
+    ("칼룸바", "palmatine·columbin", "방기과 — protoberberine, 아프리카(columbin은 칼룸바에만)"),
 ], "성분이 {}인 생약은?", lambda a, t: "protoberberine = 황련·히드라스티스근·칼룸바 / 해방풍 polyacetylene / 개자 glucosinolate",
    lambda t: f"comp16:{t[:12]}")
 latin_names(T, ["히드라스티스근", "해방풍", "황련", "개자", "칼룸바"])
