@@ -79,6 +79,7 @@ Plan file: `docs/<과목>_<시험>_PLAN.md`. Fill every section below, then **sh
 - **Every option becomes the answer of its own question** (보기 역문제), using that option's line from the explanation as the stem. If the stem would name another option ("eugenol의 이성질체"), describe that option by what it does instead ("육두구의 구풍·건위·항염증 성분의 이성질체").
 - "~이 아닌 것은?" (4 options share a property): don't reverse it as "다음 중 ~인 것은?" over the same 5. Instead, for each of the 4, ask "다음 중 ~인 것은?" with that one + 4 options lacking the property (`not_rev`). E.g. 임부 금기: 부자·대황·홍화·우슬 each vs 감초·황기·당삼·길경….
 - Plus: Latin name → Korean drug name (plant) for every Latin option; family ↔ drug for every drug in the families shown; facts the question hinges on (region, marker %, order) asked in both directions.
+- **Same kit for every group, first to last** (2026-12-20: later groups had drifted to option-reverse only): ① option-reverse ② Latin names of option drugs ③ families of option drugs ④ the original question in the opposite direction (e.g. compound → drug). After building, count variant kinds per group and check the tail isn't thinner than the head.
 - A concept key already asked in an earlier group/year is skipped, so years don't overlap.
 
 ### 1-3-2. Essay answer sentences (user instruction 2026-12-08)
