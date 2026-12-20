@@ -1,397 +1,384 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-16",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 16 · 67~71번 (30문항)",
+ "title": "2025-2 기말 개념화 16 · 49~52번 (29문항)",
  "questions": [
   {
-   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
+   "question": "[25-2 49번 · 산조인] 아마인·전호의 (deoxy)podophyllotoxin류의 성분군은?",
    "choices": [
-    "Dolichos Semen",
-    "Astragali Radix",
-    "Codonopsis Pilosulae Radix",
-    "Rhei Radix et Rhizoma",
-    "Liriopis seu Ophiopogonis Tuber"
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
    ],
-   "answer": "Rhei Radix et Rhizoma",
-   "explanation": "대황 — 사하·골반 충혈 — 임부 금기\n\n보기 풀이\n• Dolichos Semen → 백편두 — 금기 아님\n• Astragali Radix → 황기 — 금기 아님\n• Codonopsis Pilosulae Radix → 당삼 — 금기 아님\n• Rhei Radix et Rhizoma ✔ → 대황 — 사하·골반 충혈 — 임부 금기\n• Liriopis seu Ophiopogonis Tuber → 맥문동 — 금기 아님\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
+   "answer": "Lignan",
+   "explanation": "산조인 대표 성분 아님\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan ✔ → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
    "id": 1
   },
   {
-   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
+   "question": "[25-2 49번 · 산조인] 행인 amygdalin·아마인 linamarin의 성분군은?",
    "choices": [
-    "Glycyrrhizae Radix et Rhizoma",
-    "Achyranthis Radix",
-    "Dioscoreae Rhizoma",
-    "Dolichos Semen",
-    "Codonopsis Pilosulae Radix"
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
    ],
-   "answer": "Achyranthis Radix",
-   "explanation": "우슬 — 낙태 위험 — 임부 금기\n\n보기 풀이\n• Glycyrrhizae Radix et Rhizoma → 감초 — 금기 아님\n• Achyranthis Radix ✔ → 우슬 — 낙태 위험 — 임부 금기\n• Dioscoreae Rhizoma → 산약 — 금기 아님\n• Dolichos Semen → 백편두 — 금기 아님\n• Codonopsis Pilosulae Radix → 당삼 — 금기 아님\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
+   "answer": "청산배당체",
+   "explanation": "가수분해 → HCN\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 ✔ → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
    "id": 2
   },
   {
-   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
+   "question": "[25-2 49번 · 산조인] 산조인의 sanjoinine A의 성분군은?",
    "choices": [
-    "Carthami Flos",
-    "Dioscoreae Rhizoma",
-    "Platycodi Radix",
-    "Dolichos Semen",
-    "Codonopsis Pilosulae Radix"
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
    ],
-   "answer": "Carthami Flos",
-   "explanation": "홍화 — 통경·구어혈 — 임부 금기 ⓘ\n\n보기 풀이\n• Carthami Flos ✔ → 홍화 — 통경·구어혈 — 임부 금기 ⓘ\n• Dioscoreae Rhizoma → 산약 — 금기 아님\n• Platycodi Radix → 길경 — 금기 아님\n• Dolichos Semen → 백편두 — 금기 아님\n• Codonopsis Pilosulae Radix → 당삼 — 금기 아님\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
+   "answer": "Cyclopeptide alkaloid",
+   "explanation": "펩타이드 고리 알칼로이드\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid ✔ → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
    "id": 3
   },
   {
-   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
+   "question": "[25-2 49번 · 산조인] 산조인의 jujuboside(dammarane saponin)의 성분군은?",
    "choices": [
-    "Glycyrrhizae Radix et Rhizoma",
-    "Liriopis seu Ophiopogonis Tuber",
-    "Dioscoreae Rhizoma",
-    "Astragali Radix",
-    "Aconiti Lateralis Radix Preparata"
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
    ],
-   "answer": "Aconiti Lateralis Radix Preparata",
-   "explanation": "부자 — aconitine 독성 — 임부 금기\n\n보기 풀이\n• Glycyrrhizae Radix et Rhizoma → 감초 — 금기 아님\n• Liriopis seu Ophiopogonis Tuber → 맥문동 — 금기 아님\n• Dioscoreae Rhizoma → 산약 — 금기 아님\n• Astragali Radix → 황기 — 금기 아님\n• Aconiti Lateralis Radix Preparata ✔ → 부자 — aconitine 독성 — 임부 금기\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
+   "answer": "Triterpene",
+   "explanation": "saponin\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene ✔ → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
    "id": 4
   },
   {
-   "question": "[25-2 67번 · 임부 금기] Achyranthis Radix의 생약명(기원식물)은?",
+   "question": "[25-2 49번 · 산조인] 산조인의 swertisin·spinosin(진정)의 성분군은?",
    "choices": [
-    "부자 (오두)",
-    "대황 (장엽대황)",
-    "홍화 (잇꽃)",
-    "우슬 (쇠무릎)",
-    "감초"
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
    ],
-   "answer": "우슬 (쇠무릎)",
-   "explanation": "Achyranthis Radix — 비름과\n\n보기 풀이\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 대황 (장엽대황) → Rhei Radix et Rhizoma — 마디풀과\n• 홍화 (잇꽃) → Carthami Flos — 국화과 ⓘ\n• 우슬 (쇠무릎) ✔ → Achyranthis Radix — 비름과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Achyranthis Radix = 우슬 (쇠무릎, 비름과)",
+   "answer": "Flavonoid",
+   "explanation": "C-배당체 flavone\n\n보기 풀이\n• Flavonoid ✔ → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
    "id": 5
   },
   {
-   "question": "[25-2 67번 · 임부 금기] Carthami Flos의 생약명(기원식물)은?",
+   "question": "[25-2 49번 · 반대 방향] sanjoinine A·jujuboside를 가진 생약은?",
    "choices": [
-    "부자 (오두)",
-    "대황 (장엽대황)",
-    "홍화 (잇꽃)",
-    "우슬 (쇠무릎)",
-    "감초"
+    "백자인",
+    "연자육",
+    "의이인",
+    "행인",
+    "산조인"
    ],
-   "answer": "홍화 (잇꽃)",
-   "explanation": "Carthami Flos — 국화과 ⓘ\n\n보기 풀이\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 대황 (장엽대황) → Rhei Radix et Rhizoma — 마디풀과\n• 홍화 (잇꽃) ✔ → Carthami Flos — 국화과 ⓘ\n• 우슬 (쇠무릎) → Achyranthis Radix — 비름과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Carthami Flos = 홍화 (잇꽃, 국화과)",
+   "answer": "산조인",
+   "explanation": "갈매나무과\n\n보기 풀이\n• 백자인 → 측백나무과\n• 연자육 → 수련과\n• 의이인 → 벼과\n• 행인 → 장미과\n• 산조인 ✔ → 갈매나무과\n\n핵심: 산조인(갈매나무과) = sanjoinine·jujuboside → 진정",
    "id": 6
   },
   {
-   "question": "[25-2 68번 · 괄루근] 참당귀의 pyranocoumarin은?",
+   "question": "[25-2 50번 · 적응증] 중풍·소아경기(진경·거담)에 쓰는 생약은?",
    "choices": [
-    "trichosanthin",
-    "decursin",
-    "cucurbitacin",
-    "trichosan A",
-    "karasurin B"
+    "천남성",
+    "파극천",
+    "토복령",
+    "길초근",
+    "대풍자"
    ],
-   "answer": "decursin",
-   "explanation": "괄루근 아님\n\n보기 풀이\n• trichosanthin → 단백질\n• decursin ✔ → 괄루근 아님\n• cucurbitacin → 박과 공통 쓴맛 성분\n• trichosan A → 다당\n• karasurin B → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
+   "answer": "천남성",
+   "explanation": "천남성과\n\n보기 풀이\n• 천남성 ✔ → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
    "id": 7
   },
   {
-   "question": "[25-2 68번 · 괄루근] 괄루근의 또 다른 단백질(교재 임부 금기 성분은 아님)은?",
+   "question": "[25-2 50번 · 적응증] 한센병에 쓰는 생약은?",
    "choices": [
-    "trichosanthin",
-    "decursin",
-    "cucurbitacin",
-    "trichosan A",
-    "karasurin B"
+    "천남성",
+    "파극천",
+    "토복령",
+    "길초근",
+    "대풍자"
    ],
-   "answer": "karasurin B",
-   "explanation": "단백질\n\n보기 풀이\n• trichosanthin → 단백질\n• decursin → 괄루근 아님\n• cucurbitacin → 박과 공통 쓴맛 성분\n• trichosan A → 다당\n• karasurin B ✔ → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
+   "answer": "대풍자",
+   "explanation": "이나무과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 ✔ → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
    "id": 8
   },
   {
-   "question": "[25-2 68번 · 괄루근] 괄루근의 triterpenoid로 tyrosinase 저해(미백)은?",
+   "question": "[25-2 50번 · 적응증] 매독에 쓰는 생약은?",
    "choices": [
-    "trichosanthin",
-    "decursin",
-    "cucurbitacin",
-    "trichosan A",
-    "karasurin B"
+    "천남성",
+    "파극천",
+    "토복령",
+    "길초근",
+    "대풍자"
    ],
-   "answer": "cucurbitacin",
-   "explanation": "박과 공통 쓴맛 성분\n\n보기 풀이\n• trichosanthin → 단백질\n• decursin → 괄루근 아님\n• cucurbitacin ✔ → 박과 공통 쓴맛 성분\n• trichosan A → 다당\n• karasurin B → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
+   "answer": "토복령",
+   "explanation": "백합과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 ✔ → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
    "id": 9
   },
   {
-   "question": "[25-2 68번 · 괄루근] 괄루근의 glycan으로 혈당강하은?",
+   "question": "[25-2 50번 · 적응증] 불면·불안(진정)에 쓰는 생약은?",
    "choices": [
-    "trichosanthin",
-    "decursin",
-    "cucurbitacin",
-    "trichosan A",
-    "karasurin B"
+    "천남성",
+    "파극천",
+    "토복령",
+    "길초근",
+    "대풍자"
    ],
-   "answer": "trichosan A",
-   "explanation": "다당\n\n보기 풀이\n• trichosanthin → 단백질\n• decursin → 괄루근 아님\n• cucurbitacin → 박과 공통 쓴맛 성분\n• trichosan A ✔ → 다당\n• karasurin B → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
+   "answer": "길초근",
+   "explanation": "마타리과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 ✔ → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
    "id": 10
   },
   {
-   "question": "[25-2 68번 · 괄루근] 괄루근의 단백질로 태반 융모에 작용 → 유산(임부 금기)은?",
+   "question": "[25-2 50번 · 적응증] 각기·양위(강장)에 쓰는 생약은?",
    "choices": [
-    "trichosanthin",
-    "decursin",
-    "cucurbitacin",
-    "trichosan A",
-    "karasurin B"
+    "천남성",
+    "파극천",
+    "토복령",
+    "길초근",
+    "대풍자"
    ],
-   "answer": "trichosanthin",
-   "explanation": "단백질\n\n보기 풀이\n• trichosanthin ✔ → 단백질\n• decursin → 괄루근 아님\n• cucurbitacin → 박과 공통 쓴맛 성분\n• trichosan A → 다당\n• karasurin B → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
+   "answer": "파극천",
+   "explanation": "꼭두서니과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 ✔ → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
    "id": 11
   },
   {
-   "question": "[25-2 69번 · 효능] 해열·지갈에 쓰는 생약은?",
+   "question": "[25-2 50번 · 적응증] Pinelliae Tuber의 생약명(기원식물)은?",
    "choices": [
-    "원지",
-    "감초",
-    "위령선",
-    "괄루근",
-    "토복령"
+    "천남성",
+    "반하",
+    "파극천",
+    "토복령 (청미래덩굴)",
+    "대풍자"
    ],
-   "answer": "괄루근",
-   "explanation": "박과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 ✔ → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   "answer": "반하",
+   "explanation": "Pinelliae Tuber — 천남성과\n\n보기 풀이\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 반하 ✔ → Pinelliae Tuber — 천남성과\n• 파극천 → Morindae Radix — 꼭두서니과\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n\n핵심: Pinelliae Tuber = 반하 (반하, 천남성과)",
    "id": 12
   },
   {
-   "question": "[25-2 69번 · 효능] 자극성 거담(triterpene saponin)에 쓰는 생약은?",
+   "question": "[25-2 50번 · 적응증] Morindae Radix의 생약명(기원식물)은?",
    "choices": [
-    "원지",
-    "감초",
-    "위령선",
-    "괄루근",
-    "토복령"
+    "천남성",
+    "반하",
+    "파극천",
+    "토복령 (청미래덩굴)",
+    "대풍자"
    ],
-   "answer": "원지",
-   "explanation": "원지과\n\n보기 풀이\n• 원지 ✔ → 원지과\n• 감초 → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   "answer": "파극천",
+   "explanation": "Morindae Radix — 꼭두서니과\n\n보기 풀이\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 반하 → Pinelliae Tuber — 천남성과\n• 파극천 ✔ → Morindae Radix — 꼭두서니과\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n\n핵심: Morindae Radix = 파극천 (파극천, 꼭두서니과)",
    "id": 13
   },
   {
-   "question": "[25-2 69번 · 효능] 매독·수은 중독에 쓰는 생약은?",
+   "question": "[25-2 51번 · 갈화] 발한·해열(갈근탕)에 쓰는 생약은?",
    "choices": [
-    "원지",
-    "감초",
-    "위령선",
-    "괄루근",
-    "토복령"
+    "갈화",
+    "갈근",
+    "황기",
+    "당삼",
+    "위령선"
    ],
-   "answer": "토복령",
-   "explanation": "백합과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 ✔ → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   "answer": "갈근",
+   "explanation": "칡의 뿌리 — puerarin\n\n보기 풀이\n• 갈화 → 칡의 꽃 — tectorigenin\n• 갈근 ✔ → 칡의 뿌리 — puerarin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
    "id": 14
   },
   {
-   "question": "[25-2 69번 · 효능] 여러 약을 조화·해독에 쓰는 생약은?",
+   "question": "[25-2 51번 · 갈화] 목에 걸린 물고기 가시에 쓰는 생약은?",
    "choices": [
-    "원지",
-    "감초",
-    "위령선",
-    "괄루근",
-    "토복령"
+    "갈화",
+    "갈근",
+    "황기",
+    "당삼",
+    "위령선"
    ],
-   "answer": "감초",
-   "explanation": "콩과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 ✔ → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   "answer": "위령선",
+   "explanation": "미나리아재비과\n\n보기 풀이\n• 갈화 → 칡의 꽃 — tectorigenin\n• 갈근 → 칡의 뿌리 — puerarin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과\n• 위령선 ✔ → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
    "id": 15
   },
   {
-   "question": "[25-2 69번 · 효능] 식초 추출물로 목에 걸린 생선뼈를 연화에 쓰는 생약은?",
+   "question": "[25-2 51번 · 갈화] 지한·강장·이뇨에 쓰는 생약은?",
    "choices": [
-    "원지",
-    "감초",
-    "위령선",
-    "괄루근",
-    "토복령"
+    "갈화",
+    "갈근",
+    "황기",
+    "당삼",
+    "위령선"
    ],
-   "answer": "위령선",
-   "explanation": "미나리아재비과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 → 콩과\n• 위령선 ✔ → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
+   "answer": "황기",
+   "explanation": "콩과\n\n보기 풀이\n• 갈화 → 칡의 꽃 — tectorigenin\n• 갈근 → 칡의 뿌리 — puerarin\n• 황기 ✔ → 콩과\n• 당삼 → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
    "id": 16
   },
   {
-   "question": "[25-2 69번 · 효능] Polygalae Radix의 생약명(기원식물)은?",
+   "question": "[25-2 51번 · 갈화] 숙취 해소(주독 풀기, 갈화해성탕)에 쓰는 생약은?",
    "choices": [
-    "원지",
-    "감초",
-    "위령선 (으아리)",
-    "괄루근 (하눌타리)",
-    "세네가"
+    "갈화",
+    "갈근",
+    "황기",
+    "당삼",
+    "위령선"
    ],
-   "answer": "원지",
-   "explanation": "Polygalae Radix — 원지과\n\n보기 풀이\n• 원지 ✔ → Polygalae Radix — 원지과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n• 괄루근 (하눌타리) → Trichosanthis Radix — 박과\n• 세네가 → Senegae Radix — 원지과\n\n핵심: Polygalae Radix = 원지 (원지, 원지과)",
+   "answer": "갈화",
+   "explanation": "칡의 꽃 — tectorigenin\n\n보기 풀이\n• 갈화 ✔ → 칡의 꽃 — tectorigenin\n• 갈근 → 칡의 뿌리 — puerarin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
    "id": 17
   },
   {
-   "question": "[25-2 70번 · 성분] berberine을 가진 생약은?",
+   "question": "[25-2 51번 · 갈화] 비위허약·식욕부진에 쓰는 생약은?",
    "choices": [
-    "해방풍",
-    "황련",
-    "현호색",
-    "향부자",
-    "방풍"
+    "갈화",
+    "갈근",
+    "황기",
+    "당삼",
+    "위령선"
    ],
-   "answer": "황련",
-   "explanation": "미나리아재비과\n\n보기 풀이\n• 해방풍 → 산형과(갯방풍)\n• 황련 ✔ → 미나리아재비과\n• 현호색 → 양귀비과\n• 향부자 → 사초과\n• 방풍 → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
+   "answer": "당삼",
+   "explanation": "초롱꽃과\n\n보기 풀이\n• 갈화 → 칡의 꽃 — tectorigenin\n• 갈근 → 칡의 뿌리 — puerarin\n• 황기 → 콩과\n• 당삼 ✔ → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
    "id": 18
   },
   {
-   "question": "[25-2 70번 · 성분] cyperene을 가진 생약은?",
+   "question": "[25-2 51번 · 갈화] Puerariae Flos의 생약명(기원식물)은?",
    "choices": [
-    "해방풍",
-    "황련",
-    "현호색",
-    "향부자",
-    "방풍"
+    "갈화 (칡)",
+    "갈근 (칡)",
+    "황기",
+    "당삼",
+    "감초"
    ],
-   "answer": "향부자",
-   "explanation": "사초과\n\n보기 풀이\n• 해방풍 → 산형과(갯방풍)\n• 황련 → 미나리아재비과\n• 현호색 → 양귀비과\n• 향부자 ✔ → 사초과\n• 방풍 → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
+   "answer": "갈화 (칡)",
+   "explanation": "Puerariae Flos — 콩과\n\n보기 풀이\n• 갈화 (칡) ✔ → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Puerariae Flos = 갈화 (칡, 콩과)",
    "id": 19
   },
   {
-   "question": "[25-2 70번 · 성분] visamminol(chromone)을 가진 생약은?",
+   "question": "[25-2 51번 · 갈화] Astragali Radix의 생약명(기원식물)은?",
    "choices": [
-    "해방풍",
-    "황련",
-    "현호색",
-    "향부자",
-    "방풍"
+    "갈화 (칡)",
+    "갈근 (칡)",
+    "황기",
+    "당삼",
+    "감초"
    ],
-   "answer": "방풍",
-   "explanation": "산형과\n\n보기 풀이\n• 해방풍 → 산형과(갯방풍)\n• 황련 → 미나리아재비과\n• 현호색 → 양귀비과\n• 향부자 → 사초과\n• 방풍 ✔ → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
+   "answer": "황기",
+   "explanation": "Astragali Radix — 콩과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 ✔ → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Astragali Radix = 황기 (황기, 콩과)",
    "id": 20
   },
   {
-   "question": "[25-2 70번 · 성분] falcarindiol(polyacetylene)을 가진 생약은?",
+   "question": "[25-2 51번 · 갈화] Codonopsis Pilosulae Radix의 생약명(기원식물)은?",
    "choices": [
-    "해방풍",
-    "황련",
-    "현호색",
-    "향부자",
-    "방풍"
+    "갈화 (칡)",
+    "갈근 (칡)",
+    "황기",
+    "당삼",
+    "감초"
    ],
-   "answer": "해방풍",
-   "explanation": "산형과(갯방풍)\n\n보기 풀이\n• 해방풍 ✔ → 산형과(갯방풍)\n• 황련 → 미나리아재비과\n• 현호색 → 양귀비과\n• 향부자 → 사초과\n• 방풍 → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
+   "answer": "당삼",
+   "explanation": "Codonopsis Pilosulae Radix — 초롱꽃과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 ✔ → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Codonopsis Pilosulae Radix = 당삼 (당삼, 초롱꽃과)",
    "id": 21
   },
   {
-   "question": "[25-2 70번 · 성분] corydaline을 가진 생약은?",
+   "question": "[25-2 51번 · 갈화] Glycyrrhizae Radix et Rhizoma의 생약명(기원식물)은?",
    "choices": [
-    "해방풍",
-    "황련",
-    "현호색",
-    "향부자",
-    "방풍"
+    "갈화 (칡)",
+    "갈근 (칡)",
+    "황기",
+    "당삼",
+    "감초"
    ],
-   "answer": "현호색",
-   "explanation": "양귀비과\n\n보기 풀이\n• 해방풍 → 산형과(갯방풍)\n• 황련 → 미나리아재비과\n• 현호색 ✔ → 양귀비과\n• 향부자 → 사초과\n• 방풍 → 산형과\n\n핵심: 해방풍 polyacetylene / 방풍·승마 chromone / 향부자 cyperene / 현호색 corydaline",
+   "answer": "감초",
+   "explanation": "Glycyrrhizae Radix et Rhizoma — 콩과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 ✔ → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Glycyrrhizae Radix et Rhizoma = 감초 (감초, 콩과)",
    "id": 22
   },
   {
-   "question": "[25-2 71번 · 산형과] Angelicae Dahuricae Radix의 생약명(기원식물)은?",
+   "question": "[25-2 51번 · 갈화] Puerariae Radix의 생약명(기원식물)은?",
    "choices": [
-    "백지 (구릿대)",
-    "당귀 (참당귀)",
-    "고본",
-    "시호",
-    "천궁"
+    "갈화 (칡)",
+    "갈근 (칡)",
+    "황기",
+    "당삼",
+    "감초"
    ],
-   "answer": "백지 (구릿대)",
-   "explanation": "Angelicae Dahuricae Radix — 산형과\n\n보기 풀이\n• 백지 (구릿대) ✔ → Angelicae Dahuricae Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 고본 → Ligustici Rhizoma — 산형과 ⓘ\n• 시호 → Bupleuri Radix — 산형과\n• 천궁 → Cnidii Rhizoma — 산형과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Angelicae Dahuricae Radix = 백지 (구릿대, 산형과)",
+   "answer": "갈근 (칡)",
+   "explanation": "Puerariae Radix — 콩과\n\n보기 풀이\n• 갈화 (칡) → Puerariae Flos — 콩과\n• 갈근 (칡) ✔ → Puerariae Radix — 콩과\n• 황기 → Astragali Radix — 콩과\n• 당삼 → Codonopsis Pilosulae Radix — 초롱꽃과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n\n핵심: Puerariae Radix = 갈근 (칡, 콩과)",
    "id": 23
   },
   {
-   "question": "[25-2 71번 · 산형과] Ligustici Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 52번 · 강장] 효능이 '강장·지한·이뇨, 보중익기탕'인 생약은?",
    "choices": [
-    "백지 (구릿대)",
-    "당귀 (참당귀)",
-    "고본",
-    "시호",
-    "천궁"
+    "작약",
+    "황기",
+    "당삼",
+    "토사자",
+    "파극천"
    ],
-   "answer": "고본",
-   "explanation": "Ligustici Rhizoma — 산형과 ⓘ\n\n보기 풀이\n• 백지 (구릿대) → Angelicae Dahuricae Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 고본 ✔ → Ligustici Rhizoma — 산형과 ⓘ\n• 시호 → Bupleuri Radix — 산형과\n• 천궁 → Cnidii Rhizoma — 산형과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Ligustici Rhizoma = 고본 (고본, 산형과)",
+   "answer": "황기",
+   "explanation": "콩과\n\n보기 풀이\n• 작약 → 작약과 — paeoniflorin\n• 황기 ✔ → 콩과\n• 당삼 → 초롱꽃과(만삼)\n• 토사자 → 메꽃과\n• 파극천 → 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 24
   },
   {
-   "question": "[25-2 71번 · 산형과] Bupleuri Radix의 생약명(기원식물)은?",
+   "question": "[25-2 52번 · 강장] 효능이 '강장 → 양위·각기'인 생약은?",
    "choices": [
-    "백지 (구릿대)",
-    "당귀 (참당귀)",
-    "고본",
-    "시호",
-    "천궁"
+    "작약",
+    "황기",
+    "당삼",
+    "토사자",
+    "파극천"
    ],
-   "answer": "시호",
-   "explanation": "Bupleuri Radix — 산형과\n\n보기 풀이\n• 백지 (구릿대) → Angelicae Dahuricae Radix — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 고본 → Ligustici Rhizoma — 산형과 ⓘ\n• 시호 ✔ → Bupleuri Radix — 산형과\n• 천궁 → Cnidii Rhizoma — 산형과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Bupleuri Radix = 시호 (시호, 산형과)",
+   "answer": "파극천",
+   "explanation": "꼭두서니과\n\n보기 풀이\n• 작약 → 작약과 — paeoniflorin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과(만삼)\n• 토사자 → 메꽃과\n• 파극천 ✔ → 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 25
   },
   {
-   "question": "[25-2 71번 · 산형과] 기원식물이 천궁인 생약의 라틴명은?",
+   "question": "[25-2 52번 · 강장] 효능이 '비위허약 → 식욕부진·설사·사지무력'인 생약은?",
    "choices": [
-    "Angelicae Dahuricae Radix",
-    "Angelicae Gigantis Radix",
-    "Ligustici Rhizoma",
-    "Bupleuri Radix",
-    "Cnidii Rhizoma"
+    "작약",
+    "황기",
+    "당삼",
+    "토사자",
+    "파극천"
    ],
-   "answer": "Cnidii Rhizoma",
-   "explanation": "천궁 — ligustilide\n\n보기 풀이\n• Angelicae Dahuricae Radix → 백지 — furanocoumarin\n• Angelicae Gigantis Radix → 당귀 — decursin\n• Ligustici Rhizoma → 고본 ⓘ\n• Bupleuri Radix → 시호 — saikosaponin\n• Cnidii Rhizoma ✔ → 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
+   "answer": "당삼",
+   "explanation": "초롱꽃과(만삼)\n\n보기 풀이\n• 작약 → 작약과 — paeoniflorin\n• 황기 → 콩과\n• 당삼 ✔ → 초롱꽃과(만삼)\n• 토사자 → 메꽃과\n• 파극천 → 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 26
   },
   {
-   "question": "[25-2 71번 · 산형과] 기원식물이 시호인 생약의 라틴명은?",
+   "question": "[25-2 52번 · 강장] 효능이 '자양강장(씨)'인 생약은?",
    "choices": [
-    "Angelicae Dahuricae Radix",
-    "Angelicae Gigantis Radix",
-    "Ligustici Rhizoma",
-    "Bupleuri Radix",
-    "Cnidii Rhizoma"
+    "작약",
+    "황기",
+    "당삼",
+    "토사자",
+    "파극천"
    ],
-   "answer": "Bupleuri Radix",
-   "explanation": "시호 — saikosaponin\n\n보기 풀이\n• Angelicae Dahuricae Radix → 백지 — furanocoumarin\n• Angelicae Gigantis Radix → 당귀 — decursin\n• Ligustici Rhizoma → 고본 ⓘ\n• Bupleuri Radix ✔ → 시호 — saikosaponin\n• Cnidii Rhizoma → 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
+   "answer": "토사자",
+   "explanation": "메꽃과\n\n보기 풀이\n• 작약 → 작약과 — paeoniflorin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과(만삼)\n• 토사자 ✔ → 메꽃과\n• 파극천 → 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 27
   },
   {
-   "question": "[25-2 71번 · 산형과] 기원식물이 구릿대인 생약의 라틴명은?",
+   "question": "[25-2 52번 · 강장] 효능이 '수렴·진경·진통'인 생약은?",
    "choices": [
-    "Angelicae Dahuricae Radix",
-    "Angelicae Gigantis Radix",
-    "Ligustici Rhizoma",
-    "Bupleuri Radix",
-    "Cnidii Rhizoma"
+    "작약",
+    "황기",
+    "당삼",
+    "토사자",
+    "파극천"
    ],
-   "answer": "Angelicae Dahuricae Radix",
-   "explanation": "백지 — furanocoumarin\n\n보기 풀이\n• Angelicae Dahuricae Radix ✔ → 백지 — furanocoumarin\n• Angelicae Gigantis Radix → 당귀 — decursin\n• Ligustici Rhizoma → 고본 ⓘ\n• Bupleuri Radix → 시호 — saikosaponin\n• Cnidii Rhizoma → 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
+   "answer": "작약",
+   "explanation": "작약과 — paeoniflorin\n\n보기 풀이\n• 작약 ✔ → 작약과 — paeoniflorin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과(만삼)\n• 토사자 → 메꽃과\n• 파극천 → 꼭두서니과\n\n핵심: 당삼 = 비위허약(식욕부진·설사·사지무력) / 황기 = 지한·강장 / 작약 = 진경",
    "id": 28
   },
   {
-   "question": "[25-2 71번 · 산형과] 기원식물이 고본인 생약의 라틴명은?",
+   "question": "[25-2 52번 · 과명] 토사자의 과명으로 옳은 것은?",
    "choices": [
-    "Angelicae Dahuricae Radix",
-    "Angelicae Gigantis Radix",
-    "Ligustici Rhizoma",
-    "Bupleuri Radix",
-    "Cnidii Rhizoma"
+    "Paeoniaceae",
+    "Leguminosae",
+    "Campanulaceae",
+    "Convolvulaceae",
+    "Rubiaceae"
    ],
-   "answer": "Ligustici Rhizoma",
-   "explanation": "고본 ⓘ\n\n보기 풀이\n• Angelicae Dahuricae Radix → 백지 — furanocoumarin\n• Angelicae Gigantis Radix → 당귀 — decursin\n• Ligustici Rhizoma ✔ → 고본 ⓘ\n• Bupleuri Radix → 시호 — saikosaponin\n• Cnidii Rhizoma → 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
+   "answer": "Convolvulaceae",
+   "explanation": "메꽃과 — 견우자·토사자\n\n보기 풀이\n• Paeoniaceae → 작약과 — 작약\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Convolvulaceae ✔ → 메꽃과 — 견우자·토사자\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n\n핵심: 토사자 = 메꽃과 Convolvulaceae",
    "id": 29
-  },
-  {
-   "question": "[25-2 71번 · 산형과] 기원식물이 참당귀인 생약의 라틴명은?",
-   "choices": [
-    "Angelicae Dahuricae Radix",
-    "Angelicae Gigantis Radix",
-    "Ligustici Rhizoma",
-    "Bupleuri Radix",
-    "Cnidii Rhizoma"
-   ],
-   "answer": "Angelicae Gigantis Radix",
-   "explanation": "당귀 — decursin\n\n보기 풀이\n• Angelicae Dahuricae Radix → 백지 — furanocoumarin\n• Angelicae Gigantis Radix ✔ → 당귀 — decursin\n• Ligustici Rhizoma → 고본 ⓘ\n• Bupleuri Radix → 시호 — saikosaponin\n• Cnidii Rhizoma → 천궁 — ligustilide\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 구릿대 = 백지 Angelicae Dahuricae / 참당귀 = Angelicae Gigantis",
-   "id": 30
   }
  ]
 }

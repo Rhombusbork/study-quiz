@@ -1,280 +1,354 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-13",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 13 · 48~50번 (21문항)",
+ "title": "2025-2 기말 개념화 13 · 39~40번 (27문항)",
  "questions": [
   {
-   "question": "[25-2 48번 · 구충] 진정·완하(구충 아님)에 쓰는 생약은?",
+   "question": "[25-2 39번 · 과명] 감초의 과명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "백자인",
-   "explanation": "측백나무과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 ✔ → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "Leguminosae",
+   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 감초 = 콩과 Leguminosae",
    "id": 1
   },
   {
-   "question": "[25-2 48번 · 구충] 촌충 구제에 쓰는 생약은?",
+   "question": "[25-2 39번 · 과명] 고삼의 과명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "비자",
-   "explanation": "주목과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 ✔ → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "Leguminosae",
+   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 고삼 = 콩과 Leguminosae",
    "id": 2
   },
   {
-   "question": "[25-2 48번 · 구충] 조충 구제(arecoline)에 쓰는 생약은?",
+   "question": "[25-2 39번 · 과명] 괄루인의 과명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "빈랑자",
-   "explanation": "야자과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 ✔ → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "Cucurbitaceae",
+   "explanation": "박과 — 괄루근·괄루인\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae ✔ → 박과 — 괄루근·괄루인\n\n핵심: 괄루인 = 박과 Cucurbitaceae",
    "id": 3
   },
   {
-   "question": "[25-2 48번 · 구충] 살충(veratramine)에 쓰는 생약은?",
+   "question": "[25-2 39번 · 과명] 행인의 과명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "여로",
-   "explanation": "백합과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 ✔ → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "Rosaceae",
+   "explanation": "장미과 — 지유·행인·고편도·도인·욱리인\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae ✔ → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 행인 = 장미과 Rosaceae",
    "id": 4
   },
   {
-   "question": "[25-2 48번 · 구충] 한센병·살충에 쓰는 생약은?",
+   "question": "[25-2 39번 · 과명] 지유의 과명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "대풍자",
-   "explanation": "chaulmoogric acid\n\n보기 풀이\n• 대풍자 ✔ → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "Rosaceae",
+   "explanation": "장미과 — 지유·행인·고편도·도인·욱리인\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae ✔ → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 지유 = 장미과 Rosaceae",
    "id": 5
   },
   {
-   "question": "[25-2 48번 · 구충] Thujae Semen의 생약명(기원식물)은?",
+   "question": "[25-2 39번 · 과명] 황기의 과명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자 (비자나무)",
-    "빈랑자 (빈랑)",
-    "여로",
-    "백자인 (측백나무)"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "백자인 (측백나무)",
-   "explanation": "Thujae Semen — 측백나무과\n\n보기 풀이\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) ✔ → Thujae Semen — 측백나무과\n\n핵심: Thujae Semen = 백자인 (측백나무, 측백나무과)",
+   "answer": "Leguminosae",
+   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 황기 = 콩과 Leguminosae",
    "id": 6
   },
   {
-   "question": "[25-2 48번 · 구충] Veratri Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 39번 · 과명] 고편도의 과명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자 (비자나무)",
-    "빈랑자 (빈랑)",
-    "여로",
-    "백자인 (측백나무)"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "여로",
-   "explanation": "Veratri Rhizoma — 백합과\n\n보기 풀이\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 ✔ → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Veratri Rhizoma = 여로 (여로, 백합과)",
+   "answer": "Rosaceae",
+   "explanation": "장미과 — 지유·행인·고편도·도인·욱리인\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae ✔ → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 고편도 = 장미과 Rosaceae",
    "id": 7
   },
   {
-   "question": "[25-2 48번 · 구충] Torreyae Semen의 생약명(기원식물)은?",
+   "question": "[25-2 39번 · 과명] 백편두의 과명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자 (비자나무)",
-    "빈랑자 (빈랑)",
-    "여로",
-    "백자인 (측백나무)"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "비자 (비자나무)",
-   "explanation": "Torreyae Semen — 주목과\n\n보기 풀이\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) ✔ → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Torreyae Semen = 비자 (비자나무, 주목과)",
+   "answer": "Leguminosae",
+   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 백편두 = 콩과 Leguminosae",
    "id": 8
   },
   {
-   "question": "[25-2 48번 · 구충] Hydnocarpi Semen의 생약명(기원식물)은?",
+   "question": "[25-2 39번 · 과명] 데리스근의 과명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자 (비자나무)",
-    "빈랑자 (빈랑)",
-    "여로",
-    "백자인 (측백나무)"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "대풍자",
-   "explanation": "Hydnocarpi Semen — 이나무과\n\n보기 풀이\n• 대풍자 ✔ → Hydnocarpi Semen — 이나무과\n• 비자 (비자나무) → Torreyae Semen — 주목과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 여로 → Veratri Rhizoma — 백합과\n• 백자인 (측백나무) → Thujae Semen — 측백나무과\n\n핵심: Hydnocarpi Semen = 대풍자 (대풍자, 이나무과)",
+   "answer": "Leguminosae",
+   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 데리스근 = 콩과 Leguminosae",
    "id": 9
   },
   {
-   "question": "[25-2 49번 · 산조인] 아마인·전호의 (deoxy)podophyllotoxin류의 성분군은?",
+   "question": "[25-2 39번 · 과명] 욱리인의 과명으로 옳은 것은?",
    "choices": [
-    "Flavonoid",
-    "Lignan",
-    "Triterpene",
-    "Cyclopeptide alkaloid",
-    "청산배당체"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "Lignan",
-   "explanation": "산조인 대표 성분 아님\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan ✔ → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
+   "answer": "Rosaceae",
+   "explanation": "장미과 — 지유·행인·고편도·도인·욱리인\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae ✔ → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 욱리인 = 장미과 Rosaceae",
    "id": 10
   },
   {
-   "question": "[25-2 49번 · 산조인] 행인 amygdalin·아마인 linamarin의 성분군은?",
+   "question": "[25-2 39번 · 과명] 괄루근의 과명으로 옳은 것은?",
    "choices": [
-    "Flavonoid",
-    "Lignan",
-    "Triterpene",
-    "Cyclopeptide alkaloid",
-    "청산배당체"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "청산배당체",
-   "explanation": "가수분해 → HCN\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 ✔ → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
+   "answer": "Cucurbitaceae",
+   "explanation": "박과 — 괄루근·괄루인\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae ✔ → 박과 — 괄루근·괄루인\n\n핵심: 괄루근 = 박과 Cucurbitaceae",
    "id": 11
   },
   {
-   "question": "[25-2 49번 · 산조인] 산조인의 sanjoinine A의 성분군은?",
+   "question": "[25-2 39번 · 과명] 산조인의 과명으로 옳은 것은?",
    "choices": [
-    "Flavonoid",
-    "Lignan",
-    "Triterpene",
-    "Cyclopeptide alkaloid",
-    "청산배당체"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "Cyclopeptide alkaloid",
-   "explanation": "펩타이드 고리 알칼로이드\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid ✔ → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
+   "answer": "Rhamnaceae",
+   "explanation": "갈매나무과 — 산조인\n\n보기 풀이\n• Rhamnaceae ✔ → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 산조인 = 갈매나무과 Rhamnaceae",
    "id": 12
   },
   {
-   "question": "[25-2 49번 · 산조인] 산조인의 jujuboside(dammarane saponin)의 성분군은?",
+   "question": "[25-2 39번 · 과명] 갈근의 과명으로 옳은 것은?",
    "choices": [
-    "Flavonoid",
-    "Lignan",
-    "Triterpene",
-    "Cyclopeptide alkaloid",
-    "청산배당체"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "Triterpene",
-   "explanation": "saponin\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene ✔ → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
+   "answer": "Leguminosae",
+   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 갈근 = 콩과 Leguminosae",
    "id": 13
   },
   {
-   "question": "[25-2 49번 · 산조인] 산조인의 swertisin·spinosin(진정)의 성분군은?",
+   "question": "[25-2 39번 · 과명] 보골지의 과명으로 옳은 것은?",
    "choices": [
-    "Flavonoid",
-    "Lignan",
-    "Triterpene",
-    "Cyclopeptide alkaloid",
-    "청산배당체"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "Flavonoid",
-   "explanation": "C-배당체 flavone\n\n보기 풀이\n• Flavonoid ✔ → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
+   "answer": "Leguminosae",
+   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 보골지 = 콩과 Leguminosae",
    "id": 14
   },
   {
-   "question": "[25-2 50번 · 적응증] 중풍·소아경기(진경·거담)에 쓰는 생약은?",
+   "question": "[25-2 39번 · 과명] 도인의 과명으로 옳은 것은?",
    "choices": [
-    "천남성",
-    "파극천",
-    "토복령",
-    "길초근",
-    "대풍자"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "천남성",
-   "explanation": "천남성과\n\n보기 풀이\n• 천남성 ✔ → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "Rosaceae",
+   "explanation": "장미과 — 지유·행인·고편도·도인·욱리인\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae ✔ → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 도인 = 장미과 Rosaceae",
    "id": 15
   },
   {
-   "question": "[25-2 50번 · 적응증] 한센병에 쓰는 생약은?",
+   "question": "[25-2 39번 · 과명] 결명자의 과명으로 옳은 것은?",
    "choices": [
-    "천남성",
-    "파극천",
-    "토복령",
-    "길초근",
-    "대풍자"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "대풍자",
-   "explanation": "이나무과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 ✔ → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "Leguminosae",
+   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 결명자 = 콩과 Leguminosae",
    "id": 16
   },
   {
-   "question": "[25-2 50번 · 적응증] 매독에 쓰는 생약은?",
+   "question": "[25-2 39번 · 과명] 갈화의 과명으로 옳은 것은?",
    "choices": [
-    "천남성",
-    "파극천",
-    "토복령",
-    "길초근",
-    "대풍자"
+    "Rhamnaceae",
+    "Rosaceae",
+    "Leguminosae",
+    "Ranunculaceae",
+    "Cucurbitaceae"
    ],
-   "answer": "토복령",
-   "explanation": "백합과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 ✔ → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "Leguminosae",
+   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Rhamnaceae → 갈매나무과 — 산조인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n\n핵심: 갈화 = 콩과 Leguminosae",
    "id": 17
   },
   {
-   "question": "[25-2 50번 · 적응증] 불면·불안(진정)에 쓰는 생약은?",
+   "question": "[25-2 40번 · 적응증] 매독·수은 중독(해독·이뇨)에 쓰는 생약은?",
    "choices": [
-    "천남성",
-    "파극천",
     "토복령",
-    "길초근",
-    "대풍자"
+    "지황",
+    "울금",
+    "위령선"
    ],
-   "answer": "길초근",
-   "explanation": "마타리과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 ✔ → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "토복령",
+   "explanation": "청미래덩굴 — 백합과\n\n보기 풀이\n• 토복령 ✔ → 청미래덩굴 — 백합과\n• 지황 → 현삼과\n• 울금 → 생강과 — curcumin\n• 위령선 → 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
    "id": 18
   },
   {
-   "question": "[25-2 50번 · 적응증] 각기·양위(강장)에 쓰는 생약은?",
+   "question": "[25-2 40번 · 적응증] 이담 → 황달·담석에 쓰는 생약은?",
    "choices": [
-    "천남성",
-    "파극천",
     "토복령",
-    "길초근",
-    "대풍자"
+    "지황",
+    "울금",
+    "위령선"
    ],
-   "answer": "파극천",
-   "explanation": "꼭두서니과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 ✔ → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "울금",
+   "explanation": "생강과 — curcumin\n\n보기 풀이\n• 토복령 → 청미래덩굴 — 백합과\n• 지황 → 현삼과\n• 울금 ✔ → 생강과 — curcumin\n• 위령선 → 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
    "id": 19
   },
   {
-   "question": "[25-2 50번 · 적응증] Pinelliae Tuber의 생약명(기원식물)은?",
+   "question": "[25-2 40번 · 적응증] 목에 걸린 물고기 가시에 쓰는 생약은?",
    "choices": [
-    "천남성",
-    "반하",
-    "파극천",
-    "토복령 (청미래덩굴)",
-    "대풍자"
+    "토복령",
+    "지황",
+    "울금",
+    "위령선"
    ],
-   "answer": "반하",
-   "explanation": "Pinelliae Tuber — 천남성과\n\n보기 풀이\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 반하 ✔ → Pinelliae Tuber — 천남성과\n• 파극천 → Morindae Radix — 꼭두서니과\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n\n핵심: Pinelliae Tuber = 반하 (반하, 천남성과)",
+   "answer": "위령선",
+   "explanation": "미나리아재비과 — 거풍습\n\n보기 풀이\n• 토복령 → 청미래덩굴 — 백합과\n• 지황 → 현삼과\n• 울금 → 생강과 — curcumin\n• 위령선 ✔ → 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
    "id": 20
   },
   {
-   "question": "[25-2 50번 · 적응증] Morindae Radix의 생약명(기원식물)은?",
+   "question": "[25-2 40번 · 적응증] 청열·양혈에 쓰는 생약은?",
    "choices": [
-    "천남성",
-    "반하",
-    "파극천",
-    "토복령 (청미래덩굴)",
-    "대풍자"
+    "토복령",
+    "지황",
+    "울금",
+    "위령선"
    ],
-   "answer": "파극천",
-   "explanation": "Morindae Radix — 꼭두서니과\n\n보기 풀이\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 반하 → Pinelliae Tuber — 천남성과\n• 파극천 ✔ → Morindae Radix — 꼭두서니과\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n\n핵심: Morindae Radix = 파극천 (파극천, 꼭두서니과)",
+   "answer": "지황",
+   "explanation": "현삼과\n\n보기 풀이\n• 토복령 → 청미래덩굴 — 백합과\n• 지황 ✔ → 현삼과\n• 울금 → 생강과 — curcumin\n• 위령선 → 미나리아재비과 — 거풍습\n\n핵심: 토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
    "id": 21
+  },
+  {
+   "question": "[25-2 40번 · 적응증] Curcumae Radix의 생약명(기원식물)은?",
+   "choices": [
+    "토복령 (청미래덩굴)",
+    "지황",
+    "울금 (강황)",
+    "위령선 (으아리)",
+    "아출 (봉아출)"
+   ],
+   "answer": "울금 (강황)",
+   "explanation": "Curcumae Radix — 생강과\n\n보기 풀이\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 지황 → Rehmanniae Radix — 현삼과\n• 울금 (강황) ✔ → Curcumae Radix — 생강과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n\n핵심: Curcumae Radix = 울금 (강황, 생강과)",
+   "id": 22
+  },
+  {
+   "question": "[25-2 40번 · 적응증] Rehmanniae Radix의 생약명(기원식물)은?",
+   "choices": [
+    "토복령 (청미래덩굴)",
+    "지황",
+    "울금 (강황)",
+    "위령선 (으아리)",
+    "아출 (봉아출)"
+   ],
+   "answer": "지황",
+   "explanation": "Rehmanniae Radix — 현삼과\n\n보기 풀이\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 지황 ✔ → Rehmanniae Radix — 현삼과\n• 울금 (강황) → Curcumae Radix — 생강과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n\n핵심: Rehmanniae Radix = 지황 (지황, 현삼과)",
+   "id": 23
+  },
+  {
+   "question": "[25-2 40번 · 적응증] Smilacis Rhizoma의 생약명(기원식물)은?",
+   "choices": [
+    "토복령 (청미래덩굴)",
+    "지황",
+    "울금 (강황)",
+    "위령선 (으아리)",
+    "아출 (봉아출)"
+   ],
+   "answer": "토복령 (청미래덩굴)",
+   "explanation": "Smilacis Rhizoma — 백합과\n\n보기 풀이\n• 토복령 (청미래덩굴) ✔ → Smilacis Rhizoma — 백합과\n• 지황 → Rehmanniae Radix — 현삼과\n• 울금 (강황) → Curcumae Radix — 생강과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n\n핵심: Smilacis Rhizoma = 토복령 (청미래덩굴, 백합과)",
+   "id": 24
+  },
+  {
+   "question": "[25-2 40번 · 과명] 울금의 과명으로 옳은 것은?",
+   "choices": [
+    "Liliaceae",
+    "Scrophulariaceae",
+    "Zingiberaceae",
+    "Ranunculaceae",
+    "Linaceae"
+   ],
+   "answer": "Zingiberaceae",
+   "explanation": "생강과 — 울금·건강·생강·아출\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Scrophulariaceae → 현삼과 — 지황·숙지황·현삼\n• Zingiberaceae ✔ → 생강과 — 울금·건강·생강·아출\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Linaceae → 아마과 — 아마인\n\n핵심: 울금 = 생강과 Zingiberaceae",
+   "id": 25
+  },
+  {
+   "question": "[25-2 40번 · 과명] 지황의 과명으로 옳은 것은?",
+   "choices": [
+    "Liliaceae",
+    "Scrophulariaceae",
+    "Zingiberaceae",
+    "Ranunculaceae",
+    "Linaceae"
+   ],
+   "answer": "Scrophulariaceae",
+   "explanation": "현삼과 — 지황·숙지황·현삼\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Scrophulariaceae ✔ → 현삼과 — 지황·숙지황·현삼\n• Zingiberaceae → 생강과 — 울금·건강·생강·아출\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Linaceae → 아마과 — 아마인\n\n핵심: 지황 = 현삼과 Scrophulariaceae",
+   "id": 26
+  },
+  {
+   "question": "[25-2 40번 · 과명] 토복령의 과명으로 옳은 것은?",
+   "choices": [
+    "Liliaceae",
+    "Scrophulariaceae",
+    "Zingiberaceae",
+    "Ranunculaceae",
+    "Linaceae"
+   ],
+   "answer": "Liliaceae",
+   "explanation": "백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n보기 풀이\n• Liliaceae ✔ → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Scrophulariaceae → 현삼과 — 지황·숙지황·현삼\n• Zingiberaceae → 생강과 — 울금·건강·생강·아출\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Linaceae → 아마과 — 아마인\n\n핵심: 토복령 = 백합과 Liliaceae",
+   "id": 27
   }
  ]
 }

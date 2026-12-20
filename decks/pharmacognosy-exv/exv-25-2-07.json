@@ -1,279 +1,371 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-07",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 07 · 21~26번 (21문항)",
+ "title": "2025-2 기말 개념화 07 · 17~19번 (28문항)",
  "questions": [
   {
-   "question": "[25-2 21번 · aconitine] 부자 aconitine류 중 진통 작용이 가장 강한 것은?",
+   "question": "[25-2 17번 · Semen] Myristicae Semen의 생약명(기원식물)은?",
    "choices": [
-    "aconitine",
-    "mesaconitine",
-    "hypaconitine",
-    "aconine",
-    "higenamine"
+    "커피두 (커피나무)",
+    "차전자 (질경이)",
+    "의이인 (율무)",
+    "카라발두",
+    "육두구"
    ],
-   "answer": "mesaconitine",
-   "explanation": "1등\n\n보기 풀이\n• aconitine → 2등\n• mesaconitine ✔ → 1등\n• hypaconitine → 꼴찌\n• aconine → 법제(가수분해)로 생긴 저독성 산물 — 진통 비교 대상 아님\n• higenamine → 강심 성분(benzylisoquinoline)\n\n핵심: 진통 세기: mesaconitine > aconitine > hypaconitine (메 > 아 > 하이포)",
+   "answer": "육두구",
+   "explanation": "Myristicae Semen — 육두구과\n\n보기 풀이\n• 커피두 (커피나무) → Coffeae Semen — 꼭두서니과\n• 차전자 (질경이) → Plantaginis Semen — 질경이과\n• 의이인 (율무) → Coicis Semen — 벼과\n• 카라발두 → Physostigmatis Semen — 콩과\n• 육두구 ✔ → Myristicae Semen — 육두구과\n\n핵심: Myristicae Semen = 육두구 (육두구, 육두구과)",
    "id": 1
   },
   {
-   "question": "[25-2 21번 · aconitine] 부자 aconitine류 3가지 중 진통 작용이 가장 약한 것은?",
+   "question": "[25-2 17번 · Semen] Plantaginis Semen의 생약명(기원식물)은?",
    "choices": [
-    "aconitine",
-    "mesaconitine",
-    "hypaconitine",
-    "benzoylaconine",
-    "aconine"
+    "커피두 (커피나무)",
+    "차전자 (질경이)",
+    "의이인 (율무)",
+    "카라발두",
+    "육두구"
    ],
-   "answer": "hypaconitine",
-   "explanation": "꼴찌\n\n보기 풀이\n• aconitine → 2등\n• mesaconitine → 1등\n• hypaconitine ✔ → 꼴찌\n• benzoylaconine → 법제 중간 산물 ⓘ\n• aconine → 법제 최종 저독성 산물\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 진통 세기: mesaconitine > aconitine > hypaconitine (메 > 아 > 하이포)",
+   "answer": "차전자 (질경이)",
+   "explanation": "Plantaginis Semen — 질경이과\n\n보기 풀이\n• 커피두 (커피나무) → Coffeae Semen — 꼭두서니과\n• 차전자 (질경이) ✔ → Plantaginis Semen — 질경이과\n• 의이인 (율무) → Coicis Semen — 벼과\n• 카라발두 → Physostigmatis Semen — 콩과\n• 육두구 → Myristicae Semen — 육두구과\n\n핵심: Plantaginis Semen = 차전자 (질경이, 질경이과)",
    "id": 2
   },
   {
-   "question": "[25-2 22번 · 생강·건강] 생강·건강의 설명으로 옳은 것은?",
+   "question": "[25-2 17번 · Semen] Coicis Semen의 생약명(기원식물)은?",
    "choices": [
-    "건강이 생강보다 발한 효과가 크다",
-    "말리면 shogaol이 줄고 gingerol이 늘어난다",
-    "6-gingerol은 구토를 억제해 멀미·임신 구토에 쓴다",
-    "생강과 건강은 라틴 생약명이 같다",
-    "gingerol은 혈압을 지속적으로 크게 올린다"
+    "커피두 (커피나무)",
+    "차전자 (질경이)",
+    "의이인 (율무)",
+    "카라발두",
+    "육두구"
    ],
-   "answer": "6-gingerol은 구토를 억제해 멀미·임신 구토에 쓴다",
-   "explanation": "담즙 분비↑·구토 억제\n\n보기 풀이\n• 건강이 생강보다 발한 효과가 크다 → 반대 — 발한은 생강 > 건강\n• 말리면 shogaol이 줄고 gingerol이 늘어난다 → 반대 — 말리면 gingerol → shogaol\n• 6-gingerol은 구토를 억제해 멀미·임신 구토에 쓴다 ✔ → 담즙 분비↑·구토 억제\n• 생강과 건강은 라틴 생약명이 같다 → 생강 Zingiberis Rhizoma Recens / 건강 Zingiberis Rhizoma\n• gingerol은 혈압을 지속적으로 크게 올린다 → 일과성 혈압강하\n\n핵심: 발한 생강 > 건강 / 건조 → gingerol → shogaol / 6-gingerol 구토 억제",
+   "answer": "의이인 (율무)",
+   "explanation": "Coicis Semen — 벼과\n\n보기 풀이\n• 커피두 (커피나무) → Coffeae Semen — 꼭두서니과\n• 차전자 (질경이) → Plantaginis Semen — 질경이과\n• 의이인 (율무) ✔ → Coicis Semen — 벼과\n• 카라발두 → Physostigmatis Semen — 콩과\n• 육두구 → Myristicae Semen — 육두구과\n\n핵심: Coicis Semen = 의이인 (율무, 벼과)",
    "id": 3
   },
   {
-   "question": "[25-2 22번 · 생강·건강] 생강을 건조해 건강을 만들 때 늘어나는 매운맛 성분은?",
+   "question": "[25-2 17번 · Semen] Coffeae Semen의 생약명(기원식물)은?",
    "choices": [
-    "gingerol",
-    "shogaol",
-    "zingiberene",
-    "curcumin",
-    "capsaicin"
+    "커피두 (커피나무)",
+    "차전자 (질경이)",
+    "의이인 (율무)",
+    "카라발두",
+    "육두구"
    ],
-   "answer": "shogaol",
-   "explanation": "gingerol이 탈수되어 생김 → 건강에 많음\n\n보기 풀이\n• gingerol → 신선한 생강에 많음 → 건조하면 탈수되어 줄어듦\n• shogaol ✔ → gingerol이 탈수되어 생김 → 건강에 많음\n• zingiberene → 정유(향) 성분\n• curcumin → 울금·강황 색소\n• capsaicin → 고추 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 발한 생강 > 건강 / 건조 → gingerol → shogaol / 6-gingerol 구토 억제",
+   "answer": "커피두 (커피나무)",
+   "explanation": "Coffeae Semen — 꼭두서니과\n\n보기 풀이\n• 커피두 (커피나무) ✔ → Coffeae Semen — 꼭두서니과\n• 차전자 (질경이) → Plantaginis Semen — 질경이과\n• 의이인 (율무) → Coicis Semen — 벼과\n• 카라발두 → Physostigmatis Semen — 콩과\n• 육두구 → Myristicae Semen — 육두구과\n\n핵심: Coffeae Semen = 커피두 (커피나무, 꼭두서니과)",
    "id": 4
   },
   {
-   "question": "[25-2 22번 · 생강·건강] Zingiberis Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 17번 · Semen] Physostigmatis Semen의 생약명(기원식물)은?",
    "choices": [
-    "생강",
-    "건강 (생강)",
-    "아출 (봉아출)",
-    "현호색 (연호색)",
-    "향부자"
+    "커피두 (커피나무)",
+    "차전자 (질경이)",
+    "의이인 (율무)",
+    "카라발두",
+    "육두구"
    ],
-   "answer": "건강 (생강)",
-   "explanation": "Zingiberis Rhizoma — 생강과\n\n보기 풀이\n• 생강 → Zingiberis Rhizoma Recens — 생강과\n• 건강 (생강) ✔ → Zingiberis Rhizoma — 생강과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 향부자 → Cyperi Rhizoma — 사초과\n\n핵심: Zingiberis Rhizoma = 건강 (생강(말린 뿌리줄기), 생강과)",
+   "answer": "카라발두",
+   "explanation": "Physostigmatis Semen — 콩과\n\n보기 풀이\n• 커피두 (커피나무) → Coffeae Semen — 꼭두서니과\n• 차전자 (질경이) → Plantaginis Semen — 질경이과\n• 의이인 (율무) → Coicis Semen — 벼과\n• 카라발두 ✔ → Physostigmatis Semen — 콩과\n• 육두구 → Myristicae Semen — 육두구과\n\n핵심: Physostigmatis Semen = 카라발두 (카라발두(Calabar bean), 콩과)",
    "id": 5
   },
   {
-   "question": "[25-2 22번 · 생강·건강] Zingiberis Rhizoma Recens의 생약명(기원식물)은?",
+   "question": "[25-2 17번 · Semen] aucubin·점액질을 가진 생약은?",
    "choices": [
-    "생강",
-    "건강 (생강)",
-    "아출 (봉아출)",
-    "현호색 (연호색)",
-    "향부자"
+    "카라발두",
+    "커피두",
+    "의이인",
+    "육두구",
+    "차전자"
    ],
-   "answer": "생강",
-   "explanation": "Zingiberis Rhizoma Recens — 생강과\n\n보기 풀이\n• 생강 ✔ → Zingiberis Rhizoma Recens — 생강과\n• 건강 (생강) → Zingiberis Rhizoma — 생강과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 향부자 → Cyperi Rhizoma — 사초과\n\n핵심: Zingiberis Rhizoma Recens = 생강 (생강(신선한 뿌리줄기), 생강과)",
+   "answer": "차전자",
+   "explanation": "차전자(질경이) — iridoid, 이뇨·완하\n\n보기 풀이\n• 카라발두 → 카라발두(Ordeal bean, 시죄콩) — AChE 억제\n• 커피두 → 커피두 — purine 알칼로이드, 각성\n• 의이인 → 의이인(율무) — 항암\n• 육두구 → 육두구 — 약한 환각\n• 차전자 ✔ → 차전자(질경이) — iridoid, 이뇨·완하\n\n핵심: 카라발두 physostigmine / 커피두 caffeine / 의이인 coixenolide / 육두구 myristicin / 차전자 aucubin",
    "id": 6
   },
   {
-   "question": "[25-2 23번 · reserpine] reserpine이 혈압을 내리는 원리는?",
+   "question": "[25-2 17번 · Semen] myristicin을 가진 생약은?",
    "choices": [
-    "catecholamine 고갈",
-    "AChE 억제",
-    "부교감신경 차단",
-    "β 수용체 자극",
-    "Na⁺-K⁺ ATPase 억제"
+    "카라발두",
+    "커피두",
+    "의이인",
+    "육두구",
+    "차전자"
    ],
-   "answer": "catecholamine 고갈",
-   "explanation": "신경 말단 저장 소포의 catecholamine을 비움\n\n보기 풀이\n• catecholamine 고갈 ✔ → 신경 말단 저장 소포의 catecholamine을 비움\n• AChE 억제 → 카라발두 physostigmine\n• 부교감신경 차단 → 가지과 atropine·scopolamine\n• β 수용체 자극 → 부자 higenamine(강심)\n• Na⁺-K⁺ ATPase 억제 → 강심배당체(디기탈리스·스트로판투스)\n\n핵심: 인도사목 reserpine(indole) → catecholamine 고갈 → 혈압강하",
+   "answer": "육두구",
+   "explanation": "육두구 — 약한 환각\n\n보기 풀이\n• 카라발두 → 카라발두(Ordeal bean, 시죄콩) — AChE 억제\n• 커피두 → 커피두 — purine 알칼로이드, 각성\n• 의이인 → 의이인(율무) — 항암\n• 육두구 ✔ → 육두구 — 약한 환각\n• 차전자 → 차전자(질경이) — iridoid, 이뇨·완하\n\n핵심: 카라발두 physostigmine / 커피두 caffeine / 의이인 coixenolide / 육두구 myristicin / 차전자 aucubin",
    "id": 7
   },
   {
-   "question": "[25-2 23번 · reserpine] strychnine (indole)을 가진 생약은?",
+   "question": "[25-2 17번 · Semen] caffeine을 가진 생약은?",
    "choices": [
-    "인도사목",
-    "벨라돈나근",
+    "카라발두",
     "커피두",
-    "호미카",
-    "카라발두"
+    "의이인",
+    "육두구",
+    "차전자"
    ],
-   "answer": "호미카",
-   "explanation": "마전과 — 경련\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 ✔ → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
+   "answer": "커피두",
+   "explanation": "커피두 — purine 알칼로이드, 각성\n\n보기 풀이\n• 카라발두 → 카라발두(Ordeal bean, 시죄콩) — AChE 억제\n• 커피두 ✔ → 커피두 — purine 알칼로이드, 각성\n• 의이인 → 의이인(율무) — 항암\n• 육두구 → 육두구 — 약한 환각\n• 차전자 → 차전자(질경이) — iridoid, 이뇨·완하\n\n핵심: 카라발두 physostigmine / 커피두 caffeine / 의이인 coixenolide / 육두구 myristicin / 차전자 aucubin",
    "id": 8
   },
   {
-   "question": "[25-2 23번 · reserpine] caffeine (purine)을 가진 생약은?",
+   "question": "[25-2 17번 · Semen] coixenolide을 가진 생약은?",
    "choices": [
-    "인도사목",
-    "벨라돈나근",
+    "카라발두",
     "커피두",
-    "호미카",
-    "카라발두"
+    "의이인",
+    "육두구",
+    "차전자"
    ],
-   "answer": "커피두",
-   "explanation": "꼭두서니과 — 각성\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 ✔ → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
+   "answer": "의이인",
+   "explanation": "의이인(율무) — 항암\n\n보기 풀이\n• 카라발두 → 카라발두(Ordeal bean, 시죄콩) — AChE 억제\n• 커피두 → 커피두 — purine 알칼로이드, 각성\n• 의이인 ✔ → 의이인(율무) — 항암\n• 육두구 → 육두구 — 약한 환각\n• 차전자 → 차전자(질경이) — iridoid, 이뇨·완하\n\n핵심: 카라발두 physostigmine / 커피두 caffeine / 의이인 coixenolide / 육두구 myristicin / 차전자 aucubin",
    "id": 9
   },
   {
-   "question": "[25-2 23번 · reserpine] atropine (tropane)을 가진 생약은?",
+   "question": "[25-2 17번 · Semen] physostigmine을 가진 생약은?",
    "choices": [
-    "인도사목",
-    "벨라돈나근",
+    "카라발두",
     "커피두",
-    "호미카",
-    "카라발두"
+    "의이인",
+    "육두구",
+    "차전자"
    ],
-   "answer": "벨라돈나근",
-   "explanation": "가지과 — 부교감 차단\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 ✔ → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
+   "answer": "카라발두",
+   "explanation": "카라발두(Ordeal bean, 시죄콩) — AChE 억제\n\n보기 풀이\n• 카라발두 ✔ → 카라발두(Ordeal bean, 시죄콩) — AChE 억제\n• 커피두 → 커피두 — purine 알칼로이드, 각성\n• 의이인 → 의이인(율무) — 항암\n• 육두구 → 육두구 — 약한 환각\n• 차전자 → 차전자(질경이) — iridoid, 이뇨·완하\n\n핵심: 카라발두 physostigmine / 커피두 caffeine / 의이인 coixenolide / 육두구 myristicin / 차전자 aucubin",
    "id": 10
   },
   {
-   "question": "[25-2 23번 · reserpine] physostigmine (indole)을 가진 생약은?",
+   "question": "[25-2 17번 · Semen] 육두구의 과명으로 옳은 것은?",
    "choices": [
-    "인도사목",
-    "벨라돈나근",
-    "커피두",
-    "호미카",
-    "카라발두"
+    "Leguminosae",
+    "Rubiaceae",
+    "Gramineae",
+    "Myristicaceae",
+    "Plantaginaceae"
    ],
-   "answer": "카라발두",
-   "explanation": "콩과 — AChE 억제\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 ✔ → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
+   "answer": "Myristicaceae",
+   "explanation": "육두구과 — 육두구\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Gramineae → 벼과 — 노근·모근·의이인\n• Myristicaceae ✔ → 육두구과 — 육두구\n• Plantaginaceae → 질경이과 — 차전자\n\n핵심: 육두구 = 육두구과 Myristicaceae",
    "id": 11
   },
   {
-   "question": "[25-2 23번 · reserpine] reserpine (indole)을 가진 생약은?",
+   "question": "[25-2 17번 · Semen] 카라발두의 과명으로 옳은 것은?",
    "choices": [
-    "인도사목",
-    "벨라돈나근",
-    "커피두",
-    "호미카",
-    "카라발두"
+    "Leguminosae",
+    "Rubiaceae",
+    "Gramineae",
+    "Myristicaceae",
+    "Plantaginaceae"
    ],
-   "answer": "인도사목",
-   "explanation": "협죽도과 — 혈압강하\n\n보기 풀이\n• 인도사목 ✔ → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
+   "answer": "Leguminosae",
+   "explanation": "콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n보기 풀이\n• Leguminosae ✔ → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Gramineae → 벼과 — 노근·모근·의이인\n• Myristicaceae → 육두구과 — 육두구\n• Plantaginaceae → 질경이과 — 차전자\n\n핵심: 카라발두 = 콩과 Leguminosae",
    "id": 12
   },
   {
-   "question": "[25-2 23번 · reserpine] 인도사목의 과명으로 옳은 것은?",
+   "question": "[25-2 17번 · Semen] 차전자의 과명으로 옳은 것은?",
    "choices": [
-    "Apocynaceae",
-    "Solanaceae",
-    "Loganiaceae",
+    "Leguminosae",
     "Rubiaceae",
-    "Leguminosae"
+    "Gramineae",
+    "Myristicaceae",
+    "Plantaginaceae"
    ],
-   "answer": "Apocynaceae",
-   "explanation": "협죽도과 — 인도사목·스트로판투스\n\n보기 풀이\n• Apocynaceae ✔ → 협죽도과 — 인도사목·스트로판투스\n• Solanaceae → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Loganiaceae → 마전과 — 호미카\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n\n핵심: 인도사목 = 협죽도과 Apocynaceae",
+   "answer": "Plantaginaceae",
+   "explanation": "질경이과 — 차전자\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Gramineae → 벼과 — 노근·모근·의이인\n• Myristicaceae → 육두구과 — 육두구\n• Plantaginaceae ✔ → 질경이과 — 차전자\n\n핵심: 차전자 = 질경이과 Plantaginaceae",
    "id": 13
   },
   {
-   "question": "[25-2 24번 · 카라발두] 카라발두 physostigmine의 작용 기전은?",
+   "question": "[25-2 17번 · Semen] 의이인의 과명으로 옳은 것은?",
    "choices": [
-    "AChE 억제 → ACh 증가",
-    "무스카린 수용체 차단",
-    "catecholamine 고갈",
-    "Na⁺ 채널 활성화 유지",
-    "glycine 수용체 차단"
+    "Leguminosae",
+    "Rubiaceae",
+    "Gramineae",
+    "Myristicaceae",
+    "Plantaginaceae"
    ],
-   "answer": "AChE 억제 → ACh 증가",
-   "explanation": "→ 동공 수축(녹내장)·근력 개선(근무력증)·장운동(장마비)\n\n보기 풀이\n• AChE 억제 → ACh 증가 ✔ → → 동공 수축(녹내장)·근력 개선(근무력증)·장운동(장마비)\n• 무스카린 수용체 차단 → atropine — 반대 작용\n• catecholamine 고갈 → reserpine\n• Na⁺ 채널 활성화 유지 → aconitine(부자 독성)\n• glycine 수용체 차단 → strychnine(호미카) — 경련\n\n핵심: physostigmine = AChE 억제 → 녹내장·근무력증·수술 후 장마비 (뇌졸중 ✗)",
+   "answer": "Gramineae",
+   "explanation": "벼과 — 노근·모근·의이인\n\n보기 풀이\n• Leguminosae → 콩과 — 갈근·갈화·감초·고삼·데리스근·황기\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Gramineae ✔ → 벼과 — 노근·모근·의이인\n• Myristicaceae → 육두구과 — 육두구\n• Plantaginaceae → 질경이과 — 차전자\n\n핵심: 의이인 = 벼과 Gramineae",
    "id": 14
   },
   {
-   "question": "[25-2 24번 · 카라발두] 카라발두의 적응증이 아닌 것은?",
+   "question": "[25-2 18번 · 황련] 황련의 성분이 아닌 것은?",
    "choices": [
-    "초기 녹내장",
-    "근무력증",
-    "수술 후 장마비",
-    "뇌졸중"
+    "berberine",
+    "palmatine",
+    "coptisine",
+    "hydrastine",
+    "magnoflorine"
    ],
-   "answer": "뇌졸중",
-   "explanation": "적응증 아님(족보 함정)\n\n보기 풀이\n• 초기 녹내장 → 동공 수축 → 안압 저하\n• 근무력증 → ACh↑ → 근력 개선\n• 수술 후 장마비 → 장운동 촉진\n• 뇌졸중 ✔ → 적응증 아님(족보 함정)\n\n핵심: physostigmine = AChE 억제 → 녹내장·근무력증·수술 후 장마비 (뇌졸중 ✗)",
+   "answer": "hydrastine",
+   "explanation": "히드라스티스근의 알칼로이드\n\n보기 풀이\n• berberine → 황련 대표 protoberberine\n• palmatine → 황련 protoberberine(칼룸바에도)\n• coptisine → 황련 protoberberine — 이름이 Coptis에서 옴\n• hydrastine ✔ → 히드라스티스근의 알칼로이드\n• magnoflorine → 황련에도 있는 aporphine ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 황련 = berberine·palmatine·coptisine (모두 protoberberine)",
    "id": 15
   },
   {
-   "question": "[25-2 25번 · 부자 법제] 부자를 법제할 때 aconitine → benzoylaconine을 거쳐 생기는 저독성 물질은?",
+   "question": "[25-2 18번 · 황련] 황련(Coptidis Rhizoma)의 기원식물 속(genus)은?",
    "choices": [
-    "aconitine",
-    "mesaconitine",
-    "higenamine",
-    "synephrine",
-    "aconine"
+    "Coptis",
+    "Hydrastis",
+    "Phellodendron",
+    "Scutellaria",
+    "Jateorhiza"
    ],
-   "answer": "aconine",
-   "explanation": "독성 약 1/2000\n\n보기 풀이\n• aconitine → 법제 전 원래 성분, 진통 mesa > aconitine > hypa\n• mesaconitine → 진통 1등(메 > 아 > 하이포)\n• higenamine → β 작용약 유사 — 법제 산물 아님\n• synephrine → 부자 성분 아님\n• aconine ✔ → 독성 약 1/2000\n\n핵심: aconitine →(법제) benzoylaconine → aconine(저독) / higenamine = 강심",
+   "answer": "Coptis",
+   "explanation": "Coptis japonica 등 — 미나리아재비과\n\n보기 풀이\n• Coptis ✔ → Coptis japonica 등 — 미나리아재비과\n• Hydrastis → 히드라스티스근\n• Phellodendron → 황백(운향과) — berberine 있지만 황련 아님 ⓘ\n• Scutellaria → 황금(꿀풀과)\n• Jateorhiza → 칼룸바(방기과)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 황련 = Coptis japonica 등(미나리아재비과), berberine",
    "id": 16
   },
   {
-   "question": "[25-2 25번 · 부자 법제] 부자에서 강심 작용을 하는 benzylisoquinoline은?",
+   "question": "[25-2 18번 · 반대 방향] berberine·palmatine·coptisine을 모두 가진 생약은?",
    "choices": [
-    "aconitine",
-    "mesaconitine",
-    "higenamine",
-    "synephrine",
-    "aconine"
+    "황련",
+    "칼룸바",
+    "히드라스티스근",
+    "현호색",
+    "방기"
    ],
-   "answer": "higenamine",
-   "explanation": "β 작용약 유사 — 법제 산물 아님\n\n보기 풀이\n• aconitine → 법제 전 원래 성분, 진통 mesa > aconitine > hypa\n• mesaconitine → 진통 1등(메 > 아 > 하이포)\n• higenamine ✔ → β 작용약 유사 — 법제 산물 아님\n• synephrine → 부자 성분 아님\n• aconine → 독성 약 1/2000\n\n핵심: aconitine →(법제) benzoylaconine → aconine(저독) / higenamine = 강심",
+   "answer": "황련",
+   "explanation": "미나리아재비과\n\n보기 풀이\n• 황련 ✔ → 미나리아재비과\n• 칼룸바 → 방기과\n• 히드라스티스근 → 미나리아재비과\n• 현호색 → 양귀비과\n• 방기 → 방기과\n\n핵심: 황련 = berberine·palmatine·coptisine / 칼룸바 = palmatine / 히드라스티스근 = hydrastine·berberine",
    "id": 17
   },
   {
-   "question": "[25-2 25번 · 부자 법제] 지실·진피의 교감신경 흥분 amine ⓘ은?",
+   "question": "[25-2 19번 · 부인과] 거풍습·진통, 목에 걸린 물고기 가시에 쓰는 생약은?",
    "choices": [
-    "aconitine",
-    "mesaconitine",
-    "higenamine",
-    "synephrine",
-    "aconine"
+    "현호색",
+    "천궁",
+    "향부자",
+    "위령선",
+    "당귀"
    ],
-   "answer": "synephrine",
-   "explanation": "부자 성분 아님\n\n보기 풀이\n• aconitine → 법제 전 원래 성분, 진통 mesa > aconitine > hypa\n• mesaconitine → 진통 1등(메 > 아 > 하이포)\n• higenamine → β 작용약 유사 — 법제 산물 아님\n• synephrine ✔ → 부자 성분 아님\n• aconine → 독성 약 1/2000\n\n핵심: aconitine →(법제) benzoylaconine → aconine(저독) / higenamine = 강심",
+   "answer": "위령선",
+   "explanation": "위령선 — 부인과 아님\n\n보기 풀이\n• 현호색 → 현호색 — corydaline·tetrahydropalmatine 진통\n• 천궁 → 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 향부자 → 향부자 — 사초과, 부인과 요약\n• 위령선 ✔ → 위령선 — 부인과 아님\n• 당귀 → 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
    "id": 18
   },
   {
-   "question": "[25-2 25번 · 부자 법제] 부자의 법제 전 맹독 diterpenoid 알칼로이드 중 진통 세기 2등인 것은?",
+   "question": "[25-2 19번 · 부인과] 보혈 → 월경불순, 사물탕의 군약에 쓰는 생약은?",
    "choices": [
-    "aconitine",
-    "mesaconitine",
-    "higenamine",
-    "synephrine",
-    "aconine"
+    "현호색",
+    "천궁",
+    "향부자",
+    "위령선",
+    "당귀"
    ],
-   "answer": "aconitine",
-   "explanation": "법제 전 원래 성분, 진통 mesa > aconitine > hypa\n\n보기 풀이\n• aconitine ✔ → 법제 전 원래 성분, 진통 mesa > aconitine > hypa\n• mesaconitine → 진통 1등(메 > 아 > 하이포)\n• higenamine → β 작용약 유사 — 법제 산물 아님\n• synephrine → 부자 성분 아님\n• aconine → 독성 약 1/2000\n\n핵심: aconitine →(법제) benzoylaconine → aconine(저독) / higenamine = 강심",
+   "answer": "당귀",
+   "explanation": "당귀 — 보혈\n\n보기 풀이\n• 현호색 → 현호색 — corydaline·tetrahydropalmatine 진통\n• 천궁 → 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 향부자 → 향부자 — 사초과, 부인과 요약\n• 위령선 → 위령선 — 부인과 아님\n• 당귀 ✔ → 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
    "id": 19
   },
   {
-   "question": "[25-2 26번 · 산지] 세네가의 주산지는?",
+   "question": "[25-2 19번 · 부인과] 월경불순·월경통(α-cyperone)에 쓰는 생약은?",
    "choices": [
-    "브라질",
-    "일본",
-    "중국",
-    "유럽",
-    "북아메리카"
+    "현호색",
+    "천궁",
+    "향부자",
+    "위령선",
+    "당귀"
    ],
-   "answer": "북아메리카",
-   "explanation": "세네가·히드라스티스근 = 북아메리카\n\n보기 풀이\n• 브라질 → Matto Grosso 주\n• 일본 → 참당귀 = 한국, 중국당귀 = 중국\n• 중국 → 중국 = 대황·삼칠·중국당귀\n• 유럽 → 겐티아나근·벨라돈나근 = 유럽\n• 북아메리카 ✔ → 세네가·히드라스티스근 = 북아메리카\n\n핵심: 토근 브라질 / 일당귀 일본 / 대황 중국 / 겐티아나 유럽 / 세네가·히드라스티스 북미",
+   "answer": "향부자",
+   "explanation": "향부자 — 사초과, 부인과 요약\n\n보기 풀이\n• 현호색 → 현호색 — corydaline·tetrahydropalmatine 진통\n• 천궁 → 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 향부자 ✔ → 향부자 — 사초과, 부인과 요약\n• 위령선 → 위령선 — 부인과 아님\n• 당귀 → 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
    "id": 20
   },
   {
-   "question": "[25-2 26번 · 산지] 대황(사천·청해 고지)의 주산지는?",
+   "question": "[25-2 19번 · 부인과] 진경·보혈 → 사물탕의 구성에 쓰는 생약은?",
    "choices": [
-    "브라질",
-    "일본",
-    "중국",
-    "유럽",
-    "북아메리카"
+    "현호색",
+    "천궁",
+    "향부자",
+    "위령선",
+    "당귀"
    ],
-   "answer": "중국",
-   "explanation": "중국 = 대황·삼칠·중국당귀\n\n보기 풀이\n• 브라질 → Matto Grosso 주\n• 일본 → 참당귀 = 한국, 중국당귀 = 중국\n• 중국 ✔ → 중국 = 대황·삼칠·중국당귀\n• 유럽 → 겐티아나근·벨라돈나근 = 유럽\n• 북아메리카 → 세네가·히드라스티스근 = 북아메리카\n\n핵심: 토근 브라질 / 일당귀 일본 / 대황 중국 / 겐티아나 유럽 / 세네가·히드라스티스 북미",
+   "answer": "천궁",
+   "explanation": "천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n\n보기 풀이\n• 현호색 → 현호색 — corydaline·tetrahydropalmatine 진통\n• 천궁 ✔ → 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 향부자 → 향부자 — 사초과, 부인과 요약\n• 위령선 → 위령선 — 부인과 아님\n• 당귀 → 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
    "id": 21
+  },
+  {
+   "question": "[25-2 19번 · 부인과] 정혈·진통 → 월경통에 쓰는 생약은?",
+   "choices": [
+    "현호색",
+    "천궁",
+    "향부자",
+    "위령선",
+    "당귀"
+   ],
+   "answer": "현호색",
+   "explanation": "현호색 — corydaline·tetrahydropalmatine 진통\n\n보기 풀이\n• 현호색 ✔ → 현호색 — corydaline·tetrahydropalmatine 진통\n• 천궁 → 천궁 — ligustilide, 사물탕(당귀·천궁·작약·숙지황)\n• 향부자 → 향부자 — 사초과, 부인과 요약\n• 위령선 → 위령선 — 부인과 아님\n• 당귀 → 당귀 — 보혈\n\n핵심: 부인과 = 현호색·천궁·당귀·향부자 / 위령선 = 거풍습·물고기 가시",
+   "id": 22
+  },
+  {
+   "question": "[25-2 19번 · 부인과] Corydalis Tuber의 생약명(기원식물)은?",
+   "choices": [
+    "현호색 (연호색)",
+    "천궁",
+    "당귀 (참당귀)",
+    "향부자",
+    "위령선 (으아리)"
+   ],
+   "answer": "현호색 (연호색)",
+   "explanation": "Corydalis Tuber — 양귀비과\n\n보기 풀이\n• 현호색 (연호색) ✔ → Corydalis Tuber — 양귀비과\n• 천궁 → Cnidii Rhizoma — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 향부자 → Cyperi Rhizoma — 사초과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n\n핵심: Corydalis Tuber = 현호색 (연호색, 양귀비과)",
+   "id": 23
+  },
+  {
+   "question": "[25-2 19번 · 부인과] Cyperi Rhizoma의 생약명(기원식물)은?",
+   "choices": [
+    "현호색 (연호색)",
+    "천궁",
+    "당귀 (참당귀)",
+    "향부자",
+    "위령선 (으아리)"
+   ],
+   "answer": "향부자",
+   "explanation": "Cyperi Rhizoma — 사초과\n\n보기 풀이\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 천궁 → Cnidii Rhizoma — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 향부자 ✔ → Cyperi Rhizoma — 사초과\n• 위령선 (으아리) → Clematidis Radix et Rhizoma — 미나리아재비과\n\n핵심: Cyperi Rhizoma = 향부자 (향부자, 사초과)",
+   "id": 24
+  },
+  {
+   "question": "[25-2 19번 · 부인과] Clematidis Radix et Rhizoma의 생약명(기원식물)은?",
+   "choices": [
+    "현호색 (연호색)",
+    "천궁",
+    "당귀 (참당귀)",
+    "향부자",
+    "위령선 (으아리)"
+   ],
+   "answer": "위령선 (으아리)",
+   "explanation": "Clematidis Radix et Rhizoma — 미나리아재비과\n\n보기 풀이\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 천궁 → Cnidii Rhizoma — 산형과\n• 당귀 (참당귀) → Angelicae Gigantis Radix — 산형과\n• 향부자 → Cyperi Rhizoma — 사초과\n• 위령선 (으아리) ✔ → Clematidis Radix et Rhizoma — 미나리아재비과\n\n핵심: Clematidis Radix et Rhizoma = 위령선 (으아리, 미나리아재비과)",
+   "id": 25
+  },
+  {
+   "question": "[25-2 19번 · 과명] 현호색의 과명으로 옳은 것은?",
+   "choices": [
+    "Papaveraceae",
+    "Umbelliferae",
+    "Cyperaceae",
+    "Ranunculaceae",
+    "Paeoniaceae"
+   ],
+   "answer": "Papaveraceae",
+   "explanation": "양귀비과 — 현호색\n\n보기 풀이\n• Papaveraceae ✔ → 양귀비과 — 현호색\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Cyperaceae → 사초과 — 향부자\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Paeoniaceae → 작약과 — 작약\n\n핵심: 현호색 = 양귀비과 Papaveraceae",
+   "id": 26
+  },
+  {
+   "question": "[25-2 19번 · 과명] 천궁의 과명으로 옳은 것은?",
+   "choices": [
+    "Papaveraceae",
+    "Umbelliferae",
+    "Cyperaceae",
+    "Ranunculaceae",
+    "Paeoniaceae"
+   ],
+   "answer": "Umbelliferae",
+   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Papaveraceae → 양귀비과 — 현호색\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Cyperaceae → 사초과 — 향부자\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Paeoniaceae → 작약과 — 작약\n\n핵심: 천궁 = 산형과 Umbelliferae",
+   "id": 27
+  },
+  {
+   "question": "[25-2 19번 · 과명] 향부자의 과명으로 옳은 것은?",
+   "choices": [
+    "Papaveraceae",
+    "Umbelliferae",
+    "Cyperaceae",
+    "Ranunculaceae",
+    "Paeoniaceae"
+   ],
+   "answer": "Cyperaceae",
+   "explanation": "사초과 — 향부자\n\n보기 풀이\n• Papaveraceae → 양귀비과 — 현호색\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Cyperaceae ✔ → 사초과 — 향부자\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Paeoniaceae → 작약과 — 작약\n\n핵심: 향부자 = 사초과 Cyperaceae",
+   "id": 28
   }
  ]
 }

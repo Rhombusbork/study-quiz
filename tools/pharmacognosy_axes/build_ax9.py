@@ -1259,6 +1259,93 @@ fixed(T, [
    lambda t: f"r96:{t[:10]}")
 latin_names(T, ["빈랑자", "천마", "현삼", "차전자", "지황"])
 
+
+# ════════════════════════════════════════════════════════════
+# 보강(2026-12-20 점검): 뒤쪽 묶음이 '보기 역문제'만 있고 과명·반대 방향 문항이 빠진 것 채움.
+# 모든 묶음 기본 = ① 보기 역문제 ② 보기 생약 라틴명 ③ 보기 생약 과명 ④ 원 문항을 반대 방향(성분 → 생약 등)으로.
+import difflib
+ALLFAM = list(FK)
+def fam_auto(tag, drugs):
+    ds = [d for d in drugs if d in fam_of]
+    fams = list(dict.fromkeys(fl(d) for d in ds))[:5]
+    for f in fams[:]:
+        for c in difflib.get_close_matches(f, ALLFAM, n=4, cutoff=0.5):
+            if len(fams) < 5 and c not in fams: fams.append(c)
+    for c in ALLFAM:
+        if len(fams) >= 5: break
+        if c not in fams: fams.append(c)
+    fam_of_q(tag, [d for d in ds if fl(d) in fams], fams)
+
+def into(no):
+    global cur
+    cur = next(g for g in GROUPS if g[0] == Y and g[1].startswith(f"{no}번"))
+    return cur[1]
+
+def pick(tag, key, stem, ans, others, core, note=None):
+    note = note or {}
+    opts = [(x, False, f"{fk(x)} — {note.get(x, '')}".rstrip(" —")) for x in others]
+    opts.insert(rng.randrange(len(opts) + 1), (ans, True, f"{fk(ans)} — {note.get(ans, '')}".rstrip(" —")))
+    _q(key, tag, stem, opts, core)
+
+FAMSETS = {
+    2: "단삼 자근 결명자 길경 빈랑자", 12: "절패모 은시호 아출 황련 세네가", 14: "길초근 데리스근 용담 목향 당귀",
+    15: "부자 자근 백두옹 대산 황금", 16: "히드라스티스근 해방풍 황련 개자 칼룸바", 19: "현호색 천궁 당귀 향부자 위령선",
+    20: "내복자 견우자 욱리인 맥문동", 22: "생강 건강 아출 현호색 향부자", 31: "의이인 행인 도인 스트로판투스 아마인",
+    32: "현호색 황련 칼룸바 방기 부자", 34: "향부자 인도사목 카라발두 부자 대황", 37: "지유 현호색 전호 당귀 작약",
+    40: "토복령 지황 울금 위령선", 41: "대풍자 육두구 빈랑자 의이인 아마인", "42~43": "반하 대산 황금 백출 여로 창출",
+    44: "방풍 해방풍 향부자 현호색 히드라스티스근", 45: "길경 빈랑자 보골지 건강 향부자", 47: "세신 부자 괄루근 자근 방기",
+    48: "대풍자 비자 빈랑자 여로 백자인", 50: "천남성 파극천 토복령 길초근 대풍자", 51: "갈화 갈근 황기 당삼 위령선",
+    52: "작약 황기 당삼 토사자 파극천", 57: "부자 반하 천궁 지황", 66: "백편두 견우자 대풍자 호미카 토사자",
+    69: "원지 감초 위령선 괄루근 토복령", 71: "백지 당귀 고본 시호 천궁", 72: "여로 고삼 데리스근 백부근 방풍",
+    82: "호미카 마황 반하 대황 부자", 83: "데리스근 연자육 정력자 스코폴리아근 산조인", 85: "현삼 황금 원지 파극천 황기",
+    "93~94": "시호 울금 고삼 황련 지황 백지 원지 겐티아나근 대황", 95: "산약 백지 황련 작약", "96~97": "빈랑자 천마 현삼 차전자 지황",
+}
+for no, ds in FAMSETS.items():
+    lab = into(no)
+    fam_auto(f"{lab.split(' · ')[0]} · 과명", ds.split())
+
+REV = [  # 원 문항 반대 방향: 성분 → 생약
+    (9, "sennoside A·rhein anthrone을 가진 생약은?", "대황", ["하수오", "결명자", "파두", "견우자"], "대황 = sennoside(사하) → rhein anthrone"),
+    (25, "법제하면 aconitine이 aconine으로 바뀌는, 곁뿌리(자근)를 쓰는 생약은?", "부자", ["반하", "천남성", "위령선", "황련"], "부자 = 자근, 법제 → aconine(저독)"),
+    (28, "visnagin·cimifugin·visamminol(chromone)을 가진 미나리아재비과 생약은?", "승마", ["황련", "위령선", "백두옹", "히드라스티스근"], "승마 = 미나리아재비과인데 chromone(방풍과 같은 계열)"),
+    (29, "gastrodin(phenol 배당체)을 가진 생약은?", "천마", ["택사", "천문동", "천남성", "천골"], "천마(난초과) = gastrodin → 진정·진경"),
+    (33, "myristicin·eugenol을 가진 생약은?", "육두구", ["빈랑자", "대풍자", "의이인", "비자"], "육두구 = myristicin(환각)·eugenol(구풍·건위)"),
+    (35, "linamarin(청산배당체)을 가진 생약은?", "아마인", ["행인", "도인", "대풍자", "산조인"], "아마인(아마과) = linamarin → HCN"),
+    (37, "sanguiin H-6(tannin)·ziyuglycoside를 가진 생약은?", "지유", ["작약", "천초근", "자근", "현삼"], "지유(장미과) = sanguiin H-6(수렴·지혈)"),
+    (46, "shikonin·lithosperman A를 가진 생약은?", "자근", ["천초근", "지유", "단삼", "황금"], "자근(지치과) = shikonin(항진균·육아)"),
+    (49, "sanjoinine A·jujuboside를 가진 생약은?", "산조인", ["백자인", "연자육", "의이인", "행인"], "산조인(갈매나무과) = sanjoinine·jujuboside → 진정"),
+    (54, "alliin → allicin을 가진 생약은?", "대산", ["생강", "건강", "반하", "맥문동"], "대산(백합과) = alliin → allicin"),
+    (55, "glycyrrhizin(감미 triterpene 배당체)을 가진 생약은?", "감초", ["황기", "갈근", "길경", "원지"], "감초(콩과) = glycyrrhizin → 가성 알도스테론증"),
+    (56, "cnidilide·ligustilide(phthalide)를 함께 가진 생약은?", "천궁", ["백지", "해방풍", "방풍", "시호"], "천궁 = phthalide(ligustilide·cnidilide)"),
+    (68, "trichosanthin(임부 금기 단백질)을 가진 생약은?", "괄루근", ["지모", "맥문동", "산약", "길경"], "괄루근(박과) = trichosanthin"),
+    ("90~91", "glycyrrhetinic acid가 aglycone인 사포닌을 가진 생약은?", "감초", ["산약", "지유", "독활", "한속단"], "감초 glycyrrhizin → glycyrrhetinic acid / 산약 → diosgenin"),
+]
+for no, stem, a, oth, core in REV:
+    lab = into(no)
+    pick(f"{lab.split(' · ')[0]} · 반대 방향", f"rv:{no}", stem, a, oth, core)
+
+
+# 얇은 앞쪽 묶음 보강
+into(6)
+not_rev("6번 · berberine", "황련 berberine의 약리작용", ["항균작용", "정장지사작용", "중추신경 억제작용", "항염증작용"],
+        ["항말라리아작용", "강심작용", "사하작용", "부교감신경 차단작용", "발한작용"],
+        "berberine = 항균·정장지사·항염·중추 억제 (항말라리아 ✗)",
+        why={"항균작용": "berberine 작용 맞음", "정장지사작용": "berberine 작용 맞음", "중추신경 억제작용": "berberine 작용 맞음",
+             "항염증작용": "berberine 작용 맞음", "항말라리아작용": "향부자 α-cyperone", "강심작용": "부자 higenamine",
+             "사하작용": "대황 sennoside", "부교감신경 차단작용": "가지과 tropane", "발한작용": "생강 ⓘ"})
+into(18)
+pick("18번 · 반대 방향", "rv:18", "berberine·palmatine·coptisine을 모두 가진 생약은?", "황련", ["칼룸바", "히드라스티스근", "현호색", "방기"],
+     "황련 = berberine·palmatine·coptisine / 칼룸바 = palmatine / 히드라스티스근 = hydrastine·berberine")
+into(21)
+_q("acon-mid", "21번 · aconitine", "부자 알칼로이드 중 hypaconitine보다 진통이 강하고 mesaconitine보다 약한 것은?", [
+    ("aconitine", True, "2등"), ("mesaconitine", False, "1등"), ("hypaconitine", False, "꼴찌"),
+    ("aconine", False, "법제 산물(저독)"), ("higenamine", False, "강심 성분"),
+], "진통 세기: mesaconitine > aconitine > hypaconitine (메 > 아 > 하이포)")
+into(24)
+pick("24번 · 반대 방향", "rv:24", "근무력증·초기 녹내장·수술 후 장마비에 쓰는 생약은?", "카라발두", ["벨라돈나근", "인도사목", "호미카", "토근"],
+     "카라발두 physostigmine(AChE 억제) → 녹내장·근무력증·장마비", note={"카라발두": "physostigmine", "벨라돈나근": "atropine — 반대(부교감 차단)",
+     "인도사목": "reserpine — 혈압강하", "호미카": "strychnine — 경련", "토근": "emetine — 최토"})
+
 # ════════════════════════════════════════════════════════════
 def build():
     import shutil
