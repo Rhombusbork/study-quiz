@@ -1,0 +1,332 @@
+{
+ "deckId": "pharmacognosy-exv-exv-24-1-04",
+ "subject": "생약학 족보 개념화",
+ "title": "2024-1 기말 개념화 04 · 44·48~주8번 (25문항)",
+ "questions": [
+  {
+   "question": "[24-1 44·48번 · 우슬] 다음 중 우슬의 지표성분인 것은?",
+   "choices": [
+    "valerianone",
+    "ecdysterone",
+    "berberine",
+    "glycyrrhizin",
+    "paeoniflorin"
+   ],
+   "answer": "ecdysterone",
+   "explanation": "ecdysterone — 우슬 ecdysteroid(20-hydroxyecdysone)\n\n보기 풀이\n• valerianone → valerianone — 길초근 sesquiterpenoid ⓘ\n• ecdysterone ✔ → ecdysterone — 우슬 ecdysteroid(20-hydroxyecdysone)\n• berberine → berberine — 황련\n• glycyrrhizin → glycyrrhizin — 감초 saponin\n• paeoniflorin → paeoniflorin — 작약\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 우슬 지표 = inokosterone·ecdysterone(ecdysteroid)",
+   "id": 1
+  },
+  {
+   "question": "[24-1 44·48번 · 우슬] 다음 중 우슬의 지표성분인 것은?",
+   "choices": [
+    "valerianone",
+    "inokosterone",
+    "paeoniflorin",
+    "glycyrrhizin",
+    "liquiritin"
+   ],
+   "answer": "inokosterone",
+   "explanation": "inokosterone — 우슬 ecdysteroid\n\n보기 풀이\n• valerianone → valerianone — 길초근 sesquiterpenoid ⓘ\n• inokosterone ✔ → inokosterone — 우슬 ecdysteroid\n• paeoniflorin → paeoniflorin — 작약\n• glycyrrhizin → glycyrrhizin — 감초 saponin\n• liquiritin → liquiritin — 감초 flavanone\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 우슬 지표 = inokosterone·ecdysterone(ecdysteroid)",
+   "id": 2
+  },
+  {
+   "question": "[24-1 44·48번 · 우슬] 우슬의 inokosterone·ecdysterone은 어느 계열인가?",
+   "choices": [
+    "ecdysteroid",
+    "triterpene saponin",
+    "iridoid",
+    "flavanone",
+    "sesquiterpenoid"
+   ],
+   "answer": "ecdysteroid",
+   "explanation": "곤충 탈피호르몬과 같은 steroid\n\n보기 풀이\n• ecdysteroid ✔ → 곤충 탈피호르몬과 같은 steroid\n• triterpene saponin → 감초·길경\n• iridoid → 지황·차전자\n• flavanone → 감초 liquiritin\n• sesquiterpenoid → 향부자·길초근\n\n핵심: 우슬(비름과 Amaranthaceae) = ecdysteroid(inokosterone·ecdysterone)",
+   "id": 3
+  },
+  {
+   "question": "[24-1 44·48번 · 과명] 우슬의 과명으로 옳은 것은?",
+   "choices": [
+    "Amaranthaceae",
+    "Boraginaceae",
+    "Polygonaceae",
+    "Flacourtiaceae",
+    "Polygalaceae"
+   ],
+   "answer": "Amaranthaceae",
+   "explanation": "비름과 — 우슬\n\n보기 풀이\n• Amaranthaceae ✔ → 비름과 — 우슬\n• Boraginaceae → 지치과 — 자근\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Flacourtiaceae → 이나무과 — 대풍자\n• Polygalaceae → 원지과 — 세네가·원지\n\n핵심: 우슬 = 비름과 Amaranthaceae",
+   "id": 4
+  },
+  {
+   "question": "[24-1 50번 · 강황] 강황의 지표성분은?",
+   "choices": [
+    "curcumin",
+    "turmerone",
+    "6-gingerol",
+    "yakuchinone",
+    "β-eudesmol"
+   ],
+   "answer": "curcumin",
+   "explanation": "diarylheptanoid 노란 색소\n\n보기 풀이\n• curcumin ✔ → diarylheptanoid 노란 색소\n• turmerone → 강황 정유 — 지표 아님\n• 6-gingerol → 건강 지표\n• yakuchinone → 익지인 ⓘ\n• β-eudesmol → 창출\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 강황 지표 = curcumin / 건강 지표 = 6-gingerol",
+   "id": 5
+  },
+  {
+   "question": "[24-1 50번 · 강황] 건강의 지표성분은?",
+   "choices": [
+    "6-gingerol",
+    "curcumin",
+    "turmerone",
+    "allicin",
+    "yakuchinone"
+   ],
+   "answer": "6-gingerol",
+   "explanation": "건강 지표\n\n보기 풀이\n• 6-gingerol ✔ → 건강 지표\n• curcumin → 강황\n• turmerone → 강황 정유\n• allicin → 대산\n• yakuchinone → 익지인 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 강황 지표 = curcumin / 건강 지표 = 6-gingerol",
+   "id": 6
+  },
+  {
+   "question": "[24-1 50번 · 강황] curcumin의 화학 계열은?",
+   "choices": [
+    "diarylheptanoid",
+    "anthraquinone",
+    "chromone",
+    "phthalide",
+    "flavone"
+   ],
+   "answer": "diarylheptanoid",
+   "explanation": "두 개의 방향족 고리를 7탄소 사슬이 이음\n\n보기 풀이\n• diarylheptanoid ✔ → 두 개의 방향족 고리를 7탄소 사슬이 이음\n• anthraquinone → 대황\n• chromone → 방풍\n• phthalide → 천궁\n• flavone → 황금\n\n핵심: 강황 curcumin = diarylheptanoid(노란 색소)",
+   "id": 7
+  },
+  {
+   "question": "[24-1 51번 · 대극] 임부 금기이고, 감초와 함께 쓰면 독성이 강해지는 생약은?",
+   "choices": [
+    "대극",
+    "부자",
+    "데리스근",
+    "백두옹",
+    "단삼"
+   ],
+   "answer": "대극",
+   "explanation": "대극과 — 감초와 상반(독성↑) + 임부 금기\n\n보기 풀이\n• 대극 ✔ → 대극과 — 감초와 상반(독성↑) + 임부 금기\n• 부자 → 임부 금기지만 감초는 독성을 줄임\n• 데리스근 → rotenone\n• 백두옹 → anemonin\n• 단삼 → 활혈\n\n핵심: 감초 + 대극 = 독성↑ / 감초 + 부자 = 독성↓",
+   "id": 8
+  },
+  {
+   "question": "[24-1 51번 · 대극] 부자와 함께 써서 독성을 줄이는 생약은?",
+   "choices": [
+    "감초",
+    "대극",
+    "대황",
+    "황련",
+    "파두"
+   ],
+   "answer": "감초",
+   "explanation": "부자 독성 완화(조화·해독)\n\n보기 풀이\n• 감초 ✔ → 부자 독성 완화(조화·해독)\n• 대극 → 감초와 상반\n• 대황 → 사하\n• 황련 → berberine\n• 파두 → phorbol ester\n\n핵심: 감초 + 대극 = 독성↑ / 감초 + 부자 = 독성↓",
+   "id": 9
+  },
+  {
+   "question": "[24-1 53번 · 기원식물] 기원식물이 Gastrodia elata인 생약은?",
+   "choices": [
+    "천남성",
+    "택사",
+    "세신",
+    "천마",
+    "천골"
+   ],
+   "answer": "천마",
+   "explanation": "난초과\n\n보기 풀이\n• 천남성 → 천남성과\n• 택사 → 택사과(질경이택사)\n• 세신 → 쥐방울덩굴과\n• 천마 ✔ → 난초과\n• 천골 → 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
+   "id": 10
+  },
+  {
+   "question": "[24-1 53번 · 기원식물] 기원식물이 Arisaema amurense인 생약은?",
+   "choices": [
+    "천남성",
+    "택사",
+    "세신",
+    "천마",
+    "천골"
+   ],
+   "answer": "천남성",
+   "explanation": "천남성과\n\n보기 풀이\n• 천남성 ✔ → 천남성과\n• 택사 → 택사과(질경이택사)\n• 세신 → 쥐방울덩굴과\n• 천마 → 난초과\n• 천골 → 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
+   "id": 11
+  },
+  {
+   "question": "[24-1 53번 · 기원식물] 기원식물이 Nuphar japonicum인 생약은?",
+   "choices": [
+    "천남성",
+    "택사",
+    "세신",
+    "천마",
+    "천골"
+   ],
+   "answer": "천골",
+   "explanation": "수련과(개연꽃)\n\n보기 풀이\n• 천남성 → 천남성과\n• 택사 → 택사과(질경이택사)\n• 세신 → 쥐방울덩굴과\n• 천마 → 난초과\n• 천골 ✔ → 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
+   "id": 12
+  },
+  {
+   "question": "[24-1 53번 · 기원식물] 기원식물이 Asarum heterotropoides인 생약은?",
+   "choices": [
+    "천남성",
+    "택사",
+    "세신",
+    "천마",
+    "천골"
+   ],
+   "answer": "세신",
+   "explanation": "쥐방울덩굴과\n\n보기 풀이\n• 천남성 → 천남성과\n• 택사 → 택사과(질경이택사)\n• 세신 ✔ → 쥐방울덩굴과\n• 천마 → 난초과\n• 천골 → 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
+   "id": 13
+  },
+  {
+   "question": "[24-1 53번 · 기원식물] 기원식물이 Alisma orientale인 생약은?",
+   "choices": [
+    "천남성",
+    "택사",
+    "세신",
+    "천마",
+    "천골"
+   ],
+   "answer": "택사",
+   "explanation": "택사과(질경이택사)\n\n보기 풀이\n• 천남성 → 천남성과\n• 택사 ✔ → 택사과(질경이택사)\n• 세신 → 쥐방울덩굴과\n• 천마 → 난초과\n• 천골 → 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
+   "id": 14
+  },
+  {
+   "question": "[24-1 53번 · 기원식물] 택사의 기원식물로 옳은 것은?",
+   "choices": [
+    "Arisaema amurense",
+    "Alisma orientale",
+    "Asarum heterotropoides",
+    "Gastrodia elata",
+    "Nuphar japonicum"
+   ],
+   "answer": "Alisma orientale",
+   "explanation": "택사 — 택사과(질경이택사)\n\n보기 풀이\n• Arisaema amurense → 천남성 — 천남성과\n• Alisma orientale ✔ → 택사 — 택사과(질경이택사)\n• Asarum heterotropoides → 세신 — 쥐방울덩굴과\n• Gastrodia elata → 천마 — 난초과\n• Nuphar japonicum → 천골 — 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
+   "id": 15
+  },
+  {
+   "question": "[24-1 53번 · 기원식물] 천골의 기원식물로 옳은 것은?",
+   "choices": [
+    "Arisaema amurense",
+    "Alisma orientale",
+    "Asarum heterotropoides",
+    "Gastrodia elata",
+    "Nuphar japonicum"
+   ],
+   "answer": "Nuphar japonicum",
+   "explanation": "천골 — 수련과(개연꽃)\n\n보기 풀이\n• Arisaema amurense → 천남성 — 천남성과\n• Alisma orientale → 택사 — 택사과(질경이택사)\n• Asarum heterotropoides → 세신 — 쥐방울덩굴과\n• Gastrodia elata → 천마 — 난초과\n• Nuphar japonicum ✔ → 천골 — 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
+   "id": 16
+  },
+  {
+   "question": "[24-1 53번 · 기원식물] 천남성의 기원식물로 옳은 것은?",
+   "choices": [
+    "Arisaema amurense",
+    "Alisma orientale",
+    "Asarum heterotropoides",
+    "Gastrodia elata",
+    "Nuphar japonicum"
+   ],
+   "answer": "Arisaema amurense",
+   "explanation": "천남성 — 천남성과\n\n보기 풀이\n• Arisaema amurense ✔ → 천남성 — 천남성과\n• Alisma orientale → 택사 — 택사과(질경이택사)\n• Asarum heterotropoides → 세신 — 쥐방울덩굴과\n• Gastrodia elata → 천마 — 난초과\n• Nuphar japonicum → 천골 — 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
+   "id": 17
+  },
+  {
+   "question": "[24-1 53번 · 기원식물] 천마의 기원식물로 옳은 것은?",
+   "choices": [
+    "Arisaema amurense",
+    "Alisma orientale",
+    "Asarum heterotropoides",
+    "Gastrodia elata",
+    "Nuphar japonicum"
+   ],
+   "answer": "Gastrodia elata",
+   "explanation": "천마 — 난초과\n\n보기 풀이\n• Arisaema amurense → 천남성 — 천남성과\n• Alisma orientale → 택사 — 택사과(질경이택사)\n• Asarum heterotropoides → 세신 — 쥐방울덩굴과\n• Gastrodia elata ✔ → 천마 — 난초과\n• Nuphar japonicum → 천골 — 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
+   "id": 18
+  },
+  {
+   "question": "[24-1 53번 · 기원식물] 세신의 기원식물로 옳은 것은?",
+   "choices": [
+    "Arisaema amurense",
+    "Alisma orientale",
+    "Asarum heterotropoides",
+    "Gastrodia elata",
+    "Nuphar japonicum"
+   ],
+   "answer": "Asarum heterotropoides",
+   "explanation": "세신 — 쥐방울덩굴과\n\n보기 풀이\n• Arisaema amurense → 천남성 — 천남성과\n• Alisma orientale → 택사 — 택사과(질경이택사)\n• Asarum heterotropoides ✔ → 세신 — 쥐방울덩굴과\n• Gastrodia elata → 천마 — 난초과\n• Nuphar japonicum → 천골 — 수련과(개연꽃)\n\n핵심: 천남성 Arisaema / 택사 Alisma / 세신 Asarum / 천마 Gastrodia / 천골 Nuphar",
+   "id": 19
+  },
+  {
+   "question": "[24-1 55번 · 지모] 지모의 혈당강하 성분은?",
+   "choices": [
+    "anemaran A",
+    "mangiferin",
+    "saikosaponin",
+    "berberine",
+    "sinomenine"
+   ],
+   "answer": "anemaran A",
+   "explanation": "지모 glycan(다당)\n\n보기 풀이\n• anemaran A ✔ → 지모 glycan(다당)\n• mangiferin → 지모 지표(xanthone) — 혈당강하 성분은 아님\n• saikosaponin → 시호\n• berberine → 황련\n• sinomenine → 방기\n\n핵심: 지모: 지표 mangiferin / 혈당강하 anemaran A / 사포닌 timosaponin",
+   "id": 20
+  },
+  {
+   "question": "[24-1 55번 · 반대 방향] anemaran A(혈당강하 glycan)를 가진 생약은?",
+   "choices": [
+    "지모",
+    "산약",
+    "맥문동",
+    "천문동",
+    "황정"
+   ],
+   "answer": "지모",
+   "explanation": "백합과 — anemaran A\n\n보기 풀이\n• 지모 ✔ → 백합과 — anemaran A\n• 산약 → 마과 — diosgenin·mucin\n• 맥문동 → 백합과 — ophiopogonin\n• 천문동 → 백합과 — asparagoside\n• 황정 → 백합과 — 다당·saponin\n\n핵심: 지모(백합과) = anemaran A",
+   "id": 21
+  },
+  {
+   "question": "[24-1 59번 · 창출] 창출의 방향성 건위 성분은?",
+   "choices": [
+    "β-eudesmol·hinesol",
+    "gentiopicroside",
+    "berberine",
+    "6-gingerol",
+    "curcumin"
+   ],
+   "answer": "β-eudesmol·hinesol",
+   "explanation": "창출 정유 sesquiterpenoid\n\n보기 풀이\n• β-eudesmol·hinesol ✔ → 창출 정유 sesquiterpenoid\n• gentiopicroside → 용담 고미\n• berberine → 황련 고미\n• 6-gingerol → 건강 신미\n• curcumin → 강황 색소\n\n핵심: 창출 = β-eudesmol·hinesol → 방향성 건위",
+   "id": 22
+  },
+  {
+   "question": "[24-1 64번 · 칼룸바] 칼룸바의 효능은?",
+   "choices": [
+    "고미건위",
+    "구충",
+    "혈압강하",
+    "강장",
+    "진해"
+   ],
+   "answer": "고미건위",
+   "explanation": "쓴맛 → 건위, 정장지사도\n\n보기 풀이\n• 고미건위 ✔ → 쓴맛 → 건위, 정장지사도\n• 구충 → 빈랑자·비자\n• 혈압강하 → 인도사목\n• 강장 → 인삼·황기\n• 진해 → 백부근\n\n핵심: 칼룸바 = 고미건위·정장지사",
+   "id": 23
+  },
+  {
+   "question": "[24-1 주8번 · 생합성] tryptamine과 secologanin이 결합해 생기는 monoterpene indole 알칼로이드의 공통 전구체는?",
+   "choices": [
+    "strictosidine",
+    "secologanin",
+    "tryptophan",
+    "reserpine",
+    "loganin"
+   ],
+   "answer": "strictosidine",
+   "explanation": "strictosidine synthase\n\n보기 풀이\n• strictosidine ✔ → strictosidine synthase\n• secologanin → monoterpene 쪽 재료\n• tryptophan → tryptamine의 원료\n• reserpine → 최종 산물(인도사목)\n• loganin → secologanin의 전 단계 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: tryptamine + secologanin → strictosidine → reserpine·strychnine 등",
+   "id": 24
+  },
+  {
+   "question": "[24-1 주8번 · 생합성] strictosidine을 거쳐 만들어지는 알칼로이드는?",
+   "choices": [
+    "reserpine",
+    "berberine",
+    "hyoscyamine",
+    "matrine",
+    "arecoline"
+   ],
+   "answer": "reserpine",
+   "explanation": "monoterpene indole(인도사목)\n\n보기 풀이\n• reserpine ✔ → monoterpene indole(인도사목)\n• berberine → isoquinoline(tyrosine)\n• hyoscyamine → tropane(ornithine)\n• matrine → quinolizidine(lysine)\n• arecoline → pyridine(빈랑자)\n\n핵심: tryptamine + secologanin → strictosidine → reserpine·strychnine 등",
+   "id": 25
+  }
+ ]
+}

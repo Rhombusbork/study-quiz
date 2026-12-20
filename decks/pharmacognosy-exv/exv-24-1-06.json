@@ -1,0 +1,59 @@
+{
+ "deckId": "pharmacognosy-exv-exv-24-1-06",
+ "subject": "생약학 족보 개념화",
+ "title": "2024-1 기말 개념화 06 · 주4~주5번 (4문항)",
+ "questions": [
+  {
+   "question": "[24-1 주4번 · 구조식] 데리스근 rotenone의 성분 계열은?",
+   "choices": [
+    "rotenoid(isoflavonoid 유래)",
+    "quinolizidine 알칼로이드",
+    "isoflavonoid C-배당체",
+    "triterpene saponin",
+    "coumarin"
+   ],
+   "answer": "rotenoid(isoflavonoid 유래)",
+   "explanation": "데리스근 — 살충\n\n보기 풀이\n• rotenoid(isoflavonoid 유래) ✔ → 데리스근 — 살충\n• quinolizidine 알칼로이드 → 고삼 matrine\n• isoflavonoid C-배당체 → 갈근 puerarin\n• triterpene saponin → 감초 glycyrrhizin\n• coumarin → 참당귀 decursin\n\n핵심: 콩과: 데리스근 rotenone(rotenoid) / 고삼 matrine / 갈근 puerarin / 황기 astragaloside / 감초 glycyrrhizin",
+   "id": 1
+  },
+  {
+   "question": "[24-1 주4번 · 구조식] astragaloside(saponin)·formononetin을 가진 콩과 생약은?",
+   "choices": [
+    "황기",
+    "갈근",
+    "감초",
+    "고삼",
+    "데리스근"
+   ],
+   "answer": "황기",
+   "explanation": "보기·지한\n\n보기 풀이\n• 황기 ✔ → 보기·지한\n• 갈근 → puerarin\n• 감초 → glycyrrhizin\n• 고삼 → matrine\n• 데리스근 → rotenone\n\n핵심: 콩과: 데리스근 rotenone(rotenoid) / 고삼 matrine / 갈근 puerarin / 황기 astragaloside / 감초 glycyrrhizin",
+   "id": 2
+  },
+  {
+   "question": "[24-1 주4번 · 구조식] 지황 catalpol과 현삼 harpagide를 구조로 구별하는 점은?",
+   "choices": [
+    "catalpol에는 epoxide 고리가 있다",
+    "harpagide에만 당이 붙어 있다",
+    "catalpol은 secoiridoid다",
+    "harpagide는 알칼로이드다",
+    "catalpol에는 질소가 있다"
+   ],
+   "answer": "catalpol에는 epoxide 고리가 있다",
+   "explanation": "catalpol = epoxide 있는 iridoid / harpagide = 없음\n\n보기 풀이\n• catalpol에는 epoxide 고리가 있다 ✔ → catalpol = epoxide 있는 iridoid / harpagide = 없음\n• harpagide에만 당이 붙어 있다 → 둘 다 iridoid 배당체\n• catalpol은 secoiridoid다 → secoiridoid = 용담 gentiopicroside\n• harpagide는 알칼로이드다 → iridoid 배당체\n• catalpol에는 질소가 있다 → 질소 없음\n\n핵심: catalpol(지황) = epoxide 있는 iridoid / harpagide(현삼) = 없음 / gentiopicroside(용담) = secoiridoid",
+   "id": 3
+  },
+  {
+   "question": "[24-1 주5번 · 심장독] 강한 심장독 anemonin을 가진 미나리아재비과 생약은?",
+   "choices": [
+    "백두옹",
+    "세신",
+    "괄루근",
+    "황련",
+    "자근"
+   ],
+   "answer": "백두옹",
+   "explanation": "할미꽃 — anemonin 심장독\n\n보기 풀이\n• 백두옹 ✔ → 할미꽃 — anemonin 심장독\n• 세신 → aristolochic acid — 신장독\n• 괄루근 → trichosanthin — 임부 금기\n• 황련 → berberine\n• 자근 → shikonin\n\n핵심: 심장독: 백두옹 anemonin / 부자·천오·초오 aconitine(부정맥)",
+   "id": 4
+  }
+ ]
+}

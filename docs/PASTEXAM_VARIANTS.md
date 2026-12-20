@@ -14,7 +14,7 @@ Goal: knowing the 족보 answer is not enough; the user must know every option, 
 | Generator | `tools/pharmacognosy_axes/build_ax9.py` (one script, ~1470 lines, all content hand-written in it) |
 | Output | `decks/pharmacognosy-exv/exv-<yy-t>-NN.json`, subject `생약학 족보 개념화`, pinned first in `decks/index.json` |
 | Branch | `2026-2-final` (Pages deploys the branch named in `.github/pages-branch`) |
-| Status 2026-12-20 | **2025-2 finished**: 97 exam questions → 76 groups → **797 questions in 35 decks**. Other years not started. |
+| Status 2026-12-20 | **2025-2**: 97 exam questions → 76 groups → 797 questions, 35 decks. **2024-1**: 72 → 32 groups → 139 questions, 6 decks (only concepts not in 2025-2). Next: 2023-2. |
 | Reproducible | `python3 tools/pharmacognosy_axes/build_ax9.py` rebuilds byte-identical decks (verified 2026-12-20: no git diff) |
 
 Year order (newest first, later years skip concepts already asked): 2025-2 → 2024-1 → 2023-2 → 2023-1 → 2022-2 → 2021-2 → 2020-2.
@@ -101,6 +101,12 @@ for k,c in g.items(): print(k,sum(c.values()),dict(c))
 | 16:42 | 4a995f9 | `fixed()` adds the opposite direction automatically; long answers shortened |
 | 16:59 | 753aa40 | user: berberine·coptisine·canadine shared identical 4 wrong options → `vary()` (identical sets 72 → 17, remainder = 공통 보기); `vary_wrongs.py` for the older ⑥/② decks |
 | 20:16–20:48 | b12d659, f08dea0, 69e226d, 41576e2 | content review: overlaps, factual errors, `_josa()` particle fix |
+
+## 8-1. 2024-1 (2026-12-20, user: "2025 족보랑 안 겹치는 내용들만")
+- Before writing a group, grep the 2025-2 decks for the question's key terms (compound, drug, Latin/plant name) and write only what has no hit.
+- Groups dropped entirely (fully covered by 2025-2): 5 위령선, 6 aconitine 순서, 13 protoberberine, 17 aconine, 20 당귀, 23 cyperone, 25 peimine, 37 berberine, 46–47 phthalide, 49 gastrodin, 52 창출 기원, 54 자궁지혈 (in 28), 61 천골, 주4 sanguiin, 주6 갈화 라틴명, 주7 골격.
+- Subjective (주관식) source items became MCQ with the same kit (family, marker, region, structure → drug).
+- Check after build: no question whose stem+answer equals a 2025-2 one (0 found).
 
 ## 9. Known gaps (2025-2)
 - Thin groups: 8번 (2), 26번 (2), 18번 (3), 21번 (3), 24번 (3). 53번 produces nothing (all its concepts already asked), 88번 not restored.
