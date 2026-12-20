@@ -421,7 +421,7 @@ fixed(T, [
     ("길초근", "진정제", "kessylglycol diacetate·valerenic acid → 진정·항불안"),
     ("데리스근", "살충제", "rotenone → 살충(여로도 살충)"),
     ("용담", "고미건위제", "gentiopicroside(쓴맛) → 고미건위(겐티아나근·황련도)"),
-    ("목향", "방향성 건위제", "정유(costunolide 등) → 방향성 건위(백출·창출·오약도)"),
+    ("목향", "방향성 건위제", "정유(costunolide 등) → 방향성 건위(백출·창출·오약도). 쓴 sesquiterpene lactone도 있지만 교재 분류는 방향성 — 고미건위 아님"),
     ("당귀", "보혈제", "보혈 → 월경불순·빈혈(숙지황도)"),
 ], "{}로 쓰는 생약은?", lambda a, t: "진정 길초근 / 살충 데리스근 / 고미건위 용담 / 방향성 건위 목향 / 보혈 당귀",
    lambda t: f"use14:{t}")
@@ -693,10 +693,10 @@ T = "32번 · 현호색"
 fixed(T, [
     ("현호색", "corydaline·protopine", "양귀비과 — 진통(월경통)"),
     ("황련", "berberine·coptisine", "미나리아재비과 — 지사"),
-    ("칼룸바", "palmatine·columbamine(고미건위)", "방기과"),
+    ("칼룸바", "columbin·columbamine(고미건위)", "방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)"),
     ("방기", "sinomenine(phenanthrene)", "방기과 — 관절 소염진통"),
     ("부자", "aconitine·higenamine", "미나리아재비과"),
-], "{}을 가진 생약은?", lambda a, t: "현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
+], "{}을 가진 생약은?", lambda a, t: "현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
    lambda t: f"r32:{t[:10]}")
 _q("thp", T, "현호색 tetrahydropalmatine의 주된 작용은?", [
     ("진통·진정", True, "현호색 = 월경통·위통 진통"), ("사하", False, "대황·파두"),
