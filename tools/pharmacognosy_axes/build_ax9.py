@@ -1954,6 +1954,92 @@ _q("dpph", T, "DPPH assay에서 보라색 DPPH radical이 항산화 물질과 �
     ("무색으로 변하고 260 nm에서 잰다", False, "핵산 정량"), ("색 변화 없이 거품이 생긴다", False, "saponin 거품 시험"),
 ], "DPPH(보라) + 항산화 물질 → 옅은 노란색, 517 nm 흡광도 ↓")
 
+Y = "23-1"
+group(Y, "1", "과명")
+T = "1번 · 과명"
+for ds in ["감초 고삼 갈근 한속단 당삼", "강활 일당귀 천오 초오 독활", "진교 겐티아나근 은시호 괄루근 백미",
+           "길초근 오약 우슬 울금 속단", "칼룸바 세신 하수오 목향 현삼"]:
+    fam_auto(T, ds.split())
+_q("sokdan-2fam", T, "이름에 '속단'이 들어가는 두 생약의 과로 옳은 것은?", [
+    ("한속단 꿀풀과 · 속단 산토끼꽃과", True, "한속단 Phlomis umbrosa / 속단 Dipsacus asperoides"),
+    ("한속단 산토끼꽃과 · 속단 꿀풀과", False, "반대"), ("둘 다 산토끼꽃과", False, "한속단은 꿀풀과"),
+    ("한속단 현삼과 · 속단 산토끼꽃과", False, "현삼과 = 지황·현삼"), ("한속단 꿀풀과 · 속단 마타리과", False, "마타리과 = 길초근"),
+], "한속단 = 꿀풀과(Phlomis) / 속단 = 산토끼꽃과(Dipsacus)")
+latin_names(T, "한속단 속단 당삼 백미 오약".split())
+latin_names(T, "은시호 시호 길초근 진교 괄루근".split())
+
+group(Y, "2", "지표성분·함량")
+T = "2번 · 지표성분"
+fixed(T, [
+    ("puerarin·daidzin", "갈근", "갈근 — puerarin 2.0% + daidzin 0.3% 이상(isoflavone)"),
+    ("glycyrrhizin·liquiritigenin", "감초", "감초 — glycyrrhizin 2.5% + liquiritigenin 0.7% 이상"),
+    ("oxymatrine·matrine", "고삼", "고삼 — 합 1.0% 이상(quinolizidine)"),
+    ("furanocoumarin 3종(imperatorin 등)", "백지", "백지 — 합 0.7% 이상(furanocoumarin)"),
+    ("baicalin·baicalein·wogonin", "황금", "황금 — 합 10.0% 이상(flavone)"),
+], "{}의 지표성분은?", lambda a, t: "갈근 puerarin 2.0 / 감초 glycyrrhizin 2.5 / 고삼 matrine 1.0 / 백지 furanocoumarin 0.7 / 황금 baicalin 10.0",
+   lambda t: f"mark:{t}")
+fixed(T, [
+    ("saikosaponin a", "시호", "시호 — 0.3% 이상"),
+    ("총 alkaloid(aconitine으로서)", "부자", "부자 — 0.5% 이상"),
+    ("총 alkaloid(reserpine으로서)", "인도사목", "인도사목 — 0.8% 이상"),
+    ("ginsenoside Rg₁·Rb₁", "인삼", "인삼·홍삼 — Rg₁ 0.10% + Rb₁ 0.20% 이상"),
+    ("stilbene 배당체(THSG)·emodin·physcion", "하수오", "하수오 — THSG 0.75% + emodin·physcion 0.10% 이상"),
+], "{}의 지표성분은?", lambda a, t: "시호 saikosaponin a 0.3 / 부자 aconitine 0.5 / 인도사목 reserpine 0.8 / 인삼 Rg₁ 0.10·Rb₁ 0.20 / 하수오 THSG 0.75",
+   lambda t: f"mark:{t}")
+PCT1 = {"0.3% 이상": "시호 saikosaponin a", "0.5% 이상": "부자 총 alkaloid", "0.8% 이상": "인도사목 총 alkaloid",
+        "1.0% 이상": "고삼 oxymatrine + matrine", "10.0% 이상": "황금 baicalin + baicalein + wogonin"}
+for d, a in [("고삼", "1.0% 이상"), ("황금", "10.0% 이상"), ("인도사목", "0.8% 이상"), ("부자", "0.5% 이상"), ("시호", "0.3% 이상")]:
+    _q(f"pct:{d}", T, f"{d}의 지표성분 기준 함량은?", [(k, k == a, v) for k, v in PCT1.items()],
+       "시호 0.3 / 부자 0.5 / 인도사목 0.8 / 고삼 1.0 / 황금 10.0")
+PCT2 = {"2.0% 이상": "갈근 puerarin", "2.5% 이상": "감초 glycyrrhizin", "0.7% 이상": "백지 furanocoumarin 합",
+        "0.75% 이상": "하수오 THSG", "0.20% 이상": "인삼 ginsenoside Rb₁"}
+for d, a in [("감초", "2.5% 이상"), ("갈근", "2.0% 이상"), ("백지", "0.7% 이상"), ("하수오", "0.75% 이상")]:
+    _q(f"pct:{d}", T, f"{d}의 지표성분 기준 함량은?", [(k, k == a, v) for k, v in PCT2.items()],
+       "갈근 puerarin 2.0 / 감초 glycyrrhizin 2.5 / 백지 0.7 / 하수오 THSG 0.75 / 인삼 Rb₁ 0.20·Rg₁ 0.10")
+
+group(Y, "3", "산지")
+T = "3번 · 산지"
+REG1 = {"말레이반도·수마트라": "데리스근", "브라질": "토근", "인도·태국": "인도사목",
+        "동부 아프리카": "칼룸바", "북아메리카": "세네가"}
+_q("src24:데리스근", T, f"{LAT['데리스근']}의 주산지는?", [(k, k == "말레이반도·수마트라", v) for k, v in REG1.items()],
+   "데리스근 말레이반도·수마트라 / 토근 브라질 / 인도사목 인도 / 칼룸바 동부 아프리카 / 세네가 북아메리카")
+_q("src-rev:데리스근", T, "주산지가 말레이반도·수마트라·보르네오·대만인 생약은?", [
+    ("데리스근", True, "콩과 Derris — rotenone 살충"), ("토근", False, "브라질"), ("인도사목", False, "인도·태국"),
+    ("칼룸바", False, "동부 아프리카"), ("세네가", False, "북아메리카"),
+], "데리스근 말레이반도·수마트라 / 토근 브라질 / 인도사목 인도 / 칼룸바 동부 아프리카 / 세네가 북아메리카")
+
+group(Y, "4", "구조식 성분 → 생약")
+T = "4번 · 구조식"
+_q("acteoside", T, "phenylethanoid 배당체 verbascoside(= acteoside)를 대표 성분으로 가진 생약은?", [
+    ("한속단", True, "꿀풀과 Phlomis umbrosa"), ("속단", False, "산토끼꽃과 — iridoid·asperosaponin"),
+    ("단삼", False, "꿀풀과지만 대표는 tanshinone"), ("황금", False, "꿀풀과지만 대표는 baicalin"), ("현삼", False, "현삼과 — harpagide"),
+], "한속단 = acteoside(phenylethanoid) / 속단 = asperosaponin")
+_q("tenuifolin", T, "onjisaponin의 prosapogenin인 tenuifolin을 가진 생약은?", [
+    ("원지", True, "원지과 Polygala tenuifolia"), ("세네가", False, "같은 원지과 — senegin·methyl salicylate"),
+    ("길경", False, "platycodin"), ("감초", False, "glycyrrhizin"), ("시호", False, "saikosaponin"),
+], "원지 = onjisaponin → tenuifolin / 세네가 = senegin·methyl salicylate")
+
+group(Y, "9", "홍삼 특유 성분")
+T = "9번 · 홍삼"
+_q("redginseng", T, "인삼을 쪄서 홍삼을 만들 때 새로 생기는 ginsenoside는?", [
+    ("ginsenoside Rg₃·Rh₂", True, "찔 때 당이 떨어지거나 이성질화 → 홍삼 특유"),
+    ("ginsenoside Rb₁·Rc", False, "PPD계 — 수삼·백삼에 원래 있음"), ("ginsenoside Rg₁·Re", False, "PPT계 — 원래 있음"),
+    ("notoginsenoside R₁", False, "삼칠"), ("malonyl-ginsenoside", False, "수삼에 있다가 가열로 분해됨 ⓘ"),
+], "홍삼 = 찌기 → Rg₃·Rh₂·20(R)-Rg₂ 생김")
+
+group(Y, "14", "알칼로이드 총론")
+T = "14번 · 알칼로이드"
+_q("true-alk", T, "True alkaloid의 특징으로 옳은 것은?", [
+    ("아미노산에서 유래, 염기성, 질소가 헤테로고리 안", True, "true alkaloid"),
+    ("아미노산에서 유래, 질소가 고리 밖", False, "protoalkaloid(ephedrine 등) ⓘ"),
+    ("아미노산이 아닌 terpene·steroid에서 유래", False, "pseudoalkaloid(aconitine 등) ⓘ"),
+    ("산성, 질소가 없음", False, "alkaloid 아님"), ("중성, 당과 결합한 배당체", False, "배당체 설명"),
+], "true = 아미노산 유래·염기성·N 헤테로고리 / proto = N 고리 밖 / pseudo = 아미노산 아님")
+_q("mayer", T, "Dragendorff와 함께 alkaloid를 침전으로 검출하는 것은?", [
+    ("Mayer 시약", True, "HgCl₂ + KI → 흰색 침전"), ("Bornträger 반응", False, "anthraquinone"),
+    ("Shinoda 반응", False, "flavonoid"), ("Liebermann-Burchard 반응", False, "steroid·triterpene"), ("Baudouin 반응", False, "참기름 lignan"),
+], "alkaloid 검출 = Dragendorff(등황) · Mayer(흰색)")
+
 # 답 단어 노출 (2026-12-20 사용자: "timosaponin의 계열 → Saponin"처럼 답 단어가 지문에 있으면 안 됨).
 # 답의 단어(영문 4자+, 한글 2자+)가 지문에 들어 있고 어느 오답에도 없으면 경고 → 지문을 고친다.
 LEAK_STOP = {"생약", "성분", "계열", "작용", "배당체", "glycoside", "alkaloid", "이상", "없음", "같은", "모두", "으로"}

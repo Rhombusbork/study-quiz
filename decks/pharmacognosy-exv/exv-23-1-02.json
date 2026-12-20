@@ -1,0 +1,228 @@
+{
+ "deckId": "pharmacognosy-exv-exv-23-1-02",
+ "subject": "생약학 족보 개념화",
+ "title": "2023-1 기말 개념화 02 · 2~14번 (17문항)",
+ "questions": [
+  {
+   "question": "[23-1 2번 · 지표성분] 인도사목의 지표성분은?",
+   "choices": [
+    "saikosaponin a",
+    "총 alkaloid(aconitine으로서)",
+    "총 alkaloid(reserpine으로서)",
+    "ginsenoside Rg₁·Rb₁",
+    "stilbene 배당체(THSG)·emodin·physcion"
+   ],
+   "answer": "총 alkaloid(reserpine으로서)",
+   "explanation": "인도사목 — 0.8% 이상\n\n보기 풀이\n• saikosaponin a → 시호 — 0.3% 이상\n• 총 alkaloid(aconitine으로서) → 부자 — 0.5% 이상\n• 총 alkaloid(reserpine으로서) ✔ → 인도사목 — 0.8% 이상\n• ginsenoside Rg₁·Rb₁ → 인삼·홍삼 — Rg₁ 0.10% + Rb₁ 0.20% 이상\n• stilbene 배당체(THSG)·emodin·physcion → 하수오 — THSG 0.75% + emodin·physcion 0.10% 이상\n\n핵심: 시호 saikosaponin a 0.3 / 부자 aconitine 0.5 / 인도사목 reserpine 0.8 / 인삼 Rg₁ 0.10·Rb₁ 0.20 / 하수오 THSG 0.75",
+   "id": 1
+  },
+  {
+   "question": "[23-1 2번 · 지표성분] 고삼의 지표성분 기준 함량은?",
+   "choices": [
+    "0.3% 이상",
+    "0.5% 이상",
+    "0.8% 이상",
+    "1.0% 이상",
+    "10.0% 이상"
+   ],
+   "answer": "1.0% 이상",
+   "explanation": "고삼 oxymatrine + matrine\n\n보기 풀이\n• 0.3% 이상 → 시호 saikosaponin a\n• 0.5% 이상 → 부자 총 alkaloid\n• 0.8% 이상 → 인도사목 총 alkaloid\n• 1.0% 이상 ✔ → 고삼 oxymatrine + matrine\n• 10.0% 이상 → 황금 baicalin + baicalein + wogonin\n\n핵심: 시호 0.3 / 부자 0.5 / 인도사목 0.8 / 고삼 1.0 / 황금 10.0",
+   "id": 2
+  },
+  {
+   "question": "[23-1 2번 · 지표성분] 황금의 지표성분 기준 함량은?",
+   "choices": [
+    "0.3% 이상",
+    "0.5% 이상",
+    "0.8% 이상",
+    "1.0% 이상",
+    "10.0% 이상"
+   ],
+   "answer": "10.0% 이상",
+   "explanation": "황금 baicalin + baicalein + wogonin\n\n보기 풀이\n• 0.3% 이상 → 시호 saikosaponin a\n• 0.5% 이상 → 부자 총 alkaloid\n• 0.8% 이상 → 인도사목 총 alkaloid\n• 1.0% 이상 → 고삼 oxymatrine + matrine\n• 10.0% 이상 ✔ → 황금 baicalin + baicalein + wogonin\n\n핵심: 시호 0.3 / 부자 0.5 / 인도사목 0.8 / 고삼 1.0 / 황금 10.0",
+   "id": 3
+  },
+  {
+   "question": "[23-1 2번 · 지표성분] 인도사목의 지표성분 기준 함량은?",
+   "choices": [
+    "0.3% 이상",
+    "0.5% 이상",
+    "0.8% 이상",
+    "1.0% 이상",
+    "10.0% 이상"
+   ],
+   "answer": "0.8% 이상",
+   "explanation": "인도사목 총 alkaloid\n\n보기 풀이\n• 0.3% 이상 → 시호 saikosaponin a\n• 0.5% 이상 → 부자 총 alkaloid\n• 0.8% 이상 ✔ → 인도사목 총 alkaloid\n• 1.0% 이상 → 고삼 oxymatrine + matrine\n• 10.0% 이상 → 황금 baicalin + baicalein + wogonin\n\n핵심: 시호 0.3 / 부자 0.5 / 인도사목 0.8 / 고삼 1.0 / 황금 10.0",
+   "id": 4
+  },
+  {
+   "question": "[23-1 2번 · 지표성분] 부자의 지표성분 기준 함량은?",
+   "choices": [
+    "0.3% 이상",
+    "0.5% 이상",
+    "0.8% 이상",
+    "1.0% 이상",
+    "10.0% 이상"
+   ],
+   "answer": "0.5% 이상",
+   "explanation": "부자 총 alkaloid\n\n보기 풀이\n• 0.3% 이상 → 시호 saikosaponin a\n• 0.5% 이상 ✔ → 부자 총 alkaloid\n• 0.8% 이상 → 인도사목 총 alkaloid\n• 1.0% 이상 → 고삼 oxymatrine + matrine\n• 10.0% 이상 → 황금 baicalin + baicalein + wogonin\n\n핵심: 시호 0.3 / 부자 0.5 / 인도사목 0.8 / 고삼 1.0 / 황금 10.0",
+   "id": 5
+  },
+  {
+   "question": "[23-1 2번 · 지표성분] 시호의 지표성분 기준 함량은?",
+   "choices": [
+    "0.3% 이상",
+    "0.5% 이상",
+    "0.8% 이상",
+    "1.0% 이상",
+    "10.0% 이상"
+   ],
+   "answer": "0.3% 이상",
+   "explanation": "시호 saikosaponin a\n\n보기 풀이\n• 0.3% 이상 ✔ → 시호 saikosaponin a\n• 0.5% 이상 → 부자 총 alkaloid\n• 0.8% 이상 → 인도사목 총 alkaloid\n• 1.0% 이상 → 고삼 oxymatrine + matrine\n• 10.0% 이상 → 황금 baicalin + baicalein + wogonin\n\n핵심: 시호 0.3 / 부자 0.5 / 인도사목 0.8 / 고삼 1.0 / 황금 10.0",
+   "id": 6
+  },
+  {
+   "question": "[23-1 2번 · 지표성분] 감초의 지표성분 기준 함량은?",
+   "choices": [
+    "2.0% 이상",
+    "2.5% 이상",
+    "0.7% 이상",
+    "0.75% 이상",
+    "0.20% 이상"
+   ],
+   "answer": "2.5% 이상",
+   "explanation": "감초 glycyrrhizin\n\n보기 풀이\n• 2.0% 이상 → 갈근 puerarin\n• 2.5% 이상 ✔ → 감초 glycyrrhizin\n• 0.7% 이상 → 백지 furanocoumarin 합\n• 0.75% 이상 → 하수오 THSG\n• 0.20% 이상 → 인삼 ginsenoside Rb₁\n\n핵심: 갈근 puerarin 2.0 / 감초 glycyrrhizin 2.5 / 백지 0.7 / 하수오 THSG 0.75 / 인삼 Rb₁ 0.20·Rg₁ 0.10",
+   "id": 7
+  },
+  {
+   "question": "[23-1 2번 · 지표성분] 갈근의 지표성분 기준 함량은?",
+   "choices": [
+    "2.0% 이상",
+    "2.5% 이상",
+    "0.7% 이상",
+    "0.75% 이상",
+    "0.20% 이상"
+   ],
+   "answer": "2.0% 이상",
+   "explanation": "갈근 puerarin\n\n보기 풀이\n• 2.0% 이상 ✔ → 갈근 puerarin\n• 2.5% 이상 → 감초 glycyrrhizin\n• 0.7% 이상 → 백지 furanocoumarin 합\n• 0.75% 이상 → 하수오 THSG\n• 0.20% 이상 → 인삼 ginsenoside Rb₁\n\n핵심: 갈근 puerarin 2.0 / 감초 glycyrrhizin 2.5 / 백지 0.7 / 하수오 THSG 0.75 / 인삼 Rb₁ 0.20·Rg₁ 0.10",
+   "id": 8
+  },
+  {
+   "question": "[23-1 2번 · 지표성분] 백지의 지표성분 기준 함량은?",
+   "choices": [
+    "2.0% 이상",
+    "2.5% 이상",
+    "0.7% 이상",
+    "0.75% 이상",
+    "0.20% 이상"
+   ],
+   "answer": "0.7% 이상",
+   "explanation": "백지 furanocoumarin 합\n\n보기 풀이\n• 2.0% 이상 → 갈근 puerarin\n• 2.5% 이상 → 감초 glycyrrhizin\n• 0.7% 이상 ✔ → 백지 furanocoumarin 합\n• 0.75% 이상 → 하수오 THSG\n• 0.20% 이상 → 인삼 ginsenoside Rb₁\n\n핵심: 갈근 puerarin 2.0 / 감초 glycyrrhizin 2.5 / 백지 0.7 / 하수오 THSG 0.75 / 인삼 Rb₁ 0.20·Rg₁ 0.10",
+   "id": 9
+  },
+  {
+   "question": "[23-1 2번 · 지표성분] 하수오의 지표성분 기준 함량은?",
+   "choices": [
+    "2.0% 이상",
+    "2.5% 이상",
+    "0.7% 이상",
+    "0.75% 이상",
+    "0.20% 이상"
+   ],
+   "answer": "0.75% 이상",
+   "explanation": "하수오 THSG\n\n보기 풀이\n• 2.0% 이상 → 갈근 puerarin\n• 2.5% 이상 → 감초 glycyrrhizin\n• 0.7% 이상 → 백지 furanocoumarin 합\n• 0.75% 이상 ✔ → 하수오 THSG\n• 0.20% 이상 → 인삼 ginsenoside Rb₁\n\n핵심: 갈근 puerarin 2.0 / 감초 glycyrrhizin 2.5 / 백지 0.7 / 하수오 THSG 0.75 / 인삼 Rb₁ 0.20·Rg₁ 0.10",
+   "id": 10
+  },
+  {
+   "question": "[23-1 3번 · 산지] Tuba Radix의 주산지는?",
+   "choices": [
+    "말레이반도·수마트라",
+    "브라질",
+    "인도·태국",
+    "동부 아프리카",
+    "북아메리카"
+   ],
+   "answer": "말레이반도·수마트라",
+   "explanation": "데리스근\n\n보기 풀이\n• 말레이반도·수마트라 ✔ → 데리스근\n• 브라질 → 토근\n• 인도·태국 → 인도사목\n• 동부 아프리카 → 칼룸바\n• 북아메리카 → 세네가\n\n핵심: 데리스근 말레이반도·수마트라 / 토근 브라질 / 인도사목 인도 / 칼룸바 동부 아프리카 / 세네가 북아메리카",
+   "id": 11
+  },
+  {
+   "question": "[23-1 3번 · 산지] 주산지가 말레이반도·수마트라·보르네오·대만인 생약은?",
+   "choices": [
+    "데리스근",
+    "토근",
+    "인도사목",
+    "칼룸바",
+    "세네가"
+   ],
+   "answer": "데리스근",
+   "explanation": "콩과 Derris — rotenone 살충\n\n보기 풀이\n• 데리스근 ✔ → 콩과 Derris — rotenone 살충\n• 토근 → 브라질\n• 인도사목 → 인도·태국\n• 칼룸바 → 동부 아프리카\n• 세네가 → 북아메리카\n\n핵심: 데리스근 말레이반도·수마트라 / 토근 브라질 / 인도사목 인도 / 칼룸바 동부 아프리카 / 세네가 북아메리카",
+   "id": 12
+  },
+  {
+   "question": "[23-1 4번 · 구조식] phenylethanoid 배당체 verbascoside(= acteoside)를 대표 성분으로 가진 생약은?",
+   "choices": [
+    "한속단",
+    "속단",
+    "단삼",
+    "황금",
+    "현삼"
+   ],
+   "answer": "한속단",
+   "explanation": "꿀풀과 Phlomis umbrosa\n\n보기 풀이\n• 한속단 ✔ → 꿀풀과 Phlomis umbrosa\n• 속단 → 산토끼꽃과 — iridoid·asperosaponin\n• 단삼 → 꿀풀과지만 대표는 tanshinone\n• 황금 → 꿀풀과지만 대표는 baicalin\n• 현삼 → 현삼과 — harpagide\n\n핵심: 한속단 = acteoside(phenylethanoid) / 속단 = asperosaponin",
+   "id": 13
+  },
+  {
+   "question": "[23-1 4번 · 구조식] onjisaponin의 prosapogenin인 tenuifolin을 가진 생약은?",
+   "choices": [
+    "원지",
+    "세네가",
+    "길경",
+    "감초",
+    "시호"
+   ],
+   "answer": "원지",
+   "explanation": "원지과 Polygala tenuifolia\n\n보기 풀이\n• 원지 ✔ → 원지과 Polygala tenuifolia\n• 세네가 → 같은 원지과 — senegin·methyl salicylate\n• 길경 → platycodin\n• 감초 → glycyrrhizin\n• 시호 → saikosaponin\n\n핵심: 원지 = onjisaponin → tenuifolin / 세네가 = senegin·methyl salicylate",
+   "id": 14
+  },
+  {
+   "question": "[23-1 9번 · 홍삼] 인삼을 쪄서 홍삼을 만들 때 새로 생기는 ginsenoside는?",
+   "choices": [
+    "ginsenoside Rg₃·Rh₂",
+    "ginsenoside Rb₁·Rc",
+    "ginsenoside Rg₁·Re",
+    "notoginsenoside R₁",
+    "malonyl-ginsenoside"
+   ],
+   "answer": "ginsenoside Rg₃·Rh₂",
+   "explanation": "찔 때 당이 떨어지거나 이성질화 → 홍삼 특유\n\n보기 풀이\n• ginsenoside Rg₃·Rh₂ ✔ → 찔 때 당이 떨어지거나 이성질화 → 홍삼 특유\n• ginsenoside Rb₁·Rc → PPD계 — 수삼·백삼에 원래 있음\n• ginsenoside Rg₁·Re → PPT계 — 원래 있음\n• notoginsenoside R₁ → 삼칠\n• malonyl-ginsenoside → 수삼에 있다가 가열로 분해됨 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 홍삼 = 찌기 → Rg₃·Rh₂·20(R)-Rg₂ 생김",
+   "id": 15
+  },
+  {
+   "question": "[23-1 14번 · 알칼로이드] True alkaloid의 특징으로 옳은 것은?",
+   "choices": [
+    "아미노산에서 유래, 염기성, 질소가 헤테로고리 안",
+    "아미노산에서 유래, 질소가 고리 밖",
+    "아미노산이 아닌 terpene·steroid에서 유래",
+    "산성, 질소가 없음",
+    "중성, 당과 결합한 배당체"
+   ],
+   "answer": "아미노산에서 유래, 염기성, 질소가 헤테로고리 안",
+   "explanation": "true alkaloid\n\n보기 풀이\n• 아미노산에서 유래, 염기성, 질소가 헤테로고리 안 ✔ → true alkaloid\n• 아미노산에서 유래, 질소가 고리 밖 → protoalkaloid(ephedrine 등) ⓘ\n• 아미노산이 아닌 terpene·steroid에서 유래 → pseudoalkaloid(aconitine 등) ⓘ\n• 산성, 질소가 없음 → alkaloid 아님\n• 중성, 당과 결합한 배당체 → 배당체 설명\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: true = 아미노산 유래·염기성·N 헤테로고리 / proto = N 고리 밖 / pseudo = 아미노산 아님",
+   "id": 16
+  },
+  {
+   "question": "[23-1 14번 · 알칼로이드] Dragendorff와 함께 alkaloid를 침전으로 검출하는 것은?",
+   "choices": [
+    "Mayer 시약",
+    "Bornträger 반응",
+    "Shinoda 반응",
+    "Liebermann-Burchard 반응",
+    "Baudouin 반응"
+   ],
+   "answer": "Mayer 시약",
+   "explanation": "HgCl₂ + KI → 흰색 침전\n\n보기 풀이\n• Mayer 시약 ✔ → HgCl₂ + KI → 흰색 침전\n• Bornträger 반응 → anthraquinone\n• Shinoda 반응 → flavonoid\n• Liebermann-Burchard 반응 → steroid·triterpene\n• Baudouin 반응 → 참기름 lignan\n\n핵심: alkaloid 검출 = Dragendorff(등황) · Mayer(흰색)",
+   "id": 17
+  }
+ ]
+}
