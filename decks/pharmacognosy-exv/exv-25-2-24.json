@@ -1,262 +1,266 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-24",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 24 · 45~48번 (20문항)",
+ "title": "2025-2 기말 개념화 24 · 49~51번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 45번 · 생리활성] '진해거담'에 해당하는 생약은?",
+   "question": "[25-2 49번 · 산조인] 산조인의 swertisin·spinosin(진정)의 성분군은?",
    "choices": [
-    "길경",
-    "빈랑자",
-    "보골지",
-    "건강",
-    "향부자"
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
    ],
-   "answer": "길경",
-   "explanation": "진해거담 — platycodin\n\n보기 풀이\n• 길경 ✔ → 진해거담 — platycodin\n• 빈랑자 → 부교감신경 흥분작용 — arecoline(카라발두도)\n• 보골지 → 멜라닌 생성 촉진 — psoralen 광감작 → 백반증\n• 건강 → 신미성 건위제 — gingerol·shogaol\n• 향부자 → 항말라리아 작용 — α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
+   "answer": "Flavonoid",
+   "explanation": "C-배당체 flavone\n\n보기 풀이\n• Flavonoid ✔ → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
    "id": 1
   },
   {
-   "question": "[25-2 45번 · 생리활성] '신미성 건위제'에 해당하는 생약은?",
+   "question": "[25-2 49번 · 산조인] 산조인의 jujuboside(dammarane saponin)의 성분군은?",
    "choices": [
-    "길경",
-    "빈랑자",
-    "보골지",
-    "건강",
-    "향부자"
+    "Flavonoid",
+    "Lignan",
+    "Triterpene",
+    "Cyclopeptide alkaloid",
+    "청산배당체"
    ],
-   "answer": "건강",
-   "explanation": "신미성 건위제 — gingerol·shogaol\n\n보기 풀이\n• 길경 → 진해거담 — platycodin\n• 빈랑자 → 부교감신경 흥분작용 — arecoline(카라발두도)\n• 보골지 → 멜라닌 생성 촉진 — psoralen 광감작 → 백반증\n• 건강 ✔ → 신미성 건위제 — gingerol·shogaol\n• 향부자 → 항말라리아 작용 — α-cyperone\n\n핵심: 보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
+   "answer": "Triterpene",
+   "explanation": "saponin\n\n보기 풀이\n• Flavonoid → C-배당체 flavone\n• Lignan → 산조인 대표 성분 아님\n• Triterpene ✔ → saponin\n• Cyclopeptide alkaloid → 펩타이드 고리 알칼로이드\n• 청산배당체 → 가수분해 → HCN\n\n핵심: 산조인(갈매나무과) = sanjoinine(cyclopeptide alk.)·jujuboside(triterpene)·spinosin(flavonoid) → 진정·안면",
    "id": 2
   },
   {
-   "question": "[25-2 45번 · 생리활성] Psoraleae Semen의 생약명(기원식물)은?",
+   "question": "[25-2 49번 · 반대 방향] sanjoinine A·jujuboside를 가진 생약은?",
    "choices": [
-    "길경 (도라지)",
-    "빈랑자 (빈랑)",
-    "보골지",
-    "건강 (생강)",
-    "향부자"
+    "백자인",
+    "연자육",
+    "의이인",
+    "산조인",
+    "행인"
    ],
-   "answer": "보골지",
-   "explanation": "Psoraleae Semen — 콩과\n\n보기 풀이\n• 길경 (도라지) → Platycodi Radix — 초롱꽃과\n• 빈랑자 (빈랑) → Arecae Semen — 야자과\n• 보골지 ✔ → Psoraleae Semen — 콩과\n• 건강 (생강) → Zingiberis Rhizoma — 생강과\n• 향부자 → Cyperi Rhizoma — 사초과\n\n핵심: Psoraleae Semen = 보골지 (보골지, 콩과)",
+   "answer": "산조인",
+   "explanation": "갈매나무과\n\n보기 풀이\n• 백자인 → 측백나무과\n• 연자육 → 수련과\n• 의이인 → 벼과\n• 산조인 ✔ → 갈매나무과\n• 행인 → 장미과\n\n핵심: 산조인(갈매나무과) = sanjoinine·jujuboside → 진정",
    "id": 3
   },
   {
-   "question": "[25-2 46번 · 자근] 자근의 phenol성 산 성분(이름이 Lithospermum에서 옴)은?",
+   "question": "[25-2 50번 · 적응증] 불면·불안(진정)에 쓰는 생약은?",
    "choices": [
-    "shikonin",
-    "lithospermic acid",
-    "lithosperman A",
-    "emodin",
-    "ligustilide"
+    "천남성",
+    "파극천",
+    "토복령",
+    "길초근",
+    "대풍자"
    ],
-   "answer": "lithospermic acid",
-   "explanation": "정답 성분 아님\n\n보기 풀이\n• shikonin → acetylshikonin도\n• lithospermic acid ✔ → 정답 성분 아님\n• lithosperman A → 다당\n• emodin → 자근 아님\n• ligustilide → 자근 아님\n\n핵심: 자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   "answer": "길초근",
+   "explanation": "마타리과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 ✔ → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
    "id": 4
   },
   {
-   "question": "[25-2 46번 · 자근] 대황·하수오의 사하 anthraquinone은?",
+   "question": "[25-2 50번 · 적응증] 중풍·소아경기에 쓰는 생약은?",
    "choices": [
-    "shikonin",
-    "lithospermic acid",
-    "lithosperman A",
-    "emodin",
-    "ligustilide"
+    "천남성",
+    "파극천",
+    "토복령",
+    "길초근",
+    "대풍자"
    ],
-   "answer": "emodin",
-   "explanation": "자근 아님\n\n보기 풀이\n• shikonin → acetylshikonin도\n• lithospermic acid → 정답 성분 아님\n• lithosperman A → 다당\n• emodin ✔ → 자근 아님\n• ligustilide → 자근 아님\n\n핵심: 자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   "answer": "천남성",
+   "explanation": "천남성과\n\n보기 풀이\n• 천남성 ✔ → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
    "id": 5
   },
   {
-   "question": "[25-2 46번 · 자근] 자근의 glycan으로 혈당강하는?",
+   "question": "[25-2 50번 · 적응증] 각기·양위(강장)에 쓰는 생약은?",
    "choices": [
-    "shikonin",
-    "lithospermic acid",
-    "lithosperman A",
-    "emodin",
-    "ligustilide"
+    "천남성",
+    "파극천",
+    "토복령",
+    "길초근",
+    "대풍자"
    ],
-   "answer": "lithosperman A",
-   "explanation": "다당\n\n보기 풀이\n• shikonin → acetylshikonin도\n• lithospermic acid → 정답 성분 아님\n• lithosperman A ✔ → 다당\n• emodin → 자근 아님\n• ligustilide → 자근 아님\n\n핵심: 자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   "answer": "파극천",
+   "explanation": "꼭두서니과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 ✔ → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
    "id": 6
   },
   {
-   "question": "[25-2 46번 · 자근] 자근의 naphthoquinone으로 항진균·육아 형성 촉진은?",
+   "question": "[25-2 50번 · 적응증] 다음 중 천남성에 대한 설명으로 옳은 것은?",
    "choices": [
-    "shikonin",
-    "lithospermic acid",
-    "lithosperman A",
-    "emodin",
-    "ligustilide"
+    "중풍·소아경기",
+    "각기·양위(강장)",
+    "매독",
+    "불면·불안(진정)",
+    "한센병"
    ],
-   "answer": "shikonin",
-   "explanation": "acetylshikonin도\n\n보기 풀이\n• shikonin ✔ → acetylshikonin도\n• lithospermic acid → 정답 성분 아님\n• lithosperman A → 다당\n• emodin → 자근 아님\n• ligustilide → 자근 아님\n\n핵심: 자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   "answer": "중풍·소아경기",
+   "explanation": "천남성 — 천남성과\n\n보기 풀이\n• 중풍·소아경기 ✔ → 천남성 — 천남성과\n• 각기·양위(강장) → 파극천 — 꼭두서니과\n• 매독 → 토복령 — 백합과\n• 불면·불안(진정) → 길초근 — 마타리과\n• 한센병 → 대풍자 — 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
    "id": 7
   },
   {
-   "question": "[25-2 46번 · 자근] 천궁·일당귀의 phthalide(진경)은?",
+   "question": "[25-2 50번 · 적응증] 다음 중 토복령에 대한 설명으로 옳은 것은?",
    "choices": [
-    "shikonin",
-    "lithospermic acid",
-    "lithosperman A",
-    "emodin",
-    "ligustilide"
+    "중풍·소아경기",
+    "각기·양위(강장)",
+    "매독",
+    "불면·불안(진정)",
+    "한센병"
    ],
-   "answer": "ligustilide",
-   "explanation": "자근 아님\n\n보기 풀이\n• shikonin → acetylshikonin도\n• lithospermic acid → 정답 성분 아님\n• lithosperman A → 다당\n• emodin → 자근 아님\n• ligustilide ✔ → 자근 아님\n\n핵심: 자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   "answer": "매독",
+   "explanation": "토복령 — 백합과\n\n보기 풀이\n• 중풍·소아경기 → 천남성 — 천남성과\n• 각기·양위(강장) → 파극천 — 꼭두서니과\n• 매독 ✔ → 토복령 — 백합과\n• 불면·불안(진정) → 길초근 — 마타리과\n• 한센병 → 대풍자 — 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
    "id": 8
   },
   {
-   "question": "[25-2 46번 · 반대 방향] shikonin·lithosperman A를 가진 생약은?",
+   "question": "[25-2 50번 · 적응증] 다음 중 길초근에 대한 설명으로 옳은 것은?",
    "choices": [
-    "천초근",
-    "지유",
-    "단삼",
-    "황금",
-    "자근"
+    "중풍·소아경기",
+    "각기·양위(강장)",
+    "매독",
+    "불면·불안(진정)",
+    "한센병"
    ],
-   "answer": "자근",
-   "explanation": "지치과\n\n보기 풀이\n• 천초근 → 꼭두서니과\n• 지유 → 장미과\n• 단삼 → 꿀풀과\n• 황금 → 꿀풀과\n• 자근 ✔ → 지치과\n\n핵심: 자근(지치과) = shikonin(항진균·육아)",
+   "answer": "불면·불안(진정)",
+   "explanation": "길초근 — 마타리과\n\n보기 풀이\n• 중풍·소아경기 → 천남성 — 천남성과\n• 각기·양위(강장) → 파극천 — 꼭두서니과\n• 매독 → 토복령 — 백합과\n• 불면·불안(진정) ✔ → 길초근 — 마타리과\n• 한센병 → 대풍자 — 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
    "id": 9
   },
   {
-   "question": "[25-2 47번 · 독성] 세신 지상부에서 신장독성을 일으키는 것(지상부 10% 이상 금지)은?",
+   "question": "[25-2 50번 · 적응증] 다음 중 파극천에 대한 설명으로 옳은 것은?",
    "choices": [
-    "aristolochic acid",
-    "higenamine",
-    "aconitine",
-    "trichosanthin"
+    "중풍·소아경기",
+    "각기·양위(강장)",
+    "매독",
+    "불면·불안(진정)",
+    "한센병"
    ],
-   "answer": "aristolochic acid",
-   "explanation": "쥐방울덩굴과\n\n보기 풀이\n• aristolochic acid ✔ → 쥐방울덩굴과\n• higenamine → benzylisoquinoline\n• aconitine → 법제로 aconine\n• trichosanthin → 박과\n\n핵심: 세신 aristolochic acid(신장독) / 괄루근 trichosanthin(임부 금기) / 부자 aconitine(부정맥)",
+   "answer": "각기·양위(강장)",
+   "explanation": "파극천 — 꼭두서니과\n\n보기 풀이\n• 중풍·소아경기 → 천남성 — 천남성과\n• 각기·양위(강장) ✔ → 파극천 — 꼭두서니과\n• 매독 → 토복령 — 백합과\n• 불면·불안(진정) → 길초근 — 마타리과\n• 한센병 → 대풍자 — 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
    "id": 10
   },
   {
-   "question": "[25-2 47번 · 독성] 부자의 맹독 성분으로 부정맥·사망 원인은?",
+   "question": "[25-2 50번 · 적응증] 다음 중 대풍자에 대한 설명으로 옳은 것은?",
    "choices": [
-    "aristolochic acid",
-    "higenamine",
-    "aconitine",
-    "trichosanthin"
+    "중풍·소아경기",
+    "각기·양위(강장)",
+    "매독",
+    "불면·불안(진정)",
+    "한센병"
    ],
-   "answer": "aconitine",
-   "explanation": "법제로 aconine\n\n보기 풀이\n• aristolochic acid → 쥐방울덩굴과\n• higenamine → benzylisoquinoline\n• aconitine ✔ → 법제로 aconine\n• trichosanthin → 박과\n\n핵심: 세신 aristolochic acid(신장독) / 괄루근 trichosanthin(임부 금기) / 부자 aconitine(부정맥)",
+   "answer": "한센병",
+   "explanation": "대풍자 — 이나무과\n\n보기 풀이\n• 중풍·소아경기 → 천남성 — 천남성과\n• 각기·양위(강장) → 파극천 — 꼭두서니과\n• 매독 → 토복령 — 백합과\n• 불면·불안(진정) → 길초근 — 마타리과\n• 한센병 ✔ → 대풍자 — 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
    "id": 11
   },
   {
-   "question": "[25-2 47번 · 독성] 괄루근의 단백질로 유산 위험(임부 금기)은?",
+   "question": "[25-2 50번 · 적응증] Pinelliae Tuber의 생약명(기원식물)은?",
    "choices": [
-    "aristolochic acid",
-    "higenamine",
-    "aconitine",
-    "trichosanthin"
+    "천남성",
+    "반하",
+    "파극천",
+    "토복령 (청미래덩굴)",
+    "대풍자"
    ],
-   "answer": "trichosanthin",
-   "explanation": "박과\n\n보기 풀이\n• aristolochic acid → 쥐방울덩굴과\n• higenamine → benzylisoquinoline\n• aconitine → 법제로 aconine\n• trichosanthin ✔ → 박과\n\n핵심: 세신 aristolochic acid(신장독) / 괄루근 trichosanthin(임부 금기) / 부자 aconitine(부정맥)",
+   "answer": "반하",
+   "explanation": "Pinelliae Tuber — 천남성과\n\n보기 풀이\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 반하 ✔ → Pinelliae Tuber — 천남성과\n• 파극천 → Morindae Radix — 꼭두서니과\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n\n핵심: Pinelliae Tuber = 반하 (반하, 천남성과)",
    "id": 12
   },
   {
-   "question": "[25-2 47번 · 독성] 부자의 강심 성분이면서 세신에도 있는 것은?",
+   "question": "[25-2 50번 · 적응증] Morindae Radix의 생약명(기원식물)은?",
    "choices": [
-    "aristolochic acid",
-    "higenamine",
-    "aconitine",
-    "trichosanthin"
+    "천남성",
+    "반하",
+    "파극천",
+    "토복령 (청미래덩굴)",
+    "대풍자"
    ],
-   "answer": "higenamine",
-   "explanation": "benzylisoquinoline\n\n보기 풀이\n• aristolochic acid → 쥐방울덩굴과\n• higenamine ✔ → benzylisoquinoline\n• aconitine → 법제로 aconine\n• trichosanthin → 박과\n\n핵심: 세신 aristolochic acid(신장독) / 괄루근 trichosanthin(임부 금기) / 부자 aconitine(부정맥)",
+   "answer": "파극천",
+   "explanation": "Morindae Radix — 꼭두서니과\n\n보기 풀이\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 반하 → Pinelliae Tuber — 천남성과\n• 파극천 ✔ → Morindae Radix — 꼭두서니과\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n\n핵심: Morindae Radix = 파극천 (파극천, 꼭두서니과)",
    "id": 13
   },
   {
-   "question": "[25-2 47번 · 독성] Sinomeni Caulis et Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 51번 · 갈화] 발한·해열(감기 초기 처방의 군약)에 쓰는 생약은?",
    "choices": [
-    "세신 (민족도리풀)",
-    "부자 (오두)",
-    "괄루근 (하눌타리)",
-    "자근 (지치)",
-    "방기"
+    "갈화",
+    "갈근",
+    "황기",
+    "당삼",
+    "위령선"
    ],
-   "answer": "방기",
-   "explanation": "Sinomeni Caulis et Rhizoma — 방기과\n\n보기 풀이\n• 세신 (민족도리풀) → Asari Radix et Rhizoma — 쥐방울덩굴과\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 괄루근 (하눌타리) → Trichosanthis Radix — 박과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 방기 ✔ → Sinomeni Caulis et Rhizoma — 방기과\n\n핵심: Sinomeni Caulis et Rhizoma = 방기 (방기(청풍등), 방기과)",
+   "answer": "갈근",
+   "explanation": "칡의 뿌리 — puerarin\n\n보기 풀이\n• 갈화 → 칡의 꽃 — tectorigenin\n• 갈근 ✔ → 칡의 뿌리 — puerarin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
    "id": 14
   },
   {
-   "question": "[25-2 47번 · 독성] Trichosanthis Radix의 생약명(기원식물)은?",
+   "question": "[25-2 51번 · 갈화] 숙취 해소(술독 푸는 처방)에 쓰는 생약은?",
    "choices": [
-    "세신 (민족도리풀)",
-    "부자 (오두)",
-    "괄루근 (하눌타리)",
-    "자근 (지치)",
-    "방기"
+    "갈화",
+    "갈근",
+    "황기",
+    "당삼",
+    "위령선"
    ],
-   "answer": "괄루근 (하눌타리)",
-   "explanation": "Trichosanthis Radix — 박과\n\n보기 풀이\n• 세신 (민족도리풀) → Asari Radix et Rhizoma — 쥐방울덩굴과\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 괄루근 (하눌타리) ✔ → Trichosanthis Radix — 박과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 방기 → Sinomeni Caulis et Rhizoma — 방기과\n\n핵심: Trichosanthis Radix = 괄루근 (하눌타리, 박과)",
+   "answer": "갈화",
+   "explanation": "칡의 꽃 — tectorigenin\n\n보기 풀이\n• 갈화 ✔ → 칡의 꽃 — tectorigenin\n• 갈근 → 칡의 뿌리 — puerarin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
    "id": 15
   },
   {
-   "question": "[25-2 47번 · 독성] Asari Radix et Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 51번 · 갈화] 지한·강장·이뇨에 쓰는 생약은?",
    "choices": [
-    "세신 (민족도리풀)",
-    "부자 (오두)",
-    "괄루근 (하눌타리)",
-    "자근 (지치)",
-    "방기"
+    "갈화",
+    "갈근",
+    "황기",
+    "당삼",
+    "위령선"
    ],
-   "answer": "세신 (민족도리풀)",
-   "explanation": "Asari Radix et Rhizoma — 쥐방울덩굴과\n\n보기 풀이\n• 세신 (민족도리풀) ✔ → Asari Radix et Rhizoma — 쥐방울덩굴과\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 괄루근 (하눌타리) → Trichosanthis Radix — 박과\n• 자근 (지치) → Lithospermi Radix — 지치과\n• 방기 → Sinomeni Caulis et Rhizoma — 방기과\n\n핵심: Asari Radix et Rhizoma = 세신 (민족도리풀, 쥐방울덩굴과)",
+   "answer": "황기",
+   "explanation": "콩과\n\n보기 풀이\n• 갈화 → 칡의 꽃 — tectorigenin\n• 갈근 → 칡의 뿌리 — puerarin\n• 황기 ✔ → 콩과\n• 당삼 → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
    "id": 16
   },
   {
-   "question": "[25-2 47번 · 과명] 세신의 과명으로 옳은 것은?",
+   "question": "[25-2 51번 · 갈화] 비위허약·식욕부진에 쓰는 생약은?",
    "choices": [
-    "Ranunculaceae",
-    "Aristolochiaceae",
-    "Menispermaceae",
-    "Palmae",
-    "Araceae"
+    "갈화",
+    "갈근",
+    "황기",
+    "당삼",
+    "위령선"
    ],
-   "answer": "Aristolochiaceae",
-   "explanation": "쥐방울덩굴과 — 세신\n\n보기 풀이\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n• Aristolochiaceae ✔ → 쥐방울덩굴과 — 세신\n• Menispermaceae → 방기과 — 칼룸바·방기\n• Palmae → 야자과 — 빈랑자\n• Araceae → 천남성과 — 반하·석창포·천남성\n\n핵심: 세신 = 쥐방울덩굴과 Aristolochiaceae",
+   "answer": "당삼",
+   "explanation": "초롱꽃과\n\n보기 풀이\n• 갈화 → 칡의 꽃 — tectorigenin\n• 갈근 → 칡의 뿌리 — puerarin\n• 황기 → 콩과\n• 당삼 ✔ → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
    "id": 17
   },
   {
-   "question": "[25-2 47번 · 반대 방향] aristolochic acid(신장독성)를 가진 생약은?",
+   "question": "[25-2 51번 · 갈화] 다음 중 당삼에 대한 설명으로 옳은 것은?",
    "choices": [
-    "방기",
-    "괄루근",
-    "세신",
-    "자근",
-    "부자"
+    "숙취 해소(술독 푸는 처방)",
+    "발한·해열(감기 초기 처방의 군약)",
+    "지한·강장·이뇨",
+    "비위허약·식욕부진",
+    "목에 걸린 물고기 가시"
    ],
-   "answer": "세신",
-   "explanation": "쥐방울덩굴과\n\n보기 풀이\n• 방기 → 방기과\n• 괄루근 → 박과\n• 세신 ✔ → 쥐방울덩굴과\n• 자근 → 지치과\n• 부자 → 미나리아재비과\n\n핵심: 세신(쥐방울덩굴과) 지상부 = aristolochic acid",
+   "answer": "비위허약·식욕부진",
+   "explanation": "당삼 — 초롱꽃과\n\n보기 풀이\n• 숙취 해소(술독 푸는 처방) → 갈화 — 칡의 꽃 — tectorigenin\n• 발한·해열(감기 초기 처방의 군약) → 갈근 — 칡의 뿌리 — puerarin\n• 지한·강장·이뇨 → 황기 — 콩과\n• 비위허약·식욕부진 ✔ → 당삼 — 초롱꽃과\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
    "id": 18
   },
   {
-   "question": "[25-2 48번 · 구충] 한센병·살충에 쓰는 생약은?",
+   "question": "[25-2 51번 · 갈화] 다음 중 갈화에 대한 설명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "숙취 해소(술독 푸는 처방)",
+    "발한·해열(감기 초기 처방의 군약)",
+    "지한·강장·이뇨",
+    "비위허약·식욕부진",
+    "목에 걸린 물고기 가시"
    ],
-   "answer": "대풍자",
-   "explanation": "chaulmoogric acid\n\n보기 풀이\n• 대풍자 ✔ → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "숙취 해소(술독 푸는 처방)",
+   "explanation": "갈화 — 칡의 꽃 — tectorigenin\n\n보기 풀이\n• 숙취 해소(술독 푸는 처방) ✔ → 갈화 — 칡의 꽃 — tectorigenin\n• 발한·해열(감기 초기 처방의 군약) → 갈근 — 칡의 뿌리 — puerarin\n• 지한·강장·이뇨 → 황기 — 콩과\n• 비위허약·식욕부진 → 당삼 — 초롱꽃과\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
    "id": 19
   },
   {
-   "question": "[25-2 48번 · 구충] 살충(veratramine)에 쓰는 생약은?",
+   "question": "[25-2 51번 · 갈화] 다음 중 황기에 대한 설명으로 옳은 것은?",
    "choices": [
-    "대풍자",
-    "비자",
-    "빈랑자",
-    "여로",
-    "백자인"
+    "숙취 해소(술독 푸는 처방)",
+    "발한·해열(감기 초기 처방의 군약)",
+    "지한·강장·이뇨",
+    "비위허약·식욕부진",
+    "목에 걸린 물고기 가시"
    ],
-   "answer": "여로",
-   "explanation": "백합과\n\n보기 풀이\n• 대풍자 → chaulmoogric acid\n• 비자 → 주목과\n• 빈랑자 → 야자과\n• 여로 ✔ → 백합과\n• 백자인 → 측백나무과\n\n핵심: 구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   "answer": "지한·강장·이뇨",
+   "explanation": "황기 — 콩과\n\n보기 풀이\n• 숙취 해소(술독 푸는 처방) → 갈화 — 칡의 꽃 — tectorigenin\n• 발한·해열(감기 초기 처방의 군약) → 갈근 — 칡의 뿌리 — puerarin\n• 지한·강장·이뇨 ✔ → 황기 — 콩과\n• 비위허약·식욕부진 → 당삼 — 초롱꽃과\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
    "id": 20
   }
  ]

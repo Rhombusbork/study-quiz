@@ -1,85 +1,8 @@
 {
  "deckId": "pharmacognosy-exv-exv-23-2-03",
  "subject": "생약학 족보 개념화",
- "title": "2023-2 기말 개념화 03 · 39~42·50번 (20문항)",
+ "title": "2023-2 기말 개념화 03 · 42·50~실습번 (20문항)",
  "questions": [
-  {
-   "question": "[23-2 39번 · 백두옹] 백두옹의 항암·혈관신생 억제 lignan은?",
-   "choices": [
-    "deoxypodophyllotoxin",
-    "anemonin",
-    "ranunculin",
-    "pulsatillic acid"
-   ],
-   "answer": "deoxypodophyllotoxin",
-   "explanation": "세포독성\n\n보기 풀이\n• deoxypodophyllotoxin ✔ → 세포독성\n• anemonin → 대량 → 심장 정지\n• ranunculin → → protoanemonin → anemonin\n• pulsatillic acid → triterpene\n\n핵심: 백두옹: deoxypodophyllotoxin(항암) / anemonin(심장독) ← ranunculin",
-   "id": 1
-  },
-  {
-   "question": "[23-2 41번 · 현삼] 현삼에 있으며 뇌신경 보호·기억력 개선 작용이 있는 phenylpropanoid는?",
-   "choices": [
-    "buergeriside A₁",
-    "lecithin",
-    "aescin",
-    "silymarin",
-    "icariin"
-   ],
-   "answer": "buergeriside A₁",
-   "explanation": "현삼\n\n보기 풀이\n• buergeriside A₁ ✔ → 현삼\n• lecithin → 하수오\n• aescin → 마로니에 saponin ⓘ\n• silymarin → 밀크시슬 간보호 ⓘ\n• icariin → 음양곽 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 현삼 = buergeriside·harpagoside·p-methoxycinnamic acid → 뇌신경 보호",
-   "id": 2
-  },
-  {
-   "question": "[23-2 42·50번 · 기원식물] 기원식물이 Gentiana scabra인 생약은?",
-   "choices": [
-    "승마",
-    "용담",
-    "히요스엽",
-    "자근",
-    "지유"
-   ],
-   "answer": "용담",
-   "explanation": "용담과\n\n보기 풀이\n• 승마 → 미나리아재비과(눈빛승마)\n• 용담 ✔ → 용담과\n• 히요스엽 → 가지과(사리풀) ⓘ\n• 자근 → 지치과(지치)\n• 지유 → 장미과(오이풀)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 승마 Cimicifuga / 용담 Gentiana scabra / 히요스 Hyoscyamus / 자근 Lithospermum / 지유 Sanguisorba",
-   "id": 3
-  },
-  {
-   "question": "[23-2 42·50번 · 기원식물] 기원식물이 Lithospermum erythrorhizon인 생약은?",
-   "choices": [
-    "승마",
-    "용담",
-    "히요스엽",
-    "자근",
-    "지유"
-   ],
-   "answer": "자근",
-   "explanation": "지치과(지치)\n\n보기 풀이\n• 승마 → 미나리아재비과(눈빛승마)\n• 용담 → 용담과\n• 히요스엽 → 가지과(사리풀) ⓘ\n• 자근 ✔ → 지치과(지치)\n• 지유 → 장미과(오이풀)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 승마 Cimicifuga / 용담 Gentiana scabra / 히요스 Hyoscyamus / 자근 Lithospermum / 지유 Sanguisorba",
-   "id": 4
-  },
-  {
-   "question": "[23-2 42·50번 · 기원식물] 기원식물이 Hyoscyamus niger인 생약은?",
-   "choices": [
-    "승마",
-    "용담",
-    "히요스엽",
-    "자근",
-    "지유"
-   ],
-   "answer": "히요스엽",
-   "explanation": "가지과(사리풀) ⓘ\n\n보기 풀이\n• 승마 → 미나리아재비과(눈빛승마)\n• 용담 → 용담과\n• 히요스엽 ✔ → 가지과(사리풀) ⓘ\n• 자근 → 지치과(지치)\n• 지유 → 장미과(오이풀)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 승마 Cimicifuga / 용담 Gentiana scabra / 히요스 Hyoscyamus / 자근 Lithospermum / 지유 Sanguisorba",
-   "id": 5
-  },
-  {
-   "question": "[23-2 42·50번 · 기원식물] 기원식물이 Cimicifuga heracleifolia인 생약은?",
-   "choices": [
-    "승마",
-    "용담",
-    "히요스엽",
-    "자근",
-    "지유"
-   ],
-   "answer": "승마",
-   "explanation": "미나리아재비과(눈빛승마)\n\n보기 풀이\n• 승마 ✔ → 미나리아재비과(눈빛승마)\n• 용담 → 용담과\n• 히요스엽 → 가지과(사리풀) ⓘ\n• 자근 → 지치과(지치)\n• 지유 → 장미과(오이풀)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 승마 Cimicifuga / 용담 Gentiana scabra / 히요스 Hyoscyamus / 자근 Lithospermum / 지유 Sanguisorba",
-   "id": 6
-  },
   {
    "question": "[23-2 42·50번 · 기원식물] 기원식물이 Sanguisorba officinalis인 생약은?",
    "choices": [
@@ -91,7 +14,7 @@
    ],
    "answer": "지유",
    "explanation": "장미과(오이풀)\n\n보기 풀이\n• 승마 → 미나리아재비과(눈빛승마)\n• 용담 → 용담과\n• 히요스엽 → 가지과(사리풀) ⓘ\n• 자근 → 지치과(지치)\n• 지유 ✔ → 장미과(오이풀)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 승마 Cimicifuga / 용담 Gentiana scabra / 히요스 Hyoscyamus / 자근 Lithospermum / 지유 Sanguisorba",
-   "id": 7
+   "id": 1
   },
   {
    "question": "[23-2 42·50번 · 기원식물] 승마의 기원식물로 옳은 것은?",
@@ -104,7 +27,7 @@
    ],
    "answer": "Cimicifuga heracleifolia",
    "explanation": "승마 — 미나리아재비과(눈빛승마)\n\n보기 풀이\n• Cimicifuga heracleifolia ✔ → 승마 — 미나리아재비과(눈빛승마)\n• Gentiana scabra → 용담 — 용담과\n• Hyoscyamus niger → 히요스엽 — 가지과(사리풀) ⓘ\n• Lithospermum erythrorhizon → 자근 — 지치과(지치)\n• Sanguisorba officinalis → 지유 — 장미과(오이풀)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 승마 Cimicifuga / 용담 Gentiana scabra / 히요스 Hyoscyamus / 자근 Lithospermum / 지유 Sanguisorba",
-   "id": 8
+   "id": 2
   },
   {
    "question": "[23-2 42·50번 · 기원식물] 자근의 기원식물로 옳은 것은?",
@@ -117,7 +40,7 @@
    ],
    "answer": "Lithospermum erythrorhizon",
    "explanation": "자근 — 지치과(지치)\n\n보기 풀이\n• Cimicifuga heracleifolia → 승마 — 미나리아재비과(눈빛승마)\n• Gentiana scabra → 용담 — 용담과\n• Hyoscyamus niger → 히요스엽 — 가지과(사리풀) ⓘ\n• Lithospermum erythrorhizon ✔ → 자근 — 지치과(지치)\n• Sanguisorba officinalis → 지유 — 장미과(오이풀)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 승마 Cimicifuga / 용담 Gentiana scabra / 히요스 Hyoscyamus / 자근 Lithospermum / 지유 Sanguisorba",
-   "id": 9
+   "id": 3
   },
   {
    "question": "[23-2 42·50번 · 기원식물] 지유의 기원식물로 옳은 것은?",
@@ -130,7 +53,7 @@
    ],
    "answer": "Sanguisorba officinalis",
    "explanation": "지유 — 장미과(오이풀)\n\n보기 풀이\n• Cimicifuga heracleifolia → 승마 — 미나리아재비과(눈빛승마)\n• Gentiana scabra → 용담 — 용담과\n• Hyoscyamus niger → 히요스엽 — 가지과(사리풀) ⓘ\n• Lithospermum erythrorhizon → 자근 — 지치과(지치)\n• Sanguisorba officinalis ✔ → 지유 — 장미과(오이풀)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 승마 Cimicifuga / 용담 Gentiana scabra / 히요스 Hyoscyamus / 자근 Lithospermum / 지유 Sanguisorba",
-   "id": 10
+   "id": 4
   },
   {
    "question": "[23-2 42·50번 · 기원식물] 히요스엽의 기원식물로 옳은 것은?",
@@ -143,7 +66,7 @@
    ],
    "answer": "Hyoscyamus niger",
    "explanation": "히요스엽 — 가지과(사리풀) ⓘ\n\n보기 풀이\n• Cimicifuga heracleifolia → 승마 — 미나리아재비과(눈빛승마)\n• Gentiana scabra → 용담 — 용담과\n• Hyoscyamus niger ✔ → 히요스엽 — 가지과(사리풀) ⓘ\n• Lithospermum erythrorhizon → 자근 — 지치과(지치)\n• Sanguisorba officinalis → 지유 — 장미과(오이풀)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 승마 Cimicifuga / 용담 Gentiana scabra / 히요스 Hyoscyamus / 자근 Lithospermum / 지유 Sanguisorba",
-   "id": 11
+   "id": 5
   },
   {
    "question": "[23-2 42·50번 · 기원식물] 용담의 기원식물로 옳은 것은?",
@@ -156,7 +79,7 @@
    ],
    "answer": "Gentiana scabra",
    "explanation": "용담 — 용담과\n\n보기 풀이\n• Cimicifuga heracleifolia → 승마 — 미나리아재비과(눈빛승마)\n• Gentiana scabra ✔ → 용담 — 용담과\n• Hyoscyamus niger → 히요스엽 — 가지과(사리풀) ⓘ\n• Lithospermum erythrorhizon → 자근 — 지치과(지치)\n• Sanguisorba officinalis → 지유 — 장미과(오이풀)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 승마 Cimicifuga / 용담 Gentiana scabra / 히요스 Hyoscyamus / 자근 Lithospermum / 지유 Sanguisorba",
-   "id": 12
+   "id": 6
   },
   {
    "question": "[23-2 42·50번 · 기원식물] 기원식물이 Phragmites communis인 생약은?",
@@ -169,7 +92,7 @@
    ],
    "answer": "노근",
    "explanation": "벼과(갈대)\n\n보기 풀이\n• 속단 → 산토끼꽃과(천속단)\n• 진교 → 용담과\n• 오약 → 녹나무과\n• 노근 ✔ → 벼과(갈대)\n• 한속단 → 꿀풀과 — 이름만 속단\n\n핵심: 속단 Dipsacus / 한속단 Phlomis / 진교 Gentiana macrophylla / 오약 Lindera / 노근 Phragmites",
-   "id": 13
+   "id": 7
   },
   {
    "question": "[23-2 42·50번 · 기원식물] 기원식물이 Gentiana macrophylla인 생약은?",
@@ -182,7 +105,7 @@
    ],
    "answer": "진교",
    "explanation": "용담과\n\n보기 풀이\n• 속단 → 산토끼꽃과(천속단)\n• 진교 ✔ → 용담과\n• 오약 → 녹나무과\n• 노근 → 벼과(갈대)\n• 한속단 → 꿀풀과 — 이름만 속단\n\n핵심: 속단 Dipsacus / 한속단 Phlomis / 진교 Gentiana macrophylla / 오약 Lindera / 노근 Phragmites",
-   "id": 14
+   "id": 8
   },
   {
    "question": "[23-2 42·50번 · 기원식물] 기원식물이 Dipsacus asperoides인 생약은?",
@@ -195,7 +118,7 @@
    ],
    "answer": "속단",
    "explanation": "산토끼꽃과(천속단)\n\n보기 풀이\n• 속단 ✔ → 산토끼꽃과(천속단)\n• 진교 → 용담과\n• 오약 → 녹나무과\n• 노근 → 벼과(갈대)\n• 한속단 → 꿀풀과 — 이름만 속단\n\n핵심: 속단 Dipsacus / 한속단 Phlomis / 진교 Gentiana macrophylla / 오약 Lindera / 노근 Phragmites",
-   "id": 15
+   "id": 9
   },
   {
    "question": "[23-2 42·50번 · 기원식물] 기원식물이 Lindera strychnifolia인 생약은?",
@@ -208,7 +131,7 @@
    ],
    "answer": "오약",
    "explanation": "녹나무과\n\n보기 풀이\n• 속단 → 산토끼꽃과(천속단)\n• 진교 → 용담과\n• 오약 ✔ → 녹나무과\n• 노근 → 벼과(갈대)\n• 한속단 → 꿀풀과 — 이름만 속단\n\n핵심: 속단 Dipsacus / 한속단 Phlomis / 진교 Gentiana macrophylla / 오약 Lindera / 노근 Phragmites",
-   "id": 16
+   "id": 10
   },
   {
    "question": "[23-2 42·50번 · 기원식물] 오약의 기원식물로 옳은 것은?",
@@ -221,7 +144,7 @@
    ],
    "answer": "Lindera strychnifolia",
    "explanation": "오약 — 녹나무과\n\n보기 풀이\n• Dipsacus asperoides → 속단 — 산토끼꽃과(천속단)\n• Gentiana macrophylla → 진교 — 용담과\n• Lindera strychnifolia ✔ → 오약 — 녹나무과\n• Phragmites communis → 노근 — 벼과(갈대)\n• Phlomis umbrosa → 한속단 — 꿀풀과 — 이름만 속단\n\n핵심: 속단 Dipsacus / 한속단 Phlomis / 진교 Gentiana macrophylla / 오약 Lindera / 노근 Phragmites",
-   "id": 17
+   "id": 11
   },
   {
    "question": "[23-2 42·50번 · 기원식물] 진교의 기원식물로 옳은 것은?",
@@ -234,7 +157,7 @@
    ],
    "answer": "Gentiana macrophylla",
    "explanation": "진교 — 용담과\n\n보기 풀이\n• Dipsacus asperoides → 속단 — 산토끼꽃과(천속단)\n• Gentiana macrophylla ✔ → 진교 — 용담과\n• Lindera strychnifolia → 오약 — 녹나무과\n• Phragmites communis → 노근 — 벼과(갈대)\n• Phlomis umbrosa → 한속단 — 꿀풀과 — 이름만 속단\n\n핵심: 속단 Dipsacus / 한속단 Phlomis / 진교 Gentiana macrophylla / 오약 Lindera / 노근 Phragmites",
-   "id": 18
+   "id": 12
   },
   {
    "question": "[23-2 42·50번 · 기원식물] 노근의 기원식물로 옳은 것은?",
@@ -247,7 +170,7 @@
    ],
    "answer": "Phragmites communis",
    "explanation": "노근 — 벼과(갈대)\n\n보기 풀이\n• Dipsacus asperoides → 속단 — 산토끼꽃과(천속단)\n• Gentiana macrophylla → 진교 — 용담과\n• Lindera strychnifolia → 오약 — 녹나무과\n• Phragmites communis ✔ → 노근 — 벼과(갈대)\n• Phlomis umbrosa → 한속단 — 꿀풀과 — 이름만 속단\n\n핵심: 속단 Dipsacus / 한속단 Phlomis / 진교 Gentiana macrophylla / 오약 Lindera / 노근 Phragmites",
-   "id": 19
+   "id": 13
   },
   {
    "question": "[23-2 42·50번 · 기원식물] 속단의 기원식물로 옳은 것은?",
@@ -260,6 +183,81 @@
    ],
    "answer": "Dipsacus asperoides",
    "explanation": "속단 — 산토끼꽃과(천속단)\n\n보기 풀이\n• Dipsacus asperoides ✔ → 속단 — 산토끼꽃과(천속단)\n• Gentiana macrophylla → 진교 — 용담과\n• Lindera strychnifolia → 오약 — 녹나무과\n• Phragmites communis → 노근 — 벼과(갈대)\n• Phlomis umbrosa → 한속단 — 꿀풀과 — 이름만 속단\n\n핵심: 속단 Dipsacus / 한속단 Phlomis / 진교 Gentiana macrophylla / 오약 Lindera / 노근 Phragmites",
+   "id": 14
+  },
+  {
+   "question": "[23-2 55번 · 인삼] 인삼 ginsenoside 중 protopanaxatriol(PPT)계 대표 성분은?",
+   "choices": [
+    "ginsenoside Rg₁",
+    "ginsenoside Rb₁",
+    "ginsenoside Rc",
+    "ginsenoside Ro",
+    "notoginsenoside R₁"
+   ],
+   "answer": "ginsenoside Rg₁",
+   "explanation": "PPT계 — 중추 흥분·피로 회복\n\n보기 풀이\n• ginsenoside Rg₁ ✔ → PPT계 — 중추 흥분·피로 회복\n• ginsenoside Rb₁ → PPD계 — 중추 억제\n• ginsenoside Rc → PPD계\n• ginsenoside Ro → oleanane계 ⓘ\n• notoginsenoside R₁ → 삼칠\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: PPT(Rg₁·Re) = 중추 흥분·피로 회복, 당은 C6·C20 / PPD(Rb₁·Rc) = 중추 억제, 당은 C3·C20",
+   "id": 15
+  },
+  {
+   "question": "[23-2 55번 · 인삼] PPT계(Rg군)와 PPD계(Rb군)의 중추 작용으로 옳은 것은?",
+   "choices": [
+    "Rg군 흥분 · Rb군 억제",
+    "Rg군 억제 · Rb군 흥분",
+    "둘 다 억제",
+    "둘 다 흥분",
+    "둘 다 중추 작용 없음"
+   ],
+   "answer": "Rg군 흥분 · Rb군 억제",
+   "explanation": "PPT 흥분 / PPD 억제\n\n보기 풀이\n• Rg군 흥분 · Rb군 억제 ✔ → PPT 흥분 / PPD 억제\n• Rg군 억제 · Rb군 흥분 → 반대\n• 둘 다 억제 → Rg군은 흥분\n• 둘 다 흥분 → Rb군은 억제\n• 둘 다 중추 작용 없음 → 있음\n\n핵심: PPT(Rg₁·Re) = 중추 흥분·피로 회복, 당은 C6·C20 / PPD(Rb₁·Rc) = 중추 억제, 당은 C3·C20",
+   "id": 16
+  },
+  {
+   "question": "[23-2 55번 · 인삼] PPT계 ginsenoside에서 당이 붙는 위치는?",
+   "choices": [
+    "C6·C20",
+    "C3·C20",
+    "C3만",
+    "C12만",
+    "C3·C6·C20 모두"
+   ],
+   "answer": "C6·C20",
+   "explanation": "PPT — C6-OH가 있음\n\n보기 풀이\n• C6·C20 ✔ → PPT — C6-OH가 있음\n• C3·C20 → PPD계\n• C3만 → oleanane계 등 ⓘ\n• C12만 → 해당 없음\n• C3·C6·C20 모두 → 해당 없음\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: PPT(Rg₁·Re) = 중추 흥분·피로 회복, 당은 C6·C20 / PPD(Rb₁·Rc) = 중추 억제, 당은 C3·C20",
+   "id": 17
+  },
+  {
+   "question": "[23-2 실습 · 정색반응] alkaloid(방기·황백·현호색·고삼) → 등황색 침전을 확인하는 반응은?",
+   "choices": [
+    "Baudouin 반응",
+    "Dragendorff 시약",
+    "Shinoda 반응(Mg + 염산)",
+    "거품 시험"
+   ],
+   "answer": "Dragendorff 시약",
+   "explanation": "alkaloid\n\n보기 풀이\n• Baudouin 반응 → lignan\n• Dragendorff 시약 ✔ → alkaloid\n• Shinoda 반응(Mg + 염산) → flavonoid\n• 거품 시험 → saponin — 오래 남는 거품\n\n핵심: Baudouin = 참기름 lignan / Dragendorff = alkaloid / Shinoda = flavonoid / 거품 = saponin / Bornträger = anthraquinone",
+   "id": 18
+  },
+  {
+   "question": "[23-2 실습 · 정색반응] saponin(물과 세게 흔들어 확인)을 확인하는 반응은?",
+   "choices": [
+    "Baudouin 반응",
+    "Dragendorff 시약",
+    "Shinoda 반응(Mg + 염산)",
+    "거품 시험"
+   ],
+   "answer": "거품 시험",
+   "explanation": "saponin — 오래 남는 거품\n\n보기 풀이\n• Baudouin 반응 → lignan\n• Dragendorff 시약 → alkaloid\n• Shinoda 반응(Mg + 염산) → flavonoid\n• 거품 시험 ✔ → saponin — 오래 남는 거품\n\n핵심: Baudouin = 참기름 lignan / Dragendorff = alkaloid / Shinoda = flavonoid / 거품 = saponin / Bornträger = anthraquinone",
+   "id": 19
+  },
+  {
+   "question": "[23-2 실습 · 정색반응] 참기름 lignan(sesamolin) + 염산·sucrose → 붉은색을 확인하는 반응은?",
+   "choices": [
+    "Baudouin 반응",
+    "Dragendorff 시약",
+    "Shinoda 반응(Mg + 염산)",
+    "거품 시험"
+   ],
+   "answer": "Baudouin 반응",
+   "explanation": "lignan\n\n보기 풀이\n• Baudouin 반응 ✔ → lignan\n• Dragendorff 시약 → alkaloid\n• Shinoda 반응(Mg + 염산) → flavonoid\n• 거품 시험 → saponin — 오래 남는 거품\n\n핵심: Baudouin = 참기름 lignan / Dragendorff = alkaloid / Shinoda = flavonoid / 거품 = saponin / Bornträger = anthraquinone",
    "id": 20
   }
  ]

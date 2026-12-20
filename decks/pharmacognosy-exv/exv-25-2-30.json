@@ -1,266 +1,266 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-30",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 30 · 58~68번 (20문항)",
+ "title": "2025-2 기말 개념화 30 · 71~81번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 58~65번 · 확인시험] phenol·tannin(청자색)을 검출하는 반응은?",
+   "question": "[25-2 71번 · 과명] 고본의 과명으로 옳은 것은?",
    "choices": [
-    "Liebermann-Burchard 반응",
-    "Vitali 반응",
-    "Bornträger 반응",
-    "FeCl₃ 정색반응",
-    "Snelling 반응"
+    "Cucurbitaceae",
+    "Umbelliferae",
+    "Campanulaceae",
+    "Dioscoreaceae",
+    "Nymphaeaceae"
    ],
-   "answer": "FeCl₃ 정색반응",
-   "explanation": "작약·지유\n\n보기 풀이\n• Liebermann-Burchard 반응 → 산약·지모·맥문동·독활\n• Vitali 반응 → 가지과\n• Bornträger 반응 → 대황·하수오\n• FeCl₃ 정색반응 ✔ → 작약·지유\n• Snelling 반응 → 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
+   "answer": "Umbelliferae",
+   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Dioscoreaceae → 마과 — 산약\n• Nymphaeaceae → 수련과 — 천골·연자육\n\n핵심: 고본 = 산형과 Umbelliferae",
    "id": 1
   },
   {
-   "question": "[25-2 66번 · Semen] Cuscutae Semen의 생약명(기원식물)은?",
+   "question": "[25-2 71번 · 과명] 백지의 과명으로 옳은 것은?",
    "choices": [
-    "백편두 (편두)",
-    "견우자 (나팔꽃)",
-    "대풍자",
-    "호미카 (마전)",
-    "토사자 (새삼)"
+    "Umbelliferae",
+    "Cruciferae",
+    "Campanulaceae",
+    "Apocynaceae",
+    "Polygalaceae"
    ],
-   "answer": "토사자 (새삼)",
-   "explanation": "Cuscutae Semen — 메꽃과\n\n보기 풀이\n• 백편두 (편두) → Dolichos Semen — 콩과\n• 견우자 (나팔꽃) → Pharbitidis Semen — 메꽃과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 호미카 (마전) → Strychni Semen — 마전과\n• 토사자 (새삼) ✔ → Cuscutae Semen — 메꽃과\n\n핵심: Cuscutae Semen = 토사자 (새삼, 메꽃과)",
+   "answer": "Umbelliferae",
+   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Apocynaceae → 협죽도과 — 인도사목·스트로판투스\n• Polygalaceae → 원지과 — 세네가·원지\n\n핵심: 백지 = 산형과 Umbelliferae",
    "id": 2
   },
   {
-   "question": "[25-2 66번 · Semen] Dolichos Semen의 생약명(기원식물)은?",
+   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
    "choices": [
-    "백편두 (편두)",
-    "견우자 (나팔꽃)",
-    "대풍자",
-    "호미카 (마전)",
-    "토사자 (새삼)"
+    "당삼",
+    "황기",
+    "백부근",
+    "길경",
+    "방풍"
    ],
-   "answer": "백편두 (편두)",
-   "explanation": "Dolichos Semen — 콩과\n\n보기 풀이\n• 백편두 (편두) ✔ → Dolichos Semen — 콩과\n• 견우자 (나팔꽃) → Pharbitidis Semen — 메꽃과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n• 호미카 (마전) → Strychni Semen — 마전과\n• 토사자 (새삼) → Cuscutae Semen — 메꽃과\n\n핵심: Dolichos Semen = 백편두 (편두, 콩과)",
+   "answer": "백부근",
+   "explanation": "백부근 — Stemona 알칼로이드 — 이·회충\n\n보기 풀이\n• 당삼 → 당삼 — 강장\n• 황기 → 황기 — 지한·강장\n• 백부근 ✔ → 백부근 — Stemona 알칼로이드 — 이·회충\n• 길경 → 길경 — 거담\n• 방풍 → 방풍 — 발한·해열·진통\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
    "id": 3
   },
   {
-   "question": "[25-2 66번 · Semen] 준하(강한 사하)에 쓰는 생약은?",
+   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
    "choices": [
-    "Dolichos Semen",
-    "Pharbitidis Semen",
-    "Hydnocarpi Semen",
-    "Strychni Semen",
-    "Cuscutae Semen"
+    "여로",
+    "당삼",
+    "황기",
+    "갈근",
+    "백자인"
    ],
-   "answer": "Pharbitidis Semen",
-   "explanation": "견우자(메꽃과) — pharbitin\n\n보기 풀이\n• Dolichos Semen → 백편두(콩과)\n• Pharbitidis Semen ✔ → 견우자(메꽃과) — pharbitin\n• Hydnocarpi Semen → 대풍자(이나무과) — chaulmoogric acid\n• Strychni Semen → 호미카(마전과) — strychnine\n• Cuscutae Semen → 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "여로",
+   "explanation": "여로 — veratramine — 살충\n\n보기 풀이\n• 여로 ✔ → 여로 — veratramine — 살충\n• 당삼 → 당삼 — 강장\n• 황기 → 황기 — 지한·강장\n• 갈근 → 갈근 — 발한·해열\n• 백자인 → 백자인 — 진정·완하\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
    "id": 4
   },
   {
-   "question": "[25-2 66번 · Semen] 자양강장에 쓰는 생약은?",
+   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
    "choices": [
-    "Dolichos Semen",
-    "Pharbitidis Semen",
-    "Hydnocarpi Semen",
-    "Strychni Semen",
-    "Cuscutae Semen"
+    "방풍",
+    "길경",
+    "백자인",
+    "데리스근",
+    "갈근"
    ],
-   "answer": "Cuscutae Semen",
-   "explanation": "토사자(메꽃과)\n\n보기 풀이\n• Dolichos Semen → 백편두(콩과)\n• Pharbitidis Semen → 견우자(메꽃과) — pharbitin\n• Hydnocarpi Semen → 대풍자(이나무과) — chaulmoogric acid\n• Strychni Semen → 호미카(마전과) — strychnine\n• Cuscutae Semen ✔ → 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "데리스근",
+   "explanation": "데리스근 — rotenone — 살충\n\n보기 풀이\n• 방풍 → 방풍 — 발한·해열·진통\n• 길경 → 길경 — 거담\n• 백자인 → 백자인 — 진정·완하\n• 데리스근 ✔ → 데리스근 — rotenone — 살충\n• 갈근 → 갈근 — 발한·해열\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
    "id": 5
   },
   {
-   "question": "[25-2 66번 · Semen] 식중독 해독에 쓰는 생약은?",
+   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
    "choices": [
-    "Dolichos Semen",
-    "Pharbitidis Semen",
-    "Hydnocarpi Semen",
-    "Strychni Semen",
-    "Cuscutae Semen"
+    "방풍",
+    "길경",
+    "고삼",
+    "당삼",
+    "백자인"
    ],
-   "answer": "Dolichos Semen",
-   "explanation": "백편두(콩과)\n\n보기 풀이\n• Dolichos Semen ✔ → 백편두(콩과)\n• Pharbitidis Semen → 견우자(메꽃과) — pharbitin\n• Hydnocarpi Semen → 대풍자(이나무과) — chaulmoogric acid\n• Strychni Semen → 호미카(마전과) — strychnine\n• Cuscutae Semen → 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "고삼",
+   "explanation": "고삼 — matrine — 구충·살충\n\n보기 풀이\n• 방풍 → 방풍 — 발한·해열·진통\n• 길경 → 길경 — 거담\n• 고삼 ✔ → 고삼 — matrine — 구충·살충\n• 당삼 → 당삼 — 강장\n• 백자인 → 백자인 — 진정·완하\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
    "id": 6
   },
   {
-   "question": "[25-2 66번 · Semen] 한센병에 쓰는 생약은?",
+   "question": "[25-2 72번 · 살충] veratramine을 가진 생약은?",
    "choices": [
-    "Dolichos Semen",
-    "Pharbitidis Semen",
-    "Hydnocarpi Semen",
-    "Strychni Semen",
-    "Cuscutae Semen"
+    "여로",
+    "고삼",
+    "데리스근",
+    "백부근",
+    "방풍"
    ],
-   "answer": "Hydnocarpi Semen",
-   "explanation": "대풍자(이나무과) — chaulmoogric acid\n\n보기 풀이\n• Dolichos Semen → 백편두(콩과)\n• Pharbitidis Semen → 견우자(메꽃과) — pharbitin\n• Hydnocarpi Semen ✔ → 대풍자(이나무과) — chaulmoogric acid\n• Strychni Semen → 호미카(마전과) — strychnine\n• Cuscutae Semen → 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "여로",
+   "explanation": "백합과\n\n보기 풀이\n• 여로 ✔ → 백합과\n• 고삼 → 콩과\n• 데리스근 → 콩과\n• 백부근 → 백부과\n• 방풍 → 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
    "id": 7
   },
   {
-   "question": "[25-2 66번 · Semen] 고미건위·과량 시 경련에 쓰는 생약은?",
+   "question": "[25-2 72번 · 살충] rotenone을 가진 생약은?",
    "choices": [
-    "Dolichos Semen",
-    "Pharbitidis Semen",
-    "Hydnocarpi Semen",
-    "Strychni Semen",
-    "Cuscutae Semen"
+    "여로",
+    "고삼",
+    "데리스근",
+    "백부근",
+    "방풍"
    ],
-   "answer": "Strychni Semen",
-   "explanation": "호미카(마전과) — strychnine\n\n보기 풀이\n• Dolichos Semen → 백편두(콩과)\n• Pharbitidis Semen → 견우자(메꽃과) — pharbitin\n• Hydnocarpi Semen → 대풍자(이나무과) — chaulmoogric acid\n• Strychni Semen ✔ → 호미카(마전과) — strychnine\n• Cuscutae Semen → 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "데리스근",
+   "explanation": "콩과\n\n보기 풀이\n• 여로 → 백합과\n• 고삼 → 콩과\n• 데리스근 ✔ → 콩과\n• 백부근 → 백부과\n• 방풍 → 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
    "id": 8
   },
   {
-   "question": "[25-2 66번 · Semen] 다음 중 Pharbitidis Semen에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 72번 · 살충] Stemona 알칼로이드를 가진 생약은?",
    "choices": [
-    "식중독 해독",
-    "준하(강한 사하)",
-    "한센병",
-    "고미건위·과량 시 경련",
-    "자양강장"
+    "여로",
+    "고삼",
+    "데리스근",
+    "백부근",
+    "방풍"
    ],
-   "answer": "준하(강한 사하)",
-   "explanation": "Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n\n보기 풀이\n• 식중독 해독 → Dolichos Semen — 백편두(콩과)\n• 준하(강한 사하) ✔ → Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n• 한센병 → Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n• 고미건위·과량 시 경련 → Strychni Semen — 호미카(마전과) — strychnine\n• 자양강장 → Cuscutae Semen — 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "백부근",
+   "explanation": "백부과\n\n보기 풀이\n• 여로 → 백합과\n• 고삼 → 콩과\n• 데리스근 → 콩과\n• 백부근 ✔ → 백부과\n• 방풍 → 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
    "id": 9
   },
   {
-   "question": "[25-2 66번 · Semen] 다음 중 Hydnocarpi Semen에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 72번 · 살충] matrine을 가진 생약은?",
    "choices": [
-    "식중독 해독",
-    "준하(강한 사하)",
-    "한센병",
-    "고미건위·과량 시 경련",
-    "자양강장"
+    "여로",
+    "고삼",
+    "데리스근",
+    "백부근",
+    "방풍"
    ],
-   "answer": "한센병",
-   "explanation": "Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n\n보기 풀이\n• 식중독 해독 → Dolichos Semen — 백편두(콩과)\n• 준하(강한 사하) → Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n• 한센병 ✔ → Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n• 고미건위·과량 시 경련 → Strychni Semen — 호미카(마전과) — strychnine\n• 자양강장 → Cuscutae Semen — 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "고삼",
+   "explanation": "콩과\n\n보기 풀이\n• 여로 → 백합과\n• 고삼 ✔ → 콩과\n• 데리스근 → 콩과\n• 백부근 → 백부과\n• 방풍 → 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
    "id": 10
   },
   {
-   "question": "[25-2 66번 · Semen] 다음 중 Strychni Semen에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 72번 · 살충] 다음 중 데리스근에 대한 설명으로 옳은 것은?",
    "choices": [
-    "식중독 해독",
-    "준하(강한 사하)",
-    "한센병",
-    "고미건위·과량 시 경련",
-    "자양강장"
+    "veratramine",
+    "matrine",
+    "rotenone",
+    "Stemona 알칼로이드",
+    "chromone"
    ],
-   "answer": "고미건위·과량 시 경련",
-   "explanation": "Strychni Semen — 호미카(마전과) — strychnine\n\n보기 풀이\n• 식중독 해독 → Dolichos Semen — 백편두(콩과)\n• 준하(강한 사하) → Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n• 한센병 → Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n• 고미건위·과량 시 경련 ✔ → Strychni Semen — 호미카(마전과) — strychnine\n• 자양강장 → Cuscutae Semen — 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "rotenone",
+   "explanation": "데리스근 — 콩과\n\n보기 풀이\n• veratramine → 여로 — 백합과\n• matrine → 고삼 — 콩과\n• rotenone ✔ → 데리스근 — 콩과\n• Stemona 알칼로이드 → 백부근 — 백부과\n• chromone → 방풍 — 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
    "id": 11
   },
   {
-   "question": "[25-2 66번 · Semen] 다음 중 Cuscutae Semen에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 72번 · 살충] 다음 중 백부근에 대한 설명으로 옳은 것은?",
    "choices": [
-    "식중독 해독",
-    "준하(강한 사하)",
-    "한센병",
-    "고미건위·과량 시 경련",
-    "자양강장"
+    "veratramine",
+    "matrine",
+    "rotenone",
+    "Stemona 알칼로이드",
+    "chromone"
    ],
-   "answer": "자양강장",
-   "explanation": "Cuscutae Semen — 토사자(메꽃과)\n\n보기 풀이\n• 식중독 해독 → Dolichos Semen — 백편두(콩과)\n• 준하(강한 사하) → Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n• 한센병 → Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n• 고미건위·과량 시 경련 → Strychni Semen — 호미카(마전과) — strychnine\n• 자양강장 ✔ → Cuscutae Semen — 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "Stemona 알칼로이드",
+   "explanation": "백부근 — 백부과\n\n보기 풀이\n• veratramine → 여로 — 백합과\n• matrine → 고삼 — 콩과\n• rotenone → 데리스근 — 콩과\n• Stemona 알칼로이드 ✔ → 백부근 — 백부과\n• chromone → 방풍 — 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
    "id": 12
   },
   {
-   "question": "[25-2 66번 · Semen] 다음 중 Dolichos Semen에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 72번 · 살충] 다음 중 여로에 대한 설명으로 옳은 것은?",
    "choices": [
-    "식중독 해독",
-    "준하(강한 사하)",
-    "한센병",
-    "고미건위·과량 시 경련",
-    "자양강장"
+    "veratramine",
+    "matrine",
+    "rotenone",
+    "Stemona 알칼로이드",
+    "chromone"
    ],
-   "answer": "식중독 해독",
-   "explanation": "Dolichos Semen — 백편두(콩과)\n\n보기 풀이\n• 식중독 해독 ✔ → Dolichos Semen — 백편두(콩과)\n• 준하(강한 사하) → Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n• 한센병 → Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n• 고미건위·과량 시 경련 → Strychni Semen — 호미카(마전과) — strychnine\n• 자양강장 → Cuscutae Semen — 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
+   "answer": "veratramine",
+   "explanation": "여로 — 백합과\n\n보기 풀이\n• veratramine ✔ → 여로 — 백합과\n• matrine → 고삼 — 콩과\n• rotenone → 데리스근 — 콩과\n• Stemona 알칼로이드 → 백부근 — 백부과\n• chromone → 방풍 — 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
    "id": 13
   },
   {
-   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
+   "question": "[25-2 72번 · 살충] 다음 중 고삼에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Dioscoreae Rhizoma",
-    "Astragali Radix",
-    "Glycyrrhizae Radix et Rhizoma",
-    "Carthami Flos",
-    "Codonopsis Pilosulae Radix"
+    "veratramine",
+    "matrine",
+    "rotenone",
+    "Stemona 알칼로이드",
+    "chromone"
    ],
-   "answer": "Carthami Flos",
-   "explanation": "홍화 — 통경·구어혈 — 임부 금기 ⓘ\n\n보기 풀이\n• Dioscoreae Rhizoma → 산약 — 금기 아님\n• Astragali Radix → 황기 — 금기 아님\n• Glycyrrhizae Radix et Rhizoma → 감초 — 금기 아님\n• Carthami Flos ✔ → 홍화 — 통경·구어혈 — 임부 금기 ⓘ\n• Codonopsis Pilosulae Radix → 당삼 — 금기 아님\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
+   "answer": "matrine",
+   "explanation": "고삼 — 콩과\n\n보기 풀이\n• veratramine → 여로 — 백합과\n• matrine ✔ → 고삼 — 콩과\n• rotenone → 데리스근 — 콩과\n• Stemona 알칼로이드 → 백부근 — 백부과\n• chromone → 방풍 — 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
    "id": 14
   },
   {
-   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
+   "question": "[25-2 72번 · 살충] 다음 중 방풍에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Astragali Radix",
-    "Aconiti Lateralis Radix Preparata",
-    "Glycyrrhizae Radix et Rhizoma",
-    "Dolichos Semen",
-    "Platycodi Radix"
+    "veratramine",
+    "matrine",
+    "rotenone",
+    "Stemona 알칼로이드",
+    "chromone"
    ],
-   "answer": "Aconiti Lateralis Radix Preparata",
-   "explanation": "부자 — aconitine 독성 — 임부 금기\n\n보기 풀이\n• Astragali Radix → 황기 — 금기 아님\n• Aconiti Lateralis Radix Preparata ✔ → 부자 — aconitine 독성 — 임부 금기\n• Glycyrrhizae Radix et Rhizoma → 감초 — 금기 아님\n• Dolichos Semen → 백편두 — 금기 아님\n• Platycodi Radix → 길경 — 금기 아님\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
+   "answer": "chromone",
+   "explanation": "방풍 — 산형과 — cimifugin\n\n보기 풀이\n• veratramine → 여로 — 백합과\n• matrine → 고삼 — 콩과\n• rotenone → 데리스근 — 콩과\n• Stemona 알칼로이드 → 백부근 — 백부과\n• chromone ✔ → 방풍 — 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
    "id": 15
   },
   {
-   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
+   "question": "[25-2 72번 · 과명] 백부근의 과명으로 옳은 것은?",
    "choices": [
-    "Platycodi Radix",
-    "Dolichos Semen",
-    "Codonopsis Pilosulae Radix",
-    "Achyranthis Radix",
-    "Liriopis seu Ophiopogonis Tuber"
+    "Liliaceae",
+    "Linaceae",
+    "Euphorbiaceae",
+    "Zingiberaceae",
+    "Stemonaceae"
    ],
-   "answer": "Achyranthis Radix",
-   "explanation": "우슬 — 낙태 위험 — 임부 금기\n\n보기 풀이\n• Platycodi Radix → 길경 — 금기 아님\n• Dolichos Semen → 백편두 — 금기 아님\n• Codonopsis Pilosulae Radix → 당삼 — 금기 아님\n• Achyranthis Radix ✔ → 우슬 — 낙태 위험 — 임부 금기\n• Liriopis seu Ophiopogonis Tuber → 맥문동 — 금기 아님\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
+   "answer": "Stemonaceae",
+   "explanation": "백부과 — 백부근\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Linaceae → 아마과 — 아마인\n• Euphorbiaceae → 대극과 — 대극·파두\n• Zingiberaceae → 생강과 — 울금·건강·생강·아출\n• Stemonaceae ✔ → 백부과 — 백부근\n\n핵심: 백부근 = 백부과 Stemonaceae",
    "id": 16
   },
   {
-   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
+   "question": "[25-2 73~81번 · 공통 보기] allicin — 건위·살균·구충에 해당하는 생약은?",
    "choices": [
-    "Astragali Radix",
-    "Dolichos Semen",
-    "Dioscoreae Rhizoma",
-    "Rhei Radix et Rhizoma",
-    "Liriopis seu Ophiopogonis Tuber"
+    "대산",
+    "반하",
+    "방기",
+    "대황",
+    "맥문동"
    ],
-   "answer": "Rhei Radix et Rhizoma",
-   "explanation": "대황 — 사하·골반 충혈 — 임부 금기\n\n보기 풀이\n• Astragali Radix → 황기 — 금기 아님\n• Dolichos Semen → 백편두 — 금기 아님\n• Dioscoreae Rhizoma → 산약 — 금기 아님\n• Rhei Radix et Rhizoma ✔ → 대황 — 사하·골반 충혈 — 임부 금기\n• Liriopis seu Ophiopogonis Tuber → 맥문동 — 금기 아님\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
+   "answer": "대산",
+   "explanation": "백합과(마늘)\n\n보기 풀이\n• 대산 ✔ → 백합과(마늘)\n• 반하 → 천남성과\n• 방기 → 방기과\n• 대황 → 마디풀과\n• 맥문동 → 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
    "id": 17
   },
   {
-   "question": "[25-2 67번 · 임부 금기] Achyranthis Radix의 생약명(기원식물)은?",
+   "question": "[25-2 73~81번 · 공통 보기] ophiopogonin — 진해·거담에 해당하는 생약은?",
    "choices": [
-    "부자 (오두)",
-    "대황 (장엽대황)",
-    "홍화 (잇꽃)",
-    "우슬 (쇠무릎)",
-    "감초"
+    "대산",
+    "반하",
+    "방기",
+    "대황",
+    "맥문동"
    ],
-   "answer": "우슬 (쇠무릎)",
-   "explanation": "Achyranthis Radix — 비름과\n\n보기 풀이\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 대황 (장엽대황) → Rhei Radix et Rhizoma — 마디풀과\n• 홍화 (잇꽃) → Carthami Flos — 국화과 ⓘ\n• 우슬 (쇠무릎) ✔ → Achyranthis Radix — 비름과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Achyranthis Radix = 우슬 (쇠무릎, 비름과)",
+   "answer": "맥문동",
+   "explanation": "백합과\n\n보기 풀이\n• 대산 → 백합과(마늘)\n• 반하 → 천남성과\n• 방기 → 방기과\n• 대황 → 마디풀과\n• 맥문동 ✔ → 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
    "id": 18
   },
   {
-   "question": "[25-2 67번 · 임부 금기] Carthami Flos의 생약명(기원식물)은?",
+   "question": "[25-2 73~81번 · 공통 보기] sennoside — 사하에 해당하는 생약은?",
    "choices": [
-    "부자 (오두)",
-    "대황 (장엽대황)",
-    "홍화 (잇꽃)",
-    "우슬 (쇠무릎)",
-    "감초"
+    "대산",
+    "반하",
+    "방기",
+    "대황",
+    "맥문동"
    ],
-   "answer": "홍화 (잇꽃)",
-   "explanation": "Carthami Flos — 국화과 ⓘ\n\n보기 풀이\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 대황 (장엽대황) → Rhei Radix et Rhizoma — 마디풀과\n• 홍화 (잇꽃) ✔ → Carthami Flos — 국화과 ⓘ\n• 우슬 (쇠무릎) → Achyranthis Radix — 비름과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Carthami Flos = 홍화 (잇꽃, 국화과)",
+   "answer": "대황",
+   "explanation": "마디풀과\n\n보기 풀이\n• 대산 → 백합과(마늘)\n• 반하 → 천남성과\n• 방기 → 방기과\n• 대황 ✔ → 마디풀과\n• 맥문동 → 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
    "id": 19
   },
   {
-   "question": "[25-2 68번 · 괄루근] 참당귀의 pyranocoumarin은?",
+   "question": "[25-2 73~81번 · 공통 보기] 구토를 멎게 하는 처방의 진토약 — 생것은 아린 맛·구토 자극에 해당하는 생약은?",
    "choices": [
-    "trichosanthin",
-    "decursin",
-    "cucurbitacin",
-    "trichosan A",
-    "karasurin B"
+    "대산",
+    "반하",
+    "방기",
+    "대황",
+    "맥문동"
    ],
-   "answer": "decursin",
-   "explanation": "괄루근 아님\n\n보기 풀이\n• trichosanthin → 단백질\n• decursin ✔ → 괄루근 아님\n• cucurbitacin → 박과 공통 쓴맛 성분\n• trichosan A → 다당\n• karasurin B → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
+   "answer": "반하",
+   "explanation": "천남성과\n\n보기 풀이\n• 대산 → 백합과(마늘)\n• 반하 ✔ → 천남성과\n• 방기 → 방기과\n• 대황 → 마디풀과\n• 맥문동 → 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
    "id": 20
   }
  ]

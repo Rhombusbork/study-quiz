@@ -1,266 +1,266 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-28",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 28 · 54~57번 (20문항)",
+ "title": "2025-2 기말 개념화 28 · 66~69번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 54번 · 대산] 생강 정유(향) 성분은?",
+   "question": "[25-2 66번 · Semen] 고미건위·과량 시 경련에 쓰는 생약은?",
    "choices": [
-    "allicin",
-    "alliin",
-    "zingiberene",
-    "gingerol",
-    "shogaol"
+    "Dolichos Semen",
+    "Pharbitidis Semen",
+    "Hydnocarpi Semen",
+    "Strychni Semen",
+    "Cuscutae Semen"
    ],
-   "answer": "zingiberene",
-   "explanation": "sesquiterpene\n\n보기 풀이\n• allicin → alliin → alliinase → allicin\n• alliin → 효소로 allicin이 됨\n• zingiberene ✔ → sesquiterpene\n• gingerol → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
+   "answer": "Strychni Semen",
+   "explanation": "호미카(마전과) — strychnine\n\n보기 풀이\n• Dolichos Semen → 백편두(콩과)\n• Pharbitidis Semen → 견우자(메꽃과) — pharbitin\n• Hydnocarpi Semen → 대풍자(이나무과) — chaulmoogric acid\n• Strychni Semen ✔ → 호미카(마전과) — strychnine\n• Cuscutae Semen → 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
    "id": 1
   },
   {
-   "question": "[25-2 54번 · 대산] 마늘을 자르면 생기는 자극성 냄새 성분은?",
+   "question": "[25-2 66번 · Semen] 다음 중 Pharbitidis Semen에 대한 설명으로 옳은 것은?",
    "choices": [
-    "allicin",
-    "alliin",
-    "zingiberene",
-    "gingerol",
-    "shogaol"
+    "식중독 해독",
+    "준하(강한 사하)",
+    "한센병",
+    "고미건위·과량 시 경련",
+    "자양강장"
    ],
-   "answer": "allicin",
-   "explanation": "alliin → alliinase → allicin\n\n보기 풀이\n• allicin ✔ → alliin → alliinase → allicin\n• alliin → 효소로 allicin이 됨\n• zingiberene → sesquiterpene\n• gingerol → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
+   "answer": "준하(강한 사하)",
+   "explanation": "Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n\n보기 풀이\n• 식중독 해독 → Dolichos Semen — 백편두(콩과)\n• 준하(강한 사하) ✔ → Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n• 한센병 → Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n• 고미건위·과량 시 경련 → Strychni Semen — 호미카(마전과) — strychnine\n• 자양강장 → Cuscutae Semen — 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
    "id": 2
   },
   {
-   "question": "[25-2 54번 · 대산] 신선한 생강의 매운맛 성분은?",
+   "question": "[25-2 66번 · Semen] 다음 중 Hydnocarpi Semen에 대한 설명으로 옳은 것은?",
    "choices": [
-    "allicin",
-    "alliin",
-    "zingiberene",
-    "gingerol",
-    "shogaol"
+    "식중독 해독",
+    "준하(강한 사하)",
+    "한센병",
+    "고미건위·과량 시 경련",
+    "자양강장"
    ],
-   "answer": "gingerol",
-   "explanation": "건조 → shogaol\n\n보기 풀이\n• allicin → alliin → alliinase → allicin\n• alliin → 효소로 allicin이 됨\n• zingiberene → sesquiterpene\n• gingerol ✔ → 건조 → shogaol\n• shogaol → gingerol 탈수\n\n핵심: 대산: alliin(무취) → allicin(자극 냄새) / 생강: gingerol → shogaol, zingiberene(정유)",
+   "answer": "한센병",
+   "explanation": "Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n\n보기 풀이\n• 식중독 해독 → Dolichos Semen — 백편두(콩과)\n• 준하(강한 사하) → Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n• 한센병 ✔ → Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n• 고미건위·과량 시 경련 → Strychni Semen — 호미카(마전과) — strychnine\n• 자양강장 → Cuscutae Semen — 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
    "id": 3
   },
   {
-   "question": "[25-2 54번 · 반대 방향] alliin → allicin을 가진 생약은?",
+   "question": "[25-2 66번 · Semen] 다음 중 Strychni Semen에 대한 설명으로 옳은 것은?",
    "choices": [
-    "생강",
-    "대산",
-    "건강",
-    "반하",
-    "맥문동"
+    "식중독 해독",
+    "준하(강한 사하)",
+    "한센병",
+    "고미건위·과량 시 경련",
+    "자양강장"
    ],
-   "answer": "대산",
-   "explanation": "백합과\n\n보기 풀이\n• 생강 → 생강과\n• 대산 ✔ → 백합과\n• 건강 → 생강과\n• 반하 → 천남성과\n• 맥문동 → 백합과\n\n핵심: 대산(백합과) = alliin → allicin",
+   "answer": "고미건위·과량 시 경련",
+   "explanation": "Strychni Semen — 호미카(마전과) — strychnine\n\n보기 풀이\n• 식중독 해독 → Dolichos Semen — 백편두(콩과)\n• 준하(강한 사하) → Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n• 한센병 → Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n• 고미건위·과량 시 경련 ✔ → Strychni Semen — 호미카(마전과) — strychnine\n• 자양강장 → Cuscutae Semen — 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
    "id": 4
   },
   {
-   "question": "[25-2 55번 · 감초] 감초의 flavanone 배당체(감미 아님)은?",
+   "question": "[25-2 66번 · Semen] 다음 중 Cuscutae Semen에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Glycyrrhizin",
-    "Liquiritin",
-    "Isoliquiritigenin",
-    "Glabridin",
-    "Formononetin"
+    "식중독 해독",
+    "준하(강한 사하)",
+    "한센병",
+    "고미건위·과량 시 경련",
+    "자양강장"
    ],
-   "answer": "Liquiritin",
-   "explanation": "flavonoid\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin ✔ → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   "answer": "자양강장",
+   "explanation": "Cuscutae Semen — 토사자(메꽃과)\n\n보기 풀이\n• 식중독 해독 → Dolichos Semen — 백편두(콩과)\n• 준하(강한 사하) → Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n• 한센병 → Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n• 고미건위·과량 시 경련 → Strychni Semen — 호미카(마전과) — strychnine\n• 자양강장 ✔ → Cuscutae Semen — 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
    "id": 5
   },
   {
-   "question": "[25-2 55번 · 감초] 감초의 chalcone(진경)은?",
+   "question": "[25-2 66번 · Semen] 다음 중 Dolichos Semen에 대한 설명으로 옳은 것은?",
    "choices": [
-    "Glycyrrhizin",
-    "Liquiritin",
-    "Isoliquiritigenin",
-    "Glabridin",
-    "Formononetin"
+    "식중독 해독",
+    "준하(강한 사하)",
+    "한센병",
+    "고미건위·과량 시 경련",
+    "자양강장"
    ],
-   "answer": "Isoliquiritigenin",
-   "explanation": "flavonoid\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin ✔ → flavonoid\n• Glabridin → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   "answer": "식중독 해독",
+   "explanation": "Dolichos Semen — 백편두(콩과)\n\n보기 풀이\n• 식중독 해독 ✔ → Dolichos Semen — 백편두(콩과)\n• 준하(강한 사하) → Pharbitidis Semen — 견우자(메꽃과) — pharbitin\n• 한센병 → Hydnocarpi Semen — 대풍자(이나무과) — chaulmoogric acid\n• 고미건위·과량 시 경련 → Strychni Semen — 호미카(마전과) — strychnine\n• 자양강장 → Cuscutae Semen — 토사자(메꽃과)\n\n핵심: 백편두 해독 / 견우자 준하 / 대풍자 한센병 / 호미카 고미건위 / 토사자 강장",
    "id": 6
   },
   {
-   "question": "[25-2 55번 · 감초] 감초의 isoflavan은?",
+   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
    "choices": [
-    "Glycyrrhizin",
-    "Liquiritin",
-    "Isoliquiritigenin",
-    "Glabridin",
-    "Formononetin"
+    "Dioscoreae Rhizoma",
+    "Astragali Radix",
+    "Glycyrrhizae Radix et Rhizoma",
+    "Carthami Flos",
+    "Codonopsis Pilosulae Radix"
    ],
-   "answer": "Glabridin",
-   "explanation": "flavonoid\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin ✔ → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   "answer": "Carthami Flos",
+   "explanation": "홍화 — 통경·구어혈 — 임부 금기 ⓘ\n\n보기 풀이\n• Dioscoreae Rhizoma → 산약 — 금기 아님\n• Astragali Radix → 황기 — 금기 아님\n• Glycyrrhizae Radix et Rhizoma → 감초 — 금기 아님\n• Carthami Flos ✔ → 홍화 — 통경·구어혈 — 임부 금기 ⓘ\n• Codonopsis Pilosulae Radix → 당삼 — 금기 아님\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
    "id": 7
   },
   {
-   "question": "[25-2 55번 · 감초] 감초·갈근·황기에 공통인 isoflavone은?",
+   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
    "choices": [
-    "Glycyrrhizin",
-    "Liquiritin",
-    "Isoliquiritigenin",
-    "Glabridin",
-    "Formononetin"
+    "Astragali Radix",
+    "Aconiti Lateralis Radix Preparata",
+    "Glycyrrhizae Radix et Rhizoma",
+    "Dolichos Semen",
+    "Platycodi Radix"
    ],
-   "answer": "Formononetin",
-   "explanation": "콩과 공통\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin → flavonoid\n• Formononetin ✔ → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   "answer": "Aconiti Lateralis Radix Preparata",
+   "explanation": "부자 — aconitine 독성 — 임부 금기\n\n보기 풀이\n• Astragali Radix → 황기 — 금기 아님\n• Aconiti Lateralis Radix Preparata ✔ → 부자 — aconitine 독성 — 임부 금기\n• Glycyrrhizae Radix et Rhizoma → 감초 — 금기 아님\n• Dolichos Semen → 백편두 — 금기 아님\n• Platycodi Radix → 길경 — 금기 아님\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
    "id": 8
   },
   {
-   "question": "[25-2 55번 · 감초] 감미·부신피질호르몬 유사 → 과량 시 가성 알도스테론증은?",
+   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
    "choices": [
-    "Glycyrrhizin",
-    "Liquiritin",
-    "Isoliquiritigenin",
-    "Glabridin",
-    "Formononetin"
+    "Platycodi Radix",
+    "Dolichos Semen",
+    "Codonopsis Pilosulae Radix",
+    "Achyranthis Radix",
+    "Liriopis seu Ophiopogonis Tuber"
    ],
-   "answer": "Glycyrrhizin",
-   "explanation": "triterpene 배당체 → aglycone glycyrrhetinic acid\n\n보기 풀이\n• Glycyrrhizin ✔ → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
+   "answer": "Achyranthis Radix",
+   "explanation": "우슬 — 낙태 위험 — 임부 금기\n\n보기 풀이\n• Platycodi Radix → 길경 — 금기 아님\n• Dolichos Semen → 백편두 — 금기 아님\n• Codonopsis Pilosulae Radix → 당삼 — 금기 아님\n• Achyranthis Radix ✔ → 우슬 — 낙태 위험 — 임부 금기\n• Liriopis seu Ophiopogonis Tuber → 맥문동 — 금기 아님\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
    "id": 9
   },
   {
-   "question": "[25-2 55번 · 반대 방향] glycyrrhizin(감미 triterpene 배당체)을 가진 생약은?",
+   "question": "[25-2 67번 · 임부 금기] 다음 중 임부에게 금기인 것은?",
    "choices": [
-    "황기",
-    "갈근",
-    "감초",
-    "길경",
-    "원지"
+    "Astragali Radix",
+    "Dolichos Semen",
+    "Dioscoreae Rhizoma",
+    "Rhei Radix et Rhizoma",
+    "Liriopis seu Ophiopogonis Tuber"
    ],
-   "answer": "감초",
-   "explanation": "콩과\n\n보기 풀이\n• 황기 → 콩과\n• 갈근 → 콩과\n• 감초 ✔ → 콩과\n• 길경 → 초롱꽃과\n• 원지 → 원지과\n\n핵심: 감초(콩과) = glycyrrhizin → 가성 알도스테론증",
+   "answer": "Rhei Radix et Rhizoma",
+   "explanation": "대황 — 사하·골반 충혈 — 임부 금기\n\n보기 풀이\n• Astragali Radix → 황기 — 금기 아님\n• Dolichos Semen → 백편두 — 금기 아님\n• Dioscoreae Rhizoma → 산약 — 금기 아님\n• Rhei Radix et Rhizoma ✔ → 대황 — 사하·골반 충혈 — 임부 금기\n• Liriopis seu Ophiopogonis Tuber → 맥문동 — 금기 아님\n\n핵심: 임부 금기 = 부자·대황·홍화·우슬(+괄루근 trichosanthin) / 감초는 금기 아님",
    "id": 10
   },
   {
-   "question": "[25-2 56번 · phthalide] 천궁·일당귀·중국당귀 공통 phthalide은?",
+   "question": "[25-2 67번 · 임부 금기] Achyranthis Radix의 생약명(기원식물)은?",
    "choices": [
-    "decursin",
-    "cnidilide",
-    "psoralen",
-    "ligustilide",
-    "falcarindiol"
+    "부자 (오두)",
+    "대황 (장엽대황)",
+    "홍화 (잇꽃)",
+    "우슬 (쇠무릎)",
+    "감초"
    ],
-   "answer": "ligustilide",
-   "explanation": "phthalide\n\n보기 풀이\n• decursin → coumarin\n• cnidilide → phthalide\n• psoralen → coumarin\n• ligustilide ✔ → phthalide\n• falcarindiol → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
+   "answer": "우슬 (쇠무릎)",
+   "explanation": "Achyranthis Radix — 비름과\n\n보기 풀이\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 대황 (장엽대황) → Rhei Radix et Rhizoma — 마디풀과\n• 홍화 (잇꽃) → Carthami Flos — 국화과 ⓘ\n• 우슬 (쇠무릎) ✔ → Achyranthis Radix — 비름과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Achyranthis Radix = 우슬 (쇠무릎, 비름과)",
    "id": 11
   },
   {
-   "question": "[25-2 56번 · phthalide] 보골지·백지의 furanocoumarin(광감작)은?",
+   "question": "[25-2 67번 · 임부 금기] Carthami Flos의 생약명(기원식물)은?",
    "choices": [
-    "decursin",
-    "cnidilide",
-    "psoralen",
-    "ligustilide",
-    "falcarindiol"
+    "부자 (오두)",
+    "대황 (장엽대황)",
+    "홍화 (잇꽃)",
+    "우슬 (쇠무릎)",
+    "감초"
    ],
-   "answer": "psoralen",
-   "explanation": "coumarin\n\n보기 풀이\n• decursin → coumarin\n• cnidilide → phthalide\n• psoralen ✔ → coumarin\n• ligustilide → phthalide\n• falcarindiol → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
+   "answer": "홍화 (잇꽃)",
+   "explanation": "Carthami Flos — 국화과 ⓘ\n\n보기 풀이\n• 부자 (오두) → Aconiti Lateralis Radix Preparata — 미나리아재비과\n• 대황 (장엽대황) → Rhei Radix et Rhizoma — 마디풀과\n• 홍화 (잇꽃) ✔ → Carthami Flos — 국화과 ⓘ\n• 우슬 (쇠무릎) → Achyranthis Radix — 비름과\n• 감초 → Glycyrrhizae Radix et Rhizoma — 콩과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Carthami Flos = 홍화 (잇꽃, 국화과)",
    "id": 12
   },
   {
-   "question": "[25-2 56번 · phthalide] 참당귀의 pyranocoumarin은?",
+   "question": "[25-2 68번 · 괄루근] 괄루근의 triterpenoid로 tyrosinase 저해(미백)은?",
    "choices": [
+    "trichosanthin",
     "decursin",
-    "cnidilide",
-    "psoralen",
-    "ligustilide",
-    "falcarindiol"
+    "cucurbitacin",
+    "trichosan A",
+    "karasurin B"
    ],
-   "answer": "decursin",
-   "explanation": "coumarin\n\n보기 풀이\n• decursin ✔ → coumarin\n• cnidilide → phthalide\n• psoralen → coumarin\n• ligustilide → phthalide\n• falcarindiol → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
+   "answer": "cucurbitacin",
+   "explanation": "박과 공통 쓴맛 성분\n\n보기 풀이\n• trichosanthin → 단백질\n• decursin → 괄루근 아님\n• cucurbitacin ✔ → 박과 공통 쓴맛 성분\n• trichosan A → 다당\n• karasurin B → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
    "id": 13
   },
   {
-   "question": "[25-2 56번 · phthalide] 해방풍의 polyacetylene은?",
+   "question": "[25-2 68번 · 괄루근] 괄루근의 glycan으로 혈당강하는?",
    "choices": [
+    "trichosanthin",
     "decursin",
-    "cnidilide",
-    "psoralen",
-    "ligustilide",
-    "falcarindiol"
+    "cucurbitacin",
+    "trichosan A",
+    "karasurin B"
    ],
-   "answer": "falcarindiol",
-   "explanation": "polyacetylene\n\n보기 풀이\n• decursin → coumarin\n• cnidilide → phthalide\n• psoralen → coumarin\n• ligustilide → phthalide\n• falcarindiol ✔ → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
+   "answer": "trichosan A",
+   "explanation": "다당\n\n보기 풀이\n• trichosanthin → 단백질\n• decursin → 괄루근 아님\n• cucurbitacin → 박과 공통 쓴맛 성분\n• trichosan A ✔ → 다당\n• karasurin B → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
    "id": 14
   },
   {
-   "question": "[25-2 56번 · phthalide] 천궁의 phthalide(이름이 Cnidium에서 옴)은?",
+   "question": "[25-2 68번 · 괄루근] 괄루근의 또 다른 단백질(교재 임부 금기 성분은 아님)은?",
    "choices": [
+    "trichosanthin",
     "decursin",
-    "cnidilide",
-    "psoralen",
-    "ligustilide",
-    "falcarindiol"
+    "cucurbitacin",
+    "trichosan A",
+    "karasurin B"
    ],
-   "answer": "cnidilide",
-   "explanation": "phthalide\n\n보기 풀이\n• decursin → coumarin\n• cnidilide ✔ → phthalide\n• psoralen → coumarin\n• ligustilide → phthalide\n• falcarindiol → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
+   "answer": "karasurin B",
+   "explanation": "단백질\n\n보기 풀이\n• trichosanthin → 단백질\n• decursin → 괄루근 아님\n• cucurbitacin → 박과 공통 쓴맛 성분\n• trichosan A → 다당\n• karasurin B ✔ → 단백질\n\n핵심: 괄루근(박과): trichosanthin(유산·임부 금기) / trichosan(혈당강하) / cucurbitacin(미백)",
    "id": 15
   },
   {
-   "question": "[25-2 56번 · 반대 방향] cnidilide·ligustilide(phthalide)를 함께 가진 생약은?",
+   "question": "[25-2 69번 · 효능] 자극성 거담(triterpene saponin)에 쓰는 생약은?",
    "choices": [
-    "천궁",
-    "백지",
-    "해방풍",
-    "방풍",
-    "시호"
+    "원지",
+    "감초",
+    "위령선",
+    "괄루근",
+    "토복령"
    ],
-   "answer": "천궁",
-   "explanation": "산형과\n\n보기 풀이\n• 천궁 ✔ → 산형과\n• 백지 → 산형과\n• 해방풍 → 산형과\n• 방풍 → 산형과\n• 시호 → 산형과\n\n핵심: 천궁 = phthalide(ligustilide·cnidilide)",
+   "answer": "원지",
+   "explanation": "원지과\n\n보기 풀이\n• 원지 ✔ → 원지과\n• 감초 → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 16
   },
   {
-   "question": "[25-2 57번 · 법제] 지황을 술과 함께 찌고 말리기를 반복으로 법제하는 것은?",
+   "question": "[25-2 69번 · 효능] 여러 약을 조화·해독에 쓰는 생약은?",
    "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
+    "원지",
+    "감초",
+    "위령선",
+    "괄루근",
+    "토복령"
    ],
-   "answer": "숙지황",
-   "explanation": "5-HMF 생성\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 → 산형과\n• 숙지황 ✔ → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "감초",
+   "explanation": "콩과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 ✔ → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 17
   },
   {
-   "question": "[25-2 57번 · 법제] 감초·검은콩과 함께 5시간 이상 끓임으로 법제하는 것은?",
+   "question": "[25-2 69번 · 효능] 해열·지갈에 쓰는 생약은?",
    "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
+    "원지",
+    "감초",
+    "위령선",
+    "괄루근",
+    "토복령"
    ],
-   "answer": "오두",
-   "explanation": "모근\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 ✔ → 모근\n• 천궁 → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "괄루근",
+   "explanation": "박과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 → 콩과\n• 위령선 → 미나리아재비과\n• 괄루근 ✔ → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 18
   },
   {
-   "question": "[25-2 57번 · 법제] 끓는 물에 데침으로 법제하는 것은?",
+   "question": "[25-2 69번 · 효능] 식초 추출물로 목에 걸린 생선뼈를 연화에 쓰는 생약은?",
    "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
+    "원지",
+    "감초",
+    "위령선",
+    "괄루근",
+    "토복령"
    ],
-   "answer": "천궁",
-   "explanation": "산형과\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 ✔ → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "위령선",
+   "explanation": "미나리아재비과\n\n보기 풀이\n• 원지 → 원지과\n• 감초 → 콩과\n• 위령선 ✔ → 미나리아재비과\n• 괄루근 → 박과\n• 토복령 → 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 19
   },
   {
-   "question": "[25-2 57번 · 법제] 석회수에 담갔다 햇빛에 말림·생강 법제로 법제하는 것은?",
+   "question": "[25-2 69번 · 효능] 다음 중 원지에 대한 설명으로 옳은 것은?",
    "choices": [
-    "부자",
-    "반하",
-    "오두",
-    "천궁",
-    "숙지황"
+    "자극성 거담(triterpene saponin)",
+    "여러 약을 조화·해독",
+    "식초 추출물로 목에 걸린 생선뼈를 연화",
+    "해열·지갈",
+    "매독·수은 중독"
    ],
-   "answer": "반하",
-   "explanation": "독성(아린 맛) 제거\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 ✔ → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
+   "answer": "자극성 거담(triterpene saponin)",
+   "explanation": "원지 — 원지과\n\n보기 풀이\n• 자극성 거담(triterpene saponin) ✔ → 원지 — 원지과\n• 여러 약을 조화·해독 → 감초 — 콩과\n• 식초 추출물로 목에 걸린 생선뼈를 연화 → 위령선 — 미나리아재비과\n• 해열·지갈 → 괄루근 — 박과\n• 매독·수은 중독 → 토복령 — 백합과\n\n핵심: 위령선 = 물고기 가시·거풍습 / 원지 = 거담 / 괄루근 = 지갈 / 감초 = 조화",
    "id": 20
   }
  ]

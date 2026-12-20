@@ -1963,6 +1963,36 @@ def leak(q):
     ts = {t.lower().strip("-") for t in _re.findall(r"[A-Za-z][A-Za-z\-]{3,}|[가-힣]{2,}", a)} - LEAK_STOP
     return [t for t in ts if t in stem and not any(t in w for w in wr)]
 
+# 겹침 제거 (2026-12-20 사용자: "겹치는 내용들은 다 빼줘"). 같은 사실 {생약, 성질}을 다른 족보 문항(연도+번호) 묶음에서
+# 이미 물었으면 뒤의 것을 뺀다 — 같은 방향(정답 같고 지문 단어 75%+ 겹침)이든 반대 방향(서로의 답이 서로의 지문에)이든.
+# 같은 족보 문항 안의 반대 방향 변형은 의도된 세트라 남긴다. 자동 판정이 틀린 것은 DUP_KEEP(지문 일부)에 적는다.
+DUP_STOP = set("다음 중 것은 옳은 생약 생약은 생약의 성분 성분은 계열 계열은 대한 설명으로 해당하는 가진 쓰는 기원식물 기원식물은 기원식물로 효능 효능은 작용 약리작용 아닌".split())
+DUP_KEEP = ["덩이뿌리(괴근)를 약용 부위로"]   # 울금: 기원식물(25-2)과 다른 사실(약용부위)
+def _dtoks(x):
+    x = _re.sub(r"^\[[^\]]*\] ", "", x); out = set()
+    for t in _re.findall(r"[A-Za-z0-9][A-Za-z0-9\-₀-₉]{2,}|[가-힣]{2,}", x):
+        t = _re.sub(r"(은|는|이|가|을|를|의|에|로|으로|과|와|에서|이고|인)$", "", t) if _re.match("[가-힣]", t) else t.lower()
+        if len(t) >= 2 and t not in DUP_STOP: out.add(t)
+    return out
+_dnorm = lambda x: _re.sub(r"\s*\(.*?\)", "", x).strip().lower()
+def dedupe():
+    kept, dropped = [], 0
+    for yr, lab, qs in GROUPS:
+        gid = (yr, lab.split("번")[0]); keep = []
+        for q in qs:
+            tk = _dtoks(q["question"]) | _dtoks(q["answer"]); a = _dnorm(q["answer"]); st = q["question"].lower()
+            dup = None
+            if not any(k in q["question"] for k in DUP_KEEP):
+                for g2, tk2, a2, st2, q2 in kept:
+                    if g2 == gid: continue
+                    inter = tk & tk2
+                    if len(inter) < 2 or len(inter) / min(len(tk), len(tk2)) < 0.75: continue
+                    if a == a2 or (a in st2 and a2 in st): dup = q2; break
+            if dup: dropped += 1; print("✂ 겹침:", q["question"][:60], "→", q["answer"][:20], "‖", dup["question"][:50])
+            else: keep.append(q); kept.append((gid, tk, a, st, q))
+        qs[:] = keep
+    print("겹침 제거", dropped)
+
 def build():
     import shutil
     if os.path.isdir(OUT): shutil.rmtree(OUT)
@@ -1971,6 +2001,7 @@ def build():
     by_year = {}
     for yr, lab, qs in GROUPS:
         if qs: by_year.setdefault(yr, []).append((lab, qs))
+    dedupe()
     warn = 0; leaks = 0
     for yr, groups in by_year.items():
         flat = [(lab, q) for lab, qs in groups for q in qs]

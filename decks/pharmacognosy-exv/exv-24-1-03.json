@@ -1,85 +1,8 @@
 {
  "deckId": "pharmacognosy-exv-exv-24-1-03",
  "subject": "생약학 족보 개념화",
- "title": "2024-1 기말 개념화 03 · 19~28번 (20문항)",
+ "title": "2024-1 기말 개념화 03 · 24~30번 (20문항)",
  "questions": [
-  {
-   "question": "[24-1 19번 · 백출] 방향성 건위·이뇨·안태(유산 방지)에 쓰는 생약은?",
-   "choices": [
-    "백출",
-    "당삼",
-    "당귀",
-    "천궁",
-    "황기"
-   ],
-   "answer": "백출",
-   "explanation": "국화과 삽주 — 방향성 건위·이뇨·안태\n\n보기 풀이\n• 백출 ✔ → 국화과 삽주 — 방향성 건위·이뇨·안태\n• 당삼 → 비위허약·설사의 강장약\n• 당귀 → 보혈·구어혈\n• 천궁 → 진경·보혈\n• 황기 → 보기·지한 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 백출 = 건위·이뇨·안태 / 당삼 = 비위허약 강장",
-   "id": 1
-  },
-  {
-   "question": "[24-1 21~22번 · 생강·건강] 다음 중 6-gingerol·6-shogaol의 작용인 것은?",
-   "choices": [
-    "최토",
-    "지혈",
-    "위운동 억제",
-    "강심",
-    "거담"
-   ],
-   "answer": "위운동 억제",
-   "explanation": "위운동 억제 — 맞음\n\n보기 풀이\n• 최토 → 최토 — 토근 — 생강은 반대로 구토 억제\n• 지혈 → 지혈 — 지유\n• 위운동 억제 ✔ → 위운동 억제 — 맞음\n• 강심 → 강심 — 부자\n• 거담 → 거담 — 길경\n\n핵심: 6-gingerol·6-shogaol = 진정·진통·해열·일과성 혈압강하·위운동 억제·구토 억제",
-   "id": 2
-  },
-  {
-   "question": "[24-1 21~22번 · 생강·건강] 다음 중 6-gingerol·6-shogaol의 작용인 것은?",
-   "choices": [
-    "최토",
-    "사하",
-    "강심",
-    "지혈",
-    "해열"
-   ],
-   "answer": "해열",
-   "explanation": "해열 — 맞음\n\n보기 풀이\n• 최토 → 최토 — 토근 — 생강은 반대로 구토 억제\n• 사하 → 사하 — 대황\n• 강심 → 강심 — 부자\n• 지혈 → 지혈 — 지유\n• 해열 ✔ → 해열 — 맞음\n\n핵심: 6-gingerol·6-shogaol = 진정·진통·해열·일과성 혈압강하·위운동 억제·구토 억제",
-   "id": 3
-  },
-  {
-   "question": "[24-1 21~22번 · 생강·건강] 다음 중 6-gingerol·6-shogaol의 작용인 것은?",
-   "choices": [
-    "강심",
-    "사하",
-    "거담",
-    "지혈",
-    "진통"
-   ],
-   "answer": "진통",
-   "explanation": "진통 — 맞음(진정·진통)\n\n보기 풀이\n• 강심 → 강심 — 부자\n• 사하 → 사하 — 대황\n• 거담 → 거담 — 길경\n• 지혈 → 지혈 — 지유\n• 진통 ✔ → 진통 — 맞음(진정·진통)\n\n핵심: 6-gingerol·6-shogaol = 진정·진통·해열·일과성 혈압강하·위운동 억제·구토 억제",
-   "id": 4
-  },
-  {
-   "question": "[24-1 21~22번 · 생강·건강] 다음 중 6-gingerol·6-shogaol의 작용인 것은?",
-   "choices": [
-    "최토",
-    "거담",
-    "지혈",
-    "사하",
-    "혈압강하"
-   ],
-   "answer": "혈압강하",
-   "explanation": "혈압강하 — 맞음(일과성)\n\n보기 풀이\n• 최토 → 최토 — 토근 — 생강은 반대로 구토 억제\n• 거담 → 거담 — 길경\n• 지혈 → 지혈 — 지유\n• 사하 → 사하 — 대황\n• 혈압강하 ✔ → 혈압강하 — 맞음(일과성)\n\n핵심: 6-gingerol·6-shogaol = 진정·진통·해열·일과성 혈압강하·위운동 억제·구토 억제",
-   "id": 5
-  },
-  {
-   "question": "[24-1 21~22번 · 생강·건강] 생강과 건강 중 발한 작용이 더 큰 것은?",
-   "choices": [
-    "신선한 생강",
-    "말린 생강(건강)",
-    "둘이 같다",
-    "둘 다 발한 작용 없음"
-   ],
-   "answer": "신선한 생강",
-   "explanation": "생강 > 건강 — 발한·구토 억제\n\n보기 풀이\n• 신선한 생강 ✔ → 생강 > 건강 — 발한·구토 억제\n• 말린 생강(건강) → 말리면 shogaol↑, 발한은 줄어듦\n• 둘이 같다 → 다름\n• 둘 다 발한 작용 없음 → 생강은 발한\n\n핵심: 발한: 생강 > 건강 / 말리면 gingerol → shogaol",
-   "id": 6
-  },
   {
    "question": "[24-1 24번 · 기원식물] 기원식물이 Phlomis umbrosa인 생약은?",
    "choices": [
@@ -91,7 +14,7 @@
    ],
    "answer": "한속단",
    "explanation": "꿀풀과(속단)\n\n보기 풀이\n• 황금 → 꿀풀과 — baicalin·baicalein\n• 한속단 ✔ → 꿀풀과(속단)\n• 목향 → 국화과\n• 은시호 → 석죽과(Stellaria dichotoma도 은시호)\n• 작약 → 작약과\n\n핵심: 황금 Scutellaria / 한속단 Phlomis / 목향 Aucklandia / 은시호 Gypsophila·Stellaria / 작약 Paeonia",
-   "id": 7
+   "id": 1
   },
   {
    "question": "[24-1 24번 · 기원식물] 기원식물이 Gypsophila oldhamiana인 생약은?",
@@ -104,7 +27,7 @@
    ],
    "answer": "은시호",
    "explanation": "석죽과(Stellaria dichotoma도 은시호)\n\n보기 풀이\n• 황금 → 꿀풀과 — baicalin·baicalein\n• 한속단 → 꿀풀과(속단)\n• 목향 → 국화과\n• 은시호 ✔ → 석죽과(Stellaria dichotoma도 은시호)\n• 작약 → 작약과\n\n핵심: 황금 Scutellaria / 한속단 Phlomis / 목향 Aucklandia / 은시호 Gypsophila·Stellaria / 작약 Paeonia",
-   "id": 8
+   "id": 2
   },
   {
    "question": "[24-1 24번 · 기원식물] 기원식물이 Paeonia lactiflora인 생약은?",
@@ -117,7 +40,7 @@
    ],
    "answer": "작약",
    "explanation": "작약과\n\n보기 풀이\n• 황금 → 꿀풀과 — baicalin·baicalein\n• 한속단 → 꿀풀과(속단)\n• 목향 → 국화과\n• 은시호 → 석죽과(Stellaria dichotoma도 은시호)\n• 작약 ✔ → 작약과\n\n핵심: 황금 Scutellaria / 한속단 Phlomis / 목향 Aucklandia / 은시호 Gypsophila·Stellaria / 작약 Paeonia",
-   "id": 9
+   "id": 3
   },
   {
    "question": "[24-1 24번 · 기원식물] 기원식물이 Aucklandia lappa인 생약은?",
@@ -130,7 +53,7 @@
    ],
    "answer": "목향",
    "explanation": "국화과\n\n보기 풀이\n• 황금 → 꿀풀과 — baicalin·baicalein\n• 한속단 → 꿀풀과(속단)\n• 목향 ✔ → 국화과\n• 은시호 → 석죽과(Stellaria dichotoma도 은시호)\n• 작약 → 작약과\n\n핵심: 황금 Scutellaria / 한속단 Phlomis / 목향 Aucklandia / 은시호 Gypsophila·Stellaria / 작약 Paeonia",
-   "id": 10
+   "id": 4
   },
   {
    "question": "[24-1 24번 · 기원식물] 은시호의 기원식물로 옳은 것은?",
@@ -143,7 +66,7 @@
    ],
    "answer": "Gypsophila oldhamiana",
    "explanation": "은시호 — 석죽과(Stellaria dichotoma도 은시호)\n\n보기 풀이\n• Scutellaria baicalensis → 황금 — 꿀풀과 — baicalin·baicalein\n• Phlomis umbrosa → 한속단 — 꿀풀과(속단)\n• Aucklandia lappa → 목향 — 국화과\n• Gypsophila oldhamiana ✔ → 은시호 — 석죽과(Stellaria dichotoma도 은시호)\n• Paeonia lactiflora → 작약 — 작약과\n\n핵심: 황금 Scutellaria / 한속단 Phlomis / 목향 Aucklandia / 은시호 Gypsophila·Stellaria / 작약 Paeonia",
-   "id": 11
+   "id": 5
   },
   {
    "question": "[24-1 24번 · 기원식물] 한속단의 기원식물로 옳은 것은?",
@@ -156,7 +79,7 @@
    ],
    "answer": "Phlomis umbrosa",
    "explanation": "한속단 — 꿀풀과(속단)\n\n보기 풀이\n• Scutellaria baicalensis → 황금 — 꿀풀과 — baicalin·baicalein\n• Phlomis umbrosa ✔ → 한속단 — 꿀풀과(속단)\n• Aucklandia lappa → 목향 — 국화과\n• Gypsophila oldhamiana → 은시호 — 석죽과(Stellaria dichotoma도 은시호)\n• Paeonia lactiflora → 작약 — 작약과\n\n핵심: 황금 Scutellaria / 한속단 Phlomis / 목향 Aucklandia / 은시호 Gypsophila·Stellaria / 작약 Paeonia",
-   "id": 12
+   "id": 6
   },
   {
    "question": "[24-1 24번 · 기원식물] 목향의 기원식물로 옳은 것은?",
@@ -169,7 +92,7 @@
    ],
    "answer": "Aucklandia lappa",
    "explanation": "목향 — 국화과\n\n보기 풀이\n• Scutellaria baicalensis → 황금 — 꿀풀과 — baicalin·baicalein\n• Phlomis umbrosa → 한속단 — 꿀풀과(속단)\n• Aucklandia lappa ✔ → 목향 — 국화과\n• Gypsophila oldhamiana → 은시호 — 석죽과(Stellaria dichotoma도 은시호)\n• Paeonia lactiflora → 작약 — 작약과\n\n핵심: 황금 Scutellaria / 한속단 Phlomis / 목향 Aucklandia / 은시호 Gypsophila·Stellaria / 작약 Paeonia",
-   "id": 13
+   "id": 7
   },
   {
    "question": "[24-1 24번 · 기원식물] 작약의 기원식물로 옳은 것은?",
@@ -182,7 +105,7 @@
    ],
    "answer": "Paeonia lactiflora",
    "explanation": "작약 — 작약과\n\n보기 풀이\n• Scutellaria baicalensis → 황금 — 꿀풀과 — baicalin·baicalein\n• Phlomis umbrosa → 한속단 — 꿀풀과(속단)\n• Aucklandia lappa → 목향 — 국화과\n• Gypsophila oldhamiana → 은시호 — 석죽과(Stellaria dichotoma도 은시호)\n• Paeonia lactiflora ✔ → 작약 — 작약과\n\n핵심: 황금 Scutellaria / 한속단 Phlomis / 목향 Aucklandia / 은시호 Gypsophila·Stellaria / 작약 Paeonia",
-   "id": 14
+   "id": 8
   },
   {
    "question": "[24-1 27번 · 삼릉] 통경·구어혈에 쓰고, 식초로 법제하면 효과가 세지는 생약은?",
@@ -195,7 +118,7 @@
    ],
    "answer": "삼릉",
    "explanation": "흑삼릉과 Sparganiaceae — 통경·구어혈\n\n보기 풀이\n• 삼릉 ✔ → 흑삼릉과 Sparganiaceae — 통경·구어혈\n• 파극천 → 강정·강장\n• 백지 → 해열·진통\n• 길경 → 진해·거담\n• 차전자 → 소염·이뇨\n\n핵심: 삼릉 = 통경·구어혈(식초 법제 ↑)",
-   "id": 15
+   "id": 9
   },
   {
    "question": "[24-1 27번 · 삼릉] 삼릉과 아출(봉아출)에 공통인 효능은?",
@@ -208,7 +131,7 @@
    ],
    "answer": "통경·구어혈",
    "explanation": "둘 다 어혈을 풀고 월경을 통하게 함\n\n보기 풀이\n• 통경·구어혈 ✔ → 둘 다 어혈을 풀고 월경을 통하게 함\n• 진해·거담 → 길경·절패모\n• 강정·강장 → 파극천·토사자\n• 소염·이뇨 → 차전자\n• 해열·진통 → 백지·시호\n\n핵심: 삼릉(흑삼릉과)·아출(생강과) = 통경·구어혈",
-   "id": 16
+   "id": 10
   },
   {
    "question": "[24-1 27번 · 삼릉] Sparganii Rhizoma의 생약명(기원식물)은?",
@@ -221,7 +144,7 @@
    ],
    "answer": "삼릉 (흑삼릉)",
    "explanation": "Sparganii Rhizoma — 흑삼릉과\n\n보기 풀이\n• 삼릉 (흑삼릉) ✔ → Sparganii Rhizoma — 흑삼릉과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n• 파극천 → Morindae Radix — 꼭두서니과\n• 백지 (구릿대) → Angelicae Dahuricae Radix — 산형과\n• 차전자 (질경이) → Plantaginis Semen — 질경이과\n\n핵심: Sparganii Rhizoma = 삼릉 (흑삼릉, 흑삼릉과)",
-   "id": 17
+   "id": 11
   },
   {
    "question": "[24-1 27번 · 과명] 삼릉의 과명으로 옳은 것은?",
@@ -234,7 +157,7 @@
    ],
    "answer": "Sparganiaceae",
    "explanation": "흑삼릉과 — 삼릉\n\n보기 풀이\n• Zingiberaceae → 생강과 — 울금·건강·생강·아출\n• Sparganiaceae ✔ → 흑삼릉과 — 삼릉\n• Umbelliferae → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Papaveraceae → 양귀비과 — 현호색\n• Menispermaceae → 방기과 — 칼룸바·방기\n\n핵심: 삼릉 = 흑삼릉과 Sparganiaceae",
-   "id": 18
+   "id": 12
   },
   {
    "question": "[24-1 28번 · 히드라스티스근] 다음 중 히드라스티스근의 효능인 것은?",
@@ -247,7 +170,7 @@
    ],
    "answer": "고미건위",
    "explanation": "고미건위 — 살균성 고미건위제\n\n보기 풀이\n• 강심 → 강심 — 부자\n• 사하 → 사하 — 대황\n• 최토 → 최토 — 토근\n• 고미건위 ✔ → 고미건위 — 살균성 고미건위제\n• 발한 → 발한 — 생강\n\n핵심: 히드라스티스근 = hydrastine(혈관수축·자궁지혈) + berberine(항미생물·고미건위)",
-   "id": 19
+   "id": 13
   },
   {
    "question": "[24-1 28번 · 히드라스티스근] 다음 중 히드라스티스근의 효능인 것은?",
@@ -260,6 +183,84 @@
    ],
    "answer": "혈관수축",
    "explanation": "혈관수축 — hydrastine(hydrastinine이 더 셈)\n\n보기 풀이\n• 강심 → 강심 — 부자\n• 진해 → 진해 — 백부근\n• 최토 → 최토 — 토근\n• 발한 → 발한 — 생강\n• 혈관수축 ✔ → 혈관수축 — hydrastine(hydrastinine이 더 셈)\n\n핵심: 히드라스티스근 = hydrastine(혈관수축·자궁지혈) + berberine(항미생물·고미건위)",
+   "id": 14
+  },
+  {
+   "question": "[24-1 28번 · 히드라스티스근] 다음 중 히드라스티스근의 효능인 것은?",
+   "choices": [
+    "발한",
+    "최토",
+    "진해",
+    "사하",
+    "항미생물"
+   ],
+   "answer": "항미생물",
+   "explanation": "항미생물 — berberine\n\n보기 풀이\n• 발한 → 발한 — 생강\n• 최토 → 최토 — 토근\n• 진해 → 진해 — 백부근\n• 사하 → 사하 — 대황\n• 항미생물 ✔ → 항미생물 — berberine\n\n핵심: 히드라스티스근 = hydrastine(혈관수축·자궁지혈) + berberine(항미생물·고미건위)",
+   "id": 15
+  },
+  {
+   "question": "[24-1 28번 · 히드라스티스근] 다음 중 히드라스티스근의 효능인 것은?",
+   "choices": [
+    "강심",
+    "최토",
+    "사하",
+    "진해",
+    "자궁지혈"
+   ],
+   "answer": "자궁지혈",
+   "explanation": "자궁지혈 — hydrastine → 자궁출혈\n\n보기 풀이\n• 강심 → 강심 — 부자\n• 최토 → 최토 — 토근\n• 사하 → 사하 — 대황\n• 진해 → 진해 — 백부근\n• 자궁지혈 ✔ → 자궁지혈 — hydrastine → 자궁출혈\n\n핵심: 히드라스티스근 = hydrastine(혈관수축·자궁지혈) + berberine(항미생물·고미건위)",
+   "id": 16
+  },
+  {
+   "question": "[24-1 28번 · 히드라스티스근] hydrastine보다 혈관수축·지혈 작용이 센, hydrastine의 산화 산물은?",
+   "choices": [
+    "hydrastinine",
+    "berberine",
+    "canadine",
+    "palmatine",
+    "coptisine"
+   ],
+   "answer": "hydrastinine",
+   "explanation": "hydrastine 산화 → 더 센 혈관수축\n\n보기 풀이\n• hydrastinine ✔ → hydrastine 산화 → 더 센 혈관수축\n• berberine → 항미생물\n• canadine → 히드라스티스근 protoberberine\n• palmatine → 황련·칼룸바\n• coptisine → 황련\n\n핵심: 히드라스티스근: hydrastine → hydrastinine(혈관수축 ↑) / berberine(항미생물)",
+   "id": 17
+  },
+  {
+   "question": "[24-1 29번 · Aconitum] 천오(Aconiti Tuber)의 기원식물은?",
+   "choices": [
+    "Aconitum carmichaeli",
+    "Aconitum kusnezoffii",
+    "Aconitum ciliare",
+    "Aconitum koreanum",
+    "Quisqualis indica"
+   ],
+   "answer": "Aconitum carmichaeli",
+   "explanation": "오두 → 원뿌리 = 천오, 곁뿌리 = 부자\n\n보기 풀이\n• Aconitum carmichaeli ✔ → 오두 → 원뿌리 = 천오, 곁뿌리 = 부자\n• Aconitum kusnezoffii → 이삭바꽃 → 초오\n• Aconitum ciliare → 놋젓가락나물 → 초오\n• Aconitum koreanum → 노랑돌쩌귀 → 백부자(관백부자) ⓘ\n• Quisqualis indica → 사군자 — 구충 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 천오·부자 = Aconitum carmichaeli(오두) / 초오 = A. kusnezoffii·A. ciliare",
+   "id": 18
+  },
+  {
+   "question": "[24-1 29번 · Aconitum] 기원식물이 Aconitum kusnezoffii(이삭바꽃)인 생약은?",
+   "choices": [
+    "초오",
+    "천오",
+    "부자",
+    "백부자",
+    "승마"
+   ],
+   "answer": "초오",
+   "explanation": "A. kusnezoffii·A. ciliare\n\n보기 풀이\n• 초오 ✔ → A. kusnezoffii·A. ciliare\n• 천오 → A. carmichaeli 원뿌리\n• 부자 → A. carmichaeli 곁뿌리\n• 백부자 → A. koreanum ⓘ\n• 승마 → Cimicifuga — 같은 미나리아재비과\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 천오·부자 = Aconitum carmichaeli(오두) / 초오 = A. kusnezoffii·A. ciliare",
+   "id": 19
+  },
+  {
+   "question": "[24-1 30번 · 백합] 기침·천식·정신불안(진해·거담·진정)에 쓰는 비늘줄기 생약은?",
+   "choices": [
+    "백합",
+    "대산",
+    "절패모",
+    "맥문동",
+    "지모"
+   ],
+   "answer": "백합",
+   "explanation": "참나리 비늘줄기 — 진해·거담·진정\n\n보기 풀이\n• 백합 ✔ → 참나리 비늘줄기 — 진해·거담·진정\n• 대산 → 마늘 — alliin·allicin\n• 절패모 → 진해·거담(peimine) — 진정은 아님\n• 맥문동 → 덩이뿌리 — 자양·진해\n• 지모 → 뿌리줄기 — 해열·혈당강하\n\n핵심: 백합 = 진해·거담·진정",
    "id": 20
   }
  ]

@@ -1,266 +1,264 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-33",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 33 · 71~81번 (20문항)",
+ "title": "2025-2 기말 개념화 33 · 85~87번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 71번 · 과명] 고본의 과명으로 옳은 것은?",
+   "question": "[25-2 85번 · 효능] Scrophulariae Radix의 생약명(기원식물)은?",
    "choices": [
-    "Cucurbitaceae",
-    "Umbelliferae",
-    "Campanulaceae",
-    "Dioscoreaceae",
-    "Nymphaeaceae"
+    "현삼",
+    "황금",
+    "원지",
+    "파극천",
+    "황기"
    ],
-   "answer": "Umbelliferae",
-   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Cucurbitaceae → 박과 — 괄루근·괄루인\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Dioscoreaceae → 마과 — 산약\n• Nymphaeaceae → 수련과 — 천골·연자육\n\n핵심: 고본 = 산형과 Umbelliferae",
+   "answer": "현삼",
+   "explanation": "Scrophulariae Radix — 현삼과\n\n보기 풀이\n• 현삼 ✔ → Scrophulariae Radix — 현삼과\n• 황금 → Scutellariae Radix — 꿀풀과\n• 원지 → Polygalae Radix — 원지과\n• 파극천 → Morindae Radix — 꼭두서니과\n• 황기 → Astragali Radix — 콩과\n\n핵심: Scrophulariae Radix = 현삼 (현삼, 현삼과)",
    "id": 1
   },
   {
-   "question": "[25-2 71번 · 과명] 백지의 과명으로 옳은 것은?",
+   "question": "[25-2 85번 · 효능] 소염·해열(baicalin)에 쓰는 생약은?",
    "choices": [
-    "Umbelliferae",
-    "Cruciferae",
-    "Campanulaceae",
-    "Apocynaceae",
-    "Polygalaceae"
+    "Scrophulariae Radix",
+    "Scutellariae Radix",
+    "Polygalae Radix",
+    "Morindae Radix",
+    "Astragali Radix"
    ],
-   "answer": "Umbelliferae",
-   "explanation": "산형과 — 강활·당귀·일당귀·방풍·백지·시호\n\n보기 풀이\n• Umbelliferae ✔ → 산형과 — 강활·당귀·일당귀·방풍·백지·시호\n• Cruciferae → 십자화과 — 개자·내복자·정력자\n• Campanulaceae → 초롱꽃과 — 길경·당삼\n• Apocynaceae → 협죽도과 — 인도사목·스트로판투스\n• Polygalaceae → 원지과 — 세네가·원지\n\n핵심: 백지 = 산형과 Umbelliferae",
+   "answer": "Scutellariae Radix",
+   "explanation": "황금\n\n보기 풀이\n• Scrophulariae Radix → 현삼 — harpagide(iridoid)\n• Scutellariae Radix ✔ → 황금\n• Polygalae Radix → 원지\n• Morindae Radix → 파극천\n• Astragali Radix → 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
    "id": 2
   },
   {
-   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
+   "question": "[25-2 85번 · 효능] 청열해독에 쓰는 생약은?",
    "choices": [
-    "당삼",
-    "황기",
-    "백부근",
-    "길경",
-    "방풍"
+    "Scrophulariae Radix",
+    "Scutellariae Radix",
+    "Polygalae Radix",
+    "Morindae Radix",
+    "Astragali Radix"
    ],
-   "answer": "백부근",
-   "explanation": "백부근 — Stemona 알칼로이드 — 이·회충\n\n보기 풀이\n• 당삼 → 당삼 — 강장\n• 황기 → 황기 — 지한·강장\n• 백부근 ✔ → 백부근 — Stemona 알칼로이드 — 이·회충\n• 길경 → 길경 — 거담\n• 방풍 → 방풍 — 발한·해열·진통\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
+   "answer": "Scrophulariae Radix",
+   "explanation": "현삼 — harpagide(iridoid)\n\n보기 풀이\n• Scrophulariae Radix ✔ → 현삼 — harpagide(iridoid)\n• Scutellariae Radix → 황금\n• Polygalae Radix → 원지\n• Morindae Radix → 파극천\n• Astragali Radix → 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
    "id": 3
   },
   {
-   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
+   "question": "[25-2 85번 · 효능] 보신강장(임포텐스)에 쓰는 생약은?",
    "choices": [
-    "여로",
-    "당삼",
-    "황기",
-    "갈근",
-    "백자인"
+    "Scrophulariae Radix",
+    "Scutellariae Radix",
+    "Polygalae Radix",
+    "Morindae Radix",
+    "Astragali Radix"
    ],
-   "answer": "여로",
-   "explanation": "여로 — veratramine — 살충\n\n보기 풀이\n• 여로 ✔ → 여로 — veratramine — 살충\n• 당삼 → 당삼 — 강장\n• 황기 → 황기 — 지한·강장\n• 갈근 → 갈근 — 발한·해열\n• 백자인 → 백자인 — 진정·완하\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
+   "answer": "Morindae Radix",
+   "explanation": "파극천\n\n보기 풀이\n• Scrophulariae Radix → 현삼 — harpagide(iridoid)\n• Scutellariae Radix → 황금\n• Polygalae Radix → 원지\n• Morindae Radix ✔ → 파극천\n• Astragali Radix → 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
    "id": 4
   },
   {
-   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
+   "question": "[25-2 85번 · 효능] 자극성 거담(onjisaponin)에 쓰는 생약은?",
    "choices": [
-    "방풍",
-    "길경",
-    "백자인",
-    "데리스근",
-    "갈근"
+    "Scrophulariae Radix",
+    "Scutellariae Radix",
+    "Polygalae Radix",
+    "Morindae Radix",
+    "Astragali Radix"
    ],
-   "answer": "데리스근",
-   "explanation": "데리스근 — rotenone — 살충\n\n보기 풀이\n• 방풍 → 방풍 — 발한·해열·진통\n• 길경 → 길경 — 거담\n• 백자인 → 백자인 — 진정·완하\n• 데리스근 ✔ → 데리스근 — rotenone — 살충\n• 갈근 → 갈근 — 발한·해열\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
+   "answer": "Polygalae Radix",
+   "explanation": "원지\n\n보기 풀이\n• Scrophulariae Radix → 현삼 — harpagide(iridoid)\n• Scutellariae Radix → 황금\n• Polygalae Radix ✔ → 원지\n• Morindae Radix → 파극천\n• Astragali Radix → 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
    "id": 5
   },
   {
-   "question": "[25-2 72번 · 살충] 다음 중 살충·구충제로 쓰는 생약인 것은?",
+   "question": "[25-2 85번 · 효능] 보중익기탕 — 지한·강장·이뇨·급만성 신염에 쓰는 생약은?",
    "choices": [
-    "방풍",
-    "길경",
-    "고삼",
-    "당삼",
-    "백자인"
+    "Scrophulariae Radix",
+    "Scutellariae Radix",
+    "Polygalae Radix",
+    "Morindae Radix",
+    "Astragali Radix"
    ],
-   "answer": "고삼",
-   "explanation": "고삼 — matrine — 구충·살충\n\n보기 풀이\n• 방풍 → 방풍 — 발한·해열·진통\n• 길경 → 길경 — 거담\n• 고삼 ✔ → 고삼 — matrine — 구충·살충\n• 당삼 → 당삼 — 강장\n• 백자인 → 백자인 — 진정·완하\n\n핵심: 살충·구충 = 여로·고삼·데리스근·백부근·대풍자·비자·빈랑자 / 방풍 = 발한·해열·진통",
+   "answer": "Astragali Radix",
+   "explanation": "황기\n\n보기 풀이\n• Scrophulariae Radix → 현삼 — harpagide(iridoid)\n• Scutellariae Radix → 황금\n• Polygalae Radix → 원지\n• Morindae Radix → 파극천\n• Astragali Radix ✔ → 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
    "id": 6
   },
   {
-   "question": "[25-2 72번 · 살충] veratramine을 가진 생약은?",
+   "question": "[25-2 85번 · 효능] 다음 중 Polygalae Radix에 대한 설명으로 옳은 것은?",
    "choices": [
-    "여로",
-    "고삼",
-    "데리스근",
-    "백부근",
-    "방풍"
+    "청열해독",
+    "소염·해열(baicalin)",
+    "자극성 거담(onjisaponin)",
+    "보신강장(임포텐스)",
+    "보중익기탕 — 지한·강장·이뇨·급만성 신염"
    ],
-   "answer": "여로",
-   "explanation": "백합과\n\n보기 풀이\n• 여로 ✔ → 백합과\n• 고삼 → 콩과\n• 데리스근 → 콩과\n• 백부근 → 백부과\n• 방풍 → 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   "answer": "자극성 거담(onjisaponin)",
+   "explanation": "Polygalae Radix — 원지\n\n보기 풀이\n• 청열해독 → Scrophulariae Radix — 현삼 — harpagide(iridoid)\n• 소염·해열(baicalin) → Scutellariae Radix — 황금\n• 자극성 거담(onjisaponin) ✔ → Polygalae Radix — 원지\n• 보신강장(임포텐스) → Morindae Radix — 파극천\n• 보중익기탕 — 지한·강장·이뇨·급만성 신염 → Astragali Radix — 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
    "id": 7
   },
   {
-   "question": "[25-2 72번 · 살충] chromone을 가진 생약은?",
+   "question": "[25-2 85번 · 효능] 다음 중 Scrophulariae Radix에 대한 설명으로 옳은 것은?",
    "choices": [
-    "여로",
-    "고삼",
-    "데리스근",
-    "백부근",
-    "방풍"
+    "청열해독",
+    "소염·해열(baicalin)",
+    "자극성 거담(onjisaponin)",
+    "보신강장(임포텐스)",
+    "보중익기탕 — 지한·강장·이뇨·급만성 신염"
    ],
-   "answer": "방풍",
-   "explanation": "산형과 — cimifugin\n\n보기 풀이\n• 여로 → 백합과\n• 고삼 → 콩과\n• 데리스근 → 콩과\n• 백부근 → 백부과\n• 방풍 ✔ → 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   "answer": "청열해독",
+   "explanation": "Scrophulariae Radix — 현삼 — harpagide(iridoid)\n\n보기 풀이\n• 청열해독 ✔ → Scrophulariae Radix — 현삼 — harpagide(iridoid)\n• 소염·해열(baicalin) → Scutellariae Radix — 황금\n• 자극성 거담(onjisaponin) → Polygalae Radix — 원지\n• 보신강장(임포텐스) → Morindae Radix — 파극천\n• 보중익기탕 — 지한·강장·이뇨·급만성 신염 → Astragali Radix — 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
    "id": 8
   },
   {
-   "question": "[25-2 72번 · 살충] rotenone을 가진 생약은?",
+   "question": "[25-2 85번 · 효능] 다음 중 Scutellariae Radix에 대한 설명으로 옳은 것은?",
    "choices": [
-    "여로",
-    "고삼",
-    "데리스근",
-    "백부근",
-    "방풍"
+    "청열해독",
+    "소염·해열(baicalin)",
+    "자극성 거담(onjisaponin)",
+    "보신강장(임포텐스)",
+    "보중익기탕 — 지한·강장·이뇨·급만성 신염"
    ],
-   "answer": "데리스근",
-   "explanation": "콩과\n\n보기 풀이\n• 여로 → 백합과\n• 고삼 → 콩과\n• 데리스근 ✔ → 콩과\n• 백부근 → 백부과\n• 방풍 → 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   "answer": "소염·해열(baicalin)",
+   "explanation": "Scutellariae Radix — 황금\n\n보기 풀이\n• 청열해독 → Scrophulariae Radix — 현삼 — harpagide(iridoid)\n• 소염·해열(baicalin) ✔ → Scutellariae Radix — 황금\n• 자극성 거담(onjisaponin) → Polygalae Radix — 원지\n• 보신강장(임포텐스) → Morindae Radix — 파극천\n• 보중익기탕 — 지한·강장·이뇨·급만성 신염 → Astragali Radix — 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
    "id": 9
   },
   {
-   "question": "[25-2 72번 · 살충] Stemona 알칼로이드를 가진 생약은?",
+   "question": "[25-2 85번 · 효능] 다음 중 Astragali Radix에 대한 설명으로 옳은 것은?",
    "choices": [
-    "여로",
-    "고삼",
-    "데리스근",
-    "백부근",
-    "방풍"
+    "청열해독",
+    "소염·해열(baicalin)",
+    "자극성 거담(onjisaponin)",
+    "보신강장(임포텐스)",
+    "보중익기탕 — 지한·강장·이뇨·급만성 신염"
    ],
-   "answer": "백부근",
-   "explanation": "백부과\n\n보기 풀이\n• 여로 → 백합과\n• 고삼 → 콩과\n• 데리스근 → 콩과\n• 백부근 ✔ → 백부과\n• 방풍 → 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   "answer": "보중익기탕 — 지한·강장·이뇨·급만성 신염",
+   "explanation": "Astragali Radix — 황기\n\n보기 풀이\n• 청열해독 → Scrophulariae Radix — 현삼 — harpagide(iridoid)\n• 소염·해열(baicalin) → Scutellariae Radix — 황금\n• 자극성 거담(onjisaponin) → Polygalae Radix — 원지\n• 보신강장(임포텐스) → Morindae Radix — 파극천\n• 보중익기탕 — 지한·강장·이뇨·급만성 신염 ✔ → Astragali Radix — 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
    "id": 10
   },
   {
-   "question": "[25-2 72번 · 살충] matrine을 가진 생약은?",
+   "question": "[25-2 85번 · 효능] 다음 중 Morindae Radix에 대한 설명으로 옳은 것은?",
    "choices": [
-    "여로",
-    "고삼",
-    "데리스근",
-    "백부근",
-    "방풍"
+    "청열해독",
+    "소염·해열(baicalin)",
+    "자극성 거담(onjisaponin)",
+    "보신강장(임포텐스)",
+    "보중익기탕 — 지한·강장·이뇨·급만성 신염"
    ],
-   "answer": "고삼",
-   "explanation": "콩과\n\n보기 풀이\n• 여로 → 백합과\n• 고삼 ✔ → 콩과\n• 데리스근 → 콩과\n• 백부근 → 백부과\n• 방풍 → 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   "answer": "보신강장(임포텐스)",
+   "explanation": "Morindae Radix — 파극천\n\n보기 풀이\n• 청열해독 → Scrophulariae Radix — 현삼 — harpagide(iridoid)\n• 소염·해열(baicalin) → Scutellariae Radix — 황금\n• 자극성 거담(onjisaponin) → Polygalae Radix — 원지\n• 보신강장(임포텐스) ✔ → Morindae Radix — 파극천\n• 보중익기탕 — 지한·강장·이뇨·급만성 신염 → Astragali Radix — 황기\n\n핵심: 황기 = 보중익기탕·지한·강장 / 파극천 = 보신 / 원지 = 거담 / 황금 = 해열 / 현삼 = 청열",
    "id": 11
   },
   {
-   "question": "[25-2 72번 · 살충] 다음 중 데리스근에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 85번 · 과명] 현삼의 과명으로 옳은 것은?",
    "choices": [
-    "veratramine",
-    "matrine",
-    "rotenone",
-    "Stemona 알칼로이드",
-    "chromone"
+    "Labiatae",
+    "Polygalaceae",
+    "Scrophulariaceae",
+    "Polygonaceae",
+    "Menispermaceae"
    ],
-   "answer": "rotenone",
-   "explanation": "데리스근 — 콩과\n\n보기 풀이\n• veratramine → 여로 — 백합과\n• matrine → 고삼 — 콩과\n• rotenone ✔ → 데리스근 — 콩과\n• Stemona 알칼로이드 → 백부근 — 백부과\n• chromone → 방풍 — 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   "answer": "Scrophulariaceae",
+   "explanation": "현삼과 — 지황·숙지황·현삼\n\n보기 풀이\n• Labiatae → 꿀풀과 — 단삼·한속단·황금\n• Polygalaceae → 원지과 — 세네가·원지\n• Scrophulariaceae ✔ → 현삼과 — 지황·숙지황·현삼\n• Polygonaceae → 마디풀과 — 하수오·대황\n• Menispermaceae → 방기과 — 칼룸바·방기\n\n핵심: 현삼 = 현삼과 Scrophulariaceae",
    "id": 12
   },
   {
-   "question": "[25-2 72번 · 살충] 다음 중 백부근에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 86번 · 대황 기원] 다음 중 금문대황(약전 대황)의 기원식물인 것은?",
    "choices": [
-    "veratramine",
-    "matrine",
-    "rotenone",
-    "Stemona 알칼로이드",
-    "chromone"
+    "Polygonum multiflorum",
+    "Rumex crispus",
+    "Rheum undulatum",
+    "Rheum rhaponticum",
+    "Rheum palmatum"
    ],
-   "answer": "Stemona 알칼로이드",
-   "explanation": "백부근 — 백부과\n\n보기 풀이\n• veratramine → 여로 — 백합과\n• matrine → 고삼 — 콩과\n• rotenone → 데리스근 — 콩과\n• Stemona 알칼로이드 ✔ → 백부근 — 백부과\n• chromone → 방풍 — 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   "answer": "Rheum palmatum",
+   "explanation": "Rheum palmatum — 장엽대황\n\n보기 풀이\n• Polygonum multiflorum → Polygonum multiflorum — 하수오\n• Rumex crispus → Rumex crispus — 소리쟁이 ⓘ\n• Rheum undulatum → Rheum undulatum — 토대황계 ⓘ\n• Rheum rhaponticum → Rheum rhaponticum — 토대황계 — rhaponticin\n• Rheum palmatum ✔ → Rheum palmatum — 장엽대황\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 금문대황 = R. palmatum(장엽)·R. officinale(약용)·R. coreanum(장군풀) / 토대황 = R. rhaponticum(rhaponticin)",
    "id": 13
   },
   {
-   "question": "[25-2 72번 · 살충] 다음 중 여로에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 86번 · 대황 기원] 다음 중 금문대황(약전 대황)의 기원식물인 것은?",
    "choices": [
-    "veratramine",
-    "matrine",
-    "rotenone",
-    "Stemona 알칼로이드",
-    "chromone"
+    "Rheum coreanum",
+    "Rheum rhaponticum",
+    "Rheum undulatum",
+    "Polygonum multiflorum"
    ],
-   "answer": "veratramine",
-   "explanation": "여로 — 백합과\n\n보기 풀이\n• veratramine ✔ → 여로 — 백합과\n• matrine → 고삼 — 콩과\n• rotenone → 데리스근 — 콩과\n• Stemona 알칼로이드 → 백부근 — 백부과\n• chromone → 방풍 — 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   "answer": "Rheum coreanum",
+   "explanation": "Rheum coreanum — 장군풀(한국대황)\n\n보기 풀이\n• Rheum coreanum ✔ → Rheum coreanum — 장군풀(한국대황)\n• Rheum rhaponticum → Rheum rhaponticum — 토대황계 — rhaponticin\n• Rheum undulatum → Rheum undulatum — 토대황계 ⓘ\n• Polygonum multiflorum → Polygonum multiflorum — 하수오\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 금문대황 = R. palmatum(장엽)·R. officinale(약용)·R. coreanum(장군풀) / 토대황 = R. rhaponticum(rhaponticin)",
    "id": 14
   },
   {
-   "question": "[25-2 72번 · 살충] 다음 중 고삼에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 86번 · 대황 기원] 다음 중 금문대황(약전 대황)의 기원식물인 것은?",
    "choices": [
-    "veratramine",
-    "matrine",
-    "rotenone",
-    "Stemona 알칼로이드",
-    "chromone"
+    "Polygonum multiflorum",
+    "Rumex crispus",
+    "Rheum rhaponticum",
+    "Rheum officinale"
    ],
-   "answer": "matrine",
-   "explanation": "고삼 — 콩과\n\n보기 풀이\n• veratramine → 여로 — 백합과\n• matrine ✔ → 고삼 — 콩과\n• rotenone → 데리스근 — 콩과\n• Stemona 알칼로이드 → 백부근 — 백부과\n• chromone → 방풍 — 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   "answer": "Rheum officinale",
+   "explanation": "Rheum officinale — 약용대황\n\n보기 풀이\n• Polygonum multiflorum → Polygonum multiflorum — 하수오\n• Rumex crispus → Rumex crispus — 소리쟁이 ⓘ\n• Rheum rhaponticum → Rheum rhaponticum — 토대황계 — rhaponticin\n• Rheum officinale ✔ → Rheum officinale — 약용대황\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 금문대황 = R. palmatum(장엽)·R. officinale(약용)·R. coreanum(장군풀) / 토대황 = R. rhaponticum(rhaponticin)",
    "id": 15
   },
   {
-   "question": "[25-2 72번 · 살충] 다음 중 방풍에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 86번 · 대황 기원] Rheum rhaponticum(토대황계)을 금문대황과 구별하는 성분은?",
    "choices": [
-    "veratramine",
-    "matrine",
-    "rotenone",
-    "Stemona 알칼로이드",
-    "chromone"
+    "rhaponticin",
+    "sennoside A",
+    "emodin",
+    "rhein anthrone",
+    "catechin"
    ],
-   "answer": "chromone",
-   "explanation": "방풍 — 산형과 — cimifugin\n\n보기 풀이\n• veratramine → 여로 — 백합과\n• matrine → 고삼 — 콩과\n• rotenone → 데리스근 — 콩과\n• Stemona 알칼로이드 → 백부근 — 백부과\n• chromone ✔ → 방풍 — 산형과 — cimifugin\n\n핵심: 여로 veratramine / 고삼 matrine / 데리스근 rotenone / 백부근 Stemona alk.",
+   "answer": "rhaponticin",
+   "explanation": "stilbene 배당체 — 토대황계에만\n\n보기 풀이\n• rhaponticin ✔ → stilbene 배당체 — 토대황계에만\n• sennoside A → 금문대황 사하 주성분\n• emodin → 대황류 공통 anthraquinone\n• rhein anthrone → 신선 대황 복통 성분\n• catechin → 대황 tannin\n\n핵심: 금문대황 = R. palmatum·R. officinale·R. coreanum / 토대황 = R. rhaponticum(rhaponticin)",
    "id": 16
   },
   {
-   "question": "[25-2 72번 · 과명] 백부근의 과명으로 옳은 것은?",
+   "question": "[25-2 87번 · 성상] 맛이 단 콩과 뿌리인 생약은?",
    "choices": [
-    "Liliaceae",
-    "Linaceae",
-    "Euphorbiaceae",
-    "Zingiberaceae",
-    "Stemonaceae"
+    "Scutellariae Radix",
+    "Coptidis Rhizoma",
+    "Phellodendri Cortex",
+    "Astragali Radix",
+    "Sophorae Radix"
    ],
-   "answer": "Stemonaceae",
-   "explanation": "백부과 — 백부근\n\n보기 풀이\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n• Linaceae → 아마과 — 아마인\n• Euphorbiaceae → 대극과 — 대극·파두\n• Zingiberaceae → 생강과 — 울금·건강·생강·아출\n• Stemonaceae ✔ → 백부과 — 백부근\n\n핵심: 백부근 = 백부과 Stemonaceae",
+   "answer": "Astragali Radix",
+   "explanation": "황기\n\n보기 풀이\n• Scutellariae Radix → 황금 — baicalin\n• Coptidis Rhizoma → 황련\n• Phellodendri Cortex → 황백\n• Astragali Radix ✔ → 황기\n• Sophorae Radix → 고삼\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
    "id": 17
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] allicin — 건위·살균·구충에 해당하는 생약은?",
+   "question": "[25-2 87번 · 성상] berberine을 가진 노란 나무껍질(수피) ⓘ인 생약은?",
    "choices": [
-    "대산",
-    "반하",
-    "방기",
-    "대황",
-    "맥문동"
+    "Scutellariae Radix",
+    "Coptidis Rhizoma",
+    "Phellodendri Cortex",
+    "Astragali Radix",
+    "Sophorae Radix"
    ],
-   "answer": "대산",
-   "explanation": "백합과(마늘)\n\n보기 풀이\n• 대산 ✔ → 백합과(마늘)\n• 반하 → 천남성과\n• 방기 → 방기과\n• 대황 → 마디풀과\n• 맥문동 → 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
+   "answer": "Phellodendri Cortex",
+   "explanation": "황백\n\n보기 풀이\n• Scutellariae Radix → 황금 — baicalin\n• Coptidis Rhizoma → 황련\n• Phellodendri Cortex ✔ → 황백\n• Astragali Radix → 황기\n• Sophorae Radix → 고삼\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
    "id": 18
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] ophiopogonin — 진해·거담에 해당하는 생약은?",
+   "question": "[25-2 87번 · 성상] 오래되면 뿌리 가운데가 썩어 비는 것(고금 枯芩)인 생약은?",
    "choices": [
-    "대산",
-    "반하",
-    "방기",
-    "대황",
-    "맥문동"
+    "Scutellariae Radix",
+    "Coptidis Rhizoma",
+    "Phellodendri Cortex",
+    "Astragali Radix",
+    "Sophorae Radix"
    ],
-   "answer": "맥문동",
-   "explanation": "백합과\n\n보기 풀이\n• 대산 → 백합과(마늘)\n• 반하 → 천남성과\n• 방기 → 방기과\n• 대황 → 마디풀과\n• 맥문동 ✔ → 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
+   "answer": "Scutellariae Radix",
+   "explanation": "황금 — baicalin\n\n보기 풀이\n• Scutellariae Radix ✔ → 황금 — baicalin\n• Coptidis Rhizoma → 황련\n• Phellodendri Cortex → 황백\n• Astragali Radix → 황기\n• Sophorae Radix → 고삼\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
    "id": 19
   },
   {
-   "question": "[25-2 73~81번 · 공통 보기] sennoside — 사하에 해당하는 생약은?",
+   "question": "[25-2 87번 · 성상] 이름처럼 매우 쓴 콩과 뿌리(matrine)인 생약은?",
    "choices": [
-    "대산",
-    "반하",
-    "방기",
-    "대황",
-    "맥문동"
+    "Scutellariae Radix",
+    "Coptidis Rhizoma",
+    "Phellodendri Cortex",
+    "Astragali Radix",
+    "Sophorae Radix"
    ],
-   "answer": "대황",
-   "explanation": "마디풀과\n\n보기 풀이\n• 대산 → 백합과(마늘)\n• 반하 → 천남성과\n• 방기 → 방기과\n• 대황 ✔ → 마디풀과\n• 맥문동 → 백합과\n\n핵심: 대산 allicin / 반하 진토·거담(생강 법제) / 방기 sinomenine 관절수종 / 대황 sennoside / 맥문동 ophiopogonin",
+   "answer": "Sophorae Radix",
+   "explanation": "고삼\n\n보기 풀이\n• Scutellariae Radix → 황금 — baicalin\n• Coptidis Rhizoma → 황련\n• Phellodendri Cortex → 황백\n• Astragali Radix → 황기\n• Sophorae Radix ✔ → 고삼\n\n핵심: 황금 = 속 빈 고금 / 황련 = 쓴 근경 / 황백 = 수피 / 황기 = 단맛 / 고삼 = 쓴 뿌리",
    "id": 20
   }
  ]

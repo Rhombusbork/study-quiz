@@ -160,18 +160,6 @@
    "id": 12
   },
   {
-   "question": "[23-2 16번 · 삼칠] 방풍·승마의 chromone은?",
-   "choices": [
-    "notoginsenoside",
-    "dencichine",
-    "cimifugin",
-    "onjisaponin"
-   ],
-   "answer": "cimifugin",
-   "explanation": "chromone\n\n보기 풀이\n• notoginsenoside → t-PA↑ → 혈전용해\n• dencichine → dammarane 아님\n• cimifugin ✔ → chromone\n• onjisaponin → oleanane 계열\n\n핵심: 삼칠: 활혈 notoginsenoside(dammarane) / 지혈 dencichine",
-   "id": 13
-  },
-  {
    "question": "[23-2 16번 · 삼칠] 원지의 거담 saponin은?",
    "choices": [
     "notoginsenoside",
@@ -181,7 +169,7 @@
    ],
    "answer": "onjisaponin",
    "explanation": "oleanane 계열\n\n보기 풀이\n• notoginsenoside → t-PA↑ → 혈전용해\n• dencichine → dammarane 아님\n• cimifugin → chromone\n• onjisaponin ✔ → oleanane 계열\n\n핵심: 삼칠: 활혈 notoginsenoside(dammarane) / 지혈 dencichine",
-   "id": 14
+   "id": 13
   },
   {
    "question": "[23-2 16번 · 삼칠] 삼칠의 활혈(혈전용해) dammarane saponin은?",
@@ -193,7 +181,7 @@
    ],
    "answer": "notoginsenoside",
    "explanation": "t-PA↑ → 혈전용해\n\n보기 풀이\n• notoginsenoside ✔ → t-PA↑ → 혈전용해\n• dencichine → dammarane 아님\n• cimifugin → chromone\n• onjisaponin → oleanane 계열\n\n핵심: 삼칠: 활혈 notoginsenoside(dammarane) / 지혈 dencichine",
-   "id": 15
+   "id": 14
   },
   {
    "question": "[23-2 16번 · 삼칠] 삼칠의 지혈 아미노산 ⓘ은?",
@@ -205,7 +193,7 @@
    ],
    "answer": "dencichine",
    "explanation": "dammarane 아님\n\n보기 풀이\n• notoginsenoside → t-PA↑ → 혈전용해\n• dencichine ✔ → dammarane 아님\n• cimifugin → chromone\n• onjisaponin → oleanane 계열\n\n핵심: 삼칠: 활혈 notoginsenoside(dammarane) / 지혈 dencichine",
-   "id": 16
+   "id": 15
   },
   {
    "question": "[23-2 16번 · 삼칠] 삼칠 notoginsenoside·인삼 ginsenoside의 aglycone 골격은?",
@@ -218,7 +206,7 @@
    ],
    "answer": "dammarane",
    "explanation": "4환 triterpene — 인삼·삼칠(두릅나무과)\n\n보기 풀이\n• dammarane ✔ → 4환 triterpene — 인삼·삼칠(두릅나무과)\n• oleanane → 감초 glycyrrhetinic acid·원지\n• spirostane → 산약 diosgenin(steroid)\n• abietane → 단삼 tanshinone(diterpene)\n• cycloartane → 승마\n\n핵심: 두릅나무과 인삼·삼칠 = dammarane saponin",
-   "id": 17
+   "id": 16
   },
   {
    "question": "[23-2 17번 · 강황] 다음 중 강황 curcumin의 작용인 것은?",
@@ -231,7 +219,7 @@
    ],
    "answer": "간세포 보호",
    "explanation": "간세포 보호 — curcumin\n\n보기 풀이\n• 최토 → 최토 — 토근\n• 사하 → 사하 — 대황\n• 간세포 보호 ✔ → 간세포 보호 — curcumin\n• 진해 → 진해 — 백부근\n• 강심 → 강심 — 부자\n\n핵심: curcumin = 이담·간보호·항염증(COX-2)·항혈소판",
-   "id": 18
+   "id": 17
   },
   {
    "question": "[23-2 17번 · 강황] 다음 중 강황 curcumin의 작용인 것은?",
@@ -244,7 +232,7 @@
    ],
    "answer": "소염",
    "explanation": "소염 — NF-κB·COX-2 억제\n\n보기 풀이\n• 발한 → 발한 — 생강\n• 소염 ✔ → 소염 — NF-κB·COX-2 억제\n• 강심 → 강심 — 부자\n• 진해 → 진해 — 백부근\n• 최토 → 최토 — 토근\n\n핵심: curcumin = 이담·간보호·항염증(COX-2)·항혈소판",
-   "id": 19
+   "id": 18
   },
   {
    "question": "[23-2 17번 · 강황] 다음 중 강황 curcumin의 작용인 것은?",
@@ -257,6 +245,19 @@
    ],
    "answer": "항혈소판",
    "explanation": "항혈소판 — curcumin — 혈소판 응집 억제 ⓘ\n\n보기 풀이\n• 발한 → 발한 — 생강\n• 최토 → 최토 — 토근\n• 항혈소판 ✔ → 항혈소판 — curcumin — 혈소판 응집 억제 ⓘ\n• 진해 → 진해 — 백부근\n• 사하 → 사하 — 대황\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: curcumin = 이담·간보호·항염증(COX-2)·항혈소판",
+   "id": 19
+  },
+  {
+   "question": "[23-2 17번 · 강황] 다음 중 강황 curcumin의 작용인 것은?",
+   "choices": [
+    "이담",
+    "최토",
+    "강심",
+    "사하",
+    "발한"
+   ],
+   "answer": "이담",
+   "explanation": "이담 — 담즙 분비 촉진\n\n보기 풀이\n• 이담 ✔ → 이담 — 담즙 분비 촉진\n• 최토 → 최토 — 토근\n• 강심 → 강심 — 부자\n• 사하 → 사하 — 대황\n• 발한 → 발한 — 생강\n\n핵심: curcumin = 이담·간보호·항염증(COX-2)·항혈소판",
    "id": 20
   }
  ]

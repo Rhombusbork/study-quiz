@@ -1,7 +1,7 @@
 {
  "deckId": "pharmacognosy-exv-exv-24-1-01",
  "subject": "생약학 족보 개념화",
- "title": "2024-1 기말 개념화 01 · 1~7번 (20문항)",
+ "title": "2024-1 기말 개념화 01 · 1~8번 (20문항)",
  "questions": [
   {
    "question": "[24-1 1번 · 출발 아미노산] indole 알칼로이드(reserpine·strychnine)의 출발 아미노산은?",
@@ -84,19 +84,6 @@
   {
    "question": "[24-1 2번 · 청산배당체] 다음 중 amygdalin(청산배당체)을 가진 생약인 것은?",
    "choices": [
-    "의이인",
-    "감초",
-    "아마인",
-    "고편도",
-    "개자"
-   ],
-   "answer": "고편도",
-   "explanation": "고편도 — 장미과 — amygdalin\n\n보기 풀이\n• 의이인 → 의이인 — coixenolide\n• 감초 → 감초 — glycyrrhizin\n• 아마인 → 아마인 — 아마과 — linamarin(청산배당체지만 amygdalin 아님)\n• 고편도 ✔ → 고편도 — 장미과 — amygdalin\n• 개자 → 개자 — sinigrin(glucosinolate)\n\n핵심: amygdalin = 장미과 행인·도인·고편도·욱리인 / linamarin = 아마인(아마과)",
-   "id": 7
-  },
-  {
-   "question": "[24-1 2번 · 청산배당체] 다음 중 amygdalin(청산배당체)을 가진 생약인 것은?",
-   "choices": [
     "천마",
     "의이인",
     "아마인",
@@ -105,33 +92,7 @@
    ],
    "answer": "욱리인",
    "explanation": "욱리인 — 장미과 — amygdalin(윤장)\n\n보기 풀이\n• 천마 → 천마 — gastrodin\n• 의이인 → 의이인 — coixenolide\n• 아마인 → 아마인 — 아마과 — linamarin(청산배당체지만 amygdalin 아님)\n• 산조인 → 산조인 — jujuboside·sanjoinine\n• 욱리인 ✔ → 욱리인 — 장미과 — amygdalin(윤장)\n\n핵심: amygdalin = 장미과 행인·도인·고편도·욱리인 / linamarin = 아마인(아마과)",
-   "id": 8
-  },
-  {
-   "question": "[24-1 2번 · 청산배당체] 다음 중 amygdalin(청산배당체)을 가진 생약인 것은?",
-   "choices": [
-    "도인",
-    "산조인",
-    "감초",
-    "천마",
-    "개자"
-   ],
-   "answer": "도인",
-   "explanation": "도인 — 장미과 — amygdalin(구어혈)\n\n보기 풀이\n• 도인 ✔ → 도인 — 장미과 — amygdalin(구어혈)\n• 산조인 → 산조인 — jujuboside·sanjoinine\n• 감초 → 감초 — glycyrrhizin\n• 천마 → 천마 — gastrodin\n• 개자 → 개자 — sinigrin(glucosinolate)\n\n핵심: amygdalin = 장미과 행인·도인·고편도·욱리인 / linamarin = 아마인(아마과)",
-   "id": 9
-  },
-  {
-   "question": "[24-1 2번 · 청산배당체] 다음 중 amygdalin(청산배당체)을 가진 생약인 것은?",
-   "choices": [
-    "감초",
-    "개자",
-    "산조인",
-    "행인",
-    "의이인"
-   ],
-   "answer": "행인",
-   "explanation": "행인 — 장미과 — amygdalin(진해)\n\n보기 풀이\n• 감초 → 감초 — glycyrrhizin\n• 개자 → 개자 — sinigrin(glucosinolate)\n• 산조인 → 산조인 — jujuboside·sanjoinine\n• 행인 ✔ → 행인 — 장미과 — amygdalin(진해)\n• 의이인 → 의이인 — coixenolide\n\n핵심: amygdalin = 장미과 행인·도인·고편도·욱리인 / linamarin = 아마인(아마과)",
-   "id": 10
+   "id": 7
   },
   {
    "question": "[24-1 2번 · 청산배당체] Amygdali Semen Amara의 생약명(기원식물)은?",
@@ -144,7 +105,7 @@
    ],
    "answer": "고편도",
    "explanation": "Amygdali Semen Amara — 장미과\n\n보기 풀이\n• 행인 (살구나무) → Armeniacae Semen — 장미과\n• 도인 (복숭아나무) → Persicae Semen — 장미과\n• 고편도 ✔ → Amygdali Semen Amara — 장미과\n• 욱리인 (이스라지) → Pruni Japonicae Semen — 장미과\n• 아마인 (아마) → Lini Semen — 아마과\n\n핵심: Amygdali Semen Amara = 고편도 (고편도, 장미과)",
-   "id": 11
+   "id": 8
   },
   {
    "question": "[24-1 4번 · 고삼] 다음 중 고삼의 효능인 것은?",
@@ -157,7 +118,7 @@
    ],
    "answer": "소염지사",
    "explanation": "소염지사 — 소염·지사\n\n보기 풀이\n• 거담 → 거담 — 길경·원지·세네가\n• 사하 → 사하 — 대황 sennoside\n• 발한 → 발한 — 마황·생강 ⓘ\n• 최토 → 최토 — 토근 emetine\n• 소염지사 ✔ → 소염지사 — 소염·지사\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 고삼 = 쓴맛 고미건위·소염지사, 한방 해열·이뇨·구충(matrine) / 진해·거담 ✗",
-   "id": 12
+   "id": 9
   },
   {
    "question": "[24-1 4번 · 고삼] 다음 중 고삼의 효능인 것은?",
@@ -170,7 +131,7 @@
    ],
    "answer": "이뇨",
    "explanation": "이뇨 — 한방 이뇨\n\n보기 풀이\n• 최토 → 최토 — 토근 emetine\n• 진해 → 진해 — 백부근·절패모\n• 발한 → 발한 — 마황·생강 ⓘ\n• 강심 → 강심 — 부자 higenamine\n• 이뇨 ✔ → 이뇨 — 한방 이뇨\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 고삼 = 쓴맛 고미건위·소염지사, 한방 해열·이뇨·구충(matrine) / 진해·거담 ✗",
-   "id": 13
+   "id": 10
   },
   {
    "question": "[24-1 4번 · 고삼] 다음 중 고삼의 효능인 것은?",
@@ -183,7 +144,7 @@
    ],
    "answer": "고미건위",
    "explanation": "고미건위 — 쓴맛(苦) → 고미건위\n\n보기 풀이\n• 거담 → 거담 — 길경·원지·세네가\n• 강심 → 강심 — 부자 higenamine\n• 고미건위 ✔ → 고미건위 — 쓴맛(苦) → 고미건위\n• 사하 → 사하 — 대황 sennoside\n• 진해 → 진해 — 백부근·절패모\n\n핵심: 고삼 = 쓴맛 고미건위·소염지사, 한방 해열·이뇨·구충(matrine) / 진해·거담 ✗",
-   "id": 14
+   "id": 11
   },
   {
    "question": "[24-1 4번 · 고삼] 다음 중 고삼의 효능인 것은?",
@@ -196,7 +157,7 @@
    ],
    "answer": "해열",
    "explanation": "해열 — 한방 해열\n\n보기 풀이\n• 발한 → 발한 — 마황·생강 ⓘ\n• 거담 → 거담 — 길경·원지·세네가\n• 해열 ✔ → 해열 — 한방 해열\n• 진해 → 진해 — 백부근·절패모\n• 최토 → 최토 — 토근 emetine\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 고삼 = 쓴맛 고미건위·소염지사, 한방 해열·이뇨·구충(matrine) / 진해·거담 ✗",
-   "id": 15
+   "id": 12
   },
   {
    "question": "[24-1 4번 · 고삼] 고삼(苦參)의 '苦'가 가리키는 효능은?",
@@ -209,7 +170,7 @@
    ],
    "answer": "고미건위",
    "explanation": "쓴맛 → 위액 분비 → 건위\n\n보기 풀이\n• 고미건위 ✔ → 쓴맛 → 위액 분비 → 건위\n• 진해 → 백부근·절패모\n• 거담 → 길경·원지·세네가\n• 강장 → 인삼·황기\n• 사하 → 대황\n\n핵심: 고삼 = 쓴맛 → 고미건위 (진해·거담 아님)",
-   "id": 16
+   "id": 13
   },
   {
    "question": "[24-1 7번 · 세네가] 지황의 iridoid 배당체에 해당하는 성분은?",
@@ -222,7 +183,7 @@
    ],
    "answer": "catalpol",
    "explanation": "현삼과\n\n보기 풀이\n• p-methoxycinnamic acid → 세네가 aromatic acid(현삼에도 있음)\n• senegin → 세네가 사포닌\n• gentianine → 용담과\n• platycodin D → 초롱꽃과\n• catalpol ✔ → 현삼과\n\n핵심: 세네가 UV 317 nm = p-methoxycinnamic acid / 세네가 거담 = senegin",
-   "id": 17
+   "id": 14
   },
   {
    "question": "[24-1 7번 · 세네가] 세네가의 자극성 거담 triterpene saponin에 해당하는 성분은?",
@@ -235,7 +196,7 @@
    ],
    "answer": "senegin",
    "explanation": "세네가 사포닌\n\n보기 풀이\n• p-methoxycinnamic acid → 세네가 aromatic acid(현삼에도 있음)\n• senegin ✔ → 세네가 사포닌\n• gentianine → 용담과\n• platycodin D → 초롱꽃과\n• catalpol → 현삼과\n\n핵심: 세네가 UV 317 nm = p-methoxycinnamic acid / 세네가 거담 = senegin",
-   "id": 18
+   "id": 15
   },
   {
    "question": "[24-1 7번 · 세네가] 용담·진교의 알칼로이드에 해당하는 성분은?",
@@ -248,7 +209,7 @@
    ],
    "answer": "gentianine",
    "explanation": "용담과\n\n보기 풀이\n• p-methoxycinnamic acid → 세네가 aromatic acid(현삼에도 있음)\n• senegin → 세네가 사포닌\n• gentianine ✔ → 용담과\n• platycodin D → 초롱꽃과\n• catalpol → 현삼과\n\n핵심: 세네가 UV 317 nm = p-methoxycinnamic acid / 세네가 거담 = senegin",
-   "id": 19
+   "id": 16
   },
   {
    "question": "[24-1 7번 · 세네가] 길경의 거담 saponin에 해당하는 성분은?",
@@ -261,6 +222,45 @@
    ],
    "answer": "platycodin D",
    "explanation": "초롱꽃과\n\n보기 풀이\n• p-methoxycinnamic acid → 세네가 aromatic acid(현삼에도 있음)\n• senegin → 세네가 사포닌\n• gentianine → 용담과\n• platycodin D ✔ → 초롱꽃과\n• catalpol → 현삼과\n\n핵심: 세네가 UV 317 nm = p-methoxycinnamic acid / 세네가 거담 = senegin",
+   "id": 17
+  },
+  {
+   "question": "[24-1 7번 · 세네가] 세네가 물 추출액이 317 nm에서 흡수 극대를 보이는 원인에 해당하는 성분은?",
+   "choices": [
+    "p-methoxycinnamic acid",
+    "senegin",
+    "gentianine",
+    "platycodin D",
+    "catalpol"
+   ],
+   "answer": "p-methoxycinnamic acid",
+   "explanation": "세네가 aromatic acid(현삼에도 있음)\n\n보기 풀이\n• p-methoxycinnamic acid ✔ → 세네가 aromatic acid(현삼에도 있음)\n• senegin → 세네가 사포닌\n• gentianine → 용담과\n• platycodin D → 초롱꽃과\n• catalpol → 현삼과\n\n핵심: 세네가 UV 317 nm = p-methoxycinnamic acid / 세네가 거담 = senegin",
+   "id": 18
+  },
+  {
+   "question": "[24-1 8번 · 부자] 다음 중 부자의 약리작용인 것은?",
+   "choices": [
+    "진해",
+    "혈당강하",
+    "사하",
+    "해열",
+    "구충"
+   ],
+   "answer": "혈당강하",
+   "explanation": "혈당강하 — 교재 약리\n\n보기 풀이\n• 진해 → 진해 — 백부근\n• 혈당강하 ✔ → 혈당강하 — 교재 약리\n• 사하 → 사하 — 대황\n• 해열 → 해열 — 부자는 몸을 덥히는 약 — 해열 아님\n• 구충 → 구충 — 빈랑자·비자\n\n핵심: 부자 = 강심·진통·항염증·혈당강하, 몸을 덥히는 약 → 해열 ✗",
+   "id": 19
+  },
+  {
+   "question": "[24-1 8번 · 부자] 다음 중 부자의 약리작용인 것은?",
+   "choices": [
+    "진통",
+    "구충",
+    "지혈",
+    "진해",
+    "사하"
+   ],
+   "answer": "진통",
+   "explanation": "진통 — mesaconitine > aconitine > hypaconitine\n\n보기 풀이\n• 진통 ✔ → 진통 — mesaconitine > aconitine > hypaconitine\n• 구충 → 구충 — 빈랑자·비자\n• 지혈 → 지혈 — 지유·삼칠\n• 진해 → 진해 — 백부근\n• 사하 → 사하 — 대황\n\n핵심: 부자 = 강심·진통·항염증·혈당강하, 몸을 덥히는 약 → 해열 ✗",
    "id": 20
   }
  ]

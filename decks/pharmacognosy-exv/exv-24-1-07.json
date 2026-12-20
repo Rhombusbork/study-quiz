@@ -1,151 +1,8 @@
 {
  "deckId": "pharmacognosy-exv-exv-24-1-07",
  "subject": "생약학 족보 개념화",
- "title": "2024-1 기말 개념화 07 · 주2~주5번 (19문항)",
+ "title": "2024-1 기말 개념화 07 · 주2~주5번 (8문항)",
  "questions": [
-  {
-   "question": "[24-1 주2번 · 지표성분] 당귀의 지표성분은?",
-   "choices": [
-    "kaurenoic acid·continentalic acid",
-    "nodakenin·decursin·decursinol angelate",
-    "salvianolic acid",
-    "dehydrocostuslactone·costunolide",
-    "stilbene 배당체(THSG)"
-   ],
-   "answer": "nodakenin·decursin·decursinol angelate",
-   "explanation": "참당귀 — 합 6.0% 이상\n\n보기 풀이\n• kaurenoic acid·continentalic acid → 독활 — 0.4% 이상\n• nodakenin·decursin·decursinol angelate ✔ → 참당귀 — 합 6.0% 이상\n• salvianolic acid → 단삼 — 4.1% 이상\n• dehydrocostuslactone·costunolide → 목향 — TLC 표준품\n• stilbene 배당체(THSG) → 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
-   "id": 1
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 하수오의 지표성분은?",
-   "choices": [
-    "kaurenoic acid·continentalic acid",
-    "nodakenin·decursin·decursinol angelate",
-    "salvianolic acid",
-    "dehydrocostuslactone·costunolide",
-    "stilbene 배당체(THSG)"
-   ],
-   "answer": "stilbene 배당체(THSG)",
-   "explanation": "하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n보기 풀이\n• kaurenoic acid·continentalic acid → 독활 — 0.4% 이상\n• nodakenin·decursin·decursinol angelate → 참당귀 — 합 6.0% 이상\n• salvianolic acid → 단삼 — 4.1% 이상\n• dehydrocostuslactone·costunolide → 목향 — TLC 표준품\n• stilbene 배당체(THSG) ✔ → 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
-   "id": 2
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 독활의 지표성분은?",
-   "choices": [
-    "kaurenoic acid·continentalic acid",
-    "nodakenin·decursin·decursinol angelate",
-    "salvianolic acid",
-    "dehydrocostuslactone·costunolide",
-    "stilbene 배당체(THSG)"
-   ],
-   "answer": "kaurenoic acid·continentalic acid",
-   "explanation": "독활 — 0.4% 이상\n\n보기 풀이\n• kaurenoic acid·continentalic acid ✔ → 독활 — 0.4% 이상\n• nodakenin·decursin·decursinol angelate → 참당귀 — 합 6.0% 이상\n• salvianolic acid → 단삼 — 4.1% 이상\n• dehydrocostuslactone·costunolide → 목향 — TLC 표준품\n• stilbene 배당체(THSG) → 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
-   "id": 3
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 단삼의 지표성분은?",
-   "choices": [
-    "kaurenoic acid·continentalic acid",
-    "nodakenin·decursin·decursinol angelate",
-    "salvianolic acid",
-    "dehydrocostuslactone·costunolide",
-    "stilbene 배당체(THSG)"
-   ],
-   "answer": "salvianolic acid",
-   "explanation": "단삼 — 4.1% 이상\n\n보기 풀이\n• kaurenoic acid·continentalic acid → 독활 — 0.4% 이상\n• nodakenin·decursin·decursinol angelate → 참당귀 — 합 6.0% 이상\n• salvianolic acid ✔ → 단삼 — 4.1% 이상\n• dehydrocostuslactone·costunolide → 목향 — TLC 표준품\n• stilbene 배당체(THSG) → 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
-   "id": 4
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 목향의 지표성분은?",
-   "choices": [
-    "kaurenoic acid·continentalic acid",
-    "nodakenin·decursin·decursinol angelate",
-    "salvianolic acid",
-    "dehydrocostuslactone·costunolide",
-    "stilbene 배당체(THSG)"
-   ],
-   "answer": "dehydrocostuslactone·costunolide",
-   "explanation": "목향 — TLC 표준품\n\n보기 풀이\n• kaurenoic acid·continentalic acid → 독활 — 0.4% 이상\n• nodakenin·decursin·decursinol angelate → 참당귀 — 합 6.0% 이상\n• salvianolic acid → 단삼 — 4.1% 이상\n• dehydrocostuslactone·costunolide ✔ → 목향 — TLC 표준품\n• stilbene 배당체(THSG) → 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
-   "id": 5
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 'dehydrocostuslactone·costunolide'에 해당하는 생약은?",
-   "choices": [
-    "독활",
-    "당귀",
-    "단삼",
-    "목향",
-    "하수오"
-   ],
-   "answer": "목향",
-   "explanation": "dehydrocostuslactone·costunolide — 목향 — TLC 표준품\n\n보기 풀이\n• 독활 → kaurenoic acid·continentalic acid — 독활 — 0.4% 이상\n• 당귀 → nodakenin·decursin·decursinol angelate — 참당귀 — 합 6.0% 이상\n• 단삼 → salvianolic acid — 단삼 — 4.1% 이상\n• 목향 ✔ → dehydrocostuslactone·costunolide — 목향 — TLC 표준품\n• 하수오 → stilbene 배당체(THSG) — 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
-   "id": 6
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 'kaurenoic acid·continentalic acid'에 해당하는 생약은?",
-   "choices": [
-    "독활",
-    "당귀",
-    "단삼",
-    "목향",
-    "하수오"
-   ],
-   "answer": "독활",
-   "explanation": "kaurenoic acid·continentalic acid — 독활 — 0.4% 이상\n\n보기 풀이\n• 독활 ✔ → kaurenoic acid·continentalic acid — 독활 — 0.4% 이상\n• 당귀 → nodakenin·decursin·decursinol angelate — 참당귀 — 합 6.0% 이상\n• 단삼 → salvianolic acid — 단삼 — 4.1% 이상\n• 목향 → dehydrocostuslactone·costunolide — 목향 — TLC 표준품\n• 하수오 → stilbene 배당체(THSG) — 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
-   "id": 7
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 'stilbene 배당체(THSG)'에 해당하는 생약은?",
-   "choices": [
-    "독활",
-    "당귀",
-    "단삼",
-    "목향",
-    "하수오"
-   ],
-   "answer": "하수오",
-   "explanation": "stilbene 배당체(THSG) — 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n보기 풀이\n• 독활 → kaurenoic acid·continentalic acid — 독활 — 0.4% 이상\n• 당귀 → nodakenin·decursin·decursinol angelate — 참당귀 — 합 6.0% 이상\n• 단삼 → salvianolic acid — 단삼 — 4.1% 이상\n• 목향 → dehydrocostuslactone·costunolide — 목향 — TLC 표준품\n• 하수오 ✔ → stilbene 배당체(THSG) — 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
-   "id": 8
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 'salvianolic acid'에 해당하는 생약은?",
-   "choices": [
-    "독활",
-    "당귀",
-    "단삼",
-    "목향",
-    "하수오"
-   ],
-   "answer": "단삼",
-   "explanation": "salvianolic acid — 단삼 — 4.1% 이상\n\n보기 풀이\n• 독활 → kaurenoic acid·continentalic acid — 독활 — 0.4% 이상\n• 당귀 → nodakenin·decursin·decursinol angelate — 참당귀 — 합 6.0% 이상\n• 단삼 ✔ → salvianolic acid — 단삼 — 4.1% 이상\n• 목향 → dehydrocostuslactone·costunolide — 목향 — TLC 표준품\n• 하수오 → stilbene 배당체(THSG) — 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
-   "id": 9
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 'nodakenin·decursin·decursinol angelate'에 해당하는 생약은?",
-   "choices": [
-    "독활",
-    "당귀",
-    "단삼",
-    "목향",
-    "하수오"
-   ],
-   "answer": "당귀",
-   "explanation": "nodakenin·decursin·decursinol angelate — 참당귀 — 합 6.0% 이상\n\n보기 풀이\n• 독활 → kaurenoic acid·continentalic acid — 독활 — 0.4% 이상\n• 당귀 ✔ → nodakenin·decursin·decursinol angelate — 참당귀 — 합 6.0% 이상\n• 단삼 → salvianolic acid — 단삼 — 4.1% 이상\n• 목향 → dehydrocostuslactone·costunolide — 목향 — TLC 표준품\n• 하수오 → stilbene 배당체(THSG) — 하수오 — 2,3,5,4′-tetrahydroxystilbene-2-O-glucoside\n\n핵심: 독활 kaurenoic 0.4 / 당귀 decursin 6.0 / 단삼 salvianolic 4.1 / 목향 costunolide / 하수오 THSG",
-   "id": 10
-  },
-  {
-   "question": "[24-1 주2번 · 지표성분] 독활의 지표성분 기준 함량은?",
-   "choices": [
-    "0.4% 이상",
-    "4.1% 이상",
-    "6.0% 이상",
-    "2.3% 이상",
-    "0.7% 이상"
-   ],
-   "answer": "0.4% 이상",
-   "explanation": "독활\n\n보기 풀이\n• 0.4% 이상 ✔ → 독활\n• 4.1% 이상 → 단삼\n• 6.0% 이상 → 당귀(nodakenin+decursin+decursinol angelate)\n• 2.3% 이상 → 작약\n• 0.7% 이상 → 지모\n\n핵심: 독활 0.4 / 단삼 4.1 / 당귀 6.0 (작약 2.3 / 지모 0.7)",
-   "id": 11
-  },
   {
    "question": "[24-1 주2번 · 지표성분] 단삼의 지표성분 기준 함량은?",
    "choices": [
@@ -157,7 +14,7 @@
    ],
    "answer": "4.1% 이상",
    "explanation": "단삼\n\n보기 풀이\n• 0.4% 이상 → 독활\n• 4.1% 이상 ✔ → 단삼\n• 6.0% 이상 → 당귀(nodakenin+decursin+decursinol angelate)\n• 2.3% 이상 → 작약\n• 0.7% 이상 → 지모\n\n핵심: 독활 0.4 / 단삼 4.1 / 당귀 6.0 (작약 2.3 / 지모 0.7)",
-   "id": 12
+   "id": 1
   },
   {
    "question": "[24-1 주2번 · 지표성분] 당귀의 지표성분 기준 함량은?",
@@ -170,7 +27,7 @@
    ],
    "answer": "6.0% 이상",
    "explanation": "당귀(nodakenin+decursin+decursinol angelate)\n\n보기 풀이\n• 0.4% 이상 → 독활\n• 4.1% 이상 → 단삼\n• 6.0% 이상 ✔ → 당귀(nodakenin+decursin+decursinol angelate)\n• 2.3% 이상 → 작약\n• 0.7% 이상 → 지모\n\n핵심: 독활 0.4 / 단삼 4.1 / 당귀 6.0 (작약 2.3 / 지모 0.7)",
-   "id": 13
+   "id": 2
   },
   {
    "question": "[24-1 주3번 · 산지] Rauwolfiae Radix의 주산지는?",
@@ -183,7 +40,7 @@
    ],
    "answer": "인도·태국",
    "explanation": "인도사목\n\n보기 풀이\n• 브라질 → 토근\n• 인도·태국 ✔ → 인도사목\n• 동부 아프리카 → 칼룸바(모잠비크·마다가스카르)\n• 유럽 → 겐티아나근\n• 북아메리카 → 세네가·히드라스티스근\n\n핵심: 토근 브라질 / 인도사목 인도·태국 / 칼룸바 동부 아프리카 / 겐티아나 유럽 / 세네가 북아메리카",
-   "id": 14
+   "id": 3
   },
   {
    "question": "[24-1 주3번 · 산지] Calumbae Radix의 주산지는?",
@@ -196,7 +53,7 @@
    ],
    "answer": "동부 아프리카",
    "explanation": "칼룸바(모잠비크·마다가스카르)\n\n보기 풀이\n• 브라질 → 토근\n• 인도·태국 → 인도사목\n• 동부 아프리카 ✔ → 칼룸바(모잠비크·마다가스카르)\n• 유럽 → 겐티아나근\n• 북아메리카 → 세네가·히드라스티스근\n\n핵심: 토근 브라질 / 인도사목 인도·태국 / 칼룸바 동부 아프리카 / 겐티아나 유럽 / 세네가 북아메리카",
-   "id": 15
+   "id": 4
   },
   {
    "question": "[24-1 주4번 · 구조식] 데리스근 rotenone의 성분 계열은?",
@@ -209,7 +66,7 @@
    ],
    "answer": "rotenoid(isoflavonoid 유래)",
    "explanation": "데리스근 — 살충\n\n보기 풀이\n• rotenoid(isoflavonoid 유래) ✔ → 데리스근 — 살충\n• quinolizidine 알칼로이드 → 고삼 matrine\n• isoflavonoid C-배당체 → 갈근 puerarin\n• triterpene saponin → 감초 glycyrrhizin\n• coumarin → 참당귀 decursin\n\n핵심: 콩과: 데리스근 rotenone(rotenoid) / 고삼 matrine / 갈근 puerarin / 황기 astragaloside / 감초 glycyrrhizin",
-   "id": 16
+   "id": 5
   },
   {
    "question": "[24-1 주4번 · 구조식] astragaloside(saponin)·formononetin을 가진 콩과 생약은?",
@@ -222,7 +79,7 @@
    ],
    "answer": "황기",
    "explanation": "보기·지한\n\n보기 풀이\n• 황기 ✔ → 보기·지한\n• 갈근 → puerarin\n• 감초 → glycyrrhizin\n• 고삼 → matrine\n• 데리스근 → rotenone\n\n핵심: 콩과: 데리스근 rotenone(rotenoid) / 고삼 matrine / 갈근 puerarin / 황기 astragaloside / 감초 glycyrrhizin",
-   "id": 17
+   "id": 6
   },
   {
    "question": "[24-1 주4번 · 구조식] 지황 catalpol과 현삼 harpagide를 구조로 구별하는 점은?",
@@ -235,7 +92,7 @@
    ],
    "answer": "catalpol에는 epoxide 고리가 있다",
    "explanation": "catalpol = epoxide 있는 iridoid / harpagide = 없음\n\n보기 풀이\n• catalpol에는 epoxide 고리가 있다 ✔ → catalpol = epoxide 있는 iridoid / harpagide = 없음\n• harpagide에만 당이 붙어 있다 → 둘 다 iridoid 배당체\n• catalpol은 secoiridoid다 → secoiridoid = 용담 gentiopicroside\n• harpagide는 알칼로이드다 → iridoid 배당체\n• catalpol에는 질소가 있다 → 질소 없음\n\n핵심: catalpol(지황) = epoxide 있는 iridoid / harpagide(현삼) = 없음 / gentiopicroside(용담) = secoiridoid",
-   "id": 18
+   "id": 7
   },
   {
    "question": "[24-1 주5번 · 심장독] 강한 심장독 anemonin을 가진 미나리아재비과 생약은?",
@@ -248,7 +105,7 @@
    ],
    "answer": "백두옹",
    "explanation": "할미꽃 — anemonin 심장독\n\n보기 풀이\n• 백두옹 ✔ → 할미꽃 — anemonin 심장독\n• 세신 → aristolochic acid — 신장독\n• 괄루근 → trichosanthin — 임부 금기\n• 황련 → berberine\n• 자근 → shikonin\n\n핵심: 심장독: 백두옹 anemonin / 부자·천오·초오 aconitine(부정맥)",
-   "id": 19
+   "id": 8
   }
  ]
 }

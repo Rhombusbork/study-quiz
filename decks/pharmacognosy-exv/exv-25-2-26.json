@@ -1,266 +1,266 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-26",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 26 · 50~51번 (20문항)",
+ "title": "2025-2 기말 개념화 26 · 55~65번 (20문항)",
  "questions": [
   {
-   "question": "[25-2 50번 · 적응증] 불면·불안(진정)에 쓰는 생약은?",
+   "question": "[25-2 55번 · 감초] 감초의 chalcone(진경)은?",
    "choices": [
-    "천남성",
-    "파극천",
-    "토복령",
-    "길초근",
-    "대풍자"
+    "Glycyrrhizin",
+    "Liquiritin",
+    "Isoliquiritigenin",
+    "Glabridin",
+    "Formononetin"
    ],
-   "answer": "길초근",
-   "explanation": "마타리과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 ✔ → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "Isoliquiritigenin",
+   "explanation": "flavonoid\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin ✔ → flavonoid\n• Glabridin → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
    "id": 1
   },
   {
-   "question": "[25-2 50번 · 적응증] 중풍·소아경기에 쓰는 생약은?",
+   "question": "[25-2 55번 · 감초] 감초의 isoflavan은?",
    "choices": [
-    "천남성",
-    "파극천",
-    "토복령",
-    "길초근",
-    "대풍자"
+    "Glycyrrhizin",
+    "Liquiritin",
+    "Isoliquiritigenin",
+    "Glabridin",
+    "Formononetin"
    ],
-   "answer": "천남성",
-   "explanation": "천남성과\n\n보기 풀이\n• 천남성 ✔ → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "Glabridin",
+   "explanation": "flavonoid\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin ✔ → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
    "id": 2
   },
   {
-   "question": "[25-2 50번 · 적응증] 한센병에 쓰는 생약은?",
+   "question": "[25-2 55번 · 감초] 감초·갈근·황기에 공통인 isoflavone은?",
    "choices": [
-    "천남성",
-    "파극천",
-    "토복령",
-    "길초근",
-    "대풍자"
+    "Glycyrrhizin",
+    "Liquiritin",
+    "Isoliquiritigenin",
+    "Glabridin",
+    "Formononetin"
    ],
-   "answer": "대풍자",
-   "explanation": "이나무과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 ✔ → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "Formononetin",
+   "explanation": "콩과 공통\n\n보기 풀이\n• Glycyrrhizin → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin → flavonoid\n• Formononetin ✔ → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
    "id": 3
   },
   {
-   "question": "[25-2 50번 · 적응증] 각기·양위(강장)에 쓰는 생약은?",
+   "question": "[25-2 55번 · 감초] 감미·부신피질호르몬 유사 → 과량 시 가성 알도스테론증은?",
    "choices": [
-    "천남성",
-    "파극천",
-    "토복령",
-    "길초근",
-    "대풍자"
+    "Glycyrrhizin",
+    "Liquiritin",
+    "Isoliquiritigenin",
+    "Glabridin",
+    "Formononetin"
    ],
-   "answer": "파극천",
-   "explanation": "꼭두서니과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 ✔ → 꼭두서니과\n• 토복령 → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "Glycyrrhizin",
+   "explanation": "triterpene 배당체 → aglycone glycyrrhetinic acid\n\n보기 풀이\n• Glycyrrhizin ✔ → triterpene 배당체 → aglycone glycyrrhetinic acid\n• Liquiritin → flavonoid\n• Isoliquiritigenin → flavonoid\n• Glabridin → flavonoid\n• Formononetin → 콩과 공통\n\n핵심: 감초 glycyrrhizin = 감미 + 가성 알도스테론증(부종·고혈압), 가수분해 → glycyrrhetinic acid",
    "id": 4
   },
   {
-   "question": "[25-2 50번 · 적응증] 매독에 쓰는 생약은?",
+   "question": "[25-2 55번 · 반대 방향] glycyrrhizin(감미 triterpene 배당체)을 가진 생약은?",
    "choices": [
-    "천남성",
-    "파극천",
-    "토복령",
-    "길초근",
-    "대풍자"
+    "황기",
+    "갈근",
+    "감초",
+    "길경",
+    "원지"
    ],
-   "answer": "토복령",
-   "explanation": "백합과\n\n보기 풀이\n• 천남성 → 천남성과\n• 파극천 → 꼭두서니과\n• 토복령 ✔ → 백합과\n• 길초근 → 마타리과\n• 대풍자 → 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "감초",
+   "explanation": "콩과\n\n보기 풀이\n• 황기 → 콩과\n• 갈근 → 콩과\n• 감초 ✔ → 콩과\n• 길경 → 초롱꽃과\n• 원지 → 원지과\n\n핵심: 감초(콩과) = glycyrrhizin → 가성 알도스테론증",
    "id": 5
   },
   {
-   "question": "[25-2 50번 · 적응증] 다음 중 천남성에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 56번 · phthalide] 천궁·일당귀·중국당귀 공통 phthalide은?",
    "choices": [
-    "중풍·소아경기",
-    "각기·양위(강장)",
-    "매독",
-    "불면·불안(진정)",
-    "한센병"
+    "decursin",
+    "cnidilide",
+    "psoralen",
+    "ligustilide",
+    "falcarindiol"
    ],
-   "answer": "중풍·소아경기",
-   "explanation": "천남성 — 천남성과\n\n보기 풀이\n• 중풍·소아경기 ✔ → 천남성 — 천남성과\n• 각기·양위(강장) → 파극천 — 꼭두서니과\n• 매독 → 토복령 — 백합과\n• 불면·불안(진정) → 길초근 — 마타리과\n• 한센병 → 대풍자 — 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "ligustilide",
+   "explanation": "phthalide\n\n보기 풀이\n• decursin → coumarin\n• cnidilide → phthalide\n• psoralen → coumarin\n• ligustilide ✔ → phthalide\n• falcarindiol → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
    "id": 6
   },
   {
-   "question": "[25-2 50번 · 적응증] 다음 중 토복령에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 56번 · phthalide] 보골지·백지의 furanocoumarin(광감작)은?",
    "choices": [
-    "중풍·소아경기",
-    "각기·양위(강장)",
-    "매독",
-    "불면·불안(진정)",
-    "한센병"
+    "decursin",
+    "cnidilide",
+    "psoralen",
+    "ligustilide",
+    "falcarindiol"
    ],
-   "answer": "매독",
-   "explanation": "토복령 — 백합과\n\n보기 풀이\n• 중풍·소아경기 → 천남성 — 천남성과\n• 각기·양위(강장) → 파극천 — 꼭두서니과\n• 매독 ✔ → 토복령 — 백합과\n• 불면·불안(진정) → 길초근 — 마타리과\n• 한센병 → 대풍자 — 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "psoralen",
+   "explanation": "coumarin\n\n보기 풀이\n• decursin → coumarin\n• cnidilide → phthalide\n• psoralen ✔ → coumarin\n• ligustilide → phthalide\n• falcarindiol → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
    "id": 7
   },
   {
-   "question": "[25-2 50번 · 적응증] 다음 중 길초근에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 56번 · phthalide] 천궁의 phthalide(이름이 Cnidium에서 옴)은?",
    "choices": [
-    "중풍·소아경기",
-    "각기·양위(강장)",
-    "매독",
-    "불면·불안(진정)",
-    "한센병"
+    "decursin",
+    "cnidilide",
+    "psoralen",
+    "ligustilide",
+    "falcarindiol"
    ],
-   "answer": "불면·불안(진정)",
-   "explanation": "길초근 — 마타리과\n\n보기 풀이\n• 중풍·소아경기 → 천남성 — 천남성과\n• 각기·양위(강장) → 파극천 — 꼭두서니과\n• 매독 → 토복령 — 백합과\n• 불면·불안(진정) ✔ → 길초근 — 마타리과\n• 한센병 → 대풍자 — 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "cnidilide",
+   "explanation": "phthalide\n\n보기 풀이\n• decursin → coumarin\n• cnidilide ✔ → phthalide\n• psoralen → coumarin\n• ligustilide → phthalide\n• falcarindiol → polyacetylene\n\n핵심: phthalide = ligustilide·cnidilide(천궁·일당귀) / coumarin = decursin(참당귀)·psoralen(보골지)",
    "id": 8
   },
   {
-   "question": "[25-2 50번 · 적응증] 다음 중 파극천에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 56번 · 반대 방향] cnidilide·ligustilide(phthalide)를 함께 가진 생약은?",
    "choices": [
-    "중풍·소아경기",
-    "각기·양위(강장)",
-    "매독",
-    "불면·불안(진정)",
-    "한센병"
+    "천궁",
+    "백지",
+    "해방풍",
+    "방풍",
+    "시호"
    ],
-   "answer": "각기·양위(강장)",
-   "explanation": "파극천 — 꼭두서니과\n\n보기 풀이\n• 중풍·소아경기 → 천남성 — 천남성과\n• 각기·양위(강장) ✔ → 파극천 — 꼭두서니과\n• 매독 → 토복령 — 백합과\n• 불면·불안(진정) → 길초근 — 마타리과\n• 한센병 → 대풍자 — 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "천궁",
+   "explanation": "산형과\n\n보기 풀이\n• 천궁 ✔ → 산형과\n• 백지 → 산형과\n• 해방풍 → 산형과\n• 방풍 → 산형과\n• 시호 → 산형과\n\n핵심: 천궁 = phthalide(ligustilide·cnidilide)",
    "id": 9
   },
   {
-   "question": "[25-2 50번 · 적응증] 다음 중 대풍자에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 57번 · 법제] 지황을 술과 함께 찌고 말리기를 반복으로 법제하는 것은?",
    "choices": [
-    "중풍·소아경기",
-    "각기·양위(강장)",
-    "매독",
-    "불면·불안(진정)",
-    "한센병"
+    "부자",
+    "반하",
+    "오두",
+    "천궁",
+    "숙지황"
    ],
-   "answer": "한센병",
-   "explanation": "대풍자 — 이나무과\n\n보기 풀이\n• 중풍·소아경기 → 천남성 — 천남성과\n• 각기·양위(강장) → 파극천 — 꼭두서니과\n• 매독 → 토복령 — 백합과\n• 불면·불안(진정) → 길초근 — 마타리과\n• 한센병 ✔ → 대풍자 — 이나무과\n\n핵심: 천남성 = 진경·거담 → 중풍·소아경기 (갑상선종·각기 ✗)",
+   "answer": "숙지황",
+   "explanation": "5-HMF 생성\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 → 산형과\n• 숙지황 ✔ → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
    "id": 10
   },
   {
-   "question": "[25-2 50번 · 적응증] Pinelliae Tuber의 생약명(기원식물)은?",
+   "question": "[25-2 57번 · 법제] 감초·검은콩과 함께 5시간 이상 끓임으로 법제하는 것은?",
    "choices": [
-    "천남성",
+    "부자",
     "반하",
-    "파극천",
-    "토복령 (청미래덩굴)",
-    "대풍자"
+    "오두",
+    "천궁",
+    "숙지황"
    ],
-   "answer": "반하",
-   "explanation": "Pinelliae Tuber — 천남성과\n\n보기 풀이\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 반하 ✔ → Pinelliae Tuber — 천남성과\n• 파극천 → Morindae Radix — 꼭두서니과\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n\n핵심: Pinelliae Tuber = 반하 (반하, 천남성과)",
+   "answer": "오두",
+   "explanation": "모근\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 ✔ → 모근\n• 천궁 → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
    "id": 11
   },
   {
-   "question": "[25-2 50번 · 적응증] Morindae Radix의 생약명(기원식물)은?",
+   "question": "[25-2 57번 · 법제] 끓는 물에 데침으로 법제하는 것은?",
    "choices": [
-    "천남성",
+    "부자",
     "반하",
-    "파극천",
-    "토복령 (청미래덩굴)",
-    "대풍자"
+    "오두",
+    "천궁",
+    "숙지황"
    ],
-   "answer": "파극천",
-   "explanation": "Morindae Radix — 꼭두서니과\n\n보기 풀이\n• 천남성 → Arisaematis Rhizoma — 천남성과\n• 반하 → Pinelliae Tuber — 천남성과\n• 파극천 ✔ → Morindae Radix — 꼭두서니과\n• 토복령 (청미래덩굴) → Smilacis Rhizoma — 백합과\n• 대풍자 → Hydnocarpi Semen — 이나무과\n\n핵심: Morindae Radix = 파극천 (파극천, 꼭두서니과)",
+   "answer": "천궁",
+   "explanation": "산형과\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 ✔ → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
    "id": 12
   },
   {
-   "question": "[25-2 51번 · 갈화] 발한·해열(감기 초기 처방의 군약)에 쓰는 생약은?",
+   "question": "[25-2 57번 · 법제] 석회수에 담갔다 햇빛에 말림·생강 법제로 법제하는 것은?",
    "choices": [
-    "갈화",
-    "갈근",
-    "황기",
-    "당삼",
-    "위령선"
+    "부자",
+    "반하",
+    "오두",
+    "천궁",
+    "숙지황"
    ],
-   "answer": "갈근",
-   "explanation": "칡의 뿌리 — puerarin\n\n보기 풀이\n• 갈화 → 칡의 꽃 — tectorigenin\n• 갈근 ✔ → 칡의 뿌리 — puerarin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "반하",
+   "explanation": "독성(아린 맛) 제거\n\n보기 풀이\n• 부자 → aconitine → aconine\n• 반하 ✔ → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
    "id": 13
   },
   {
-   "question": "[25-2 51번 · 갈화] 숙취 해소(술독 푸는 처방)에 쓰는 생약은?",
+   "question": "[25-2 57번 · 법제] 소금물에 장시간 담가 법제로 법제하는 것은?",
    "choices": [
-    "갈화",
-    "갈근",
-    "황기",
-    "당삼",
-    "위령선"
+    "부자",
+    "반하",
+    "오두",
+    "천궁",
+    "숙지황"
    ],
-   "answer": "갈화",
-   "explanation": "칡의 꽃 — tectorigenin\n\n보기 풀이\n• 갈화 ✔ → 칡의 꽃 — tectorigenin\n• 갈근 → 칡의 뿌리 — puerarin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "부자",
+   "explanation": "aconitine → aconine\n\n보기 풀이\n• 부자 ✔ → aconitine → aconine\n• 반하 → 독성(아린 맛) 제거\n• 오두 → 모근\n• 천궁 → 산형과\n• 숙지황 → 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
    "id": 14
   },
   {
-   "question": "[25-2 51번 · 갈화] 지한·강장·이뇨에 쓰는 생약은?",
+   "question": "[25-2 57번 · 법제] 다음 중 숙지황에 대한 설명으로 옳은 것은?",
    "choices": [
-    "갈화",
-    "갈근",
-    "황기",
-    "당삼",
-    "위령선"
+    "소금물에 장시간 담가 법제",
+    "석회수에 담갔다 햇빛에 말림·생강 법제",
+    "감초·검은콩과 함께 5시간 이상 끓임",
+    "끓는 물에 데침",
+    "지황을 술과 함께 찌고 말리기를 반복"
    ],
-   "answer": "황기",
-   "explanation": "콩과\n\n보기 풀이\n• 갈화 → 칡의 꽃 — tectorigenin\n• 갈근 → 칡의 뿌리 — puerarin\n• 황기 ✔ → 콩과\n• 당삼 → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "지황을 술과 함께 찌고 말리기를 반복",
+   "explanation": "숙지황 — 5-HMF 생성\n\n보기 풀이\n• 소금물에 장시간 담가 법제 → 부자 — aconitine → aconine\n• 석회수에 담갔다 햇빛에 말림·생강 법제 → 반하 — 독성(아린 맛) 제거\n• 감초·검은콩과 함께 5시간 이상 끓임 → 오두 — 모근\n• 끓는 물에 데침 → 천궁 — 산형과\n• 지황을 술과 함께 찌고 말리기를 반복 ✔ → 숙지황 — 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
    "id": 15
   },
   {
-   "question": "[25-2 51번 · 갈화] 비위허약·식욕부진에 쓰는 생약은?",
+   "question": "[25-2 57번 · 법제] 다음 중 오두에 대한 설명으로 옳은 것은?",
    "choices": [
-    "갈화",
-    "갈근",
-    "황기",
-    "당삼",
-    "위령선"
+    "소금물에 장시간 담가 법제",
+    "석회수에 담갔다 햇빛에 말림·생강 법제",
+    "감초·검은콩과 함께 5시간 이상 끓임",
+    "끓는 물에 데침",
+    "지황을 술과 함께 찌고 말리기를 반복"
    ],
-   "answer": "당삼",
-   "explanation": "초롱꽃과\n\n보기 풀이\n• 갈화 → 칡의 꽃 — tectorigenin\n• 갈근 → 칡의 뿌리 — puerarin\n• 황기 → 콩과\n• 당삼 ✔ → 초롱꽃과\n• 위령선 → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "감초·검은콩과 함께 5시간 이상 끓임",
+   "explanation": "오두 — 모근\n\n보기 풀이\n• 소금물에 장시간 담가 법제 → 부자 — aconitine → aconine\n• 석회수에 담갔다 햇빛에 말림·생강 법제 → 반하 — 독성(아린 맛) 제거\n• 감초·검은콩과 함께 5시간 이상 끓임 ✔ → 오두 — 모근\n• 끓는 물에 데침 → 천궁 — 산형과\n• 지황을 술과 함께 찌고 말리기를 반복 → 숙지황 — 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
    "id": 16
   },
   {
-   "question": "[25-2 51번 · 갈화] 목에 걸린 물고기 가시에 쓰는 생약은?",
+   "question": "[25-2 57번 · 법제] 다음 중 천궁에 대한 설명으로 옳은 것은?",
    "choices": [
-    "갈화",
-    "갈근",
-    "황기",
-    "당삼",
-    "위령선"
+    "소금물에 장시간 담가 법제",
+    "석회수에 담갔다 햇빛에 말림·생강 법제",
+    "감초·검은콩과 함께 5시간 이상 끓임",
+    "끓는 물에 데침",
+    "지황을 술과 함께 찌고 말리기를 반복"
    ],
-   "answer": "위령선",
-   "explanation": "미나리아재비과\n\n보기 풀이\n• 갈화 → 칡의 꽃 — tectorigenin\n• 갈근 → 칡의 뿌리 — puerarin\n• 황기 → 콩과\n• 당삼 → 초롱꽃과\n• 위령선 ✔ → 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "끓는 물에 데침",
+   "explanation": "천궁 — 산형과\n\n보기 풀이\n• 소금물에 장시간 담가 법제 → 부자 — aconitine → aconine\n• 석회수에 담갔다 햇빛에 말림·생강 법제 → 반하 — 독성(아린 맛) 제거\n• 감초·검은콩과 함께 5시간 이상 끓임 → 오두 — 모근\n• 끓는 물에 데침 ✔ → 천궁 — 산형과\n• 지황을 술과 함께 찌고 말리기를 반복 → 숙지황 — 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
    "id": 17
   },
   {
-   "question": "[25-2 51번 · 갈화] 다음 중 위령선에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 57번 · 법제] 다음 중 부자에 대한 설명으로 옳은 것은?",
    "choices": [
-    "숙취 해소(술독 푸는 처방)",
-    "발한·해열(감기 초기 처방의 군약)",
-    "지한·강장·이뇨",
-    "비위허약·식욕부진",
-    "목에 걸린 물고기 가시"
+    "소금물에 장시간 담가 법제",
+    "석회수에 담갔다 햇빛에 말림·생강 법제",
+    "감초·검은콩과 함께 5시간 이상 끓임",
+    "끓는 물에 데침",
+    "지황을 술과 함께 찌고 말리기를 반복"
    ],
-   "answer": "목에 걸린 물고기 가시",
-   "explanation": "위령선 — 미나리아재비과\n\n보기 풀이\n• 숙취 해소(술독 푸는 처방) → 갈화 — 칡의 꽃 — tectorigenin\n• 발한·해열(감기 초기 처방의 군약) → 갈근 — 칡의 뿌리 — puerarin\n• 지한·강장·이뇨 → 황기 — 콩과\n• 비위허약·식욕부진 → 당삼 — 초롱꽃과\n• 목에 걸린 물고기 가시 ✔ → 위령선 — 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "소금물에 장시간 담가 법제",
+   "explanation": "부자 — aconitine → aconine\n\n보기 풀이\n• 소금물에 장시간 담가 법제 ✔ → 부자 — aconitine → aconine\n• 석회수에 담갔다 햇빛에 말림·생강 법제 → 반하 — 독성(아린 맛) 제거\n• 감초·검은콩과 함께 5시간 이상 끓임 → 오두 — 모근\n• 끓는 물에 데침 → 천궁 — 산형과\n• 지황을 술과 함께 찌고 말리기를 반복 → 숙지황 — 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
    "id": 18
   },
   {
-   "question": "[25-2 51번 · 갈화] 다음 중 당삼에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 57번 · 법제] 다음 중 반하에 대한 설명으로 옳은 것은?",
    "choices": [
-    "숙취 해소(술독 푸는 처방)",
-    "발한·해열(감기 초기 처방의 군약)",
-    "지한·강장·이뇨",
-    "비위허약·식욕부진",
-    "목에 걸린 물고기 가시"
+    "소금물에 장시간 담가 법제",
+    "석회수에 담갔다 햇빛에 말림·생강 법제",
+    "감초·검은콩과 함께 5시간 이상 끓임",
+    "끓는 물에 데침",
+    "지황을 술과 함께 찌고 말리기를 반복"
    ],
-   "answer": "비위허약·식욕부진",
-   "explanation": "당삼 — 초롱꽃과\n\n보기 풀이\n• 숙취 해소(술독 푸는 처방) → 갈화 — 칡의 꽃 — tectorigenin\n• 발한·해열(감기 초기 처방의 군약) → 갈근 — 칡의 뿌리 — puerarin\n• 지한·강장·이뇨 → 황기 — 콩과\n• 비위허약·식욕부진 ✔ → 당삼 — 초롱꽃과\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "석회수에 담갔다 햇빛에 말림·생강 법제",
+   "explanation": "반하 — 독성(아린 맛) 제거\n\n보기 풀이\n• 소금물에 장시간 담가 법제 → 부자 — aconitine → aconine\n• 석회수에 담갔다 햇빛에 말림·생강 법제 ✔ → 반하 — 독성(아린 맛) 제거\n• 감초·검은콩과 함께 5시간 이상 끓임 → 오두 — 모근\n• 끓는 물에 데침 → 천궁 — 산형과\n• 지황을 술과 함께 찌고 말리기를 반복 → 숙지황 — 5-HMF 생성\n\n핵심: 반하 = 석회수·생강 / 부자 = 소금 / 오두 = 감초 + 검은콩 / 지황 → 찜 → 숙지황",
    "id": 19
   },
   {
-   "question": "[25-2 51번 · 갈화] 다음 중 갈화에 대한 설명으로 옳은 것은?",
+   "question": "[25-2 58~65번 · 확인시험] Sanguisorbae Radix(지유)의 확인시험법은?",
    "choices": [
-    "숙취 해소(술독 푸는 처방)",
-    "발한·해열(감기 초기 처방의 군약)",
-    "지한·강장·이뇨",
-    "비위허약·식욕부진",
-    "목에 걸린 물고기 가시"
+    "Liebermann-Burchard 반응",
+    "Vitali 반응",
+    "Bornträger 반응",
+    "FeCl₃ 정색반응",
+    "Snelling 반응"
    ],
-   "answer": "숙취 해소(술독 푸는 처방)",
-   "explanation": "갈화 — 칡의 꽃 — tectorigenin\n\n보기 풀이\n• 숙취 해소(술독 푸는 처방) ✔ → 갈화 — 칡의 꽃 — tectorigenin\n• 발한·해열(감기 초기 처방의 군약) → 갈근 — 칡의 뿌리 — puerarin\n• 지한·강장·이뇨 → 황기 — 콩과\n• 비위허약·식욕부진 → 당삼 — 초롱꽃과\n• 목에 걸린 물고기 가시 → 위령선 — 미나리아재비과\n\n핵심: 칡: 꽃 = 갈화(숙취) / 뿌리 = 갈근(발한·해열)",
+   "answer": "FeCl₃ 정색반응",
+   "explanation": "phenol·tannin 검출(청자색) — 작약·지유\n\n보기 풀이\n• Liebermann-Burchard 반응 → steroid·triterpene 검출 — 산약·지모·맥문동·독활·길경·원지·택사·현삼\n• Vitali 반응 → tropane 검출 — 스코폴리아근·벨라돈나근·다투라엽\n• Bornträger 반응 → anthraquinone 검출(알칼리 → 적색) — 대황·하수오\n• FeCl₃ 정색반응 ✔ → phenol·tannin 검출(청자색) — 작약·지유\n• Snelling 반응 → emetine 검출(표백분 → 적색) — 토근\n\n핵심: LB = saponin·sterol / Vitali = tropane / Bornträger = anthraquinone / FeCl₃ = phenol·tannin / Snelling = emetine",
    "id": 20
   }
  ]

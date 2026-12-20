@@ -1,151 +1,8 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-16",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 16 · 29~31번 (20문항)",
+ "title": "2025-2 기말 개념화 16 · 31~32번 (20문항)",
  "questions": [
-  {
-   "question": "[25-2 29번 · 성분 계열] 지유의 수렴·지혈 성분 sanguiin H-6의 성분 계열은?",
-   "choices": [
-    "Saponin",
-    "Tannin",
-    "Lignan",
-    "Phenolic Glycoside",
-    "Alkaloid"
-   ],
-   "answer": "Tannin",
-   "explanation": "ellagitannin\n\n보기 풀이\n• Saponin → 길경 거담·감초 감미 — 둘 다 triterpene saponin\n• Tannin ✔ → ellagitannin\n• Lignan → lignan(아마인은 podophyllotoxin이 아니라 secoisolariciresinol)\n• Phenolic Glycoside → 천마 = 난초과, 진경·진정\n• Alkaloid → 질소 염기\n\n핵심: 천마 gastrodin = phenol 배당체 / 지유 sanguiin = tannin / 길경·지모 = saponin",
-   "id": 1
-  },
-  {
-   "question": "[25-2 29번 · 성분 계열] 천마의 gastrodin(4-hydroxybenzyl alcohol 배당체)의 성분 계열은?",
-   "choices": [
-    "Saponin",
-    "Tannin",
-    "Lignan",
-    "Phenolic Glycoside",
-    "Alkaloid"
-   ],
-   "answer": "Phenolic Glycoside",
-   "explanation": "천마 = 난초과, 진경·진정\n\n보기 풀이\n• Saponin → 길경 거담·감초 감미 — 둘 다 triterpene saponin\n• Tannin → ellagitannin\n• Lignan → lignan(아마인은 podophyllotoxin이 아니라 secoisolariciresinol)\n• Phenolic Glycoside ✔ → 천마 = 난초과, 진경·진정\n• Alkaloid → 질소 염기\n\n핵심: 천마 gastrodin = phenol 배당체 / 지유 sanguiin = tannin / 길경·지모 = saponin",
-   "id": 2
-  },
-  {
-   "question": "[25-2 29번 · 성분 계열] 아마인 secoisolariciresinol·전호·백두옹 deoxypodophyllotoxin 계열의 성분 계열은?",
-   "choices": [
-    "Saponin",
-    "Tannin",
-    "Lignan",
-    "Phenolic Glycoside",
-    "Alkaloid"
-   ],
-   "answer": "Lignan",
-   "explanation": "lignan(아마인은 podophyllotoxin이 아니라 secoisolariciresinol)\n\n보기 풀이\n• Saponin → 길경 거담·감초 감미 — 둘 다 triterpene saponin\n• Tannin → ellagitannin\n• Lignan ✔ → lignan(아마인은 podophyllotoxin이 아니라 secoisolariciresinol)\n• Phenolic Glycoside → 천마 = 난초과, 진경·진정\n• Alkaloid → 질소 염기\n\n핵심: 천마 gastrodin = phenol 배당체 / 지유 sanguiin = tannin / 길경·지모 = saponin",
-   "id": 3
-  },
-  {
-   "question": "[25-2 29번 · 성분 계열] 길경 platycodin D·감초 glycyrrhizin의 성분 계열은?",
-   "choices": [
-    "Saponin",
-    "Tannin",
-    "Lignan",
-    "Phenolic Glycoside",
-    "Alkaloid"
-   ],
-   "answer": "Saponin",
-   "explanation": "길경 거담·감초 감미 — 둘 다 triterpene saponin\n\n보기 풀이\n• Saponin ✔ → 길경 거담·감초 감미 — 둘 다 triterpene saponin\n• Tannin → ellagitannin\n• Lignan → lignan(아마인은 podophyllotoxin이 아니라 secoisolariciresinol)\n• Phenolic Glycoside → 천마 = 난초과, 진경·진정\n• Alkaloid → 질소 염기\n\n핵심: 천마 gastrodin = phenol 배당체 / 지유 sanguiin = tannin / 길경·지모 = saponin",
-   "id": 4
-  },
-  {
-   "question": "[25-2 29번 · 반대 방향] gastrodin(phenol 배당체)을 가진 생약은?",
-   "choices": [
-    "택사",
-    "천문동",
-    "천남성",
-    "천마",
-    "천골"
-   ],
-   "answer": "천마",
-   "explanation": "난초과\n\n보기 풀이\n• 택사 → 택사과\n• 천문동 → 백합과\n• 천남성 → 천남성과\n• 천마 ✔ → 난초과\n• 천골 → 수련과\n\n핵심: 천마(난초과) = gastrodin → 진정·진경",
-   "id": 5
-  },
-  {
-   "question": "[25-2 30번 · 지황] 지황의 iridoid 배당체 중 이름이 Rehmannia에서 온 것은?",
-   "choices": [
-    "mannitol",
-    "rehmannioside A, D",
-    "catalpol",
-    "stachyose",
-    "5-HMF"
-   ],
-   "answer": "rehmannioside A, D",
-   "explanation": "iridoid 배당체 — 지표 아님\n\n보기 풀이\n• mannitol → 당알코올\n• rehmannioside A, D ✔ → iridoid 배당체 — 지표 아님\n• catalpol → 생지황 쪽 대표\n• stachyose → 찌면 분해되어 줄어듦\n• 5-HMF → 찔 때 당이 분해되어 생김\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표 0.1%)",
-   "id": 6
-  },
-  {
-   "question": "[25-2 30번 · 지황] 지황에 있는 당알코올(지표 아님)은?",
-   "choices": [
-    "mannitol",
-    "rehmannioside A, D",
-    "catalpol",
-    "stachyose",
-    "5-HMF"
-   ],
-   "answer": "mannitol",
-   "explanation": "당알코올\n\n보기 풀이\n• mannitol ✔ → 당알코올\n• rehmannioside A, D → iridoid 배당체 — 지표 아님\n• catalpol → 생지황 쪽 대표\n• stachyose → 찌면 분해되어 줄어듦\n• 5-HMF → 찔 때 당이 분해되어 생김\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표 0.1%)",
-   "id": 7
-  },
-  {
-   "question": "[25-2 30번 · 지황] 생지황에 가장 많은 당(4당류)은?",
-   "choices": [
-    "mannitol",
-    "rehmannioside A, D",
-    "catalpol",
-    "stachyose",
-    "5-HMF"
-   ],
-   "answer": "stachyose",
-   "explanation": "찌면 분해되어 줄어듦\n\n보기 풀이\n• mannitol → 당알코올\n• rehmannioside A, D → iridoid 배당체 — 지표 아님\n• catalpol → 생지황 쪽 대표\n• stachyose ✔ → 찌면 분해되어 줄어듦\n• 5-HMF → 찔 때 당이 분해되어 생김\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표 0.1%)",
-   "id": 8
-  },
-  {
-   "question": "[25-2 30번 · 지황] 생지황에 많고 찌면 줄어드는 대표 iridoid은?",
-   "choices": [
-    "mannitol",
-    "rehmannioside A, D",
-    "catalpol",
-    "stachyose",
-    "5-HMF"
-   ],
-   "answer": "catalpol",
-   "explanation": "생지황 쪽 대표\n\n보기 풀이\n• mannitol → 당알코올\n• rehmannioside A, D → iridoid 배당체 — 지표 아님\n• catalpol ✔ → 생지황 쪽 대표\n• stachyose → 찌면 분해되어 줄어듦\n• 5-HMF → 찔 때 당이 분해되어 생김\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표 0.1%)",
-   "id": 9
-  },
-  {
-   "question": "[25-2 30번 · 지황] 숙지황의 지표성분(0.1% 이상)은?",
-   "choices": [
-    "mannitol",
-    "rehmannioside A, D",
-    "catalpol",
-    "stachyose",
-    "5-HMF"
-   ],
-   "answer": "5-HMF",
-   "explanation": "찔 때 당이 분해되어 생김\n\n보기 풀이\n• mannitol → 당알코올\n• rehmannioside A, D → iridoid 배당체 — 지표 아님\n• catalpol → 생지황 쪽 대표\n• stachyose → 찌면 분해되어 줄어듦\n• 5-HMF ✔ → 찔 때 당이 분해되어 생김\n\n핵심: 지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표 0.1%)",
-   "id": 10
-  },
-  {
-   "question": "[25-2 30번 · 반대 방향] catalpol·rehmannioside를 가진 생약은?",
-   "choices": [
-    "천마",
-    "지황",
-    "산약",
-    "작약",
-    "지모"
-   ],
-   "answer": "지황",
-   "explanation": "현삼과\n\n보기 풀이\n• 천마 → 난초과\n• 지황 ✔ → 현삼과\n• 산약 → 마과\n• 작약 → 작약과\n• 지모 → 백합과\n\n핵심: 지황(현삼과) = catalpol·rehmannioside(iridoid)·stachyose",
-   "id": 11
-  },
   {
    "question": "[25-2 31번 · 의이인] 스트로판투스의 강심배당체는?",
    "choices": [
@@ -156,7 +13,7 @@
    ],
    "answer": "Ouabain",
    "explanation": "Na⁺-K⁺ ATPase 억제\n\n보기 풀이\n• Coix → Coix lacryma-jobi — 성분 이름 아님\n• Coixenolide → 의이인 = 벼과\n• Amygdalin → 가수분해 → HCN\n• Ouabain ✔ → Na⁺-K⁺ ATPase 억제\n\n핵심: 의이인 coixenolide(항암) / 행인 amygdalin(청산) / 스트로판투스 ouabain(강심)",
-   "id": 12
+   "id": 1
   },
   {
    "question": "[25-2 31번 · 의이인] 의이인의 항암 지방산 ester은?",
@@ -168,7 +25,7 @@
    ],
    "answer": "Coixenolide",
    "explanation": "의이인 = 벼과\n\n보기 풀이\n• Coix → Coix lacryma-jobi — 성분 이름 아님\n• Coixenolide ✔ → 의이인 = 벼과\n• Amygdalin → 가수분해 → HCN\n• Ouabain → Na⁺-K⁺ ATPase 억제\n\n핵심: 의이인 coixenolide(항암) / 행인 amygdalin(청산) / 스트로판투스 ouabain(강심)",
-   "id": 13
+   "id": 2
   },
   {
    "question": "[25-2 31번 · 의이인] 율무(의이인 기원식물)의 속명은?",
@@ -180,7 +37,7 @@
    ],
    "answer": "Coix",
    "explanation": "Coix lacryma-jobi — 성분 이름 아님\n\n보기 풀이\n• Coix ✔ → Coix lacryma-jobi — 성분 이름 아님\n• Coixenolide → 의이인 = 벼과\n• Amygdalin → 가수분해 → HCN\n• Ouabain → Na⁺-K⁺ ATPase 억제\n\n핵심: 의이인 coixenolide(항암) / 행인 amygdalin(청산) / 스트로판투스 ouabain(강심)",
-   "id": 14
+   "id": 3
   },
   {
    "question": "[25-2 31번 · 의이인] 행인·도인·고편도의 청산배당체는?",
@@ -192,7 +49,7 @@
    ],
    "answer": "Amygdalin",
    "explanation": "가수분해 → HCN\n\n보기 풀이\n• Coix → Coix lacryma-jobi — 성분 이름 아님\n• Coixenolide → 의이인 = 벼과\n• Amygdalin ✔ → 가수분해 → HCN\n• Ouabain → Na⁺-K⁺ ATPase 억제\n\n핵심: 의이인 coixenolide(항암) / 행인 amygdalin(청산) / 스트로판투스 ouabain(강심)",
-   "id": 15
+   "id": 4
   },
   {
    "question": "[25-2 31번 · 의이인] Strophanthi Semen의 생약명(기원식물)은?",
@@ -205,7 +62,7 @@
    ],
    "answer": "스트로판투스",
    "explanation": "Strophanthi Semen — 협죽도과\n\n보기 풀이\n• 의이인 (율무) → Coicis Semen — 벼과\n• 행인 (살구나무) → Armeniacae Semen — 장미과\n• 도인 (복숭아나무) → Persicae Semen — 장미과\n• 스트로판투스 ✔ → Strophanthi Semen — 협죽도과\n• 아마인 (아마) → Lini Semen — 아마과\n\n핵심: Strophanthi Semen = 스트로판투스 (스트로판투스, 협죽도과)",
-   "id": 16
+   "id": 5
   },
   {
    "question": "[25-2 31번 · 의이인] Lini Semen의 생약명(기원식물)은?",
@@ -218,7 +75,7 @@
    ],
    "answer": "아마인 (아마)",
    "explanation": "Lini Semen — 아마과\n\n보기 풀이\n• 의이인 (율무) → Coicis Semen — 벼과\n• 행인 (살구나무) → Armeniacae Semen — 장미과\n• 도인 (복숭아나무) → Persicae Semen — 장미과\n• 스트로판투스 → Strophanthi Semen — 협죽도과\n• 아마인 (아마) ✔ → Lini Semen — 아마과\n\n핵심: Lini Semen = 아마인 (아마, 아마과)",
-   "id": 17
+   "id": 6
   },
   {
    "question": "[25-2 31번 · 의이인] Persicae Semen의 생약명(기원식물)은?",
@@ -231,7 +88,7 @@
    ],
    "answer": "도인 (복숭아나무)",
    "explanation": "Persicae Semen — 장미과\n\n보기 풀이\n• 의이인 (율무) → Coicis Semen — 벼과\n• 행인 (살구나무) → Armeniacae Semen — 장미과\n• 도인 (복숭아나무) ✔ → Persicae Semen — 장미과\n• 스트로판투스 → Strophanthi Semen — 협죽도과\n• 아마인 (아마) → Lini Semen — 아마과\n\n핵심: Persicae Semen = 도인 (복숭아나무, 장미과)",
-   "id": 18
+   "id": 7
   },
   {
    "question": "[25-2 31번 · 의이인] Armeniacae Semen의 생약명(기원식물)은?",
@@ -244,7 +101,7 @@
    ],
    "answer": "행인 (살구나무)",
    "explanation": "Armeniacae Semen — 장미과\n\n보기 풀이\n• 의이인 (율무) → Coicis Semen — 벼과\n• 행인 (살구나무) ✔ → Armeniacae Semen — 장미과\n• 도인 (복숭아나무) → Persicae Semen — 장미과\n• 스트로판투스 → Strophanthi Semen — 협죽도과\n• 아마인 (아마) → Lini Semen — 아마과\n\n핵심: Armeniacae Semen = 행인 (살구나무, 장미과)",
-   "id": 19
+   "id": 8
   },
   {
    "question": "[25-2 31번 · 과명] 아마인의 과명으로 옳은 것은?",
@@ -257,6 +114,149 @@
    ],
    "answer": "Linaceae",
    "explanation": "아마과 — 아마인\n\n보기 풀이\n• Gramineae → 벼과 — 노근·모근·의이인\n• Rosaceae → 장미과 — 지유·행인·고편도·도인·욱리인\n• Linaceae ✔ → 아마과 — 아마인\n• Nymphaeaceae → 수련과 — 천골·연자육\n• Palmae → 야자과 — 빈랑자\n\n핵심: 아마인 = 아마과 Linaceae",
+   "id": 9
+  },
+  {
+   "question": "[25-2 31번 · 과명] 스트로판투스의 과명으로 옳은 것은?",
+   "choices": [
+    "Gramineae",
+    "Linaceae",
+    "Euphorbiaceae",
+    "Apocynaceae",
+    "Liliaceae"
+   ],
+   "answer": "Apocynaceae",
+   "explanation": "협죽도과 — 인도사목·스트로판투스\n\n보기 풀이\n• Gramineae → 벼과 — 노근·모근·의이인\n• Linaceae → 아마과 — 아마인\n• Euphorbiaceae → 대극과 — 대극·파두\n• Apocynaceae ✔ → 협죽도과 — 인도사목·스트로판투스\n• Liliaceae → 백합과 — 대산·총백·맥문동·백합·여로·절패모\n\n핵심: 스트로판투스 = 협죽도과 Apocynaceae",
+   "id": 10
+  },
+  {
+   "question": "[25-2 31번 · 반대 방향] ouabain(강심배당체)을 가진 생약은?",
+   "choices": [
+    "스트로판투스",
+    "행인",
+    "의이인",
+    "아마인",
+    "카라발두"
+   ],
+   "answer": "스트로판투스",
+   "explanation": "협죽도과\n\n보기 풀이\n• 스트로판투스 ✔ → 협죽도과\n• 행인 → 장미과\n• 의이인 → 벼과\n• 아마인 → 아마과\n• 카라발두 → 콩과\n\n핵심: 스트로판투스(협죽도과) = ouabain(강심)",
+   "id": 11
+  },
+  {
+   "question": "[25-2 32번 · 현호색] sinomenine(phenanthrene)을 가진 생약은?",
+   "choices": [
+    "현호색",
+    "황련",
+    "칼룸바",
+    "방기",
+    "부자"
+   ],
+   "answer": "방기",
+   "explanation": "방기과 — 관절 소염진통\n\n보기 풀이\n• 현호색 → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 → 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• 방기 ✔ → 방기과 — 관절 소염진통\n• 부자 → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
+   "id": 12
+  },
+  {
+   "question": "[25-2 32번 · 현호색] corydaline·protopine을 가진 생약은?",
+   "choices": [
+    "현호색",
+    "황련",
+    "칼룸바",
+    "방기",
+    "부자"
+   ],
+   "answer": "현호색",
+   "explanation": "양귀비과 — 진통(월경통)\n\n보기 풀이\n• 현호색 ✔ → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 → 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• 방기 → 방기과 — 관절 소염진통\n• 부자 → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
+   "id": 13
+  },
+  {
+   "question": "[25-2 32번 · 현호색] columbin·columbamine(고미건위)을 가진 생약은?",
+   "choices": [
+    "현호색",
+    "황련",
+    "칼룸바",
+    "방기",
+    "부자"
+   ],
+   "answer": "칼룸바",
+   "explanation": "방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n\n보기 풀이\n• 현호색 → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 ✔ → 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• 방기 → 방기과 — 관절 소염진통\n• 부자 → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
+   "id": 14
+  },
+  {
+   "question": "[25-2 32번 · 현호색] aconitine·higenamine을 가진 생약은?",
+   "choices": [
+    "현호색",
+    "황련",
+    "칼룸바",
+    "방기",
+    "부자"
+   ],
+   "answer": "부자",
+   "explanation": "미나리아재비과\n\n보기 풀이\n• 현호색 → 양귀비과 — 진통(월경통)\n• 황련 → 미나리아재비과 — 지사\n• 칼룸바 → 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• 방기 → 방기과 — 관절 소염진통\n• 부자 ✔ → 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
+   "id": 15
+  },
+  {
+   "question": "[25-2 32번 · 현호색] 다음 중 현호색에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "corydaline·protopine",
+    "berberine·coptisine",
+    "columbin·columbamine(고미건위)",
+    "sinomenine(phenanthrene)",
+    "aconitine·higenamine"
+   ],
+   "answer": "corydaline·protopine",
+   "explanation": "현호색 — 양귀비과 — 진통(월경통)\n\n보기 풀이\n• corydaline·protopine ✔ → 현호색 — 양귀비과 — 진통(월경통)\n• berberine·coptisine → 황련 — 미나리아재비과 — 지사\n• columbin·columbamine(고미건위) → 칼룸바 — 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• sinomenine(phenanthrene) → 방기 — 방기과 — 관절 소염진통\n• aconitine·higenamine → 부자 — 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
+   "id": 16
+  },
+  {
+   "question": "[25-2 32번 · 현호색] 다음 중 방기에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "corydaline·protopine",
+    "berberine·coptisine",
+    "columbin·columbamine(고미건위)",
+    "sinomenine(phenanthrene)",
+    "aconitine·higenamine"
+   ],
+   "answer": "sinomenine(phenanthrene)",
+   "explanation": "방기 — 방기과 — 관절 소염진통\n\n보기 풀이\n• corydaline·protopine → 현호색 — 양귀비과 — 진통(월경통)\n• berberine·coptisine → 황련 — 미나리아재비과 — 지사\n• columbin·columbamine(고미건위) → 칼룸바 — 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• sinomenine(phenanthrene) ✔ → 방기 — 방기과 — 관절 소염진통\n• aconitine·higenamine → 부자 — 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
+   "id": 17
+  },
+  {
+   "question": "[25-2 32번 · 현호색] 다음 중 칼룸바에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "corydaline·protopine",
+    "berberine·coptisine",
+    "columbin·columbamine(고미건위)",
+    "sinomenine(phenanthrene)",
+    "aconitine·higenamine"
+   ],
+   "answer": "columbin·columbamine(고미건위)",
+   "explanation": "칼룸바 — 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n\n보기 풀이\n• corydaline·protopine → 현호색 — 양귀비과 — 진통(월경통)\n• berberine·coptisine → 황련 — 미나리아재비과 — 지사\n• columbin·columbamine(고미건위) ✔ → 칼룸바 — 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• sinomenine(phenanthrene) → 방기 — 방기과 — 관절 소염진통\n• aconitine·higenamine → 부자 — 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
+   "id": 18
+  },
+  {
+   "question": "[25-2 32번 · 현호색] 다음 중 황련에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "corydaline·protopine",
+    "berberine·coptisine",
+    "columbin·columbamine(고미건위)",
+    "sinomenine(phenanthrene)",
+    "aconitine·higenamine"
+   ],
+   "answer": "berberine·coptisine",
+   "explanation": "황련 — 미나리아재비과 — 지사\n\n보기 풀이\n• corydaline·protopine → 현호색 — 양귀비과 — 진통(월경통)\n• berberine·coptisine ✔ → 황련 — 미나리아재비과 — 지사\n• columbin·columbamine(고미건위) → 칼룸바 — 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• sinomenine(phenanthrene) → 방기 — 방기과 — 관절 소염진통\n• aconitine·higenamine → 부자 — 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
+   "id": 19
+  },
+  {
+   "question": "[25-2 32번 · 현호색] 다음 중 부자에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "corydaline·protopine",
+    "berberine·coptisine",
+    "columbin·columbamine(고미건위)",
+    "sinomenine(phenanthrene)",
+    "aconitine·higenamine"
+   ],
+   "answer": "aconitine·higenamine",
+   "explanation": "부자 — 미나리아재비과\n\n보기 풀이\n• corydaline·protopine → 현호색 — 양귀비과 — 진통(월경통)\n• berberine·coptisine → 황련 — 미나리아재비과 — 지사\n• columbin·columbamine(고미건위) → 칼룸바 — 방기과 — columbin은 칼룸바에만(palmatine은 황련에도 있음)\n• sinomenine(phenanthrene) → 방기 — 방기과 — 관절 소염진통\n• aconitine·higenamine ✔ → 부자 — 미나리아재비과\n\n핵심: 현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 columbin(고미건위)",
    "id": 20
   }
  ]
