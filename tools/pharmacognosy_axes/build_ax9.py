@@ -1788,6 +1788,172 @@ _q("anemonin", T, "강한 심장독 anemonin을 가진 미나리아재비과 생
 latin_names(T, ["백두옹", "세신", "괄루근", "황련", "자근"])
 
 # ════════════════════════════════════════════════════════════
+# ════════════════════════════════════════════════════════════
+# 2023-2 기말 (2026-12-20). 2025-2·2024-1과 겹치는 문항은 묶음을 만들지 않음 — 목록은 docs/PASTEXAM_VARIANTS.md 8-2.
+Y = "23-2"
+group(Y, "4·5", "산약·전호 기원식물")
+T = "4·5번 · 기원식물"
+_q("sanyak-pl", T, "산약(Dioscoreae Rhizoma)의 기원식물 2개로 옳은 것은?", [
+    ("Dioscorea batatas · D. japonica", True, "마 · 참마"), ("Dioscorea tokoro · D. nipponica", False, "도코로마 · 부채마 — 산약 아님 ⓘ"),
+    ("Dioscorea batatas · D. nipponica", False, "D. nipponica(부채마)는 diosgenin 원료 ⓘ"),
+    ("Dioscorea japonica · D. tokoro", False, "D. tokoro(도코로마)는 산약 아님 ⓘ"),
+    ("Dioscorea nipponica · D. tokoro", False, "둘 다 산약 아님"),
+], "산약 = Dioscorea batatas(마)·D. japonica(참마)")
+_q("jeonho-pl", T, "전호(Peucedani Radix)의 기원식물 2개로 옳은 것은?", [
+    ("Angelica decursiva · Peucedanum praeruptorum", True, "바디나물 · 백화전호"),
+    ("Angelica acutiloba · Angelica decursiva", False, "A. acutiloba = 일당귀"),
+    ("Angelica gigas · Peucedanum praeruptorum", False, "A. gigas = 참당귀"),
+    ("Angelica dahurica · Angelica decursiva", False, "A. dahurica = 백지"),
+    ("Ostericum koreanum · Peucedanum praeruptorum", False, "O. koreanum = 강활"),
+], "전호 = Angelica decursiva(바디나물)·Peucedanum praeruptorum(백화전호)")
+fixed(T, [
+    ("전호", "Peucedanum praeruptorum", "산형과(백화전호)"), ("일당귀", "Angelica acutiloba", "산형과"),
+    ("강활", "Ostericum koreanum", "산형과"), ("백지", "Angelica dahurica", "산형과(구릿대)"), ("당귀", "Angelica gigas", "산형과(참당귀)"),
+], "기원식물이 {}인 생약은?", lambda a, t: "전호 A. decursiva·P. praeruptorum / 일당귀 A. acutiloba / 강활 Ostericum / 백지 A. dahurica / 당귀 A. gigas",
+   lambda t: f"plant:{t}")
+
+group(Y, 10, "덩이뿌리 vs 뿌리줄기")
+T = "10번 · 약용부위"
+_q("ulgeum-part", T, "Curcuma longa에서 덩이뿌리(괴근)를 약용 부위로 쓰는 생약은?", [
+    ("울금", True, "덩이뿌리"), ("강황", False, "같은 C. longa의 뿌리줄기"), ("아출", False, "봉아출 뿌리줄기"),
+    ("생강", False, "뿌리줄기"), ("건강", False, "말린 뿌리줄기"),
+], "울금 = 덩이뿌리 / 강황·아출·생강 = 뿌리줄기")
+
+group(Y, 12, "삼릉 금기")
+T = "12번 · 삼릉"
+_q("samreung-contra", T, "임부와 월경량이 많은 가임기 여성에게 금기인 생약은?", [
+    ("삼릉", True, "통경·구어혈 → 출혈↑"), ("갈근", False, "장기 복용해도 비교적 안전"),
+    ("천화분", False, "괄루근 가루 — 임부 금기(trichosanthin)지만 월경량과는 무관"), ("울금", False, "임부 주의 — 금기까지는 아님"),
+    ("백출", False, "안태 — 오히려 임신 유지"),
+], "삼릉 = 통경·구어혈 → 임부·월경과다 금기 / 백출 = 안태")
+
+group(Y, 16, "삼칠 성분")
+T = "16번 · 삼칠"
+fixed(T, [
+    ("notoginsenoside", "삼칠의 활혈(혈전용해) dammarane saponin", "t-PA↑ → 혈전용해"),
+    ("dencichine", "삼칠의 지혈 아미노산 ⓘ", "dammarane 아님"),
+    ("cimifugin", "방풍·승마의 chromone", "chromone"),
+    ("onjisaponin", "원지의 거담 saponin", "oleanane 계열"),
+], "{}은?", lambda a, t: "삼칠: 활혈 notoginsenoside(dammarane) / 지혈 dencichine", lambda t: f"r16:{t[:10]}")
+_q("dammarane", T, "삼칠 notoginsenoside·인삼 ginsenoside의 aglycone 골격은?", [
+    ("dammarane", True, "4환 triterpene — 인삼·삼칠(두릅나무과)"), ("oleanane", False, "감초 glycyrrhetinic acid·원지"),
+    ("spirostane", False, "산약 diosgenin(steroid)"), ("abietane", False, "단삼 tanshinone(diterpene)"), ("cycloartane", False, "승마"),
+], "두릅나무과 인삼·삼칠 = dammarane saponin")
+
+group(Y, 17, "강황 효능")
+T = "17번 · 강황"
+not_rev(T, "강황 curcumin의 작용", ["항혈소판", "간세포 보호", "이담", "소염"], ["사하", "최토", "강심", "진해", "발한"],
+        "curcumin = 이담·간보호·항염증(COX-2)·항혈소판",
+        why={"항혈소판": "curcumin — 혈소판 응집 억제 ⓘ", "간세포 보호": "curcumin", "이담": "담즙 분비 촉진", "소염": "NF-κB·COX-2 억제",
+             "사하": "대황", "최토": "토근", "강심": "부자", "진해": "백부근", "발한": "생강"})
+
+group(Y, 23, "백출 정유")
+T = "23번 · 백출"
+_q("atractylon", T, "백출의 방향성 건위 정유 성분으로 교재에 나온 것은?", [
+    ("atractylon", True, "백출 정유(창출에도 있음) — 방향성 건위"), ("gentiopicroside", False, "용담 — 고미건위"),
+    ("6-shogaol", False, "건강 — 매운맛"), ("costunolide", False, "목향 sesquiterpene lactone"), ("curcumin", False, "강황 색소"),
+], "백출 = atractylon(방향성 건위)·안태 / 창출 = β-eudesmol·hinesol")
+
+group(Y, "27·40", "하수오·지황 성분")
+T = "27·40번 · 성분"
+not_rev(T, "하수오의 성분", ["physcion", "lecithin", "emodin", "THSG(stilbene 배당체)"], ["emetine", "astragaloside", "catalpol", "berberine", "aconitine"],
+        "하수오 = anthraquinone(physcion·emodin) + lecithin 3.7% + THSG(지표)",
+        why={"physcion": "anthraquinone", "lecithin": "3.7% — 신경 강장", "emodin": "anthraquinone", "THSG(stilbene 배당체)": "지표성분",
+             "emetine": "토근", "astragaloside": "황기", "catalpol": "지황", "berberine": "황련", "aconitine": "부자"})
+_q("lecithin", T, "lecithin을 3.7%가량 가져 신경 강장에 쓰는 마디풀과 생약은?", [
+    ("하수오", True, "Polygonum multiflorum"), ("대황", False, "마디풀과지만 sennoside(사하)"), ("황기", False, "콩과"),
+    ("지황", False, "현삼과"), ("인삼", False, "두릅나무과"),
+], "하수오 = physcion·emodin + lecithin")
+_q("manninotriose", T, "생지황을 쪄서 숙지황을 만들 때 stachyose가 분해되어 생기는 당은?", [
+    ("manninotriose", True, "stachyose → manninotriose(숙지황에 많음)"), ("sucrose", False, "이당 — 가공 산물 아님"),
+    ("5-HMF", False, "당이 열분해된 furan 화합물(지표) — 당 아님"), ("catalpol", False, "iridoid — 가공하면 줄어듦"),
+    ("rehmannioside", False, "iridoid 배당체"),
+], "생지황 stachyose ↓ → 숙지황 manninotriose·5-HMF ↑")
+
+group(Y, "28·52", "알칼로이드 계열")
+T = "28·52번 · 알칼로이드"
+fixed(T, [
+    ("quinolizidine", "matrine(고삼)", "lysine 유래"), ("piperidine", "lobeline ⓘ", "로벨리아"), ("pyrrolidine", "hygrine ⓘ", "코카"),
+    ("imidazole", "pilocarpine ⓘ", "야보란디"), ("tropane", "scopolamine(스코폴리아근)", "ornithine 유래"),
+], "{}의 알칼로이드 계열은?", lambda a, t: "matrine quinolizidine / lobeline piperidine / hygrine pyrrolidine / pilocarpine imidazole / scopolamine tropane",
+   lambda t: f"alk:{t[:10]}")
+
+group(Y, 31, "용담 약리")
+T = "31번 · 용담"
+not_rev(T, "용담의 약리작용", ["고미건위", "해열", "항염증"], ["항부정맥", "사하", "강심", "지혈", "최토"],
+        "용담 gentiopicroside = 고미건위·해열·항염증 / 항부정맥 = 고삼",
+        why={"고미건위": "gentiopicroside 쓴맛", "해열": "맞음", "항염증": "gentiopicroside", "항부정맥": "고삼 matrine",
+             "사하": "대황", "강심": "부자", "지혈": "지유", "최토": "토근"})
+
+group(Y, 38, "tanshinone 골격")
+T = "38번 · 단삼"
+_q("tanshin-cls", T, "단삼 tanshinone의 terpene 계열은?", [
+    ("diterpene", True, "C20 abietane — diterpene quinone"), ("monoterpene", False, "작약 paeoniflorin"),
+    ("sesquiterpene", False, "향부자 cyperene·목향 costunolide"), ("triterpene", False, "saikosaponin·glycyrrhizin"),
+    ("coumarin", False, "참당귀 decursin — terpene 아님"),
+], "단삼 tanshinone = abietane diterpene quinone")
+
+group(Y, 39, "백두옹 성분")
+T = "39번 · 백두옹"
+fixed(T, [
+    ("deoxypodophyllotoxin", "백두옹의 항암·혈관신생 억제 lignan", "세포독성"),
+    ("anemonin", "백두옹의 강한 심장독", "대량 → 심장 정지"),
+    ("ranunculin", "anemonin의 전구 배당체", "→ protoanemonin → anemonin"),
+    ("pulsatillic acid", "백두옹의 triterpene", "triterpene"),
+], "{}은?", lambda a, t: "백두옹: deoxypodophyllotoxin(항암) / anemonin(심장독) ← ranunculin", lambda t: f"r39:{t[:10]}")
+
+group(Y, 41, "현삼 뇌신경 보호")
+T = "41번 · 현삼"
+_q("buergeriside", T, "현삼에 있으며 뇌신경 보호·기억력 개선 작용이 있는 phenylpropanoid는?", [
+    ("buergeriside A₁", True, "현삼"), ("lecithin", False, "하수오"), ("aescin", False, "마로니에 saponin ⓘ"),
+    ("silymarin", False, "밀크시슬 간보호 ⓘ"), ("icariin", False, "음양곽 ⓘ"),
+], "현삼 = buergeriside·harpagoside·p-methoxycinnamic acid → 뇌신경 보호")
+
+group(Y, "42·50", "기원식물 학명")
+T = "42·50번 · 기원식물"
+fixed(T, [
+    ("승마", "Cimicifuga heracleifolia", "미나리아재비과(눈빛승마)"), ("용담", "Gentiana scabra", "용담과"),
+    ("히요스엽", "Hyoscyamus niger", "가지과(사리풀) ⓘ"), ("자근", "Lithospermum erythrorhizon", "지치과(지치)"),
+    ("지유", "Sanguisorba officinalis", "장미과(오이풀)"),
+], "기원식물이 {}인 생약은?", lambda a, t: "승마 Cimicifuga / 용담 Gentiana scabra / 히요스 Hyoscyamus / 자근 Lithospermum / 지유 Sanguisorba",
+   lambda t: f"plant:{t}")
+fixed(T, [
+    ("속단", "Dipsacus asperoides", "산토끼꽃과(천속단)"), ("진교", "Gentiana macrophylla", "용담과"),
+    ("오약", "Lindera strychnifolia", "녹나무과"), ("노근", "Phragmites communis", "벼과(갈대)"),
+    ("한속단", "Phlomis umbrosa", "꿀풀과 — 이름만 속단"),
+], "기원식물이 {}인 생약은?", lambda a, t: "속단 Dipsacus / 한속단 Phlomis / 진교 Gentiana macrophylla / 오약 Lindera / 노근 Phragmites",
+   lambda t: f"plant:{t}")
+
+group(Y, 55, "인삼 PPT vs PPD")
+T = "55번 · 인삼"
+_q("ppt", T, "인삼 ginsenoside 중 protopanaxatriol(PPT)계 대표 성분은?", [
+    ("ginsenoside Rg₁", True, "PPT계 — 중추 흥분·피로 회복"), ("ginsenoside Rb₁", False, "PPD계 — 중추 억제"),
+    ("ginsenoside Rc", False, "PPD계"), ("ginsenoside Ro", False, "oleanane계 ⓘ"), ("notoginsenoside R₁", False, "삼칠"),
+], "PPT(Rg₁·Re) = 중추 흥분·피로 회복, 당은 C6·C20 / PPD(Rb₁·Rc) = 중추 억제, 당은 C3·C20")
+_q("ppt-cns", T, "PPT계(Rg군)와 PPD계(Rb군)의 중추 작용으로 옳은 것은?", [
+    ("Rg군 흥분 · Rb군 억제", True, "PPT 흥분 / PPD 억제"), ("Rg군 억제 · Rb군 흥분", False, "반대"),
+    ("둘 다 억제", False, "Rg군은 흥분"), ("둘 다 흥분", False, "Rb군은 억제"), ("둘 다 중추 작용 없음", False, "있음"),
+], "PPT(Rg₁·Re) = 중추 흥분·피로 회복, 당은 C6·C20 / PPD(Rb₁·Rc) = 중추 억제, 당은 C3·C20")
+_q("ppt-sugar", T, "PPT계 ginsenoside에서 당이 붙는 위치는?", [
+    ("C6·C20", True, "PPT — C6-OH가 있음"), ("C3·C20", False, "PPD계"), ("C3만", False, "oleanane계 등 ⓘ"),
+    ("C12만", False, "해당 없음"), ("C3·C6·C20 모두", False, "해당 없음"),
+], "PPT(Rg₁·Re) = 중추 흥분·피로 회복, 당은 C6·C20 / PPD(Rb₁·Rc) = 중추 억제, 당은 C3·C20")
+
+group(Y, "실습", "정색반응·DPPH")
+T = "실습 · 정색반응"
+fixed(T, [
+    ("Baudouin 반응", "참기름 lignan(sesamolin) + 염산·sucrose → 붉은색", "lignan"),
+    ("Dragendorff 시약", "alkaloid(방기·황백·현호색·고삼) → 등황색 침전", "alkaloid"),
+    ("Shinoda 반응(Mg + 염산)", "flavonoid(황금) → 적색", "flavonoid"),
+    ("거품 시험", "saponin(물과 세게 흔들어 확인)", "saponin — 오래 남는 거품"),
+], "{}을 확인하는 반응은?", lambda a, t: "Baudouin = 참기름 lignan / Dragendorff = alkaloid / Shinoda = flavonoid / 거품 = saponin / Bornträger = anthraquinone",
+   lambda t: f"lab:{t[:10]}")
+_q("dpph", T, "DPPH assay에서 보라색 DPPH radical이 항산화 물질과 반응하면?", [
+    ("옅은 노란색으로 변하고 517 nm 흡광도가 줄어든다", True, "radical 소거 → 탈색"),
+    ("빨간색으로 변하고 517 nm 흡광도가 늘어난다", False, "반대"), ("파란색으로 변하고 595 nm에서 잰다", False, "Bradford(단백질 정량)"),
+    ("무색으로 변하고 260 nm에서 잰다", False, "핵산 정량"), ("색 변화 없이 거품이 생긴다", False, "saponin 거품 시험"),
+], "DPPH(보라) + 항산화 물질 → 옅은 노란색, 517 nm 흡광도 ↓")
+
 # 답 단어 노출 (2026-12-20 사용자: "timosaponin의 계열 → Saponin"처럼 답 단어가 지문에 있으면 안 됨).
 # 답의 단어(영문 4자+, 한글 2자+)가 지문에 들어 있고 어느 오답에도 없으면 경고 → 지문을 고친다.
 LEAK_STOP = {"생약", "성분", "계열", "작용", "배당체", "glycoside", "alkaloid", "이상", "없음", "같은", "모두", "으로"}

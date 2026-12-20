@@ -1,0 +1,107 @@
+{
+ "deckId": "pharmacognosy-exv-exv-23-2-04",
+ "subject": "생약학 족보 개념화",
+ "title": "2023-2 기말 개념화 04 · 55~실습번 (8문항)",
+ "questions": [
+  {
+   "question": "[23-2 55번 · 인삼] 인삼 ginsenoside 중 protopanaxatriol(PPT)계 대표 성분은?",
+   "choices": [
+    "ginsenoside Rg₁",
+    "ginsenoside Rb₁",
+    "ginsenoside Rc",
+    "ginsenoside Ro",
+    "notoginsenoside R₁"
+   ],
+   "answer": "ginsenoside Rg₁",
+   "explanation": "PPT계 — 중추 흥분·피로 회복\n\n보기 풀이\n• ginsenoside Rg₁ ✔ → PPT계 — 중추 흥분·피로 회복\n• ginsenoside Rb₁ → PPD계 — 중추 억제\n• ginsenoside Rc → PPD계\n• ginsenoside Ro → oleanane계 ⓘ\n• notoginsenoside R₁ → 삼칠\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: PPT(Rg₁·Re) = 중추 흥분·피로 회복, 당은 C6·C20 / PPD(Rb₁·Rc) = 중추 억제, 당은 C3·C20",
+   "id": 1
+  },
+  {
+   "question": "[23-2 55번 · 인삼] PPT계(Rg군)와 PPD계(Rb군)의 중추 작용으로 옳은 것은?",
+   "choices": [
+    "Rg군 흥분 · Rb군 억제",
+    "Rg군 억제 · Rb군 흥분",
+    "둘 다 억제",
+    "둘 다 흥분",
+    "둘 다 중추 작용 없음"
+   ],
+   "answer": "Rg군 흥분 · Rb군 억제",
+   "explanation": "PPT 흥분 / PPD 억제\n\n보기 풀이\n• Rg군 흥분 · Rb군 억제 ✔ → PPT 흥분 / PPD 억제\n• Rg군 억제 · Rb군 흥분 → 반대\n• 둘 다 억제 → Rg군은 흥분\n• 둘 다 흥분 → Rb군은 억제\n• 둘 다 중추 작용 없음 → 있음\n\n핵심: PPT(Rg₁·Re) = 중추 흥분·피로 회복, 당은 C6·C20 / PPD(Rb₁·Rc) = 중추 억제, 당은 C3·C20",
+   "id": 2
+  },
+  {
+   "question": "[23-2 55번 · 인삼] PPT계 ginsenoside에서 당이 붙는 위치는?",
+   "choices": [
+    "C6·C20",
+    "C3·C20",
+    "C3만",
+    "C12만",
+    "C3·C6·C20 모두"
+   ],
+   "answer": "C6·C20",
+   "explanation": "PPT — C6-OH가 있음\n\n보기 풀이\n• C6·C20 ✔ → PPT — C6-OH가 있음\n• C3·C20 → PPD계\n• C3만 → oleanane계 등 ⓘ\n• C12만 → 해당 없음\n• C3·C6·C20 모두 → 해당 없음\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: PPT(Rg₁·Re) = 중추 흥분·피로 회복, 당은 C6·C20 / PPD(Rb₁·Rc) = 중추 억제, 당은 C3·C20",
+   "id": 3
+  },
+  {
+   "question": "[23-2 실습 · 정색반응] alkaloid(방기·황백·현호색·고삼) → 등황색 침전을 확인하는 반응은?",
+   "choices": [
+    "Baudouin 반응",
+    "Dragendorff 시약",
+    "Shinoda 반응(Mg + 염산)",
+    "거품 시험"
+   ],
+   "answer": "Dragendorff 시약",
+   "explanation": "alkaloid\n\n보기 풀이\n• Baudouin 반응 → lignan\n• Dragendorff 시약 ✔ → alkaloid\n• Shinoda 반응(Mg + 염산) → flavonoid\n• 거품 시험 → saponin — 오래 남는 거품\n\n핵심: Baudouin = 참기름 lignan / Dragendorff = alkaloid / Shinoda = flavonoid / 거품 = saponin / Bornträger = anthraquinone",
+   "id": 4
+  },
+  {
+   "question": "[23-2 실습 · 정색반응] saponin(물과 세게 흔들어 확인)을 확인하는 반응은?",
+   "choices": [
+    "Baudouin 반응",
+    "Dragendorff 시약",
+    "Shinoda 반응(Mg + 염산)",
+    "거품 시험"
+   ],
+   "answer": "거품 시험",
+   "explanation": "saponin — 오래 남는 거품\n\n보기 풀이\n• Baudouin 반응 → lignan\n• Dragendorff 시약 → alkaloid\n• Shinoda 반응(Mg + 염산) → flavonoid\n• 거품 시험 ✔ → saponin — 오래 남는 거품\n\n핵심: Baudouin = 참기름 lignan / Dragendorff = alkaloid / Shinoda = flavonoid / 거품 = saponin / Bornträger = anthraquinone",
+   "id": 5
+  },
+  {
+   "question": "[23-2 실습 · 정색반응] 참기름 lignan(sesamolin) + 염산·sucrose → 붉은색을 확인하는 반응은?",
+   "choices": [
+    "Baudouin 반응",
+    "Dragendorff 시약",
+    "Shinoda 반응(Mg + 염산)",
+    "거품 시험"
+   ],
+   "answer": "Baudouin 반응",
+   "explanation": "lignan\n\n보기 풀이\n• Baudouin 반응 ✔ → lignan\n• Dragendorff 시약 → alkaloid\n• Shinoda 반응(Mg + 염산) → flavonoid\n• 거품 시험 → saponin — 오래 남는 거품\n\n핵심: Baudouin = 참기름 lignan / Dragendorff = alkaloid / Shinoda = flavonoid / 거품 = saponin / Bornträger = anthraquinone",
+   "id": 6
+  },
+  {
+   "question": "[23-2 실습 · 정색반응] flavonoid(황금) → 적색을 확인하는 반응은?",
+   "choices": [
+    "Baudouin 반응",
+    "Dragendorff 시약",
+    "Shinoda 반응(Mg + 염산)",
+    "거품 시험"
+   ],
+   "answer": "Shinoda 반응(Mg + 염산)",
+   "explanation": "flavonoid\n\n보기 풀이\n• Baudouin 반응 → lignan\n• Dragendorff 시약 → alkaloid\n• Shinoda 반응(Mg + 염산) ✔ → flavonoid\n• 거품 시험 → saponin — 오래 남는 거품\n\n핵심: Baudouin = 참기름 lignan / Dragendorff = alkaloid / Shinoda = flavonoid / 거품 = saponin / Bornträger = anthraquinone",
+   "id": 7
+  },
+  {
+   "question": "[23-2 실습 · 정색반응] DPPH assay에서 보라색 DPPH radical이 항산화 물질과 반응하면?",
+   "choices": [
+    "옅은 노란색으로 변하고 517 nm 흡광도가 줄어든다",
+    "빨간색으로 변하고 517 nm 흡광도가 늘어난다",
+    "파란색으로 변하고 595 nm에서 잰다",
+    "무색으로 변하고 260 nm에서 잰다",
+    "색 변화 없이 거품이 생긴다"
+   ],
+   "answer": "옅은 노란색으로 변하고 517 nm 흡광도가 줄어든다",
+   "explanation": "radical 소거 → 탈색\n\n보기 풀이\n• 옅은 노란색으로 변하고 517 nm 흡광도가 줄어든다 ✔ → radical 소거 → 탈색\n• 빨간색으로 변하고 517 nm 흡광도가 늘어난다 → 반대\n• 파란색으로 변하고 595 nm에서 잰다 → Bradford(단백질 정량)\n• 무색으로 변하고 260 nm에서 잰다 → 핵산 정량\n• 색 변화 없이 거품이 생긴다 → saponin 거품 시험\n\n핵심: DPPH(보라) + 항산화 물질 → 옅은 노란색, 517 nm 흡광도 ↓",
+   "id": 8
+  }
+ ]
+}
