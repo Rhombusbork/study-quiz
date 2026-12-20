@@ -829,3 +829,7 @@ SMILES로 표현할 수 없는 전자 이동(굽은) 화살표, 반응 메커니
 - `build_ax9.py`(족보 개념화): `vary()` 추가 — 과명·과 생약·"~인 것은?" 변형에서 같은 비교 대상 앞 묶음과 최대 2개만 겹치게. 오답 전용 rng2라 문항 순서·정답 위치는 그대로. 똑같은 오답 묶음 72 → 17(남은 것은 공통 보기형).
 - `tools/pharmacognosy_axes/vary_wrongs.py`(새): ⑥ 계열·성분→계열·확인시험 100문항, ② 이름 유래 9문항의 반복 오답 묶음을 build_ax6가 거른 후보에서 다시 고름(센 함정 2개는 남김). build_ax6의 클라우드 경로(SQ)를 로컬로 바꿔 실행. 이어서 `mark_otherfam.py`.
 - 확인: 정답과 겹치는 계열(protoberberine↔isoquinoline 등)이 오답으로 들어간 경우 0.
+
+## 2026-12-21 · selfcheck 힌트 여닫기 (유기반응메커니즘 유형 덱)
+- `js/renderers/selfcheck.js`: 선택 필드 `hint`(+`hintLabel`)를 [💡] 버튼·H 키로 여닫음. short.js의 hint와 같은 스타일(`hint-btn`, `hint-text`).
+- `decks/orgmech-types/`: 문제 그림은 생성물을 가리고(출발물 → 시약 → *), 힌트를 열면 생성물까지 보이는 그림. 생성기 `~/study/system/tools/orgmech_explain.py build_type_decks()`.

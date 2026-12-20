@@ -14,6 +14,25 @@ export function render(question, container, onAnswer) {
   renderRichText(qText, question.question);
   container.appendChild(qText);
 
+  // hint(선택): [💡 힌트]로 여닫는다. 메커니즘 덱에서는 가려 둔 생성물 (2026-12-21). 키보드 H.
+  let toggleHint = null;
+  if (question.hint) {
+    const hintBtn = document.createElement("button");
+    hintBtn.type = "button";
+    hintBtn.className = "hint-btn";
+    hintBtn.textContent = question.hintLabel || "💡 힌트 (H: 여닫기)";
+    const hintBox = document.createElement("div");
+    hintBox.className = "hint-text";
+    hintBox.hidden = true;
+    renderRichText(hintBox, question.hint);
+    toggleHint = () => {
+      hintBox.hidden = !hintBox.hidden;
+      hintBtn.blur();
+    };
+    hintBtn.addEventListener("click", toggleHint);
+    container.append(hintBtn, hintBox);
+  }
+
   const revealBtn = document.createElement("button");
   revealBtn.type = "button";
   revealBtn.className = "selfcheck-reveal";
@@ -88,7 +107,10 @@ export function render(question, container, onAnswer) {
       document.removeEventListener("keydown", onKey);
       return;
     }
-    if (!revealed && (e.key === " " || e.key === "Enter")) {
+    if (toggleHint && e.code === "KeyH" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      toggleHint();
+    } else if (!revealed && (e.key === " " || e.key === "Enter")) {
       e.preventDefault();
       reveal();
     } else if (revealed && !decided && e.key === "Enter") {
