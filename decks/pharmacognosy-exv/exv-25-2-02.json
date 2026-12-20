@@ -5,45 +5,6 @@
  "fixedOrder": true,
  "questions": [
   {
-   "question": "[25-2 3~5번 · 지표성분] 숙지황의 지표성분은?",
-   "choices": [
-    "paeoniflorin",
-    "mangiferin",
-    "hyoscyamine + scopolamine",
-    "emetine + cephaeline",
-    "5-HMF"
-   ],
-   "answer": "5-HMF",
-   "explanation": "숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n보기 풀이\n• paeoniflorin → 작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n• mangiferin → 지모 — mangiferin 0.7% 이상(xanthone C-배당체)\n• hyoscyamine + scopolamine → 스코폴리아근 — 총 알칼로이드 0.3% 이상(tropane)\n• emetine + cephaeline → 토근 — 2.0% 이상(isoquinoline)\n• 5-HMF ✔ → 숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n핵심: 작약 paeoniflorin 2.3 / 지모 mangiferin 0.7 / 스코폴리아근 tropane 0.3 / 토근 emetine 2.0 / 숙지황 5-HMF 0.1",
-   "id": 1
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] 작약의 지표성분은?",
-   "choices": [
-    "paeoniflorin",
-    "mangiferin",
-    "hyoscyamine + scopolamine",
-    "emetine + cephaeline",
-    "5-HMF"
-   ],
-   "answer": "paeoniflorin",
-   "explanation": "작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n\n보기 풀이\n• paeoniflorin ✔ → 작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n• mangiferin → 지모 — mangiferin 0.7% 이상(xanthone C-배당체)\n• hyoscyamine + scopolamine → 스코폴리아근 — 총 알칼로이드 0.3% 이상(tropane)\n• emetine + cephaeline → 토근 — 2.0% 이상(isoquinoline)\n• 5-HMF → 숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n핵심: 작약 paeoniflorin 2.3 / 지모 mangiferin 0.7 / 스코폴리아근 tropane 0.3 / 토근 emetine 2.0 / 숙지황 5-HMF 0.1",
-   "id": 2
-  },
-  {
-   "question": "[25-2 3~5번 · 지표성분] 토근의 지표성분은?",
-   "choices": [
-    "paeoniflorin",
-    "mangiferin",
-    "hyoscyamine + scopolamine",
-    "emetine + cephaeline",
-    "5-HMF"
-   ],
-   "answer": "emetine + cephaeline",
-   "explanation": "토근 — 2.0% 이상(isoquinoline)\n\n보기 풀이\n• paeoniflorin → 작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n• mangiferin → 지모 — mangiferin 0.7% 이상(xanthone C-배당체)\n• hyoscyamine + scopolamine → 스코폴리아근 — 총 알칼로이드 0.3% 이상(tropane)\n• emetine + cephaeline ✔ → 토근 — 2.0% 이상(isoquinoline)\n• 5-HMF → 숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n핵심: 작약 paeoniflorin 2.3 / 지모 mangiferin 0.7 / 스코폴리아근 tropane 0.3 / 토근 emetine 2.0 / 숙지황 5-HMF 0.1",
-   "id": 3
-  },
-  {
    "question": "[25-2 3~5번 · 지표성분] 지모의 지표성분은?",
    "choices": [
     "paeoniflorin",
@@ -54,7 +15,20 @@
    ],
    "answer": "mangiferin",
    "explanation": "지모 — mangiferin 0.7% 이상(xanthone C-배당체)\n\n보기 풀이\n• paeoniflorin → 작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n• mangiferin ✔ → 지모 — mangiferin 0.7% 이상(xanthone C-배당체)\n• hyoscyamine + scopolamine → 스코폴리아근 — 총 알칼로이드 0.3% 이상(tropane)\n• emetine + cephaeline → 토근 — 2.0% 이상(isoquinoline)\n• 5-HMF → 숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n핵심: 작약 paeoniflorin 2.3 / 지모 mangiferin 0.7 / 스코폴리아근 tropane 0.3 / 토근 emetine 2.0 / 숙지황 5-HMF 0.1",
-   "id": 4
+   "id": 1
+  },
+  {
+   "question": "[25-2 3~5번 · 지표성분] 숙지황의 지표성분은?",
+   "choices": [
+    "paeoniflorin",
+    "mangiferin",
+    "hyoscyamine + scopolamine",
+    "emetine + cephaeline",
+    "5-HMF"
+   ],
+   "answer": "5-HMF",
+   "explanation": "숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n보기 풀이\n• paeoniflorin → 작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n• mangiferin → 지모 — mangiferin 0.7% 이상(xanthone C-배당체)\n• hyoscyamine + scopolamine → 스코폴리아근 — 총 알칼로이드 0.3% 이상(tropane)\n• emetine + cephaeline → 토근 — 2.0% 이상(isoquinoline)\n• 5-HMF ✔ → 숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n핵심: 작약 paeoniflorin 2.3 / 지모 mangiferin 0.7 / 스코폴리아근 tropane 0.3 / 토근 emetine 2.0 / 숙지황 5-HMF 0.1",
+   "id": 2
   },
   {
    "question": "[25-2 3~5번 · 지표성분] 스코폴리아근의 지표성분은?",
@@ -67,6 +41,32 @@
    ],
    "answer": "hyoscyamine + scopolamine",
    "explanation": "스코폴리아근 — 총 알칼로이드 0.3% 이상(tropane)\n\n보기 풀이\n• paeoniflorin → 작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n• mangiferin → 지모 — mangiferin 0.7% 이상(xanthone C-배당체)\n• hyoscyamine + scopolamine ✔ → 스코폴리아근 — 총 알칼로이드 0.3% 이상(tropane)\n• emetine + cephaeline → 토근 — 2.0% 이상(isoquinoline)\n• 5-HMF → 숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n핵심: 작약 paeoniflorin 2.3 / 지모 mangiferin 0.7 / 스코폴리아근 tropane 0.3 / 토근 emetine 2.0 / 숙지황 5-HMF 0.1",
+   "id": 3
+  },
+  {
+   "question": "[25-2 3~5번 · 지표성분] 토근의 지표성분은?",
+   "choices": [
+    "paeoniflorin",
+    "mangiferin",
+    "hyoscyamine + scopolamine",
+    "emetine + cephaeline",
+    "5-HMF"
+   ],
+   "answer": "emetine + cephaeline",
+   "explanation": "토근 — 2.0% 이상(isoquinoline)\n\n보기 풀이\n• paeoniflorin → 작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n• mangiferin → 지모 — mangiferin 0.7% 이상(xanthone C-배당체)\n• hyoscyamine + scopolamine → 스코폴리아근 — 총 알칼로이드 0.3% 이상(tropane)\n• emetine + cephaeline ✔ → 토근 — 2.0% 이상(isoquinoline)\n• 5-HMF → 숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n핵심: 작약 paeoniflorin 2.3 / 지모 mangiferin 0.7 / 스코폴리아근 tropane 0.3 / 토근 emetine 2.0 / 숙지황 5-HMF 0.1",
+   "id": 4
+  },
+  {
+   "question": "[25-2 3~5번 · 지표성분] 작약의 지표성분은?",
+   "choices": [
+    "paeoniflorin",
+    "mangiferin",
+    "hyoscyamine + scopolamine",
+    "emetine + cephaeline",
+    "5-HMF"
+   ],
+   "answer": "paeoniflorin",
+   "explanation": "작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n\n보기 풀이\n• paeoniflorin ✔ → 작약 — albiflorin + paeoniflorin 2.3% 이상(monoterpene 배당체)\n• mangiferin → 지모 — mangiferin 0.7% 이상(xanthone C-배당체)\n• hyoscyamine + scopolamine → 스코폴리아근 — 총 알칼로이드 0.3% 이상(tropane)\n• emetine + cephaeline → 토근 — 2.0% 이상(isoquinoline)\n• 5-HMF → 숙지황 — 5-hydroxymethyl-2-furaldehyde 0.1% 이상(찔 때 생김)\n\n핵심: 작약 paeoniflorin 2.3 / 지모 mangiferin 0.7 / 스코폴리아근 tropane 0.3 / 토근 emetine 2.0 / 숙지황 5-HMF 0.1",
    "id": 5
   },
   {
@@ -148,7 +148,7 @@
    "id": 11
   },
   {
-   "question": "[25-2 3~5번 · 지표성분] Anemarrhenae Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 3~5번 · 지표성분] Coptidis Rhizoma의 생약명(기원식물)은?",
    "choices": [
     "지모",
     "작약",
@@ -156,8 +156,8 @@
     "황련",
     "단삼"
    ],
-   "answer": "지모",
-   "explanation": "Anemarrhenae Rhizoma — 백합과\n\n보기 풀이\n• 지모 ✔ → Anemarrhenae Rhizoma — 백합과\n• 작약 → Paeoniae Radix — 작약과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 황련 → Coptidis Rhizoma — 미나리아재비과\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n\n핵심: Anemarrhenae Rhizoma = 지모 (지모, 백합과)",
+   "answer": "황련",
+   "explanation": "Coptidis Rhizoma — 미나리아재비과\n\n보기 풀이\n• 지모 → Anemarrhenae Rhizoma — 백합과\n• 작약 → Paeoniae Radix — 작약과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 황련 ✔ → Coptidis Rhizoma — 미나리아재비과\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n\n핵심: Coptidis Rhizoma = 황련 (황련, 미나리아재비과)",
    "id": 12
   },
   {
@@ -174,7 +174,7 @@
    "id": 13
   },
   {
-   "question": "[25-2 3~5번 · 지표성분] Coptidis Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 3~5번 · 지표성분] Anemarrhenae Rhizoma의 생약명(기원식물)은?",
    "choices": [
     "지모",
     "작약",
@@ -182,8 +182,8 @@
     "황련",
     "단삼"
    ],
-   "answer": "황련",
-   "explanation": "Coptidis Rhizoma — 미나리아재비과\n\n보기 풀이\n• 지모 → Anemarrhenae Rhizoma — 백합과\n• 작약 → Paeoniae Radix — 작약과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 황련 ✔ → Coptidis Rhizoma — 미나리아재비과\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n\n핵심: Coptidis Rhizoma = 황련 (황련, 미나리아재비과)",
+   "answer": "지모",
+   "explanation": "Anemarrhenae Rhizoma — 백합과\n\n보기 풀이\n• 지모 ✔ → Anemarrhenae Rhizoma — 백합과\n• 작약 → Paeoniae Radix — 작약과\n• 스코폴리아근 (미치광이풀) → Scopoliae Rhizoma — 가지과\n• 황련 → Coptidis Rhizoma — 미나리아재비과\n• 단삼 → Salviae Miltiorrhizae Radix — 꿀풀과\n\n핵심: Anemarrhenae Rhizoma = 지모 (지모, 백합과)",
    "id": 14
   },
   {
@@ -226,7 +226,7 @@
    "id": 17
   },
   {
-   "question": "[25-2 7번 · emetine] Cinchonae Cortex의 생약명(기원식물)은?",
+   "question": "[25-2 7번 · emetine] Ipecacuanhae Radix et Rhizoma의 생약명(기원식물)은?",
    "choices": [
     "토근",
     "호미카 (마전)",
@@ -234,22 +234,9 @@
     "벨라돈나엽 (벨라돈나)",
     "디기탈리스엽 (디기탈리스)"
    ],
-   "answer": "기나피 (기나나무)",
-   "explanation": "Cinchonae Cortex — 꼭두서니과 ⓘ\n\n보기 풀이\n• 토근 → Ipecacuanhae Radix et Rhizoma — 꼭두서니과\n• 호미카 (마전) → Strychni Semen — 마전과\n• 기나피 (기나나무) ✔ → Cinchonae Cortex — 꼭두서니과 ⓘ\n• 벨라돈나엽 (벨라돈나) → Belladonnae Folium — 가지과 ⓘ\n• 디기탈리스엽 (디기탈리스) → Digitalis Folium — 현삼과 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Cinchonae Cortex = 기나피 (기나나무, 꼭두서니과)",
+   "answer": "토근",
+   "explanation": "Ipecacuanhae Radix et Rhizoma — 꼭두서니과\n\n보기 풀이\n• 토근 ✔ → Ipecacuanhae Radix et Rhizoma — 꼭두서니과\n• 호미카 (마전) → Strychni Semen — 마전과\n• 기나피 (기나나무) → Cinchonae Cortex — 꼭두서니과 ⓘ\n• 벨라돈나엽 (벨라돈나) → Belladonnae Folium — 가지과 ⓘ\n• 디기탈리스엽 (디기탈리스) → Digitalis Folium — 현삼과 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Ipecacuanhae Radix et Rhizoma = 토근 (토근, 꼭두서니과)",
    "id": 18
-  },
-  {
-   "question": "[25-2 7번 · emetine] Strychni Semen의 생약명(기원식물)은?",
-   "choices": [
-    "토근",
-    "호미카 (마전)",
-    "기나피 (기나나무)",
-    "벨라돈나엽 (벨라돈나)",
-    "디기탈리스엽 (디기탈리스)"
-   ],
-   "answer": "호미카 (마전)",
-   "explanation": "Strychni Semen — 마전과\n\n보기 풀이\n• 토근 → Ipecacuanhae Radix et Rhizoma — 꼭두서니과\n• 호미카 (마전) ✔ → Strychni Semen — 마전과\n• 기나피 (기나나무) → Cinchonae Cortex — 꼭두서니과 ⓘ\n• 벨라돈나엽 (벨라돈나) → Belladonnae Folium — 가지과 ⓘ\n• 디기탈리스엽 (디기탈리스) → Digitalis Folium — 현삼과 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Strychni Semen = 호미카 (마전, 마전과)",
-   "id": 19
   },
   {
    "question": "[25-2 7번 · emetine] Digitalis Folium의 생약명(기원식물)은?",
@@ -262,10 +249,10 @@
    ],
    "answer": "디기탈리스엽 (디기탈리스)",
    "explanation": "Digitalis Folium — 현삼과 ⓘ\n\n보기 풀이\n• 토근 → Ipecacuanhae Radix et Rhizoma — 꼭두서니과\n• 호미카 (마전) → Strychni Semen — 마전과\n• 기나피 (기나나무) → Cinchonae Cortex — 꼭두서니과 ⓘ\n• 벨라돈나엽 (벨라돈나) → Belladonnae Folium — 가지과 ⓘ\n• 디기탈리스엽 (디기탈리스) ✔ → Digitalis Folium — 현삼과 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Digitalis Folium = 디기탈리스엽 (디기탈리스, 현삼과)",
-   "id": 20
+   "id": 19
   },
   {
-   "question": "[25-2 7번 · emetine] Ipecacuanhae Radix et Rhizoma의 생약명(기원식물)은?",
+   "question": "[25-2 7번 · emetine] Strychni Semen의 생약명(기원식물)은?",
    "choices": [
     "토근",
     "호미카 (마전)",
@@ -273,8 +260,21 @@
     "벨라돈나엽 (벨라돈나)",
     "디기탈리스엽 (디기탈리스)"
    ],
-   "answer": "토근",
-   "explanation": "Ipecacuanhae Radix et Rhizoma — 꼭두서니과\n\n보기 풀이\n• 토근 ✔ → Ipecacuanhae Radix et Rhizoma — 꼭두서니과\n• 호미카 (마전) → Strychni Semen — 마전과\n• 기나피 (기나나무) → Cinchonae Cortex — 꼭두서니과 ⓘ\n• 벨라돈나엽 (벨라돈나) → Belladonnae Folium — 가지과 ⓘ\n• 디기탈리스엽 (디기탈리스) → Digitalis Folium — 현삼과 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Ipecacuanhae Radix et Rhizoma = 토근 (토근, 꼭두서니과)",
+   "answer": "호미카 (마전)",
+   "explanation": "Strychni Semen — 마전과\n\n보기 풀이\n• 토근 → Ipecacuanhae Radix et Rhizoma — 꼭두서니과\n• 호미카 (마전) ✔ → Strychni Semen — 마전과\n• 기나피 (기나나무) → Cinchonae Cortex — 꼭두서니과 ⓘ\n• 벨라돈나엽 (벨라돈나) → Belladonnae Folium — 가지과 ⓘ\n• 디기탈리스엽 (디기탈리스) → Digitalis Folium — 현삼과 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Strychni Semen = 호미카 (마전, 마전과)",
+   "id": 20
+  },
+  {
+   "question": "[25-2 7번 · emetine] Cinchonae Cortex의 생약명(기원식물)은?",
+   "choices": [
+    "토근",
+    "호미카 (마전)",
+    "기나피 (기나나무)",
+    "벨라돈나엽 (벨라돈나)",
+    "디기탈리스엽 (디기탈리스)"
+   ],
+   "answer": "기나피 (기나나무)",
+   "explanation": "Cinchonae Cortex — 꼭두서니과 ⓘ\n\n보기 풀이\n• 토근 → Ipecacuanhae Radix et Rhizoma — 꼭두서니과\n• 호미카 (마전) → Strychni Semen — 마전과\n• 기나피 (기나나무) ✔ → Cinchonae Cortex — 꼭두서니과 ⓘ\n• 벨라돈나엽 (벨라돈나) → Belladonnae Folium — 가지과 ⓘ\n• 디기탈리스엽 (디기탈리스) → Digitalis Folium — 현삼과 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: Cinchonae Cortex = 기나피 (기나나무, 꼭두서니과)",
    "id": 21
   },
   {
@@ -291,19 +291,6 @@
    "id": 22
   },
   {
-   "question": "[25-2 7번 · emetine] 주성분이 digitoxin인 생약은?",
-   "choices": [
-    "토근",
-    "호미카",
-    "기나피",
-    "벨라돈나엽",
-    "디기탈리스엽"
-   ],
-   "answer": "디기탈리스엽",
-   "explanation": "디기탈리스 — 강심배당체 ⓘ\n\n보기 풀이\n• 토근 → 토근 — isoquinoline, 최토·거담·아메바 적리\n• 호미카 → 호미카 — indole 알칼로이드, 과량 시 경련\n• 기나피 → 기나피 — quinoline, 항말라리아 ⓘ\n• 벨라돈나엽 → 벨라돈나 — tropane, 부교감신경 차단\n• 디기탈리스엽 ✔ → 디기탈리스 — 강심배당체 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 토근 emetine / 호미카 strychnine / 기나피 quinine / 벨라돈나 atropine / 디기탈리스 digitoxin",
-   "id": 23
-  },
-  {
    "question": "[25-2 7번 · emetine] 주성분이 quinine인 생약은?",
    "choices": [
     "토근",
@@ -314,6 +301,19 @@
    ],
    "answer": "기나피",
    "explanation": "기나피 — quinoline, 항말라리아 ⓘ\n\n보기 풀이\n• 토근 → 토근 — isoquinoline, 최토·거담·아메바 적리\n• 호미카 → 호미카 — indole 알칼로이드, 과량 시 경련\n• 기나피 ✔ → 기나피 — quinoline, 항말라리아 ⓘ\n• 벨라돈나엽 → 벨라돈나 — tropane, 부교감신경 차단\n• 디기탈리스엽 → 디기탈리스 — 강심배당체 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 토근 emetine / 호미카 strychnine / 기나피 quinine / 벨라돈나 atropine / 디기탈리스 digitoxin",
+   "id": 23
+  },
+  {
+   "question": "[25-2 7번 · emetine] 주성분이 digitoxin인 생약은?",
+   "choices": [
+    "토근",
+    "호미카",
+    "기나피",
+    "벨라돈나엽",
+    "디기탈리스엽"
+   ],
+   "answer": "디기탈리스엽",
+   "explanation": "디기탈리스 — 강심배당체 ⓘ\n\n보기 풀이\n• 토근 → 토근 — isoquinoline, 최토·거담·아메바 적리\n• 호미카 → 호미카 — indole 알칼로이드, 과량 시 경련\n• 기나피 → 기나피 — quinoline, 항말라리아 ⓘ\n• 벨라돈나엽 → 벨라돈나 — tropane, 부교감신경 차단\n• 디기탈리스엽 ✔ → 디기탈리스 — 강심배당체 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 토근 emetine / 호미카 strychnine / 기나피 quinine / 벨라돈나 atropine / 디기탈리스 digitoxin",
    "id": 24
   },
   {
@@ -369,19 +369,6 @@
    "id": 28
   },
   {
-   "question": "[25-2 7번 · emetine] 벨라돈나근의 과명으로 옳은 것은?",
-   "choices": [
-    "Rubiaceae",
-    "Loganiaceae",
-    "Solanaceae",
-    "Rutaceae",
-    "Ranunculaceae"
-   ],
-   "answer": "Solanaceae",
-   "explanation": "가지과 — 스코폴리아근·벨라돈나근·다투라엽\n\n보기 풀이\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Loganiaceae → 마전과 — 호미카\n• Solanaceae ✔ → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 벨라돈나근 = 가지과 Solanaceae",
-   "id": 29
-  },
-  {
    "question": "[25-2 7번 · emetine] 호미카의 과명으로 옳은 것은?",
    "choices": [
     "Rubiaceae",
@@ -392,6 +379,19 @@
    ],
    "answer": "Loganiaceae",
    "explanation": "마전과 — 호미카\n\n보기 풀이\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Loganiaceae ✔ → 마전과 — 호미카\n• Solanaceae → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 호미카 = 마전과 Loganiaceae",
+   "id": 29
+  },
+  {
+   "question": "[25-2 7번 · emetine] 벨라돈나근의 과명으로 옳은 것은?",
+   "choices": [
+    "Rubiaceae",
+    "Loganiaceae",
+    "Solanaceae",
+    "Rutaceae",
+    "Ranunculaceae"
+   ],
+   "answer": "Solanaceae",
+   "explanation": "가지과 — 스코폴리아근·벨라돈나근·다투라엽\n\n보기 풀이\n• Rubiaceae → 꼭두서니과 — 천초근·토근·파극천·커피두\n• Loganiaceae → 마전과 — 호미카\n• Solanaceae ✔ → 가지과 — 스코폴리아근·벨라돈나근·다투라엽\n• Rutaceae → 운향과(범위 밖, 황백 등 ⓘ)\n• Ranunculaceae → 미나리아재비과 — 백두옹·부자·천오·초오·위령선·승마\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n\n핵심: 벨라돈나근 = 가지과 Solanaceae",
    "id": 30
   }
  ]

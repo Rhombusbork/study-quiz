@@ -1,7 +1,7 @@
 {
  "deckId": "pharmacognosy-exv-exv-25-2-07",
  "subject": "생약학 족보 개념화",
- "title": "2025-2 기말 개념화 07 · 21~24번 (15문항)",
+ "title": "2025-2 기말 개념화 07 · 21~26번 (21문항)",
  "fixedOrder": true,
  "questions": [
   {
@@ -57,19 +57,6 @@
    "id": 4
   },
   {
-   "question": "[25-2 22번 · 생강·건강] Zingiberis Rhizoma Recens의 생약명(기원식물)은?",
-   "choices": [
-    "생강",
-    "건강 (생강)",
-    "아출 (봉아출)",
-    "현호색 (연호색)",
-    "향부자"
-   ],
-   "answer": "생강",
-   "explanation": "Zingiberis Rhizoma Recens — 생강과\n\n보기 풀이\n• 생강 ✔ → Zingiberis Rhizoma Recens — 생강과\n• 건강 (생강) → Zingiberis Rhizoma — 생강과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 향부자 → Cyperi Rhizoma — 사초과\n\n핵심: Zingiberis Rhizoma Recens = 생강 (생강(신선한 뿌리줄기), 생강과)",
-   "id": 5
-  },
-  {
    "question": "[25-2 22번 · 생강·건강] Zingiberis Rhizoma의 생약명(기원식물)은?",
    "choices": [
     "생강",
@@ -80,6 +67,19 @@
    ],
    "answer": "건강 (생강)",
    "explanation": "Zingiberis Rhizoma — 생강과\n\n보기 풀이\n• 생강 → Zingiberis Rhizoma Recens — 생강과\n• 건강 (생강) ✔ → Zingiberis Rhizoma — 생강과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 향부자 → Cyperi Rhizoma — 사초과\n\n핵심: Zingiberis Rhizoma = 건강 (생강(말린 뿌리줄기), 생강과)",
+   "id": 5
+  },
+  {
+   "question": "[25-2 22번 · 생강·건강] Zingiberis Rhizoma Recens의 생약명(기원식물)은?",
+   "choices": [
+    "생강",
+    "건강 (생강)",
+    "아출 (봉아출)",
+    "현호색 (연호색)",
+    "향부자"
+   ],
+   "answer": "생강",
+   "explanation": "Zingiberis Rhizoma Recens — 생강과\n\n보기 풀이\n• 생강 ✔ → Zingiberis Rhizoma Recens — 생강과\n• 건강 (생강) → Zingiberis Rhizoma — 생강과\n• 아출 (봉아출) → Curcumae Rhizoma — 생강과\n• 현호색 (연호색) → Corydalis Tuber — 양귀비과\n• 향부자 → Cyperi Rhizoma — 사초과\n\n핵심: Zingiberis Rhizoma Recens = 생강 (생강(신선한 뿌리줄기), 생강과)",
    "id": 6
   },
   {
@@ -96,19 +96,6 @@
    "id": 7
   },
   {
-   "question": "[25-2 23번 · reserpine] atropine (tropane)을 가진 생약은?",
-   "choices": [
-    "인도사목",
-    "벨라돈나근",
-    "커피두",
-    "호미카",
-    "카라발두"
-   ],
-   "answer": "벨라돈나근",
-   "explanation": "가지과 — 부교감 차단\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 ✔ → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
-   "id": 8
-  },
-  {
    "question": "[25-2 23번 · reserpine] strychnine (indole)을 가진 생약은?",
    "choices": [
     "인도사목",
@@ -119,7 +106,7 @@
    ],
    "answer": "호미카",
    "explanation": "마전과 — 경련\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 ✔ → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
-   "id": 9
+   "id": 8
   },
   {
    "question": "[25-2 23번 · reserpine] caffeine (purine)을 가진 생약은?",
@@ -132,10 +119,10 @@
    ],
    "answer": "커피두",
    "explanation": "꼭두서니과 — 각성\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 ✔ → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
-   "id": 10
+   "id": 9
   },
   {
-   "question": "[25-2 23번 · reserpine] reserpine (indole)을 가진 생약은?",
+   "question": "[25-2 23번 · reserpine] atropine (tropane)을 가진 생약은?",
    "choices": [
     "인도사목",
     "벨라돈나근",
@@ -143,9 +130,9 @@
     "호미카",
     "카라발두"
    ],
-   "answer": "인도사목",
-   "explanation": "협죽도과 — 혈압강하\n\n보기 풀이\n• 인도사목 ✔ → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
-   "id": 11
+   "answer": "벨라돈나근",
+   "explanation": "가지과 — 부교감 차단\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 ✔ → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
+   "id": 10
   },
   {
    "question": "[25-2 23번 · reserpine] physostigmine (indole)을 가진 생약은?",
@@ -158,6 +145,19 @@
    ],
    "answer": "카라발두",
    "explanation": "콩과 — AChE 억제\n\n보기 풀이\n• 인도사목 → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 ✔ → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
+   "id": 11
+  },
+  {
+   "question": "[25-2 23번 · reserpine] reserpine (indole)을 가진 생약은?",
+   "choices": [
+    "인도사목",
+    "벨라돈나근",
+    "커피두",
+    "호미카",
+    "카라발두"
+   ],
+   "answer": "인도사목",
+   "explanation": "협죽도과 — 혈압강하\n\n보기 풀이\n• 인도사목 ✔ → 협죽도과 — 혈압강하\n• 벨라돈나근 → 가지과 — 부교감 차단\n• 커피두 → 꼭두서니과 — 각성\n• 호미카 → 마전과 — 경련\n• 카라발두 → 콩과 — AChE 억제\n\n핵심: reserpine 인도사목 / atropine 벨라돈나 / caffeine 커피두 / strychnine 호미카 / physostigmine 카라발두",
    "id": 12
   },
   {
@@ -197,6 +197,84 @@
    "answer": "뇌졸중",
    "explanation": "적응증 아님(족보 함정)\n\n보기 풀이\n• 초기 녹내장 → 동공 수축 → 안압 저하\n• 근무력증 → ACh↑ → 근력 개선\n• 수술 후 장마비 → 장운동 촉진\n• 뇌졸중 ✔ → 적응증 아님(족보 함정)\n\n핵심: physostigmine = AChE 억제 → 녹내장·근무력증·수술 후 장마비 (뇌졸중 ✗)",
    "id": 15
+  },
+  {
+   "question": "[25-2 25번 · 부자 법제] 부자를 법제할 때 aconitine → benzoylaconine을 거쳐 생기는 저독성 물질은?",
+   "choices": [
+    "aconitine",
+    "mesaconitine",
+    "higenamine",
+    "synephrine",
+    "aconine"
+   ],
+   "answer": "aconine",
+   "explanation": "독성 약 1/2000\n\n보기 풀이\n• aconitine → 법제 전 원래 성분, 진통 mesa > aconitine > hypa\n• mesaconitine → 진통 1등(메 > 아 > 하이포)\n• higenamine → β 작용약 유사 — 법제 산물 아님\n• synephrine → 부자 성분 아님\n• aconine ✔ → 독성 약 1/2000\n\n핵심: aconitine →(법제) benzoylaconine → aconine(저독) / higenamine = 강심",
+   "id": 16
+  },
+  {
+   "question": "[25-2 25번 · 부자 법제] 부자에서 강심 작용을 하는 benzylisoquinoline은?",
+   "choices": [
+    "aconitine",
+    "mesaconitine",
+    "higenamine",
+    "synephrine",
+    "aconine"
+   ],
+   "answer": "higenamine",
+   "explanation": "β 작용약 유사 — 법제 산물 아님\n\n보기 풀이\n• aconitine → 법제 전 원래 성분, 진통 mesa > aconitine > hypa\n• mesaconitine → 진통 1등(메 > 아 > 하이포)\n• higenamine ✔ → β 작용약 유사 — 법제 산물 아님\n• synephrine → 부자 성분 아님\n• aconine → 독성 약 1/2000\n\n핵심: aconitine →(법제) benzoylaconine → aconine(저독) / higenamine = 강심",
+   "id": 17
+  },
+  {
+   "question": "[25-2 25번 · 부자 법제] 지실·진피의 교감신경 흥분 amine ⓘ은?",
+   "choices": [
+    "aconitine",
+    "mesaconitine",
+    "higenamine",
+    "synephrine",
+    "aconine"
+   ],
+   "answer": "synephrine",
+   "explanation": "부자 성분 아님\n\n보기 풀이\n• aconitine → 법제 전 원래 성분, 진통 mesa > aconitine > hypa\n• mesaconitine → 진통 1등(메 > 아 > 하이포)\n• higenamine → β 작용약 유사 — 법제 산물 아님\n• synephrine ✔ → 부자 성분 아님\n• aconine → 독성 약 1/2000\n\n핵심: aconitine →(법제) benzoylaconine → aconine(저독) / higenamine = 강심",
+   "id": 18
+  },
+  {
+   "question": "[25-2 25번 · 부자 법제] 부자의 법제 전 맹독 diterpenoid 알칼로이드 중 진통 세기 2등인 것은?",
+   "choices": [
+    "aconitine",
+    "mesaconitine",
+    "higenamine",
+    "synephrine",
+    "aconine"
+   ],
+   "answer": "aconitine",
+   "explanation": "법제 전 원래 성분, 진통 mesa > aconitine > hypa\n\n보기 풀이\n• aconitine ✔ → 법제 전 원래 성분, 진통 mesa > aconitine > hypa\n• mesaconitine → 진통 1등(메 > 아 > 하이포)\n• higenamine → β 작용약 유사 — 법제 산물 아님\n• synephrine → 부자 성분 아님\n• aconine → 독성 약 1/2000\n\n핵심: aconitine →(법제) benzoylaconine → aconine(저독) / higenamine = 강심",
+   "id": 19
+  },
+  {
+   "question": "[25-2 26번 · 산지] 세네가의 주산지는?",
+   "choices": [
+    "브라질",
+    "일본",
+    "중국",
+    "유럽",
+    "북아메리카"
+   ],
+   "answer": "북아메리카",
+   "explanation": "세네가·히드라스티스근 = 북아메리카\n\n보기 풀이\n• 브라질 → Matto Grosso 주\n• 일본 → 참당귀 = 한국, 중국당귀 = 중국\n• 중국 → 중국 = 대황·삼칠·중국당귀\n• 유럽 → 겐티아나근·벨라돈나근 = 유럽\n• 북아메리카 ✔ → 세네가·히드라스티스근 = 북아메리카\n\n핵심: 토근 브라질 / 일당귀 일본 / 대황 중국 / 겐티아나 유럽 / 세네가·히드라스티스 북미",
+   "id": 20
+  },
+  {
+   "question": "[25-2 26번 · 산지] 대황(사천·청해 고지)의 주산지는?",
+   "choices": [
+    "브라질",
+    "일본",
+    "중국",
+    "유럽",
+    "북아메리카"
+   ],
+   "answer": "중국",
+   "explanation": "중국 = 대황·삼칠·중국당귀\n\n보기 풀이\n• 브라질 → Matto Grosso 주\n• 일본 → 참당귀 = 한국, 중국당귀 = 중국\n• 중국 ✔ → 중국 = 대황·삼칠·중국당귀\n• 유럽 → 겐티아나근·벨라돈나근 = 유럽\n• 북아메리카 → 세네가·히드라스티스근 = 북아메리카\n\n핵심: 토근 브라질 / 일당귀 일본 / 대황 중국 / 겐티아나 유럽 / 세네가·히드라스티스 북미",
+   "id": 21
   }
  ]
 }

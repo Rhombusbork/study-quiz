@@ -26,9 +26,10 @@ for d, lat, pl, fam in [
     ("건강", "Zingiberis Rhizoma", "생강(말린 뿌리줄기)", "생강과 Zingiberaceae"),
     ("생강", "Zingiberis Rhizoma Recens", "생강(신선한 뿌리줄기)", "생강과 Zingiberaceae"),
     ("중국당귀", "Angelicae Sinensis Radix", "중국당귀", "산형과 Umbelliferae"),
+    ("히요스엽", "Hyoscyami Folium", "사리풀", "가지과 Solanaceae"),
 ]:
     LAT.setdefault(d, lat); PLANT.setdefault(d, pl); fam_of.setdefault(d, fam)
-INFO = {"고추냉이", "기나피", "벨라돈나엽", "디기탈리스엽", "중국당귀"}  # 교재 카드 밖
+INFO = {"히요스엽", "고추냉이", "기나피", "벨라돈나엽", "디기탈리스엽", "중국당귀"}  # 교재 카드 밖
 
 def fl(d):  # 라틴 과명
     return fam_of[d].split()[1]
@@ -149,6 +150,14 @@ _q("pharbitin", T, "견우자(Pharbitidis Semen)에 황 화합물이 없는 이�
     ("allicin", False, "대산(마늘, 백합과)의 황 성분"),
     ("allyl isothiocyanate", False, "개자·고추냉이 매운맛(황 함유)"),
 ], "견우자 = 메꽃과, 수지배당체 pharbitin(황 없음)")
+fixed(T, [
+    ("개자", "sinigrin을 가진 겨자 씨", "개자 — 십자화과, sinigrin → allyl isothiocyanate"),
+    ("견우자", "황 대신 수지배당체 pharbitin을 가진 나팔꽃 씨(사하)", "견우자 — 메꽃과, 황 없음"),
+    ("정력자", "다닥냉이·재쑥의 씨로 glucosinolate를 가진 것", "정력자 — 십자화과"),
+    ("고추냉이", "뿌리줄기를 갈면 isothiocyanate 매운맛이 나는 것 ⓘ", "고추냉이 — 십자화과(Wasabiae Radix)"),
+    ("내복자", "sulphoraphene·brassinin을 가진 무 씨", "내복자 — 십자화과"),
+], "{}은?", lambda a, t: "십자화과(개자·내복자·정력자·고추냉이) = 황(glucosinolate) / 견우자 = 메꽃과 pharbitin",
+   lambda t: f"r1:{t[:8]}")
 fam_members(T, "Convolvulaceae", ["견우자", "토사자"], semen_pool,
             "메꽃과(Convolvulaceae) = 견우자(나팔꽃 씨)·토사자(새삼 씨)")
 
@@ -521,6 +530,293 @@ _q("physo-no", T, "카라발두의 적응증이 아닌 것은?", [
     ("수술 후 장마비", False, "장운동 촉진"),
     ("뇌졸중", True, "적응증 아님(족보 함정)"),
 ], "physostigmine = AChE 억제 → 녹내장·근무력증·수술 후 장마비 (뇌졸중 ✗)")
+
+
+# ── 25번 부자 법제 ──  (보기 역문제: 보기마다 그 보기가 정답인 문항. 다른 보기 이름 대신 그 보기가 '하는 일'로 묻는다)
+group(Y, 25, "부자 성분과 법제")
+T = "25번 · 부자 법제"
+fixed(T, [
+    ("aconitine", "부자의 법제 전 맹독 diterpenoid 알칼로이드 중 진통 세기 2등인 것", "법제 전 원래 성분, 진통 mesa > aconitine > hypa"),
+    ("mesaconitine", "부자의 법제 전 맹독 알칼로이드 중 진통이 가장 센 것", "진통 1등(메 > 아 > 하이포)"),
+    ("higenamine", "부자에서 강심 작용을 하는 benzylisoquinoline", "β 작용약 유사 — 법제 산물 아님"),
+    ("synephrine", "지실·진피의 교감신경 흥분 amine ⓘ", "부자 성분 아님"),
+    ("aconine", "부자를 법제할 때 aconitine → benzoylaconine을 거쳐 생기는 저독성 물질", "독성 약 1/2000"),
+], "{}은?", lambda a, t: "aconitine →(법제) benzoylaconine → aconine(저독) / higenamine = 강심",
+   lambda t: f"r25:{t[:10]}")
+
+# ── 26번 토근 산지 ──
+group(Y, 26, "산지")
+T = "26번 · 산지"
+fixed(T, [
+    ("브라질", "토근(Rio 토근)", "Matto Grosso 주"),
+    ("일본", "일당귀", "참당귀 = 한국, 중국당귀 = 중국"),
+    ("중국", "대황(사천·청해 고지)", "중국 = 대황·삼칠·중국당귀"),
+    ("유럽", "겐티아나근", "겐티아나근·벨라돈나근 = 유럽"),
+    ("북아메리카", "세네가", "세네가·히드라스티스근 = 북아메리카"),
+], "{}의 주산지는?", lambda a, t: "토근 브라질 / 일당귀 일본 / 대황 중국 / 겐티아나 유럽 / 세네가·히드라스티스 북미",
+   lambda t: f"region:{t.split('(')[0]}")
+
+# ── 27번 파두 ──
+group(Y, 27, "파두 phorbol ester와 보기 성분")
+T = "27번 · 파두"
+fixed(T, [
+    ("Crocin", "사프란·치자의 노란 carotenoid 색소 ⓘ", "파두와 무관"),
+    ("Phorbol ester", "파두의 tigliane 에스터로 강력한 발암 촉진제(TPA)", "파두 = 대극과, 강한 사하·발암 촉진"),
+    ("Emodin", "대황·하수오·결명자에 공통으로 있는 유리형 anthraquinone", "사하 계열"),
+    ("Sennoside A", "장내세균에 의해 rhein anthrone으로 바뀌어 사하 작용하는 대황 배당체", "dianthrone 배당체"),
+    ("Berberine", "황련·히드라스티스근의 protoberberine 지사 성분", "항균·정장지사"),
+], "{}은?", lambda a, t: "파두 phorbol ester(발암 촉진) / 대황 sennoside → rhein anthrone / emodin anthraquinone",
+   lambda t: f"r27:{t[:10]}")
+fam_of_q(T, ["파두", "대극"], ["Euphorbiaceae", "Rubiaceae", "Leguminosae", "Rosaceae", "Polygonaceae"])
+latin_names(T, ["파두", "대황", "하수오", "결명자", "황련"])
+
+# ── 28번 승마 chromone ──
+group(Y, 28, "알칼로이드·chromone 계열")
+T = "28번 · 성분 계열"
+fixed(T, [
+    ("benzylisoquinoline alk.", "부자 higenamine·연자육 armepavine", "강심(higenamine)"),
+    ("chromone", "방풍의 cimifugin·5-O-methylvisamminoside", "승마·방풍 = chromone"),
+    ("phenanthrene alk.", "방기 sinomenine(morphinan 골격)", "방기 — 소염·진통(관절수종)"),
+    ("protoberberine alk.", "황련·히드라스티스근·칼룸바의 berberine·palmatine", "지사·항균"),
+    ("β-carboline alk.", "indole 고리에 pyridine 고리가 붙은 알칼로이드(harmine 등) ⓘ", "범위 생약과 무관"),
+], "{}의 성분 계열은?", lambda a, t: "chromone = 승마·방풍 / protoberberine = 황련계 / benzylisoquinoline = higenamine / phenanthrene = sinomenine",
+   lambda t: f"r28:{t[:10]}")
+fam_of_q(T, ["승마", "방풍", "방기"], ["Ranunculaceae", "Umbelliferae", "Menispermaceae", "Nymphaeaceae", "Rubiaceae"])
+
+# ── 29번 천마 gastrodin ──
+group(Y, 29, "성분 계열(배당체·사포닌 등)")
+T = "29번 · 성분 계열"
+fixed(T, [
+    ("Saponin", "길경 platycodin·지모 timosaponin", "거담(길경)·지모 steroidal saponin"),
+    ("Tannin", "지유의 수렴·지혈 성분 sanguiin H-6", "ellagitannin"),
+    ("Lignan", "아마인·전호·백두옹의 (deoxy)podophyllotoxin 계열", "lignan"),
+    ("Phenolic Glycoside", "천마의 gastrodin(4-hydroxybenzyl alcohol 배당체)", "천마 = 난초과, 진경·진정"),
+    ("Alkaloid", "현호색 corydaline·황련 berberine", "질소 염기"),
+], "{}의 성분 계열은?", lambda a, t: "천마 gastrodin = phenol 배당체 / 지유 sanguiin = tannin / 길경·지모 = saponin",
+   lambda t: f"r29:{t[:10]}")
+
+# ── 30번 숙지황 지표 ──
+group(Y, 30, "지황 성분")
+T = "30번 · 지황"
+fixed(T, [
+    ("mannitol", "지황에 있는 당알코올(지표 아님)", "당알코올"),
+    ("rehmannioside A, D", "지황의 iridoid 배당체 중 이름이 Rehmannia에서 온 것", "iridoid 배당체 — 지표 아님"),
+    ("catalpol", "생지황에 많고 찌면 줄어드는 대표 iridoid", "생지황 쪽 대표"),
+    ("stachyose", "생지황에 가장 많은 당(4당류)", "찌면 분해되어 줄어듦"),
+    ("5-HMF", "숙지황의 지표성분(0.1% 이상)", "찔 때 당이 분해되어 생김"),
+], "{}은?", lambda a, t: "지황 → 찌고 말림 → stachyose·catalpol ↓, 5-HMF ↑(숙지황 지표 0.1%)",
+   lambda t: f"r30:{t[:10]}")
+
+# ── 31번 의이인 ──
+group(Y, 31, "의이인과 배당체")
+T = "31번 · 의이인"
+fixed(T, [
+    ("Coix", "율무(의이인 기원식물)의 속명", "Coix lacryma-jobi — 성분 이름 아님"),
+    ("Coixenolide", "의이인의 항암 지방산 ester", "의이인 = 벼과"),
+    ("Amygdalin", "행인·도인·고편도의 청산배당체", "가수분해 → HCN"),
+    ("Ouabain", "스트로판투스의 강심배당체", "Na⁺-K⁺ ATPase 억제"),
+], "{}은?", lambda a, t: "의이인 coixenolide(항암) / 행인 amygdalin(청산) / 스트로판투스 ouabain(강심)",
+   lambda t: f"r31:{t[:10]}")
+latin_names(T, ["의이인", "행인", "도인", "스트로판투스", "아마인"])
+
+# ── 32번 현호색 ──
+group(Y, 32, "현호색 알칼로이드")
+T = "32번 · 현호색"
+fixed(T, [
+    ("현호색", "corydaline·dehydrocorydaline·protopine", "양귀비과 — 진통(월경통)"),
+    ("황련", "berberine·coptisine", "미나리아재비과 — 지사"),
+    ("칼룸바", "palmatine·columbamine(고미건위)", "방기과"),
+    ("방기", "sinomenine(phenanthrene)", "방기과 — 관절 소염진통"),
+    ("부자", "aconitine·higenamine", "미나리아재비과"),
+], "{}을 가진 생약은?", lambda a, t: "현호색 = corydaline·tetrahydropalmatine(진통) / 황련 berberine / 칼룸바 palmatine",
+   lambda t: f"r32:{t[:10]}")
+_q("thp", T, "현호색 tetrahydropalmatine의 주된 작용은?", [
+    ("진통·진정", True, "현호색 = 월경통·위통 진통"), ("사하", False, "대황·파두"),
+    ("강심", False, "부자 higenamine"), ("구충", False, "빈랑자·비자"), ("발한", False, "생강·마황 ⓘ"),
+], "현호색 = corydaline·tetrahydropalmatine → 진통·진정")
+
+# ── 33번 육두구 ──
+group(Y, 33, "육두구 성분과 향 성분")
+T = "33번 · 육두구"
+fixed(T, [
+    ("myristicin", "육두구에서 체내 MMDA류 amine으로 바뀌어 약한 환각을 내는 성분", "환각"),
+    ("eugenol", "육두구의 구풍·건위·항염증 성분", "환각 아님"),
+    ("isoeugenol", "육두구의 구풍·건위·항염증 성분과 이성질체 관계인 향료 성분 ⓘ", "eugenol의 이성질체"),
+    ("linalool", "라벤더 등에 있는 monoterpene 알코올 ⓘ", "향 성분"),
+    ("borneol", "용뇌의 monoterpene 알코올로, 길초근 bornyl ester의 알코올 부분", "길초근과 연결"),
+], "{}은?", lambda a, t: "육두구: myristicin(환각) / eugenol(구풍·건위·항염증)",
+   lambda t: f"r33:{t[:10]}")
+
+# ── 34번 향부자 약리 ──
+group(Y, 34, "생약별 약리")
+T = "34번 · 약리"
+fixed(T, [
+    ("자궁수축 억제작용", "향부자", "향부자 — 자궁 이완·위통 경감·항염·항말라리아"),
+    ("교감신경 억제작용", "인도사목", "reserpine — catecholamine 고갈"),
+    ("부교감신경 흥분작용", "카라발두", "physostigmine — AChE 억제"),
+    ("강심작용", "부자", "higenamine"),
+    ("사하작용", "대황", "sennoside"),
+], "{}의 약리작용으로 옳은 것은?", lambda a, t: "향부자 = 자궁수축 억제·위통/복통 경감·항염·항말라리아 (교감신경 억제 ✗)",
+   lambda t: f"r34:{t}")
+latin_names(T, ["향부자", "인도사목", "카라발두", "부자", "대황"])
+
+# ── 35번 linamarin ──
+group(Y, 35, "배당체 계열")
+T = "35번 · 배당체"
+fixed(T, [
+    ("시아노배당체(청산배당체)", "행인의 amygdalin", "가수분해 → HCN(아마인 linamarin도)"),
+    ("안트라퀴논 배당체", "대황의 sennoside·결명자의 배당체", "사하"),
+    ("이리도이드 배당체", "차전자 aucubin·지황 catalpol", "iridoid"),
+    ("플라보노이드", "황금 baicalin", "flavone"),
+    ("스테로이드 사포닌", "지모 timosaponin·맥문동 ophiopogonin", "steroidal saponin"),
+], "{}의 화학적 계열은?", lambda a, t: "청산배당체 = 행인·도인·고편도·아마인(linamarin) / iridoid = 지황·차전자·현삼",
+   lambda t: f"r35:{t[:10]}")
+
+# ── 36번 tropane ──
+group(Y, 36, "가지과 tropane과 카라발두")
+T = "36번 · tropane"
+latin_names(T, ["다투라엽", "벨라돈나근", "스코폴리아근", "히요스엽", "카라발두"])
+_q("physo-anti", T, "tropane 생약과 반대로 부교감신경을 흥분시키는 생약은?", [
+    ("Daturae Folium", False, "다투라엽 — tropane, 부교감 차단"),
+    ("Belladonnae Radix", False, "벨라돈나근 — tropane, 부교감 차단"),
+    ("Scopoliae Rhizoma", False, "스코폴리아근 — tropane, 부교감 차단"),
+    ("Hyoscyami Folium", False, "히요스엽 — tropane, 부교감 차단 ⓘ"),
+    ("Physostigmatis Semen", True, "카라발두 physostigmine — AChE 억제 → 부교감 흥분"),
+], "tropane(가지과: 다투라·벨라돈나·스코폴리아·히요스) = 부교감 차단·진경 / 카라발두 = 부교감 흥분")
+fam_members(T, "Solanaceae", ["다투라엽", "벨라돈나근", "스코폴리아근"], [d for d in D] ,
+            "가지과(Solanaceae) = 다투라엽·벨라돈나근·스코폴리아근 → tropane(부교감 차단)")
+
+# ── 37번 지유 tannin ──
+group(Y, 37, "지유 성분")
+T = "37번 · 지유"
+fixed(T, [
+    ("tannin", "지유에서 수렴·지혈을 맡는 sanguiin H-6", "ellagitannin"),
+    ("triterpene", "지유의 ziyuglycoside", "triterpene saponin"),
+    ("alkaloid", "현호색 corydaline", "지유에는 없음"),
+    ("lignan", "전호·백두옹의 deoxypodophyllotoxin", "지유에는 없음"),
+    ("coumarin", "참당귀의 decursin", "지유에는 없음"),
+], "{}의 성분 계열은?", lambda a, t: "지유 = sanguiin H-6(tannin, 수렴·지혈) + ziyuglycoside(triterpene saponin)",
+   lambda t: f"r37:{t[:10]}")
+latin_names(T, ["지유", "현호색", "전호", "당귀", "작약"])
+
+# ── 38번 천골 ──
+group(Y, 38, "뿌리줄기 생약 5개")
+T = "38번 · Rhizoma"
+latin_names(T, ["천골", "천문동", "천마", "천남성", "택사"])
+fam_of_q(T, ["천골", "천문동", "천마", "천남성", "택사"],
+         ["Nymphaeaceae", "Liliaceae", "Orchidaceae", "Araceae", "Alismataceae"])
+
+# ── 39번 산조인 과명 ──
+group(Y, 39, "생약별 과명(라틴) 2")
+T = "39번 · 과명"
+fam_of_q(T, MEM["Rhamnaceae"] + MEM["Rosaceae"] + MEM["Leguminosae"] + MEM["Cucurbitaceae"],
+         ["Rhamnaceae", "Rosaceae", "Leguminosae", "Ranunculaceae", "Cucurbitaceae"])
+
+# ── 40번 매독 ──
+group(Y, 40, "적응증 → 생약 2")
+T = "40번 · 적응증"
+fixed(T, [
+    ("토복령", "매독·수은 중독(해독·이뇨)", "청미래덩굴 — 백합과"),
+    ("지황", "청열·양혈", "현삼과"),
+    ("울금", "이담 → 황달·담석", "생강과 — curcumin"),
+    ("위령선", "목에 걸린 물고기 가시", "미나리아재비과 — 거풍습"),
+], "{}에 쓰는 생약은?", lambda a, t: "토복령 매독 / 울금 담석·황달 / 위령선 물고기 가시 / 지황 청열",
+   lambda t: f"r40:{t[:6]}")
+latin_names(T, ["토복령", "지황", "울금", "위령선", "아출"])
+
+# ── 41번 대풍자 ──
+group(Y, 41, "대풍자")
+T = "41번 · 대풍자"
+fixed(T, [
+    ("대풍자", "hydnocarpic acid·chaulmoogric acid·gorlic acid", "cyclopentenyl 지방산 → 한센병"),
+    ("육두구", "myristicin", "환각"),
+    ("빈랑자", "arecoline", "구충·부교감 흥분"),
+    ("의이인", "coixenolide", "항암"),
+    ("아마인", "linamarin", "청산배당체"),
+], "{}을 가진 생약은?", lambda a, t: "대풍자 = cyclopentenyl 지방산(hydnocarpic·chaulmoogric·gorlic) → 한센병",
+   lambda t: f"r41:{t[:10]}")
+
+# ── 42~43번 백출·창출 ──
+group(Y, "42~43", "기원식물 학명")
+T = "42~43번 · 기원식물"
+fixed(T, [
+    ("반하", "Pinellia ternata", "천남성과"),
+    ("대산", "Allium sativum", "백합과(마늘)"),
+    ("황금", "Scutellaria baicalensis", "꿀풀과"),
+    ("백출", "Atractylodes japonica", "국화과(삽주) — A. macrocephala도 백출"),
+    ("여로", "Veratrum nigrum", "백합과 — 살충"),
+], "기원식물이 {}인 생약은?", lambda a, t: "백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis",
+   lambda t: f"plant:{t}")
+_q("chang", T, "창출(Atractylodis Rhizoma)의 기원식물 2개로 옳은 것은?", [
+    ("A. lancea · A. chinensis", True, "모창출 · 북창출"),
+    ("A. japonica · A. macrocephala", False, "둘 다 백출"),
+    ("A. lancea · A. japonica", False, "A. japonica는 백출(삽주)"),
+    ("A. chinensis · A. macrocephala", False, "A. macrocephala는 백출"),
+    ("A. japonica · A. chinensis", False, "A. japonica는 백출(삽주)"),
+], "백출 = A. japonica·A. macrocephala / 창출 = A. lancea·A. chinensis")
+
+# ── 44번 향부자 성분 ──
+group(Y, 44, "성분 → 생약 3")
+T = "44번 · 성분"
+fixed(T, [
+    ("방풍", "chromone(cimifugin 등)", "산형과"),
+    ("해방풍", "polyacetylene(falcarindiol)", "산형과(갯방풍)"),
+    ("향부자", "sesquiterpenoid cyperene·α-cyperone", "사초과 — 항말라리아·부인과"),
+    ("현호색", "isoquinoline 알칼로이드 corydaline", "양귀비과"),
+    ("히드라스티스근", "hydrastine", "미나리아재비과"),
+], "{}을 가진 생약은?", lambda a, t: "방풍 chromone / 해방풍 polyacetylene / 향부자 cyperone / 현호색 corydaline",
+   lambda t: f"r44:{t[:10]}")
+latin_names(T, ["방풍", "해방풍", "향부자", "현호색", "히드라스티스근"])
+
+# ── 45번 보골지 ──
+group(Y, 45, "생리활성 → 생약")
+T = "45번 · 생리활성"
+fixed(T, [
+    ("진해거담", "길경", "platycodin"),
+    ("부교감신경 흥분작용", "빈랑자", "arecoline(카라발두도)"),
+    ("멜라닌 생성 촉진", "보골지", "psoralen 광감작 → 백반증"),
+    ("신미성 건위제", "건강", "gingerol·shogaol"),
+    ("항말라리아 작용", "향부자", "α-cyperone"),
+], "{}의 생리활성은?", lambda a, t: "보골지 psoralen = 멜라닌 생성 촉진(백반증) / 빈랑자 = 부교감 흥분 / 건강 = 신미성 건위",
+   lambda t: f"r45:{t}")
+latin_names(T, ["길경", "빈랑자", "보골지", "건강", "향부자"])
+
+# ── 46번 자근 ──
+group(Y, 46, "자근 성분")
+T = "46번 · 자근"
+fixed(T, [
+    ("shikonin", "자근의 naphthoquinone으로 항진균·육아 형성 촉진", "acetylshikonin도"),
+    ("lithospermic acid", "자근의 phenol성 산 성분(이름이 Lithospermum에서 옴)", "정답 성분 아님"),
+    ("lithosperman A", "자근의 glycan으로 혈당강하", "다당"),
+    ("emodin", "대황·하수오의 사하 anthraquinone", "자근 아님"),
+    ("ligustilide", "천궁·일당귀의 phthalide(진경)", "자근 아님"),
+], "{}은?", lambda a, t: "자근 = shikonin(항진균·육아) / lithosperman A(혈당강하)",
+   lambda t: f"r46:{t[:10]}")
+
+# ── 47번 세신 ──
+group(Y, 47, "독성·금기 성분")
+T = "47번 · 독성"
+fixed(T, [
+    ("aristolochic acid", "세신 지상부에서 신장독성을 일으키는 것(지상부 10% 이상 금지)", "쥐방울덩굴과"),
+    ("higenamine", "부자의 강심 성분이면서 세신에도 있는 것", "benzylisoquinoline"),
+    ("aconitine", "부자의 맹독 성분으로 부정맥·사망 원인", "법제로 aconine"),
+    ("trichosanthin", "괄루근의 단백질로 유산 위험(임부 금기)", "박과"),
+], "{}은?", lambda a, t: "세신 aristolochic acid(신장독) / 괄루근 trichosanthin(임부 금기) / 부자 aconitine(부정맥)",
+   lambda t: f"r47:{t[:10]}")
+latin_names(T, ["세신", "부자", "괄루근", "자근", "방기"])
+
+# ── 48번 구충 ──
+group(Y, 48, "구충·살충 생약")
+T = "48번 · 구충"
+fixed(T, [
+    ("대풍자", "한센병·살충", "chaulmoogric acid"),
+    ("비자", "촌충 구제", "주목과"),
+    ("빈랑자", "조충 구제(arecoline)", "야자과"),
+    ("여로", "살충(veratramine)", "백합과"),
+    ("백자인", "진정·완하(구충 아님)", "측백나무과"),
+], "{}에 쓰는 생약은?", lambda a, t: "구충·살충 = 대풍자·비자·빈랑자·여로·고삼·데리스근·백부근 / 백자인 = 진정·완하",
+   lambda t: f"r48:{t[:6]}")
+latin_names(T, ["대풍자", "비자", "빈랑자", "여로", "백자인"])
 
 # ════════════════════════════════════════════════════════════
 def build():

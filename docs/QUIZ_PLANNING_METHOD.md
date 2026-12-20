@@ -74,6 +74,12 @@ Plan file: `docs/<과목>_<시험>_PLAN.md`. Fill every section below, then **sh
 7. **Option-length check** (2026-12-01, 약학윤리 rotations 1–3 had the answer as the longest option 45–60% of the time; fixed): every deck build auto-warns about
    'answers clearly longer than the rest (1.4× the longest wrong option and ≥ 8 characters)'; shorten the answer or give wrong options plausible reasons until there are 0.
 
+### 1-3-3. Past-exam conceptualization decks (족보 개념화, user instruction 2026-12-20; 생약학 = `tools/pharmacognosy_axes/build_ax9.py`)
+- Each past-exam question → one group of variants, in exam order, newest year first. Variants of one question stay together (no shuffling between groups); inside a "same choices, many targets" set (e.g. family names) the targets are shuffled, the choices stay fixed.
+- **Every option becomes the answer of its own question** (보기 역문제), using that option's line from the explanation as the stem. If the stem would name another option ("eugenol의 이성질체"), describe that option by what it does instead ("육두구의 구풍·건위·항염증 성분의 이성질체").
+- Plus: Latin name → Korean drug name (plant) for every Latin option; family ↔ drug for every drug in the families shown; facts the question hinges on (region, marker %, order) asked in both directions.
+- A concept key already asked in an earlier group/year is skipped, so years don't overlap.
+
 ### 1-3-2. Essay answer sentences (user instruction 2026-12-08)
 - Format: one-line principle / past-exam grading keywords / mechanism (one subject and one event per arrow, never skip intermediate steps) / result + one trap line. Blanks only on keywords.
 - Source rule: "답안 만들기" in `~/study/system/method/서술형_암기.md`.
