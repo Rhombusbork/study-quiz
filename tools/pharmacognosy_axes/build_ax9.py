@@ -1291,7 +1291,7 @@ def build():
             name = f"exv-{yr}-{i:02d}.json"
             deck = {"deckId": f"{FOLDER}-{name[:-5]}", "subject": SUBJECT,
                     "title": f"20{yr} 기말 개념화 {i:02d} · {nos[0]}~{nos[-1]}번 ({len(qs)}문항)",
-                    "fixedOrder": True, "questions": qs}
+                    "questions": qs}
             json.dump(deck, open(os.path.join(OUT, name), "w"), ensure_ascii=False, indent=1)
             paths.append(f"{FOLDER}/{name}")
     idx_p = os.path.join(QUIZ, "decks", "index.json")
