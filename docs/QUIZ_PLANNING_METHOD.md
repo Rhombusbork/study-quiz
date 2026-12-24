@@ -26,6 +26,7 @@ Plan file: `docs/<과목>_<시험>_PLAN.md`. Fill every section below, then **sh
 
 ### 1-1. Scope and material
 - Fix the exam scope (syllabus, photos …) as a list of units, weeks, items.
+- Break pre-study (user 2026-12-25, all subjects): scope = **the whole course, midterm and final together**, from the syllabus. With no material, 🟢 subjects start from general knowledge and decks are marked `일반지식 기반` until aligned to the professor's slides.
 - Record **type and state** of each material: textbook (text/scan), summary book, lecture PPT, past exams (year, original/reconstructed, answers or not), problem books.
 - Set material priority. If the user gave criteria, follow them (e.g. 생약학 = summary book + past exams as base, textbook for fill-ins).
 
