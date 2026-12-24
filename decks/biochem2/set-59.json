@@ -1,0 +1,306 @@
+{
+  "deckId": "biochem2-59",
+  "subject": "생화학",
+  "title": "59. Ames test · 메틸화 유도 불일치 복구 · 염기 절제 복구(BER)",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[124. Ames test (25장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. Ames test에서 시험 물질이 돌연변이원일 때 일어나는 돌연변이와, 그 결과 늘어나는 것은?",
+      "answer": [
+        "역돌연변이가 일어나 집락 수가 늘어난다."
+      ],
+      "keywords": [
+        "역돌연변이",
+        "집락"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 역돌연변이, 집락\n\n모범 답: 역돌연변이가 일어나 집락 수가 늘어난다.\n\n— 개념 시트 —\n서술 문제 Ames test의 원리와 발암물질 검사에서 간 추출물(S9)을 넣는 이유를 쓰시오.\n원리 고장 난 세균이 다시 고쳐지는(역돌연변이) 빈도로 물질의 돌연변이 능력을 재고, 그것을 발암성의 대용으로 쓴다.\n답안\n1. Ames test는 His 합성 유전자가 고장 난 Salmonella 균주를 쓴다.\n2. 시험 물질이 돌연변이를 일으키면 역돌연변이된 균만 히스티딘 없는 배지에서 자라 집락 수가 늘어난다.\n3. 많은 발암물질은 간 CYP450이 활성화해야 돌연변이원이 되므로 간 추출물 S9를 함께 넣는다.\n4. 돌연변이원의 대부분이 발암물질이라는 상관을 이용해 발암성을 빠르게 거른다.\n질문 사슬\n1. Ames test 균주가 만들지 못하는 아미노산과, 그 세균은? → 답: His를 만들지 못하는 Salmonella 균주다.\n2. Ames test에서 시험 물질이 돌연변이원일 때 일어나는 돌연변이와, 그 결과 늘어나는 것은? → 답: 역돌연변이가 일어나 집락 수가 늘어난다.\n3. Ames test에 간 추출물을 넣게 만드는 활성화 효소와, 그 추출물 이름은? → 답: CYP450이 활성화하므로 S9를 넣는다.\n4. Ames test가 돌연변이성과의 상관을 이용해 가려내려는 물질은? → 답: 발암물질이다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: 자라는 것은 원래 균이 아니라 역돌연변이 균이다. 균주는 복구 결손(uvrB)·투과성↑ 변이도 함께 지녀 민감도를 높인다 ⓘ."
+    },
+    {
+      "id": 2,
+      "question": "[124. Ames test (25장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. Ames test에 간 추출물을 넣게 만드는 활성화 효소와, 그 추출물 이름은?",
+      "answer": [
+        "CYP450이 활성화하므로 S9를 넣는다."
+      ],
+      "keywords": [
+        "CYP450",
+        "S9"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: CYP450, S9\n\n모범 답: CYP450이 활성화하므로 S9를 넣는다.\n\n— 개념 시트 —\n서술 문제 Ames test의 원리와 발암물질 검사에서 간 추출물(S9)을 넣는 이유를 쓰시오.\n원리 고장 난 세균이 다시 고쳐지는(역돌연변이) 빈도로 물질의 돌연변이 능력을 재고, 그것을 발암성의 대용으로 쓴다.\n답안\n1. Ames test는 His 합성 유전자가 고장 난 Salmonella 균주를 쓴다.\n2. 시험 물질이 돌연변이를 일으키면 역돌연변이된 균만 히스티딘 없는 배지에서 자라 집락 수가 늘어난다.\n3. 많은 발암물질은 간 CYP450이 활성화해야 돌연변이원이 되므로 간 추출물 S9를 함께 넣는다.\n4. 돌연변이원의 대부분이 발암물질이라는 상관을 이용해 발암성을 빠르게 거른다.\n질문 사슬\n1. Ames test 균주가 만들지 못하는 아미노산과, 그 세균은? → 답: His를 만들지 못하는 Salmonella 균주다.\n2. Ames test에서 시험 물질이 돌연변이원일 때 일어나는 돌연변이와, 그 결과 늘어나는 것은? → 답: 역돌연변이가 일어나 집락 수가 늘어난다.\n3. Ames test에 간 추출물을 넣게 만드는 활성화 효소와, 그 추출물 이름은? → 답: CYP450이 활성화하므로 S9를 넣는다.\n4. Ames test가 돌연변이성과의 상관을 이용해 가려내려는 물질은? → 답: 발암물질이다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: 자라는 것은 원래 균이 아니라 역돌연변이 균이다. 균주는 복구 결손(uvrB)·투과성↑ 변이도 함께 지녀 민감도를 높인다 ⓘ."
+    },
+    {
+      "id": 3,
+      "question": "[124. Ames test (25장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. Ames test가 돌연변이성과의 상관을 이용해 가려내려는 물질은?",
+      "answer": [
+        "발암물질이다."
+      ],
+      "keywords": [
+        "발암물질"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 발암물질\n\n모범 답: 발암물질이다.\n\n— 개념 시트 —\n서술 문제 Ames test의 원리와 발암물질 검사에서 간 추출물(S9)을 넣는 이유를 쓰시오.\n원리 고장 난 세균이 다시 고쳐지는(역돌연변이) 빈도로 물질의 돌연변이 능력을 재고, 그것을 발암성의 대용으로 쓴다.\n답안\n1. Ames test는 His 합성 유전자가 고장 난 Salmonella 균주를 쓴다.\n2. 시험 물질이 돌연변이를 일으키면 역돌연변이된 균만 히스티딘 없는 배지에서 자라 집락 수가 늘어난다.\n3. 많은 발암물질은 간 CYP450이 활성화해야 돌연변이원이 되므로 간 추출물 S9를 함께 넣는다.\n4. 돌연변이원의 대부분이 발암물질이라는 상관을 이용해 발암성을 빠르게 거른다.\n질문 사슬\n1. Ames test 균주가 만들지 못하는 아미노산과, 그 세균은? → 답: His를 만들지 못하는 Salmonella 균주다.\n2. Ames test에서 시험 물질이 돌연변이원일 때 일어나는 돌연변이와, 그 결과 늘어나는 것은? → 답: 역돌연변이가 일어나 집락 수가 늘어난다.\n3. Ames test에 간 추출물을 넣게 만드는 활성화 효소와, 그 추출물 이름은? → 답: CYP450이 활성화하므로 S9를 넣는다.\n4. Ames test가 돌연변이성과의 상관을 이용해 가려내려는 물질은? → 답: 발암물질이다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: 자라는 것은 원래 균이 아니라 역돌연변이 균이다. 균주는 복구 결손(uvrB)·투과성↑ 변이도 함께 지녀 민감도를 높인다 ⓘ."
+    },
+    {
+      "id": 4,
+      "question": "[124. Ames test (25장)] 전체 서술: Ames test의 원리와 발암물질 검사에서 간 추출물(S9)을 넣는 이유를 쓰시오. (핵심어 7개 모두 들어가야 정답)",
+      "answer": [
+        "1. Ames test는 His 합성 유전자가 고장 난 Salmonella 균주를 쓴다.\n2. 시험 물질이 돌연변이를 일으키면 역돌연변이된 균만 히스티딘 없는 배지에서 자라 집락 수가 늘어난다.\n3. 많은 발암물질은 간 CYP450이 활성화해야 돌연변이원이 되므로 간 추출물 S9를 함께 넣는다.\n4. 돌연변이원의 대부분이 발암물질이라는 상관을 이용해 발암성을 빠르게 거른다."
+      ],
+      "keywords": [
+        "His",
+        "Salmonella",
+        "역돌연변이",
+        "집락",
+        "CYP450",
+        "S9",
+        "발암물질"
+      ],
+      "explanation": "핵심어: His, Salmonella, 역돌연변이, 집락, CYP450, S9, 발암물질\n\n모범 답:\n1. Ames test는 His 합성 유전자가 고장 난 Salmonella 균주를 쓴다.\n2. 시험 물질이 돌연변이를 일으키면 역돌연변이된 균만 히스티딘 없는 배지에서 자라 집락 수가 늘어난다.\n3. 많은 발암물질은 간 CYP450이 활성화해야 돌연변이원이 되므로 간 추출물 S9를 함께 넣는다.\n4. 돌연변이원의 대부분이 발암물질이라는 상관을 이용해 발암성을 빠르게 거른다.\n\n— 개념 시트 —\n서술 문제 Ames test의 원리와 발암물질 검사에서 간 추출물(S9)을 넣는 이유를 쓰시오.\n원리 고장 난 세균이 다시 고쳐지는(역돌연변이) 빈도로 물질의 돌연변이 능력을 재고, 그것을 발암성의 대용으로 쓴다.\n답안\n1. Ames test는 His 합성 유전자가 고장 난 Salmonella 균주를 쓴다.\n2. 시험 물질이 돌연변이를 일으키면 역돌연변이된 균만 히스티딘 없는 배지에서 자라 집락 수가 늘어난다.\n3. 많은 발암물질은 간 CYP450이 활성화해야 돌연변이원이 되므로 간 추출물 S9를 함께 넣는다.\n4. 돌연변이원의 대부분이 발암물질이라는 상관을 이용해 발암성을 빠르게 거른다.\n질문 사슬\n1. Ames test 균주가 만들지 못하는 아미노산과, 그 세균은? → 답: His를 만들지 못하는 Salmonella 균주다.\n2. Ames test에서 시험 물질이 돌연변이원일 때 일어나는 돌연변이와, 그 결과 늘어나는 것은? → 답: 역돌연변이가 일어나 집락 수가 늘어난다.\n3. Ames test에 간 추출물을 넣게 만드는 활성화 효소와, 그 추출물 이름은? → 답: CYP450이 활성화하므로 S9를 넣는다.\n4. Ames test가 돌연변이성과의 상관을 이용해 가려내려는 물질은? → 답: 발암물질이다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: 자라는 것은 원래 균이 아니라 역돌연변이 균이다. 균주는 복구 결손(uvrB)·투과성↑ 변이도 함께 지녀 민감도를 높인다 ⓘ."
+    },
+    {
+      "id": 5,
+      "question": "[125. 메틸화 유도 불일치 복구 (25장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. GATC의 A를 메틸화해 주형 가닥을 표시하는 효소와, 복제 직후 새 가닥의 메틸화 상태는?\n\n（①）가 GATC의 A를 메틸화하므로, 복제 직후 새 가닥은 잠시 （②） 상태라 주형과 구별된다.",
+      "answer": [
+        "Dam methylase, 비메틸",
+        "Dam methylase,비메틸",
+        "Dam methylase 비메틸",
+        "Dam methylase비메틸",
+        "Dammethylase,비메틸",
+        "Dammethylase비메틸"
+      ],
+      "keywords": [
+        "Dam methylase",
+        "비메틸"
+      ],
+      "explanation": "정답: Dam methylase, 비메틸\n\n완성 문장: 「Dam methylase」가 GATC의 A를 메틸화하므로, 복제 직후 새 가닥은 잠시 「비메틸」 상태라 주형과 구별된다.\n\n— 개념 시트 —\n서술 문제 대장균 메틸화 유도 불일치 복구를 Dam methylase, MutS, MutL, MutH로 단계별로 쓰고, 사람의 HNPCC(Lynch 증후군)와 연결하시오.\n원리 복제 직후 잠깐 새 가닥에만 메틸 표시가 없는 틈을 타, 틀린 쪽이 새 가닥임을 알고 그 가닥만 고친다.\n답안\n1. Dam methylase가 GATC의 A를 메틸화하므로, 복제 직후 새 가닥은 잠시 비메틸 상태라 주형과 구별된다.\n2. MutS가 불일치에 결합하고 MutL과 함께 가까운 반메틸화 GATC를 찾는다.\n3. MutH가 메틸화되지 않은 새 가닥의 GATC를 잘라 틈을 낸다.\n4. helicase II·SSB·exonuclease가 틈부터 불일치 너머까지 새 가닥을 없애고, DNA polymerase III와 ligase가 다시 채운다.\n5. 사람 MSH2·MLH1 결손은 유전성 비용종성 대장암(HNPCC)을 일으킨다.\n질문 사슬\n1. GATC의 A를 메틸화해 주형 가닥을 표시하는 효소와, 복제 직후 새 가닥의 메틸화 상태는? → 답: Dam methylase이며 새 가닥은 비메틸 상태다.\n2. 불일치 염기쌍에 처음 결합하는 단백질과, 그것과 함께 반메틸화 GATC를 찾는 단백질은? → 답: MutS가 결합하고 MutL이 함께 찾는다.\n3. 비메틸 새 가닥의 GATC를 자르는 단백질과, 그 결과 생기는 것은? → 답: MutH가 잘라 틈이 생긴다.\n4. 불일치 복구에서 새 가닥을 불일치 너머까지 없애는 효소와, 빈자리를 다시 채우는 polymerase는? → 답: exonuclease가 없애고 DNA polymerase III가 채운다.\n5. 사람 불일치 복구 유전자 MSH2·MLH1 결손으로 생기는 유전성 암은? → 답: 유전성 비용종성 대장암(HNPCC)이다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: MutH는 메틸화된 쪽이 아니라 \"비메틸\" 가닥을 자른다(G의 5′ 쪽). 사람 MSH = MutS 상동, MLH = MutL 상동, MutH 상동은 없다 ⓘ. HNPCC = Lynch 증후군."
+    },
+    {
+      "id": 6,
+      "question": "[125. 메틸화 유도 불일치 복구 (25장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 불일치 염기쌍에 처음 결합하는 단백질과, 그것과 함께 반메틸화 GATC를 찾는 단백질은?\n\n（①）가 불일치에 결합하고 （②）과 함께 가까운 반메틸화 GATC를 찾는다.",
+      "answer": [
+        "MutS, MutL",
+        "MutS,MutL",
+        "MutS MutL",
+        "MutSMutL"
+      ],
+      "keywords": [
+        "MutS",
+        "MutL"
+      ],
+      "explanation": "정답: MutS, MutL\n\n완성 문장: 「MutS」가 불일치에 결합하고 「MutL」과 함께 가까운 반메틸화 GATC를 찾는다.\n\n— 개념 시트 —\n서술 문제 대장균 메틸화 유도 불일치 복구를 Dam methylase, MutS, MutL, MutH로 단계별로 쓰고, 사람의 HNPCC(Lynch 증후군)와 연결하시오.\n원리 복제 직후 잠깐 새 가닥에만 메틸 표시가 없는 틈을 타, 틀린 쪽이 새 가닥임을 알고 그 가닥만 고친다.\n답안\n1. Dam methylase가 GATC의 A를 메틸화하므로, 복제 직후 새 가닥은 잠시 비메틸 상태라 주형과 구별된다.\n2. MutS가 불일치에 결합하고 MutL과 함께 가까운 반메틸화 GATC를 찾는다.\n3. MutH가 메틸화되지 않은 새 가닥의 GATC를 잘라 틈을 낸다.\n4. helicase II·SSB·exonuclease가 틈부터 불일치 너머까지 새 가닥을 없애고, DNA polymerase III와 ligase가 다시 채운다.\n5. 사람 MSH2·MLH1 결손은 유전성 비용종성 대장암(HNPCC)을 일으킨다.\n질문 사슬\n1. GATC의 A를 메틸화해 주형 가닥을 표시하는 효소와, 복제 직후 새 가닥의 메틸화 상태는? → 답: Dam methylase이며 새 가닥은 비메틸 상태다.\n2. 불일치 염기쌍에 처음 결합하는 단백질과, 그것과 함께 반메틸화 GATC를 찾는 단백질은? → 답: MutS가 결합하고 MutL이 함께 찾는다.\n3. 비메틸 새 가닥의 GATC를 자르는 단백질과, 그 결과 생기는 것은? → 답: MutH가 잘라 틈이 생긴다.\n4. 불일치 복구에서 새 가닥을 불일치 너머까지 없애는 효소와, 빈자리를 다시 채우는 polymerase는? → 답: exonuclease가 없애고 DNA polymerase III가 채운다.\n5. 사람 불일치 복구 유전자 MSH2·MLH1 결손으로 생기는 유전성 암은? → 답: 유전성 비용종성 대장암(HNPCC)이다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: MutH는 메틸화된 쪽이 아니라 \"비메틸\" 가닥을 자른다(G의 5′ 쪽). 사람 MSH = MutS 상동, MLH = MutL 상동, MutH 상동은 없다 ⓘ. HNPCC = Lynch 증후군."
+    },
+    {
+      "id": 7,
+      "question": "[125. 메틸화 유도 불일치 복구 (25장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 비메틸 새 가닥의 GATC를 자르는 단백질과, 그 결과 생기는 것은?\n\n（①）가 메틸화되지 않은 새 가닥의 GATC를 잘라 （②）을 낸다.",
+      "answer": [
+        "MutH, 틈",
+        "MutH,틈",
+        "MutH 틈",
+        "MutH틈"
+      ],
+      "keywords": [
+        "MutH",
+        "틈"
+      ],
+      "explanation": "정답: MutH, 틈\n\n완성 문장: 「MutH」가 메틸화되지 않은 새 가닥의 GATC를 잘라 「틈」을 낸다.\n\n— 개념 시트 —\n서술 문제 대장균 메틸화 유도 불일치 복구를 Dam methylase, MutS, MutL, MutH로 단계별로 쓰고, 사람의 HNPCC(Lynch 증후군)와 연결하시오.\n원리 복제 직후 잠깐 새 가닥에만 메틸 표시가 없는 틈을 타, 틀린 쪽이 새 가닥임을 알고 그 가닥만 고친다.\n답안\n1. Dam methylase가 GATC의 A를 메틸화하므로, 복제 직후 새 가닥은 잠시 비메틸 상태라 주형과 구별된다.\n2. MutS가 불일치에 결합하고 MutL과 함께 가까운 반메틸화 GATC를 찾는다.\n3. MutH가 메틸화되지 않은 새 가닥의 GATC를 잘라 틈을 낸다.\n4. helicase II·SSB·exonuclease가 틈부터 불일치 너머까지 새 가닥을 없애고, DNA polymerase III와 ligase가 다시 채운다.\n5. 사람 MSH2·MLH1 결손은 유전성 비용종성 대장암(HNPCC)을 일으킨다.\n질문 사슬\n1. GATC의 A를 메틸화해 주형 가닥을 표시하는 효소와, 복제 직후 새 가닥의 메틸화 상태는? → 답: Dam methylase이며 새 가닥은 비메틸 상태다.\n2. 불일치 염기쌍에 처음 결합하는 단백질과, 그것과 함께 반메틸화 GATC를 찾는 단백질은? → 답: MutS가 결합하고 MutL이 함께 찾는다.\n3. 비메틸 새 가닥의 GATC를 자르는 단백질과, 그 결과 생기는 것은? → 답: MutH가 잘라 틈이 생긴다.\n4. 불일치 복구에서 새 가닥을 불일치 너머까지 없애는 효소와, 빈자리를 다시 채우는 polymerase는? → 답: exonuclease가 없애고 DNA polymerase III가 채운다.\n5. 사람 불일치 복구 유전자 MSH2·MLH1 결손으로 생기는 유전성 암은? → 답: 유전성 비용종성 대장암(HNPCC)이다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: MutH는 메틸화된 쪽이 아니라 \"비메틸\" 가닥을 자른다(G의 5′ 쪽). 사람 MSH = MutS 상동, MLH = MutL 상동, MutH 상동은 없다 ⓘ. HNPCC = Lynch 증후군."
+    },
+    {
+      "id": 8,
+      "question": "[125. 메틸화 유도 불일치 복구 (25장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 불일치 복구에서 새 가닥을 불일치 너머까지 없애는 효소와, 빈자리를 다시 채우는 polymerase는?\n\nhelicase II·SSB·（①）가 틈부터 불일치 너머까지 새 가닥을 없애고, （②）와 ligase가 다시 채운다.",
+      "answer": [
+        "exonuclease, DNA polymerase III",
+        "exonuclease,DNA polymerase III",
+        "exonuclease DNA polymerase III",
+        "exonucleaseDNA polymerase III",
+        "exonuclease,DNApolymeraseIII",
+        "exonucleaseDNApolymeraseIII"
+      ],
+      "keywords": [
+        "exonuclease",
+        "DNA polymerase III"
+      ],
+      "explanation": "정답: exonuclease, DNA polymerase III\n\n완성 문장: helicase II·SSB·「exonuclease」가 틈부터 불일치 너머까지 새 가닥을 없애고, 「DNA polymerase III」와 ligase가 다시 채운다.\n\n— 개념 시트 —\n서술 문제 대장균 메틸화 유도 불일치 복구를 Dam methylase, MutS, MutL, MutH로 단계별로 쓰고, 사람의 HNPCC(Lynch 증후군)와 연결하시오.\n원리 복제 직후 잠깐 새 가닥에만 메틸 표시가 없는 틈을 타, 틀린 쪽이 새 가닥임을 알고 그 가닥만 고친다.\n답안\n1. Dam methylase가 GATC의 A를 메틸화하므로, 복제 직후 새 가닥은 잠시 비메틸 상태라 주형과 구별된다.\n2. MutS가 불일치에 결합하고 MutL과 함께 가까운 반메틸화 GATC를 찾는다.\n3. MutH가 메틸화되지 않은 새 가닥의 GATC를 잘라 틈을 낸다.\n4. helicase II·SSB·exonuclease가 틈부터 불일치 너머까지 새 가닥을 없애고, DNA polymerase III와 ligase가 다시 채운다.\n5. 사람 MSH2·MLH1 결손은 유전성 비용종성 대장암(HNPCC)을 일으킨다.\n질문 사슬\n1. GATC의 A를 메틸화해 주형 가닥을 표시하는 효소와, 복제 직후 새 가닥의 메틸화 상태는? → 답: Dam methylase이며 새 가닥은 비메틸 상태다.\n2. 불일치 염기쌍에 처음 결합하는 단백질과, 그것과 함께 반메틸화 GATC를 찾는 단백질은? → 답: MutS가 결합하고 MutL이 함께 찾는다.\n3. 비메틸 새 가닥의 GATC를 자르는 단백질과, 그 결과 생기는 것은? → 답: MutH가 잘라 틈이 생긴다.\n4. 불일치 복구에서 새 가닥을 불일치 너머까지 없애는 효소와, 빈자리를 다시 채우는 polymerase는? → 답: exonuclease가 없애고 DNA polymerase III가 채운다.\n5. 사람 불일치 복구 유전자 MSH2·MLH1 결손으로 생기는 유전성 암은? → 답: 유전성 비용종성 대장암(HNPCC)이다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: MutH는 메틸화된 쪽이 아니라 \"비메틸\" 가닥을 자른다(G의 5′ 쪽). 사람 MSH = MutS 상동, MLH = MutL 상동, MutH 상동은 없다 ⓘ. HNPCC = Lynch 증후군."
+    },
+    {
+      "id": 9,
+      "question": "[125. 메틸화 유도 불일치 복구 (25장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\n\n사람 （①）·（②） 결손은 （③）을 일으킨다.",
+      "answer": [
+        "MSH2, MLH1, 유전성 비용종성 대장암(HNPCC)",
+        "MSH2,MLH1,유전성 비용종성 대장암(HNPCC)",
+        "MSH2 MLH1 유전성 비용종성 대장암(HNPCC)",
+        "MSH2MLH1유전성 비용종성 대장암(HNPCC)",
+        "MSH2,MLH1,유전성비용종성대장암(HNPCC)",
+        "MSH2MLH1유전성비용종성대장암(HNPCC)"
+      ],
+      "keywords": [
+        "MSH2",
+        "MLH1",
+        "유전성 비용종성 대장암(HNPCC)"
+      ],
+      "explanation": "정답: MSH2, MLH1, 유전성 비용종성 대장암(HNPCC)\n\n완성 문장: 사람 「MSH2」·「MLH1」 결손은 「유전성 비용종성 대장암(HNPCC)」을 일으킨다.\n\n— 개념 시트 —\n서술 문제 대장균 메틸화 유도 불일치 복구를 Dam methylase, MutS, MutL, MutH로 단계별로 쓰고, 사람의 HNPCC(Lynch 증후군)와 연결하시오.\n원리 복제 직후 잠깐 새 가닥에만 메틸 표시가 없는 틈을 타, 틀린 쪽이 새 가닥임을 알고 그 가닥만 고친다.\n답안\n1. Dam methylase가 GATC의 A를 메틸화하므로, 복제 직후 새 가닥은 잠시 비메틸 상태라 주형과 구별된다.\n2. MutS가 불일치에 결합하고 MutL과 함께 가까운 반메틸화 GATC를 찾는다.\n3. MutH가 메틸화되지 않은 새 가닥의 GATC를 잘라 틈을 낸다.\n4. helicase II·SSB·exonuclease가 틈부터 불일치 너머까지 새 가닥을 없애고, DNA polymerase III와 ligase가 다시 채운다.\n5. 사람 MSH2·MLH1 결손은 유전성 비용종성 대장암(HNPCC)을 일으킨다.\n질문 사슬\n1. GATC의 A를 메틸화해 주형 가닥을 표시하는 효소와, 복제 직후 새 가닥의 메틸화 상태는? → 답: Dam methylase이며 새 가닥은 비메틸 상태다.\n2. 불일치 염기쌍에 처음 결합하는 단백질과, 그것과 함께 반메틸화 GATC를 찾는 단백질은? → 답: MutS가 결합하고 MutL이 함께 찾는다.\n3. 비메틸 새 가닥의 GATC를 자르는 단백질과, 그 결과 생기는 것은? → 답: MutH가 잘라 틈이 생긴다.\n4. 불일치 복구에서 새 가닥을 불일치 너머까지 없애는 효소와, 빈자리를 다시 채우는 polymerase는? → 답: exonuclease가 없애고 DNA polymerase III가 채운다.\n5. 사람 불일치 복구 유전자 MSH2·MLH1 결손으로 생기는 유전성 암은? → 답: 유전성 비용종성 대장암(HNPCC)이다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: MutH는 메틸화된 쪽이 아니라 \"비메틸\" 가닥을 자른다(G의 5′ 쪽). 사람 MSH = MutS 상동, MLH = MutL 상동, MutH 상동은 없다 ⓘ. HNPCC = Lynch 증후군."
+    },
+    {
+      "id": 10,
+      "question": "[125. 메틸화 유도 불일치 복구 (25장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. GATC의 A를 메틸화해 주형 가닥을 표시하는 효소와, 복제 직후 새 가닥의 메틸화 상태는?",
+      "answer": [
+        "Dam methylase이며 새 가닥은 비메틸 상태다."
+      ],
+      "keywords": [
+        "Dam methylase",
+        "비메틸"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: Dam methylase, 비메틸\n\n모범 답: Dam methylase이며 새 가닥은 비메틸 상태다.\n\n— 개념 시트 —\n서술 문제 대장균 메틸화 유도 불일치 복구를 Dam methylase, MutS, MutL, MutH로 단계별로 쓰고, 사람의 HNPCC(Lynch 증후군)와 연결하시오.\n원리 복제 직후 잠깐 새 가닥에만 메틸 표시가 없는 틈을 타, 틀린 쪽이 새 가닥임을 알고 그 가닥만 고친다.\n답안\n1. Dam methylase가 GATC의 A를 메틸화하므로, 복제 직후 새 가닥은 잠시 비메틸 상태라 주형과 구별된다.\n2. MutS가 불일치에 결합하고 MutL과 함께 가까운 반메틸화 GATC를 찾는다.\n3. MutH가 메틸화되지 않은 새 가닥의 GATC를 잘라 틈을 낸다.\n4. helicase II·SSB·exonuclease가 틈부터 불일치 너머까지 새 가닥을 없애고, DNA polymerase III와 ligase가 다시 채운다.\n5. 사람 MSH2·MLH1 결손은 유전성 비용종성 대장암(HNPCC)을 일으킨다.\n질문 사슬\n1. GATC의 A를 메틸화해 주형 가닥을 표시하는 효소와, 복제 직후 새 가닥의 메틸화 상태는? → 답: Dam methylase이며 새 가닥은 비메틸 상태다.\n2. 불일치 염기쌍에 처음 결합하는 단백질과, 그것과 함께 반메틸화 GATC를 찾는 단백질은? → 답: MutS가 결합하고 MutL이 함께 찾는다.\n3. 비메틸 새 가닥의 GATC를 자르는 단백질과, 그 결과 생기는 것은? → 답: MutH가 잘라 틈이 생긴다.\n4. 불일치 복구에서 새 가닥을 불일치 너머까지 없애는 효소와, 빈자리를 다시 채우는 polymerase는? → 답: exonuclease가 없애고 DNA polymerase III가 채운다.\n5. 사람 불일치 복구 유전자 MSH2·MLH1 결손으로 생기는 유전성 암은? → 답: 유전성 비용종성 대장암(HNPCC)이다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: MutH는 메틸화된 쪽이 아니라 \"비메틸\" 가닥을 자른다(G의 5′ 쪽). 사람 MSH = MutS 상동, MLH = MutL 상동, MutH 상동은 없다 ⓘ. HNPCC = Lynch 증후군."
+    },
+    {
+      "id": 11,
+      "question": "[125. 메틸화 유도 불일치 복구 (25장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 불일치 염기쌍에 처음 결합하는 단백질과, 그것과 함께 반메틸화 GATC를 찾는 단백질은?",
+      "answer": [
+        "MutS가 결합하고 MutL이 함께 찾는다."
+      ],
+      "keywords": [
+        "MutS",
+        "MutL"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: MutS, MutL\n\n모범 답: MutS가 결합하고 MutL이 함께 찾는다.\n\n— 개념 시트 —\n서술 문제 대장균 메틸화 유도 불일치 복구를 Dam methylase, MutS, MutL, MutH로 단계별로 쓰고, 사람의 HNPCC(Lynch 증후군)와 연결하시오.\n원리 복제 직후 잠깐 새 가닥에만 메틸 표시가 없는 틈을 타, 틀린 쪽이 새 가닥임을 알고 그 가닥만 고친다.\n답안\n1. Dam methylase가 GATC의 A를 메틸화하므로, 복제 직후 새 가닥은 잠시 비메틸 상태라 주형과 구별된다.\n2. MutS가 불일치에 결합하고 MutL과 함께 가까운 반메틸화 GATC를 찾는다.\n3. MutH가 메틸화되지 않은 새 가닥의 GATC를 잘라 틈을 낸다.\n4. helicase II·SSB·exonuclease가 틈부터 불일치 너머까지 새 가닥을 없애고, DNA polymerase III와 ligase가 다시 채운다.\n5. 사람 MSH2·MLH1 결손은 유전성 비용종성 대장암(HNPCC)을 일으킨다.\n질문 사슬\n1. GATC의 A를 메틸화해 주형 가닥을 표시하는 효소와, 복제 직후 새 가닥의 메틸화 상태는? → 답: Dam methylase이며 새 가닥은 비메틸 상태다.\n2. 불일치 염기쌍에 처음 결합하는 단백질과, 그것과 함께 반메틸화 GATC를 찾는 단백질은? → 답: MutS가 결합하고 MutL이 함께 찾는다.\n3. 비메틸 새 가닥의 GATC를 자르는 단백질과, 그 결과 생기는 것은? → 답: MutH가 잘라 틈이 생긴다.\n4. 불일치 복구에서 새 가닥을 불일치 너머까지 없애는 효소와, 빈자리를 다시 채우는 polymerase는? → 답: exonuclease가 없애고 DNA polymerase III가 채운다.\n5. 사람 불일치 복구 유전자 MSH2·MLH1 결손으로 생기는 유전성 암은? → 답: 유전성 비용종성 대장암(HNPCC)이다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: MutH는 메틸화된 쪽이 아니라 \"비메틸\" 가닥을 자른다(G의 5′ 쪽). 사람 MSH = MutS 상동, MLH = MutL 상동, MutH 상동은 없다 ⓘ. HNPCC = Lynch 증후군."
+    },
+    {
+      "id": 12,
+      "question": "[125. 메틸화 유도 불일치 복구 (25장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 비메틸 새 가닥의 GATC를 자르는 단백질과, 그 결과 생기는 것은?",
+      "answer": [
+        "MutH가 잘라 틈이 생긴다."
+      ],
+      "keywords": [
+        "MutH",
+        "틈"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: MutH, 틈\n\n모범 답: MutH가 잘라 틈이 생긴다.\n\n— 개념 시트 —\n서술 문제 대장균 메틸화 유도 불일치 복구를 Dam methylase, MutS, MutL, MutH로 단계별로 쓰고, 사람의 HNPCC(Lynch 증후군)와 연결하시오.\n원리 복제 직후 잠깐 새 가닥에만 메틸 표시가 없는 틈을 타, 틀린 쪽이 새 가닥임을 알고 그 가닥만 고친다.\n답안\n1. Dam methylase가 GATC의 A를 메틸화하므로, 복제 직후 새 가닥은 잠시 비메틸 상태라 주형과 구별된다.\n2. MutS가 불일치에 결합하고 MutL과 함께 가까운 반메틸화 GATC를 찾는다.\n3. MutH가 메틸화되지 않은 새 가닥의 GATC를 잘라 틈을 낸다.\n4. helicase II·SSB·exonuclease가 틈부터 불일치 너머까지 새 가닥을 없애고, DNA polymerase III와 ligase가 다시 채운다.\n5. 사람 MSH2·MLH1 결손은 유전성 비용종성 대장암(HNPCC)을 일으킨다.\n질문 사슬\n1. GATC의 A를 메틸화해 주형 가닥을 표시하는 효소와, 복제 직후 새 가닥의 메틸화 상태는? → 답: Dam methylase이며 새 가닥은 비메틸 상태다.\n2. 불일치 염기쌍에 처음 결합하는 단백질과, 그것과 함께 반메틸화 GATC를 찾는 단백질은? → 답: MutS가 결합하고 MutL이 함께 찾는다.\n3. 비메틸 새 가닥의 GATC를 자르는 단백질과, 그 결과 생기는 것은? → 답: MutH가 잘라 틈이 생긴다.\n4. 불일치 복구에서 새 가닥을 불일치 너머까지 없애는 효소와, 빈자리를 다시 채우는 polymerase는? → 답: exonuclease가 없애고 DNA polymerase III가 채운다.\n5. 사람 불일치 복구 유전자 MSH2·MLH1 결손으로 생기는 유전성 암은? → 답: 유전성 비용종성 대장암(HNPCC)이다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: MutH는 메틸화된 쪽이 아니라 \"비메틸\" 가닥을 자른다(G의 5′ 쪽). 사람 MSH = MutS 상동, MLH = MutL 상동, MutH 상동은 없다 ⓘ. HNPCC = Lynch 증후군."
+    },
+    {
+      "id": 13,
+      "question": "[125. 메틸화 유도 불일치 복구 (25장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 불일치 복구에서 새 가닥을 불일치 너머까지 없애는 효소와, 빈자리를 다시 채우는 polymerase는?",
+      "answer": [
+        "exonuclease가 없애고 DNA polymerase III가 채운다."
+      ],
+      "keywords": [
+        "exonuclease",
+        "DNA polymerase III"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: exonuclease, DNA polymerase III\n\n모범 답: exonuclease가 없애고 DNA polymerase III가 채운다.\n\n— 개념 시트 —\n서술 문제 대장균 메틸화 유도 불일치 복구를 Dam methylase, MutS, MutL, MutH로 단계별로 쓰고, 사람의 HNPCC(Lynch 증후군)와 연결하시오.\n원리 복제 직후 잠깐 새 가닥에만 메틸 표시가 없는 틈을 타, 틀린 쪽이 새 가닥임을 알고 그 가닥만 고친다.\n답안\n1. Dam methylase가 GATC의 A를 메틸화하므로, 복제 직후 새 가닥은 잠시 비메틸 상태라 주형과 구별된다.\n2. MutS가 불일치에 결합하고 MutL과 함께 가까운 반메틸화 GATC를 찾는다.\n3. MutH가 메틸화되지 않은 새 가닥의 GATC를 잘라 틈을 낸다.\n4. helicase II·SSB·exonuclease가 틈부터 불일치 너머까지 새 가닥을 없애고, DNA polymerase III와 ligase가 다시 채운다.\n5. 사람 MSH2·MLH1 결손은 유전성 비용종성 대장암(HNPCC)을 일으킨다.\n질문 사슬\n1. GATC의 A를 메틸화해 주형 가닥을 표시하는 효소와, 복제 직후 새 가닥의 메틸화 상태는? → 답: Dam methylase이며 새 가닥은 비메틸 상태다.\n2. 불일치 염기쌍에 처음 결합하는 단백질과, 그것과 함께 반메틸화 GATC를 찾는 단백질은? → 답: MutS가 결합하고 MutL이 함께 찾는다.\n3. 비메틸 새 가닥의 GATC를 자르는 단백질과, 그 결과 생기는 것은? → 답: MutH가 잘라 틈이 생긴다.\n4. 불일치 복구에서 새 가닥을 불일치 너머까지 없애는 효소와, 빈자리를 다시 채우는 polymerase는? → 답: exonuclease가 없애고 DNA polymerase III가 채운다.\n5. 사람 불일치 복구 유전자 MSH2·MLH1 결손으로 생기는 유전성 암은? → 답: 유전성 비용종성 대장암(HNPCC)이다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: MutH는 메틸화된 쪽이 아니라 \"비메틸\" 가닥을 자른다(G의 5′ 쪽). 사람 MSH = MutS 상동, MLH = MutL 상동, MutH 상동은 없다 ⓘ. HNPCC = Lynch 증후군."
+    },
+    {
+      "id": 14,
+      "question": "[125. 메틸화 유도 불일치 복구 (25장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 사람 불일치 복구 유전자 MSH2·MLH1 결손으로 생기는 유전성 암은?",
+      "answer": [
+        "유전성 비용종성 대장암(HNPCC)이다."
+      ],
+      "keywords": [
+        "유전성 비용종성 대장암(HNPCC)"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 유전성 비용종성 대장암(HNPCC)\n\n모범 답: 유전성 비용종성 대장암(HNPCC)이다.\n\n— 개념 시트 —\n서술 문제 대장균 메틸화 유도 불일치 복구를 Dam methylase, MutS, MutL, MutH로 단계별로 쓰고, 사람의 HNPCC(Lynch 증후군)와 연결하시오.\n원리 복제 직후 잠깐 새 가닥에만 메틸 표시가 없는 틈을 타, 틀린 쪽이 새 가닥임을 알고 그 가닥만 고친다.\n답안\n1. Dam methylase가 GATC의 A를 메틸화하므로, 복제 직후 새 가닥은 잠시 비메틸 상태라 주형과 구별된다.\n2. MutS가 불일치에 결합하고 MutL과 함께 가까운 반메틸화 GATC를 찾는다.\n3. MutH가 메틸화되지 않은 새 가닥의 GATC를 잘라 틈을 낸다.\n4. helicase II·SSB·exonuclease가 틈부터 불일치 너머까지 새 가닥을 없애고, DNA polymerase III와 ligase가 다시 채운다.\n5. 사람 MSH2·MLH1 결손은 유전성 비용종성 대장암(HNPCC)을 일으킨다.\n질문 사슬\n1. GATC의 A를 메틸화해 주형 가닥을 표시하는 효소와, 복제 직후 새 가닥의 메틸화 상태는? → 답: Dam methylase이며 새 가닥은 비메틸 상태다.\n2. 불일치 염기쌍에 처음 결합하는 단백질과, 그것과 함께 반메틸화 GATC를 찾는 단백질은? → 답: MutS가 결합하고 MutL이 함께 찾는다.\n3. 비메틸 새 가닥의 GATC를 자르는 단백질과, 그 결과 생기는 것은? → 답: MutH가 잘라 틈이 생긴다.\n4. 불일치 복구에서 새 가닥을 불일치 너머까지 없애는 효소와, 빈자리를 다시 채우는 polymerase는? → 답: exonuclease가 없애고 DNA polymerase III가 채운다.\n5. 사람 불일치 복구 유전자 MSH2·MLH1 결손으로 생기는 유전성 암은? → 답: 유전성 비용종성 대장암(HNPCC)이다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: MutH는 메틸화된 쪽이 아니라 \"비메틸\" 가닥을 자른다(G의 5′ 쪽). 사람 MSH = MutS 상동, MLH = MutL 상동, MutH 상동은 없다 ⓘ. HNPCC = Lynch 증후군."
+    },
+    {
+      "id": 15,
+      "question": "[125. 메틸화 유도 불일치 복구 (25장)] 전체 서술: 대장균 메틸화 유도 불일치 복구를 Dam methylase, MutS, MutL, MutH로 단계별로 쓰고, 사람의 HNPCC(Lynch 증후군)와 연결하시오. (핵심어 11개 모두 들어가야 정답)",
+      "answer": [
+        "1. Dam methylase가 GATC의 A를 메틸화하므로, 복제 직후 새 가닥은 잠시 비메틸 상태라 주형과 구별된다.\n2. MutS가 불일치에 결합하고 MutL과 함께 가까운 반메틸화 GATC를 찾는다.\n3. MutH가 메틸화되지 않은 새 가닥의 GATC를 잘라 틈을 낸다.\n4. helicase II·SSB·exonuclease가 틈부터 불일치 너머까지 새 가닥을 없애고, DNA polymerase III와 ligase가 다시 채운다.\n5. 사람 MSH2·MLH1 결손은 유전성 비용종성 대장암(HNPCC)을 일으킨다."
+      ],
+      "keywords": [
+        "Dam methylase",
+        "비메틸",
+        "MutS",
+        "MutL",
+        "MutH",
+        "틈",
+        "exonuclease",
+        "DNA polymerase III",
+        "MSH2",
+        "MLH1",
+        "유전성 비용종성 대장암(HNPCC)"
+      ],
+      "explanation": "핵심어: Dam methylase, 비메틸, MutS, MutL, MutH, 틈, exonuclease, DNA polymerase III, MSH2, MLH1, 유전성 비용종성 대장암(HNPCC)\n\n모범 답:\n1. Dam methylase가 GATC의 A를 메틸화하므로, 복제 직후 새 가닥은 잠시 비메틸 상태라 주형과 구별된다.\n2. MutS가 불일치에 결합하고 MutL과 함께 가까운 반메틸화 GATC를 찾는다.\n3. MutH가 메틸화되지 않은 새 가닥의 GATC를 잘라 틈을 낸다.\n4. helicase II·SSB·exonuclease가 틈부터 불일치 너머까지 새 가닥을 없애고, DNA polymerase III와 ligase가 다시 채운다.\n5. 사람 MSH2·MLH1 결손은 유전성 비용종성 대장암(HNPCC)을 일으킨다.\n\n— 개념 시트 —\n서술 문제 대장균 메틸화 유도 불일치 복구를 Dam methylase, MutS, MutL, MutH로 단계별로 쓰고, 사람의 HNPCC(Lynch 증후군)와 연결하시오.\n원리 복제 직후 잠깐 새 가닥에만 메틸 표시가 없는 틈을 타, 틀린 쪽이 새 가닥임을 알고 그 가닥만 고친다.\n답안\n1. Dam methylase가 GATC의 A를 메틸화하므로, 복제 직후 새 가닥은 잠시 비메틸 상태라 주형과 구별된다.\n2. MutS가 불일치에 결합하고 MutL과 함께 가까운 반메틸화 GATC를 찾는다.\n3. MutH가 메틸화되지 않은 새 가닥의 GATC를 잘라 틈을 낸다.\n4. helicase II·SSB·exonuclease가 틈부터 불일치 너머까지 새 가닥을 없애고, DNA polymerase III와 ligase가 다시 채운다.\n5. 사람 MSH2·MLH1 결손은 유전성 비용종성 대장암(HNPCC)을 일으킨다.\n질문 사슬\n1. GATC의 A를 메틸화해 주형 가닥을 표시하는 효소와, 복제 직후 새 가닥의 메틸화 상태는? → 답: Dam methylase이며 새 가닥은 비메틸 상태다.\n2. 불일치 염기쌍에 처음 결합하는 단백질과, 그것과 함께 반메틸화 GATC를 찾는 단백질은? → 답: MutS가 결합하고 MutL이 함께 찾는다.\n3. 비메틸 새 가닥의 GATC를 자르는 단백질과, 그 결과 생기는 것은? → 답: MutH가 잘라 틈이 생긴다.\n4. 불일치 복구에서 새 가닥을 불일치 너머까지 없애는 효소와, 빈자리를 다시 채우는 polymerase는? → 답: exonuclease가 없애고 DNA polymerase III가 채운다.\n5. 사람 불일치 복구 유전자 MSH2·MLH1 결손으로 생기는 유전성 암은? → 답: 유전성 비용종성 대장암(HNPCC)이다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: MutH는 메틸화된 쪽이 아니라 \"비메틸\" 가닥을 자른다(G의 5′ 쪽). 사람 MSH = MutS 상동, MLH = MutL 상동, MutH 상동은 없다 ⓘ. HNPCC = Lynch 증후군."
+    },
+    {
+      "id": 16,
+      "question": "[126. 염기 절제 복구(BER) (25장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 염기 절제 복구에서 손상 염기를 떼어내는 효소, 그 효소가 끊는 결합, 그 뒤 남는 자리 이름은?\n\n（①）가 손상 염기의 （②）을 끊어 염기만 떼어내면, 염기 없는 （③）가 남는다.",
+      "answer": [
+        "DNA glycosylase, N-글리코사이드 결합, AP 자리",
+        "DNA glycosylase,N-글리코사이드 결합,AP 자리",
+        "DNA glycosylase N-글리코사이드 결합 AP 자리",
+        "DNA glycosylaseN-글리코사이드 결합AP 자리",
+        "DNAglycosylase,N-글리코사이드결합,AP자리",
+        "DNAglycosylaseN-글리코사이드결합AP자리"
+      ],
+      "keywords": [
+        "DNA glycosylase",
+        "N-글리코사이드 결합",
+        "AP 자리"
+      ],
+      "explanation": "정답: DNA glycosylase, N-글리코사이드 결합, AP 자리\n\n완성 문장: 「DNA glycosylase」가 손상 염기의 「N-글리코사이드 결합」을 끊어 염기만 떼어내면, 염기 없는 「AP 자리」가 남는다.\n\n— 개념 시트 —\n서술 문제 염기 절제 복구(BER)의 단계를 uracil(cytosine 탈아미노)을 예로 쓰고, DNA에 T를 쓰는 이유를 설명하시오.\n원리 상한 염기 하나만 뽑아내고, 빈 당-인산 자리를 잘라 새로 메운다.\n답안\n1. DNA glycosylase가 손상 염기의 N-글리코사이드 결합을 끊어 염기만 떼어내면, 염기 없는 AP 자리가 남는다.\n2. AP endonuclease가 염기 없는 자리의 당-인산 골격을 자르고, DNA polymerase I이 채운 뒤 ligase가 잇는다.\n3. C의 탈아미노로 생긴 U는 uracil DNA glycosylase가 떼어낸다.\n4. 유전 물질이 U 대신 T(5-methyluracil)를 쓰기 때문에, U가 보이면 바로 손상으로 알아볼 수 있다.\n질문 사슬\n1. 염기 절제 복구에서 손상 염기를 떼어내는 효소, 그 효소가 끊는 결합, 그 뒤 남는 자리 이름은? → 답: DNA glycosylase가 N-글리코사이드 결합을 끊어 AP 자리가 남는다.\n2. AP 자리의 당-인산 골격을 자르는 효소와, 대장균에서 빈자리를 채우는 polymerase는? → 답: AP endonuclease가 자르고 DNA polymerase I이 채운다.\n3. cytosine 탈아미노로 생긴 uracil을 DNA에서 떼어내는 효소는? → 답: uracil DNA glycosylase다.\n4. DNA가 U 대신 쓰는 염기와, 그 덕분에 U를 무엇으로 알아볼 수 있는가? → 답: T(5-methyluracil)를 쓰므로 U를 손상으로 알아본다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: glycosylase는 염기만(당은 남김), AP endonuclease는 골격을 자른다. 사람 BER의 채움은 Pol β ⓘ. uracil glycosylase는 RNA의 U나 T는 건드리지 않는다."
+    },
+    {
+      "id": 17,
+      "question": "[126. 염기 절제 복구(BER) (25장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. AP 자리의 당-인산 골격을 자르는 효소와, 대장균에서 빈자리를 채우는 polymerase는?\n\n（①）가 염기 없는 자리의 당-인산 골격을 자르고, （②）이 채운 뒤 ligase가 잇는다.",
+      "answer": [
+        "AP endonuclease, DNA polymerase I",
+        "AP endonuclease,DNA polymerase I",
+        "AP endonuclease DNA polymerase I",
+        "AP endonucleaseDNA polymerase I",
+        "APendonuclease,DNApolymeraseI",
+        "APendonucleaseDNApolymeraseI"
+      ],
+      "keywords": [
+        "AP endonuclease",
+        "DNA polymerase I"
+      ],
+      "explanation": "정답: AP endonuclease, DNA polymerase I\n\n완성 문장: 「AP endonuclease」가 염기 없는 자리의 당-인산 골격을 자르고, 「DNA polymerase I」이 채운 뒤 ligase가 잇는다.\n\n— 개념 시트 —\n서술 문제 염기 절제 복구(BER)의 단계를 uracil(cytosine 탈아미노)을 예로 쓰고, DNA에 T를 쓰는 이유를 설명하시오.\n원리 상한 염기 하나만 뽑아내고, 빈 당-인산 자리를 잘라 새로 메운다.\n답안\n1. DNA glycosylase가 손상 염기의 N-글리코사이드 결합을 끊어 염기만 떼어내면, 염기 없는 AP 자리가 남는다.\n2. AP endonuclease가 염기 없는 자리의 당-인산 골격을 자르고, DNA polymerase I이 채운 뒤 ligase가 잇는다.\n3. C의 탈아미노로 생긴 U는 uracil DNA glycosylase가 떼어낸다.\n4. 유전 물질이 U 대신 T(5-methyluracil)를 쓰기 때문에, U가 보이면 바로 손상으로 알아볼 수 있다.\n질문 사슬\n1. 염기 절제 복구에서 손상 염기를 떼어내는 효소, 그 효소가 끊는 결합, 그 뒤 남는 자리 이름은? → 답: DNA glycosylase가 N-글리코사이드 결합을 끊어 AP 자리가 남는다.\n2. AP 자리의 당-인산 골격을 자르는 효소와, 대장균에서 빈자리를 채우는 polymerase는? → 답: AP endonuclease가 자르고 DNA polymerase I이 채운다.\n3. cytosine 탈아미노로 생긴 uracil을 DNA에서 떼어내는 효소는? → 답: uracil DNA glycosylase다.\n4. DNA가 U 대신 쓰는 염기와, 그 덕분에 U를 무엇으로 알아볼 수 있는가? → 답: T(5-methyluracil)를 쓰므로 U를 손상으로 알아본다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: glycosylase는 염기만(당은 남김), AP endonuclease는 골격을 자른다. 사람 BER의 채움은 Pol β ⓘ. uracil glycosylase는 RNA의 U나 T는 건드리지 않는다."
+    },
+    {
+      "id": 18,
+      "question": "[126. 염기 절제 복구(BER) (25장)] 빈칸에 들어갈 말은?\nQ. cytosine 탈아미노로 생긴 uracil을 DNA에서 떼어내는 효소는?\n\nC의 탈아미노로 생긴 U는 （①）가 떼어낸다.",
+      "answer": [
+        "uracil DNA glycosylase",
+        "uracilDNAglycosylase"
+      ],
+      "keywords": [
+        "uracil DNA glycosylase"
+      ],
+      "explanation": "정답: uracil DNA glycosylase\n\n완성 문장: C의 탈아미노로 생긴 U는 「uracil DNA glycosylase」가 떼어낸다.\n\n— 개념 시트 —\n서술 문제 염기 절제 복구(BER)의 단계를 uracil(cytosine 탈아미노)을 예로 쓰고, DNA에 T를 쓰는 이유를 설명하시오.\n원리 상한 염기 하나만 뽑아내고, 빈 당-인산 자리를 잘라 새로 메운다.\n답안\n1. DNA glycosylase가 손상 염기의 N-글리코사이드 결합을 끊어 염기만 떼어내면, 염기 없는 AP 자리가 남는다.\n2. AP endonuclease가 염기 없는 자리의 당-인산 골격을 자르고, DNA polymerase I이 채운 뒤 ligase가 잇는다.\n3. C의 탈아미노로 생긴 U는 uracil DNA glycosylase가 떼어낸다.\n4. 유전 물질이 U 대신 T(5-methyluracil)를 쓰기 때문에, U가 보이면 바로 손상으로 알아볼 수 있다.\n질문 사슬\n1. 염기 절제 복구에서 손상 염기를 떼어내는 효소, 그 효소가 끊는 결합, 그 뒤 남는 자리 이름은? → 답: DNA glycosylase가 N-글리코사이드 결합을 끊어 AP 자리가 남는다.\n2. AP 자리의 당-인산 골격을 자르는 효소와, 대장균에서 빈자리를 채우는 polymerase는? → 답: AP endonuclease가 자르고 DNA polymerase I이 채운다.\n3. cytosine 탈아미노로 생긴 uracil을 DNA에서 떼어내는 효소는? → 답: uracil DNA glycosylase다.\n4. DNA가 U 대신 쓰는 염기와, 그 덕분에 U를 무엇으로 알아볼 수 있는가? → 답: T(5-methyluracil)를 쓰므로 U를 손상으로 알아본다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: glycosylase는 염기만(당은 남김), AP endonuclease는 골격을 자른다. 사람 BER의 채움은 Pol β ⓘ. uracil glycosylase는 RNA의 U나 T는 건드리지 않는다."
+    },
+    {
+      "id": 19,
+      "question": "[126. 염기 절제 복구(BER) (25장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. DNA가 U 대신 쓰는 염기와, 그 덕분에 U를 무엇으로 알아볼 수 있는가?\n\n유전 물질이 U 대신 （①）를 쓰기 때문에, U가 보이면 바로 （②）으로 알아볼 수 있다.",
+      "answer": [
+        "T(5-methyluracil), 손상",
+        "T(5-methyluracil),손상",
+        "T(5-methyluracil) 손상",
+        "T(5-methyluracil)손상"
+      ],
+      "keywords": [
+        "T(5-methyluracil)",
+        "손상"
+      ],
+      "explanation": "정답: T(5-methyluracil), 손상\n\n완성 문장: 유전 물질이 U 대신 「T(5-methyluracil)」를 쓰기 때문에, U가 보이면 바로 「손상」으로 알아볼 수 있다.\n\n— 개념 시트 —\n서술 문제 염기 절제 복구(BER)의 단계를 uracil(cytosine 탈아미노)을 예로 쓰고, DNA에 T를 쓰는 이유를 설명하시오.\n원리 상한 염기 하나만 뽑아내고, 빈 당-인산 자리를 잘라 새로 메운다.\n답안\n1. DNA glycosylase가 손상 염기의 N-글리코사이드 결합을 끊어 염기만 떼어내면, 염기 없는 AP 자리가 남는다.\n2. AP endonuclease가 염기 없는 자리의 당-인산 골격을 자르고, DNA polymerase I이 채운 뒤 ligase가 잇는다.\n3. C의 탈아미노로 생긴 U는 uracil DNA glycosylase가 떼어낸다.\n4. 유전 물질이 U 대신 T(5-methyluracil)를 쓰기 때문에, U가 보이면 바로 손상으로 알아볼 수 있다.\n질문 사슬\n1. 염기 절제 복구에서 손상 염기를 떼어내는 효소, 그 효소가 끊는 결합, 그 뒤 남는 자리 이름은? → 답: DNA glycosylase가 N-글리코사이드 결합을 끊어 AP 자리가 남는다.\n2. AP 자리의 당-인산 골격을 자르는 효소와, 대장균에서 빈자리를 채우는 polymerase는? → 답: AP endonuclease가 자르고 DNA polymerase I이 채운다.\n3. cytosine 탈아미노로 생긴 uracil을 DNA에서 떼어내는 효소는? → 답: uracil DNA glycosylase다.\n4. DNA가 U 대신 쓰는 염기와, 그 덕분에 U를 무엇으로 알아볼 수 있는가? → 답: T(5-methyluracil)를 쓰므로 U를 손상으로 알아본다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: glycosylase는 염기만(당은 남김), AP endonuclease는 골격을 자른다. 사람 BER의 채움은 Pol β ⓘ. uracil glycosylase는 RNA의 U나 T는 건드리지 않는다."
+    },
+    {
+      "id": 20,
+      "question": "[126. 염기 절제 복구(BER) (25장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 염기 절제 복구에서 손상 염기를 떼어내는 효소, 그 효소가 끊는 결합, 그 뒤 남는 자리 이름은?",
+      "answer": [
+        "DNA glycosylase가 N-글리코사이드 결합을 끊어 AP 자리가 남는다."
+      ],
+      "keywords": [
+        "DNA glycosylase",
+        "N-글리코사이드 결합",
+        "AP 자리"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: DNA glycosylase, N-글리코사이드 결합, AP 자리\n\n모범 답: DNA glycosylase가 N-글리코사이드 결합을 끊어 AP 자리가 남는다.\n\n— 개념 시트 —\n서술 문제 염기 절제 복구(BER)의 단계를 uracil(cytosine 탈아미노)을 예로 쓰고, DNA에 T를 쓰는 이유를 설명하시오.\n원리 상한 염기 하나만 뽑아내고, 빈 당-인산 자리를 잘라 새로 메운다.\n답안\n1. DNA glycosylase가 손상 염기의 N-글리코사이드 결합을 끊어 염기만 떼어내면, 염기 없는 AP 자리가 남는다.\n2. AP endonuclease가 염기 없는 자리의 당-인산 골격을 자르고, DNA polymerase I이 채운 뒤 ligase가 잇는다.\n3. C의 탈아미노로 생긴 U는 uracil DNA glycosylase가 떼어낸다.\n4. 유전 물질이 U 대신 T(5-methyluracil)를 쓰기 때문에, U가 보이면 바로 손상으로 알아볼 수 있다.\n질문 사슬\n1. 염기 절제 복구에서 손상 염기를 떼어내는 효소, 그 효소가 끊는 결합, 그 뒤 남는 자리 이름은? → 답: DNA glycosylase가 N-글리코사이드 결합을 끊어 AP 자리가 남는다.\n2. AP 자리의 당-인산 골격을 자르는 효소와, 대장균에서 빈자리를 채우는 polymerase는? → 답: AP endonuclease가 자르고 DNA polymerase I이 채운다.\n3. cytosine 탈아미노로 생긴 uracil을 DNA에서 떼어내는 효소는? → 답: uracil DNA glycosylase다.\n4. DNA가 U 대신 쓰는 염기와, 그 덕분에 U를 무엇으로 알아볼 수 있는가? → 답: T(5-methyluracil)를 쓰므로 U를 손상으로 알아본다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: glycosylase는 염기만(당은 남김), AP endonuclease는 골격을 자른다. 사람 BER의 채움은 Pol β ⓘ. uracil glycosylase는 RNA의 U나 T는 건드리지 않는다."
+    }
+  ],
+  "group": "생화학Ⅱ 기말 2 · DNA 복제·손상·복구"
+}

@@ -1,0 +1,310 @@
+{
+  "deckId": "biochem2-60",
+  "subject": "생화학",
+  "title": "60. 염기 절제 복구(BER) · 뉴클레오타이드 절제 복구와 색소성 건피증 · 직접 복구 — photolyase·MGMT·AlkB",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[126. 염기 절제 복구(BER) (25장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. AP 자리의 당-인산 골격을 자르는 효소와, 대장균에서 빈자리를 채우는 polymerase는?",
+      "answer": [
+        "AP endonuclease가 자르고 DNA polymerase I이 채운다."
+      ],
+      "keywords": [
+        "AP endonuclease",
+        "DNA polymerase I"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: AP endonuclease, DNA polymerase I\n\n모범 답: AP endonuclease가 자르고 DNA polymerase I이 채운다.\n\n— 개념 시트 —\n서술 문제 염기 절제 복구(BER)의 단계를 uracil(cytosine 탈아미노)을 예로 쓰고, DNA에 T를 쓰는 이유를 설명하시오.\n원리 상한 염기 하나만 뽑아내고, 빈 당-인산 자리를 잘라 새로 메운다.\n답안\n1. DNA glycosylase가 손상 염기의 N-글리코사이드 결합을 끊어 염기만 떼어내면, 염기 없는 AP 자리가 남는다.\n2. AP endonuclease가 염기 없는 자리의 당-인산 골격을 자르고, DNA polymerase I이 채운 뒤 ligase가 잇는다.\n3. C의 탈아미노로 생긴 U는 uracil DNA glycosylase가 떼어낸다.\n4. 유전 물질이 U 대신 T(5-methyluracil)를 쓰기 때문에, U가 보이면 바로 손상으로 알아볼 수 있다.\n질문 사슬\n1. 염기 절제 복구에서 손상 염기를 떼어내는 효소, 그 효소가 끊는 결합, 그 뒤 남는 자리 이름은? → 답: DNA glycosylase가 N-글리코사이드 결합을 끊어 AP 자리가 남는다.\n2. AP 자리의 당-인산 골격을 자르는 효소와, 대장균에서 빈자리를 채우는 polymerase는? → 답: AP endonuclease가 자르고 DNA polymerase I이 채운다.\n3. cytosine 탈아미노로 생긴 uracil을 DNA에서 떼어내는 효소는? → 답: uracil DNA glycosylase다.\n4. DNA가 U 대신 쓰는 염기와, 그 덕분에 U를 무엇으로 알아볼 수 있는가? → 답: T(5-methyluracil)를 쓰므로 U를 손상으로 알아본다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: glycosylase는 염기만(당은 남김), AP endonuclease는 골격을 자른다. 사람 BER의 채움은 Pol β ⓘ. uracil glycosylase는 RNA의 U나 T는 건드리지 않는다."
+    },
+    {
+      "id": 2,
+      "question": "[126. 염기 절제 복구(BER) (25장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. cytosine 탈아미노로 생긴 uracil을 DNA에서 떼어내는 효소는?",
+      "answer": [
+        "uracil DNA glycosylase다."
+      ],
+      "keywords": [
+        "uracil DNA glycosylase"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: uracil DNA glycosylase\n\n모범 답: uracil DNA glycosylase다.\n\n— 개념 시트 —\n서술 문제 염기 절제 복구(BER)의 단계를 uracil(cytosine 탈아미노)을 예로 쓰고, DNA에 T를 쓰는 이유를 설명하시오.\n원리 상한 염기 하나만 뽑아내고, 빈 당-인산 자리를 잘라 새로 메운다.\n답안\n1. DNA glycosylase가 손상 염기의 N-글리코사이드 결합을 끊어 염기만 떼어내면, 염기 없는 AP 자리가 남는다.\n2. AP endonuclease가 염기 없는 자리의 당-인산 골격을 자르고, DNA polymerase I이 채운 뒤 ligase가 잇는다.\n3. C의 탈아미노로 생긴 U는 uracil DNA glycosylase가 떼어낸다.\n4. 유전 물질이 U 대신 T(5-methyluracil)를 쓰기 때문에, U가 보이면 바로 손상으로 알아볼 수 있다.\n질문 사슬\n1. 염기 절제 복구에서 손상 염기를 떼어내는 효소, 그 효소가 끊는 결합, 그 뒤 남는 자리 이름은? → 답: DNA glycosylase가 N-글리코사이드 결합을 끊어 AP 자리가 남는다.\n2. AP 자리의 당-인산 골격을 자르는 효소와, 대장균에서 빈자리를 채우는 polymerase는? → 답: AP endonuclease가 자르고 DNA polymerase I이 채운다.\n3. cytosine 탈아미노로 생긴 uracil을 DNA에서 떼어내는 효소는? → 답: uracil DNA glycosylase다.\n4. DNA가 U 대신 쓰는 염기와, 그 덕분에 U를 무엇으로 알아볼 수 있는가? → 답: T(5-methyluracil)를 쓰므로 U를 손상으로 알아본다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: glycosylase는 염기만(당은 남김), AP endonuclease는 골격을 자른다. 사람 BER의 채움은 Pol β ⓘ. uracil glycosylase는 RNA의 U나 T는 건드리지 않는다."
+    },
+    {
+      "id": 3,
+      "question": "[126. 염기 절제 복구(BER) (25장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. DNA가 U 대신 쓰는 염기와, 그 덕분에 U를 무엇으로 알아볼 수 있는가?",
+      "answer": [
+        "T(5-methyluracil)를 쓰므로 U를 손상으로 알아본다."
+      ],
+      "keywords": [
+        "T(5-methyluracil)",
+        "손상"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: T(5-methyluracil), 손상\n\n모범 답: T(5-methyluracil)를 쓰므로 U를 손상으로 알아본다.\n\n— 개념 시트 —\n서술 문제 염기 절제 복구(BER)의 단계를 uracil(cytosine 탈아미노)을 예로 쓰고, DNA에 T를 쓰는 이유를 설명하시오.\n원리 상한 염기 하나만 뽑아내고, 빈 당-인산 자리를 잘라 새로 메운다.\n답안\n1. DNA glycosylase가 손상 염기의 N-글리코사이드 결합을 끊어 염기만 떼어내면, 염기 없는 AP 자리가 남는다.\n2. AP endonuclease가 염기 없는 자리의 당-인산 골격을 자르고, DNA polymerase I이 채운 뒤 ligase가 잇는다.\n3. C의 탈아미노로 생긴 U는 uracil DNA glycosylase가 떼어낸다.\n4. 유전 물질이 U 대신 T(5-methyluracil)를 쓰기 때문에, U가 보이면 바로 손상으로 알아볼 수 있다.\n질문 사슬\n1. 염기 절제 복구에서 손상 염기를 떼어내는 효소, 그 효소가 끊는 결합, 그 뒤 남는 자리 이름은? → 답: DNA glycosylase가 N-글리코사이드 결합을 끊어 AP 자리가 남는다.\n2. AP 자리의 당-인산 골격을 자르는 효소와, 대장균에서 빈자리를 채우는 polymerase는? → 답: AP endonuclease가 자르고 DNA polymerase I이 채운다.\n3. cytosine 탈아미노로 생긴 uracil을 DNA에서 떼어내는 효소는? → 답: uracil DNA glycosylase다.\n4. DNA가 U 대신 쓰는 염기와, 그 덕분에 U를 무엇으로 알아볼 수 있는가? → 답: T(5-methyluracil)를 쓰므로 U를 손상으로 알아본다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: glycosylase는 염기만(당은 남김), AP endonuclease는 골격을 자른다. 사람 BER의 채움은 Pol β ⓘ. uracil glycosylase는 RNA의 U나 T는 건드리지 않는다."
+    },
+    {
+      "id": 4,
+      "question": "[126. 염기 절제 복구(BER) (25장)] 전체 서술: 염기 절제 복구(BER)의 단계를 uracil(cytosine 탈아미노)을 예로 쓰고, DNA에 T를 쓰는 이유를 설명하시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. DNA glycosylase가 손상 염기의 N-글리코사이드 결합을 끊어 염기만 떼어내면, 염기 없는 AP 자리가 남는다.\n2. AP endonuclease가 염기 없는 자리의 당-인산 골격을 자르고, DNA polymerase I이 채운 뒤 ligase가 잇는다.\n3. C의 탈아미노로 생긴 U는 uracil DNA glycosylase가 떼어낸다.\n4. 유전 물질이 U 대신 T(5-methyluracil)를 쓰기 때문에, U가 보이면 바로 손상으로 알아볼 수 있다."
+      ],
+      "keywords": [
+        "DNA glycosylase",
+        "N-글리코사이드 결합",
+        "AP 자리",
+        "AP endonuclease",
+        "DNA polymerase I",
+        "uracil DNA glycosylase",
+        "T(5-methyluracil)",
+        "손상"
+      ],
+      "explanation": "핵심어: DNA glycosylase, N-글리코사이드 결합, AP 자리, AP endonuclease, DNA polymerase I, uracil DNA glycosylase, T(5-methyluracil), 손상\n\n모범 답:\n1. DNA glycosylase가 손상 염기의 N-글리코사이드 결합을 끊어 염기만 떼어내면, 염기 없는 AP 자리가 남는다.\n2. AP endonuclease가 염기 없는 자리의 당-인산 골격을 자르고, DNA polymerase I이 채운 뒤 ligase가 잇는다.\n3. C의 탈아미노로 생긴 U는 uracil DNA glycosylase가 떼어낸다.\n4. 유전 물질이 U 대신 T(5-methyluracil)를 쓰기 때문에, U가 보이면 바로 손상으로 알아볼 수 있다.\n\n— 개념 시트 —\n서술 문제 염기 절제 복구(BER)의 단계를 uracil(cytosine 탈아미노)을 예로 쓰고, DNA에 T를 쓰는 이유를 설명하시오.\n원리 상한 염기 하나만 뽑아내고, 빈 당-인산 자리를 잘라 새로 메운다.\n답안\n1. DNA glycosylase가 손상 염기의 N-글리코사이드 결합을 끊어 염기만 떼어내면, 염기 없는 AP 자리가 남는다.\n2. AP endonuclease가 염기 없는 자리의 당-인산 골격을 자르고, DNA polymerase I이 채운 뒤 ligase가 잇는다.\n3. C의 탈아미노로 생긴 U는 uracil DNA glycosylase가 떼어낸다.\n4. 유전 물질이 U 대신 T(5-methyluracil)를 쓰기 때문에, U가 보이면 바로 손상으로 알아볼 수 있다.\n질문 사슬\n1. 염기 절제 복구에서 손상 염기를 떼어내는 효소, 그 효소가 끊는 결합, 그 뒤 남는 자리 이름은? → 답: DNA glycosylase가 N-글리코사이드 결합을 끊어 AP 자리가 남는다.\n2. AP 자리의 당-인산 골격을 자르는 효소와, 대장균에서 빈자리를 채우는 polymerase는? → 답: AP endonuclease가 자르고 DNA polymerase I이 채운다.\n3. cytosine 탈아미노로 생긴 uracil을 DNA에서 떼어내는 효소는? → 답: uracil DNA glycosylase다.\n4. DNA가 U 대신 쓰는 염기와, 그 덕분에 U를 무엇으로 알아볼 수 있는가? → 답: T(5-methyluracil)를 쓰므로 U를 손상으로 알아본다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: glycosylase는 염기만(당은 남김), AP endonuclease는 골격을 자른다. 사람 BER의 채움은 Pol β ⓘ. uracil glycosylase는 RNA의 U나 T는 건드리지 않는다."
+    },
+    {
+      "id": 5,
+      "question": "[127. 뉴클레오타이드 절제 복구와 색소성 건피증 (25장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 자외선이 인접 피리미딘 사이에 만드는 두 가지 손상은?\n\n자외선은 인접한 피리미딘을 이어 （①）와 （②）를 만든다.",
+      "answer": [
+        "cyclobutane pyrimidine dimer, (6-4) photoproduct",
+        "cyclobutane pyrimidine dimer,(6-4) photoproduct",
+        "cyclobutane pyrimidine dimer (6-4) photoproduct",
+        "cyclobutane pyrimidine dimer(6-4) photoproduct",
+        "cyclobutanepyrimidinedimer,(6-4)photoproduct",
+        "cyclobutanepyrimidinedimer(6-4)photoproduct"
+      ],
+      "keywords": [
+        "cyclobutane pyrimidine dimer",
+        "(6-4) photoproduct"
+      ],
+      "explanation": "정답: cyclobutane pyrimidine dimer, (6-4) photoproduct\n\n완성 문장: 자외선은 인접한 피리미딘을 이어 「cyclobutane pyrimidine dimer」와 「(6-4) photoproduct」를 만든다.\n\n— 개념 시트 —\n서술 문제 자외선이 만드는 DNA 손상 2가지를 쓰고, 뉴클레오타이드 절제 복구(NER) 과정과 색소성 건피증(XP)을 연결하시오.\n원리 나선을 크게 비트는 손상은 염기 하나가 아니라 그 주변 한 토막을 통째로 잘라 내고 다시 베낀다.\n답안\n1. 자외선은 인접한 피리미딘을 이어 cyclobutane pyrimidine dimer와 (6-4) photoproduct를 만든다.\n2. 나선을 크게 비트는 손상은 excinuclease가 손상 양쪽을 하나씩 잘라 올리고째 떼어내는 뉴클레오타이드 절제 복구로 고친다.\n3. 잘려 나가는 올리고는 대장균에서 12~13개, 사람에서 27~29개 뉴클레오타이드다.\n4. 대장균에서는 UvrA가 손상을 찾고, UvrB·UvrC가 손상 양쪽을 자른다.\n5. 사람 NER 유전자 결손인 색소성 건피증(XP) 환자는 햇빛에 극도로 민감하고 피부암이 잘 생긴다.\n질문 사슬\n1. 자외선이 인접 피리미딘 사이에 만드는 두 가지 손상은? → 답: cyclobutane pyrimidine dimer와 (6-4) photoproduct다.\n2. 손상 양쪽을 하나씩 잘라 올리고를 떼어내는 효소와, 이 복구 방식의 이름은? → 답: excinuclease가 자르는 뉴클레오타이드 절제 복구다.\n3. 뉴클레오타이드 절제 복구에서 잘려 나가는 올리고 길이는 대장균과 사람에서 각각 몇 개인가? → 답: 대장균 12~13개, 사람 27~29개다.\n4. 대장균 NER에서 손상을 찾는 단백질과, 손상 양쪽을 자르는 두 단백질은? → 답: UvrA가 찾고 UvrB·UvrC가 자른다.\n5. 사람 NER 유전자 결손 질환과, 그 환자에게 잘 생기는 암은? → 답: 색소성 건피증(XP)이며 피부암이 잘 생긴다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: 대장균은 3′ 쪽 5번째(UvrB)·5′ 쪽 8번째(UvrC) 결합을 잘라 12~13개. 사람은 3′ 쪽 6번째·5′ 쪽 22번째를 잘라 27~29개 ⓘ. 사람 NER에는 전사인자 TFIIH도 참여한다."
+    },
+    {
+      "id": 6,
+      "question": "[127. 뉴클레오타이드 절제 복구와 색소성 건피증 (25장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 손상 양쪽을 하나씩 잘라 올리고를 떼어내는 효소와, 이 복구 방식의 이름은?\n\n나선을 크게 비트는 손상은 （①）가 손상 양쪽을 하나씩 잘라 올리고째 떼어내는 （②）로 고친다.",
+      "answer": [
+        "excinuclease, 뉴클레오타이드 절제 복구",
+        "excinuclease,뉴클레오타이드 절제 복구",
+        "excinuclease 뉴클레오타이드 절제 복구",
+        "excinuclease뉴클레오타이드 절제 복구",
+        "excinuclease,뉴클레오타이드절제복구",
+        "excinuclease뉴클레오타이드절제복구"
+      ],
+      "keywords": [
+        "excinuclease",
+        "뉴클레오타이드 절제 복구"
+      ],
+      "explanation": "정답: excinuclease, 뉴클레오타이드 절제 복구\n\n완성 문장: 나선을 크게 비트는 손상은 「excinuclease」가 손상 양쪽을 하나씩 잘라 올리고째 떼어내는 「뉴클레오타이드 절제 복구」로 고친다.\n\n— 개념 시트 —\n서술 문제 자외선이 만드는 DNA 손상 2가지를 쓰고, 뉴클레오타이드 절제 복구(NER) 과정과 색소성 건피증(XP)을 연결하시오.\n원리 나선을 크게 비트는 손상은 염기 하나가 아니라 그 주변 한 토막을 통째로 잘라 내고 다시 베낀다.\n답안\n1. 자외선은 인접한 피리미딘을 이어 cyclobutane pyrimidine dimer와 (6-4) photoproduct를 만든다.\n2. 나선을 크게 비트는 손상은 excinuclease가 손상 양쪽을 하나씩 잘라 올리고째 떼어내는 뉴클레오타이드 절제 복구로 고친다.\n3. 잘려 나가는 올리고는 대장균에서 12~13개, 사람에서 27~29개 뉴클레오타이드다.\n4. 대장균에서는 UvrA가 손상을 찾고, UvrB·UvrC가 손상 양쪽을 자른다.\n5. 사람 NER 유전자 결손인 색소성 건피증(XP) 환자는 햇빛에 극도로 민감하고 피부암이 잘 생긴다.\n질문 사슬\n1. 자외선이 인접 피리미딘 사이에 만드는 두 가지 손상은? → 답: cyclobutane pyrimidine dimer와 (6-4) photoproduct다.\n2. 손상 양쪽을 하나씩 잘라 올리고를 떼어내는 효소와, 이 복구 방식의 이름은? → 답: excinuclease가 자르는 뉴클레오타이드 절제 복구다.\n3. 뉴클레오타이드 절제 복구에서 잘려 나가는 올리고 길이는 대장균과 사람에서 각각 몇 개인가? → 답: 대장균 12~13개, 사람 27~29개다.\n4. 대장균 NER에서 손상을 찾는 단백질과, 손상 양쪽을 자르는 두 단백질은? → 답: UvrA가 찾고 UvrB·UvrC가 자른다.\n5. 사람 NER 유전자 결손 질환과, 그 환자에게 잘 생기는 암은? → 답: 색소성 건피증(XP)이며 피부암이 잘 생긴다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: 대장균은 3′ 쪽 5번째(UvrB)·5′ 쪽 8번째(UvrC) 결합을 잘라 12~13개. 사람은 3′ 쪽 6번째·5′ 쪽 22번째를 잘라 27~29개 ⓘ. 사람 NER에는 전사인자 TFIIH도 참여한다."
+    },
+    {
+      "id": 7,
+      "question": "[127. 뉴클레오타이드 절제 복구와 색소성 건피증 (25장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 뉴클레오타이드 절제 복구에서 잘려 나가는 올리고 길이는 대장균과 사람에서 각각 몇 개인가?\n\n잘려 나가는 올리고는 대장균에서 （①）개, 사람에서 （②）개 뉴클레오타이드다.",
+      "answer": [
+        "12~13, 27~29",
+        "12~13,27~29",
+        "12~13 27~29",
+        "12~1327~29"
+      ],
+      "keywords": [
+        "12~13",
+        "27~29"
+      ],
+      "explanation": "정답: 12~13, 27~29\n\n완성 문장: 잘려 나가는 올리고는 대장균에서 「12~13」개, 사람에서 「27~29」개 뉴클레오타이드다.\n\n— 개념 시트 —\n서술 문제 자외선이 만드는 DNA 손상 2가지를 쓰고, 뉴클레오타이드 절제 복구(NER) 과정과 색소성 건피증(XP)을 연결하시오.\n원리 나선을 크게 비트는 손상은 염기 하나가 아니라 그 주변 한 토막을 통째로 잘라 내고 다시 베낀다.\n답안\n1. 자외선은 인접한 피리미딘을 이어 cyclobutane pyrimidine dimer와 (6-4) photoproduct를 만든다.\n2. 나선을 크게 비트는 손상은 excinuclease가 손상 양쪽을 하나씩 잘라 올리고째 떼어내는 뉴클레오타이드 절제 복구로 고친다.\n3. 잘려 나가는 올리고는 대장균에서 12~13개, 사람에서 27~29개 뉴클레오타이드다.\n4. 대장균에서는 UvrA가 손상을 찾고, UvrB·UvrC가 손상 양쪽을 자른다.\n5. 사람 NER 유전자 결손인 색소성 건피증(XP) 환자는 햇빛에 극도로 민감하고 피부암이 잘 생긴다.\n질문 사슬\n1. 자외선이 인접 피리미딘 사이에 만드는 두 가지 손상은? → 답: cyclobutane pyrimidine dimer와 (6-4) photoproduct다.\n2. 손상 양쪽을 하나씩 잘라 올리고를 떼어내는 효소와, 이 복구 방식의 이름은? → 답: excinuclease가 자르는 뉴클레오타이드 절제 복구다.\n3. 뉴클레오타이드 절제 복구에서 잘려 나가는 올리고 길이는 대장균과 사람에서 각각 몇 개인가? → 답: 대장균 12~13개, 사람 27~29개다.\n4. 대장균 NER에서 손상을 찾는 단백질과, 손상 양쪽을 자르는 두 단백질은? → 답: UvrA가 찾고 UvrB·UvrC가 자른다.\n5. 사람 NER 유전자 결손 질환과, 그 환자에게 잘 생기는 암은? → 답: 색소성 건피증(XP)이며 피부암이 잘 생긴다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: 대장균은 3′ 쪽 5번째(UvrB)·5′ 쪽 8번째(UvrC) 결합을 잘라 12~13개. 사람은 3′ 쪽 6번째·5′ 쪽 22번째를 잘라 27~29개 ⓘ. 사람 NER에는 전사인자 TFIIH도 참여한다."
+    },
+    {
+      "id": 8,
+      "question": "[127. 뉴클레오타이드 절제 복구와 색소성 건피증 (25장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 대장균 NER에서 손상을 찾는 단백질과, 손상 양쪽을 자르는 두 단백질은?\n\n대장균에서는 （①）가 손상을 찾고, （②）·（③）가 손상 양쪽을 자른다.",
+      "answer": [
+        "UvrA, UvrB, UvrC",
+        "UvrA,UvrB,UvrC",
+        "UvrA UvrB UvrC",
+        "UvrAUvrBUvrC"
+      ],
+      "keywords": [
+        "UvrA",
+        "UvrB",
+        "UvrC"
+      ],
+      "explanation": "정답: UvrA, UvrB, UvrC\n\n완성 문장: 대장균에서는 「UvrA」가 손상을 찾고, 「UvrB」·「UvrC」가 손상 양쪽을 자른다.\n\n— 개념 시트 —\n서술 문제 자외선이 만드는 DNA 손상 2가지를 쓰고, 뉴클레오타이드 절제 복구(NER) 과정과 색소성 건피증(XP)을 연결하시오.\n원리 나선을 크게 비트는 손상은 염기 하나가 아니라 그 주변 한 토막을 통째로 잘라 내고 다시 베낀다.\n답안\n1. 자외선은 인접한 피리미딘을 이어 cyclobutane pyrimidine dimer와 (6-4) photoproduct를 만든다.\n2. 나선을 크게 비트는 손상은 excinuclease가 손상 양쪽을 하나씩 잘라 올리고째 떼어내는 뉴클레오타이드 절제 복구로 고친다.\n3. 잘려 나가는 올리고는 대장균에서 12~13개, 사람에서 27~29개 뉴클레오타이드다.\n4. 대장균에서는 UvrA가 손상을 찾고, UvrB·UvrC가 손상 양쪽을 자른다.\n5. 사람 NER 유전자 결손인 색소성 건피증(XP) 환자는 햇빛에 극도로 민감하고 피부암이 잘 생긴다.\n질문 사슬\n1. 자외선이 인접 피리미딘 사이에 만드는 두 가지 손상은? → 답: cyclobutane pyrimidine dimer와 (6-4) photoproduct다.\n2. 손상 양쪽을 하나씩 잘라 올리고를 떼어내는 효소와, 이 복구 방식의 이름은? → 답: excinuclease가 자르는 뉴클레오타이드 절제 복구다.\n3. 뉴클레오타이드 절제 복구에서 잘려 나가는 올리고 길이는 대장균과 사람에서 각각 몇 개인가? → 답: 대장균 12~13개, 사람 27~29개다.\n4. 대장균 NER에서 손상을 찾는 단백질과, 손상 양쪽을 자르는 두 단백질은? → 답: UvrA가 찾고 UvrB·UvrC가 자른다.\n5. 사람 NER 유전자 결손 질환과, 그 환자에게 잘 생기는 암은? → 답: 색소성 건피증(XP)이며 피부암이 잘 생긴다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: 대장균은 3′ 쪽 5번째(UvrB)·5′ 쪽 8번째(UvrC) 결합을 잘라 12~13개. 사람은 3′ 쪽 6번째·5′ 쪽 22번째를 잘라 27~29개 ⓘ. 사람 NER에는 전사인자 TFIIH도 참여한다."
+    },
+    {
+      "id": 9,
+      "question": "[127. 뉴클레오타이드 절제 복구와 색소성 건피증 (25장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 사람 NER 유전자 결손 질환과, 그 환자에게 잘 생기는 암은?\n\n사람 NER 유전자 결손인 （①） 환자는 햇빛에 극도로 민감하고 （②）이 잘 생긴다.",
+      "answer": [
+        "색소성 건피증(XP), 피부암",
+        "색소성 건피증(XP),피부암",
+        "색소성 건피증(XP) 피부암",
+        "색소성 건피증(XP)피부암",
+        "색소성건피증(XP),피부암",
+        "색소성건피증(XP)피부암"
+      ],
+      "keywords": [
+        "색소성 건피증(XP)",
+        "피부암"
+      ],
+      "explanation": "정답: 색소성 건피증(XP), 피부암\n\n완성 문장: 사람 NER 유전자 결손인 「색소성 건피증(XP)」 환자는 햇빛에 극도로 민감하고 「피부암」이 잘 생긴다.\n\n— 개념 시트 —\n서술 문제 자외선이 만드는 DNA 손상 2가지를 쓰고, 뉴클레오타이드 절제 복구(NER) 과정과 색소성 건피증(XP)을 연결하시오.\n원리 나선을 크게 비트는 손상은 염기 하나가 아니라 그 주변 한 토막을 통째로 잘라 내고 다시 베낀다.\n답안\n1. 자외선은 인접한 피리미딘을 이어 cyclobutane pyrimidine dimer와 (6-4) photoproduct를 만든다.\n2. 나선을 크게 비트는 손상은 excinuclease가 손상 양쪽을 하나씩 잘라 올리고째 떼어내는 뉴클레오타이드 절제 복구로 고친다.\n3. 잘려 나가는 올리고는 대장균에서 12~13개, 사람에서 27~29개 뉴클레오타이드다.\n4. 대장균에서는 UvrA가 손상을 찾고, UvrB·UvrC가 손상 양쪽을 자른다.\n5. 사람 NER 유전자 결손인 색소성 건피증(XP) 환자는 햇빛에 극도로 민감하고 피부암이 잘 생긴다.\n질문 사슬\n1. 자외선이 인접 피리미딘 사이에 만드는 두 가지 손상은? → 답: cyclobutane pyrimidine dimer와 (6-4) photoproduct다.\n2. 손상 양쪽을 하나씩 잘라 올리고를 떼어내는 효소와, 이 복구 방식의 이름은? → 답: excinuclease가 자르는 뉴클레오타이드 절제 복구다.\n3. 뉴클레오타이드 절제 복구에서 잘려 나가는 올리고 길이는 대장균과 사람에서 각각 몇 개인가? → 답: 대장균 12~13개, 사람 27~29개다.\n4. 대장균 NER에서 손상을 찾는 단백질과, 손상 양쪽을 자르는 두 단백질은? → 답: UvrA가 찾고 UvrB·UvrC가 자른다.\n5. 사람 NER 유전자 결손 질환과, 그 환자에게 잘 생기는 암은? → 답: 색소성 건피증(XP)이며 피부암이 잘 생긴다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: 대장균은 3′ 쪽 5번째(UvrB)·5′ 쪽 8번째(UvrC) 결합을 잘라 12~13개. 사람은 3′ 쪽 6번째·5′ 쪽 22번째를 잘라 27~29개 ⓘ. 사람 NER에는 전사인자 TFIIH도 참여한다."
+    },
+    {
+      "id": 10,
+      "question": "[127. 뉴클레오타이드 절제 복구와 색소성 건피증 (25장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 자외선이 인접 피리미딘 사이에 만드는 두 가지 손상은?",
+      "answer": [
+        "cyclobutane pyrimidine dimer와 (6-4) photoproduct다."
+      ],
+      "keywords": [
+        "cyclobutane pyrimidine dimer",
+        "(6-4) photoproduct"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: cyclobutane pyrimidine dimer, (6-4) photoproduct\n\n모범 답: cyclobutane pyrimidine dimer와 (6-4) photoproduct다.\n\n— 개념 시트 —\n서술 문제 자외선이 만드는 DNA 손상 2가지를 쓰고, 뉴클레오타이드 절제 복구(NER) 과정과 색소성 건피증(XP)을 연결하시오.\n원리 나선을 크게 비트는 손상은 염기 하나가 아니라 그 주변 한 토막을 통째로 잘라 내고 다시 베낀다.\n답안\n1. 자외선은 인접한 피리미딘을 이어 cyclobutane pyrimidine dimer와 (6-4) photoproduct를 만든다.\n2. 나선을 크게 비트는 손상은 excinuclease가 손상 양쪽을 하나씩 잘라 올리고째 떼어내는 뉴클레오타이드 절제 복구로 고친다.\n3. 잘려 나가는 올리고는 대장균에서 12~13개, 사람에서 27~29개 뉴클레오타이드다.\n4. 대장균에서는 UvrA가 손상을 찾고, UvrB·UvrC가 손상 양쪽을 자른다.\n5. 사람 NER 유전자 결손인 색소성 건피증(XP) 환자는 햇빛에 극도로 민감하고 피부암이 잘 생긴다.\n질문 사슬\n1. 자외선이 인접 피리미딘 사이에 만드는 두 가지 손상은? → 답: cyclobutane pyrimidine dimer와 (6-4) photoproduct다.\n2. 손상 양쪽을 하나씩 잘라 올리고를 떼어내는 효소와, 이 복구 방식의 이름은? → 답: excinuclease가 자르는 뉴클레오타이드 절제 복구다.\n3. 뉴클레오타이드 절제 복구에서 잘려 나가는 올리고 길이는 대장균과 사람에서 각각 몇 개인가? → 답: 대장균 12~13개, 사람 27~29개다.\n4. 대장균 NER에서 손상을 찾는 단백질과, 손상 양쪽을 자르는 두 단백질은? → 답: UvrA가 찾고 UvrB·UvrC가 자른다.\n5. 사람 NER 유전자 결손 질환과, 그 환자에게 잘 생기는 암은? → 답: 색소성 건피증(XP)이며 피부암이 잘 생긴다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: 대장균은 3′ 쪽 5번째(UvrB)·5′ 쪽 8번째(UvrC) 결합을 잘라 12~13개. 사람은 3′ 쪽 6번째·5′ 쪽 22번째를 잘라 27~29개 ⓘ. 사람 NER에는 전사인자 TFIIH도 참여한다."
+    },
+    {
+      "id": 11,
+      "question": "[127. 뉴클레오타이드 절제 복구와 색소성 건피증 (25장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 손상 양쪽을 하나씩 잘라 올리고를 떼어내는 효소와, 이 복구 방식의 이름은?",
+      "answer": [
+        "excinuclease가 자르는 뉴클레오타이드 절제 복구다."
+      ],
+      "keywords": [
+        "excinuclease",
+        "뉴클레오타이드 절제 복구"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: excinuclease, 뉴클레오타이드 절제 복구\n\n모범 답: excinuclease가 자르는 뉴클레오타이드 절제 복구다.\n\n— 개념 시트 —\n서술 문제 자외선이 만드는 DNA 손상 2가지를 쓰고, 뉴클레오타이드 절제 복구(NER) 과정과 색소성 건피증(XP)을 연결하시오.\n원리 나선을 크게 비트는 손상은 염기 하나가 아니라 그 주변 한 토막을 통째로 잘라 내고 다시 베낀다.\n답안\n1. 자외선은 인접한 피리미딘을 이어 cyclobutane pyrimidine dimer와 (6-4) photoproduct를 만든다.\n2. 나선을 크게 비트는 손상은 excinuclease가 손상 양쪽을 하나씩 잘라 올리고째 떼어내는 뉴클레오타이드 절제 복구로 고친다.\n3. 잘려 나가는 올리고는 대장균에서 12~13개, 사람에서 27~29개 뉴클레오타이드다.\n4. 대장균에서는 UvrA가 손상을 찾고, UvrB·UvrC가 손상 양쪽을 자른다.\n5. 사람 NER 유전자 결손인 색소성 건피증(XP) 환자는 햇빛에 극도로 민감하고 피부암이 잘 생긴다.\n질문 사슬\n1. 자외선이 인접 피리미딘 사이에 만드는 두 가지 손상은? → 답: cyclobutane pyrimidine dimer와 (6-4) photoproduct다.\n2. 손상 양쪽을 하나씩 잘라 올리고를 떼어내는 효소와, 이 복구 방식의 이름은? → 답: excinuclease가 자르는 뉴클레오타이드 절제 복구다.\n3. 뉴클레오타이드 절제 복구에서 잘려 나가는 올리고 길이는 대장균과 사람에서 각각 몇 개인가? → 답: 대장균 12~13개, 사람 27~29개다.\n4. 대장균 NER에서 손상을 찾는 단백질과, 손상 양쪽을 자르는 두 단백질은? → 답: UvrA가 찾고 UvrB·UvrC가 자른다.\n5. 사람 NER 유전자 결손 질환과, 그 환자에게 잘 생기는 암은? → 답: 색소성 건피증(XP)이며 피부암이 잘 생긴다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: 대장균은 3′ 쪽 5번째(UvrB)·5′ 쪽 8번째(UvrC) 결합을 잘라 12~13개. 사람은 3′ 쪽 6번째·5′ 쪽 22번째를 잘라 27~29개 ⓘ. 사람 NER에는 전사인자 TFIIH도 참여한다."
+    },
+    {
+      "id": 12,
+      "question": "[127. 뉴클레오타이드 절제 복구와 색소성 건피증 (25장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 뉴클레오타이드 절제 복구에서 잘려 나가는 올리고 길이는 대장균과 사람에서 각각 몇 개인가?",
+      "answer": [
+        "대장균 12~13개, 사람 27~29개다."
+      ],
+      "keywords": [
+        "12~13",
+        "27~29"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 12~13, 27~29\n\n모범 답: 대장균 12~13개, 사람 27~29개다.\n\n— 개념 시트 —\n서술 문제 자외선이 만드는 DNA 손상 2가지를 쓰고, 뉴클레오타이드 절제 복구(NER) 과정과 색소성 건피증(XP)을 연결하시오.\n원리 나선을 크게 비트는 손상은 염기 하나가 아니라 그 주변 한 토막을 통째로 잘라 내고 다시 베낀다.\n답안\n1. 자외선은 인접한 피리미딘을 이어 cyclobutane pyrimidine dimer와 (6-4) photoproduct를 만든다.\n2. 나선을 크게 비트는 손상은 excinuclease가 손상 양쪽을 하나씩 잘라 올리고째 떼어내는 뉴클레오타이드 절제 복구로 고친다.\n3. 잘려 나가는 올리고는 대장균에서 12~13개, 사람에서 27~29개 뉴클레오타이드다.\n4. 대장균에서는 UvrA가 손상을 찾고, UvrB·UvrC가 손상 양쪽을 자른다.\n5. 사람 NER 유전자 결손인 색소성 건피증(XP) 환자는 햇빛에 극도로 민감하고 피부암이 잘 생긴다.\n질문 사슬\n1. 자외선이 인접 피리미딘 사이에 만드는 두 가지 손상은? → 답: cyclobutane pyrimidine dimer와 (6-4) photoproduct다.\n2. 손상 양쪽을 하나씩 잘라 올리고를 떼어내는 효소와, 이 복구 방식의 이름은? → 답: excinuclease가 자르는 뉴클레오타이드 절제 복구다.\n3. 뉴클레오타이드 절제 복구에서 잘려 나가는 올리고 길이는 대장균과 사람에서 각각 몇 개인가? → 답: 대장균 12~13개, 사람 27~29개다.\n4. 대장균 NER에서 손상을 찾는 단백질과, 손상 양쪽을 자르는 두 단백질은? → 답: UvrA가 찾고 UvrB·UvrC가 자른다.\n5. 사람 NER 유전자 결손 질환과, 그 환자에게 잘 생기는 암은? → 답: 색소성 건피증(XP)이며 피부암이 잘 생긴다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: 대장균은 3′ 쪽 5번째(UvrB)·5′ 쪽 8번째(UvrC) 결합을 잘라 12~13개. 사람은 3′ 쪽 6번째·5′ 쪽 22번째를 잘라 27~29개 ⓘ. 사람 NER에는 전사인자 TFIIH도 참여한다."
+    },
+    {
+      "id": 13,
+      "question": "[127. 뉴클레오타이드 절제 복구와 색소성 건피증 (25장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 대장균 NER에서 손상을 찾는 단백질과, 손상 양쪽을 자르는 두 단백질은?",
+      "answer": [
+        "UvrA가 찾고 UvrB·UvrC가 자른다."
+      ],
+      "keywords": [
+        "UvrA",
+        "UvrB",
+        "UvrC"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: UvrA, UvrB, UvrC\n\n모범 답: UvrA가 찾고 UvrB·UvrC가 자른다.\n\n— 개념 시트 —\n서술 문제 자외선이 만드는 DNA 손상 2가지를 쓰고, 뉴클레오타이드 절제 복구(NER) 과정과 색소성 건피증(XP)을 연결하시오.\n원리 나선을 크게 비트는 손상은 염기 하나가 아니라 그 주변 한 토막을 통째로 잘라 내고 다시 베낀다.\n답안\n1. 자외선은 인접한 피리미딘을 이어 cyclobutane pyrimidine dimer와 (6-4) photoproduct를 만든다.\n2. 나선을 크게 비트는 손상은 excinuclease가 손상 양쪽을 하나씩 잘라 올리고째 떼어내는 뉴클레오타이드 절제 복구로 고친다.\n3. 잘려 나가는 올리고는 대장균에서 12~13개, 사람에서 27~29개 뉴클레오타이드다.\n4. 대장균에서는 UvrA가 손상을 찾고, UvrB·UvrC가 손상 양쪽을 자른다.\n5. 사람 NER 유전자 결손인 색소성 건피증(XP) 환자는 햇빛에 극도로 민감하고 피부암이 잘 생긴다.\n질문 사슬\n1. 자외선이 인접 피리미딘 사이에 만드는 두 가지 손상은? → 답: cyclobutane pyrimidine dimer와 (6-4) photoproduct다.\n2. 손상 양쪽을 하나씩 잘라 올리고를 떼어내는 효소와, 이 복구 방식의 이름은? → 답: excinuclease가 자르는 뉴클레오타이드 절제 복구다.\n3. 뉴클레오타이드 절제 복구에서 잘려 나가는 올리고 길이는 대장균과 사람에서 각각 몇 개인가? → 답: 대장균 12~13개, 사람 27~29개다.\n4. 대장균 NER에서 손상을 찾는 단백질과, 손상 양쪽을 자르는 두 단백질은? → 답: UvrA가 찾고 UvrB·UvrC가 자른다.\n5. 사람 NER 유전자 결손 질환과, 그 환자에게 잘 생기는 암은? → 답: 색소성 건피증(XP)이며 피부암이 잘 생긴다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: 대장균은 3′ 쪽 5번째(UvrB)·5′ 쪽 8번째(UvrC) 결합을 잘라 12~13개. 사람은 3′ 쪽 6번째·5′ 쪽 22번째를 잘라 27~29개 ⓘ. 사람 NER에는 전사인자 TFIIH도 참여한다."
+    },
+    {
+      "id": 14,
+      "question": "[127. 뉴클레오타이드 절제 복구와 색소성 건피증 (25장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 사람 NER 유전자 결손 질환과, 그 환자에게 잘 생기는 암은?",
+      "answer": [
+        "색소성 건피증(XP)이며 피부암이 잘 생긴다."
+      ],
+      "keywords": [
+        "색소성 건피증(XP)",
+        "피부암"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 색소성 건피증(XP), 피부암\n\n모범 답: 색소성 건피증(XP)이며 피부암이 잘 생긴다.\n\n— 개념 시트 —\n서술 문제 자외선이 만드는 DNA 손상 2가지를 쓰고, 뉴클레오타이드 절제 복구(NER) 과정과 색소성 건피증(XP)을 연결하시오.\n원리 나선을 크게 비트는 손상은 염기 하나가 아니라 그 주변 한 토막을 통째로 잘라 내고 다시 베낀다.\n답안\n1. 자외선은 인접한 피리미딘을 이어 cyclobutane pyrimidine dimer와 (6-4) photoproduct를 만든다.\n2. 나선을 크게 비트는 손상은 excinuclease가 손상 양쪽을 하나씩 잘라 올리고째 떼어내는 뉴클레오타이드 절제 복구로 고친다.\n3. 잘려 나가는 올리고는 대장균에서 12~13개, 사람에서 27~29개 뉴클레오타이드다.\n4. 대장균에서는 UvrA가 손상을 찾고, UvrB·UvrC가 손상 양쪽을 자른다.\n5. 사람 NER 유전자 결손인 색소성 건피증(XP) 환자는 햇빛에 극도로 민감하고 피부암이 잘 생긴다.\n질문 사슬\n1. 자외선이 인접 피리미딘 사이에 만드는 두 가지 손상은? → 답: cyclobutane pyrimidine dimer와 (6-4) photoproduct다.\n2. 손상 양쪽을 하나씩 잘라 올리고를 떼어내는 효소와, 이 복구 방식의 이름은? → 답: excinuclease가 자르는 뉴클레오타이드 절제 복구다.\n3. 뉴클레오타이드 절제 복구에서 잘려 나가는 올리고 길이는 대장균과 사람에서 각각 몇 개인가? → 답: 대장균 12~13개, 사람 27~29개다.\n4. 대장균 NER에서 손상을 찾는 단백질과, 손상 양쪽을 자르는 두 단백질은? → 답: UvrA가 찾고 UvrB·UvrC가 자른다.\n5. 사람 NER 유전자 결손 질환과, 그 환자에게 잘 생기는 암은? → 답: 색소성 건피증(XP)이며 피부암이 잘 생긴다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: 대장균은 3′ 쪽 5번째(UvrB)·5′ 쪽 8번째(UvrC) 결합을 잘라 12~13개. 사람은 3′ 쪽 6번째·5′ 쪽 22번째를 잘라 27~29개 ⓘ. 사람 NER에는 전사인자 TFIIH도 참여한다."
+    },
+    {
+      "id": 15,
+      "question": "[127. 뉴클레오타이드 절제 복구와 색소성 건피증 (25장)] 전체 서술: 자외선이 만드는 DNA 손상 2가지를 쓰고, 뉴클레오타이드 절제 복구(NER) 과정과 색소성 건피증(XP)을 연결하시오. (핵심어 11개 모두 들어가야 정답)",
+      "answer": [
+        "1. 자외선은 인접한 피리미딘을 이어 cyclobutane pyrimidine dimer와 (6-4) photoproduct를 만든다.\n2. 나선을 크게 비트는 손상은 excinuclease가 손상 양쪽을 하나씩 잘라 올리고째 떼어내는 뉴클레오타이드 절제 복구로 고친다.\n3. 잘려 나가는 올리고는 대장균에서 12~13개, 사람에서 27~29개 뉴클레오타이드다.\n4. 대장균에서는 UvrA가 손상을 찾고, UvrB·UvrC가 손상 양쪽을 자른다.\n5. 사람 NER 유전자 결손인 색소성 건피증(XP) 환자는 햇빛에 극도로 민감하고 피부암이 잘 생긴다."
+      ],
+      "keywords": [
+        "cyclobutane pyrimidine dimer",
+        "(6-4) photoproduct",
+        "excinuclease",
+        "뉴클레오타이드 절제 복구",
+        "12~13",
+        "27~29",
+        "UvrA",
+        "UvrB",
+        "UvrC",
+        "색소성 건피증(XP)",
+        "피부암"
+      ],
+      "explanation": "핵심어: cyclobutane pyrimidine dimer, (6-4) photoproduct, excinuclease, 뉴클레오타이드 절제 복구, 12~13, 27~29, UvrA, UvrB, UvrC, 색소성 건피증(XP), 피부암\n\n모범 답:\n1. 자외선은 인접한 피리미딘을 이어 cyclobutane pyrimidine dimer와 (6-4) photoproduct를 만든다.\n2. 나선을 크게 비트는 손상은 excinuclease가 손상 양쪽을 하나씩 잘라 올리고째 떼어내는 뉴클레오타이드 절제 복구로 고친다.\n3. 잘려 나가는 올리고는 대장균에서 12~13개, 사람에서 27~29개 뉴클레오타이드다.\n4. 대장균에서는 UvrA가 손상을 찾고, UvrB·UvrC가 손상 양쪽을 자른다.\n5. 사람 NER 유전자 결손인 색소성 건피증(XP) 환자는 햇빛에 극도로 민감하고 피부암이 잘 생긴다.\n\n— 개념 시트 —\n서술 문제 자외선이 만드는 DNA 손상 2가지를 쓰고, 뉴클레오타이드 절제 복구(NER) 과정과 색소성 건피증(XP)을 연결하시오.\n원리 나선을 크게 비트는 손상은 염기 하나가 아니라 그 주변 한 토막을 통째로 잘라 내고 다시 베낀다.\n답안\n1. 자외선은 인접한 피리미딘을 이어 cyclobutane pyrimidine dimer와 (6-4) photoproduct를 만든다.\n2. 나선을 크게 비트는 손상은 excinuclease가 손상 양쪽을 하나씩 잘라 올리고째 떼어내는 뉴클레오타이드 절제 복구로 고친다.\n3. 잘려 나가는 올리고는 대장균에서 12~13개, 사람에서 27~29개 뉴클레오타이드다.\n4. 대장균에서는 UvrA가 손상을 찾고, UvrB·UvrC가 손상 양쪽을 자른다.\n5. 사람 NER 유전자 결손인 색소성 건피증(XP) 환자는 햇빛에 극도로 민감하고 피부암이 잘 생긴다.\n질문 사슬\n1. 자외선이 인접 피리미딘 사이에 만드는 두 가지 손상은? → 답: cyclobutane pyrimidine dimer와 (6-4) photoproduct다.\n2. 손상 양쪽을 하나씩 잘라 올리고를 떼어내는 효소와, 이 복구 방식의 이름은? → 답: excinuclease가 자르는 뉴클레오타이드 절제 복구다.\n3. 뉴클레오타이드 절제 복구에서 잘려 나가는 올리고 길이는 대장균과 사람에서 각각 몇 개인가? → 답: 대장균 12~13개, 사람 27~29개다.\n4. 대장균 NER에서 손상을 찾는 단백질과, 손상 양쪽을 자르는 두 단백질은? → 답: UvrA가 찾고 UvrB·UvrC가 자른다.\n5. 사람 NER 유전자 결손 질환과, 그 환자에게 잘 생기는 암은? → 답: 색소성 건피증(XP)이며 피부암이 잘 생긴다.\n📌 예상 ★★★ (DNA 손상·복구·질병)\n⚠️ 함정: 대장균은 3′ 쪽 5번째(UvrB)·5′ 쪽 8번째(UvrC) 결합을 잘라 12~13개. 사람은 3′ 쪽 6번째·5′ 쪽 22번째를 잘라 27~29개 ⓘ. 사람 NER에는 전사인자 TFIIH도 참여한다."
+    },
+    {
+      "id": 16,
+      "question": "[128. 직접 복구 — photolyase·MGMT·AlkB (25장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\n\n（①）는 （②） 에너지로 pyrimidine dimer의 고리를 끊어 되돌리며, 이때 환원된 （③）가 전자를 준다.",
+      "answer": [
+        "DNA photolyase, 빛, FADH⁻",
+        "DNA photolyase,빛,FADH⁻",
+        "DNA photolyase 빛 FADH⁻",
+        "DNA photolyase빛FADH⁻",
+        "DNAphotolyase,빛,FADH⁻",
+        "DNAphotolyase빛FADH⁻"
+      ],
+      "keywords": [
+        "DNA photolyase",
+        "빛",
+        "FADH⁻"
+      ],
+      "explanation": "정답: DNA photolyase, 빛, FADH⁻\n\n완성 문장: 「DNA photolyase」는 「빛」 에너지로 pyrimidine dimer의 고리를 끊어 되돌리며, 이때 환원된 「FADH⁻」가 전자를 준다.\n\n— 개념 시트 —\n서술 문제 염기나 뉴클레오타이드를 떼어내지 않는 직접 복구 세 가지를 쓰시오.\n원리 손상된 화학 결합만 그 자리에서 되돌리면 잘라 낼 필요가 없다.\n답안\n1. DNA photolyase는 빛 에너지로 pyrimidine dimer의 고리를 끊어 되돌리며, 이때 환원된 FADH⁻가 전자를 준다.\n2. 이 효소는 대장균·효모에는 있지만 사람 같은 태반 포유류에는 없다.\n3. O⁶-methylguanine-DNA methyltransferase는 메틸기를 자기 Cys 잔기로 옮겨 구아닌을 되돌리고, 한 번 쓰면 다시 못 쓰는 자살 효소다.\n4. 대장균 AlkB는 α-ketoglutarate·Fe²⁺ 의존 산화로 1-methyladenine·3-methylcytosine의 메틸기를 떼어낸다.\n질문 사슬\n1. pyrimidine dimer를 빛으로 직접 되돌리는 효소와, 그 에너지원과, 전자를 주는 환원된 보조인자는? → 답: DNA photolyase가 빛 에너지로, FADH⁻의 전자를 써서 되돌린다.\n2. DNA photolyase가 없는 동물 무리는? → 답: 태반 포유류다.\n3. O⁶-methylguanine의 메틸기를 직접 넘겨받는 효소와, 메틸기가 옮겨 가는 잔기와, 이 효소의 별명은? → 답: O⁶-methylguanine-DNA methyltransferase가 자기 Cys로 옮기며 자살 효소라 불린다.\n4. 1-methyladenine·3-methylcytosine을 산화적으로 탈메틸하는 대장균 단백질과, 그 반응에 쓰는 보조기질은? → 답: AlkB가 α-ketoglutarate를 쓴다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: photolyase의 빛 흡수 안테나는 MTHFpolyGlu(또는 8-HDF), 전자 공여는 FADH⁻. 종양의 MGMT가 높으면 temozolomide 내성 ⓘ. AlkB 반응에서 메틸기는 formaldehyde로 떨어진다."
+    },
+    {
+      "id": 17,
+      "question": "[128. 직접 복구 — photolyase·MGMT·AlkB (25장)] 빈칸에 들어갈 말은?\nQ. DNA photolyase가 없는 동물 무리는?\n\n이 효소는 대장균·효모에는 있지만 사람 같은 （①）에는 없다.",
+      "answer": [
+        "태반 포유류",
+        "태반포유류"
+      ],
+      "keywords": [
+        "태반 포유류"
+      ],
+      "explanation": "정답: 태반 포유류\n\n완성 문장: 이 효소는 대장균·효모에는 있지만 사람 같은 「태반 포유류」에는 없다.\n\n— 개념 시트 —\n서술 문제 염기나 뉴클레오타이드를 떼어내지 않는 직접 복구 세 가지를 쓰시오.\n원리 손상된 화학 결합만 그 자리에서 되돌리면 잘라 낼 필요가 없다.\n답안\n1. DNA photolyase는 빛 에너지로 pyrimidine dimer의 고리를 끊어 되돌리며, 이때 환원된 FADH⁻가 전자를 준다.\n2. 이 효소는 대장균·효모에는 있지만 사람 같은 태반 포유류에는 없다.\n3. O⁶-methylguanine-DNA methyltransferase는 메틸기를 자기 Cys 잔기로 옮겨 구아닌을 되돌리고, 한 번 쓰면 다시 못 쓰는 자살 효소다.\n4. 대장균 AlkB는 α-ketoglutarate·Fe²⁺ 의존 산화로 1-methyladenine·3-methylcytosine의 메틸기를 떼어낸다.\n질문 사슬\n1. pyrimidine dimer를 빛으로 직접 되돌리는 효소와, 그 에너지원과, 전자를 주는 환원된 보조인자는? → 답: DNA photolyase가 빛 에너지로, FADH⁻의 전자를 써서 되돌린다.\n2. DNA photolyase가 없는 동물 무리는? → 답: 태반 포유류다.\n3. O⁶-methylguanine의 메틸기를 직접 넘겨받는 효소와, 메틸기가 옮겨 가는 잔기와, 이 효소의 별명은? → 답: O⁶-methylguanine-DNA methyltransferase가 자기 Cys로 옮기며 자살 효소라 불린다.\n4. 1-methyladenine·3-methylcytosine을 산화적으로 탈메틸하는 대장균 단백질과, 그 반응에 쓰는 보조기질은? → 답: AlkB가 α-ketoglutarate를 쓴다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: photolyase의 빛 흡수 안테나는 MTHFpolyGlu(또는 8-HDF), 전자 공여는 FADH⁻. 종양의 MGMT가 높으면 temozolomide 내성 ⓘ. AlkB 반응에서 메틸기는 formaldehyde로 떨어진다."
+    },
+    {
+      "id": 18,
+      "question": "[128. 직접 복구 — photolyase·MGMT·AlkB (25장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. O⁶-methylguanine의 메틸기를 직접 넘겨받는 효소와, 메틸기가 옮겨 가는 잔기와, 이 효소의 별명은?\n\n（①）는 메틸기를 자기 （②） 잔기로 옮겨 구아닌을 되돌리고, 한 번 쓰면 다시 못 쓰는 （③）다.",
+      "answer": [
+        "O⁶-methylguanine-DNA methyltransferase, Cys, 자살 효소",
+        "O⁶-methylguanine-DNA methyltransferase,Cys,자살 효소",
+        "O⁶-methylguanine-DNA methyltransferase Cys 자살 효소",
+        "O⁶-methylguanine-DNA methyltransferaseCys자살 효소",
+        "O⁶-methylguanine-DNAmethyltransferase,Cys,자살효소",
+        "O⁶-methylguanine-DNAmethyltransferaseCys자살효소"
+      ],
+      "keywords": [
+        "O⁶-methylguanine-DNA methyltransferase",
+        "Cys",
+        "자살 효소"
+      ],
+      "explanation": "정답: O⁶-methylguanine-DNA methyltransferase, Cys, 자살 효소\n\n완성 문장: 「O⁶-methylguanine-DNA methyltransferase」는 메틸기를 자기 「Cys」 잔기로 옮겨 구아닌을 되돌리고, 한 번 쓰면 다시 못 쓰는 「자살 효소」다.\n\n— 개념 시트 —\n서술 문제 염기나 뉴클레오타이드를 떼어내지 않는 직접 복구 세 가지를 쓰시오.\n원리 손상된 화학 결합만 그 자리에서 되돌리면 잘라 낼 필요가 없다.\n답안\n1. DNA photolyase는 빛 에너지로 pyrimidine dimer의 고리를 끊어 되돌리며, 이때 환원된 FADH⁻가 전자를 준다.\n2. 이 효소는 대장균·효모에는 있지만 사람 같은 태반 포유류에는 없다.\n3. O⁶-methylguanine-DNA methyltransferase는 메틸기를 자기 Cys 잔기로 옮겨 구아닌을 되돌리고, 한 번 쓰면 다시 못 쓰는 자살 효소다.\n4. 대장균 AlkB는 α-ketoglutarate·Fe²⁺ 의존 산화로 1-methyladenine·3-methylcytosine의 메틸기를 떼어낸다.\n질문 사슬\n1. pyrimidine dimer를 빛으로 직접 되돌리는 효소와, 그 에너지원과, 전자를 주는 환원된 보조인자는? → 답: DNA photolyase가 빛 에너지로, FADH⁻의 전자를 써서 되돌린다.\n2. DNA photolyase가 없는 동물 무리는? → 답: 태반 포유류다.\n3. O⁶-methylguanine의 메틸기를 직접 넘겨받는 효소와, 메틸기가 옮겨 가는 잔기와, 이 효소의 별명은? → 답: O⁶-methylguanine-DNA methyltransferase가 자기 Cys로 옮기며 자살 효소라 불린다.\n4. 1-methyladenine·3-methylcytosine을 산화적으로 탈메틸하는 대장균 단백질과, 그 반응에 쓰는 보조기질은? → 답: AlkB가 α-ketoglutarate를 쓴다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: photolyase의 빛 흡수 안테나는 MTHFpolyGlu(또는 8-HDF), 전자 공여는 FADH⁻. 종양의 MGMT가 높으면 temozolomide 내성 ⓘ. AlkB 반응에서 메틸기는 formaldehyde로 떨어진다."
+    },
+    {
+      "id": 19,
+      "question": "[128. 직접 복구 — photolyase·MGMT·AlkB (25장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 1-methyladenine·3-methylcytosine을 산화적으로 탈메틸하는 대장균 단백질과, 그 반응에 쓰는 보조기질은?\n\n대장균 （①）는 （②）·Fe²⁺ 의존 산화로 1-methyladenine·3-methylcytosine의 메틸기를 떼어낸다.",
+      "answer": [
+        "AlkB, α-ketoglutarate",
+        "AlkB,α-ketoglutarate",
+        "AlkB α-ketoglutarate",
+        "AlkBα-ketoglutarate"
+      ],
+      "keywords": [
+        "AlkB",
+        "α-ketoglutarate"
+      ],
+      "explanation": "정답: AlkB, α-ketoglutarate\n\n완성 문장: 대장균 「AlkB」는 「α-ketoglutarate」·Fe²⁺ 의존 산화로 1-methyladenine·3-methylcytosine의 메틸기를 떼어낸다.\n\n— 개념 시트 —\n서술 문제 염기나 뉴클레오타이드를 떼어내지 않는 직접 복구 세 가지를 쓰시오.\n원리 손상된 화학 결합만 그 자리에서 되돌리면 잘라 낼 필요가 없다.\n답안\n1. DNA photolyase는 빛 에너지로 pyrimidine dimer의 고리를 끊어 되돌리며, 이때 환원된 FADH⁻가 전자를 준다.\n2. 이 효소는 대장균·효모에는 있지만 사람 같은 태반 포유류에는 없다.\n3. O⁶-methylguanine-DNA methyltransferase는 메틸기를 자기 Cys 잔기로 옮겨 구아닌을 되돌리고, 한 번 쓰면 다시 못 쓰는 자살 효소다.\n4. 대장균 AlkB는 α-ketoglutarate·Fe²⁺ 의존 산화로 1-methyladenine·3-methylcytosine의 메틸기를 떼어낸다.\n질문 사슬\n1. pyrimidine dimer를 빛으로 직접 되돌리는 효소와, 그 에너지원과, 전자를 주는 환원된 보조인자는? → 답: DNA photolyase가 빛 에너지로, FADH⁻의 전자를 써서 되돌린다.\n2. DNA photolyase가 없는 동물 무리는? → 답: 태반 포유류다.\n3. O⁶-methylguanine의 메틸기를 직접 넘겨받는 효소와, 메틸기가 옮겨 가는 잔기와, 이 효소의 별명은? → 답: O⁶-methylguanine-DNA methyltransferase가 자기 Cys로 옮기며 자살 효소라 불린다.\n4. 1-methyladenine·3-methylcytosine을 산화적으로 탈메틸하는 대장균 단백질과, 그 반응에 쓰는 보조기질은? → 답: AlkB가 α-ketoglutarate를 쓴다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: photolyase의 빛 흡수 안테나는 MTHFpolyGlu(또는 8-HDF), 전자 공여는 FADH⁻. 종양의 MGMT가 높으면 temozolomide 내성 ⓘ. AlkB 반응에서 메틸기는 formaldehyde로 떨어진다."
+    },
+    {
+      "id": 20,
+      "question": "[128. 직접 복구 — photolyase·MGMT·AlkB (25장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. pyrimidine dimer를 빛으로 직접 되돌리는 효소와, 그 에너지원과, 전자를 주는 환원된 보조인자는?",
+      "answer": [
+        "DNA photolyase가 빛 에너지로, FADH⁻의 전자를 써서 되돌린다."
+      ],
+      "keywords": [
+        "DNA photolyase",
+        "빛",
+        "FADH⁻"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: DNA photolyase, 빛, FADH⁻\n\n모범 답: DNA photolyase가 빛 에너지로, FADH⁻의 전자를 써서 되돌린다.\n\n— 개념 시트 —\n서술 문제 염기나 뉴클레오타이드를 떼어내지 않는 직접 복구 세 가지를 쓰시오.\n원리 손상된 화학 결합만 그 자리에서 되돌리면 잘라 낼 필요가 없다.\n답안\n1. DNA photolyase는 빛 에너지로 pyrimidine dimer의 고리를 끊어 되돌리며, 이때 환원된 FADH⁻가 전자를 준다.\n2. 이 효소는 대장균·효모에는 있지만 사람 같은 태반 포유류에는 없다.\n3. O⁶-methylguanine-DNA methyltransferase는 메틸기를 자기 Cys 잔기로 옮겨 구아닌을 되돌리고, 한 번 쓰면 다시 못 쓰는 자살 효소다.\n4. 대장균 AlkB는 α-ketoglutarate·Fe²⁺ 의존 산화로 1-methyladenine·3-methylcytosine의 메틸기를 떼어낸다.\n질문 사슬\n1. pyrimidine dimer를 빛으로 직접 되돌리는 효소와, 그 에너지원과, 전자를 주는 환원된 보조인자는? → 답: DNA photolyase가 빛 에너지로, FADH⁻의 전자를 써서 되돌린다.\n2. DNA photolyase가 없는 동물 무리는? → 답: 태반 포유류다.\n3. O⁶-methylguanine의 메틸기를 직접 넘겨받는 효소와, 메틸기가 옮겨 가는 잔기와, 이 효소의 별명은? → 답: O⁶-methylguanine-DNA methyltransferase가 자기 Cys로 옮기며 자살 효소라 불린다.\n4. 1-methyladenine·3-methylcytosine을 산화적으로 탈메틸하는 대장균 단백질과, 그 반응에 쓰는 보조기질은? → 답: AlkB가 α-ketoglutarate를 쓴다.\n📌 예상 ★★ (DNA 손상·복구·질병)\n⚠️ 함정: photolyase의 빛 흡수 안테나는 MTHFpolyGlu(또는 8-HDF), 전자 공여는 FADH⁻. 종양의 MGMT가 높으면 temozolomide 내성 ⓘ. AlkB 반응에서 메틸기는 formaldehyde로 떨어진다."
+    }
+  ],
+  "group": "생화학Ⅱ 기말 2 · DNA 복제·손상·복구"
+}

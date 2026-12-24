@@ -1,0 +1,313 @@
+{
+  "deckId": "biochem2-53",
+  "subject": "생화학",
+  "title": "53. Topoisomerase 저해제 — 항생제와 항암제 · 뉴클레오솜과 염색질 응축 · DNA 복제의 기본 규칙",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[111. Topoisomerase 저해제 — 항생제와 항암제 (24장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. topotecan·irinotecan의 원형 천연물과, 이 약들의 사람 표적 효소는?\n\n항암제 topotecan·irinotecan은 천연물 （①）의 유도체로 사람 （②）을 저해한다.",
+      "answer": [
+        "camptothecin, topoisomerase I",
+        "camptothecin,topoisomerase I",
+        "camptothecin topoisomerase I",
+        "camptothecintopoisomerase I",
+        "camptothecin,topoisomeraseI",
+        "camptothecintopoisomeraseI"
+      ],
+      "keywords": [
+        "camptothecin",
+        "topoisomerase I"
+      ],
+      "explanation": "정답: camptothecin, topoisomerase I\n\n완성 문장: 항암제 topotecan·irinotecan은 천연물 「camptothecin」의 유도체로 사람 「topoisomerase I」을 저해한다.\n\n— 개념 시트 —\n서술 문제 세균 topoisomerase를 표적으로 하는 항생제와 사람 topoisomerase를 표적으로 하는 항암제를 쓰고, 공통 작용 기전을 설명하시오.\n원리 대부분의 topoisomerase 저해제는 효소가 DNA를 자른 상태를 붙잡아, 잠깐 생겼어야 할 틈을 영구 절단으로 바꾼다.\n답안\n1. ciprofloxacin·nalidixic acid 같은 quinolone계 항생제는 세균 DNA gyrase를 저해한다.\n2. coumarin계 novobiocin은 gyrase의 ATP 결합을 막는다.\n3. 항암제 topotecan·irinotecan은 천연물 camptothecin의 유도체로 사람 topoisomerase I을 저해한다.\n4. 항암제 etoposide와 doxorubicin은 사람 topoisomerase II를 저해한다.\n5. 이 약들은 DNA가 잘린 채 효소와 붙은 절단 복합체를 안정화해 DNA 끊김을 쌓아 세포를 죽인다.\n질문 사슬\n1. ciprofloxacin이 속한 항생제 계열과, 그 세균 표적 효소는? → 답: quinolone계이며 DNA gyrase를 저해한다.\n2. DNA gyrase의 ATP 결합을 막는 coumarin계 항생제와, 그것이 막는 자리는? → 답: novobiocin이 ATP 결합을 막는다.\n3. topotecan·irinotecan의 원형 천연물과, 이 약들의 사람 표적 효소는? → 답: camptothecin이 원형이고 topoisomerase I을 저해한다.\n4. 사람 topoisomerase II를 저해하는 대표 항암제 두 가지는? → 답: etoposide와 doxorubicin이다.\n5. topoisomerase 저해제 대부분이 붙잡는 효소–DNA 상태와, 그 상태에 미치는 작용은? → 답: 절단 복합체를 안정화한다.\n📌 예상 ★★★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: novobiocin만 ATP 자리(절단 복합체 안정화가 아님). \"-tecan = topo I\", etoposide·doxorubicin = topo II. doxorubicin은 DNA 삽입제이기도 하다 ⓘ."
+    },
+    {
+      "id": 2,
+      "question": "[111. Topoisomerase 저해제 — 항생제와 항암제 (24장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\n\n항암제 （①）와 （②）은 사람 （③）를 저해한다.",
+      "answer": [
+        "etoposide, doxorubicin, topoisomerase II",
+        "etoposide,doxorubicin,topoisomerase II",
+        "etoposide doxorubicin topoisomerase II",
+        "etoposidedoxorubicintopoisomerase II",
+        "etoposide,doxorubicin,topoisomeraseII",
+        "etoposidedoxorubicintopoisomeraseII"
+      ],
+      "keywords": [
+        "etoposide",
+        "doxorubicin",
+        "topoisomerase II"
+      ],
+      "explanation": "정답: etoposide, doxorubicin, topoisomerase II\n\n완성 문장: 항암제 「etoposide」와 「doxorubicin」은 사람 「topoisomerase II」를 저해한다.\n\n— 개념 시트 —\n서술 문제 세균 topoisomerase를 표적으로 하는 항생제와 사람 topoisomerase를 표적으로 하는 항암제를 쓰고, 공통 작용 기전을 설명하시오.\n원리 대부분의 topoisomerase 저해제는 효소가 DNA를 자른 상태를 붙잡아, 잠깐 생겼어야 할 틈을 영구 절단으로 바꾼다.\n답안\n1. ciprofloxacin·nalidixic acid 같은 quinolone계 항생제는 세균 DNA gyrase를 저해한다.\n2. coumarin계 novobiocin은 gyrase의 ATP 결합을 막는다.\n3. 항암제 topotecan·irinotecan은 천연물 camptothecin의 유도체로 사람 topoisomerase I을 저해한다.\n4. 항암제 etoposide와 doxorubicin은 사람 topoisomerase II를 저해한다.\n5. 이 약들은 DNA가 잘린 채 효소와 붙은 절단 복합체를 안정화해 DNA 끊김을 쌓아 세포를 죽인다.\n질문 사슬\n1. ciprofloxacin이 속한 항생제 계열과, 그 세균 표적 효소는? → 답: quinolone계이며 DNA gyrase를 저해한다.\n2. DNA gyrase의 ATP 결합을 막는 coumarin계 항생제와, 그것이 막는 자리는? → 답: novobiocin이 ATP 결합을 막는다.\n3. topotecan·irinotecan의 원형 천연물과, 이 약들의 사람 표적 효소는? → 답: camptothecin이 원형이고 topoisomerase I을 저해한다.\n4. 사람 topoisomerase II를 저해하는 대표 항암제 두 가지는? → 답: etoposide와 doxorubicin이다.\n5. topoisomerase 저해제 대부분이 붙잡는 효소–DNA 상태와, 그 상태에 미치는 작용은? → 답: 절단 복합체를 안정화한다.\n📌 예상 ★★★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: novobiocin만 ATP 자리(절단 복합체 안정화가 아님). \"-tecan = topo I\", etoposide·doxorubicin = topo II. doxorubicin은 DNA 삽입제이기도 하다 ⓘ."
+    },
+    {
+      "id": 3,
+      "question": "[111. Topoisomerase 저해제 — 항생제와 항암제 (24장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. topoisomerase 저해제 대부분이 붙잡는 효소–DNA 상태와, 그 상태에 미치는 작용은?\n\n이 약들은 DNA가 잘린 채 효소와 붙은 （①）를 （②）해 DNA 끊김을 쌓아 세포를 죽인다.",
+      "answer": [
+        "절단 복합체, 안정화",
+        "절단 복합체,안정화",
+        "절단 복합체 안정화",
+        "절단 복합체안정화",
+        "절단복합체,안정화",
+        "절단복합체안정화"
+      ],
+      "keywords": [
+        "절단 복합체",
+        "안정화"
+      ],
+      "explanation": "정답: 절단 복합체, 안정화\n\n완성 문장: 이 약들은 DNA가 잘린 채 효소와 붙은 「절단 복합체」를 「안정화」해 DNA 끊김을 쌓아 세포를 죽인다.\n\n— 개념 시트 —\n서술 문제 세균 topoisomerase를 표적으로 하는 항생제와 사람 topoisomerase를 표적으로 하는 항암제를 쓰고, 공통 작용 기전을 설명하시오.\n원리 대부분의 topoisomerase 저해제는 효소가 DNA를 자른 상태를 붙잡아, 잠깐 생겼어야 할 틈을 영구 절단으로 바꾼다.\n답안\n1. ciprofloxacin·nalidixic acid 같은 quinolone계 항생제는 세균 DNA gyrase를 저해한다.\n2. coumarin계 novobiocin은 gyrase의 ATP 결합을 막는다.\n3. 항암제 topotecan·irinotecan은 천연물 camptothecin의 유도체로 사람 topoisomerase I을 저해한다.\n4. 항암제 etoposide와 doxorubicin은 사람 topoisomerase II를 저해한다.\n5. 이 약들은 DNA가 잘린 채 효소와 붙은 절단 복합체를 안정화해 DNA 끊김을 쌓아 세포를 죽인다.\n질문 사슬\n1. ciprofloxacin이 속한 항생제 계열과, 그 세균 표적 효소는? → 답: quinolone계이며 DNA gyrase를 저해한다.\n2. DNA gyrase의 ATP 결합을 막는 coumarin계 항생제와, 그것이 막는 자리는? → 답: novobiocin이 ATP 결합을 막는다.\n3. topotecan·irinotecan의 원형 천연물과, 이 약들의 사람 표적 효소는? → 답: camptothecin이 원형이고 topoisomerase I을 저해한다.\n4. 사람 topoisomerase II를 저해하는 대표 항암제 두 가지는? → 답: etoposide와 doxorubicin이다.\n5. topoisomerase 저해제 대부분이 붙잡는 효소–DNA 상태와, 그 상태에 미치는 작용은? → 답: 절단 복합체를 안정화한다.\n📌 예상 ★★★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: novobiocin만 ATP 자리(절단 복합체 안정화가 아님). \"-tecan = topo I\", etoposide·doxorubicin = topo II. doxorubicin은 DNA 삽입제이기도 하다 ⓘ."
+    },
+    {
+      "id": 4,
+      "question": "[111. Topoisomerase 저해제 — 항생제와 항암제 (24장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. ciprofloxacin이 속한 항생제 계열과, 그 세균 표적 효소는?",
+      "answer": [
+        "quinolone계이며 DNA gyrase를 저해한다."
+      ],
+      "keywords": [
+        "quinolone",
+        "DNA gyrase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: quinolone, DNA gyrase\n\n모범 답: quinolone계이며 DNA gyrase를 저해한다.\n\n— 개념 시트 —\n서술 문제 세균 topoisomerase를 표적으로 하는 항생제와 사람 topoisomerase를 표적으로 하는 항암제를 쓰고, 공통 작용 기전을 설명하시오.\n원리 대부분의 topoisomerase 저해제는 효소가 DNA를 자른 상태를 붙잡아, 잠깐 생겼어야 할 틈을 영구 절단으로 바꾼다.\n답안\n1. ciprofloxacin·nalidixic acid 같은 quinolone계 항생제는 세균 DNA gyrase를 저해한다.\n2. coumarin계 novobiocin은 gyrase의 ATP 결합을 막는다.\n3. 항암제 topotecan·irinotecan은 천연물 camptothecin의 유도체로 사람 topoisomerase I을 저해한다.\n4. 항암제 etoposide와 doxorubicin은 사람 topoisomerase II를 저해한다.\n5. 이 약들은 DNA가 잘린 채 효소와 붙은 절단 복합체를 안정화해 DNA 끊김을 쌓아 세포를 죽인다.\n질문 사슬\n1. ciprofloxacin이 속한 항생제 계열과, 그 세균 표적 효소는? → 답: quinolone계이며 DNA gyrase를 저해한다.\n2. DNA gyrase의 ATP 결합을 막는 coumarin계 항생제와, 그것이 막는 자리는? → 답: novobiocin이 ATP 결합을 막는다.\n3. topotecan·irinotecan의 원형 천연물과, 이 약들의 사람 표적 효소는? → 답: camptothecin이 원형이고 topoisomerase I을 저해한다.\n4. 사람 topoisomerase II를 저해하는 대표 항암제 두 가지는? → 답: etoposide와 doxorubicin이다.\n5. topoisomerase 저해제 대부분이 붙잡는 효소–DNA 상태와, 그 상태에 미치는 작용은? → 답: 절단 복합체를 안정화한다.\n📌 예상 ★★★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: novobiocin만 ATP 자리(절단 복합체 안정화가 아님). \"-tecan = topo I\", etoposide·doxorubicin = topo II. doxorubicin은 DNA 삽입제이기도 하다 ⓘ."
+    },
+    {
+      "id": 5,
+      "question": "[111. Topoisomerase 저해제 — 항생제와 항암제 (24장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. DNA gyrase의 ATP 결합을 막는 coumarin계 항생제와, 그것이 막는 자리는?",
+      "answer": [
+        "novobiocin이 ATP 결합을 막는다."
+      ],
+      "keywords": [
+        "novobiocin",
+        "ATP 결합"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: novobiocin, ATP 결합\n\n모범 답: novobiocin이 ATP 결합을 막는다.\n\n— 개념 시트 —\n서술 문제 세균 topoisomerase를 표적으로 하는 항생제와 사람 topoisomerase를 표적으로 하는 항암제를 쓰고, 공통 작용 기전을 설명하시오.\n원리 대부분의 topoisomerase 저해제는 효소가 DNA를 자른 상태를 붙잡아, 잠깐 생겼어야 할 틈을 영구 절단으로 바꾼다.\n답안\n1. ciprofloxacin·nalidixic acid 같은 quinolone계 항생제는 세균 DNA gyrase를 저해한다.\n2. coumarin계 novobiocin은 gyrase의 ATP 결합을 막는다.\n3. 항암제 topotecan·irinotecan은 천연물 camptothecin의 유도체로 사람 topoisomerase I을 저해한다.\n4. 항암제 etoposide와 doxorubicin은 사람 topoisomerase II를 저해한다.\n5. 이 약들은 DNA가 잘린 채 효소와 붙은 절단 복합체를 안정화해 DNA 끊김을 쌓아 세포를 죽인다.\n질문 사슬\n1. ciprofloxacin이 속한 항생제 계열과, 그 세균 표적 효소는? → 답: quinolone계이며 DNA gyrase를 저해한다.\n2. DNA gyrase의 ATP 결합을 막는 coumarin계 항생제와, 그것이 막는 자리는? → 답: novobiocin이 ATP 결합을 막는다.\n3. topotecan·irinotecan의 원형 천연물과, 이 약들의 사람 표적 효소는? → 답: camptothecin이 원형이고 topoisomerase I을 저해한다.\n4. 사람 topoisomerase II를 저해하는 대표 항암제 두 가지는? → 답: etoposide와 doxorubicin이다.\n5. topoisomerase 저해제 대부분이 붙잡는 효소–DNA 상태와, 그 상태에 미치는 작용은? → 답: 절단 복합체를 안정화한다.\n📌 예상 ★★★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: novobiocin만 ATP 자리(절단 복합체 안정화가 아님). \"-tecan = topo I\", etoposide·doxorubicin = topo II. doxorubicin은 DNA 삽입제이기도 하다 ⓘ."
+    },
+    {
+      "id": 6,
+      "question": "[111. Topoisomerase 저해제 — 항생제와 항암제 (24장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. topotecan·irinotecan의 원형 천연물과, 이 약들의 사람 표적 효소는?",
+      "answer": [
+        "camptothecin이 원형이고 topoisomerase I을 저해한다."
+      ],
+      "keywords": [
+        "camptothecin",
+        "topoisomerase I"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: camptothecin, topoisomerase I\n\n모범 답: camptothecin이 원형이고 topoisomerase I을 저해한다.\n\n— 개념 시트 —\n서술 문제 세균 topoisomerase를 표적으로 하는 항생제와 사람 topoisomerase를 표적으로 하는 항암제를 쓰고, 공통 작용 기전을 설명하시오.\n원리 대부분의 topoisomerase 저해제는 효소가 DNA를 자른 상태를 붙잡아, 잠깐 생겼어야 할 틈을 영구 절단으로 바꾼다.\n답안\n1. ciprofloxacin·nalidixic acid 같은 quinolone계 항생제는 세균 DNA gyrase를 저해한다.\n2. coumarin계 novobiocin은 gyrase의 ATP 결합을 막는다.\n3. 항암제 topotecan·irinotecan은 천연물 camptothecin의 유도체로 사람 topoisomerase I을 저해한다.\n4. 항암제 etoposide와 doxorubicin은 사람 topoisomerase II를 저해한다.\n5. 이 약들은 DNA가 잘린 채 효소와 붙은 절단 복합체를 안정화해 DNA 끊김을 쌓아 세포를 죽인다.\n질문 사슬\n1. ciprofloxacin이 속한 항생제 계열과, 그 세균 표적 효소는? → 답: quinolone계이며 DNA gyrase를 저해한다.\n2. DNA gyrase의 ATP 결합을 막는 coumarin계 항생제와, 그것이 막는 자리는? → 답: novobiocin이 ATP 결합을 막는다.\n3. topotecan·irinotecan의 원형 천연물과, 이 약들의 사람 표적 효소는? → 답: camptothecin이 원형이고 topoisomerase I을 저해한다.\n4. 사람 topoisomerase II를 저해하는 대표 항암제 두 가지는? → 답: etoposide와 doxorubicin이다.\n5. topoisomerase 저해제 대부분이 붙잡는 효소–DNA 상태와, 그 상태에 미치는 작용은? → 답: 절단 복합체를 안정화한다.\n📌 예상 ★★★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: novobiocin만 ATP 자리(절단 복합체 안정화가 아님). \"-tecan = topo I\", etoposide·doxorubicin = topo II. doxorubicin은 DNA 삽입제이기도 하다 ⓘ."
+    },
+    {
+      "id": 7,
+      "question": "[111. Topoisomerase 저해제 — 항생제와 항암제 (24장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 사람 topoisomerase II를 저해하는 대표 항암제 두 가지는?",
+      "answer": [
+        "etoposide와 doxorubicin이다."
+      ],
+      "keywords": [
+        "etoposide",
+        "doxorubicin"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: etoposide, doxorubicin\n\n모범 답: etoposide와 doxorubicin이다.\n\n— 개념 시트 —\n서술 문제 세균 topoisomerase를 표적으로 하는 항생제와 사람 topoisomerase를 표적으로 하는 항암제를 쓰고, 공통 작용 기전을 설명하시오.\n원리 대부분의 topoisomerase 저해제는 효소가 DNA를 자른 상태를 붙잡아, 잠깐 생겼어야 할 틈을 영구 절단으로 바꾼다.\n답안\n1. ciprofloxacin·nalidixic acid 같은 quinolone계 항생제는 세균 DNA gyrase를 저해한다.\n2. coumarin계 novobiocin은 gyrase의 ATP 결합을 막는다.\n3. 항암제 topotecan·irinotecan은 천연물 camptothecin의 유도체로 사람 topoisomerase I을 저해한다.\n4. 항암제 etoposide와 doxorubicin은 사람 topoisomerase II를 저해한다.\n5. 이 약들은 DNA가 잘린 채 효소와 붙은 절단 복합체를 안정화해 DNA 끊김을 쌓아 세포를 죽인다.\n질문 사슬\n1. ciprofloxacin이 속한 항생제 계열과, 그 세균 표적 효소는? → 답: quinolone계이며 DNA gyrase를 저해한다.\n2. DNA gyrase의 ATP 결합을 막는 coumarin계 항생제와, 그것이 막는 자리는? → 답: novobiocin이 ATP 결합을 막는다.\n3. topotecan·irinotecan의 원형 천연물과, 이 약들의 사람 표적 효소는? → 답: camptothecin이 원형이고 topoisomerase I을 저해한다.\n4. 사람 topoisomerase II를 저해하는 대표 항암제 두 가지는? → 답: etoposide와 doxorubicin이다.\n5. topoisomerase 저해제 대부분이 붙잡는 효소–DNA 상태와, 그 상태에 미치는 작용은? → 답: 절단 복합체를 안정화한다.\n📌 예상 ★★★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: novobiocin만 ATP 자리(절단 복합체 안정화가 아님). \"-tecan = topo I\", etoposide·doxorubicin = topo II. doxorubicin은 DNA 삽입제이기도 하다 ⓘ."
+    },
+    {
+      "id": 8,
+      "question": "[111. Topoisomerase 저해제 — 항생제와 항암제 (24장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. topoisomerase 저해제 대부분이 붙잡는 효소–DNA 상태와, 그 상태에 미치는 작용은?",
+      "answer": [
+        "절단 복합체를 안정화한다."
+      ],
+      "keywords": [
+        "절단 복합체",
+        "안정화"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 절단 복합체, 안정화\n\n모범 답: 절단 복합체를 안정화한다.\n\n— 개념 시트 —\n서술 문제 세균 topoisomerase를 표적으로 하는 항생제와 사람 topoisomerase를 표적으로 하는 항암제를 쓰고, 공통 작용 기전을 설명하시오.\n원리 대부분의 topoisomerase 저해제는 효소가 DNA를 자른 상태를 붙잡아, 잠깐 생겼어야 할 틈을 영구 절단으로 바꾼다.\n답안\n1. ciprofloxacin·nalidixic acid 같은 quinolone계 항생제는 세균 DNA gyrase를 저해한다.\n2. coumarin계 novobiocin은 gyrase의 ATP 결합을 막는다.\n3. 항암제 topotecan·irinotecan은 천연물 camptothecin의 유도체로 사람 topoisomerase I을 저해한다.\n4. 항암제 etoposide와 doxorubicin은 사람 topoisomerase II를 저해한다.\n5. 이 약들은 DNA가 잘린 채 효소와 붙은 절단 복합체를 안정화해 DNA 끊김을 쌓아 세포를 죽인다.\n질문 사슬\n1. ciprofloxacin이 속한 항생제 계열과, 그 세균 표적 효소는? → 답: quinolone계이며 DNA gyrase를 저해한다.\n2. DNA gyrase의 ATP 결합을 막는 coumarin계 항생제와, 그것이 막는 자리는? → 답: novobiocin이 ATP 결합을 막는다.\n3. topotecan·irinotecan의 원형 천연물과, 이 약들의 사람 표적 효소는? → 답: camptothecin이 원형이고 topoisomerase I을 저해한다.\n4. 사람 topoisomerase II를 저해하는 대표 항암제 두 가지는? → 답: etoposide와 doxorubicin이다.\n5. topoisomerase 저해제 대부분이 붙잡는 효소–DNA 상태와, 그 상태에 미치는 작용은? → 답: 절단 복합체를 안정화한다.\n📌 예상 ★★★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: novobiocin만 ATP 자리(절단 복합체 안정화가 아님). \"-tecan = topo I\", etoposide·doxorubicin = topo II. doxorubicin은 DNA 삽입제이기도 하다 ⓘ."
+    },
+    {
+      "id": 9,
+      "question": "[111. Topoisomerase 저해제 — 항생제와 항암제 (24장)] 전체 서술: 세균 topoisomerase를 표적으로 하는 항생제와 사람 topoisomerase를 표적으로 하는 항암제를 쓰고, 공통 작용 기전을 설명하시오. (핵심어 11개 모두 들어가야 정답)",
+      "answer": [
+        "1. ciprofloxacin·nalidixic acid 같은 quinolone계 항생제는 세균 DNA gyrase를 저해한다.\n2. coumarin계 novobiocin은 gyrase의 ATP 결합을 막는다.\n3. 항암제 topotecan·irinotecan은 천연물 camptothecin의 유도체로 사람 topoisomerase I을 저해한다.\n4. 항암제 etoposide와 doxorubicin은 사람 topoisomerase II를 저해한다.\n5. 이 약들은 DNA가 잘린 채 효소와 붙은 절단 복합체를 안정화해 DNA 끊김을 쌓아 세포를 죽인다."
+      ],
+      "keywords": [
+        "quinolone",
+        "DNA gyrase",
+        "novobiocin",
+        "ATP 결합",
+        "camptothecin",
+        "topoisomerase I",
+        "etoposide",
+        "doxorubicin",
+        "topoisomerase II",
+        "절단 복합체",
+        "안정화"
+      ],
+      "explanation": "핵심어: quinolone, DNA gyrase, novobiocin, ATP 결합, camptothecin, topoisomerase I, etoposide, doxorubicin, topoisomerase II, 절단 복합체, 안정화\n\n모범 답:\n1. ciprofloxacin·nalidixic acid 같은 quinolone계 항생제는 세균 DNA gyrase를 저해한다.\n2. coumarin계 novobiocin은 gyrase의 ATP 결합을 막는다.\n3. 항암제 topotecan·irinotecan은 천연물 camptothecin의 유도체로 사람 topoisomerase I을 저해한다.\n4. 항암제 etoposide와 doxorubicin은 사람 topoisomerase II를 저해한다.\n5. 이 약들은 DNA가 잘린 채 효소와 붙은 절단 복합체를 안정화해 DNA 끊김을 쌓아 세포를 죽인다.\n\n— 개념 시트 —\n서술 문제 세균 topoisomerase를 표적으로 하는 항생제와 사람 topoisomerase를 표적으로 하는 항암제를 쓰고, 공통 작용 기전을 설명하시오.\n원리 대부분의 topoisomerase 저해제는 효소가 DNA를 자른 상태를 붙잡아, 잠깐 생겼어야 할 틈을 영구 절단으로 바꾼다.\n답안\n1. ciprofloxacin·nalidixic acid 같은 quinolone계 항생제는 세균 DNA gyrase를 저해한다.\n2. coumarin계 novobiocin은 gyrase의 ATP 결합을 막는다.\n3. 항암제 topotecan·irinotecan은 천연물 camptothecin의 유도체로 사람 topoisomerase I을 저해한다.\n4. 항암제 etoposide와 doxorubicin은 사람 topoisomerase II를 저해한다.\n5. 이 약들은 DNA가 잘린 채 효소와 붙은 절단 복합체를 안정화해 DNA 끊김을 쌓아 세포를 죽인다.\n질문 사슬\n1. ciprofloxacin이 속한 항생제 계열과, 그 세균 표적 효소는? → 답: quinolone계이며 DNA gyrase를 저해한다.\n2. DNA gyrase의 ATP 결합을 막는 coumarin계 항생제와, 그것이 막는 자리는? → 답: novobiocin이 ATP 결합을 막는다.\n3. topotecan·irinotecan의 원형 천연물과, 이 약들의 사람 표적 효소는? → 답: camptothecin이 원형이고 topoisomerase I을 저해한다.\n4. 사람 topoisomerase II를 저해하는 대표 항암제 두 가지는? → 답: etoposide와 doxorubicin이다.\n5. topoisomerase 저해제 대부분이 붙잡는 효소–DNA 상태와, 그 상태에 미치는 작용은? → 답: 절단 복합체를 안정화한다.\n📌 예상 ★★★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: novobiocin만 ATP 자리(절단 복합체 안정화가 아님). \"-tecan = topo I\", etoposide·doxorubicin = topo II. doxorubicin은 DNA 삽입제이기도 하다 ⓘ."
+    },
+    {
+      "id": 10,
+      "question": "[112. 뉴클레오솜과 염색질 응축 (24장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\n\n뉴클레오솜은 히스톤 （①） 각 2분자로 된 （②）에 DNA가 감긴 단위다.",
+      "answer": [
+        "H2A·H2B·H3·H4, 8량체",
+        "H2A·H2B·H3·H4,8량체",
+        "H2A·H2B·H3·H4 8량체",
+        "H2A·H2B·H3·H48량체"
+      ],
+      "keywords": [
+        "H2A·H2B·H3·H4",
+        "8량체"
+      ],
+      "explanation": "정답: H2A·H2B·H3·H4, 8량체\n\n완성 문장: 뉴클레오솜은 히스톤 「H2A·H2B·H3·H4」 각 2분자로 된 「8량체」에 DNA가 감긴 단위다.\n\n— 개념 시트 —\n서술 문제 염색체 구조를 DNA → 뉴클레오솜 → 30 nm 섬유 → 고리 영역 순으로 쓰고, 히스톤 8량체의 구성을 쓰시오.\n원리 긴 DNA는 히스톤 실패에 감기고, 그 줄이 다시 접히고 고리를 지어 만 배 넘게 압축된다.\n답안\n1. 뉴클레오솜은 히스톤 H2A·H2B·H3·H4 각 2분자로 된 8량체에 DNA가 감긴 단위다.\n2. 뉴클레오솜 core 하나에는 DNA 약 147 bp가 약 1.7바퀴 감긴다.\n3. 연결 DNA에 붙는 히스톤 H1이 뉴클레오솜을 모아 30 nm 섬유를 만든다.\n4. SMC 단백질이 고리 영역을 만들어 염색체를 응축하며, 그중 cohesin은 복제된 자매 염색분체를 붙잡아 둔다.\n질문 사슬\n1. 뉴클레오솜 히스톤 8량체를 이루는 네 히스톤은? → 답: H2A·H2B·H3·H4 각 2분자다.\n2. 뉴클레오솜 core 하나에 감기는 DNA 길이와 감기는 바퀴 수는? → 답: 약 147 bp가 1.7바퀴 감긴다.\n3. 연결 DNA에 붙어 뉴클레오솜을 모으는 히스톤과, 그 결과 생기는 구조는? → 답: H1이 30 nm 섬유를 만든다.\n4. 고리 영역을 만들어 염색체를 응축하는 단백질 무리와, cohesin이 붙잡아 두는 것은? → 답: SMC 단백질이며 cohesin은 자매 염색분체를 붙잡는다.\n📌 예상 ★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: H1은 8량체에 들어가지 않는 연결 히스톤이다. 진핵 DNA의 음성 초나선은 대부분 뉴클레오솜 감김에 저장된다. condensin = 응축, cohesin = 자매 염색분체 결합."
+    },
+    {
+      "id": 11,
+      "question": "[112. 뉴클레오솜과 염색질 응축 (24장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 뉴클레오솜 core 하나에 감기는 DNA 길이와 감기는 바퀴 수는?\n\n뉴클레오솜 core 하나에는 DNA 약 （①）가 약 （②） 감긴다.",
+      "answer": [
+        "147 bp, 1.7바퀴",
+        "147 bp,1.7바퀴",
+        "147 bp 1.7바퀴",
+        "147 bp1.7바퀴",
+        "147bp,1.7바퀴",
+        "147bp1.7바퀴"
+      ],
+      "keywords": [
+        "147 bp",
+        "1.7바퀴"
+      ],
+      "explanation": "정답: 147 bp, 1.7바퀴\n\n완성 문장: 뉴클레오솜 core 하나에는 DNA 약 「147 bp」가 약 「1.7바퀴」 감긴다.\n\n— 개념 시트 —\n서술 문제 염색체 구조를 DNA → 뉴클레오솜 → 30 nm 섬유 → 고리 영역 순으로 쓰고, 히스톤 8량체의 구성을 쓰시오.\n원리 긴 DNA는 히스톤 실패에 감기고, 그 줄이 다시 접히고 고리를 지어 만 배 넘게 압축된다.\n답안\n1. 뉴클레오솜은 히스톤 H2A·H2B·H3·H4 각 2분자로 된 8량체에 DNA가 감긴 단위다.\n2. 뉴클레오솜 core 하나에는 DNA 약 147 bp가 약 1.7바퀴 감긴다.\n3. 연결 DNA에 붙는 히스톤 H1이 뉴클레오솜을 모아 30 nm 섬유를 만든다.\n4. SMC 단백질이 고리 영역을 만들어 염색체를 응축하며, 그중 cohesin은 복제된 자매 염색분체를 붙잡아 둔다.\n질문 사슬\n1. 뉴클레오솜 히스톤 8량체를 이루는 네 히스톤은? → 답: H2A·H2B·H3·H4 각 2분자다.\n2. 뉴클레오솜 core 하나에 감기는 DNA 길이와 감기는 바퀴 수는? → 답: 약 147 bp가 1.7바퀴 감긴다.\n3. 연결 DNA에 붙어 뉴클레오솜을 모으는 히스톤과, 그 결과 생기는 구조는? → 답: H1이 30 nm 섬유를 만든다.\n4. 고리 영역을 만들어 염색체를 응축하는 단백질 무리와, cohesin이 붙잡아 두는 것은? → 답: SMC 단백질이며 cohesin은 자매 염색분체를 붙잡는다.\n📌 예상 ★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: H1은 8량체에 들어가지 않는 연결 히스톤이다. 진핵 DNA의 음성 초나선은 대부분 뉴클레오솜 감김에 저장된다. condensin = 응축, cohesin = 자매 염색분체 결합."
+    },
+    {
+      "id": 12,
+      "question": "[112. 뉴클레오솜과 염색질 응축 (24장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 연결 DNA에 붙어 뉴클레오솜을 모으는 히스톤과, 그 결과 생기는 구조는?\n\n연결 DNA에 붙는 히스톤 （①）이 뉴클레오솜을 모아 （②）를 만든다.",
+      "answer": [
+        "H1, 30 nm 섬유",
+        "H1,30 nm 섬유",
+        "H1 30 nm 섬유",
+        "H130 nm 섬유",
+        "H1,30nm섬유",
+        "H130nm섬유"
+      ],
+      "keywords": [
+        "H1",
+        "30 nm 섬유"
+      ],
+      "explanation": "정답: H1, 30 nm 섬유\n\n완성 문장: 연결 DNA에 붙는 히스톤 「H1」이 뉴클레오솜을 모아 「30 nm 섬유」를 만든다.\n\n— 개념 시트 —\n서술 문제 염색체 구조를 DNA → 뉴클레오솜 → 30 nm 섬유 → 고리 영역 순으로 쓰고, 히스톤 8량체의 구성을 쓰시오.\n원리 긴 DNA는 히스톤 실패에 감기고, 그 줄이 다시 접히고 고리를 지어 만 배 넘게 압축된다.\n답안\n1. 뉴클레오솜은 히스톤 H2A·H2B·H3·H4 각 2분자로 된 8량체에 DNA가 감긴 단위다.\n2. 뉴클레오솜 core 하나에는 DNA 약 147 bp가 약 1.7바퀴 감긴다.\n3. 연결 DNA에 붙는 히스톤 H1이 뉴클레오솜을 모아 30 nm 섬유를 만든다.\n4. SMC 단백질이 고리 영역을 만들어 염색체를 응축하며, 그중 cohesin은 복제된 자매 염색분체를 붙잡아 둔다.\n질문 사슬\n1. 뉴클레오솜 히스톤 8량체를 이루는 네 히스톤은? → 답: H2A·H2B·H3·H4 각 2분자다.\n2. 뉴클레오솜 core 하나에 감기는 DNA 길이와 감기는 바퀴 수는? → 답: 약 147 bp가 1.7바퀴 감긴다.\n3. 연결 DNA에 붙어 뉴클레오솜을 모으는 히스톤과, 그 결과 생기는 구조는? → 답: H1이 30 nm 섬유를 만든다.\n4. 고리 영역을 만들어 염색체를 응축하는 단백질 무리와, cohesin이 붙잡아 두는 것은? → 답: SMC 단백질이며 cohesin은 자매 염색분체를 붙잡는다.\n📌 예상 ★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: H1은 8량체에 들어가지 않는 연결 히스톤이다. 진핵 DNA의 음성 초나선은 대부분 뉴클레오솜 감김에 저장된다. condensin = 응축, cohesin = 자매 염색분체 결합."
+    },
+    {
+      "id": 13,
+      "question": "[112. 뉴클레오솜과 염색질 응축 (24장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 고리 영역을 만들어 염색체를 응축하는 단백질 무리와, cohesin이 붙잡아 두는 것은?\n\n（①） 단백질이 고리 영역을 만들어 염색체를 응축하며, 그중 cohesin은 복제된 （②）를 붙잡아 둔다.",
+      "answer": [
+        "SMC, 자매 염색분체",
+        "SMC,자매 염색분체",
+        "SMC 자매 염색분체",
+        "SMC자매 염색분체",
+        "SMC,자매염색분체",
+        "SMC자매염색분체"
+      ],
+      "keywords": [
+        "SMC",
+        "자매 염색분체"
+      ],
+      "explanation": "정답: SMC, 자매 염색분체\n\n완성 문장: 「SMC」 단백질이 고리 영역을 만들어 염색체를 응축하며, 그중 cohesin은 복제된 「자매 염색분체」를 붙잡아 둔다.\n\n— 개념 시트 —\n서술 문제 염색체 구조를 DNA → 뉴클레오솜 → 30 nm 섬유 → 고리 영역 순으로 쓰고, 히스톤 8량체의 구성을 쓰시오.\n원리 긴 DNA는 히스톤 실패에 감기고, 그 줄이 다시 접히고 고리를 지어 만 배 넘게 압축된다.\n답안\n1. 뉴클레오솜은 히스톤 H2A·H2B·H3·H4 각 2분자로 된 8량체에 DNA가 감긴 단위다.\n2. 뉴클레오솜 core 하나에는 DNA 약 147 bp가 약 1.7바퀴 감긴다.\n3. 연결 DNA에 붙는 히스톤 H1이 뉴클레오솜을 모아 30 nm 섬유를 만든다.\n4. SMC 단백질이 고리 영역을 만들어 염색체를 응축하며, 그중 cohesin은 복제된 자매 염색분체를 붙잡아 둔다.\n질문 사슬\n1. 뉴클레오솜 히스톤 8량체를 이루는 네 히스톤은? → 답: H2A·H2B·H3·H4 각 2분자다.\n2. 뉴클레오솜 core 하나에 감기는 DNA 길이와 감기는 바퀴 수는? → 답: 약 147 bp가 1.7바퀴 감긴다.\n3. 연결 DNA에 붙어 뉴클레오솜을 모으는 히스톤과, 그 결과 생기는 구조는? → 답: H1이 30 nm 섬유를 만든다.\n4. 고리 영역을 만들어 염색체를 응축하는 단백질 무리와, cohesin이 붙잡아 두는 것은? → 답: SMC 단백질이며 cohesin은 자매 염색분체를 붙잡는다.\n📌 예상 ★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: H1은 8량체에 들어가지 않는 연결 히스톤이다. 진핵 DNA의 음성 초나선은 대부분 뉴클레오솜 감김에 저장된다. condensin = 응축, cohesin = 자매 염색분체 결합."
+    },
+    {
+      "id": 14,
+      "question": "[112. 뉴클레오솜과 염색질 응축 (24장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 뉴클레오솜 히스톤 8량체를 이루는 네 히스톤은?",
+      "answer": [
+        "H2A·H2B·H3·H4 각 2분자다."
+      ],
+      "keywords": [
+        "H2A·H2B·H3·H4"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: H2A·H2B·H3·H4\n\n모범 답: H2A·H2B·H3·H4 각 2분자다.\n\n— 개념 시트 —\n서술 문제 염색체 구조를 DNA → 뉴클레오솜 → 30 nm 섬유 → 고리 영역 순으로 쓰고, 히스톤 8량체의 구성을 쓰시오.\n원리 긴 DNA는 히스톤 실패에 감기고, 그 줄이 다시 접히고 고리를 지어 만 배 넘게 압축된다.\n답안\n1. 뉴클레오솜은 히스톤 H2A·H2B·H3·H4 각 2분자로 된 8량체에 DNA가 감긴 단위다.\n2. 뉴클레오솜 core 하나에는 DNA 약 147 bp가 약 1.7바퀴 감긴다.\n3. 연결 DNA에 붙는 히스톤 H1이 뉴클레오솜을 모아 30 nm 섬유를 만든다.\n4. SMC 단백질이 고리 영역을 만들어 염색체를 응축하며, 그중 cohesin은 복제된 자매 염색분체를 붙잡아 둔다.\n질문 사슬\n1. 뉴클레오솜 히스톤 8량체를 이루는 네 히스톤은? → 답: H2A·H2B·H3·H4 각 2분자다.\n2. 뉴클레오솜 core 하나에 감기는 DNA 길이와 감기는 바퀴 수는? → 답: 약 147 bp가 1.7바퀴 감긴다.\n3. 연결 DNA에 붙어 뉴클레오솜을 모으는 히스톤과, 그 결과 생기는 구조는? → 답: H1이 30 nm 섬유를 만든다.\n4. 고리 영역을 만들어 염색체를 응축하는 단백질 무리와, cohesin이 붙잡아 두는 것은? → 답: SMC 단백질이며 cohesin은 자매 염색분체를 붙잡는다.\n📌 예상 ★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: H1은 8량체에 들어가지 않는 연결 히스톤이다. 진핵 DNA의 음성 초나선은 대부분 뉴클레오솜 감김에 저장된다. condensin = 응축, cohesin = 자매 염색분체 결합."
+    },
+    {
+      "id": 15,
+      "question": "[112. 뉴클레오솜과 염색질 응축 (24장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 뉴클레오솜 core 하나에 감기는 DNA 길이와 감기는 바퀴 수는?",
+      "answer": [
+        "약 147 bp가 1.7바퀴 감긴다."
+      ],
+      "keywords": [
+        "147 bp",
+        "1.7바퀴"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 147 bp, 1.7바퀴\n\n모범 답: 약 147 bp가 1.7바퀴 감긴다.\n\n— 개념 시트 —\n서술 문제 염색체 구조를 DNA → 뉴클레오솜 → 30 nm 섬유 → 고리 영역 순으로 쓰고, 히스톤 8량체의 구성을 쓰시오.\n원리 긴 DNA는 히스톤 실패에 감기고, 그 줄이 다시 접히고 고리를 지어 만 배 넘게 압축된다.\n답안\n1. 뉴클레오솜은 히스톤 H2A·H2B·H3·H4 각 2분자로 된 8량체에 DNA가 감긴 단위다.\n2. 뉴클레오솜 core 하나에는 DNA 약 147 bp가 약 1.7바퀴 감긴다.\n3. 연결 DNA에 붙는 히스톤 H1이 뉴클레오솜을 모아 30 nm 섬유를 만든다.\n4. SMC 단백질이 고리 영역을 만들어 염색체를 응축하며, 그중 cohesin은 복제된 자매 염색분체를 붙잡아 둔다.\n질문 사슬\n1. 뉴클레오솜 히스톤 8량체를 이루는 네 히스톤은? → 답: H2A·H2B·H3·H4 각 2분자다.\n2. 뉴클레오솜 core 하나에 감기는 DNA 길이와 감기는 바퀴 수는? → 답: 약 147 bp가 1.7바퀴 감긴다.\n3. 연결 DNA에 붙어 뉴클레오솜을 모으는 히스톤과, 그 결과 생기는 구조는? → 답: H1이 30 nm 섬유를 만든다.\n4. 고리 영역을 만들어 염색체를 응축하는 단백질 무리와, cohesin이 붙잡아 두는 것은? → 답: SMC 단백질이며 cohesin은 자매 염색분체를 붙잡는다.\n📌 예상 ★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: H1은 8량체에 들어가지 않는 연결 히스톤이다. 진핵 DNA의 음성 초나선은 대부분 뉴클레오솜 감김에 저장된다. condensin = 응축, cohesin = 자매 염색분체 결합."
+    },
+    {
+      "id": 16,
+      "question": "[112. 뉴클레오솜과 염색질 응축 (24장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 연결 DNA에 붙어 뉴클레오솜을 모으는 히스톤과, 그 결과 생기는 구조는?",
+      "answer": [
+        "H1이 30 nm 섬유를 만든다."
+      ],
+      "keywords": [
+        "H1",
+        "30 nm 섬유"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: H1, 30 nm 섬유\n\n모범 답: H1이 30 nm 섬유를 만든다.\n\n— 개념 시트 —\n서술 문제 염색체 구조를 DNA → 뉴클레오솜 → 30 nm 섬유 → 고리 영역 순으로 쓰고, 히스톤 8량체의 구성을 쓰시오.\n원리 긴 DNA는 히스톤 실패에 감기고, 그 줄이 다시 접히고 고리를 지어 만 배 넘게 압축된다.\n답안\n1. 뉴클레오솜은 히스톤 H2A·H2B·H3·H4 각 2분자로 된 8량체에 DNA가 감긴 단위다.\n2. 뉴클레오솜 core 하나에는 DNA 약 147 bp가 약 1.7바퀴 감긴다.\n3. 연결 DNA에 붙는 히스톤 H1이 뉴클레오솜을 모아 30 nm 섬유를 만든다.\n4. SMC 단백질이 고리 영역을 만들어 염색체를 응축하며, 그중 cohesin은 복제된 자매 염색분체를 붙잡아 둔다.\n질문 사슬\n1. 뉴클레오솜 히스톤 8량체를 이루는 네 히스톤은? → 답: H2A·H2B·H3·H4 각 2분자다.\n2. 뉴클레오솜 core 하나에 감기는 DNA 길이와 감기는 바퀴 수는? → 답: 약 147 bp가 1.7바퀴 감긴다.\n3. 연결 DNA에 붙어 뉴클레오솜을 모으는 히스톤과, 그 결과 생기는 구조는? → 답: H1이 30 nm 섬유를 만든다.\n4. 고리 영역을 만들어 염색체를 응축하는 단백질 무리와, cohesin이 붙잡아 두는 것은? → 답: SMC 단백질이며 cohesin은 자매 염색분체를 붙잡는다.\n📌 예상 ★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: H1은 8량체에 들어가지 않는 연결 히스톤이다. 진핵 DNA의 음성 초나선은 대부분 뉴클레오솜 감김에 저장된다. condensin = 응축, cohesin = 자매 염색분체 결합."
+    },
+    {
+      "id": 17,
+      "question": "[112. 뉴클레오솜과 염색질 응축 (24장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 고리 영역을 만들어 염색체를 응축하는 단백질 무리와, cohesin이 붙잡아 두는 것은?",
+      "answer": [
+        "SMC 단백질이며 cohesin은 자매 염색분체를 붙잡는다."
+      ],
+      "keywords": [
+        "SMC",
+        "자매 염색분체"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: SMC, 자매 염색분체\n\n모범 답: SMC 단백질이며 cohesin은 자매 염색분체를 붙잡는다.\n\n— 개념 시트 —\n서술 문제 염색체 구조를 DNA → 뉴클레오솜 → 30 nm 섬유 → 고리 영역 순으로 쓰고, 히스톤 8량체의 구성을 쓰시오.\n원리 긴 DNA는 히스톤 실패에 감기고, 그 줄이 다시 접히고 고리를 지어 만 배 넘게 압축된다.\n답안\n1. 뉴클레오솜은 히스톤 H2A·H2B·H3·H4 각 2분자로 된 8량체에 DNA가 감긴 단위다.\n2. 뉴클레오솜 core 하나에는 DNA 약 147 bp가 약 1.7바퀴 감긴다.\n3. 연결 DNA에 붙는 히스톤 H1이 뉴클레오솜을 모아 30 nm 섬유를 만든다.\n4. SMC 단백질이 고리 영역을 만들어 염색체를 응축하며, 그중 cohesin은 복제된 자매 염색분체를 붙잡아 둔다.\n질문 사슬\n1. 뉴클레오솜 히스톤 8량체를 이루는 네 히스톤은? → 답: H2A·H2B·H3·H4 각 2분자다.\n2. 뉴클레오솜 core 하나에 감기는 DNA 길이와 감기는 바퀴 수는? → 답: 약 147 bp가 1.7바퀴 감긴다.\n3. 연결 DNA에 붙어 뉴클레오솜을 모으는 히스톤과, 그 결과 생기는 구조는? → 답: H1이 30 nm 섬유를 만든다.\n4. 고리 영역을 만들어 염색체를 응축하는 단백질 무리와, cohesin이 붙잡아 두는 것은? → 답: SMC 단백질이며 cohesin은 자매 염색분체를 붙잡는다.\n📌 예상 ★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: H1은 8량체에 들어가지 않는 연결 히스톤이다. 진핵 DNA의 음성 초나선은 대부분 뉴클레오솜 감김에 저장된다. condensin = 응축, cohesin = 자매 염색분체 결합."
+    },
+    {
+      "id": 18,
+      "question": "[112. 뉴클레오솜과 염색질 응축 (24장)] 전체 서술: 염색체 구조를 DNA → 뉴클레오솜 → 30 nm 섬유 → 고리 영역 순으로 쓰고, 히스톤 8량체의 구성을 쓰시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. 뉴클레오솜은 히스톤 H2A·H2B·H3·H4 각 2분자로 된 8량체에 DNA가 감긴 단위다.\n2. 뉴클레오솜 core 하나에는 DNA 약 147 bp가 약 1.7바퀴 감긴다.\n3. 연결 DNA에 붙는 히스톤 H1이 뉴클레오솜을 모아 30 nm 섬유를 만든다.\n4. SMC 단백질이 고리 영역을 만들어 염색체를 응축하며, 그중 cohesin은 복제된 자매 염색분체를 붙잡아 둔다."
+      ],
+      "keywords": [
+        "H2A·H2B·H3·H4",
+        "8량체",
+        "147 bp",
+        "1.7바퀴",
+        "H1",
+        "30 nm 섬유",
+        "SMC",
+        "자매 염색분체"
+      ],
+      "explanation": "핵심어: H2A·H2B·H3·H4, 8량체, 147 bp, 1.7바퀴, H1, 30 nm 섬유, SMC, 자매 염색분체\n\n모범 답:\n1. 뉴클레오솜은 히스톤 H2A·H2B·H3·H4 각 2분자로 된 8량체에 DNA가 감긴 단위다.\n2. 뉴클레오솜 core 하나에는 DNA 약 147 bp가 약 1.7바퀴 감긴다.\n3. 연결 DNA에 붙는 히스톤 H1이 뉴클레오솜을 모아 30 nm 섬유를 만든다.\n4. SMC 단백질이 고리 영역을 만들어 염색체를 응축하며, 그중 cohesin은 복제된 자매 염색분체를 붙잡아 둔다.\n\n— 개념 시트 —\n서술 문제 염색체 구조를 DNA → 뉴클레오솜 → 30 nm 섬유 → 고리 영역 순으로 쓰고, 히스톤 8량체의 구성을 쓰시오.\n원리 긴 DNA는 히스톤 실패에 감기고, 그 줄이 다시 접히고 고리를 지어 만 배 넘게 압축된다.\n답안\n1. 뉴클레오솜은 히스톤 H2A·H2B·H3·H4 각 2분자로 된 8량체에 DNA가 감긴 단위다.\n2. 뉴클레오솜 core 하나에는 DNA 약 147 bp가 약 1.7바퀴 감긴다.\n3. 연결 DNA에 붙는 히스톤 H1이 뉴클레오솜을 모아 30 nm 섬유를 만든다.\n4. SMC 단백질이 고리 영역을 만들어 염색체를 응축하며, 그중 cohesin은 복제된 자매 염색분체를 붙잡아 둔다.\n질문 사슬\n1. 뉴클레오솜 히스톤 8량체를 이루는 네 히스톤은? → 답: H2A·H2B·H3·H4 각 2분자다.\n2. 뉴클레오솜 core 하나에 감기는 DNA 길이와 감기는 바퀴 수는? → 답: 약 147 bp가 1.7바퀴 감긴다.\n3. 연결 DNA에 붙어 뉴클레오솜을 모으는 히스톤과, 그 결과 생기는 구조는? → 답: H1이 30 nm 섬유를 만든다.\n4. 고리 영역을 만들어 염색체를 응축하는 단백질 무리와, cohesin이 붙잡아 두는 것은? → 답: SMC 단백질이며 cohesin은 자매 염색분체를 붙잡는다.\n📌 예상 ★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: H1은 8량체에 들어가지 않는 연결 히스톤이다. 진핵 DNA의 음성 초나선은 대부분 뉴클레오솜 감김에 저장된다. condensin = 응축, cohesin = 자매 염색분체 결합."
+    },
+    {
+      "id": 19,
+      "question": "[113. DNA 복제의 기본 규칙 (25장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 딸 DNA마다 원래 가닥 하나와 새 가닥 하나가 들어가는 복제 방식과, 이를 증명한 실험은?\n\n복제는 （①）이어서 딸 DNA마다 원래 가닥 하나와 새 가닥 하나가 들어가며, 이는 （②） 실험(¹⁵N → ¹⁴N)으로 증명되었다.",
+      "answer": [
+        "반보존적, Meselson–Stahl",
+        "반보존적,Meselson–Stahl",
+        "반보존적 Meselson–Stahl",
+        "반보존적Meselson–Stahl"
+      ],
+      "keywords": [
+        "반보존적",
+        "Meselson–Stahl"
+      ],
+      "explanation": "정답: 반보존적, Meselson–Stahl\n\n완성 문장: 복제는 「반보존적」이어서 딸 DNA마다 원래 가닥 하나와 새 가닥 하나가 들어가며, 이는 「Meselson–Stahl」 실험(¹⁵N → ¹⁴N)으로 증명되었다.\n\n— 개념 시트 —\n서술 문제 DNA 복제의 기본 규칙(반보존·기점과 방향·5′→3′ 합성·primer)을 쓰시오.\n원리 두 가닥이 각각 주형이 되고, polymerase는 한쪽 방향으로만 이미 있는 사슬 끝에 붙일 수 있다는 두 제약에서 복제의 모든 모양이 나온다.\n답안\n1. 복제는 반보존적이어서 딸 DNA마다 원래 가닥 하나와 새 가닥 하나가 들어가며, 이는 Meselson–Stahl 실험(¹⁵N → ¹⁴N)으로 증명되었다.\n2. 복제는 복제 기점에서 시작해 대개 양방향으로 진행한다.\n3. 새 사슬은 항상 5′→3′ 방향으로 자라며, 들어오는 dNTP는 사슬 끝 3′-OH에 붙는다.\n4. polymerase는 사슬을 새로 시작하지 못해 primer가 필요하고, 한쪽 가닥은 짧은 Okazaki 절편으로 불연속 합성된다.\n질문 사슬\n1. 딸 DNA마다 원래 가닥 하나와 새 가닥 하나가 들어가는 복제 방식과, 이를 증명한 실험은? → 답: 반보존적 복제이며 Meselson–Stahl 실험이 증명했다.\n2. 복제가 시작되는 DNA 부위와, 복제 분기점이 퍼져 나가는 방향은? → 답: 복제 기점에서 시작해 양방향으로 퍼진다.\n3. 새 DNA 사슬이 자라는 방향과, dNTP가 붙는 사슬 끝 작용기는? → 답: 5′→3′ 방향이고 3′-OH에 붙는다.\n4. DNA polymerase가 합성을 시작하려면 필요한 것과, 불연속 합성되는 가닥의 짧은 조각 이름은? → 답: primer가 필요하고 조각은 Okazaki 절편이다.\n📌 예상 ★★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: Meselson–Stahl 1세대 = 중간 밀도 띠 하나(보존적이면 두 띠), 2세대 = 중간 + 가벼운 띠."
+    },
+    {
+      "id": 20,
+      "question": "[113. DNA 복제의 기본 규칙 (25장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 복제가 시작되는 DNA 부위와, 복제 분기점이 퍼져 나가는 방향은?\n\n복제는 （①）에서 시작해 대개 （②）으로 진행한다.",
+      "answer": [
+        "복제 기점, 양방향",
+        "복제 기점,양방향",
+        "복제 기점 양방향",
+        "복제 기점양방향",
+        "복제기점,양방향",
+        "복제기점양방향"
+      ],
+      "keywords": [
+        "복제 기점",
+        "양방향"
+      ],
+      "explanation": "정답: 복제 기점, 양방향\n\n완성 문장: 복제는 「복제 기점」에서 시작해 대개 「양방향」으로 진행한다.\n\n— 개념 시트 —\n서술 문제 DNA 복제의 기본 규칙(반보존·기점과 방향·5′→3′ 합성·primer)을 쓰시오.\n원리 두 가닥이 각각 주형이 되고, polymerase는 한쪽 방향으로만 이미 있는 사슬 끝에 붙일 수 있다는 두 제약에서 복제의 모든 모양이 나온다.\n답안\n1. 복제는 반보존적이어서 딸 DNA마다 원래 가닥 하나와 새 가닥 하나가 들어가며, 이는 Meselson–Stahl 실험(¹⁵N → ¹⁴N)으로 증명되었다.\n2. 복제는 복제 기점에서 시작해 대개 양방향으로 진행한다.\n3. 새 사슬은 항상 5′→3′ 방향으로 자라며, 들어오는 dNTP는 사슬 끝 3′-OH에 붙는다.\n4. polymerase는 사슬을 새로 시작하지 못해 primer가 필요하고, 한쪽 가닥은 짧은 Okazaki 절편으로 불연속 합성된다.\n질문 사슬\n1. 딸 DNA마다 원래 가닥 하나와 새 가닥 하나가 들어가는 복제 방식과, 이를 증명한 실험은? → 답: 반보존적 복제이며 Meselson–Stahl 실험이 증명했다.\n2. 복제가 시작되는 DNA 부위와, 복제 분기점이 퍼져 나가는 방향은? → 답: 복제 기점에서 시작해 양방향으로 퍼진다.\n3. 새 DNA 사슬이 자라는 방향과, dNTP가 붙는 사슬 끝 작용기는? → 답: 5′→3′ 방향이고 3′-OH에 붙는다.\n4. DNA polymerase가 합성을 시작하려면 필요한 것과, 불연속 합성되는 가닥의 짧은 조각 이름은? → 답: primer가 필요하고 조각은 Okazaki 절편이다.\n📌 예상 ★★ (DNA 복제·토포아이소머레이스)\n⚠️ 함정: Meselson–Stahl 1세대 = 중간 밀도 띠 하나(보존적이면 두 띠), 2세대 = 중간 + 가벼운 띠."
+    }
+  ],
+  "group": "생화학Ⅱ 기말 2 · DNA 복제·손상·복구"
+}
