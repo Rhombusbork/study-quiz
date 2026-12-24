@@ -1,5 +1,13 @@
 {
   "decks": [
+    "biochem2/pred-mid-01.json",
+    "biochem2/pred-mid-02.json",
+    "biochem2/pred-mid-03.json",
+    "biochem2/pred-mid-04.json",
+    "biochem2/pred-final-01.json",
+    "biochem2/pred-final-02.json",
+    "biochem2/pred-final-03.json",
+    "biochem2/pred-final-04.json",
     "pharmacognosy2/ax1-01.json",
     "pharmacognosy2/ax1-02.json",
     "pharmacognosy2/ax1-03.json",
@@ -52,6 +60,7 @@
     "pharmacognosy2/ax8-02.json"
   ],
   "pinned": [
+    "biochem2",
     "pharmacognosy2"
   ]
 }

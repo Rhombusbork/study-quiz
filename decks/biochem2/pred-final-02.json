@@ -1,0 +1,167 @@
+{
+ "deckId": "biochem2-pred-final-02",
+ "subject": "생화학Ⅱ 예상 · 기말",
+ "title": "기말 예상 02 · DNA 손상·복구·질병 / 전사·RNA 가공·저해제 / 유전자 발현 조절 / 뉴클레오타이드 대사·약물",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기말 예상 ★★★ · DNA 손상·복구·질병] 대장균 메틸화 유도 불일치 복구를 Dam methylase, MutS, MutL, MutH로 단계별로 쓰고, 사람의 HNPCC(Lynch 증후군)와 연결하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "Dam = GATC A 메틸화 · 새 가닥 일시 비메틸 · MutS 불일치 인식 · MutL · MutH = 비메틸 가닥 GATC 절단 · exonuclease·Pol III·ligase · HNPCC = MSH2·MLH1 결손 · 대장암"
+   ],
+   "explanation": "모범답안:\n• Dam methylase가 GATC의 A를 메틸화 → 복제 직후 새 가닥은 잠시 비메틸 → 주형/새 가닥 구별\n• MutS가 불일치에 결합, MutL과 함께 가까운 반메틸 GATC를 찾음\n• MutH가 비메틸(새) 가닥 GATC를 잘라 nick\n• helicase II·SSB·exonuclease가 불일치까지 새 가닥 제거 → Pol III·ligase로 재합성\n• 사람 MSH2·MLH1 결손 → 유전성 비용종성 대장암(HNPCC)\n\n✅ 채점 키워드: Dam = GATC A 메틸화 · 새 가닥 일시 비메틸 · MutS 불일치 인식 · MutL · MutH = 비메틸 가닥 GATC 절단 · exonuclease·Pol III·ligase · HNPCC = MSH2·MLH1 결손 · 대장암"
+  },
+  {
+   "id": 2,
+   "question": "[기말 예상 ★★ · DNA 손상·복구·질병] 염기 절제 복구(BER)의 단계를 uracil(cytosine 탈아미노)을 예로 쓰고, DNA에 T를 쓰는 이유를 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "DNA glycosylase(uracil N-glycosylase) · AP site · AP endonuclease · Pol I(β) · ligase · C → U 탈아미노 구별 · T = methyl-U"
+   ],
+   "explanation": "모범답안:\n• cytosine이 자발 탈아미노되면 uracil\n• uracil DNA glycosylase가 N-glycosidic 결합을 끊어 염기 제거 → AP(무염기) 자리\n• AP endonuclease가 당-인산 골격을 자름 → Pol I(사람 Pol β)이 채우고 ligase가 연결\n• DNA가 U 대신 T(5-methyl-U)를 쓰기 때문에, U가 보이면 손상으로 알아볼 수 있다\n\n✅ 채점 키워드: DNA glycosylase(uracil N-glycosylase) · AP site · AP endonuclease · Pol I(β) · ligase · C → U 탈아미노 구별 · T = methyl-U"
+  },
+  {
+   "id": 3,
+   "question": "[기말 예상 ★★ · DNA 손상·복구·질병] O⁶-methylguanine의 직접 복구와, 알킬화 항암제·니트로사민이 DNA를 손상시키는 방식을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "O⁶-methylguanine–DNA methyltransferase(MGMT) · 메틸기를 자기 Cys로 · 자살 효소(1회) · O⁶-meG = T와 짝(G→A 전이) · nitrogen mustard·nitrosamine 알킬화"
+   ],
+   "explanation": "모범답안:\n• 알킬화제(nitrogen mustard, nitrosamine, MNNG)가 G의 O⁶·N⁷ 등에 알킬기를 붙인다\n• O⁶-methylguanine은 T와 짝 → G≡C → A=T 전이 돌연변이\n• O⁶-methylguanine-DNA methyltransferase가 메틸기를 자기 Cys로 옮겨 직접 복구(효소가 한 번 쓰이고 버려지는 자살 효소)\n• 종양에서 MGMT가 높으면 temozolomide 내성(일반 지식 ⓘ)\n\n✅ 채점 키워드: O⁶-methylguanine–DNA methyltransferase(MGMT) · 메틸기를 자기 Cys로 · 자살 효소(1회) · O⁶-meG = T와 짝(G→A 전이) · nitrogen mustard·nitrosamine 알킬화\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  },
+  {
+   "id": 4,
+   "question": "[기말 예상 ★★ · DNA 손상·복구·질병] 이중가닥 절단의 두 복구 방식(상동 재조합·비상동 말단 연결)을 비교하고, BRCA1·2 결손 암에 PARP 저해제(olaparib)가 효과적인 이유를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "상동 재조합 = 자매 염색분체 주형·정확(S/G2) · NHEJ = Ku·DNA-PK·오류 유발 · BRCA = HR 결손 · PARP = 단일가닥 절단 복구 · 합성치사(synthetic lethality)"
+   ],
+   "explanation": "모범답안:\n• 상동 재조합: 자매 염색분체를 주형으로 정확히 복구(S·G2기), RecA(사람 Rad51)·BRCA1·2 참여\n• 비상동 말단 연결(NHEJ): Ku·DNA-PK가 끝을 바로 이어 붙임 → 빠르지만 오류\n• PARP는 단일가닥 절단을 복구, 저해하면 복제 중 이중가닥 절단으로 바뀜\n• 정상세포는 HR로 고치지만 BRCA 결손 암세포는 고치지 못해 죽음 → 합성치사(일반 지식 ⓘ)\n\n✅ 채점 키워드: 상동 재조합 = 자매 염색분체 주형·정확(S/G2) · NHEJ = Ku·DNA-PK·오류 유발 · BRCA = HR 결손 · PARP = 단일가닥 절단 복구 · 합성치사(synthetic lethality)\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  },
+  {
+   "id": 5,
+   "question": "[기말 예상 ★★ · DNA 손상·복구·질병] Ames test의 원리와 발암물질 검사에서 간 추출물(S9)을 넣는 이유를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "His 영양요구성 Salmonella · 역돌연변이 → His 없이 자람 · 돌연변이율 = 발암 추정 · 간 S9(CYP) = 전구발암물질 활성화"
+   ],
+   "explanation": "모범답안:\n• His를 못 만드는 Salmonella 돌연변이 균주를 His 없는 배지에서 키움\n• 시험 물질이 돌연변이를 일으키면 역돌연변이 균이 자라 집락 수 증가\n• 많은 발암물질은 간 CYP450에 의해 활성화되므로 간 추출물(S9)을 함께 넣음\n• 돌연변이원 대부분이 발암물질이라는 상관을 이용\n\n✅ 채점 키워드: His 영양요구성 Salmonella · 역돌연변이 → His 없이 자람 · 돌연변이율 = 발암 추정 · 간 S9(CYP) = 전구발암물질 활성화"
+  },
+  {
+   "id": 6,
+   "question": "[기말 예상 ★ · DNA 손상·복구·질병] 삼중 반복 확장 질환(헌팅턴병, 취약 X 증후군)의 기전을 복제 미끄러짐으로 설명하시오. (poly-Q 문항 연장) (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "CAG(헌팅턴, polyQ) · CGG(취약 X, FMR1 메틸화) · 복제 중 hairpin·미끄러짐 · 세대마다 확장(표현촉진)"
+   ],
+   "explanation": "모범답안:\n• 반복 서열이 복제 중 hairpin을 만들고 Pol이 미끄러져 반복 수가 늘어남\n• 헌팅턴병: huntingtin 유전자 CAG 확장 → polyglutamine 응집\n• 취약 X 증후군: FMR1 5′ 비번역 부위 CGG 확장 → 과메틸화로 유전자 침묵\n• 세대를 거듭할수록 반복이 늘어 발병이 빨라지고 심해짐(표현촉진)\n\n✅ 채점 키워드: CAG(헌팅턴, polyQ) · CGG(취약 X, FMR1 메틸화) · 복제 중 hairpin·미끄러짐 · 세대마다 확장(표현촉진)"
+  },
+  {
+   "id": 7,
+   "question": "[기말 예상 ★★★ · 전사·RNA 가공·저해제] rifampicin, actinomycin D, α-amanitin의 표적과 작용을 쓰고, 각각이 연구·치료에서 어떻게 쓰이는지 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "rifampicin = 세균 RNA pol β 소단위 · 개시 직후(전위) 차단 · 결핵 · actinomycin D = DNA G–C 삽입 · 전사 연장 차단 · 항암 · α-amanitin = 진핵 RNA Pol II(고농도 III) · 독버섯"
+   ],
+   "explanation": "모범답안:\n• rifampicin: 세균 RNA polymerase β 소단위에 결합 → 처음 몇 뉴클레오타이드 뒤 진행 차단, 결핵 치료\n• actinomycin D: 평면 고리가 DNA G≡C 사이에 끼어듦(삽입) → RNA pol 진행 차단(원핵·진핵), 항암·연구\n• α-amanitin(알광대버섯): 진핵 RNA Pol II를 강하게 저해(Pol III는 고농도, Pol I은 무관) → 간 손상·사망\n• acridine도 삽입제(일반 지식 ⓘ)\n\n✅ 채점 키워드: rifampicin = 세균 RNA pol β 소단위 · 개시 직후(전위) 차단 · 결핵 · actinomycin D = DNA G–C 삽입 · 전사 연장 차단 · 항암 · α-amanitin = 진핵 RNA Pol II(고농도 III) · 독버섯\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  },
+  {
+   "id": 8,
+   "question": "[기말 예상 ★★★ · 전사·RNA 가공·저해제] 진핵 mRNA의 3가지 가공(5′ cap, splicing, 3′ poly(A))을 단계와 기능으로 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "5′ cap = 7-methylguanosine 5′→5′ 삼인산 · 분해 방지·번역 개시 · spliceosome(snRNP U1·U2·U4·U5·U6) · 2단계 에스터 교환 · lariat · AAUAAA → 절단 → poly(A) polymerase · CTD"
+   ],
+   "explanation": "모범답안:\n• 5′ cap: 첫 뉴클레오타이드에 7-methylguanosine이 5′–5′ 삼인산으로 결합 → 5′ exonuclease 방어, 번역 개시 인자(eIF4E) 인식\n• splicing: spliceosome(U1·U2·U4·U5·U6 snRNP)이 인트론 branch site A의 2′-OH로 5′ splice site 공격 → lariat, 다시 엑손 3′-OH로 3′ splice site 공격 → 엑손 연결\n• 3′: AAUAAA 하류를 endonuclease가 자르고 poly(A) polymerase가 80–250 A 추가 → 안정성·수송·번역\n• 모두 RNA Pol II의 CTD(인산화)에 실려 전사와 함께 일어남\n\n✅ 채점 키워드: 5′ cap = 7-methylguanosine 5′→5′ 삼인산 · 분해 방지·번역 개시 · spliceosome(snRNP U1·U2·U4·U5·U6) · 2단계 에스터 교환 · lariat · AAUAAA → 절단 → poly(A) polymerase · CTD"
+  },
+  {
+   "id": 9,
+   "question": "[기말 예상 ★★ · 전사·RNA 가공·저해제] 대체 splicing의 의미를 쓰고, β-thalassemia 일부가 splice site 돌연변이로 생기는 이유를 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "한 유전자 → 여러 단백질(calcitonin/CGRP) · 조직 특이 · splice site 돌연변이 → 인트론 포함·엑손 누락 → 비정상 β-globin"
+   ],
+   "explanation": "모범답안:\n• 같은 pre-mRNA에서 엑손을 다르게 이어 여러 mRNA·단백질을 만든다(예: 갑상선 calcitonin vs 신경 CGRP)\n• β-globin 유전자의 splice site 돌연변이 → 인트론이 남거나 숨은 splice site 사용 → 비정상·불안정 mRNA → β 사슬 부족(β-thalassemia)\n\n✅ 채점 키워드: 한 유전자 → 여러 단백질(calcitonin/CGRP) · 조직 특이 · splice site 돌연변이 → 인트론 포함·엑손 누락 → 비정상 β-globin"
+  },
+  {
+   "id": 10,
+   "question": "[기말 예상 ★★ · 전사·RNA 가공·저해제] 세균 RNA polymerase의 σ 인자 역할과 전사 종결 두 방식(ρ 비의존·ρ 의존)을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "σ = 프로모터(−10 TATAAT·−35) 인식 · 개시 후 이탈 · ρ 비의존 = GC 많은 hairpin + U 연속 · ρ 의존 = ρ helicase(ATP)가 rut 부위 추적"
+   ],
+   "explanation": "모범답안:\n• σ⁷⁰ 인자가 core 효소에 붙어 프로모터 −10(TATAAT)·−35(TTGACA)를 인식, 개시 후 떨어짐\n• ρ 비의존 종결: GC 많은 역반복이 hairpin을 만들고 뒤 U 연속(약한 A=U)에서 RNA 이탈\n• ρ 의존 종결: ρ(ATP 의존 RNA–DNA helicase)가 rut 부위에서 RNA를 따라가 멈춘 polymerase에서 RNA를 떼어냄\n\n✅ 채점 키워드: σ = 프로모터(−10 TATAAT·−35) 인식 · 개시 후 이탈 · ρ 비의존 = GC 많은 hairpin + U 연속 · ρ 의존 = ρ helicase(ATP)가 rut 부위 추적"
+  },
+  {
+   "id": 11,
+   "question": "[기말 예상 ★★ · 전사·RNA 가공·저해제] 진핵 RNA Pol II 전사 개시에서 TATA box, TFIID(TBP), TFIIH의 역할을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "TATA box(−30) · TBP가 DNA 굽힘 · TFIIB·F·E·H 순서 결합 · TFIIH = helicase(DNA 풀기)·CTD kinase(Ser5) · 개시 → 연장 전환 · NER에도 참여"
+   ],
+   "explanation": "모범답안:\n• TFIID의 TBP가 TATA box(−30)에 결합해 DNA를 크게 굽힘\n• TFIIB → Pol II·TFIIF → TFIIE → TFIIH 순으로 전개시 복합체 형성\n• TFIIH: helicase로 프로모터를 풀고, kinase로 Pol II CTD(Ser5)를 인산화 → 연장 시작\n• TFIIH는 NER에도 쓰임(XP 일부와 연결)\n\n✅ 채점 키워드: TATA box(−30) · TBP가 DNA 굽힘 · TFIIB·F·E·H 순서 결합 · TFIIH = helicase(DNA 풀기)·CTD kinase(Ser5) · 개시 → 연장 전환 · NER에도 참여"
+  },
+  {
+   "id": 12,
+   "question": "[기말 예상 ★★ · 전사·RNA 가공·저해제] 역전사효소의 세 가지 활성과 AZT(zidovudine)의 작용 기전을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "RNA 의존 DNA pol · RNase H · DNA 의존 DNA pol · tRNA primer · 교정 없음(돌연변이 많음) · AZT = 3′-azido(3′-OH 없음) · 사슬 종결 · RT 선택성"
+   ],
+   "explanation": "모범답안:\n• 역전사효소(HIV): RNA 주형 DNA 합성, RNase H로 RNA–DNA의 RNA 분해, DNA 주형 DNA 합성 → 이중가닥 DNA(통합)\n• 숙주 tRNA를 primer로, 3′→5′ 교정이 없어 돌연변이가 잦음 → 내성 바이러스 빠르게 출현\n• AZT: thymidine의 3′-OH 대신 azido기 → 세포에서 AZT 삼인산이 되어 DNA에 들어가면 다음 뉴클레오타이드를 붙이지 못함(사슬 종결)\n• 숙주 DNA pol보다 RT가 AZT-TP를 훨씬 잘 써서 선택성\n\n✅ 채점 키워드: RNA 의존 DNA pol · RNase H · DNA 의존 DNA pol · tRNA primer · 교정 없음(돌연변이 많음) · AZT = 3′-azido(3′-OH 없음) · 사슬 종결 · RT 선택성"
+  },
+  {
+   "id": 13,
+   "question": "[기말 예상 ★ · 전사·RNA 가공·저해제] 리보자임의 예 3가지를 쓰고, RNA 세계 가설의 근거를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "group I·II 인트론 자가 splicing · RNase P · 리보솜 peptidyl transferase(23S rRNA) · hammerhead · 정보 + 촉매 동시"
+   ],
+   "explanation": "모범답안:\n• 예: Tetrahymena group I 인트론(자가 splicing, guanosine 보조), RNase P(tRNA 5′ 가공), 리보솜 23S rRNA(펩타이드 결합), hammerhead ribozyme\n• RNA는 유전 정보 저장과 촉매를 함께 할 수 있다\n• 현재도 핵심 반응(번역)의 촉매가 RNA, 보조인자(ATP·NAD·CoA)가 뉴클레오타이드 → 초기 생명은 RNA 기반이었다는 RNA 세계 가설\n\n✅ 채점 키워드: group I·II 인트론 자가 splicing · RNase P · 리보솜 peptidyl transferase(23S rRNA) · hammerhead · 정보 + 촉매 동시"
+  },
+  {
+   "id": 14,
+   "question": "[기말 예상 ★★★ · 유전자 발현 조절] lac operon이 (1) 포도당 없고 젖당 있을 때 (2) 포도당·젖당 모두 있을 때 (3) 젖당 없을 때 어떻게 조절되는지 Lac repressor, allolactose, cAMP–CRP를 넣어 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "Lac repressor → operator 결합 · allolactose(유도자)가 repressor 떼어냄 · 포도당↓ → cAMP↑ → CRP 결합 → 전사 활성 · 이화물 억제 · IPTG"
+   ],
+   "explanation": "모범답안:\n• (3) 젖당 없음: Lac repressor가 operator에 붙어 전사 억제(음성 조절)\n• (1) 포도당 없음·젖당 있음: allolactose가 repressor에 결합해 떼어내고, 포도당이 없어 cAMP↑ → cAMP–CRP가 프로모터 상류에 결합해 RNA pol 결합을 도움 → 강한 전사\n• (2) 둘 다 있음: repressor는 떨어지지만 cAMP가 낮아 CRP가 없음 → 약한 전사(이화물 억제)\n• IPTG: 분해되지 않는 인공 유도자\n\n✅ 채점 키워드: Lac repressor → operator 결합 · allolactose(유도자)가 repressor 떼어냄 · 포도당↓ → cAMP↑ → CRP 결합 → 전사 활성 · 이화물 억제 · IPTG"
+  },
+  {
+   "id": 15,
+   "question": "[기말 예상 ★★ · 유전자 발현 조절] trp operon의 감쇠(attenuation) 기전을 리더 펩타이드의 Trp 코돈과 RNA 2차 구조(2:3 vs 3:4)로 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "trp 리더 Trp 코돈 2개 · Trp 많음 → 리보솜이 빨리 진행 → 3:4 종결 hairpin · Trp 적음 → 리보솜 정지 → 2:3 antiterminator · 전사·번역 동시(원핵)"
+   ],
+   "explanation": "모범답안:\n• trp 리더 mRNA에는 Trp 코돈 2개가 있는 리더 펩타이드와 4개 서열(1–4)이 있다\n• Trp 많음 → Trp-tRNA가 많아 리보솜이 서열 2까지 덮음 → 3:4가 짝지어 종결 hairpin → 전사 중단\n• Trp 적음 → 리보솜이 Trp 코돈에서 멈춤(서열 1) → 2:3 짝(antiterminator) → 3:4 못 생김 → 전사 계속\n• 원핵은 전사와 번역이 동시에 일어나기 때문에 가능\n\n✅ 채점 키워드: trp 리더 Trp 코돈 2개 · Trp 많음 → 리보솜이 빨리 진행 → 3:4 종결 hairpin · Trp 적음 → 리보솜 정지 → 2:3 antiterminator · 전사·번역 동시(원핵)"
+  },
+  {
+   "id": 16,
+   "question": "[기말 예상 ★★★ · 유전자 발현 조절] 진핵 유전자 발현의 후성유전 조절(DNA 메틸화, 히스톤 아세틸화)을 설명하고, HDAC 저해제·DNMT 저해제 항암제의 원리를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "CpG 메틸화(DNMT) → 침묵 · HAT → Lys 아세틸화 → 염색질 열림·전사↑ · HDAC → 닫힘 · HDAC 저해제(vorinostat) · DNMT 저해제(azacitidine) · 종양억제유전자 재발현"
+   ],
+   "explanation": "모범답안:\n• DNA methyltransferase가 CpG의 C를 메틸화 → 메틸결합 단백질·HDAC 모집 → 유전자 침묵(유전체 각인, X 불활성화)\n• histone acetyltransferase(HAT)가 히스톤 꼬리 Lys을 아세틸화 → 양전하 감소 → 염색질 느슨 → 전사 활성\n• histone deacetylase(HDAC)는 반대로 닫힘\n• 암에서 종양억제유전자가 과메틸화·탈아세틸화로 침묵 → HDAC 저해제(vorinostat), DNMT 저해제(azacitidine)로 재발현(일반 지식 ⓘ)\n\n✅ 채점 키워드: CpG 메틸화(DNMT) → 침묵 · HAT → Lys 아세틸화 → 염색질 열림·전사↑ · HDAC → 닫힘 · HDAC 저해제(vorinostat) · DNMT 저해제(azacitidine) · 종양억제유전자 재발현\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  },
+  {
+   "id": 17,
+   "question": "[기말 예상 ★★ · 유전자 발현 조절] 스테로이드 호르몬 수용체가 유전자 발현을 조절하는 과정을 쓰고, tamoxifen의 작용을 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "지용성 · 세포내 수용체(HSP 결합) · 리간드 결합 → 이량체 · 핵 · HRE 결합 · 공동활성인자 · tamoxifen = ER 길항(유방), 공동억제인자"
+   ],
+   "explanation": "모범답안:\n• 스테로이드는 막을 통과해 세포질·핵의 수용체에 결합(결합 전에는 HSP와 결합)\n• 수용체가 이량체화해 DNA의 호르몬 반응 요소(HRE)에 결합 → 공동활성인자 모집 → 전사 조절\n• tamoxifen: 유방조직의 estrogen 수용체에 결합하지만 공동활성인자 대신 공동억제인자를 모아 길항 → ER 양성 유방암\n\n✅ 채점 키워드: 지용성 · 세포내 수용체(HSP 결합) · 리간드 결합 → 이량체 · 핵 · HRE 결합 · 공동활성인자 · tamoxifen = ER 길항(유방), 공동억제인자"
+  },
+  {
+   "id": 18,
+   "question": "[기말 예상 ★★ · 유전자 발현 조절] miRNA와 siRNA가 유전자 발현을 억제하는 과정을 Dicer와 RISC로 설명하고, 둘의 차이를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "pri-miRNA → Drosha → pre-miRNA → Dicer → 21–23 nt · RISC(Argonaute) · miRNA = 부분 상보 → 번역 억제 · siRNA = 완전 상보 → mRNA 절단 · RNAi 치료제"
+   ],
+   "explanation": "모범답안:\n• miRNA: 핵 Drosha가 pri-miRNA를 잘라 pre-miRNA → 세포질 Dicer → 21–23 nt 이중가닥 → 한 가닥이 RISC(Argonaute)에\n• RISC가 mRNA 3′ UTR에 부분 상보 결합 → 번역 억제·분해\n• siRNA: 긴 이중가닥 RNA를 Dicer가 자름, 표적과 완전 상보 → Argonaute가 mRNA 절단\n• RNAi 치료제(patisiran 등)로 응용(일반 지식 ⓘ)\n\n✅ 채점 키워드: pri-miRNA → Drosha → pre-miRNA → Dicer → 21–23 nt · RISC(Argonaute) · miRNA = 부분 상보 → 번역 억제 · siRNA = 완전 상보 → mRNA 절단 · RNAi 치료제\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  },
+  {
+   "id": 19,
+   "question": "[기말 예상 ★ · 유전자 발현 조절] 진핵 유전자 조절 부위(프로모터, enhancer, insulator)와 전사 활성인자의 구조(DNA 결합 도메인 3종)를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "enhancer = 멀리서·방향 무관 · mediator · DNA 결합 모티프: helix-turn-helix · zinc finger · leucine zipper(bZIP) · helix-loop-helix · 활성화 도메인"
+   ],
+   "explanation": "모범답안:\n• 프로모터(TATA·Inr)는 기본 전사, enhancer는 수천 bp 떨어져도·방향과 무관하게 전사를 높임(DNA 고리 + mediator)\n• insulator는 enhancer의 영향 범위를 막음\n• 활성인자 = DNA 결합 도메인 + 활성화 도메인\n• DNA 결합 모티프: helix-turn-helix(homeodomain), zinc finger, leucine zipper(bZIP), basic helix-loop-helix\n\n✅ 채점 키워드: enhancer = 멀리서·방향 무관 · mediator · DNA 결합 모티프: helix-turn-helix · zinc finger · leucine zipper(bZIP) · helix-loop-helix · 활성화 도메인"
+  },
+  {
+   "id": 20,
+   "question": "[기말 예상 ★★★ · 뉴클레오타이드 대사·약물] methotrexate, aminopterin, trimethoprim의 표적(dihydrofolate reductase)과 억제 방식, 두 약물의 선택성 차이를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "DHFR · DHF → THF · 경쟁적 저해(엽산 유사) · dTMP 합성 정지(THF 고갈) · 빠르게 분열하는 세포 · methotrexate = 인간(항암·류마티스) · trimethoprim = 세균 DHFR 선택 · leucovorin 구제"
+   ],
+   "explanation": "모범답안:\n• dihydrofolate reductase: dihydrofolate → tetrahydrofolate(NADPH)\n• methotrexate·aminopterin은 엽산 유사체로 DHFR에 매우 강하게 결합하는 경쟁적 저해제\n• thymidylate synthase가 N⁵,N¹⁰-methylene-THF를 DHF로 쓰기 때문에 THF가 재생되지 않아 dTMP·퓨린 합성 정지 → 빨리 분열하는 암세포 사멸\n• trimethoprim은 세균 DHFR에 선택적(sulfonamide와 병용)\n• leucovorin(folinic acid)으로 정상세포 구제(일반 지식 ⓘ)\n\n✅ 채점 키워드: DHFR · DHF → THF · 경쟁적 저해(엽산 유사) · dTMP 합성 정지(THF 고갈) · 빠르게 분열하는 세포 · methotrexate = 인간(항암·류마티스) · trimethoprim = 세균 DHFR 선택 · leucovorin 구제\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  }
+ ]
+}

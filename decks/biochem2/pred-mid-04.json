@@ -1,0 +1,127 @@
+{
+ "deckId": "biochem2-pred-mid-04",
+ "subject": "생화학Ⅱ 예상 · 중간",
+ "title": "중간 예상 04 · 지질 생합성·약물 / 대사 약물(23장 연계) / 생체에너지학",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[중간 예상 ★★★ · 지질 생합성·약물] acetyl-CoA carboxylase(ACC)의 반응과 조절(다른자리·공유수식·호르몬)을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "acetyl-CoA + HCO₃⁻ + ATP → malonyl-CoA · biotin · citrate 활성(중합) · palmitoyl-CoA 억제 · AMPK·PKA 인산화 → 불활성 · 인슐린 탈인산화 → 활성"
+   ],
+   "explanation": "모범답안:\n• 지방산 합성의 속도조절 단계: acetyl-CoA + HCO₃⁻ + ATP → malonyl-CoA (biotin carboxylase + carboxyltransferase)\n• 다른자리: citrate가 활성화(필라멘트 중합), palmitoyl-CoA가 억제\n• 공유수식: AMPK(에너지 부족)·글루카곤/에피네프린-PKA가 인산화 → 불활성\n• 인슐린 → 탈인산화 → 활성\n• malonyl-CoA는 CPT-1도 억제 → 합성과 산화를 반대로 묶음\n\n✅ 채점 키워드: acetyl-CoA + HCO₃⁻ + ATP → malonyl-CoA · biotin · citrate 활성(중합) · palmitoyl-CoA 억제 · AMPK·PKA 인산화 → 불활성 · 인슐린 탈인산화 → 활성"
+  },
+  {
+   "id": 2,
+   "question": "[중간 예상 ★★ · 지질 생합성·약물] 지방산 합성(FAS)과 β-산화를 장소, 운반체(ACP vs CoA), 전자 운반체, 중간체 입체배치, 탄소 단위로 비교하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "합성: 세포질·ACP·NADPH·D-β-hydroxy·malonyl-CoA(2C, CO₂ 방출) · 분해: 미토콘드리아·CoA·FAD/NAD⁺·L-β-hydroxy·acetyl-CoA"
+   ],
+   "explanation": "모범답안:\n• 장소: 합성 = 세포질, 분해 = 미토콘드리아 기질\n• 운반체: 합성 = ACP(phosphopantetheine), 분해 = CoA\n• 전자: 합성 = NADPH(환원), 분해 = FAD·NAD⁺(산화)\n• 중간체: 합성 = D-β-hydroxyacyl, 분해 = L-β-hydroxyacyl\n• 단위: 합성은 malonyl-CoA로 2탄소씩 더하며 CO₂가 빠짐(축합을 유리하게), 분해는 acetyl-CoA로 2탄소씩 떼냄\n\n✅ 채점 키워드: 합성: 세포질·ACP·NADPH·D-β-hydroxy·malonyl-CoA(2C, CO₂ 방출) · 분해: 미토콘드리아·CoA·FAD/NAD⁺·L-β-hydroxy·acetyl-CoA"
+  },
+  {
+   "id": 3,
+   "question": "[중간 예상 ★★ · 지질 생합성·약물] 지방산 합성에 필요한 acetyl-CoA와 NADPH가 세포질로 공급되는 citrate 셔틀을 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "미토콘드리아 citrate → 세포질 · citrate lyase(ATP) → acetyl-CoA + OAA · malate DH · malic enzyme → pyruvate + NADPH · PPP NADPH"
+   ],
+   "explanation": "모범답안:\n• acetyl-CoA는 내막을 못 지나므로 oxaloacetate와 citrate가 되어 citrate 운반체로 나간다\n• 세포질 citrate lyase(ATP): citrate → acetyl-CoA + oxaloacetate\n• oxaloacetate → malate(malate DH, NADH) → malic enzyme → pyruvate + CO₂ + NADPH\n• pyruvate는 미토콘드리아로 돌아감\n• 나머지 NADPH는 오탄당 인산 경로가 공급\n\n✅ 채점 키워드: 미토콘드리아 citrate → 세포질 · citrate lyase(ATP) → acetyl-CoA + OAA · malate DH · malic enzyme → pyruvate + NADPH · PPP NADPH"
+  },
+  {
+   "id": 4,
+   "question": "[중간 예상 ★★ · 지질 생합성·약물] TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "glycerol 3-phosphate + 2 acyl-CoA → phosphatidic acid · 탈인산 → DAG → TAG · CDP-DAG/CDP-alcohol → 인지질 · glyceroneogenesis(PEPCK) · TZD"
+   ],
+   "explanation": "모범답안:\n• glycerol 3-phosphate + fatty acyl-CoA 2개 → phosphatidic acid\n• phosphatidic acid phosphatase → diacylglycerol → acyl-CoA 하나 더 → TAG\n• 또는 CDP-diacylglycerol(또는 CDP-choline 등)로 활성화되어 인지질\n• 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK로 glycerol 3-P를 만든다(glyceroneogenesis) → 유리지방산 재에스터화\n• thiazolidinedione(PPARγ)이 PEPCK를 늘려 혈중 지방산을 낮춤\n\n✅ 채점 키워드: glycerol 3-phosphate + 2 acyl-CoA → phosphatidic acid · 탈인산 → DAG → TAG · CDP-DAG/CDP-alcohol → 인지질 · glyceroneogenesis(PEPCK) · TZD"
+  },
+  {
+   "id": 5,
+   "question": "[중간 예상 ★★ · 지질 생합성·약물] 지단백(chylomicron, VLDL, LDL, HDL)의 생성 장소와 운반 물질, 주요 apolipoprotein을 쓰고 가족성 고콜레스테롤혈증을 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "chylomicron(장, 식이 TAG, apoB-48·C-II) · VLDL(간, 내인 TAG, apoB-100) · LDL(콜레스테롤 → 조직) · HDL(역수송, apoA-I, LCAT) · lipoprotein lipase · FH = LDL 수용체 결손"
+   ],
+   "explanation": "모범답안:\n• chylomicron: 장에서 식이 TAG 운반, apoB-48, apoC-II가 lipoprotein lipase 활성화\n• VLDL: 간에서 만든 TAG·콜레스테롤, apoB-100 → IDL → LDL\n• LDL: 콜레스테롤을 간외 조직으로, LDL 수용체(apoB-100 인식)로 세포내 흡입\n• HDL: 조직의 콜레스테롤을 간으로 역수송, apoA-I이 LCAT 활성화\n• 가족성 고콜레스테롤혈증: LDL 수용체 결손 → 혈중 LDL 매우 높음 → 조기 동맥경화\n\n✅ 채점 키워드: chylomicron(장, 식이 TAG, apoB-48·C-II) · VLDL(간, 내인 TAG, apoB-100) · LDL(콜레스테롤 → 조직) · HDL(역수송, apoA-I, LCAT) · lipoprotein lipase · FH = LDL 수용체 결손"
+  },
+  {
+   "id": 6,
+   "question": "[중간 예상 ★★ · 지질 생합성·약물] 에탄올이 간에서 대사되는 경로(ADH·ALDH·MEOS)와 NADH 과잉이 지방간·젖산혈증을 일으키는 이유, disulfiram의 작용을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "ADH → acetaldehyde · ALDH → acetate · CYP2E1(MEOS) · NADH/NAD⁺↑ · 포도당신생↓·지방산 산화↓·TAG 합성↑ · disulfiram = ALDH 저해 → acetaldehyde 축적"
+   ],
+   "explanation": "모범답안:\n• alcohol dehydrogenase(NAD⁺): ethanol → acetaldehyde → aldehyde dehydrogenase(NAD⁺): acetate → acetyl-CoA\n• 많이 마시면 CYP2E1(MEOS)도 작동(NADPH 소모, ROS)\n• NADH/NAD⁺ 비가 높아져 pyruvate → lactate(젖산혈증), 포도당신생·β-산화 억제, glycerol 3-P↑ → TAG 축적(지방간)\n• disulfiram은 ALDH를 저해 → acetaldehyde가 쌓여 구토·홍조(혐주 요법)(일반 지식 ⓘ)\n\n✅ 채점 키워드: ADH → acetaldehyde · ALDH → acetate · CYP2E1(MEOS) · NADH/NAD⁺↑ · 포도당신생↓·지방산 산화↓·TAG 합성↑ · disulfiram = ALDH 저해 → acetaldehyde 축적\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  },
+  {
+   "id": 7,
+   "question": "[중간 예상 ★ · 지질 생합성·약물] eicosanoid 합성에서 COX의 두 활성과 aspirin(비가역 아세틸화)·ibuprofen(가역)·COX-2 선택적 저해제의 차이를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "arachidonate(PLA₂) · cyclooxygenase + peroxidase · PGH₂ · aspirin = Ser 아세틸화 비가역 · ibuprofen = 경쟁적 가역 · celecoxib = COX-2 선택 · 스테로이드 = PLA₂ 억제"
+   ],
+   "explanation": "모범답안:\n• phospholipase A₂가 막인지질에서 arachidonate를 떼어냄(스테로이드가 억제)\n• COX(prostaglandin H₂ synthase): cyclooxygenase 활성 → PGG₂, peroxidase 활성 → PGH₂ → prostaglandin·thromboxane\n• aspirin: COX 활성자리 Ser을 아세틸화해 비가역 저해(혈소판은 핵이 없어 오래감)\n• ibuprofen·naproxen: 기질과 경쟁하는 가역 저해\n• celecoxib: 염증성 COX-2 선택, 위장 부작용↓\n\n✅ 채점 키워드: arachidonate(PLA₂) · cyclooxygenase + peroxidase · PGH₂ · aspirin = Ser 아세틸화 비가역 · ibuprofen = 경쟁적 가역 · celecoxib = COX-2 선택 · 스테로이드 = PLA₂ 억제"
+  },
+  {
+   "id": 8,
+   "question": "[중간 예상 ★★★ · 대사 약물(23장 연계)] metformin의 작용 기전을 AMPK와 간 포도당신생 억제로 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "AMPK 활성 · Complex I 억제 → AMP/ATP↑ · 간 포도당신생 유전자(PEPCK·G6Pase)↓ · ACC 인산화 → 지방산 산화↑ · 근육 포도당 섭취↑"
+   ],
+   "explanation": "모범답안:\n• 미토콘드리아 Complex I을 약하게 억제 → ATP 감소, AMP/ATP 비 증가 → AMPK 활성(일부 기전 논란)\n• AMPK가 간 포도당신생(PEPCK, glucose 6-phosphatase 발현)을 억제 → 공복 혈당↓\n• ACC를 인산화해 malonyl-CoA↓ → 지방산 산화↑, 합성↓\n• 근육 GLUT4 이동 촉진\n\n✅ 채점 키워드: AMPK 활성 · Complex I 억제 → AMP/ATP↑ · 간 포도당신생 유전자(PEPCK·G6Pase)↓ · ACC 인산화 → 지방산 산화↑ · 근육 포도당 섭취↑"
+  },
+  {
+   "id": 9,
+   "question": "[중간 예상 ★★ · 대사 약물(23장 연계)] thiazolidinedione(rosiglitazone 등)과 fibrate의 표적(PPAR 아형)과 작용을 비교하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "TZD = PPARγ(지방조직) · 인슐린 감수성↑ · adiponectin↑ · fibrate = PPARα(간·근육) · β-산화 유전자↑ · 혈중 TAG↓"
+   ],
+   "explanation": "모범답안:\n• PPAR는 리간드로 활성화되는 핵수용체 전사인자\n• TZD: PPARγ 작용제 → 지방세포 분화·지방산 저장(glyceroneogenesis), adiponectin 분비 → 근육·간 인슐린 감수성 증가\n• fibrate: PPARα 작용제 → 간·근육의 지방산 흡수·β-산화 유전자 증가 → 혈중 TAG 감소\n\n✅ 채점 키워드: TZD = PPARγ(지방조직) · 인슐린 감수성↑ · adiponectin↑ · fibrate = PPARα(간·근육) · β-산화 유전자↑ · 혈중 TAG↓"
+  },
+  {
+   "id": 10,
+   "question": "[중간 예상 ★★ · 대사 약물(23장 연계)] sulfonylurea가 췌장 β세포에서 인슐린 분비를 일으키는 과정을 포도당 자극 분비 경로와 비교해 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "GLUT2 · glucokinase · ATP↑ · ATP 의존 K⁺ 채널(SUR1) 닫힘 · 탈분극 · 전압 개폐 Ca²⁺ 채널 · 인슐린 소포 방출 · sulfonylurea = SUR1 결합"
+   ],
+   "explanation": "모범답안:\n• 포도당 → GLUT2 → glucokinase(포도당 감지) → 해당·산화 → ATP 증가\n• ATP가 ATP 의존 K⁺ 채널을 닫음 → 막 탈분극 → 전압 개폐 Ca²⁺ 채널 열림 → Ca²⁺ 유입 → 인슐린 소포 방출\n• sulfonylurea(glibenclamide)는 K⁺ 채널의 SUR1 소단위에 결합해 직접 닫음 → 포도당 없이도 분비\n• glucokinase 돌연변이 → MODY2(일반 지식 ⓘ)\n\n✅ 채점 키워드: GLUT2 · glucokinase · ATP↑ · ATP 의존 K⁺ 채널(SUR1) 닫힘 · 탈분극 · 전압 개폐 Ca²⁺ 채널 · 인슐린 소포 방출 · sulfonylurea = SUR1 결합\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  },
+  {
+   "id": 11,
+   "question": "[중간 예상 ★ · 대사 약물(23장 연계)] acarbose와 orlistat의 표적과, 이들이 혈당·체중을 낮추는 원리를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "acarbose = 장 α-glucosidase 저해 → 이당·올리고당 분해↓ · 식후 혈당↓ · orlistat = 췌장 lipase 비가역 저해(Ser) → 지방 흡수↓"
+   ],
+   "explanation": "모범답안:\n• acarbose: 소장 솔가장자리 α-glucosidase(sucrase 등)를 저해 → 탄수화물 흡수 지연 → 식후 고혈당 감소\n• orlistat: 췌장·위 lipase 활성자리 Ser과 공유 결합 → TAG가 분해되지 않아 흡수↓ → 체중 감소, 지방변(일반 지식 ⓘ)\n\n✅ 채점 키워드: acarbose = 장 α-glucosidase 저해 → 이당·올리고당 분해↓ · 식후 혈당↓ · orlistat = 췌장 lipase 비가역 저해(Ser) → 지방 흡수↓\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  },
+  {
+   "id": 12,
+   "question": "[중간 예상 ★★ · 생체에너지학] ΔG'°와 ΔG의 차이를 쓰고, ΔG'°가 양수인 반응이 세포 안에서 일어날 수 있는 두 가지 방법을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "ΔG'° = 표준 조건(1 M, pH 7) · ΔG = ΔG'° + RT ln Q · 산물 농도 낮게 유지 · 짝반응(ATP 가수분해) · ΔG 합산"
+   ],
+   "explanation": "모범답안:\n• ΔG'°: 모든 반응물·생성물 1 M, pH 7, 25 °C에서의 자유에너지 변화(상수)\n• ΔG = ΔG'° + RT ln([산물]/[반응물]) → 실제 세포 농도에서의 값\n• ① 산물을 다음 반응이 바로 소비해 [산물]을 낮게 → ΔG < 0 (예: aldolase 반응)\n• ② ΔG'°가 큰 음수인 반응(ATP 가수분해)과 짝지어 공통 중간체로 합산 ΔG를 음수로\n\n✅ 채점 키워드: ΔG'° = 표준 조건(1 M, pH 7) · ΔG = ΔG'° + RT ln Q · 산물 농도 낮게 유지 · 짝반응(ATP 가수분해) · ΔG 합산"
+  },
+  {
+   "id": 13,
+   "question": "[중간 예상 ★★ · 생체에너지학] ATP 가수분해의 ΔG'°가 큰 음수(−30.5 kJ/mol)인 화학적 이유 세 가지를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "음전하 반발 완화 · 산물(ADP·Pi) 공명 안정화 · 산물 이온화(H⁺ 방출) · 산물 수화 · 세포 내 ΔG ≈ −50~−65"
+   ],
+   "explanation": "모범답안:\n• 인산기들의 음전하 반발이 가수분해로 줄어든다\n• 생성된 Pi(와 ADP)는 공명 구조가 많아 안정\n• ADP가 곧바로 이온화(H⁺ 방출)해 낮은 농도\n• 산물이 반응물보다 잘 수화된다\n• 세포 안 실제 ΔG(ΔGp)는 −50 ~ −65 kJ/mol\n\n✅ 채점 키워드: 음전하 반발 완화 · 산물(ADP·Pi) 공명 안정화 · 산물 이온화(H⁺ 방출) · 산물 수화 · 세포 내 ΔG ≈ −50~−65"
+  },
+  {
+   "id": 14,
+   "question": "[중간 예상 ★ · 생체에너지학] ATP보다 인산기 전달 퍼텐셜이 높은 화합물 3가지를 쓰고, 해당과정에서 기질 수준 인산화에 쓰이는 두 화합물을 고르시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "PEP(−61.9) · 1,3-bisphosphoglycerate(−49.3) · phosphocreatine(−43.0) · 해당 = 1,3-BPG·PEP"
+   ],
+   "explanation": "모범답안:\n• phosphoenolpyruvate(PEP) −61.9 kJ/mol: enol → keto 호변이성\n• 1,3-bisphosphoglycerate −49.3: 산무수물\n• phosphocreatine −43.0: 근육의 ATP 완충(creatine kinase)\n• 해당과정 기질 수준 인산화: 1,3-BPG(phosphoglycerate kinase), PEP(pyruvate kinase)\n\n✅ 채점 키워드: PEP(−61.9) · 1,3-bisphosphoglycerate(−49.3) · phosphocreatine(−43.0) · 해당 = 1,3-BPG·PEP"
+  },
+  {
+   "id": 15,
+   "question": "[중간 예상 ★ · 생체에너지학] NAD⁺, FAD의 구조적 공통점(구성 성분)을 쓰고, 각각 몇 개의 전자를 어떤 형태로 받는지 비교하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "ADP + 비타민(nicotinamide·riboflavin) · NAD⁺ = hydride(H⁻, 전자 2) 1회 · FAD = 전자 1개 또는 2개(semiquinone 가능) · NAD = 이동성, FAD = 단단히 결합"
+   ],
+   "explanation": "모범답안:\n• 둘 다 AMP(ADP) 부분에 비타민 유래 고리가 붙은 뉴클레오타이드\n• NAD⁺(nicotinamide, 나이아신): hydride 이온(H⁻ = 2전자)을 한 번에 받아 NADH, 효소에서 떨어져 나가 다른 효소로 이동\n• FAD(riboflavin, B2): 1전자(FADH· semiquinone) 또는 2전자, 효소에 단단히 결합된 보결분자단(flavoprotein)\n\n✅ 채점 키워드: ADP + 비타민(nicotinamide·riboflavin) · NAD⁺ = hydride(H⁻, 전자 2) 1회 · FAD = 전자 1개 또는 2개(semiquinone 가능) · NAD = 이동성, FAD = 단단히 결합"
+  }
+ ]
+}

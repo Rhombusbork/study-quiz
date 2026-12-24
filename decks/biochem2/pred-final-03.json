@@ -1,0 +1,167 @@
+{
+ "deckId": "biochem2-pred-final-03",
+ "subject": "생화학Ⅱ 예상 · 기말",
+ "title": "기말 예상 03 · 뉴클레오타이드 대사·약물 / 아미노산 유래 물질·질소 고정 / 호르몬 대사 통합(23장)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기말 예상 ★★★ · 뉴클레오타이드 대사·약물] 5-fluorouracil(5-FU)이 thymidylate synthase를 저해하는 기전을 '자살 저해(mechanism-based inactivation)'로 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "5-FU → FdUMP · thymidylate synthase 활성자리 Cys · methylene-THF와 공유 3원 복합체 · C-5 F가 H⁺로 빠지지 않음 · 비가역 · dTMP 고갈"
+   ],
+   "explanation": "모범답안:\n• 5-FU는 세포에서 FdUMP(fluorodeoxyuridylate)로 바뀐다\n• thymidylate synthase는 정상적으로 dUMP C-6에 Cys를 붙이고 methylene-THF의 CH₂를 C-5에 옮긴 뒤 C-5의 H⁺를 떼어 반응을 끝낸다\n• FdUMP는 C-5에 H 대신 F가 있어 떼어낼 수 없음 → 효소–FdUMP–THF 공유 복합체로 갇힘\n• 효소가 스스로 반응을 진행하다가 비가역적으로 꺼지는 자살 저해 → dTMP 부족, 'thymineless death'\n\n✅ 채점 키워드: 5-FU → FdUMP · thymidylate synthase 활성자리 Cys · methylene-THF와 공유 3원 복합체 · C-5 F가 H⁺로 빠지지 않음 · 비가역 · dTMP 고갈"
+  },
+  {
+   "id": 2,
+   "question": "[기말 예상 ★★ · 뉴클레오타이드 대사·약물] hydroxyurea의 표적인 ribonucleotide reductase의 반응·라디칼 기전과 다른자리 조절(활성 자리·특이성 자리)을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "NDP → dNDP · thioredoxin(NADPH) · Tyr 라디칼(R2) → Cys thiyl 라디칼 · hydroxyurea = Tyr 라디칼 소거 · 활성 자리(ATP↑/dATP↓) · 특이성 자리(dNTP 균형)"
+   ],
+   "explanation": "모범답안:\n• ribonucleotide reductase: ADP·GDP·CDP·UDP의 2′-OH를 H로 환원 → dNDP, 전자는 thioredoxin(→ thioredoxin reductase, NADPH)\n• R2 소단위의 Tyr 자유라디칼이 R1 활성자리 Cys를 thiyl 라디칼로 만들어 반응 시작\n• hydroxyurea는 Tyr 라디칼을 소거 → dNTP 합성 정지(항암, 겸상적혈구 HbF 유도)\n• 활성 조절 자리: ATP 활성, dATP 억제 / 특이성 자리: 결합 dNTP 종류에 따라 기질 선택 → 4가지 dNTP 균형\n\n✅ 채점 키워드: NDP → dNDP · thioredoxin(NADPH) · Tyr 라디칼(R2) → Cys thiyl 라디칼 · hydroxyurea = Tyr 라디칼 소거 · 활성 자리(ATP↑/dATP↓) · 특이성 자리(dNTP 균형)"
+  },
+  {
+   "id": 3,
+   "question": "[기말 예상 ★★★ · 뉴클레오타이드 대사·약물] 통풍의 생화학적 원인과 allopurinol의 작용 기전(자살 저해, alloxanthine)을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "요산 과다(퓨린 분해 최종 산물) · 요산나트륨 결정 · 관절 · xanthine oxidase · allopurinol = hypoxanthine 유사체 · alloxanthine(oxypurinol)이 Mo 중심에 단단히 결합 · hypoxanthine·xanthine은 수용성 배설"
+   ],
+   "explanation": "모범답안:\n• 퓨린 → hypoxanthine → xanthine → 요산(xanthine oxidase), 사람은 요산이 최종 산물\n• 요산 과생산이나 배설 저하 → 요산나트륨 결정이 관절(엄지발가락)·신장에 침착 → 염증\n• allopurinol은 hypoxanthine 유사체로 xanthine oxidase가 alloxanthine(oxypurinol)으로 산화 → 이것이 효소의 환원된 Mo 중심에 단단히 결합해 불활성(자살 저해)\n• 요산 대신 더 잘 녹는 hypoxanthine·xanthine으로 배설\n\n✅ 채점 키워드: 요산 과다(퓨린 분해 최종 산물) · 요산나트륨 결정 · 관절 · xanthine oxidase · allopurinol = hypoxanthine 유사체 · alloxanthine(oxypurinol)이 Mo 중심에 단단히 결합 · hypoxanthine·xanthine은 수용성 배설"
+  },
+  {
+   "id": 4,
+   "question": "[기말 예상 ★★★ · 뉴클레오타이드 대사·약물] Lesch-Nyhan 증후군의 결손 효소와 퓨린 구제 경로를 설명하고, 이 환자에서 요산이 증가하는 이유를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "HGPRT(hypoxanthine-guanine phosphoribosyltransferase) · PRPP + hypoxanthine/guanine → IMP/GMP · PRPP 축적 → de novo 합성↑ · 요산↑ · 자해 행동·지적 장애 · X 연관"
+   ],
+   "explanation": "모범답안:\n• 구제 경로: HGPRT가 hypoxanthine·guanine을 PRPP와 결합해 IMP·GMP로 재활용(APRT는 adenine)\n• Lesch-Nyhan: HGPRT 결손(X 연관 열성)\n• 재활용이 안 되어 염기는 요산으로 분해되고, 쓰이지 않은 PRPP가 쌓여 de novo 퓨린 합성(glutamine-PRPP amidotransferase)을 촉진 → 요산 과다·통풍\n• 뇌는 구제 경로 의존이 커서 지적 장애, 강박적 자해 행동\n\n✅ 채점 키워드: HGPRT(hypoxanthine-guanine phosphoribosyltransferase) · PRPP + hypoxanthine/guanine → IMP/GMP · PRPP 축적 → de novo 합성↑ · 요산↑ · 자해 행동·지적 장애 · X 연관"
+  },
+  {
+   "id": 5,
+   "question": "[기말 예상 ★★★ · 뉴클레오타이드 대사·약물] ADA(adenosine deaminase) 결손에 의한 중증 복합 면역결핍(SCID)의 기전과 치료(최초 유전자 치료)를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "adenosine/deoxyadenosine → inosine 전환 불가 · dATP 축적 · ribonucleotide reductase 억제 · 림프구(T·B) dNTP 부족 · 사멸 · 효소 대체(PEG-ADA) · 유전자 치료(1990)"
+   ],
+   "explanation": "모범답안:\n• ADA는 (deoxy)adenosine을 (deoxy)inosine으로 탈아미노\n• 결손 시 deoxyadenosine → dATP가 림프구에 축적\n• dATP가 ribonucleotide reductase의 활성 자리를 억제 → 다른 dNTP 부족 → DNA 합성 불가 → T·B 림프구 사멸 → SCID\n• 치료: PEG-ADA 효소 대체, 1990년 최초의 인간 유전자 치료\n\n✅ 채점 키워드: adenosine/deoxyadenosine → inosine 전환 불가 · dATP 축적 · ribonucleotide reductase 억제 · 림프구(T·B) dNTP 부족 · 사멸 · 효소 대체(PEG-ADA) · 유전자 치료(1990)"
+  },
+  {
+   "id": 6,
+   "question": "[기말 예상 ★★ · 뉴클레오타이드 대사·약물] 퓨린과 피리미딘 de novo 합성을 (1) 고리를 만드는 방식 (2) PRPP가 들어가는 시점 (3) 첫 뉴클레오타이드 (4) 조절 효소로 비교하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "퓨린: PRPP 위에 고리 조립 · IMP · glutamine-PRPP amidotransferase(AMP·GMP·IMP 피드백) · 피리미딘: 고리 먼저(orotate) → PRPP · UMP · aspartate transcarbamoylase(세균, CTP 억제·ATP 활성)/CPS II(사람)"
+   ],
+   "explanation": "모범답안:\n• (1) 퓨린은 ribose 5-phosphate 위에서 원자를 하나씩 붙여 고리를 만들고, 피리미딘은 고리(orotate)를 먼저 만든 뒤 붙인다\n• (2) 퓨린은 첫 단계에 PRPP, 피리미딘은 orotate 다음에 PRPP\n• (3) 퓨린 = IMP(→ AMP·GMP), 피리미딘 = UMP(→ UTP → CTP, dUMP → dTMP)\n• (4) 퓨린: glutamine-PRPP amidotransferase(IMP·AMP·GMP 피드백 억제), 피리미딘: 세균 aspartate transcarbamoylase(CTP 억제, ATP 활성 — 대표 다른자리 효소), 사람은 CPS II\n• 원자 출처: 퓨린 = Gly·Asp·Gln·formyl-THF·CO₂, 피리미딘 = carbamoyl phosphate·Asp\n\n✅ 채점 키워드: 퓨린: PRPP 위에 고리 조립 · IMP · glutamine-PRPP amidotransferase(AMP·GMP·IMP 피드백) · 피리미딘: 고리 먼저(orotate) → PRPP · UMP · aspartate transcarbamoylase(세균, CTP 억제·ATP 활성)/CPS II(사람)"
+  },
+  {
+   "id": 7,
+   "question": "[기말 예상 ★★ · 뉴클레오타이드 대사·약물] azaserine·acivicin, 6-mercaptopurine, sulfonamide가 뉴클레오타이드(또는 엽산) 합성의 어디를 막는지 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "azaserine·acivicin = glutamine 유사체 → glutamine amidotransferase 비가역 · 6-MP = 퓨린 유사체(HGPRT로 활성화) → IMP 전환·PRPP amidotransferase 억제 · sulfonamide = PABA 유사 → 세균 엽산 합성(dihydropteroate synthase)"
+   ],
+   "explanation": "모범답안:\n• azaserine·acivicin: glutamine 유사체로, glutamine을 아미노기 공급원으로 쓰는 amidotransferase(퓨린 합성 여러 단계, CTP synthetase)를 비가역 저해\n• 6-mercaptopurine: HGPRT로 thio-IMP가 되어 IMP → AMP·GMP 전환과 PRPP amidotransferase 억제(백혈병)\n• sulfonamide: p-aminobenzoate(PABA) 유사체로 세균의 dihydropteroate synthase 저해 → 엽산 합성 차단, 사람은 엽산을 먹어 영향 없음(일반 지식 ⓘ)\n\n✅ 채점 키워드: azaserine·acivicin = glutamine 유사체 → glutamine amidotransferase 비가역 · 6-MP = 퓨린 유사체(HGPRT로 활성화) → IMP 전환·PRPP amidotransferase 억제 · sulfonamide = PABA 유사 → 세균 엽산 합성(dihydropteroate synthase)\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  },
+  {
+   "id": 8,
+   "question": "[기말 예상 ★★ · 아미노산 유래 물질·질소 고정] heme 합성의 첫 단계·마지막 단계 효소와 장소, 납 중독이 저해하는 효소, 포르피린증의 원인을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "ALA synthase(PLP, 미토콘드리아, heme 피드백) · Gly + succinyl-CoA · ALA dehydratase(세포질) · ferrochelatase(미토콘드리아, Fe²⁺) · 납 = ALA dehydratase·ferrochelatase · 포르피린증 = 중간 효소 결손 → 전구체 축적"
+   ],
+   "explanation": "모범답안:\n• 첫 단계: glycine + succinyl-CoA → δ-aminolevulinate (ALA synthase, PLP, 미토콘드리아, heme이 억제)\n• ALA 2개 → porphobilinogen (ALA dehydratase, 세포질) → 4개 → uroporphyrinogen → … → protoporphyrin IX\n• 마지막: ferrochelatase가 Fe²⁺ 삽입(미토콘드리아)\n• 납은 ALA dehydratase와 ferrochelatase를 저해\n• 포르피린증: 경로 중간 효소 결손 → 전구체 축적(급성 간헐성 = PBG deaminase, 광과민·신경 증상)\n\n✅ 채점 키워드: ALA synthase(PLP, 미토콘드리아, heme 피드백) · Gly + succinyl-CoA · ALA dehydratase(세포질) · ferrochelatase(미토콘드리아, Fe²⁺) · 납 = ALA dehydratase·ferrochelatase · 포르피린증 = 중간 효소 결손 → 전구체 축적"
+  },
+  {
+   "id": 9,
+   "question": "[기말 예상 ★★ · 아미노산 유래 물질·질소 고정] heme 분해 과정(biliverdin → bilirubin → 배설)과 신생아 황달·광선요법의 원리를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "heme oxygenase → biliverdin + CO + Fe · biliverdin reductase → bilirubin · 알부민 운반 · 간 glucuronide 결합(UDP-glucuronyltransferase) · 담즙 · 장 urobilinogen · 신생아 효소 부족 · 광이성질화"
+   ],
+   "explanation": "모범답안:\n• 대식세포 heme oxygenase: heme → biliverdin + CO + Fe²⁺ → biliverdin reductase(NADPH) → bilirubin(지용성)\n• 알부민에 실려 간으로 → UDP-glucuronyltransferase가 bilirubin diglucuronide(수용성)로 → 담즙\n• 장에서 세균이 urobilinogen → stercobilin(대변 갈색), 일부 소변 urobilin\n• 신생아는 glucuronyltransferase가 미숙해 황달 → 청색광이 bilirubin을 수용성 이성질체로 바꿔 배설\n\n✅ 채점 키워드: heme oxygenase → biliverdin + CO + Fe · biliverdin reductase → bilirubin · 알부민 운반 · 간 glucuronide 결합(UDP-glucuronyltransferase) · 담즙 · 장 urobilinogen · 신생아 효소 부족 · 광이성질화"
+  },
+  {
+   "id": 10,
+   "question": "[기말 예상 ★★ · 아미노산 유래 물질·질소 고정] arginine에서 NO가 합성되는 반응(NOS)과 NO가 혈관을 이완시키는 기전, nitroglycerin·sildenafil의 작용을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "NO synthase(NADPH·O₂, BH₄) · arginine → citrulline + NO · 가용성 guanylyl cyclase · cGMP↑ · PKG · 평활근 이완 · nitroglycerin = NO 공여 · sildenafil = PDE5 저해 → cGMP 유지"
+   ],
+   "explanation": "모범답안:\n• NO synthase: arginine + O₂ + NADPH → citrulline + NO(5전자 산화, FAD·FMN·heme·BH₄)\n• NO가 평활근으로 확산 → 가용성 guanylyl cyclase의 heme에 결합 → cGMP↑ → PKG → 평활근 이완·혈관 확장\n• nitroglycerin: 체내에서 NO 방출 → 협심증\n• sildenafil: cGMP 분해 효소 PDE5 저해 → cGMP 지속 → 발기부전 치료\n\n✅ 채점 키워드: NO synthase(NADPH·O₂, BH₄) · arginine → citrulline + NO · 가용성 guanylyl cyclase · cGMP↑ · PKG · 평활근 이완 · nitroglycerin = NO 공여 · sildenafil = PDE5 저해 → cGMP 유지"
+  },
+  {
+   "id": 11,
+   "question": "[기말 예상 ★★ · 아미노산 유래 물질·질소 고정] 카테콜아민(dopamine·norepinephrine·epinephrine)의 Tyr로부터의 합성 경로를 효소와 함께 쓰고, 파킨슨병의 L-DOPA·carbidopa 병용 이유를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "Tyr hydroxylase(BH₄, 속도조절) → L-DOPA · aromatic amino acid decarboxylase(PLP) → dopamine · dopamine β-hydroxylase(ascorbate) → NE · PNMT(SAM) → epinephrine · carbidopa = 말초 탈탄산 저해(BBB 통과 못 함)"
+   ],
+   "explanation": "모범답안:\n• tyrosine → L-DOPA (tyrosine hydroxylase, BH₄, 속도조절)\n• L-DOPA → dopamine (aromatic L-amino acid decarboxylase, PLP)\n• dopamine → norepinephrine (dopamine β-hydroxylase, ascorbate·Cu)\n• norepinephrine → epinephrine (PNMT, SAM이 메틸기)\n• 파킨슨병: dopamine은 BBB를 못 지나므로 L-DOPA를 주고, carbidopa(BBB 통과 못 하는 탈탄산효소 저해제)로 말초 전환을 막아 뇌로 더 많이 보냄\n\n✅ 채점 키워드: Tyr hydroxylase(BH₄, 속도조절) → L-DOPA · aromatic amino acid decarboxylase(PLP) → dopamine · dopamine β-hydroxylase(ascorbate) → NE · PNMT(SAM) → epinephrine · carbidopa = 말초 탈탄산 저해(BBB 통과 못 함)"
+  },
+  {
+   "id": 12,
+   "question": "[기말 예상 ★ · 아미노산 유래 물질·질소 고정] serotonin, histamine, GABA가 어떤 아미노산에서 어떤 반응으로 만들어지는지 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "serotonin = Trp → hydroxylation(BH₄) → decarboxylation · histamine = His 탈탄산 · GABA = glutamate 탈탄산(PLP) · 모두 PLP 의존 탈탄산"
+   ],
+   "explanation": "모범답안:\n• serotonin: tryptophan → 5-hydroxytryptophan(tryptophan hydroxylase, BH₄) → 탈탄산 → 5-hydroxytryptamine\n• histamine: histidine 탈탄산(histidine decarboxylase, PLP)\n• GABA: glutamate 탈탄산(glutamate decarboxylase, PLP)\n\n✅ 채점 키워드: serotonin = Trp → hydroxylation(BH₄) → decarboxylation · histamine = His 탈탄산 · GABA = glutamate 탈탄산(PLP) · 모두 PLP 의존 탈탄산"
+  },
+  {
+   "id": 13,
+   "question": "[기말 예상 ★ · 아미노산 유래 물질·질소 고정] glutathione의 구조(구성 아미노산·특이 결합)와 기능 3가지를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "γ-Glu-Cys-Gly · γ-카복실 펩타이드 결합 · 환원제(-SH) · 과산화물 제거(GPx) · 해독(GST 포합) · 아미노산 수송(γ-glutamyl 회로)"
+   ],
+   "explanation": "모범답안:\n• glutamate의 γ-카복실기와 cysteine이 결합한 γ-Glu-Cys-Gly 트리펩타이드\n• Cys의 -SH가 환원제 → 단백질 -SH 보호, glutathione peroxidase로 H₂O₂ 제거(GSSG는 NADPH로 재환원)\n• glutathione S-transferase로 약물·독성물질 포합(acetaminophen 해독)\n• γ-glutamyl 회로로 아미노산 막 수송\n\n✅ 채점 키워드: γ-Glu-Cys-Gly · γ-카복실 펩타이드 결합 · 환원제(-SH) · 과산화물 제거(GPx) · 해독(GST 포합) · 아미노산 수송(γ-glutamyl 회로)"
+  },
+  {
+   "id": 14,
+   "question": "[기말 예상 ★ · 아미노산 유래 물질·질소 고정] 질소고정 효소(nitrogenase) 복합체의 구성과 반응, O₂에 민감한 문제를 뿌리혹이 해결하는 방법을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "dinitrogenase reductase(Fe) · dinitrogenase(MoFe, FeMo cofactor) · N₂ + 8e⁻ + 16 ATP → 2NH₃ + H₂ · leghemoglobin O₂ 결합 · 공생"
+   ],
+   "explanation": "모범답안:\n• dinitrogenase reductase(Fe 단백질)가 ATP 가수분해와 함께 전자를 dinitrogenase(MoFe 단백질, FeMo cofactor)로 전달\n• N₂ + 8H⁺ + 8e⁻ + 16 ATP → 2NH₃ + H₂ + 16 ADP\n• 효소가 O₂에 매우 약해, 콩과 뿌리혹은 leghemoglobin으로 O₂를 붙잡아 박테로이드에 낮은 농도로 공급\n\n✅ 채점 키워드: dinitrogenase reductase(Fe) · dinitrogenase(MoFe, FeMo cofactor) · N₂ + 8e⁻ + 16 ATP → 2NH₃ + H₂ · leghemoglobin O₂ 결합 · 공생"
+  },
+  {
+   "id": 15,
+   "question": "[기말 예상 ★★★ · 호르몬 대사 통합(23장)] 공복(글루카곤)과 식후(인슐린)에 간·근육·지방조직에서 일어나는 대사 변화를 표로 비교하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "식후: 간 글리코젠 합성·해당·지방산 합성↑, 근육 GLUT4·글리코젠, 지방 TAG 저장·LPL · 공복: 간 글리코젠 분해·포도당신생·케톤체, 지방 hormone-sensitive lipase(PKA), 근육 지방산 사용"
+   ],
+   "explanation": "모범답안:\n• 식후(인슐린↑): 간 — glucokinase·글리코젠 합성·해당·지방산/TAG 합성(VLDL), 근육 — GLUT4로 포도당 섭취·글리코젠·단백질 합성, 지방 — GLUT4·lipoprotein lipase로 TAG 저장\n• 공복(글루카곤↑): 간 — 글리코젠 분해, 포도당신생(PEPCK·FBPase), 지방산 산화·케톤체 생성, 지방 — PKA가 perilipin·hormone-sensitive lipase 인산화 → 지방분해 → 유리지방산, 근육 — 지방산·케톤체를 연료로, 단백질 분해 → alanine\n• 뇌는 공복이 길어지면 케톤체를 쓰며 포도당 요구를 줄임\n\n✅ 채점 키워드: 식후: 간 글리코젠 합성·해당·지방산 합성↑, 근육 GLUT4·글리코젠, 지방 TAG 저장·LPL · 공복: 간 글리코젠 분해·포도당신생·케톤체, 지방 hormone-sensitive lipase(PKA), 근육 지방산 사용"
+  },
+  {
+   "id": 16,
+   "question": "[기말 예상 ★★★ · 호르몬 대사 통합(23장)] AMPK와 mTORC1이 세포 에너지·영양 상태를 감지해 대사를 반대로 조절하는 방식을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "AMPK = AMP/ATP↑ 감지 · LKB1 · 이화↑(지방산 산화·GLUT4) · 동화↓(ACC·HMG-CoA reductase 인산화) · mTORC1 = 아미노산·인슐린 감지 · 단백질 합성(S6K·4E-BP)·지질 합성↑ · AMPK가 mTORC1 억제"
+   ],
+   "explanation": "모범답안:\n• AMPK: AMP(ADP)/ATP가 높으면 활성(LKB1이 인산화) → ACC·HMG-CoA reductase 인산화로 지방산·콜레스테롤 합성 억제, 지방산 산화·근육 포도당 섭취 증가, 간 포도당신생 억제\n• mTORC1: 아미노산(Rag GTPase)·인슐린(Akt → TSC 억제 → Rheb) 신호로 활성 → S6K·4E-BP 인산화로 단백질 합성, 지질 합성, 자가포식 억제\n• 에너지 부족 시 AMPK가 TSC2·raptor를 인산화해 mTORC1을 끈다 → 성장 중단\n• metformin(AMPK), rapamycin(mTOR) 약물과 연결\n\n✅ 채점 키워드: AMPK = AMP/ATP↑ 감지 · LKB1 · 이화↑(지방산 산화·GLUT4) · 동화↓(ACC·HMG-CoA reductase 인산화) · mTORC1 = 아미노산·인슐린 감지 · 단백질 합성(S6K·4E-BP)·지질 합성↑ · AMPK가 mTORC1 억제"
+  },
+  {
+   "id": 17,
+   "question": "[기말 예상 ★★ · 호르몬 대사 통합(23장)] leptin의 분비 기관·표적·신호(JAK–STAT)와 식욕 조절 기전을 쓰고, 비만에서 leptin 저항성을 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "지방세포 분비 · 시상하부 arcuate 핵 · leptin 수용체 → JAK2 → STAT3 · POMC/α-MSH↑(식욕↓) · NPY/AgRP↓ · 교감신경·UCP1 · ob/ob·db/db 생쥐 · 저항성"
+   ],
+   "explanation": "모범답안:\n• 지방량에 비례해 지방세포가 분비\n• 시상하부 arcuate 핵의 수용체 → JAK2 → STAT3 인산화 → 핵에서 POMC(α-MSH, 식욕 억제) 증가, NPY·AgRP(식욕 촉진) 감소\n• 교감신경을 통해 지방분해·thermogenin 증가 → 에너지 소비↑\n• ob/ob(leptin 결손)·db/db(수용체 결손) 생쥐는 심한 비만\n• 대부분의 비만인은 leptin이 높지만 신호가 약한 leptin 저항성\n\n✅ 채점 키워드: 지방세포 분비 · 시상하부 arcuate 핵 · leptin 수용체 → JAK2 → STAT3 · POMC/α-MSH↑(식욕↓) · NPY/AgRP↓ · 교감신경·UCP1 · ob/ob·db/db 생쥐 · 저항성"
+  },
+  {
+   "id": 18,
+   "question": "[기말 예상 ★★ · 호르몬 대사 통합(23장)] ghrelin, PYY₃₋₃₆, adiponectin, insulin이 식욕·대사에 주는 영향을 각각 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "ghrelin = 위(공복) → 식욕↑(NPY) · PYY₃₋₃₆ = 장(식후) → 식욕↓ · adiponectin = 지방 → AMPK 활성·인슐린 감수성↑(비만 시 감소) · insulin = 시상하부 식욕↓"
+   ],
+   "explanation": "모범답안:\n• ghrelin: 공복 시 위에서 분비 → 시상하부 NPY/AgRP 활성 → 배고픔\n• PYY₃₋₃₆: 식사 후 장에서 분비 → NPY 억제 → 포만\n• adiponectin: 지방세포 분비, 근육·간에서 AMPK 활성 → 지방산 산화·인슐린 감수성 증가, 비만에서 감소\n• insulin: 시상하부에서도 식욕을 억제\n\n✅ 채점 키워드: ghrelin = 위(공복) → 식욕↑(NPY) · PYY₃₋₃₆ = 장(식후) → 식욕↓ · adiponectin = 지방 → AMPK 활성·인슐린 감수성↑(비만 시 감소) · insulin = 시상하부 식욕↓"
+  },
+  {
+   "id": 19,
+   "question": "[기말 예상 ★★★ · 호르몬 대사 통합(23장)] 제1형·제2형 당뇨병의 원인 차이와, 인슐린이 없을 때 고혈당·케톤산증·다뇨가 생기는 생화학적 과정을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "1형 = β세포 자가면역 파괴·인슐린 결핍 · 2형 = 인슐린 저항성 + β세포 기능 저하 · GLUT4↓ · 포도당신생↑ · 지방분해 → 케톤체 · 신장 역치 초과 → 삼투 이뇨 · HbA1c"
+   ],
+   "explanation": "모범답안:\n• 1형: 자가면역으로 β세포 파괴 → 인슐린 절대 결핍(인슐린 주사 필요)\n• 2형: 비만·염증으로 인슐린 저항성 + β세포 기능 저하(가장 흔함)\n• 인슐린 없음 → 근육·지방 GLUT4 감소, 간 포도당신생·글리코젠 분해 지속 → 고혈당\n• 지방분해 → 유리지방산 → 간 케톤체 과다 → 케톤산증(1형에서 심함)\n• 혈당이 신장 재흡수 역치를 넘어 소변으로 빠지며 물을 끌고 나감 → 다뇨·다갈\n• HbA1c: 장기 혈당 지표(Hb 비효소적 당화)\n\n✅ 채점 키워드: 1형 = β세포 자가면역 파괴·인슐린 결핍 · 2형 = 인슐린 저항성 + β세포 기능 저하 · GLUT4↓ · 포도당신생↑ · 지방분해 → 케톤체 · 신장 역치 초과 → 삼투 이뇨 · HbA1c"
+  },
+  {
+   "id": 20,
+   "question": "[기말 예상 ★★ · 호르몬 대사 통합(23장)] 장기간 금식 시 연료 사용이 단계별로(글리코젠 → 포도당신생 → 케톤체) 바뀌는 과정과 뇌의 적응을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "글리코젠 1일 내 고갈 · 근육 단백질 → 포도당신생 · 지방 → 케톤체 · 뇌가 케톤체 사용 → 단백질 분해 감소 · oxaloacetate 고갈"
+   ],
+   "explanation": "모범답안:\n• 처음 수 시간: 간 글리코젠 분해로 혈당 유지(약 하루면 고갈)\n• 이어서 근육 단백질 아미노산·glycerol·젖산으로 간 포도당신생\n• 지방산 산화가 늘고 간 oxaloacetate가 포도당신생에 쓰여 acetyl-CoA가 케톤체로\n• 며칠 지나면 뇌가 에너지의 상당 부분을 케톤체로 충당 → 포도당 요구↓ → 근육 단백질 분해 감소(생존 연장)\n\n✅ 채점 키워드: 글리코젠 1일 내 고갈 · 근육 단백질 → 포도당신생 · 지방 → 케톤체 · 뇌가 케톤체 사용 → 단백질 분해 감소 · oxaloacetate 고갈"
+  }
+ ]
+}
