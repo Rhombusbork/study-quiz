@@ -550,13 +550,71 @@ t("시라자", "Anethi Fructus", "과실", [("시라", "Anethum graveolens")], "
   [], "방향성 건위약, 구풍제", "",
   "영어 이름 dill. 정유 주성분이 carvone이다(회향은 anethole)")
 
+# 전초류 1 (교재 479–507쪽; 당약·대마·로벨리아초·마황·박하·빈카는 요약집에 있어 뺌)
+SL = "전초 1"
+t("구절초", "Chrysanthemi Zawadskii Herba", "전초", [("구절초", "Chrysanthemum zawadskii var. latilobum"), ("산구절초", "Chrysanthemum zawadskii var. coreanum")], "전초", ("국화과", "Compositae"), "flavonoid",
+  {"flavonoid": ["linarin"], "polyacetylene": ["crepenynic acid", "Z,Z,Z-octadeca-3,9,12-trienoic acid"]},
+  [("진정작용·수면연장작용", "linarin"), ("대식세포 활성화와 NO 생산 억제로 항염증", "linarin"), ("CCl₄ 유도 간염에서 간보호", "")],
+  "민간약 — 부인의 월경통, 월경불순(1회 10~15 g을 달여 복용)", "MeOH 추출 여액에 Mg-HCl 시액 → 적색(flavonoid)",
+  "두상화의 설상화는 흰색, 관상화는 노란색. 우리나라 전역에 야생한다")
+t("대계", "Cirsii Herba", "전초", [("엉겅퀴", "Cirsium japonicum var. ussuriense")], "전초", ("국화과", "Compositae"), "flavonoid·polyacetylene",
+  {"flavonoid": ["linarin", "pectolinarin", "hispidulin 7-neohesperidoside", "cirsimaritin-4'-glucoside"], "polyacetylene": ["ciryneol A~C", "ciryneone F"], "phenylpropanoid": ["syringin", "p-coumaric acid"]},
+  [("열혈에 의한 출혈·토혈을 멎게 함(지혈)", ""), ("결핵균 성장 억제(항세균)", ""), ("개·고양이·토끼의 혈압을 내림", ""),
+   ("알코올 간독성으로부터 간세포 보호", "hispidulin 7-O-neohesperidoside"), ("polyacetylene류가 신경돌기 생성(neuritogenesis) 촉진", ""),
+   ("streptozotocin 당뇨모델에서 항당뇨", "pectolinarin")],
+  "해열·지혈·구어혈약 — 토혈, 코피, 자궁출혈, 혈뇨", "",
+  "잎 가장자리에 고르지 않은 가시, 관상화는 적자색에 흰 깃털 관모. 까맣게 볶아(초탄) 쓰기도 한다")
+t("소계", "Cephalonoplosi Herba", "전초", [("조뱅이", "Cephalonoplos segetum")], "전초", ("국화과", "Compositae"), "flavonoid",
+  {"flavonoid": ["linarin"]},
+  [], "지혈약 — 토혈, 코피, 혈뇨(대계와 비슷하게 씀)", "",
+  "줄기 25~50 cm, 긴 타원상 피침형 잎이 어긋나고 작은 가시털이 있다. 맛이 조금 달다. 교재는 기원·성상만 있어 성분·용도는 일반 지식", src="T+G")
+t("백굴채", "Chelidonii Herba", "전초", [("애기똥풀", "Chelidonium majus var. asiaticum")], "지상부", ("양귀비과", "Papaveraceae"), "isoquinoline alkaloid(benzophenanthridine)",
+  {"benzophenanthridine alkaloid": ["chelidonine", "sanguinarine", "chelerythrine", "homochelidonine"], "protopine alkaloid": ["protopine", "allocryptopine"], "protoberberine alkaloid": ["coptisine", "berberine"], "반합성 alkaloid": ["Ukrain"]},
+  [("진경작용(protopine > coptisine > chelidonine)", "protopine"), ("papaverine처럼 각종 평활근 억제, 중추 억제·약간의 진통·최면", "chelidonine"),
+   ("섬유아세포 유사분열 억제로 종양 성장 억제", "chelidonine"), ("tubulin 중합을 방해해 암세포 유사분열 억제(반합성 의약품)", "Ukrain"),
+   ("강한 항염증·항균 작용, 피부각질세포 성장 억제", "sanguinarine·chelerythrine")],
+  "진통·진해·이뇨·해독약 — 위통, 황달, 뱀과 벌레에 물린 데", "CHCl₃ 추출 잔류물을 묽은 산에 녹여 Dragendorff 시액 → 등황색 침전",
+  "유독하다 — alkaloid가 간 미토콘드리아 호흡을 억제하고 급성 간염을 일으키기도 한다")
+t("사향초", "Thymi Quinquecostati Herba", "전초", [("백리향", "Thymus quinquecostatus"), ("타임", "Thymus vulgaris")], "전초", ("꿀풀과", "Labiatae"), "정유(phenol성 monoterpene)",
+  {"정유(phenol성 monoterpene)": ["thymol", "carvacrol"], "정유(기타)": ["p-cymene", "(+)-borneol", "linalool"]},
+  [("Helicobacter pylori·장티푸스균 성장 억제(항세균)", "thymol"), ("식물병원성 진균의 포자형성·성장 억제(항진균)", ""),
+   ("기관지 진경작용", "thymol·carvacrol"), ("거담·구충 작용", "")],
+  "강장·발한·이뇨, 기침·급성기관지염, 방부성 세척약 — 구충제·구중방취·치약", "",
+  "기원식물 이름은 백리향. 맛이 맵고 혀를 찌르며 향기가 짙다. 유럽에서는 thymol을 방부제·감기시럽에 쓴다")
+t("삼백초", "Saururi Herba", "전초", [("삼백초", "Saururus chinensis")], "지상부", ("삼백초과", "Saururaceae"), "lignan",
+  {"lignan": ["sauchinone", "manassantin A", "manassantin B", "saucernetin", "saururin A"], "flavonoid": ["hyperoside", "quercitrin", "rutin"], "alkaloid": ["aristolactam AII", "saurolactam"]},
+  [("IκBα 인산화 억제 → iNOS·TNF-α·COX-2 발현 억제(항염증)", "sauchinone"), ("glutamate 신경독성으로부터 대뇌피질세포 보호", ""),
+   ("CCl₄ 세포독성으로부터 간세포 보호", "sauchinone"), ("백혈병 세포(HL-60) 증식 억제·분화 유도", "saucernetin-7"),
+   ("PPAR-γ 활성화(혈당강하)", "manassantin"), ("LDL 산화 억제(동맥경화 예방)", "saururin A")],
+  "이뇨·해독약 — 부종, 각기, 황달, 대하. 뿌리는 삼백초근", "",
+  "어성초(약모밀, Houttuynia cordata)와 혼동되기 쉽다. 교재의 기원 줄이 깨져 학명·약용부위는 일반 지식", src="T+G")
+t("상기생", "Loranthi Ramulus", "전초", [("뽕나무겨우살이", "Loranthus parasiticus")], "잎·줄기·가지", ("뽕나무겨우살이과", "Loranthaceae"), "flavonoid",
+  {"flavonoid": ["avicularin", "quercitrin"], "triterpenoid": ["oleanolic acid", "β-amyrin"], "기타": ["lectin", "inositol"]},
+  [("이뇨·혈압강하 작용", "avicularin"), ("polio·entero·coxsackie 바이러스에 항바이러스", ""), ("CCl₄·galactosamine 간독성으로부터 간세포 보호", ""), ("면역조절 작용", "lectin")],
+  "류머티스, 신경통, 월경곤란, 울혈성 신염(처방: 독활기생탕)", "",
+  "중국은 곡기생(Viscum coloratum) 전초를 쓴다. 독성은 매우 적으나 중독되면 발작성 경련으로 호흡이 멎을 수 있다. 과 한글명은 교재 글자가 깨져 일반 지식", src="T+G")
+t("석곡", "Dendrobii Herba", "전초", [("금채석곡", "Dendrobium nobile"), ("환초석곡", "Dendrobium loddigesii"), ("철피석곡", "Dendrobium candidum")], "지상부", ("난초과", "Orchidaceae"), "sesquiterpene alkaloid",
+  {"sesquiterpene alkaloid(picrotoxane)": ["dendrobine", "dendrine", "dendramine"], "sesquiterpene glycoside": ["dendroside A~G", "dendronobiloside A", "dendronobiloside B"], "phenanthrene": ["denbinobin"], "bibenzyl": ["moscatilin"], "기타": ["mucin"]},
+  [("약간의 해열·진통 작용", "dendrobine"), ("폐암·난소암·백혈병 세포주에 세포독성(항종양)", "denbinobin"),
+   ("aflatoxin B₁ 등 발암물질에 의한 돌연변이 억제", "moscatilin"), ("GABA·taurine 작용에 길항(picrotoxin 유사 중추흥분)", "dendrobine"),
+   ("T·B 임파구 증식 조절(면역조절)", "dendroside")],
+  "해열, 건위, 강장, 발기장애", "", "중독량에서 경련을 일으킬 수 있다. 신선한 석곡은 양을 두 배로 쓴다")
+t("용규", "Solani Nigri Herba", "전초", [("까마중", "Solanum nigrum")], "지상부", ("가지과", "Solanaceae"), "steroidal alkaloid",
+  {"steroidal alkaloid": ["solasodine", "solamargine", "solanine"]},
+  [("열매의 진해·거담 작용", ""), ("cortisone처럼 혈관 투과성·hyaluronidase 활성을 낮춰 항염증", "solasodine"),
+   ("ethanol 유도 위궤양 억제, CCl₄ 간독성 보호", ""), ("대장·전립선·유방암 세포주에 세포독성(가장 강함)", "solamargine"),
+   ("황색포도상구균·장티푸스균·콜레라균에 항균", "")],
+  "해열·이뇨·강정·강장약", "",
+  "solanine은 saponin처럼 적혈구를 용혈시킨다. 덜 익은 열매를 먹고 죽은 예가 있고 싹 난 감자 중독과 같다. 잘 익은 열매에는 alkaloid가 없다")
+
 # 기말·교재 추가: 약리·용도가 서로 겹쳐 오답으로 쓰면 복수 정답이 될 수 있는 묶음(⑥⑦에서 서로 오답으로 안 씀)
 OVERLAP = [{"동록유", "박하유", "장뇌", "테레빈유", "유칼리유"}, {"유칼리유", "장뇌", "정향유"}, {"계피유", "오렌지유", "동록유", "박하유"},
            {"천연규산알루미늄", "카올린"}, {"오배자", "명반"}, {"주사", "영사"}, {"우황", "웅담"}, {"동충하초", "영지", "복령"},
            {"밀전분", "옥수수전분"},
            {"사인", "소두구", "백두구", "초과", "초두구", "익지"},
            {"구기자", "여정실", "용안육"}, {"사군자", "오매"}, {"우방자", "연교"}, {"용안육", "여지핵"},
-           {"지실", "진피", "청피", "등피", "지각", "귤핵"}, {"등피", "시라자", "회향", "지실"}, {"지구자", "여정실"}]  # 중간 교재 추가: 생강과 방향성 건위약끼리
+           {"지실", "진피", "청피", "등피", "지각", "귤핵"}, {"등피", "시라자", "회향", "지실"}, {"지구자", "여정실"},
+           {"구절초", "대계", "소계"}, {"대계", "소계"}, {"상기생", "삼백초"}]  # 중간 교재 추가: 생강과 방향성 건위약끼리
 
 GROUPS = ["과실", "전초", "엽", "피", "화", "목", "수지", "은화", "동물", "유지", "정유", "탄수", "광물"]
 GNAME = {"과실": "과실류", "전초": "전초류", "엽": "엽류", "피": "피류", "화": "화류", "목": "목류",

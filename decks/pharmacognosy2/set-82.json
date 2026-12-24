@@ -8,50 +8,50 @@
    "id": 1,
    "question": "katsumadain B을(를) 함유하는 생약은?",
    "choices": [
-    "소두구",
-    "초과",
-    "회향",
+    "백두구",
     "초두구",
-    "사인"
+    "사인",
+    "익지",
+    "초과"
    ],
    "answer": "초두구",
-   "explanation": "katsumadain B = 초두구의 diarylheptanoid\n\n보기 풀이\n✔ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid"
+   "explanation": "katsumadain B = 초두구의 diarylheptanoid\n\n보기 풀이\n✔ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 익지(Alpiniae Oxyphyllae Fructus) = 생강과 Zingiberaceae, 열매, 주성분 정유(sesquiterpenoid)·diarylheptanoid\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)"
   },
   {
    "id": 2,
    "question": "pinosylvin을(를) 함유하는 생약은?",
    "choices": [
-    "소두구",
+    "익지",
     "사인",
+    "소두구",
     "초두구",
-    "초과",
-    "익지"
+    "백두구"
    ],
    "answer": "초두구",
-   "explanation": "pinosylvin = 초두구의 stilbene\n\n보기 풀이\n✔ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 익지(Alpiniae Oxyphyllae Fructus) = 생강과 Zingiberaceae, 열매, 주성분 정유(sesquiterpenoid)·diarylheptanoid"
+   "explanation": "pinosylvin = 초두구의 stilbene\n\n보기 풀이\n✔ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 익지(Alpiniae Oxyphyllae Fructus) = 생강과 Zingiberaceae, 열매, 주성분 정유(sesquiterpenoid)·diarylheptanoid\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)"
   },
   {
    "id": 3,
    "question": "초두구의 성분으로 옳은 것은?",
    "choices": [
+    "lyoniside",
     "1,4-cineole",
-    "nootkatone",
     "tsaokoin",
     "katsumadain A",
-    "lyoniside"
+    "nootkatone"
    ],
    "answer": "katsumadain A",
-   "explanation": "katsumadain A → 초두구\nnootkatone → 익지\ntsaokoin → 초과\n1,4-cineole → 백두구\nlyoniside → 사인"
+   "explanation": "katsumadain A → 초두구\nlyoniside → 사인\n1,4-cineole → 백두구\nnootkatone → 익지\ntsaokoin → 초과"
   },
   {
    "id": 4,
    "question": "구기자의 주성분 계열은?",
    "choices": [
+    "고미질(acylphloroglucinol)",
     "정유(monoterpenoid)",
-    "sesquiterpenoid(xanthanolide)",
-    "indole alkaloid",
-    "capsaicinoid",
-    "betaine(trimethylglycine)"
+    "betaine(trimethylglycine)",
+    "lignan",
+    "capsaicinoid"
    ],
    "answer": "betaine(trimethylglycine)",
    "explanation": "구기자 → betaine(trimethylglycine): betaine, physalien(zeaxanthin dipalmitate), cerebroside, N-methylcalystegine B2"
@@ -60,24 +60,24 @@
    "id": 5,
    "question": "주성분이 betaine(trimethylglycine)인 생약은?",
    "choices": [
-    "복분자",
-    "지구자",
-    "고추",
+    "구기자",
     "자실",
-    "구기자"
+    "오수유",
+    "팔각회향",
+    "고추"
    ],
    "answer": "구기자",
-   "explanation": "보기 풀이\n✔ 구기자: betaine(trimethylglycine)\n✗ 고추: capsaicinoid\n✗ 복분자: triterpenoid(배당체)\n✗ 자실: iridoid(배당체)\n✗ 지구자: flavonoid·triterpenoid saponin"
+   "explanation": "보기 풀이\n✔ 구기자: betaine(trimethylglycine)\n✗ 고추: capsaicinoid\n✗ 오수유: indole alkaloid\n✗ 자실: iridoid(배당체)\n✗ 팔각회향: phenylpropanoid"
   },
   {
    "id": 6,
    "question": "복분자의 주성분 계열은?",
    "choices": [
-    "flavonoid(배당체)",
-    "유기산",
-    "flavonoid",
     "triterpenoid(배당체)",
-    "아미노산(비단백 아미노산)"
+    "flavonoid",
+    "limonoid(고미 성분)·지방유",
+    "flavonoid(배당체)",
+    "유기산"
    ],
    "answer": "triterpenoid(배당체)",
    "explanation": "복분자 → triterpenoid(배당체): coreanoside F1, nigaichigoside F, 23-hydroxytormentic acid, fupenzic acid"
@@ -86,11 +86,11 @@
    "id": 7,
    "question": "부소맥의 주성분 계열은?",
    "choices": [
-    "steroidal saponin",
-    "iridoid(배당체)",
-    "정유(monoterpenoid)",
-    "limonoid(고미 성분)·지방유",
-    "flavonoid(flavone 배당체)"
+    "flavonoid(flavone 배당체)",
+    "triterpenoid saponin",
+    "아미노산(비단백 아미노산)",
+    "iridoid(secoiridoid 배당체)",
+    "정유(monoterpenoid)"
    ],
    "answer": "flavonoid(flavone 배당체)",
    "explanation": "부소맥 → flavonoid(flavone 배당체): corymboside, isoorientin 6\"-diglucoside, isoorientin 6\"-rhamnoside, tricin"
@@ -100,10 +100,10 @@
    "question": "사군자의 주성분 계열은?",
    "choices": [
     "아미노산(quisqualic acid 칼륨염)",
-    "limonoid",
-    "flavonoid(배당체)",
-    "steroidal saponin",
-    "sesquiterpenoid(torilin)·coumarin(osthol)"
+    "고미질(acylphloroglucinol)",
+    "capsaicinoid",
+    "flavonoid(flavone 배당체)",
+    "flavanone·정유"
    ],
    "answer": "아미노산(quisqualic acid 칼륨염)",
    "explanation": "사군자 → 아미노산(quisqualic acid 칼륨염): quisqualic acid(칼륨염), trigonelline, pelargonidin-3-glucoside"
@@ -112,11 +112,11 @@
    "id": 9,
    "question": "사상자의 주성분 계열은?",
    "choices": [
-    "sesquiterpenoid(torilin)·coumarin(osthol)",
-    "flavanone(배당체)·정유",
-    "acid amide",
     "phenylpropanoid",
-    "iridoid(배당체)"
+    "sesquiterpenoid(torilin)·coumarin(osthol)",
+    "정유(carvone)",
+    "아미노산(quisqualic acid 칼륨염)",
+    "limonoid"
    ],
    "answer": "sesquiterpenoid(torilin)·coumarin(osthol)",
    "explanation": "사상자 → sesquiterpenoid(torilin)·coumarin(osthol): torilin, torilolone, osthol, imperatorin"
@@ -125,11 +125,11 @@
    "id": 10,
    "question": "사인의 주성분 계열은?",
    "choices": [
-    "sesquiterpenoid(xanthanolide)",
-    "diarylheptanoid",
     "정유(monoterpenoid)",
-    "lignan",
-    "limonoid"
+    "diarylheptanoid",
+    "triterpenoid",
+    "flavonoid·triterpenoid saponin",
+    "triterpenoid(배당체)"
    ],
    "answer": "정유(monoterpenoid)",
    "explanation": "사인 → 정유(monoterpenoid): borneol, bornyl acetate, camphor, linalool"
@@ -138,8 +138,8 @@
    "id": 11,
    "question": "소두구의 주성분 계열은?",
    "choices": [
-    "phenylpropanoid",
-    "capsaicinoid",
+    "acid amide",
+    "triterpenoid",
     "정유(monoterpenoid)",
     "diarylheptanoid",
     "유기산"
@@ -151,11 +151,11 @@
    "id": 12,
    "question": "백두구의 주성분 계열은?",
    "choices": [
-    "정유(monoterpenoid)",
-    "아미노산(비단백 아미노산)",
+    "capsaicinoid",
+    "iridoid(배당체)",
     "diarylheptanoid",
-    "고미질(acylphloroglucinol)",
-    "sesquiterpenoid(torilin)·coumarin(osthol)"
+    "iridoid(secoiridoid 배당체)",
+    "정유(monoterpenoid)"
    ],
    "answer": "정유(monoterpenoid)",
    "explanation": "백두구 → 정유(monoterpenoid): borneol, camphor, bornyl acetate, cineole(1,8-cineole)"
@@ -164,11 +164,11 @@
    "id": 13,
    "question": "초과의 주성분 계열은?",
    "choices": [
-    "flavonoid(배당체)",
-    "iridoid",
+    "아미노산(quisqualic acid 칼륨염)",
+    "capsaicinoid",
+    "triterpenoid saponin",
     "diarylheptanoid",
-    "정유(monoterpenoid)",
-    "아미노산(비단백 아미노산)"
+    "정유(monoterpenoid)"
    ],
    "answer": "정유(monoterpenoid)",
    "explanation": "초과 → 정유(monoterpenoid): tsaokoin, isotsaokoin"
@@ -177,10 +177,10 @@
    "id": 14,
    "question": "초두구의 주성분 계열은?",
    "choices": [
-    "capsaicinoid",
-    "triterpenoid",
-    "acid amide",
-    "triterpenoid saponin",
+    "limonoid(고미 성분)·지방유",
+    "iridoid(배당체)",
+    "sesquiterpenoid(torilin)·coumarin(osthol)",
+    "iridoid",
     "diarylheptanoid"
    ],
    "answer": "diarylheptanoid",
@@ -190,37 +190,37 @@
    "id": 15,
    "question": "주성분이 diarylheptanoid인 생약은?",
    "choices": [
-    "초두구",
-    "사인",
-    "백두구",
     "소두구",
-    "초과"
+    "초과",
+    "초두구",
+    "백두구",
+    "사인"
    ],
    "answer": "초두구",
-   "explanation": "보기 풀이\n✔ 초두구: diarylheptanoid\n✗ 백두구: 정유(monoterpenoid)\n✗ 소두구: 정유(monoterpenoid)\n✗ 사인: 정유(monoterpenoid)\n✗ 초과: 정유(monoterpenoid)"
+   "explanation": "보기 풀이\n✔ 초두구: diarylheptanoid\n✗ 사인: 정유(monoterpenoid)\n✗ 소두구: 정유(monoterpenoid)\n✗ 초과: 정유(monoterpenoid)\n✗ 백두구: 정유(monoterpenoid)"
   },
   {
    "id": 16,
    "question": "다음 작용이 있는 생약은?\n— 간세포 보호작용(간섬유화 억제)",
    "choices": [
-    "팔각회향",
-    "귤핵",
-    "대추",
     "구기자",
-    "고추"
+    "후추",
+    "고추",
+    "여지핵",
+    "산초"
    ],
    "answer": "구기자",
-   "explanation": "구기자: 간세포 보호작용(간섬유화 억제) (betaine·zeaxanthin dipalmitate)\n\n보기 풀이\n✔ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 귤핵(Citri Unshiu Semen) = 운향과 Rutaceae, 잘 익은 씨, 주성분 limonoid(고미 성분)·지방유\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid"
+   "explanation": "구기자: 간세포 보호작용(간섬유화 억제) (betaine·zeaxanthin dipalmitate)\n\n보기 풀이\n✔ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 여지핵(Litchi Semen) = 무환자나무과 Sapindaceae, 씨, 주성분 아미노산(비단백 아미노산)\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide"
   },
   {
    "id": 17,
    "question": "구기자에서 다음 작용을 내는 성분은?\n— 간세포 보호작용(간섬유화 억제)",
    "choices": [
+    "정유",
+    "katsumadain A",
     "capsaicin",
-    "betaine·zeaxanthin dipalmitate",
-    "osthol·imperatorin·xanthotoxin",
-    "multiflorin A",
-    "torilin"
+    "7,8-dihydroxyflavanone",
+    "betaine·zeaxanthin dipalmitate"
    ],
    "answer": "betaine·zeaxanthin dipalmitate",
    "explanation": "구기자 — 간세포 보호작용(간섬유화 억제): betaine·zeaxanthin dipalmitate"
@@ -229,24 +229,24 @@
    "id": 18,
    "question": "다음 작용이 있는 생약은?\n— 혈압강하작용",
    "choices": [
-    "부소맥",
+    "구기자",
+    "청피",
+    "산초",
     "고추",
-    "창이자",
-    "영실",
-    "구기자"
+    "사인"
    ],
    "answer": "구기자",
-   "explanation": "구기자: 혈압강하작용 (betaine)\n\n보기 풀이\n✔ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 창이자(Xanthii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 sesquiterpenoid(xanthanolide)\n✗ 부소맥(Tritici Immaturi Fructus) = 벼과 Gramineae, 불완전 성숙한 열매(물에 뜨는 것), 주성분 flavonoid(flavone 배당체)"
+   "explanation": "구기자: 혈압강하작용 (betaine)\n\n보기 풀이\n✔ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유"
   },
   {
    "id": 19,
    "question": "구기자에서 다음 작용을 내는 성분은?\n— 혈압강하작용",
    "choices": [
-    "adenosine",
-    "corilagin",
+    "hovenitin",
     "capsaicin",
-    "oleamide",
-    "betaine"
+    "betaine",
+    "osthol·imperatorin·xanthotoxin",
+    "torilin"
    ],
    "answer": "betaine",
    "explanation": "구기자 — 혈압강하작용: betaine"
@@ -255,14 +255,14 @@
    "id": 20,
    "question": "다음 작용이 있는 생약은?\n— 신경세포 보호작용(JNK 인산화 감소)",
    "choices": [
-    "고추",
-    "익지",
+    "천련자",
     "구기자",
-    "등피",
-    "팔각회향"
+    "고추",
+    "백질려",
+    "시라자"
    ],
    "answer": "구기자",
-   "explanation": "구기자: 신경세포 보호작용(JNK 인산화 감소)\n\n보기 풀이\n✔ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 익지(Alpiniae Oxyphyllae Fructus) = 생강과 Zingiberaceae, 열매, 주성분 정유(sesquiterpenoid)·diarylheptanoid\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 등피(Aurantii Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone(배당체)·정유"
+   "explanation": "구기자: 신경세포 보호작용(JNK 인산화 감소)\n\n보기 풀이\n✔ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 천련자(Meliae Fructus) = 멀구슬나무과 Meliaceae, 열매, 주성분 limonoid\n✗ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 백질려(Tribuli Fructus) = 남가새과 Zygophyllaceae, 열매, 주성분 steroidal saponin"
   }
  ]
 }
