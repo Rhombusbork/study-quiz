@@ -100,6 +100,10 @@ for _d in C:
         C_OF.setdefault(C[_d]["use"], set()).add(_d)
 
 
+def rg(t):  # 확인시험의 시약·색 낱말: 같으면 오답 생약도 같은 시험이라 헷갈린다
+    return set(re.findall(r"Mg|FeCl|Dragendorff|Fehling|H₂SO₄|NaOH|Liebermann|형광|적자색|선홍색|보라색|청자색|회록색|침전", t))
+
+
 def why(opts):
     return "\n".join(f"{'✔' if o == opts[0] else '✗'} {brief(o)}" for o in opts)
 
@@ -214,13 +218,13 @@ def gen(NN, term):
             w = drug_opts(d, skip=(lambda o: also_true(C[d]["use"], o)) if term != "중간" else None)
             add("⑦ 응용·확인", d, f"다음 용도로 쓰는 생약은?\n— {C[d]['use']}", d, w, f"{d}: {C[d]['use']}\n\n보기 풀이\n" + why([d] + w))
         if C[d]["test"] and sum(1 for o in N if C[o]["test"] == C[d]["test"]) == 1:
-            w = drug_opts(d)
+            w = drug_opts(d, skip=(lambda o: bool(rg(C[d]["test"]) & rg(C[o]["test"]))) if term == "교재" else None)
             add("⑦ 응용·확인", d, f"다음 확인시험을 하는 생약은?\n— {C[d]['test']}", d, w, f"{d}: {C[d]['test']}\n\n보기 풀이\n" + why([d] + w))
 
     # ⑧ 특기 사항(note)
     for d in N:
         if C[d]["note"]:
-            w = drug_opts(d)
+            w = drug_opts(d, skip=(lambda o: o in C[d]["note"]) if term == "교재" else None)  # 설명에 이름이 나온 생약은 오답에서 뺌
             nt = re.sub(r"\s*\(G\)", "", re.sub(re.escape(d), "이 생약", C[d]["note"]))
             add("⑧ 특기·관련", d, f"다음 설명에 해당하는 생약은?\n— {nt}", d, w, f"{d}: {C[d]['note']}\n\n보기 풀이\n" + why([d] + w))
 
@@ -241,7 +245,8 @@ GROUPS_OF = [("중간", "생약학Ⅱ 기본 암기 · 라틴명·기원·약용
              ("기말", "생약학Ⅱ 기말 · 성분 계열·약리·응용·특기", "⑤⑥⑦⑧"),
              # 교재에만 있는 중간 범위 생약: 기존 덱 번호를 지키려고 맨 뒤에 둔다(요약집 생약보다 아래)
              ("교재", "생약학Ⅱ 중간 교재 추가 · 과실류 1", "①②③④⑤⑥⑦⑧", {"과실 1"}),  # 4번째 칸 = cards.py SL 조각
-             ("교재", "생약학Ⅱ 중간 교재 추가 · 과실류 2", "①②③④⑤⑥⑦⑧", {"과실 2"})]  # 150~220문항이 되게 축을 묶음
+             ("교재", "생약학Ⅱ 중간 교재 추가 · 과실류 2", "①②③④⑤⑥⑦⑧", {"과실 2"}),
+             ("교재", "생약학Ⅱ 중간 교재 추가 · 과실류 3", "①②③④⑤⑥⑦⑧", {"과실 3"})]  # 150~220문항이 되게 축을 묶음
 MAXG = 220  # 묶음이 이보다 크면 덱 경계에서 (1)(2)…로 나눈다
 EX = lambda d: C[d].get("extra")
 QT = {t: gen([d for d in C if TERM[C[d]["grp"]] == t and not EX(d)], t) for t in ("중간", "기말")}

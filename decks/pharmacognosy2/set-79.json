@@ -8,37 +8,37 @@
    "id": 1,
    "question": "소두구(Cardamomi Fructus)의 약용부위는?",
    "choices": [
-    "잘 익은 열매(쓸 때는 씨만)",
-    "잘 익은 열매껍질(과피)",
-    "씨의 덩어리",
     "덜 익은 열매를 연기에 쬔 것",
-    "잘 익은 열매 또는 씨의 덩어리"
+    "잘 익은 열매 또는 씨의 덩어리",
+    "씨의 덩어리",
+    "잘 익은 열매(쓸 때는 씨만)",
+    "잘 익은 구과(球果)"
    ],
    "answer": "잘 익은 열매(쓸 때는 씨만)",
-   "explanation": "소두구: 잘 익은 열매(쓸 때는 씨만)\n사인: 잘 익은 열매 또는 씨의 덩어리\n초두구: 씨의 덩어리\n산초: 잘 익은 열매껍질(과피)\n오매: 덜 익은 열매를 연기에 쬔 것"
+   "explanation": "소두구: 잘 익은 열매(쓸 때는 씨만)\n사인: 잘 익은 열매 또는 씨의 덩어리\n초두구: 씨의 덩어리\n오매: 덜 익은 열매를 연기에 쬔 것\n홉: 잘 익은 구과(球果)"
   },
   {
    "id": 2,
    "question": "백두구의 기원식물(학명)은?",
    "choices": [
     "Amomum kravanh · Amomum compactum",
-    "Alpinia oxyphylla",
-    "Amomum tsao-ko",
+    "Elettaria cardamomum",
     "Amomum villosum · Amomum villosum var. xanthioides",
-    "Elettaria cardamomum"
+    "Amomum tsao-ko",
+    "Alpinia katsumadai"
    ],
    "answer": "Amomum kravanh · Amomum compactum",
-   "explanation": "✔ 백두구: 백두구(Amomum kravanh) · 자바백두구(Amomum compactum)\n✗ 사인: 양춘사(Amomum villosum) · 녹각사(Amomum villosum var. xanthioides)\n✗ 소두구: 소두구(Elettaria cardamomum)\n✗ 익지: 익지(Alpinia oxyphylla)\n✗ 초과: 초과(Amomum tsao-ko)"
+   "explanation": "✔ 백두구: 백두구(Amomum kravanh) · 자바백두구(Amomum compactum)\n✗ 초과: 초과(Amomum tsao-ko)\n✗ 사인: 양춘사(Amomum villosum) · 녹각사(Amomum villosum var. xanthioides)\n✗ 초두구: 초두구(Alpinia katsumadai)\n✗ 소두구: 소두구(Elettaria cardamomum)"
   },
   {
    "id": 3,
    "question": "Amomum kravanh에서 얻는 생약은?",
    "choices": [
-    "소두구",
-    "백두구",
-    "초두구",
     "사인",
-    "초과"
+    "초두구",
+    "소두구",
+    "초과",
+    "백두구"
    ],
    "answer": "백두구",
    "explanation": "백두구 Amomum kravanh → 백두구 (잘 익은 열매(쓰기 전까지 삭과 안에 든 채))"
@@ -47,36 +47,36 @@
    "id": 4,
    "question": "백두구(Amomi Fructus Rotundus)의 약용부위는?",
    "choices": [
-    "씨",
-    "씨의 덩어리",
     "잘 익은 열매(쓰기 전까지 삭과 안에 든 채)",
-    "잘 익은 열매 또는 씨의 덩어리",
-    "잘 익은 열매에서 씨를 제거한 것(과육)"
+    "잘 익은 열매에서 씨를 제거한 것(과육)",
+    "씨의 덩어리",
+    "씨",
+    "잘 익은 열매 또는 씨의 덩어리"
    ],
    "answer": "잘 익은 열매(쓰기 전까지 삭과 안에 든 채)",
-   "explanation": "백두구: 잘 익은 열매(쓰기 전까지 삭과 안에 든 채)\n초두구: 씨의 덩어리\n사인: 잘 익은 열매 또는 씨의 덩어리\n산수유: 잘 익은 열매에서 씨를 제거한 것(과육)\n여지핵: 씨"
+   "explanation": "백두구: 잘 익은 열매(쓰기 전까지 삭과 안에 든 채)\n사인: 잘 익은 열매 또는 씨의 덩어리\n초두구: 씨의 덩어리\n산수유: 잘 익은 열매에서 씨를 제거한 것(과육)\n여지핵: 씨"
   },
   {
    "id": 5,
    "question": "초과의 기원식물(학명)은?",
    "choices": [
-    "Alpinia oxyphylla",
+    "Amomum tsao-ko",
+    "Amomum villosum · Amomum villosum var. xanthioides",
     "Amomum kravanh · Amomum compactum",
     "Elettaria cardamomum",
-    "Amomum villosum · Amomum villosum var. xanthioides",
-    "Amomum tsao-ko"
+    "Alpinia katsumadai"
    ],
    "answer": "Amomum tsao-ko",
-   "explanation": "✔ 초과: 초과(Amomum tsao-ko)\n✗ 사인: 양춘사(Amomum villosum) · 녹각사(Amomum villosum var. xanthioides)\n✗ 소두구: 소두구(Elettaria cardamomum)\n✗ 백두구: 백두구(Amomum kravanh) · 자바백두구(Amomum compactum)\n✗ 익지: 익지(Alpinia oxyphylla)"
+   "explanation": "✔ 초과: 초과(Amomum tsao-ko)\n✗ 소두구: 소두구(Elettaria cardamomum)\n✗ 사인: 양춘사(Amomum villosum) · 녹각사(Amomum villosum var. xanthioides)\n✗ 초두구: 초두구(Alpinia katsumadai)\n✗ 백두구: 백두구(Amomum kravanh) · 자바백두구(Amomum compactum)"
   },
   {
    "id": 6,
    "question": "Amomum tsao-ko에서 얻는 생약은?",
    "choices": [
+    "익지",
     "초과",
-    "백두구",
     "사인",
-    "초두구",
+    "백두구",
     "소두구"
    ],
    "answer": "초과",
@@ -87,36 +87,36 @@
    "question": "초과(Amomi Tsao-ko Fructus)의 약용부위는?",
    "choices": [
     "잘 익은 열매 또는 씨의 덩어리",
-    "헛씨껍질(가종피)",
-    "잘 익은 열매껍질(과피)",
     "잘 익은 열매",
+    "잘 익은 씨",
+    "헛씨껍질(가종피)",
     "씨의 덩어리"
    ],
    "answer": "잘 익은 열매",
-   "explanation": "초과: 잘 익은 열매\n사인: 잘 익은 열매 또는 씨의 덩어리\n초두구: 씨의 덩어리\n용안육: 헛씨껍질(가종피)\n산초: 잘 익은 열매껍질(과피)"
+   "explanation": "초과: 잘 익은 열매\n사인: 잘 익은 열매 또는 씨의 덩어리\n초두구: 씨의 덩어리\n용안육: 헛씨껍질(가종피)\n귤핵: 잘 익은 씨"
   },
   {
    "id": 8,
    "question": "초두구의 기원식물(학명)은?",
    "choices": [
-    "Amomum tsao-ko",
-    "Alpinia oxyphylla",
     "Elettaria cardamomum",
+    "Amomum tsao-ko",
+    "Amomum villosum · Amomum villosum var. xanthioides",
     "Amomum kravanh · Amomum compactum",
     "Alpinia katsumadai"
    ],
    "answer": "Alpinia katsumadai",
-   "explanation": "✔ 초두구: 초두구(Alpinia katsumadai)\n✗ 백두구: 백두구(Amomum kravanh) · 자바백두구(Amomum compactum)\n✗ 소두구: 소두구(Elettaria cardamomum)\n✗ 초과: 초과(Amomum tsao-ko)\n✗ 익지: 익지(Alpinia oxyphylla)"
+   "explanation": "✔ 초두구: 초두구(Alpinia katsumadai)\n✗ 백두구: 백두구(Amomum kravanh) · 자바백두구(Amomum compactum)\n✗ 초과: 초과(Amomum tsao-ko)\n✗ 소두구: 소두구(Elettaria cardamomum)\n✗ 사인: 양춘사(Amomum villosum) · 녹각사(Amomum villosum var. xanthioides)"
   },
   {
    "id": 9,
    "question": "Alpinia katsumadai에서 얻는 생약은?",
    "choices": [
-    "초과",
     "사인",
     "초두구",
     "백두구",
-    "소두구"
+    "익지",
+    "초과"
    ],
    "answer": "초두구",
    "explanation": "초두구 Alpinia katsumadai → 초두구 (씨의 덩어리)"
@@ -125,24 +125,23 @@
    "id": 10,
    "question": "초두구(Alpiniae Katsumadai Semen)의 약용부위는?",
    "choices": [
-    "열매",
     "씨의 덩어리",
-    "잘 익은 열매(쓸 때는 씨만)",
-    "잘 익은 열매껍질",
+    "잘 익은 열매(쓰기 전까지 삭과 안에 든 채)",
+    "열매",
     "잘 익은 열매"
    ],
    "answer": "씨의 덩어리",
-   "explanation": "초두구: 씨의 덩어리\n소두구: 잘 익은 열매(쓸 때는 씨만)\n초과: 잘 익은 열매\n익지: 열매\n진피: 잘 익은 열매껍질"
+   "explanation": "초두구: 씨의 덩어리\n익지: 열매\n백두구: 잘 익은 열매(쓰기 전까지 삭과 안에 든 채)\n초과: 잘 익은 열매\n오미자: 잘 익은 열매"
   },
   {
    "id": 11,
    "question": "구기자(Lycii Fructus)의 과명은?",
    "choices": [
-    "산형과 Umbelliferae",
-    "사군자과 Combretaceae",
-    "가지과 Solanaceae",
+    "생강과 Zingiberaceae",
+    "국화과 Compositae",
     "벼과 Gramineae",
-    "물푸레나무과 Oleaceae"
+    "운향과 Rutaceae",
+    "가지과 Solanaceae"
    ],
    "answer": "가지과 Solanaceae",
    "explanation": "구기자 → 가지과 Solanaceae\n같은 과(중간 범위): 고추, 구기자"
@@ -151,24 +150,24 @@
    "id": 12,
    "question": "다음 중 가지과 Solanaceae 생약은?",
    "choices": [
-    "영실",
-    "익지",
-    "홉",
-    "구기자",
-    "사상자"
+    "복분자",
+    "백두구",
+    "지실",
+    "여지핵",
+    "구기자"
    ],
    "answer": "구기자",
-   "explanation": "보기 풀이\n✔ 구기자 = 가지과 Solanaceae\n✗ 영실 = 장미과 Rosaceae\n✗ 사상자 = 산형과 Umbelliferae\n✗ 홉 = 삼과 Cannabaceae\n✗ 익지 = 생강과 Zingiberaceae"
+   "explanation": "보기 풀이\n✔ 구기자 = 가지과 Solanaceae\n✗ 지실 = 운향과 Rutaceae\n✗ 백두구 = 생강과 Zingiberaceae\n✗ 여지핵 = 무환자나무과 Sapindaceae\n✗ 복분자 = 장미과 Rosaceae"
   },
   {
    "id": 13,
    "question": "복분자(Rubi Fructus)의 과명은?",
    "choices": [
-    "장미과 Rosaceae",
-    "생강과 Zingiberaceae",
-    "갈매나무과 Rhamnaceae",
+    "운향과 Rutaceae",
     "후추과 Piperaceae",
-    "으름덩굴과 Lardizabalaceae"
+    "생강과 Zingiberaceae",
+    "국화과 Compositae",
+    "장미과 Rosaceae"
    ],
    "answer": "장미과 Rosaceae",
    "explanation": "복분자 → 장미과 Rosaceae\n같은 과(중간 범위): 산사, 복분자, 영실, 오매"
@@ -177,24 +176,24 @@
    "id": 14,
    "question": "다음 중 장미과 Rosaceae 생약은?",
    "choices": [
-    "후추",
-    "마리아엉겅퀴",
-    "예지자",
-    "복분자",
-    "사인"
+    "천련자",
+    "지실",
+    "창이자",
+    "사인",
+    "복분자"
    ],
    "answer": "복분자",
-   "explanation": "보기 풀이\n✔ 복분자 = 장미과 Rosaceae\n✗ 후추 = 후추과 Piperaceae\n✗ 사인 = 생강과 Zingiberaceae\n✗ 마리아엉겅퀴 = 국화과 Compositae\n✗ 예지자 = 으름덩굴과 Lardizabalaceae"
+   "explanation": "보기 풀이\n✔ 복분자 = 장미과 Rosaceae\n✗ 사인 = 생강과 Zingiberaceae\n✗ 천련자 = 멀구슬나무과 Meliaceae\n✗ 창이자 = 국화과 Compositae\n✗ 지실 = 운향과 Rutaceae"
   },
   {
    "id": 15,
    "question": "부소맥(Tritici Immaturi Fructus)의 과명은?",
    "choices": [
-    "벼과 Gramineae",
-    "가지과 Solanaceae",
-    "생강과 Zingiberaceae",
+    "물푸레나무과 Oleaceae",
     "국화과 Compositae",
-    "산형과 Umbelliferae"
+    "가지과 Solanaceae",
+    "벼과 Gramineae",
+    "운향과 Rutaceae"
    ],
    "answer": "벼과 Gramineae",
    "explanation": "부소맥 → 벼과 Gramineae\n같은 과(중간 범위): 부소맥"
@@ -203,24 +202,24 @@
    "id": 16,
    "question": "다음 중 벼과 Gramineae 생약은?",
    "choices": [
-    "구기자",
-    "산초",
-    "초두구",
-    "부소맥",
-    "홉"
+    "자실",
+    "백질려",
+    "귤핵",
+    "천련자",
+    "부소맥"
    ],
    "answer": "부소맥",
-   "explanation": "보기 풀이\n✔ 부소맥 = 벼과 Gramineae\n✗ 초두구 = 생강과 Zingiberaceae\n✗ 구기자 = 가지과 Solanaceae\n✗ 산초 = 운향과 Rutaceae\n✗ 홉 = 삼과 Cannabaceae"
+   "explanation": "보기 풀이\n✔ 부소맥 = 벼과 Gramineae\n✗ 귤핵 = 운향과 Rutaceae\n✗ 백질려 = 남가새과 Zygophyllaceae\n✗ 자실 = 능소화과 Bignoniaceae\n✗ 천련자 = 멀구슬나무과 Meliaceae"
   },
   {
    "id": 17,
    "question": "사군자(Quisqualis Fructus)의 과명은?",
    "choices": [
-    "벼과 Gramineae",
+    "운향과 Rutaceae",
+    "무환자나무과 Sapindaceae",
+    "갈매나무과 Rhamnaceae",
     "생강과 Zingiberaceae",
-    "사군자과 Combretaceae",
-    "물푸레나무과 Oleaceae",
-    "운향과 Rutaceae"
+    "사군자과 Combretaceae"
    ],
    "answer": "사군자과 Combretaceae",
    "explanation": "사군자 → 사군자과 Combretaceae\n같은 과(중간 범위): 사군자"
@@ -229,37 +228,37 @@
    "id": 18,
    "question": "사상자(Cnidii Fructus)의 과명은?",
    "choices": [
+    "갈매나무과 Rhamnaceae",
     "산형과 Umbelliferae",
-    "후추과 Piperaceae",
-    "장미과 Rosaceae",
+    "운향과 Rutaceae",
     "생강과 Zingiberaceae",
-    "운향과 Rutaceae"
+    "장미과 Rosaceae"
    ],
    "answer": "산형과 Umbelliferae",
-   "explanation": "사상자 → 산형과 Umbelliferae\n같은 과(중간 범위): 회향, 사상자"
+   "explanation": "사상자 → 산형과 Umbelliferae\n같은 과(중간 범위): 회향, 사상자, 시라자"
   },
   {
    "id": 19,
    "question": "다음 중 산형과 Umbelliferae 생약은?",
    "choices": [
-    "홉",
-    "오미자",
-    "사군자",
+    "연교",
+    "등피",
     "사상자",
-    "진피"
+    "진피",
+    "홉"
    ],
    "answer": "사상자",
-   "explanation": "보기 풀이\n✔ 사상자 = 산형과 Umbelliferae\n✗ 사군자 = 사군자과 Combretaceae\n✗ 오미자 = 오미자과 Schisandraceae\n✗ 홉 = 삼과 Cannabaceae\n✗ 진피 = 운향과 Rutaceae"
+   "explanation": "보기 풀이\n✔ 사상자 = 산형과 Umbelliferae\n✗ 진피 = 운향과 Rutaceae\n✗ 등피 = 운향과 Rutaceae\n✗ 홉 = 삼과 Cannabaceae\n✗ 연교 = 물푸레나무과 Oleaceae"
   },
   {
    "id": 20,
    "question": "사인(Amomi Fructus)의 과명은?",
    "choices": [
-    "가지과 Solanaceae",
+    "생강과 Zingiberaceae",
+    "갈매나무과 Rhamnaceae",
     "으름덩굴과 Lardizabalaceae",
-    "벼과 Gramineae",
-    "장미과 Rosaceae",
-    "생강과 Zingiberaceae"
+    "남가새과 Zygophyllaceae",
+    "운향과 Rutaceae"
    ],
    "answer": "생강과 Zingiberaceae",
    "explanation": "사인 → 생강과 Zingiberaceae\n같은 과(중간 범위): 사인, 소두구, 백두구, 초과, 초두구, 익지"

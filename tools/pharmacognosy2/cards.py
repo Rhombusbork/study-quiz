@@ -493,12 +493,70 @@ t("익지", "Alpiniae Oxyphyllae Fructus", "과실", [("익지", "Alpinia oxyphy
   "방향성 고미건위약(소화불량, 식욕부진), 정장약 — 사인(축사)과 같이 씀", "정유를 TLC 후 UV 254 nm에서 녹색 형광 반점",
   "yakuchinone은 curcumin과 구조가 비슷한 diarylheptanoid")
 
+# 과실류 3 (교재 444–471쪽; 지실·진피·치자·회향·홉·팔각회향은 요약집에 있어 뺌)
+SL = "과실 3"
+t("자실", "Catalpae Fructus", "과실", [("개오동나무", "Catalpa ovata")], "열매", ("능소화과", "Bignoniaceae"), "iridoid(배당체)",
+  {"iridoid glycoside": ["catalposide", "catalpol", "catalpin"], "prenylnaphthoquinone": ["catalpalactone", "catalponol", "deoxylapachol"], "flavonoid": ["5,6-dihydroxy-7,4'-dimethoxyflavone-6-glucoside"]},
+  [("이뇨작용 — Na⁺ 배설 증가", "catalposide"), ("heme oxygenase-1 발현 촉진으로 과산화수소에 의한 신경세포 독성 억제", "catalposide"),
+   ("LPS가 유도한 TNF-α·IL-1β·IL-6 생산 억제(항염증)", "catalposide")],
+  "이뇨약 — 신장염·각기 등의 부종(주로 민간약)", "물 추출 → n-BuOH 추출물 TLC, UV에서 Rf 0.7·0.6 부근 붉은 반점",
+  "가늘고 긴 원기둥 모양(길이 30~40 cm), 씨 양끝에 광택 나는 회색 털. 일본은 당개오동 열매도 쓴다")
+t("지구자", "Hoveniae Semen seu Fructus", "과실", [("헛개나무", "Hovenia dulcis")], "열매자루가 달린 열매 또는 씨", ("갈매나무과", "Rhamnaceae"), "flavonoid·triterpenoid saponin",
+  {"triterpenoid saponin": ["hovenoside I", "hovenidulcioside A₁", "hovenidulcioside B₁", "hoduloside"], "flavonoid": ["(+)-ampelopsin(dihydromyricetin)", "hovenitin I~III", "laricetrin", "dihydrokaempferol"], "alkaloid": ["perlolyrine"]},
+  [("CCl₄·galactosamine/LPS 간독성으로부터 간세포 보호", "hovenitin"), ("알코올에 의한 근육 이완 억제", "(+)-ampelopsin"),
+   ("histamine 유리 억제(항히스타민)", "hovenidulcioside"), ("현저한 이뇨작용(부작용 적음)", "")],
+  "이뇨·해독약 — 오심, 소변불리, 소아경풍·소아황달, 수족경련, 주독(술독)을 푸는 데", "",
+  "열매자루는 육질로 비대하고 꼬여 있으며 맛이 달다. 대개 다른 약과 배합하지 않고 쓴다(처방: 지구죽)")
+t("청피", "Citri Unshiu Pericarpium Immaturus", "과실", [("귤나무", "Citrus unshiu"), ("귤나무", "Citrus reticulata")], "덜 익은 열매껍질", ("운향과", "Rutaceae"), "flavanone·정유",
+  {"flavanone": ["hesperidin", "naringin"], "정유": ["(+)-limonene"], "기타": ["citrusin I", "aspartic acid"]},
+  [("시판 추출액 주사 시 혈압 상승, 연속 투여하면 내성이 빨리 생김", ""), ("CYP1A에 강한 억제 활성", "")],
+  "흉협위동통(가슴·옆구리·위 통증), 식체, 유방동통, 어혈증", "",
+  "진피와 같은 귤나무에서 얻되 덜 익은 것. 청홍색이 돌고 단단하며 향이 짙은 것이 좋다. 정유 0.2 mL 이상(50 g)")
+t("귤핵", "Citri Unshiu Semen", "과실", [("귤나무", "Citrus unshiu"), ("귤나무", "Citrus reticulata")], "잘 익은 씨", ("운향과", "Rutaceae"), "limonoid(고미 성분)·지방유",
+  {"limonoid(고미 성분)": ["limonin"], "기타": ["지방유", "단백질"]},
+  [], "음낭수종, 창독(종기) — 소금물에 섞어 누렇게 볶아(염초) 환제로 공복에 복용", "",
+  "과육·과피를 없앤 씨를 말려 약한 불로 볶아 쓴다. 맛이 쓰고, 떡잎은 황록색으로 기름기가 있다")
+t("등피", "Aurantii Pericarpium", "과실", [("광귤나무", "Citrus aurantium subsp. amara")], "잘 익은 열매껍질", ("운향과", "Rutaceae"), "flavanone(배당체)·정유",
+  {"flavanone": ["hesperidin", "neohesperidin", "naringin", "poncirin"], "정유": ["(+)-limonene"], "limonoid": ["limonin"], "alkaloid": ["synephrine"]},
+  [("70% EtOH 추출물이 침 분비 항진 — 건위 효과는 입안 미각 자극에서 온 위액 분비로 봄", ""),
+   ("limonin·obacunone이 나방 유충에 섭식저해(antifeedant) 작용", "limonin")],
+  "방향성 고미건위약, 구풍제 — 고미틴크·등피틴크·등피시럽", "TLC 후 2,6-dibromoquinone chlorimide 시액을 뿌리고 ammonia 기체 → naringin 반점 확인",
+  "맛이 쓰고 점액성이며 약간 자극성. 같은 광귤나무의 덜 익은 열매는 지각(KHP)")
+t("지각", "Aurantii Fructus Immaturus", "과실", [("광귤나무", "Citrus aurantium"), ("하귤", "Citrus natsudaidai")], "덜 익은 열매", ("운향과", "Rutaceae"), "flavanone·정유",
+  {"flavanone": ["hesperidin", "naringin", "neohesperidin"], "정유": ["limonene"], "alkaloid": ["synephrine"]},
+  [], "", "",
+  "구형 또는 반구형(지름 3~5 cm), 겉에 과립 모양 돌기. 탱자나무(Poncirus)의 덜 익은 열매를 쓰는 지실과 기원이 다르다", src="T+G")
+t("백질려", "Tribuli Fructus", "과실", [("남가새", "Tribulus terrestris")], "열매", ("남가새과", "Zygophyllaceae"), "steroidal saponin",
+  {"steroidal saponin": ["terrestrinin A~B", "tribulosaponin A~B", "protodioscin"], "flavonoid": ["tribuloside", "kaempferol-3-rutinoside"], "lignanamide": ["tribulusamide A~B", "terrestribisamide"], "alkaloid": ["harman", "harmine", "tribulusterine"]},
+  [("ACE 활성을 줄여 혈압강하", ""), ("Na⁺·K⁺·Cl⁻ 배설을 늘리는 이뇨작용(복수·수종, 요로결석)", ""),
+   ("androgen 증가 → NO 방출로 음경해면체 압력 증가(성기능 강화)", "protodioscin"),
+   ("D-galactosamine/TNF-α 간세포 독성 억제", "tribulusamide A"), ("멜라닌 생성세포 증식 촉진(백반증 개선)", "")],
+  "이뇨·소염·정혈약 — 두통, 안과질환, 월경부조, 임파선종", "빙초산 가온 여액에 H₂SO₄를 천천히 → 경계면 적갈색, 위층 청자색",
+  "5개 분과가 별 모양으로 모이고 가시가 있다. steroidal saponin을 양이 먹으면 geeldikkop 병, 질산칼륨이 있어 methemoglobin 질식 가능")
+t("창이자", "Xanthii Fructus", "과실", [("도꼬마리", "Xanthium strumarium")], "잘 익은 열매", ("국화과", "Compositae"), "sesquiterpenoid(xanthanolide)",
+  {"sesquiterpenoid(xanthanolide)": ["xanthatin", "xanthanol", "xanthumin", "tomentosin"], "alkaloid": ["xanthiazone"], "phenolic": ["1,3,5-tri-O-caffeoylquinic acid"], "독성 성분": ["carboxyatractyloside"]},
+  [("methicillin 내성 황색포도상구균(MRSA)에 항균", "xanthatin"), ("iNOS·COX-2 발현 억제로 항염증", "xanthatin"),
+   ("비만세포 의존성 알레르기 반응 억제", ""), ("insulin과 무관하게 포도당 소비를 늘려 혈당강하", "")],
+  "해열·발한·진경약 — 두통, 비염·축농증, 류마티즘, 사지경련", "물로 온침한 여액에 FeCl₃ 1방울 → 회록색",
+  "전체에 가시, 2방에 수과가 1개씩. 독성이 있어 간독성이 강하다(carboxyatractyloside, LD₅₀ 13.5 mg/kg)")
+t("천련자", "Meliae Fructus", "과실", [("천련", "Melia toosendan"), ("멀구슬나무", "Melia azedarach")], "열매", ("멀구슬나무과", "Meliaceae"), "limonoid",
+  {"limonoid": ["toosendanin", "meliatoxin A₁", "trichilin A", "amoorastatin", "28-deacetylsendanin"], "alkaloid": ["azaridine"]},
+  [("진드기·모기 유충 살충, 곤충 섭식방해", "toosendanin"), ("HSV-1(단순포진 바이러스) 억제", "28-deacetylsendanin"),
+   ("acetylcholinesterase·tyrosinase 억제(Melia azedarach 열매·잎)", "")],
+  "살충·진통약 — 장내 기생충 제거, 머리 건선피부염, 복통, 고환염", "EtOH 초음파 추출 TLC, UV 365 nm에서 Rf 0.3 부근 파란 형광 반점",
+  "씨는 살충력이, 과육은 진통작용이 강하다. 천련 열매는 지름 20~30 mm, 멀구슬나무 열매는 10~15 mm로 작다")
+t("시라자", "Anethi Fructus", "과실", [("시라", "Anethum graveolens")], "열매", ("산형과", "Umbelliferae"), "정유(carvone)",
+  {"정유": ["carvone", "limonene"]},
+  [], "방향성 건위약, 구풍제", "",
+  "영어 이름 dill. 정유 주성분이 carvone이다(회향은 anethole)")
+
 # 기말·교재 추가: 약리·용도가 서로 겹쳐 오답으로 쓰면 복수 정답이 될 수 있는 묶음(⑥⑦에서 서로 오답으로 안 씀)
 OVERLAP = [{"동록유", "박하유", "장뇌", "테레빈유", "유칼리유"}, {"유칼리유", "장뇌", "정향유"}, {"계피유", "오렌지유", "동록유", "박하유"},
            {"천연규산알루미늄", "카올린"}, {"오배자", "명반"}, {"주사", "영사"}, {"우황", "웅담"}, {"동충하초", "영지", "복령"},
            {"밀전분", "옥수수전분"},
            {"사인", "소두구", "백두구", "초과", "초두구", "익지"},
-           {"구기자", "여정실", "용안육"}, {"사군자", "오매"}, {"우방자", "연교"}, {"용안육", "여지핵"}]  # 중간 교재 추가: 생강과 방향성 건위약끼리
+           {"구기자", "여정실", "용안육"}, {"사군자", "오매"}, {"우방자", "연교"}, {"용안육", "여지핵"},
+           {"지실", "진피", "청피", "등피", "지각", "귤핵"}, {"등피", "시라자", "회향", "지실"}, {"지구자", "여정실"}]  # 중간 교재 추가: 생강과 방향성 건위약끼리
 
 GROUPS = ["과실", "전초", "엽", "피", "화", "목", "수지", "은화", "동물", "유지", "정유", "탄수", "광물"]
 GNAME = {"과실": "과실류", "전초": "전초류", "엽": "엽류", "피": "피류", "화": "화류", "목": "목류",
