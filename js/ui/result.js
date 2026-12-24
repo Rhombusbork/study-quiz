@@ -3,7 +3,9 @@
 import { getQuestionStats } from "../storage.js";
 
 // data: { deck, results, playedTotal }
-// callbacks: { onHome }
+// data.nextLabel(선택): 다음 버튼 글자를 바꿀 때(최근 오답의 "다음 오답 20문제").
+// callbacks: { onHome, onNext|null, onRetry|null, onRetryWrong|null }
+// 단축키: N = 다음 덱, R = 이 덱 다시, W = 틀린 것만 다시, H/Esc = 홈 (한글 자판이어도 e.code로 동작)
 export function renderResult(container, data, callbacks) {
   const { deck, results } = data;
   container.innerHTML = "";
@@ -50,8 +52,40 @@ export function renderResult(container, data, callbacks) {
     container.appendChild(list);
   }
 
-  const homeBtn = document.createElement("button");
-  homeBtn.textContent = "홈으로";
-  homeBtn.addEventListener("click", callbacks.onHome);
-  container.appendChild(homeBtn);
+  const actions = document.createElement("div");
+  actions.className = "result-actions";
+  const buttons = [];
+  const addBtn = (label, code, onClick, primary) => {
+    if (!onClick) return;
+    const b = document.createElement("button");
+    b.type = "button";
+    if (primary) b.className = "next-btn";
+    b.textContent = label;
+    b.addEventListener("click", () => {
+      document.removeEventListener("keydown", onKeydown);
+      onClick();
+    });
+    actions.appendChild(b);
+    buttons.push({ codes: code, b });
+  };
+  addBtn(data.nextLabel ?? `다음 챕터 ▶ ${data.nextTitle ?? ""} (Enter / N)`, ["KeyN", "Enter", "NumpadEnter"], callbacks.onNext, true);
+  // 이번에 틀린 문제만 바로 다시 풀기 (2026-12-19). 여기서 푼 답도 원래 문제 기록으로 쌓인다.
+  const wrongCount = results.filter((r) => !r.correct).length;
+  addBtn(`✘ 틀린 것만 다시 ${wrongCount}문제 (W)`, ["KeyW"], wrongCount > 0 ? callbacks.onRetryWrong : null);
+  addBtn("↻ 이 덱 다시 (R)", ["KeyR"], callbacks.onRetry);
+  addBtn("홈으로 (H / Esc)", ["KeyH", "Escape"], callbacks.onHome);
+  container.appendChild(actions);
+
+  // 마지막 문제를 Enter로 넘긴 그 키가 바로 다음 챕터로 새지 않게 잠깐 막는다 (2026-12-13)
+  const shownAt = Date.now();
+  function onKeydown(e) {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key === "Enter" && (e.repeat || Date.now() - shownAt < 500)) return;
+    const hit = buttons.find((x) => x.codes.includes(e.code));
+    if (hit) {
+      e.preventDefault();
+      hit.b.click();
+    }
+  }
+  document.addEventListener("keydown", onKeydown);
 }

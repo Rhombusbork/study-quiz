@@ -18,7 +18,7 @@ export function getRenderer(type) {
   return fn;
 }
 
-// 문제 유형을 판단한다 (CLAUDE.md "유형 판단 규칙").
+// 문제 유형을 판단한다 (docs/앱_구조.md "유형 판단 규칙").
 // type 필드가 있으면 그 값을 쓰고, 없으면 choices 유무로 판단한다.
 // → 나중에 새 유형이 생겨도 type 필드가 없는 기존 덱 파일은 그대로 동작한다.
 export function detectType(question) {
