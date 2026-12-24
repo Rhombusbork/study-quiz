@@ -8,24 +8,24 @@
    "id": 1,
    "question": "다음 작용이 있는 생약은?\n— 진통·항염증 작용",
    "choices": [
+    "초과",
     "오매",
     "산사",
-    "지각",
-    "복분자",
-    "오미자"
+    "등피",
+    "복분자"
    ],
    "answer": "복분자",
-   "explanation": "복분자: 진통·항염증 작용 (nigaichigoside F·23-hydroxytormentic acid)\n\n보기 풀이\n✔ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan\n✗ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유"
+   "explanation": "복분자: 진통·항염증 작용 (nigaichigoside F·23-hydroxytormentic acid)\n\n보기 풀이\n✔ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 등피(Aurantii Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone(배당체)·정유\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)"
   },
   {
    "id": 2,
    "question": "복분자에서 다음 작용을 내는 성분은?\n— 진통·항염증 작용",
    "choices": [
-    "multiflorin A",
     "nigaichigoside F·23-hydroxytormentic acid",
-    "mumefural",
     "crataegolic acid",
-    "flavonoid"
+    "mumefural",
+    "flavonoid",
+    "protodioscin"
    ],
    "answer": "nigaichigoside F·23-hydroxytormentic acid",
    "explanation": "복분자 — 진통·항염증 작용: nigaichigoside F·23-hydroxytormentic acid"
@@ -34,63 +34,63 @@
    "id": 3,
    "question": "다음 작용이 있는 생약은?\n— 정자형성 향상(CREM 발현 증가)",
    "choices": [
+    "오매",
+    "부소맥",
     "복분자",
     "산사",
-    "지구자",
-    "청피",
-    "오매"
+    "영실"
    ],
    "answer": "복분자",
-   "explanation": "복분자: 정자형성 향상(CREM 발현 증가)\n\n보기 풀이\n✔ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유\n✗ 지구자(Hoveniae Semen seu Fructus) = 갈매나무과 Rhamnaceae, 열매자루가 달린 열매 또는 씨, 주성분 flavonoid·triterpenoid saponin"
+   "explanation": "복분자: 정자형성 향상(CREM 발현 증가)\n\n보기 풀이\n✔ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 부소맥(Tritici Immaturi Fructus) = 벼과 Gramineae, 불완전 성숙한 열매(물에 뜨는 것), 주성분 flavonoid(flavone 배당체)"
   },
   {
    "id": 4,
    "question": "다음 작용이 있는 생약은?\n— 조골세포 기능 증가, 파골세포 억제",
    "choices": [
+    "회향",
     "복분자",
-    "오수유",
-    "영실",
-    "구기자",
-    "산사"
+    "오매",
+    "산사",
+    "진피"
    ],
    "answer": "복분자",
-   "explanation": "복분자: 조골세포 기능 증가, 파골세포 억제\n\n보기 풀이\n✔ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid"
+   "explanation": "복분자: 조골세포 기능 증가, 파골세포 억제\n\n보기 풀이\n✔ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid"
   },
   {
    "id": 5,
    "question": "다음 작용이 있는 생약은?\n— 지한작용(땀을 멎게 함)·진정작용·항이뇨작용",
    "choices": [
     "부소맥",
-    "창이자",
-    "진피",
-    "등피",
-    "마리아엉겅퀴"
+    "산초",
+    "후추",
+    "오매",
+    "초두구"
    ],
    "answer": "부소맥",
-   "explanation": "부소맥: 지한작용(땀을 멎게 함)·진정작용·항이뇨작용\n\n보기 풀이\n✔ 부소맥(Tritici Immaturi Fructus) = 벼과 Gramineae, 불완전 성숙한 열매(물에 뜨는 것), 주성분 flavonoid(flavone 배당체)\n✗ 등피(Aurantii Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone(배당체)·정유\n✗ 창이자(Xanthii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 sesquiterpenoid(xanthanolide)\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 마리아엉겅퀴(Silybi Mariani Fructus) = 국화과 Compositae, 열매, 주성분 flavonolignan"
+   "explanation": "부소맥: 지한작용(땀을 멎게 함)·진정작용·항이뇨작용\n\n보기 풀이\n✔ 부소맥(Tritici Immaturi Fructus) = 벼과 Gramineae, 불완전 성숙한 열매(물에 뜨는 것), 주성분 flavonoid(flavone 배당체)\n✗ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산"
   },
   {
    "id": 6,
    "question": "다음 작용이 있는 생약은?\n— 회충 머리 부분을 마비시켜 살충(구충)작용",
    "choices": [
-    "자실",
-    "등피",
-    "소두구",
+    "백두구",
+    "산수유",
+    "영실",
     "사군자",
-    "우방자"
+    "오미자"
    ],
    "answer": "사군자",
-   "explanation": "사군자: 회충 머리 부분을 마비시켜 살충(구충)작용 (quisqualic acid 칼륨염)\n\n보기 풀이\n✔ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)\n✗ 등피(Aurantii Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone(배당체)·정유\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 우방자(Arctii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 lignan\n✗ 자실(Catalpae Fructus) = 능소화과 Bignoniaceae, 열매, 주성분 iridoid(배당체)"
+   "explanation": "사군자: 회충 머리 부분을 마비시켜 살충(구충)작용 (quisqualic acid 칼륨염)\n\n보기 풀이\n✔ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 산수유(Corni Fructus) = 층층나무과 Cornaceae, 잘 익은 열매에서 씨를 제거한 것(과육), 주성분 iridoid\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)"
   },
   {
    "id": 7,
    "question": "사군자에서 다음 작용을 내는 성분은?\n— 회충 머리 부분을 마비시켜 살충(구충)작용",
    "choices": [
-    "betaine",
-    "betaine·zeaxanthin dipalmitate",
-    "katsumadain A",
-    "정유",
-    "quisqualic acid 칼륨염"
+    "quisqualic acid 칼륨염",
+    "정유·flavonoid",
+    "oleamide",
+    "hesperidin",
+    "oleanolic acid·ursolic acid"
    ],
    "answer": "quisqualic acid 칼륨염",
    "explanation": "사군자 — 회충 머리 부분을 마비시켜 살충(구충)작용: quisqualic acid 칼륨염"
@@ -99,50 +99,50 @@
    "id": 8,
    "question": "다음 작용이 있는 생약은?\n— 닭 원충(Eimeria tenella) 성장 억제",
    "choices": [
-    "백두구",
+    "소두구",
+    "오미자",
+    "회향",
     "사군자",
-    "용안육",
-    "초과",
-    "홉"
+    "귤핵"
    ],
    "answer": "사군자",
-   "explanation": "사군자: 닭 원충(Eimeria tenella) 성장 억제\n\n보기 풀이\n✔ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)"
+   "explanation": "사군자: 닭 원충(Eimeria tenella) 성장 억제\n\n보기 풀이\n✔ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 귤핵(Citri Unshiu Semen) = 운향과 Rutaceae, 잘 익은 씨, 주성분 limonoid(고미 성분)·지방유"
   },
   {
    "id": 9,
    "question": "다음 작용이 있는 생약은?\n— 질 Trichomonas에 의한 음부가려움증에 효과(항원충)",
    "choices": [
-    "사군자",
-    "회향",
+    "진피",
+    "영실",
     "시라자",
-    "사상자",
-    "여지핵"
+    "소두구",
+    "사상자"
    ],
    "answer": "사상자",
-   "explanation": "사상자: 질 Trichomonas에 의한 음부가려움증에 효과(항원충)\n\n보기 풀이\n✔ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 여지핵(Litchi Semen) = 무환자나무과 Sapindaceae, 씨, 주성분 아미노산(비단백 아미노산)\n✗ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)"
+   "explanation": "사상자: 질 Trichomonas에 의한 음부가려움증에 효과(항원충)\n\n보기 풀이\n✔ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)"
   },
   {
    "id": 10,
    "question": "다음 작용이 있는 생약은?\n— 음경해면체 혈관 확장",
    "choices": [
     "사상자",
-    "회향",
-    "지실",
-    "창이자",
-    "시라자"
+    "귤핵",
+    "시라자",
+    "치자",
+    "회향"
    ],
    "answer": "사상자",
-   "explanation": "사상자: 음경해면체 혈관 확장 (osthol·imperatorin·xanthotoxin)\n\n보기 풀이\n✔ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 창이자(Xanthii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 sesquiterpenoid(xanthanolide)\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone"
+   "explanation": "사상자: 음경해면체 혈관 확장 (osthol·imperatorin·xanthotoxin)\n\n보기 풀이\n✔ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 귤핵(Citri Unshiu Semen) = 운향과 Rutaceae, 잘 익은 씨, 주성분 limonoid(고미 성분)·지방유\n✗ 치자(Gardeniae Fructus) = 꼭두서니과 Rubiaceae, 잘 익은 열매(그대로 또는 데치거나 찐 것), 주성분 iridoid"
   },
   {
    "id": 11,
    "question": "사상자에서 다음 작용을 내는 성분은?\n— 음경해면체 혈관 확장",
    "choices": [
+    "(+)-fenchone",
     "dianethole·photoanethole",
-    "sanshool",
     "osthol·imperatorin·xanthotoxin",
-    "oleamide",
-    "(+)-fenchone"
+    "xanthatin",
+    "silymarin"
    ],
    "answer": "osthol·imperatorin·xanthotoxin",
    "explanation": "사상자 — 음경해면체 혈관 확장: osthol·imperatorin·xanthotoxin"
@@ -152,36 +152,36 @@
    "question": "다음 작용이 있는 생약은?\n— 거세 동물에서 성호르몬 유사작용(난소·자궁 무게 증가)",
    "choices": [
     "시라자",
-    "소두구",
+    "사군자",
+    "치자",
     "사상자",
-    "백두구",
-    "팔각회향"
+    "부소맥"
    ],
    "answer": "사상자",
-   "explanation": "사상자: 거세 동물에서 성호르몬 유사작용(난소·자궁 무게 증가)\n\n보기 풀이\n✔ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)"
+   "explanation": "사상자: 거세 동물에서 성호르몬 유사작용(난소·자궁 무게 증가)\n\n보기 풀이\n✔ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)\n✗ 치자(Gardeniae Fructus) = 꼭두서니과 Rubiaceae, 잘 익은 열매(그대로 또는 데치거나 찐 것), 주성분 iridoid\n✗ 부소맥(Tritici Immaturi Fructus) = 벼과 Gramineae, 불완전 성숙한 열매(물에 뜨는 것), 주성분 flavonoid(flavone 배당체)"
   },
   {
    "id": 13,
    "question": "다음 작용이 있는 생약은?\n— 암세포 혈관신생·침윤 억제",
    "choices": [
-    "산사",
+    "사상자",
+    "후추",
     "시라자",
-    "청피",
     "회향",
-    "사상자"
+    "산수유"
    ],
    "answer": "사상자",
-   "explanation": "사상자: 암세포 혈관신생·침윤 억제 (torilin)\n\n보기 풀이\n✔ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유"
+   "explanation": "사상자: 암세포 혈관신생·침윤 억제 (torilin)\n\n보기 풀이\n✔ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide\n✗ 산수유(Corni Fructus) = 층층나무과 Cornaceae, 잘 익은 열매에서 씨를 제거한 것(과육), 주성분 iridoid"
   },
   {
    "id": 14,
    "question": "사상자에서 다음 작용을 내는 성분은?\n— 암세포 혈관신생·침윤 억제",
    "choices": [
-    "nootkatone",
-    "torilin",
-    "oleanolic acid·ursolic acid",
     "(+)-fenchone",
-    "dianethole·photoanethole"
+    "mumefural",
+    "dianethole·photoanethole",
+    "torilin",
+    "nigaichigoside F·23-hydroxytormentic acid"
    ],
    "answer": "torilin",
    "explanation": "사상자 — 암세포 혈관신생·침윤 억제: torilin"
@@ -190,24 +190,24 @@
    "id": 15,
    "question": "다음 작용이 있는 생약은?\n— testosterone 5α-reductase 억제",
    "choices": [
+    "회향",
     "지각",
-    "시라자",
-    "고추",
+    "오수유",
     "사상자",
-    "회향"
+    "시라자"
    ],
    "answer": "사상자",
-   "explanation": "사상자: testosterone 5α-reductase 억제 (torilin)\n\n보기 풀이\n✔ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유"
+   "explanation": "사상자: testosterone 5α-reductase 억제 (torilin)\n\n보기 풀이\n✔ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유"
   },
   {
    "id": 16,
    "question": "사상자에서 다음 작용을 내는 성분은?\n— testosterone 5α-reductase 억제",
    "choices": [
-    "dianethole·photoanethole",
-    "(+)-fenchone",
-    "toosendanin",
-    "28-deacetylsendanin",
-    "torilin"
+    "torilin",
+    "nootkatone",
+    "crataegolic acid",
+    "yakuchinone A",
+    "yakuchinone B"
    ],
    "answer": "torilin",
    "explanation": "사상자 — testosterone 5α-reductase 억제: torilin"
@@ -216,53 +216,53 @@
    "id": 17,
    "question": "다음 작용이 있는 생약은?\n— 중추·말초성 진통작용(naloxone으로 안 막힘 → opioid 수용체 비경유)",
    "choices": [
-    "예지자",
-    "여정실",
-    "후추",
     "사인",
-    "지각"
+    "사상자",
+    "등피",
+    "구기자",
+    "부소맥"
    ],
    "answer": "사인",
-   "explanation": "사인: 중추·말초성 진통작용(naloxone으로 안 막힘 → opioid 수용체 비경유)\n\n보기 풀이\n✔ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide\n✗ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유\n✗ 예지자(Akebiae Fructus) = 으름덩굴과 Lardizabalaceae, 잘 익은 열매, 주성분 triterpenoid saponin\n✗ 여정실(Ligustri Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 iridoid(secoiridoid 배당체)"
+   "explanation": "사인: 중추·말초성 진통작용(naloxone으로 안 막힘 → opioid 수용체 비경유)\n\n보기 풀이\n✔ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 등피(Aurantii Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone(배당체)·정유\n✗ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 부소맥(Tritici Immaturi Fructus) = 벼과 Gramineae, 불완전 성숙한 열매(물에 뜨는 것), 주성분 flavonoid(flavone 배당체)"
   },
   {
    "id": 18,
    "question": "다음 작용이 있는 생약은?\n— 적출 회장 이완, 항히스타민 작용",
    "choices": [
-    "홉",
-    "팔각회향",
-    "용안육",
-    "후추",
+    "여정실",
+    "여지핵",
+    "귤핵",
+    "천련자",
     "사인"
    ],
    "answer": "사인",
-   "explanation": "사인: 적출 회장 이완, 항히스타민 작용\n\n보기 풀이\n✔ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide"
+   "explanation": "사인: 적출 회장 이완, 항히스타민 작용\n\n보기 풀이\n✔ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 귤핵(Citri Unshiu Semen) = 운향과 Rutaceae, 잘 익은 씨, 주성분 limonoid(고미 성분)·지방유\n✗ 여정실(Ligustri Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 iridoid(secoiridoid 배당체)\n✗ 여지핵(Litchi Semen) = 무환자나무과 Sapindaceae, 씨, 주성분 아미노산(비단백 아미노산)\n✗ 천련자(Meliae Fructus) = 멀구슬나무과 Meliaceae, 열매, 주성분 limonoid"
   },
   {
    "id": 19,
    "question": "다음 작용이 있는 생약은?\n— histidine decarboxylase 억제 → histamine 생성 저해",
    "choices": [
-    "사군자",
-    "대추",
-    "천련자",
-    "여지핵",
-    "소두구"
+    "홉",
+    "소두구",
+    "연교",
+    "창이자",
+    "여지핵"
    ],
    "answer": "소두구",
-   "explanation": "소두구: histidine decarboxylase 억제 → histamine 생성 저해\n\n보기 풀이\n✔ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 여지핵(Litchi Semen) = 무환자나무과 Sapindaceae, 씨, 주성분 아미노산(비단백 아미노산)\n✗ 천련자(Meliae Fructus) = 멀구슬나무과 Meliaceae, 열매, 주성분 limonoid\n✗ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)"
+   "explanation": "소두구: histidine decarboxylase 억제 → histamine 생성 저해\n\n보기 풀이\n✔ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)\n✗ 여지핵(Litchi Semen) = 무환자나무과 Sapindaceae, 씨, 주성분 아미노산(비단백 아미노산)\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 창이자(Xanthii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 sesquiterpenoid(xanthanolide)"
   },
   {
    "id": 20,
    "question": "다음 작용이 있는 생약은?\n— 위액 분비·장 연동운동 촉진(건위)",
    "choices": [
-    "용안육",
+    "대추",
+    "지구자",
     "백두구",
-    "창이자",
-    "복분자",
-    "청피"
+    "여정실",
+    "천련자"
    ],
    "answer": "백두구",
-   "explanation": "백두구: 위액 분비·장 연동운동 촉진(건위)\n\n보기 풀이\n✔ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유\n✗ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)\n✗ 창이자(Xanthii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 sesquiterpenoid(xanthanolide)\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)"
+   "explanation": "백두구: 위액 분비·장 연동운동 촉진(건위)\n\n보기 풀이\n✔ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 여정실(Ligustri Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 iridoid(secoiridoid 배당체)\n✗ 천련자(Meliae Fructus) = 멀구슬나무과 Meliaceae, 열매, 주성분 limonoid\n✗ 지구자(Hoveniae Semen seu Fructus) = 갈매나무과 Rhamnaceae, 열매자루가 달린 열매 또는 씨, 주성분 flavonoid·triterpenoid saponin\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid"
   }
  ]
 }

@@ -8,261 +8,261 @@
    "id": 1,
    "question": "Catalpae Fructus 의 생약명은?",
    "choices": [
+    "지실",
+    "구기자",
+    "지각",
     "자실",
-    "익지",
-    "백두구",
-    "산초",
-    "홉"
+    "귤핵"
    ],
    "answer": "자실",
-   "explanation": "Catalpae Fructus = 자실\n\n보기 풀이\n✔ 자실(Catalpae Fructus) = 능소화과 Bignoniaceae, 열매, 주성분 iridoid(배당체)\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)\n✗ 익지(Alpiniae Oxyphyllae Fructus) = 생강과 Zingiberaceae, 열매, 주성분 정유(sesquiterpenoid)·diarylheptanoid"
+   "explanation": "Catalpae Fructus = 자실\n\n보기 풀이\n✔ 자실(Catalpae Fructus) = 능소화과 Bignoniaceae, 열매, 주성분 iridoid(배당체)\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 귤핵(Citri Unshiu Semen) = 운향과 Rutaceae, 잘 익은 씨, 주성분 limonoid(고미 성분)·지방유\n✗ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유\n✗ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)"
   },
   {
    "id": 2,
    "question": "자실의 라틴 생약명은?",
    "choices": [
-    "Catalpae Fructus",
-    "Humuli Strobilus",
-    "Alpiniae Oxyphyllae Fructus",
-    "Amomi Fructus Rotundus",
-    "Zanthoxyli Pericarpium"
+    "Ponciri Fructus Immaturus",
+    "Citri Unshiu Semen",
+    "Aurantii Fructus Immaturus",
+    "Lycii Fructus",
+    "Catalpae Fructus"
    ],
    "answer": "Catalpae Fructus",
-   "explanation": "Catalpae Fructus = 자실\nZanthoxyli Pericarpium = 산초\nAmomi Fructus Rotundus = 백두구\nHumuli Strobilus = 홉\nAlpiniae Oxyphyllae Fructus = 익지"
+   "explanation": "Catalpae Fructus = 자실\nPonciri Fructus Immaturus = 지실\nCitri Unshiu Semen = 귤핵\nAurantii Fructus Immaturus = 지각\nLycii Fructus = 구기자"
   },
   {
    "id": 3,
    "question": "Hoveniae Semen seu Fructus 의 생약명은?",
    "choices": [
     "지구자",
+    "연교",
+    "홉",
     "용안육",
-    "예지자",
-    "초두구",
-    "사상자"
+    "회향"
    ],
    "answer": "지구자",
-   "explanation": "Hoveniae Semen seu Fructus = 지구자\n\n보기 풀이\n✔ 지구자(Hoveniae Semen seu Fructus) = 갈매나무과 Rhamnaceae, 열매자루가 달린 열매 또는 씨, 주성분 flavonoid·triterpenoid saponin\n✗ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 예지자(Akebiae Fructus) = 으름덩굴과 Lardizabalaceae, 잘 익은 열매, 주성분 triterpenoid saponin\n✗ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)"
+   "explanation": "Hoveniae Semen seu Fructus = 지구자\n\n보기 풀이\n✔ 지구자(Hoveniae Semen seu Fructus) = 갈매나무과 Rhamnaceae, 열매자루가 달린 열매 또는 씨, 주성분 flavonoid·triterpenoid saponin\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)\n✗ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan"
   },
   {
    "id": 4,
    "question": "지구자의 라틴 생약명은?",
    "choices": [
-    "Akebiae Fructus",
-    "Hoveniae Semen seu Fructus",
     "Longan Arillus",
-    "Alpiniae Katsumadai Semen",
-    "Cnidii Fructus"
+    "Humuli Strobilus",
+    "Foeniculi Fructus",
+    "Forsythiae Fructus",
+    "Hoveniae Semen seu Fructus"
    ],
    "answer": "Hoveniae Semen seu Fructus",
-   "explanation": "Hoveniae Semen seu Fructus = 지구자\nAlpiniae Katsumadai Semen = 초두구\nCnidii Fructus = 사상자\nAkebiae Fructus = 예지자\nLongan Arillus = 용안육"
+   "explanation": "Hoveniae Semen seu Fructus = 지구자\nFoeniculi Fructus = 회향\nHumuli Strobilus = 홉\nLongan Arillus = 용안육\nForsythiae Fructus = 연교"
   },
   {
    "id": 5,
    "question": "Citri Unshiu Pericarpium Immaturus 의 생약명은?",
    "choices": [
-    "귤핵",
+    "오수유",
     "청피",
+    "진피",
     "지각",
-    "지실",
-    "산초"
+    "등피"
    ],
    "answer": "청피",
-   "explanation": "Citri Unshiu Pericarpium Immaturus = 청피\n\n보기 풀이\n✔ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유\n✗ 귤핵(Citri Unshiu Semen) = 운향과 Rutaceae, 잘 익은 씨, 주성분 limonoid(고미 성분)·지방유"
+   "explanation": "Citri Unshiu Pericarpium Immaturus = 청피\n\n보기 풀이\n✔ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유\n✗ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 등피(Aurantii Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone(배당체)·정유"
   },
   {
    "id": 6,
    "question": "청피의 라틴 생약명은?",
    "choices": [
-    "Zanthoxyli Pericarpium",
-    "Citri Unshiu Pericarpium Immaturus",
-    "Citri Unshiu Semen",
+    "Citri Unshiu Pericarpium",
+    "Aurantii Pericarpium",
     "Aurantii Fructus Immaturus",
-    "Ponciri Fructus Immaturus"
+    "Evodiae Fructus",
+    "Citri Unshiu Pericarpium Immaturus"
    ],
    "answer": "Citri Unshiu Pericarpium Immaturus",
-   "explanation": "Citri Unshiu Pericarpium Immaturus = 청피\nZanthoxyli Pericarpium = 산초\nPonciri Fructus Immaturus = 지실\nAurantii Fructus Immaturus = 지각\nCitri Unshiu Semen = 귤핵"
+   "explanation": "Citri Unshiu Pericarpium Immaturus = 청피\nAurantii Fructus Immaturus = 지각\nCitri Unshiu Pericarpium = 진피\nEvodiae Fructus = 오수유\nAurantii Pericarpium = 등피"
   },
   {
    "id": 7,
    "question": "Citri Unshiu Semen 의 생약명은?",
    "choices": [
-    "지실",
-    "귤핵",
-    "오수유",
+    "산초",
     "지각",
-    "등피"
+    "등피",
+    "청피",
+    "귤핵"
    ],
    "answer": "귤핵",
-   "explanation": "Citri Unshiu Semen = 귤핵\n\n보기 풀이\n✔ 귤핵(Citri Unshiu Semen) = 운향과 Rutaceae, 잘 익은 씨, 주성분 limonoid(고미 성분)·지방유\n✗ 등피(Aurantii Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone(배당체)·정유\n✗ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone"
+   "explanation": "Citri Unshiu Semen = 귤핵\n\n보기 풀이\n✔ 귤핵(Citri Unshiu Semen) = 운향과 Rutaceae, 잘 익은 씨, 주성분 limonoid(고미 성분)·지방유\n✗ 등피(Aurantii Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone(배당체)·정유\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유\n✗ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide"
   },
   {
    "id": 8,
    "question": "귤핵의 라틴 생약명은?",
    "choices": [
+    "Citri Unshiu Pericarpium Immaturus",
     "Citri Unshiu Semen",
-    "Ponciri Fructus Immaturus",
-    "Aurantii Fructus Immaturus",
-    "Evodiae Fructus",
-    "Aurantii Pericarpium"
+    "Zanthoxyli Pericarpium",
+    "Aurantii Pericarpium",
+    "Aurantii Fructus Immaturus"
    ],
    "answer": "Citri Unshiu Semen",
-   "explanation": "Citri Unshiu Semen = 귤핵\nAurantii Pericarpium = 등피\nAurantii Fructus Immaturus = 지각\nEvodiae Fructus = 오수유\nPonciri Fructus Immaturus = 지실"
+   "explanation": "Citri Unshiu Semen = 귤핵\nAurantii Pericarpium = 등피\nCitri Unshiu Pericarpium Immaturus = 청피\nAurantii Fructus Immaturus = 지각\nZanthoxyli Pericarpium = 산초"
   },
   {
    "id": 9,
    "question": "Aurantii Pericarpium 의 생약명은?",
    "choices": [
-    "오수유",
     "진피",
-    "산초",
-    "지실",
-    "등피"
+    "등피",
+    "지각",
+    "청피",
+    "오수유"
    ],
    "answer": "등피",
-   "explanation": "Aurantii Pericarpium = 등피\n\n보기 풀이\n✔ 등피(Aurantii Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone(배당체)·정유\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide"
+   "explanation": "Aurantii Pericarpium = 등피\n\n보기 풀이\n✔ 등피(Aurantii Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone(배당체)·정유\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유"
   },
   {
    "id": 10,
    "question": "등피의 라틴 생약명은?",
    "choices": [
+    "Aurantii Pericarpium",
+    "Citri Unshiu Pericarpium Immaturus",
+    "Aurantii Fructus Immaturus",
     "Citri Unshiu Pericarpium",
-    "Evodiae Fructus",
-    "Ponciri Fructus Immaturus",
-    "Zanthoxyli Pericarpium",
-    "Aurantii Pericarpium"
+    "Evodiae Fructus"
    ],
    "answer": "Aurantii Pericarpium",
-   "explanation": "Aurantii Pericarpium = 등피\nEvodiae Fructus = 오수유\nPonciri Fructus Immaturus = 지실\nCitri Unshiu Pericarpium = 진피\nZanthoxyli Pericarpium = 산초"
+   "explanation": "Aurantii Pericarpium = 등피\nEvodiae Fructus = 오수유\nCitri Unshiu Pericarpium Immaturus = 청피\nCitri Unshiu Pericarpium = 진피\nAurantii Fructus Immaturus = 지각"
   },
   {
    "id": 11,
    "question": "Aurantii Fructus Immaturus 의 생약명은?",
    "choices": [
-    "청피",
-    "진피",
-    "오수유",
     "산초",
-    "지각"
+    "오수유",
+    "등피",
+    "지각",
+    "청피"
    ],
    "answer": "지각",
-   "explanation": "Aurantii Fructus Immaturus = 지각\n\n보기 풀이\n✔ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone"
+   "explanation": "Aurantii Fructus Immaturus = 지각\n\n보기 풀이\n✔ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 등피(Aurantii Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone(배당체)·정유"
   },
   {
    "id": 12,
    "question": "지각의 라틴 생약명은?",
    "choices": [
-    "Zanthoxyli Pericarpium",
+    "Aurantii Fructus Immaturus",
+    "Aurantii Pericarpium",
     "Citri Unshiu Pericarpium Immaturus",
-    "Citri Unshiu Pericarpium",
     "Evodiae Fructus",
-    "Aurantii Fructus Immaturus"
+    "Zanthoxyli Pericarpium"
    ],
    "answer": "Aurantii Fructus Immaturus",
-   "explanation": "Aurantii Fructus Immaturus = 지각\nCitri Unshiu Pericarpium Immaturus = 청피\nZanthoxyli Pericarpium = 산초\nEvodiae Fructus = 오수유\nCitri Unshiu Pericarpium = 진피"
+   "explanation": "Aurantii Fructus Immaturus = 지각\nCitri Unshiu Pericarpium Immaturus = 청피\nEvodiae Fructus = 오수유\nZanthoxyli Pericarpium = 산초\nAurantii Pericarpium = 등피"
   },
   {
    "id": 13,
    "question": "Tribuli Fructus 의 생약명은?",
    "choices": [
-    "팔각회향",
+    "초과",
+    "부소맥",
     "백질려",
-    "여지핵",
-    "용안육",
-    "지구자"
+    "영실",
+    "천련자"
    ],
    "answer": "백질려",
-   "explanation": "Tribuli Fructus = 백질려\n\n보기 풀이\n✔ 백질려(Tribuli Fructus) = 남가새과 Zygophyllaceae, 열매, 주성분 steroidal saponin\n✗ 지구자(Hoveniae Semen seu Fructus) = 갈매나무과 Rhamnaceae, 열매자루가 달린 열매 또는 씨, 주성분 flavonoid·triterpenoid saponin\n✗ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)\n✗ 여지핵(Litchi Semen) = 무환자나무과 Sapindaceae, 씨, 주성분 아미노산(비단백 아미노산)\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid"
+   "explanation": "Tribuli Fructus = 백질려\n\n보기 풀이\n✔ 백질려(Tribuli Fructus) = 남가새과 Zygophyllaceae, 열매, 주성분 steroidal saponin\n✗ 천련자(Meliae Fructus) = 멀구슬나무과 Meliaceae, 열매, 주성분 limonoid\n✗ 부소맥(Tritici Immaturi Fructus) = 벼과 Gramineae, 불완전 성숙한 열매(물에 뜨는 것), 주성분 flavonoid(flavone 배당체)\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)"
   },
   {
    "id": 14,
    "question": "백질려의 라틴 생약명은?",
    "choices": [
-    "Hoveniae Semen seu Fructus",
     "Tribuli Fructus",
-    "Illicii Veri Fructus",
-    "Litchi Semen",
-    "Longan Arillus"
+    "Rosae Multiflorae Fructus",
+    "Tritici Immaturi Fructus",
+    "Meliae Fructus",
+    "Amomi Tsao-ko Fructus"
    ],
    "answer": "Tribuli Fructus",
-   "explanation": "Tribuli Fructus = 백질려\nHoveniae Semen seu Fructus = 지구자\nLongan Arillus = 용안육\nLitchi Semen = 여지핵\nIllicii Veri Fructus = 팔각회향"
+   "explanation": "Tribuli Fructus = 백질려\nMeliae Fructus = 천련자\nTritici Immaturi Fructus = 부소맥\nAmomi Tsao-ko Fructus = 초과\nRosae Multiflorae Fructus = 영실"
   },
   {
    "id": 15,
    "question": "Xanthii Fructus 의 생약명은?",
    "choices": [
-    "후추",
-    "초과",
-    "마리아엉겅퀴",
-    "우방자",
-    "창이자"
+    "오매",
+    "창이자",
+    "오미자",
+    "오수유",
+    "우방자"
    ],
    "answer": "창이자",
-   "explanation": "Xanthii Fructus = 창이자\n\n보기 풀이\n✔ 창이자(Xanthii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 sesquiterpenoid(xanthanolide)\n✗ 우방자(Arctii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 lignan\n✗ 마리아엉겅퀴(Silybi Mariani Fructus) = 국화과 Compositae, 열매, 주성분 flavonolignan\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide"
+   "explanation": "Xanthii Fructus = 창이자\n\n보기 풀이\n✔ 창이자(Xanthii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 sesquiterpenoid(xanthanolide)\n✗ 우방자(Arctii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 lignan\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan"
   },
   {
    "id": 16,
    "question": "창이자의 라틴 생약명은?",
    "choices": [
-    "Piperis Nigri Fructus",
+    "Schisandrae Fructus",
+    "Arctii Fructus",
+    "Evodiae Fructus",
     "Xanthii Fructus",
-    "Amomi Tsao-ko Fructus",
-    "Silybi Mariani Fructus",
-    "Arctii Fructus"
+    "Mume Fructus"
    ],
    "answer": "Xanthii Fructus",
-   "explanation": "Xanthii Fructus = 창이자\nArctii Fructus = 우방자\nSilybi Mariani Fructus = 마리아엉겅퀴\nAmomi Tsao-ko Fructus = 초과\nPiperis Nigri Fructus = 후추"
+   "explanation": "Xanthii Fructus = 창이자\nArctii Fructus = 우방자\nEvodiae Fructus = 오수유\nMume Fructus = 오매\nSchisandrae Fructus = 오미자"
   },
   {
    "id": 17,
    "question": "Meliae Fructus 의 생약명은?",
    "choices": [
+    "산초",
+    "홉",
     "천련자",
-    "청피",
-    "지실",
-    "오수유",
-    "등피"
+    "마리아엉겅퀴",
+    "여정실"
    ],
    "answer": "천련자",
-   "explanation": "Meliae Fructus = 천련자\n\n보기 풀이\n✔ 천련자(Meliae Fructus) = 멀구슬나무과 Meliaceae, 열매, 주성분 limonoid\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 등피(Aurantii Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone(배당체)·정유\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone"
+   "explanation": "Meliae Fructus = 천련자\n\n보기 풀이\n✔ 천련자(Meliae Fructus) = 멀구슬나무과 Meliaceae, 열매, 주성분 limonoid\n✗ 마리아엉겅퀴(Silybi Mariani Fructus) = 국화과 Compositae, 열매, 주성분 flavonolignan\n✗ 여정실(Ligustri Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 iridoid(secoiridoid 배당체)\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide"
   },
   {
    "id": 18,
    "question": "천련자의 라틴 생약명은?",
    "choices": [
+    "Silybi Mariani Fructus",
     "Meliae Fructus",
-    "Aurantii Pericarpium",
-    "Ponciri Fructus Immaturus",
-    "Evodiae Fructus",
-    "Citri Unshiu Pericarpium Immaturus"
+    "Ligustri Fructus",
+    "Humuli Strobilus",
+    "Zanthoxyli Pericarpium"
    ],
    "answer": "Meliae Fructus",
-   "explanation": "Meliae Fructus = 천련자\nEvodiae Fructus = 오수유\nAurantii Pericarpium = 등피\nCitri Unshiu Pericarpium Immaturus = 청피\nPonciri Fructus Immaturus = 지실"
+   "explanation": "Meliae Fructus = 천련자\nSilybi Mariani Fructus = 마리아엉겅퀴\nLigustri Fructus = 여정실\nHumuli Strobilus = 홉\nZanthoxyli Pericarpium = 산초"
   },
   {
    "id": 19,
    "question": "Anethi Fructus 의 생약명은?",
    "choices": [
-    "귤핵",
     "시라자",
-    "소두구",
+    "회향",
+    "등피",
     "사상자",
-    "대추"
+    "초과"
    ],
    "answer": "시라자",
-   "explanation": "Anethi Fructus = 시라자\n\n보기 풀이\n✔ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 귤핵(Citri Unshiu Semen) = 운향과 Rutaceae, 잘 익은 씨, 주성분 limonoid(고미 성분)·지방유\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid"
+   "explanation": "Anethi Fructus = 시라자\n\n보기 풀이\n✔ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 등피(Aurantii Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone(배당체)·정유\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)"
   },
   {
    "id": 20,
    "question": "시라자의 라틴 생약명은?",
    "choices": [
-    "Cardamomi Fructus",
-    "Zizyphi Fructus",
+    "Anethi Fructus",
+    "Aurantii Pericarpium",
+    "Amomi Tsao-ko Fructus",
     "Cnidii Fructus",
-    "Citri Unshiu Semen",
-    "Anethi Fructus"
+    "Foeniculi Fructus"
    ],
    "answer": "Anethi Fructus",
-   "explanation": "Anethi Fructus = 시라자\nCnidii Fructus = 사상자\nCardamomi Fructus = 소두구\nCitri Unshiu Semen = 귤핵\nZizyphi Fructus = 대추"
+   "explanation": "Anethi Fructus = 시라자\nCnidii Fructus = 사상자\nAurantii Pericarpium = 등피\nFoeniculi Fructus = 회향\nAmomi Tsao-ko Fructus = 초과"
   }
  ]
 }

@@ -839,3 +839,6 @@ SMILES로 표현할 수 없는 전자 이동(굽은) 화살표, 반응 메커니
 - 바꾼 파일: `js/ui/richtext.js`(TOKEN에 code 추가, 여러 줄 허용, code는 앞 공백 유지, `span.code-block`에 textContent로 넣어 HTML 해석 없음), `css/style.css`(.code-block: 고정폭, white-space: pre, 가로 스크롤).
 - 검사: node로 정규식이 여러 줄 code와 smi를 각각 뽑는지 확인, `node --check` 통과.
 - 확인 방법: 의약통계학 덱의 출력 해석 문제에서 R 출력이 회색 상자에 줄맞춤으로 보이면 정상.
+
+## 의약통계학 전범위 덱 완성 (2026-12-25)
+- 자동 진행으로 `decks/biostat/` 29덱 744문항(1~3회전 B1–B6, 검정 고르기 d1·d2, 섞기 r4_1–3, 꼼꼼 점검 k_b1–6) 완성, 전부 `tools/biostat/build.py` 문제 0개. 강의 슬라이드·족보 대조는 아직 안 함.

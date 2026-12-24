@@ -95,7 +95,7 @@ Every explanation ends with `핵심: <key sentence>` (identical each time).
 Generator: `tools/biostat/build.py` + `concepts.py` (key sentences) + `content/<key>.py`.
 
 ## 1-7. Progress
-- [ ] plan approved
-- [ ] B1 rotation 1 · [ ] B2 · [ ] B3 · [ ] B4 · [ ] B5 · [ ] B6
-- [ ] rotation 2 · [ ] rotation 3 · [ ] rotation 4 · [ ] 검정 고르기 drills
+- [x] plan approved (user 2026-12-25: "이대로 다 만들어줘")
+- [x] B1 rotation 1 · [x] B2 · [x] B3 · [x] B4 · [x] B5 · [x] B6
+- [x] rotation 2 · [x] rotation 3 · [x] rotation 4 · [x] 검정 고르기 drills · [x] 꼼꼼 점검 k_b1–k_b6 (29 decks, 744 questions, 2026-12-25)
 - [ ] aligned to slides / past exams

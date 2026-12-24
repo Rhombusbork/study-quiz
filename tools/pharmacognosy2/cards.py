@@ -607,6 +607,66 @@ t("용규", "Solani Nigri Herba", "전초", [("까마중", "Solanum nigrum")], "
   "해열·이뇨·강정·강장약", "",
   "solanine은 saponin처럼 적혈구를 용혈시킨다. 덜 익은 열매를 먹고 죽은 예가 있고 싹 난 감자 중독과 같다. 잘 익은 열매에는 alkaloid가 없다")
 
+SL = "전초 2"
+t("육종용", "Cistanchis Herba", "전초", [("종용", "Cistanche deserticola"), ("관화육종용", "Cistanche tubulosa")], "육질경", ("열당과", "Orobanchaceae"), "phenylethanoid glycoside",
+  {"phenylethanoid glycoside": ["echinacoside", "acteoside", "isoacteoside", "tubuloside B", "cistanoside A"], "iridoid glycoside": ["8-epi-loganic acid"]},
+  [("체중 증가·수영시간 연장·무산소 내성 증가(강장)", ""), ("마취 동물의 혈압을 내림", ""),
+   ("CCl₄ 유도 지질과산화 억제·간세포 보호", "acteoside"), ("hexobarbital 수면시간 연장(진정)", ""), ("항피로 효과", "phenylethanoid glycoside")],
+  "강장·보정약 — 발기부전, 요슬냉통, 혈붕, 대하, 노인성 변비. 방광·신장 출혈에 지혈약", "",
+  "원기둥모양 육질 줄기가 기와처럼 겹친 비늘조각으로 싸여 있다. 충실하고 갈색이며 부드러운 것이 좋다. 맛은 달고 뒤에 약간 쓰다")
+t("익모초", "Leonuri Herba", "전초", [("익모초", "Leonurus japonicus")], "꽃이 피었을 때의 지상부", ("꿀풀과", "Labiatae"), "alkaloid(guanidine계)",
+  {"alkaloid": ["leonurine", "stachydrine", "4-guanidinobutyric acid"], "labdane diterpenoid": ["leosibirin", "prehispanolone"], "flavonoid": ["rutin"]},
+  [("실험동물의 자궁을 수축시킴(자궁강화)", "leonurine"), ("정맥주사하면 요량이 크게 늘어남(이뇨)", "leonurine"),
+   ("Ca²⁺ 세포 내 유입·유리를 막아 대동맥 평활근 이완", "leonurine"), ("PAF 수용체 길항", "prehispanolone"),
+   ("guanidine 화합물로 당 대사에 작용해 혈당저하", "leonurine")],
+  "조경(월경 조절)·이뇨약 — 타박상, 복통. 민간약으로 많이 씀", "TLC에서 stachydrine 염산염 반점(Rf 0.15 부근) 확인",
+  "줄기가 네모나고 흰 털이 빽빽하다. 건조품은 stachydrine 0.05% 이상. 임부에게는 쓰지 않는다")
+t("애엽", "Artemisiae Argyi Folium", "전초", [("황해쑥", "Artemisia argyi"), ("쑥", "Artemisia princeps"), ("산쑥", "Artemisia montana")], "잎 및 어린줄기", ("국화과", "Compositae"), "flavonoid(methoxyflavone)",
+  {"flavonoid": ["eupatilin", "jaceosidin"], "정유": ["1,8-cineole", "camphor", "borneol", "thujyl alcohol"]},
+  [("물추출물이 혈액응고를 촉진(지혈)", ""), ("cimetidine보다 약 5배 강한 항위염·항위궤양", "eupatilin"),
+   ("CCl₄·acetaminophen 간손상에서 간세포 보호", ""), ("정유의 항세균·항진균(monoterpene alcohol 분획이 가장 강함)", ""),
+   ("carrageenan 유도 염증 억제", "eupatilin·jaceosidin"), ("백혈병 세포주(HL-60) 세포사멸 유도", "eupatilin"), ("적출 자궁 흥분작용", "")],
+  "지혈·소염 — 외용하거나 달여 복용(3~9 g)", "MeOH 추출 잔류물의 물 여액이 자외선에서 청색 형광, NH₄OH 시액을 넣으면 황색",
+  "잎 아랫면에 회백색 솜털이 빽빽해 부드럽다. 중국은 황해쑥만 쓴다", src="T+G")
+t("청호", "Artemisiae Annuae Herba", "전초", [("개똥쑥", "Artemisia annua"), ("개사철쑥", "Artemisia apiacea")], "지상부", ("국화과", "Compositae"), "coumarin·sesquiterpene lactone",
+  {"coumarin": ["6,7-dimethoxycoumarin", "herniarin"], "sesquiterpene lactone": ["artemisinin"], "flavonoid": ["apigenin", "casticin"], "정유": ["artemisia ketone", "1,8-cineole", "camphene"]},
+  [("해열·발한·지혈 작용", ""), ("Leptospira 성장 억제(효과는 연교·황백과 비슷)", ""), ("n-BuOH 분획이 CCl₄ 간독성 동물의 간 항산화효소 수치를 높임", "")],
+  "해열약 — 더위 먹은 데, 산욕열, 황달, 골증열, 말라리아. 지혈약, 옴에 외용(살충)", "",
+  "중국은 개똥쑥만 쓴다. artemisinin은 항말라리아약의 원료", src="T+G")
+t("자소엽", "Perillae Herba", "전초", [("차즈기", "Perilla frutescens var. acuta"), ("주름소엽", "Perilla frutescens var. crispa")], "잎 및 끝가지", ("꿀풀과", "Labiatae"), "정유(perillaldehyde)",
+  {"정유": ["perillaldehyde", "(−)-limonene", "perillaketone", "elsholtziaketone"], "phenylpropanoid": ["rosmarinic acid", "caffeic acid", "myristicin", "elemicin"],
+   "색소(anthocyanin)": ["cyanin"], "당단백질": ["Pf-gp6"]},
+  [("물추출물의 발한·해열", ""), ("소장 연동운동 촉진", "perillaketone"), ("HIV-1의 침입·초기 복제 방해", "Pf-gp6"),
+   ("항백선균·강한 방부 작용", "perillaldehyde"), ("사구체 혈관간세포 과다증식을 막아 사구체신염 억제", "rosmarinic acid"),
+   ("항알러지(tranilast보다 강함)", "rosmarinic acid")],
+  "발한·이뇨·해열·진해·건위약(항궤양) — 처방: 곽향정기산, 삼소음", "정유-xylene 혼합액에 빙초산과 산 1방울 → 적자색(perillaldehyde 등)",
+  "잎 양면 또는 뒷면이 자색. 특유한 냄새는 perillaldehyde. 정유함량 0.2 mL 이상(50 g)")
+t("어성초", "Houttuyniae Herba", "전초", [("약모밀", "Houttuynia cordata")], "지상부", ("삼백초과", "Saururaceae"), "flavonoid·정유(aldehyde)",
+  {"flavonoid": ["quercitrin", "isoquercitrin", "afzelin", "rutin"], "alkaloid(aristolactam계)": ["aristolactam A", "piperolactam A", "cepharadione B"],
+   "정유·기타": ["decanoylacetaldehyde", "methyl n-nonyl ketone", "lauryl aldehyde", "sodium houttuyfonate"]},
+  [("포도상구균·항산성세균·피부사상균에 항균", "decanoylacetaldehyde"), ("정유의 influenza virus 등 항바이러스", "methyl n-nonyl ketone"),
+   ("칼륨염과 함께 이뇨작용", "quercitrin"), ("항원과 같이 주사하면 항체 생산 증가(면역보조제)", "sodium houttuyfonate"),
+   ("암세포주에 세포독성", "aristolactam A"), ("모세혈관 강화", "rutin"), ("ethyl acetate 분획이 CCl₄ 간독성 억제", "")],
+  "해열·해독·소염약 — 치질 등. 민간에서는 변비, 축농증", "MeOH 여액에 Mg 가루와 HCl → 홍적색(flavonoid)",
+  "잎은 펴면 심장형. 정유를 함유하므로 오래 달이지 않는다. 삼백초와 혼동하기 쉽다")
+t("포공영", "Taraxaci Herba", "전초", [("민들레", "Taraxacum platycarpum"), ("흰민들레", "Taraxacum coreanum"), ("서양민들레", "Taraxacum officinale"), ("털민들레", "Taraxacum mongolicum")], "전초", ("국화과", "Compositae"), "sesquiterpenoid(guaianolide)·flavonoid",
+  {"guaianolide sesquiterpenoid": ["desacetylmatricarin(austricin)"], "flavonoid": ["luteolin", "chrysoeriol", "quercetin"], "phenolic": ["caffeic acid", "chlorogenic acid"], "coumarin": ["cichoriin", "scopoletin", "esculetin"]},
+  [("포도상구균·용혈성연쇄구균·폐렴쌍구균 등 살균", ""), ("다당류의 항종양·면역증강", ""),
+   ("β-hexosaminidase 유리 억제(항알러지)", "desacetylmatricarin"), ("다량의 칼륨에 의한 이뇨, 이담작용", ""),
+   ("acetaminophen 간독성·CCl₄ 간섬유화 억제", "")],
+  "해열·발한·소염·건위·이뇨·최유약 — 위염, 황달, 급성 유선염", "",
+  "긴 방추형 뿌리에 날개 모양으로 갈라진 잎이 붙는다. 맛은 쓰다. 꽃과 열매가 달린 것도 있다")
+t("향유", "Elsholtziae Herba", "전초", [("향유", "Elsholtzia ciliata")], "꽃필 때의 전초", ("꿀풀과", "Labiatae"), "정유(elsholtziaketone)",
+  {"정유": ["elsholtziaketone"], "정유(석향유 Mosla chinensis)": ["p-cymene", "carvacrol"]},
+  [("발한·해열·이뇨 작용", ""), ("꽃향유 추출물의 항염증·진통", ""), ("장파장 자외선 아래 Sindbis·cytomegalovirus 억제(항바이러스)", "")],
+  "발한·해열·이뇨약 — 감기 오한발열, 두통, 복통, 토사, 전신부종, 소변불리(처방: 향유음)", "",
+  "꽃필 때 전초를 채취한다. 중국은 같은 꿀풀과의 Mosla chinensis 지상부를 대신 쓴다")
+t("용아초", "Agrimoniae Herba", "전초", [("짚신나물", "Agrimonia pilosa")], "전초", ("장미과", "Rosaceae"), "tannin",
+  {"tannin": ["agrimoniin", "agrimonic acid A", "ellagic acid"], "isocoumarin": ["agrimonolide"], "phenolic": ["agrimophol"], "catechin": ["pilosanol A~C"], "triterpenoid": ["tormentic acid"]},
+  [("혈소판 형성을 촉진해 응고시간을 줄임(지혈)", ""), ("IL-1 분비를 촉진하는 항종양", "agrimoniin"), ("기생충(촌충) 감염증에 구충", "agrimophol")],
+  "지혈·지사·소염·강장약 — 모든 출혈에 특효: 월경부조, 적백대하, 토혈, 혈변, 혈뇨", "",
+  "이명 선학초·낭아. 전체에 흰 털, 꽃잎은 노란색, 우상복엽. 물추출물이 출혈시간을 늘리는 반대 결과도 있다", src="T+G")
+
 # 기말·교재 추가: 약리·용도가 서로 겹쳐 오답으로 쓰면 복수 정답이 될 수 있는 묶음(⑥⑦에서 서로 오답으로 안 씀)
 OVERLAP = [{"동록유", "박하유", "장뇌", "테레빈유", "유칼리유"}, {"유칼리유", "장뇌", "정향유"}, {"계피유", "오렌지유", "동록유", "박하유"},
            {"천연규산알루미늄", "카올린"}, {"오배자", "명반"}, {"주사", "영사"}, {"우황", "웅담"}, {"동충하초", "영지", "복령"},
@@ -614,7 +674,9 @@ OVERLAP = [{"동록유", "박하유", "장뇌", "테레빈유", "유칼리유"},
            {"사인", "소두구", "백두구", "초과", "초두구", "익지"},
            {"구기자", "여정실", "용안육"}, {"사군자", "오매"}, {"우방자", "연교"}, {"용안육", "여지핵"},
            {"지실", "진피", "청피", "등피", "지각", "귤핵"}, {"등피", "시라자", "회향", "지실"}, {"지구자", "여정실"},
-           {"구절초", "대계", "소계"}, {"대계", "소계"}, {"상기생", "삼백초"}]  # 중간 교재 추가: 생강과 방향성 건위약끼리
+           {"구절초", "대계", "소계"}, {"대계", "소계"}, {"상기생", "삼백초"},
+           {"자소엽", "향유"}, {"애엽", "청호", "인진호"}, {"어성초", "삼백초"}, {"용아초", "대계", "소계"}, {"포공영", "인진호"}, {"익모초", "육종용"}, {"자소엽", "향유", "사향초", "박하", "광곽향"},
+           {"애엽", "포공영"}, {"육종용", "자소엽", "구절초"}]  # 전초 2: 같은 균 항균, hexobarbital 수면 연장  # 중간 교재 추가: 생강과 방향성 건위약끼리
 
 GROUPS = ["과실", "전초", "엽", "피", "화", "목", "수지", "은화", "동물", "유지", "정유", "탄수", "광물"]
 GNAME = {"과실": "과실류", "전초": "전초류", "엽": "엽류", "피": "피류", "화": "화류", "목": "목류",

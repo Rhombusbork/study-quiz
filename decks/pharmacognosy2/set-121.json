@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-121",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 전초류 2",
+ "title": "121. ⑥ 약리 / ⑦ 응용·확인 / ⑧ 특기·관련 · 전초류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "다음 작용이 있는 생약은?\n— IL-1 분비를 촉진하는 항종양",
+   "choices": [
+    "박하",
+    "향유",
+    "마황",
+    "애엽",
+    "용아초"
+   ],
+   "answer": "용아초",
+   "explanation": "용아초: IL-1 분비를 촉진하는 항종양 (agrimoniin)\n\n보기 풀이\n✔ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)"
+  },
+  {
+   "id": 2,
+   "question": "용아초에서 다음 작용을 내는 성분은?\n— IL-1 분비를 촉진하는 항종양",
+   "choices": [
+    "sodium houttuyfonate",
+    "methyl n-nonyl ketone",
+    "decanoylacetaldehyde",
+    "agrimoniin",
+    "quercitrin"
+   ],
+   "answer": "agrimoniin",
+   "explanation": "용아초 — IL-1 분비를 촉진하는 항종양: agrimoniin"
+  },
+  {
+   "id": 3,
+   "question": "다음 작용이 있는 생약은?\n— 기생충(촌충) 감염증에 구충",
+   "choices": [
+    "빈카",
+    "용아초",
+    "현초",
+    "로벨리아초",
+    "석곡"
+   ],
+   "answer": "용아초",
+   "explanation": "용아초: 기생충(촌충) 감염증에 구충 (agrimophol)\n\n보기 풀이\n✔ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid"
+  },
+  {
+   "id": 4,
+   "question": "용아초에서 다음 작용을 내는 성분은?\n— 기생충(촌충) 감염증에 구충",
+   "choices": [
+    "agrimophol",
+    "icariin",
+    "epimedin",
+    "eupatilin·jaceosidin",
+    "eupatilin"
+   ],
+   "answer": "agrimophol",
+   "explanation": "용아초 — 기생충(촌충) 감염증에 구충: agrimophol"
+  },
+  {
+   "id": 5,
+   "question": "다음 용도로 쓰는 생약은?\n— 강장·보정약 — 발기부전, 요슬냉통, 혈붕, 대하, 노인성 변비. 방광·신장 출혈에 지혈약",
+   "choices": [
+    "향유",
+    "육종용",
+    "삼백초",
+    "포공영",
+    "박하"
+   ],
+   "answer": "육종용",
+   "explanation": "육종용: 강장·보정약 — 발기부전, 요슬냉통, 혈붕, 대하, 노인성 변비. 방광·신장 출혈에 지혈약\n\n보기 풀이\n✔ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)"
+  },
+  {
+   "id": 6,
+   "question": "다음 용도로 쓰는 생약은?\n— 조경(월경 조절)·이뇨약 — 타박상, 복통. 민간약으로 많이 씀",
+   "choices": [
+    "빈카",
+    "익모초",
+    "대계",
+    "박하",
+    "광곽향"
+   ],
+   "answer": "익모초",
+   "explanation": "익모초: 조경(월경 조절)·이뇨약 — 타박상, 복통. 민간약으로 많이 씀\n\n보기 풀이\n✔ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene"
+  },
+  {
+   "id": 7,
+   "question": "다음 확인시험을 하는 생약은?\n— TLC에서 stachydrine 염산염 반점(Rf 0.15 부근) 확인",
+   "choices": [
+    "익모초",
+    "사향초",
+    "향유",
+    "자소엽",
+    "박하"
+   ],
+   "answer": "익모초",
+   "explanation": "익모초: TLC에서 stachydrine 염산염 반점(Rf 0.15 부근) 확인\n\n보기 풀이\n✔ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)"
+  },
+  {
+   "id": 8,
+   "question": "다음 용도로 쓰는 생약은?\n— 지혈·소염 — 외용하거나 달여 복용(3~9 g)",
+   "choices": [
+    "석곡",
+    "애엽",
+    "향유",
+    "용규",
+    "로벨리아초"
+   ],
+   "answer": "애엽",
+   "explanation": "애엽: 지혈·소염 — 외용하거나 달여 복용(3~9 g)\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)"
+  },
+  {
+   "id": 9,
+   "question": "다음 확인시험을 하는 생약은?\n— MeOH 추출 잔류물의 물 여액이 자외선에서 청색 형광, NH₄OH 시액을 넣으면 황색",
+   "choices": [
+    "청호",
+    "애엽",
+    "인진호",
+    "구절초",
+    "소계"
+   ],
+   "answer": "애엽",
+   "explanation": "애엽: MeOH 추출 잔류물의 물 여액이 자외선에서 청색 형광, NH₄OH 시액을 넣으면 황색\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone"
+  },
+  {
+   "id": 10,
+   "question": "다음 용도로 쓰는 생약은?\n— 해열약 — 더위 먹은 데, 산욕열, 황달, 골증열, 말라리아. 지혈약, 옴에 외용(살충)",
+   "choices": [
+    "청호",
+    "히페리시초",
+    "익모초",
+    "당약",
+    "구절초"
+   ],
+   "answer": "청호",
+   "explanation": "청호: 해열약 — 더위 먹은 데, 산욕열, 황달, 골증열, 말라리아. 지혈약, 옴에 외용(살충)\n\n보기 풀이\n✔ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone"
+  },
+  {
+   "id": 11,
+   "question": "다음 용도로 쓰는 생약은?\n— 발한·이뇨·해열·진해·건위약(항궤양) — 처방: 곽향정기산, 삼소음",
+   "choices": [
+    "대마",
+    "빈카",
+    "히페리시초",
+    "자소엽",
+    "로벨리아초"
+   ],
+   "answer": "자소엽",
+   "explanation": "자소엽: 발한·이뇨·해열·진해·건위약(항궤양) — 처방: 곽향정기산, 삼소음\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid"
+  },
+  {
+   "id": 12,
+   "question": "다음 확인시험을 하는 생약은?\n— 정유-xylene 혼합액에 빙초산과 산 1방울 → 적자색(perillaldehyde 등)",
+   "choices": [
+    "광곽향",
+    "용아초",
+    "사향초",
+    "자소엽",
+    "박하"
+   ],
+   "answer": "자소엽",
+   "explanation": "자소엽: 정유-xylene 혼합액에 빙초산과 산 1방울 → 적자색(perillaldehyde 등)\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin"
+  },
+  {
+   "id": 13,
+   "question": "다음 용도로 쓰는 생약은?\n— 해열·해독·소염약 — 치질 등. 민간에서는 변비, 축농증",
+   "choices": [
+    "어성초",
+    "당약",
+    "사향초",
+    "소계",
+    "구절초"
+   ],
+   "answer": "어성초",
+   "explanation": "어성초: 해열·해독·소염약 — 치질 등. 민간에서는 변비, 축농증\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
+  },
+  {
+   "id": 14,
+   "question": "다음 확인시험을 하는 생약은?\n— MeOH 여액에 Mg 가루와 HCl → 홍적색(flavonoid)",
+   "choices": [
+    "청호",
+    "대계",
+    "어성초",
+    "삼백초",
+    "상기생"
+   ],
+   "answer": "어성초",
+   "explanation": "어성초: MeOH 여액에 Mg 가루와 HCl → 홍적색(flavonoid)\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone"
+  },
+  {
+   "id": 15,
+   "question": "다음 용도로 쓰는 생약은?\n— 해열·발한·소염·건위·이뇨·최유약 — 위염, 황달, 급성 유선염",
+   "choices": [
+    "구절초",
+    "소계",
+    "당약",
+    "대마",
+    "포공영"
+   ],
+   "answer": "포공영",
+   "explanation": "포공영: 해열·발한·소염·건위·이뇨·최유약 — 위염, 황달, 급성 유선염\n\n보기 풀이\n✔ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid"
+  },
+  {
+   "id": 16,
+   "question": "다음 용도로 쓰는 생약은?\n— 지혈·지사·소염·강장약 — 모든 출혈에 특효: 월경부조, 적백대하, 토혈, 혈변, 혈뇨",
+   "choices": [
+    "로벨리아초",
+    "인진호",
+    "향유",
+    "용아초",
+    "삼백초"
+   ],
+   "answer": "용아초",
+   "explanation": "용아초: 지혈·지사·소염·강장약 — 모든 출혈에 특효: 월경부조, 적백대하, 토혈, 혈변, 혈뇨\n\n보기 풀이\n✔ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid"
+  },
+  {
+   "id": 17,
+   "question": "다음 설명에 해당하는 생약은?\n— 원기둥모양 육질 줄기가 기와처럼 겹친 비늘조각으로 싸여 있다. 충실하고 갈색이며 부드러운 것이 좋다. 맛은 달고 뒤에 약간 쓰다",
+   "choices": [
+    "광곽향",
+    "빈카",
+    "백굴채",
+    "용아초",
+    "육종용"
+   ],
+   "answer": "육종용",
+   "explanation": "육종용: 원기둥모양 육질 줄기가 기와처럼 겹친 비늘조각으로 싸여 있다. 충실하고 갈색이며 부드러운 것이 좋다. 맛은 달고 뒤에 약간 쓰다\n\n보기 풀이\n✔ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid"
+  },
+  {
+   "id": 18,
+   "question": "다음 설명에 해당하는 생약은?\n— 줄기가 네모나고 흰 털이 빽빽하다. 건조품은 stachydrine 0.05% 이상. 임부에게는 쓰지 않는다",
+   "choices": [
+    "향유",
+    "익모초",
+    "박하",
+    "광곽향",
+    "사향초"
+   ],
+   "answer": "익모초",
+   "explanation": "익모초: 줄기가 네모나고 흰 털이 빽빽하다. 건조품은 stachydrine 0.05% 이상. 임부에게는 쓰지 않는다\n\n보기 풀이\n✔ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)"
+  },
+  {
+   "id": 19,
+   "question": "다음 설명에 해당하는 생약은?\n— 잎 아랫면에 회백색 솜털이 빽빽해 부드럽다. 중국은 황해쑥만 쓴다",
+   "choices": [
+    "청호",
+    "구절초",
+    "애엽",
+    "포공영",
+    "대계"
+   ],
+   "answer": "애엽",
+   "explanation": "애엽: 잎 아랫면에 회백색 솜털이 빽빽해 부드럽다. 중국은 황해쑥만 쓴다\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid"
+  },
+  {
+   "id": 20,
+   "question": "다음 설명에 해당하는 생약은?\n— 중국은 개똥쑥만 쓴다. artemisinin은 항말라리아약의 원료",
+   "choices": [
+    "애엽",
+    "대계",
+    "포공영",
+    "청호",
+    "구절초"
+   ],
+   "answer": "청호",
+   "explanation": "청호: 중국은 개똥쑥만 쓴다. artemisinin은 항말라리아약의 원료\n\n보기 풀이\n✔ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)"
+  }
+ ]
+}
