@@ -1,0 +1,299 @@
+{
+  "deckId": "biochem2-38",
+  "subject": "생화학",
+  "title": "38. Eicosanoid 합성과 COX 저해제 · Metformin과 AMPK · Thiazolidinedione과 fibrate",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[79. Eicosanoid 합성과 COX 저해제 (21장)] 빈칸 4개를 순서대로 쓰시오 (쉼표로 구분)\n\n（①）은 기질과 경쟁하는 （②） 저해제이고, （③）는 염증성 （④）만 골라 막아 위장 부작용이 적다.",
+      "answer": [
+        "ibuprofen, 가역, celecoxib, COX-2",
+        "ibuprofen,가역,celecoxib,COX-2",
+        "ibuprofen 가역 celecoxib COX-2",
+        "ibuprofen가역celecoxibCOX-2"
+      ],
+      "keywords": [
+        "ibuprofen",
+        "가역",
+        "celecoxib",
+        "COX-2"
+      ],
+      "explanation": "정답: ibuprofen, 가역, celecoxib, COX-2\n\n완성 문장: 「ibuprofen」은 기질과 경쟁하는 「가역」 저해제이고, 「celecoxib」는 염증성 「COX-2」만 골라 막아 위장 부작용이 적다.\n\n— 개념 시트 —\n서술 문제 eicosanoid 합성에서 COX의 두 활성과 aspirin(비가역 아세틸화)·ibuprofen(가역)·COX-2 선택적 저해제의 차이를 쓰시오.\n원리 막인지질에서 떼어 낸 arachidonate를 COX가 prostaglandin의 공통 전구체로 바꾸며, 진통소염제는 이 단계를 막는다.\n답안\n1. phospholipase A₂가 막인지질에서 arachidonate를 떼어 내며, 스테로이드 소염제는 이 단계를 억제한다.\n2. COX(prostaglandin H₂ synthase)는 cyclooxygenase 활성과 peroxidase 활성으로 arachidonate를 PGH₂로 바꾼다.\n3. aspirin은 COX 활성자리 Ser을 아세틸화해 비가역적으로 저해한다.\n4. ibuprofen은 기질과 경쟁하는 가역 저해제이고, celecoxib는 염증성 COX-2만 골라 막아 위장 부작용이 적다.\n질문 사슬\n1. 막인지질에서 eicosanoid의 출발 물질을 떼어 내는 효소와, 그 출발 물질은? → 답: phospholipase A₂가 arachidonate를 떼어 낸다.\n2. COX가 가진 두 효소 활성과, 그 결과 생기는 prostaglandin 공통 전구체는? → 답: cyclooxygenase와 peroxidase 활성으로 PGH₂를 만든다.\n3. aspirin이 수식하는 COX 활성자리 잔기와, 그 수식 반응은? → 답: Ser을 아세틸화한다.\n4. ibuprofen의 저해 방식과, COX-2만 골라 막는 약물은? → 답: ibuprofen은 가역 저해제이고 celecoxib가 COX-2만 막는다.\n📌 예상 ★\n⚠️ 함정: 혈소판은 핵이 없어 새 COX를 못 만든다 → aspirin 한 번으로 혈소판 수명(약 10일) 동안 thromboxane 생성이 막힌다."
+    },
+    {
+      "id": 2,
+      "question": "[79. Eicosanoid 합성과 COX 저해제 (21장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 막인지질에서 eicosanoid의 출발 물질을 떼어 내는 효소와, 그 출발 물질은?",
+      "answer": [
+        "phospholipase A₂가 arachidonate를 떼어 낸다."
+      ],
+      "keywords": [
+        "phospholipase A₂",
+        "arachidonate"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: phospholipase A₂, arachidonate\n\n모범 답: phospholipase A₂가 arachidonate를 떼어 낸다.\n\n— 개념 시트 —\n서술 문제 eicosanoid 합성에서 COX의 두 활성과 aspirin(비가역 아세틸화)·ibuprofen(가역)·COX-2 선택적 저해제의 차이를 쓰시오.\n원리 막인지질에서 떼어 낸 arachidonate를 COX가 prostaglandin의 공통 전구체로 바꾸며, 진통소염제는 이 단계를 막는다.\n답안\n1. phospholipase A₂가 막인지질에서 arachidonate를 떼어 내며, 스테로이드 소염제는 이 단계를 억제한다.\n2. COX(prostaglandin H₂ synthase)는 cyclooxygenase 활성과 peroxidase 활성으로 arachidonate를 PGH₂로 바꾼다.\n3. aspirin은 COX 활성자리 Ser을 아세틸화해 비가역적으로 저해한다.\n4. ibuprofen은 기질과 경쟁하는 가역 저해제이고, celecoxib는 염증성 COX-2만 골라 막아 위장 부작용이 적다.\n질문 사슬\n1. 막인지질에서 eicosanoid의 출발 물질을 떼어 내는 효소와, 그 출발 물질은? → 답: phospholipase A₂가 arachidonate를 떼어 낸다.\n2. COX가 가진 두 효소 활성과, 그 결과 생기는 prostaglandin 공통 전구체는? → 답: cyclooxygenase와 peroxidase 활성으로 PGH₂를 만든다.\n3. aspirin이 수식하는 COX 활성자리 잔기와, 그 수식 반응은? → 답: Ser을 아세틸화한다.\n4. ibuprofen의 저해 방식과, COX-2만 골라 막는 약물은? → 답: ibuprofen은 가역 저해제이고 celecoxib가 COX-2만 막는다.\n📌 예상 ★\n⚠️ 함정: 혈소판은 핵이 없어 새 COX를 못 만든다 → aspirin 한 번으로 혈소판 수명(약 10일) 동안 thromboxane 생성이 막힌다."
+    },
+    {
+      "id": 3,
+      "question": "[79. Eicosanoid 합성과 COX 저해제 (21장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. COX가 가진 두 효소 활성과, 그 결과 생기는 prostaglandin 공통 전구체는?",
+      "answer": [
+        "cyclooxygenase와 peroxidase 활성으로 PGH₂를 만든다."
+      ],
+      "keywords": [
+        "cyclooxygenase",
+        "peroxidase",
+        "PGH₂"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: cyclooxygenase, peroxidase, PGH₂\n\n모범 답: cyclooxygenase와 peroxidase 활성으로 PGH₂를 만든다.\n\n— 개념 시트 —\n서술 문제 eicosanoid 합성에서 COX의 두 활성과 aspirin(비가역 아세틸화)·ibuprofen(가역)·COX-2 선택적 저해제의 차이를 쓰시오.\n원리 막인지질에서 떼어 낸 arachidonate를 COX가 prostaglandin의 공통 전구체로 바꾸며, 진통소염제는 이 단계를 막는다.\n답안\n1. phospholipase A₂가 막인지질에서 arachidonate를 떼어 내며, 스테로이드 소염제는 이 단계를 억제한다.\n2. COX(prostaglandin H₂ synthase)는 cyclooxygenase 활성과 peroxidase 활성으로 arachidonate를 PGH₂로 바꾼다.\n3. aspirin은 COX 활성자리 Ser을 아세틸화해 비가역적으로 저해한다.\n4. ibuprofen은 기질과 경쟁하는 가역 저해제이고, celecoxib는 염증성 COX-2만 골라 막아 위장 부작용이 적다.\n질문 사슬\n1. 막인지질에서 eicosanoid의 출발 물질을 떼어 내는 효소와, 그 출발 물질은? → 답: phospholipase A₂가 arachidonate를 떼어 낸다.\n2. COX가 가진 두 효소 활성과, 그 결과 생기는 prostaglandin 공통 전구체는? → 답: cyclooxygenase와 peroxidase 활성으로 PGH₂를 만든다.\n3. aspirin이 수식하는 COX 활성자리 잔기와, 그 수식 반응은? → 답: Ser을 아세틸화한다.\n4. ibuprofen의 저해 방식과, COX-2만 골라 막는 약물은? → 답: ibuprofen은 가역 저해제이고 celecoxib가 COX-2만 막는다.\n📌 예상 ★\n⚠️ 함정: 혈소판은 핵이 없어 새 COX를 못 만든다 → aspirin 한 번으로 혈소판 수명(약 10일) 동안 thromboxane 생성이 막힌다."
+    },
+    {
+      "id": 4,
+      "question": "[79. Eicosanoid 합성과 COX 저해제 (21장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. aspirin이 수식하는 COX 활성자리 잔기와, 그 수식 반응은?",
+      "answer": [
+        "Ser을 아세틸화한다."
+      ],
+      "keywords": [
+        "Ser",
+        "아세틸화"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: Ser, 아세틸화\n\n모범 답: Ser을 아세틸화한다.\n\n— 개념 시트 —\n서술 문제 eicosanoid 합성에서 COX의 두 활성과 aspirin(비가역 아세틸화)·ibuprofen(가역)·COX-2 선택적 저해제의 차이를 쓰시오.\n원리 막인지질에서 떼어 낸 arachidonate를 COX가 prostaglandin의 공통 전구체로 바꾸며, 진통소염제는 이 단계를 막는다.\n답안\n1. phospholipase A₂가 막인지질에서 arachidonate를 떼어 내며, 스테로이드 소염제는 이 단계를 억제한다.\n2. COX(prostaglandin H₂ synthase)는 cyclooxygenase 활성과 peroxidase 활성으로 arachidonate를 PGH₂로 바꾼다.\n3. aspirin은 COX 활성자리 Ser을 아세틸화해 비가역적으로 저해한다.\n4. ibuprofen은 기질과 경쟁하는 가역 저해제이고, celecoxib는 염증성 COX-2만 골라 막아 위장 부작용이 적다.\n질문 사슬\n1. 막인지질에서 eicosanoid의 출발 물질을 떼어 내는 효소와, 그 출발 물질은? → 답: phospholipase A₂가 arachidonate를 떼어 낸다.\n2. COX가 가진 두 효소 활성과, 그 결과 생기는 prostaglandin 공통 전구체는? → 답: cyclooxygenase와 peroxidase 활성으로 PGH₂를 만든다.\n3. aspirin이 수식하는 COX 활성자리 잔기와, 그 수식 반응은? → 답: Ser을 아세틸화한다.\n4. ibuprofen의 저해 방식과, COX-2만 골라 막는 약물은? → 답: ibuprofen은 가역 저해제이고 celecoxib가 COX-2만 막는다.\n📌 예상 ★\n⚠️ 함정: 혈소판은 핵이 없어 새 COX를 못 만든다 → aspirin 한 번으로 혈소판 수명(약 10일) 동안 thromboxane 생성이 막힌다."
+    },
+    {
+      "id": 5,
+      "question": "[79. Eicosanoid 합성과 COX 저해제 (21장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. ibuprofen의 저해 방식과, COX-2만 골라 막는 약물은?",
+      "answer": [
+        "ibuprofen은 가역 저해제이고 celecoxib가 COX-2만 막는다."
+      ],
+      "keywords": [
+        "가역",
+        "celecoxib"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 가역, celecoxib\n\n모범 답: ibuprofen은 가역 저해제이고 celecoxib가 COX-2만 막는다.\n\n— 개념 시트 —\n서술 문제 eicosanoid 합성에서 COX의 두 활성과 aspirin(비가역 아세틸화)·ibuprofen(가역)·COX-2 선택적 저해제의 차이를 쓰시오.\n원리 막인지질에서 떼어 낸 arachidonate를 COX가 prostaglandin의 공통 전구체로 바꾸며, 진통소염제는 이 단계를 막는다.\n답안\n1. phospholipase A₂가 막인지질에서 arachidonate를 떼어 내며, 스테로이드 소염제는 이 단계를 억제한다.\n2. COX(prostaglandin H₂ synthase)는 cyclooxygenase 활성과 peroxidase 활성으로 arachidonate를 PGH₂로 바꾼다.\n3. aspirin은 COX 활성자리 Ser을 아세틸화해 비가역적으로 저해한다.\n4. ibuprofen은 기질과 경쟁하는 가역 저해제이고, celecoxib는 염증성 COX-2만 골라 막아 위장 부작용이 적다.\n질문 사슬\n1. 막인지질에서 eicosanoid의 출발 물질을 떼어 내는 효소와, 그 출발 물질은? → 답: phospholipase A₂가 arachidonate를 떼어 낸다.\n2. COX가 가진 두 효소 활성과, 그 결과 생기는 prostaglandin 공통 전구체는? → 답: cyclooxygenase와 peroxidase 활성으로 PGH₂를 만든다.\n3. aspirin이 수식하는 COX 활성자리 잔기와, 그 수식 반응은? → 답: Ser을 아세틸화한다.\n4. ibuprofen의 저해 방식과, COX-2만 골라 막는 약물은? → 답: ibuprofen은 가역 저해제이고 celecoxib가 COX-2만 막는다.\n📌 예상 ★\n⚠️ 함정: 혈소판은 핵이 없어 새 COX를 못 만든다 → aspirin 한 번으로 혈소판 수명(약 10일) 동안 thromboxane 생성이 막힌다."
+    },
+    {
+      "id": 6,
+      "question": "[79. Eicosanoid 합성과 COX 저해제 (21장)] 전체 서술: eicosanoid 합성에서 COX의 두 활성과 aspirin(비가역 아세틸화)·ibuprofen(가역)·COX-2 선택적 저해제의 차이를 쓰시오. (핵심어 12개 모두 들어가야 정답)",
+      "answer": [
+        "1. phospholipase A₂가 막인지질에서 arachidonate를 떼어 내며, 스테로이드 소염제는 이 단계를 억제한다.\n2. COX(prostaglandin H₂ synthase)는 cyclooxygenase 활성과 peroxidase 활성으로 arachidonate를 PGH₂로 바꾼다.\n3. aspirin은 COX 활성자리 Ser을 아세틸화해 비가역적으로 저해한다.\n4. ibuprofen은 기질과 경쟁하는 가역 저해제이고, celecoxib는 염증성 COX-2만 골라 막아 위장 부작용이 적다."
+      ],
+      "keywords": [
+        "phospholipase A₂",
+        "arachidonate",
+        "cyclooxygenase",
+        "peroxidase",
+        "PGH₂",
+        "aspirin",
+        "Ser",
+        "아세틸화",
+        "ibuprofen",
+        "가역",
+        "celecoxib",
+        "COX-2"
+      ],
+      "explanation": "핵심어: phospholipase A₂, arachidonate, cyclooxygenase, peroxidase, PGH₂, aspirin, Ser, 아세틸화, ibuprofen, 가역, celecoxib, COX-2\n\n모범 답:\n1. phospholipase A₂가 막인지질에서 arachidonate를 떼어 내며, 스테로이드 소염제는 이 단계를 억제한다.\n2. COX(prostaglandin H₂ synthase)는 cyclooxygenase 활성과 peroxidase 활성으로 arachidonate를 PGH₂로 바꾼다.\n3. aspirin은 COX 활성자리 Ser을 아세틸화해 비가역적으로 저해한다.\n4. ibuprofen은 기질과 경쟁하는 가역 저해제이고, celecoxib는 염증성 COX-2만 골라 막아 위장 부작용이 적다.\n\n— 개념 시트 —\n서술 문제 eicosanoid 합성에서 COX의 두 활성과 aspirin(비가역 아세틸화)·ibuprofen(가역)·COX-2 선택적 저해제의 차이를 쓰시오.\n원리 막인지질에서 떼어 낸 arachidonate를 COX가 prostaglandin의 공통 전구체로 바꾸며, 진통소염제는 이 단계를 막는다.\n답안\n1. phospholipase A₂가 막인지질에서 arachidonate를 떼어 내며, 스테로이드 소염제는 이 단계를 억제한다.\n2. COX(prostaglandin H₂ synthase)는 cyclooxygenase 활성과 peroxidase 활성으로 arachidonate를 PGH₂로 바꾼다.\n3. aspirin은 COX 활성자리 Ser을 아세틸화해 비가역적으로 저해한다.\n4. ibuprofen은 기질과 경쟁하는 가역 저해제이고, celecoxib는 염증성 COX-2만 골라 막아 위장 부작용이 적다.\n질문 사슬\n1. 막인지질에서 eicosanoid의 출발 물질을 떼어 내는 효소와, 그 출발 물질은? → 답: phospholipase A₂가 arachidonate를 떼어 낸다.\n2. COX가 가진 두 효소 활성과, 그 결과 생기는 prostaglandin 공통 전구체는? → 답: cyclooxygenase와 peroxidase 활성으로 PGH₂를 만든다.\n3. aspirin이 수식하는 COX 활성자리 잔기와, 그 수식 반응은? → 답: Ser을 아세틸화한다.\n4. ibuprofen의 저해 방식과, COX-2만 골라 막는 약물은? → 답: ibuprofen은 가역 저해제이고 celecoxib가 COX-2만 막는다.\n📌 예상 ★\n⚠️ 함정: 혈소판은 핵이 없어 새 COX를 못 만든다 → aspirin 한 번으로 혈소판 수명(약 10일) 동안 thromboxane 생성이 막힌다."
+    },
+    {
+      "id": 7,
+      "question": "[80. Metformin과 AMPK (23장 연계)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. metformin이 약하게 억제하는 미토콘드리아 복합체와, 그 결과 높아지는 뉴클레오타이드 비는?\n\nmetformin은 미토콘드리아 （①）을 약하게 억제해 （②）를 높인다(기전 일부 논란).",
+      "answer": [
+        "Complex I, AMP/ATP 비",
+        "Complex I,AMP/ATP 비",
+        "Complex I AMP/ATP 비",
+        "Complex IAMP/ATP 비",
+        "ComplexI,AMP/ATP비",
+        "ComplexIAMP/ATP비"
+      ],
+      "keywords": [
+        "Complex I",
+        "AMP/ATP 비"
+      ],
+      "explanation": "정답: Complex I, AMP/ATP 비\n\n완성 문장: metformin은 미토콘드리아 「Complex I」을 약하게 억제해 「AMP/ATP 비」를 높인다(기전 일부 논란).\n\n— 개념 시트 —\n서술 문제 metformin의 작용 기전을 AMPK와 간 포도당신생 억제로 설명하시오.\n원리 세포 에너지를 살짝 떨어뜨려 '연료 부족' 센서를 켜면, 간은 포도당 만들기를 멈추고 지방을 태운다.\n답안\n1. metformin은 미토콘드리아 Complex I을 약하게 억제해 AMP/ATP 비를 높인다(기전 일부 논란).\n2. 높아진 AMP가 에너지 센서 AMPK를 활성화한다.\n3. AMPK는 간에서 PEPCK와 glucose 6-phosphatase 발현을 줄여 포도당신생을 억제하고 공복 혈당을 낮춘다.\n4. AMPK가 ACC를 인산화해 malonyl-CoA를 줄이므로 지방산 합성은 줄고 지방산 산화는 는다.\n질문 사슬\n1. metformin이 약하게 억제하는 미토콘드리아 복합체와, 그 결과 높아지는 뉴클레오타이드 비는? → 답: Complex I을 억제해 AMP/ATP 비를 높인다.\n2. metformin 작용에서 AMP가 활성화하는 에너지 센서 kinase는? → 답: AMPK다.\n3. AMPK가 간에서 억제하는 혈당 생성 경로와, 그 경로에서 발현이 줄어드는 효소 하나는? → 답: 포도당신생을 억제하며 PEPCK 발현이 준다.\n4. AMPK가 인산화해 끄는 지방산 합성 효소와, 그 결과 늘어나는 지방 대사는? → 답: ACC를 꺼서 지방산 산화가 는다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 8,
+      "question": "[80. Metformin과 AMPK (23장 연계)] 빈칸에 들어갈 말은?\nQ. metformin 작용에서 AMP가 활성화하는 에너지 센서 kinase는?\n\n높아진 AMP가 에너지 센서 （①）를 활성화한다.",
+      "answer": [
+        "AMPK"
+      ],
+      "keywords": [
+        "AMPK"
+      ],
+      "explanation": "정답: AMPK\n\n완성 문장: 높아진 AMP가 에너지 센서 「AMPK」를 활성화한다.\n\n— 개념 시트 —\n서술 문제 metformin의 작용 기전을 AMPK와 간 포도당신생 억제로 설명하시오.\n원리 세포 에너지를 살짝 떨어뜨려 '연료 부족' 센서를 켜면, 간은 포도당 만들기를 멈추고 지방을 태운다.\n답안\n1. metformin은 미토콘드리아 Complex I을 약하게 억제해 AMP/ATP 비를 높인다(기전 일부 논란).\n2. 높아진 AMP가 에너지 센서 AMPK를 활성화한다.\n3. AMPK는 간에서 PEPCK와 glucose 6-phosphatase 발현을 줄여 포도당신생을 억제하고 공복 혈당을 낮춘다.\n4. AMPK가 ACC를 인산화해 malonyl-CoA를 줄이므로 지방산 합성은 줄고 지방산 산화는 는다.\n질문 사슬\n1. metformin이 약하게 억제하는 미토콘드리아 복합체와, 그 결과 높아지는 뉴클레오타이드 비는? → 답: Complex I을 억제해 AMP/ATP 비를 높인다.\n2. metformin 작용에서 AMP가 활성화하는 에너지 센서 kinase는? → 답: AMPK다.\n3. AMPK가 간에서 억제하는 혈당 생성 경로와, 그 경로에서 발현이 줄어드는 효소 하나는? → 답: 포도당신생을 억제하며 PEPCK 발현이 준다.\n4. AMPK가 인산화해 끄는 지방산 합성 효소와, 그 결과 늘어나는 지방 대사는? → 답: ACC를 꺼서 지방산 산화가 는다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 9,
+      "question": "[80. Metformin과 AMPK (23장 연계)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. AMPK가 간에서 억제하는 혈당 생성 경로와, 그 경로에서 발현이 줄어드는 효소 하나는?\n\nAMPK는 간에서 （①）와 glucose 6-phosphatase 발현을 줄여 （②）을 억제하고 공복 혈당을 낮춘다.",
+      "answer": [
+        "PEPCK, 포도당신생",
+        "PEPCK,포도당신생",
+        "PEPCK 포도당신생",
+        "PEPCK포도당신생"
+      ],
+      "keywords": [
+        "PEPCK",
+        "포도당신생"
+      ],
+      "explanation": "정답: PEPCK, 포도당신생\n\n완성 문장: AMPK는 간에서 「PEPCK」와 glucose 6-phosphatase 발현을 줄여 「포도당신생」을 억제하고 공복 혈당을 낮춘다.\n\n— 개념 시트 —\n서술 문제 metformin의 작용 기전을 AMPK와 간 포도당신생 억제로 설명하시오.\n원리 세포 에너지를 살짝 떨어뜨려 '연료 부족' 센서를 켜면, 간은 포도당 만들기를 멈추고 지방을 태운다.\n답안\n1. metformin은 미토콘드리아 Complex I을 약하게 억제해 AMP/ATP 비를 높인다(기전 일부 논란).\n2. 높아진 AMP가 에너지 센서 AMPK를 활성화한다.\n3. AMPK는 간에서 PEPCK와 glucose 6-phosphatase 발현을 줄여 포도당신생을 억제하고 공복 혈당을 낮춘다.\n4. AMPK가 ACC를 인산화해 malonyl-CoA를 줄이므로 지방산 합성은 줄고 지방산 산화는 는다.\n질문 사슬\n1. metformin이 약하게 억제하는 미토콘드리아 복합체와, 그 결과 높아지는 뉴클레오타이드 비는? → 답: Complex I을 억제해 AMP/ATP 비를 높인다.\n2. metformin 작용에서 AMP가 활성화하는 에너지 센서 kinase는? → 답: AMPK다.\n3. AMPK가 간에서 억제하는 혈당 생성 경로와, 그 경로에서 발현이 줄어드는 효소 하나는? → 답: 포도당신생을 억제하며 PEPCK 발현이 준다.\n4. AMPK가 인산화해 끄는 지방산 합성 효소와, 그 결과 늘어나는 지방 대사는? → 답: ACC를 꺼서 지방산 산화가 는다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 10,
+      "question": "[80. Metformin과 AMPK (23장 연계)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. AMPK가 인산화해 끄는 지방산 합성 효소와, 그 결과 늘어나는 지방 대사는?\n\nAMPK가 （①）를 인산화해 malonyl-CoA를 줄이므로 지방산 합성은 줄고 （②）는 는다.",
+      "answer": [
+        "ACC, 지방산 산화",
+        "ACC,지방산 산화",
+        "ACC 지방산 산화",
+        "ACC지방산 산화",
+        "ACC,지방산산화",
+        "ACC지방산산화"
+      ],
+      "keywords": [
+        "ACC",
+        "지방산 산화"
+      ],
+      "explanation": "정답: ACC, 지방산 산화\n\n완성 문장: AMPK가 「ACC」를 인산화해 malonyl-CoA를 줄이므로 지방산 합성은 줄고 「지방산 산화」는 는다.\n\n— 개념 시트 —\n서술 문제 metformin의 작용 기전을 AMPK와 간 포도당신생 억제로 설명하시오.\n원리 세포 에너지를 살짝 떨어뜨려 '연료 부족' 센서를 켜면, 간은 포도당 만들기를 멈추고 지방을 태운다.\n답안\n1. metformin은 미토콘드리아 Complex I을 약하게 억제해 AMP/ATP 비를 높인다(기전 일부 논란).\n2. 높아진 AMP가 에너지 센서 AMPK를 활성화한다.\n3. AMPK는 간에서 PEPCK와 glucose 6-phosphatase 발현을 줄여 포도당신생을 억제하고 공복 혈당을 낮춘다.\n4. AMPK가 ACC를 인산화해 malonyl-CoA를 줄이므로 지방산 합성은 줄고 지방산 산화는 는다.\n질문 사슬\n1. metformin이 약하게 억제하는 미토콘드리아 복합체와, 그 결과 높아지는 뉴클레오타이드 비는? → 답: Complex I을 억제해 AMP/ATP 비를 높인다.\n2. metformin 작용에서 AMP가 활성화하는 에너지 센서 kinase는? → 답: AMPK다.\n3. AMPK가 간에서 억제하는 혈당 생성 경로와, 그 경로에서 발현이 줄어드는 효소 하나는? → 답: 포도당신생을 억제하며 PEPCK 발현이 준다.\n4. AMPK가 인산화해 끄는 지방산 합성 효소와, 그 결과 늘어나는 지방 대사는? → 답: ACC를 꺼서 지방산 산화가 는다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 11,
+      "question": "[80. Metformin과 AMPK (23장 연계)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. metformin이 약하게 억제하는 미토콘드리아 복합체와, 그 결과 높아지는 뉴클레오타이드 비는?",
+      "answer": [
+        "Complex I을 억제해 AMP/ATP 비를 높인다."
+      ],
+      "keywords": [
+        "Complex I",
+        "AMP/ATP 비"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: Complex I, AMP/ATP 비\n\n모범 답: Complex I을 억제해 AMP/ATP 비를 높인다.\n\n— 개념 시트 —\n서술 문제 metformin의 작용 기전을 AMPK와 간 포도당신생 억제로 설명하시오.\n원리 세포 에너지를 살짝 떨어뜨려 '연료 부족' 센서를 켜면, 간은 포도당 만들기를 멈추고 지방을 태운다.\n답안\n1. metformin은 미토콘드리아 Complex I을 약하게 억제해 AMP/ATP 비를 높인다(기전 일부 논란).\n2. 높아진 AMP가 에너지 센서 AMPK를 활성화한다.\n3. AMPK는 간에서 PEPCK와 glucose 6-phosphatase 발현을 줄여 포도당신생을 억제하고 공복 혈당을 낮춘다.\n4. AMPK가 ACC를 인산화해 malonyl-CoA를 줄이므로 지방산 합성은 줄고 지방산 산화는 는다.\n질문 사슬\n1. metformin이 약하게 억제하는 미토콘드리아 복합체와, 그 결과 높아지는 뉴클레오타이드 비는? → 답: Complex I을 억제해 AMP/ATP 비를 높인다.\n2. metformin 작용에서 AMP가 활성화하는 에너지 센서 kinase는? → 답: AMPK다.\n3. AMPK가 간에서 억제하는 혈당 생성 경로와, 그 경로에서 발현이 줄어드는 효소 하나는? → 답: 포도당신생을 억제하며 PEPCK 발현이 준다.\n4. AMPK가 인산화해 끄는 지방산 합성 효소와, 그 결과 늘어나는 지방 대사는? → 답: ACC를 꺼서 지방산 산화가 는다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 12,
+      "question": "[80. Metformin과 AMPK (23장 연계)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. metformin 작용에서 AMP가 활성화하는 에너지 센서 kinase는?",
+      "answer": [
+        "AMPK다."
+      ],
+      "keywords": [
+        "AMPK"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: AMPK\n\n모범 답: AMPK다.\n\n— 개념 시트 —\n서술 문제 metformin의 작용 기전을 AMPK와 간 포도당신생 억제로 설명하시오.\n원리 세포 에너지를 살짝 떨어뜨려 '연료 부족' 센서를 켜면, 간은 포도당 만들기를 멈추고 지방을 태운다.\n답안\n1. metformin은 미토콘드리아 Complex I을 약하게 억제해 AMP/ATP 비를 높인다(기전 일부 논란).\n2. 높아진 AMP가 에너지 센서 AMPK를 활성화한다.\n3. AMPK는 간에서 PEPCK와 glucose 6-phosphatase 발현을 줄여 포도당신생을 억제하고 공복 혈당을 낮춘다.\n4. AMPK가 ACC를 인산화해 malonyl-CoA를 줄이므로 지방산 합성은 줄고 지방산 산화는 는다.\n질문 사슬\n1. metformin이 약하게 억제하는 미토콘드리아 복합체와, 그 결과 높아지는 뉴클레오타이드 비는? → 답: Complex I을 억제해 AMP/ATP 비를 높인다.\n2. metformin 작용에서 AMP가 활성화하는 에너지 센서 kinase는? → 답: AMPK다.\n3. AMPK가 간에서 억제하는 혈당 생성 경로와, 그 경로에서 발현이 줄어드는 효소 하나는? → 답: 포도당신생을 억제하며 PEPCK 발현이 준다.\n4. AMPK가 인산화해 끄는 지방산 합성 효소와, 그 결과 늘어나는 지방 대사는? → 답: ACC를 꺼서 지방산 산화가 는다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 13,
+      "question": "[80. Metformin과 AMPK (23장 연계)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. AMPK가 간에서 억제하는 혈당 생성 경로와, 그 경로에서 발현이 줄어드는 효소 하나는?",
+      "answer": [
+        "포도당신생을 억제하며 PEPCK 발현이 준다."
+      ],
+      "keywords": [
+        "포도당신생",
+        "PEPCK"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 포도당신생, PEPCK\n\n모범 답: 포도당신생을 억제하며 PEPCK 발현이 준다.\n\n— 개념 시트 —\n서술 문제 metformin의 작용 기전을 AMPK와 간 포도당신생 억제로 설명하시오.\n원리 세포 에너지를 살짝 떨어뜨려 '연료 부족' 센서를 켜면, 간은 포도당 만들기를 멈추고 지방을 태운다.\n답안\n1. metformin은 미토콘드리아 Complex I을 약하게 억제해 AMP/ATP 비를 높인다(기전 일부 논란).\n2. 높아진 AMP가 에너지 센서 AMPK를 활성화한다.\n3. AMPK는 간에서 PEPCK와 glucose 6-phosphatase 발현을 줄여 포도당신생을 억제하고 공복 혈당을 낮춘다.\n4. AMPK가 ACC를 인산화해 malonyl-CoA를 줄이므로 지방산 합성은 줄고 지방산 산화는 는다.\n질문 사슬\n1. metformin이 약하게 억제하는 미토콘드리아 복합체와, 그 결과 높아지는 뉴클레오타이드 비는? → 답: Complex I을 억제해 AMP/ATP 비를 높인다.\n2. metformin 작용에서 AMP가 활성화하는 에너지 센서 kinase는? → 답: AMPK다.\n3. AMPK가 간에서 억제하는 혈당 생성 경로와, 그 경로에서 발현이 줄어드는 효소 하나는? → 답: 포도당신생을 억제하며 PEPCK 발현이 준다.\n4. AMPK가 인산화해 끄는 지방산 합성 효소와, 그 결과 늘어나는 지방 대사는? → 답: ACC를 꺼서 지방산 산화가 는다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 14,
+      "question": "[80. Metformin과 AMPK (23장 연계)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. AMPK가 인산화해 끄는 지방산 합성 효소와, 그 결과 늘어나는 지방 대사는?",
+      "answer": [
+        "ACC를 꺼서 지방산 산화가 는다."
+      ],
+      "keywords": [
+        "ACC",
+        "지방산 산화"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: ACC, 지방산 산화\n\n모범 답: ACC를 꺼서 지방산 산화가 는다.\n\n— 개념 시트 —\n서술 문제 metformin의 작용 기전을 AMPK와 간 포도당신생 억제로 설명하시오.\n원리 세포 에너지를 살짝 떨어뜨려 '연료 부족' 센서를 켜면, 간은 포도당 만들기를 멈추고 지방을 태운다.\n답안\n1. metformin은 미토콘드리아 Complex I을 약하게 억제해 AMP/ATP 비를 높인다(기전 일부 논란).\n2. 높아진 AMP가 에너지 센서 AMPK를 활성화한다.\n3. AMPK는 간에서 PEPCK와 glucose 6-phosphatase 발현을 줄여 포도당신생을 억제하고 공복 혈당을 낮춘다.\n4. AMPK가 ACC를 인산화해 malonyl-CoA를 줄이므로 지방산 합성은 줄고 지방산 산화는 는다.\n질문 사슬\n1. metformin이 약하게 억제하는 미토콘드리아 복합체와, 그 결과 높아지는 뉴클레오타이드 비는? → 답: Complex I을 억제해 AMP/ATP 비를 높인다.\n2. metformin 작용에서 AMP가 활성화하는 에너지 센서 kinase는? → 답: AMPK다.\n3. AMPK가 간에서 억제하는 혈당 생성 경로와, 그 경로에서 발현이 줄어드는 효소 하나는? → 답: 포도당신생을 억제하며 PEPCK 발현이 준다.\n4. AMPK가 인산화해 끄는 지방산 합성 효소와, 그 결과 늘어나는 지방 대사는? → 답: ACC를 꺼서 지방산 산화가 는다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 15,
+      "question": "[80. Metformin과 AMPK (23장 연계)] 전체 서술: metformin의 작용 기전을 AMPK와 간 포도당신생 억제로 설명하시오. (핵심어 7개 모두 들어가야 정답)",
+      "answer": [
+        "1. metformin은 미토콘드리아 Complex I을 약하게 억제해 AMP/ATP 비를 높인다(기전 일부 논란).\n2. 높아진 AMP가 에너지 센서 AMPK를 활성화한다.\n3. AMPK는 간에서 PEPCK와 glucose 6-phosphatase 발현을 줄여 포도당신생을 억제하고 공복 혈당을 낮춘다.\n4. AMPK가 ACC를 인산화해 malonyl-CoA를 줄이므로 지방산 합성은 줄고 지방산 산화는 는다."
+      ],
+      "keywords": [
+        "Complex I",
+        "AMP/ATP 비",
+        "AMPK",
+        "PEPCK",
+        "포도당신생",
+        "ACC",
+        "지방산 산화"
+      ],
+      "explanation": "핵심어: Complex I, AMP/ATP 비, AMPK, PEPCK, 포도당신생, ACC, 지방산 산화\n\n모범 답:\n1. metformin은 미토콘드리아 Complex I을 약하게 억제해 AMP/ATP 비를 높인다(기전 일부 논란).\n2. 높아진 AMP가 에너지 센서 AMPK를 활성화한다.\n3. AMPK는 간에서 PEPCK와 glucose 6-phosphatase 발현을 줄여 포도당신생을 억제하고 공복 혈당을 낮춘다.\n4. AMPK가 ACC를 인산화해 malonyl-CoA를 줄이므로 지방산 합성은 줄고 지방산 산화는 는다.\n\n— 개념 시트 —\n서술 문제 metformin의 작용 기전을 AMPK와 간 포도당신생 억제로 설명하시오.\n원리 세포 에너지를 살짝 떨어뜨려 '연료 부족' 센서를 켜면, 간은 포도당 만들기를 멈추고 지방을 태운다.\n답안\n1. metformin은 미토콘드리아 Complex I을 약하게 억제해 AMP/ATP 비를 높인다(기전 일부 논란).\n2. 높아진 AMP가 에너지 센서 AMPK를 활성화한다.\n3. AMPK는 간에서 PEPCK와 glucose 6-phosphatase 발현을 줄여 포도당신생을 억제하고 공복 혈당을 낮춘다.\n4. AMPK가 ACC를 인산화해 malonyl-CoA를 줄이므로 지방산 합성은 줄고 지방산 산화는 는다.\n질문 사슬\n1. metformin이 약하게 억제하는 미토콘드리아 복합체와, 그 결과 높아지는 뉴클레오타이드 비는? → 답: Complex I을 억제해 AMP/ATP 비를 높인다.\n2. metformin 작용에서 AMP가 활성화하는 에너지 센서 kinase는? → 답: AMPK다.\n3. AMPK가 간에서 억제하는 혈당 생성 경로와, 그 경로에서 발현이 줄어드는 효소 하나는? → 답: 포도당신생을 억제하며 PEPCK 발현이 준다.\n4. AMPK가 인산화해 끄는 지방산 합성 효소와, 그 결과 늘어나는 지방 대사는? → 답: ACC를 꺼서 지방산 산화가 는다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 16,
+      "question": "[81. Thiazolidinedione과 fibrate (23장 연계)] 빈칸에 들어갈 말은?\nQ. PPAR가 속하는 전사인자 종류는?\n\nPPAR는 리간드가 붙으면 활성화되는 （①） 전사인자다.",
+      "answer": [
+        "핵수용체"
+      ],
+      "keywords": [
+        "핵수용체"
+      ],
+      "explanation": "정답: 핵수용체\n\n완성 문장: PPAR는 리간드가 붙으면 활성화되는 「핵수용체」 전사인자다.\n\n— 개념 시트 —\n서술 문제 thiazolidinedione(rosiglitazone 등)과 fibrate의 표적(PPAR 아형)과 작용을 비교하시오.\n원리 PPAR는 지방산류가 붙으면 켜지는 핵수용체로, 아형마다 다른 조직에서 지방 저장 또는 지방 연소 유전자를 켠다.\n답안\n1. PPAR는 리간드가 붙으면 활성화되는 핵수용체 전사인자다.\n2. thiazolidinedione은 지방조직에 많은 PPARγ의 작용제다.\n3. PPARγ가 켜지면 지방세포 분화와 지방산 저장이 늘고 adiponectin 분비가 늘어, 근육·간의 인슐린 감수성이 높아진다.\n4. fibrate는 간·근육의 PPARα 작용제로, β-산화 유전자를 늘려 혈중 TAG를 낮춘다.\n질문 사슬\n1. PPAR가 속하는 전사인자 종류는? → 답: 핵수용체다.\n2. 지방조직의 PPARγ를 활성화하는 당뇨병 약물 계열은? → 답: thiazolidinedione이다.\n3. thiazolidinedione이 지방세포에서 분비를 늘리는 호르몬과, 그 결과 근육·간에서 높아지는 성질은? → 답: adiponectin이 늘고 인슐린 감수성이 높아진다.\n4. 간·근육의 PPAR 아형을 활성화하는 이상지질혈증 약물과, 그 PPAR 아형과, 그 약물이 늘리는 지방산 분해 경로는? → 답: fibrate가 PPARα를 켜서 β-산화를 늘린다.\n📌 예상 ★★\n⚠️ 함정: γ = 지방조직·저장·인슐린 감수성(TZD), α = 간·연소·TAG↓(fibrate). TZD는 지방세포 PEPCK(glyceroneogenesis)를 늘려 유리지방산 재에스터화로 혈중 지방산을 낮춘다(73번)."
+    },
+    {
+      "id": 17,
+      "question": "[81. Thiazolidinedione과 fibrate (23장 연계)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\n\n（①）은 지방조직에 많은 （②）의 작용제다.",
+      "answer": [
+        "thiazolidinedione, PPARγ",
+        "thiazolidinedione,PPARγ",
+        "thiazolidinedione PPARγ",
+        "thiazolidinedionePPARγ"
+      ],
+      "keywords": [
+        "thiazolidinedione",
+        "PPARγ"
+      ],
+      "explanation": "정답: thiazolidinedione, PPARγ\n\n완성 문장: 「thiazolidinedione」은 지방조직에 많은 「PPARγ」의 작용제다.\n\n— 개념 시트 —\n서술 문제 thiazolidinedione(rosiglitazone 등)과 fibrate의 표적(PPAR 아형)과 작용을 비교하시오.\n원리 PPAR는 지방산류가 붙으면 켜지는 핵수용체로, 아형마다 다른 조직에서 지방 저장 또는 지방 연소 유전자를 켠다.\n답안\n1. PPAR는 리간드가 붙으면 활성화되는 핵수용체 전사인자다.\n2. thiazolidinedione은 지방조직에 많은 PPARγ의 작용제다.\n3. PPARγ가 켜지면 지방세포 분화와 지방산 저장이 늘고 adiponectin 분비가 늘어, 근육·간의 인슐린 감수성이 높아진다.\n4. fibrate는 간·근육의 PPARα 작용제로, β-산화 유전자를 늘려 혈중 TAG를 낮춘다.\n질문 사슬\n1. PPAR가 속하는 전사인자 종류는? → 답: 핵수용체다.\n2. 지방조직의 PPARγ를 활성화하는 당뇨병 약물 계열은? → 답: thiazolidinedione이다.\n3. thiazolidinedione이 지방세포에서 분비를 늘리는 호르몬과, 그 결과 근육·간에서 높아지는 성질은? → 답: adiponectin이 늘고 인슐린 감수성이 높아진다.\n4. 간·근육의 PPAR 아형을 활성화하는 이상지질혈증 약물과, 그 PPAR 아형과, 그 약물이 늘리는 지방산 분해 경로는? → 답: fibrate가 PPARα를 켜서 β-산화를 늘린다.\n📌 예상 ★★\n⚠️ 함정: γ = 지방조직·저장·인슐린 감수성(TZD), α = 간·연소·TAG↓(fibrate). TZD는 지방세포 PEPCK(glyceroneogenesis)를 늘려 유리지방산 재에스터화로 혈중 지방산을 낮춘다(73번)."
+    },
+    {
+      "id": 18,
+      "question": "[81. Thiazolidinedione과 fibrate (23장 연계)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. thiazolidinedione이 지방세포에서 분비를 늘리는 호르몬과, 그 결과 근육·간에서 높아지는 성질은?\n\nPPARγ가 켜지면 지방세포 분화와 지방산 저장이 늘고 （①） 분비가 늘어, 근육·간의 （②）이 높아진다.",
+      "answer": [
+        "adiponectin, 인슐린 감수성",
+        "adiponectin,인슐린 감수성",
+        "adiponectin 인슐린 감수성",
+        "adiponectin인슐린 감수성",
+        "adiponectin,인슐린감수성",
+        "adiponectin인슐린감수성"
+      ],
+      "keywords": [
+        "adiponectin",
+        "인슐린 감수성"
+      ],
+      "explanation": "정답: adiponectin, 인슐린 감수성\n\n완성 문장: PPARγ가 켜지면 지방세포 분화와 지방산 저장이 늘고 「adiponectin」 분비가 늘어, 근육·간의 「인슐린 감수성」이 높아진다.\n\n— 개념 시트 —\n서술 문제 thiazolidinedione(rosiglitazone 등)과 fibrate의 표적(PPAR 아형)과 작용을 비교하시오.\n원리 PPAR는 지방산류가 붙으면 켜지는 핵수용체로, 아형마다 다른 조직에서 지방 저장 또는 지방 연소 유전자를 켠다.\n답안\n1. PPAR는 리간드가 붙으면 활성화되는 핵수용체 전사인자다.\n2. thiazolidinedione은 지방조직에 많은 PPARγ의 작용제다.\n3. PPARγ가 켜지면 지방세포 분화와 지방산 저장이 늘고 adiponectin 분비가 늘어, 근육·간의 인슐린 감수성이 높아진다.\n4. fibrate는 간·근육의 PPARα 작용제로, β-산화 유전자를 늘려 혈중 TAG를 낮춘다.\n질문 사슬\n1. PPAR가 속하는 전사인자 종류는? → 답: 핵수용체다.\n2. 지방조직의 PPARγ를 활성화하는 당뇨병 약물 계열은? → 답: thiazolidinedione이다.\n3. thiazolidinedione이 지방세포에서 분비를 늘리는 호르몬과, 그 결과 근육·간에서 높아지는 성질은? → 답: adiponectin이 늘고 인슐린 감수성이 높아진다.\n4. 간·근육의 PPAR 아형을 활성화하는 이상지질혈증 약물과, 그 PPAR 아형과, 그 약물이 늘리는 지방산 분해 경로는? → 답: fibrate가 PPARα를 켜서 β-산화를 늘린다.\n📌 예상 ★★\n⚠️ 함정: γ = 지방조직·저장·인슐린 감수성(TZD), α = 간·연소·TAG↓(fibrate). TZD는 지방세포 PEPCK(glyceroneogenesis)를 늘려 유리지방산 재에스터화로 혈중 지방산을 낮춘다(73번)."
+    },
+    {
+      "id": 19,
+      "question": "[81. Thiazolidinedione과 fibrate (23장 연계)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 간·근육의 PPAR 아형을 활성화하는 이상지질혈증 약물과, 그 PPAR 아형과, 그 약물이 늘리는 지방산 분해 경로는?\n\n（①）는 간·근육의 （②） 작용제로, （③） 유전자를 늘려 혈중 TAG를 낮춘다.",
+      "answer": [
+        "fibrate, PPARα, β-산화",
+        "fibrate,PPARα,β-산화",
+        "fibrate PPARα β-산화",
+        "fibratePPARαβ-산화"
+      ],
+      "keywords": [
+        "fibrate",
+        "PPARα",
+        "β-산화"
+      ],
+      "explanation": "정답: fibrate, PPARα, β-산화\n\n완성 문장: 「fibrate」는 간·근육의 「PPARα」 작용제로, 「β-산화」 유전자를 늘려 혈중 TAG를 낮춘다.\n\n— 개념 시트 —\n서술 문제 thiazolidinedione(rosiglitazone 등)과 fibrate의 표적(PPAR 아형)과 작용을 비교하시오.\n원리 PPAR는 지방산류가 붙으면 켜지는 핵수용체로, 아형마다 다른 조직에서 지방 저장 또는 지방 연소 유전자를 켠다.\n답안\n1. PPAR는 리간드가 붙으면 활성화되는 핵수용체 전사인자다.\n2. thiazolidinedione은 지방조직에 많은 PPARγ의 작용제다.\n3. PPARγ가 켜지면 지방세포 분화와 지방산 저장이 늘고 adiponectin 분비가 늘어, 근육·간의 인슐린 감수성이 높아진다.\n4. fibrate는 간·근육의 PPARα 작용제로, β-산화 유전자를 늘려 혈중 TAG를 낮춘다.\n질문 사슬\n1. PPAR가 속하는 전사인자 종류는? → 답: 핵수용체다.\n2. 지방조직의 PPARγ를 활성화하는 당뇨병 약물 계열은? → 답: thiazolidinedione이다.\n3. thiazolidinedione이 지방세포에서 분비를 늘리는 호르몬과, 그 결과 근육·간에서 높아지는 성질은? → 답: adiponectin이 늘고 인슐린 감수성이 높아진다.\n4. 간·근육의 PPAR 아형을 활성화하는 이상지질혈증 약물과, 그 PPAR 아형과, 그 약물이 늘리는 지방산 분해 경로는? → 답: fibrate가 PPARα를 켜서 β-산화를 늘린다.\n📌 예상 ★★\n⚠️ 함정: γ = 지방조직·저장·인슐린 감수성(TZD), α = 간·연소·TAG↓(fibrate). TZD는 지방세포 PEPCK(glyceroneogenesis)를 늘려 유리지방산 재에스터화로 혈중 지방산을 낮춘다(73번)."
+    },
+    {
+      "id": 20,
+      "question": "[81. Thiazolidinedione과 fibrate (23장 연계)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. PPAR가 속하는 전사인자 종류는?",
+      "answer": [
+        "핵수용체다."
+      ],
+      "keywords": [
+        "핵수용체"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 핵수용체\n\n모범 답: 핵수용체다.\n\n— 개념 시트 —\n서술 문제 thiazolidinedione(rosiglitazone 등)과 fibrate의 표적(PPAR 아형)과 작용을 비교하시오.\n원리 PPAR는 지방산류가 붙으면 켜지는 핵수용체로, 아형마다 다른 조직에서 지방 저장 또는 지방 연소 유전자를 켠다.\n답안\n1. PPAR는 리간드가 붙으면 활성화되는 핵수용체 전사인자다.\n2. thiazolidinedione은 지방조직에 많은 PPARγ의 작용제다.\n3. PPARγ가 켜지면 지방세포 분화와 지방산 저장이 늘고 adiponectin 분비가 늘어, 근육·간의 인슐린 감수성이 높아진다.\n4. fibrate는 간·근육의 PPARα 작용제로, β-산화 유전자를 늘려 혈중 TAG를 낮춘다.\n질문 사슬\n1. PPAR가 속하는 전사인자 종류는? → 답: 핵수용체다.\n2. 지방조직의 PPARγ를 활성화하는 당뇨병 약물 계열은? → 답: thiazolidinedione이다.\n3. thiazolidinedione이 지방세포에서 분비를 늘리는 호르몬과, 그 결과 근육·간에서 높아지는 성질은? → 답: adiponectin이 늘고 인슐린 감수성이 높아진다.\n4. 간·근육의 PPAR 아형을 활성화하는 이상지질혈증 약물과, 그 PPAR 아형과, 그 약물이 늘리는 지방산 분해 경로는? → 답: fibrate가 PPARα를 켜서 β-산화를 늘린다.\n📌 예상 ★★\n⚠️ 함정: γ = 지방조직·저장·인슐린 감수성(TZD), α = 간·연소·TAG↓(fibrate). TZD는 지방세포 PEPCK(glyceroneogenesis)를 늘려 유리지방산 재에스터화로 혈중 지방산을 낮춘다(73번)."
+    }
+  ],
+  "group": "생화학Ⅱ 중간 4 · 아미노산·요소·지질 합성·대사 약물"
+}

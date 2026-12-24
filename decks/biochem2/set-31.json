@@ -1,0 +1,300 @@
+{
+  "deckId": "biochem2-31",
+  "subject": "생화학",
+  "title": "31. 요소 회로 — 미토콘드리아 단계와 N-acetylglutamate · 요소 회로 — 세포질 단계와 Krebs 이중 회로 · 고암모니아혈증과 요소 회로 결손 치료",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[64. 요소 회로 — 미토콘드리아 단계와 N-acetylglutamate (18장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 요소 회로에서 carbamoyl phosphate를 ornithine에 붙이는 효소와 그 산물은?",
+      "answer": [
+        "ornithine transcarbamoylase가 citrulline을 만든다."
+      ],
+      "keywords": [
+        "ornithine transcarbamoylase",
+        "citrulline"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: ornithine transcarbamoylase, citrulline\n\n모범 답: ornithine transcarbamoylase가 citrulline을 만든다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 첫 두 단계를 효소·장소와 함께 쓰고, N-acetylglutamate의 역할을 설명하시오.\n원리 요소의 첫 질소는 NH₄⁺로 미토콘드리아에서 들어오며, 이 입구 효소가 회로 전체의 속도를 정한다.\n답안\n1. 미토콘드리아에서 carbamoyl phosphate synthetase I이 NH₄⁺, HCO₃⁻, ATP 2개로 요소 회로의 첫 중간체(카바모일 인산)를 만든다.\n2. ornithine transcarbamoylase가 카바모일 인산을 오르니틴에 붙여 citrulline을 만들며, 이것은 세포질로 나간다.\n3. N-acetylglutamate는 acetyl-CoA와 glutamate로 만들어지며, CPS I의 필수 다른자리 활성제이고, 그 합성효소는 arginine이 촉진한다.\n질문 사슬\n1. 요소 회로의 첫 효소와, 그 반응에 드는 ATP 수는? → 답: carbamoyl phosphate synthetase I이며 ATP 2개가 든다.\n2. 요소 회로에서 carbamoyl phosphate를 ornithine에 붙이는 효소와 그 산물은? → 답: ornithine transcarbamoylase가 citrulline을 만든다.\n3. acetyl-CoA와 glutamate로 만들어지는 CPS I 조절 분자와, 그 분자가 CPS I에 하는 역할과, 그 분자의 합성효소를 촉진하는 아미노산은? → 답: N-acetylglutamate가 필수 다른자리 활성제이며, 합성효소는 arginine이 촉진한다.\n📌 예상 ★★★\n⚠️ 함정: CPS I(미토콘드리아, 요소 회로, NH₄⁺)과 CPS II(세포질, 피리미딘 합성, glutamine)를 헷갈리지 말 것."
+    },
+    {
+      "id": 2,
+      "question": "[64. 요소 회로 — 미토콘드리아 단계와 N-acetylglutamate (18장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. acetyl-CoA와 glutamate로 만들어지는 CPS I 조절 분자와, 그 분자가 CPS I에 하는 역할과, 그 분자의 합성효소를 촉진하는 아미노산은?",
+      "answer": [
+        "N-acetylglutamate가 필수 다른자리 활성제이며, 합성효소는 arginine이 촉진한다."
+      ],
+      "keywords": [
+        "N-acetylglutamate",
+        "필수 다른자리 활성제",
+        "arginine"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: N-acetylglutamate, 필수 다른자리 활성제, arginine\n\n모범 답: N-acetylglutamate가 필수 다른자리 활성제이며, 합성효소는 arginine이 촉진한다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 첫 두 단계를 효소·장소와 함께 쓰고, N-acetylglutamate의 역할을 설명하시오.\n원리 요소의 첫 질소는 NH₄⁺로 미토콘드리아에서 들어오며, 이 입구 효소가 회로 전체의 속도를 정한다.\n답안\n1. 미토콘드리아에서 carbamoyl phosphate synthetase I이 NH₄⁺, HCO₃⁻, ATP 2개로 요소 회로의 첫 중간체(카바모일 인산)를 만든다.\n2. ornithine transcarbamoylase가 카바모일 인산을 오르니틴에 붙여 citrulline을 만들며, 이것은 세포질로 나간다.\n3. N-acetylglutamate는 acetyl-CoA와 glutamate로 만들어지며, CPS I의 필수 다른자리 활성제이고, 그 합성효소는 arginine이 촉진한다.\n질문 사슬\n1. 요소 회로의 첫 효소와, 그 반응에 드는 ATP 수는? → 답: carbamoyl phosphate synthetase I이며 ATP 2개가 든다.\n2. 요소 회로에서 carbamoyl phosphate를 ornithine에 붙이는 효소와 그 산물은? → 답: ornithine transcarbamoylase가 citrulline을 만든다.\n3. acetyl-CoA와 glutamate로 만들어지는 CPS I 조절 분자와, 그 분자가 CPS I에 하는 역할과, 그 분자의 합성효소를 촉진하는 아미노산은? → 답: N-acetylglutamate가 필수 다른자리 활성제이며, 합성효소는 arginine이 촉진한다.\n📌 예상 ★★★\n⚠️ 함정: CPS I(미토콘드리아, 요소 회로, NH₄⁺)과 CPS II(세포질, 피리미딘 합성, glutamine)를 헷갈리지 말 것."
+    },
+    {
+      "id": 3,
+      "question": "[64. 요소 회로 — 미토콘드리아 단계와 N-acetylglutamate (18장)] 전체 서술: 요소 회로의 첫 두 단계를 효소·장소와 함께 쓰고, N-acetylglutamate의 역할을 설명하시오. (핵심어 7개 모두 들어가야 정답)",
+      "answer": [
+        "1. 미토콘드리아에서 carbamoyl phosphate synthetase I이 NH₄⁺, HCO₃⁻, ATP 2개로 요소 회로의 첫 중간체(카바모일 인산)를 만든다.\n2. ornithine transcarbamoylase가 카바모일 인산을 오르니틴에 붙여 citrulline을 만들며, 이것은 세포질로 나간다.\n3. N-acetylglutamate는 acetyl-CoA와 glutamate로 만들어지며, CPS I의 필수 다른자리 활성제이고, 그 합성효소는 arginine이 촉진한다."
+      ],
+      "keywords": [
+        "carbamoyl phosphate synthetase I",
+        "ATP 2개",
+        "ornithine transcarbamoylase",
+        "citrulline",
+        "N-acetylglutamate",
+        "필수 다른자리 활성제",
+        "arginine"
+      ],
+      "explanation": "핵심어: carbamoyl phosphate synthetase I, ATP 2개, ornithine transcarbamoylase, citrulline, N-acetylglutamate, 필수 다른자리 활성제, arginine\n\n모범 답:\n1. 미토콘드리아에서 carbamoyl phosphate synthetase I이 NH₄⁺, HCO₃⁻, ATP 2개로 요소 회로의 첫 중간체(카바모일 인산)를 만든다.\n2. ornithine transcarbamoylase가 카바모일 인산을 오르니틴에 붙여 citrulline을 만들며, 이것은 세포질로 나간다.\n3. N-acetylglutamate는 acetyl-CoA와 glutamate로 만들어지며, CPS I의 필수 다른자리 활성제이고, 그 합성효소는 arginine이 촉진한다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 첫 두 단계를 효소·장소와 함께 쓰고, N-acetylglutamate의 역할을 설명하시오.\n원리 요소의 첫 질소는 NH₄⁺로 미토콘드리아에서 들어오며, 이 입구 효소가 회로 전체의 속도를 정한다.\n답안\n1. 미토콘드리아에서 carbamoyl phosphate synthetase I이 NH₄⁺, HCO₃⁻, ATP 2개로 요소 회로의 첫 중간체(카바모일 인산)를 만든다.\n2. ornithine transcarbamoylase가 카바모일 인산을 오르니틴에 붙여 citrulline을 만들며, 이것은 세포질로 나간다.\n3. N-acetylglutamate는 acetyl-CoA와 glutamate로 만들어지며, CPS I의 필수 다른자리 활성제이고, 그 합성효소는 arginine이 촉진한다.\n질문 사슬\n1. 요소 회로의 첫 효소와, 그 반응에 드는 ATP 수는? → 답: carbamoyl phosphate synthetase I이며 ATP 2개가 든다.\n2. 요소 회로에서 carbamoyl phosphate를 ornithine에 붙이는 효소와 그 산물은? → 답: ornithine transcarbamoylase가 citrulline을 만든다.\n3. acetyl-CoA와 glutamate로 만들어지는 CPS I 조절 분자와, 그 분자가 CPS I에 하는 역할과, 그 분자의 합성효소를 촉진하는 아미노산은? → 답: N-acetylglutamate가 필수 다른자리 활성제이며, 합성효소는 arginine이 촉진한다.\n📌 예상 ★★★\n⚠️ 함정: CPS I(미토콘드리아, 요소 회로, NH₄⁺)과 CPS II(세포질, 피리미딘 합성, glutamine)를 헷갈리지 말 것."
+    },
+    {
+      "id": 4,
+      "question": "[65. 요소 회로 — 세포질 단계와 Krebs 이중 회로 (18장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 요소 회로에서 citrulline과 축합하는 아미노산과, 그 축합 효소와, 그때 ATP가 쪼개져 생기는 뉴클레오타이드는?\n\n세포질에서 （①）가 citrulline과 （②）를 축합하며, ATP는 （③）와 PPi로 쪼개진다.",
+      "answer": [
+        "argininosuccinate synthetase, aspartate, AMP",
+        "argininosuccinate synthetase,aspartate,AMP",
+        "argininosuccinate synthetase aspartate AMP",
+        "argininosuccinate synthetaseaspartateAMP",
+        "argininosuccinatesynthetase,aspartate,AMP",
+        "argininosuccinatesynthetaseaspartateAMP"
+      ],
+      "keywords": [
+        "argininosuccinate synthetase",
+        "aspartate",
+        "AMP"
+      ],
+      "explanation": "정답: argininosuccinate synthetase, aspartate, AMP\n\n완성 문장: 세포질에서 「argininosuccinate synthetase」가 citrulline과 「aspartate」를 축합하며, ATP는 「AMP」와 PPi로 쪼개진다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 세포질 단계를 효소와 함께 쓰고, 요소 회로와 TCA 회로가 연결되는 방식(Krebs bicycle)을 설명하시오.\n원리 두 번째 질소는 aspartate가 가져오고, 그 탄소 뼈대는 fumarate로 나와 TCA 쪽으로 돌아간다.\n답안\n1. 세포질에서 argininosuccinate synthetase가 citrulline과 aspartate를 축합하며, ATP는 AMP와 PPi로 쪼개진다.\n2. argininosuccinase가 argininosuccinate를 arginine과 fumarate로 자른다.\n3. arginase가 arginine을 가수분해해 요소와 ornithine을 내고, ornithine은 미토콘드리아로 돌아간다.\n4. fumarate가 malate → oxaloacetate를 거쳐 다시 aspartate가 되므로 두 회로가 이어지는데, 이를 Krebs 이중 회로라 한다.\n질문 사슬\n1. 요소 회로에서 citrulline과 축합하는 아미노산과, 그 축합 효소와, 그때 ATP가 쪼개져 생기는 뉴클레오타이드는? → 답: argininosuccinate synthetase가 aspartate와 축합하며 ATP는 AMP가 된다.\n2. 요소 회로에서 argininosuccinate를 자르는 효소와, 그 두 산물은? → 답: argininosuccinase가 arginine과 fumarate를 낸다.\n3. 요소 회로에서 arginine을 가수분해하는 효소와, 그 결과 몸 밖으로 버려질 산물은? → 답: arginase가 요소를 만든다.\n4. 요소 회로의 fumarate가 malate·oxaloacetate를 거쳐 되돌아가는 아미노산과, 요소 회로와 TCA 회로가 이렇게 이어진 구조의 이름은? → 답: aspartate로 돌아가며 Krebs 이중 회로(aspartate-argininosuccinate 셔틀)라 한다.\n📌 예상 ★★★\n⚠️ 함정: 요소 1분자 = ATP 4개 상당(CPS I에서 2개 + argininosuccinate synthetase에서 ATP → AMP라 2개 상당)."
+    },
+    {
+      "id": 5,
+      "question": "[65. 요소 회로 — 세포질 단계와 Krebs 이중 회로 (18장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 요소 회로에서 argininosuccinate를 자르는 효소와, 그 두 산물은?\n\n（①）가 argininosuccinate를 （②）과 （③）로 자른다.",
+      "answer": [
+        "argininosuccinase, arginine, fumarate",
+        "argininosuccinase,arginine,fumarate",
+        "argininosuccinase arginine fumarate",
+        "argininosuccinaseargininefumarate"
+      ],
+      "keywords": [
+        "argininosuccinase",
+        "arginine",
+        "fumarate"
+      ],
+      "explanation": "정답: argininosuccinase, arginine, fumarate\n\n완성 문장: 「argininosuccinase」가 argininosuccinate를 「arginine」과 「fumarate」로 자른다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 세포질 단계를 효소와 함께 쓰고, 요소 회로와 TCA 회로가 연결되는 방식(Krebs bicycle)을 설명하시오.\n원리 두 번째 질소는 aspartate가 가져오고, 그 탄소 뼈대는 fumarate로 나와 TCA 쪽으로 돌아간다.\n답안\n1. 세포질에서 argininosuccinate synthetase가 citrulline과 aspartate를 축합하며, ATP는 AMP와 PPi로 쪼개진다.\n2. argininosuccinase가 argininosuccinate를 arginine과 fumarate로 자른다.\n3. arginase가 arginine을 가수분해해 요소와 ornithine을 내고, ornithine은 미토콘드리아로 돌아간다.\n4. fumarate가 malate → oxaloacetate를 거쳐 다시 aspartate가 되므로 두 회로가 이어지는데, 이를 Krebs 이중 회로라 한다.\n질문 사슬\n1. 요소 회로에서 citrulline과 축합하는 아미노산과, 그 축합 효소와, 그때 ATP가 쪼개져 생기는 뉴클레오타이드는? → 답: argininosuccinate synthetase가 aspartate와 축합하며 ATP는 AMP가 된다.\n2. 요소 회로에서 argininosuccinate를 자르는 효소와, 그 두 산물은? → 답: argininosuccinase가 arginine과 fumarate를 낸다.\n3. 요소 회로에서 arginine을 가수분해하는 효소와, 그 결과 몸 밖으로 버려질 산물은? → 답: arginase가 요소를 만든다.\n4. 요소 회로의 fumarate가 malate·oxaloacetate를 거쳐 되돌아가는 아미노산과, 요소 회로와 TCA 회로가 이렇게 이어진 구조의 이름은? → 답: aspartate로 돌아가며 Krebs 이중 회로(aspartate-argininosuccinate 셔틀)라 한다.\n📌 예상 ★★★\n⚠️ 함정: 요소 1분자 = ATP 4개 상당(CPS I에서 2개 + argininosuccinate synthetase에서 ATP → AMP라 2개 상당)."
+    },
+    {
+      "id": 6,
+      "question": "[65. 요소 회로 — 세포질 단계와 Krebs 이중 회로 (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\n\n（①）가 arginine을 가수분해해 （②）와 ornithine을 내고, ornithine은 미토콘드리아로 돌아간다.",
+      "answer": [
+        "arginase, 요소",
+        "arginase,요소",
+        "arginase 요소",
+        "arginase요소"
+      ],
+      "keywords": [
+        "arginase",
+        "요소"
+      ],
+      "explanation": "정답: arginase, 요소\n\n완성 문장: 「arginase」가 arginine을 가수분해해 「요소」와 ornithine을 내고, ornithine은 미토콘드리아로 돌아간다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 세포질 단계를 효소와 함께 쓰고, 요소 회로와 TCA 회로가 연결되는 방식(Krebs bicycle)을 설명하시오.\n원리 두 번째 질소는 aspartate가 가져오고, 그 탄소 뼈대는 fumarate로 나와 TCA 쪽으로 돌아간다.\n답안\n1. 세포질에서 argininosuccinate synthetase가 citrulline과 aspartate를 축합하며, ATP는 AMP와 PPi로 쪼개진다.\n2. argininosuccinase가 argininosuccinate를 arginine과 fumarate로 자른다.\n3. arginase가 arginine을 가수분해해 요소와 ornithine을 내고, ornithine은 미토콘드리아로 돌아간다.\n4. fumarate가 malate → oxaloacetate를 거쳐 다시 aspartate가 되므로 두 회로가 이어지는데, 이를 Krebs 이중 회로라 한다.\n질문 사슬\n1. 요소 회로에서 citrulline과 축합하는 아미노산과, 그 축합 효소와, 그때 ATP가 쪼개져 생기는 뉴클레오타이드는? → 답: argininosuccinate synthetase가 aspartate와 축합하며 ATP는 AMP가 된다.\n2. 요소 회로에서 argininosuccinate를 자르는 효소와, 그 두 산물은? → 답: argininosuccinase가 arginine과 fumarate를 낸다.\n3. 요소 회로에서 arginine을 가수분해하는 효소와, 그 결과 몸 밖으로 버려질 산물은? → 답: arginase가 요소를 만든다.\n4. 요소 회로의 fumarate가 malate·oxaloacetate를 거쳐 되돌아가는 아미노산과, 요소 회로와 TCA 회로가 이렇게 이어진 구조의 이름은? → 답: aspartate로 돌아가며 Krebs 이중 회로(aspartate-argininosuccinate 셔틀)라 한다.\n📌 예상 ★★★\n⚠️ 함정: 요소 1분자 = ATP 4개 상당(CPS I에서 2개 + argininosuccinate synthetase에서 ATP → AMP라 2개 상당)."
+    },
+    {
+      "id": 7,
+      "question": "[65. 요소 회로 — 세포질 단계와 Krebs 이중 회로 (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 요소 회로의 fumarate가 malate·oxaloacetate를 거쳐 되돌아가는 아미노산과, 요소 회로와 TCA 회로가 이렇게 이어진 구조의 이름은?\n\nfumarate가 malate → oxaloacetate를 거쳐 다시 （①）가 되므로 두 회로가 이어지는데, 이를 （②）라 한다.",
+      "answer": [
+        "aspartate, Krebs 이중 회로",
+        "aspartate,Krebs 이중 회로",
+        "aspartate Krebs 이중 회로",
+        "aspartateKrebs 이중 회로",
+        "aspartate,Krebs이중회로",
+        "aspartateKrebs이중회로"
+      ],
+      "keywords": [
+        "aspartate",
+        "Krebs 이중 회로"
+      ],
+      "explanation": "정답: aspartate, Krebs 이중 회로\n\n완성 문장: fumarate가 malate → oxaloacetate를 거쳐 다시 「aspartate」가 되므로 두 회로가 이어지는데, 이를 「Krebs 이중 회로」라 한다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 세포질 단계를 효소와 함께 쓰고, 요소 회로와 TCA 회로가 연결되는 방식(Krebs bicycle)을 설명하시오.\n원리 두 번째 질소는 aspartate가 가져오고, 그 탄소 뼈대는 fumarate로 나와 TCA 쪽으로 돌아간다.\n답안\n1. 세포질에서 argininosuccinate synthetase가 citrulline과 aspartate를 축합하며, ATP는 AMP와 PPi로 쪼개진다.\n2. argininosuccinase가 argininosuccinate를 arginine과 fumarate로 자른다.\n3. arginase가 arginine을 가수분해해 요소와 ornithine을 내고, ornithine은 미토콘드리아로 돌아간다.\n4. fumarate가 malate → oxaloacetate를 거쳐 다시 aspartate가 되므로 두 회로가 이어지는데, 이를 Krebs 이중 회로라 한다.\n질문 사슬\n1. 요소 회로에서 citrulline과 축합하는 아미노산과, 그 축합 효소와, 그때 ATP가 쪼개져 생기는 뉴클레오타이드는? → 답: argininosuccinate synthetase가 aspartate와 축합하며 ATP는 AMP가 된다.\n2. 요소 회로에서 argininosuccinate를 자르는 효소와, 그 두 산물은? → 답: argininosuccinase가 arginine과 fumarate를 낸다.\n3. 요소 회로에서 arginine을 가수분해하는 효소와, 그 결과 몸 밖으로 버려질 산물은? → 답: arginase가 요소를 만든다.\n4. 요소 회로의 fumarate가 malate·oxaloacetate를 거쳐 되돌아가는 아미노산과, 요소 회로와 TCA 회로가 이렇게 이어진 구조의 이름은? → 답: aspartate로 돌아가며 Krebs 이중 회로(aspartate-argininosuccinate 셔틀)라 한다.\n📌 예상 ★★★\n⚠️ 함정: 요소 1분자 = ATP 4개 상당(CPS I에서 2개 + argininosuccinate synthetase에서 ATP → AMP라 2개 상당)."
+    },
+    {
+      "id": 8,
+      "question": "[65. 요소 회로 — 세포질 단계와 Krebs 이중 회로 (18장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 요소 회로에서 citrulline과 축합하는 아미노산과, 그 축합 효소와, 그때 ATP가 쪼개져 생기는 뉴클레오타이드는?",
+      "answer": [
+        "argininosuccinate synthetase가 aspartate와 축합하며 ATP는 AMP가 된다."
+      ],
+      "keywords": [
+        "argininosuccinate synthetase",
+        "aspartate",
+        "AMP"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: argininosuccinate synthetase, aspartate, AMP\n\n모범 답: argininosuccinate synthetase가 aspartate와 축합하며 ATP는 AMP가 된다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 세포질 단계를 효소와 함께 쓰고, 요소 회로와 TCA 회로가 연결되는 방식(Krebs bicycle)을 설명하시오.\n원리 두 번째 질소는 aspartate가 가져오고, 그 탄소 뼈대는 fumarate로 나와 TCA 쪽으로 돌아간다.\n답안\n1. 세포질에서 argininosuccinate synthetase가 citrulline과 aspartate를 축합하며, ATP는 AMP와 PPi로 쪼개진다.\n2. argininosuccinase가 argininosuccinate를 arginine과 fumarate로 자른다.\n3. arginase가 arginine을 가수분해해 요소와 ornithine을 내고, ornithine은 미토콘드리아로 돌아간다.\n4. fumarate가 malate → oxaloacetate를 거쳐 다시 aspartate가 되므로 두 회로가 이어지는데, 이를 Krebs 이중 회로라 한다.\n질문 사슬\n1. 요소 회로에서 citrulline과 축합하는 아미노산과, 그 축합 효소와, 그때 ATP가 쪼개져 생기는 뉴클레오타이드는? → 답: argininosuccinate synthetase가 aspartate와 축합하며 ATP는 AMP가 된다.\n2. 요소 회로에서 argininosuccinate를 자르는 효소와, 그 두 산물은? → 답: argininosuccinase가 arginine과 fumarate를 낸다.\n3. 요소 회로에서 arginine을 가수분해하는 효소와, 그 결과 몸 밖으로 버려질 산물은? → 답: arginase가 요소를 만든다.\n4. 요소 회로의 fumarate가 malate·oxaloacetate를 거쳐 되돌아가는 아미노산과, 요소 회로와 TCA 회로가 이렇게 이어진 구조의 이름은? → 답: aspartate로 돌아가며 Krebs 이중 회로(aspartate-argininosuccinate 셔틀)라 한다.\n📌 예상 ★★★\n⚠️ 함정: 요소 1분자 = ATP 4개 상당(CPS I에서 2개 + argininosuccinate synthetase에서 ATP → AMP라 2개 상당)."
+    },
+    {
+      "id": 9,
+      "question": "[65. 요소 회로 — 세포질 단계와 Krebs 이중 회로 (18장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 요소 회로에서 argininosuccinate를 자르는 효소와, 그 두 산물은?",
+      "answer": [
+        "argininosuccinase가 arginine과 fumarate를 낸다."
+      ],
+      "keywords": [
+        "argininosuccinase",
+        "arginine",
+        "fumarate"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: argininosuccinase, arginine, fumarate\n\n모범 답: argininosuccinase가 arginine과 fumarate를 낸다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 세포질 단계를 효소와 함께 쓰고, 요소 회로와 TCA 회로가 연결되는 방식(Krebs bicycle)을 설명하시오.\n원리 두 번째 질소는 aspartate가 가져오고, 그 탄소 뼈대는 fumarate로 나와 TCA 쪽으로 돌아간다.\n답안\n1. 세포질에서 argininosuccinate synthetase가 citrulline과 aspartate를 축합하며, ATP는 AMP와 PPi로 쪼개진다.\n2. argininosuccinase가 argininosuccinate를 arginine과 fumarate로 자른다.\n3. arginase가 arginine을 가수분해해 요소와 ornithine을 내고, ornithine은 미토콘드리아로 돌아간다.\n4. fumarate가 malate → oxaloacetate를 거쳐 다시 aspartate가 되므로 두 회로가 이어지는데, 이를 Krebs 이중 회로라 한다.\n질문 사슬\n1. 요소 회로에서 citrulline과 축합하는 아미노산과, 그 축합 효소와, 그때 ATP가 쪼개져 생기는 뉴클레오타이드는? → 답: argininosuccinate synthetase가 aspartate와 축합하며 ATP는 AMP가 된다.\n2. 요소 회로에서 argininosuccinate를 자르는 효소와, 그 두 산물은? → 답: argininosuccinase가 arginine과 fumarate를 낸다.\n3. 요소 회로에서 arginine을 가수분해하는 효소와, 그 결과 몸 밖으로 버려질 산물은? → 답: arginase가 요소를 만든다.\n4. 요소 회로의 fumarate가 malate·oxaloacetate를 거쳐 되돌아가는 아미노산과, 요소 회로와 TCA 회로가 이렇게 이어진 구조의 이름은? → 답: aspartate로 돌아가며 Krebs 이중 회로(aspartate-argininosuccinate 셔틀)라 한다.\n📌 예상 ★★★\n⚠️ 함정: 요소 1분자 = ATP 4개 상당(CPS I에서 2개 + argininosuccinate synthetase에서 ATP → AMP라 2개 상당)."
+    },
+    {
+      "id": 10,
+      "question": "[65. 요소 회로 — 세포질 단계와 Krebs 이중 회로 (18장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 요소 회로에서 arginine을 가수분해하는 효소와, 그 결과 몸 밖으로 버려질 산물은?",
+      "answer": [
+        "arginase가 요소를 만든다."
+      ],
+      "keywords": [
+        "arginase",
+        "요소"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: arginase, 요소\n\n모범 답: arginase가 요소를 만든다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 세포질 단계를 효소와 함께 쓰고, 요소 회로와 TCA 회로가 연결되는 방식(Krebs bicycle)을 설명하시오.\n원리 두 번째 질소는 aspartate가 가져오고, 그 탄소 뼈대는 fumarate로 나와 TCA 쪽으로 돌아간다.\n답안\n1. 세포질에서 argininosuccinate synthetase가 citrulline과 aspartate를 축합하며, ATP는 AMP와 PPi로 쪼개진다.\n2. argininosuccinase가 argininosuccinate를 arginine과 fumarate로 자른다.\n3. arginase가 arginine을 가수분해해 요소와 ornithine을 내고, ornithine은 미토콘드리아로 돌아간다.\n4. fumarate가 malate → oxaloacetate를 거쳐 다시 aspartate가 되므로 두 회로가 이어지는데, 이를 Krebs 이중 회로라 한다.\n질문 사슬\n1. 요소 회로에서 citrulline과 축합하는 아미노산과, 그 축합 효소와, 그때 ATP가 쪼개져 생기는 뉴클레오타이드는? → 답: argininosuccinate synthetase가 aspartate와 축합하며 ATP는 AMP가 된다.\n2. 요소 회로에서 argininosuccinate를 자르는 효소와, 그 두 산물은? → 답: argininosuccinase가 arginine과 fumarate를 낸다.\n3. 요소 회로에서 arginine을 가수분해하는 효소와, 그 결과 몸 밖으로 버려질 산물은? → 답: arginase가 요소를 만든다.\n4. 요소 회로의 fumarate가 malate·oxaloacetate를 거쳐 되돌아가는 아미노산과, 요소 회로와 TCA 회로가 이렇게 이어진 구조의 이름은? → 답: aspartate로 돌아가며 Krebs 이중 회로(aspartate-argininosuccinate 셔틀)라 한다.\n📌 예상 ★★★\n⚠️ 함정: 요소 1분자 = ATP 4개 상당(CPS I에서 2개 + argininosuccinate synthetase에서 ATP → AMP라 2개 상당)."
+    },
+    {
+      "id": 11,
+      "question": "[65. 요소 회로 — 세포질 단계와 Krebs 이중 회로 (18장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 요소 회로의 fumarate가 malate·oxaloacetate를 거쳐 되돌아가는 아미노산과, 요소 회로와 TCA 회로가 이렇게 이어진 구조의 이름은?",
+      "answer": [
+        "aspartate로 돌아가며 Krebs 이중 회로(aspartate-argininosuccinate 셔틀)라 한다."
+      ],
+      "keywords": [
+        "aspartate",
+        "Krebs 이중 회로"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: aspartate, Krebs 이중 회로\n\n모범 답: aspartate로 돌아가며 Krebs 이중 회로(aspartate-argininosuccinate 셔틀)라 한다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 세포질 단계를 효소와 함께 쓰고, 요소 회로와 TCA 회로가 연결되는 방식(Krebs bicycle)을 설명하시오.\n원리 두 번째 질소는 aspartate가 가져오고, 그 탄소 뼈대는 fumarate로 나와 TCA 쪽으로 돌아간다.\n답안\n1. 세포질에서 argininosuccinate synthetase가 citrulline과 aspartate를 축합하며, ATP는 AMP와 PPi로 쪼개진다.\n2. argininosuccinase가 argininosuccinate를 arginine과 fumarate로 자른다.\n3. arginase가 arginine을 가수분해해 요소와 ornithine을 내고, ornithine은 미토콘드리아로 돌아간다.\n4. fumarate가 malate → oxaloacetate를 거쳐 다시 aspartate가 되므로 두 회로가 이어지는데, 이를 Krebs 이중 회로라 한다.\n질문 사슬\n1. 요소 회로에서 citrulline과 축합하는 아미노산과, 그 축합 효소와, 그때 ATP가 쪼개져 생기는 뉴클레오타이드는? → 답: argininosuccinate synthetase가 aspartate와 축합하며 ATP는 AMP가 된다.\n2. 요소 회로에서 argininosuccinate를 자르는 효소와, 그 두 산물은? → 답: argininosuccinase가 arginine과 fumarate를 낸다.\n3. 요소 회로에서 arginine을 가수분해하는 효소와, 그 결과 몸 밖으로 버려질 산물은? → 답: arginase가 요소를 만든다.\n4. 요소 회로의 fumarate가 malate·oxaloacetate를 거쳐 되돌아가는 아미노산과, 요소 회로와 TCA 회로가 이렇게 이어진 구조의 이름은? → 답: aspartate로 돌아가며 Krebs 이중 회로(aspartate-argininosuccinate 셔틀)라 한다.\n📌 예상 ★★★\n⚠️ 함정: 요소 1분자 = ATP 4개 상당(CPS I에서 2개 + argininosuccinate synthetase에서 ATP → AMP라 2개 상당)."
+    },
+    {
+      "id": 12,
+      "question": "[65. 요소 회로 — 세포질 단계와 Krebs 이중 회로 (18장)] 전체 서술: 요소 회로의 세포질 단계를 효소와 함께 쓰고, 요소 회로와 TCA 회로가 연결되는 방식(Krebs bicycle)을 설명하시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. 세포질에서 argininosuccinate synthetase가 citrulline과 aspartate를 축합하며, ATP는 AMP와 PPi로 쪼개진다.\n2. argininosuccinase가 argininosuccinate를 arginine과 fumarate로 자른다.\n3. arginase가 arginine을 가수분해해 요소와 ornithine을 내고, ornithine은 미토콘드리아로 돌아간다.\n4. fumarate가 malate → oxaloacetate를 거쳐 다시 aspartate가 되므로 두 회로가 이어지는데, 이를 Krebs 이중 회로라 한다."
+      ],
+      "keywords": [
+        "argininosuccinate synthetase",
+        "aspartate",
+        "AMP",
+        "argininosuccinase",
+        "arginine",
+        "fumarate",
+        "arginase",
+        "요소",
+        "Krebs 이중 회로"
+      ],
+      "explanation": "핵심어: argininosuccinate synthetase, aspartate, AMP, argininosuccinase, arginine, fumarate, arginase, 요소, Krebs 이중 회로\n\n모범 답:\n1. 세포질에서 argininosuccinate synthetase가 citrulline과 aspartate를 축합하며, ATP는 AMP와 PPi로 쪼개진다.\n2. argininosuccinase가 argininosuccinate를 arginine과 fumarate로 자른다.\n3. arginase가 arginine을 가수분해해 요소와 ornithine을 내고, ornithine은 미토콘드리아로 돌아간다.\n4. fumarate가 malate → oxaloacetate를 거쳐 다시 aspartate가 되므로 두 회로가 이어지는데, 이를 Krebs 이중 회로라 한다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 세포질 단계를 효소와 함께 쓰고, 요소 회로와 TCA 회로가 연결되는 방식(Krebs bicycle)을 설명하시오.\n원리 두 번째 질소는 aspartate가 가져오고, 그 탄소 뼈대는 fumarate로 나와 TCA 쪽으로 돌아간다.\n답안\n1. 세포질에서 argininosuccinate synthetase가 citrulline과 aspartate를 축합하며, ATP는 AMP와 PPi로 쪼개진다.\n2. argininosuccinase가 argininosuccinate를 arginine과 fumarate로 자른다.\n3. arginase가 arginine을 가수분해해 요소와 ornithine을 내고, ornithine은 미토콘드리아로 돌아간다.\n4. fumarate가 malate → oxaloacetate를 거쳐 다시 aspartate가 되므로 두 회로가 이어지는데, 이를 Krebs 이중 회로라 한다.\n질문 사슬\n1. 요소 회로에서 citrulline과 축합하는 아미노산과, 그 축합 효소와, 그때 ATP가 쪼개져 생기는 뉴클레오타이드는? → 답: argininosuccinate synthetase가 aspartate와 축합하며 ATP는 AMP가 된다.\n2. 요소 회로에서 argininosuccinate를 자르는 효소와, 그 두 산물은? → 답: argininosuccinase가 arginine과 fumarate를 낸다.\n3. 요소 회로에서 arginine을 가수분해하는 효소와, 그 결과 몸 밖으로 버려질 산물은? → 답: arginase가 요소를 만든다.\n4. 요소 회로의 fumarate가 malate·oxaloacetate를 거쳐 되돌아가는 아미노산과, 요소 회로와 TCA 회로가 이렇게 이어진 구조의 이름은? → 답: aspartate로 돌아가며 Krebs 이중 회로(aspartate-argininosuccinate 셔틀)라 한다.\n📌 예상 ★★★\n⚠️ 함정: 요소 1분자 = ATP 4개 상당(CPS I에서 2개 + argininosuccinate synthetase에서 ATP → AMP라 2개 상당)."
+    },
+    {
+      "id": 13,
+      "question": "[66. 고암모니아혈증과 요소 회로 결손 치료 (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 고암모니아혈증에서 뇌의 NH₄⁺ 고정으로 고갈되는 TCA 중간체와, 그 결과 줄어드는 에너지 분자는?\n\n뇌에서 NH₄⁺를 glutamate로 묶느라 （①）가 고갈되어 TCA 회로와 （②） 생산이 떨어진다.",
+      "answer": [
+        "α-ketoglutarate, ATP",
+        "α-ketoglutarate,ATP",
+        "α-ketoglutarate ATP",
+        "α-ketoglutarateATP"
+      ],
+      "keywords": [
+        "α-ketoglutarate",
+        "ATP"
+      ],
+      "explanation": "정답: α-ketoglutarate, ATP\n\n완성 문장: 뇌에서 NH₄⁺를 glutamate로 묶느라 「α-ketoglutarate」가 고갈되어 TCA 회로와 「ATP」 생산이 떨어진다.\n\n— 개념 시트 —\n서술 문제 고암모니아혈증이 뇌에 독성을 나타내는 기전과, 요소 회로 결손 환자에게 쓰는 benzoate·phenylbutyrate 치료 원리를 쓰시오.\n원리 뇌가 NH₃를 glutamate·glutamine으로 묶다 보면 TCA 중간체와 신경전달물질이 고갈된다.\n답안\n1. 뇌에서 NH₄⁺를 glutamate로 묶느라 α-ketoglutarate가 고갈되어 TCA 회로와 ATP 생산이 떨어진다.\n2. 성상세포에 glutamine이 쌓여 삼투압으로 뇌부종이 생긴다.\n3. glutamate와 그 유도체인 GABA가 줄어 신경 전달에 이상이 온다.\n4. benzoate는 glycine과 결합해 hippurate로, phenylbutyrate는 phenylacetate가 되어 glutamine과 결합해 소변으로 나가며, 질소를 요소 없이 버리게 한다.\n질문 사슬\n1. 고암모니아혈증에서 뇌의 NH₄⁺ 고정으로 고갈되는 TCA 중간체와, 그 결과 줄어드는 에너지 분자는? → 답: α-ketoglutarate가 고갈되어 ATP가 줄어든다.\n2. 고암모니아혈증에서 성상세포에 쌓이는 아미노산과, 그것이 뇌에 일으키는 변화는? → 답: glutamine이 쌓여 뇌부종이 생긴다.\n3. 고암모니아혈증에서 glutamate와 함께 줄어드는, glutamate 유래 억제성 신경전달물질은? → 답: GABA다.\n4. 요소 회로 결손 치료에서 glycine과 결합하는 약물과 그 배설형, 그리고 phenylacetate가 결합하는 아미노산은? → 답: benzoate가 hippurate가 되고, phenylacetate는 glutamine과 결합한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 14,
+      "question": "[66. 고암모니아혈증과 요소 회로 결손 치료 (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 고암모니아혈증에서 성상세포에 쌓이는 아미노산과, 그것이 뇌에 일으키는 변화는?\n\n성상세포에 （①）이 쌓여 삼투압으로 （②）이 생긴다.",
+      "answer": [
+        "glutamine, 뇌부종",
+        "glutamine,뇌부종",
+        "glutamine 뇌부종",
+        "glutamine뇌부종"
+      ],
+      "keywords": [
+        "glutamine",
+        "뇌부종"
+      ],
+      "explanation": "정답: glutamine, 뇌부종\n\n완성 문장: 성상세포에 「glutamine」이 쌓여 삼투압으로 「뇌부종」이 생긴다.\n\n— 개념 시트 —\n서술 문제 고암모니아혈증이 뇌에 독성을 나타내는 기전과, 요소 회로 결손 환자에게 쓰는 benzoate·phenylbutyrate 치료 원리를 쓰시오.\n원리 뇌가 NH₃를 glutamate·glutamine으로 묶다 보면 TCA 중간체와 신경전달물질이 고갈된다.\n답안\n1. 뇌에서 NH₄⁺를 glutamate로 묶느라 α-ketoglutarate가 고갈되어 TCA 회로와 ATP 생산이 떨어진다.\n2. 성상세포에 glutamine이 쌓여 삼투압으로 뇌부종이 생긴다.\n3. glutamate와 그 유도체인 GABA가 줄어 신경 전달에 이상이 온다.\n4. benzoate는 glycine과 결합해 hippurate로, phenylbutyrate는 phenylacetate가 되어 glutamine과 결합해 소변으로 나가며, 질소를 요소 없이 버리게 한다.\n질문 사슬\n1. 고암모니아혈증에서 뇌의 NH₄⁺ 고정으로 고갈되는 TCA 중간체와, 그 결과 줄어드는 에너지 분자는? → 답: α-ketoglutarate가 고갈되어 ATP가 줄어든다.\n2. 고암모니아혈증에서 성상세포에 쌓이는 아미노산과, 그것이 뇌에 일으키는 변화는? → 답: glutamine이 쌓여 뇌부종이 생긴다.\n3. 고암모니아혈증에서 glutamate와 함께 줄어드는, glutamate 유래 억제성 신경전달물질은? → 답: GABA다.\n4. 요소 회로 결손 치료에서 glycine과 결합하는 약물과 그 배설형, 그리고 phenylacetate가 결합하는 아미노산은? → 답: benzoate가 hippurate가 되고, phenylacetate는 glutamine과 결합한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 15,
+      "question": "[66. 고암모니아혈증과 요소 회로 결손 치료 (18장)] 빈칸에 들어갈 말은?\nQ. 고암모니아혈증에서 glutamate와 함께 줄어드는, glutamate 유래 억제성 신경전달물질은?\n\nglutamate와 그 유도체인 （①）가 줄어 신경 전달에 이상이 온다.",
+      "answer": [
+        "GABA"
+      ],
+      "keywords": [
+        "GABA"
+      ],
+      "explanation": "정답: GABA\n\n완성 문장: glutamate와 그 유도체인 「GABA」가 줄어 신경 전달에 이상이 온다.\n\n— 개념 시트 —\n서술 문제 고암모니아혈증이 뇌에 독성을 나타내는 기전과, 요소 회로 결손 환자에게 쓰는 benzoate·phenylbutyrate 치료 원리를 쓰시오.\n원리 뇌가 NH₃를 glutamate·glutamine으로 묶다 보면 TCA 중간체와 신경전달물질이 고갈된다.\n답안\n1. 뇌에서 NH₄⁺를 glutamate로 묶느라 α-ketoglutarate가 고갈되어 TCA 회로와 ATP 생산이 떨어진다.\n2. 성상세포에 glutamine이 쌓여 삼투압으로 뇌부종이 생긴다.\n3. glutamate와 그 유도체인 GABA가 줄어 신경 전달에 이상이 온다.\n4. benzoate는 glycine과 결합해 hippurate로, phenylbutyrate는 phenylacetate가 되어 glutamine과 결합해 소변으로 나가며, 질소를 요소 없이 버리게 한다.\n질문 사슬\n1. 고암모니아혈증에서 뇌의 NH₄⁺ 고정으로 고갈되는 TCA 중간체와, 그 결과 줄어드는 에너지 분자는? → 답: α-ketoglutarate가 고갈되어 ATP가 줄어든다.\n2. 고암모니아혈증에서 성상세포에 쌓이는 아미노산과, 그것이 뇌에 일으키는 변화는? → 답: glutamine이 쌓여 뇌부종이 생긴다.\n3. 고암모니아혈증에서 glutamate와 함께 줄어드는, glutamate 유래 억제성 신경전달물질은? → 답: GABA다.\n4. 요소 회로 결손 치료에서 glycine과 결합하는 약물과 그 배설형, 그리고 phenylacetate가 결합하는 아미노산은? → 답: benzoate가 hippurate가 되고, phenylacetate는 glutamine과 결합한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 16,
+      "question": "[66. 고암모니아혈증과 요소 회로 결손 치료 (18장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 요소 회로 결손 치료에서 glycine과 결합하는 약물과 그 배설형, 그리고 phenylacetate가 결합하는 아미노산은?\n\n（①）는 glycine과 결합해 （②）로, phenylbutyrate는 phenylacetate가 되어 （③）과 결합해 소변으로 나가며, 질소를 요소 없이 버리게 한다.",
+      "answer": [
+        "benzoate, hippurate, glutamine",
+        "benzoate,hippurate,glutamine",
+        "benzoate hippurate glutamine",
+        "benzoatehippurateglutamine"
+      ],
+      "keywords": [
+        "benzoate",
+        "hippurate",
+        "glutamine"
+      ],
+      "explanation": "정답: benzoate, hippurate, glutamine\n\n완성 문장: 「benzoate」는 glycine과 결합해 「hippurate」로, phenylbutyrate는 phenylacetate가 되어 「glutamine」과 결합해 소변으로 나가며, 질소를 요소 없이 버리게 한다.\n\n— 개념 시트 —\n서술 문제 고암모니아혈증이 뇌에 독성을 나타내는 기전과, 요소 회로 결손 환자에게 쓰는 benzoate·phenylbutyrate 치료 원리를 쓰시오.\n원리 뇌가 NH₃를 glutamate·glutamine으로 묶다 보면 TCA 중간체와 신경전달물질이 고갈된다.\n답안\n1. 뇌에서 NH₄⁺를 glutamate로 묶느라 α-ketoglutarate가 고갈되어 TCA 회로와 ATP 생산이 떨어진다.\n2. 성상세포에 glutamine이 쌓여 삼투압으로 뇌부종이 생긴다.\n3. glutamate와 그 유도체인 GABA가 줄어 신경 전달에 이상이 온다.\n4. benzoate는 glycine과 결합해 hippurate로, phenylbutyrate는 phenylacetate가 되어 glutamine과 결합해 소변으로 나가며, 질소를 요소 없이 버리게 한다.\n질문 사슬\n1. 고암모니아혈증에서 뇌의 NH₄⁺ 고정으로 고갈되는 TCA 중간체와, 그 결과 줄어드는 에너지 분자는? → 답: α-ketoglutarate가 고갈되어 ATP가 줄어든다.\n2. 고암모니아혈증에서 성상세포에 쌓이는 아미노산과, 그것이 뇌에 일으키는 변화는? → 답: glutamine이 쌓여 뇌부종이 생긴다.\n3. 고암모니아혈증에서 glutamate와 함께 줄어드는, glutamate 유래 억제성 신경전달물질은? → 답: GABA다.\n4. 요소 회로 결손 치료에서 glycine과 결합하는 약물과 그 배설형, 그리고 phenylacetate가 결합하는 아미노산은? → 답: benzoate가 hippurate가 되고, phenylacetate는 glutamine과 결합한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 17,
+      "question": "[66. 고암모니아혈증과 요소 회로 결손 치료 (18장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 고암모니아혈증에서 뇌의 NH₄⁺ 고정으로 고갈되는 TCA 중간체와, 그 결과 줄어드는 에너지 분자는?",
+      "answer": [
+        "α-ketoglutarate가 고갈되어 ATP가 줄어든다."
+      ],
+      "keywords": [
+        "α-ketoglutarate",
+        "ATP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: α-ketoglutarate, ATP\n\n모범 답: α-ketoglutarate가 고갈되어 ATP가 줄어든다.\n\n— 개념 시트 —\n서술 문제 고암모니아혈증이 뇌에 독성을 나타내는 기전과, 요소 회로 결손 환자에게 쓰는 benzoate·phenylbutyrate 치료 원리를 쓰시오.\n원리 뇌가 NH₃를 glutamate·glutamine으로 묶다 보면 TCA 중간체와 신경전달물질이 고갈된다.\n답안\n1. 뇌에서 NH₄⁺를 glutamate로 묶느라 α-ketoglutarate가 고갈되어 TCA 회로와 ATP 생산이 떨어진다.\n2. 성상세포에 glutamine이 쌓여 삼투압으로 뇌부종이 생긴다.\n3. glutamate와 그 유도체인 GABA가 줄어 신경 전달에 이상이 온다.\n4. benzoate는 glycine과 결합해 hippurate로, phenylbutyrate는 phenylacetate가 되어 glutamine과 결합해 소변으로 나가며, 질소를 요소 없이 버리게 한다.\n질문 사슬\n1. 고암모니아혈증에서 뇌의 NH₄⁺ 고정으로 고갈되는 TCA 중간체와, 그 결과 줄어드는 에너지 분자는? → 답: α-ketoglutarate가 고갈되어 ATP가 줄어든다.\n2. 고암모니아혈증에서 성상세포에 쌓이는 아미노산과, 그것이 뇌에 일으키는 변화는? → 답: glutamine이 쌓여 뇌부종이 생긴다.\n3. 고암모니아혈증에서 glutamate와 함께 줄어드는, glutamate 유래 억제성 신경전달물질은? → 답: GABA다.\n4. 요소 회로 결손 치료에서 glycine과 결합하는 약물과 그 배설형, 그리고 phenylacetate가 결합하는 아미노산은? → 답: benzoate가 hippurate가 되고, phenylacetate는 glutamine과 결합한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 18,
+      "question": "[66. 고암모니아혈증과 요소 회로 결손 치료 (18장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 고암모니아혈증에서 성상세포에 쌓이는 아미노산과, 그것이 뇌에 일으키는 변화는?",
+      "answer": [
+        "glutamine이 쌓여 뇌부종이 생긴다."
+      ],
+      "keywords": [
+        "glutamine",
+        "뇌부종"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: glutamine, 뇌부종\n\n모범 답: glutamine이 쌓여 뇌부종이 생긴다.\n\n— 개념 시트 —\n서술 문제 고암모니아혈증이 뇌에 독성을 나타내는 기전과, 요소 회로 결손 환자에게 쓰는 benzoate·phenylbutyrate 치료 원리를 쓰시오.\n원리 뇌가 NH₃를 glutamate·glutamine으로 묶다 보면 TCA 중간체와 신경전달물질이 고갈된다.\n답안\n1. 뇌에서 NH₄⁺를 glutamate로 묶느라 α-ketoglutarate가 고갈되어 TCA 회로와 ATP 생산이 떨어진다.\n2. 성상세포에 glutamine이 쌓여 삼투압으로 뇌부종이 생긴다.\n3. glutamate와 그 유도체인 GABA가 줄어 신경 전달에 이상이 온다.\n4. benzoate는 glycine과 결합해 hippurate로, phenylbutyrate는 phenylacetate가 되어 glutamine과 결합해 소변으로 나가며, 질소를 요소 없이 버리게 한다.\n질문 사슬\n1. 고암모니아혈증에서 뇌의 NH₄⁺ 고정으로 고갈되는 TCA 중간체와, 그 결과 줄어드는 에너지 분자는? → 답: α-ketoglutarate가 고갈되어 ATP가 줄어든다.\n2. 고암모니아혈증에서 성상세포에 쌓이는 아미노산과, 그것이 뇌에 일으키는 변화는? → 답: glutamine이 쌓여 뇌부종이 생긴다.\n3. 고암모니아혈증에서 glutamate와 함께 줄어드는, glutamate 유래 억제성 신경전달물질은? → 답: GABA다.\n4. 요소 회로 결손 치료에서 glycine과 결합하는 약물과 그 배설형, 그리고 phenylacetate가 결합하는 아미노산은? → 답: benzoate가 hippurate가 되고, phenylacetate는 glutamine과 결합한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 19,
+      "question": "[66. 고암모니아혈증과 요소 회로 결손 치료 (18장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 고암모니아혈증에서 glutamate와 함께 줄어드는, glutamate 유래 억제성 신경전달물질은?",
+      "answer": [
+        "GABA다."
+      ],
+      "keywords": [
+        "GABA"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: GABA\n\n모범 답: GABA다.\n\n— 개념 시트 —\n서술 문제 고암모니아혈증이 뇌에 독성을 나타내는 기전과, 요소 회로 결손 환자에게 쓰는 benzoate·phenylbutyrate 치료 원리를 쓰시오.\n원리 뇌가 NH₃를 glutamate·glutamine으로 묶다 보면 TCA 중간체와 신경전달물질이 고갈된다.\n답안\n1. 뇌에서 NH₄⁺를 glutamate로 묶느라 α-ketoglutarate가 고갈되어 TCA 회로와 ATP 생산이 떨어진다.\n2. 성상세포에 glutamine이 쌓여 삼투압으로 뇌부종이 생긴다.\n3. glutamate와 그 유도체인 GABA가 줄어 신경 전달에 이상이 온다.\n4. benzoate는 glycine과 결합해 hippurate로, phenylbutyrate는 phenylacetate가 되어 glutamine과 결합해 소변으로 나가며, 질소를 요소 없이 버리게 한다.\n질문 사슬\n1. 고암모니아혈증에서 뇌의 NH₄⁺ 고정으로 고갈되는 TCA 중간체와, 그 결과 줄어드는 에너지 분자는? → 답: α-ketoglutarate가 고갈되어 ATP가 줄어든다.\n2. 고암모니아혈증에서 성상세포에 쌓이는 아미노산과, 그것이 뇌에 일으키는 변화는? → 답: glutamine이 쌓여 뇌부종이 생긴다.\n3. 고암모니아혈증에서 glutamate와 함께 줄어드는, glutamate 유래 억제성 신경전달물질은? → 답: GABA다.\n4. 요소 회로 결손 치료에서 glycine과 결합하는 약물과 그 배설형, 그리고 phenylacetate가 결합하는 아미노산은? → 답: benzoate가 hippurate가 되고, phenylacetate는 glutamine과 결합한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 20,
+      "question": "[66. 고암모니아혈증과 요소 회로 결손 치료 (18장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 요소 회로 결손 치료에서 glycine과 결합하는 약물과 그 배설형, 그리고 phenylacetate가 결합하는 아미노산은?",
+      "answer": [
+        "benzoate가 hippurate가 되고, phenylacetate는 glutamine과 결합한다."
+      ],
+      "keywords": [
+        "benzoate",
+        "hippurate",
+        "glutamine"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: benzoate, hippurate, glutamine\n\n모범 답: benzoate가 hippurate가 되고, phenylacetate는 glutamine과 결합한다.\n\n— 개념 시트 —\n서술 문제 고암모니아혈증이 뇌에 독성을 나타내는 기전과, 요소 회로 결손 환자에게 쓰는 benzoate·phenylbutyrate 치료 원리를 쓰시오.\n원리 뇌가 NH₃를 glutamate·glutamine으로 묶다 보면 TCA 중간체와 신경전달물질이 고갈된다.\n답안\n1. 뇌에서 NH₄⁺를 glutamate로 묶느라 α-ketoglutarate가 고갈되어 TCA 회로와 ATP 생산이 떨어진다.\n2. 성상세포에 glutamine이 쌓여 삼투압으로 뇌부종이 생긴다.\n3. glutamate와 그 유도체인 GABA가 줄어 신경 전달에 이상이 온다.\n4. benzoate는 glycine과 결합해 hippurate로, phenylbutyrate는 phenylacetate가 되어 glutamine과 결합해 소변으로 나가며, 질소를 요소 없이 버리게 한다.\n질문 사슬\n1. 고암모니아혈증에서 뇌의 NH₄⁺ 고정으로 고갈되는 TCA 중간체와, 그 결과 줄어드는 에너지 분자는? → 답: α-ketoglutarate가 고갈되어 ATP가 줄어든다.\n2. 고암모니아혈증에서 성상세포에 쌓이는 아미노산과, 그것이 뇌에 일으키는 변화는? → 답: glutamine이 쌓여 뇌부종이 생긴다.\n3. 고암모니아혈증에서 glutamate와 함께 줄어드는, glutamate 유래 억제성 신경전달물질은? → 답: GABA다.\n4. 요소 회로 결손 치료에서 glycine과 결합하는 약물과 그 배설형, 그리고 phenylacetate가 결합하는 아미노산은? → 답: benzoate가 hippurate가 되고, phenylacetate는 glutamine과 결합한다.\n📌 예상 ★★★"
+    }
+  ],
+  "group": "생화학Ⅱ 중간 4 · 아미노산·요소·지질 합성·대사 약물"
+}

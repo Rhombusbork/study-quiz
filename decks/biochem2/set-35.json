@@ -1,0 +1,280 @@
+{
+  "deckId": "biochem2-35",
+  "subject": "생화학",
+  "title": "35. TAG·인지질 합성과 glyceroneogenesis · 콜레스테롤 생합성 경로 · Statin의 작용",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[73. TAG·인지질 합성과 glyceroneogenesis (21장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는?\n\n지방세포는 glycerol kinase가 거의 없어 pyruvate에서 （①）를 거쳐 glycerol 3-phosphate를 만드는데, 이를 （②）라 한다.",
+      "answer": [
+        "PEPCK, glyceroneogenesis",
+        "PEPCK,glyceroneogenesis",
+        "PEPCK glyceroneogenesis",
+        "PEPCKglyceroneogenesis"
+      ],
+      "keywords": [
+        "PEPCK",
+        "glyceroneogenesis"
+      ],
+      "explanation": "정답: PEPCK, glyceroneogenesis\n\n완성 문장: 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 「PEPCK」를 거쳐 glycerol 3-phosphate를 만드는데, 이를 「glyceroneogenesis」라 한다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는? → 답: glyceroneogenesis이며 PEPCK가 핵심이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 2,
+      "question": "[73. TAG·인지질 합성과 glyceroneogenesis (21장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. TAG와 인지질 합성의 공통 전구체는?",
+      "answer": [
+        "phosphatidic acid다."
+      ],
+      "keywords": [
+        "phosphatidic acid"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: phosphatidic acid\n\n모범 답: phosphatidic acid다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는? → 답: glyceroneogenesis이며 PEPCK가 핵심이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 3,
+      "question": "[73. TAG·인지질 합성과 glyceroneogenesis (21장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은?",
+      "answer": [
+        "diacylglycerol이 되고 TAG가 된다."
+      ],
+      "keywords": [
+        "diacylglycerol",
+        "TAG"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: diacylglycerol, TAG\n\n모범 답: diacylglycerol이 되고 TAG가 된다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는? → 답: glyceroneogenesis이며 PEPCK가 핵심이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 4,
+      "question": "[73. TAG·인지질 합성과 glyceroneogenesis (21장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는?",
+      "answer": [
+        "CDP-diacylglycerol이다."
+      ],
+      "keywords": [
+        "CDP-diacylglycerol"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: CDP-diacylglycerol\n\n모범 답: CDP-diacylglycerol이다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는? → 답: glyceroneogenesis이며 PEPCK가 핵심이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 5,
+      "question": "[73. TAG·인지질 합성과 glyceroneogenesis (21장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는?",
+      "answer": [
+        "glyceroneogenesis이며 PEPCK가 핵심이다."
+      ],
+      "keywords": [
+        "glyceroneogenesis",
+        "PEPCK"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: glyceroneogenesis, PEPCK\n\n모범 답: glyceroneogenesis이며 PEPCK가 핵심이다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는? → 답: glyceroneogenesis이며 PEPCK가 핵심이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 6,
+      "question": "[73. TAG·인지질 합성과 glyceroneogenesis (21장)] 전체 서술: TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오. (핵심어 6개 모두 들어가야 정답)",
+      "answer": [
+        "1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다."
+      ],
+      "keywords": [
+        "phosphatidic acid",
+        "diacylglycerol",
+        "TAG",
+        "CDP-diacylglycerol",
+        "PEPCK",
+        "glyceroneogenesis"
+      ],
+      "explanation": "핵심어: phosphatidic acid, diacylglycerol, TAG, CDP-diacylglycerol, PEPCK, glyceroneogenesis\n\n모범 답:\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는? → 답: glyceroneogenesis이며 PEPCK가 핵심이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 7,
+      "question": "[74. 콜레스테롤 생합성 경로 (21장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 콜레스테롤 합성의 속도조절 효소와, 그 효소의 산물은?\n\n세포질에서 2탄소 단위 3개가 모여 6탄소 중간체가 되고, （①）가 NADPH 2개로 이를 （②）로 환원한다.",
+      "answer": [
+        "HMG-CoA reductase, mevalonate",
+        "HMG-CoA reductase,mevalonate",
+        "HMG-CoA reductase mevalonate",
+        "HMG-CoA reductasemevalonate",
+        "HMG-CoAreductase,mevalonate",
+        "HMG-CoAreductasemevalonate"
+      ],
+      "keywords": [
+        "HMG-CoA reductase",
+        "mevalonate"
+      ],
+      "explanation": "정답: HMG-CoA reductase, mevalonate\n\n완성 문장: 세포질에서 2탄소 단위 3개가 모여 6탄소 중간체가 되고, 「HMG-CoA reductase」가 NADPH 2개로 이를 「mevalonate」로 환원한다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA에서 콜레스테롤이 합성되는 네 단계를 주요 중간체와 함께 쓰시오.\n원리 2탄소 → 6탄소 → 5탄소 isoprene 단위 → 30탄소 사슬 → 고리 닫기로 점점 크게 쌓아 올린다.\n답안\n1. 세포질에서 2탄소 단위 3개가 모여 6탄소 중간체가 되고, HMG-CoA reductase가 NADPH 2개로 이를 mevalonate로 환원한다.\n2. mevalonate는 ATP로 인산화·탈카복실화되어 5탄소 활성 isoprene인 isopentenyl pyrophosphate가 된다.\n3. isoprene 단위 6개가 이어져 30탄소의 squalene이 된다.\n4. squalene은 고리화되어 lanosterol이 되고, 여러 단계를 거쳐 콜레스테롤이 된다.\n질문 사슬\n1. 콜레스테롤 합성의 속도조절 효소와, 그 효소의 산물은? → 답: HMG-CoA reductase가 mevalonate를 만든다.\n2. 콜레스테롤 합성에서 mevalonate로부터 생기는 5탄소 활성 isoprene 단위는? → 답: isopentenyl pyrophosphate다.\n3. 콜레스테롤 합성에서 isoprene 단위 6개가 이어져 생기는 30탄소 중간체는? → 답: squalene이다.\n4. 콜레스테롤 합성에서 squalene이 고리화되어 생기는 첫 스테롤은? → 답: lanosterol이다.\n📌 예상 ★★\n⚠️ 함정: 세포질 HMG-CoA → 콜레스테롤, 미토콘드리아 HMG-CoA → 케톤체(60번 주제)."
+    },
+    {
+      "id": 8,
+      "question": "[74. 콜레스테롤 생합성 경로 (21장)] 빈칸에 들어갈 말은?\nQ. 콜레스테롤 합성에서 mevalonate로부터 생기는 5탄소 활성 isoprene 단위는?\n\nmevalonate는 ATP로 인산화·탈카복실화되어 5탄소 활성 isoprene인 （①）가 된다.",
+      "answer": [
+        "isopentenyl pyrophosphate",
+        "isopentenylpyrophosphate"
+      ],
+      "keywords": [
+        "isopentenyl pyrophosphate"
+      ],
+      "explanation": "정답: isopentenyl pyrophosphate\n\n완성 문장: mevalonate는 ATP로 인산화·탈카복실화되어 5탄소 활성 isoprene인 「isopentenyl pyrophosphate」가 된다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA에서 콜레스테롤이 합성되는 네 단계를 주요 중간체와 함께 쓰시오.\n원리 2탄소 → 6탄소 → 5탄소 isoprene 단위 → 30탄소 사슬 → 고리 닫기로 점점 크게 쌓아 올린다.\n답안\n1. 세포질에서 2탄소 단위 3개가 모여 6탄소 중간체가 되고, HMG-CoA reductase가 NADPH 2개로 이를 mevalonate로 환원한다.\n2. mevalonate는 ATP로 인산화·탈카복실화되어 5탄소 활성 isoprene인 isopentenyl pyrophosphate가 된다.\n3. isoprene 단위 6개가 이어져 30탄소의 squalene이 된다.\n4. squalene은 고리화되어 lanosterol이 되고, 여러 단계를 거쳐 콜레스테롤이 된다.\n질문 사슬\n1. 콜레스테롤 합성의 속도조절 효소와, 그 효소의 산물은? → 답: HMG-CoA reductase가 mevalonate를 만든다.\n2. 콜레스테롤 합성에서 mevalonate로부터 생기는 5탄소 활성 isoprene 단위는? → 답: isopentenyl pyrophosphate다.\n3. 콜레스테롤 합성에서 isoprene 단위 6개가 이어져 생기는 30탄소 중간체는? → 답: squalene이다.\n4. 콜레스테롤 합성에서 squalene이 고리화되어 생기는 첫 스테롤은? → 답: lanosterol이다.\n📌 예상 ★★\n⚠️ 함정: 세포질 HMG-CoA → 콜레스테롤, 미토콘드리아 HMG-CoA → 케톤체(60번 주제)."
+    },
+    {
+      "id": 9,
+      "question": "[74. 콜레스테롤 생합성 경로 (21장)] 빈칸에 들어갈 말은?\nQ. 콜레스테롤 합성에서 isoprene 단위 6개가 이어져 생기는 30탄소 중간체는?\n\nisoprene 단위 6개가 이어져 30탄소의 （①）이 된다.",
+      "answer": [
+        "squalene"
+      ],
+      "keywords": [
+        "squalene"
+      ],
+      "explanation": "정답: squalene\n\n완성 문장: isoprene 단위 6개가 이어져 30탄소의 「squalene」이 된다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA에서 콜레스테롤이 합성되는 네 단계를 주요 중간체와 함께 쓰시오.\n원리 2탄소 → 6탄소 → 5탄소 isoprene 단위 → 30탄소 사슬 → 고리 닫기로 점점 크게 쌓아 올린다.\n답안\n1. 세포질에서 2탄소 단위 3개가 모여 6탄소 중간체가 되고, HMG-CoA reductase가 NADPH 2개로 이를 mevalonate로 환원한다.\n2. mevalonate는 ATP로 인산화·탈카복실화되어 5탄소 활성 isoprene인 isopentenyl pyrophosphate가 된다.\n3. isoprene 단위 6개가 이어져 30탄소의 squalene이 된다.\n4. squalene은 고리화되어 lanosterol이 되고, 여러 단계를 거쳐 콜레스테롤이 된다.\n질문 사슬\n1. 콜레스테롤 합성의 속도조절 효소와, 그 효소의 산물은? → 답: HMG-CoA reductase가 mevalonate를 만든다.\n2. 콜레스테롤 합성에서 mevalonate로부터 생기는 5탄소 활성 isoprene 단위는? → 답: isopentenyl pyrophosphate다.\n3. 콜레스테롤 합성에서 isoprene 단위 6개가 이어져 생기는 30탄소 중간체는? → 답: squalene이다.\n4. 콜레스테롤 합성에서 squalene이 고리화되어 생기는 첫 스테롤은? → 답: lanosterol이다.\n📌 예상 ★★\n⚠️ 함정: 세포질 HMG-CoA → 콜레스테롤, 미토콘드리아 HMG-CoA → 케톤체(60번 주제)."
+    },
+    {
+      "id": 10,
+      "question": "[74. 콜레스테롤 생합성 경로 (21장)] 빈칸에 들어갈 말은?\nQ. 콜레스테롤 합성에서 squalene이 고리화되어 생기는 첫 스테롤은?\n\nsqualene은 고리화되어 （①）이 되고, 여러 단계를 거쳐 콜레스테롤이 된다.",
+      "answer": [
+        "lanosterol"
+      ],
+      "keywords": [
+        "lanosterol"
+      ],
+      "explanation": "정답: lanosterol\n\n완성 문장: squalene은 고리화되어 「lanosterol」이 되고, 여러 단계를 거쳐 콜레스테롤이 된다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA에서 콜레스테롤이 합성되는 네 단계를 주요 중간체와 함께 쓰시오.\n원리 2탄소 → 6탄소 → 5탄소 isoprene 단위 → 30탄소 사슬 → 고리 닫기로 점점 크게 쌓아 올린다.\n답안\n1. 세포질에서 2탄소 단위 3개가 모여 6탄소 중간체가 되고, HMG-CoA reductase가 NADPH 2개로 이를 mevalonate로 환원한다.\n2. mevalonate는 ATP로 인산화·탈카복실화되어 5탄소 활성 isoprene인 isopentenyl pyrophosphate가 된다.\n3. isoprene 단위 6개가 이어져 30탄소의 squalene이 된다.\n4. squalene은 고리화되어 lanosterol이 되고, 여러 단계를 거쳐 콜레스테롤이 된다.\n질문 사슬\n1. 콜레스테롤 합성의 속도조절 효소와, 그 효소의 산물은? → 답: HMG-CoA reductase가 mevalonate를 만든다.\n2. 콜레스테롤 합성에서 mevalonate로부터 생기는 5탄소 활성 isoprene 단위는? → 답: isopentenyl pyrophosphate다.\n3. 콜레스테롤 합성에서 isoprene 단위 6개가 이어져 생기는 30탄소 중간체는? → 답: squalene이다.\n4. 콜레스테롤 합성에서 squalene이 고리화되어 생기는 첫 스테롤은? → 답: lanosterol이다.\n📌 예상 ★★\n⚠️ 함정: 세포질 HMG-CoA → 콜레스테롤, 미토콘드리아 HMG-CoA → 케톤체(60번 주제)."
+    },
+    {
+      "id": 11,
+      "question": "[74. 콜레스테롤 생합성 경로 (21장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 콜레스테롤 합성의 속도조절 효소와, 그 효소의 산물은?",
+      "answer": [
+        "HMG-CoA reductase가 mevalonate를 만든다."
+      ],
+      "keywords": [
+        "HMG-CoA reductase",
+        "mevalonate"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: HMG-CoA reductase, mevalonate\n\n모범 답: HMG-CoA reductase가 mevalonate를 만든다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA에서 콜레스테롤이 합성되는 네 단계를 주요 중간체와 함께 쓰시오.\n원리 2탄소 → 6탄소 → 5탄소 isoprene 단위 → 30탄소 사슬 → 고리 닫기로 점점 크게 쌓아 올린다.\n답안\n1. 세포질에서 2탄소 단위 3개가 모여 6탄소 중간체가 되고, HMG-CoA reductase가 NADPH 2개로 이를 mevalonate로 환원한다.\n2. mevalonate는 ATP로 인산화·탈카복실화되어 5탄소 활성 isoprene인 isopentenyl pyrophosphate가 된다.\n3. isoprene 단위 6개가 이어져 30탄소의 squalene이 된다.\n4. squalene은 고리화되어 lanosterol이 되고, 여러 단계를 거쳐 콜레스테롤이 된다.\n질문 사슬\n1. 콜레스테롤 합성의 속도조절 효소와, 그 효소의 산물은? → 답: HMG-CoA reductase가 mevalonate를 만든다.\n2. 콜레스테롤 합성에서 mevalonate로부터 생기는 5탄소 활성 isoprene 단위는? → 답: isopentenyl pyrophosphate다.\n3. 콜레스테롤 합성에서 isoprene 단위 6개가 이어져 생기는 30탄소 중간체는? → 답: squalene이다.\n4. 콜레스테롤 합성에서 squalene이 고리화되어 생기는 첫 스테롤은? → 답: lanosterol이다.\n📌 예상 ★★\n⚠️ 함정: 세포질 HMG-CoA → 콜레스테롤, 미토콘드리아 HMG-CoA → 케톤체(60번 주제)."
+    },
+    {
+      "id": 12,
+      "question": "[74. 콜레스테롤 생합성 경로 (21장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 콜레스테롤 합성에서 mevalonate로부터 생기는 5탄소 활성 isoprene 단위는?",
+      "answer": [
+        "isopentenyl pyrophosphate다."
+      ],
+      "keywords": [
+        "isopentenyl pyrophosphate"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: isopentenyl pyrophosphate\n\n모범 답: isopentenyl pyrophosphate다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA에서 콜레스테롤이 합성되는 네 단계를 주요 중간체와 함께 쓰시오.\n원리 2탄소 → 6탄소 → 5탄소 isoprene 단위 → 30탄소 사슬 → 고리 닫기로 점점 크게 쌓아 올린다.\n답안\n1. 세포질에서 2탄소 단위 3개가 모여 6탄소 중간체가 되고, HMG-CoA reductase가 NADPH 2개로 이를 mevalonate로 환원한다.\n2. mevalonate는 ATP로 인산화·탈카복실화되어 5탄소 활성 isoprene인 isopentenyl pyrophosphate가 된다.\n3. isoprene 단위 6개가 이어져 30탄소의 squalene이 된다.\n4. squalene은 고리화되어 lanosterol이 되고, 여러 단계를 거쳐 콜레스테롤이 된다.\n질문 사슬\n1. 콜레스테롤 합성의 속도조절 효소와, 그 효소의 산물은? → 답: HMG-CoA reductase가 mevalonate를 만든다.\n2. 콜레스테롤 합성에서 mevalonate로부터 생기는 5탄소 활성 isoprene 단위는? → 답: isopentenyl pyrophosphate다.\n3. 콜레스테롤 합성에서 isoprene 단위 6개가 이어져 생기는 30탄소 중간체는? → 답: squalene이다.\n4. 콜레스테롤 합성에서 squalene이 고리화되어 생기는 첫 스테롤은? → 답: lanosterol이다.\n📌 예상 ★★\n⚠️ 함정: 세포질 HMG-CoA → 콜레스테롤, 미토콘드리아 HMG-CoA → 케톤체(60번 주제)."
+    },
+    {
+      "id": 13,
+      "question": "[74. 콜레스테롤 생합성 경로 (21장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 콜레스테롤 합성에서 isoprene 단위 6개가 이어져 생기는 30탄소 중간체는?",
+      "answer": [
+        "squalene이다."
+      ],
+      "keywords": [
+        "squalene"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: squalene\n\n모범 답: squalene이다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA에서 콜레스테롤이 합성되는 네 단계를 주요 중간체와 함께 쓰시오.\n원리 2탄소 → 6탄소 → 5탄소 isoprene 단위 → 30탄소 사슬 → 고리 닫기로 점점 크게 쌓아 올린다.\n답안\n1. 세포질에서 2탄소 단위 3개가 모여 6탄소 중간체가 되고, HMG-CoA reductase가 NADPH 2개로 이를 mevalonate로 환원한다.\n2. mevalonate는 ATP로 인산화·탈카복실화되어 5탄소 활성 isoprene인 isopentenyl pyrophosphate가 된다.\n3. isoprene 단위 6개가 이어져 30탄소의 squalene이 된다.\n4. squalene은 고리화되어 lanosterol이 되고, 여러 단계를 거쳐 콜레스테롤이 된다.\n질문 사슬\n1. 콜레스테롤 합성의 속도조절 효소와, 그 효소의 산물은? → 답: HMG-CoA reductase가 mevalonate를 만든다.\n2. 콜레스테롤 합성에서 mevalonate로부터 생기는 5탄소 활성 isoprene 단위는? → 답: isopentenyl pyrophosphate다.\n3. 콜레스테롤 합성에서 isoprene 단위 6개가 이어져 생기는 30탄소 중간체는? → 답: squalene이다.\n4. 콜레스테롤 합성에서 squalene이 고리화되어 생기는 첫 스테롤은? → 답: lanosterol이다.\n📌 예상 ★★\n⚠️ 함정: 세포질 HMG-CoA → 콜레스테롤, 미토콘드리아 HMG-CoA → 케톤체(60번 주제)."
+    },
+    {
+      "id": 14,
+      "question": "[74. 콜레스테롤 생합성 경로 (21장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 콜레스테롤 합성에서 squalene이 고리화되어 생기는 첫 스테롤은?",
+      "answer": [
+        "lanosterol이다."
+      ],
+      "keywords": [
+        "lanosterol"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: lanosterol\n\n모범 답: lanosterol이다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA에서 콜레스테롤이 합성되는 네 단계를 주요 중간체와 함께 쓰시오.\n원리 2탄소 → 6탄소 → 5탄소 isoprene 단위 → 30탄소 사슬 → 고리 닫기로 점점 크게 쌓아 올린다.\n답안\n1. 세포질에서 2탄소 단위 3개가 모여 6탄소 중간체가 되고, HMG-CoA reductase가 NADPH 2개로 이를 mevalonate로 환원한다.\n2. mevalonate는 ATP로 인산화·탈카복실화되어 5탄소 활성 isoprene인 isopentenyl pyrophosphate가 된다.\n3. isoprene 단위 6개가 이어져 30탄소의 squalene이 된다.\n4. squalene은 고리화되어 lanosterol이 되고, 여러 단계를 거쳐 콜레스테롤이 된다.\n질문 사슬\n1. 콜레스테롤 합성의 속도조절 효소와, 그 효소의 산물은? → 답: HMG-CoA reductase가 mevalonate를 만든다.\n2. 콜레스테롤 합성에서 mevalonate로부터 생기는 5탄소 활성 isoprene 단위는? → 답: isopentenyl pyrophosphate다.\n3. 콜레스테롤 합성에서 isoprene 단위 6개가 이어져 생기는 30탄소 중간체는? → 답: squalene이다.\n4. 콜레스테롤 합성에서 squalene이 고리화되어 생기는 첫 스테롤은? → 답: lanosterol이다.\n📌 예상 ★★\n⚠️ 함정: 세포질 HMG-CoA → 콜레스테롤, 미토콘드리아 HMG-CoA → 케톤체(60번 주제)."
+    },
+    {
+      "id": 15,
+      "question": "[74. 콜레스테롤 생합성 경로 (21장)] 전체 서술: acetyl-CoA에서 콜레스테롤이 합성되는 네 단계를 주요 중간체와 함께 쓰시오. (핵심어 5개 모두 들어가야 정답)",
+      "answer": [
+        "1. 세포질에서 2탄소 단위 3개가 모여 6탄소 중간체가 되고, HMG-CoA reductase가 NADPH 2개로 이를 mevalonate로 환원한다.\n2. mevalonate는 ATP로 인산화·탈카복실화되어 5탄소 활성 isoprene인 isopentenyl pyrophosphate가 된다.\n3. isoprene 단위 6개가 이어져 30탄소의 squalene이 된다.\n4. squalene은 고리화되어 lanosterol이 되고, 여러 단계를 거쳐 콜레스테롤이 된다."
+      ],
+      "keywords": [
+        "HMG-CoA reductase",
+        "mevalonate",
+        "isopentenyl pyrophosphate",
+        "squalene",
+        "lanosterol"
+      ],
+      "explanation": "핵심어: HMG-CoA reductase, mevalonate, isopentenyl pyrophosphate, squalene, lanosterol\n\n모범 답:\n1. 세포질에서 2탄소 단위 3개가 모여 6탄소 중간체가 되고, HMG-CoA reductase가 NADPH 2개로 이를 mevalonate로 환원한다.\n2. mevalonate는 ATP로 인산화·탈카복실화되어 5탄소 활성 isoprene인 isopentenyl pyrophosphate가 된다.\n3. isoprene 단위 6개가 이어져 30탄소의 squalene이 된다.\n4. squalene은 고리화되어 lanosterol이 되고, 여러 단계를 거쳐 콜레스테롤이 된다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA에서 콜레스테롤이 합성되는 네 단계를 주요 중간체와 함께 쓰시오.\n원리 2탄소 → 6탄소 → 5탄소 isoprene 단위 → 30탄소 사슬 → 고리 닫기로 점점 크게 쌓아 올린다.\n답안\n1. 세포질에서 2탄소 단위 3개가 모여 6탄소 중간체가 되고, HMG-CoA reductase가 NADPH 2개로 이를 mevalonate로 환원한다.\n2. mevalonate는 ATP로 인산화·탈카복실화되어 5탄소 활성 isoprene인 isopentenyl pyrophosphate가 된다.\n3. isoprene 단위 6개가 이어져 30탄소의 squalene이 된다.\n4. squalene은 고리화되어 lanosterol이 되고, 여러 단계를 거쳐 콜레스테롤이 된다.\n질문 사슬\n1. 콜레스테롤 합성의 속도조절 효소와, 그 효소의 산물은? → 답: HMG-CoA reductase가 mevalonate를 만든다.\n2. 콜레스테롤 합성에서 mevalonate로부터 생기는 5탄소 활성 isoprene 단위는? → 답: isopentenyl pyrophosphate다.\n3. 콜레스테롤 합성에서 isoprene 단위 6개가 이어져 생기는 30탄소 중간체는? → 답: squalene이다.\n4. 콜레스테롤 합성에서 squalene이 고리화되어 생기는 첫 스테롤은? → 답: lanosterol이다.\n📌 예상 ★★\n⚠️ 함정: 세포질 HMG-CoA → 콜레스테롤, 미토콘드리아 HMG-CoA → 케톤체(60번 주제)."
+    },
+    {
+      "id": 16,
+      "question": "[75. Statin의 작용 (21장)] 빈칸에 들어갈 말은?\nQ. statin의 표적 효소는?\n\nstatin(lovastatin 등)의 표적은 콜레스테롤 합성의 속도조절 효소인 （①）다.",
+      "answer": [
+        "HMG-CoA reductase",
+        "HMG-CoAreductase"
+      ],
+      "keywords": [
+        "HMG-CoA reductase"
+      ],
+      "explanation": "정답: HMG-CoA reductase\n\n완성 문장: statin(lovastatin 등)의 표적은 콜레스테롤 합성의 속도조절 효소인 「HMG-CoA reductase」다.\n\n— 개념 시트 —\n서술 문제 statin의 1) 표적 효소 2) 억제 방식 3) apparent Km·Vmax 변화를 이중역수 그래프와 함께 쓰고, 4) 혈중 LDL이 떨어지는 이유를 설명하시오.\n원리 기질과 닮은 저해제는 활성자리를 두고 다투므로, 기질을 많이 넣으면 이길 수 있다(Vmax 그대로).\n답안\n1. statin(lovastatin 등)의 표적은 콜레스테롤 합성의 속도조절 효소인 HMG-CoA reductase다.\n2. statin은 mevalonate와 구조가 닮아 기질과 활성자리를 다투는 경쟁적 저해제다.\n3. 경쟁적 저해이므로 apparent Km은 커지고 Vmax는 그대로이며, 이중역수 그래프에서 y절편이 같다.\n4. 간세포 콜레스테롤이 줄면 SREBP가 활성화되어 LDL 수용체가 늘어, 혈액의 콜레스테롤을 더 많이 거둬들인다.\n질문 사슬\n1. statin의 표적 효소는? → 답: HMG-CoA reductase다.\n2. statin과 구조가 닮은 HMG-CoA reductase 반응의 산물과, statin의 저해 방식은? → 답: mevalonate와 닮은 경쟁적 저해제다.\n3. statin이 있을 때 HMG-CoA reductase의 apparent Km과 Vmax 변화와, 이중역수 그래프에서 저해 전후에 같은 절편은? → 답: Km은 커지고 Vmax는 그대로이며 y절편이 같다.\n4. statin으로 간세포 콜레스테롤이 줄 때 활성화되는 전사인자와, 그 결과 늘어나 혈중 LDL을 낮추는 단백질은? → 답: SREBP가 활성화되어 LDL 수용체가 는다.\n📌 예상 ★★★\n⚠️ 함정: 이중역수 그래프 y절편 = 1/Vmax, x절편 = −1/Km. 경쟁적 저해는 기울기(Km/Vmax)만 커진다."
+    },
+    {
+      "id": 17,
+      "question": "[75. Statin의 작용 (21장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. statin과 구조가 닮은 HMG-CoA reductase 반응의 산물과, statin의 저해 방식은?\n\nstatin은 （①）와 구조가 닮아 기질과 활성자리를 다투는 （②）다.",
+      "answer": [
+        "mevalonate, 경쟁적 저해제",
+        "mevalonate,경쟁적 저해제",
+        "mevalonate 경쟁적 저해제",
+        "mevalonate경쟁적 저해제",
+        "mevalonate,경쟁적저해제",
+        "mevalonate경쟁적저해제"
+      ],
+      "keywords": [
+        "mevalonate",
+        "경쟁적 저해제"
+      ],
+      "explanation": "정답: mevalonate, 경쟁적 저해제\n\n완성 문장: statin은 「mevalonate」와 구조가 닮아 기질과 활성자리를 다투는 「경쟁적 저해제」다.\n\n— 개념 시트 —\n서술 문제 statin의 1) 표적 효소 2) 억제 방식 3) apparent Km·Vmax 변화를 이중역수 그래프와 함께 쓰고, 4) 혈중 LDL이 떨어지는 이유를 설명하시오.\n원리 기질과 닮은 저해제는 활성자리를 두고 다투므로, 기질을 많이 넣으면 이길 수 있다(Vmax 그대로).\n답안\n1. statin(lovastatin 등)의 표적은 콜레스테롤 합성의 속도조절 효소인 HMG-CoA reductase다.\n2. statin은 mevalonate와 구조가 닮아 기질과 활성자리를 다투는 경쟁적 저해제다.\n3. 경쟁적 저해이므로 apparent Km은 커지고 Vmax는 그대로이며, 이중역수 그래프에서 y절편이 같다.\n4. 간세포 콜레스테롤이 줄면 SREBP가 활성화되어 LDL 수용체가 늘어, 혈액의 콜레스테롤을 더 많이 거둬들인다.\n질문 사슬\n1. statin의 표적 효소는? → 답: HMG-CoA reductase다.\n2. statin과 구조가 닮은 HMG-CoA reductase 반응의 산물과, statin의 저해 방식은? → 답: mevalonate와 닮은 경쟁적 저해제다.\n3. statin이 있을 때 HMG-CoA reductase의 apparent Km과 Vmax 변화와, 이중역수 그래프에서 저해 전후에 같은 절편은? → 답: Km은 커지고 Vmax는 그대로이며 y절편이 같다.\n4. statin으로 간세포 콜레스테롤이 줄 때 활성화되는 전사인자와, 그 결과 늘어나 혈중 LDL을 낮추는 단백질은? → 답: SREBP가 활성화되어 LDL 수용체가 는다.\n📌 예상 ★★★\n⚠️ 함정: 이중역수 그래프 y절편 = 1/Vmax, x절편 = −1/Km. 경쟁적 저해는 기울기(Km/Vmax)만 커진다."
+    },
+    {
+      "id": 18,
+      "question": "[75. Statin의 작용 (21장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. statin이 있을 때 HMG-CoA reductase의 apparent Km과 Vmax 변화와, 이중역수 그래프에서 저해 전후에 같은 절편은?\n\n경쟁적 저해이므로 apparent （①） （②）이며, 이중역수 그래프에서 （③）.",
+      "answer": [
+        "Km은 커지고, Vmax는 그대로, y절편이 같다",
+        "Km은 커지고,Vmax는 그대로,y절편이 같다",
+        "Km은 커지고 Vmax는 그대로 y절편이 같다",
+        "Km은 커지고Vmax는 그대로y절편이 같다",
+        "Km은커지고,Vmax는그대로,y절편이같다",
+        "Km은커지고Vmax는그대로y절편이같다"
+      ],
+      "keywords": [
+        "Km은 커지고",
+        "Vmax는 그대로",
+        "y절편이 같다"
+      ],
+      "explanation": "정답: Km은 커지고, Vmax는 그대로, y절편이 같다\n\n완성 문장: 경쟁적 저해이므로 apparent 「Km은 커지고」 「Vmax는 그대로」이며, 이중역수 그래프에서 「y절편이 같다」.\n\n— 개념 시트 —\n서술 문제 statin의 1) 표적 효소 2) 억제 방식 3) apparent Km·Vmax 변화를 이중역수 그래프와 함께 쓰고, 4) 혈중 LDL이 떨어지는 이유를 설명하시오.\n원리 기질과 닮은 저해제는 활성자리를 두고 다투므로, 기질을 많이 넣으면 이길 수 있다(Vmax 그대로).\n답안\n1. statin(lovastatin 등)의 표적은 콜레스테롤 합성의 속도조절 효소인 HMG-CoA reductase다.\n2. statin은 mevalonate와 구조가 닮아 기질과 활성자리를 다투는 경쟁적 저해제다.\n3. 경쟁적 저해이므로 apparent Km은 커지고 Vmax는 그대로이며, 이중역수 그래프에서 y절편이 같다.\n4. 간세포 콜레스테롤이 줄면 SREBP가 활성화되어 LDL 수용체가 늘어, 혈액의 콜레스테롤을 더 많이 거둬들인다.\n질문 사슬\n1. statin의 표적 효소는? → 답: HMG-CoA reductase다.\n2. statin과 구조가 닮은 HMG-CoA reductase 반응의 산물과, statin의 저해 방식은? → 답: mevalonate와 닮은 경쟁적 저해제다.\n3. statin이 있을 때 HMG-CoA reductase의 apparent Km과 Vmax 변화와, 이중역수 그래프에서 저해 전후에 같은 절편은? → 답: Km은 커지고 Vmax는 그대로이며 y절편이 같다.\n4. statin으로 간세포 콜레스테롤이 줄 때 활성화되는 전사인자와, 그 결과 늘어나 혈중 LDL을 낮추는 단백질은? → 답: SREBP가 활성화되어 LDL 수용체가 는다.\n📌 예상 ★★★\n⚠️ 함정: 이중역수 그래프 y절편 = 1/Vmax, x절편 = −1/Km. 경쟁적 저해는 기울기(Km/Vmax)만 커진다."
+    },
+    {
+      "id": 19,
+      "question": "[75. Statin의 작용 (21장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. statin으로 간세포 콜레스테롤이 줄 때 활성화되는 전사인자와, 그 결과 늘어나 혈중 LDL을 낮추는 단백질은?\n\n간세포 콜레스테롤이 줄면 （①）가 활성화되어 （②）가 늘어, 혈액의 콜레스테롤을 더 많이 거둬들인다.",
+      "answer": [
+        "SREBP, LDL 수용체",
+        "SREBP,LDL 수용체",
+        "SREBP LDL 수용체",
+        "SREBPLDL 수용체",
+        "SREBP,LDL수용체",
+        "SREBPLDL수용체"
+      ],
+      "keywords": [
+        "SREBP",
+        "LDL 수용체"
+      ],
+      "explanation": "정답: SREBP, LDL 수용체\n\n완성 문장: 간세포 콜레스테롤이 줄면 「SREBP」가 활성화되어 「LDL 수용체」가 늘어, 혈액의 콜레스테롤을 더 많이 거둬들인다.\n\n— 개념 시트 —\n서술 문제 statin의 1) 표적 효소 2) 억제 방식 3) apparent Km·Vmax 변화를 이중역수 그래프와 함께 쓰고, 4) 혈중 LDL이 떨어지는 이유를 설명하시오.\n원리 기질과 닮은 저해제는 활성자리를 두고 다투므로, 기질을 많이 넣으면 이길 수 있다(Vmax 그대로).\n답안\n1. statin(lovastatin 등)의 표적은 콜레스테롤 합성의 속도조절 효소인 HMG-CoA reductase다.\n2. statin은 mevalonate와 구조가 닮아 기질과 활성자리를 다투는 경쟁적 저해제다.\n3. 경쟁적 저해이므로 apparent Km은 커지고 Vmax는 그대로이며, 이중역수 그래프에서 y절편이 같다.\n4. 간세포 콜레스테롤이 줄면 SREBP가 활성화되어 LDL 수용체가 늘어, 혈액의 콜레스테롤을 더 많이 거둬들인다.\n질문 사슬\n1. statin의 표적 효소는? → 답: HMG-CoA reductase다.\n2. statin과 구조가 닮은 HMG-CoA reductase 반응의 산물과, statin의 저해 방식은? → 답: mevalonate와 닮은 경쟁적 저해제다.\n3. statin이 있을 때 HMG-CoA reductase의 apparent Km과 Vmax 변화와, 이중역수 그래프에서 저해 전후에 같은 절편은? → 답: Km은 커지고 Vmax는 그대로이며 y절편이 같다.\n4. statin으로 간세포 콜레스테롤이 줄 때 활성화되는 전사인자와, 그 결과 늘어나 혈중 LDL을 낮추는 단백질은? → 답: SREBP가 활성화되어 LDL 수용체가 는다.\n📌 예상 ★★★\n⚠️ 함정: 이중역수 그래프 y절편 = 1/Vmax, x절편 = −1/Km. 경쟁적 저해는 기울기(Km/Vmax)만 커진다."
+    },
+    {
+      "id": 20,
+      "question": "[75. Statin의 작용 (21장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. statin의 표적 효소는?",
+      "answer": [
+        "HMG-CoA reductase다."
+      ],
+      "keywords": [
+        "HMG-CoA reductase"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: HMG-CoA reductase\n\n모범 답: HMG-CoA reductase다.\n\n— 개념 시트 —\n서술 문제 statin의 1) 표적 효소 2) 억제 방식 3) apparent Km·Vmax 변화를 이중역수 그래프와 함께 쓰고, 4) 혈중 LDL이 떨어지는 이유를 설명하시오.\n원리 기질과 닮은 저해제는 활성자리를 두고 다투므로, 기질을 많이 넣으면 이길 수 있다(Vmax 그대로).\n답안\n1. statin(lovastatin 등)의 표적은 콜레스테롤 합성의 속도조절 효소인 HMG-CoA reductase다.\n2. statin은 mevalonate와 구조가 닮아 기질과 활성자리를 다투는 경쟁적 저해제다.\n3. 경쟁적 저해이므로 apparent Km은 커지고 Vmax는 그대로이며, 이중역수 그래프에서 y절편이 같다.\n4. 간세포 콜레스테롤이 줄면 SREBP가 활성화되어 LDL 수용체가 늘어, 혈액의 콜레스테롤을 더 많이 거둬들인다.\n질문 사슬\n1. statin의 표적 효소는? → 답: HMG-CoA reductase다.\n2. statin과 구조가 닮은 HMG-CoA reductase 반응의 산물과, statin의 저해 방식은? → 답: mevalonate와 닮은 경쟁적 저해제다.\n3. statin이 있을 때 HMG-CoA reductase의 apparent Km과 Vmax 변화와, 이중역수 그래프에서 저해 전후에 같은 절편은? → 답: Km은 커지고 Vmax는 그대로이며 y절편이 같다.\n4. statin으로 간세포 콜레스테롤이 줄 때 활성화되는 전사인자와, 그 결과 늘어나 혈중 LDL을 낮추는 단백질은? → 답: SREBP가 활성화되어 LDL 수용체가 는다.\n📌 예상 ★★★\n⚠️ 함정: 이중역수 그래프 y절편 = 1/Vmax, x절편 = −1/Km. 경쟁적 저해는 기울기(Km/Vmax)만 커진다."
+    }
+  ],
+  "group": "생화학Ⅱ 중간 4 · 아미노산·요소·지질 합성·대사 약물"
+}

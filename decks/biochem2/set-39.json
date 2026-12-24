@@ -1,0 +1,285 @@
+{
+  "deckId": "biochem2-39",
+  "subject": "생화학",
+  "title": "39. Thiazolidinedione과 fibrate · Sulfonylurea와 인슐린 분비 · Acarbose와 orlistat",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[81. Thiazolidinedione과 fibrate (23장 연계)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 지방조직의 PPARγ를 활성화하는 당뇨병 약물 계열은?",
+      "answer": [
+        "thiazolidinedione이다."
+      ],
+      "keywords": [
+        "thiazolidinedione"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: thiazolidinedione\n\n모범 답: thiazolidinedione이다.\n\n— 개념 시트 —\n서술 문제 thiazolidinedione(rosiglitazone 등)과 fibrate의 표적(PPAR 아형)과 작용을 비교하시오.\n원리 PPAR는 지방산류가 붙으면 켜지는 핵수용체로, 아형마다 다른 조직에서 지방 저장 또는 지방 연소 유전자를 켠다.\n답안\n1. PPAR는 리간드가 붙으면 활성화되는 핵수용체 전사인자다.\n2. thiazolidinedione은 지방조직에 많은 PPARγ의 작용제다.\n3. PPARγ가 켜지면 지방세포 분화와 지방산 저장이 늘고 adiponectin 분비가 늘어, 근육·간의 인슐린 감수성이 높아진다.\n4. fibrate는 간·근육의 PPARα 작용제로, β-산화 유전자를 늘려 혈중 TAG를 낮춘다.\n질문 사슬\n1. PPAR가 속하는 전사인자 종류는? → 답: 핵수용체다.\n2. 지방조직의 PPARγ를 활성화하는 당뇨병 약물 계열은? → 답: thiazolidinedione이다.\n3. thiazolidinedione이 지방세포에서 분비를 늘리는 호르몬과, 그 결과 근육·간에서 높아지는 성질은? → 답: adiponectin이 늘고 인슐린 감수성이 높아진다.\n4. 간·근육의 PPAR 아형을 활성화하는 이상지질혈증 약물과, 그 PPAR 아형과, 그 약물이 늘리는 지방산 분해 경로는? → 답: fibrate가 PPARα를 켜서 β-산화를 늘린다.\n📌 예상 ★★\n⚠️ 함정: γ = 지방조직·저장·인슐린 감수성(TZD), α = 간·연소·TAG↓(fibrate). TZD는 지방세포 PEPCK(glyceroneogenesis)를 늘려 유리지방산 재에스터화로 혈중 지방산을 낮춘다(73번)."
+    },
+    {
+      "id": 2,
+      "question": "[81. Thiazolidinedione과 fibrate (23장 연계)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. thiazolidinedione이 지방세포에서 분비를 늘리는 호르몬과, 그 결과 근육·간에서 높아지는 성질은?",
+      "answer": [
+        "adiponectin이 늘고 인슐린 감수성이 높아진다."
+      ],
+      "keywords": [
+        "adiponectin",
+        "인슐린 감수성"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: adiponectin, 인슐린 감수성\n\n모범 답: adiponectin이 늘고 인슐린 감수성이 높아진다.\n\n— 개념 시트 —\n서술 문제 thiazolidinedione(rosiglitazone 등)과 fibrate의 표적(PPAR 아형)과 작용을 비교하시오.\n원리 PPAR는 지방산류가 붙으면 켜지는 핵수용체로, 아형마다 다른 조직에서 지방 저장 또는 지방 연소 유전자를 켠다.\n답안\n1. PPAR는 리간드가 붙으면 활성화되는 핵수용체 전사인자다.\n2. thiazolidinedione은 지방조직에 많은 PPARγ의 작용제다.\n3. PPARγ가 켜지면 지방세포 분화와 지방산 저장이 늘고 adiponectin 분비가 늘어, 근육·간의 인슐린 감수성이 높아진다.\n4. fibrate는 간·근육의 PPARα 작용제로, β-산화 유전자를 늘려 혈중 TAG를 낮춘다.\n질문 사슬\n1. PPAR가 속하는 전사인자 종류는? → 답: 핵수용체다.\n2. 지방조직의 PPARγ를 활성화하는 당뇨병 약물 계열은? → 답: thiazolidinedione이다.\n3. thiazolidinedione이 지방세포에서 분비를 늘리는 호르몬과, 그 결과 근육·간에서 높아지는 성질은? → 답: adiponectin이 늘고 인슐린 감수성이 높아진다.\n4. 간·근육의 PPAR 아형을 활성화하는 이상지질혈증 약물과, 그 PPAR 아형과, 그 약물이 늘리는 지방산 분해 경로는? → 답: fibrate가 PPARα를 켜서 β-산화를 늘린다.\n📌 예상 ★★\n⚠️ 함정: γ = 지방조직·저장·인슐린 감수성(TZD), α = 간·연소·TAG↓(fibrate). TZD는 지방세포 PEPCK(glyceroneogenesis)를 늘려 유리지방산 재에스터화로 혈중 지방산을 낮춘다(73번)."
+    },
+    {
+      "id": 3,
+      "question": "[81. Thiazolidinedione과 fibrate (23장 연계)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 간·근육의 PPAR 아형을 활성화하는 이상지질혈증 약물과, 그 PPAR 아형과, 그 약물이 늘리는 지방산 분해 경로는?",
+      "answer": [
+        "fibrate가 PPARα를 켜서 β-산화를 늘린다."
+      ],
+      "keywords": [
+        "fibrate",
+        "PPARα",
+        "β-산화"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: fibrate, PPARα, β-산화\n\n모범 답: fibrate가 PPARα를 켜서 β-산화를 늘린다.\n\n— 개념 시트 —\n서술 문제 thiazolidinedione(rosiglitazone 등)과 fibrate의 표적(PPAR 아형)과 작용을 비교하시오.\n원리 PPAR는 지방산류가 붙으면 켜지는 핵수용체로, 아형마다 다른 조직에서 지방 저장 또는 지방 연소 유전자를 켠다.\n답안\n1. PPAR는 리간드가 붙으면 활성화되는 핵수용체 전사인자다.\n2. thiazolidinedione은 지방조직에 많은 PPARγ의 작용제다.\n3. PPARγ가 켜지면 지방세포 분화와 지방산 저장이 늘고 adiponectin 분비가 늘어, 근육·간의 인슐린 감수성이 높아진다.\n4. fibrate는 간·근육의 PPARα 작용제로, β-산화 유전자를 늘려 혈중 TAG를 낮춘다.\n질문 사슬\n1. PPAR가 속하는 전사인자 종류는? → 답: 핵수용체다.\n2. 지방조직의 PPARγ를 활성화하는 당뇨병 약물 계열은? → 답: thiazolidinedione이다.\n3. thiazolidinedione이 지방세포에서 분비를 늘리는 호르몬과, 그 결과 근육·간에서 높아지는 성질은? → 답: adiponectin이 늘고 인슐린 감수성이 높아진다.\n4. 간·근육의 PPAR 아형을 활성화하는 이상지질혈증 약물과, 그 PPAR 아형과, 그 약물이 늘리는 지방산 분해 경로는? → 답: fibrate가 PPARα를 켜서 β-산화를 늘린다.\n📌 예상 ★★\n⚠️ 함정: γ = 지방조직·저장·인슐린 감수성(TZD), α = 간·연소·TAG↓(fibrate). TZD는 지방세포 PEPCK(glyceroneogenesis)를 늘려 유리지방산 재에스터화로 혈중 지방산을 낮춘다(73번)."
+    },
+    {
+      "id": 4,
+      "question": "[81. Thiazolidinedione과 fibrate (23장 연계)] 전체 서술: thiazolidinedione(rosiglitazone 등)과 fibrate의 표적(PPAR 아형)과 작용을 비교하시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. PPAR는 리간드가 붙으면 활성화되는 핵수용체 전사인자다.\n2. thiazolidinedione은 지방조직에 많은 PPARγ의 작용제다.\n3. PPARγ가 켜지면 지방세포 분화와 지방산 저장이 늘고 adiponectin 분비가 늘어, 근육·간의 인슐린 감수성이 높아진다.\n4. fibrate는 간·근육의 PPARα 작용제로, β-산화 유전자를 늘려 혈중 TAG를 낮춘다."
+      ],
+      "keywords": [
+        "핵수용체",
+        "thiazolidinedione",
+        "PPARγ",
+        "adiponectin",
+        "인슐린 감수성",
+        "fibrate",
+        "PPARα",
+        "β-산화"
+      ],
+      "explanation": "핵심어: 핵수용체, thiazolidinedione, PPARγ, adiponectin, 인슐린 감수성, fibrate, PPARα, β-산화\n\n모범 답:\n1. PPAR는 리간드가 붙으면 활성화되는 핵수용체 전사인자다.\n2. thiazolidinedione은 지방조직에 많은 PPARγ의 작용제다.\n3. PPARγ가 켜지면 지방세포 분화와 지방산 저장이 늘고 adiponectin 분비가 늘어, 근육·간의 인슐린 감수성이 높아진다.\n4. fibrate는 간·근육의 PPARα 작용제로, β-산화 유전자를 늘려 혈중 TAG를 낮춘다.\n\n— 개념 시트 —\n서술 문제 thiazolidinedione(rosiglitazone 등)과 fibrate의 표적(PPAR 아형)과 작용을 비교하시오.\n원리 PPAR는 지방산류가 붙으면 켜지는 핵수용체로, 아형마다 다른 조직에서 지방 저장 또는 지방 연소 유전자를 켠다.\n답안\n1. PPAR는 리간드가 붙으면 활성화되는 핵수용체 전사인자다.\n2. thiazolidinedione은 지방조직에 많은 PPARγ의 작용제다.\n3. PPARγ가 켜지면 지방세포 분화와 지방산 저장이 늘고 adiponectin 분비가 늘어, 근육·간의 인슐린 감수성이 높아진다.\n4. fibrate는 간·근육의 PPARα 작용제로, β-산화 유전자를 늘려 혈중 TAG를 낮춘다.\n질문 사슬\n1. PPAR가 속하는 전사인자 종류는? → 답: 핵수용체다.\n2. 지방조직의 PPARγ를 활성화하는 당뇨병 약물 계열은? → 답: thiazolidinedione이다.\n3. thiazolidinedione이 지방세포에서 분비를 늘리는 호르몬과, 그 결과 근육·간에서 높아지는 성질은? → 답: adiponectin이 늘고 인슐린 감수성이 높아진다.\n4. 간·근육의 PPAR 아형을 활성화하는 이상지질혈증 약물과, 그 PPAR 아형과, 그 약물이 늘리는 지방산 분해 경로는? → 답: fibrate가 PPARα를 켜서 β-산화를 늘린다.\n📌 예상 ★★\n⚠️ 함정: γ = 지방조직·저장·인슐린 감수성(TZD), α = 간·연소·TAG↓(fibrate). TZD는 지방세포 PEPCK(glyceroneogenesis)를 늘려 유리지방산 재에스터화로 혈중 지방산을 낮춘다(73번)."
+    },
+    {
+      "id": 5,
+      "question": "[82. Sulfonylurea와 인슐린 분비 (23장 연계)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 포도당이 β세포로 들어오는 수송체와, 포도당 감지 역할을 하는 hexokinase는?\n\n포도당은 （①）로 β세포에 들어와 포도당 감지 효소 （②）에 인산화된다.",
+      "answer": [
+        "GLUT2, glucokinase",
+        "GLUT2,glucokinase",
+        "GLUT2 glucokinase",
+        "GLUT2glucokinase"
+      ],
+      "keywords": [
+        "GLUT2",
+        "glucokinase"
+      ],
+      "explanation": "정답: GLUT2, glucokinase\n\n완성 문장: 포도당은 「GLUT2」로 β세포에 들어와 포도당 감지 효소 「glucokinase」에 인산화된다.\n\n— 개념 시트 —\n서술 문제 sulfonylurea가 췌장 β세포에서 인슐린 분비를 일으키는 과정을 포도당 자극 분비 경로와 비교해 쓰시오.\n원리 β세포는 포도당 대사로 생긴 ATP를 K⁺ 채널로 '감지'하며, sulfonylurea는 이 채널을 직접 닫는다.\n답안\n1. 포도당은 GLUT2로 β세포에 들어와 포도당 감지 효소 glucokinase에 인산화된다.\n2. 해당·산화로 에너지 전하가 높아지면 ATP 의존 K⁺ 채널이 닫혀 막이 탈분극된다.\n3. 탈분극으로 전압 개폐 Ca²⁺ 채널이 열려 칼슘이 들어오고 인슐린 소포가 방출된다.\n4. sulfonylurea(glibenclamide 등)는 K⁺ 채널의 SUR1 소단위에 붙어 포도당 없이도 채널을 직접 닫는다.\n질문 사슬\n1. 포도당이 β세포로 들어오는 수송체와, 포도당 감지 역할을 하는 hexokinase는? → 답: GLUT2로 들어와 glucokinase가 인산화한다.\n2. β세포에서 ATP가 늘면 닫히는 채널과, 그 결과 생기는 막전위 변화는? → 답: ATP 의존 K⁺ 채널이 닫혀 탈분극된다.\n3. β세포 탈분극으로 열려 인슐린 분비를 일으키는 채널은? → 답: 전압 개폐 Ca²⁺ 채널이다.\n4. K⁺ 채널을 직접 닫아 인슐린 분비를 일으키는 당뇨병 약물 계열과, 그 약물이 붙는 채널 소단위는? → 답: sulfonylurea가 SUR1에 붙는다.\n📌 예상 ★★\n⚠️ 함정: K⁺ 채널은 ATP가 늘면 '닫힌다'(열리는 게 아님). 닫힘 → K⁺ 유출 감소 → 탈분극."
+    },
+    {
+      "id": 6,
+      "question": "[82. Sulfonylurea와 인슐린 분비 (23장 연계)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. β세포에서 ATP가 늘면 닫히는 채널과, 그 결과 생기는 막전위 변화는?\n\n해당·산화로 에너지 전하가 높아지면 （①）이 닫혀 막이 （②）된다.",
+      "answer": [
+        "ATP 의존 K⁺ 채널, 탈분극",
+        "ATP 의존 K⁺ 채널,탈분극",
+        "ATP 의존 K⁺ 채널 탈분극",
+        "ATP 의존 K⁺ 채널탈분극",
+        "ATP의존K⁺채널,탈분극",
+        "ATP의존K⁺채널탈분극"
+      ],
+      "keywords": [
+        "ATP 의존 K⁺ 채널",
+        "탈분극"
+      ],
+      "explanation": "정답: ATP 의존 K⁺ 채널, 탈분극\n\n완성 문장: 해당·산화로 에너지 전하가 높아지면 「ATP 의존 K⁺ 채널」이 닫혀 막이 「탈분극」된다.\n\n— 개념 시트 —\n서술 문제 sulfonylurea가 췌장 β세포에서 인슐린 분비를 일으키는 과정을 포도당 자극 분비 경로와 비교해 쓰시오.\n원리 β세포는 포도당 대사로 생긴 ATP를 K⁺ 채널로 '감지'하며, sulfonylurea는 이 채널을 직접 닫는다.\n답안\n1. 포도당은 GLUT2로 β세포에 들어와 포도당 감지 효소 glucokinase에 인산화된다.\n2. 해당·산화로 에너지 전하가 높아지면 ATP 의존 K⁺ 채널이 닫혀 막이 탈분극된다.\n3. 탈분극으로 전압 개폐 Ca²⁺ 채널이 열려 칼슘이 들어오고 인슐린 소포가 방출된다.\n4. sulfonylurea(glibenclamide 등)는 K⁺ 채널의 SUR1 소단위에 붙어 포도당 없이도 채널을 직접 닫는다.\n질문 사슬\n1. 포도당이 β세포로 들어오는 수송체와, 포도당 감지 역할을 하는 hexokinase는? → 답: GLUT2로 들어와 glucokinase가 인산화한다.\n2. β세포에서 ATP가 늘면 닫히는 채널과, 그 결과 생기는 막전위 변화는? → 답: ATP 의존 K⁺ 채널이 닫혀 탈분극된다.\n3. β세포 탈분극으로 열려 인슐린 분비를 일으키는 채널은? → 답: 전압 개폐 Ca²⁺ 채널이다.\n4. K⁺ 채널을 직접 닫아 인슐린 분비를 일으키는 당뇨병 약물 계열과, 그 약물이 붙는 채널 소단위는? → 답: sulfonylurea가 SUR1에 붙는다.\n📌 예상 ★★\n⚠️ 함정: K⁺ 채널은 ATP가 늘면 '닫힌다'(열리는 게 아님). 닫힘 → K⁺ 유출 감소 → 탈분극."
+    },
+    {
+      "id": 7,
+      "question": "[82. Sulfonylurea와 인슐린 분비 (23장 연계)] 빈칸에 들어갈 말은?\nQ. β세포 탈분극으로 열려 인슐린 분비를 일으키는 채널은?\n\n탈분극으로 （①）이 열려 칼슘이 들어오고 인슐린 소포가 방출된다.",
+      "answer": [
+        "전압 개폐 Ca²⁺ 채널",
+        "전압개폐Ca²⁺채널"
+      ],
+      "keywords": [
+        "전압 개폐 Ca²⁺ 채널"
+      ],
+      "explanation": "정답: 전압 개폐 Ca²⁺ 채널\n\n완성 문장: 탈분극으로 「전압 개폐 Ca²⁺ 채널」이 열려 칼슘이 들어오고 인슐린 소포가 방출된다.\n\n— 개념 시트 —\n서술 문제 sulfonylurea가 췌장 β세포에서 인슐린 분비를 일으키는 과정을 포도당 자극 분비 경로와 비교해 쓰시오.\n원리 β세포는 포도당 대사로 생긴 ATP를 K⁺ 채널로 '감지'하며, sulfonylurea는 이 채널을 직접 닫는다.\n답안\n1. 포도당은 GLUT2로 β세포에 들어와 포도당 감지 효소 glucokinase에 인산화된다.\n2. 해당·산화로 에너지 전하가 높아지면 ATP 의존 K⁺ 채널이 닫혀 막이 탈분극된다.\n3. 탈분극으로 전압 개폐 Ca²⁺ 채널이 열려 칼슘이 들어오고 인슐린 소포가 방출된다.\n4. sulfonylurea(glibenclamide 등)는 K⁺ 채널의 SUR1 소단위에 붙어 포도당 없이도 채널을 직접 닫는다.\n질문 사슬\n1. 포도당이 β세포로 들어오는 수송체와, 포도당 감지 역할을 하는 hexokinase는? → 답: GLUT2로 들어와 glucokinase가 인산화한다.\n2. β세포에서 ATP가 늘면 닫히는 채널과, 그 결과 생기는 막전위 변화는? → 답: ATP 의존 K⁺ 채널이 닫혀 탈분극된다.\n3. β세포 탈분극으로 열려 인슐린 분비를 일으키는 채널은? → 답: 전압 개폐 Ca²⁺ 채널이다.\n4. K⁺ 채널을 직접 닫아 인슐린 분비를 일으키는 당뇨병 약물 계열과, 그 약물이 붙는 채널 소단위는? → 답: sulfonylurea가 SUR1에 붙는다.\n📌 예상 ★★\n⚠️ 함정: K⁺ 채널은 ATP가 늘면 '닫힌다'(열리는 게 아님). 닫힘 → K⁺ 유출 감소 → 탈분극."
+    },
+    {
+      "id": 8,
+      "question": "[82. Sulfonylurea와 인슐린 분비 (23장 연계)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. K⁺ 채널을 직접 닫아 인슐린 분비를 일으키는 당뇨병 약물 계열과, 그 약물이 붙는 채널 소단위는?\n\n（①）는 K⁺ 채널의 （②） 소단위에 붙어 포도당 없이도 채널을 직접 닫는다.",
+      "answer": [
+        "sulfonylurea, SUR1",
+        "sulfonylurea,SUR1",
+        "sulfonylurea SUR1",
+        "sulfonylureaSUR1"
+      ],
+      "keywords": [
+        "sulfonylurea",
+        "SUR1"
+      ],
+      "explanation": "정답: sulfonylurea, SUR1\n\n완성 문장: 「sulfonylurea」(glibenclamide 등)는 K⁺ 채널의 「SUR1」 소단위에 붙어 포도당 없이도 채널을 직접 닫는다.\n\n— 개념 시트 —\n서술 문제 sulfonylurea가 췌장 β세포에서 인슐린 분비를 일으키는 과정을 포도당 자극 분비 경로와 비교해 쓰시오.\n원리 β세포는 포도당 대사로 생긴 ATP를 K⁺ 채널로 '감지'하며, sulfonylurea는 이 채널을 직접 닫는다.\n답안\n1. 포도당은 GLUT2로 β세포에 들어와 포도당 감지 효소 glucokinase에 인산화된다.\n2. 해당·산화로 에너지 전하가 높아지면 ATP 의존 K⁺ 채널이 닫혀 막이 탈분극된다.\n3. 탈분극으로 전압 개폐 Ca²⁺ 채널이 열려 칼슘이 들어오고 인슐린 소포가 방출된다.\n4. sulfonylurea(glibenclamide 등)는 K⁺ 채널의 SUR1 소단위에 붙어 포도당 없이도 채널을 직접 닫는다.\n질문 사슬\n1. 포도당이 β세포로 들어오는 수송체와, 포도당 감지 역할을 하는 hexokinase는? → 답: GLUT2로 들어와 glucokinase가 인산화한다.\n2. β세포에서 ATP가 늘면 닫히는 채널과, 그 결과 생기는 막전위 변화는? → 답: ATP 의존 K⁺ 채널이 닫혀 탈분극된다.\n3. β세포 탈분극으로 열려 인슐린 분비를 일으키는 채널은? → 답: 전압 개폐 Ca²⁺ 채널이다.\n4. K⁺ 채널을 직접 닫아 인슐린 분비를 일으키는 당뇨병 약물 계열과, 그 약물이 붙는 채널 소단위는? → 답: sulfonylurea가 SUR1에 붙는다.\n📌 예상 ★★\n⚠️ 함정: K⁺ 채널은 ATP가 늘면 '닫힌다'(열리는 게 아님). 닫힘 → K⁺ 유출 감소 → 탈분극."
+    },
+    {
+      "id": 9,
+      "question": "[82. Sulfonylurea와 인슐린 분비 (23장 연계)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 포도당이 β세포로 들어오는 수송체와, 포도당 감지 역할을 하는 hexokinase는?",
+      "answer": [
+        "GLUT2로 들어와 glucokinase가 인산화한다."
+      ],
+      "keywords": [
+        "GLUT2",
+        "glucokinase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: GLUT2, glucokinase\n\n모범 답: GLUT2로 들어와 glucokinase가 인산화한다.\n\n— 개념 시트 —\n서술 문제 sulfonylurea가 췌장 β세포에서 인슐린 분비를 일으키는 과정을 포도당 자극 분비 경로와 비교해 쓰시오.\n원리 β세포는 포도당 대사로 생긴 ATP를 K⁺ 채널로 '감지'하며, sulfonylurea는 이 채널을 직접 닫는다.\n답안\n1. 포도당은 GLUT2로 β세포에 들어와 포도당 감지 효소 glucokinase에 인산화된다.\n2. 해당·산화로 에너지 전하가 높아지면 ATP 의존 K⁺ 채널이 닫혀 막이 탈분극된다.\n3. 탈분극으로 전압 개폐 Ca²⁺ 채널이 열려 칼슘이 들어오고 인슐린 소포가 방출된다.\n4. sulfonylurea(glibenclamide 등)는 K⁺ 채널의 SUR1 소단위에 붙어 포도당 없이도 채널을 직접 닫는다.\n질문 사슬\n1. 포도당이 β세포로 들어오는 수송체와, 포도당 감지 역할을 하는 hexokinase는? → 답: GLUT2로 들어와 glucokinase가 인산화한다.\n2. β세포에서 ATP가 늘면 닫히는 채널과, 그 결과 생기는 막전위 변화는? → 답: ATP 의존 K⁺ 채널이 닫혀 탈분극된다.\n3. β세포 탈분극으로 열려 인슐린 분비를 일으키는 채널은? → 답: 전압 개폐 Ca²⁺ 채널이다.\n4. K⁺ 채널을 직접 닫아 인슐린 분비를 일으키는 당뇨병 약물 계열과, 그 약물이 붙는 채널 소단위는? → 답: sulfonylurea가 SUR1에 붙는다.\n📌 예상 ★★\n⚠️ 함정: K⁺ 채널은 ATP가 늘면 '닫힌다'(열리는 게 아님). 닫힘 → K⁺ 유출 감소 → 탈분극."
+    },
+    {
+      "id": 10,
+      "question": "[82. Sulfonylurea와 인슐린 분비 (23장 연계)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. β세포에서 ATP가 늘면 닫히는 채널과, 그 결과 생기는 막전위 변화는?",
+      "answer": [
+        "ATP 의존 K⁺ 채널이 닫혀 탈분극된다."
+      ],
+      "keywords": [
+        "ATP 의존 K⁺ 채널",
+        "탈분극"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: ATP 의존 K⁺ 채널, 탈분극\n\n모범 답: ATP 의존 K⁺ 채널이 닫혀 탈분극된다.\n\n— 개념 시트 —\n서술 문제 sulfonylurea가 췌장 β세포에서 인슐린 분비를 일으키는 과정을 포도당 자극 분비 경로와 비교해 쓰시오.\n원리 β세포는 포도당 대사로 생긴 ATP를 K⁺ 채널로 '감지'하며, sulfonylurea는 이 채널을 직접 닫는다.\n답안\n1. 포도당은 GLUT2로 β세포에 들어와 포도당 감지 효소 glucokinase에 인산화된다.\n2. 해당·산화로 에너지 전하가 높아지면 ATP 의존 K⁺ 채널이 닫혀 막이 탈분극된다.\n3. 탈분극으로 전압 개폐 Ca²⁺ 채널이 열려 칼슘이 들어오고 인슐린 소포가 방출된다.\n4. sulfonylurea(glibenclamide 등)는 K⁺ 채널의 SUR1 소단위에 붙어 포도당 없이도 채널을 직접 닫는다.\n질문 사슬\n1. 포도당이 β세포로 들어오는 수송체와, 포도당 감지 역할을 하는 hexokinase는? → 답: GLUT2로 들어와 glucokinase가 인산화한다.\n2. β세포에서 ATP가 늘면 닫히는 채널과, 그 결과 생기는 막전위 변화는? → 답: ATP 의존 K⁺ 채널이 닫혀 탈분극된다.\n3. β세포 탈분극으로 열려 인슐린 분비를 일으키는 채널은? → 답: 전압 개폐 Ca²⁺ 채널이다.\n4. K⁺ 채널을 직접 닫아 인슐린 분비를 일으키는 당뇨병 약물 계열과, 그 약물이 붙는 채널 소단위는? → 답: sulfonylurea가 SUR1에 붙는다.\n📌 예상 ★★\n⚠️ 함정: K⁺ 채널은 ATP가 늘면 '닫힌다'(열리는 게 아님). 닫힘 → K⁺ 유출 감소 → 탈분극."
+    },
+    {
+      "id": 11,
+      "question": "[82. Sulfonylurea와 인슐린 분비 (23장 연계)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. β세포 탈분극으로 열려 인슐린 분비를 일으키는 채널은?",
+      "answer": [
+        "전압 개폐 Ca²⁺ 채널이다."
+      ],
+      "keywords": [
+        "전압 개폐 Ca²⁺ 채널"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 전압 개폐 Ca²⁺ 채널\n\n모범 답: 전압 개폐 Ca²⁺ 채널이다.\n\n— 개념 시트 —\n서술 문제 sulfonylurea가 췌장 β세포에서 인슐린 분비를 일으키는 과정을 포도당 자극 분비 경로와 비교해 쓰시오.\n원리 β세포는 포도당 대사로 생긴 ATP를 K⁺ 채널로 '감지'하며, sulfonylurea는 이 채널을 직접 닫는다.\n답안\n1. 포도당은 GLUT2로 β세포에 들어와 포도당 감지 효소 glucokinase에 인산화된다.\n2. 해당·산화로 에너지 전하가 높아지면 ATP 의존 K⁺ 채널이 닫혀 막이 탈분극된다.\n3. 탈분극으로 전압 개폐 Ca²⁺ 채널이 열려 칼슘이 들어오고 인슐린 소포가 방출된다.\n4. sulfonylurea(glibenclamide 등)는 K⁺ 채널의 SUR1 소단위에 붙어 포도당 없이도 채널을 직접 닫는다.\n질문 사슬\n1. 포도당이 β세포로 들어오는 수송체와, 포도당 감지 역할을 하는 hexokinase는? → 답: GLUT2로 들어와 glucokinase가 인산화한다.\n2. β세포에서 ATP가 늘면 닫히는 채널과, 그 결과 생기는 막전위 변화는? → 답: ATP 의존 K⁺ 채널이 닫혀 탈분극된다.\n3. β세포 탈분극으로 열려 인슐린 분비를 일으키는 채널은? → 답: 전압 개폐 Ca²⁺ 채널이다.\n4. K⁺ 채널을 직접 닫아 인슐린 분비를 일으키는 당뇨병 약물 계열과, 그 약물이 붙는 채널 소단위는? → 답: sulfonylurea가 SUR1에 붙는다.\n📌 예상 ★★\n⚠️ 함정: K⁺ 채널은 ATP가 늘면 '닫힌다'(열리는 게 아님). 닫힘 → K⁺ 유출 감소 → 탈분극."
+    },
+    {
+      "id": 12,
+      "question": "[82. Sulfonylurea와 인슐린 분비 (23장 연계)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. K⁺ 채널을 직접 닫아 인슐린 분비를 일으키는 당뇨병 약물 계열과, 그 약물이 붙는 채널 소단위는?",
+      "answer": [
+        "sulfonylurea가 SUR1에 붙는다."
+      ],
+      "keywords": [
+        "sulfonylurea",
+        "SUR1"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: sulfonylurea, SUR1\n\n모범 답: sulfonylurea가 SUR1에 붙는다.\n\n— 개념 시트 —\n서술 문제 sulfonylurea가 췌장 β세포에서 인슐린 분비를 일으키는 과정을 포도당 자극 분비 경로와 비교해 쓰시오.\n원리 β세포는 포도당 대사로 생긴 ATP를 K⁺ 채널로 '감지'하며, sulfonylurea는 이 채널을 직접 닫는다.\n답안\n1. 포도당은 GLUT2로 β세포에 들어와 포도당 감지 효소 glucokinase에 인산화된다.\n2. 해당·산화로 에너지 전하가 높아지면 ATP 의존 K⁺ 채널이 닫혀 막이 탈분극된다.\n3. 탈분극으로 전압 개폐 Ca²⁺ 채널이 열려 칼슘이 들어오고 인슐린 소포가 방출된다.\n4. sulfonylurea(glibenclamide 등)는 K⁺ 채널의 SUR1 소단위에 붙어 포도당 없이도 채널을 직접 닫는다.\n질문 사슬\n1. 포도당이 β세포로 들어오는 수송체와, 포도당 감지 역할을 하는 hexokinase는? → 답: GLUT2로 들어와 glucokinase가 인산화한다.\n2. β세포에서 ATP가 늘면 닫히는 채널과, 그 결과 생기는 막전위 변화는? → 답: ATP 의존 K⁺ 채널이 닫혀 탈분극된다.\n3. β세포 탈분극으로 열려 인슐린 분비를 일으키는 채널은? → 답: 전압 개폐 Ca²⁺ 채널이다.\n4. K⁺ 채널을 직접 닫아 인슐린 분비를 일으키는 당뇨병 약물 계열과, 그 약물이 붙는 채널 소단위는? → 답: sulfonylurea가 SUR1에 붙는다.\n📌 예상 ★★\n⚠️ 함정: K⁺ 채널은 ATP가 늘면 '닫힌다'(열리는 게 아님). 닫힘 → K⁺ 유출 감소 → 탈분극."
+    },
+    {
+      "id": 13,
+      "question": "[82. Sulfonylurea와 인슐린 분비 (23장 연계)] 전체 서술: sulfonylurea가 췌장 β세포에서 인슐린 분비를 일으키는 과정을 포도당 자극 분비 경로와 비교해 쓰시오. (핵심어 7개 모두 들어가야 정답)",
+      "answer": [
+        "1. 포도당은 GLUT2로 β세포에 들어와 포도당 감지 효소 glucokinase에 인산화된다.\n2. 해당·산화로 에너지 전하가 높아지면 ATP 의존 K⁺ 채널이 닫혀 막이 탈분극된다.\n3. 탈분극으로 전압 개폐 Ca²⁺ 채널이 열려 칼슘이 들어오고 인슐린 소포가 방출된다.\n4. sulfonylurea(glibenclamide 등)는 K⁺ 채널의 SUR1 소단위에 붙어 포도당 없이도 채널을 직접 닫는다."
+      ],
+      "keywords": [
+        "GLUT2",
+        "glucokinase",
+        "ATP 의존 K⁺ 채널",
+        "탈분극",
+        "전압 개폐 Ca²⁺ 채널",
+        "sulfonylurea",
+        "SUR1"
+      ],
+      "explanation": "핵심어: GLUT2, glucokinase, ATP 의존 K⁺ 채널, 탈분극, 전압 개폐 Ca²⁺ 채널, sulfonylurea, SUR1\n\n모범 답:\n1. 포도당은 GLUT2로 β세포에 들어와 포도당 감지 효소 glucokinase에 인산화된다.\n2. 해당·산화로 에너지 전하가 높아지면 ATP 의존 K⁺ 채널이 닫혀 막이 탈분극된다.\n3. 탈분극으로 전압 개폐 Ca²⁺ 채널이 열려 칼슘이 들어오고 인슐린 소포가 방출된다.\n4. sulfonylurea(glibenclamide 등)는 K⁺ 채널의 SUR1 소단위에 붙어 포도당 없이도 채널을 직접 닫는다.\n\n— 개념 시트 —\n서술 문제 sulfonylurea가 췌장 β세포에서 인슐린 분비를 일으키는 과정을 포도당 자극 분비 경로와 비교해 쓰시오.\n원리 β세포는 포도당 대사로 생긴 ATP를 K⁺ 채널로 '감지'하며, sulfonylurea는 이 채널을 직접 닫는다.\n답안\n1. 포도당은 GLUT2로 β세포에 들어와 포도당 감지 효소 glucokinase에 인산화된다.\n2. 해당·산화로 에너지 전하가 높아지면 ATP 의존 K⁺ 채널이 닫혀 막이 탈분극된다.\n3. 탈분극으로 전압 개폐 Ca²⁺ 채널이 열려 칼슘이 들어오고 인슐린 소포가 방출된다.\n4. sulfonylurea(glibenclamide 등)는 K⁺ 채널의 SUR1 소단위에 붙어 포도당 없이도 채널을 직접 닫는다.\n질문 사슬\n1. 포도당이 β세포로 들어오는 수송체와, 포도당 감지 역할을 하는 hexokinase는? → 답: GLUT2로 들어와 glucokinase가 인산화한다.\n2. β세포에서 ATP가 늘면 닫히는 채널과, 그 결과 생기는 막전위 변화는? → 답: ATP 의존 K⁺ 채널이 닫혀 탈분극된다.\n3. β세포 탈분극으로 열려 인슐린 분비를 일으키는 채널은? → 답: 전압 개폐 Ca²⁺ 채널이다.\n4. K⁺ 채널을 직접 닫아 인슐린 분비를 일으키는 당뇨병 약물 계열과, 그 약물이 붙는 채널 소단위는? → 답: sulfonylurea가 SUR1에 붙는다.\n📌 예상 ★★\n⚠️ 함정: K⁺ 채널은 ATP가 늘면 '닫힌다'(열리는 게 아님). 닫힘 → K⁺ 유출 감소 → 탈분극."
+    },
+    {
+      "id": 14,
+      "question": "[83. Acarbose와 orlistat (23장 연계)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 소장 솔가장자리에서 이당·올리고당 분해를 막는 약물과, 그 표적 효소는?\n\n（①）는 소장 솔가장자리의 （②）를 저해해 이당·올리고당의 분해를 늦춘다.",
+      "answer": [
+        "acarbose, α-glucosidase",
+        "acarbose,α-glucosidase",
+        "acarbose α-glucosidase",
+        "acarboseα-glucosidase"
+      ],
+      "keywords": [
+        "acarbose",
+        "α-glucosidase"
+      ],
+      "explanation": "정답: acarbose, α-glucosidase\n\n완성 문장: 「acarbose」는 소장 솔가장자리의 「α-glucosidase」를 저해해 이당·올리고당의 분해를 늦춘다.\n\n— 개념 시트 —\n서술 문제 acarbose와 orlistat의 표적과, 이들이 혈당·체중을 낮추는 원리를 쓰시오.\n원리 소화효소를 막아 당이나 지방이 흡수될 수 있는 크기로 쪼개지지 못하게 한다.\n답안\n1. acarbose는 소장 솔가장자리의 α-glucosidase를 저해해 이당·올리고당의 분해를 늦춘다.\n2. 탄수화물 흡수가 늦어져 식후 고혈당이 줄어든다.\n3. orlistat는 췌장 lipase 활성자리의 Ser과 공유결합해 비가역으로 저해한다. ⓘ\n4. TAG가 분해되지 않아 지방 흡수가 줄고 체중이 줄지만, 부작용으로 지방변이 생긴다. ⓘ\n질문 사슬\n1. 소장 솔가장자리에서 이당·올리고당 분해를 막는 약물과, 그 표적 효소는? → 답: acarbose가 α-glucosidase를 저해한다.\n2. acarbose가 주로 낮추는 혈당 지표는? → 답: 식후 고혈당이다.\n3. 췌장 지방분해효소를 막는 비만 치료제와, 그 표적 효소와, 그 저해 방식은? → 답: orlistat가 lipase를 비가역으로 저해한다.\n4. orlistat로 지방 흡수가 줄 때 생기는 대표적 부작용은? → 답: 지방변이다.\n📌 예상 ★"
+    },
+    {
+      "id": 15,
+      "question": "[83. Acarbose와 orlistat (23장 연계)] 빈칸에 들어갈 말은?\nQ. acarbose가 주로 낮추는 혈당 지표는?\n\n탄수화물 흡수가 늦어져 （①）이 줄어든다.",
+      "answer": [
+        "식후 고혈당",
+        "식후고혈당"
+      ],
+      "keywords": [
+        "식후 고혈당"
+      ],
+      "explanation": "정답: 식후 고혈당\n\n완성 문장: 탄수화물 흡수가 늦어져 「식후 고혈당」이 줄어든다.\n\n— 개념 시트 —\n서술 문제 acarbose와 orlistat의 표적과, 이들이 혈당·체중을 낮추는 원리를 쓰시오.\n원리 소화효소를 막아 당이나 지방이 흡수될 수 있는 크기로 쪼개지지 못하게 한다.\n답안\n1. acarbose는 소장 솔가장자리의 α-glucosidase를 저해해 이당·올리고당의 분해를 늦춘다.\n2. 탄수화물 흡수가 늦어져 식후 고혈당이 줄어든다.\n3. orlistat는 췌장 lipase 활성자리의 Ser과 공유결합해 비가역으로 저해한다. ⓘ\n4. TAG가 분해되지 않아 지방 흡수가 줄고 체중이 줄지만, 부작용으로 지방변이 생긴다. ⓘ\n질문 사슬\n1. 소장 솔가장자리에서 이당·올리고당 분해를 막는 약물과, 그 표적 효소는? → 답: acarbose가 α-glucosidase를 저해한다.\n2. acarbose가 주로 낮추는 혈당 지표는? → 답: 식후 고혈당이다.\n3. 췌장 지방분해효소를 막는 비만 치료제와, 그 표적 효소와, 그 저해 방식은? → 답: orlistat가 lipase를 비가역으로 저해한다.\n4. orlistat로 지방 흡수가 줄 때 생기는 대표적 부작용은? → 답: 지방변이다.\n📌 예상 ★"
+    },
+    {
+      "id": 16,
+      "question": "[83. Acarbose와 orlistat (23장 연계)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 췌장 지방분해효소를 막는 비만 치료제와, 그 표적 효소와, 그 저해 방식은?\n\n（①）는 췌장 （②） 활성자리의 Ser과 공유결합해 （③）으로 저해한다. ⓘ",
+      "answer": [
+        "orlistat, lipase, 비가역",
+        "orlistat,lipase,비가역",
+        "orlistat lipase 비가역",
+        "orlistatlipase비가역"
+      ],
+      "keywords": [
+        "orlistat",
+        "lipase",
+        "비가역"
+      ],
+      "explanation": "정답: orlistat, lipase, 비가역\n\n완성 문장: 「orlistat」는 췌장 「lipase」 활성자리의 Ser과 공유결합해 「비가역」으로 저해한다. ⓘ\n\n— 개념 시트 —\n서술 문제 acarbose와 orlistat의 표적과, 이들이 혈당·체중을 낮추는 원리를 쓰시오.\n원리 소화효소를 막아 당이나 지방이 흡수될 수 있는 크기로 쪼개지지 못하게 한다.\n답안\n1. acarbose는 소장 솔가장자리의 α-glucosidase를 저해해 이당·올리고당의 분해를 늦춘다.\n2. 탄수화물 흡수가 늦어져 식후 고혈당이 줄어든다.\n3. orlistat는 췌장 lipase 활성자리의 Ser과 공유결합해 비가역으로 저해한다. ⓘ\n4. TAG가 분해되지 않아 지방 흡수가 줄고 체중이 줄지만, 부작용으로 지방변이 생긴다. ⓘ\n질문 사슬\n1. 소장 솔가장자리에서 이당·올리고당 분해를 막는 약물과, 그 표적 효소는? → 답: acarbose가 α-glucosidase를 저해한다.\n2. acarbose가 주로 낮추는 혈당 지표는? → 답: 식후 고혈당이다.\n3. 췌장 지방분해효소를 막는 비만 치료제와, 그 표적 효소와, 그 저해 방식은? → 답: orlistat가 lipase를 비가역으로 저해한다.\n4. orlistat로 지방 흡수가 줄 때 생기는 대표적 부작용은? → 답: 지방변이다.\n📌 예상 ★"
+    },
+    {
+      "id": 17,
+      "question": "[83. Acarbose와 orlistat (23장 연계)] 빈칸에 들어갈 말은?\nQ. orlistat로 지방 흡수가 줄 때 생기는 대표적 부작용은?\n\nTAG가 분해되지 않아 지방 흡수가 줄고 체중이 줄지만, 부작용으로 （①）이 생긴다. ⓘ",
+      "answer": [
+        "지방변"
+      ],
+      "keywords": [
+        "지방변"
+      ],
+      "explanation": "정답: 지방변\n\n완성 문장: TAG가 분해되지 않아 지방 흡수가 줄고 체중이 줄지만, 부작용으로 「지방변」이 생긴다. ⓘ\n\n— 개념 시트 —\n서술 문제 acarbose와 orlistat의 표적과, 이들이 혈당·체중을 낮추는 원리를 쓰시오.\n원리 소화효소를 막아 당이나 지방이 흡수될 수 있는 크기로 쪼개지지 못하게 한다.\n답안\n1. acarbose는 소장 솔가장자리의 α-glucosidase를 저해해 이당·올리고당의 분해를 늦춘다.\n2. 탄수화물 흡수가 늦어져 식후 고혈당이 줄어든다.\n3. orlistat는 췌장 lipase 활성자리의 Ser과 공유결합해 비가역으로 저해한다. ⓘ\n4. TAG가 분해되지 않아 지방 흡수가 줄고 체중이 줄지만, 부작용으로 지방변이 생긴다. ⓘ\n질문 사슬\n1. 소장 솔가장자리에서 이당·올리고당 분해를 막는 약물과, 그 표적 효소는? → 답: acarbose가 α-glucosidase를 저해한다.\n2. acarbose가 주로 낮추는 혈당 지표는? → 답: 식후 고혈당이다.\n3. 췌장 지방분해효소를 막는 비만 치료제와, 그 표적 효소와, 그 저해 방식은? → 답: orlistat가 lipase를 비가역으로 저해한다.\n4. orlistat로 지방 흡수가 줄 때 생기는 대표적 부작용은? → 답: 지방변이다.\n📌 예상 ★"
+    },
+    {
+      "id": 18,
+      "question": "[83. Acarbose와 orlistat (23장 연계)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 소장 솔가장자리에서 이당·올리고당 분해를 막는 약물과, 그 표적 효소는?",
+      "answer": [
+        "acarbose가 α-glucosidase를 저해한다."
+      ],
+      "keywords": [
+        "acarbose",
+        "α-glucosidase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: acarbose, α-glucosidase\n\n모범 답: acarbose가 α-glucosidase를 저해한다.\n\n— 개념 시트 —\n서술 문제 acarbose와 orlistat의 표적과, 이들이 혈당·체중을 낮추는 원리를 쓰시오.\n원리 소화효소를 막아 당이나 지방이 흡수될 수 있는 크기로 쪼개지지 못하게 한다.\n답안\n1. acarbose는 소장 솔가장자리의 α-glucosidase를 저해해 이당·올리고당의 분해를 늦춘다.\n2. 탄수화물 흡수가 늦어져 식후 고혈당이 줄어든다.\n3. orlistat는 췌장 lipase 활성자리의 Ser과 공유결합해 비가역으로 저해한다. ⓘ\n4. TAG가 분해되지 않아 지방 흡수가 줄고 체중이 줄지만, 부작용으로 지방변이 생긴다. ⓘ\n질문 사슬\n1. 소장 솔가장자리에서 이당·올리고당 분해를 막는 약물과, 그 표적 효소는? → 답: acarbose가 α-glucosidase를 저해한다.\n2. acarbose가 주로 낮추는 혈당 지표는? → 답: 식후 고혈당이다.\n3. 췌장 지방분해효소를 막는 비만 치료제와, 그 표적 효소와, 그 저해 방식은? → 답: orlistat가 lipase를 비가역으로 저해한다.\n4. orlistat로 지방 흡수가 줄 때 생기는 대표적 부작용은? → 답: 지방변이다.\n📌 예상 ★"
+    },
+    {
+      "id": 19,
+      "question": "[83. Acarbose와 orlistat (23장 연계)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. acarbose가 주로 낮추는 혈당 지표는?",
+      "answer": [
+        "식후 고혈당이다."
+      ],
+      "keywords": [
+        "식후 고혈당"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 식후 고혈당\n\n모범 답: 식후 고혈당이다.\n\n— 개념 시트 —\n서술 문제 acarbose와 orlistat의 표적과, 이들이 혈당·체중을 낮추는 원리를 쓰시오.\n원리 소화효소를 막아 당이나 지방이 흡수될 수 있는 크기로 쪼개지지 못하게 한다.\n답안\n1. acarbose는 소장 솔가장자리의 α-glucosidase를 저해해 이당·올리고당의 분해를 늦춘다.\n2. 탄수화물 흡수가 늦어져 식후 고혈당이 줄어든다.\n3. orlistat는 췌장 lipase 활성자리의 Ser과 공유결합해 비가역으로 저해한다. ⓘ\n4. TAG가 분해되지 않아 지방 흡수가 줄고 체중이 줄지만, 부작용으로 지방변이 생긴다. ⓘ\n질문 사슬\n1. 소장 솔가장자리에서 이당·올리고당 분해를 막는 약물과, 그 표적 효소는? → 답: acarbose가 α-glucosidase를 저해한다.\n2. acarbose가 주로 낮추는 혈당 지표는? → 답: 식후 고혈당이다.\n3. 췌장 지방분해효소를 막는 비만 치료제와, 그 표적 효소와, 그 저해 방식은? → 답: orlistat가 lipase를 비가역으로 저해한다.\n4. orlistat로 지방 흡수가 줄 때 생기는 대표적 부작용은? → 답: 지방변이다.\n📌 예상 ★"
+    },
+    {
+      "id": 20,
+      "question": "[83. Acarbose와 orlistat (23장 연계)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 췌장 지방분해효소를 막는 비만 치료제와, 그 표적 효소와, 그 저해 방식은?",
+      "answer": [
+        "orlistat가 lipase를 비가역으로 저해한다."
+      ],
+      "keywords": [
+        "orlistat",
+        "lipase",
+        "비가역"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: orlistat, lipase, 비가역\n\n모범 답: orlistat가 lipase를 비가역으로 저해한다.\n\n— 개념 시트 —\n서술 문제 acarbose와 orlistat의 표적과, 이들이 혈당·체중을 낮추는 원리를 쓰시오.\n원리 소화효소를 막아 당이나 지방이 흡수될 수 있는 크기로 쪼개지지 못하게 한다.\n답안\n1. acarbose는 소장 솔가장자리의 α-glucosidase를 저해해 이당·올리고당의 분해를 늦춘다.\n2. 탄수화물 흡수가 늦어져 식후 고혈당이 줄어든다.\n3. orlistat는 췌장 lipase 활성자리의 Ser과 공유결합해 비가역으로 저해한다. ⓘ\n4. TAG가 분해되지 않아 지방 흡수가 줄고 체중이 줄지만, 부작용으로 지방변이 생긴다. ⓘ\n질문 사슬\n1. 소장 솔가장자리에서 이당·올리고당 분해를 막는 약물과, 그 표적 효소는? → 답: acarbose가 α-glucosidase를 저해한다.\n2. acarbose가 주로 낮추는 혈당 지표는? → 답: 식후 고혈당이다.\n3. 췌장 지방분해효소를 막는 비만 치료제와, 그 표적 효소와, 그 저해 방식은? → 답: orlistat가 lipase를 비가역으로 저해한다.\n4. orlistat로 지방 흡수가 줄 때 생기는 대표적 부작용은? → 답: 지방변이다.\n📌 예상 ★"
+    }
+  ],
+  "group": "생화학Ⅱ 중간 4 · 아미노산·요소·지질 합성·대사 약물"
+}

@@ -1,0 +1,310 @@
+{
+  "deckId": "biochem2-37",
+  "subject": "생화학",
+  "title": "37. 지단백과 가족성 고콜레스테롤혈증 · 에탄올 대사와 disulfiram · Eicosanoid 합성과 COX 저해제",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[77. 지단백과 가족성 고콜레스테롤혈증 (21장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 장에서 식이 TAG를 나르는 지단백과, 그 구조 apolipoprotein과, apoC-II가 활성화하는 효소는?",
+      "answer": [
+        "chylomicron이며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화한다."
+      ],
+      "keywords": [
+        "chylomicron",
+        "apoB-48",
+        "lipoprotein lipase"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: chylomicron, apoB-48, lipoprotein lipase\n\n모범 답: chylomicron이며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화한다.\n\n— 개념 시트 —\n서술 문제 지단백(chylomicron, VLDL, LDL, HDL)의 생성 장소와 운반 물질, 주요 apolipoprotein을 쓰고 가족성 고콜레스테롤혈증을 설명하시오.\n원리 물에 녹지 않는 지질을 단백질 껍질에 싸서 나르며, 껍질의 apolipoprotein이 주소표 역할을 한다.\n답안\n1. chylomicron은 장에서 식이 TAG를 나르며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화해 TAG를 분해시킨다.\n2. VLDL은 간에서 만든 TAG·콜레스테롤을 나르며 apoB-100을 가지고, TAG를 잃으며 IDL을 거쳐 LDL이 된다.\n3. 그렇게 생긴 지단백은 콜레스테롤을 간외 조직으로 나르고, 세포는 apoB-100을 알아보는 LDL 수용체로 이를 흡입한다.\n4. HDL은 조직의 콜레스테롤을 간으로 역수송하며, apoA-I이 LCAT를 활성화해 콜레스테롤을 에스터화한다.\n5. 가족성 고콜레스테롤혈증은 LDL 수용체 결손으로 혈중 LDL이 매우 높아 조기 동맥경화가 온다.\n질문 사슬\n1. 장에서 식이 TAG를 나르는 지단백과, 그 구조 apolipoprotein과, apoC-II가 활성화하는 효소는? → 답: chylomicron이며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화한다.\n2. 간에서 만든 TAG를 나르는 지단백과, 그 구조 apolipoprotein은? → 답: VLDL이며 apoB-100을 가진다.\n3. VLDL에서 생겨 콜레스테롤을 나르는 지단백과, 그 콜레스테롤의 목적지와, 세포가 그것을 흡입할 때 쓰는 수용체는? → 답: LDL이 간외 조직으로 나르며 LDL 수용체로 흡입된다.\n4. 조직의 콜레스테롤을 간으로 되돌리는 지단백과, 그 운반의 이름과, apoA-I이 활성화하는 효소는? → 답: HDL이 역수송하며 apoA-I이 LCAT를 활성화한다.\n5. LDL 수용체 결손 질환과, 그 주된 결과는? → 답: 가족성 고콜레스테롤혈증이며 조기 동맥경화가 온다.\n📌 예상 ★★"
+    },
+    {
+      "id": 2,
+      "question": "[77. 지단백과 가족성 고콜레스테롤혈증 (21장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 간에서 만든 TAG를 나르는 지단백과, 그 구조 apolipoprotein은?",
+      "answer": [
+        "VLDL이며 apoB-100을 가진다."
+      ],
+      "keywords": [
+        "VLDL",
+        "apoB-100"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: VLDL, apoB-100\n\n모범 답: VLDL이며 apoB-100을 가진다.\n\n— 개념 시트 —\n서술 문제 지단백(chylomicron, VLDL, LDL, HDL)의 생성 장소와 운반 물질, 주요 apolipoprotein을 쓰고 가족성 고콜레스테롤혈증을 설명하시오.\n원리 물에 녹지 않는 지질을 단백질 껍질에 싸서 나르며, 껍질의 apolipoprotein이 주소표 역할을 한다.\n답안\n1. chylomicron은 장에서 식이 TAG를 나르며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화해 TAG를 분해시킨다.\n2. VLDL은 간에서 만든 TAG·콜레스테롤을 나르며 apoB-100을 가지고, TAG를 잃으며 IDL을 거쳐 LDL이 된다.\n3. 그렇게 생긴 지단백은 콜레스테롤을 간외 조직으로 나르고, 세포는 apoB-100을 알아보는 LDL 수용체로 이를 흡입한다.\n4. HDL은 조직의 콜레스테롤을 간으로 역수송하며, apoA-I이 LCAT를 활성화해 콜레스테롤을 에스터화한다.\n5. 가족성 고콜레스테롤혈증은 LDL 수용체 결손으로 혈중 LDL이 매우 높아 조기 동맥경화가 온다.\n질문 사슬\n1. 장에서 식이 TAG를 나르는 지단백과, 그 구조 apolipoprotein과, apoC-II가 활성화하는 효소는? → 답: chylomicron이며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화한다.\n2. 간에서 만든 TAG를 나르는 지단백과, 그 구조 apolipoprotein은? → 답: VLDL이며 apoB-100을 가진다.\n3. VLDL에서 생겨 콜레스테롤을 나르는 지단백과, 그 콜레스테롤의 목적지와, 세포가 그것을 흡입할 때 쓰는 수용체는? → 답: LDL이 간외 조직으로 나르며 LDL 수용체로 흡입된다.\n4. 조직의 콜레스테롤을 간으로 되돌리는 지단백과, 그 운반의 이름과, apoA-I이 활성화하는 효소는? → 답: HDL이 역수송하며 apoA-I이 LCAT를 활성화한다.\n5. LDL 수용체 결손 질환과, 그 주된 결과는? → 답: 가족성 고콜레스테롤혈증이며 조기 동맥경화가 온다.\n📌 예상 ★★"
+    },
+    {
+      "id": 3,
+      "question": "[77. 지단백과 가족성 고콜레스테롤혈증 (21장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. VLDL에서 생겨 콜레스테롤을 나르는 지단백과, 그 콜레스테롤의 목적지와, 세포가 그것을 흡입할 때 쓰는 수용체는?",
+      "answer": [
+        "LDL이 간외 조직으로 나르며 LDL 수용체로 흡입된다."
+      ],
+      "keywords": [
+        "LDL",
+        "간외 조직",
+        "LDL 수용체"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: LDL, 간외 조직, LDL 수용체\n\n모범 답: LDL이 간외 조직으로 나르며 LDL 수용체로 흡입된다.\n\n— 개념 시트 —\n서술 문제 지단백(chylomicron, VLDL, LDL, HDL)의 생성 장소와 운반 물질, 주요 apolipoprotein을 쓰고 가족성 고콜레스테롤혈증을 설명하시오.\n원리 물에 녹지 않는 지질을 단백질 껍질에 싸서 나르며, 껍질의 apolipoprotein이 주소표 역할을 한다.\n답안\n1. chylomicron은 장에서 식이 TAG를 나르며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화해 TAG를 분해시킨다.\n2. VLDL은 간에서 만든 TAG·콜레스테롤을 나르며 apoB-100을 가지고, TAG를 잃으며 IDL을 거쳐 LDL이 된다.\n3. 그렇게 생긴 지단백은 콜레스테롤을 간외 조직으로 나르고, 세포는 apoB-100을 알아보는 LDL 수용체로 이를 흡입한다.\n4. HDL은 조직의 콜레스테롤을 간으로 역수송하며, apoA-I이 LCAT를 활성화해 콜레스테롤을 에스터화한다.\n5. 가족성 고콜레스테롤혈증은 LDL 수용체 결손으로 혈중 LDL이 매우 높아 조기 동맥경화가 온다.\n질문 사슬\n1. 장에서 식이 TAG를 나르는 지단백과, 그 구조 apolipoprotein과, apoC-II가 활성화하는 효소는? → 답: chylomicron이며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화한다.\n2. 간에서 만든 TAG를 나르는 지단백과, 그 구조 apolipoprotein은? → 답: VLDL이며 apoB-100을 가진다.\n3. VLDL에서 생겨 콜레스테롤을 나르는 지단백과, 그 콜레스테롤의 목적지와, 세포가 그것을 흡입할 때 쓰는 수용체는? → 답: LDL이 간외 조직으로 나르며 LDL 수용체로 흡입된다.\n4. 조직의 콜레스테롤을 간으로 되돌리는 지단백과, 그 운반의 이름과, apoA-I이 활성화하는 효소는? → 답: HDL이 역수송하며 apoA-I이 LCAT를 활성화한다.\n5. LDL 수용체 결손 질환과, 그 주된 결과는? → 답: 가족성 고콜레스테롤혈증이며 조기 동맥경화가 온다.\n📌 예상 ★★"
+    },
+    {
+      "id": 4,
+      "question": "[77. 지단백과 가족성 고콜레스테롤혈증 (21장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 조직의 콜레스테롤을 간으로 되돌리는 지단백과, 그 운반의 이름과, apoA-I이 활성화하는 효소는?",
+      "answer": [
+        "HDL이 역수송하며 apoA-I이 LCAT를 활성화한다."
+      ],
+      "keywords": [
+        "HDL",
+        "역수송",
+        "LCAT"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: HDL, 역수송, LCAT\n\n모범 답: HDL이 역수송하며 apoA-I이 LCAT를 활성화한다.\n\n— 개념 시트 —\n서술 문제 지단백(chylomicron, VLDL, LDL, HDL)의 생성 장소와 운반 물질, 주요 apolipoprotein을 쓰고 가족성 고콜레스테롤혈증을 설명하시오.\n원리 물에 녹지 않는 지질을 단백질 껍질에 싸서 나르며, 껍질의 apolipoprotein이 주소표 역할을 한다.\n답안\n1. chylomicron은 장에서 식이 TAG를 나르며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화해 TAG를 분해시킨다.\n2. VLDL은 간에서 만든 TAG·콜레스테롤을 나르며 apoB-100을 가지고, TAG를 잃으며 IDL을 거쳐 LDL이 된다.\n3. 그렇게 생긴 지단백은 콜레스테롤을 간외 조직으로 나르고, 세포는 apoB-100을 알아보는 LDL 수용체로 이를 흡입한다.\n4. HDL은 조직의 콜레스테롤을 간으로 역수송하며, apoA-I이 LCAT를 활성화해 콜레스테롤을 에스터화한다.\n5. 가족성 고콜레스테롤혈증은 LDL 수용체 결손으로 혈중 LDL이 매우 높아 조기 동맥경화가 온다.\n질문 사슬\n1. 장에서 식이 TAG를 나르는 지단백과, 그 구조 apolipoprotein과, apoC-II가 활성화하는 효소는? → 답: chylomicron이며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화한다.\n2. 간에서 만든 TAG를 나르는 지단백과, 그 구조 apolipoprotein은? → 답: VLDL이며 apoB-100을 가진다.\n3. VLDL에서 생겨 콜레스테롤을 나르는 지단백과, 그 콜레스테롤의 목적지와, 세포가 그것을 흡입할 때 쓰는 수용체는? → 답: LDL이 간외 조직으로 나르며 LDL 수용체로 흡입된다.\n4. 조직의 콜레스테롤을 간으로 되돌리는 지단백과, 그 운반의 이름과, apoA-I이 활성화하는 효소는? → 답: HDL이 역수송하며 apoA-I이 LCAT를 활성화한다.\n5. LDL 수용체 결손 질환과, 그 주된 결과는? → 답: 가족성 고콜레스테롤혈증이며 조기 동맥경화가 온다.\n📌 예상 ★★"
+    },
+    {
+      "id": 5,
+      "question": "[77. 지단백과 가족성 고콜레스테롤혈증 (21장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. LDL 수용체 결손 질환과, 그 주된 결과는?",
+      "answer": [
+        "가족성 고콜레스테롤혈증이며 조기 동맥경화가 온다."
+      ],
+      "keywords": [
+        "가족성 고콜레스테롤혈증",
+        "조기 동맥경화"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 가족성 고콜레스테롤혈증, 조기 동맥경화\n\n모범 답: 가족성 고콜레스테롤혈증이며 조기 동맥경화가 온다.\n\n— 개념 시트 —\n서술 문제 지단백(chylomicron, VLDL, LDL, HDL)의 생성 장소와 운반 물질, 주요 apolipoprotein을 쓰고 가족성 고콜레스테롤혈증을 설명하시오.\n원리 물에 녹지 않는 지질을 단백질 껍질에 싸서 나르며, 껍질의 apolipoprotein이 주소표 역할을 한다.\n답안\n1. chylomicron은 장에서 식이 TAG를 나르며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화해 TAG를 분해시킨다.\n2. VLDL은 간에서 만든 TAG·콜레스테롤을 나르며 apoB-100을 가지고, TAG를 잃으며 IDL을 거쳐 LDL이 된다.\n3. 그렇게 생긴 지단백은 콜레스테롤을 간외 조직으로 나르고, 세포는 apoB-100을 알아보는 LDL 수용체로 이를 흡입한다.\n4. HDL은 조직의 콜레스테롤을 간으로 역수송하며, apoA-I이 LCAT를 활성화해 콜레스테롤을 에스터화한다.\n5. 가족성 고콜레스테롤혈증은 LDL 수용체 결손으로 혈중 LDL이 매우 높아 조기 동맥경화가 온다.\n질문 사슬\n1. 장에서 식이 TAG를 나르는 지단백과, 그 구조 apolipoprotein과, apoC-II가 활성화하는 효소는? → 답: chylomicron이며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화한다.\n2. 간에서 만든 TAG를 나르는 지단백과, 그 구조 apolipoprotein은? → 답: VLDL이며 apoB-100을 가진다.\n3. VLDL에서 생겨 콜레스테롤을 나르는 지단백과, 그 콜레스테롤의 목적지와, 세포가 그것을 흡입할 때 쓰는 수용체는? → 답: LDL이 간외 조직으로 나르며 LDL 수용체로 흡입된다.\n4. 조직의 콜레스테롤을 간으로 되돌리는 지단백과, 그 운반의 이름과, apoA-I이 활성화하는 효소는? → 답: HDL이 역수송하며 apoA-I이 LCAT를 활성화한다.\n5. LDL 수용체 결손 질환과, 그 주된 결과는? → 답: 가족성 고콜레스테롤혈증이며 조기 동맥경화가 온다.\n📌 예상 ★★"
+    },
+    {
+      "id": 6,
+      "question": "[77. 지단백과 가족성 고콜레스테롤혈증 (21장)] 전체 서술: 지단백(chylomicron, VLDL, LDL, HDL)의 생성 장소와 운반 물질, 주요 apolipoprotein을 쓰고 가족성 고콜레스테롤혈증을 설명하시오. (핵심어 12개 모두 들어가야 정답)",
+      "answer": [
+        "1. chylomicron은 장에서 식이 TAG를 나르며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화해 TAG를 분해시킨다.\n2. VLDL은 간에서 만든 TAG·콜레스테롤을 나르며 apoB-100을 가지고, TAG를 잃으며 IDL을 거쳐 LDL이 된다.\n3. 그렇게 생긴 지단백은 콜레스테롤을 간외 조직으로 나르고, 세포는 apoB-100을 알아보는 LDL 수용체로 이를 흡입한다.\n4. HDL은 조직의 콜레스테롤을 간으로 역수송하며, apoA-I이 LCAT를 활성화해 콜레스테롤을 에스터화한다.\n5. 가족성 고콜레스테롤혈증은 LDL 수용체 결손으로 혈중 LDL이 매우 높아 조기 동맥경화가 온다."
+      ],
+      "keywords": [
+        "chylomicron",
+        "apoB-48",
+        "lipoprotein lipase",
+        "VLDL",
+        "apoB-100",
+        "간외 조직",
+        "LDL 수용체",
+        "HDL",
+        "역수송",
+        "LCAT",
+        "가족성 고콜레스테롤혈증",
+        "조기 동맥경화"
+      ],
+      "explanation": "핵심어: chylomicron, apoB-48, lipoprotein lipase, VLDL, apoB-100, 간외 조직, LDL 수용체, HDL, 역수송, LCAT, 가족성 고콜레스테롤혈증, 조기 동맥경화\n\n모범 답:\n1. chylomicron은 장에서 식이 TAG를 나르며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화해 TAG를 분해시킨다.\n2. VLDL은 간에서 만든 TAG·콜레스테롤을 나르며 apoB-100을 가지고, TAG를 잃으며 IDL을 거쳐 LDL이 된다.\n3. 그렇게 생긴 지단백은 콜레스테롤을 간외 조직으로 나르고, 세포는 apoB-100을 알아보는 LDL 수용체로 이를 흡입한다.\n4. HDL은 조직의 콜레스테롤을 간으로 역수송하며, apoA-I이 LCAT를 활성화해 콜레스테롤을 에스터화한다.\n5. 가족성 고콜레스테롤혈증은 LDL 수용체 결손으로 혈중 LDL이 매우 높아 조기 동맥경화가 온다.\n\n— 개념 시트 —\n서술 문제 지단백(chylomicron, VLDL, LDL, HDL)의 생성 장소와 운반 물질, 주요 apolipoprotein을 쓰고 가족성 고콜레스테롤혈증을 설명하시오.\n원리 물에 녹지 않는 지질을 단백질 껍질에 싸서 나르며, 껍질의 apolipoprotein이 주소표 역할을 한다.\n답안\n1. chylomicron은 장에서 식이 TAG를 나르며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화해 TAG를 분해시킨다.\n2. VLDL은 간에서 만든 TAG·콜레스테롤을 나르며 apoB-100을 가지고, TAG를 잃으며 IDL을 거쳐 LDL이 된다.\n3. 그렇게 생긴 지단백은 콜레스테롤을 간외 조직으로 나르고, 세포는 apoB-100을 알아보는 LDL 수용체로 이를 흡입한다.\n4. HDL은 조직의 콜레스테롤을 간으로 역수송하며, apoA-I이 LCAT를 활성화해 콜레스테롤을 에스터화한다.\n5. 가족성 고콜레스테롤혈증은 LDL 수용체 결손으로 혈중 LDL이 매우 높아 조기 동맥경화가 온다.\n질문 사슬\n1. 장에서 식이 TAG를 나르는 지단백과, 그 구조 apolipoprotein과, apoC-II가 활성화하는 효소는? → 답: chylomicron이며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화한다.\n2. 간에서 만든 TAG를 나르는 지단백과, 그 구조 apolipoprotein은? → 답: VLDL이며 apoB-100을 가진다.\n3. VLDL에서 생겨 콜레스테롤을 나르는 지단백과, 그 콜레스테롤의 목적지와, 세포가 그것을 흡입할 때 쓰는 수용체는? → 답: LDL이 간외 조직으로 나르며 LDL 수용체로 흡입된다.\n4. 조직의 콜레스테롤을 간으로 되돌리는 지단백과, 그 운반의 이름과, apoA-I이 활성화하는 효소는? → 답: HDL이 역수송하며 apoA-I이 LCAT를 활성화한다.\n5. LDL 수용체 결손 질환과, 그 주된 결과는? → 답: 가족성 고콜레스테롤혈증이며 조기 동맥경화가 온다.\n📌 예상 ★★"
+    },
+    {
+      "id": 7,
+      "question": "[78. 에탄올 대사와 disulfiram (21장 연계)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 간에서 ethanol을 처음 산화하는 효소와, ethanol의 첫 산화 산물과 두 번째 산화 산물은?\n\n간에서 （①）가 ethanol을 （②）로 바꾸고, 이어 ALDH가 이를 （③）로 산화하며 둘 다 NAD⁺를 쓴다.",
+      "answer": [
+        "alcohol dehydrogenase, acetaldehyde, acetate",
+        "alcohol dehydrogenase,acetaldehyde,acetate",
+        "alcohol dehydrogenase acetaldehyde acetate",
+        "alcohol dehydrogenaseacetaldehydeacetate",
+        "alcoholdehydrogenase,acetaldehyde,acetate",
+        "alcoholdehydrogenaseacetaldehydeacetate"
+      ],
+      "keywords": [
+        "alcohol dehydrogenase",
+        "acetaldehyde",
+        "acetate"
+      ],
+      "explanation": "정답: alcohol dehydrogenase, acetaldehyde, acetate\n\n완성 문장: 간에서 「alcohol dehydrogenase」가 ethanol을 「acetaldehyde」로 바꾸고, 이어 ALDH가 이를 「acetate」로 산화하며 둘 다 NAD⁺를 쓴다.\n\n— 개념 시트 —\n서술 문제 에탄올이 간에서 대사되는 경로(ADH·ALDH·MEOS)와 NADH 과잉이 지방간·젖산혈증을 일으키는 이유, disulfiram의 작용을 쓰시오.\n원리 에탄올 산화가 NAD⁺를 NADH로 잔뜩 바꿔 놓아, NAD⁺가 필요한 다른 대사(포도당신생·β-산화)가 막힌다.\n답안\n1. 간에서 alcohol dehydrogenase가 ethanol을 acetaldehyde로 바꾸고, 이어 ALDH가 이를 acetate로 산화하며 둘 다 NAD⁺를 쓴다.\n2. 많이 마시면 CYP2E1(MEOS)도 ethanol을 산화하며, 이때 NADPH를 쓰고 활성산소가 생긴다.\n3. NADH/NAD⁺ 비가 높아지면 pyruvate가 lactate로 바뀌어 젖산혈증이 되고, 포도당신생과 β-산화가 억제된다.\n4. NADH가 DHAP를 glycerol 3-phosphate로 바꾸고 β-산화가 줄어 TAG가 쌓이므로 지방간이 된다.\n5. disulfiram은 aldehyde dehydrogenase를 저해해 아세트알데하이드가 쌓이게 하여 구토·홍조를 일으킨다. ⓘ\n질문 사슬\n1. 간에서 ethanol을 처음 산화하는 효소와, ethanol의 첫 산화 산물과 두 번째 산화 산물은? → 답: alcohol dehydrogenase가 acetaldehyde를 만들고, 다음에 acetate가 된다.\n2. 과음 시 ethanol을 함께 산화하는 cytochrome P450 효소는? → 답: CYP2E1이다.\n3. 에탄올 대사로 NADH/NAD⁺ 비가 높아질 때 pyruvate가 바뀌는 물질과, 억제되는 포도당 생성 경로는? → 답: lactate가 되고 포도당신생이 억제된다.\n4. 에탄올 대사의 NADH 과잉으로 늘어나 TAG 합성에 쓰이는 분자와, 그 결과 생기는 간 질환은? → 답: glycerol 3-phosphate가 늘어 지방간이 된다.\n5. 혐주 요법에 쓰는 약물과, 그 약물이 저해하는 효소는? → 답: disulfiram이 aldehyde dehydrogenase를 저해한다.\n📌 예상 ★★"
+    },
+    {
+      "id": 8,
+      "question": "[78. 에탄올 대사와 disulfiram (21장 연계)] 빈칸에 들어갈 말은?\nQ. 과음 시 ethanol을 함께 산화하는 cytochrome P450 효소는?\n\n많이 마시면 （①）도 ethanol을 산화하며, 이때 NADPH를 쓰고 활성산소가 생긴다.",
+      "answer": [
+        "CYP2E1"
+      ],
+      "keywords": [
+        "CYP2E1"
+      ],
+      "explanation": "정답: CYP2E1\n\n완성 문장: 많이 마시면 「CYP2E1」(MEOS)도 ethanol을 산화하며, 이때 NADPH를 쓰고 활성산소가 생긴다.\n\n— 개념 시트 —\n서술 문제 에탄올이 간에서 대사되는 경로(ADH·ALDH·MEOS)와 NADH 과잉이 지방간·젖산혈증을 일으키는 이유, disulfiram의 작용을 쓰시오.\n원리 에탄올 산화가 NAD⁺를 NADH로 잔뜩 바꿔 놓아, NAD⁺가 필요한 다른 대사(포도당신생·β-산화)가 막힌다.\n답안\n1. 간에서 alcohol dehydrogenase가 ethanol을 acetaldehyde로 바꾸고, 이어 ALDH가 이를 acetate로 산화하며 둘 다 NAD⁺를 쓴다.\n2. 많이 마시면 CYP2E1(MEOS)도 ethanol을 산화하며, 이때 NADPH를 쓰고 활성산소가 생긴다.\n3. NADH/NAD⁺ 비가 높아지면 pyruvate가 lactate로 바뀌어 젖산혈증이 되고, 포도당신생과 β-산화가 억제된다.\n4. NADH가 DHAP를 glycerol 3-phosphate로 바꾸고 β-산화가 줄어 TAG가 쌓이므로 지방간이 된다.\n5. disulfiram은 aldehyde dehydrogenase를 저해해 아세트알데하이드가 쌓이게 하여 구토·홍조를 일으킨다. ⓘ\n질문 사슬\n1. 간에서 ethanol을 처음 산화하는 효소와, ethanol의 첫 산화 산물과 두 번째 산화 산물은? → 답: alcohol dehydrogenase가 acetaldehyde를 만들고, 다음에 acetate가 된다.\n2. 과음 시 ethanol을 함께 산화하는 cytochrome P450 효소는? → 답: CYP2E1이다.\n3. 에탄올 대사로 NADH/NAD⁺ 비가 높아질 때 pyruvate가 바뀌는 물질과, 억제되는 포도당 생성 경로는? → 답: lactate가 되고 포도당신생이 억제된다.\n4. 에탄올 대사의 NADH 과잉으로 늘어나 TAG 합성에 쓰이는 분자와, 그 결과 생기는 간 질환은? → 답: glycerol 3-phosphate가 늘어 지방간이 된다.\n5. 혐주 요법에 쓰는 약물과, 그 약물이 저해하는 효소는? → 답: disulfiram이 aldehyde dehydrogenase를 저해한다.\n📌 예상 ★★"
+    },
+    {
+      "id": 9,
+      "question": "[78. 에탄올 대사와 disulfiram (21장 연계)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 에탄올 대사로 NADH/NAD⁺ 비가 높아질 때 pyruvate가 바뀌는 물질과, 억제되는 포도당 생성 경로는?\n\nNADH/NAD⁺ 비가 높아지면 pyruvate가 （①）로 바뀌어 젖산혈증이 되고, （②）과 β-산화가 억제된다.",
+      "answer": [
+        "lactate, 포도당신생",
+        "lactate,포도당신생",
+        "lactate 포도당신생",
+        "lactate포도당신생"
+      ],
+      "keywords": [
+        "lactate",
+        "포도당신생"
+      ],
+      "explanation": "정답: lactate, 포도당신생\n\n완성 문장: NADH/NAD⁺ 비가 높아지면 pyruvate가 「lactate」로 바뀌어 젖산혈증이 되고, 「포도당신생」과 β-산화가 억제된다.\n\n— 개념 시트 —\n서술 문제 에탄올이 간에서 대사되는 경로(ADH·ALDH·MEOS)와 NADH 과잉이 지방간·젖산혈증을 일으키는 이유, disulfiram의 작용을 쓰시오.\n원리 에탄올 산화가 NAD⁺를 NADH로 잔뜩 바꿔 놓아, NAD⁺가 필요한 다른 대사(포도당신생·β-산화)가 막힌다.\n답안\n1. 간에서 alcohol dehydrogenase가 ethanol을 acetaldehyde로 바꾸고, 이어 ALDH가 이를 acetate로 산화하며 둘 다 NAD⁺를 쓴다.\n2. 많이 마시면 CYP2E1(MEOS)도 ethanol을 산화하며, 이때 NADPH를 쓰고 활성산소가 생긴다.\n3. NADH/NAD⁺ 비가 높아지면 pyruvate가 lactate로 바뀌어 젖산혈증이 되고, 포도당신생과 β-산화가 억제된다.\n4. NADH가 DHAP를 glycerol 3-phosphate로 바꾸고 β-산화가 줄어 TAG가 쌓이므로 지방간이 된다.\n5. disulfiram은 aldehyde dehydrogenase를 저해해 아세트알데하이드가 쌓이게 하여 구토·홍조를 일으킨다. ⓘ\n질문 사슬\n1. 간에서 ethanol을 처음 산화하는 효소와, ethanol의 첫 산화 산물과 두 번째 산화 산물은? → 답: alcohol dehydrogenase가 acetaldehyde를 만들고, 다음에 acetate가 된다.\n2. 과음 시 ethanol을 함께 산화하는 cytochrome P450 효소는? → 답: CYP2E1이다.\n3. 에탄올 대사로 NADH/NAD⁺ 비가 높아질 때 pyruvate가 바뀌는 물질과, 억제되는 포도당 생성 경로는? → 답: lactate가 되고 포도당신생이 억제된다.\n4. 에탄올 대사의 NADH 과잉으로 늘어나 TAG 합성에 쓰이는 분자와, 그 결과 생기는 간 질환은? → 답: glycerol 3-phosphate가 늘어 지방간이 된다.\n5. 혐주 요법에 쓰는 약물과, 그 약물이 저해하는 효소는? → 답: disulfiram이 aldehyde dehydrogenase를 저해한다.\n📌 예상 ★★"
+    },
+    {
+      "id": 10,
+      "question": "[78. 에탄올 대사와 disulfiram (21장 연계)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 에탄올 대사의 NADH 과잉으로 늘어나 TAG 합성에 쓰이는 분자와, 그 결과 생기는 간 질환은?\n\nNADH가 DHAP를 （①）로 바꾸고 β-산화가 줄어 TAG가 쌓이므로 （②）이 된다.",
+      "answer": [
+        "glycerol 3-phosphate, 지방간",
+        "glycerol 3-phosphate,지방간",
+        "glycerol 3-phosphate 지방간",
+        "glycerol 3-phosphate지방간",
+        "glycerol3-phosphate,지방간",
+        "glycerol3-phosphate지방간"
+      ],
+      "keywords": [
+        "glycerol 3-phosphate",
+        "지방간"
+      ],
+      "explanation": "정답: glycerol 3-phosphate, 지방간\n\n완성 문장: NADH가 DHAP를 「glycerol 3-phosphate」로 바꾸고 β-산화가 줄어 TAG가 쌓이므로 「지방간」이 된다.\n\n— 개념 시트 —\n서술 문제 에탄올이 간에서 대사되는 경로(ADH·ALDH·MEOS)와 NADH 과잉이 지방간·젖산혈증을 일으키는 이유, disulfiram의 작용을 쓰시오.\n원리 에탄올 산화가 NAD⁺를 NADH로 잔뜩 바꿔 놓아, NAD⁺가 필요한 다른 대사(포도당신생·β-산화)가 막힌다.\n답안\n1. 간에서 alcohol dehydrogenase가 ethanol을 acetaldehyde로 바꾸고, 이어 ALDH가 이를 acetate로 산화하며 둘 다 NAD⁺를 쓴다.\n2. 많이 마시면 CYP2E1(MEOS)도 ethanol을 산화하며, 이때 NADPH를 쓰고 활성산소가 생긴다.\n3. NADH/NAD⁺ 비가 높아지면 pyruvate가 lactate로 바뀌어 젖산혈증이 되고, 포도당신생과 β-산화가 억제된다.\n4. NADH가 DHAP를 glycerol 3-phosphate로 바꾸고 β-산화가 줄어 TAG가 쌓이므로 지방간이 된다.\n5. disulfiram은 aldehyde dehydrogenase를 저해해 아세트알데하이드가 쌓이게 하여 구토·홍조를 일으킨다. ⓘ\n질문 사슬\n1. 간에서 ethanol을 처음 산화하는 효소와, ethanol의 첫 산화 산물과 두 번째 산화 산물은? → 답: alcohol dehydrogenase가 acetaldehyde를 만들고, 다음에 acetate가 된다.\n2. 과음 시 ethanol을 함께 산화하는 cytochrome P450 효소는? → 답: CYP2E1이다.\n3. 에탄올 대사로 NADH/NAD⁺ 비가 높아질 때 pyruvate가 바뀌는 물질과, 억제되는 포도당 생성 경로는? → 답: lactate가 되고 포도당신생이 억제된다.\n4. 에탄올 대사의 NADH 과잉으로 늘어나 TAG 합성에 쓰이는 분자와, 그 결과 생기는 간 질환은? → 답: glycerol 3-phosphate가 늘어 지방간이 된다.\n5. 혐주 요법에 쓰는 약물과, 그 약물이 저해하는 효소는? → 답: disulfiram이 aldehyde dehydrogenase를 저해한다.\n📌 예상 ★★"
+    },
+    {
+      "id": 11,
+      "question": "[78. 에탄올 대사와 disulfiram (21장 연계)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 혐주 요법에 쓰는 약물과, 그 약물이 저해하는 효소는?\n\n（①）은 （②）를 저해해 아세트알데하이드가 쌓이게 하여 구토·홍조를 일으킨다. ⓘ",
+      "answer": [
+        "disulfiram, aldehyde dehydrogenase",
+        "disulfiram,aldehyde dehydrogenase",
+        "disulfiram aldehyde dehydrogenase",
+        "disulfiramaldehyde dehydrogenase",
+        "disulfiram,aldehydedehydrogenase",
+        "disulfiramaldehydedehydrogenase"
+      ],
+      "keywords": [
+        "disulfiram",
+        "aldehyde dehydrogenase"
+      ],
+      "explanation": "정답: disulfiram, aldehyde dehydrogenase\n\n완성 문장: 「disulfiram」은 「aldehyde dehydrogenase」를 저해해 아세트알데하이드가 쌓이게 하여 구토·홍조를 일으킨다. ⓘ\n\n— 개념 시트 —\n서술 문제 에탄올이 간에서 대사되는 경로(ADH·ALDH·MEOS)와 NADH 과잉이 지방간·젖산혈증을 일으키는 이유, disulfiram의 작용을 쓰시오.\n원리 에탄올 산화가 NAD⁺를 NADH로 잔뜩 바꿔 놓아, NAD⁺가 필요한 다른 대사(포도당신생·β-산화)가 막힌다.\n답안\n1. 간에서 alcohol dehydrogenase가 ethanol을 acetaldehyde로 바꾸고, 이어 ALDH가 이를 acetate로 산화하며 둘 다 NAD⁺를 쓴다.\n2. 많이 마시면 CYP2E1(MEOS)도 ethanol을 산화하며, 이때 NADPH를 쓰고 활성산소가 생긴다.\n3. NADH/NAD⁺ 비가 높아지면 pyruvate가 lactate로 바뀌어 젖산혈증이 되고, 포도당신생과 β-산화가 억제된다.\n4. NADH가 DHAP를 glycerol 3-phosphate로 바꾸고 β-산화가 줄어 TAG가 쌓이므로 지방간이 된다.\n5. disulfiram은 aldehyde dehydrogenase를 저해해 아세트알데하이드가 쌓이게 하여 구토·홍조를 일으킨다. ⓘ\n질문 사슬\n1. 간에서 ethanol을 처음 산화하는 효소와, ethanol의 첫 산화 산물과 두 번째 산화 산물은? → 답: alcohol dehydrogenase가 acetaldehyde를 만들고, 다음에 acetate가 된다.\n2. 과음 시 ethanol을 함께 산화하는 cytochrome P450 효소는? → 답: CYP2E1이다.\n3. 에탄올 대사로 NADH/NAD⁺ 비가 높아질 때 pyruvate가 바뀌는 물질과, 억제되는 포도당 생성 경로는? → 답: lactate가 되고 포도당신생이 억제된다.\n4. 에탄올 대사의 NADH 과잉으로 늘어나 TAG 합성에 쓰이는 분자와, 그 결과 생기는 간 질환은? → 답: glycerol 3-phosphate가 늘어 지방간이 된다.\n5. 혐주 요법에 쓰는 약물과, 그 약물이 저해하는 효소는? → 답: disulfiram이 aldehyde dehydrogenase를 저해한다.\n📌 예상 ★★"
+    },
+    {
+      "id": 12,
+      "question": "[78. 에탄올 대사와 disulfiram (21장 연계)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 간에서 ethanol을 처음 산화하는 효소와, ethanol의 첫 산화 산물과 두 번째 산화 산물은?",
+      "answer": [
+        "alcohol dehydrogenase가 acetaldehyde를 만들고, 다음에 acetate가 된다."
+      ],
+      "keywords": [
+        "alcohol dehydrogenase",
+        "acetaldehyde",
+        "acetate"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: alcohol dehydrogenase, acetaldehyde, acetate\n\n모범 답: alcohol dehydrogenase가 acetaldehyde를 만들고, 다음에 acetate가 된다.\n\n— 개념 시트 —\n서술 문제 에탄올이 간에서 대사되는 경로(ADH·ALDH·MEOS)와 NADH 과잉이 지방간·젖산혈증을 일으키는 이유, disulfiram의 작용을 쓰시오.\n원리 에탄올 산화가 NAD⁺를 NADH로 잔뜩 바꿔 놓아, NAD⁺가 필요한 다른 대사(포도당신생·β-산화)가 막힌다.\n답안\n1. 간에서 alcohol dehydrogenase가 ethanol을 acetaldehyde로 바꾸고, 이어 ALDH가 이를 acetate로 산화하며 둘 다 NAD⁺를 쓴다.\n2. 많이 마시면 CYP2E1(MEOS)도 ethanol을 산화하며, 이때 NADPH를 쓰고 활성산소가 생긴다.\n3. NADH/NAD⁺ 비가 높아지면 pyruvate가 lactate로 바뀌어 젖산혈증이 되고, 포도당신생과 β-산화가 억제된다.\n4. NADH가 DHAP를 glycerol 3-phosphate로 바꾸고 β-산화가 줄어 TAG가 쌓이므로 지방간이 된다.\n5. disulfiram은 aldehyde dehydrogenase를 저해해 아세트알데하이드가 쌓이게 하여 구토·홍조를 일으킨다. ⓘ\n질문 사슬\n1. 간에서 ethanol을 처음 산화하는 효소와, ethanol의 첫 산화 산물과 두 번째 산화 산물은? → 답: alcohol dehydrogenase가 acetaldehyde를 만들고, 다음에 acetate가 된다.\n2. 과음 시 ethanol을 함께 산화하는 cytochrome P450 효소는? → 답: CYP2E1이다.\n3. 에탄올 대사로 NADH/NAD⁺ 비가 높아질 때 pyruvate가 바뀌는 물질과, 억제되는 포도당 생성 경로는? → 답: lactate가 되고 포도당신생이 억제된다.\n4. 에탄올 대사의 NADH 과잉으로 늘어나 TAG 합성에 쓰이는 분자와, 그 결과 생기는 간 질환은? → 답: glycerol 3-phosphate가 늘어 지방간이 된다.\n5. 혐주 요법에 쓰는 약물과, 그 약물이 저해하는 효소는? → 답: disulfiram이 aldehyde dehydrogenase를 저해한다.\n📌 예상 ★★"
+    },
+    {
+      "id": 13,
+      "question": "[78. 에탄올 대사와 disulfiram (21장 연계)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 과음 시 ethanol을 함께 산화하는 cytochrome P450 효소는?",
+      "answer": [
+        "CYP2E1이다."
+      ],
+      "keywords": [
+        "CYP2E1"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: CYP2E1\n\n모범 답: CYP2E1이다.\n\n— 개념 시트 —\n서술 문제 에탄올이 간에서 대사되는 경로(ADH·ALDH·MEOS)와 NADH 과잉이 지방간·젖산혈증을 일으키는 이유, disulfiram의 작용을 쓰시오.\n원리 에탄올 산화가 NAD⁺를 NADH로 잔뜩 바꿔 놓아, NAD⁺가 필요한 다른 대사(포도당신생·β-산화)가 막힌다.\n답안\n1. 간에서 alcohol dehydrogenase가 ethanol을 acetaldehyde로 바꾸고, 이어 ALDH가 이를 acetate로 산화하며 둘 다 NAD⁺를 쓴다.\n2. 많이 마시면 CYP2E1(MEOS)도 ethanol을 산화하며, 이때 NADPH를 쓰고 활성산소가 생긴다.\n3. NADH/NAD⁺ 비가 높아지면 pyruvate가 lactate로 바뀌어 젖산혈증이 되고, 포도당신생과 β-산화가 억제된다.\n4. NADH가 DHAP를 glycerol 3-phosphate로 바꾸고 β-산화가 줄어 TAG가 쌓이므로 지방간이 된다.\n5. disulfiram은 aldehyde dehydrogenase를 저해해 아세트알데하이드가 쌓이게 하여 구토·홍조를 일으킨다. ⓘ\n질문 사슬\n1. 간에서 ethanol을 처음 산화하는 효소와, ethanol의 첫 산화 산물과 두 번째 산화 산물은? → 답: alcohol dehydrogenase가 acetaldehyde를 만들고, 다음에 acetate가 된다.\n2. 과음 시 ethanol을 함께 산화하는 cytochrome P450 효소는? → 답: CYP2E1이다.\n3. 에탄올 대사로 NADH/NAD⁺ 비가 높아질 때 pyruvate가 바뀌는 물질과, 억제되는 포도당 생성 경로는? → 답: lactate가 되고 포도당신생이 억제된다.\n4. 에탄올 대사의 NADH 과잉으로 늘어나 TAG 합성에 쓰이는 분자와, 그 결과 생기는 간 질환은? → 답: glycerol 3-phosphate가 늘어 지방간이 된다.\n5. 혐주 요법에 쓰는 약물과, 그 약물이 저해하는 효소는? → 답: disulfiram이 aldehyde dehydrogenase를 저해한다.\n📌 예상 ★★"
+    },
+    {
+      "id": 14,
+      "question": "[78. 에탄올 대사와 disulfiram (21장 연계)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 에탄올 대사로 NADH/NAD⁺ 비가 높아질 때 pyruvate가 바뀌는 물질과, 억제되는 포도당 생성 경로는?",
+      "answer": [
+        "lactate가 되고 포도당신생이 억제된다."
+      ],
+      "keywords": [
+        "lactate",
+        "포도당신생"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: lactate, 포도당신생\n\n모범 답: lactate가 되고 포도당신생이 억제된다.\n\n— 개념 시트 —\n서술 문제 에탄올이 간에서 대사되는 경로(ADH·ALDH·MEOS)와 NADH 과잉이 지방간·젖산혈증을 일으키는 이유, disulfiram의 작용을 쓰시오.\n원리 에탄올 산화가 NAD⁺를 NADH로 잔뜩 바꿔 놓아, NAD⁺가 필요한 다른 대사(포도당신생·β-산화)가 막힌다.\n답안\n1. 간에서 alcohol dehydrogenase가 ethanol을 acetaldehyde로 바꾸고, 이어 ALDH가 이를 acetate로 산화하며 둘 다 NAD⁺를 쓴다.\n2. 많이 마시면 CYP2E1(MEOS)도 ethanol을 산화하며, 이때 NADPH를 쓰고 활성산소가 생긴다.\n3. NADH/NAD⁺ 비가 높아지면 pyruvate가 lactate로 바뀌어 젖산혈증이 되고, 포도당신생과 β-산화가 억제된다.\n4. NADH가 DHAP를 glycerol 3-phosphate로 바꾸고 β-산화가 줄어 TAG가 쌓이므로 지방간이 된다.\n5. disulfiram은 aldehyde dehydrogenase를 저해해 아세트알데하이드가 쌓이게 하여 구토·홍조를 일으킨다. ⓘ\n질문 사슬\n1. 간에서 ethanol을 처음 산화하는 효소와, ethanol의 첫 산화 산물과 두 번째 산화 산물은? → 답: alcohol dehydrogenase가 acetaldehyde를 만들고, 다음에 acetate가 된다.\n2. 과음 시 ethanol을 함께 산화하는 cytochrome P450 효소는? → 답: CYP2E1이다.\n3. 에탄올 대사로 NADH/NAD⁺ 비가 높아질 때 pyruvate가 바뀌는 물질과, 억제되는 포도당 생성 경로는? → 답: lactate가 되고 포도당신생이 억제된다.\n4. 에탄올 대사의 NADH 과잉으로 늘어나 TAG 합성에 쓰이는 분자와, 그 결과 생기는 간 질환은? → 답: glycerol 3-phosphate가 늘어 지방간이 된다.\n5. 혐주 요법에 쓰는 약물과, 그 약물이 저해하는 효소는? → 답: disulfiram이 aldehyde dehydrogenase를 저해한다.\n📌 예상 ★★"
+    },
+    {
+      "id": 15,
+      "question": "[78. 에탄올 대사와 disulfiram (21장 연계)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 에탄올 대사의 NADH 과잉으로 늘어나 TAG 합성에 쓰이는 분자와, 그 결과 생기는 간 질환은?",
+      "answer": [
+        "glycerol 3-phosphate가 늘어 지방간이 된다."
+      ],
+      "keywords": [
+        "glycerol 3-phosphate",
+        "지방간"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: glycerol 3-phosphate, 지방간\n\n모범 답: glycerol 3-phosphate가 늘어 지방간이 된다.\n\n— 개념 시트 —\n서술 문제 에탄올이 간에서 대사되는 경로(ADH·ALDH·MEOS)와 NADH 과잉이 지방간·젖산혈증을 일으키는 이유, disulfiram의 작용을 쓰시오.\n원리 에탄올 산화가 NAD⁺를 NADH로 잔뜩 바꿔 놓아, NAD⁺가 필요한 다른 대사(포도당신생·β-산화)가 막힌다.\n답안\n1. 간에서 alcohol dehydrogenase가 ethanol을 acetaldehyde로 바꾸고, 이어 ALDH가 이를 acetate로 산화하며 둘 다 NAD⁺를 쓴다.\n2. 많이 마시면 CYP2E1(MEOS)도 ethanol을 산화하며, 이때 NADPH를 쓰고 활성산소가 생긴다.\n3. NADH/NAD⁺ 비가 높아지면 pyruvate가 lactate로 바뀌어 젖산혈증이 되고, 포도당신생과 β-산화가 억제된다.\n4. NADH가 DHAP를 glycerol 3-phosphate로 바꾸고 β-산화가 줄어 TAG가 쌓이므로 지방간이 된다.\n5. disulfiram은 aldehyde dehydrogenase를 저해해 아세트알데하이드가 쌓이게 하여 구토·홍조를 일으킨다. ⓘ\n질문 사슬\n1. 간에서 ethanol을 처음 산화하는 효소와, ethanol의 첫 산화 산물과 두 번째 산화 산물은? → 답: alcohol dehydrogenase가 acetaldehyde를 만들고, 다음에 acetate가 된다.\n2. 과음 시 ethanol을 함께 산화하는 cytochrome P450 효소는? → 답: CYP2E1이다.\n3. 에탄올 대사로 NADH/NAD⁺ 비가 높아질 때 pyruvate가 바뀌는 물질과, 억제되는 포도당 생성 경로는? → 답: lactate가 되고 포도당신생이 억제된다.\n4. 에탄올 대사의 NADH 과잉으로 늘어나 TAG 합성에 쓰이는 분자와, 그 결과 생기는 간 질환은? → 답: glycerol 3-phosphate가 늘어 지방간이 된다.\n5. 혐주 요법에 쓰는 약물과, 그 약물이 저해하는 효소는? → 답: disulfiram이 aldehyde dehydrogenase를 저해한다.\n📌 예상 ★★"
+    },
+    {
+      "id": 16,
+      "question": "[78. 에탄올 대사와 disulfiram (21장 연계)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 혐주 요법에 쓰는 약물과, 그 약물이 저해하는 효소는?",
+      "answer": [
+        "disulfiram이 aldehyde dehydrogenase를 저해한다."
+      ],
+      "keywords": [
+        "disulfiram",
+        "aldehyde dehydrogenase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: disulfiram, aldehyde dehydrogenase\n\n모범 답: disulfiram이 aldehyde dehydrogenase를 저해한다.\n\n— 개념 시트 —\n서술 문제 에탄올이 간에서 대사되는 경로(ADH·ALDH·MEOS)와 NADH 과잉이 지방간·젖산혈증을 일으키는 이유, disulfiram의 작용을 쓰시오.\n원리 에탄올 산화가 NAD⁺를 NADH로 잔뜩 바꿔 놓아, NAD⁺가 필요한 다른 대사(포도당신생·β-산화)가 막힌다.\n답안\n1. 간에서 alcohol dehydrogenase가 ethanol을 acetaldehyde로 바꾸고, 이어 ALDH가 이를 acetate로 산화하며 둘 다 NAD⁺를 쓴다.\n2. 많이 마시면 CYP2E1(MEOS)도 ethanol을 산화하며, 이때 NADPH를 쓰고 활성산소가 생긴다.\n3. NADH/NAD⁺ 비가 높아지면 pyruvate가 lactate로 바뀌어 젖산혈증이 되고, 포도당신생과 β-산화가 억제된다.\n4. NADH가 DHAP를 glycerol 3-phosphate로 바꾸고 β-산화가 줄어 TAG가 쌓이므로 지방간이 된다.\n5. disulfiram은 aldehyde dehydrogenase를 저해해 아세트알데하이드가 쌓이게 하여 구토·홍조를 일으킨다. ⓘ\n질문 사슬\n1. 간에서 ethanol을 처음 산화하는 효소와, ethanol의 첫 산화 산물과 두 번째 산화 산물은? → 답: alcohol dehydrogenase가 acetaldehyde를 만들고, 다음에 acetate가 된다.\n2. 과음 시 ethanol을 함께 산화하는 cytochrome P450 효소는? → 답: CYP2E1이다.\n3. 에탄올 대사로 NADH/NAD⁺ 비가 높아질 때 pyruvate가 바뀌는 물질과, 억제되는 포도당 생성 경로는? → 답: lactate가 되고 포도당신생이 억제된다.\n4. 에탄올 대사의 NADH 과잉으로 늘어나 TAG 합성에 쓰이는 분자와, 그 결과 생기는 간 질환은? → 답: glycerol 3-phosphate가 늘어 지방간이 된다.\n5. 혐주 요법에 쓰는 약물과, 그 약물이 저해하는 효소는? → 답: disulfiram이 aldehyde dehydrogenase를 저해한다.\n📌 예상 ★★"
+    },
+    {
+      "id": 17,
+      "question": "[78. 에탄올 대사와 disulfiram (21장 연계)] 전체 서술: 에탄올이 간에서 대사되는 경로(ADH·ALDH·MEOS)와 NADH 과잉이 지방간·젖산혈증을 일으키는 이유, disulfiram의 작용을 쓰시오. (핵심어 10개 모두 들어가야 정답)",
+      "answer": [
+        "1. 간에서 alcohol dehydrogenase가 ethanol을 acetaldehyde로 바꾸고, 이어 ALDH가 이를 acetate로 산화하며 둘 다 NAD⁺를 쓴다.\n2. 많이 마시면 CYP2E1(MEOS)도 ethanol을 산화하며, 이때 NADPH를 쓰고 활성산소가 생긴다.\n3. NADH/NAD⁺ 비가 높아지면 pyruvate가 lactate로 바뀌어 젖산혈증이 되고, 포도당신생과 β-산화가 억제된다.\n4. NADH가 DHAP를 glycerol 3-phosphate로 바꾸고 β-산화가 줄어 TAG가 쌓이므로 지방간이 된다.\n5. disulfiram은 aldehyde dehydrogenase를 저해해 아세트알데하이드가 쌓이게 하여 구토·홍조를 일으킨다. ⓘ"
+      ],
+      "keywords": [
+        "alcohol dehydrogenase",
+        "acetaldehyde",
+        "acetate",
+        "CYP2E1",
+        "lactate",
+        "포도당신생",
+        "glycerol 3-phosphate",
+        "지방간",
+        "disulfiram",
+        "aldehyde dehydrogenase"
+      ],
+      "explanation": "핵심어: alcohol dehydrogenase, acetaldehyde, acetate, CYP2E1, lactate, 포도당신생, glycerol 3-phosphate, 지방간, disulfiram, aldehyde dehydrogenase\n\n모범 답:\n1. 간에서 alcohol dehydrogenase가 ethanol을 acetaldehyde로 바꾸고, 이어 ALDH가 이를 acetate로 산화하며 둘 다 NAD⁺를 쓴다.\n2. 많이 마시면 CYP2E1(MEOS)도 ethanol을 산화하며, 이때 NADPH를 쓰고 활성산소가 생긴다.\n3. NADH/NAD⁺ 비가 높아지면 pyruvate가 lactate로 바뀌어 젖산혈증이 되고, 포도당신생과 β-산화가 억제된다.\n4. NADH가 DHAP를 glycerol 3-phosphate로 바꾸고 β-산화가 줄어 TAG가 쌓이므로 지방간이 된다.\n5. disulfiram은 aldehyde dehydrogenase를 저해해 아세트알데하이드가 쌓이게 하여 구토·홍조를 일으킨다. ⓘ\n\n— 개념 시트 —\n서술 문제 에탄올이 간에서 대사되는 경로(ADH·ALDH·MEOS)와 NADH 과잉이 지방간·젖산혈증을 일으키는 이유, disulfiram의 작용을 쓰시오.\n원리 에탄올 산화가 NAD⁺를 NADH로 잔뜩 바꿔 놓아, NAD⁺가 필요한 다른 대사(포도당신생·β-산화)가 막힌다.\n답안\n1. 간에서 alcohol dehydrogenase가 ethanol을 acetaldehyde로 바꾸고, 이어 ALDH가 이를 acetate로 산화하며 둘 다 NAD⁺를 쓴다.\n2. 많이 마시면 CYP2E1(MEOS)도 ethanol을 산화하며, 이때 NADPH를 쓰고 활성산소가 생긴다.\n3. NADH/NAD⁺ 비가 높아지면 pyruvate가 lactate로 바뀌어 젖산혈증이 되고, 포도당신생과 β-산화가 억제된다.\n4. NADH가 DHAP를 glycerol 3-phosphate로 바꾸고 β-산화가 줄어 TAG가 쌓이므로 지방간이 된다.\n5. disulfiram은 aldehyde dehydrogenase를 저해해 아세트알데하이드가 쌓이게 하여 구토·홍조를 일으킨다. ⓘ\n질문 사슬\n1. 간에서 ethanol을 처음 산화하는 효소와, ethanol의 첫 산화 산물과 두 번째 산화 산물은? → 답: alcohol dehydrogenase가 acetaldehyde를 만들고, 다음에 acetate가 된다.\n2. 과음 시 ethanol을 함께 산화하는 cytochrome P450 효소는? → 답: CYP2E1이다.\n3. 에탄올 대사로 NADH/NAD⁺ 비가 높아질 때 pyruvate가 바뀌는 물질과, 억제되는 포도당 생성 경로는? → 답: lactate가 되고 포도당신생이 억제된다.\n4. 에탄올 대사의 NADH 과잉으로 늘어나 TAG 합성에 쓰이는 분자와, 그 결과 생기는 간 질환은? → 답: glycerol 3-phosphate가 늘어 지방간이 된다.\n5. 혐주 요법에 쓰는 약물과, 그 약물이 저해하는 효소는? → 답: disulfiram이 aldehyde dehydrogenase를 저해한다.\n📌 예상 ★★"
+    },
+    {
+      "id": 18,
+      "question": "[79. Eicosanoid 합성과 COX 저해제 (21장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 막인지질에서 eicosanoid의 출발 물질을 떼어 내는 효소와, 그 출발 물질은?\n\n（①）가 막인지질에서 （②）를 떼어 내며, 스테로이드 소염제는 이 단계를 억제한다.",
+      "answer": [
+        "phospholipase A₂, arachidonate",
+        "phospholipase A₂,arachidonate",
+        "phospholipase A₂ arachidonate",
+        "phospholipase A₂arachidonate",
+        "phospholipaseA₂,arachidonate",
+        "phospholipaseA₂arachidonate"
+      ],
+      "keywords": [
+        "phospholipase A₂",
+        "arachidonate"
+      ],
+      "explanation": "정답: phospholipase A₂, arachidonate\n\n완성 문장: 「phospholipase A₂」가 막인지질에서 「arachidonate」를 떼어 내며, 스테로이드 소염제는 이 단계를 억제한다.\n\n— 개념 시트 —\n서술 문제 eicosanoid 합성에서 COX의 두 활성과 aspirin(비가역 아세틸화)·ibuprofen(가역)·COX-2 선택적 저해제의 차이를 쓰시오.\n원리 막인지질에서 떼어 낸 arachidonate를 COX가 prostaglandin의 공통 전구체로 바꾸며, 진통소염제는 이 단계를 막는다.\n답안\n1. phospholipase A₂가 막인지질에서 arachidonate를 떼어 내며, 스테로이드 소염제는 이 단계를 억제한다.\n2. COX(prostaglandin H₂ synthase)는 cyclooxygenase 활성과 peroxidase 활성으로 arachidonate를 PGH₂로 바꾼다.\n3. aspirin은 COX 활성자리 Ser을 아세틸화해 비가역적으로 저해한다.\n4. ibuprofen은 기질과 경쟁하는 가역 저해제이고, celecoxib는 염증성 COX-2만 골라 막아 위장 부작용이 적다.\n질문 사슬\n1. 막인지질에서 eicosanoid의 출발 물질을 떼어 내는 효소와, 그 출발 물질은? → 답: phospholipase A₂가 arachidonate를 떼어 낸다.\n2. COX가 가진 두 효소 활성과, 그 결과 생기는 prostaglandin 공통 전구체는? → 답: cyclooxygenase와 peroxidase 활성으로 PGH₂를 만든다.\n3. aspirin이 수식하는 COX 활성자리 잔기와, 그 수식 반응은? → 답: Ser을 아세틸화한다.\n4. ibuprofen의 저해 방식과, COX-2만 골라 막는 약물은? → 답: ibuprofen은 가역 저해제이고 celecoxib가 COX-2만 막는다.\n📌 예상 ★\n⚠️ 함정: 혈소판은 핵이 없어 새 COX를 못 만든다 → aspirin 한 번으로 혈소판 수명(약 10일) 동안 thromboxane 생성이 막힌다."
+    },
+    {
+      "id": 19,
+      "question": "[79. Eicosanoid 합성과 COX 저해제 (21장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. COX가 가진 두 효소 활성과, 그 결과 생기는 prostaglandin 공통 전구체는?\n\nCOX(prostaglandin H₂ synthase)는 （①） 활성과 （②） 활성으로 arachidonate를 （③）로 바꾼다.",
+      "answer": [
+        "cyclooxygenase, peroxidase, PGH₂",
+        "cyclooxygenase,peroxidase,PGH₂",
+        "cyclooxygenase peroxidase PGH₂",
+        "cyclooxygenaseperoxidasePGH₂"
+      ],
+      "keywords": [
+        "cyclooxygenase",
+        "peroxidase",
+        "PGH₂"
+      ],
+      "explanation": "정답: cyclooxygenase, peroxidase, PGH₂\n\n완성 문장: COX(prostaglandin H₂ synthase)는 「cyclooxygenase」 활성과 「peroxidase」 활성으로 arachidonate를 「PGH₂」로 바꾼다.\n\n— 개념 시트 —\n서술 문제 eicosanoid 합성에서 COX의 두 활성과 aspirin(비가역 아세틸화)·ibuprofen(가역)·COX-2 선택적 저해제의 차이를 쓰시오.\n원리 막인지질에서 떼어 낸 arachidonate를 COX가 prostaglandin의 공통 전구체로 바꾸며, 진통소염제는 이 단계를 막는다.\n답안\n1. phospholipase A₂가 막인지질에서 arachidonate를 떼어 내며, 스테로이드 소염제는 이 단계를 억제한다.\n2. COX(prostaglandin H₂ synthase)는 cyclooxygenase 활성과 peroxidase 활성으로 arachidonate를 PGH₂로 바꾼다.\n3. aspirin은 COX 활성자리 Ser을 아세틸화해 비가역적으로 저해한다.\n4. ibuprofen은 기질과 경쟁하는 가역 저해제이고, celecoxib는 염증성 COX-2만 골라 막아 위장 부작용이 적다.\n질문 사슬\n1. 막인지질에서 eicosanoid의 출발 물질을 떼어 내는 효소와, 그 출발 물질은? → 답: phospholipase A₂가 arachidonate를 떼어 낸다.\n2. COX가 가진 두 효소 활성과, 그 결과 생기는 prostaglandin 공통 전구체는? → 답: cyclooxygenase와 peroxidase 활성으로 PGH₂를 만든다.\n3. aspirin이 수식하는 COX 활성자리 잔기와, 그 수식 반응은? → 답: Ser을 아세틸화한다.\n4. ibuprofen의 저해 방식과, COX-2만 골라 막는 약물은? → 답: ibuprofen은 가역 저해제이고 celecoxib가 COX-2만 막는다.\n📌 예상 ★\n⚠️ 함정: 혈소판은 핵이 없어 새 COX를 못 만든다 → aspirin 한 번으로 혈소판 수명(약 10일) 동안 thromboxane 생성이 막힌다."
+    },
+    {
+      "id": 20,
+      "question": "[79. Eicosanoid 합성과 COX 저해제 (21장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\n\n（①）은 COX 활성자리 （②）을 （③）해 비가역적으로 저해한다.",
+      "answer": [
+        "aspirin, Ser, 아세틸화",
+        "aspirin,Ser,아세틸화",
+        "aspirin Ser 아세틸화",
+        "aspirinSer아세틸화"
+      ],
+      "keywords": [
+        "aspirin",
+        "Ser",
+        "아세틸화"
+      ],
+      "explanation": "정답: aspirin, Ser, 아세틸화\n\n완성 문장: 「aspirin」은 COX 활성자리 「Ser」을 「아세틸화」해 비가역적으로 저해한다.\n\n— 개념 시트 —\n서술 문제 eicosanoid 합성에서 COX의 두 활성과 aspirin(비가역 아세틸화)·ibuprofen(가역)·COX-2 선택적 저해제의 차이를 쓰시오.\n원리 막인지질에서 떼어 낸 arachidonate를 COX가 prostaglandin의 공통 전구체로 바꾸며, 진통소염제는 이 단계를 막는다.\n답안\n1. phospholipase A₂가 막인지질에서 arachidonate를 떼어 내며, 스테로이드 소염제는 이 단계를 억제한다.\n2. COX(prostaglandin H₂ synthase)는 cyclooxygenase 활성과 peroxidase 활성으로 arachidonate를 PGH₂로 바꾼다.\n3. aspirin은 COX 활성자리 Ser을 아세틸화해 비가역적으로 저해한다.\n4. ibuprofen은 기질과 경쟁하는 가역 저해제이고, celecoxib는 염증성 COX-2만 골라 막아 위장 부작용이 적다.\n질문 사슬\n1. 막인지질에서 eicosanoid의 출발 물질을 떼어 내는 효소와, 그 출발 물질은? → 답: phospholipase A₂가 arachidonate를 떼어 낸다.\n2. COX가 가진 두 효소 활성과, 그 결과 생기는 prostaglandin 공통 전구체는? → 답: cyclooxygenase와 peroxidase 활성으로 PGH₂를 만든다.\n3. aspirin이 수식하는 COX 활성자리 잔기와, 그 수식 반응은? → 답: Ser을 아세틸화한다.\n4. ibuprofen의 저해 방식과, COX-2만 골라 막는 약물은? → 답: ibuprofen은 가역 저해제이고 celecoxib가 COX-2만 막는다.\n📌 예상 ★\n⚠️ 함정: 혈소판은 핵이 없어 새 COX를 못 만든다 → aspirin 한 번으로 혈소판 수명(약 10일) 동안 thromboxane 생성이 막힌다."
+    }
+  ],
+  "group": "생화학Ⅱ 중간 4 · 아미노산·요소·지질 합성·대사 약물"
+}

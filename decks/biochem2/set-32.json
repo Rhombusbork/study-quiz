@@ -1,0 +1,308 @@
+{
+  "deckId": "biochem2-32",
+  "subject": "생화학",
+  "title": "32. 고암모니아혈증과 요소 회로 결손 치료 · 페닐케톤뇨증(PKU) · 단풍당뇨병·알캅톤뇨증·호모시스틴뇨증 · 포도당 생성·케톤 생성 아미노산",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[66. 고암모니아혈증과 요소 회로 결손 치료 (18장)] 전체 서술: 고암모니아혈증이 뇌에 독성을 나타내는 기전과, 요소 회로 결손 환자에게 쓰는 benzoate·phenylbutyrate 치료 원리를 쓰시오. (핵심어 7개 모두 들어가야 정답)",
+      "answer": [
+        "1. 뇌에서 NH₄⁺를 glutamate로 묶느라 α-ketoglutarate가 고갈되어 TCA 회로와 ATP 생산이 떨어진다.\n2. 성상세포에 glutamine이 쌓여 삼투압으로 뇌부종이 생긴다.\n3. glutamate와 그 유도체인 GABA가 줄어 신경 전달에 이상이 온다.\n4. benzoate는 glycine과 결합해 hippurate로, phenylbutyrate는 phenylacetate가 되어 glutamine과 결합해 소변으로 나가며, 질소를 요소 없이 버리게 한다."
+      ],
+      "keywords": [
+        "α-ketoglutarate",
+        "ATP",
+        "glutamine",
+        "뇌부종",
+        "GABA",
+        "benzoate",
+        "hippurate"
+      ],
+      "explanation": "핵심어: α-ketoglutarate, ATP, glutamine, 뇌부종, GABA, benzoate, hippurate\n\n모범 답:\n1. 뇌에서 NH₄⁺를 glutamate로 묶느라 α-ketoglutarate가 고갈되어 TCA 회로와 ATP 생산이 떨어진다.\n2. 성상세포에 glutamine이 쌓여 삼투압으로 뇌부종이 생긴다.\n3. glutamate와 그 유도체인 GABA가 줄어 신경 전달에 이상이 온다.\n4. benzoate는 glycine과 결합해 hippurate로, phenylbutyrate는 phenylacetate가 되어 glutamine과 결합해 소변으로 나가며, 질소를 요소 없이 버리게 한다.\n\n— 개념 시트 —\n서술 문제 고암모니아혈증이 뇌에 독성을 나타내는 기전과, 요소 회로 결손 환자에게 쓰는 benzoate·phenylbutyrate 치료 원리를 쓰시오.\n원리 뇌가 NH₃를 glutamate·glutamine으로 묶다 보면 TCA 중간체와 신경전달물질이 고갈된다.\n답안\n1. 뇌에서 NH₄⁺를 glutamate로 묶느라 α-ketoglutarate가 고갈되어 TCA 회로와 ATP 생산이 떨어진다.\n2. 성상세포에 glutamine이 쌓여 삼투압으로 뇌부종이 생긴다.\n3. glutamate와 그 유도체인 GABA가 줄어 신경 전달에 이상이 온다.\n4. benzoate는 glycine과 결합해 hippurate로, phenylbutyrate는 phenylacetate가 되어 glutamine과 결합해 소변으로 나가며, 질소를 요소 없이 버리게 한다.\n질문 사슬\n1. 고암모니아혈증에서 뇌의 NH₄⁺ 고정으로 고갈되는 TCA 중간체와, 그 결과 줄어드는 에너지 분자는? → 답: α-ketoglutarate가 고갈되어 ATP가 줄어든다.\n2. 고암모니아혈증에서 성상세포에 쌓이는 아미노산과, 그것이 뇌에 일으키는 변화는? → 답: glutamine이 쌓여 뇌부종이 생긴다.\n3. 고암모니아혈증에서 glutamate와 함께 줄어드는, glutamate 유래 억제성 신경전달물질은? → 답: GABA다.\n4. 요소 회로 결손 치료에서 glycine과 결합하는 약물과 그 배설형, 그리고 phenylacetate가 결합하는 아미노산은? → 답: benzoate가 hippurate가 되고, phenylacetate는 glutamine과 결합한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 2,
+      "question": "[67. 페닐케톤뇨증(PKU) (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 페닐케톤뇨증의 결손 효소와, 그 효소가 만들지 못하는 아미노산은?\n\nPKU는 （①） 결손으로 Phe를 （②）으로 바꾸지 못하는 병이다.",
+      "answer": [
+        "phenylalanine hydroxylase, tyrosine",
+        "phenylalanine hydroxylase,tyrosine",
+        "phenylalanine hydroxylase tyrosine",
+        "phenylalanine hydroxylasetyrosine",
+        "phenylalaninehydroxylase,tyrosine",
+        "phenylalaninehydroxylasetyrosine"
+      ],
+      "keywords": [
+        "phenylalanine hydroxylase",
+        "tyrosine"
+      ],
+      "explanation": "정답: phenylalanine hydroxylase, tyrosine\n\n완성 문장: PKU는 「phenylalanine hydroxylase」 결손으로 Phe를 「tyrosine」으로 바꾸지 못하는 병이다.\n\n— 개념 시트 —\n서술 문제 페닐케톤뇨증(PKU)의 결손 효소·보조인자, 축적 물질, 진단과 치료를 쓰시오.\n원리 Phe → Tyr 길이 막히면 Phe가 쌓여 곁길(아미노기 전이)로 빠지고, Tyr는 음식으로 먹어야 하는 아미노산이 된다.\n답안\n1. PKU는 phenylalanine hydroxylase 결손으로 Phe를 tyrosine으로 바꾸지 못하는 병이다.\n2. phenylalanine hydroxylase는 O₂와 보조인자 tetrahydrobiopterin(BH₄)을 쓰는 혼합기능 산화효소이며, 이 보조인자의 합성 결손으로도 같은 병이 생긴다.\n3. 쌓인 phenylalanine은 아미노기 전이로 phenylpyruvate가 되어 소변으로 나오고, 치료하지 않으면 지적 장애가 온다.\n4. 신생아 선별검사로 찾아 phenylalanine 제한 식이를 하며, aspartame이 든 식품을 피한다.\n질문 사슬\n1. 페닐케톤뇨증의 결손 효소와, 그 효소가 만들지 못하는 아미노산은? → 답: phenylalanine hydroxylase가 결손되어 tyrosine을 만들지 못한다.\n2. phenylalanine hydroxylase가 O₂와 함께 쓰는 보조인자는? → 답: tetrahydrobiopterin이다.\n3. 페닐케톤뇨증에서 phenylalanine이 아미노기 전이로 바뀌어 소변에 나오는 물질과, 치료하지 않을 때의 주된 결과는? → 답: phenylpyruvate가 나오고 지적 장애가 온다.\n4. 페닐케톤뇨증을 찾아내는 검사와, 그 치료 식이는? → 답: 신생아 선별검사로 찾고 phenylalanine 제한 식이를 한다.\n📌 예상 ★★★\n⚠️ 함정: PKU 환자에게 tyrosine은 필수 아미노산이 된다. aspartame = Asp-Phe 메틸에스터."
+    },
+    {
+      "id": 3,
+      "question": "[67. 페닐케톤뇨증(PKU) (18장)] 빈칸에 들어갈 말은?\nQ. phenylalanine hydroxylase가 O₂와 함께 쓰는 보조인자는?\n\nphenylalanine hydroxylase는 O₂와 보조인자 （①）을 쓰는 혼합기능 산화효소이며, 이 보조인자의 합성 결손으로도 같은 병이 생긴다.",
+      "answer": [
+        "tetrahydrobiopterin"
+      ],
+      "keywords": [
+        "tetrahydrobiopterin"
+      ],
+      "explanation": "정답: tetrahydrobiopterin\n\n완성 문장: phenylalanine hydroxylase는 O₂와 보조인자 「tetrahydrobiopterin」(BH₄)을 쓰는 혼합기능 산화효소이며, 이 보조인자의 합성 결손으로도 같은 병이 생긴다.\n\n— 개념 시트 —\n서술 문제 페닐케톤뇨증(PKU)의 결손 효소·보조인자, 축적 물질, 진단과 치료를 쓰시오.\n원리 Phe → Tyr 길이 막히면 Phe가 쌓여 곁길(아미노기 전이)로 빠지고, Tyr는 음식으로 먹어야 하는 아미노산이 된다.\n답안\n1. PKU는 phenylalanine hydroxylase 결손으로 Phe를 tyrosine으로 바꾸지 못하는 병이다.\n2. phenylalanine hydroxylase는 O₂와 보조인자 tetrahydrobiopterin(BH₄)을 쓰는 혼합기능 산화효소이며, 이 보조인자의 합성 결손으로도 같은 병이 생긴다.\n3. 쌓인 phenylalanine은 아미노기 전이로 phenylpyruvate가 되어 소변으로 나오고, 치료하지 않으면 지적 장애가 온다.\n4. 신생아 선별검사로 찾아 phenylalanine 제한 식이를 하며, aspartame이 든 식품을 피한다.\n질문 사슬\n1. 페닐케톤뇨증의 결손 효소와, 그 효소가 만들지 못하는 아미노산은? → 답: phenylalanine hydroxylase가 결손되어 tyrosine을 만들지 못한다.\n2. phenylalanine hydroxylase가 O₂와 함께 쓰는 보조인자는? → 답: tetrahydrobiopterin이다.\n3. 페닐케톤뇨증에서 phenylalanine이 아미노기 전이로 바뀌어 소변에 나오는 물질과, 치료하지 않을 때의 주된 결과는? → 답: phenylpyruvate가 나오고 지적 장애가 온다.\n4. 페닐케톤뇨증을 찾아내는 검사와, 그 치료 식이는? → 답: 신생아 선별검사로 찾고 phenylalanine 제한 식이를 한다.\n📌 예상 ★★★\n⚠️ 함정: PKU 환자에게 tyrosine은 필수 아미노산이 된다. aspartame = Asp-Phe 메틸에스터."
+    },
+    {
+      "id": 4,
+      "question": "[67. 페닐케톤뇨증(PKU) (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 페닐케톤뇨증에서 phenylalanine이 아미노기 전이로 바뀌어 소변에 나오는 물질과, 치료하지 않을 때의 주된 결과는?\n\n쌓인 phenylalanine은 아미노기 전이로 （①）가 되어 소변으로 나오고, 치료하지 않으면 （②）가 온다.",
+      "answer": [
+        "phenylpyruvate, 지적 장애",
+        "phenylpyruvate,지적 장애",
+        "phenylpyruvate 지적 장애",
+        "phenylpyruvate지적 장애",
+        "phenylpyruvate,지적장애",
+        "phenylpyruvate지적장애"
+      ],
+      "keywords": [
+        "phenylpyruvate",
+        "지적 장애"
+      ],
+      "explanation": "정답: phenylpyruvate, 지적 장애\n\n완성 문장: 쌓인 phenylalanine은 아미노기 전이로 「phenylpyruvate」가 되어 소변으로 나오고, 치료하지 않으면 「지적 장애」가 온다.\n\n— 개념 시트 —\n서술 문제 페닐케톤뇨증(PKU)의 결손 효소·보조인자, 축적 물질, 진단과 치료를 쓰시오.\n원리 Phe → Tyr 길이 막히면 Phe가 쌓여 곁길(아미노기 전이)로 빠지고, Tyr는 음식으로 먹어야 하는 아미노산이 된다.\n답안\n1. PKU는 phenylalanine hydroxylase 결손으로 Phe를 tyrosine으로 바꾸지 못하는 병이다.\n2. phenylalanine hydroxylase는 O₂와 보조인자 tetrahydrobiopterin(BH₄)을 쓰는 혼합기능 산화효소이며, 이 보조인자의 합성 결손으로도 같은 병이 생긴다.\n3. 쌓인 phenylalanine은 아미노기 전이로 phenylpyruvate가 되어 소변으로 나오고, 치료하지 않으면 지적 장애가 온다.\n4. 신생아 선별검사로 찾아 phenylalanine 제한 식이를 하며, aspartame이 든 식품을 피한다.\n질문 사슬\n1. 페닐케톤뇨증의 결손 효소와, 그 효소가 만들지 못하는 아미노산은? → 답: phenylalanine hydroxylase가 결손되어 tyrosine을 만들지 못한다.\n2. phenylalanine hydroxylase가 O₂와 함께 쓰는 보조인자는? → 답: tetrahydrobiopterin이다.\n3. 페닐케톤뇨증에서 phenylalanine이 아미노기 전이로 바뀌어 소변에 나오는 물질과, 치료하지 않을 때의 주된 결과는? → 답: phenylpyruvate가 나오고 지적 장애가 온다.\n4. 페닐케톤뇨증을 찾아내는 검사와, 그 치료 식이는? → 답: 신생아 선별검사로 찾고 phenylalanine 제한 식이를 한다.\n📌 예상 ★★★\n⚠️ 함정: PKU 환자에게 tyrosine은 필수 아미노산이 된다. aspartame = Asp-Phe 메틸에스터."
+    },
+    {
+      "id": 5,
+      "question": "[67. 페닐케톤뇨증(PKU) (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 페닐케톤뇨증을 찾아내는 검사와, 그 치료 식이는?\n\n（①）로 찾아 （②）를 하며, aspartame이 든 식품을 피한다.",
+      "answer": [
+        "신생아 선별검사, phenylalanine 제한 식이",
+        "신생아 선별검사,phenylalanine 제한 식이",
+        "신생아 선별검사 phenylalanine 제한 식이",
+        "신생아 선별검사phenylalanine 제한 식이",
+        "신생아선별검사,phenylalanine제한식이",
+        "신생아선별검사phenylalanine제한식이"
+      ],
+      "keywords": [
+        "신생아 선별검사",
+        "phenylalanine 제한 식이"
+      ],
+      "explanation": "정답: 신생아 선별검사, phenylalanine 제한 식이\n\n완성 문장: 「신생아 선별검사」로 찾아 「phenylalanine 제한 식이」를 하며, aspartame이 든 식품을 피한다.\n\n— 개념 시트 —\n서술 문제 페닐케톤뇨증(PKU)의 결손 효소·보조인자, 축적 물질, 진단과 치료를 쓰시오.\n원리 Phe → Tyr 길이 막히면 Phe가 쌓여 곁길(아미노기 전이)로 빠지고, Tyr는 음식으로 먹어야 하는 아미노산이 된다.\n답안\n1. PKU는 phenylalanine hydroxylase 결손으로 Phe를 tyrosine으로 바꾸지 못하는 병이다.\n2. phenylalanine hydroxylase는 O₂와 보조인자 tetrahydrobiopterin(BH₄)을 쓰는 혼합기능 산화효소이며, 이 보조인자의 합성 결손으로도 같은 병이 생긴다.\n3. 쌓인 phenylalanine은 아미노기 전이로 phenylpyruvate가 되어 소변으로 나오고, 치료하지 않으면 지적 장애가 온다.\n4. 신생아 선별검사로 찾아 phenylalanine 제한 식이를 하며, aspartame이 든 식품을 피한다.\n질문 사슬\n1. 페닐케톤뇨증의 결손 효소와, 그 효소가 만들지 못하는 아미노산은? → 답: phenylalanine hydroxylase가 결손되어 tyrosine을 만들지 못한다.\n2. phenylalanine hydroxylase가 O₂와 함께 쓰는 보조인자는? → 답: tetrahydrobiopterin이다.\n3. 페닐케톤뇨증에서 phenylalanine이 아미노기 전이로 바뀌어 소변에 나오는 물질과, 치료하지 않을 때의 주된 결과는? → 답: phenylpyruvate가 나오고 지적 장애가 온다.\n4. 페닐케톤뇨증을 찾아내는 검사와, 그 치료 식이는? → 답: 신생아 선별검사로 찾고 phenylalanine 제한 식이를 한다.\n📌 예상 ★★★\n⚠️ 함정: PKU 환자에게 tyrosine은 필수 아미노산이 된다. aspartame = Asp-Phe 메틸에스터."
+    },
+    {
+      "id": 6,
+      "question": "[67. 페닐케톤뇨증(PKU) (18장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 페닐케톤뇨증의 결손 효소와, 그 효소가 만들지 못하는 아미노산은?",
+      "answer": [
+        "phenylalanine hydroxylase가 결손되어 tyrosine을 만들지 못한다."
+      ],
+      "keywords": [
+        "phenylalanine hydroxylase",
+        "tyrosine"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: phenylalanine hydroxylase, tyrosine\n\n모범 답: phenylalanine hydroxylase가 결손되어 tyrosine을 만들지 못한다.\n\n— 개념 시트 —\n서술 문제 페닐케톤뇨증(PKU)의 결손 효소·보조인자, 축적 물질, 진단과 치료를 쓰시오.\n원리 Phe → Tyr 길이 막히면 Phe가 쌓여 곁길(아미노기 전이)로 빠지고, Tyr는 음식으로 먹어야 하는 아미노산이 된다.\n답안\n1. PKU는 phenylalanine hydroxylase 결손으로 Phe를 tyrosine으로 바꾸지 못하는 병이다.\n2. phenylalanine hydroxylase는 O₂와 보조인자 tetrahydrobiopterin(BH₄)을 쓰는 혼합기능 산화효소이며, 이 보조인자의 합성 결손으로도 같은 병이 생긴다.\n3. 쌓인 phenylalanine은 아미노기 전이로 phenylpyruvate가 되어 소변으로 나오고, 치료하지 않으면 지적 장애가 온다.\n4. 신생아 선별검사로 찾아 phenylalanine 제한 식이를 하며, aspartame이 든 식품을 피한다.\n질문 사슬\n1. 페닐케톤뇨증의 결손 효소와, 그 효소가 만들지 못하는 아미노산은? → 답: phenylalanine hydroxylase가 결손되어 tyrosine을 만들지 못한다.\n2. phenylalanine hydroxylase가 O₂와 함께 쓰는 보조인자는? → 답: tetrahydrobiopterin이다.\n3. 페닐케톤뇨증에서 phenylalanine이 아미노기 전이로 바뀌어 소변에 나오는 물질과, 치료하지 않을 때의 주된 결과는? → 답: phenylpyruvate가 나오고 지적 장애가 온다.\n4. 페닐케톤뇨증을 찾아내는 검사와, 그 치료 식이는? → 답: 신생아 선별검사로 찾고 phenylalanine 제한 식이를 한다.\n📌 예상 ★★★\n⚠️ 함정: PKU 환자에게 tyrosine은 필수 아미노산이 된다. aspartame = Asp-Phe 메틸에스터."
+    },
+    {
+      "id": 7,
+      "question": "[67. 페닐케톤뇨증(PKU) (18장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. phenylalanine hydroxylase가 O₂와 함께 쓰는 보조인자는?",
+      "answer": [
+        "tetrahydrobiopterin이다."
+      ],
+      "keywords": [
+        "tetrahydrobiopterin"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: tetrahydrobiopterin\n\n모범 답: tetrahydrobiopterin이다.\n\n— 개념 시트 —\n서술 문제 페닐케톤뇨증(PKU)의 결손 효소·보조인자, 축적 물질, 진단과 치료를 쓰시오.\n원리 Phe → Tyr 길이 막히면 Phe가 쌓여 곁길(아미노기 전이)로 빠지고, Tyr는 음식으로 먹어야 하는 아미노산이 된다.\n답안\n1. PKU는 phenylalanine hydroxylase 결손으로 Phe를 tyrosine으로 바꾸지 못하는 병이다.\n2. phenylalanine hydroxylase는 O₂와 보조인자 tetrahydrobiopterin(BH₄)을 쓰는 혼합기능 산화효소이며, 이 보조인자의 합성 결손으로도 같은 병이 생긴다.\n3. 쌓인 phenylalanine은 아미노기 전이로 phenylpyruvate가 되어 소변으로 나오고, 치료하지 않으면 지적 장애가 온다.\n4. 신생아 선별검사로 찾아 phenylalanine 제한 식이를 하며, aspartame이 든 식품을 피한다.\n질문 사슬\n1. 페닐케톤뇨증의 결손 효소와, 그 효소가 만들지 못하는 아미노산은? → 답: phenylalanine hydroxylase가 결손되어 tyrosine을 만들지 못한다.\n2. phenylalanine hydroxylase가 O₂와 함께 쓰는 보조인자는? → 답: tetrahydrobiopterin이다.\n3. 페닐케톤뇨증에서 phenylalanine이 아미노기 전이로 바뀌어 소변에 나오는 물질과, 치료하지 않을 때의 주된 결과는? → 답: phenylpyruvate가 나오고 지적 장애가 온다.\n4. 페닐케톤뇨증을 찾아내는 검사와, 그 치료 식이는? → 답: 신생아 선별검사로 찾고 phenylalanine 제한 식이를 한다.\n📌 예상 ★★★\n⚠️ 함정: PKU 환자에게 tyrosine은 필수 아미노산이 된다. aspartame = Asp-Phe 메틸에스터."
+    },
+    {
+      "id": 8,
+      "question": "[67. 페닐케톤뇨증(PKU) (18장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 페닐케톤뇨증에서 phenylalanine이 아미노기 전이로 바뀌어 소변에 나오는 물질과, 치료하지 않을 때의 주된 결과는?",
+      "answer": [
+        "phenylpyruvate가 나오고 지적 장애가 온다."
+      ],
+      "keywords": [
+        "phenylpyruvate",
+        "지적 장애"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: phenylpyruvate, 지적 장애\n\n모범 답: phenylpyruvate가 나오고 지적 장애가 온다.\n\n— 개념 시트 —\n서술 문제 페닐케톤뇨증(PKU)의 결손 효소·보조인자, 축적 물질, 진단과 치료를 쓰시오.\n원리 Phe → Tyr 길이 막히면 Phe가 쌓여 곁길(아미노기 전이)로 빠지고, Tyr는 음식으로 먹어야 하는 아미노산이 된다.\n답안\n1. PKU는 phenylalanine hydroxylase 결손으로 Phe를 tyrosine으로 바꾸지 못하는 병이다.\n2. phenylalanine hydroxylase는 O₂와 보조인자 tetrahydrobiopterin(BH₄)을 쓰는 혼합기능 산화효소이며, 이 보조인자의 합성 결손으로도 같은 병이 생긴다.\n3. 쌓인 phenylalanine은 아미노기 전이로 phenylpyruvate가 되어 소변으로 나오고, 치료하지 않으면 지적 장애가 온다.\n4. 신생아 선별검사로 찾아 phenylalanine 제한 식이를 하며, aspartame이 든 식품을 피한다.\n질문 사슬\n1. 페닐케톤뇨증의 결손 효소와, 그 효소가 만들지 못하는 아미노산은? → 답: phenylalanine hydroxylase가 결손되어 tyrosine을 만들지 못한다.\n2. phenylalanine hydroxylase가 O₂와 함께 쓰는 보조인자는? → 답: tetrahydrobiopterin이다.\n3. 페닐케톤뇨증에서 phenylalanine이 아미노기 전이로 바뀌어 소변에 나오는 물질과, 치료하지 않을 때의 주된 결과는? → 답: phenylpyruvate가 나오고 지적 장애가 온다.\n4. 페닐케톤뇨증을 찾아내는 검사와, 그 치료 식이는? → 답: 신생아 선별검사로 찾고 phenylalanine 제한 식이를 한다.\n📌 예상 ★★★\n⚠️ 함정: PKU 환자에게 tyrosine은 필수 아미노산이 된다. aspartame = Asp-Phe 메틸에스터."
+    },
+    {
+      "id": 9,
+      "question": "[67. 페닐케톤뇨증(PKU) (18장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 페닐케톤뇨증을 찾아내는 검사와, 그 치료 식이는?",
+      "answer": [
+        "신생아 선별검사로 찾고 phenylalanine 제한 식이를 한다."
+      ],
+      "keywords": [
+        "신생아 선별검사",
+        "phenylalanine 제한 식이"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 신생아 선별검사, phenylalanine 제한 식이\n\n모범 답: 신생아 선별검사로 찾고 phenylalanine 제한 식이를 한다.\n\n— 개념 시트 —\n서술 문제 페닐케톤뇨증(PKU)의 결손 효소·보조인자, 축적 물질, 진단과 치료를 쓰시오.\n원리 Phe → Tyr 길이 막히면 Phe가 쌓여 곁길(아미노기 전이)로 빠지고, Tyr는 음식으로 먹어야 하는 아미노산이 된다.\n답안\n1. PKU는 phenylalanine hydroxylase 결손으로 Phe를 tyrosine으로 바꾸지 못하는 병이다.\n2. phenylalanine hydroxylase는 O₂와 보조인자 tetrahydrobiopterin(BH₄)을 쓰는 혼합기능 산화효소이며, 이 보조인자의 합성 결손으로도 같은 병이 생긴다.\n3. 쌓인 phenylalanine은 아미노기 전이로 phenylpyruvate가 되어 소변으로 나오고, 치료하지 않으면 지적 장애가 온다.\n4. 신생아 선별검사로 찾아 phenylalanine 제한 식이를 하며, aspartame이 든 식품을 피한다.\n질문 사슬\n1. 페닐케톤뇨증의 결손 효소와, 그 효소가 만들지 못하는 아미노산은? → 답: phenylalanine hydroxylase가 결손되어 tyrosine을 만들지 못한다.\n2. phenylalanine hydroxylase가 O₂와 함께 쓰는 보조인자는? → 답: tetrahydrobiopterin이다.\n3. 페닐케톤뇨증에서 phenylalanine이 아미노기 전이로 바뀌어 소변에 나오는 물질과, 치료하지 않을 때의 주된 결과는? → 답: phenylpyruvate가 나오고 지적 장애가 온다.\n4. 페닐케톤뇨증을 찾아내는 검사와, 그 치료 식이는? → 답: 신생아 선별검사로 찾고 phenylalanine 제한 식이를 한다.\n📌 예상 ★★★\n⚠️ 함정: PKU 환자에게 tyrosine은 필수 아미노산이 된다. aspartame = Asp-Phe 메틸에스터."
+    },
+    {
+      "id": 10,
+      "question": "[67. 페닐케톤뇨증(PKU) (18장)] 전체 서술: 페닐케톤뇨증(PKU)의 결손 효소·보조인자, 축적 물질, 진단과 치료를 쓰시오. (핵심어 7개 모두 들어가야 정답)",
+      "answer": [
+        "1. PKU는 phenylalanine hydroxylase 결손으로 Phe를 tyrosine으로 바꾸지 못하는 병이다.\n2. phenylalanine hydroxylase는 O₂와 보조인자 tetrahydrobiopterin(BH₄)을 쓰는 혼합기능 산화효소이며, 이 보조인자의 합성 결손으로도 같은 병이 생긴다.\n3. 쌓인 phenylalanine은 아미노기 전이로 phenylpyruvate가 되어 소변으로 나오고, 치료하지 않으면 지적 장애가 온다.\n4. 신생아 선별검사로 찾아 phenylalanine 제한 식이를 하며, aspartame이 든 식품을 피한다."
+      ],
+      "keywords": [
+        "phenylalanine hydroxylase",
+        "tyrosine",
+        "tetrahydrobiopterin",
+        "phenylpyruvate",
+        "지적 장애",
+        "신생아 선별검사",
+        "phenylalanine 제한 식이"
+      ],
+      "explanation": "핵심어: phenylalanine hydroxylase, tyrosine, tetrahydrobiopterin, phenylpyruvate, 지적 장애, 신생아 선별검사, phenylalanine 제한 식이\n\n모범 답:\n1. PKU는 phenylalanine hydroxylase 결손으로 Phe를 tyrosine으로 바꾸지 못하는 병이다.\n2. phenylalanine hydroxylase는 O₂와 보조인자 tetrahydrobiopterin(BH₄)을 쓰는 혼합기능 산화효소이며, 이 보조인자의 합성 결손으로도 같은 병이 생긴다.\n3. 쌓인 phenylalanine은 아미노기 전이로 phenylpyruvate가 되어 소변으로 나오고, 치료하지 않으면 지적 장애가 온다.\n4. 신생아 선별검사로 찾아 phenylalanine 제한 식이를 하며, aspartame이 든 식품을 피한다.\n\n— 개념 시트 —\n서술 문제 페닐케톤뇨증(PKU)의 결손 효소·보조인자, 축적 물질, 진단과 치료를 쓰시오.\n원리 Phe → Tyr 길이 막히면 Phe가 쌓여 곁길(아미노기 전이)로 빠지고, Tyr는 음식으로 먹어야 하는 아미노산이 된다.\n답안\n1. PKU는 phenylalanine hydroxylase 결손으로 Phe를 tyrosine으로 바꾸지 못하는 병이다.\n2. phenylalanine hydroxylase는 O₂와 보조인자 tetrahydrobiopterin(BH₄)을 쓰는 혼합기능 산화효소이며, 이 보조인자의 합성 결손으로도 같은 병이 생긴다.\n3. 쌓인 phenylalanine은 아미노기 전이로 phenylpyruvate가 되어 소변으로 나오고, 치료하지 않으면 지적 장애가 온다.\n4. 신생아 선별검사로 찾아 phenylalanine 제한 식이를 하며, aspartame이 든 식품을 피한다.\n질문 사슬\n1. 페닐케톤뇨증의 결손 효소와, 그 효소가 만들지 못하는 아미노산은? → 답: phenylalanine hydroxylase가 결손되어 tyrosine을 만들지 못한다.\n2. phenylalanine hydroxylase가 O₂와 함께 쓰는 보조인자는? → 답: tetrahydrobiopterin이다.\n3. 페닐케톤뇨증에서 phenylalanine이 아미노기 전이로 바뀌어 소변에 나오는 물질과, 치료하지 않을 때의 주된 결과는? → 답: phenylpyruvate가 나오고 지적 장애가 온다.\n4. 페닐케톤뇨증을 찾아내는 검사와, 그 치료 식이는? → 답: 신생아 선별검사로 찾고 phenylalanine 제한 식이를 한다.\n📌 예상 ★★★\n⚠️ 함정: PKU 환자에게 tyrosine은 필수 아미노산이 된다. aspartame = Asp-Phe 메틸에스터."
+    },
+    {
+      "id": 11,
+      "question": "[68. 단풍당뇨병·알캅톤뇨증·호모시스틴뇨증 (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 나는 질환과, 그 결손 효소는?\n\n（①）은 （②） 복합체 결손으로 Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 난다.",
+      "answer": [
+        "단풍당뇨병, branched-chain α-keto acid dehydrogenase",
+        "단풍당뇨병,branched-chain α-keto acid dehydrogenase",
+        "단풍당뇨병 branched-chain α-keto acid dehydrogenase",
+        "단풍당뇨병branched-chain α-keto acid dehydrogenase",
+        "단풍당뇨병,branched-chainα-ketoaciddehydrogenase",
+        "단풍당뇨병branched-chainα-ketoaciddehydrogenase"
+      ],
+      "keywords": [
+        "단풍당뇨병",
+        "branched-chain α-keto acid dehydrogenase"
+      ],
+      "explanation": "정답: 단풍당뇨병, branched-chain α-keto acid dehydrogenase\n\n완성 문장: 「단풍당뇨병」은 「branched-chain α-keto acid dehydrogenase」 복합체 결손으로 Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 난다.\n\n— 개념 시트 —\n서술 문제 단풍당뇨병(MSUD), 알캅톤뇨증, 호모시스틴뇨증의 결손 효소와 특징을 쓰시오.\n원리 아미노산 분해 길의 효소 하나가 빠지면 그 앞 물질이 쌓여 소변·조직에 독특한 흔적을 남긴다.\n답안\n1. 단풍당뇨병은 branched-chain α-keto acid dehydrogenase 복합체 결손으로 Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 난다.\n2. 알캅톤뇨증은 homogentisate dioxygenase 결손으로 그 기질이 쌓여 소변이 공기 중에서 검게 변한다.\n3. 알캅톤뇨증 환자는 나이가 들면 결합조직 색소 침착과 관절염이 생긴다.\n4. 호모시스틴뇨증은 PLP 의존 효소 cystathionine β-synthase 결손으로 homocysteine이 쌓여 수정체 탈구와 혈전이 생긴다. ⓘ\n질문 사슬\n1. Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 나는 질환과, 그 결손 효소는? → 답: 단풍당뇨병, branched-chain α-keto acid dehydrogenase 복합체 결손이다.\n2. homogentisate가 쌓이는 질환과, 그 결손 효소와, 그 환자 소변의 특징은? → 답: 알캅톤뇨증, homogentisate dioxygenase 결손, 소변이 검게 변한다.\n3. 알캅톤뇨증 환자에게 나이가 들며 생기는 관절 질환은? → 답: 관절염이다.\n4. homocysteine이 쌓이는 질환과, 그 결손 효소와, 대표적 눈 증상은? → 답: 호모시스틴뇨증, cystathionine β-synthase 결손, 수정체 탈구다.\n📌 예상 ★★\n⚠️ 함정: branched-chain α-keto acid dehydrogenase는 PDH·α-KG DH와 같은 구조·보조인자(TPP·lipoate·CoA·FAD·NAD⁺)를 쓰는 복합체다."
+    },
+    {
+      "id": 12,
+      "question": "[68. 단풍당뇨병·알캅톤뇨증·호모시스틴뇨증 (18장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. homogentisate가 쌓이는 질환과, 그 결손 효소와, 그 환자 소변의 특징은?\n\n（①）은 （②） 결손으로 그 기질이 쌓여 소변이 공기 중에서 （③） 변한다.",
+      "answer": [
+        "알캅톤뇨증, homogentisate dioxygenase, 검게",
+        "알캅톤뇨증,homogentisate dioxygenase,검게",
+        "알캅톤뇨증 homogentisate dioxygenase 검게",
+        "알캅톤뇨증homogentisate dioxygenase검게",
+        "알캅톤뇨증,homogentisatedioxygenase,검게",
+        "알캅톤뇨증homogentisatedioxygenase검게"
+      ],
+      "keywords": [
+        "알캅톤뇨증",
+        "homogentisate dioxygenase",
+        "검게"
+      ],
+      "explanation": "정답: 알캅톤뇨증, homogentisate dioxygenase, 검게\n\n완성 문장: 「알캅톤뇨증」은 「homogentisate dioxygenase」 결손으로 그 기질이 쌓여 소변이 공기 중에서 「검게」 변한다.\n\n— 개념 시트 —\n서술 문제 단풍당뇨병(MSUD), 알캅톤뇨증, 호모시스틴뇨증의 결손 효소와 특징을 쓰시오.\n원리 아미노산 분해 길의 효소 하나가 빠지면 그 앞 물질이 쌓여 소변·조직에 독특한 흔적을 남긴다.\n답안\n1. 단풍당뇨병은 branched-chain α-keto acid dehydrogenase 복합체 결손으로 Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 난다.\n2. 알캅톤뇨증은 homogentisate dioxygenase 결손으로 그 기질이 쌓여 소변이 공기 중에서 검게 변한다.\n3. 알캅톤뇨증 환자는 나이가 들면 결합조직 색소 침착과 관절염이 생긴다.\n4. 호모시스틴뇨증은 PLP 의존 효소 cystathionine β-synthase 결손으로 homocysteine이 쌓여 수정체 탈구와 혈전이 생긴다. ⓘ\n질문 사슬\n1. Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 나는 질환과, 그 결손 효소는? → 답: 단풍당뇨병, branched-chain α-keto acid dehydrogenase 복합체 결손이다.\n2. homogentisate가 쌓이는 질환과, 그 결손 효소와, 그 환자 소변의 특징은? → 답: 알캅톤뇨증, homogentisate dioxygenase 결손, 소변이 검게 변한다.\n3. 알캅톤뇨증 환자에게 나이가 들며 생기는 관절 질환은? → 답: 관절염이다.\n4. homocysteine이 쌓이는 질환과, 그 결손 효소와, 대표적 눈 증상은? → 답: 호모시스틴뇨증, cystathionine β-synthase 결손, 수정체 탈구다.\n📌 예상 ★★\n⚠️ 함정: branched-chain α-keto acid dehydrogenase는 PDH·α-KG DH와 같은 구조·보조인자(TPP·lipoate·CoA·FAD·NAD⁺)를 쓰는 복합체다."
+    },
+    {
+      "id": 13,
+      "question": "[68. 단풍당뇨병·알캅톤뇨증·호모시스틴뇨증 (18장)] 빈칸에 들어갈 말은?\nQ. 알캅톤뇨증 환자에게 나이가 들며 생기는 관절 질환은?\n\n알캅톤뇨증 환자는 나이가 들면 결합조직 색소 침착과 （①）이 생긴다.",
+      "answer": [
+        "관절염"
+      ],
+      "keywords": [
+        "관절염"
+      ],
+      "explanation": "정답: 관절염\n\n완성 문장: 알캅톤뇨증 환자는 나이가 들면 결합조직 색소 침착과 「관절염」이 생긴다.\n\n— 개념 시트 —\n서술 문제 단풍당뇨병(MSUD), 알캅톤뇨증, 호모시스틴뇨증의 결손 효소와 특징을 쓰시오.\n원리 아미노산 분해 길의 효소 하나가 빠지면 그 앞 물질이 쌓여 소변·조직에 독특한 흔적을 남긴다.\n답안\n1. 단풍당뇨병은 branched-chain α-keto acid dehydrogenase 복합체 결손으로 Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 난다.\n2. 알캅톤뇨증은 homogentisate dioxygenase 결손으로 그 기질이 쌓여 소변이 공기 중에서 검게 변한다.\n3. 알캅톤뇨증 환자는 나이가 들면 결합조직 색소 침착과 관절염이 생긴다.\n4. 호모시스틴뇨증은 PLP 의존 효소 cystathionine β-synthase 결손으로 homocysteine이 쌓여 수정체 탈구와 혈전이 생긴다. ⓘ\n질문 사슬\n1. Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 나는 질환과, 그 결손 효소는? → 답: 단풍당뇨병, branched-chain α-keto acid dehydrogenase 복합체 결손이다.\n2. homogentisate가 쌓이는 질환과, 그 결손 효소와, 그 환자 소변의 특징은? → 답: 알캅톤뇨증, homogentisate dioxygenase 결손, 소변이 검게 변한다.\n3. 알캅톤뇨증 환자에게 나이가 들며 생기는 관절 질환은? → 답: 관절염이다.\n4. homocysteine이 쌓이는 질환과, 그 결손 효소와, 대표적 눈 증상은? → 답: 호모시스틴뇨증, cystathionine β-synthase 결손, 수정체 탈구다.\n📌 예상 ★★\n⚠️ 함정: branched-chain α-keto acid dehydrogenase는 PDH·α-KG DH와 같은 구조·보조인자(TPP·lipoate·CoA·FAD·NAD⁺)를 쓰는 복합체다."
+    },
+    {
+      "id": 14,
+      "question": "[68. 단풍당뇨병·알캅톤뇨증·호모시스틴뇨증 (18장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. homocysteine이 쌓이는 질환과, 그 결손 효소와, 대표적 눈 증상은?\n\n（①）은 PLP 의존 효소 （②） 결손으로 homocysteine이 쌓여 （③）와 혈전이 생긴다. ⓘ",
+      "answer": [
+        "호모시스틴뇨증, cystathionine β-synthase, 수정체 탈구",
+        "호모시스틴뇨증,cystathionine β-synthase,수정체 탈구",
+        "호모시스틴뇨증 cystathionine β-synthase 수정체 탈구",
+        "호모시스틴뇨증cystathionine β-synthase수정체 탈구",
+        "호모시스틴뇨증,cystathionineβ-synthase,수정체탈구",
+        "호모시스틴뇨증cystathionineβ-synthase수정체탈구"
+      ],
+      "keywords": [
+        "호모시스틴뇨증",
+        "cystathionine β-synthase",
+        "수정체 탈구"
+      ],
+      "explanation": "정답: 호모시스틴뇨증, cystathionine β-synthase, 수정체 탈구\n\n완성 문장: 「호모시스틴뇨증」은 PLP 의존 효소 「cystathionine β-synthase」 결손으로 homocysteine이 쌓여 「수정체 탈구」와 혈전이 생긴다. ⓘ\n\n— 개념 시트 —\n서술 문제 단풍당뇨병(MSUD), 알캅톤뇨증, 호모시스틴뇨증의 결손 효소와 특징을 쓰시오.\n원리 아미노산 분해 길의 효소 하나가 빠지면 그 앞 물질이 쌓여 소변·조직에 독특한 흔적을 남긴다.\n답안\n1. 단풍당뇨병은 branched-chain α-keto acid dehydrogenase 복합체 결손으로 Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 난다.\n2. 알캅톤뇨증은 homogentisate dioxygenase 결손으로 그 기질이 쌓여 소변이 공기 중에서 검게 변한다.\n3. 알캅톤뇨증 환자는 나이가 들면 결합조직 색소 침착과 관절염이 생긴다.\n4. 호모시스틴뇨증은 PLP 의존 효소 cystathionine β-synthase 결손으로 homocysteine이 쌓여 수정체 탈구와 혈전이 생긴다. ⓘ\n질문 사슬\n1. Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 나는 질환과, 그 결손 효소는? → 답: 단풍당뇨병, branched-chain α-keto acid dehydrogenase 복합체 결손이다.\n2. homogentisate가 쌓이는 질환과, 그 결손 효소와, 그 환자 소변의 특징은? → 답: 알캅톤뇨증, homogentisate dioxygenase 결손, 소변이 검게 변한다.\n3. 알캅톤뇨증 환자에게 나이가 들며 생기는 관절 질환은? → 답: 관절염이다.\n4. homocysteine이 쌓이는 질환과, 그 결손 효소와, 대표적 눈 증상은? → 답: 호모시스틴뇨증, cystathionine β-synthase 결손, 수정체 탈구다.\n📌 예상 ★★\n⚠️ 함정: branched-chain α-keto acid dehydrogenase는 PDH·α-KG DH와 같은 구조·보조인자(TPP·lipoate·CoA·FAD·NAD⁺)를 쓰는 복합체다."
+    },
+    {
+      "id": 15,
+      "question": "[68. 단풍당뇨병·알캅톤뇨증·호모시스틴뇨증 (18장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 나는 질환과, 그 결손 효소는?",
+      "answer": [
+        "단풍당뇨병, branched-chain α-keto acid dehydrogenase 복합체 결손이다."
+      ],
+      "keywords": [
+        "단풍당뇨병",
+        "branched-chain α-keto acid dehydrogenase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 단풍당뇨병, branched-chain α-keto acid dehydrogenase\n\n모범 답: 단풍당뇨병, branched-chain α-keto acid dehydrogenase 복합체 결손이다.\n\n— 개념 시트 —\n서술 문제 단풍당뇨병(MSUD), 알캅톤뇨증, 호모시스틴뇨증의 결손 효소와 특징을 쓰시오.\n원리 아미노산 분해 길의 효소 하나가 빠지면 그 앞 물질이 쌓여 소변·조직에 독특한 흔적을 남긴다.\n답안\n1. 단풍당뇨병은 branched-chain α-keto acid dehydrogenase 복합체 결손으로 Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 난다.\n2. 알캅톤뇨증은 homogentisate dioxygenase 결손으로 그 기질이 쌓여 소변이 공기 중에서 검게 변한다.\n3. 알캅톤뇨증 환자는 나이가 들면 결합조직 색소 침착과 관절염이 생긴다.\n4. 호모시스틴뇨증은 PLP 의존 효소 cystathionine β-synthase 결손으로 homocysteine이 쌓여 수정체 탈구와 혈전이 생긴다. ⓘ\n질문 사슬\n1. Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 나는 질환과, 그 결손 효소는? → 답: 단풍당뇨병, branched-chain α-keto acid dehydrogenase 복합체 결손이다.\n2. homogentisate가 쌓이는 질환과, 그 결손 효소와, 그 환자 소변의 특징은? → 답: 알캅톤뇨증, homogentisate dioxygenase 결손, 소변이 검게 변한다.\n3. 알캅톤뇨증 환자에게 나이가 들며 생기는 관절 질환은? → 답: 관절염이다.\n4. homocysteine이 쌓이는 질환과, 그 결손 효소와, 대표적 눈 증상은? → 답: 호모시스틴뇨증, cystathionine β-synthase 결손, 수정체 탈구다.\n📌 예상 ★★\n⚠️ 함정: branched-chain α-keto acid dehydrogenase는 PDH·α-KG DH와 같은 구조·보조인자(TPP·lipoate·CoA·FAD·NAD⁺)를 쓰는 복합체다."
+    },
+    {
+      "id": 16,
+      "question": "[68. 단풍당뇨병·알캅톤뇨증·호모시스틴뇨증 (18장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. homogentisate가 쌓이는 질환과, 그 결손 효소와, 그 환자 소변의 특징은?",
+      "answer": [
+        "알캅톤뇨증, homogentisate dioxygenase 결손, 소변이 검게 변한다."
+      ],
+      "keywords": [
+        "알캅톤뇨증",
+        "homogentisate dioxygenase",
+        "검게"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: 알캅톤뇨증, homogentisate dioxygenase, 검게\n\n모범 답: 알캅톤뇨증, homogentisate dioxygenase 결손, 소변이 검게 변한다.\n\n— 개념 시트 —\n서술 문제 단풍당뇨병(MSUD), 알캅톤뇨증, 호모시스틴뇨증의 결손 효소와 특징을 쓰시오.\n원리 아미노산 분해 길의 효소 하나가 빠지면 그 앞 물질이 쌓여 소변·조직에 독특한 흔적을 남긴다.\n답안\n1. 단풍당뇨병은 branched-chain α-keto acid dehydrogenase 복합체 결손으로 Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 난다.\n2. 알캅톤뇨증은 homogentisate dioxygenase 결손으로 그 기질이 쌓여 소변이 공기 중에서 검게 변한다.\n3. 알캅톤뇨증 환자는 나이가 들면 결합조직 색소 침착과 관절염이 생긴다.\n4. 호모시스틴뇨증은 PLP 의존 효소 cystathionine β-synthase 결손으로 homocysteine이 쌓여 수정체 탈구와 혈전이 생긴다. ⓘ\n질문 사슬\n1. Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 나는 질환과, 그 결손 효소는? → 답: 단풍당뇨병, branched-chain α-keto acid dehydrogenase 복합체 결손이다.\n2. homogentisate가 쌓이는 질환과, 그 결손 효소와, 그 환자 소변의 특징은? → 답: 알캅톤뇨증, homogentisate dioxygenase 결손, 소변이 검게 변한다.\n3. 알캅톤뇨증 환자에게 나이가 들며 생기는 관절 질환은? → 답: 관절염이다.\n4. homocysteine이 쌓이는 질환과, 그 결손 효소와, 대표적 눈 증상은? → 답: 호모시스틴뇨증, cystathionine β-synthase 결손, 수정체 탈구다.\n📌 예상 ★★\n⚠️ 함정: branched-chain α-keto acid dehydrogenase는 PDH·α-KG DH와 같은 구조·보조인자(TPP·lipoate·CoA·FAD·NAD⁺)를 쓰는 복합체다."
+    },
+    {
+      "id": 17,
+      "question": "[68. 단풍당뇨병·알캅톤뇨증·호모시스틴뇨증 (18장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 알캅톤뇨증 환자에게 나이가 들며 생기는 관절 질환은?",
+      "answer": [
+        "관절염이다."
+      ],
+      "keywords": [
+        "관절염"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 관절염\n\n모범 답: 관절염이다.\n\n— 개념 시트 —\n서술 문제 단풍당뇨병(MSUD), 알캅톤뇨증, 호모시스틴뇨증의 결손 효소와 특징을 쓰시오.\n원리 아미노산 분해 길의 효소 하나가 빠지면 그 앞 물질이 쌓여 소변·조직에 독특한 흔적을 남긴다.\n답안\n1. 단풍당뇨병은 branched-chain α-keto acid dehydrogenase 복합체 결손으로 Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 난다.\n2. 알캅톤뇨증은 homogentisate dioxygenase 결손으로 그 기질이 쌓여 소변이 공기 중에서 검게 변한다.\n3. 알캅톤뇨증 환자는 나이가 들면 결합조직 색소 침착과 관절염이 생긴다.\n4. 호모시스틴뇨증은 PLP 의존 효소 cystathionine β-synthase 결손으로 homocysteine이 쌓여 수정체 탈구와 혈전이 생긴다. ⓘ\n질문 사슬\n1. Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 나는 질환과, 그 결손 효소는? → 답: 단풍당뇨병, branched-chain α-keto acid dehydrogenase 복합체 결손이다.\n2. homogentisate가 쌓이는 질환과, 그 결손 효소와, 그 환자 소변의 특징은? → 답: 알캅톤뇨증, homogentisate dioxygenase 결손, 소변이 검게 변한다.\n3. 알캅톤뇨증 환자에게 나이가 들며 생기는 관절 질환은? → 답: 관절염이다.\n4. homocysteine이 쌓이는 질환과, 그 결손 효소와, 대표적 눈 증상은? → 답: 호모시스틴뇨증, cystathionine β-synthase 결손, 수정체 탈구다.\n📌 예상 ★★\n⚠️ 함정: branched-chain α-keto acid dehydrogenase는 PDH·α-KG DH와 같은 구조·보조인자(TPP·lipoate·CoA·FAD·NAD⁺)를 쓰는 복합체다."
+    },
+    {
+      "id": 18,
+      "question": "[68. 단풍당뇨병·알캅톤뇨증·호모시스틴뇨증 (18장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. homocysteine이 쌓이는 질환과, 그 결손 효소와, 대표적 눈 증상은?",
+      "answer": [
+        "호모시스틴뇨증, cystathionine β-synthase 결손, 수정체 탈구다."
+      ],
+      "keywords": [
+        "호모시스틴뇨증",
+        "cystathionine β-synthase",
+        "수정체 탈구"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: 호모시스틴뇨증, cystathionine β-synthase, 수정체 탈구\n\n모범 답: 호모시스틴뇨증, cystathionine β-synthase 결손, 수정체 탈구다.\n\n— 개념 시트 —\n서술 문제 단풍당뇨병(MSUD), 알캅톤뇨증, 호모시스틴뇨증의 결손 효소와 특징을 쓰시오.\n원리 아미노산 분해 길의 효소 하나가 빠지면 그 앞 물질이 쌓여 소변·조직에 독특한 흔적을 남긴다.\n답안\n1. 단풍당뇨병은 branched-chain α-keto acid dehydrogenase 복합체 결손으로 Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 난다.\n2. 알캅톤뇨증은 homogentisate dioxygenase 결손으로 그 기질이 쌓여 소변이 공기 중에서 검게 변한다.\n3. 알캅톤뇨증 환자는 나이가 들면 결합조직 색소 침착과 관절염이 생긴다.\n4. 호모시스틴뇨증은 PLP 의존 효소 cystathionine β-synthase 결손으로 homocysteine이 쌓여 수정체 탈구와 혈전이 생긴다. ⓘ\n질문 사슬\n1. Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 나는 질환과, 그 결손 효소는? → 답: 단풍당뇨병, branched-chain α-keto acid dehydrogenase 복합체 결손이다.\n2. homogentisate가 쌓이는 질환과, 그 결손 효소와, 그 환자 소변의 특징은? → 답: 알캅톤뇨증, homogentisate dioxygenase 결손, 소변이 검게 변한다.\n3. 알캅톤뇨증 환자에게 나이가 들며 생기는 관절 질환은? → 답: 관절염이다.\n4. homocysteine이 쌓이는 질환과, 그 결손 효소와, 대표적 눈 증상은? → 답: 호모시스틴뇨증, cystathionine β-synthase 결손, 수정체 탈구다.\n📌 예상 ★★\n⚠️ 함정: branched-chain α-keto acid dehydrogenase는 PDH·α-KG DH와 같은 구조·보조인자(TPP·lipoate·CoA·FAD·NAD⁺)를 쓰는 복합체다."
+    },
+    {
+      "id": 19,
+      "question": "[68. 단풍당뇨병·알캅톤뇨증·호모시스틴뇨증 (18장)] 전체 서술: 단풍당뇨병(MSUD), 알캅톤뇨증, 호모시스틴뇨증의 결손 효소와 특징을 쓰시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. 단풍당뇨병은 branched-chain α-keto acid dehydrogenase 복합체 결손으로 Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 난다.\n2. 알캅톤뇨증은 homogentisate dioxygenase 결손으로 그 기질이 쌓여 소변이 공기 중에서 검게 변한다.\n3. 알캅톤뇨증 환자는 나이가 들면 결합조직 색소 침착과 관절염이 생긴다.\n4. 호모시스틴뇨증은 PLP 의존 효소 cystathionine β-synthase 결손으로 homocysteine이 쌓여 수정체 탈구와 혈전이 생긴다. ⓘ"
+      ],
+      "keywords": [
+        "단풍당뇨병",
+        "branched-chain α-keto acid dehydrogenase",
+        "알캅톤뇨증",
+        "homogentisate dioxygenase",
+        "검게",
+        "관절염",
+        "호모시스틴뇨증",
+        "cystathionine β-synthase",
+        "수정체 탈구"
+      ],
+      "explanation": "핵심어: 단풍당뇨병, branched-chain α-keto acid dehydrogenase, 알캅톤뇨증, homogentisate dioxygenase, 검게, 관절염, 호모시스틴뇨증, cystathionine β-synthase, 수정체 탈구\n\n모범 답:\n1. 단풍당뇨병은 branched-chain α-keto acid dehydrogenase 복합체 결손으로 Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 난다.\n2. 알캅톤뇨증은 homogentisate dioxygenase 결손으로 그 기질이 쌓여 소변이 공기 중에서 검게 변한다.\n3. 알캅톤뇨증 환자는 나이가 들면 결합조직 색소 침착과 관절염이 생긴다.\n4. 호모시스틴뇨증은 PLP 의존 효소 cystathionine β-synthase 결손으로 homocysteine이 쌓여 수정체 탈구와 혈전이 생긴다. ⓘ\n\n— 개념 시트 —\n서술 문제 단풍당뇨병(MSUD), 알캅톤뇨증, 호모시스틴뇨증의 결손 효소와 특징을 쓰시오.\n원리 아미노산 분해 길의 효소 하나가 빠지면 그 앞 물질이 쌓여 소변·조직에 독특한 흔적을 남긴다.\n답안\n1. 단풍당뇨병은 branched-chain α-keto acid dehydrogenase 복합체 결손으로 Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 난다.\n2. 알캅톤뇨증은 homogentisate dioxygenase 결손으로 그 기질이 쌓여 소변이 공기 중에서 검게 변한다.\n3. 알캅톤뇨증 환자는 나이가 들면 결합조직 색소 침착과 관절염이 생긴다.\n4. 호모시스틴뇨증은 PLP 의존 효소 cystathionine β-synthase 결손으로 homocysteine이 쌓여 수정체 탈구와 혈전이 생긴다. ⓘ\n질문 사슬\n1. Val·Leu·Ile 유래 α-케토산이 쌓여 소변에서 단풍당 냄새가 나는 질환과, 그 결손 효소는? → 답: 단풍당뇨병, branched-chain α-keto acid dehydrogenase 복합체 결손이다.\n2. homogentisate가 쌓이는 질환과, 그 결손 효소와, 그 환자 소변의 특징은? → 답: 알캅톤뇨증, homogentisate dioxygenase 결손, 소변이 검게 변한다.\n3. 알캅톤뇨증 환자에게 나이가 들며 생기는 관절 질환은? → 답: 관절염이다.\n4. homocysteine이 쌓이는 질환과, 그 결손 효소와, 대표적 눈 증상은? → 답: 호모시스틴뇨증, cystathionine β-synthase 결손, 수정체 탈구다.\n📌 예상 ★★\n⚠️ 함정: branched-chain α-keto acid dehydrogenase는 PDH·α-KG DH와 같은 구조·보조인자(TPP·lipoate·CoA·FAD·NAD⁺)를 쓰는 복합체다."
+    },
+    {
+      "id": 20,
+      "question": "[69. 포도당 생성·케톤 생성 아미노산 (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 탄소 뼈대가 pyruvate나 TCA 중간체로 들어가 포도당이 될 수 있는 아미노산의 분류명과, pyruvate·α-ketoglutarate·succinyl-CoA·fumarate 말고 이들이 들어가는 TCA 진입점 하나는?\n\n（①）은 pyruvate, α-ketoglutarate, succinyl-CoA, fumarate, （②）로 들어가 포도당이 될 수 있다.",
+      "answer": [
+        "포도당 생성 아미노산, oxaloacetate",
+        "포도당 생성 아미노산,oxaloacetate",
+        "포도당 생성 아미노산 oxaloacetate",
+        "포도당 생성 아미노산oxaloacetate",
+        "포도당생성아미노산,oxaloacetate",
+        "포도당생성아미노산oxaloacetate"
+      ],
+      "keywords": [
+        "포도당 생성 아미노산",
+        "oxaloacetate"
+      ],
+      "explanation": "정답: 포도당 생성 아미노산, oxaloacetate\n\n완성 문장: 「포도당 생성 아미노산」은 pyruvate, α-ketoglutarate, succinyl-CoA, fumarate, 「oxaloacetate」로 들어가 포도당이 될 수 있다.\n\n— 개념 시트 —\n서술 문제 아미노산 탄소 골격의 운명에 따라 포도당 생성·케톤 생성 아미노산으로 나누고, 순수 케톤 생성 아미노산 두 가지를 쓰시오.\n원리 탄소 뼈대가 포도당신생 재료(pyruvate·TCA 중간체)로 들어가느냐, 케톤체 재료(acetyl-CoA)로 들어가느냐로 나뉜다.\n답안\n1. 포도당 생성 아미노산은 pyruvate, α-ketoglutarate, succinyl-CoA, fumarate, oxaloacetate로 들어가 포도당이 될 수 있다.\n2. 케톤 생성 아미노산은 acetyl-CoA나 acetoacetyl-CoA로 들어가 케톤체나 지방산이 된다.\n3. 순수 케톤 생성 아미노산은 leucine과 lysine 둘이다.\n4. phenylalanine, tyrosine, tryptophan, isoleucine, threonine은 포도당·케톤 둘 다 생성한다.\n질문 사슬\n1. 탄소 뼈대가 pyruvate나 TCA 중간체로 들어가 포도당이 될 수 있는 아미노산의 분류명과, pyruvate·α-ketoglutarate·succinyl-CoA·fumarate 말고 이들이 들어가는 TCA 진입점 하나는? → 답: 포도당 생성 아미노산이며 oxaloacetate로도 들어간다.\n2. 케톤체나 지방산이 될 수 있는 아미노산의 분류명과, 이들의 탄소 뼈대가 들어가는 두 분자는? → 답: 케톤 생성 아미노산이며 acetyl-CoA와 acetoacetyl-CoA로 들어간다.\n3. 순수하게 케톤만 생성하는 아미노산 두 가지는? → 답: leucine과 lysine이다.\n4. phenylalanine, tyrosine, tryptophan, isoleucine, threonine이 탄소 뼈대 운명에 따라 속하는 분류는? → 답: 포도당·케톤 둘 다 생성한다.\n📌 예상 ★★\n⚠️ 함정: acetyl-CoA는 포도당이 될 수 없다(PDH 비가역, TCA 한 바퀴에 탄소 2개가 CO₂로 빠짐). 그래서 Leu·Lys는 포도당신생 재료가 못 된다."
+    }
+  ],
+  "group": "생화학Ⅱ 중간 4 · 아미노산·요소·지질 합성·대사 약물"
+}

@@ -1,0 +1,302 @@
+{
+  "deckId": "biochem2-36",
+  "subject": "생화학",
+  "title": "36. Statin의 작용 · SREBP–SCAP–Insig에 의한 콜레스테롤 조절 · 지단백과 가족성 고콜레스테롤혈증",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[75. Statin의 작용 (21장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. statin과 구조가 닮은 HMG-CoA reductase 반응의 산물과, statin의 저해 방식은?",
+      "answer": [
+        "mevalonate와 닮은 경쟁적 저해제다."
+      ],
+      "keywords": [
+        "mevalonate",
+        "경쟁적 저해제"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: mevalonate, 경쟁적 저해제\n\n모범 답: mevalonate와 닮은 경쟁적 저해제다.\n\n— 개념 시트 —\n서술 문제 statin의 1) 표적 효소 2) 억제 방식 3) apparent Km·Vmax 변화를 이중역수 그래프와 함께 쓰고, 4) 혈중 LDL이 떨어지는 이유를 설명하시오.\n원리 기질과 닮은 저해제는 활성자리를 두고 다투므로, 기질을 많이 넣으면 이길 수 있다(Vmax 그대로).\n답안\n1. statin(lovastatin 등)의 표적은 콜레스테롤 합성의 속도조절 효소인 HMG-CoA reductase다.\n2. statin은 mevalonate와 구조가 닮아 기질과 활성자리를 다투는 경쟁적 저해제다.\n3. 경쟁적 저해이므로 apparent Km은 커지고 Vmax는 그대로이며, 이중역수 그래프에서 y절편이 같다.\n4. 간세포 콜레스테롤이 줄면 SREBP가 활성화되어 LDL 수용체가 늘어, 혈액의 콜레스테롤을 더 많이 거둬들인다.\n질문 사슬\n1. statin의 표적 효소는? → 답: HMG-CoA reductase다.\n2. statin과 구조가 닮은 HMG-CoA reductase 반응의 산물과, statin의 저해 방식은? → 답: mevalonate와 닮은 경쟁적 저해제다.\n3. statin이 있을 때 HMG-CoA reductase의 apparent Km과 Vmax 변화와, 이중역수 그래프에서 저해 전후에 같은 절편은? → 답: Km은 커지고 Vmax는 그대로이며 y절편이 같다.\n4. statin으로 간세포 콜레스테롤이 줄 때 활성화되는 전사인자와, 그 결과 늘어나 혈중 LDL을 낮추는 단백질은? → 답: SREBP가 활성화되어 LDL 수용체가 는다.\n📌 예상 ★★★\n⚠️ 함정: 이중역수 그래프 y절편 = 1/Vmax, x절편 = −1/Km. 경쟁적 저해는 기울기(Km/Vmax)만 커진다."
+    },
+    {
+      "id": 2,
+      "question": "[75. Statin의 작용 (21장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. statin이 있을 때 HMG-CoA reductase의 apparent Km과 Vmax 변화와, 이중역수 그래프에서 저해 전후에 같은 절편은?",
+      "answer": [
+        "Km은 커지고 Vmax는 그대로이며 y절편이 같다."
+      ],
+      "keywords": [
+        "Km은 커지고",
+        "Vmax는 그대로",
+        "y절편이 같다"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: Km은 커지고, Vmax는 그대로, y절편이 같다\n\n모범 답: Km은 커지고 Vmax는 그대로이며 y절편이 같다.\n\n— 개념 시트 —\n서술 문제 statin의 1) 표적 효소 2) 억제 방식 3) apparent Km·Vmax 변화를 이중역수 그래프와 함께 쓰고, 4) 혈중 LDL이 떨어지는 이유를 설명하시오.\n원리 기질과 닮은 저해제는 활성자리를 두고 다투므로, 기질을 많이 넣으면 이길 수 있다(Vmax 그대로).\n답안\n1. statin(lovastatin 등)의 표적은 콜레스테롤 합성의 속도조절 효소인 HMG-CoA reductase다.\n2. statin은 mevalonate와 구조가 닮아 기질과 활성자리를 다투는 경쟁적 저해제다.\n3. 경쟁적 저해이므로 apparent Km은 커지고 Vmax는 그대로이며, 이중역수 그래프에서 y절편이 같다.\n4. 간세포 콜레스테롤이 줄면 SREBP가 활성화되어 LDL 수용체가 늘어, 혈액의 콜레스테롤을 더 많이 거둬들인다.\n질문 사슬\n1. statin의 표적 효소는? → 답: HMG-CoA reductase다.\n2. statin과 구조가 닮은 HMG-CoA reductase 반응의 산물과, statin의 저해 방식은? → 답: mevalonate와 닮은 경쟁적 저해제다.\n3. statin이 있을 때 HMG-CoA reductase의 apparent Km과 Vmax 변화와, 이중역수 그래프에서 저해 전후에 같은 절편은? → 답: Km은 커지고 Vmax는 그대로이며 y절편이 같다.\n4. statin으로 간세포 콜레스테롤이 줄 때 활성화되는 전사인자와, 그 결과 늘어나 혈중 LDL을 낮추는 단백질은? → 답: SREBP가 활성화되어 LDL 수용체가 는다.\n📌 예상 ★★★\n⚠️ 함정: 이중역수 그래프 y절편 = 1/Vmax, x절편 = −1/Km. 경쟁적 저해는 기울기(Km/Vmax)만 커진다."
+    },
+    {
+      "id": 3,
+      "question": "[75. Statin의 작용 (21장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. statin으로 간세포 콜레스테롤이 줄 때 활성화되는 전사인자와, 그 결과 늘어나 혈중 LDL을 낮추는 단백질은?",
+      "answer": [
+        "SREBP가 활성화되어 LDL 수용체가 는다."
+      ],
+      "keywords": [
+        "SREBP",
+        "LDL 수용체"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: SREBP, LDL 수용체\n\n모범 답: SREBP가 활성화되어 LDL 수용체가 는다.\n\n— 개념 시트 —\n서술 문제 statin의 1) 표적 효소 2) 억제 방식 3) apparent Km·Vmax 변화를 이중역수 그래프와 함께 쓰고, 4) 혈중 LDL이 떨어지는 이유를 설명하시오.\n원리 기질과 닮은 저해제는 활성자리를 두고 다투므로, 기질을 많이 넣으면 이길 수 있다(Vmax 그대로).\n답안\n1. statin(lovastatin 등)의 표적은 콜레스테롤 합성의 속도조절 효소인 HMG-CoA reductase다.\n2. statin은 mevalonate와 구조가 닮아 기질과 활성자리를 다투는 경쟁적 저해제다.\n3. 경쟁적 저해이므로 apparent Km은 커지고 Vmax는 그대로이며, 이중역수 그래프에서 y절편이 같다.\n4. 간세포 콜레스테롤이 줄면 SREBP가 활성화되어 LDL 수용체가 늘어, 혈액의 콜레스테롤을 더 많이 거둬들인다.\n질문 사슬\n1. statin의 표적 효소는? → 답: HMG-CoA reductase다.\n2. statin과 구조가 닮은 HMG-CoA reductase 반응의 산물과, statin의 저해 방식은? → 답: mevalonate와 닮은 경쟁적 저해제다.\n3. statin이 있을 때 HMG-CoA reductase의 apparent Km과 Vmax 변화와, 이중역수 그래프에서 저해 전후에 같은 절편은? → 답: Km은 커지고 Vmax는 그대로이며 y절편이 같다.\n4. statin으로 간세포 콜레스테롤이 줄 때 활성화되는 전사인자와, 그 결과 늘어나 혈중 LDL을 낮추는 단백질은? → 답: SREBP가 활성화되어 LDL 수용체가 는다.\n📌 예상 ★★★\n⚠️ 함정: 이중역수 그래프 y절편 = 1/Vmax, x절편 = −1/Km. 경쟁적 저해는 기울기(Km/Vmax)만 커진다."
+    },
+    {
+      "id": 4,
+      "question": "[75. Statin의 작용 (21장)] 전체 서술: statin의 1) 표적 효소 2) 억제 방식 3) apparent Km·Vmax 변화를 이중역수 그래프와 함께 쓰고, 4) 혈중 LDL이 떨어지는 이유를 설명하시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. statin(lovastatin 등)의 표적은 콜레스테롤 합성의 속도조절 효소인 HMG-CoA reductase다.\n2. statin은 mevalonate와 구조가 닮아 기질과 활성자리를 다투는 경쟁적 저해제다.\n3. 경쟁적 저해이므로 apparent Km은 커지고 Vmax는 그대로이며, 이중역수 그래프에서 y절편이 같다.\n4. 간세포 콜레스테롤이 줄면 SREBP가 활성화되어 LDL 수용체가 늘어, 혈액의 콜레스테롤을 더 많이 거둬들인다."
+      ],
+      "keywords": [
+        "HMG-CoA reductase",
+        "mevalonate",
+        "경쟁적 저해제",
+        "Km은 커지고",
+        "Vmax는 그대로",
+        "y절편이 같다",
+        "SREBP",
+        "LDL 수용체"
+      ],
+      "explanation": "핵심어: HMG-CoA reductase, mevalonate, 경쟁적 저해제, Km은 커지고, Vmax는 그대로, y절편이 같다, SREBP, LDL 수용체\n\n모범 답:\n1. statin(lovastatin 등)의 표적은 콜레스테롤 합성의 속도조절 효소인 HMG-CoA reductase다.\n2. statin은 mevalonate와 구조가 닮아 기질과 활성자리를 다투는 경쟁적 저해제다.\n3. 경쟁적 저해이므로 apparent Km은 커지고 Vmax는 그대로이며, 이중역수 그래프에서 y절편이 같다.\n4. 간세포 콜레스테롤이 줄면 SREBP가 활성화되어 LDL 수용체가 늘어, 혈액의 콜레스테롤을 더 많이 거둬들인다.\n\n— 개념 시트 —\n서술 문제 statin의 1) 표적 효소 2) 억제 방식 3) apparent Km·Vmax 변화를 이중역수 그래프와 함께 쓰고, 4) 혈중 LDL이 떨어지는 이유를 설명하시오.\n원리 기질과 닮은 저해제는 활성자리를 두고 다투므로, 기질을 많이 넣으면 이길 수 있다(Vmax 그대로).\n답안\n1. statin(lovastatin 등)의 표적은 콜레스테롤 합성의 속도조절 효소인 HMG-CoA reductase다.\n2. statin은 mevalonate와 구조가 닮아 기질과 활성자리를 다투는 경쟁적 저해제다.\n3. 경쟁적 저해이므로 apparent Km은 커지고 Vmax는 그대로이며, 이중역수 그래프에서 y절편이 같다.\n4. 간세포 콜레스테롤이 줄면 SREBP가 활성화되어 LDL 수용체가 늘어, 혈액의 콜레스테롤을 더 많이 거둬들인다.\n질문 사슬\n1. statin의 표적 효소는? → 답: HMG-CoA reductase다.\n2. statin과 구조가 닮은 HMG-CoA reductase 반응의 산물과, statin의 저해 방식은? → 답: mevalonate와 닮은 경쟁적 저해제다.\n3. statin이 있을 때 HMG-CoA reductase의 apparent Km과 Vmax 변화와, 이중역수 그래프에서 저해 전후에 같은 절편은? → 답: Km은 커지고 Vmax는 그대로이며 y절편이 같다.\n4. statin으로 간세포 콜레스테롤이 줄 때 활성화되는 전사인자와, 그 결과 늘어나 혈중 LDL을 낮추는 단백질은? → 답: SREBP가 활성화되어 LDL 수용체가 는다.\n📌 예상 ★★★\n⚠️ 함정: 이중역수 그래프 y절편 = 1/Vmax, x절편 = −1/Km. 경쟁적 저해는 기울기(Km/Vmax)만 커진다."
+    },
+    {
+      "id": 5,
+      "question": "[76. SREBP–SCAP–Insig에 의한 콜레스테롤 조절 (21장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. SREBP와 함께 박혀 있는 콜레스테롤 감지 단백질과, 그 둘이 박혀 있는 막은?\n\nSREBP는 콜레스테롤 감지 단백질 （①）과 함께 （②）에 박혀 있다.",
+      "answer": [
+        "SCAP, ER 막",
+        "SCAP,ER 막",
+        "SCAP ER 막",
+        "SCAPER 막",
+        "SCAP,ER막",
+        "SCAPER막"
+      ],
+      "keywords": [
+        "SCAP",
+        "ER 막"
+      ],
+      "explanation": "정답: SCAP, ER 막\n\n완성 문장: SREBP는 콜레스테롤 감지 단백질 「SCAP」과 함께 「ER 막」에 박혀 있다.\n\n— 개념 시트 —\n서술 문제 콜레스테롤 합성이 SREBP–SCAP–Insig에 의해 조절되는 과정을 콜레스테롤이 많을 때·적을 때로 나누어 설명하시오.\n원리 콜레스테롤 감지 단백질이 전사인자를 ER에 붙잡아 두었다가, 콜레스테롤이 모자라면 풀어 준다.\n답안\n1. SREBP는 콜레스테롤 감지 단백질 SCAP과 함께 ER 막에 박혀 있다.\n2. 콜레스테롤이 많으면 SCAP이 Insig와 결합해 SREBP–SCAP을 ER에 붙잡아 두므로 전사가 꺼진다.\n3. 콜레스테롤이 적으면 SREBP–SCAP이 Golgi로 옮겨 가고, 단백질분해효소 S1P와 S2P가 SREBP를 잘라 전사인자 부분을 떼어 낸다.\n4. 떨어진 조각은 핵으로 들어가 SRE에 붙어 HMG-CoA reductase와 LDL 수용체 유전자의 전사를 늘린다.\n5. HMG-CoA reductase 단백질 자체도 콜레스테롤이 많으면 ubiquitin 표지로 분해되고, AMPK가 인산화하면 불활성이 된다.\n질문 사슬\n1. SREBP와 함께 박혀 있는 콜레스테롤 감지 단백질과, 그 둘이 박혀 있는 막은? → 답: SCAP과 함께 ER 막에 있다.\n2. 콜레스테롤이 많을 때 SCAP과 결합해 SREBP–SCAP을 ER에 붙잡아 두는 단백질은? → 답: Insig다.\n3. 콜레스테롤이 적을 때 SREBP–SCAP이 옮겨 가는 소기관과, 그곳에서 SREBP를 자르는 두 단백질분해효소는? → 답: Golgi로 가서 S1P와 S2P가 자른다.\n4. 잘려 나온 SREBP 전사인자가 핵에서 결합하는 DNA 서열은? → 답: SRE다.\n5. 콜레스테롤이 많을 때 HMG-CoA reductase 단백질의 분해를 이끄는 표지와, 이 효소를 인산화해 끄는 kinase는? → 답: ubiquitin 표지로 분해되고 AMPK가 끈다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 6,
+      "question": "[76. SREBP–SCAP–Insig에 의한 콜레스테롤 조절 (21장)] 빈칸에 들어갈 말은?\nQ. 콜레스테롤이 많을 때 SCAP과 결합해 SREBP–SCAP을 ER에 붙잡아 두는 단백질은?\n\n콜레스테롤이 많으면 SCAP이 （①）와 결합해 SREBP–SCAP을 ER에 붙잡아 두므로 전사가 꺼진다.",
+      "answer": [
+        "Insig"
+      ],
+      "keywords": [
+        "Insig"
+      ],
+      "explanation": "정답: Insig\n\n완성 문장: 콜레스테롤이 많으면 SCAP이 「Insig」와 결합해 SREBP–SCAP을 ER에 붙잡아 두므로 전사가 꺼진다.\n\n— 개념 시트 —\n서술 문제 콜레스테롤 합성이 SREBP–SCAP–Insig에 의해 조절되는 과정을 콜레스테롤이 많을 때·적을 때로 나누어 설명하시오.\n원리 콜레스테롤 감지 단백질이 전사인자를 ER에 붙잡아 두었다가, 콜레스테롤이 모자라면 풀어 준다.\n답안\n1. SREBP는 콜레스테롤 감지 단백질 SCAP과 함께 ER 막에 박혀 있다.\n2. 콜레스테롤이 많으면 SCAP이 Insig와 결합해 SREBP–SCAP을 ER에 붙잡아 두므로 전사가 꺼진다.\n3. 콜레스테롤이 적으면 SREBP–SCAP이 Golgi로 옮겨 가고, 단백질분해효소 S1P와 S2P가 SREBP를 잘라 전사인자 부분을 떼어 낸다.\n4. 떨어진 조각은 핵으로 들어가 SRE에 붙어 HMG-CoA reductase와 LDL 수용체 유전자의 전사를 늘린다.\n5. HMG-CoA reductase 단백질 자체도 콜레스테롤이 많으면 ubiquitin 표지로 분해되고, AMPK가 인산화하면 불활성이 된다.\n질문 사슬\n1. SREBP와 함께 박혀 있는 콜레스테롤 감지 단백질과, 그 둘이 박혀 있는 막은? → 답: SCAP과 함께 ER 막에 있다.\n2. 콜레스테롤이 많을 때 SCAP과 결합해 SREBP–SCAP을 ER에 붙잡아 두는 단백질은? → 답: Insig다.\n3. 콜레스테롤이 적을 때 SREBP–SCAP이 옮겨 가는 소기관과, 그곳에서 SREBP를 자르는 두 단백질분해효소는? → 답: Golgi로 가서 S1P와 S2P가 자른다.\n4. 잘려 나온 SREBP 전사인자가 핵에서 결합하는 DNA 서열은? → 답: SRE다.\n5. 콜레스테롤이 많을 때 HMG-CoA reductase 단백질의 분해를 이끄는 표지와, 이 효소를 인산화해 끄는 kinase는? → 답: ubiquitin 표지로 분해되고 AMPK가 끈다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 7,
+      "question": "[76. SREBP–SCAP–Insig에 의한 콜레스테롤 조절 (21장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 콜레스테롤이 적을 때 SREBP–SCAP이 옮겨 가는 소기관과, 그곳에서 SREBP를 자르는 두 단백질분해효소는?\n\n콜레스테롤이 적으면 SREBP–SCAP이 （①）로 옮겨 가고, 단백질분해효소 （②）와 （③）가 SREBP를 잘라 전사인자 부분을 떼어 낸다.",
+      "answer": [
+        "Golgi, S1P, S2P",
+        "Golgi,S1P,S2P",
+        "Golgi S1P S2P",
+        "GolgiS1PS2P"
+      ],
+      "keywords": [
+        "Golgi",
+        "S1P",
+        "S2P"
+      ],
+      "explanation": "정답: Golgi, S1P, S2P\n\n완성 문장: 콜레스테롤이 적으면 SREBP–SCAP이 「Golgi」로 옮겨 가고, 단백질분해효소 「S1P」와 「S2P」가 SREBP를 잘라 전사인자 부분을 떼어 낸다.\n\n— 개념 시트 —\n서술 문제 콜레스테롤 합성이 SREBP–SCAP–Insig에 의해 조절되는 과정을 콜레스테롤이 많을 때·적을 때로 나누어 설명하시오.\n원리 콜레스테롤 감지 단백질이 전사인자를 ER에 붙잡아 두었다가, 콜레스테롤이 모자라면 풀어 준다.\n답안\n1. SREBP는 콜레스테롤 감지 단백질 SCAP과 함께 ER 막에 박혀 있다.\n2. 콜레스테롤이 많으면 SCAP이 Insig와 결합해 SREBP–SCAP을 ER에 붙잡아 두므로 전사가 꺼진다.\n3. 콜레스테롤이 적으면 SREBP–SCAP이 Golgi로 옮겨 가고, 단백질분해효소 S1P와 S2P가 SREBP를 잘라 전사인자 부분을 떼어 낸다.\n4. 떨어진 조각은 핵으로 들어가 SRE에 붙어 HMG-CoA reductase와 LDL 수용체 유전자의 전사를 늘린다.\n5. HMG-CoA reductase 단백질 자체도 콜레스테롤이 많으면 ubiquitin 표지로 분해되고, AMPK가 인산화하면 불활성이 된다.\n질문 사슬\n1. SREBP와 함께 박혀 있는 콜레스테롤 감지 단백질과, 그 둘이 박혀 있는 막은? → 답: SCAP과 함께 ER 막에 있다.\n2. 콜레스테롤이 많을 때 SCAP과 결합해 SREBP–SCAP을 ER에 붙잡아 두는 단백질은? → 답: Insig다.\n3. 콜레스테롤이 적을 때 SREBP–SCAP이 옮겨 가는 소기관과, 그곳에서 SREBP를 자르는 두 단백질분해효소는? → 답: Golgi로 가서 S1P와 S2P가 자른다.\n4. 잘려 나온 SREBP 전사인자가 핵에서 결합하는 DNA 서열은? → 답: SRE다.\n5. 콜레스테롤이 많을 때 HMG-CoA reductase 단백질의 분해를 이끄는 표지와, 이 효소를 인산화해 끄는 kinase는? → 답: ubiquitin 표지로 분해되고 AMPK가 끈다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 8,
+      "question": "[76. SREBP–SCAP–Insig에 의한 콜레스테롤 조절 (21장)] 빈칸에 들어갈 말은?\n\n떨어진 조각은 핵으로 들어가 （①）에 붙어 HMG-CoA reductase와 LDL 수용체 유전자의 전사를 늘린다.",
+      "answer": [
+        "SRE"
+      ],
+      "keywords": [
+        "SRE"
+      ],
+      "explanation": "정답: SRE\n\n완성 문장: 떨어진 조각은 핵으로 들어가 「SRE」에 붙어 HMG-CoA reductase와 LDL 수용체 유전자의 전사를 늘린다.\n\n— 개념 시트 —\n서술 문제 콜레스테롤 합성이 SREBP–SCAP–Insig에 의해 조절되는 과정을 콜레스테롤이 많을 때·적을 때로 나누어 설명하시오.\n원리 콜레스테롤 감지 단백질이 전사인자를 ER에 붙잡아 두었다가, 콜레스테롤이 모자라면 풀어 준다.\n답안\n1. SREBP는 콜레스테롤 감지 단백질 SCAP과 함께 ER 막에 박혀 있다.\n2. 콜레스테롤이 많으면 SCAP이 Insig와 결합해 SREBP–SCAP을 ER에 붙잡아 두므로 전사가 꺼진다.\n3. 콜레스테롤이 적으면 SREBP–SCAP이 Golgi로 옮겨 가고, 단백질분해효소 S1P와 S2P가 SREBP를 잘라 전사인자 부분을 떼어 낸다.\n4. 떨어진 조각은 핵으로 들어가 SRE에 붙어 HMG-CoA reductase와 LDL 수용체 유전자의 전사를 늘린다.\n5. HMG-CoA reductase 단백질 자체도 콜레스테롤이 많으면 ubiquitin 표지로 분해되고, AMPK가 인산화하면 불활성이 된다.\n질문 사슬\n1. SREBP와 함께 박혀 있는 콜레스테롤 감지 단백질과, 그 둘이 박혀 있는 막은? → 답: SCAP과 함께 ER 막에 있다.\n2. 콜레스테롤이 많을 때 SCAP과 결합해 SREBP–SCAP을 ER에 붙잡아 두는 단백질은? → 답: Insig다.\n3. 콜레스테롤이 적을 때 SREBP–SCAP이 옮겨 가는 소기관과, 그곳에서 SREBP를 자르는 두 단백질분해효소는? → 답: Golgi로 가서 S1P와 S2P가 자른다.\n4. 잘려 나온 SREBP 전사인자가 핵에서 결합하는 DNA 서열은? → 답: SRE다.\n5. 콜레스테롤이 많을 때 HMG-CoA reductase 단백질의 분해를 이끄는 표지와, 이 효소를 인산화해 끄는 kinase는? → 답: ubiquitin 표지로 분해되고 AMPK가 끈다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 9,
+      "question": "[76. SREBP–SCAP–Insig에 의한 콜레스테롤 조절 (21장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 콜레스테롤이 많을 때 HMG-CoA reductase 단백질의 분해를 이끄는 표지와, 이 효소를 인산화해 끄는 kinase는?\n\nHMG-CoA reductase 단백질 자체도 콜레스테롤이 많으면 （①） 표지로 분해되고, （②）가 인산화하면 불활성이 된다.",
+      "answer": [
+        "ubiquitin, AMPK",
+        "ubiquitin,AMPK",
+        "ubiquitin AMPK",
+        "ubiquitinAMPK"
+      ],
+      "keywords": [
+        "ubiquitin",
+        "AMPK"
+      ],
+      "explanation": "정답: ubiquitin, AMPK\n\n완성 문장: HMG-CoA reductase 단백질 자체도 콜레스테롤이 많으면 「ubiquitin」 표지로 분해되고, 「AMPK」가 인산화하면 불활성이 된다.\n\n— 개념 시트 —\n서술 문제 콜레스테롤 합성이 SREBP–SCAP–Insig에 의해 조절되는 과정을 콜레스테롤이 많을 때·적을 때로 나누어 설명하시오.\n원리 콜레스테롤 감지 단백질이 전사인자를 ER에 붙잡아 두었다가, 콜레스테롤이 모자라면 풀어 준다.\n답안\n1. SREBP는 콜레스테롤 감지 단백질 SCAP과 함께 ER 막에 박혀 있다.\n2. 콜레스테롤이 많으면 SCAP이 Insig와 결합해 SREBP–SCAP을 ER에 붙잡아 두므로 전사가 꺼진다.\n3. 콜레스테롤이 적으면 SREBP–SCAP이 Golgi로 옮겨 가고, 단백질분해효소 S1P와 S2P가 SREBP를 잘라 전사인자 부분을 떼어 낸다.\n4. 떨어진 조각은 핵으로 들어가 SRE에 붙어 HMG-CoA reductase와 LDL 수용체 유전자의 전사를 늘린다.\n5. HMG-CoA reductase 단백질 자체도 콜레스테롤이 많으면 ubiquitin 표지로 분해되고, AMPK가 인산화하면 불활성이 된다.\n질문 사슬\n1. SREBP와 함께 박혀 있는 콜레스테롤 감지 단백질과, 그 둘이 박혀 있는 막은? → 답: SCAP과 함께 ER 막에 있다.\n2. 콜레스테롤이 많을 때 SCAP과 결합해 SREBP–SCAP을 ER에 붙잡아 두는 단백질은? → 답: Insig다.\n3. 콜레스테롤이 적을 때 SREBP–SCAP이 옮겨 가는 소기관과, 그곳에서 SREBP를 자르는 두 단백질분해효소는? → 답: Golgi로 가서 S1P와 S2P가 자른다.\n4. 잘려 나온 SREBP 전사인자가 핵에서 결합하는 DNA 서열은? → 답: SRE다.\n5. 콜레스테롤이 많을 때 HMG-CoA reductase 단백질의 분해를 이끄는 표지와, 이 효소를 인산화해 끄는 kinase는? → 답: ubiquitin 표지로 분해되고 AMPK가 끈다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 10,
+      "question": "[76. SREBP–SCAP–Insig에 의한 콜레스테롤 조절 (21장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. SREBP와 함께 박혀 있는 콜레스테롤 감지 단백질과, 그 둘이 박혀 있는 막은?",
+      "answer": [
+        "SCAP과 함께 ER 막에 있다."
+      ],
+      "keywords": [
+        "SCAP",
+        "ER 막"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: SCAP, ER 막\n\n모범 답: SCAP과 함께 ER 막에 있다.\n\n— 개념 시트 —\n서술 문제 콜레스테롤 합성이 SREBP–SCAP–Insig에 의해 조절되는 과정을 콜레스테롤이 많을 때·적을 때로 나누어 설명하시오.\n원리 콜레스테롤 감지 단백질이 전사인자를 ER에 붙잡아 두었다가, 콜레스테롤이 모자라면 풀어 준다.\n답안\n1. SREBP는 콜레스테롤 감지 단백질 SCAP과 함께 ER 막에 박혀 있다.\n2. 콜레스테롤이 많으면 SCAP이 Insig와 결합해 SREBP–SCAP을 ER에 붙잡아 두므로 전사가 꺼진다.\n3. 콜레스테롤이 적으면 SREBP–SCAP이 Golgi로 옮겨 가고, 단백질분해효소 S1P와 S2P가 SREBP를 잘라 전사인자 부분을 떼어 낸다.\n4. 떨어진 조각은 핵으로 들어가 SRE에 붙어 HMG-CoA reductase와 LDL 수용체 유전자의 전사를 늘린다.\n5. HMG-CoA reductase 단백질 자체도 콜레스테롤이 많으면 ubiquitin 표지로 분해되고, AMPK가 인산화하면 불활성이 된다.\n질문 사슬\n1. SREBP와 함께 박혀 있는 콜레스테롤 감지 단백질과, 그 둘이 박혀 있는 막은? → 답: SCAP과 함께 ER 막에 있다.\n2. 콜레스테롤이 많을 때 SCAP과 결합해 SREBP–SCAP을 ER에 붙잡아 두는 단백질은? → 답: Insig다.\n3. 콜레스테롤이 적을 때 SREBP–SCAP이 옮겨 가는 소기관과, 그곳에서 SREBP를 자르는 두 단백질분해효소는? → 답: Golgi로 가서 S1P와 S2P가 자른다.\n4. 잘려 나온 SREBP 전사인자가 핵에서 결합하는 DNA 서열은? → 답: SRE다.\n5. 콜레스테롤이 많을 때 HMG-CoA reductase 단백질의 분해를 이끄는 표지와, 이 효소를 인산화해 끄는 kinase는? → 답: ubiquitin 표지로 분해되고 AMPK가 끈다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 11,
+      "question": "[76. SREBP–SCAP–Insig에 의한 콜레스테롤 조절 (21장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 콜레스테롤이 많을 때 SCAP과 결합해 SREBP–SCAP을 ER에 붙잡아 두는 단백질은?",
+      "answer": [
+        "Insig다."
+      ],
+      "keywords": [
+        "Insig"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: Insig\n\n모범 답: Insig다.\n\n— 개념 시트 —\n서술 문제 콜레스테롤 합성이 SREBP–SCAP–Insig에 의해 조절되는 과정을 콜레스테롤이 많을 때·적을 때로 나누어 설명하시오.\n원리 콜레스테롤 감지 단백질이 전사인자를 ER에 붙잡아 두었다가, 콜레스테롤이 모자라면 풀어 준다.\n답안\n1. SREBP는 콜레스테롤 감지 단백질 SCAP과 함께 ER 막에 박혀 있다.\n2. 콜레스테롤이 많으면 SCAP이 Insig와 결합해 SREBP–SCAP을 ER에 붙잡아 두므로 전사가 꺼진다.\n3. 콜레스테롤이 적으면 SREBP–SCAP이 Golgi로 옮겨 가고, 단백질분해효소 S1P와 S2P가 SREBP를 잘라 전사인자 부분을 떼어 낸다.\n4. 떨어진 조각은 핵으로 들어가 SRE에 붙어 HMG-CoA reductase와 LDL 수용체 유전자의 전사를 늘린다.\n5. HMG-CoA reductase 단백질 자체도 콜레스테롤이 많으면 ubiquitin 표지로 분해되고, AMPK가 인산화하면 불활성이 된다.\n질문 사슬\n1. SREBP와 함께 박혀 있는 콜레스테롤 감지 단백질과, 그 둘이 박혀 있는 막은? → 답: SCAP과 함께 ER 막에 있다.\n2. 콜레스테롤이 많을 때 SCAP과 결합해 SREBP–SCAP을 ER에 붙잡아 두는 단백질은? → 답: Insig다.\n3. 콜레스테롤이 적을 때 SREBP–SCAP이 옮겨 가는 소기관과, 그곳에서 SREBP를 자르는 두 단백질분해효소는? → 답: Golgi로 가서 S1P와 S2P가 자른다.\n4. 잘려 나온 SREBP 전사인자가 핵에서 결합하는 DNA 서열은? → 답: SRE다.\n5. 콜레스테롤이 많을 때 HMG-CoA reductase 단백질의 분해를 이끄는 표지와, 이 효소를 인산화해 끄는 kinase는? → 답: ubiquitin 표지로 분해되고 AMPK가 끈다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 12,
+      "question": "[76. SREBP–SCAP–Insig에 의한 콜레스테롤 조절 (21장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 콜레스테롤이 적을 때 SREBP–SCAP이 옮겨 가는 소기관과, 그곳에서 SREBP를 자르는 두 단백질분해효소는?",
+      "answer": [
+        "Golgi로 가서 S1P와 S2P가 자른다."
+      ],
+      "keywords": [
+        "Golgi",
+        "S1P",
+        "S2P"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: Golgi, S1P, S2P\n\n모범 답: Golgi로 가서 S1P와 S2P가 자른다.\n\n— 개념 시트 —\n서술 문제 콜레스테롤 합성이 SREBP–SCAP–Insig에 의해 조절되는 과정을 콜레스테롤이 많을 때·적을 때로 나누어 설명하시오.\n원리 콜레스테롤 감지 단백질이 전사인자를 ER에 붙잡아 두었다가, 콜레스테롤이 모자라면 풀어 준다.\n답안\n1. SREBP는 콜레스테롤 감지 단백질 SCAP과 함께 ER 막에 박혀 있다.\n2. 콜레스테롤이 많으면 SCAP이 Insig와 결합해 SREBP–SCAP을 ER에 붙잡아 두므로 전사가 꺼진다.\n3. 콜레스테롤이 적으면 SREBP–SCAP이 Golgi로 옮겨 가고, 단백질분해효소 S1P와 S2P가 SREBP를 잘라 전사인자 부분을 떼어 낸다.\n4. 떨어진 조각은 핵으로 들어가 SRE에 붙어 HMG-CoA reductase와 LDL 수용체 유전자의 전사를 늘린다.\n5. HMG-CoA reductase 단백질 자체도 콜레스테롤이 많으면 ubiquitin 표지로 분해되고, AMPK가 인산화하면 불활성이 된다.\n질문 사슬\n1. SREBP와 함께 박혀 있는 콜레스테롤 감지 단백질과, 그 둘이 박혀 있는 막은? → 답: SCAP과 함께 ER 막에 있다.\n2. 콜레스테롤이 많을 때 SCAP과 결합해 SREBP–SCAP을 ER에 붙잡아 두는 단백질은? → 답: Insig다.\n3. 콜레스테롤이 적을 때 SREBP–SCAP이 옮겨 가는 소기관과, 그곳에서 SREBP를 자르는 두 단백질분해효소는? → 답: Golgi로 가서 S1P와 S2P가 자른다.\n4. 잘려 나온 SREBP 전사인자가 핵에서 결합하는 DNA 서열은? → 답: SRE다.\n5. 콜레스테롤이 많을 때 HMG-CoA reductase 단백질의 분해를 이끄는 표지와, 이 효소를 인산화해 끄는 kinase는? → 답: ubiquitin 표지로 분해되고 AMPK가 끈다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 13,
+      "question": "[76. SREBP–SCAP–Insig에 의한 콜레스테롤 조절 (21장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 잘려 나온 SREBP 전사인자가 핵에서 결합하는 DNA 서열은?",
+      "answer": [
+        "SRE다."
+      ],
+      "keywords": [
+        "SRE"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: SRE\n\n모범 답: SRE다.\n\n— 개념 시트 —\n서술 문제 콜레스테롤 합성이 SREBP–SCAP–Insig에 의해 조절되는 과정을 콜레스테롤이 많을 때·적을 때로 나누어 설명하시오.\n원리 콜레스테롤 감지 단백질이 전사인자를 ER에 붙잡아 두었다가, 콜레스테롤이 모자라면 풀어 준다.\n답안\n1. SREBP는 콜레스테롤 감지 단백질 SCAP과 함께 ER 막에 박혀 있다.\n2. 콜레스테롤이 많으면 SCAP이 Insig와 결합해 SREBP–SCAP을 ER에 붙잡아 두므로 전사가 꺼진다.\n3. 콜레스테롤이 적으면 SREBP–SCAP이 Golgi로 옮겨 가고, 단백질분해효소 S1P와 S2P가 SREBP를 잘라 전사인자 부분을 떼어 낸다.\n4. 떨어진 조각은 핵으로 들어가 SRE에 붙어 HMG-CoA reductase와 LDL 수용체 유전자의 전사를 늘린다.\n5. HMG-CoA reductase 단백질 자체도 콜레스테롤이 많으면 ubiquitin 표지로 분해되고, AMPK가 인산화하면 불활성이 된다.\n질문 사슬\n1. SREBP와 함께 박혀 있는 콜레스테롤 감지 단백질과, 그 둘이 박혀 있는 막은? → 답: SCAP과 함께 ER 막에 있다.\n2. 콜레스테롤이 많을 때 SCAP과 결합해 SREBP–SCAP을 ER에 붙잡아 두는 단백질은? → 답: Insig다.\n3. 콜레스테롤이 적을 때 SREBP–SCAP이 옮겨 가는 소기관과, 그곳에서 SREBP를 자르는 두 단백질분해효소는? → 답: Golgi로 가서 S1P와 S2P가 자른다.\n4. 잘려 나온 SREBP 전사인자가 핵에서 결합하는 DNA 서열은? → 답: SRE다.\n5. 콜레스테롤이 많을 때 HMG-CoA reductase 단백질의 분해를 이끄는 표지와, 이 효소를 인산화해 끄는 kinase는? → 답: ubiquitin 표지로 분해되고 AMPK가 끈다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 14,
+      "question": "[76. SREBP–SCAP–Insig에 의한 콜레스테롤 조절 (21장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 콜레스테롤이 많을 때 HMG-CoA reductase 단백질의 분해를 이끄는 표지와, 이 효소를 인산화해 끄는 kinase는?",
+      "answer": [
+        "ubiquitin 표지로 분해되고 AMPK가 끈다."
+      ],
+      "keywords": [
+        "ubiquitin",
+        "AMPK"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: ubiquitin, AMPK\n\n모범 답: ubiquitin 표지로 분해되고 AMPK가 끈다.\n\n— 개념 시트 —\n서술 문제 콜레스테롤 합성이 SREBP–SCAP–Insig에 의해 조절되는 과정을 콜레스테롤이 많을 때·적을 때로 나누어 설명하시오.\n원리 콜레스테롤 감지 단백질이 전사인자를 ER에 붙잡아 두었다가, 콜레스테롤이 모자라면 풀어 준다.\n답안\n1. SREBP는 콜레스테롤 감지 단백질 SCAP과 함께 ER 막에 박혀 있다.\n2. 콜레스테롤이 많으면 SCAP이 Insig와 결합해 SREBP–SCAP을 ER에 붙잡아 두므로 전사가 꺼진다.\n3. 콜레스테롤이 적으면 SREBP–SCAP이 Golgi로 옮겨 가고, 단백질분해효소 S1P와 S2P가 SREBP를 잘라 전사인자 부분을 떼어 낸다.\n4. 떨어진 조각은 핵으로 들어가 SRE에 붙어 HMG-CoA reductase와 LDL 수용체 유전자의 전사를 늘린다.\n5. HMG-CoA reductase 단백질 자체도 콜레스테롤이 많으면 ubiquitin 표지로 분해되고, AMPK가 인산화하면 불활성이 된다.\n질문 사슬\n1. SREBP와 함께 박혀 있는 콜레스테롤 감지 단백질과, 그 둘이 박혀 있는 막은? → 답: SCAP과 함께 ER 막에 있다.\n2. 콜레스테롤이 많을 때 SCAP과 결합해 SREBP–SCAP을 ER에 붙잡아 두는 단백질은? → 답: Insig다.\n3. 콜레스테롤이 적을 때 SREBP–SCAP이 옮겨 가는 소기관과, 그곳에서 SREBP를 자르는 두 단백질분해효소는? → 답: Golgi로 가서 S1P와 S2P가 자른다.\n4. 잘려 나온 SREBP 전사인자가 핵에서 결합하는 DNA 서열은? → 답: SRE다.\n5. 콜레스테롤이 많을 때 HMG-CoA reductase 단백질의 분해를 이끄는 표지와, 이 효소를 인산화해 끄는 kinase는? → 답: ubiquitin 표지로 분해되고 AMPK가 끈다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 15,
+      "question": "[76. SREBP–SCAP–Insig에 의한 콜레스테롤 조절 (21장)] 전체 서술: 콜레스테롤 합성이 SREBP–SCAP–Insig에 의해 조절되는 과정을 콜레스테롤이 많을 때·적을 때로 나누어 설명하시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. SREBP는 콜레스테롤 감지 단백질 SCAP과 함께 ER 막에 박혀 있다.\n2. 콜레스테롤이 많으면 SCAP이 Insig와 결합해 SREBP–SCAP을 ER에 붙잡아 두므로 전사가 꺼진다.\n3. 콜레스테롤이 적으면 SREBP–SCAP이 Golgi로 옮겨 가고, 단백질분해효소 S1P와 S2P가 SREBP를 잘라 전사인자 부분을 떼어 낸다.\n4. 떨어진 조각은 핵으로 들어가 SRE에 붙어 HMG-CoA reductase와 LDL 수용체 유전자의 전사를 늘린다.\n5. HMG-CoA reductase 단백질 자체도 콜레스테롤이 많으면 ubiquitin 표지로 분해되고, AMPK가 인산화하면 불활성이 된다."
+      ],
+      "keywords": [
+        "SCAP",
+        "ER 막",
+        "Insig",
+        "Golgi",
+        "S1P",
+        "S2P",
+        "SRE",
+        "ubiquitin",
+        "AMPK"
+      ],
+      "explanation": "핵심어: SCAP, ER 막, Insig, Golgi, S1P, S2P, SRE, ubiquitin, AMPK\n\n모범 답:\n1. SREBP는 콜레스테롤 감지 단백질 SCAP과 함께 ER 막에 박혀 있다.\n2. 콜레스테롤이 많으면 SCAP이 Insig와 결합해 SREBP–SCAP을 ER에 붙잡아 두므로 전사가 꺼진다.\n3. 콜레스테롤이 적으면 SREBP–SCAP이 Golgi로 옮겨 가고, 단백질분해효소 S1P와 S2P가 SREBP를 잘라 전사인자 부분을 떼어 낸다.\n4. 떨어진 조각은 핵으로 들어가 SRE에 붙어 HMG-CoA reductase와 LDL 수용체 유전자의 전사를 늘린다.\n5. HMG-CoA reductase 단백질 자체도 콜레스테롤이 많으면 ubiquitin 표지로 분해되고, AMPK가 인산화하면 불활성이 된다.\n\n— 개념 시트 —\n서술 문제 콜레스테롤 합성이 SREBP–SCAP–Insig에 의해 조절되는 과정을 콜레스테롤이 많을 때·적을 때로 나누어 설명하시오.\n원리 콜레스테롤 감지 단백질이 전사인자를 ER에 붙잡아 두었다가, 콜레스테롤이 모자라면 풀어 준다.\n답안\n1. SREBP는 콜레스테롤 감지 단백질 SCAP과 함께 ER 막에 박혀 있다.\n2. 콜레스테롤이 많으면 SCAP이 Insig와 결합해 SREBP–SCAP을 ER에 붙잡아 두므로 전사가 꺼진다.\n3. 콜레스테롤이 적으면 SREBP–SCAP이 Golgi로 옮겨 가고, 단백질분해효소 S1P와 S2P가 SREBP를 잘라 전사인자 부분을 떼어 낸다.\n4. 떨어진 조각은 핵으로 들어가 SRE에 붙어 HMG-CoA reductase와 LDL 수용체 유전자의 전사를 늘린다.\n5. HMG-CoA reductase 단백질 자체도 콜레스테롤이 많으면 ubiquitin 표지로 분해되고, AMPK가 인산화하면 불활성이 된다.\n질문 사슬\n1. SREBP와 함께 박혀 있는 콜레스테롤 감지 단백질과, 그 둘이 박혀 있는 막은? → 답: SCAP과 함께 ER 막에 있다.\n2. 콜레스테롤이 많을 때 SCAP과 결합해 SREBP–SCAP을 ER에 붙잡아 두는 단백질은? → 답: Insig다.\n3. 콜레스테롤이 적을 때 SREBP–SCAP이 옮겨 가는 소기관과, 그곳에서 SREBP를 자르는 두 단백질분해효소는? → 답: Golgi로 가서 S1P와 S2P가 자른다.\n4. 잘려 나온 SREBP 전사인자가 핵에서 결합하는 DNA 서열은? → 답: SRE다.\n5. 콜레스테롤이 많을 때 HMG-CoA reductase 단백질의 분해를 이끄는 표지와, 이 효소를 인산화해 끄는 kinase는? → 답: ubiquitin 표지로 분해되고 AMPK가 끈다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 16,
+      "question": "[77. 지단백과 가족성 고콜레스테롤혈증 (21장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 장에서 식이 TAG를 나르는 지단백과, 그 구조 apolipoprotein과, apoC-II가 활성화하는 효소는?\n\n（①）은 장에서 식이 TAG를 나르며 （②）을 가지고, apoC-II가 （③）를 활성화해 TAG를 분해시킨다.",
+      "answer": [
+        "chylomicron, apoB-48, lipoprotein lipase",
+        "chylomicron,apoB-48,lipoprotein lipase",
+        "chylomicron apoB-48 lipoprotein lipase",
+        "chylomicronapoB-48lipoprotein lipase",
+        "chylomicron,apoB-48,lipoproteinlipase",
+        "chylomicronapoB-48lipoproteinlipase"
+      ],
+      "keywords": [
+        "chylomicron",
+        "apoB-48",
+        "lipoprotein lipase"
+      ],
+      "explanation": "정답: chylomicron, apoB-48, lipoprotein lipase\n\n완성 문장: 「chylomicron」은 장에서 식이 TAG를 나르며 「apoB-48」을 가지고, apoC-II가 「lipoprotein lipase」를 활성화해 TAG를 분해시킨다.\n\n— 개념 시트 —\n서술 문제 지단백(chylomicron, VLDL, LDL, HDL)의 생성 장소와 운반 물질, 주요 apolipoprotein을 쓰고 가족성 고콜레스테롤혈증을 설명하시오.\n원리 물에 녹지 않는 지질을 단백질 껍질에 싸서 나르며, 껍질의 apolipoprotein이 주소표 역할을 한다.\n답안\n1. chylomicron은 장에서 식이 TAG를 나르며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화해 TAG를 분해시킨다.\n2. VLDL은 간에서 만든 TAG·콜레스테롤을 나르며 apoB-100을 가지고, TAG를 잃으며 IDL을 거쳐 LDL이 된다.\n3. 그렇게 생긴 지단백은 콜레스테롤을 간외 조직으로 나르고, 세포는 apoB-100을 알아보는 LDL 수용체로 이를 흡입한다.\n4. HDL은 조직의 콜레스테롤을 간으로 역수송하며, apoA-I이 LCAT를 활성화해 콜레스테롤을 에스터화한다.\n5. 가족성 고콜레스테롤혈증은 LDL 수용체 결손으로 혈중 LDL이 매우 높아 조기 동맥경화가 온다.\n질문 사슬\n1. 장에서 식이 TAG를 나르는 지단백과, 그 구조 apolipoprotein과, apoC-II가 활성화하는 효소는? → 답: chylomicron이며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화한다.\n2. 간에서 만든 TAG를 나르는 지단백과, 그 구조 apolipoprotein은? → 답: VLDL이며 apoB-100을 가진다.\n3. VLDL에서 생겨 콜레스테롤을 나르는 지단백과, 그 콜레스테롤의 목적지와, 세포가 그것을 흡입할 때 쓰는 수용체는? → 답: LDL이 간외 조직으로 나르며 LDL 수용체로 흡입된다.\n4. 조직의 콜레스테롤을 간으로 되돌리는 지단백과, 그 운반의 이름과, apoA-I이 활성화하는 효소는? → 답: HDL이 역수송하며 apoA-I이 LCAT를 활성화한다.\n5. LDL 수용체 결손 질환과, 그 주된 결과는? → 답: 가족성 고콜레스테롤혈증이며 조기 동맥경화가 온다.\n📌 예상 ★★"
+    },
+    {
+      "id": 17,
+      "question": "[77. 지단백과 가족성 고콜레스테롤혈증 (21장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 간에서 만든 TAG를 나르는 지단백과, 그 구조 apolipoprotein은?\n\n（①）은 간에서 만든 TAG·콜레스테롤을 나르며 （②）을 가지고, TAG를 잃으며 IDL을 거쳐 LDL이 된다.",
+      "answer": [
+        "VLDL, apoB-100",
+        "VLDL,apoB-100",
+        "VLDL apoB-100",
+        "VLDLapoB-100"
+      ],
+      "keywords": [
+        "VLDL",
+        "apoB-100"
+      ],
+      "explanation": "정답: VLDL, apoB-100\n\n완성 문장: 「VLDL」은 간에서 만든 TAG·콜레스테롤을 나르며 「apoB-100」을 가지고, TAG를 잃으며 IDL을 거쳐 LDL이 된다.\n\n— 개념 시트 —\n서술 문제 지단백(chylomicron, VLDL, LDL, HDL)의 생성 장소와 운반 물질, 주요 apolipoprotein을 쓰고 가족성 고콜레스테롤혈증을 설명하시오.\n원리 물에 녹지 않는 지질을 단백질 껍질에 싸서 나르며, 껍질의 apolipoprotein이 주소표 역할을 한다.\n답안\n1. chylomicron은 장에서 식이 TAG를 나르며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화해 TAG를 분해시킨다.\n2. VLDL은 간에서 만든 TAG·콜레스테롤을 나르며 apoB-100을 가지고, TAG를 잃으며 IDL을 거쳐 LDL이 된다.\n3. 그렇게 생긴 지단백은 콜레스테롤을 간외 조직으로 나르고, 세포는 apoB-100을 알아보는 LDL 수용체로 이를 흡입한다.\n4. HDL은 조직의 콜레스테롤을 간으로 역수송하며, apoA-I이 LCAT를 활성화해 콜레스테롤을 에스터화한다.\n5. 가족성 고콜레스테롤혈증은 LDL 수용체 결손으로 혈중 LDL이 매우 높아 조기 동맥경화가 온다.\n질문 사슬\n1. 장에서 식이 TAG를 나르는 지단백과, 그 구조 apolipoprotein과, apoC-II가 활성화하는 효소는? → 답: chylomicron이며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화한다.\n2. 간에서 만든 TAG를 나르는 지단백과, 그 구조 apolipoprotein은? → 답: VLDL이며 apoB-100을 가진다.\n3. VLDL에서 생겨 콜레스테롤을 나르는 지단백과, 그 콜레스테롤의 목적지와, 세포가 그것을 흡입할 때 쓰는 수용체는? → 답: LDL이 간외 조직으로 나르며 LDL 수용체로 흡입된다.\n4. 조직의 콜레스테롤을 간으로 되돌리는 지단백과, 그 운반의 이름과, apoA-I이 활성화하는 효소는? → 답: HDL이 역수송하며 apoA-I이 LCAT를 활성화한다.\n5. LDL 수용체 결손 질환과, 그 주된 결과는? → 답: 가족성 고콜레스테롤혈증이며 조기 동맥경화가 온다.\n📌 예상 ★★"
+    },
+    {
+      "id": 18,
+      "question": "[77. 지단백과 가족성 고콜레스테롤혈증 (21장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. VLDL에서 생겨 콜레스테롤을 나르는 지단백과, 그 콜레스테롤의 목적지와, 세포가 그것을 흡입할 때 쓰는 수용체는?\n\n그렇게 생긴 지단백은 콜레스테롤을 （①）으로 나르고, 세포는 apoB-100을 알아보는 （②）로 이를 흡입한다.",
+      "answer": [
+        "간외 조직, LDL 수용체",
+        "간외 조직,LDL 수용체",
+        "간외 조직 LDL 수용체",
+        "간외 조직LDL 수용체",
+        "간외조직,LDL수용체",
+        "간외조직LDL수용체"
+      ],
+      "keywords": [
+        "간외 조직",
+        "LDL 수용체"
+      ],
+      "explanation": "정답: 간외 조직, LDL 수용체\n\n완성 문장: 그렇게 생긴 지단백은 콜레스테롤을 「간외 조직」으로 나르고, 세포는 apoB-100을 알아보는 「LDL 수용체」로 이를 흡입한다.\n\n— 개념 시트 —\n서술 문제 지단백(chylomicron, VLDL, LDL, HDL)의 생성 장소와 운반 물질, 주요 apolipoprotein을 쓰고 가족성 고콜레스테롤혈증을 설명하시오.\n원리 물에 녹지 않는 지질을 단백질 껍질에 싸서 나르며, 껍질의 apolipoprotein이 주소표 역할을 한다.\n답안\n1. chylomicron은 장에서 식이 TAG를 나르며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화해 TAG를 분해시킨다.\n2. VLDL은 간에서 만든 TAG·콜레스테롤을 나르며 apoB-100을 가지고, TAG를 잃으며 IDL을 거쳐 LDL이 된다.\n3. 그렇게 생긴 지단백은 콜레스테롤을 간외 조직으로 나르고, 세포는 apoB-100을 알아보는 LDL 수용체로 이를 흡입한다.\n4. HDL은 조직의 콜레스테롤을 간으로 역수송하며, apoA-I이 LCAT를 활성화해 콜레스테롤을 에스터화한다.\n5. 가족성 고콜레스테롤혈증은 LDL 수용체 결손으로 혈중 LDL이 매우 높아 조기 동맥경화가 온다.\n질문 사슬\n1. 장에서 식이 TAG를 나르는 지단백과, 그 구조 apolipoprotein과, apoC-II가 활성화하는 효소는? → 답: chylomicron이며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화한다.\n2. 간에서 만든 TAG를 나르는 지단백과, 그 구조 apolipoprotein은? → 답: VLDL이며 apoB-100을 가진다.\n3. VLDL에서 생겨 콜레스테롤을 나르는 지단백과, 그 콜레스테롤의 목적지와, 세포가 그것을 흡입할 때 쓰는 수용체는? → 답: LDL이 간외 조직으로 나르며 LDL 수용체로 흡입된다.\n4. 조직의 콜레스테롤을 간으로 되돌리는 지단백과, 그 운반의 이름과, apoA-I이 활성화하는 효소는? → 답: HDL이 역수송하며 apoA-I이 LCAT를 활성화한다.\n5. LDL 수용체 결손 질환과, 그 주된 결과는? → 답: 가족성 고콜레스테롤혈증이며 조기 동맥경화가 온다.\n📌 예상 ★★"
+    },
+    {
+      "id": 19,
+      "question": "[77. 지단백과 가족성 고콜레스테롤혈증 (21장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 조직의 콜레스테롤을 간으로 되돌리는 지단백과, 그 운반의 이름과, apoA-I이 활성화하는 효소는?\n\n（①）은 조직의 콜레스테롤을 간으로 （②）하며, apoA-I이 （③）를 활성화해 콜레스테롤을 에스터화한다.",
+      "answer": [
+        "HDL, 역수송, LCAT",
+        "HDL,역수송,LCAT",
+        "HDL 역수송 LCAT",
+        "HDL역수송LCAT"
+      ],
+      "keywords": [
+        "HDL",
+        "역수송",
+        "LCAT"
+      ],
+      "explanation": "정답: HDL, 역수송, LCAT\n\n완성 문장: 「HDL」은 조직의 콜레스테롤을 간으로 「역수송」하며, apoA-I이 「LCAT」를 활성화해 콜레스테롤을 에스터화한다.\n\n— 개념 시트 —\n서술 문제 지단백(chylomicron, VLDL, LDL, HDL)의 생성 장소와 운반 물질, 주요 apolipoprotein을 쓰고 가족성 고콜레스테롤혈증을 설명하시오.\n원리 물에 녹지 않는 지질을 단백질 껍질에 싸서 나르며, 껍질의 apolipoprotein이 주소표 역할을 한다.\n답안\n1. chylomicron은 장에서 식이 TAG를 나르며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화해 TAG를 분해시킨다.\n2. VLDL은 간에서 만든 TAG·콜레스테롤을 나르며 apoB-100을 가지고, TAG를 잃으며 IDL을 거쳐 LDL이 된다.\n3. 그렇게 생긴 지단백은 콜레스테롤을 간외 조직으로 나르고, 세포는 apoB-100을 알아보는 LDL 수용체로 이를 흡입한다.\n4. HDL은 조직의 콜레스테롤을 간으로 역수송하며, apoA-I이 LCAT를 활성화해 콜레스테롤을 에스터화한다.\n5. 가족성 고콜레스테롤혈증은 LDL 수용체 결손으로 혈중 LDL이 매우 높아 조기 동맥경화가 온다.\n질문 사슬\n1. 장에서 식이 TAG를 나르는 지단백과, 그 구조 apolipoprotein과, apoC-II가 활성화하는 효소는? → 답: chylomicron이며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화한다.\n2. 간에서 만든 TAG를 나르는 지단백과, 그 구조 apolipoprotein은? → 답: VLDL이며 apoB-100을 가진다.\n3. VLDL에서 생겨 콜레스테롤을 나르는 지단백과, 그 콜레스테롤의 목적지와, 세포가 그것을 흡입할 때 쓰는 수용체는? → 답: LDL이 간외 조직으로 나르며 LDL 수용체로 흡입된다.\n4. 조직의 콜레스테롤을 간으로 되돌리는 지단백과, 그 운반의 이름과, apoA-I이 활성화하는 효소는? → 답: HDL이 역수송하며 apoA-I이 LCAT를 활성화한다.\n5. LDL 수용체 결손 질환과, 그 주된 결과는? → 답: 가족성 고콜레스테롤혈증이며 조기 동맥경화가 온다.\n📌 예상 ★★"
+    },
+    {
+      "id": 20,
+      "question": "[77. 지단백과 가족성 고콜레스테롤혈증 (21장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. LDL 수용체 결손 질환과, 그 주된 결과는?\n\n（①）은 LDL 수용체 결손으로 혈중 LDL이 매우 높아 （②）가 온다.",
+      "answer": [
+        "가족성 고콜레스테롤혈증, 조기 동맥경화",
+        "가족성 고콜레스테롤혈증,조기 동맥경화",
+        "가족성 고콜레스테롤혈증 조기 동맥경화",
+        "가족성 고콜레스테롤혈증조기 동맥경화",
+        "가족성고콜레스테롤혈증,조기동맥경화",
+        "가족성고콜레스테롤혈증조기동맥경화"
+      ],
+      "keywords": [
+        "가족성 고콜레스테롤혈증",
+        "조기 동맥경화"
+      ],
+      "explanation": "정답: 가족성 고콜레스테롤혈증, 조기 동맥경화\n\n완성 문장: 「가족성 고콜레스테롤혈증」은 LDL 수용체 결손으로 혈중 LDL이 매우 높아 「조기 동맥경화」가 온다.\n\n— 개념 시트 —\n서술 문제 지단백(chylomicron, VLDL, LDL, HDL)의 생성 장소와 운반 물질, 주요 apolipoprotein을 쓰고 가족성 고콜레스테롤혈증을 설명하시오.\n원리 물에 녹지 않는 지질을 단백질 껍질에 싸서 나르며, 껍질의 apolipoprotein이 주소표 역할을 한다.\n답안\n1. chylomicron은 장에서 식이 TAG를 나르며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화해 TAG를 분해시킨다.\n2. VLDL은 간에서 만든 TAG·콜레스테롤을 나르며 apoB-100을 가지고, TAG를 잃으며 IDL을 거쳐 LDL이 된다.\n3. 그렇게 생긴 지단백은 콜레스테롤을 간외 조직으로 나르고, 세포는 apoB-100을 알아보는 LDL 수용체로 이를 흡입한다.\n4. HDL은 조직의 콜레스테롤을 간으로 역수송하며, apoA-I이 LCAT를 활성화해 콜레스테롤을 에스터화한다.\n5. 가족성 고콜레스테롤혈증은 LDL 수용체 결손으로 혈중 LDL이 매우 높아 조기 동맥경화가 온다.\n질문 사슬\n1. 장에서 식이 TAG를 나르는 지단백과, 그 구조 apolipoprotein과, apoC-II가 활성화하는 효소는? → 답: chylomicron이며 apoB-48을 가지고, apoC-II가 lipoprotein lipase를 활성화한다.\n2. 간에서 만든 TAG를 나르는 지단백과, 그 구조 apolipoprotein은? → 답: VLDL이며 apoB-100을 가진다.\n3. VLDL에서 생겨 콜레스테롤을 나르는 지단백과, 그 콜레스테롤의 목적지와, 세포가 그것을 흡입할 때 쓰는 수용체는? → 답: LDL이 간외 조직으로 나르며 LDL 수용체로 흡입된다.\n4. 조직의 콜레스테롤을 간으로 되돌리는 지단백과, 그 운반의 이름과, apoA-I이 활성화하는 효소는? → 답: HDL이 역수송하며 apoA-I이 LCAT를 활성화한다.\n5. LDL 수용체 결손 질환과, 그 주된 결과는? → 답: 가족성 고콜레스테롤혈증이며 조기 동맥경화가 온다.\n📌 예상 ★★"
+    }
+  ],
+  "group": "생화학Ⅱ 중간 4 · 아미노산·요소·지질 합성·대사 약물"
+}

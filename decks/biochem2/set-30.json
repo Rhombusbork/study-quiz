@@ -1,0 +1,323 @@
+{
+  "deckId": "biochem2-30",
+  "subject": "생화학",
+  "title": "30. PLP와 아미노기 전이 · Glutamate 탈수소효소와 glutamine 합성효소 · 요소 회로 — 미토콘드리아 단계와 N-acetylglutamate",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[62. PLP와 아미노기 전이 (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 아미노기 전이효소에서 PLP가 평소 결합해 있는 효소 잔기와, 그 결합의 종류는?\n\n아미노기 전이효소의 PLP는 평소 효소의 （①） 잔기와 （②）로 붙어 있다.",
+      "answer": [
+        "Lys, Schiff 염기",
+        "Lys,Schiff 염기",
+        "Lys Schiff 염기",
+        "LysSchiff 염기",
+        "Lys,Schiff염기",
+        "LysSchiff염기"
+      ],
+      "keywords": [
+        "Lys",
+        "Schiff 염기"
+      ],
+      "explanation": "정답: Lys, Schiff 염기\n\n완성 문장: 아미노기 전이효소의 PLP는 평소 효소의 「Lys」 잔기와 「Schiff 염기」(내부 알디민)로 붙어 있다.\n\n— 개념 시트 —\n서술 문제 아미노기 전이반응에서 PLP(pyridoxal phosphate)가 작용하는 기전을 ping-pong 방식으로 쓰시오.\n원리 PLP가 아미노산의 아미노기를 잠시 맡아 두었다가 다른 α-케토산에 넘겨주는 '임시 보관함' 역할을 한다.\n답안\n1. 아미노기 전이효소의 PLP는 평소 효소의 Lys 잔기와 Schiff 염기(내부 알디민)로 붙어 있다.\n2. 들어온 아미노산이 PLP와 새 Schiff 염기(외부 알디민)를 만든 뒤, α-케토산이 떨어져 나가고 PMP(pyridoxamine phosphate)가 남는다.\n3. 두 번째 기질 α-ketoglutarate가 PMP의 아미노기를 받아 glutamate가 되고 PLP가 재생된다.\n4. 두 기질이 번갈아 붙고 떨어지므로 ping-pong 기전이며, PLP는 전자를 끌어당겨 탄소음이온을 안정화하는 전자 싱크다.\n질문 사슬\n1. 아미노기 전이효소에서 PLP가 평소 결합해 있는 효소 잔기와, 그 결합의 종류는? → 답: Lys와 Schiff 염기로 붙어 있다.\n2. 아미노기 전이에서 기질 아미노산이 PLP와 만드는 결합 형태와, 떨어져 나가는 산물과, 효소에 남는 보조인자 형태는? → 답: 외부 알디민을 만들고 α-케토산이 나가며 PMP가 남는다.\n3. 아미노기 전이에서 PMP의 아미노기를 받는 두 번째 기질과, 그 기질이 바뀌어 생기는 아미노산은? → 답: α-ketoglutarate가 받아 glutamate가 된다.\n4. 아미노기 전이효소처럼 두 기질이 번갈아 붙고 떨어지는 반응 기전의 이름과, 이 반응에서 PLP가 하는 전자적 역할은? → 답: ping-pong 기전이며 PLP는 전자 싱크다.\n📌 예상 ★★★\n⚠️ 함정: PLP는 비타민 B6 유래. 아미노기 전이는 NH₄⁺를 내놓지 않는다 — 아미노기를 glutamate 하나로 모을 뿐이다."
+    },
+    {
+      "id": 2,
+      "question": "[62. PLP와 아미노기 전이 (18장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 아미노기 전이에서 기질 아미노산이 PLP와 만드는 결합 형태와, 떨어져 나가는 산물과, 효소에 남는 보조인자 형태는?\n\n들어온 아미노산이 PLP와 새 Schiff 염기(（①）)를 만든 뒤, （②）이 떨어져 나가고 （③）가 남는다.",
+      "answer": [
+        "외부 알디민, α-케토산, PMP",
+        "외부 알디민,α-케토산,PMP",
+        "외부 알디민 α-케토산 PMP",
+        "외부 알디민α-케토산PMP",
+        "외부알디민,α-케토산,PMP",
+        "외부알디민α-케토산PMP"
+      ],
+      "keywords": [
+        "외부 알디민",
+        "α-케토산",
+        "PMP"
+      ],
+      "explanation": "정답: 외부 알디민, α-케토산, PMP\n\n완성 문장: 들어온 아미노산이 PLP와 새 Schiff 염기(「외부 알디민」)를 만든 뒤, 「α-케토산」이 떨어져 나가고 「PMP」(pyridoxamine phosphate)가 남는다.\n\n— 개념 시트 —\n서술 문제 아미노기 전이반응에서 PLP(pyridoxal phosphate)가 작용하는 기전을 ping-pong 방식으로 쓰시오.\n원리 PLP가 아미노산의 아미노기를 잠시 맡아 두었다가 다른 α-케토산에 넘겨주는 '임시 보관함' 역할을 한다.\n답안\n1. 아미노기 전이효소의 PLP는 평소 효소의 Lys 잔기와 Schiff 염기(내부 알디민)로 붙어 있다.\n2. 들어온 아미노산이 PLP와 새 Schiff 염기(외부 알디민)를 만든 뒤, α-케토산이 떨어져 나가고 PMP(pyridoxamine phosphate)가 남는다.\n3. 두 번째 기질 α-ketoglutarate가 PMP의 아미노기를 받아 glutamate가 되고 PLP가 재생된다.\n4. 두 기질이 번갈아 붙고 떨어지므로 ping-pong 기전이며, PLP는 전자를 끌어당겨 탄소음이온을 안정화하는 전자 싱크다.\n질문 사슬\n1. 아미노기 전이효소에서 PLP가 평소 결합해 있는 효소 잔기와, 그 결합의 종류는? → 답: Lys와 Schiff 염기로 붙어 있다.\n2. 아미노기 전이에서 기질 아미노산이 PLP와 만드는 결합 형태와, 떨어져 나가는 산물과, 효소에 남는 보조인자 형태는? → 답: 외부 알디민을 만들고 α-케토산이 나가며 PMP가 남는다.\n3. 아미노기 전이에서 PMP의 아미노기를 받는 두 번째 기질과, 그 기질이 바뀌어 생기는 아미노산은? → 답: α-ketoglutarate가 받아 glutamate가 된다.\n4. 아미노기 전이효소처럼 두 기질이 번갈아 붙고 떨어지는 반응 기전의 이름과, 이 반응에서 PLP가 하는 전자적 역할은? → 답: ping-pong 기전이며 PLP는 전자 싱크다.\n📌 예상 ★★★\n⚠️ 함정: PLP는 비타민 B6 유래. 아미노기 전이는 NH₄⁺를 내놓지 않는다 — 아미노기를 glutamate 하나로 모을 뿐이다."
+    },
+    {
+      "id": 3,
+      "question": "[62. PLP와 아미노기 전이 (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 아미노기 전이에서 PMP의 아미노기를 받는 두 번째 기질과, 그 기질이 바뀌어 생기는 아미노산은?\n\n두 번째 기질 （①）가 PMP의 아미노기를 받아 （②）가 되고 PLP가 재생된다.",
+      "answer": [
+        "α-ketoglutarate, glutamate",
+        "α-ketoglutarate,glutamate",
+        "α-ketoglutarate glutamate",
+        "α-ketoglutarateglutamate"
+      ],
+      "keywords": [
+        "α-ketoglutarate",
+        "glutamate"
+      ],
+      "explanation": "정답: α-ketoglutarate, glutamate\n\n완성 문장: 두 번째 기질 「α-ketoglutarate」가 PMP의 아미노기를 받아 「glutamate」가 되고 PLP가 재생된다.\n\n— 개념 시트 —\n서술 문제 아미노기 전이반응에서 PLP(pyridoxal phosphate)가 작용하는 기전을 ping-pong 방식으로 쓰시오.\n원리 PLP가 아미노산의 아미노기를 잠시 맡아 두었다가 다른 α-케토산에 넘겨주는 '임시 보관함' 역할을 한다.\n답안\n1. 아미노기 전이효소의 PLP는 평소 효소의 Lys 잔기와 Schiff 염기(내부 알디민)로 붙어 있다.\n2. 들어온 아미노산이 PLP와 새 Schiff 염기(외부 알디민)를 만든 뒤, α-케토산이 떨어져 나가고 PMP(pyridoxamine phosphate)가 남는다.\n3. 두 번째 기질 α-ketoglutarate가 PMP의 아미노기를 받아 glutamate가 되고 PLP가 재생된다.\n4. 두 기질이 번갈아 붙고 떨어지므로 ping-pong 기전이며, PLP는 전자를 끌어당겨 탄소음이온을 안정화하는 전자 싱크다.\n질문 사슬\n1. 아미노기 전이효소에서 PLP가 평소 결합해 있는 효소 잔기와, 그 결합의 종류는? → 답: Lys와 Schiff 염기로 붙어 있다.\n2. 아미노기 전이에서 기질 아미노산이 PLP와 만드는 결합 형태와, 떨어져 나가는 산물과, 효소에 남는 보조인자 형태는? → 답: 외부 알디민을 만들고 α-케토산이 나가며 PMP가 남는다.\n3. 아미노기 전이에서 PMP의 아미노기를 받는 두 번째 기질과, 그 기질이 바뀌어 생기는 아미노산은? → 답: α-ketoglutarate가 받아 glutamate가 된다.\n4. 아미노기 전이효소처럼 두 기질이 번갈아 붙고 떨어지는 반응 기전의 이름과, 이 반응에서 PLP가 하는 전자적 역할은? → 답: ping-pong 기전이며 PLP는 전자 싱크다.\n📌 예상 ★★★\n⚠️ 함정: PLP는 비타민 B6 유래. 아미노기 전이는 NH₄⁺를 내놓지 않는다 — 아미노기를 glutamate 하나로 모을 뿐이다."
+    },
+    {
+      "id": 4,
+      "question": "[62. PLP와 아미노기 전이 (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 아미노기 전이효소처럼 두 기질이 번갈아 붙고 떨어지는 반응 기전의 이름과, 이 반응에서 PLP가 하는 전자적 역할은?\n\n두 기질이 번갈아 붙고 떨어지므로 （①）이며, PLP는 전자를 끌어당겨 탄소음이온을 안정화하는 （②）다.",
+      "answer": [
+        "ping-pong 기전, 전자 싱크",
+        "ping-pong 기전,전자 싱크",
+        "ping-pong 기전 전자 싱크",
+        "ping-pong 기전전자 싱크",
+        "ping-pong기전,전자싱크",
+        "ping-pong기전전자싱크"
+      ],
+      "keywords": [
+        "ping-pong 기전",
+        "전자 싱크"
+      ],
+      "explanation": "정답: ping-pong 기전, 전자 싱크\n\n완성 문장: 두 기질이 번갈아 붙고 떨어지므로 「ping-pong 기전」이며, PLP는 전자를 끌어당겨 탄소음이온을 안정화하는 「전자 싱크」다.\n\n— 개념 시트 —\n서술 문제 아미노기 전이반응에서 PLP(pyridoxal phosphate)가 작용하는 기전을 ping-pong 방식으로 쓰시오.\n원리 PLP가 아미노산의 아미노기를 잠시 맡아 두었다가 다른 α-케토산에 넘겨주는 '임시 보관함' 역할을 한다.\n답안\n1. 아미노기 전이효소의 PLP는 평소 효소의 Lys 잔기와 Schiff 염기(내부 알디민)로 붙어 있다.\n2. 들어온 아미노산이 PLP와 새 Schiff 염기(외부 알디민)를 만든 뒤, α-케토산이 떨어져 나가고 PMP(pyridoxamine phosphate)가 남는다.\n3. 두 번째 기질 α-ketoglutarate가 PMP의 아미노기를 받아 glutamate가 되고 PLP가 재생된다.\n4. 두 기질이 번갈아 붙고 떨어지므로 ping-pong 기전이며, PLP는 전자를 끌어당겨 탄소음이온을 안정화하는 전자 싱크다.\n질문 사슬\n1. 아미노기 전이효소에서 PLP가 평소 결합해 있는 효소 잔기와, 그 결합의 종류는? → 답: Lys와 Schiff 염기로 붙어 있다.\n2. 아미노기 전이에서 기질 아미노산이 PLP와 만드는 결합 형태와, 떨어져 나가는 산물과, 효소에 남는 보조인자 형태는? → 답: 외부 알디민을 만들고 α-케토산이 나가며 PMP가 남는다.\n3. 아미노기 전이에서 PMP의 아미노기를 받는 두 번째 기질과, 그 기질이 바뀌어 생기는 아미노산은? → 답: α-ketoglutarate가 받아 glutamate가 된다.\n4. 아미노기 전이효소처럼 두 기질이 번갈아 붙고 떨어지는 반응 기전의 이름과, 이 반응에서 PLP가 하는 전자적 역할은? → 답: ping-pong 기전이며 PLP는 전자 싱크다.\n📌 예상 ★★★\n⚠️ 함정: PLP는 비타민 B6 유래. 아미노기 전이는 NH₄⁺를 내놓지 않는다 — 아미노기를 glutamate 하나로 모을 뿐이다."
+    },
+    {
+      "id": 5,
+      "question": "[62. PLP와 아미노기 전이 (18장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 아미노기 전이효소에서 PLP가 평소 결합해 있는 효소 잔기와, 그 결합의 종류는?",
+      "answer": [
+        "Lys와 Schiff 염기로 붙어 있다."
+      ],
+      "keywords": [
+        "Lys",
+        "Schiff 염기"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: Lys, Schiff 염기\n\n모범 답: Lys와 Schiff 염기로 붙어 있다.\n\n— 개념 시트 —\n서술 문제 아미노기 전이반응에서 PLP(pyridoxal phosphate)가 작용하는 기전을 ping-pong 방식으로 쓰시오.\n원리 PLP가 아미노산의 아미노기를 잠시 맡아 두었다가 다른 α-케토산에 넘겨주는 '임시 보관함' 역할을 한다.\n답안\n1. 아미노기 전이효소의 PLP는 평소 효소의 Lys 잔기와 Schiff 염기(내부 알디민)로 붙어 있다.\n2. 들어온 아미노산이 PLP와 새 Schiff 염기(외부 알디민)를 만든 뒤, α-케토산이 떨어져 나가고 PMP(pyridoxamine phosphate)가 남는다.\n3. 두 번째 기질 α-ketoglutarate가 PMP의 아미노기를 받아 glutamate가 되고 PLP가 재생된다.\n4. 두 기질이 번갈아 붙고 떨어지므로 ping-pong 기전이며, PLP는 전자를 끌어당겨 탄소음이온을 안정화하는 전자 싱크다.\n질문 사슬\n1. 아미노기 전이효소에서 PLP가 평소 결합해 있는 효소 잔기와, 그 결합의 종류는? → 답: Lys와 Schiff 염기로 붙어 있다.\n2. 아미노기 전이에서 기질 아미노산이 PLP와 만드는 결합 형태와, 떨어져 나가는 산물과, 효소에 남는 보조인자 형태는? → 답: 외부 알디민을 만들고 α-케토산이 나가며 PMP가 남는다.\n3. 아미노기 전이에서 PMP의 아미노기를 받는 두 번째 기질과, 그 기질이 바뀌어 생기는 아미노산은? → 답: α-ketoglutarate가 받아 glutamate가 된다.\n4. 아미노기 전이효소처럼 두 기질이 번갈아 붙고 떨어지는 반응 기전의 이름과, 이 반응에서 PLP가 하는 전자적 역할은? → 답: ping-pong 기전이며 PLP는 전자 싱크다.\n📌 예상 ★★★\n⚠️ 함정: PLP는 비타민 B6 유래. 아미노기 전이는 NH₄⁺를 내놓지 않는다 — 아미노기를 glutamate 하나로 모을 뿐이다."
+    },
+    {
+      "id": 6,
+      "question": "[62. PLP와 아미노기 전이 (18장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 아미노기 전이에서 기질 아미노산이 PLP와 만드는 결합 형태와, 떨어져 나가는 산물과, 효소에 남는 보조인자 형태는?",
+      "answer": [
+        "외부 알디민을 만들고 α-케토산이 나가며 PMP가 남는다."
+      ],
+      "keywords": [
+        "외부 알디민",
+        "α-케토산",
+        "PMP"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: 외부 알디민, α-케토산, PMP\n\n모범 답: 외부 알디민을 만들고 α-케토산이 나가며 PMP가 남는다.\n\n— 개념 시트 —\n서술 문제 아미노기 전이반응에서 PLP(pyridoxal phosphate)가 작용하는 기전을 ping-pong 방식으로 쓰시오.\n원리 PLP가 아미노산의 아미노기를 잠시 맡아 두었다가 다른 α-케토산에 넘겨주는 '임시 보관함' 역할을 한다.\n답안\n1. 아미노기 전이효소의 PLP는 평소 효소의 Lys 잔기와 Schiff 염기(내부 알디민)로 붙어 있다.\n2. 들어온 아미노산이 PLP와 새 Schiff 염기(외부 알디민)를 만든 뒤, α-케토산이 떨어져 나가고 PMP(pyridoxamine phosphate)가 남는다.\n3. 두 번째 기질 α-ketoglutarate가 PMP의 아미노기를 받아 glutamate가 되고 PLP가 재생된다.\n4. 두 기질이 번갈아 붙고 떨어지므로 ping-pong 기전이며, PLP는 전자를 끌어당겨 탄소음이온을 안정화하는 전자 싱크다.\n질문 사슬\n1. 아미노기 전이효소에서 PLP가 평소 결합해 있는 효소 잔기와, 그 결합의 종류는? → 답: Lys와 Schiff 염기로 붙어 있다.\n2. 아미노기 전이에서 기질 아미노산이 PLP와 만드는 결합 형태와, 떨어져 나가는 산물과, 효소에 남는 보조인자 형태는? → 답: 외부 알디민을 만들고 α-케토산이 나가며 PMP가 남는다.\n3. 아미노기 전이에서 PMP의 아미노기를 받는 두 번째 기질과, 그 기질이 바뀌어 생기는 아미노산은? → 답: α-ketoglutarate가 받아 glutamate가 된다.\n4. 아미노기 전이효소처럼 두 기질이 번갈아 붙고 떨어지는 반응 기전의 이름과, 이 반응에서 PLP가 하는 전자적 역할은? → 답: ping-pong 기전이며 PLP는 전자 싱크다.\n📌 예상 ★★★\n⚠️ 함정: PLP는 비타민 B6 유래. 아미노기 전이는 NH₄⁺를 내놓지 않는다 — 아미노기를 glutamate 하나로 모을 뿐이다."
+    },
+    {
+      "id": 7,
+      "question": "[62. PLP와 아미노기 전이 (18장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 아미노기 전이에서 PMP의 아미노기를 받는 두 번째 기질과, 그 기질이 바뀌어 생기는 아미노산은?",
+      "answer": [
+        "α-ketoglutarate가 받아 glutamate가 된다."
+      ],
+      "keywords": [
+        "α-ketoglutarate",
+        "glutamate"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: α-ketoglutarate, glutamate\n\n모범 답: α-ketoglutarate가 받아 glutamate가 된다.\n\n— 개념 시트 —\n서술 문제 아미노기 전이반응에서 PLP(pyridoxal phosphate)가 작용하는 기전을 ping-pong 방식으로 쓰시오.\n원리 PLP가 아미노산의 아미노기를 잠시 맡아 두었다가 다른 α-케토산에 넘겨주는 '임시 보관함' 역할을 한다.\n답안\n1. 아미노기 전이효소의 PLP는 평소 효소의 Lys 잔기와 Schiff 염기(내부 알디민)로 붙어 있다.\n2. 들어온 아미노산이 PLP와 새 Schiff 염기(외부 알디민)를 만든 뒤, α-케토산이 떨어져 나가고 PMP(pyridoxamine phosphate)가 남는다.\n3. 두 번째 기질 α-ketoglutarate가 PMP의 아미노기를 받아 glutamate가 되고 PLP가 재생된다.\n4. 두 기질이 번갈아 붙고 떨어지므로 ping-pong 기전이며, PLP는 전자를 끌어당겨 탄소음이온을 안정화하는 전자 싱크다.\n질문 사슬\n1. 아미노기 전이효소에서 PLP가 평소 결합해 있는 효소 잔기와, 그 결합의 종류는? → 답: Lys와 Schiff 염기로 붙어 있다.\n2. 아미노기 전이에서 기질 아미노산이 PLP와 만드는 결합 형태와, 떨어져 나가는 산물과, 효소에 남는 보조인자 형태는? → 답: 외부 알디민을 만들고 α-케토산이 나가며 PMP가 남는다.\n3. 아미노기 전이에서 PMP의 아미노기를 받는 두 번째 기질과, 그 기질이 바뀌어 생기는 아미노산은? → 답: α-ketoglutarate가 받아 glutamate가 된다.\n4. 아미노기 전이효소처럼 두 기질이 번갈아 붙고 떨어지는 반응 기전의 이름과, 이 반응에서 PLP가 하는 전자적 역할은? → 답: ping-pong 기전이며 PLP는 전자 싱크다.\n📌 예상 ★★★\n⚠️ 함정: PLP는 비타민 B6 유래. 아미노기 전이는 NH₄⁺를 내놓지 않는다 — 아미노기를 glutamate 하나로 모을 뿐이다."
+    },
+    {
+      "id": 8,
+      "question": "[62. PLP와 아미노기 전이 (18장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 아미노기 전이효소처럼 두 기질이 번갈아 붙고 떨어지는 반응 기전의 이름과, 이 반응에서 PLP가 하는 전자적 역할은?",
+      "answer": [
+        "ping-pong 기전이며 PLP는 전자 싱크다."
+      ],
+      "keywords": [
+        "ping-pong 기전",
+        "전자 싱크"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: ping-pong 기전, 전자 싱크\n\n모범 답: ping-pong 기전이며 PLP는 전자 싱크다.\n\n— 개념 시트 —\n서술 문제 아미노기 전이반응에서 PLP(pyridoxal phosphate)가 작용하는 기전을 ping-pong 방식으로 쓰시오.\n원리 PLP가 아미노산의 아미노기를 잠시 맡아 두었다가 다른 α-케토산에 넘겨주는 '임시 보관함' 역할을 한다.\n답안\n1. 아미노기 전이효소의 PLP는 평소 효소의 Lys 잔기와 Schiff 염기(내부 알디민)로 붙어 있다.\n2. 들어온 아미노산이 PLP와 새 Schiff 염기(외부 알디민)를 만든 뒤, α-케토산이 떨어져 나가고 PMP(pyridoxamine phosphate)가 남는다.\n3. 두 번째 기질 α-ketoglutarate가 PMP의 아미노기를 받아 glutamate가 되고 PLP가 재생된다.\n4. 두 기질이 번갈아 붙고 떨어지므로 ping-pong 기전이며, PLP는 전자를 끌어당겨 탄소음이온을 안정화하는 전자 싱크다.\n질문 사슬\n1. 아미노기 전이효소에서 PLP가 평소 결합해 있는 효소 잔기와, 그 결합의 종류는? → 답: Lys와 Schiff 염기로 붙어 있다.\n2. 아미노기 전이에서 기질 아미노산이 PLP와 만드는 결합 형태와, 떨어져 나가는 산물과, 효소에 남는 보조인자 형태는? → 답: 외부 알디민을 만들고 α-케토산이 나가며 PMP가 남는다.\n3. 아미노기 전이에서 PMP의 아미노기를 받는 두 번째 기질과, 그 기질이 바뀌어 생기는 아미노산은? → 답: α-ketoglutarate가 받아 glutamate가 된다.\n4. 아미노기 전이효소처럼 두 기질이 번갈아 붙고 떨어지는 반응 기전의 이름과, 이 반응에서 PLP가 하는 전자적 역할은? → 답: ping-pong 기전이며 PLP는 전자 싱크다.\n📌 예상 ★★★\n⚠️ 함정: PLP는 비타민 B6 유래. 아미노기 전이는 NH₄⁺를 내놓지 않는다 — 아미노기를 glutamate 하나로 모을 뿐이다."
+    },
+    {
+      "id": 9,
+      "question": "[62. PLP와 아미노기 전이 (18장)] 전체 서술: 아미노기 전이반응에서 PLP(pyridoxal phosphate)가 작용하는 기전을 ping-pong 방식으로 쓰시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. 아미노기 전이효소의 PLP는 평소 효소의 Lys 잔기와 Schiff 염기(내부 알디민)로 붙어 있다.\n2. 들어온 아미노산이 PLP와 새 Schiff 염기(외부 알디민)를 만든 뒤, α-케토산이 떨어져 나가고 PMP(pyridoxamine phosphate)가 남는다.\n3. 두 번째 기질 α-ketoglutarate가 PMP의 아미노기를 받아 glutamate가 되고 PLP가 재생된다.\n4. 두 기질이 번갈아 붙고 떨어지므로 ping-pong 기전이며, PLP는 전자를 끌어당겨 탄소음이온을 안정화하는 전자 싱크다."
+      ],
+      "keywords": [
+        "Lys",
+        "Schiff 염기",
+        "외부 알디민",
+        "α-케토산",
+        "PMP",
+        "α-ketoglutarate",
+        "glutamate",
+        "ping-pong 기전",
+        "전자 싱크"
+      ],
+      "explanation": "핵심어: Lys, Schiff 염기, 외부 알디민, α-케토산, PMP, α-ketoglutarate, glutamate, ping-pong 기전, 전자 싱크\n\n모범 답:\n1. 아미노기 전이효소의 PLP는 평소 효소의 Lys 잔기와 Schiff 염기(내부 알디민)로 붙어 있다.\n2. 들어온 아미노산이 PLP와 새 Schiff 염기(외부 알디민)를 만든 뒤, α-케토산이 떨어져 나가고 PMP(pyridoxamine phosphate)가 남는다.\n3. 두 번째 기질 α-ketoglutarate가 PMP의 아미노기를 받아 glutamate가 되고 PLP가 재생된다.\n4. 두 기질이 번갈아 붙고 떨어지므로 ping-pong 기전이며, PLP는 전자를 끌어당겨 탄소음이온을 안정화하는 전자 싱크다.\n\n— 개념 시트 —\n서술 문제 아미노기 전이반응에서 PLP(pyridoxal phosphate)가 작용하는 기전을 ping-pong 방식으로 쓰시오.\n원리 PLP가 아미노산의 아미노기를 잠시 맡아 두었다가 다른 α-케토산에 넘겨주는 '임시 보관함' 역할을 한다.\n답안\n1. 아미노기 전이효소의 PLP는 평소 효소의 Lys 잔기와 Schiff 염기(내부 알디민)로 붙어 있다.\n2. 들어온 아미노산이 PLP와 새 Schiff 염기(외부 알디민)를 만든 뒤, α-케토산이 떨어져 나가고 PMP(pyridoxamine phosphate)가 남는다.\n3. 두 번째 기질 α-ketoglutarate가 PMP의 아미노기를 받아 glutamate가 되고 PLP가 재생된다.\n4. 두 기질이 번갈아 붙고 떨어지므로 ping-pong 기전이며, PLP는 전자를 끌어당겨 탄소음이온을 안정화하는 전자 싱크다.\n질문 사슬\n1. 아미노기 전이효소에서 PLP가 평소 결합해 있는 효소 잔기와, 그 결합의 종류는? → 답: Lys와 Schiff 염기로 붙어 있다.\n2. 아미노기 전이에서 기질 아미노산이 PLP와 만드는 결합 형태와, 떨어져 나가는 산물과, 효소에 남는 보조인자 형태는? → 답: 외부 알디민을 만들고 α-케토산이 나가며 PMP가 남는다.\n3. 아미노기 전이에서 PMP의 아미노기를 받는 두 번째 기질과, 그 기질이 바뀌어 생기는 아미노산은? → 답: α-ketoglutarate가 받아 glutamate가 된다.\n4. 아미노기 전이효소처럼 두 기질이 번갈아 붙고 떨어지는 반응 기전의 이름과, 이 반응에서 PLP가 하는 전자적 역할은? → 답: ping-pong 기전이며 PLP는 전자 싱크다.\n📌 예상 ★★★\n⚠️ 함정: PLP는 비타민 B6 유래. 아미노기 전이는 NH₄⁺를 내놓지 않는다 — 아미노기를 glutamate 하나로 모을 뿐이다."
+    },
+    {
+      "id": 10,
+      "question": "[63. Glutamate 탈수소효소와 glutamine 합성효소 (18장)] 빈칸 4개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 간 미토콘드리아에서 glutamate로부터 NH₄⁺를 떼어 내는 효소와, 그 반응의 종류와, 그 효소가 쓸 수 있는 두 보조효소는?\n\n간 미토콘드리아의 （①）는 （②）로 NH₄⁺와 α-ketoglutarate를 내며, 보조효소로 （③）와 （④）를 모두 쓴다.",
+      "answer": [
+        "glutamate dehydrogenase, 산화적 탈아미노화, NAD⁺, NADP⁺",
+        "glutamate dehydrogenase,산화적 탈아미노화,NAD⁺,NADP⁺",
+        "glutamate dehydrogenase 산화적 탈아미노화 NAD⁺ NADP⁺",
+        "glutamate dehydrogenase산화적 탈아미노화NAD⁺NADP⁺",
+        "glutamatedehydrogenase,산화적탈아미노화,NAD⁺,NADP⁺",
+        "glutamatedehydrogenase산화적탈아미노화NAD⁺NADP⁺"
+      ],
+      "keywords": [
+        "glutamate dehydrogenase",
+        "산화적 탈아미노화",
+        "NAD⁺",
+        "NADP⁺"
+      ],
+      "explanation": "정답: glutamate dehydrogenase, 산화적 탈아미노화, NAD⁺, NADP⁺\n\n완성 문장: 간 미토콘드리아의 「glutamate dehydrogenase」는 「산화적 탈아미노화」로 NH₄⁺와 α-ketoglutarate를 내며, 보조효소로 「NAD⁺」와 「NADP⁺」를 모두 쓴다.\n\n— 개념 시트 —\n서술 문제 glutamate dehydrogenase와 glutamine synthetase가 질소 대사에서 하는 역할을 비교하시오.\n원리 아미노기는 glutamate로 모였다가 간에서 NH₄⁺로 풀려나고, 다른 조직의 독성 NH₃는 glutamine으로 묶여 혈액을 탄다.\n답안\n1. 간 미토콘드리아의 glutamate dehydrogenase는 산화적 탈아미노화로 NH₄⁺와 α-ketoglutarate를 내며, 보조효소로 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase는 GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직의 glutamine synthetase는 ATP를 써서 glutamate에 NH₄⁺를 붙이며, 그 산물은 혈중 암모니아 운반체가 된다.\n질문 사슬\n1. 간 미토콘드리아에서 glutamate로부터 NH₄⁺를 떼어 내는 효소와, 그 반응의 종류와, 그 효소가 쓸 수 있는 두 보조효소는? → 답: glutamate dehydrogenase가 산화적 탈아미노화를 하며 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직에서 glutamate에 NH₄⁺를 붙이는 효소와, 그 산물과, 그 산물이 혈액에서 하는 역할은? → 답: glutamine synthetase가 glutamine을 만들어 암모니아 운반체가 된다.\n📌 예상 ★\n⚠️ 함정: GTP 억제가 풀리는 돌연변이는 단백질 식사 후 인슐린 과분비·저혈당을 일으킨다(고인슐린-고암모니아혈증)."
+    },
+    {
+      "id": 11,
+      "question": "[63. Glutamate 탈수소효소와 glutamine 합성효소 (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 포유류 glutamate dehydrogenase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는?\n\n포유류 glutamate dehydrogenase는 （①）가 억제하고 （②）가 활성화한다.",
+      "answer": [
+        "GTP, ADP",
+        "GTP,ADP",
+        "GTP ADP",
+        "GTPADP"
+      ],
+      "keywords": [
+        "GTP",
+        "ADP"
+      ],
+      "explanation": "정답: GTP, ADP\n\n완성 문장: 포유류 glutamate dehydrogenase는 「GTP」가 억제하고 「ADP」가 활성화한다.\n\n— 개념 시트 —\n서술 문제 glutamate dehydrogenase와 glutamine synthetase가 질소 대사에서 하는 역할을 비교하시오.\n원리 아미노기는 glutamate로 모였다가 간에서 NH₄⁺로 풀려나고, 다른 조직의 독성 NH₃는 glutamine으로 묶여 혈액을 탄다.\n답안\n1. 간 미토콘드리아의 glutamate dehydrogenase는 산화적 탈아미노화로 NH₄⁺와 α-ketoglutarate를 내며, 보조효소로 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase는 GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직의 glutamine synthetase는 ATP를 써서 glutamate에 NH₄⁺를 붙이며, 그 산물은 혈중 암모니아 운반체가 된다.\n질문 사슬\n1. 간 미토콘드리아에서 glutamate로부터 NH₄⁺를 떼어 내는 효소와, 그 반응의 종류와, 그 효소가 쓸 수 있는 두 보조효소는? → 답: glutamate dehydrogenase가 산화적 탈아미노화를 하며 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직에서 glutamate에 NH₄⁺를 붙이는 효소와, 그 산물과, 그 산물이 혈액에서 하는 역할은? → 답: glutamine synthetase가 glutamine을 만들어 암모니아 운반체가 된다.\n📌 예상 ★\n⚠️ 함정: GTP 억제가 풀리는 돌연변이는 단백질 식사 후 인슐린 과분비·저혈당을 일으킨다(고인슐린-고암모니아혈증)."
+    },
+    {
+      "id": 12,
+      "question": "[63. Glutamate 탈수소효소와 glutamine 합성효소 (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 간외 조직에서 glutamate에 NH₄⁺를 붙이는 효소와, 그 산물과, 그 산물이 혈액에서 하는 역할은?\n\n간외 조직의 （①）는 ATP를 써서 glutamate에 NH₄⁺를 붙이며, 그 산물은 혈중 （②）가 된다.",
+      "answer": [
+        "glutamine synthetase, 암모니아 운반체",
+        "glutamine synthetase,암모니아 운반체",
+        "glutamine synthetase 암모니아 운반체",
+        "glutamine synthetase암모니아 운반체",
+        "glutaminesynthetase,암모니아운반체",
+        "glutaminesynthetase암모니아운반체"
+      ],
+      "keywords": [
+        "glutamine synthetase",
+        "암모니아 운반체"
+      ],
+      "explanation": "정답: glutamine synthetase, 암모니아 운반체\n\n완성 문장: 간외 조직의 「glutamine synthetase」는 ATP를 써서 glutamate에 NH₄⁺를 붙이며, 그 산물은 혈중 「암모니아 운반체」가 된다.\n\n— 개념 시트 —\n서술 문제 glutamate dehydrogenase와 glutamine synthetase가 질소 대사에서 하는 역할을 비교하시오.\n원리 아미노기는 glutamate로 모였다가 간에서 NH₄⁺로 풀려나고, 다른 조직의 독성 NH₃는 glutamine으로 묶여 혈액을 탄다.\n답안\n1. 간 미토콘드리아의 glutamate dehydrogenase는 산화적 탈아미노화로 NH₄⁺와 α-ketoglutarate를 내며, 보조효소로 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase는 GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직의 glutamine synthetase는 ATP를 써서 glutamate에 NH₄⁺를 붙이며, 그 산물은 혈중 암모니아 운반체가 된다.\n질문 사슬\n1. 간 미토콘드리아에서 glutamate로부터 NH₄⁺를 떼어 내는 효소와, 그 반응의 종류와, 그 효소가 쓸 수 있는 두 보조효소는? → 답: glutamate dehydrogenase가 산화적 탈아미노화를 하며 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직에서 glutamate에 NH₄⁺를 붙이는 효소와, 그 산물과, 그 산물이 혈액에서 하는 역할은? → 답: glutamine synthetase가 glutamine을 만들어 암모니아 운반체가 된다.\n📌 예상 ★\n⚠️ 함정: GTP 억제가 풀리는 돌연변이는 단백질 식사 후 인슐린 과분비·저혈당을 일으킨다(고인슐린-고암모니아혈증)."
+    },
+    {
+      "id": 13,
+      "question": "[63. Glutamate 탈수소효소와 glutamine 합성효소 (18장)] 질문에 답하시오 (핵심어 4개 중 3개 이상 들어가면 정답)\nQ. 간 미토콘드리아에서 glutamate로부터 NH₄⁺를 떼어 내는 효소와, 그 반응의 종류와, 그 효소가 쓸 수 있는 두 보조효소는?",
+      "answer": [
+        "glutamate dehydrogenase가 산화적 탈아미노화를 하며 NAD⁺와 NADP⁺를 모두 쓴다."
+      ],
+      "keywords": [
+        "glutamate dehydrogenase",
+        "산화적 탈아미노화",
+        "NAD⁺",
+        "NADP⁺"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: glutamate dehydrogenase, 산화적 탈아미노화, NAD⁺, NADP⁺\n\n모범 답: glutamate dehydrogenase가 산화적 탈아미노화를 하며 NAD⁺와 NADP⁺를 모두 쓴다.\n\n— 개념 시트 —\n서술 문제 glutamate dehydrogenase와 glutamine synthetase가 질소 대사에서 하는 역할을 비교하시오.\n원리 아미노기는 glutamate로 모였다가 간에서 NH₄⁺로 풀려나고, 다른 조직의 독성 NH₃는 glutamine으로 묶여 혈액을 탄다.\n답안\n1. 간 미토콘드리아의 glutamate dehydrogenase는 산화적 탈아미노화로 NH₄⁺와 α-ketoglutarate를 내며, 보조효소로 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase는 GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직의 glutamine synthetase는 ATP를 써서 glutamate에 NH₄⁺를 붙이며, 그 산물은 혈중 암모니아 운반체가 된다.\n질문 사슬\n1. 간 미토콘드리아에서 glutamate로부터 NH₄⁺를 떼어 내는 효소와, 그 반응의 종류와, 그 효소가 쓸 수 있는 두 보조효소는? → 답: glutamate dehydrogenase가 산화적 탈아미노화를 하며 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직에서 glutamate에 NH₄⁺를 붙이는 효소와, 그 산물과, 그 산물이 혈액에서 하는 역할은? → 답: glutamine synthetase가 glutamine을 만들어 암모니아 운반체가 된다.\n📌 예상 ★\n⚠️ 함정: GTP 억제가 풀리는 돌연변이는 단백질 식사 후 인슐린 과분비·저혈당을 일으킨다(고인슐린-고암모니아혈증)."
+    },
+    {
+      "id": 14,
+      "question": "[63. Glutamate 탈수소효소와 glutamine 합성효소 (18장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 포유류 glutamate dehydrogenase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는?",
+      "answer": [
+        "GTP가 억제하고 ADP가 활성화한다."
+      ],
+      "keywords": [
+        "GTP",
+        "ADP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: GTP, ADP\n\n모범 답: GTP가 억제하고 ADP가 활성화한다.\n\n— 개념 시트 —\n서술 문제 glutamate dehydrogenase와 glutamine synthetase가 질소 대사에서 하는 역할을 비교하시오.\n원리 아미노기는 glutamate로 모였다가 간에서 NH₄⁺로 풀려나고, 다른 조직의 독성 NH₃는 glutamine으로 묶여 혈액을 탄다.\n답안\n1. 간 미토콘드리아의 glutamate dehydrogenase는 산화적 탈아미노화로 NH₄⁺와 α-ketoglutarate를 내며, 보조효소로 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase는 GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직의 glutamine synthetase는 ATP를 써서 glutamate에 NH₄⁺를 붙이며, 그 산물은 혈중 암모니아 운반체가 된다.\n질문 사슬\n1. 간 미토콘드리아에서 glutamate로부터 NH₄⁺를 떼어 내는 효소와, 그 반응의 종류와, 그 효소가 쓸 수 있는 두 보조효소는? → 답: glutamate dehydrogenase가 산화적 탈아미노화를 하며 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직에서 glutamate에 NH₄⁺를 붙이는 효소와, 그 산물과, 그 산물이 혈액에서 하는 역할은? → 답: glutamine synthetase가 glutamine을 만들어 암모니아 운반체가 된다.\n📌 예상 ★\n⚠️ 함정: GTP 억제가 풀리는 돌연변이는 단백질 식사 후 인슐린 과분비·저혈당을 일으킨다(고인슐린-고암모니아혈증)."
+    },
+    {
+      "id": 15,
+      "question": "[63. Glutamate 탈수소효소와 glutamine 합성효소 (18장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 간외 조직에서 glutamate에 NH₄⁺를 붙이는 효소와, 그 산물과, 그 산물이 혈액에서 하는 역할은?",
+      "answer": [
+        "glutamine synthetase가 glutamine을 만들어 암모니아 운반체가 된다."
+      ],
+      "keywords": [
+        "glutamine synthetase",
+        "glutamine",
+        "암모니아 운반체"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: glutamine synthetase, glutamine, 암모니아 운반체\n\n모범 답: glutamine synthetase가 glutamine을 만들어 암모니아 운반체가 된다.\n\n— 개념 시트 —\n서술 문제 glutamate dehydrogenase와 glutamine synthetase가 질소 대사에서 하는 역할을 비교하시오.\n원리 아미노기는 glutamate로 모였다가 간에서 NH₄⁺로 풀려나고, 다른 조직의 독성 NH₃는 glutamine으로 묶여 혈액을 탄다.\n답안\n1. 간 미토콘드리아의 glutamate dehydrogenase는 산화적 탈아미노화로 NH₄⁺와 α-ketoglutarate를 내며, 보조효소로 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase는 GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직의 glutamine synthetase는 ATP를 써서 glutamate에 NH₄⁺를 붙이며, 그 산물은 혈중 암모니아 운반체가 된다.\n질문 사슬\n1. 간 미토콘드리아에서 glutamate로부터 NH₄⁺를 떼어 내는 효소와, 그 반응의 종류와, 그 효소가 쓸 수 있는 두 보조효소는? → 답: glutamate dehydrogenase가 산화적 탈아미노화를 하며 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직에서 glutamate에 NH₄⁺를 붙이는 효소와, 그 산물과, 그 산물이 혈액에서 하는 역할은? → 답: glutamine synthetase가 glutamine을 만들어 암모니아 운반체가 된다.\n📌 예상 ★\n⚠️ 함정: GTP 억제가 풀리는 돌연변이는 단백질 식사 후 인슐린 과분비·저혈당을 일으킨다(고인슐린-고암모니아혈증)."
+    },
+    {
+      "id": 16,
+      "question": "[63. Glutamate 탈수소효소와 glutamine 합성효소 (18장)] 전체 서술: glutamate dehydrogenase와 glutamine synthetase가 질소 대사에서 하는 역할을 비교하시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. 간 미토콘드리아의 glutamate dehydrogenase는 산화적 탈아미노화로 NH₄⁺와 α-ketoglutarate를 내며, 보조효소로 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase는 GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직의 glutamine synthetase는 ATP를 써서 glutamate에 NH₄⁺를 붙이며, 그 산물은 혈중 암모니아 운반체가 된다."
+      ],
+      "keywords": [
+        "glutamate dehydrogenase",
+        "산화적 탈아미노화",
+        "NAD⁺",
+        "NADP⁺",
+        "GTP",
+        "ADP",
+        "glutamine synthetase",
+        "암모니아 운반체"
+      ],
+      "explanation": "핵심어: glutamate dehydrogenase, 산화적 탈아미노화, NAD⁺, NADP⁺, GTP, ADP, glutamine synthetase, 암모니아 운반체\n\n모범 답:\n1. 간 미토콘드리아의 glutamate dehydrogenase는 산화적 탈아미노화로 NH₄⁺와 α-ketoglutarate를 내며, 보조효소로 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase는 GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직의 glutamine synthetase는 ATP를 써서 glutamate에 NH₄⁺를 붙이며, 그 산물은 혈중 암모니아 운반체가 된다.\n\n— 개념 시트 —\n서술 문제 glutamate dehydrogenase와 glutamine synthetase가 질소 대사에서 하는 역할을 비교하시오.\n원리 아미노기는 glutamate로 모였다가 간에서 NH₄⁺로 풀려나고, 다른 조직의 독성 NH₃는 glutamine으로 묶여 혈액을 탄다.\n답안\n1. 간 미토콘드리아의 glutamate dehydrogenase는 산화적 탈아미노화로 NH₄⁺와 α-ketoglutarate를 내며, 보조효소로 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase는 GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직의 glutamine synthetase는 ATP를 써서 glutamate에 NH₄⁺를 붙이며, 그 산물은 혈중 암모니아 운반체가 된다.\n질문 사슬\n1. 간 미토콘드리아에서 glutamate로부터 NH₄⁺를 떼어 내는 효소와, 그 반응의 종류와, 그 효소가 쓸 수 있는 두 보조효소는? → 답: glutamate dehydrogenase가 산화적 탈아미노화를 하며 NAD⁺와 NADP⁺를 모두 쓴다.\n2. 포유류 glutamate dehydrogenase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: GTP가 억제하고 ADP가 활성화한다.\n3. 간외 조직에서 glutamate에 NH₄⁺를 붙이는 효소와, 그 산물과, 그 산물이 혈액에서 하는 역할은? → 답: glutamine synthetase가 glutamine을 만들어 암모니아 운반체가 된다.\n📌 예상 ★\n⚠️ 함정: GTP 억제가 풀리는 돌연변이는 단백질 식사 후 인슐린 과분비·저혈당을 일으킨다(고인슐린-고암모니아혈증)."
+    },
+    {
+      "id": 17,
+      "question": "[64. 요소 회로 — 미토콘드리아 단계와 N-acetylglutamate (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 요소 회로의 첫 효소와, 그 반응에 드는 ATP 수는?\n\n미토콘드리아에서 （①）이 NH₄⁺, HCO₃⁻, （②）로 요소 회로의 첫 중간체(카바모일 인산)를 만든다.",
+      "answer": [
+        "carbamoyl phosphate synthetase I, ATP 2개",
+        "carbamoyl phosphate synthetase I,ATP 2개",
+        "carbamoyl phosphate synthetase I ATP 2개",
+        "carbamoyl phosphate synthetase IATP 2개",
+        "carbamoylphosphatesynthetaseI,ATP2개",
+        "carbamoylphosphatesynthetaseIATP2개"
+      ],
+      "keywords": [
+        "carbamoyl phosphate synthetase I",
+        "ATP 2개"
+      ],
+      "explanation": "정답: carbamoyl phosphate synthetase I, ATP 2개\n\n완성 문장: 미토콘드리아에서 「carbamoyl phosphate synthetase I」이 NH₄⁺, HCO₃⁻, 「ATP 2개」로 요소 회로의 첫 중간체(카바모일 인산)를 만든다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 첫 두 단계를 효소·장소와 함께 쓰고, N-acetylglutamate의 역할을 설명하시오.\n원리 요소의 첫 질소는 NH₄⁺로 미토콘드리아에서 들어오며, 이 입구 효소가 회로 전체의 속도를 정한다.\n답안\n1. 미토콘드리아에서 carbamoyl phosphate synthetase I이 NH₄⁺, HCO₃⁻, ATP 2개로 요소 회로의 첫 중간체(카바모일 인산)를 만든다.\n2. ornithine transcarbamoylase가 카바모일 인산을 오르니틴에 붙여 citrulline을 만들며, 이것은 세포질로 나간다.\n3. N-acetylglutamate는 acetyl-CoA와 glutamate로 만들어지며, CPS I의 필수 다른자리 활성제이고, 그 합성효소는 arginine이 촉진한다.\n질문 사슬\n1. 요소 회로의 첫 효소와, 그 반응에 드는 ATP 수는? → 답: carbamoyl phosphate synthetase I이며 ATP 2개가 든다.\n2. 요소 회로에서 carbamoyl phosphate를 ornithine에 붙이는 효소와 그 산물은? → 답: ornithine transcarbamoylase가 citrulline을 만든다.\n3. acetyl-CoA와 glutamate로 만들어지는 CPS I 조절 분자와, 그 분자가 CPS I에 하는 역할과, 그 분자의 합성효소를 촉진하는 아미노산은? → 답: N-acetylglutamate가 필수 다른자리 활성제이며, 합성효소는 arginine이 촉진한다.\n📌 예상 ★★★\n⚠️ 함정: CPS I(미토콘드리아, 요소 회로, NH₄⁺)과 CPS II(세포질, 피리미딘 합성, glutamine)를 헷갈리지 말 것."
+    },
+    {
+      "id": 18,
+      "question": "[64. 요소 회로 — 미토콘드리아 단계와 N-acetylglutamate (18장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 요소 회로에서 carbamoyl phosphate를 ornithine에 붙이는 효소와 그 산물은?\n\n（①）가 카바모일 인산을 오르니틴에 붙여 （②）을 만들며, 이것은 세포질로 나간다.",
+      "answer": [
+        "ornithine transcarbamoylase, citrulline",
+        "ornithine transcarbamoylase,citrulline",
+        "ornithine transcarbamoylase citrulline",
+        "ornithine transcarbamoylasecitrulline",
+        "ornithinetranscarbamoylase,citrulline",
+        "ornithinetranscarbamoylasecitrulline"
+      ],
+      "keywords": [
+        "ornithine transcarbamoylase",
+        "citrulline"
+      ],
+      "explanation": "정답: ornithine transcarbamoylase, citrulline\n\n완성 문장: 「ornithine transcarbamoylase」가 카바모일 인산을 오르니틴에 붙여 「citrulline」을 만들며, 이것은 세포질로 나간다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 첫 두 단계를 효소·장소와 함께 쓰고, N-acetylglutamate의 역할을 설명하시오.\n원리 요소의 첫 질소는 NH₄⁺로 미토콘드리아에서 들어오며, 이 입구 효소가 회로 전체의 속도를 정한다.\n답안\n1. 미토콘드리아에서 carbamoyl phosphate synthetase I이 NH₄⁺, HCO₃⁻, ATP 2개로 요소 회로의 첫 중간체(카바모일 인산)를 만든다.\n2. ornithine transcarbamoylase가 카바모일 인산을 오르니틴에 붙여 citrulline을 만들며, 이것은 세포질로 나간다.\n3. N-acetylglutamate는 acetyl-CoA와 glutamate로 만들어지며, CPS I의 필수 다른자리 활성제이고, 그 합성효소는 arginine이 촉진한다.\n질문 사슬\n1. 요소 회로의 첫 효소와, 그 반응에 드는 ATP 수는? → 답: carbamoyl phosphate synthetase I이며 ATP 2개가 든다.\n2. 요소 회로에서 carbamoyl phosphate를 ornithine에 붙이는 효소와 그 산물은? → 답: ornithine transcarbamoylase가 citrulline을 만든다.\n3. acetyl-CoA와 glutamate로 만들어지는 CPS I 조절 분자와, 그 분자가 CPS I에 하는 역할과, 그 분자의 합성효소를 촉진하는 아미노산은? → 답: N-acetylglutamate가 필수 다른자리 활성제이며, 합성효소는 arginine이 촉진한다.\n📌 예상 ★★★\n⚠️ 함정: CPS I(미토콘드리아, 요소 회로, NH₄⁺)과 CPS II(세포질, 피리미딘 합성, glutamine)를 헷갈리지 말 것."
+    },
+    {
+      "id": 19,
+      "question": "[64. 요소 회로 — 미토콘드리아 단계와 N-acetylglutamate (18장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. acetyl-CoA와 glutamate로 만들어지는 CPS I 조절 분자와, 그 분자가 CPS I에 하는 역할과, 그 분자의 합성효소를 촉진하는 아미노산은?\n\n（①）는 acetyl-CoA와 glutamate로 만들어지며, CPS I의 （②）이고, 그 합성효소는 （③）이 촉진한다.",
+      "answer": [
+        "N-acetylglutamate, 필수 다른자리 활성제, arginine",
+        "N-acetylglutamate,필수 다른자리 활성제,arginine",
+        "N-acetylglutamate 필수 다른자리 활성제 arginine",
+        "N-acetylglutamate필수 다른자리 활성제arginine",
+        "N-acetylglutamate,필수다른자리활성제,arginine",
+        "N-acetylglutamate필수다른자리활성제arginine"
+      ],
+      "keywords": [
+        "N-acetylglutamate",
+        "필수 다른자리 활성제",
+        "arginine"
+      ],
+      "explanation": "정답: N-acetylglutamate, 필수 다른자리 활성제, arginine\n\n완성 문장: 「N-acetylglutamate」는 acetyl-CoA와 glutamate로 만들어지며, CPS I의 「필수 다른자리 활성제」이고, 그 합성효소는 「arginine」이 촉진한다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 첫 두 단계를 효소·장소와 함께 쓰고, N-acetylglutamate의 역할을 설명하시오.\n원리 요소의 첫 질소는 NH₄⁺로 미토콘드리아에서 들어오며, 이 입구 효소가 회로 전체의 속도를 정한다.\n답안\n1. 미토콘드리아에서 carbamoyl phosphate synthetase I이 NH₄⁺, HCO₃⁻, ATP 2개로 요소 회로의 첫 중간체(카바모일 인산)를 만든다.\n2. ornithine transcarbamoylase가 카바모일 인산을 오르니틴에 붙여 citrulline을 만들며, 이것은 세포질로 나간다.\n3. N-acetylglutamate는 acetyl-CoA와 glutamate로 만들어지며, CPS I의 필수 다른자리 활성제이고, 그 합성효소는 arginine이 촉진한다.\n질문 사슬\n1. 요소 회로의 첫 효소와, 그 반응에 드는 ATP 수는? → 답: carbamoyl phosphate synthetase I이며 ATP 2개가 든다.\n2. 요소 회로에서 carbamoyl phosphate를 ornithine에 붙이는 효소와 그 산물은? → 답: ornithine transcarbamoylase가 citrulline을 만든다.\n3. acetyl-CoA와 glutamate로 만들어지는 CPS I 조절 분자와, 그 분자가 CPS I에 하는 역할과, 그 분자의 합성효소를 촉진하는 아미노산은? → 답: N-acetylglutamate가 필수 다른자리 활성제이며, 합성효소는 arginine이 촉진한다.\n📌 예상 ★★★\n⚠️ 함정: CPS I(미토콘드리아, 요소 회로, NH₄⁺)과 CPS II(세포질, 피리미딘 합성, glutamine)를 헷갈리지 말 것."
+    },
+    {
+      "id": 20,
+      "question": "[64. 요소 회로 — 미토콘드리아 단계와 N-acetylglutamate (18장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 요소 회로의 첫 효소와, 그 반응에 드는 ATP 수는?",
+      "answer": [
+        "carbamoyl phosphate synthetase I이며 ATP 2개가 든다."
+      ],
+      "keywords": [
+        "carbamoyl phosphate synthetase I",
+        "ATP 2개"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: carbamoyl phosphate synthetase I, ATP 2개\n\n모범 답: carbamoyl phosphate synthetase I이며 ATP 2개가 든다.\n\n— 개념 시트 —\n서술 문제 요소 회로의 첫 두 단계를 효소·장소와 함께 쓰고, N-acetylglutamate의 역할을 설명하시오.\n원리 요소의 첫 질소는 NH₄⁺로 미토콘드리아에서 들어오며, 이 입구 효소가 회로 전체의 속도를 정한다.\n답안\n1. 미토콘드리아에서 carbamoyl phosphate synthetase I이 NH₄⁺, HCO₃⁻, ATP 2개로 요소 회로의 첫 중간체(카바모일 인산)를 만든다.\n2. ornithine transcarbamoylase가 카바모일 인산을 오르니틴에 붙여 citrulline을 만들며, 이것은 세포질로 나간다.\n3. N-acetylglutamate는 acetyl-CoA와 glutamate로 만들어지며, CPS I의 필수 다른자리 활성제이고, 그 합성효소는 arginine이 촉진한다.\n질문 사슬\n1. 요소 회로의 첫 효소와, 그 반응에 드는 ATP 수는? → 답: carbamoyl phosphate synthetase I이며 ATP 2개가 든다.\n2. 요소 회로에서 carbamoyl phosphate를 ornithine에 붙이는 효소와 그 산물은? → 답: ornithine transcarbamoylase가 citrulline을 만든다.\n3. acetyl-CoA와 glutamate로 만들어지는 CPS I 조절 분자와, 그 분자가 CPS I에 하는 역할과, 그 분자의 합성효소를 촉진하는 아미노산은? → 답: N-acetylglutamate가 필수 다른자리 활성제이며, 합성효소는 arginine이 촉진한다.\n📌 예상 ★★★\n⚠️ 함정: CPS I(미토콘드리아, 요소 회로, NH₄⁺)과 CPS II(세포질, 피리미딘 합성, glutamine)를 헷갈리지 말 것."
+    }
+  ],
+  "group": "생화학Ⅱ 중간 4 · 아미노산·요소·지질 합성·대사 약물"
+}
