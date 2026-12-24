@@ -175,14 +175,24 @@ def gen(NN, term):
     def base(x):
         return re.split(r"[(·]", x)[0].strip().lower()
     clss = sorted({C[d]["cls"] for d in N})
+    def kw(x):  # 계열 낱말 정규화: flavanone·flavone → flavon, triterpene·triterpenoid → triterpen
+        w = re.split(r"[(·\s]", x.strip().lower())[0].replace("oid", "").rstrip("e")
+        return "flavon" if w.startswith("flav") and "lignan" not in x else w
+    def kws(d):
+        s = allw(C[d]["cls"]).union(*[allw(k) for k in C[d]["comps"]]) - {"기타"}
+        return s | ({"정유"} if any("정유" in p for p, _ in C[d]["ph"]) else set())
+    def allw(x):  # 계열 문자열의 모든 계열 낱말
+        return {kw(w) for w in re.findall(r"[a-z가-힣]{2,}", x.lower()) if kw(w) not in ("배당체", "지표", "이상")}
+    def clash(d, o):  # 교재: 오답 계열 낱말이 정답 생약의 성분 계열과 겹치면(부분 일치 포함) 오답도 맞을 수 있다
+        return term == "교재" and any(a in c or c in a for a in kws(d) for c in allw(C[o]["cls"]))
     for d in N:
         N5 = [o for o in N if ismin(o) == ismin(d)]  # 광물은 광물끼리
-        w = list(dict.fromkeys(C[o]["cls"] for o in near(d, [o for o in N5 if base(C[o]["cls"]) != base(C[d]["cls"])], 8)))[:4]
+        w = list(dict.fromkeys(C[o]["cls"] for o in near(d, [o for o in N5 if base(C[o]["cls"]) != base(C[d]["cls"]) and not clash(d, o)], 8)))[:4]
         add("⑤ 성분 계열", d, f"{d}의 주성분" + ("(화학식)은?" if ismin(d) else " 계열은?"), C[d]["cls"], w,
             f"{d} → {C[d]['cls']}: " + ", ".join(allc(d)[:4]))
         same = [o for o in N if base(C[o]["cls"]) == base(C[d]["cls"])]
         if len(same) == 1:
-            others = near(d, [o for o in N5 if base(C[o]["cls"]) != base(C[d]["cls"])], 4)
+            others = near(d, [o for o in N5 if base(C[o]["cls"]) != base(C[d]["cls"]) and not clash(o, d)], 4)
             add("⑤ 성분 계열", d, f"주성분이 {C[d]['cls']}인 생약은?", d, others,
                 "보기 풀이\n" + "\n".join(f"{'✔' if o == d else '✗'} {o}: {C[o]['cls']}" for o in [d] + others))
 
@@ -230,7 +240,8 @@ GROUPS_OF = [("중간", "생약학Ⅱ 기본 암기 · 라틴명·기원·약용
              ("기말", "생약학Ⅱ 기말 · 라틴명·기원·약용부위", "①②"), ("기말", "생약학Ⅱ 기말 · 과·성분", "③④"),
              ("기말", "생약학Ⅱ 기말 · 성분 계열·약리·응용·특기", "⑤⑥⑦⑧"),
              # 교재에만 있는 중간 범위 생약: 기존 덱 번호를 지키려고 맨 뒤에 둔다(요약집 생약보다 아래)
-             ("교재", "생약학Ⅱ 중간 교재 추가 · 과실류", "①②③④⑤⑥⑦⑧", {"과실"})]  # 150~220문항이 되게 축을 묶음
+             ("교재", "생약학Ⅱ 중간 교재 추가 · 과실류 1", "①②③④⑤⑥⑦⑧", {"과실 1"}),  # 4번째 칸 = cards.py SL 조각
+             ("교재", "생약학Ⅱ 중간 교재 추가 · 과실류 2", "①②③④⑤⑥⑦⑧", {"과실 2"})]  # 150~220문항이 되게 축을 묶음
 MAXG = 220  # 묶음이 이보다 크면 덱 경계에서 (1)(2)…로 나눈다
 EX = lambda d: C[d].get("extra")
 QT = {t: gen([d for d in C if TERM[C[d]["grp"]] == t and not EX(d)], t) for t in ("중간", "기말")}
@@ -247,7 +258,7 @@ def build():
         items = []
         for ax, its in QT[term].items():
             if ax[0] in axes:
-                keep = [it for it in its if not leak(it[1]) and (not gr or C[it[2]]["grp"] in gr[0])]
+                keep = [it for it in its if not leak(it[1]) and (not gr or C[it[2]]["sl"] in gr[0])]
                 dropped += len(its) - len(keep)
                 items += [(ax, g, q) for g, q, _ in sorted(keep, key=lambda t: t[0])]
         nd = -(-len(items) // MAXQ)

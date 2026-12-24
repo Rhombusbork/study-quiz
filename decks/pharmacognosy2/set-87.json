@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-87",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 과실류 2",
+ "title": "87. ② 기원·약용부위 / ③ 과 · 과실류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "Arctium lappa(우엉)에서 얻는 생약은?",
+   "choices": [
+    "연교",
+    "영실",
+    "우방자",
+    "오미자",
+    "마리아엉겅퀴"
+   ],
+   "answer": "우방자",
+   "explanation": "우엉 Arctium lappa → 우방자 (잘 익은 열매)"
+  },
+  {
+   "id": 2,
+   "question": "우방자(Arctii Fructus)의 약용부위는?",
+   "choices": [
+    "씨의 덩어리",
+    "잘 익은 구과(球果)",
+    "덜 익은 열매를 연기에 쬔 것",
+    "씨",
+    "잘 익은 열매"
+   ],
+   "answer": "잘 익은 열매",
+   "explanation": "우방자: 잘 익은 열매\n홉: 잘 익은 구과(球果)\n여지핵: 씨\n초두구: 씨의 덩어리\n오매: 덜 익은 열매를 연기에 쬔 것"
+  },
+  {
+   "id": 3,
+   "question": "익지의 기원식물(학명)은?",
+   "choices": [
+    "Amomum kravanh · Amomum compactum",
+    "Amomum tsao-ko",
+    "Alpinia katsumadai",
+    "Alpinia oxyphylla",
+    "Elettaria cardamomum"
+   ],
+   "answer": "Alpinia oxyphylla",
+   "explanation": "✔ 익지: 익지(Alpinia oxyphylla)\n✗ 백두구: 백두구(Amomum kravanh) · 자바백두구(Amomum compactum)\n✗ 초두구: 초두구(Alpinia katsumadai)\n✗ 초과: 초과(Amomum tsao-ko)\n✗ 소두구: 소두구(Elettaria cardamomum)"
+  },
+  {
+   "id": 4,
+   "question": "Alpinia oxyphylla에서 얻는 생약은?",
+   "choices": [
+    "익지",
+    "소두구",
+    "초두구",
+    "초과",
+    "사인"
+   ],
+   "answer": "익지",
+   "explanation": "익지 Alpinia oxyphylla → 익지 (열매)"
+  },
+  {
+   "id": 5,
+   "question": "익지(Alpiniae Oxyphyllae Fructus)의 약용부위는?",
+   "choices": [
+    "잘 익은 열매껍질(과피)",
+    "열매",
+    "씨의 덩어리",
+    "잘 익은 열매 또는 씨의 덩어리",
+    "잘 익은 열매에서 씨를 제거한 것(과육)"
+   ],
+   "answer": "열매",
+   "explanation": "익지: 열매\n초두구: 씨의 덩어리\n사인: 잘 익은 열매 또는 씨의 덩어리\n산초: 잘 익은 열매껍질(과피)\n산수유: 잘 익은 열매에서 씨를 제거한 것(과육)"
+  },
+  {
+   "id": 6,
+   "question": "여정실(Ligustri Fructus)의 과명은?",
+   "choices": [
+    "무환자나무과 Sapindaceae",
+    "물푸레나무과 Oleaceae",
+    "장미과 Rosaceae",
+    "국화과 Compositae",
+    "삼과 Cannabaceae"
+   ],
+   "answer": "물푸레나무과 Oleaceae",
+   "explanation": "여정실 → 물푸레나무과 Oleaceae\n같은 과(중간 범위): 연교, 여정실"
+  },
+  {
+   "id": 7,
+   "question": "다음 중 물푸레나무과 Oleaceae 생약은?",
+   "choices": [
+    "용안육",
+    "고추",
+    "산수유",
+    "여정실",
+    "오매"
+   ],
+   "answer": "여정실",
+   "explanation": "보기 풀이\n✔ 여정실 = 물푸레나무과 Oleaceae\n✗ 고추 = 가지과 Solanaceae\n✗ 산수유 = 층층나무과 Cornaceae\n✗ 오매 = 장미과 Rosaceae\n✗ 용안육 = 무환자나무과 Sapindaceae"
+  },
+  {
+   "id": 8,
+   "question": "영실(Rosae Multiflorae Fructus)의 과명은?",
+   "choices": [
+    "산형과 Umbelliferae",
+    "생강과 Zingiberaceae",
+    "운향과 Rutaceae",
+    "장미과 Rosaceae",
+    "국화과 Compositae"
+   ],
+   "answer": "장미과 Rosaceae",
+   "explanation": "영실 → 장미과 Rosaceae\n같은 과(중간 범위): 산사, 복분자, 영실, 오매"
+  },
+  {
+   "id": 9,
+   "question": "다음 중 장미과 Rosaceae 생약은?",
+   "choices": [
+    "산수유",
+    "영실",
+    "사군자",
+    "구기자",
+    "여정실"
+   ],
+   "answer": "영실",
+   "explanation": "보기 풀이\n✔ 영실 = 장미과 Rosaceae\n✗ 여정실 = 물푸레나무과 Oleaceae\n✗ 산수유 = 층층나무과 Cornaceae\n✗ 사군자 = 사군자과 Combretaceae\n✗ 구기자 = 가지과 Solanaceae"
+  },
+  {
+   "id": 10,
+   "question": "예지자(Akebiae Fructus)의 과명은?",
+   "choices": [
+    "무환자나무과 Sapindaceae",
+    "장미과 Rosaceae",
+    "으름덩굴과 Lardizabalaceae",
+    "운향과 Rutaceae",
+    "벼과 Gramineae"
+   ],
+   "answer": "으름덩굴과 Lardizabalaceae",
+   "explanation": "예지자 → 으름덩굴과 Lardizabalaceae\n같은 과(중간 범위): 목통, 예지자"
+  },
+  {
+   "id": 11,
+   "question": "다음 중 으름덩굴과 Lardizabalaceae 생약은?",
+   "choices": [
+    "예지자",
+    "소두구",
+    "연교",
+    "지실",
+    "홉"
+   ],
+   "answer": "예지자",
+   "explanation": "보기 풀이\n✔ 예지자 = 으름덩굴과 Lardizabalaceae\n✗ 지실 = 운향과 Rutaceae\n✗ 홉 = 삼과 Cannabaceae\n✗ 소두구 = 생강과 Zingiberaceae\n✗ 연교 = 물푸레나무과 Oleaceae"
+  },
+  {
+   "id": 12,
+   "question": "오매(Mume Fructus)의 과명은?",
+   "choices": [
+    "삼과 Cannabaceae",
+    "갈매나무과 Rhamnaceae",
+    "장미과 Rosaceae",
+    "생강과 Zingiberaceae",
+    "가지과 Solanaceae"
+   ],
+   "answer": "장미과 Rosaceae",
+   "explanation": "오매 → 장미과 Rosaceae\n같은 과(중간 범위): 산사, 복분자, 영실, 오매"
+  },
+  {
+   "id": 13,
+   "question": "다음 중 장미과 Rosaceae 생약은?",
+   "choices": [
+    "구기자",
+    "홉",
+    "치자",
+    "오매",
+    "부소맥"
+   ],
+   "answer": "오매",
+   "explanation": "보기 풀이\n✔ 오매 = 장미과 Rosaceae\n✗ 부소맥 = 벼과 Gramineae\n✗ 구기자 = 가지과 Solanaceae\n✗ 홉 = 삼과 Cannabaceae\n✗ 치자 = 꼭두서니과 Rubiaceae"
+  },
+  {
+   "id": 14,
+   "question": "오수유(Evodiae Fructus)의 과명은?",
+   "choices": [
+    "가지과 Solanaceae",
+    "운향과 Rutaceae",
+    "사군자과 Combretaceae",
+    "꼭두서니과 Rubiaceae",
+    "장미과 Rosaceae"
+   ],
+   "answer": "운향과 Rutaceae",
+   "explanation": "오수유 → 운향과 Rutaceae\n같은 과(중간 범위): 산초, 지실, 진피, 야보란디엽, 황백, 오수유"
+  },
+  {
+   "id": 15,
+   "question": "다음 중 운향과 Rutaceae 생약은?",
+   "choices": [
+    "회향",
+    "초두구",
+    "산수유",
+    "치자",
+    "오수유"
+   ],
+   "answer": "오수유",
+   "explanation": "보기 풀이\n✔ 오수유 = 운향과 Rutaceae\n✗ 치자 = 꼭두서니과 Rubiaceae\n✗ 산수유 = 층층나무과 Cornaceae\n✗ 회향 = 산형과 Umbelliferae\n✗ 초두구 = 생강과 Zingiberaceae"
+  },
+  {
+   "id": 16,
+   "question": "용안육(Longan Arillus)의 과명은?",
+   "choices": [
+    "무환자나무과 Sapindaceae",
+    "생강과 Zingiberaceae",
+    "물푸레나무과 Oleaceae",
+    "운향과 Rutaceae",
+    "산형과 Umbelliferae"
+   ],
+   "answer": "무환자나무과 Sapindaceae",
+   "explanation": "용안육 → 무환자나무과 Sapindaceae\n같은 과(중간 범위): 용안육, 여지핵"
+  },
+  {
+   "id": 17,
+   "question": "다음 중 무환자나무과 Sapindaceae 생약은?",
+   "choices": [
+    "사군자",
+    "진피",
+    "사인",
+    "용안육",
+    "오매"
+   ],
+   "answer": "용안육",
+   "explanation": "보기 풀이\n✔ 용안육 = 무환자나무과 Sapindaceae\n✗ 사군자 = 사군자과 Combretaceae\n✗ 사인 = 생강과 Zingiberaceae\n✗ 오매 = 장미과 Rosaceae\n✗ 진피 = 운향과 Rutaceae"
+  },
+  {
+   "id": 18,
+   "question": "여지핵(Litchi Semen)의 과명은?",
+   "choices": [
+    "갈매나무과 Rhamnaceae",
+    "산형과 Umbelliferae",
+    "장미과 Rosaceae",
+    "무환자나무과 Sapindaceae",
+    "물푸레나무과 Oleaceae"
+   ],
+   "answer": "무환자나무과 Sapindaceae",
+   "explanation": "여지핵 → 무환자나무과 Sapindaceae\n같은 과(중간 범위): 용안육, 여지핵"
+  },
+  {
+   "id": 19,
+   "question": "다음 중 무환자나무과 Sapindaceae 생약은?",
+   "choices": [
+    "산수유",
+    "사군자",
+    "여지핵",
+    "사상자",
+    "부소맥"
+   ],
+   "answer": "여지핵",
+   "explanation": "보기 풀이\n✔ 여지핵 = 무환자나무과 Sapindaceae\n✗ 사상자 = 산형과 Umbelliferae\n✗ 부소맥 = 벼과 Gramineae\n✗ 사군자 = 사군자과 Combretaceae\n✗ 산수유 = 층층나무과 Cornaceae"
+  },
+  {
+   "id": 20,
+   "question": "우방자(Arctii Fructus)의 과명은?",
+   "choices": [
+    "꼭두서니과 Rubiaceae",
+    "물푸레나무과 Oleaceae",
+    "국화과 Compositae",
+    "산형과 Umbelliferae",
+    "생강과 Zingiberaceae"
+   ],
+   "answer": "국화과 Compositae",
+   "explanation": "우방자 → 국화과 Compositae\n같은 과(중간 범위): 마리아엉겅퀴, 인진호, 시나화, 제충국, 카모밀라, 홍화, 우방자"
+  }
+ ]
+}

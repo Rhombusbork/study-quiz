@@ -5,8 +5,8 @@
 C = {}
 
 
-def c(name, latin, grp, plants, part, fam, cls, comps, ph=(), use="", test="", note="", src="Y", kind="식물", extra=False):
-    C[name] = dict(latin=latin, grp=grp, plants=plants, part=part, fam=fam, cls=cls, comps=comps,
+def c(name, latin, grp, plants, part, fam, cls, comps, ph=(), use="", test="", note="", src="Y", kind="식물", extra=False, sl=""):
+    C[name] = dict(sl=sl, latin=latin, grp=grp, plants=plants, part=part, fam=fam, cls=cls, comps=comps,
                    ph=list(ph), use=use, test=test, note=note, src=src, kind=kind, extra=extra)
 
 
@@ -388,22 +388,26 @@ c("활석", "Talcum", "광물", [], "", None, "함수규산마그네슘(3MgO·4S
 
 # ── 중간 범위 교재 추가(요약집에 없고 교재 각론에만 있는 생약, extra=True) ──
 # 출처: 교재 OCR(ocr p = 책 − 384). 중간 요약집 덱과 따로 묶음을 만들고 그 뒤에 둔다.
+SL = ""  # 교재 추가 조각 이름(build.py GROUPS_OF 4번째 칸이 이 값으로 묶음을 고름)
+
+
 def t(*a, **k):
     k.setdefault("src", "T")
-    c(*a, extra=True, **k)
+    c(*a, extra=True, sl=SL, **k)
 
 
 # 과실류 1 (교재 392–420쪽)
+SL = "과실 1"
 t("구기자", "Lycii Fructus", "과실", [("구기자나무", "Lycium chinense"), ("영하구기", "Lycium barbarum")], "열매", ("가지과", "Solanaceae"), "betaine(trimethylglycine)",
   {"betaine(지표, 0.5% 이상)": ["betaine"], "carotenoid": ["physalien(zeaxanthin dipalmitate)"], "기타": ["cerebroside", "N-methylcalystegine B2"]},
   [("간세포 보호작용(간섬유화 억제)", "betaine·zeaxanthin dipalmitate"), ("혈압강하작용", "betaine"), ("신경세포 보호작용(JNK 인산화 감소)", "")],
   "이명, 고지혈증, 고혈압, 유정, 발기부전", "",
   "betaine은 choline이 산화된 대사물로 호모시스틴뇨증 치료제로 쓴다. 같은 식물의 뿌리껍질은 지골피(Lycii Radicis Cortex)")
-t("복분자", "Rubi Fructus", "과실", [("복분자딸기", "Rubus coreanus")], "덜 익은 열매", ("장미과", "Rosaceae"), "triterpenoid glycoside",
+t("복분자", "Rubi Fructus", "과실", [("복분자딸기", "Rubus coreanus")], "덜 익은 열매", ("장미과", "Rosaceae"), "triterpenoid(배당체)",
   {"triterpenoid glycoside": ["coreanoside F1", "nigaichigoside F"], "triterpenoid": ["23-hydroxytormentic acid", "fupenzic acid"]},
   [("진통·항염증 작용", "nigaichigoside F·23-hydroxytormentic acid"), ("정자형성 향상(CREM 발현 증가)", ""), ("조골세포 기능 증가, 파골세포 억제", "")],
   "청량·수렴·강장약 — 소변이 잦고 시원치 않을 때, 유정, 민간에서 당뇨병", "", "", src="T+G")
-t("부소맥", "Tritici Immaturi Fructus", "과실", [("밀", "Triticum aestivum")], "불완전 성숙한 열매(물에 뜨는 것)", ("벼과", "Gramineae"), "flavone glycoside",
+t("부소맥", "Tritici Immaturi Fructus", "과실", [("밀", "Triticum aestivum")], "불완전 성숙한 열매(물에 뜨는 것)", ("벼과", "Gramineae"), "flavonoid(flavone 배당체)",
   {"flavone glycoside": ["corymboside", "isoorientin 6\"-diglucoside", "isoorientin 6\"-rhamnoside", "tricin"]},
   [("지한작용(땀을 멎게 함)·진정작용·항이뇨작용", "")],
   "효천(천식), 기관지염", "", "덜 여문 밀알 가운데 물에 뜨는 것을 쓴다")
@@ -438,11 +442,63 @@ t("초두구", "Alpiniae Katsumadai Semen", "과실", [("초두구", "Alpinia ka
    ("Jun-Fos 이량체의 DNA 결합 억제(세포증식 억제)", "7,8-dihydroxyflavanone"), ("수렴지사 작용", "")],
   "방향성 건위·구풍약 — 소화불량, 위장 통증, 구토", "", "")
 
+# 과실류 2 (교재 422–443쪽)
+SL = "과실 2"
+t("여정실", "Ligustri Fructus", "과실", [("당광나무", "Ligustrum lucidum"), ("광나무", "Ligustrum japonicum")], "열매", ("물푸레나무과", "Oleaceae"), "iridoid(secoiridoid 배당체)",
+  {"secoiridoid glycoside": ["nuezhenide", "specnuezhenide", "ligustroside", "oleuropein", "oleoside dimethylester"], "phenylethane glycoside": ["salidroside"], "triterpene": ["oleanolic acid", "ursolic acid"]},
+  [("강심·이뇨 작용", "oleanolic acid"), ("간세포 보호작용(CCl₄ 간독성 억제)", "oleanolic acid"), ("RSV·parainfluenza 3 바이러스에 항바이러스작용", "oleuropein"),
+   ("자유 라디칼에 의한 적혈구 용혈 억제(항산화)", "oleuropein")],
+  "장양강장약 — 심계, 불면, 변비, 백발, 간음허로 인한 노인성 백내장·시력감퇴", "TLC로 oleanolic acid 확인",
+  "독성이 매우 적다(토끼에 신선한 열매 75 g을 먹여도 중독증상 없음). 중국은 L. lucidum의 열매만 쓴다")
+t("영실", "Rosae Multiflorae Fructus", "과실", [("찔레꽃", "Rosa multiflora")], "열매(헛열매, 위과)", ("장미과", "Rosaceae"), "flavonoid(배당체)",
+  {"flavonoid glycoside": ["multiflorin A", "multiflorin B", "multinoside A", "quercetin", "rutin"], "carotenoid": ["lycopene"]},
+  [("사하작용(성인 0.1 g 내복 시 3~9시간 뒤 설사)", "multiflorin A"), ("동물 사료에 섞어 주면 이뇨효과", ""), ("혈중지질 저하·진통·항염증 작용", "")],
+  "이뇨·사하약 — 부종, 변비", "Mg 가루와 HCl → 연한 적자색(flavonoid 반응)",
+  "flavonoid 배당체가 고농도에서 운동장애·호흡마비·심한 설사로 인한 탈수를 일으킬 수 있다")
+t("예지자", "Akebiae Fructus", "과실", [("으름덩굴", "Akebia quinata")], "잘 익은 열매", ("으름덩굴과", "Lardizabalaceae"), "triterpenoid saponin",
+  {"triterpenoid saponin": ["hederagenin", "collinsonidin", "kalopanaxsaponin A", "quinatoside A~D"], "triterpenoid": ["oleanolic acid"]},
+  [], "한방에서 진정·거풍·해독(독사에 물린 상처) 목적 — 고약·환제로 복용, 외용하기도", "",
+  "팔월찰이라고도 한다. 같은 식물의 줄기는 목통", src="T+G")
+t("오매", "Mume Fructus", "과실", [("매실나무", "Prunus mume")], "덜 익은 열매를 연기에 쬔 것", ("장미과", "Rosaceae"), "유기산",
+  {"유기산": ["citric acid", "malic acid", "succinic acid", "tartaric acid"], "가열 생성물": ["mumefural"], "flavonoid": ["kaempferol-3-O-rhamnoside", "quercetin-3-O-rhamnoside"], "정유(휘발성분)": ["linalool", "geraniol", "benzaldehyde", "trans-2-hexenal"], "기타": ["chlorogenic acid"]},
+  [("대장균·황색포도상구균 등 항세균, Trichophyton 항진균 작용", ""), ("혈류 개선(가열 중 생긴 mumefural과 유기산)", "mumefural"),
+   ("histamine shock에 의한 사망률 감소(histamine 천식에는 효과 없음)", ""), ("회충 활동성 억제", "")],
+  "수렴약 — 지사, 해열, 진해, 구토 억제, 회충 구제", "물 추출액을 산성으로 하고 증발 잔류물에 시액 → 흰색 침전",
+  "맛이 시다. 씨를 뺀 경우 용량이 줄어든다(1.5~4.5 g)")
+t("오수유", "Evodiae Fructus", "과실", [("오수유", "Evodia rutaecarpa"), ("석호", "Evodia rutaecarpa var. officinalis")], "거의 익어 벌어지기 전의 열매", ("운향과", "Rutaceae"), "indole alkaloid",
+  {"indole alkaloid(지표, 합 0.1% 이상)": ["evodiamine", "rutaecarpine", "dehydroevodiamine"], "quinolone alkaloid": ["evocarpine"], "limonoid": ["limonin", "evodol"], "기타 alkaloid": ["synephrine", "higenamine"]},
+  [("vanilloid 수용체 작동(capsaicin 유사) → 감각신경 탈감작으로 진경, 항비만", "evodiamine"), ("CGRP 유리 촉진 → 혈압강하·혈관확장", "rutaecarpine"),
+   ("대장 무스카린 수용체 결합 → 연동운동 억제(지사)", "evodiamine"), ("자궁 수축(강화) 작용", "dehydroevodiamine"),
+   ("Helicobacter pylori 호흡 억제(항균)", "evocarpine")],
+  "건위·이뇨·진토·진통약 — 두통, 구토, 각기. 살충제·욕탕료", "Dragendorff 시액 반응, TLC로 evodiamine·rutaecarpine 확인",
+  "냄새가 특유하고 맛은 맵다가 쓴맛이 오래 남는다. 지표 성분 evodiamine+rutaecarpine 0.1% 이상")
+t("용안육", "Longan Arillus", "과실", [("용안", "Dimocarpus longan")], "헛씨껍질(가종피)", ("무환자나무과", "Sapindaceae"), "아미노산(비단백 아미노산)",
+  {"비단백 아미노산": ["hypoglycin A", "2-amino-4-methylhex-5-ynoic acid"], "nucleoside": ["adenosine", "uridine"], "tannin": ["corilagin", "gallic acid"], "당": ["glucose", "sucrose"]},
+  [("불안완화(항불안)·진통 작용", "adenosine"), ("황색포도상구균 억제", "corilagin")],
+  "자양강장·진정약 — 경계(가슴 두근거림), 건망, 불면", "Fehling 시액과 가열 → 적색 침전(환원당)",
+  "약용부위 이름(가종피)은 교재 글자가 깨져 일반 지식", src="T+G")
+t("여지핵", "Litchi Semen", "과실", [("여지", "Litchi chinensis")], "씨", ("무환자나무과", "Sapindaceae"), "아미노산(비단백 아미노산)",
+  {"비단백 아미노산": ["α-methylenecyclopropyl glycine"], "기타(saponin·tannin)": ["agglutinin(lectin)", "saponin", "tannin"]},
+  [], "진통·소염약 — 위통, 산통(허리·아랫배 통증)", "FeCl₃ → 어두운 보라색(tannin), 흔들면 지속성 거품(saponin)",
+  "많이 먹으면 발열·열창이 생길 수 있다")
+t("우방자", "Arctii Fructus", "과실", [("우엉", "Arctium lappa")], "잘 익은 열매", ("국화과", "Compositae"), "lignan",
+  {"lignan": ["arctiin", "arctigenin", "lappaol A", "lappaol F"]},
+  [("이뇨작용", "arctiin"), ("장내세균이 arctiin을 enterolactone 등으로 바꿔 estrogen·anti-estrogen 유사작용", "arctiin"),
+   ("내복 시 해독·소염·배농", ""), ("항암·항바이러스·뇌세포 보호 작용", "arctigenin")],
+  "소염·해독·배농, 건위, 황달(이담)", "", "달인 액으로 양치질하기도 한다. arctigenin은 연교에도 있다")
+t("익지", "Alpiniae Oxyphyllae Fructus", "과실", [("익지", "Alpinia oxyphylla")], "열매", ("생강과", "Zingiberaceae"), "정유(sesquiterpenoid)·diarylheptanoid",
+  {"정유 0.6~1.2%(sesquiterpenoid)": ["nootkatone", "β-nootkatol"], "diarylheptanoid": ["yakuchinone A", "yakuchinone B"], "flavonoid": ["tectochrysin", "chrysin", "izalpinin"], "기타": ["protocatechuic acid"]},
+  [("항위궤양 작용", "nootkatone"), ("항염증, 피부암 촉진 억제(COX-2·iNOS 발현 억제)", "yakuchinone A"),
+   ("tyrosinase 억제(미백)", "yakuchinone B"), ("Ca²⁺ 유입 억제 → 평활근 이완·심근 억제", "nootkatone")],
+  "방향성 고미건위약(소화불량, 식욕부진), 정장약 — 사인(축사)과 같이 씀", "정유를 TLC 후 UV 254 nm에서 녹색 형광 반점",
+  "yakuchinone은 curcumin과 구조가 비슷한 diarylheptanoid")
+
 # 기말·교재 추가: 약리·용도가 서로 겹쳐 오답으로 쓰면 복수 정답이 될 수 있는 묶음(⑥⑦에서 서로 오답으로 안 씀)
 OVERLAP = [{"동록유", "박하유", "장뇌", "테레빈유", "유칼리유"}, {"유칼리유", "장뇌", "정향유"}, {"계피유", "오렌지유", "동록유", "박하유"},
            {"천연규산알루미늄", "카올린"}, {"오배자", "명반"}, {"주사", "영사"}, {"우황", "웅담"}, {"동충하초", "영지", "복령"},
            {"밀전분", "옥수수전분"},
-           {"사인", "소두구", "백두구", "초과", "초두구"}]  # 중간 교재 추가: 생강과 방향성 건위약끼리
+           {"사인", "소두구", "백두구", "초과", "초두구", "익지"},
+           {"구기자", "여정실", "용안육"}, {"사군자", "오매"}, {"우방자", "연교"}, {"용안육", "여지핵"}]  # 중간 교재 추가: 생강과 방향성 건위약끼리
 
 GROUPS = ["과실", "전초", "엽", "피", "화", "목", "수지", "은화", "동물", "유지", "정유", "탄수", "광물"]
 GNAME = {"과실": "과실류", "전초": "전초류", "엽": "엽류", "피": "피류", "화": "화류", "목": "목류",

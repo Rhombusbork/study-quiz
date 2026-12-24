@@ -1,135 +1,135 @@
 {
  "deckId": "pharmacognosy2-80",
  "subject": "생약학",
- "group": "생약학Ⅱ 중간 교재 추가 · 과실류",
+ "group": "생약학Ⅱ 중간 교재 추가 · 과실류 1",
  "title": "80. ③ 과 / ④ 성분 · 과실류",
  "questions": [
   {
    "id": 1,
    "question": "다음 중 생강과 Zingiberaceae 생약은?",
    "choices": [
+    "고추",
+    "여지핵",
+    "부소맥",
     "사인",
-    "마리아엉겅퀴",
-    "오미자",
-    "산수유",
-    "홉"
+    "후추"
    ],
    "answer": "사인",
-   "explanation": "보기 풀이\n✔ 사인 = 생강과 Zingiberaceae\n✗ 오미자 = 오미자과 Schisandraceae\n✗ 산수유 = 층층나무과 Cornaceae\n✗ 홉 = 삼과 Cannabaceae\n✗ 마리아엉겅퀴 = 국화과 Compositae"
+   "explanation": "보기 풀이\n✔ 사인 = 생강과 Zingiberaceae\n✗ 여지핵 = 무환자나무과 Sapindaceae\n✗ 고추 = 가지과 Solanaceae\n✗ 부소맥 = 벼과 Gramineae\n✗ 후추 = 후추과 Piperaceae"
   },
   {
    "id": 2,
    "question": "소두구(Cardamomi Fructus)의 과명은?",
    "choices": [
-    "운향과 Rutaceae",
-    "산형과 Umbelliferae",
     "가지과 Solanaceae",
     "생강과 Zingiberaceae",
-    "벼과 Gramineae"
+    "갈매나무과 Rhamnaceae",
+    "산형과 Umbelliferae",
+    "층층나무과 Cornaceae"
    ],
    "answer": "생강과 Zingiberaceae",
-   "explanation": "소두구 → 생강과 Zingiberaceae\n같은 과(중간 범위): 사인, 소두구, 백두구, 초과, 초두구"
+   "explanation": "소두구 → 생강과 Zingiberaceae\n같은 과(중간 범위): 사인, 소두구, 백두구, 초과, 초두구, 익지"
   },
   {
    "id": 3,
    "question": "다음 중 생강과 Zingiberaceae 생약은?",
    "choices": [
-    "지실",
-    "팔각회향",
-    "회향",
     "고추",
-    "소두구"
+    "오매",
+    "소두구",
+    "오수유",
+    "지실"
    ],
    "answer": "소두구",
-   "explanation": "보기 풀이\n✔ 소두구 = 생강과 Zingiberaceae\n✗ 회향 = 산형과 Umbelliferae\n✗ 지실 = 운향과 Rutaceae\n✗ 고추 = 가지과 Solanaceae\n✗ 팔각회향 = 붓순나무과 Illiciaceae"
+   "explanation": "보기 풀이\n✔ 소두구 = 생강과 Zingiberaceae\n✗ 고추 = 가지과 Solanaceae\n✗ 오수유 = 운향과 Rutaceae\n✗ 지실 = 운향과 Rutaceae\n✗ 오매 = 장미과 Rosaceae"
   },
   {
    "id": 4,
    "question": "백두구(Amomi Fructus Rotundus)의 과명은?",
    "choices": [
     "생강과 Zingiberaceae",
-    "국화과 Compositae",
-    "꼭두서니과 Rubiaceae",
-    "운향과 Rutaceae",
-    "후추과 Piperaceae"
+    "가지과 Solanaceae",
+    "붓순나무과 Illiciaceae",
+    "으름덩굴과 Lardizabalaceae",
+    "오미자과 Schisandraceae"
    ],
    "answer": "생강과 Zingiberaceae",
-   "explanation": "백두구 → 생강과 Zingiberaceae\n같은 과(중간 범위): 사인, 소두구, 백두구, 초과, 초두구"
+   "explanation": "백두구 → 생강과 Zingiberaceae\n같은 과(중간 범위): 사인, 소두구, 백두구, 초과, 초두구, 익지"
   },
   {
    "id": 5,
    "question": "다음 중 생강과 Zingiberaceae 생약은?",
    "choices": [
-    "사군자",
-    "지실",
-    "구기자",
+    "산수유",
+    "회향",
+    "부소맥",
     "백두구",
-    "산사"
+    "우방자"
    ],
    "answer": "백두구",
-   "explanation": "보기 풀이\n✔ 백두구 = 생강과 Zingiberaceae\n✗ 지실 = 운향과 Rutaceae\n✗ 산사 = 장미과 Rosaceae\n✗ 구기자 = 가지과 Solanaceae\n✗ 사군자 = 사군자과 Combretaceae"
+   "explanation": "보기 풀이\n✔ 백두구 = 생강과 Zingiberaceae\n✗ 산수유 = 층층나무과 Cornaceae\n✗ 부소맥 = 벼과 Gramineae\n✗ 우방자 = 국화과 Compositae\n✗ 회향 = 산형과 Umbelliferae"
   },
   {
    "id": 6,
    "question": "초과(Amomi Tsao-ko Fructus)의 과명은?",
    "choices": [
-    "생강과 Zingiberaceae",
     "운향과 Rutaceae",
-    "장미과 Rosaceae",
-    "국화과 Compositae",
-    "벼과 Gramineae"
+    "후추과 Piperaceae",
+    "꼭두서니과 Rubiaceae",
+    "생강과 Zingiberaceae",
+    "가지과 Solanaceae"
    ],
    "answer": "생강과 Zingiberaceae",
-   "explanation": "초과 → 생강과 Zingiberaceae\n같은 과(중간 범위): 사인, 소두구, 백두구, 초과, 초두구"
+   "explanation": "초과 → 생강과 Zingiberaceae\n같은 과(중간 범위): 사인, 소두구, 백두구, 초과, 초두구, 익지"
   },
   {
    "id": 7,
    "question": "다음 중 생강과 Zingiberaceae 생약은?",
    "choices": [
-    "진피",
-    "부소맥",
     "초과",
-    "산사",
-    "회향"
+    "홉",
+    "지실",
+    "여지핵",
+    "사상자"
    ],
    "answer": "초과",
-   "explanation": "보기 풀이\n✔ 초과 = 생강과 Zingiberaceae\n✗ 회향 = 산형과 Umbelliferae\n✗ 진피 = 운향과 Rutaceae\n✗ 부소맥 = 벼과 Gramineae\n✗ 산사 = 장미과 Rosaceae"
+   "explanation": "보기 풀이\n✔ 초과 = 생강과 Zingiberaceae\n✗ 홉 = 삼과 Cannabaceae\n✗ 지실 = 운향과 Rutaceae\n✗ 사상자 = 산형과 Umbelliferae\n✗ 여지핵 = 무환자나무과 Sapindaceae"
   },
   {
    "id": 8,
    "question": "초두구(Alpiniae Katsumadai Semen)의 과명은?",
    "choices": [
-    "붓순나무과 Illiciaceae",
+    "장미과 Rosaceae",
+    "국화과 Compositae",
+    "갈매나무과 Rhamnaceae",
     "운향과 Rutaceae",
-    "생강과 Zingiberaceae",
-    "후추과 Piperaceae",
-    "사군자과 Combretaceae"
+    "생강과 Zingiberaceae"
    ],
    "answer": "생강과 Zingiberaceae",
-   "explanation": "초두구 → 생강과 Zingiberaceae\n같은 과(중간 범위): 사인, 소두구, 백두구, 초과, 초두구"
+   "explanation": "초두구 → 생강과 Zingiberaceae\n같은 과(중간 범위): 사인, 소두구, 백두구, 초과, 초두구, 익지"
   },
   {
    "id": 9,
    "question": "다음 중 생강과 Zingiberaceae 생약은?",
    "choices": [
-    "치자",
-    "산사",
-    "팔각회향",
+    "고추",
+    "후추",
     "초두구",
-    "사상자"
+    "팔각회향",
+    "여지핵"
    ],
    "answer": "초두구",
-   "explanation": "보기 풀이\n✔ 초두구 = 생강과 Zingiberaceae\n✗ 산사 = 장미과 Rosaceae\n✗ 치자 = 꼭두서니과 Rubiaceae\n✗ 사상자 = 산형과 Umbelliferae\n✗ 팔각회향 = 붓순나무과 Illiciaceae"
+   "explanation": "보기 풀이\n✔ 초두구 = 생강과 Zingiberaceae\n✗ 고추 = 가지과 Solanaceae\n✗ 여지핵 = 무환자나무과 Sapindaceae\n✗ 팔각회향 = 붓순나무과 Illiciaceae\n✗ 후추 = 후추과 Piperaceae"
   },
   {
    "id": 10,
    "question": "벼과의 라틴 과명은?",
    "choices": [
-    "Solanaceae",
-    "Cornaceae",
-    "Rosaceae",
     "Gramineae",
-    "Apocynaceae"
+    "Taxaceae",
+    "Moraceae",
+    "Schisandraceae",
+    "Hypericaceae"
    ],
    "answer": "Gramineae",
    "explanation": "벼과 = Gramineae"
@@ -138,11 +138,11 @@
    "id": 11,
    "question": "사군자과의 라틴 과명은?",
    "choices": [
-    "Gentianaceae",
-    "Schisandraceae",
-    "Taxaceae",
-    "Combretaceae",
-    "Lardizabalaceae"
+    "Piperaceae",
+    "Zingiberaceae",
+    "Labiatae",
+    "Ephedraceae",
+    "Combretaceae"
    ],
    "answer": "Combretaceae",
    "explanation": "사군자과 = Combretaceae"
@@ -151,11 +151,11 @@
    "id": 12,
    "question": "생강과의 라틴 과명은?",
    "choices": [
-    "Cannabaceae",
-    "Berberidaceae",
-    "Zingiberaceae",
-    "Iridaceae",
-    "Myrtaceae"
+    "Labiatae",
+    "Ephedraceae",
+    "Moraceae",
+    "Umbelliferae",
+    "Zingiberaceae"
    ],
    "answer": "Zingiberaceae",
    "explanation": "생강과 = Zingiberaceae"
@@ -164,105 +164,105 @@
    "id": 13,
    "question": "betaine을(를) 함유하는 생약은?",
    "choices": [
-    "팔각회향",
-    "사군자",
+    "오수유",
+    "산초",
     "고추",
     "구기자",
-    "마리아엉겅퀴"
+    "치자"
    ],
    "answer": "구기자",
-   "explanation": "betaine = 구기자의 betaine(지표, 0.5% 이상)\n\n보기 풀이\n✔ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 마리아엉겅퀴(Silybi Mariani Fructus) = 국화과 Compositae, 열매, 주성분 flavonolignan"
+   "explanation": "betaine = 구기자의 betaine(지표, 0.5% 이상)\n\n보기 풀이\n✔ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 치자(Gardeniae Fructus) = 꼭두서니과 Rubiaceae, 잘 익은 열매(그대로 또는 데치거나 찐 것), 주성분 iridoid\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide"
   },
   {
    "id": 14,
    "question": "physalien(zeaxanthin dipalmitate)을(를) 함유하는 생약은?",
    "choices": [
-    "연교",
+    "초두구",
+    "산초",
+    "팔각회향",
     "고추",
-    "대추",
-    "구기자",
-    "진피"
+    "구기자"
    ],
    "answer": "구기자",
-   "explanation": "physalien(zeaxanthin dipalmitate) = 구기자의 carotenoid\n\n보기 풀이\n✔ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone"
+   "explanation": "physalien(zeaxanthin dipalmitate) = 구기자의 carotenoid\n\n보기 풀이\n✔ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid"
   },
   {
    "id": 15,
    "question": "cerebroside을(를) 함유하는 생약은?",
    "choices": [
-    "고추",
-    "홉",
-    "백두구",
+    "초과",
     "구기자",
-    "진피"
+    "산사",
+    "용안육",
+    "고추"
    ],
    "answer": "구기자",
-   "explanation": "cerebroside = 구기자의 기타\n\n보기 풀이\n✔ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone"
+   "explanation": "cerebroside = 구기자의 기타\n\n보기 풀이\n✔ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)"
   },
   {
    "id": 16,
    "question": "구기자의 성분으로 옳은 것은?",
    "choices": [
-    "loganin",
-    "betaine",
-    "arctiin",
+    "lyoniside",
+    "hypoglycin A",
     "capsaicin",
-    "cymene"
+    "succinic acid",
+    "betaine"
    ],
    "answer": "betaine",
-   "explanation": "betaine → 구기자\ncymene → 지실\narctiin → 연교\ncapsaicin → 고추\nloganin → 산수유"
+   "explanation": "betaine → 구기자\ncapsaicin → 고추\nlyoniside → 사인\nsuccinic acid → 오매\nhypoglycin A → 용안육"
   },
   {
    "id": 17,
    "question": "coreanoside F1을(를) 함유하는 생약은?",
    "choices": [
     "복분자",
+    "영실",
+    "대추",
     "산사",
-    "회향",
-    "마리아엉겅퀴",
-    "사군자"
+    "오매"
    ],
    "answer": "복분자",
-   "explanation": "coreanoside F1 = 복분자의 triterpenoid glycoside ⓘ\n\n보기 풀이\n✔ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid glycoside\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 마리아엉겅퀴(Silybi Mariani Fructus) = 국화과 Compositae, 열매, 주성분 flavonolignan\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)"
+   "explanation": "coreanoside F1 = 복분자의 triterpenoid glycoside ⓘ\n\n보기 풀이\n✔ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid"
   },
   {
    "id": 18,
    "question": "nigaichigoside F을(를) 함유하는 생약은?",
    "choices": [
-    "복분자",
-    "홉",
+    "오매",
+    "여정실",
     "산사",
-    "치자",
-    "연교"
+    "영실",
+    "복분자"
    ],
    "answer": "복분자",
-   "explanation": "nigaichigoside F = 복분자의 triterpenoid glycoside ⓘ\n\n보기 풀이\n✔ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid glycoside\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)\n✗ 치자(Gardeniae Fructus) = 꼭두서니과 Rubiaceae, 잘 익은 열매(그대로 또는 데치거나 찐 것), 주성분 iridoid"
+   "explanation": "nigaichigoside F = 복분자의 triterpenoid glycoside ⓘ\n\n보기 풀이\n✔ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 여정실(Ligustri Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 iridoid(secoiridoid 배당체)"
   },
   {
    "id": 19,
    "question": "23-hydroxytormentic acid을(를) 함유하는 생약은?",
    "choices": [
-    "진피",
     "산사",
-    "대추",
     "복분자",
-    "후추"
+    "영실",
+    "대추",
+    "오매"
    ],
    "answer": "복분자",
-   "explanation": "23-hydroxytormentic acid = 복분자의 triterpenoid ⓘ\n\n보기 풀이\n✔ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid glycoside\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone"
+   "explanation": "23-hydroxytormentic acid = 복분자의 triterpenoid ⓘ\n\n보기 풀이\n✔ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid"
   },
   {
    "id": 20,
    "question": "복분자의 성분으로 옳은 것은?",
    "choices": [
-    "estragole",
-    "zizyphus saponin",
+    "multiflorin A",
+    "α-methylenecyclopropyl glycine",
     "coreanoside F1",
-    "schisandrin A~C",
-    "quercetin glycoside"
+    "evodiamine",
+    "matairesinol"
    ],
    "answer": "coreanoside F1",
-   "explanation": "coreanoside F1 → 복분자\nquercetin glycoside → 산사\nestragole → 회향\nzizyphus saponin → 대추\nschisandrin A~C → 오미자"
+   "explanation": "coreanoside F1 → 복분자\nmultiflorin A → 영실\nα-methylenecyclopropyl glycine → 여지핵\nevodiamine → 오수유\nmatairesinol → 연교"
   }
  ]
 }

@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-86",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 과실류 2",
+ "title": "86. ② 기원·약용부위 · 과실류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "여정실(Ligustri Fructus)의 약용부위는?",
+   "choices": [
+    "잘 익은 열매에서 씨를 제거한 것(과육)",
+    "열매",
+    "헛씨껍질(가종피)",
+    "씨의 덩어리",
+    "잘 익은 열매껍질(과피)"
+   ],
+   "answer": "열매",
+   "explanation": "여정실: 열매\n산초: 잘 익은 열매껍질(과피)\n산수유: 잘 익은 열매에서 씨를 제거한 것(과육)\n초두구: 씨의 덩어리\n용안육: 헛씨껍질(가종피)"
+  },
+  {
+   "id": 2,
+   "question": "영실의 기원식물(학명)은?",
+   "choices": [
+    "Prunus mume",
+    "Crataegus pinnatifida",
+    "Rosa multiflora",
+    "Rubus coreanus",
+    "Zizyphus jujuba var. inermis · Zizyphus jujuba var. hoonensis"
+   ],
+   "answer": "Rosa multiflora",
+   "explanation": "✔ 영실: 찔레꽃(Rosa multiflora)\n✗ 오매: 매실나무(Prunus mume)\n✗ 산사: 산사나무(Crataegus pinnatifida)\n✗ 복분자: 복분자딸기(Rubus coreanus)\n✗ 대추: 대추나무(Zizyphus jujuba var. inermis) · 보은대추나무(Zizyphus jujuba var. hoonensis)"
+  },
+  {
+   "id": 3,
+   "question": "Rosa multiflora(찔레꽃)에서 얻는 생약은?",
+   "choices": [
+    "복분자",
+    "영실",
+    "구기자",
+    "산사",
+    "오매"
+   ],
+   "answer": "영실",
+   "explanation": "찔레꽃 Rosa multiflora → 영실 (열매(헛열매, 위과))"
+  },
+  {
+   "id": 4,
+   "question": "영실(Rosae Multiflorae Fructus)의 약용부위는?",
+   "choices": [
+    "잘 익은 열매껍질",
+    "덜 익은 열매를 연기에 쬔 것",
+    "잘 익은 열매껍질(과피)",
+    "열매(헛열매, 위과)",
+    "씨의 덩어리"
+   ],
+   "answer": "열매(헛열매, 위과)",
+   "explanation": "영실: 열매(헛열매, 위과)\n오매: 덜 익은 열매를 연기에 쬔 것\n산초: 잘 익은 열매껍질(과피)\n진피: 잘 익은 열매껍질\n초두구: 씨의 덩어리"
+  },
+  {
+   "id": 5,
+   "question": "예지자의 기원식물(학명)은?",
+   "choices": [
+    "Elettaria cardamomum",
+    "Akebia quinata",
+    "Silybum marianum",
+    "Prunus mume",
+    "Poncirus trifoliata"
+   ],
+   "answer": "Akebia quinata",
+   "explanation": "✔ 예지자: 으름덩굴(Akebia quinata)\n✗ 오매: 매실나무(Prunus mume)\n✗ 지실: 탱자나무(Poncirus trifoliata)\n✗ 마리아엉겅퀴: 마리아엉겅퀴(Silybum marianum)\n✗ 소두구: 소두구(Elettaria cardamomum) ⓘ"
+  },
+  {
+   "id": 6,
+   "question": "Akebia quinata(으름덩굴)에서 얻는 생약은?",
+   "choices": [
+    "사군자",
+    "우방자",
+    "오수유",
+    "초과",
+    "예지자"
+   ],
+   "answer": "예지자",
+   "explanation": "으름덩굴 Akebia quinata → 예지자 (잘 익은 열매)"
+  },
+  {
+   "id": 7,
+   "question": "예지자(Akebiae Fructus)의 약용부위는?",
+   "choices": [
+    "잘 익은 열매 또는 씨의 덩어리",
+    "잘 익은 열매에서 씨를 제거한 것(과육)",
+    "잘 익은 열매",
+    "씨의 덩어리",
+    "잘 익은 열매껍질(과피)"
+   ],
+   "answer": "잘 익은 열매",
+   "explanation": "예지자: 잘 익은 열매\n사인: 잘 익은 열매 또는 씨의 덩어리\n초두구: 씨의 덩어리\n산수유: 잘 익은 열매에서 씨를 제거한 것(과육)\n산초: 잘 익은 열매껍질(과피)"
+  },
+  {
+   "id": 8,
+   "question": "오매의 기원식물(학명)은?",
+   "choices": [
+    "Dimocarpus longan",
+    "Litchi chinensis",
+    "Illicium verum",
+    "Rosa multiflora",
+    "Prunus mume"
+   ],
+   "answer": "Prunus mume",
+   "explanation": "✔ 오매: 매실나무(Prunus mume)\n✗ 영실: 찔레꽃(Rosa multiflora)\n✗ 팔각회향: 팔각회향(Illicium verum)\n✗ 여지핵: 여지(Litchi chinensis)\n✗ 용안육: 용안(Dimocarpus longan)"
+  },
+  {
+   "id": 9,
+   "question": "Prunus mume(매실나무)에서 얻는 생약은?",
+   "choices": [
+    "영실",
+    "회향",
+    "복분자",
+    "오매",
+    "산사"
+   ],
+   "answer": "오매",
+   "explanation": "매실나무 Prunus mume → 오매 (덜 익은 열매를 연기에 쬔 것)"
+  },
+  {
+   "id": 10,
+   "question": "오매(Mume Fructus)의 약용부위는?",
+   "choices": [
+    "잘 익은 열매",
+    "덜 익은 열매",
+    "열매",
+    "덜 익은 열매를 연기에 쬔 것",
+    "열매(헛열매, 위과)"
+   ],
+   "answer": "덜 익은 열매를 연기에 쬔 것",
+   "explanation": "오매: 덜 익은 열매를 연기에 쬔 것\n산사: 잘 익은 열매\n복분자: 덜 익은 열매\n영실: 열매(헛열매, 위과)\n사상자: 열매"
+  },
+  {
+   "id": 11,
+   "question": "오수유의 기원식물(학명)은?",
+   "choices": [
+    "Poncirus trifoliata",
+    "Elettaria cardamomum",
+    "Citrus unshiu · Citrus reticulata",
+    "Dimocarpus longan",
+    "Evodia rutaecarpa · Evodia rutaecarpa var. officinalis"
+   ],
+   "answer": "Evodia rutaecarpa · Evodia rutaecarpa var. officinalis",
+   "explanation": "✔ 오수유: 오수유(Evodia rutaecarpa) · 석호(Evodia rutaecarpa var. officinalis)\n✗ 지실: 탱자나무(Poncirus trifoliata)\n✗ 진피: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 용안육: 용안(Dimocarpus longan)\n✗ 소두구: 소두구(Elettaria cardamomum)"
+  },
+  {
+   "id": 12,
+   "question": "Evodia rutaecarpa에서 얻는 생약은?",
+   "choices": [
+    "대추",
+    "산초",
+    "진피",
+    "오수유",
+    "소두구"
+   ],
+   "answer": "오수유",
+   "explanation": "오수유 Evodia rutaecarpa → 오수유 (거의 익어 벌어지기 전의 열매)"
+  },
+  {
+   "id": 13,
+   "question": "오수유(Evodiae Fructus)의 약용부위는?",
+   "choices": [
+    "헛씨껍질(가종피)",
+    "잘 익은 열매 또는 씨의 덩어리",
+    "잘 익은 열매껍질(과피)",
+    "거의 익어 벌어지기 전의 열매",
+    "잘 익은 열매껍질"
+   ],
+   "answer": "거의 익어 벌어지기 전의 열매",
+   "explanation": "오수유: 거의 익어 벌어지기 전의 열매\n진피: 잘 익은 열매껍질\n산초: 잘 익은 열매껍질(과피)\n사인: 잘 익은 열매 또는 씨의 덩어리\n용안육: 헛씨껍질(가종피)"
+  },
+  {
+   "id": 14,
+   "question": "용안육의 기원식물(학명)은?",
+   "choices": [
+    "Humulus lupulus",
+    "Forsythia viridissima · Forsythia suspensa",
+    "Dimocarpus longan",
+    "Poncirus trifoliata",
+    "Litchi chinensis"
+   ],
+   "answer": "Dimocarpus longan",
+   "explanation": "✔ 용안육: 용안(Dimocarpus longan)\n✗ 여지핵: 여지(Litchi chinensis)\n✗ 지실: 탱자나무(Poncirus trifoliata)\n✗ 홉: 홉(Humulus lupulus)\n✗ 연교: 의성개나리(Forsythia viridissima) · 연교(중국개나리)(Forsythia suspensa) ⓘ"
+  },
+  {
+   "id": 15,
+   "question": "Dimocarpus longan(용안)에서 얻는 생약은?",
+   "choices": [
+    "치자",
+    "용안육",
+    "대추",
+    "여지핵",
+    "팔각회향"
+   ],
+   "answer": "용안육",
+   "explanation": "용안 Dimocarpus longan → 용안육 (헛씨껍질(가종피))"
+  },
+  {
+   "id": 16,
+   "question": "용안육(Longan Arillus)의 약용부위는?",
+   "choices": [
+    "열매",
+    "헛씨껍질(가종피)",
+    "채 익기 전의 열매",
+    "덜 익은 열매를 연기에 쬔 것",
+    "씨"
+   ],
+   "answer": "헛씨껍질(가종피)",
+   "explanation": "용안육: 헛씨껍질(가종피)\n여지핵: 씨\n고추: 열매\n후추: 채 익기 전의 열매\n오매: 덜 익은 열매를 연기에 쬔 것"
+  },
+  {
+   "id": 17,
+   "question": "여지핵의 기원식물(학명)은?",
+   "choices": [
+    "Silybum marianum",
+    "Dimocarpus longan",
+    "Triticum aestivum",
+    "Evodia rutaecarpa · Evodia rutaecarpa var. officinalis",
+    "Litchi chinensis"
+   ],
+   "answer": "Litchi chinensis",
+   "explanation": "✔ 여지핵: 여지(Litchi chinensis)\n✗ 용안육: 용안(Dimocarpus longan)\n✗ 부소맥: 밀(Triticum aestivum)\n✗ 마리아엉겅퀴: 마리아엉겅퀴(Silybum marianum)\n✗ 오수유: 오수유(Evodia rutaecarpa) · 석호(Evodia rutaecarpa var. officinalis)"
+  },
+  {
+   "id": 18,
+   "question": "Litchi chinensis(여지)에서 얻는 생약은?",
+   "choices": [
+    "용안육",
+    "익지",
+    "영실",
+    "지실",
+    "여지핵"
+   ],
+   "answer": "여지핵",
+   "explanation": "여지 Litchi chinensis → 여지핵 (씨)"
+  },
+  {
+   "id": 19,
+   "question": "여지핵(Litchi Semen)의 약용부위는?",
+   "choices": [
+    "잘 익은 열매",
+    "열매",
+    "씨",
+    "헛씨껍질(가종피)",
+    "채 익기 전의 열매"
+   ],
+   "answer": "씨",
+   "explanation": "여지핵: 씨\n용안육: 헛씨껍질(가종피)\n후추: 채 익기 전의 열매\n고추: 열매\n산사: 잘 익은 열매"
+  },
+  {
+   "id": 20,
+   "question": "우방자의 기원식물(학명)은?",
+   "choices": [
+    "Silybum marianum",
+    "Lycium chinense · Lycium barbarum",
+    "Arctium lappa",
+    "Schisandra chinensis",
+    "Forsythia viridissima · Forsythia suspensa"
+   ],
+   "answer": "Arctium lappa",
+   "explanation": "✔ 우방자: 우엉(Arctium lappa)\n✗ 연교: 의성개나리(Forsythia viridissima) · 연교(중국개나리)(Forsythia suspensa)\n✗ 마리아엉겅퀴: 마리아엉겅퀴(Silybum marianum)\n✗ 오미자: 오미자(Schisandra chinensis)\n✗ 구기자: 구기자나무(Lycium chinense) · 영하구기(Lycium barbarum)"
+  }
+ ]
+}
