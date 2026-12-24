@@ -1,0 +1,299 @@
+{
+  "deckId": "biochem2-23",
+  "subject": "생화학",
+  "title": "23. 보충 반응 · Glyoxylate 회로 · Fluoroacetate와 치사 합성",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[47. 보충 반응 (16장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 생합성으로 빠져나간 TCA 회로 중간체를 다시 채우는 반응의 이름은?",
+      "answer": [
+        "보충 반응이다."
+      ],
+      "keywords": [
+        "보충 반응"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 보충 반응\n\n모범 답: 보충 반응이다.\n\n— 개념 시트 —\n서술 문제 보충 반응(anaplerotic reaction)의 뜻과 대표 반응을 쓰고, pyruvate carboxylase가 acetyl-CoA로 활성화되는 의미를 설명하시오.\n원리 TCA 중간체가 아미노산·포도당 합성으로 빠져나가면 회로가 느려지므로, 4탄소 중간체를 따로 채워 넣는다.\n답안\n1. 생합성으로 빠져나간 TCA 중간체를 다시 채우는 반응을 보충 반응(anaplerotic reaction)이라 한다.\n2. 동물 간·신장의 주된 보충 반응은 pyruvate carboxylase가 biotin을 써서(ATP 소모) oxaloacetate를 만드는 반응이다.\n3. pyruvate carboxylase의 다른자리 활성자는 acetyl-CoA이며, 이 분자가 쌓였다는 것은 oxaloacetate 부족의 신호다.\n4. 그 밖의 보충 효소로 malic enzyme(→ malate)과 식물·세균의 PEP carboxylase(→ oxaloacetate)가 있다.\n질문 사슬\n1. 생합성으로 빠져나간 TCA 회로 중간체를 다시 채우는 반응의 이름은? → 답: 보충 반응이다.\n2. 동물 간·신장의 주된 보충 반응 효소와, 그 보조인자와, 산물은? → 답: pyruvate carboxylase가 biotin으로 oxaloacetate를 만든다.\n3. pyruvate carboxylase의 다른자리 활성자와, 그 분자가 쌓였다는 것이 알리는 TCA 회로의 상태는? → 답: acetyl-CoA이며 oxaloacetate 부족을 알린다.\n4. pyruvate carboxylase 외에, malate를 만드는 보충 효소와 식물·세균에서 oxaloacetate를 만드는 보충 효소는? → 답: malic enzyme, PEP carboxylase다.\n📌 예상 ★★"
+    },
+    {
+      "id": 2,
+      "question": "[47. 보충 반응 (16장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 동물 간·신장의 주된 보충 반응 효소와, 그 보조인자와, 산물은?",
+      "answer": [
+        "pyruvate carboxylase가 biotin으로 oxaloacetate를 만든다."
+      ],
+      "keywords": [
+        "pyruvate carboxylase",
+        "biotin",
+        "oxaloacetate"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: pyruvate carboxylase, biotin, oxaloacetate\n\n모범 답: pyruvate carboxylase가 biotin으로 oxaloacetate를 만든다.\n\n— 개념 시트 —\n서술 문제 보충 반응(anaplerotic reaction)의 뜻과 대표 반응을 쓰고, pyruvate carboxylase가 acetyl-CoA로 활성화되는 의미를 설명하시오.\n원리 TCA 중간체가 아미노산·포도당 합성으로 빠져나가면 회로가 느려지므로, 4탄소 중간체를 따로 채워 넣는다.\n답안\n1. 생합성으로 빠져나간 TCA 중간체를 다시 채우는 반응을 보충 반응(anaplerotic reaction)이라 한다.\n2. 동물 간·신장의 주된 보충 반응은 pyruvate carboxylase가 biotin을 써서(ATP 소모) oxaloacetate를 만드는 반응이다.\n3. pyruvate carboxylase의 다른자리 활성자는 acetyl-CoA이며, 이 분자가 쌓였다는 것은 oxaloacetate 부족의 신호다.\n4. 그 밖의 보충 효소로 malic enzyme(→ malate)과 식물·세균의 PEP carboxylase(→ oxaloacetate)가 있다.\n질문 사슬\n1. 생합성으로 빠져나간 TCA 회로 중간체를 다시 채우는 반응의 이름은? → 답: 보충 반응이다.\n2. 동물 간·신장의 주된 보충 반응 효소와, 그 보조인자와, 산물은? → 답: pyruvate carboxylase가 biotin으로 oxaloacetate를 만든다.\n3. pyruvate carboxylase의 다른자리 활성자와, 그 분자가 쌓였다는 것이 알리는 TCA 회로의 상태는? → 답: acetyl-CoA이며 oxaloacetate 부족을 알린다.\n4. pyruvate carboxylase 외에, malate를 만드는 보충 효소와 식물·세균에서 oxaloacetate를 만드는 보충 효소는? → 답: malic enzyme, PEP carboxylase다.\n📌 예상 ★★"
+    },
+    {
+      "id": 3,
+      "question": "[47. 보충 반응 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. pyruvate carboxylase의 다른자리 활성자와, 그 분자가 쌓였다는 것이 알리는 TCA 회로의 상태는?",
+      "answer": [
+        "acetyl-CoA이며 oxaloacetate 부족을 알린다."
+      ],
+      "keywords": [
+        "acetyl-CoA",
+        "oxaloacetate 부족"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: acetyl-CoA, oxaloacetate 부족\n\n모범 답: acetyl-CoA이며 oxaloacetate 부족을 알린다.\n\n— 개념 시트 —\n서술 문제 보충 반응(anaplerotic reaction)의 뜻과 대표 반응을 쓰고, pyruvate carboxylase가 acetyl-CoA로 활성화되는 의미를 설명하시오.\n원리 TCA 중간체가 아미노산·포도당 합성으로 빠져나가면 회로가 느려지므로, 4탄소 중간체를 따로 채워 넣는다.\n답안\n1. 생합성으로 빠져나간 TCA 중간체를 다시 채우는 반응을 보충 반응(anaplerotic reaction)이라 한다.\n2. 동물 간·신장의 주된 보충 반응은 pyruvate carboxylase가 biotin을 써서(ATP 소모) oxaloacetate를 만드는 반응이다.\n3. pyruvate carboxylase의 다른자리 활성자는 acetyl-CoA이며, 이 분자가 쌓였다는 것은 oxaloacetate 부족의 신호다.\n4. 그 밖의 보충 효소로 malic enzyme(→ malate)과 식물·세균의 PEP carboxylase(→ oxaloacetate)가 있다.\n질문 사슬\n1. 생합성으로 빠져나간 TCA 회로 중간체를 다시 채우는 반응의 이름은? → 답: 보충 반응이다.\n2. 동물 간·신장의 주된 보충 반응 효소와, 그 보조인자와, 산물은? → 답: pyruvate carboxylase가 biotin으로 oxaloacetate를 만든다.\n3. pyruvate carboxylase의 다른자리 활성자와, 그 분자가 쌓였다는 것이 알리는 TCA 회로의 상태는? → 답: acetyl-CoA이며 oxaloacetate 부족을 알린다.\n4. pyruvate carboxylase 외에, malate를 만드는 보충 효소와 식물·세균에서 oxaloacetate를 만드는 보충 효소는? → 답: malic enzyme, PEP carboxylase다.\n📌 예상 ★★"
+    },
+    {
+      "id": 4,
+      "question": "[47. 보충 반응 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. pyruvate carboxylase 외에, malate를 만드는 보충 효소와 식물·세균에서 oxaloacetate를 만드는 보충 효소는?",
+      "answer": [
+        "malic enzyme, PEP carboxylase다."
+      ],
+      "keywords": [
+        "malic enzyme",
+        "PEP carboxylase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: malic enzyme, PEP carboxylase\n\n모범 답: malic enzyme, PEP carboxylase다.\n\n— 개념 시트 —\n서술 문제 보충 반응(anaplerotic reaction)의 뜻과 대표 반응을 쓰고, pyruvate carboxylase가 acetyl-CoA로 활성화되는 의미를 설명하시오.\n원리 TCA 중간체가 아미노산·포도당 합성으로 빠져나가면 회로가 느려지므로, 4탄소 중간체를 따로 채워 넣는다.\n답안\n1. 생합성으로 빠져나간 TCA 중간체를 다시 채우는 반응을 보충 반응(anaplerotic reaction)이라 한다.\n2. 동물 간·신장의 주된 보충 반응은 pyruvate carboxylase가 biotin을 써서(ATP 소모) oxaloacetate를 만드는 반응이다.\n3. pyruvate carboxylase의 다른자리 활성자는 acetyl-CoA이며, 이 분자가 쌓였다는 것은 oxaloacetate 부족의 신호다.\n4. 그 밖의 보충 효소로 malic enzyme(→ malate)과 식물·세균의 PEP carboxylase(→ oxaloacetate)가 있다.\n질문 사슬\n1. 생합성으로 빠져나간 TCA 회로 중간체를 다시 채우는 반응의 이름은? → 답: 보충 반응이다.\n2. 동물 간·신장의 주된 보충 반응 효소와, 그 보조인자와, 산물은? → 답: pyruvate carboxylase가 biotin으로 oxaloacetate를 만든다.\n3. pyruvate carboxylase의 다른자리 활성자와, 그 분자가 쌓였다는 것이 알리는 TCA 회로의 상태는? → 답: acetyl-CoA이며 oxaloacetate 부족을 알린다.\n4. pyruvate carboxylase 외에, malate를 만드는 보충 효소와 식물·세균에서 oxaloacetate를 만드는 보충 효소는? → 답: malic enzyme, PEP carboxylase다.\n📌 예상 ★★"
+    },
+    {
+      "id": 5,
+      "question": "[47. 보충 반응 (16장)] 전체 서술: 보충 반응(anaplerotic reaction)의 뜻과 대표 반응을 쓰고, pyruvate carboxylase가 acetyl-CoA로 활성화되는 의미를 설명하시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. 생합성으로 빠져나간 TCA 중간체를 다시 채우는 반응을 보충 반응(anaplerotic reaction)이라 한다.\n2. 동물 간·신장의 주된 보충 반응은 pyruvate carboxylase가 biotin을 써서(ATP 소모) oxaloacetate를 만드는 반응이다.\n3. pyruvate carboxylase의 다른자리 활성자는 acetyl-CoA이며, 이 분자가 쌓였다는 것은 oxaloacetate 부족의 신호다.\n4. 그 밖의 보충 효소로 malic enzyme(→ malate)과 식물·세균의 PEP carboxylase(→ oxaloacetate)가 있다."
+      ],
+      "keywords": [
+        "보충 반응",
+        "pyruvate carboxylase",
+        "biotin",
+        "oxaloacetate",
+        "acetyl-CoA",
+        "oxaloacetate 부족",
+        "malic enzyme",
+        "PEP carboxylase"
+      ],
+      "explanation": "핵심어: 보충 반응, pyruvate carboxylase, biotin, oxaloacetate, acetyl-CoA, oxaloacetate 부족, malic enzyme, PEP carboxylase\n\n모범 답:\n1. 생합성으로 빠져나간 TCA 중간체를 다시 채우는 반응을 보충 반응(anaplerotic reaction)이라 한다.\n2. 동물 간·신장의 주된 보충 반응은 pyruvate carboxylase가 biotin을 써서(ATP 소모) oxaloacetate를 만드는 반응이다.\n3. pyruvate carboxylase의 다른자리 활성자는 acetyl-CoA이며, 이 분자가 쌓였다는 것은 oxaloacetate 부족의 신호다.\n4. 그 밖의 보충 효소로 malic enzyme(→ malate)과 식물·세균의 PEP carboxylase(→ oxaloacetate)가 있다.\n\n— 개념 시트 —\n서술 문제 보충 반응(anaplerotic reaction)의 뜻과 대표 반응을 쓰고, pyruvate carboxylase가 acetyl-CoA로 활성화되는 의미를 설명하시오.\n원리 TCA 중간체가 아미노산·포도당 합성으로 빠져나가면 회로가 느려지므로, 4탄소 중간체를 따로 채워 넣는다.\n답안\n1. 생합성으로 빠져나간 TCA 중간체를 다시 채우는 반응을 보충 반응(anaplerotic reaction)이라 한다.\n2. 동물 간·신장의 주된 보충 반응은 pyruvate carboxylase가 biotin을 써서(ATP 소모) oxaloacetate를 만드는 반응이다.\n3. pyruvate carboxylase의 다른자리 활성자는 acetyl-CoA이며, 이 분자가 쌓였다는 것은 oxaloacetate 부족의 신호다.\n4. 그 밖의 보충 효소로 malic enzyme(→ malate)과 식물·세균의 PEP carboxylase(→ oxaloacetate)가 있다.\n질문 사슬\n1. 생합성으로 빠져나간 TCA 회로 중간체를 다시 채우는 반응의 이름은? → 답: 보충 반응이다.\n2. 동물 간·신장의 주된 보충 반응 효소와, 그 보조인자와, 산물은? → 답: pyruvate carboxylase가 biotin으로 oxaloacetate를 만든다.\n3. pyruvate carboxylase의 다른자리 활성자와, 그 분자가 쌓였다는 것이 알리는 TCA 회로의 상태는? → 답: acetyl-CoA이며 oxaloacetate 부족을 알린다.\n4. pyruvate carboxylase 외에, malate를 만드는 보충 효소와 식물·세균에서 oxaloacetate를 만드는 보충 효소는? → 답: malic enzyme, PEP carboxylase다.\n📌 예상 ★★"
+    },
+    {
+      "id": 6,
+      "question": "[48. Glyoxylate 회로 (16장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\n\n（①）는 6탄소 기질을 （②）와 （③）로 쪼갠다.",
+      "answer": [
+        "isocitrate lyase, succinate, glyoxylate",
+        "isocitrate lyase,succinate,glyoxylate",
+        "isocitrate lyase succinate glyoxylate",
+        "isocitrate lyasesuccinateglyoxylate",
+        "isocitratelyase,succinate,glyoxylate",
+        "isocitratelyasesuccinateglyoxylate"
+      ],
+      "keywords": [
+        "isocitrate lyase",
+        "succinate",
+        "glyoxylate"
+      ],
+      "explanation": "정답: isocitrate lyase, succinate, glyoxylate\n\n완성 문장: 「isocitrate lyase」는 6탄소 기질을 「succinate」와 「glyoxylate」로 쪼갠다.\n\n— 개념 시트 —\n서술 문제 glyoxylate 회로의 두 고유 효소와, 이 회로가 식물·세균에서 지방으로부터 포도당을 만들 수 있게 하는 이유를 쓰시오.\n원리 CO₂가 빠지는 두 단계를 지름길로 건너뛰면, acetyl-CoA의 탄소가 사라지지 않고 4탄소로 쌓인다.\n답안\n1. isocitrate lyase는 6탄소 기질을 succinate와 glyoxylate로 쪼갠다.\n2. malate synthase는 glyoxylate와 acetyl-CoA를 축합한다.\n3. 이 회로는 CO₂가 빠지는 두 탈카복실화 단계를 건너뛰어, 2분자의 2탄소 단위로 4탄소 succinate를 순생성한다.\n4. 동물은 이 두 효소가 없어 짝수 지방산으로 포도당을 순생성하지 못한다.\n질문 사슬\n1. glyoxylate 회로의 첫 고유 효소와, 그 효소가 isocitrate를 쪼개 만드는 두 산물은? → 답: isocitrate lyase가 succinate와 glyoxylate를 만든다.\n2. glyoxylate 회로의 둘째 고유 효소와, 그 효소가 glyoxylate와 축합시키는 분자는? → 답: malate synthase가 acetyl-CoA와 축합시킨다.\n3. glyoxylate 회로가 건너뛰는 CO₂ 방출 단계와, acetyl-CoA 2분자로 순생성하는 4탄소 분자는? → 답: 두 탈카복실화 단계를 건너뛰어 succinate를 만든다.\n4. glyoxylate 회로의 두 효소가 동물에서는 어떤 상태인지와, 그래서 동물이 짝수 지방산으로 순생성하지 못하는 당은? → 답: 효소가 없어 포도당을 만들지 못한다.\n📌 예상 ★"
+    },
+    {
+      "id": 7,
+      "question": "[48. Glyoxylate 회로 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. glyoxylate 회로의 둘째 고유 효소와, 그 효소가 glyoxylate와 축합시키는 분자는?\n\n（①）는 glyoxylate와 （②）를 축합한다.",
+      "answer": [
+        "malate synthase, acetyl-CoA",
+        "malate synthase,acetyl-CoA",
+        "malate synthase acetyl-CoA",
+        "malate synthaseacetyl-CoA",
+        "malatesynthase,acetyl-CoA",
+        "malatesynthaseacetyl-CoA"
+      ],
+      "keywords": [
+        "malate synthase",
+        "acetyl-CoA"
+      ],
+      "explanation": "정답: malate synthase, acetyl-CoA\n\n완성 문장: 「malate synthase」는 glyoxylate와 「acetyl-CoA」를 축합한다.\n\n— 개념 시트 —\n서술 문제 glyoxylate 회로의 두 고유 효소와, 이 회로가 식물·세균에서 지방으로부터 포도당을 만들 수 있게 하는 이유를 쓰시오.\n원리 CO₂가 빠지는 두 단계를 지름길로 건너뛰면, acetyl-CoA의 탄소가 사라지지 않고 4탄소로 쌓인다.\n답안\n1. isocitrate lyase는 6탄소 기질을 succinate와 glyoxylate로 쪼갠다.\n2. malate synthase는 glyoxylate와 acetyl-CoA를 축합한다.\n3. 이 회로는 CO₂가 빠지는 두 탈카복실화 단계를 건너뛰어, 2분자의 2탄소 단위로 4탄소 succinate를 순생성한다.\n4. 동물은 이 두 효소가 없어 짝수 지방산으로 포도당을 순생성하지 못한다.\n질문 사슬\n1. glyoxylate 회로의 첫 고유 효소와, 그 효소가 isocitrate를 쪼개 만드는 두 산물은? → 답: isocitrate lyase가 succinate와 glyoxylate를 만든다.\n2. glyoxylate 회로의 둘째 고유 효소와, 그 효소가 glyoxylate와 축합시키는 분자는? → 답: malate synthase가 acetyl-CoA와 축합시킨다.\n3. glyoxylate 회로가 건너뛰는 CO₂ 방출 단계와, acetyl-CoA 2분자로 순생성하는 4탄소 분자는? → 답: 두 탈카복실화 단계를 건너뛰어 succinate를 만든다.\n4. glyoxylate 회로의 두 효소가 동물에서는 어떤 상태인지와, 그래서 동물이 짝수 지방산으로 순생성하지 못하는 당은? → 답: 효소가 없어 포도당을 만들지 못한다.\n📌 예상 ★"
+    },
+    {
+      "id": 8,
+      "question": "[48. Glyoxylate 회로 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. glyoxylate 회로가 건너뛰는 CO₂ 방출 단계와, acetyl-CoA 2분자로 순생성하는 4탄소 분자는?\n\n이 회로는 CO₂가 빠지는 （①）를 건너뛰어, 2분자의 2탄소 단위로 4탄소 （②）를 순생성한다.",
+      "answer": [
+        "두 탈카복실화 단계, succinate",
+        "두 탈카복실화 단계,succinate",
+        "두 탈카복실화 단계 succinate",
+        "두 탈카복실화 단계succinate",
+        "두탈카복실화단계,succinate",
+        "두탈카복실화단계succinate"
+      ],
+      "keywords": [
+        "두 탈카복실화 단계",
+        "succinate"
+      ],
+      "explanation": "정답: 두 탈카복실화 단계, succinate\n\n완성 문장: 이 회로는 CO₂가 빠지는 「두 탈카복실화 단계」를 건너뛰어, 2분자의 2탄소 단위로 4탄소 「succinate」를 순생성한다.\n\n— 개념 시트 —\n서술 문제 glyoxylate 회로의 두 고유 효소와, 이 회로가 식물·세균에서 지방으로부터 포도당을 만들 수 있게 하는 이유를 쓰시오.\n원리 CO₂가 빠지는 두 단계를 지름길로 건너뛰면, acetyl-CoA의 탄소가 사라지지 않고 4탄소로 쌓인다.\n답안\n1. isocitrate lyase는 6탄소 기질을 succinate와 glyoxylate로 쪼갠다.\n2. malate synthase는 glyoxylate와 acetyl-CoA를 축합한다.\n3. 이 회로는 CO₂가 빠지는 두 탈카복실화 단계를 건너뛰어, 2분자의 2탄소 단위로 4탄소 succinate를 순생성한다.\n4. 동물은 이 두 효소가 없어 짝수 지방산으로 포도당을 순생성하지 못한다.\n질문 사슬\n1. glyoxylate 회로의 첫 고유 효소와, 그 효소가 isocitrate를 쪼개 만드는 두 산물은? → 답: isocitrate lyase가 succinate와 glyoxylate를 만든다.\n2. glyoxylate 회로의 둘째 고유 효소와, 그 효소가 glyoxylate와 축합시키는 분자는? → 답: malate synthase가 acetyl-CoA와 축합시킨다.\n3. glyoxylate 회로가 건너뛰는 CO₂ 방출 단계와, acetyl-CoA 2분자로 순생성하는 4탄소 분자는? → 답: 두 탈카복실화 단계를 건너뛰어 succinate를 만든다.\n4. glyoxylate 회로의 두 효소가 동물에서는 어떤 상태인지와, 그래서 동물이 짝수 지방산으로 순생성하지 못하는 당은? → 답: 효소가 없어 포도당을 만들지 못한다.\n📌 예상 ★"
+    },
+    {
+      "id": 9,
+      "question": "[48. Glyoxylate 회로 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. glyoxylate 회로의 두 효소가 동물에서는 어떤 상태인지와, 그래서 동물이 짝수 지방산으로 순생성하지 못하는 당은?\n\n동물은 이 두 효소가 （①） 짝수 지방산으로 （②）을 순생성하지 못한다.",
+      "answer": [
+        "없어, 포도당",
+        "없어,포도당",
+        "없어 포도당",
+        "없어포도당"
+      ],
+      "keywords": [
+        "없어",
+        "포도당"
+      ],
+      "explanation": "정답: 없어, 포도당\n\n완성 문장: 동물은 이 두 효소가 「없어」 짝수 지방산으로 「포도당」을 순생성하지 못한다.\n\n— 개념 시트 —\n서술 문제 glyoxylate 회로의 두 고유 효소와, 이 회로가 식물·세균에서 지방으로부터 포도당을 만들 수 있게 하는 이유를 쓰시오.\n원리 CO₂가 빠지는 두 단계를 지름길로 건너뛰면, acetyl-CoA의 탄소가 사라지지 않고 4탄소로 쌓인다.\n답안\n1. isocitrate lyase는 6탄소 기질을 succinate와 glyoxylate로 쪼갠다.\n2. malate synthase는 glyoxylate와 acetyl-CoA를 축합한다.\n3. 이 회로는 CO₂가 빠지는 두 탈카복실화 단계를 건너뛰어, 2분자의 2탄소 단위로 4탄소 succinate를 순생성한다.\n4. 동물은 이 두 효소가 없어 짝수 지방산으로 포도당을 순생성하지 못한다.\n질문 사슬\n1. glyoxylate 회로의 첫 고유 효소와, 그 효소가 isocitrate를 쪼개 만드는 두 산물은? → 답: isocitrate lyase가 succinate와 glyoxylate를 만든다.\n2. glyoxylate 회로의 둘째 고유 효소와, 그 효소가 glyoxylate와 축합시키는 분자는? → 답: malate synthase가 acetyl-CoA와 축합시킨다.\n3. glyoxylate 회로가 건너뛰는 CO₂ 방출 단계와, acetyl-CoA 2분자로 순생성하는 4탄소 분자는? → 답: 두 탈카복실화 단계를 건너뛰어 succinate를 만든다.\n4. glyoxylate 회로의 두 효소가 동물에서는 어떤 상태인지와, 그래서 동물이 짝수 지방산으로 순생성하지 못하는 당은? → 답: 효소가 없어 포도당을 만들지 못한다.\n📌 예상 ★"
+    },
+    {
+      "id": 10,
+      "question": "[48. Glyoxylate 회로 (16장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. glyoxylate 회로의 첫 고유 효소와, 그 효소가 isocitrate를 쪼개 만드는 두 산물은?",
+      "answer": [
+        "isocitrate lyase가 succinate와 glyoxylate를 만든다."
+      ],
+      "keywords": [
+        "isocitrate lyase",
+        "succinate",
+        "glyoxylate"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: isocitrate lyase, succinate, glyoxylate\n\n모범 답: isocitrate lyase가 succinate와 glyoxylate를 만든다.\n\n— 개념 시트 —\n서술 문제 glyoxylate 회로의 두 고유 효소와, 이 회로가 식물·세균에서 지방으로부터 포도당을 만들 수 있게 하는 이유를 쓰시오.\n원리 CO₂가 빠지는 두 단계를 지름길로 건너뛰면, acetyl-CoA의 탄소가 사라지지 않고 4탄소로 쌓인다.\n답안\n1. isocitrate lyase는 6탄소 기질을 succinate와 glyoxylate로 쪼갠다.\n2. malate synthase는 glyoxylate와 acetyl-CoA를 축합한다.\n3. 이 회로는 CO₂가 빠지는 두 탈카복실화 단계를 건너뛰어, 2분자의 2탄소 단위로 4탄소 succinate를 순생성한다.\n4. 동물은 이 두 효소가 없어 짝수 지방산으로 포도당을 순생성하지 못한다.\n질문 사슬\n1. glyoxylate 회로의 첫 고유 효소와, 그 효소가 isocitrate를 쪼개 만드는 두 산물은? → 답: isocitrate lyase가 succinate와 glyoxylate를 만든다.\n2. glyoxylate 회로의 둘째 고유 효소와, 그 효소가 glyoxylate와 축합시키는 분자는? → 답: malate synthase가 acetyl-CoA와 축합시킨다.\n3. glyoxylate 회로가 건너뛰는 CO₂ 방출 단계와, acetyl-CoA 2분자로 순생성하는 4탄소 분자는? → 답: 두 탈카복실화 단계를 건너뛰어 succinate를 만든다.\n4. glyoxylate 회로의 두 효소가 동물에서는 어떤 상태인지와, 그래서 동물이 짝수 지방산으로 순생성하지 못하는 당은? → 답: 효소가 없어 포도당을 만들지 못한다.\n📌 예상 ★"
+    },
+    {
+      "id": 11,
+      "question": "[48. Glyoxylate 회로 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. glyoxylate 회로의 둘째 고유 효소와, 그 효소가 glyoxylate와 축합시키는 분자는?",
+      "answer": [
+        "malate synthase가 acetyl-CoA와 축합시킨다."
+      ],
+      "keywords": [
+        "malate synthase",
+        "acetyl-CoA"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: malate synthase, acetyl-CoA\n\n모범 답: malate synthase가 acetyl-CoA와 축합시킨다.\n\n— 개념 시트 —\n서술 문제 glyoxylate 회로의 두 고유 효소와, 이 회로가 식물·세균에서 지방으로부터 포도당을 만들 수 있게 하는 이유를 쓰시오.\n원리 CO₂가 빠지는 두 단계를 지름길로 건너뛰면, acetyl-CoA의 탄소가 사라지지 않고 4탄소로 쌓인다.\n답안\n1. isocitrate lyase는 6탄소 기질을 succinate와 glyoxylate로 쪼갠다.\n2. malate synthase는 glyoxylate와 acetyl-CoA를 축합한다.\n3. 이 회로는 CO₂가 빠지는 두 탈카복실화 단계를 건너뛰어, 2분자의 2탄소 단위로 4탄소 succinate를 순생성한다.\n4. 동물은 이 두 효소가 없어 짝수 지방산으로 포도당을 순생성하지 못한다.\n질문 사슬\n1. glyoxylate 회로의 첫 고유 효소와, 그 효소가 isocitrate를 쪼개 만드는 두 산물은? → 답: isocitrate lyase가 succinate와 glyoxylate를 만든다.\n2. glyoxylate 회로의 둘째 고유 효소와, 그 효소가 glyoxylate와 축합시키는 분자는? → 답: malate synthase가 acetyl-CoA와 축합시킨다.\n3. glyoxylate 회로가 건너뛰는 CO₂ 방출 단계와, acetyl-CoA 2분자로 순생성하는 4탄소 분자는? → 답: 두 탈카복실화 단계를 건너뛰어 succinate를 만든다.\n4. glyoxylate 회로의 두 효소가 동물에서는 어떤 상태인지와, 그래서 동물이 짝수 지방산으로 순생성하지 못하는 당은? → 답: 효소가 없어 포도당을 만들지 못한다.\n📌 예상 ★"
+    },
+    {
+      "id": 12,
+      "question": "[48. Glyoxylate 회로 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. glyoxylate 회로가 건너뛰는 CO₂ 방출 단계와, acetyl-CoA 2분자로 순생성하는 4탄소 분자는?",
+      "answer": [
+        "두 탈카복실화 단계를 건너뛰어 succinate를 만든다."
+      ],
+      "keywords": [
+        "두 탈카복실화 단계",
+        "succinate"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 두 탈카복실화 단계, succinate\n\n모범 답: 두 탈카복실화 단계를 건너뛰어 succinate를 만든다.\n\n— 개념 시트 —\n서술 문제 glyoxylate 회로의 두 고유 효소와, 이 회로가 식물·세균에서 지방으로부터 포도당을 만들 수 있게 하는 이유를 쓰시오.\n원리 CO₂가 빠지는 두 단계를 지름길로 건너뛰면, acetyl-CoA의 탄소가 사라지지 않고 4탄소로 쌓인다.\n답안\n1. isocitrate lyase는 6탄소 기질을 succinate와 glyoxylate로 쪼갠다.\n2. malate synthase는 glyoxylate와 acetyl-CoA를 축합한다.\n3. 이 회로는 CO₂가 빠지는 두 탈카복실화 단계를 건너뛰어, 2분자의 2탄소 단위로 4탄소 succinate를 순생성한다.\n4. 동물은 이 두 효소가 없어 짝수 지방산으로 포도당을 순생성하지 못한다.\n질문 사슬\n1. glyoxylate 회로의 첫 고유 효소와, 그 효소가 isocitrate를 쪼개 만드는 두 산물은? → 답: isocitrate lyase가 succinate와 glyoxylate를 만든다.\n2. glyoxylate 회로의 둘째 고유 효소와, 그 효소가 glyoxylate와 축합시키는 분자는? → 답: malate synthase가 acetyl-CoA와 축합시킨다.\n3. glyoxylate 회로가 건너뛰는 CO₂ 방출 단계와, acetyl-CoA 2분자로 순생성하는 4탄소 분자는? → 답: 두 탈카복실화 단계를 건너뛰어 succinate를 만든다.\n4. glyoxylate 회로의 두 효소가 동물에서는 어떤 상태인지와, 그래서 동물이 짝수 지방산으로 순생성하지 못하는 당은? → 답: 효소가 없어 포도당을 만들지 못한다.\n📌 예상 ★"
+    },
+    {
+      "id": 13,
+      "question": "[48. Glyoxylate 회로 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. glyoxylate 회로의 두 효소가 동물에서는 어떤 상태인지와, 그래서 동물이 짝수 지방산으로 순생성하지 못하는 당은?",
+      "answer": [
+        "효소가 없어 포도당을 만들지 못한다."
+      ],
+      "keywords": [
+        "없어",
+        "포도당"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 없어, 포도당\n\n모범 답: 효소가 없어 포도당을 만들지 못한다.\n\n— 개념 시트 —\n서술 문제 glyoxylate 회로의 두 고유 효소와, 이 회로가 식물·세균에서 지방으로부터 포도당을 만들 수 있게 하는 이유를 쓰시오.\n원리 CO₂가 빠지는 두 단계를 지름길로 건너뛰면, acetyl-CoA의 탄소가 사라지지 않고 4탄소로 쌓인다.\n답안\n1. isocitrate lyase는 6탄소 기질을 succinate와 glyoxylate로 쪼갠다.\n2. malate synthase는 glyoxylate와 acetyl-CoA를 축합한다.\n3. 이 회로는 CO₂가 빠지는 두 탈카복실화 단계를 건너뛰어, 2분자의 2탄소 단위로 4탄소 succinate를 순생성한다.\n4. 동물은 이 두 효소가 없어 짝수 지방산으로 포도당을 순생성하지 못한다.\n질문 사슬\n1. glyoxylate 회로의 첫 고유 효소와, 그 효소가 isocitrate를 쪼개 만드는 두 산물은? → 답: isocitrate lyase가 succinate와 glyoxylate를 만든다.\n2. glyoxylate 회로의 둘째 고유 효소와, 그 효소가 glyoxylate와 축합시키는 분자는? → 답: malate synthase가 acetyl-CoA와 축합시킨다.\n3. glyoxylate 회로가 건너뛰는 CO₂ 방출 단계와, acetyl-CoA 2분자로 순생성하는 4탄소 분자는? → 답: 두 탈카복실화 단계를 건너뛰어 succinate를 만든다.\n4. glyoxylate 회로의 두 효소가 동물에서는 어떤 상태인지와, 그래서 동물이 짝수 지방산으로 순생성하지 못하는 당은? → 답: 효소가 없어 포도당을 만들지 못한다.\n📌 예상 ★"
+    },
+    {
+      "id": 14,
+      "question": "[48. Glyoxylate 회로 (16장)] 전체 서술: glyoxylate 회로의 두 고유 효소와, 이 회로가 식물·세균에서 지방으로부터 포도당을 만들 수 있게 하는 이유를 쓰시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. isocitrate lyase는 6탄소 기질을 succinate와 glyoxylate로 쪼갠다.\n2. malate synthase는 glyoxylate와 acetyl-CoA를 축합한다.\n3. 이 회로는 CO₂가 빠지는 두 탈카복실화 단계를 건너뛰어, 2분자의 2탄소 단위로 4탄소 succinate를 순생성한다.\n4. 동물은 이 두 효소가 없어 짝수 지방산으로 포도당을 순생성하지 못한다."
+      ],
+      "keywords": [
+        "isocitrate lyase",
+        "succinate",
+        "glyoxylate",
+        "malate synthase",
+        "acetyl-CoA",
+        "두 탈카복실화 단계",
+        "없어",
+        "포도당"
+      ],
+      "explanation": "핵심어: isocitrate lyase, succinate, glyoxylate, malate synthase, acetyl-CoA, 두 탈카복실화 단계, 없어, 포도당\n\n모범 답:\n1. isocitrate lyase는 6탄소 기질을 succinate와 glyoxylate로 쪼갠다.\n2. malate synthase는 glyoxylate와 acetyl-CoA를 축합한다.\n3. 이 회로는 CO₂가 빠지는 두 탈카복실화 단계를 건너뛰어, 2분자의 2탄소 단위로 4탄소 succinate를 순생성한다.\n4. 동물은 이 두 효소가 없어 짝수 지방산으로 포도당을 순생성하지 못한다.\n\n— 개념 시트 —\n서술 문제 glyoxylate 회로의 두 고유 효소와, 이 회로가 식물·세균에서 지방으로부터 포도당을 만들 수 있게 하는 이유를 쓰시오.\n원리 CO₂가 빠지는 두 단계를 지름길로 건너뛰면, acetyl-CoA의 탄소가 사라지지 않고 4탄소로 쌓인다.\n답안\n1. isocitrate lyase는 6탄소 기질을 succinate와 glyoxylate로 쪼갠다.\n2. malate synthase는 glyoxylate와 acetyl-CoA를 축합한다.\n3. 이 회로는 CO₂가 빠지는 두 탈카복실화 단계를 건너뛰어, 2분자의 2탄소 단위로 4탄소 succinate를 순생성한다.\n4. 동물은 이 두 효소가 없어 짝수 지방산으로 포도당을 순생성하지 못한다.\n질문 사슬\n1. glyoxylate 회로의 첫 고유 효소와, 그 효소가 isocitrate를 쪼개 만드는 두 산물은? → 답: isocitrate lyase가 succinate와 glyoxylate를 만든다.\n2. glyoxylate 회로의 둘째 고유 효소와, 그 효소가 glyoxylate와 축합시키는 분자는? → 답: malate synthase가 acetyl-CoA와 축합시킨다.\n3. glyoxylate 회로가 건너뛰는 CO₂ 방출 단계와, acetyl-CoA 2분자로 순생성하는 4탄소 분자는? → 답: 두 탈카복실화 단계를 건너뛰어 succinate를 만든다.\n4. glyoxylate 회로의 두 효소가 동물에서는 어떤 상태인지와, 그래서 동물이 짝수 지방산으로 순생성하지 못하는 당은? → 답: 효소가 없어 포도당을 만들지 못한다.\n📌 예상 ★"
+    },
+    {
+      "id": 15,
+      "question": "[49. Fluoroacetate와 치사 합성 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. fluoroacetate 자체의 독성 여부와, 세포 안에서 활성화된 형태는?\n\nfluoroacetate는 그 자체로는 （①）하지만 세포 안에서 （②）로 활성화된다.",
+      "answer": [
+        "무독, fluoroacetyl-CoA",
+        "무독,fluoroacetyl-CoA",
+        "무독 fluoroacetyl-CoA",
+        "무독fluoroacetyl-CoA"
+      ],
+      "keywords": [
+        "무독",
+        "fluoroacetyl-CoA"
+      ],
+      "explanation": "정답: 무독, fluoroacetyl-CoA\n\n완성 문장: fluoroacetate는 그 자체로는 「무독」하지만 세포 안에서 「fluoroacetyl-CoA」로 활성화된다.\n\n— 개념 시트 —\n서술 문제 fluoroacetate(쥐약 1080)가 독성을 나타내는 과정을 '치사 합성(lethal synthesis)'의 의미와 함께 쓰시오.\n원리 무독한 물질이 정상 효소를 거치며 진짜 독으로 바뀐다.\n답안\n1. fluoroacetate는 그 자체로는 무독하지만 세포 안에서 fluoroacetyl-CoA로 활성화된다.\n2. citrate synthase가 이를 oxaloacetate와 축합해 fluorocitrate를 만든다.\n3. fluorocitrate는 aconitase를 강하게 저해해 시트르산이 쌓이고 회로가 멈춘다.\n4. 몸이 스스로 독을 만들어 내므로 이를 치사 합성(lethal synthesis)이라 하며, 쥐약 1080으로 쓰였다.\n질문 사슬\n1. fluoroacetate 자체의 독성 여부와, 세포 안에서 활성화된 형태는? → 답: 무독하며 fluoroacetyl-CoA로 활성화된다.\n2. fluoroacetyl-CoA가 citrate synthase에 의해 oxaloacetate와 축합해 생기는 산물은? → 답: fluorocitrate다.\n3. fluorocitrate가 저해하는 TCA 효소와, 그 결과 쌓이는 물질은? → 답: aconitase를 저해해 시트르산이 쌓인다.\n4. 무독한 물질을 몸이 스스로 독으로 바꾸는 독성 방식의 이름과, fluoroacetate가 쓰인 쥐약의 번호는? → 답: 치사 합성, 1080이다.\n📌 예상 ★★★\n⚠️ 함정: fluoroacetate가 직접 막는 효소는 없다. 막는 것은 fluorocitrate, 표적은 citrate synthase가 아니라 aconitase."
+    },
+    {
+      "id": 16,
+      "question": "[49. Fluoroacetate와 치사 합성 (16장)] 빈칸에 들어갈 말은?\nQ. fluoroacetyl-CoA가 citrate synthase에 의해 oxaloacetate와 축합해 생기는 산물은?\n\ncitrate synthase가 이를 oxaloacetate와 축합해 （①）를 만든다.",
+      "answer": [
+        "fluorocitrate"
+      ],
+      "keywords": [
+        "fluorocitrate"
+      ],
+      "explanation": "정답: fluorocitrate\n\n완성 문장: citrate synthase가 이를 oxaloacetate와 축합해 「fluorocitrate」를 만든다.\n\n— 개념 시트 —\n서술 문제 fluoroacetate(쥐약 1080)가 독성을 나타내는 과정을 '치사 합성(lethal synthesis)'의 의미와 함께 쓰시오.\n원리 무독한 물질이 정상 효소를 거치며 진짜 독으로 바뀐다.\n답안\n1. fluoroacetate는 그 자체로는 무독하지만 세포 안에서 fluoroacetyl-CoA로 활성화된다.\n2. citrate synthase가 이를 oxaloacetate와 축합해 fluorocitrate를 만든다.\n3. fluorocitrate는 aconitase를 강하게 저해해 시트르산이 쌓이고 회로가 멈춘다.\n4. 몸이 스스로 독을 만들어 내므로 이를 치사 합성(lethal synthesis)이라 하며, 쥐약 1080으로 쓰였다.\n질문 사슬\n1. fluoroacetate 자체의 독성 여부와, 세포 안에서 활성화된 형태는? → 답: 무독하며 fluoroacetyl-CoA로 활성화된다.\n2. fluoroacetyl-CoA가 citrate synthase에 의해 oxaloacetate와 축합해 생기는 산물은? → 답: fluorocitrate다.\n3. fluorocitrate가 저해하는 TCA 효소와, 그 결과 쌓이는 물질은? → 답: aconitase를 저해해 시트르산이 쌓인다.\n4. 무독한 물질을 몸이 스스로 독으로 바꾸는 독성 방식의 이름과, fluoroacetate가 쓰인 쥐약의 번호는? → 답: 치사 합성, 1080이다.\n📌 예상 ★★★\n⚠️ 함정: fluoroacetate가 직접 막는 효소는 없다. 막는 것은 fluorocitrate, 표적은 citrate synthase가 아니라 aconitase."
+    },
+    {
+      "id": 17,
+      "question": "[49. Fluoroacetate와 치사 합성 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. fluorocitrate가 저해하는 TCA 효소와, 그 결과 쌓이는 물질은?\n\nfluorocitrate는 （①）를 강하게 저해해 （②）이 쌓이고 회로가 멈춘다.",
+      "answer": [
+        "aconitase, 시트르산",
+        "aconitase,시트르산",
+        "aconitase 시트르산",
+        "aconitase시트르산"
+      ],
+      "keywords": [
+        "aconitase",
+        "시트르산"
+      ],
+      "explanation": "정답: aconitase, 시트르산\n\n완성 문장: fluorocitrate는 「aconitase」를 강하게 저해해 「시트르산」이 쌓이고 회로가 멈춘다.\n\n— 개념 시트 —\n서술 문제 fluoroacetate(쥐약 1080)가 독성을 나타내는 과정을 '치사 합성(lethal synthesis)'의 의미와 함께 쓰시오.\n원리 무독한 물질이 정상 효소를 거치며 진짜 독으로 바뀐다.\n답안\n1. fluoroacetate는 그 자체로는 무독하지만 세포 안에서 fluoroacetyl-CoA로 활성화된다.\n2. citrate synthase가 이를 oxaloacetate와 축합해 fluorocitrate를 만든다.\n3. fluorocitrate는 aconitase를 강하게 저해해 시트르산이 쌓이고 회로가 멈춘다.\n4. 몸이 스스로 독을 만들어 내므로 이를 치사 합성(lethal synthesis)이라 하며, 쥐약 1080으로 쓰였다.\n질문 사슬\n1. fluoroacetate 자체의 독성 여부와, 세포 안에서 활성화된 형태는? → 답: 무독하며 fluoroacetyl-CoA로 활성화된다.\n2. fluoroacetyl-CoA가 citrate synthase에 의해 oxaloacetate와 축합해 생기는 산물은? → 답: fluorocitrate다.\n3. fluorocitrate가 저해하는 TCA 효소와, 그 결과 쌓이는 물질은? → 답: aconitase를 저해해 시트르산이 쌓인다.\n4. 무독한 물질을 몸이 스스로 독으로 바꾸는 독성 방식의 이름과, fluoroacetate가 쓰인 쥐약의 번호는? → 답: 치사 합성, 1080이다.\n📌 예상 ★★★\n⚠️ 함정: fluoroacetate가 직접 막는 효소는 없다. 막는 것은 fluorocitrate, 표적은 citrate synthase가 아니라 aconitase."
+    },
+    {
+      "id": 18,
+      "question": "[49. Fluoroacetate와 치사 합성 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 무독한 물질을 몸이 스스로 독으로 바꾸는 독성 방식의 이름과, fluoroacetate가 쓰인 쥐약의 번호는?\n\n몸이 스스로 독을 만들어 내므로 이를 （①）이라 하며, 쥐약 （②）으로 쓰였다.",
+      "answer": [
+        "치사 합성, 1080",
+        "치사 합성,1080",
+        "치사 합성 1080",
+        "치사 합성1080",
+        "치사합성,1080",
+        "치사합성1080"
+      ],
+      "keywords": [
+        "치사 합성",
+        "1080"
+      ],
+      "explanation": "정답: 치사 합성, 1080\n\n완성 문장: 몸이 스스로 독을 만들어 내므로 이를 「치사 합성」(lethal synthesis)이라 하며, 쥐약 「1080」으로 쓰였다.\n\n— 개념 시트 —\n서술 문제 fluoroacetate(쥐약 1080)가 독성을 나타내는 과정을 '치사 합성(lethal synthesis)'의 의미와 함께 쓰시오.\n원리 무독한 물질이 정상 효소를 거치며 진짜 독으로 바뀐다.\n답안\n1. fluoroacetate는 그 자체로는 무독하지만 세포 안에서 fluoroacetyl-CoA로 활성화된다.\n2. citrate synthase가 이를 oxaloacetate와 축합해 fluorocitrate를 만든다.\n3. fluorocitrate는 aconitase를 강하게 저해해 시트르산이 쌓이고 회로가 멈춘다.\n4. 몸이 스스로 독을 만들어 내므로 이를 치사 합성(lethal synthesis)이라 하며, 쥐약 1080으로 쓰였다.\n질문 사슬\n1. fluoroacetate 자체의 독성 여부와, 세포 안에서 활성화된 형태는? → 답: 무독하며 fluoroacetyl-CoA로 활성화된다.\n2. fluoroacetyl-CoA가 citrate synthase에 의해 oxaloacetate와 축합해 생기는 산물은? → 답: fluorocitrate다.\n3. fluorocitrate가 저해하는 TCA 효소와, 그 결과 쌓이는 물질은? → 답: aconitase를 저해해 시트르산이 쌓인다.\n4. 무독한 물질을 몸이 스스로 독으로 바꾸는 독성 방식의 이름과, fluoroacetate가 쓰인 쥐약의 번호는? → 답: 치사 합성, 1080이다.\n📌 예상 ★★★\n⚠️ 함정: fluoroacetate가 직접 막는 효소는 없다. 막는 것은 fluorocitrate, 표적은 citrate synthase가 아니라 aconitase."
+    },
+    {
+      "id": 19,
+      "question": "[49. Fluoroacetate와 치사 합성 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. fluoroacetate 자체의 독성 여부와, 세포 안에서 활성화된 형태는?",
+      "answer": [
+        "무독하며 fluoroacetyl-CoA로 활성화된다."
+      ],
+      "keywords": [
+        "무독",
+        "fluoroacetyl-CoA"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 무독, fluoroacetyl-CoA\n\n모범 답: 무독하며 fluoroacetyl-CoA로 활성화된다.\n\n— 개념 시트 —\n서술 문제 fluoroacetate(쥐약 1080)가 독성을 나타내는 과정을 '치사 합성(lethal synthesis)'의 의미와 함께 쓰시오.\n원리 무독한 물질이 정상 효소를 거치며 진짜 독으로 바뀐다.\n답안\n1. fluoroacetate는 그 자체로는 무독하지만 세포 안에서 fluoroacetyl-CoA로 활성화된다.\n2. citrate synthase가 이를 oxaloacetate와 축합해 fluorocitrate를 만든다.\n3. fluorocitrate는 aconitase를 강하게 저해해 시트르산이 쌓이고 회로가 멈춘다.\n4. 몸이 스스로 독을 만들어 내므로 이를 치사 합성(lethal synthesis)이라 하며, 쥐약 1080으로 쓰였다.\n질문 사슬\n1. fluoroacetate 자체의 독성 여부와, 세포 안에서 활성화된 형태는? → 답: 무독하며 fluoroacetyl-CoA로 활성화된다.\n2. fluoroacetyl-CoA가 citrate synthase에 의해 oxaloacetate와 축합해 생기는 산물은? → 답: fluorocitrate다.\n3. fluorocitrate가 저해하는 TCA 효소와, 그 결과 쌓이는 물질은? → 답: aconitase를 저해해 시트르산이 쌓인다.\n4. 무독한 물질을 몸이 스스로 독으로 바꾸는 독성 방식의 이름과, fluoroacetate가 쓰인 쥐약의 번호는? → 답: 치사 합성, 1080이다.\n📌 예상 ★★★\n⚠️ 함정: fluoroacetate가 직접 막는 효소는 없다. 막는 것은 fluorocitrate, 표적은 citrate synthase가 아니라 aconitase."
+    },
+    {
+      "id": 20,
+      "question": "[49. Fluoroacetate와 치사 합성 (16장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. fluoroacetyl-CoA가 citrate synthase에 의해 oxaloacetate와 축합해 생기는 산물은?",
+      "answer": [
+        "fluorocitrate다."
+      ],
+      "keywords": [
+        "fluorocitrate"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: fluorocitrate\n\n모범 답: fluorocitrate다.\n\n— 개념 시트 —\n서술 문제 fluoroacetate(쥐약 1080)가 독성을 나타내는 과정을 '치사 합성(lethal synthesis)'의 의미와 함께 쓰시오.\n원리 무독한 물질이 정상 효소를 거치며 진짜 독으로 바뀐다.\n답안\n1. fluoroacetate는 그 자체로는 무독하지만 세포 안에서 fluoroacetyl-CoA로 활성화된다.\n2. citrate synthase가 이를 oxaloacetate와 축합해 fluorocitrate를 만든다.\n3. fluorocitrate는 aconitase를 강하게 저해해 시트르산이 쌓이고 회로가 멈춘다.\n4. 몸이 스스로 독을 만들어 내므로 이를 치사 합성(lethal synthesis)이라 하며, 쥐약 1080으로 쓰였다.\n질문 사슬\n1. fluoroacetate 자체의 독성 여부와, 세포 안에서 활성화된 형태는? → 답: 무독하며 fluoroacetyl-CoA로 활성화된다.\n2. fluoroacetyl-CoA가 citrate synthase에 의해 oxaloacetate와 축합해 생기는 산물은? → 답: fluorocitrate다.\n3. fluorocitrate가 저해하는 TCA 효소와, 그 결과 쌓이는 물질은? → 답: aconitase를 저해해 시트르산이 쌓인다.\n4. 무독한 물질을 몸이 스스로 독으로 바꾸는 독성 방식의 이름과, fluoroacetate가 쓰인 쥐약의 번호는? → 답: 치사 합성, 1080이다.\n📌 예상 ★★★\n⚠️ 함정: fluoroacetate가 직접 막는 효소는 없다. 막는 것은 fluorocitrate, 표적은 citrate synthase가 아니라 aconitase."
+    }
+  ],
+  "group": "생화학Ⅱ 중간 3 · PDH·TCA·지방산 산화"
+}

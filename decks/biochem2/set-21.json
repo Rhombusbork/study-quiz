@@ -1,0 +1,330 @@
+{
+  "deckId": "biochem2-21",
+  "subject": "생화학",
+  "title": "21. TCA 회로 후반부 · TCA 회로 1바퀴의 산물 · 포도당 완전 산화의 ATP 수율",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[43. TCA 회로 후반부 (16장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. TCA 회로에서 succinate를 만드는 효소와, 그 단계에서 생기는 뉴클레오타이드와, 그 인산화 방식은?\n\n（①）는 싸이오에스터 에너지로 （②）를 만드는, 회로 유일의 （③） 단계다.",
+      "answer": [
+        "succinyl-CoA synthetase, GTP, 기질 수준 인산화",
+        "succinyl-CoA synthetase,GTP,기질 수준 인산화",
+        "succinyl-CoA synthetase GTP 기질 수준 인산화",
+        "succinyl-CoA synthetaseGTP기질 수준 인산화",
+        "succinyl-CoAsynthetase,GTP,기질수준인산화",
+        "succinyl-CoAsynthetaseGTP기질수준인산화"
+      ],
+      "keywords": [
+        "succinyl-CoA synthetase",
+        "GTP",
+        "기질 수준 인산화"
+      ],
+      "explanation": "정답: succinyl-CoA synthetase, GTP, 기질 수준 인산화\n\n완성 문장: 「succinyl-CoA synthetase」는 싸이오에스터 에너지로 「GTP」(또는 ATP)를 만드는, 회로 유일의 「기질 수준 인산화」 단계다.\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 succinyl-CoA부터 oxaloacetate 재생까지 네 단계의 효소와 특징을 쓰시오.\n원리 남은 4탄소를 차례로 산화해 oxaloacetate로 되돌리며 GTP·FADH₂·NADH를 하나씩 거둔다.\n답안\n1. succinyl-CoA synthetase는 싸이오에스터 에너지로 GTP(또는 ATP)를 만드는, 회로 유일의 기질 수준 인산화 단계다.\n2. succinate dehydrogenase는 내막에 박힌 유일한 TCA 효소로, FAD를 써서 fumarate를 만든다.\n3. fumarase가 물을 더해 fumarate를 L-malate로 바꾼다.\n4. malate dehydrogenase 반응은 ΔG′°가 양수인데도, 산물을 citrate synthase가 곧바로 써 버려 정방향으로 진행된다.\n질문 사슬\n1. TCA 회로에서 succinate를 만드는 효소와, 그 단계에서 생기는 뉴클레오타이드와, 그 인산화 방식은? → 답: succinyl-CoA synthetase가 GTP를 만들며 기질 수준 인산화다.\n2. TCA 회로에서 미토콘드리아 내막에 박혀 있는 효소와, 그 보조인자와, 산물은? → 답: succinate dehydrogenase가 FAD로 fumarate를 만든다.\n3. TCA 회로에서 fumarate에 물을 더하는 효소와 그 산물은? → 답: fumarase가 L-malate를 만든다.\n4. TCA 회로에서 malate를 oxaloacetate로 산화하는 효소와, ΔG′°가 양수인 이 반응을 앞으로 끌어 주는 다음 단계 효소는? → 답: malate dehydrogenase이며 citrate synthase가 끌어 준다.\n📌 예상 ★★\n⚠️ 함정: succinate dehydrogenase = 전자전달계 Complex II. TCA에서 FADH₂가 생기는 곳은 여기 하나."
+    },
+    {
+      "id": 2,
+      "question": "[43. TCA 회로 후반부 (16장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. TCA 회로에서 미토콘드리아 내막에 박혀 있는 효소와, 그 보조인자와, 산물은?\n\n（①）는 내막에 박힌 유일한 TCA 효소로, （②）를 써서 （③）를 만든다.",
+      "answer": [
+        "succinate dehydrogenase, FAD, fumarate",
+        "succinate dehydrogenase,FAD,fumarate",
+        "succinate dehydrogenase FAD fumarate",
+        "succinate dehydrogenaseFADfumarate",
+        "succinatedehydrogenase,FAD,fumarate",
+        "succinatedehydrogenaseFADfumarate"
+      ],
+      "keywords": [
+        "succinate dehydrogenase",
+        "FAD",
+        "fumarate"
+      ],
+      "explanation": "정답: succinate dehydrogenase, FAD, fumarate\n\n완성 문장: 「succinate dehydrogenase」는 내막에 박힌 유일한 TCA 효소로, 「FAD」를 써서 「fumarate」를 만든다.\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 succinyl-CoA부터 oxaloacetate 재생까지 네 단계의 효소와 특징을 쓰시오.\n원리 남은 4탄소를 차례로 산화해 oxaloacetate로 되돌리며 GTP·FADH₂·NADH를 하나씩 거둔다.\n답안\n1. succinyl-CoA synthetase는 싸이오에스터 에너지로 GTP(또는 ATP)를 만드는, 회로 유일의 기질 수준 인산화 단계다.\n2. succinate dehydrogenase는 내막에 박힌 유일한 TCA 효소로, FAD를 써서 fumarate를 만든다.\n3. fumarase가 물을 더해 fumarate를 L-malate로 바꾼다.\n4. malate dehydrogenase 반응은 ΔG′°가 양수인데도, 산물을 citrate synthase가 곧바로 써 버려 정방향으로 진행된다.\n질문 사슬\n1. TCA 회로에서 succinate를 만드는 효소와, 그 단계에서 생기는 뉴클레오타이드와, 그 인산화 방식은? → 답: succinyl-CoA synthetase가 GTP를 만들며 기질 수준 인산화다.\n2. TCA 회로에서 미토콘드리아 내막에 박혀 있는 효소와, 그 보조인자와, 산물은? → 답: succinate dehydrogenase가 FAD로 fumarate를 만든다.\n3. TCA 회로에서 fumarate에 물을 더하는 효소와 그 산물은? → 답: fumarase가 L-malate를 만든다.\n4. TCA 회로에서 malate를 oxaloacetate로 산화하는 효소와, ΔG′°가 양수인 이 반응을 앞으로 끌어 주는 다음 단계 효소는? → 답: malate dehydrogenase이며 citrate synthase가 끌어 준다.\n📌 예상 ★★\n⚠️ 함정: succinate dehydrogenase = 전자전달계 Complex II. TCA에서 FADH₂가 생기는 곳은 여기 하나."
+    },
+    {
+      "id": 3,
+      "question": "[43. TCA 회로 후반부 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. TCA 회로에서 fumarate에 물을 더하는 효소와 그 산물은?\n\n（①）가 물을 더해 fumarate를 （②）로 바꾼다.",
+      "answer": [
+        "fumarase, L-malate",
+        "fumarase,L-malate",
+        "fumarase L-malate",
+        "fumaraseL-malate"
+      ],
+      "keywords": [
+        "fumarase",
+        "L-malate"
+      ],
+      "explanation": "정답: fumarase, L-malate\n\n완성 문장: 「fumarase」가 물을 더해 fumarate를 「L-malate」로 바꾼다.\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 succinyl-CoA부터 oxaloacetate 재생까지 네 단계의 효소와 특징을 쓰시오.\n원리 남은 4탄소를 차례로 산화해 oxaloacetate로 되돌리며 GTP·FADH₂·NADH를 하나씩 거둔다.\n답안\n1. succinyl-CoA synthetase는 싸이오에스터 에너지로 GTP(또는 ATP)를 만드는, 회로 유일의 기질 수준 인산화 단계다.\n2. succinate dehydrogenase는 내막에 박힌 유일한 TCA 효소로, FAD를 써서 fumarate를 만든다.\n3. fumarase가 물을 더해 fumarate를 L-malate로 바꾼다.\n4. malate dehydrogenase 반응은 ΔG′°가 양수인데도, 산물을 citrate synthase가 곧바로 써 버려 정방향으로 진행된다.\n질문 사슬\n1. TCA 회로에서 succinate를 만드는 효소와, 그 단계에서 생기는 뉴클레오타이드와, 그 인산화 방식은? → 답: succinyl-CoA synthetase가 GTP를 만들며 기질 수준 인산화다.\n2. TCA 회로에서 미토콘드리아 내막에 박혀 있는 효소와, 그 보조인자와, 산물은? → 답: succinate dehydrogenase가 FAD로 fumarate를 만든다.\n3. TCA 회로에서 fumarate에 물을 더하는 효소와 그 산물은? → 답: fumarase가 L-malate를 만든다.\n4. TCA 회로에서 malate를 oxaloacetate로 산화하는 효소와, ΔG′°가 양수인 이 반응을 앞으로 끌어 주는 다음 단계 효소는? → 답: malate dehydrogenase이며 citrate synthase가 끌어 준다.\n📌 예상 ★★\n⚠️ 함정: succinate dehydrogenase = 전자전달계 Complex II. TCA에서 FADH₂가 생기는 곳은 여기 하나."
+    },
+    {
+      "id": 4,
+      "question": "[43. TCA 회로 후반부 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. TCA 회로에서 malate를 oxaloacetate로 산화하는 효소와, ΔG′°가 양수인 이 반응을 앞으로 끌어 주는 다음 단계 효소는?\n\n（①） 반응은 ΔG′°가 양수인데도, 산물을 （②）가 곧바로 써 버려 정방향으로 진행된다.",
+      "answer": [
+        "malate dehydrogenase, citrate synthase",
+        "malate dehydrogenase,citrate synthase",
+        "malate dehydrogenase citrate synthase",
+        "malate dehydrogenasecitrate synthase",
+        "malatedehydrogenase,citratesynthase",
+        "malatedehydrogenasecitratesynthase"
+      ],
+      "keywords": [
+        "malate dehydrogenase",
+        "citrate synthase"
+      ],
+      "explanation": "정답: malate dehydrogenase, citrate synthase\n\n완성 문장: 「malate dehydrogenase」 반응은 ΔG′°가 양수인데도, 산물을 「citrate synthase」가 곧바로 써 버려 정방향으로 진행된다.\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 succinyl-CoA부터 oxaloacetate 재생까지 네 단계의 효소와 특징을 쓰시오.\n원리 남은 4탄소를 차례로 산화해 oxaloacetate로 되돌리며 GTP·FADH₂·NADH를 하나씩 거둔다.\n답안\n1. succinyl-CoA synthetase는 싸이오에스터 에너지로 GTP(또는 ATP)를 만드는, 회로 유일의 기질 수준 인산화 단계다.\n2. succinate dehydrogenase는 내막에 박힌 유일한 TCA 효소로, FAD를 써서 fumarate를 만든다.\n3. fumarase가 물을 더해 fumarate를 L-malate로 바꾼다.\n4. malate dehydrogenase 반응은 ΔG′°가 양수인데도, 산물을 citrate synthase가 곧바로 써 버려 정방향으로 진행된다.\n질문 사슬\n1. TCA 회로에서 succinate를 만드는 효소와, 그 단계에서 생기는 뉴클레오타이드와, 그 인산화 방식은? → 답: succinyl-CoA synthetase가 GTP를 만들며 기질 수준 인산화다.\n2. TCA 회로에서 미토콘드리아 내막에 박혀 있는 효소와, 그 보조인자와, 산물은? → 답: succinate dehydrogenase가 FAD로 fumarate를 만든다.\n3. TCA 회로에서 fumarate에 물을 더하는 효소와 그 산물은? → 답: fumarase가 L-malate를 만든다.\n4. TCA 회로에서 malate를 oxaloacetate로 산화하는 효소와, ΔG′°가 양수인 이 반응을 앞으로 끌어 주는 다음 단계 효소는? → 답: malate dehydrogenase이며 citrate synthase가 끌어 준다.\n📌 예상 ★★\n⚠️ 함정: succinate dehydrogenase = 전자전달계 Complex II. TCA에서 FADH₂가 생기는 곳은 여기 하나."
+    },
+    {
+      "id": 5,
+      "question": "[43. TCA 회로 후반부 (16장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. TCA 회로에서 succinate를 만드는 효소와, 그 단계에서 생기는 뉴클레오타이드와, 그 인산화 방식은?",
+      "answer": [
+        "succinyl-CoA synthetase가 GTP를 만들며 기질 수준 인산화다."
+      ],
+      "keywords": [
+        "succinyl-CoA synthetase",
+        "GTP",
+        "기질 수준 인산화"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: succinyl-CoA synthetase, GTP, 기질 수준 인산화\n\n모범 답: succinyl-CoA synthetase가 GTP를 만들며 기질 수준 인산화다.\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 succinyl-CoA부터 oxaloacetate 재생까지 네 단계의 효소와 특징을 쓰시오.\n원리 남은 4탄소를 차례로 산화해 oxaloacetate로 되돌리며 GTP·FADH₂·NADH를 하나씩 거둔다.\n답안\n1. succinyl-CoA synthetase는 싸이오에스터 에너지로 GTP(또는 ATP)를 만드는, 회로 유일의 기질 수준 인산화 단계다.\n2. succinate dehydrogenase는 내막에 박힌 유일한 TCA 효소로, FAD를 써서 fumarate를 만든다.\n3. fumarase가 물을 더해 fumarate를 L-malate로 바꾼다.\n4. malate dehydrogenase 반응은 ΔG′°가 양수인데도, 산물을 citrate synthase가 곧바로 써 버려 정방향으로 진행된다.\n질문 사슬\n1. TCA 회로에서 succinate를 만드는 효소와, 그 단계에서 생기는 뉴클레오타이드와, 그 인산화 방식은? → 답: succinyl-CoA synthetase가 GTP를 만들며 기질 수준 인산화다.\n2. TCA 회로에서 미토콘드리아 내막에 박혀 있는 효소와, 그 보조인자와, 산물은? → 답: succinate dehydrogenase가 FAD로 fumarate를 만든다.\n3. TCA 회로에서 fumarate에 물을 더하는 효소와 그 산물은? → 답: fumarase가 L-malate를 만든다.\n4. TCA 회로에서 malate를 oxaloacetate로 산화하는 효소와, ΔG′°가 양수인 이 반응을 앞으로 끌어 주는 다음 단계 효소는? → 답: malate dehydrogenase이며 citrate synthase가 끌어 준다.\n📌 예상 ★★\n⚠️ 함정: succinate dehydrogenase = 전자전달계 Complex II. TCA에서 FADH₂가 생기는 곳은 여기 하나."
+    },
+    {
+      "id": 6,
+      "question": "[43. TCA 회로 후반부 (16장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. TCA 회로에서 미토콘드리아 내막에 박혀 있는 효소와, 그 보조인자와, 산물은?",
+      "answer": [
+        "succinate dehydrogenase가 FAD로 fumarate를 만든다."
+      ],
+      "keywords": [
+        "succinate dehydrogenase",
+        "FAD",
+        "fumarate"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: succinate dehydrogenase, FAD, fumarate\n\n모범 답: succinate dehydrogenase가 FAD로 fumarate를 만든다.\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 succinyl-CoA부터 oxaloacetate 재생까지 네 단계의 효소와 특징을 쓰시오.\n원리 남은 4탄소를 차례로 산화해 oxaloacetate로 되돌리며 GTP·FADH₂·NADH를 하나씩 거둔다.\n답안\n1. succinyl-CoA synthetase는 싸이오에스터 에너지로 GTP(또는 ATP)를 만드는, 회로 유일의 기질 수준 인산화 단계다.\n2. succinate dehydrogenase는 내막에 박힌 유일한 TCA 효소로, FAD를 써서 fumarate를 만든다.\n3. fumarase가 물을 더해 fumarate를 L-malate로 바꾼다.\n4. malate dehydrogenase 반응은 ΔG′°가 양수인데도, 산물을 citrate synthase가 곧바로 써 버려 정방향으로 진행된다.\n질문 사슬\n1. TCA 회로에서 succinate를 만드는 효소와, 그 단계에서 생기는 뉴클레오타이드와, 그 인산화 방식은? → 답: succinyl-CoA synthetase가 GTP를 만들며 기질 수준 인산화다.\n2. TCA 회로에서 미토콘드리아 내막에 박혀 있는 효소와, 그 보조인자와, 산물은? → 답: succinate dehydrogenase가 FAD로 fumarate를 만든다.\n3. TCA 회로에서 fumarate에 물을 더하는 효소와 그 산물은? → 답: fumarase가 L-malate를 만든다.\n4. TCA 회로에서 malate를 oxaloacetate로 산화하는 효소와, ΔG′°가 양수인 이 반응을 앞으로 끌어 주는 다음 단계 효소는? → 답: malate dehydrogenase이며 citrate synthase가 끌어 준다.\n📌 예상 ★★\n⚠️ 함정: succinate dehydrogenase = 전자전달계 Complex II. TCA에서 FADH₂가 생기는 곳은 여기 하나."
+    },
+    {
+      "id": 7,
+      "question": "[43. TCA 회로 후반부 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. TCA 회로에서 fumarate에 물을 더하는 효소와 그 산물은?",
+      "answer": [
+        "fumarase가 L-malate를 만든다."
+      ],
+      "keywords": [
+        "fumarase",
+        "L-malate"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: fumarase, L-malate\n\n모범 답: fumarase가 L-malate를 만든다.\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 succinyl-CoA부터 oxaloacetate 재생까지 네 단계의 효소와 특징을 쓰시오.\n원리 남은 4탄소를 차례로 산화해 oxaloacetate로 되돌리며 GTP·FADH₂·NADH를 하나씩 거둔다.\n답안\n1. succinyl-CoA synthetase는 싸이오에스터 에너지로 GTP(또는 ATP)를 만드는, 회로 유일의 기질 수준 인산화 단계다.\n2. succinate dehydrogenase는 내막에 박힌 유일한 TCA 효소로, FAD를 써서 fumarate를 만든다.\n3. fumarase가 물을 더해 fumarate를 L-malate로 바꾼다.\n4. malate dehydrogenase 반응은 ΔG′°가 양수인데도, 산물을 citrate synthase가 곧바로 써 버려 정방향으로 진행된다.\n질문 사슬\n1. TCA 회로에서 succinate를 만드는 효소와, 그 단계에서 생기는 뉴클레오타이드와, 그 인산화 방식은? → 답: succinyl-CoA synthetase가 GTP를 만들며 기질 수준 인산화다.\n2. TCA 회로에서 미토콘드리아 내막에 박혀 있는 효소와, 그 보조인자와, 산물은? → 답: succinate dehydrogenase가 FAD로 fumarate를 만든다.\n3. TCA 회로에서 fumarate에 물을 더하는 효소와 그 산물은? → 답: fumarase가 L-malate를 만든다.\n4. TCA 회로에서 malate를 oxaloacetate로 산화하는 효소와, ΔG′°가 양수인 이 반응을 앞으로 끌어 주는 다음 단계 효소는? → 답: malate dehydrogenase이며 citrate synthase가 끌어 준다.\n📌 예상 ★★\n⚠️ 함정: succinate dehydrogenase = 전자전달계 Complex II. TCA에서 FADH₂가 생기는 곳은 여기 하나."
+    },
+    {
+      "id": 8,
+      "question": "[43. TCA 회로 후반부 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. TCA 회로에서 malate를 oxaloacetate로 산화하는 효소와, ΔG′°가 양수인 이 반응을 앞으로 끌어 주는 다음 단계 효소는?",
+      "answer": [
+        "malate dehydrogenase이며 citrate synthase가 끌어 준다."
+      ],
+      "keywords": [
+        "malate dehydrogenase",
+        "citrate synthase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: malate dehydrogenase, citrate synthase\n\n모범 답: malate dehydrogenase이며 citrate synthase가 끌어 준다.\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 succinyl-CoA부터 oxaloacetate 재생까지 네 단계의 효소와 특징을 쓰시오.\n원리 남은 4탄소를 차례로 산화해 oxaloacetate로 되돌리며 GTP·FADH₂·NADH를 하나씩 거둔다.\n답안\n1. succinyl-CoA synthetase는 싸이오에스터 에너지로 GTP(또는 ATP)를 만드는, 회로 유일의 기질 수준 인산화 단계다.\n2. succinate dehydrogenase는 내막에 박힌 유일한 TCA 효소로, FAD를 써서 fumarate를 만든다.\n3. fumarase가 물을 더해 fumarate를 L-malate로 바꾼다.\n4. malate dehydrogenase 반응은 ΔG′°가 양수인데도, 산물을 citrate synthase가 곧바로 써 버려 정방향으로 진행된다.\n질문 사슬\n1. TCA 회로에서 succinate를 만드는 효소와, 그 단계에서 생기는 뉴클레오타이드와, 그 인산화 방식은? → 답: succinyl-CoA synthetase가 GTP를 만들며 기질 수준 인산화다.\n2. TCA 회로에서 미토콘드리아 내막에 박혀 있는 효소와, 그 보조인자와, 산물은? → 답: succinate dehydrogenase가 FAD로 fumarate를 만든다.\n3. TCA 회로에서 fumarate에 물을 더하는 효소와 그 산물은? → 답: fumarase가 L-malate를 만든다.\n4. TCA 회로에서 malate를 oxaloacetate로 산화하는 효소와, ΔG′°가 양수인 이 반응을 앞으로 끌어 주는 다음 단계 효소는? → 답: malate dehydrogenase이며 citrate synthase가 끌어 준다.\n📌 예상 ★★\n⚠️ 함정: succinate dehydrogenase = 전자전달계 Complex II. TCA에서 FADH₂가 생기는 곳은 여기 하나."
+    },
+    {
+      "id": 9,
+      "question": "[43. TCA 회로 후반부 (16장)] 전체 서술: TCA 회로에서 succinyl-CoA부터 oxaloacetate 재생까지 네 단계의 효소와 특징을 쓰시오. (핵심어 10개 모두 들어가야 정답)",
+      "answer": [
+        "1. succinyl-CoA synthetase는 싸이오에스터 에너지로 GTP(또는 ATP)를 만드는, 회로 유일의 기질 수준 인산화 단계다.\n2. succinate dehydrogenase는 내막에 박힌 유일한 TCA 효소로, FAD를 써서 fumarate를 만든다.\n3. fumarase가 물을 더해 fumarate를 L-malate로 바꾼다.\n4. malate dehydrogenase 반응은 ΔG′°가 양수인데도, 산물을 citrate synthase가 곧바로 써 버려 정방향으로 진행된다."
+      ],
+      "keywords": [
+        "succinyl-CoA synthetase",
+        "GTP",
+        "기질 수준 인산화",
+        "succinate dehydrogenase",
+        "FAD",
+        "fumarate",
+        "fumarase",
+        "L-malate",
+        "malate dehydrogenase",
+        "citrate synthase"
+      ],
+      "explanation": "핵심어: succinyl-CoA synthetase, GTP, 기질 수준 인산화, succinate dehydrogenase, FAD, fumarate, fumarase, L-malate, malate dehydrogenase, citrate synthase\n\n모범 답:\n1. succinyl-CoA synthetase는 싸이오에스터 에너지로 GTP(또는 ATP)를 만드는, 회로 유일의 기질 수준 인산화 단계다.\n2. succinate dehydrogenase는 내막에 박힌 유일한 TCA 효소로, FAD를 써서 fumarate를 만든다.\n3. fumarase가 물을 더해 fumarate를 L-malate로 바꾼다.\n4. malate dehydrogenase 반응은 ΔG′°가 양수인데도, 산물을 citrate synthase가 곧바로 써 버려 정방향으로 진행된다.\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 succinyl-CoA부터 oxaloacetate 재생까지 네 단계의 효소와 특징을 쓰시오.\n원리 남은 4탄소를 차례로 산화해 oxaloacetate로 되돌리며 GTP·FADH₂·NADH를 하나씩 거둔다.\n답안\n1. succinyl-CoA synthetase는 싸이오에스터 에너지로 GTP(또는 ATP)를 만드는, 회로 유일의 기질 수준 인산화 단계다.\n2. succinate dehydrogenase는 내막에 박힌 유일한 TCA 효소로, FAD를 써서 fumarate를 만든다.\n3. fumarase가 물을 더해 fumarate를 L-malate로 바꾼다.\n4. malate dehydrogenase 반응은 ΔG′°가 양수인데도, 산물을 citrate synthase가 곧바로 써 버려 정방향으로 진행된다.\n질문 사슬\n1. TCA 회로에서 succinate를 만드는 효소와, 그 단계에서 생기는 뉴클레오타이드와, 그 인산화 방식은? → 답: succinyl-CoA synthetase가 GTP를 만들며 기질 수준 인산화다.\n2. TCA 회로에서 미토콘드리아 내막에 박혀 있는 효소와, 그 보조인자와, 산물은? → 답: succinate dehydrogenase가 FAD로 fumarate를 만든다.\n3. TCA 회로에서 fumarate에 물을 더하는 효소와 그 산물은? → 답: fumarase가 L-malate를 만든다.\n4. TCA 회로에서 malate를 oxaloacetate로 산화하는 효소와, ΔG′°가 양수인 이 반응을 앞으로 끌어 주는 다음 단계 효소는? → 답: malate dehydrogenase이며 citrate synthase가 끌어 준다.\n📌 예상 ★★\n⚠️ 함정: succinate dehydrogenase = 전자전달계 Complex II. TCA에서 FADH₂가 생기는 곳은 여기 하나."
+    },
+    {
+      "id": 10,
+      "question": "[44. TCA 회로 1바퀴의 산물 (16장)] 빈칸 4개를 순서대로 쓰시오 (쉼표로 구분)\nQ. acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 NADH, FADH₂, GTP, CO₂의 수는?\n\n1바퀴에 （①）, （②）, （③）, （④）가 생긴다.",
+      "answer": [
+        "NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개",
+        "NADH 3개,FADH₂ 1개,GTP 1개,CO₂ 2개",
+        "NADH 3개 FADH₂ 1개 GTP 1개 CO₂ 2개",
+        "NADH 3개FADH₂ 1개GTP 1개CO₂ 2개",
+        "NADH3개,FADH₂1개,GTP1개,CO₂2개",
+        "NADH3개FADH₂1개GTP1개CO₂2개"
+      ],
+      "keywords": [
+        "NADH 3개",
+        "FADH₂ 1개",
+        "GTP 1개",
+        "CO₂ 2개"
+      ],
+      "explanation": "정답: NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개\n\n완성 문장: 1바퀴에 「NADH 3개」, 「FADH₂ 1개」, 「GTP 1개」, 「CO₂ 2개」가 생긴다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 산물과, 각 산물이 생기는 단계를 쓰시오.\n원리 네 번의 산화 단계가 전자를 NADH 3개와 FADH₂ 1개에 싣고, 두 번의 탈카복실화가 CO₂ 2개를 낸다.\n답안\n1. 1바퀴에 NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개가 생긴다.\n2. NADH는 isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase 세 단계에서 나온다.\n3. CO₂ 2개는 isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase 단계에서 빠진다.\n4. 새로 들어온 acetyl기의 탄소는 첫 바퀴에서 CO₂로 빠지지 않으며, 첫 바퀴에 빠지는 두 탄소는 oxaloacetate에서 온 것이다.\n질문 사슬\n1. acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 NADH, FADH₂, GTP, CO₂의 수는? → 답: NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개다.\n2. TCA 회로에서 NADH를 만드는 세 효소는? → 답: isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase다.\n3. TCA 회로에서 CO₂가 빠지는 두 효소 단계는? → 답: isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase다.\n4. 새로 들어온 acetyl기 탄소가 첫 바퀴에 CO₂로 빠지는지와, 첫 바퀴에 빠지는 두 탄소가 유래한 분자는? → 답: 빠지지 않으며, 두 탄소는 oxaloacetate에서 온다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 11,
+      "question": "[44. TCA 회로 1바퀴의 산물 (16장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. TCA 회로에서 NADH를 만드는 세 효소는?\n\nNADH는 （①）, （②）, （③） 세 단계에서 나온다.",
+      "answer": [
+        "isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase",
+        "isocitrate dehydrogenase,α-ketoglutarate dehydrogenase,malate dehydrogenase",
+        "isocitrate dehydrogenase α-ketoglutarate dehydrogenase malate dehydrogenase",
+        "isocitrate dehydrogenaseα-ketoglutarate dehydrogenasemalate dehydrogenase",
+        "isocitratedehydrogenase,α-ketoglutaratedehydrogenase,malatedehydrogenase",
+        "isocitratedehydrogenaseα-ketoglutaratedehydrogenasemalatedehydrogenase"
+      ],
+      "keywords": [
+        "isocitrate dehydrogenase",
+        "α-ketoglutarate dehydrogenase",
+        "malate dehydrogenase"
+      ],
+      "explanation": "정답: isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase\n\n완성 문장: NADH는 「isocitrate dehydrogenase」, 「α-ketoglutarate dehydrogenase」, 「malate dehydrogenase」 세 단계에서 나온다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 산물과, 각 산물이 생기는 단계를 쓰시오.\n원리 네 번의 산화 단계가 전자를 NADH 3개와 FADH₂ 1개에 싣고, 두 번의 탈카복실화가 CO₂ 2개를 낸다.\n답안\n1. 1바퀴에 NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개가 생긴다.\n2. NADH는 isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase 세 단계에서 나온다.\n3. CO₂ 2개는 isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase 단계에서 빠진다.\n4. 새로 들어온 acetyl기의 탄소는 첫 바퀴에서 CO₂로 빠지지 않으며, 첫 바퀴에 빠지는 두 탄소는 oxaloacetate에서 온 것이다.\n질문 사슬\n1. acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 NADH, FADH₂, GTP, CO₂의 수는? → 답: NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개다.\n2. TCA 회로에서 NADH를 만드는 세 효소는? → 답: isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase다.\n3. TCA 회로에서 CO₂가 빠지는 두 효소 단계는? → 답: isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase다.\n4. 새로 들어온 acetyl기 탄소가 첫 바퀴에 CO₂로 빠지는지와, 첫 바퀴에 빠지는 두 탄소가 유래한 분자는? → 답: 빠지지 않으며, 두 탄소는 oxaloacetate에서 온다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 12,
+      "question": "[44. TCA 회로 1바퀴의 산물 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. TCA 회로에서 CO₂가 빠지는 두 효소 단계는?\n\nCO₂ 2개는 （①）와 （②） 단계에서 빠진다.",
+      "answer": [
+        "isocitrate dehydrogenase, α-ketoglutarate dehydrogenase",
+        "isocitrate dehydrogenase,α-ketoglutarate dehydrogenase",
+        "isocitrate dehydrogenase α-ketoglutarate dehydrogenase",
+        "isocitrate dehydrogenaseα-ketoglutarate dehydrogenase",
+        "isocitratedehydrogenase,α-ketoglutaratedehydrogenase",
+        "isocitratedehydrogenaseα-ketoglutaratedehydrogenase"
+      ],
+      "keywords": [
+        "isocitrate dehydrogenase",
+        "α-ketoglutarate dehydrogenase"
+      ],
+      "explanation": "정답: isocitrate dehydrogenase, α-ketoglutarate dehydrogenase\n\n완성 문장: CO₂ 2개는 「isocitrate dehydrogenase」와 「α-ketoglutarate dehydrogenase」 단계에서 빠진다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 산물과, 각 산물이 생기는 단계를 쓰시오.\n원리 네 번의 산화 단계가 전자를 NADH 3개와 FADH₂ 1개에 싣고, 두 번의 탈카복실화가 CO₂ 2개를 낸다.\n답안\n1. 1바퀴에 NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개가 생긴다.\n2. NADH는 isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase 세 단계에서 나온다.\n3. CO₂ 2개는 isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase 단계에서 빠진다.\n4. 새로 들어온 acetyl기의 탄소는 첫 바퀴에서 CO₂로 빠지지 않으며, 첫 바퀴에 빠지는 두 탄소는 oxaloacetate에서 온 것이다.\n질문 사슬\n1. acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 NADH, FADH₂, GTP, CO₂의 수는? → 답: NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개다.\n2. TCA 회로에서 NADH를 만드는 세 효소는? → 답: isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase다.\n3. TCA 회로에서 CO₂가 빠지는 두 효소 단계는? → 답: isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase다.\n4. 새로 들어온 acetyl기 탄소가 첫 바퀴에 CO₂로 빠지는지와, 첫 바퀴에 빠지는 두 탄소가 유래한 분자는? → 답: 빠지지 않으며, 두 탄소는 oxaloacetate에서 온다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 13,
+      "question": "[44. TCA 회로 1바퀴의 산물 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 새로 들어온 acetyl기 탄소가 첫 바퀴에 CO₂로 빠지는지와, 첫 바퀴에 빠지는 두 탄소가 유래한 분자는?\n\n새로 들어온 acetyl기의 탄소는 첫 바퀴에서 CO₂로 （①）, 첫 바퀴에 빠지는 두 탄소는 （②）에서 온 것이다.",
+      "answer": [
+        "빠지지 않으며, oxaloacetate",
+        "빠지지 않으며,oxaloacetate",
+        "빠지지 않으며 oxaloacetate",
+        "빠지지 않으며oxaloacetate",
+        "빠지지않으며,oxaloacetate",
+        "빠지지않으며oxaloacetate"
+      ],
+      "keywords": [
+        "빠지지 않으며",
+        "oxaloacetate"
+      ],
+      "explanation": "정답: 빠지지 않으며, oxaloacetate\n\n완성 문장: 새로 들어온 acetyl기의 탄소는 첫 바퀴에서 CO₂로 「빠지지 않으며」, 첫 바퀴에 빠지는 두 탄소는 「oxaloacetate」에서 온 것이다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 산물과, 각 산물이 생기는 단계를 쓰시오.\n원리 네 번의 산화 단계가 전자를 NADH 3개와 FADH₂ 1개에 싣고, 두 번의 탈카복실화가 CO₂ 2개를 낸다.\n답안\n1. 1바퀴에 NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개가 생긴다.\n2. NADH는 isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase 세 단계에서 나온다.\n3. CO₂ 2개는 isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase 단계에서 빠진다.\n4. 새로 들어온 acetyl기의 탄소는 첫 바퀴에서 CO₂로 빠지지 않으며, 첫 바퀴에 빠지는 두 탄소는 oxaloacetate에서 온 것이다.\n질문 사슬\n1. acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 NADH, FADH₂, GTP, CO₂의 수는? → 답: NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개다.\n2. TCA 회로에서 NADH를 만드는 세 효소는? → 답: isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase다.\n3. TCA 회로에서 CO₂가 빠지는 두 효소 단계는? → 답: isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase다.\n4. 새로 들어온 acetyl기 탄소가 첫 바퀴에 CO₂로 빠지는지와, 첫 바퀴에 빠지는 두 탄소가 유래한 분자는? → 답: 빠지지 않으며, 두 탄소는 oxaloacetate에서 온다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 14,
+      "question": "[44. TCA 회로 1바퀴의 산물 (16장)] 질문에 답하시오 (핵심어 4개 중 3개 이상 들어가면 정답)\nQ. acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 NADH, FADH₂, GTP, CO₂의 수는?",
+      "answer": [
+        "NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개다."
+      ],
+      "keywords": [
+        "NADH 3개",
+        "FADH₂ 1개",
+        "GTP 1개",
+        "CO₂ 2개"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개\n\n모범 답: NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 산물과, 각 산물이 생기는 단계를 쓰시오.\n원리 네 번의 산화 단계가 전자를 NADH 3개와 FADH₂ 1개에 싣고, 두 번의 탈카복실화가 CO₂ 2개를 낸다.\n답안\n1. 1바퀴에 NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개가 생긴다.\n2. NADH는 isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase 세 단계에서 나온다.\n3. CO₂ 2개는 isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase 단계에서 빠진다.\n4. 새로 들어온 acetyl기의 탄소는 첫 바퀴에서 CO₂로 빠지지 않으며, 첫 바퀴에 빠지는 두 탄소는 oxaloacetate에서 온 것이다.\n질문 사슬\n1. acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 NADH, FADH₂, GTP, CO₂의 수는? → 답: NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개다.\n2. TCA 회로에서 NADH를 만드는 세 효소는? → 답: isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase다.\n3. TCA 회로에서 CO₂가 빠지는 두 효소 단계는? → 답: isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase다.\n4. 새로 들어온 acetyl기 탄소가 첫 바퀴에 CO₂로 빠지는지와, 첫 바퀴에 빠지는 두 탄소가 유래한 분자는? → 답: 빠지지 않으며, 두 탄소는 oxaloacetate에서 온다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 15,
+      "question": "[44. TCA 회로 1바퀴의 산물 (16장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. TCA 회로에서 NADH를 만드는 세 효소는?",
+      "answer": [
+        "isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase다."
+      ],
+      "keywords": [
+        "isocitrate dehydrogenase",
+        "α-ketoglutarate dehydrogenase",
+        "malate dehydrogenase"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase\n\n모범 답: isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 산물과, 각 산물이 생기는 단계를 쓰시오.\n원리 네 번의 산화 단계가 전자를 NADH 3개와 FADH₂ 1개에 싣고, 두 번의 탈카복실화가 CO₂ 2개를 낸다.\n답안\n1. 1바퀴에 NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개가 생긴다.\n2. NADH는 isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase 세 단계에서 나온다.\n3. CO₂ 2개는 isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase 단계에서 빠진다.\n4. 새로 들어온 acetyl기의 탄소는 첫 바퀴에서 CO₂로 빠지지 않으며, 첫 바퀴에 빠지는 두 탄소는 oxaloacetate에서 온 것이다.\n질문 사슬\n1. acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 NADH, FADH₂, GTP, CO₂의 수는? → 답: NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개다.\n2. TCA 회로에서 NADH를 만드는 세 효소는? → 답: isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase다.\n3. TCA 회로에서 CO₂가 빠지는 두 효소 단계는? → 답: isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase다.\n4. 새로 들어온 acetyl기 탄소가 첫 바퀴에 CO₂로 빠지는지와, 첫 바퀴에 빠지는 두 탄소가 유래한 분자는? → 답: 빠지지 않으며, 두 탄소는 oxaloacetate에서 온다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 16,
+      "question": "[44. TCA 회로 1바퀴의 산물 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. TCA 회로에서 CO₂가 빠지는 두 효소 단계는?",
+      "answer": [
+        "isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase다."
+      ],
+      "keywords": [
+        "isocitrate dehydrogenase",
+        "α-ketoglutarate dehydrogenase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: isocitrate dehydrogenase, α-ketoglutarate dehydrogenase\n\n모범 답: isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 산물과, 각 산물이 생기는 단계를 쓰시오.\n원리 네 번의 산화 단계가 전자를 NADH 3개와 FADH₂ 1개에 싣고, 두 번의 탈카복실화가 CO₂ 2개를 낸다.\n답안\n1. 1바퀴에 NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개가 생긴다.\n2. NADH는 isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase 세 단계에서 나온다.\n3. CO₂ 2개는 isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase 단계에서 빠진다.\n4. 새로 들어온 acetyl기의 탄소는 첫 바퀴에서 CO₂로 빠지지 않으며, 첫 바퀴에 빠지는 두 탄소는 oxaloacetate에서 온 것이다.\n질문 사슬\n1. acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 NADH, FADH₂, GTP, CO₂의 수는? → 답: NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개다.\n2. TCA 회로에서 NADH를 만드는 세 효소는? → 답: isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase다.\n3. TCA 회로에서 CO₂가 빠지는 두 효소 단계는? → 답: isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase다.\n4. 새로 들어온 acetyl기 탄소가 첫 바퀴에 CO₂로 빠지는지와, 첫 바퀴에 빠지는 두 탄소가 유래한 분자는? → 답: 빠지지 않으며, 두 탄소는 oxaloacetate에서 온다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 17,
+      "question": "[44. TCA 회로 1바퀴의 산물 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 새로 들어온 acetyl기 탄소가 첫 바퀴에 CO₂로 빠지는지와, 첫 바퀴에 빠지는 두 탄소가 유래한 분자는?",
+      "answer": [
+        "빠지지 않으며, 두 탄소는 oxaloacetate에서 온다."
+      ],
+      "keywords": [
+        "빠지지 않으며",
+        "oxaloacetate"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 빠지지 않으며, oxaloacetate\n\n모범 답: 빠지지 않으며, 두 탄소는 oxaloacetate에서 온다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 산물과, 각 산물이 생기는 단계를 쓰시오.\n원리 네 번의 산화 단계가 전자를 NADH 3개와 FADH₂ 1개에 싣고, 두 번의 탈카복실화가 CO₂ 2개를 낸다.\n답안\n1. 1바퀴에 NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개가 생긴다.\n2. NADH는 isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase 세 단계에서 나온다.\n3. CO₂ 2개는 isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase 단계에서 빠진다.\n4. 새로 들어온 acetyl기의 탄소는 첫 바퀴에서 CO₂로 빠지지 않으며, 첫 바퀴에 빠지는 두 탄소는 oxaloacetate에서 온 것이다.\n질문 사슬\n1. acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 NADH, FADH₂, GTP, CO₂의 수는? → 답: NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개다.\n2. TCA 회로에서 NADH를 만드는 세 효소는? → 답: isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase다.\n3. TCA 회로에서 CO₂가 빠지는 두 효소 단계는? → 답: isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase다.\n4. 새로 들어온 acetyl기 탄소가 첫 바퀴에 CO₂로 빠지는지와, 첫 바퀴에 빠지는 두 탄소가 유래한 분자는? → 답: 빠지지 않으며, 두 탄소는 oxaloacetate에서 온다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 18,
+      "question": "[44. TCA 회로 1바퀴의 산물 (16장)] 전체 서술: acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 산물과, 각 산물이 생기는 단계를 쓰시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. 1바퀴에 NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개가 생긴다.\n2. NADH는 isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase 세 단계에서 나온다.\n3. CO₂ 2개는 isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase 단계에서 빠진다.\n4. 새로 들어온 acetyl기의 탄소는 첫 바퀴에서 CO₂로 빠지지 않으며, 첫 바퀴에 빠지는 두 탄소는 oxaloacetate에서 온 것이다."
+      ],
+      "keywords": [
+        "NADH 3개",
+        "FADH₂ 1개",
+        "GTP 1개",
+        "CO₂ 2개",
+        "isocitrate dehydrogenase",
+        "α-ketoglutarate dehydrogenase",
+        "malate dehydrogenase",
+        "빠지지 않으며",
+        "oxaloacetate"
+      ],
+      "explanation": "핵심어: NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개, isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase, 빠지지 않으며, oxaloacetate\n\n모범 답:\n1. 1바퀴에 NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개가 생긴다.\n2. NADH는 isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase 세 단계에서 나온다.\n3. CO₂ 2개는 isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase 단계에서 빠진다.\n4. 새로 들어온 acetyl기의 탄소는 첫 바퀴에서 CO₂로 빠지지 않으며, 첫 바퀴에 빠지는 두 탄소는 oxaloacetate에서 온 것이다.\n\n— 개념 시트 —\n서술 문제 acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 산물과, 각 산물이 생기는 단계를 쓰시오.\n원리 네 번의 산화 단계가 전자를 NADH 3개와 FADH₂ 1개에 싣고, 두 번의 탈카복실화가 CO₂ 2개를 낸다.\n답안\n1. 1바퀴에 NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개가 생긴다.\n2. NADH는 isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase 세 단계에서 나온다.\n3. CO₂ 2개는 isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase 단계에서 빠진다.\n4. 새로 들어온 acetyl기의 탄소는 첫 바퀴에서 CO₂로 빠지지 않으며, 첫 바퀴에 빠지는 두 탄소는 oxaloacetate에서 온 것이다.\n질문 사슬\n1. acetyl-CoA 1분자가 TCA 회로를 한 바퀴 돌 때 생기는 NADH, FADH₂, GTP, CO₂의 수는? → 답: NADH 3개, FADH₂ 1개, GTP 1개, CO₂ 2개다.\n2. TCA 회로에서 NADH를 만드는 세 효소는? → 답: isocitrate dehydrogenase, α-ketoglutarate dehydrogenase, malate dehydrogenase다.\n3. TCA 회로에서 CO₂가 빠지는 두 효소 단계는? → 답: isocitrate dehydrogenase와 α-ketoglutarate dehydrogenase다.\n4. 새로 들어온 acetyl기 탄소가 첫 바퀴에 CO₂로 빠지는지와, 첫 바퀴에 빠지는 두 탄소가 유래한 분자는? → 답: 빠지지 않으며, 두 탄소는 oxaloacetate에서 온다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 19,
+      "question": "[45. 포도당 완전 산화의 ATP 수율 (14·16·19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 포도당 1개가 해당을 거칠 때 생기는 ATP 수와 세포질 NADH 수는?\n\n포도당 1개가 해당을 거치면 （①）와 세포질 （②）가 생긴다.",
+      "answer": [
+        "ATP 2개, NADH 2개",
+        "ATP 2개,NADH 2개",
+        "ATP 2개 NADH 2개",
+        "ATP 2개NADH 2개",
+        "ATP2개,NADH2개",
+        "ATP2개NADH2개"
+      ],
+      "keywords": [
+        "ATP 2개",
+        "NADH 2개"
+      ],
+      "explanation": "정답: ATP 2개, NADH 2개\n\n완성 문장: 포도당 1개가 해당을 거치면 「ATP 2개」와 세포질 「NADH 2개」가 생긴다.\n\n— 개념 시트 —\n서술 문제 포도당 1분자 완전 산화의 ATP 수율(30 또는 32)을 계산 과정과 함께 쓰시오.\n원리 기질 수준 인산화로 얻는 ATP에, 환원 보조효소가 산화적 인산화로 만드는 ATP를 더한다.\n답안\n1. 포도당 1개가 해당을 거치면 ATP 2개와 세포질 NADH 2개가 생긴다.\n2. pyruvate 2분자는 PDH 반응과 TCA 두 바퀴에서 NADH 8개, FADH₂ 2개, GTP 2개를 만든다.\n3. 산화적 인산화에서 NADH 1개는 2.5 ATP, FADH₂ 1개는 1.5 ATP를 만든다.\n4. 세포질 NADH가 malate-aspartate 셔틀로 들어가면 총 32 ATP, glycerol 3-phosphate 셔틀로 들어가면 30 ATP다.\n질문 사슬\n1. 포도당 1개가 해당을 거칠 때 생기는 ATP 수와 세포질 NADH 수는? → 답: ATP 2개, NADH 2개다.\n2. pyruvate 2분자가 PDH 반응과 TCA 두 바퀴에서 만드는 NADH, FADH₂, GTP의 수는? → 답: NADH 8개, FADH₂ 2개, GTP 2개다.\n3. 산화적 인산화에서 NADH 1개와 FADH₂ 1개가 각각 만드는 ATP 수는? → 답: NADH는 2.5 ATP, FADH₂는 1.5 ATP다.\n4. 세포질 NADH를 미토콘드리아로 넣는 두 셔틀과, 각 셔틀일 때 포도당 1분자의 총 ATP 수율은? → 답: malate-aspartate 셔틀이면 32 ATP, glycerol 3-phosphate 셔틀이면 30 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 계산 = 기질 수준 4(해당 2 + GTP 2) + NADH 8×2.5 = 20 + FADH₂ 2×1.5 = 3 + 세포질 NADH 2개(5 또는 3) → 32 또는 30."
+    },
+    {
+      "id": 20,
+      "question": "[45. 포도당 완전 산화의 ATP 수율 (14·16·19장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. pyruvate 2분자가 PDH 반응과 TCA 두 바퀴에서 만드는 NADH, FADH₂, GTP의 수는?\n\npyruvate 2분자는 PDH 반응과 TCA 두 바퀴에서 （①）, （②）, （③）를 만든다.",
+      "answer": [
+        "NADH 8개, FADH₂ 2개, GTP 2개",
+        "NADH 8개,FADH₂ 2개,GTP 2개",
+        "NADH 8개 FADH₂ 2개 GTP 2개",
+        "NADH 8개FADH₂ 2개GTP 2개",
+        "NADH8개,FADH₂2개,GTP2개",
+        "NADH8개FADH₂2개GTP2개"
+      ],
+      "keywords": [
+        "NADH 8개",
+        "FADH₂ 2개",
+        "GTP 2개"
+      ],
+      "explanation": "정답: NADH 8개, FADH₂ 2개, GTP 2개\n\n완성 문장: pyruvate 2분자는 PDH 반응과 TCA 두 바퀴에서 「NADH 8개」, 「FADH₂ 2개」, 「GTP 2개」를 만든다.\n\n— 개념 시트 —\n서술 문제 포도당 1분자 완전 산화의 ATP 수율(30 또는 32)을 계산 과정과 함께 쓰시오.\n원리 기질 수준 인산화로 얻는 ATP에, 환원 보조효소가 산화적 인산화로 만드는 ATP를 더한다.\n답안\n1. 포도당 1개가 해당을 거치면 ATP 2개와 세포질 NADH 2개가 생긴다.\n2. pyruvate 2분자는 PDH 반응과 TCA 두 바퀴에서 NADH 8개, FADH₂ 2개, GTP 2개를 만든다.\n3. 산화적 인산화에서 NADH 1개는 2.5 ATP, FADH₂ 1개는 1.5 ATP를 만든다.\n4. 세포질 NADH가 malate-aspartate 셔틀로 들어가면 총 32 ATP, glycerol 3-phosphate 셔틀로 들어가면 30 ATP다.\n질문 사슬\n1. 포도당 1개가 해당을 거칠 때 생기는 ATP 수와 세포질 NADH 수는? → 답: ATP 2개, NADH 2개다.\n2. pyruvate 2분자가 PDH 반응과 TCA 두 바퀴에서 만드는 NADH, FADH₂, GTP의 수는? → 답: NADH 8개, FADH₂ 2개, GTP 2개다.\n3. 산화적 인산화에서 NADH 1개와 FADH₂ 1개가 각각 만드는 ATP 수는? → 답: NADH는 2.5 ATP, FADH₂는 1.5 ATP다.\n4. 세포질 NADH를 미토콘드리아로 넣는 두 셔틀과, 각 셔틀일 때 포도당 1분자의 총 ATP 수율은? → 답: malate-aspartate 셔틀이면 32 ATP, glycerol 3-phosphate 셔틀이면 30 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 계산 = 기질 수준 4(해당 2 + GTP 2) + NADH 8×2.5 = 20 + FADH₂ 2×1.5 = 3 + 세포질 NADH 2개(5 또는 3) → 32 또는 30."
+    }
+  ],
+  "group": "생화학Ⅱ 중간 3 · PDH·TCA·지방산 산화"
+}

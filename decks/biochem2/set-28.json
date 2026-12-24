@@ -1,0 +1,299 @@
+{
+  "deckId": "biochem2-28",
+  "subject": "생화학",
+  "title": "28. Phytanic acid의 α-산화와 Refsum병 · MCAD 결핍증과 자메이카 구토병 · 케톤체 합성",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[58. Phytanic acid의 α-산화와 Refsum병 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. phytanoyl-CoA hydroxylase 결손 질환과, 그 대표적 신경 증상은?\n\n（①）은 phytanoyl-CoA hydroxylase 결손으로 phytanic acid가 쌓여 （②）과 망막색소변성이 온다.",
+      "answer": [
+        "Refsum병, 신경병증",
+        "Refsum병,신경병증",
+        "Refsum병 신경병증",
+        "Refsum병신경병증"
+      ],
+      "keywords": [
+        "Refsum병",
+        "신경병증"
+      ],
+      "explanation": "정답: Refsum병, 신경병증\n\n완성 문장: 「Refsum병」은 phytanoyl-CoA hydroxylase 결손으로 phytanic acid가 쌓여 「신경병증」과 망막색소변성이 온다.\n\n— 개념 시트 —\n서술 문제 phytanic acid의 α-산화가 필요한 이유와 Refsum병을 설명하시오.\n원리 β 탄소에 가지가 있으면 β-산화가 막히므로, 먼저 탄소 하나를 떼어 가지 위치를 옮긴다.\n답안\n1. 엽록소에서 온 phytanic acid는 β 탄소(C-3)에 methyl 가지가 있어 β-산화가 막힌다.\n2. 페록시솜 α-산화는 phytanoyl-CoA hydroxylase로 α 탄소를 수산화한 뒤 탄소 1개를 뗀다.\n3. 그렇게 생긴 pristanic acid는 다시 β-산화로 분해된다.\n4. Refsum병은 phytanoyl-CoA hydroxylase 결손으로 phytanic acid가 쌓여 신경병증과 망막색소변성이 온다.\n질문 사슬\n1. phytanic acid가 β-산화되지 못하게 하는 구조의 위치와 종류는? → 답: β 탄소에 methyl 가지가 있다.\n2. phytanic acid를 처리하는 산화 경로와, 그 첫 효소와, 그 경로가 떼어 내는 탄소 수는? → 답: α-산화가 phytanoyl-CoA hydroxylase로 탄소 1개를 뗀다.\n3. phytanic acid의 α-산화 산물로, 다시 β-산화되는 지방산은? → 답: pristanic acid다.\n4. phytanoyl-CoA hydroxylase 결손 질환과, 그 대표적 신경 증상은? → 답: Refsum병, 신경병증이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 2,
+      "question": "[58. Phytanic acid의 α-산화와 Refsum병 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. phytanic acid가 β-산화되지 못하게 하는 구조의 위치와 종류는?",
+      "answer": [
+        "β 탄소에 methyl 가지가 있다."
+      ],
+      "keywords": [
+        "β 탄소",
+        "methyl 가지"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: β 탄소, methyl 가지\n\n모범 답: β 탄소에 methyl 가지가 있다.\n\n— 개념 시트 —\n서술 문제 phytanic acid의 α-산화가 필요한 이유와 Refsum병을 설명하시오.\n원리 β 탄소에 가지가 있으면 β-산화가 막히므로, 먼저 탄소 하나를 떼어 가지 위치를 옮긴다.\n답안\n1. 엽록소에서 온 phytanic acid는 β 탄소(C-3)에 methyl 가지가 있어 β-산화가 막힌다.\n2. 페록시솜 α-산화는 phytanoyl-CoA hydroxylase로 α 탄소를 수산화한 뒤 탄소 1개를 뗀다.\n3. 그렇게 생긴 pristanic acid는 다시 β-산화로 분해된다.\n4. Refsum병은 phytanoyl-CoA hydroxylase 결손으로 phytanic acid가 쌓여 신경병증과 망막색소변성이 온다.\n질문 사슬\n1. phytanic acid가 β-산화되지 못하게 하는 구조의 위치와 종류는? → 답: β 탄소에 methyl 가지가 있다.\n2. phytanic acid를 처리하는 산화 경로와, 그 첫 효소와, 그 경로가 떼어 내는 탄소 수는? → 답: α-산화가 phytanoyl-CoA hydroxylase로 탄소 1개를 뗀다.\n3. phytanic acid의 α-산화 산물로, 다시 β-산화되는 지방산은? → 답: pristanic acid다.\n4. phytanoyl-CoA hydroxylase 결손 질환과, 그 대표적 신경 증상은? → 답: Refsum병, 신경병증이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 3,
+      "question": "[58. Phytanic acid의 α-산화와 Refsum병 (17장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. phytanic acid를 처리하는 산화 경로와, 그 첫 효소와, 그 경로가 떼어 내는 탄소 수는?",
+      "answer": [
+        "α-산화가 phytanoyl-CoA hydroxylase로 탄소 1개를 뗀다."
+      ],
+      "keywords": [
+        "α-산화",
+        "phytanoyl-CoA hydroxylase",
+        "탄소 1개"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: α-산화, phytanoyl-CoA hydroxylase, 탄소 1개\n\n모범 답: α-산화가 phytanoyl-CoA hydroxylase로 탄소 1개를 뗀다.\n\n— 개념 시트 —\n서술 문제 phytanic acid의 α-산화가 필요한 이유와 Refsum병을 설명하시오.\n원리 β 탄소에 가지가 있으면 β-산화가 막히므로, 먼저 탄소 하나를 떼어 가지 위치를 옮긴다.\n답안\n1. 엽록소에서 온 phytanic acid는 β 탄소(C-3)에 methyl 가지가 있어 β-산화가 막힌다.\n2. 페록시솜 α-산화는 phytanoyl-CoA hydroxylase로 α 탄소를 수산화한 뒤 탄소 1개를 뗀다.\n3. 그렇게 생긴 pristanic acid는 다시 β-산화로 분해된다.\n4. Refsum병은 phytanoyl-CoA hydroxylase 결손으로 phytanic acid가 쌓여 신경병증과 망막색소변성이 온다.\n질문 사슬\n1. phytanic acid가 β-산화되지 못하게 하는 구조의 위치와 종류는? → 답: β 탄소에 methyl 가지가 있다.\n2. phytanic acid를 처리하는 산화 경로와, 그 첫 효소와, 그 경로가 떼어 내는 탄소 수는? → 답: α-산화가 phytanoyl-CoA hydroxylase로 탄소 1개를 뗀다.\n3. phytanic acid의 α-산화 산물로, 다시 β-산화되는 지방산은? → 답: pristanic acid다.\n4. phytanoyl-CoA hydroxylase 결손 질환과, 그 대표적 신경 증상은? → 답: Refsum병, 신경병증이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 4,
+      "question": "[58. Phytanic acid의 α-산화와 Refsum병 (17장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. phytanic acid의 α-산화 산물로, 다시 β-산화되는 지방산은?",
+      "answer": [
+        "pristanic acid다."
+      ],
+      "keywords": [
+        "pristanic acid"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: pristanic acid\n\n모범 답: pristanic acid다.\n\n— 개념 시트 —\n서술 문제 phytanic acid의 α-산화가 필요한 이유와 Refsum병을 설명하시오.\n원리 β 탄소에 가지가 있으면 β-산화가 막히므로, 먼저 탄소 하나를 떼어 가지 위치를 옮긴다.\n답안\n1. 엽록소에서 온 phytanic acid는 β 탄소(C-3)에 methyl 가지가 있어 β-산화가 막힌다.\n2. 페록시솜 α-산화는 phytanoyl-CoA hydroxylase로 α 탄소를 수산화한 뒤 탄소 1개를 뗀다.\n3. 그렇게 생긴 pristanic acid는 다시 β-산화로 분해된다.\n4. Refsum병은 phytanoyl-CoA hydroxylase 결손으로 phytanic acid가 쌓여 신경병증과 망막색소변성이 온다.\n질문 사슬\n1. phytanic acid가 β-산화되지 못하게 하는 구조의 위치와 종류는? → 답: β 탄소에 methyl 가지가 있다.\n2. phytanic acid를 처리하는 산화 경로와, 그 첫 효소와, 그 경로가 떼어 내는 탄소 수는? → 답: α-산화가 phytanoyl-CoA hydroxylase로 탄소 1개를 뗀다.\n3. phytanic acid의 α-산화 산물로, 다시 β-산화되는 지방산은? → 답: pristanic acid다.\n4. phytanoyl-CoA hydroxylase 결손 질환과, 그 대표적 신경 증상은? → 답: Refsum병, 신경병증이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 5,
+      "question": "[58. Phytanic acid의 α-산화와 Refsum병 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. phytanoyl-CoA hydroxylase 결손 질환과, 그 대표적 신경 증상은?",
+      "answer": [
+        "Refsum병, 신경병증이다."
+      ],
+      "keywords": [
+        "Refsum병",
+        "신경병증"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: Refsum병, 신경병증\n\n모범 답: Refsum병, 신경병증이다.\n\n— 개념 시트 —\n서술 문제 phytanic acid의 α-산화가 필요한 이유와 Refsum병을 설명하시오.\n원리 β 탄소에 가지가 있으면 β-산화가 막히므로, 먼저 탄소 하나를 떼어 가지 위치를 옮긴다.\n답안\n1. 엽록소에서 온 phytanic acid는 β 탄소(C-3)에 methyl 가지가 있어 β-산화가 막힌다.\n2. 페록시솜 α-산화는 phytanoyl-CoA hydroxylase로 α 탄소를 수산화한 뒤 탄소 1개를 뗀다.\n3. 그렇게 생긴 pristanic acid는 다시 β-산화로 분해된다.\n4. Refsum병은 phytanoyl-CoA hydroxylase 결손으로 phytanic acid가 쌓여 신경병증과 망막색소변성이 온다.\n질문 사슬\n1. phytanic acid가 β-산화되지 못하게 하는 구조의 위치와 종류는? → 답: β 탄소에 methyl 가지가 있다.\n2. phytanic acid를 처리하는 산화 경로와, 그 첫 효소와, 그 경로가 떼어 내는 탄소 수는? → 답: α-산화가 phytanoyl-CoA hydroxylase로 탄소 1개를 뗀다.\n3. phytanic acid의 α-산화 산물로, 다시 β-산화되는 지방산은? → 답: pristanic acid다.\n4. phytanoyl-CoA hydroxylase 결손 질환과, 그 대표적 신경 증상은? → 답: Refsum병, 신경병증이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 6,
+      "question": "[58. Phytanic acid의 α-산화와 Refsum병 (17장)] 전체 서술: phytanic acid의 α-산화가 필요한 이유와 Refsum병을 설명하시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. 엽록소에서 온 phytanic acid는 β 탄소(C-3)에 methyl 가지가 있어 β-산화가 막힌다.\n2. 페록시솜 α-산화는 phytanoyl-CoA hydroxylase로 α 탄소를 수산화한 뒤 탄소 1개를 뗀다.\n3. 그렇게 생긴 pristanic acid는 다시 β-산화로 분해된다.\n4. Refsum병은 phytanoyl-CoA hydroxylase 결손으로 phytanic acid가 쌓여 신경병증과 망막색소변성이 온다."
+      ],
+      "keywords": [
+        "β 탄소",
+        "methyl 가지",
+        "α-산화",
+        "phytanoyl-CoA hydroxylase",
+        "탄소 1개",
+        "pristanic acid",
+        "Refsum병",
+        "신경병증"
+      ],
+      "explanation": "핵심어: β 탄소, methyl 가지, α-산화, phytanoyl-CoA hydroxylase, 탄소 1개, pristanic acid, Refsum병, 신경병증\n\n모범 답:\n1. 엽록소에서 온 phytanic acid는 β 탄소(C-3)에 methyl 가지가 있어 β-산화가 막힌다.\n2. 페록시솜 α-산화는 phytanoyl-CoA hydroxylase로 α 탄소를 수산화한 뒤 탄소 1개를 뗀다.\n3. 그렇게 생긴 pristanic acid는 다시 β-산화로 분해된다.\n4. Refsum병은 phytanoyl-CoA hydroxylase 결손으로 phytanic acid가 쌓여 신경병증과 망막색소변성이 온다.\n\n— 개념 시트 —\n서술 문제 phytanic acid의 α-산화가 필요한 이유와 Refsum병을 설명하시오.\n원리 β 탄소에 가지가 있으면 β-산화가 막히므로, 먼저 탄소 하나를 떼어 가지 위치를 옮긴다.\n답안\n1. 엽록소에서 온 phytanic acid는 β 탄소(C-3)에 methyl 가지가 있어 β-산화가 막힌다.\n2. 페록시솜 α-산화는 phytanoyl-CoA hydroxylase로 α 탄소를 수산화한 뒤 탄소 1개를 뗀다.\n3. 그렇게 생긴 pristanic acid는 다시 β-산화로 분해된다.\n4. Refsum병은 phytanoyl-CoA hydroxylase 결손으로 phytanic acid가 쌓여 신경병증과 망막색소변성이 온다.\n질문 사슬\n1. phytanic acid가 β-산화되지 못하게 하는 구조의 위치와 종류는? → 답: β 탄소에 methyl 가지가 있다.\n2. phytanic acid를 처리하는 산화 경로와, 그 첫 효소와, 그 경로가 떼어 내는 탄소 수는? → 답: α-산화가 phytanoyl-CoA hydroxylase로 탄소 1개를 뗀다.\n3. phytanic acid의 α-산화 산물로, 다시 β-산화되는 지방산은? → 답: pristanic acid다.\n4. phytanoyl-CoA hydroxylase 결손 질환과, 그 대표적 신경 증상은? → 답: Refsum병, 신경병증이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 7,
+      "question": "[59. MCAD 결핍증과 자메이카 구토병 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 탄소 6–12개 지방산을 산화하지 못하는 가장 흔한 β-산화 결손증과 그 결손 효소는?\n\n（①）은 （②） 결손으로 탄소 6–12개 지방산을 산화하지 못한다.",
+      "answer": [
+        "MCAD 결핍증, 중쇄 acyl-CoA dehydrogenase",
+        "MCAD 결핍증,중쇄 acyl-CoA dehydrogenase",
+        "MCAD 결핍증 중쇄 acyl-CoA dehydrogenase",
+        "MCAD 결핍증중쇄 acyl-CoA dehydrogenase",
+        "MCAD결핍증,중쇄acyl-CoAdehydrogenase",
+        "MCAD결핍증중쇄acyl-CoAdehydrogenase"
+      ],
+      "keywords": [
+        "MCAD 결핍증",
+        "중쇄 acyl-CoA dehydrogenase"
+      ],
+      "explanation": "정답: MCAD 결핍증, 중쇄 acyl-CoA dehydrogenase\n\n완성 문장: 「MCAD 결핍증」은 「중쇄 acyl-CoA dehydrogenase」 결손으로 탄소 6–12개 지방산을 산화하지 못한다.\n\n— 개념 시트 —\n서술 문제 MCAD 결핍증과 자메이카 구토병(hypoglycin)을 β-산화 효소와 증상(저케톤성 저혈당)으로 설명하시오.\n원리 공복에는 지방산 산화가 케톤체와 포도당신생의 에너지를 대는데, 이것이 막히면 둘 다 모자란다.\n답안\n1. MCAD 결핍증은 중쇄 acyl-CoA dehydrogenase 결손으로 탄소 6–12개 지방산을 산화하지 못한다.\n2. 공복 시 케톤체와 ATP를 만들지 못해 저케톤성 저혈당이 온다.\n3. MCAD 결핍증은 영아 돌연사의 원인이 될 수 있고, 굶기지 않는 것이 치료의 핵심이다. ⓘ\n4. 자메이카 구토병은 덜 익은 ackee 열매의 hypoglycin이 acyl-CoA dehydrogenase를 비가역 저해해 같은 증상을 낸다.\n질문 사슬\n1. 탄소 6–12개 지방산을 산화하지 못하는 가장 흔한 β-산화 결손증과 그 결손 효소는? → 답: MCAD 결핍증, 중쇄 acyl-CoA dehydrogenase 결손이다.\n2. MCAD 결핍 환자가 공복에 보이는 혈액 소견은? → 답: 저케톤성 저혈당이다.\n3. MCAD 결핍증이 원인이 될 수 있는 영아의 사망 형태는? → 답: 영아 돌연사다.\n4. 덜 익은 ackee 열매로 생기는 β-산화 질환과, 그 원인 독소와, 독소가 acyl-CoA dehydrogenase를 막는 방식은? → 답: 자메이카 구토병, hypoglycin, 비가역 저해다.\n📌 예상 ★★★\n⚠️ 함정: 보통 공복 저혈당이면 케톤체가 오르는데(굶주림), β-산화 결손은 케톤체가 안 오른다 — '저케톤성'이 감별 단서."
+    },
+    {
+      "id": 8,
+      "question": "[59. MCAD 결핍증과 자메이카 구토병 (17장)] 빈칸에 들어갈 말은?\nQ. MCAD 결핍 환자가 공복에 보이는 혈액 소견은?\n\n공복 시 케톤체와 ATP를 만들지 못해 （①）이 온다.",
+      "answer": [
+        "저케톤성 저혈당",
+        "저케톤성저혈당"
+      ],
+      "keywords": [
+        "저케톤성 저혈당"
+      ],
+      "explanation": "정답: 저케톤성 저혈당\n\n완성 문장: 공복 시 케톤체와 ATP를 만들지 못해 「저케톤성 저혈당」이 온다.\n\n— 개념 시트 —\n서술 문제 MCAD 결핍증과 자메이카 구토병(hypoglycin)을 β-산화 효소와 증상(저케톤성 저혈당)으로 설명하시오.\n원리 공복에는 지방산 산화가 케톤체와 포도당신생의 에너지를 대는데, 이것이 막히면 둘 다 모자란다.\n답안\n1. MCAD 결핍증은 중쇄 acyl-CoA dehydrogenase 결손으로 탄소 6–12개 지방산을 산화하지 못한다.\n2. 공복 시 케톤체와 ATP를 만들지 못해 저케톤성 저혈당이 온다.\n3. MCAD 결핍증은 영아 돌연사의 원인이 될 수 있고, 굶기지 않는 것이 치료의 핵심이다. ⓘ\n4. 자메이카 구토병은 덜 익은 ackee 열매의 hypoglycin이 acyl-CoA dehydrogenase를 비가역 저해해 같은 증상을 낸다.\n질문 사슬\n1. 탄소 6–12개 지방산을 산화하지 못하는 가장 흔한 β-산화 결손증과 그 결손 효소는? → 답: MCAD 결핍증, 중쇄 acyl-CoA dehydrogenase 결손이다.\n2. MCAD 결핍 환자가 공복에 보이는 혈액 소견은? → 답: 저케톤성 저혈당이다.\n3. MCAD 결핍증이 원인이 될 수 있는 영아의 사망 형태는? → 답: 영아 돌연사다.\n4. 덜 익은 ackee 열매로 생기는 β-산화 질환과, 그 원인 독소와, 독소가 acyl-CoA dehydrogenase를 막는 방식은? → 답: 자메이카 구토병, hypoglycin, 비가역 저해다.\n📌 예상 ★★★\n⚠️ 함정: 보통 공복 저혈당이면 케톤체가 오르는데(굶주림), β-산화 결손은 케톤체가 안 오른다 — '저케톤성'이 감별 단서."
+    },
+    {
+      "id": 9,
+      "question": "[59. MCAD 결핍증과 자메이카 구토병 (17장)] 빈칸에 들어갈 말은?\nQ. MCAD 결핍증이 원인이 될 수 있는 영아의 사망 형태는?\n\nMCAD 결핍증은 （①）의 원인이 될 수 있고, 굶기지 않는 것이 치료의 핵심이다. ⓘ",
+      "answer": [
+        "영아 돌연사",
+        "영아돌연사"
+      ],
+      "keywords": [
+        "영아 돌연사"
+      ],
+      "explanation": "정답: 영아 돌연사\n\n완성 문장: MCAD 결핍증은 「영아 돌연사」의 원인이 될 수 있고, 굶기지 않는 것이 치료의 핵심이다. ⓘ\n\n— 개념 시트 —\n서술 문제 MCAD 결핍증과 자메이카 구토병(hypoglycin)을 β-산화 효소와 증상(저케톤성 저혈당)으로 설명하시오.\n원리 공복에는 지방산 산화가 케톤체와 포도당신생의 에너지를 대는데, 이것이 막히면 둘 다 모자란다.\n답안\n1. MCAD 결핍증은 중쇄 acyl-CoA dehydrogenase 결손으로 탄소 6–12개 지방산을 산화하지 못한다.\n2. 공복 시 케톤체와 ATP를 만들지 못해 저케톤성 저혈당이 온다.\n3. MCAD 결핍증은 영아 돌연사의 원인이 될 수 있고, 굶기지 않는 것이 치료의 핵심이다. ⓘ\n4. 자메이카 구토병은 덜 익은 ackee 열매의 hypoglycin이 acyl-CoA dehydrogenase를 비가역 저해해 같은 증상을 낸다.\n질문 사슬\n1. 탄소 6–12개 지방산을 산화하지 못하는 가장 흔한 β-산화 결손증과 그 결손 효소는? → 답: MCAD 결핍증, 중쇄 acyl-CoA dehydrogenase 결손이다.\n2. MCAD 결핍 환자가 공복에 보이는 혈액 소견은? → 답: 저케톤성 저혈당이다.\n3. MCAD 결핍증이 원인이 될 수 있는 영아의 사망 형태는? → 답: 영아 돌연사다.\n4. 덜 익은 ackee 열매로 생기는 β-산화 질환과, 그 원인 독소와, 독소가 acyl-CoA dehydrogenase를 막는 방식은? → 답: 자메이카 구토병, hypoglycin, 비가역 저해다.\n📌 예상 ★★★\n⚠️ 함정: 보통 공복 저혈당이면 케톤체가 오르는데(굶주림), β-산화 결손은 케톤체가 안 오른다 — '저케톤성'이 감별 단서."
+    },
+    {
+      "id": 10,
+      "question": "[59. MCAD 결핍증과 자메이카 구토병 (17장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 덜 익은 ackee 열매로 생기는 β-산화 질환과, 그 원인 독소와, 독소가 acyl-CoA dehydrogenase를 막는 방식은?\n\n（①）은 덜 익은 ackee 열매의 （②）이 acyl-CoA dehydrogenase를 （③）해 같은 증상을 낸다.",
+      "answer": [
+        "자메이카 구토병, hypoglycin, 비가역 저해",
+        "자메이카 구토병,hypoglycin,비가역 저해",
+        "자메이카 구토병 hypoglycin 비가역 저해",
+        "자메이카 구토병hypoglycin비가역 저해",
+        "자메이카구토병,hypoglycin,비가역저해",
+        "자메이카구토병hypoglycin비가역저해"
+      ],
+      "keywords": [
+        "자메이카 구토병",
+        "hypoglycin",
+        "비가역 저해"
+      ],
+      "explanation": "정답: 자메이카 구토병, hypoglycin, 비가역 저해\n\n완성 문장: 「자메이카 구토병」은 덜 익은 ackee 열매의 「hypoglycin」이 acyl-CoA dehydrogenase를 「비가역 저해」해 같은 증상을 낸다.\n\n— 개념 시트 —\n서술 문제 MCAD 결핍증과 자메이카 구토병(hypoglycin)을 β-산화 효소와 증상(저케톤성 저혈당)으로 설명하시오.\n원리 공복에는 지방산 산화가 케톤체와 포도당신생의 에너지를 대는데, 이것이 막히면 둘 다 모자란다.\n답안\n1. MCAD 결핍증은 중쇄 acyl-CoA dehydrogenase 결손으로 탄소 6–12개 지방산을 산화하지 못한다.\n2. 공복 시 케톤체와 ATP를 만들지 못해 저케톤성 저혈당이 온다.\n3. MCAD 결핍증은 영아 돌연사의 원인이 될 수 있고, 굶기지 않는 것이 치료의 핵심이다. ⓘ\n4. 자메이카 구토병은 덜 익은 ackee 열매의 hypoglycin이 acyl-CoA dehydrogenase를 비가역 저해해 같은 증상을 낸다.\n질문 사슬\n1. 탄소 6–12개 지방산을 산화하지 못하는 가장 흔한 β-산화 결손증과 그 결손 효소는? → 답: MCAD 결핍증, 중쇄 acyl-CoA dehydrogenase 결손이다.\n2. MCAD 결핍 환자가 공복에 보이는 혈액 소견은? → 답: 저케톤성 저혈당이다.\n3. MCAD 결핍증이 원인이 될 수 있는 영아의 사망 형태는? → 답: 영아 돌연사다.\n4. 덜 익은 ackee 열매로 생기는 β-산화 질환과, 그 원인 독소와, 독소가 acyl-CoA dehydrogenase를 막는 방식은? → 답: 자메이카 구토병, hypoglycin, 비가역 저해다.\n📌 예상 ★★★\n⚠️ 함정: 보통 공복 저혈당이면 케톤체가 오르는데(굶주림), β-산화 결손은 케톤체가 안 오른다 — '저케톤성'이 감별 단서."
+    },
+    {
+      "id": 11,
+      "question": "[59. MCAD 결핍증과 자메이카 구토병 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 탄소 6–12개 지방산을 산화하지 못하는 가장 흔한 β-산화 결손증과 그 결손 효소는?",
+      "answer": [
+        "MCAD 결핍증, 중쇄 acyl-CoA dehydrogenase 결손이다."
+      ],
+      "keywords": [
+        "MCAD 결핍증",
+        "중쇄 acyl-CoA dehydrogenase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: MCAD 결핍증, 중쇄 acyl-CoA dehydrogenase\n\n모범 답: MCAD 결핍증, 중쇄 acyl-CoA dehydrogenase 결손이다.\n\n— 개념 시트 —\n서술 문제 MCAD 결핍증과 자메이카 구토병(hypoglycin)을 β-산화 효소와 증상(저케톤성 저혈당)으로 설명하시오.\n원리 공복에는 지방산 산화가 케톤체와 포도당신생의 에너지를 대는데, 이것이 막히면 둘 다 모자란다.\n답안\n1. MCAD 결핍증은 중쇄 acyl-CoA dehydrogenase 결손으로 탄소 6–12개 지방산을 산화하지 못한다.\n2. 공복 시 케톤체와 ATP를 만들지 못해 저케톤성 저혈당이 온다.\n3. MCAD 결핍증은 영아 돌연사의 원인이 될 수 있고, 굶기지 않는 것이 치료의 핵심이다. ⓘ\n4. 자메이카 구토병은 덜 익은 ackee 열매의 hypoglycin이 acyl-CoA dehydrogenase를 비가역 저해해 같은 증상을 낸다.\n질문 사슬\n1. 탄소 6–12개 지방산을 산화하지 못하는 가장 흔한 β-산화 결손증과 그 결손 효소는? → 답: MCAD 결핍증, 중쇄 acyl-CoA dehydrogenase 결손이다.\n2. MCAD 결핍 환자가 공복에 보이는 혈액 소견은? → 답: 저케톤성 저혈당이다.\n3. MCAD 결핍증이 원인이 될 수 있는 영아의 사망 형태는? → 답: 영아 돌연사다.\n4. 덜 익은 ackee 열매로 생기는 β-산화 질환과, 그 원인 독소와, 독소가 acyl-CoA dehydrogenase를 막는 방식은? → 답: 자메이카 구토병, hypoglycin, 비가역 저해다.\n📌 예상 ★★★\n⚠️ 함정: 보통 공복 저혈당이면 케톤체가 오르는데(굶주림), β-산화 결손은 케톤체가 안 오른다 — '저케톤성'이 감별 단서."
+    },
+    {
+      "id": 12,
+      "question": "[59. MCAD 결핍증과 자메이카 구토병 (17장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. MCAD 결핍 환자가 공복에 보이는 혈액 소견은?",
+      "answer": [
+        "저케톤성 저혈당이다."
+      ],
+      "keywords": [
+        "저케톤성 저혈당"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 저케톤성 저혈당\n\n모범 답: 저케톤성 저혈당이다.\n\n— 개념 시트 —\n서술 문제 MCAD 결핍증과 자메이카 구토병(hypoglycin)을 β-산화 효소와 증상(저케톤성 저혈당)으로 설명하시오.\n원리 공복에는 지방산 산화가 케톤체와 포도당신생의 에너지를 대는데, 이것이 막히면 둘 다 모자란다.\n답안\n1. MCAD 결핍증은 중쇄 acyl-CoA dehydrogenase 결손으로 탄소 6–12개 지방산을 산화하지 못한다.\n2. 공복 시 케톤체와 ATP를 만들지 못해 저케톤성 저혈당이 온다.\n3. MCAD 결핍증은 영아 돌연사의 원인이 될 수 있고, 굶기지 않는 것이 치료의 핵심이다. ⓘ\n4. 자메이카 구토병은 덜 익은 ackee 열매의 hypoglycin이 acyl-CoA dehydrogenase를 비가역 저해해 같은 증상을 낸다.\n질문 사슬\n1. 탄소 6–12개 지방산을 산화하지 못하는 가장 흔한 β-산화 결손증과 그 결손 효소는? → 답: MCAD 결핍증, 중쇄 acyl-CoA dehydrogenase 결손이다.\n2. MCAD 결핍 환자가 공복에 보이는 혈액 소견은? → 답: 저케톤성 저혈당이다.\n3. MCAD 결핍증이 원인이 될 수 있는 영아의 사망 형태는? → 답: 영아 돌연사다.\n4. 덜 익은 ackee 열매로 생기는 β-산화 질환과, 그 원인 독소와, 독소가 acyl-CoA dehydrogenase를 막는 방식은? → 답: 자메이카 구토병, hypoglycin, 비가역 저해다.\n📌 예상 ★★★\n⚠️ 함정: 보통 공복 저혈당이면 케톤체가 오르는데(굶주림), β-산화 결손은 케톤체가 안 오른다 — '저케톤성'이 감별 단서."
+    },
+    {
+      "id": 13,
+      "question": "[59. MCAD 결핍증과 자메이카 구토병 (17장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. MCAD 결핍증이 원인이 될 수 있는 영아의 사망 형태는?",
+      "answer": [
+        "영아 돌연사다."
+      ],
+      "keywords": [
+        "영아 돌연사"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 영아 돌연사\n\n모범 답: 영아 돌연사다.\n\n— 개념 시트 —\n서술 문제 MCAD 결핍증과 자메이카 구토병(hypoglycin)을 β-산화 효소와 증상(저케톤성 저혈당)으로 설명하시오.\n원리 공복에는 지방산 산화가 케톤체와 포도당신생의 에너지를 대는데, 이것이 막히면 둘 다 모자란다.\n답안\n1. MCAD 결핍증은 중쇄 acyl-CoA dehydrogenase 결손으로 탄소 6–12개 지방산을 산화하지 못한다.\n2. 공복 시 케톤체와 ATP를 만들지 못해 저케톤성 저혈당이 온다.\n3. MCAD 결핍증은 영아 돌연사의 원인이 될 수 있고, 굶기지 않는 것이 치료의 핵심이다. ⓘ\n4. 자메이카 구토병은 덜 익은 ackee 열매의 hypoglycin이 acyl-CoA dehydrogenase를 비가역 저해해 같은 증상을 낸다.\n질문 사슬\n1. 탄소 6–12개 지방산을 산화하지 못하는 가장 흔한 β-산화 결손증과 그 결손 효소는? → 답: MCAD 결핍증, 중쇄 acyl-CoA dehydrogenase 결손이다.\n2. MCAD 결핍 환자가 공복에 보이는 혈액 소견은? → 답: 저케톤성 저혈당이다.\n3. MCAD 결핍증이 원인이 될 수 있는 영아의 사망 형태는? → 답: 영아 돌연사다.\n4. 덜 익은 ackee 열매로 생기는 β-산화 질환과, 그 원인 독소와, 독소가 acyl-CoA dehydrogenase를 막는 방식은? → 답: 자메이카 구토병, hypoglycin, 비가역 저해다.\n📌 예상 ★★★\n⚠️ 함정: 보통 공복 저혈당이면 케톤체가 오르는데(굶주림), β-산화 결손은 케톤체가 안 오른다 — '저케톤성'이 감별 단서."
+    },
+    {
+      "id": 14,
+      "question": "[59. MCAD 결핍증과 자메이카 구토병 (17장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 덜 익은 ackee 열매로 생기는 β-산화 질환과, 그 원인 독소와, 독소가 acyl-CoA dehydrogenase를 막는 방식은?",
+      "answer": [
+        "자메이카 구토병, hypoglycin, 비가역 저해다."
+      ],
+      "keywords": [
+        "자메이카 구토병",
+        "hypoglycin",
+        "비가역 저해"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: 자메이카 구토병, hypoglycin, 비가역 저해\n\n모범 답: 자메이카 구토병, hypoglycin, 비가역 저해다.\n\n— 개념 시트 —\n서술 문제 MCAD 결핍증과 자메이카 구토병(hypoglycin)을 β-산화 효소와 증상(저케톤성 저혈당)으로 설명하시오.\n원리 공복에는 지방산 산화가 케톤체와 포도당신생의 에너지를 대는데, 이것이 막히면 둘 다 모자란다.\n답안\n1. MCAD 결핍증은 중쇄 acyl-CoA dehydrogenase 결손으로 탄소 6–12개 지방산을 산화하지 못한다.\n2. 공복 시 케톤체와 ATP를 만들지 못해 저케톤성 저혈당이 온다.\n3. MCAD 결핍증은 영아 돌연사의 원인이 될 수 있고, 굶기지 않는 것이 치료의 핵심이다. ⓘ\n4. 자메이카 구토병은 덜 익은 ackee 열매의 hypoglycin이 acyl-CoA dehydrogenase를 비가역 저해해 같은 증상을 낸다.\n질문 사슬\n1. 탄소 6–12개 지방산을 산화하지 못하는 가장 흔한 β-산화 결손증과 그 결손 효소는? → 답: MCAD 결핍증, 중쇄 acyl-CoA dehydrogenase 결손이다.\n2. MCAD 결핍 환자가 공복에 보이는 혈액 소견은? → 답: 저케톤성 저혈당이다.\n3. MCAD 결핍증이 원인이 될 수 있는 영아의 사망 형태는? → 답: 영아 돌연사다.\n4. 덜 익은 ackee 열매로 생기는 β-산화 질환과, 그 원인 독소와, 독소가 acyl-CoA dehydrogenase를 막는 방식은? → 답: 자메이카 구토병, hypoglycin, 비가역 저해다.\n📌 예상 ★★★\n⚠️ 함정: 보통 공복 저혈당이면 케톤체가 오르는데(굶주림), β-산화 결손은 케톤체가 안 오른다 — '저케톤성'이 감별 단서."
+    },
+    {
+      "id": 15,
+      "question": "[59. MCAD 결핍증과 자메이카 구토병 (17장)] 전체 서술: MCAD 결핍증과 자메이카 구토병(hypoglycin)을 β-산화 효소와 증상(저케톤성 저혈당)으로 설명하시오. (핵심어 7개 모두 들어가야 정답)",
+      "answer": [
+        "1. MCAD 결핍증은 중쇄 acyl-CoA dehydrogenase 결손으로 탄소 6–12개 지방산을 산화하지 못한다.\n2. 공복 시 케톤체와 ATP를 만들지 못해 저케톤성 저혈당이 온다.\n3. MCAD 결핍증은 영아 돌연사의 원인이 될 수 있고, 굶기지 않는 것이 치료의 핵심이다. ⓘ\n4. 자메이카 구토병은 덜 익은 ackee 열매의 hypoglycin이 acyl-CoA dehydrogenase를 비가역 저해해 같은 증상을 낸다."
+      ],
+      "keywords": [
+        "MCAD 결핍증",
+        "중쇄 acyl-CoA dehydrogenase",
+        "저케톤성 저혈당",
+        "영아 돌연사",
+        "자메이카 구토병",
+        "hypoglycin",
+        "비가역 저해"
+      ],
+      "explanation": "핵심어: MCAD 결핍증, 중쇄 acyl-CoA dehydrogenase, 저케톤성 저혈당, 영아 돌연사, 자메이카 구토병, hypoglycin, 비가역 저해\n\n모범 답:\n1. MCAD 결핍증은 중쇄 acyl-CoA dehydrogenase 결손으로 탄소 6–12개 지방산을 산화하지 못한다.\n2. 공복 시 케톤체와 ATP를 만들지 못해 저케톤성 저혈당이 온다.\n3. MCAD 결핍증은 영아 돌연사의 원인이 될 수 있고, 굶기지 않는 것이 치료의 핵심이다. ⓘ\n4. 자메이카 구토병은 덜 익은 ackee 열매의 hypoglycin이 acyl-CoA dehydrogenase를 비가역 저해해 같은 증상을 낸다.\n\n— 개념 시트 —\n서술 문제 MCAD 결핍증과 자메이카 구토병(hypoglycin)을 β-산화 효소와 증상(저케톤성 저혈당)으로 설명하시오.\n원리 공복에는 지방산 산화가 케톤체와 포도당신생의 에너지를 대는데, 이것이 막히면 둘 다 모자란다.\n답안\n1. MCAD 결핍증은 중쇄 acyl-CoA dehydrogenase 결손으로 탄소 6–12개 지방산을 산화하지 못한다.\n2. 공복 시 케톤체와 ATP를 만들지 못해 저케톤성 저혈당이 온다.\n3. MCAD 결핍증은 영아 돌연사의 원인이 될 수 있고, 굶기지 않는 것이 치료의 핵심이다. ⓘ\n4. 자메이카 구토병은 덜 익은 ackee 열매의 hypoglycin이 acyl-CoA dehydrogenase를 비가역 저해해 같은 증상을 낸다.\n질문 사슬\n1. 탄소 6–12개 지방산을 산화하지 못하는 가장 흔한 β-산화 결손증과 그 결손 효소는? → 답: MCAD 결핍증, 중쇄 acyl-CoA dehydrogenase 결손이다.\n2. MCAD 결핍 환자가 공복에 보이는 혈액 소견은? → 답: 저케톤성 저혈당이다.\n3. MCAD 결핍증이 원인이 될 수 있는 영아의 사망 형태는? → 답: 영아 돌연사다.\n4. 덜 익은 ackee 열매로 생기는 β-산화 질환과, 그 원인 독소와, 독소가 acyl-CoA dehydrogenase를 막는 방식은? → 답: 자메이카 구토병, hypoglycin, 비가역 저해다.\n📌 예상 ★★★\n⚠️ 함정: 보통 공복 저혈당이면 케톤체가 오르는데(굶주림), β-산화 결손은 케톤체가 안 오른다 — '저케톤성'이 감별 단서."
+    },
+    {
+      "id": 16,
+      "question": "[60. 케톤체 합성 (17장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 간에서 케톤체가 만들어지는 세포소기관과, acetyl-CoA 2개를 축합하는 효소와 그 산물은?\n\n간 （①）에서 acetyl-CoA 2개가 （②）에 의해 （③）가 된다.",
+      "answer": [
+        "미토콘드리아, thiolase, acetoacetyl-CoA",
+        "미토콘드리아,thiolase,acetoacetyl-CoA",
+        "미토콘드리아 thiolase acetoacetyl-CoA",
+        "미토콘드리아thiolaseacetoacetyl-CoA"
+      ],
+      "keywords": [
+        "미토콘드리아",
+        "thiolase",
+        "acetoacetyl-CoA"
+      ],
+      "explanation": "정답: 미토콘드리아, thiolase, acetoacetyl-CoA\n\n완성 문장: 간 「미토콘드리아」에서 acetyl-CoA 2개가 「thiolase」에 의해 「acetoacetyl-CoA」가 된다.\n\n— 개념 시트 —\n서술 문제 간에서 케톤체가 합성되는 과정을 효소와 함께 쓰시오.\n원리 간에서 oxaloacetate가 모자라 TCA로 못 들어간 acetyl-CoA를 수용성 연료로 묶어 혈액으로 내보낸다.\n답안\n1. 간 미토콘드리아에서 acetyl-CoA 2개가 thiolase에 의해 acetoacetyl-CoA가 된다.\n2. HMG-CoA synthase가 acetyl기를 하나 더 붙여 HMG-CoA를 만든다.\n3. HMG-CoA lyase가 이를 쪼개 acetoacetate를 내고 2탄소 단위 하나를 돌려준다.\n4. acetoacetate는 NADH로 환원되어 β-hydroxybutyrate가 되거나, 저절로 탈카복실화되어 acetone이 된다.\n질문 사슬\n1. 간에서 케톤체가 만들어지는 세포소기관과, acetyl-CoA 2개를 축합하는 효소와 그 산물은? → 답: 미토콘드리아에서 thiolase가 acetoacetyl-CoA를 만든다.\n2. 케톤체 합성에서 acetoacetyl-CoA에 acetyl-CoA를 하나 더 붙이는 효소와 그 산물은? → 답: HMG-CoA synthase가 HMG-CoA를 만든다.\n3. 케톤체 합성에서 HMG-CoA를 쪼개는 효소와, 그 결과 생기는 케톤체는? → 답: HMG-CoA lyase가 acetoacetate를 만든다.\n4. acetoacetate가 NADH로 환원되어 생기는 케톤체와, 저절로 탈카복실화되어 생기는 케톤체는? → 답: β-hydroxybutyrate, acetone이다.\n📌 예상 ★★★\n⚠️ 함정: 세포질 HMG-CoA는 콜레스테롤 합성(HMG-CoA reductase)으로, 미토콘드리아 HMG-CoA는 케톤체(lyase)로 간다."
+    },
+    {
+      "id": 17,
+      "question": "[60. 케톤체 합성 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 케톤체 합성에서 acetoacetyl-CoA에 acetyl-CoA를 하나 더 붙이는 효소와 그 산물은?\n\n（①）가 acetyl기를 하나 더 붙여 （②）를 만든다.",
+      "answer": [
+        "HMG-CoA synthase, HMG-CoA",
+        "HMG-CoA synthase,HMG-CoA",
+        "HMG-CoA synthase HMG-CoA",
+        "HMG-CoA synthaseHMG-CoA",
+        "HMG-CoAsynthase,HMG-CoA",
+        "HMG-CoAsynthaseHMG-CoA"
+      ],
+      "keywords": [
+        "HMG-CoA synthase",
+        "HMG-CoA"
+      ],
+      "explanation": "정답: HMG-CoA synthase, HMG-CoA\n\n완성 문장: 「HMG-CoA synthase」가 acetyl기를 하나 더 붙여 「HMG-CoA」를 만든다.\n\n— 개념 시트 —\n서술 문제 간에서 케톤체가 합성되는 과정을 효소와 함께 쓰시오.\n원리 간에서 oxaloacetate가 모자라 TCA로 못 들어간 acetyl-CoA를 수용성 연료로 묶어 혈액으로 내보낸다.\n답안\n1. 간 미토콘드리아에서 acetyl-CoA 2개가 thiolase에 의해 acetoacetyl-CoA가 된다.\n2. HMG-CoA synthase가 acetyl기를 하나 더 붙여 HMG-CoA를 만든다.\n3. HMG-CoA lyase가 이를 쪼개 acetoacetate를 내고 2탄소 단위 하나를 돌려준다.\n4. acetoacetate는 NADH로 환원되어 β-hydroxybutyrate가 되거나, 저절로 탈카복실화되어 acetone이 된다.\n질문 사슬\n1. 간에서 케톤체가 만들어지는 세포소기관과, acetyl-CoA 2개를 축합하는 효소와 그 산물은? → 답: 미토콘드리아에서 thiolase가 acetoacetyl-CoA를 만든다.\n2. 케톤체 합성에서 acetoacetyl-CoA에 acetyl-CoA를 하나 더 붙이는 효소와 그 산물은? → 답: HMG-CoA synthase가 HMG-CoA를 만든다.\n3. 케톤체 합성에서 HMG-CoA를 쪼개는 효소와, 그 결과 생기는 케톤체는? → 답: HMG-CoA lyase가 acetoacetate를 만든다.\n4. acetoacetate가 NADH로 환원되어 생기는 케톤체와, 저절로 탈카복실화되어 생기는 케톤체는? → 답: β-hydroxybutyrate, acetone이다.\n📌 예상 ★★★\n⚠️ 함정: 세포질 HMG-CoA는 콜레스테롤 합성(HMG-CoA reductase)으로, 미토콘드리아 HMG-CoA는 케톤체(lyase)로 간다."
+    },
+    {
+      "id": 18,
+      "question": "[60. 케톤체 합성 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 케톤체 합성에서 HMG-CoA를 쪼개는 효소와, 그 결과 생기는 케톤체는?\n\n（①）가 이를 쪼개 （②）를 내고 2탄소 단위 하나를 돌려준다.",
+      "answer": [
+        "HMG-CoA lyase, acetoacetate",
+        "HMG-CoA lyase,acetoacetate",
+        "HMG-CoA lyase acetoacetate",
+        "HMG-CoA lyaseacetoacetate",
+        "HMG-CoAlyase,acetoacetate",
+        "HMG-CoAlyaseacetoacetate"
+      ],
+      "keywords": [
+        "HMG-CoA lyase",
+        "acetoacetate"
+      ],
+      "explanation": "정답: HMG-CoA lyase, acetoacetate\n\n완성 문장: 「HMG-CoA lyase」가 이를 쪼개 「acetoacetate」를 내고 2탄소 단위 하나를 돌려준다.\n\n— 개념 시트 —\n서술 문제 간에서 케톤체가 합성되는 과정을 효소와 함께 쓰시오.\n원리 간에서 oxaloacetate가 모자라 TCA로 못 들어간 acetyl-CoA를 수용성 연료로 묶어 혈액으로 내보낸다.\n답안\n1. 간 미토콘드리아에서 acetyl-CoA 2개가 thiolase에 의해 acetoacetyl-CoA가 된다.\n2. HMG-CoA synthase가 acetyl기를 하나 더 붙여 HMG-CoA를 만든다.\n3. HMG-CoA lyase가 이를 쪼개 acetoacetate를 내고 2탄소 단위 하나를 돌려준다.\n4. acetoacetate는 NADH로 환원되어 β-hydroxybutyrate가 되거나, 저절로 탈카복실화되어 acetone이 된다.\n질문 사슬\n1. 간에서 케톤체가 만들어지는 세포소기관과, acetyl-CoA 2개를 축합하는 효소와 그 산물은? → 답: 미토콘드리아에서 thiolase가 acetoacetyl-CoA를 만든다.\n2. 케톤체 합성에서 acetoacetyl-CoA에 acetyl-CoA를 하나 더 붙이는 효소와 그 산물은? → 답: HMG-CoA synthase가 HMG-CoA를 만든다.\n3. 케톤체 합성에서 HMG-CoA를 쪼개는 효소와, 그 결과 생기는 케톤체는? → 답: HMG-CoA lyase가 acetoacetate를 만든다.\n4. acetoacetate가 NADH로 환원되어 생기는 케톤체와, 저절로 탈카복실화되어 생기는 케톤체는? → 답: β-hydroxybutyrate, acetone이다.\n📌 예상 ★★★\n⚠️ 함정: 세포질 HMG-CoA는 콜레스테롤 합성(HMG-CoA reductase)으로, 미토콘드리아 HMG-CoA는 케톤체(lyase)로 간다."
+    },
+    {
+      "id": 19,
+      "question": "[60. 케톤체 합성 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. acetoacetate가 NADH로 환원되어 생기는 케톤체와, 저절로 탈카복실화되어 생기는 케톤체는?\n\nacetoacetate는 NADH로 환원되어 （①）가 되거나, 저절로 탈카복실화되어 （②）이 된다.",
+      "answer": [
+        "β-hydroxybutyrate, acetone",
+        "β-hydroxybutyrate,acetone",
+        "β-hydroxybutyrate acetone",
+        "β-hydroxybutyrateacetone"
+      ],
+      "keywords": [
+        "β-hydroxybutyrate",
+        "acetone"
+      ],
+      "explanation": "정답: β-hydroxybutyrate, acetone\n\n완성 문장: acetoacetate는 NADH로 환원되어 「β-hydroxybutyrate」가 되거나, 저절로 탈카복실화되어 「acetone」이 된다.\n\n— 개념 시트 —\n서술 문제 간에서 케톤체가 합성되는 과정을 효소와 함께 쓰시오.\n원리 간에서 oxaloacetate가 모자라 TCA로 못 들어간 acetyl-CoA를 수용성 연료로 묶어 혈액으로 내보낸다.\n답안\n1. 간 미토콘드리아에서 acetyl-CoA 2개가 thiolase에 의해 acetoacetyl-CoA가 된다.\n2. HMG-CoA synthase가 acetyl기를 하나 더 붙여 HMG-CoA를 만든다.\n3. HMG-CoA lyase가 이를 쪼개 acetoacetate를 내고 2탄소 단위 하나를 돌려준다.\n4. acetoacetate는 NADH로 환원되어 β-hydroxybutyrate가 되거나, 저절로 탈카복실화되어 acetone이 된다.\n질문 사슬\n1. 간에서 케톤체가 만들어지는 세포소기관과, acetyl-CoA 2개를 축합하는 효소와 그 산물은? → 답: 미토콘드리아에서 thiolase가 acetoacetyl-CoA를 만든다.\n2. 케톤체 합성에서 acetoacetyl-CoA에 acetyl-CoA를 하나 더 붙이는 효소와 그 산물은? → 답: HMG-CoA synthase가 HMG-CoA를 만든다.\n3. 케톤체 합성에서 HMG-CoA를 쪼개는 효소와, 그 결과 생기는 케톤체는? → 답: HMG-CoA lyase가 acetoacetate를 만든다.\n4. acetoacetate가 NADH로 환원되어 생기는 케톤체와, 저절로 탈카복실화되어 생기는 케톤체는? → 답: β-hydroxybutyrate, acetone이다.\n📌 예상 ★★★\n⚠️ 함정: 세포질 HMG-CoA는 콜레스테롤 합성(HMG-CoA reductase)으로, 미토콘드리아 HMG-CoA는 케톤체(lyase)로 간다."
+    },
+    {
+      "id": 20,
+      "question": "[60. 케톤체 합성 (17장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 간에서 케톤체가 만들어지는 세포소기관과, acetyl-CoA 2개를 축합하는 효소와 그 산물은?",
+      "answer": [
+        "미토콘드리아에서 thiolase가 acetoacetyl-CoA를 만든다."
+      ],
+      "keywords": [
+        "미토콘드리아",
+        "thiolase",
+        "acetoacetyl-CoA"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: 미토콘드리아, thiolase, acetoacetyl-CoA\n\n모범 답: 미토콘드리아에서 thiolase가 acetoacetyl-CoA를 만든다.\n\n— 개념 시트 —\n서술 문제 간에서 케톤체가 합성되는 과정을 효소와 함께 쓰시오.\n원리 간에서 oxaloacetate가 모자라 TCA로 못 들어간 acetyl-CoA를 수용성 연료로 묶어 혈액으로 내보낸다.\n답안\n1. 간 미토콘드리아에서 acetyl-CoA 2개가 thiolase에 의해 acetoacetyl-CoA가 된다.\n2. HMG-CoA synthase가 acetyl기를 하나 더 붙여 HMG-CoA를 만든다.\n3. HMG-CoA lyase가 이를 쪼개 acetoacetate를 내고 2탄소 단위 하나를 돌려준다.\n4. acetoacetate는 NADH로 환원되어 β-hydroxybutyrate가 되거나, 저절로 탈카복실화되어 acetone이 된다.\n질문 사슬\n1. 간에서 케톤체가 만들어지는 세포소기관과, acetyl-CoA 2개를 축합하는 효소와 그 산물은? → 답: 미토콘드리아에서 thiolase가 acetoacetyl-CoA를 만든다.\n2. 케톤체 합성에서 acetoacetyl-CoA에 acetyl-CoA를 하나 더 붙이는 효소와 그 산물은? → 답: HMG-CoA synthase가 HMG-CoA를 만든다.\n3. 케톤체 합성에서 HMG-CoA를 쪼개는 효소와, 그 결과 생기는 케톤체는? → 답: HMG-CoA lyase가 acetoacetate를 만든다.\n4. acetoacetate가 NADH로 환원되어 생기는 케톤체와, 저절로 탈카복실화되어 생기는 케톤체는? → 답: β-hydroxybutyrate, acetone이다.\n📌 예상 ★★★\n⚠️ 함정: 세포질 HMG-CoA는 콜레스테롤 합성(HMG-CoA reductase)으로, 미토콘드리아 HMG-CoA는 케톤체(lyase)로 간다."
+    }
+  ],
+  "group": "생화학Ⅱ 중간 3 · PDH·TCA·지방산 산화"
+}

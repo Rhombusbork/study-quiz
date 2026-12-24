@@ -1,0 +1,308 @@
+{
+  "deckId": "biochem2-25",
+  "subject": "생화학",
+  "title": "25. Malonate와 succinate dehydrogenase · 지방산 활성화와 카르니틴 셔틀 · β-산화 1회전의 4단계",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[51. Malonate와 succinate dehydrogenase (16장)] 전체 서술: malonate가 succinate dehydrogenase를 저해하는 방식과 Km·Vmax 변화를 쓰시오. (핵심어 7개 모두 들어가야 정답)",
+      "answer": [
+        "1. malonate는 succinate와 닮은 디카복실산이라 활성자리에 붙지만 탈수소되지 않는다.\n2. 그래서 malonate는 succinate dehydrogenase의 경쟁적 저해제다.\n3. 경쟁적 저해에서는 겉보기 Km이 증가하고 Vmax는 변하지 않으며, 기질 농도를 높이면 극복된다.\n4. Krebs는 malonate 저해 실험으로 TCA 경로가 회로임을 증명했다."
+      ],
+      "keywords": [
+        "디카복실산",
+        "탈수소되지 않는다",
+        "경쟁적 저해제",
+        "Km이 증가",
+        "Vmax는 변하지 않으며",
+        "Krebs",
+        "회로"
+      ],
+      "explanation": "핵심어: 디카복실산, 탈수소되지 않는다, 경쟁적 저해제, Km이 증가, Vmax는 변하지 않으며, Krebs, 회로\n\n모범 답:\n1. malonate는 succinate와 닮은 디카복실산이라 활성자리에 붙지만 탈수소되지 않는다.\n2. 그래서 malonate는 succinate dehydrogenase의 경쟁적 저해제다.\n3. 경쟁적 저해에서는 겉보기 Km이 증가하고 Vmax는 변하지 않으며, 기질 농도를 높이면 극복된다.\n4. Krebs는 malonate 저해 실험으로 TCA 경로가 회로임을 증명했다.\n\n— 개념 시트 —\n서술 문제 malonate가 succinate dehydrogenase를 저해하는 방식과 Km·Vmax 변화를 쓰시오.\n원리 기질과 닮은 분자가 활성자리를 먼저 차지하면, 기질을 늘려 다시 밀어낼 수 있다.\n답안\n1. malonate는 succinate와 닮은 디카복실산이라 활성자리에 붙지만 탈수소되지 않는다.\n2. 그래서 malonate는 succinate dehydrogenase의 경쟁적 저해제다.\n3. 경쟁적 저해에서는 겉보기 Km이 증가하고 Vmax는 변하지 않으며, 기질 농도를 높이면 극복된다.\n4. Krebs는 malonate 저해 실험으로 TCA 경로가 회로임을 증명했다.\n질문 사슬\n1. malonate가 succinate와 닮은 화학 구조와, malonate가 활성자리에서 겪지 않는 반응은? → 답: 디카복실산이며 탈수소되지 않는다.\n2. malonate는 succinate dehydrogenase를 어떤 방식으로 저해하나? → 답: 경쟁적 저해제다.\n3. 경쟁적 저해에서 겉보기 Km과 Vmax의 변화는? → 답: Km이 증가하고 Vmax는 변하지 않는다.\n4. malonate를 써서 TCA를 증명한 과학자와, 그가 증명한 TCA 경로의 형태는? → 답: Krebs가 회로임을 증명했다.\n📌 예상 ★★"
+    },
+    {
+      "id": 2,
+      "question": "[52. 지방산 활성화와 카르니틴 셔틀 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 세포질에서 지방산을 CoA에 붙이는 효소와, 그때 ATP가 쪼개지는 산물은?\n\n세포질에서 （①）가 지방산을 활성화하며 ATP를 （②）로 쓴다.",
+      "answer": [
+        "acyl-CoA synthetase, AMP + PPi",
+        "acyl-CoA synthetase,AMP + PPi",
+        "acyl-CoA synthetase AMP + PPi",
+        "acyl-CoA synthetaseAMP + PPi",
+        "acyl-CoAsynthetase,AMP+PPi",
+        "acyl-CoAsynthetaseAMP+PPi"
+      ],
+      "keywords": [
+        "acyl-CoA synthetase",
+        "AMP + PPi"
+      ],
+      "explanation": "정답: acyl-CoA synthetase, AMP + PPi\n\n완성 문장: 세포질에서 「acyl-CoA synthetase」가 지방산을 활성화하며 ATP를 「AMP + PPi」로 쓴다.\n\n— 개념 시트 —\n서술 문제 카르니틴 셔틀의 단계를 쓰고, malonyl-CoA가 CPT-1(carnitine acyltransferase 1)을 억제하는 생리적 의미를 설명하시오.\n원리 긴 acyl-CoA는 내막을 못 지나므로 carnitine에 잠시 옮겨 실어 들여보낸 뒤 다시 CoA에 붙인다.\n답안\n1. 세포질에서 acyl-CoA synthetase가 지방산을 활성화하며 ATP를 AMP + PPi로 쓴다.\n2. 외막의 CPT-1(carnitine acyltransferase 1)이 acyl기를 carnitine으로 옮겨 acyl-carnitine을 만든다.\n3. 이 중간체는 내막의 acyl-carnitine/carnitine 공동수송체로 기질에 들어간다.\n4. 기질 쪽 CPT-2가 carnitine에서 지방산 사슬을 떼어 fatty acyl-CoA를 다시 만든다.\n5. 지방산 합성의 첫 산물 malonyl-CoA가 CPT-1을 억제해, 합성과 산화가 동시에 일어나지 않게 한다.\n질문 사슬\n1. 세포질에서 지방산을 CoA에 붙이는 효소와, 그때 ATP가 쪼개지는 산물은? → 답: acyl-CoA synthetase이며 ATP는 AMP + PPi가 된다.\n2. 미토콘드리아 외막에서 acyl기를 carnitine으로 옮기는 효소와 그 산물은? → 답: CPT-1이 acyl-carnitine을 만든다.\n3. acyl-carnitine이 미토콘드리아 내막을 지나는 수송체는? → 답: acyl-carnitine/carnitine 공동수송체다.\n4. 미토콘드리아 기질 쪽에서 acyl기를 다시 CoA로 옮기는 효소와 그 산물은? → 답: CPT-2가 fatty acyl-CoA를 만든다.\n5. CPT-1을 억제하는 지방산 합성 중간체와, 그 억제가 막는 일은? → 답: malonyl-CoA가 합성과 산화가 동시에 일어나는 것을 막는다.\n📌 예상 ★★★\n⚠️ 함정: CPT-1이 β-산화의 속도조절 단계. 활성화에서 ATP → AMP라 고에너지 결합 2개를 쓴다(수율 계산 −2)."
+    },
+    {
+      "id": 3,
+      "question": "[52. 지방산 활성화와 카르니틴 셔틀 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 미토콘드리아 외막에서 acyl기를 carnitine으로 옮기는 효소와 그 산물은?\n\n외막의 （①）이 acyl기를 carnitine으로 옮겨 （②）을 만든다.",
+      "answer": [
+        "CPT-1, acyl-carnitine",
+        "CPT-1,acyl-carnitine",
+        "CPT-1 acyl-carnitine",
+        "CPT-1acyl-carnitine"
+      ],
+      "keywords": [
+        "CPT-1",
+        "acyl-carnitine"
+      ],
+      "explanation": "정답: CPT-1, acyl-carnitine\n\n완성 문장: 외막의 「CPT-1」(carnitine acyltransferase 1)이 acyl기를 carnitine으로 옮겨 「acyl-carnitine」을 만든다.\n\n— 개념 시트 —\n서술 문제 카르니틴 셔틀의 단계를 쓰고, malonyl-CoA가 CPT-1(carnitine acyltransferase 1)을 억제하는 생리적 의미를 설명하시오.\n원리 긴 acyl-CoA는 내막을 못 지나므로 carnitine에 잠시 옮겨 실어 들여보낸 뒤 다시 CoA에 붙인다.\n답안\n1. 세포질에서 acyl-CoA synthetase가 지방산을 활성화하며 ATP를 AMP + PPi로 쓴다.\n2. 외막의 CPT-1(carnitine acyltransferase 1)이 acyl기를 carnitine으로 옮겨 acyl-carnitine을 만든다.\n3. 이 중간체는 내막의 acyl-carnitine/carnitine 공동수송체로 기질에 들어간다.\n4. 기질 쪽 CPT-2가 carnitine에서 지방산 사슬을 떼어 fatty acyl-CoA를 다시 만든다.\n5. 지방산 합성의 첫 산물 malonyl-CoA가 CPT-1을 억제해, 합성과 산화가 동시에 일어나지 않게 한다.\n질문 사슬\n1. 세포질에서 지방산을 CoA에 붙이는 효소와, 그때 ATP가 쪼개지는 산물은? → 답: acyl-CoA synthetase이며 ATP는 AMP + PPi가 된다.\n2. 미토콘드리아 외막에서 acyl기를 carnitine으로 옮기는 효소와 그 산물은? → 답: CPT-1이 acyl-carnitine을 만든다.\n3. acyl-carnitine이 미토콘드리아 내막을 지나는 수송체는? → 답: acyl-carnitine/carnitine 공동수송체다.\n4. 미토콘드리아 기질 쪽에서 acyl기를 다시 CoA로 옮기는 효소와 그 산물은? → 답: CPT-2가 fatty acyl-CoA를 만든다.\n5. CPT-1을 억제하는 지방산 합성 중간체와, 그 억제가 막는 일은? → 답: malonyl-CoA가 합성과 산화가 동시에 일어나는 것을 막는다.\n📌 예상 ★★★\n⚠️ 함정: CPT-1이 β-산화의 속도조절 단계. 활성화에서 ATP → AMP라 고에너지 결합 2개를 쓴다(수율 계산 −2)."
+    },
+    {
+      "id": 4,
+      "question": "[52. 지방산 활성화와 카르니틴 셔틀 (17장)] 빈칸에 들어갈 말은?\nQ. acyl-carnitine이 미토콘드리아 내막을 지나는 수송체는?\n\n이 중간체는 내막의 （①）로 기질에 들어간다.",
+      "answer": [
+        "acyl-carnitine/carnitine 공동수송체",
+        "acyl-carnitine/carnitine공동수송체"
+      ],
+      "keywords": [
+        "acyl-carnitine/carnitine 공동수송체"
+      ],
+      "explanation": "정답: acyl-carnitine/carnitine 공동수송체\n\n완성 문장: 이 중간체는 내막의 「acyl-carnitine/carnitine 공동수송체」로 기질에 들어간다.\n\n— 개념 시트 —\n서술 문제 카르니틴 셔틀의 단계를 쓰고, malonyl-CoA가 CPT-1(carnitine acyltransferase 1)을 억제하는 생리적 의미를 설명하시오.\n원리 긴 acyl-CoA는 내막을 못 지나므로 carnitine에 잠시 옮겨 실어 들여보낸 뒤 다시 CoA에 붙인다.\n답안\n1. 세포질에서 acyl-CoA synthetase가 지방산을 활성화하며 ATP를 AMP + PPi로 쓴다.\n2. 외막의 CPT-1(carnitine acyltransferase 1)이 acyl기를 carnitine으로 옮겨 acyl-carnitine을 만든다.\n3. 이 중간체는 내막의 acyl-carnitine/carnitine 공동수송체로 기질에 들어간다.\n4. 기질 쪽 CPT-2가 carnitine에서 지방산 사슬을 떼어 fatty acyl-CoA를 다시 만든다.\n5. 지방산 합성의 첫 산물 malonyl-CoA가 CPT-1을 억제해, 합성과 산화가 동시에 일어나지 않게 한다.\n질문 사슬\n1. 세포질에서 지방산을 CoA에 붙이는 효소와, 그때 ATP가 쪼개지는 산물은? → 답: acyl-CoA synthetase이며 ATP는 AMP + PPi가 된다.\n2. 미토콘드리아 외막에서 acyl기를 carnitine으로 옮기는 효소와 그 산물은? → 답: CPT-1이 acyl-carnitine을 만든다.\n3. acyl-carnitine이 미토콘드리아 내막을 지나는 수송체는? → 답: acyl-carnitine/carnitine 공동수송체다.\n4. 미토콘드리아 기질 쪽에서 acyl기를 다시 CoA로 옮기는 효소와 그 산물은? → 답: CPT-2가 fatty acyl-CoA를 만든다.\n5. CPT-1을 억제하는 지방산 합성 중간체와, 그 억제가 막는 일은? → 답: malonyl-CoA가 합성과 산화가 동시에 일어나는 것을 막는다.\n📌 예상 ★★★\n⚠️ 함정: CPT-1이 β-산화의 속도조절 단계. 활성화에서 ATP → AMP라 고에너지 결합 2개를 쓴다(수율 계산 −2)."
+    },
+    {
+      "id": 5,
+      "question": "[52. 지방산 활성화와 카르니틴 셔틀 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 미토콘드리아 기질 쪽에서 acyl기를 다시 CoA로 옮기는 효소와 그 산물은?\n\n기질 쪽 （①）가 carnitine에서 지방산 사슬을 떼어 （②）를 다시 만든다.",
+      "answer": [
+        "CPT-2, fatty acyl-CoA",
+        "CPT-2,fatty acyl-CoA",
+        "CPT-2 fatty acyl-CoA",
+        "CPT-2fatty acyl-CoA",
+        "CPT-2,fattyacyl-CoA",
+        "CPT-2fattyacyl-CoA"
+      ],
+      "keywords": [
+        "CPT-2",
+        "fatty acyl-CoA"
+      ],
+      "explanation": "정답: CPT-2, fatty acyl-CoA\n\n완성 문장: 기질 쪽 「CPT-2」가 carnitine에서 지방산 사슬을 떼어 「fatty acyl-CoA」를 다시 만든다.\n\n— 개념 시트 —\n서술 문제 카르니틴 셔틀의 단계를 쓰고, malonyl-CoA가 CPT-1(carnitine acyltransferase 1)을 억제하는 생리적 의미를 설명하시오.\n원리 긴 acyl-CoA는 내막을 못 지나므로 carnitine에 잠시 옮겨 실어 들여보낸 뒤 다시 CoA에 붙인다.\n답안\n1. 세포질에서 acyl-CoA synthetase가 지방산을 활성화하며 ATP를 AMP + PPi로 쓴다.\n2. 외막의 CPT-1(carnitine acyltransferase 1)이 acyl기를 carnitine으로 옮겨 acyl-carnitine을 만든다.\n3. 이 중간체는 내막의 acyl-carnitine/carnitine 공동수송체로 기질에 들어간다.\n4. 기질 쪽 CPT-2가 carnitine에서 지방산 사슬을 떼어 fatty acyl-CoA를 다시 만든다.\n5. 지방산 합성의 첫 산물 malonyl-CoA가 CPT-1을 억제해, 합성과 산화가 동시에 일어나지 않게 한다.\n질문 사슬\n1. 세포질에서 지방산을 CoA에 붙이는 효소와, 그때 ATP가 쪼개지는 산물은? → 답: acyl-CoA synthetase이며 ATP는 AMP + PPi가 된다.\n2. 미토콘드리아 외막에서 acyl기를 carnitine으로 옮기는 효소와 그 산물은? → 답: CPT-1이 acyl-carnitine을 만든다.\n3. acyl-carnitine이 미토콘드리아 내막을 지나는 수송체는? → 답: acyl-carnitine/carnitine 공동수송체다.\n4. 미토콘드리아 기질 쪽에서 acyl기를 다시 CoA로 옮기는 효소와 그 산물은? → 답: CPT-2가 fatty acyl-CoA를 만든다.\n5. CPT-1을 억제하는 지방산 합성 중간체와, 그 억제가 막는 일은? → 답: malonyl-CoA가 합성과 산화가 동시에 일어나는 것을 막는다.\n📌 예상 ★★★\n⚠️ 함정: CPT-1이 β-산화의 속도조절 단계. 활성화에서 ATP → AMP라 고에너지 결합 2개를 쓴다(수율 계산 −2)."
+    },
+    {
+      "id": 6,
+      "question": "[52. 지방산 활성화와 카르니틴 셔틀 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. CPT-1을 억제하는 지방산 합성 중간체와, 그 억제가 막는 일은?\n\n지방산 합성의 첫 산물 （①）가 CPT-1을 억제해, 합성과 （②） 일어나지 않게 한다.",
+      "answer": [
+        "malonyl-CoA, 산화가 동시에",
+        "malonyl-CoA,산화가 동시에",
+        "malonyl-CoA 산화가 동시에",
+        "malonyl-CoA산화가 동시에",
+        "malonyl-CoA,산화가동시에",
+        "malonyl-CoA산화가동시에"
+      ],
+      "keywords": [
+        "malonyl-CoA",
+        "산화가 동시에"
+      ],
+      "explanation": "정답: malonyl-CoA, 산화가 동시에\n\n완성 문장: 지방산 합성의 첫 산물 「malonyl-CoA」가 CPT-1을 억제해, 합성과 「산화가 동시에」 일어나지 않게 한다.\n\n— 개념 시트 —\n서술 문제 카르니틴 셔틀의 단계를 쓰고, malonyl-CoA가 CPT-1(carnitine acyltransferase 1)을 억제하는 생리적 의미를 설명하시오.\n원리 긴 acyl-CoA는 내막을 못 지나므로 carnitine에 잠시 옮겨 실어 들여보낸 뒤 다시 CoA에 붙인다.\n답안\n1. 세포질에서 acyl-CoA synthetase가 지방산을 활성화하며 ATP를 AMP + PPi로 쓴다.\n2. 외막의 CPT-1(carnitine acyltransferase 1)이 acyl기를 carnitine으로 옮겨 acyl-carnitine을 만든다.\n3. 이 중간체는 내막의 acyl-carnitine/carnitine 공동수송체로 기질에 들어간다.\n4. 기질 쪽 CPT-2가 carnitine에서 지방산 사슬을 떼어 fatty acyl-CoA를 다시 만든다.\n5. 지방산 합성의 첫 산물 malonyl-CoA가 CPT-1을 억제해, 합성과 산화가 동시에 일어나지 않게 한다.\n질문 사슬\n1. 세포질에서 지방산을 CoA에 붙이는 효소와, 그때 ATP가 쪼개지는 산물은? → 답: acyl-CoA synthetase이며 ATP는 AMP + PPi가 된다.\n2. 미토콘드리아 외막에서 acyl기를 carnitine으로 옮기는 효소와 그 산물은? → 답: CPT-1이 acyl-carnitine을 만든다.\n3. acyl-carnitine이 미토콘드리아 내막을 지나는 수송체는? → 답: acyl-carnitine/carnitine 공동수송체다.\n4. 미토콘드리아 기질 쪽에서 acyl기를 다시 CoA로 옮기는 효소와 그 산물은? → 답: CPT-2가 fatty acyl-CoA를 만든다.\n5. CPT-1을 억제하는 지방산 합성 중간체와, 그 억제가 막는 일은? → 답: malonyl-CoA가 합성과 산화가 동시에 일어나는 것을 막는다.\n📌 예상 ★★★\n⚠️ 함정: CPT-1이 β-산화의 속도조절 단계. 활성화에서 ATP → AMP라 고에너지 결합 2개를 쓴다(수율 계산 −2)."
+    },
+    {
+      "id": 7,
+      "question": "[52. 지방산 활성화와 카르니틴 셔틀 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 세포질에서 지방산을 CoA에 붙이는 효소와, 그때 ATP가 쪼개지는 산물은?",
+      "answer": [
+        "acyl-CoA synthetase이며 ATP는 AMP + PPi가 된다."
+      ],
+      "keywords": [
+        "acyl-CoA synthetase",
+        "AMP + PPi"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: acyl-CoA synthetase, AMP + PPi\n\n모범 답: acyl-CoA synthetase이며 ATP는 AMP + PPi가 된다.\n\n— 개념 시트 —\n서술 문제 카르니틴 셔틀의 단계를 쓰고, malonyl-CoA가 CPT-1(carnitine acyltransferase 1)을 억제하는 생리적 의미를 설명하시오.\n원리 긴 acyl-CoA는 내막을 못 지나므로 carnitine에 잠시 옮겨 실어 들여보낸 뒤 다시 CoA에 붙인다.\n답안\n1. 세포질에서 acyl-CoA synthetase가 지방산을 활성화하며 ATP를 AMP + PPi로 쓴다.\n2. 외막의 CPT-1(carnitine acyltransferase 1)이 acyl기를 carnitine으로 옮겨 acyl-carnitine을 만든다.\n3. 이 중간체는 내막의 acyl-carnitine/carnitine 공동수송체로 기질에 들어간다.\n4. 기질 쪽 CPT-2가 carnitine에서 지방산 사슬을 떼어 fatty acyl-CoA를 다시 만든다.\n5. 지방산 합성의 첫 산물 malonyl-CoA가 CPT-1을 억제해, 합성과 산화가 동시에 일어나지 않게 한다.\n질문 사슬\n1. 세포질에서 지방산을 CoA에 붙이는 효소와, 그때 ATP가 쪼개지는 산물은? → 답: acyl-CoA synthetase이며 ATP는 AMP + PPi가 된다.\n2. 미토콘드리아 외막에서 acyl기를 carnitine으로 옮기는 효소와 그 산물은? → 답: CPT-1이 acyl-carnitine을 만든다.\n3. acyl-carnitine이 미토콘드리아 내막을 지나는 수송체는? → 답: acyl-carnitine/carnitine 공동수송체다.\n4. 미토콘드리아 기질 쪽에서 acyl기를 다시 CoA로 옮기는 효소와 그 산물은? → 답: CPT-2가 fatty acyl-CoA를 만든다.\n5. CPT-1을 억제하는 지방산 합성 중간체와, 그 억제가 막는 일은? → 답: malonyl-CoA가 합성과 산화가 동시에 일어나는 것을 막는다.\n📌 예상 ★★★\n⚠️ 함정: CPT-1이 β-산화의 속도조절 단계. 활성화에서 ATP → AMP라 고에너지 결합 2개를 쓴다(수율 계산 −2)."
+    },
+    {
+      "id": 8,
+      "question": "[52. 지방산 활성화와 카르니틴 셔틀 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 미토콘드리아 외막에서 acyl기를 carnitine으로 옮기는 효소와 그 산물은?",
+      "answer": [
+        "CPT-1이 acyl-carnitine을 만든다."
+      ],
+      "keywords": [
+        "CPT-1",
+        "acyl-carnitine"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: CPT-1, acyl-carnitine\n\n모범 답: CPT-1이 acyl-carnitine을 만든다.\n\n— 개념 시트 —\n서술 문제 카르니틴 셔틀의 단계를 쓰고, malonyl-CoA가 CPT-1(carnitine acyltransferase 1)을 억제하는 생리적 의미를 설명하시오.\n원리 긴 acyl-CoA는 내막을 못 지나므로 carnitine에 잠시 옮겨 실어 들여보낸 뒤 다시 CoA에 붙인다.\n답안\n1. 세포질에서 acyl-CoA synthetase가 지방산을 활성화하며 ATP를 AMP + PPi로 쓴다.\n2. 외막의 CPT-1(carnitine acyltransferase 1)이 acyl기를 carnitine으로 옮겨 acyl-carnitine을 만든다.\n3. 이 중간체는 내막의 acyl-carnitine/carnitine 공동수송체로 기질에 들어간다.\n4. 기질 쪽 CPT-2가 carnitine에서 지방산 사슬을 떼어 fatty acyl-CoA를 다시 만든다.\n5. 지방산 합성의 첫 산물 malonyl-CoA가 CPT-1을 억제해, 합성과 산화가 동시에 일어나지 않게 한다.\n질문 사슬\n1. 세포질에서 지방산을 CoA에 붙이는 효소와, 그때 ATP가 쪼개지는 산물은? → 답: acyl-CoA synthetase이며 ATP는 AMP + PPi가 된다.\n2. 미토콘드리아 외막에서 acyl기를 carnitine으로 옮기는 효소와 그 산물은? → 답: CPT-1이 acyl-carnitine을 만든다.\n3. acyl-carnitine이 미토콘드리아 내막을 지나는 수송체는? → 답: acyl-carnitine/carnitine 공동수송체다.\n4. 미토콘드리아 기질 쪽에서 acyl기를 다시 CoA로 옮기는 효소와 그 산물은? → 답: CPT-2가 fatty acyl-CoA를 만든다.\n5. CPT-1을 억제하는 지방산 합성 중간체와, 그 억제가 막는 일은? → 답: malonyl-CoA가 합성과 산화가 동시에 일어나는 것을 막는다.\n📌 예상 ★★★\n⚠️ 함정: CPT-1이 β-산화의 속도조절 단계. 활성화에서 ATP → AMP라 고에너지 결합 2개를 쓴다(수율 계산 −2)."
+    },
+    {
+      "id": 9,
+      "question": "[52. 지방산 활성화와 카르니틴 셔틀 (17장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. acyl-carnitine이 미토콘드리아 내막을 지나는 수송체는?",
+      "answer": [
+        "acyl-carnitine/carnitine 공동수송체다."
+      ],
+      "keywords": [
+        "acyl-carnitine/carnitine 공동수송체"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: acyl-carnitine/carnitine 공동수송체\n\n모범 답: acyl-carnitine/carnitine 공동수송체다.\n\n— 개념 시트 —\n서술 문제 카르니틴 셔틀의 단계를 쓰고, malonyl-CoA가 CPT-1(carnitine acyltransferase 1)을 억제하는 생리적 의미를 설명하시오.\n원리 긴 acyl-CoA는 내막을 못 지나므로 carnitine에 잠시 옮겨 실어 들여보낸 뒤 다시 CoA에 붙인다.\n답안\n1. 세포질에서 acyl-CoA synthetase가 지방산을 활성화하며 ATP를 AMP + PPi로 쓴다.\n2. 외막의 CPT-1(carnitine acyltransferase 1)이 acyl기를 carnitine으로 옮겨 acyl-carnitine을 만든다.\n3. 이 중간체는 내막의 acyl-carnitine/carnitine 공동수송체로 기질에 들어간다.\n4. 기질 쪽 CPT-2가 carnitine에서 지방산 사슬을 떼어 fatty acyl-CoA를 다시 만든다.\n5. 지방산 합성의 첫 산물 malonyl-CoA가 CPT-1을 억제해, 합성과 산화가 동시에 일어나지 않게 한다.\n질문 사슬\n1. 세포질에서 지방산을 CoA에 붙이는 효소와, 그때 ATP가 쪼개지는 산물은? → 답: acyl-CoA synthetase이며 ATP는 AMP + PPi가 된다.\n2. 미토콘드리아 외막에서 acyl기를 carnitine으로 옮기는 효소와 그 산물은? → 답: CPT-1이 acyl-carnitine을 만든다.\n3. acyl-carnitine이 미토콘드리아 내막을 지나는 수송체는? → 답: acyl-carnitine/carnitine 공동수송체다.\n4. 미토콘드리아 기질 쪽에서 acyl기를 다시 CoA로 옮기는 효소와 그 산물은? → 답: CPT-2가 fatty acyl-CoA를 만든다.\n5. CPT-1을 억제하는 지방산 합성 중간체와, 그 억제가 막는 일은? → 답: malonyl-CoA가 합성과 산화가 동시에 일어나는 것을 막는다.\n📌 예상 ★★★\n⚠️ 함정: CPT-1이 β-산화의 속도조절 단계. 활성화에서 ATP → AMP라 고에너지 결합 2개를 쓴다(수율 계산 −2)."
+    },
+    {
+      "id": 10,
+      "question": "[52. 지방산 활성화와 카르니틴 셔틀 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 미토콘드리아 기질 쪽에서 acyl기를 다시 CoA로 옮기는 효소와 그 산물은?",
+      "answer": [
+        "CPT-2가 fatty acyl-CoA를 만든다."
+      ],
+      "keywords": [
+        "CPT-2",
+        "fatty acyl-CoA"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: CPT-2, fatty acyl-CoA\n\n모범 답: CPT-2가 fatty acyl-CoA를 만든다.\n\n— 개념 시트 —\n서술 문제 카르니틴 셔틀의 단계를 쓰고, malonyl-CoA가 CPT-1(carnitine acyltransferase 1)을 억제하는 생리적 의미를 설명하시오.\n원리 긴 acyl-CoA는 내막을 못 지나므로 carnitine에 잠시 옮겨 실어 들여보낸 뒤 다시 CoA에 붙인다.\n답안\n1. 세포질에서 acyl-CoA synthetase가 지방산을 활성화하며 ATP를 AMP + PPi로 쓴다.\n2. 외막의 CPT-1(carnitine acyltransferase 1)이 acyl기를 carnitine으로 옮겨 acyl-carnitine을 만든다.\n3. 이 중간체는 내막의 acyl-carnitine/carnitine 공동수송체로 기질에 들어간다.\n4. 기질 쪽 CPT-2가 carnitine에서 지방산 사슬을 떼어 fatty acyl-CoA를 다시 만든다.\n5. 지방산 합성의 첫 산물 malonyl-CoA가 CPT-1을 억제해, 합성과 산화가 동시에 일어나지 않게 한다.\n질문 사슬\n1. 세포질에서 지방산을 CoA에 붙이는 효소와, 그때 ATP가 쪼개지는 산물은? → 답: acyl-CoA synthetase이며 ATP는 AMP + PPi가 된다.\n2. 미토콘드리아 외막에서 acyl기를 carnitine으로 옮기는 효소와 그 산물은? → 답: CPT-1이 acyl-carnitine을 만든다.\n3. acyl-carnitine이 미토콘드리아 내막을 지나는 수송체는? → 답: acyl-carnitine/carnitine 공동수송체다.\n4. 미토콘드리아 기질 쪽에서 acyl기를 다시 CoA로 옮기는 효소와 그 산물은? → 답: CPT-2가 fatty acyl-CoA를 만든다.\n5. CPT-1을 억제하는 지방산 합성 중간체와, 그 억제가 막는 일은? → 답: malonyl-CoA가 합성과 산화가 동시에 일어나는 것을 막는다.\n📌 예상 ★★★\n⚠️ 함정: CPT-1이 β-산화의 속도조절 단계. 활성화에서 ATP → AMP라 고에너지 결합 2개를 쓴다(수율 계산 −2)."
+    },
+    {
+      "id": 11,
+      "question": "[52. 지방산 활성화와 카르니틴 셔틀 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. CPT-1을 억제하는 지방산 합성 중간체와, 그 억제가 막는 일은?",
+      "answer": [
+        "malonyl-CoA가 합성과 산화가 동시에 일어나는 것을 막는다."
+      ],
+      "keywords": [
+        "malonyl-CoA",
+        "산화가 동시에"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: malonyl-CoA, 산화가 동시에\n\n모범 답: malonyl-CoA가 합성과 산화가 동시에 일어나는 것을 막는다.\n\n— 개념 시트 —\n서술 문제 카르니틴 셔틀의 단계를 쓰고, malonyl-CoA가 CPT-1(carnitine acyltransferase 1)을 억제하는 생리적 의미를 설명하시오.\n원리 긴 acyl-CoA는 내막을 못 지나므로 carnitine에 잠시 옮겨 실어 들여보낸 뒤 다시 CoA에 붙인다.\n답안\n1. 세포질에서 acyl-CoA synthetase가 지방산을 활성화하며 ATP를 AMP + PPi로 쓴다.\n2. 외막의 CPT-1(carnitine acyltransferase 1)이 acyl기를 carnitine으로 옮겨 acyl-carnitine을 만든다.\n3. 이 중간체는 내막의 acyl-carnitine/carnitine 공동수송체로 기질에 들어간다.\n4. 기질 쪽 CPT-2가 carnitine에서 지방산 사슬을 떼어 fatty acyl-CoA를 다시 만든다.\n5. 지방산 합성의 첫 산물 malonyl-CoA가 CPT-1을 억제해, 합성과 산화가 동시에 일어나지 않게 한다.\n질문 사슬\n1. 세포질에서 지방산을 CoA에 붙이는 효소와, 그때 ATP가 쪼개지는 산물은? → 답: acyl-CoA synthetase이며 ATP는 AMP + PPi가 된다.\n2. 미토콘드리아 외막에서 acyl기를 carnitine으로 옮기는 효소와 그 산물은? → 답: CPT-1이 acyl-carnitine을 만든다.\n3. acyl-carnitine이 미토콘드리아 내막을 지나는 수송체는? → 답: acyl-carnitine/carnitine 공동수송체다.\n4. 미토콘드리아 기질 쪽에서 acyl기를 다시 CoA로 옮기는 효소와 그 산물은? → 답: CPT-2가 fatty acyl-CoA를 만든다.\n5. CPT-1을 억제하는 지방산 합성 중간체와, 그 억제가 막는 일은? → 답: malonyl-CoA가 합성과 산화가 동시에 일어나는 것을 막는다.\n📌 예상 ★★★\n⚠️ 함정: CPT-1이 β-산화의 속도조절 단계. 활성화에서 ATP → AMP라 고에너지 결합 2개를 쓴다(수율 계산 −2)."
+    },
+    {
+      "id": 12,
+      "question": "[52. 지방산 활성화와 카르니틴 셔틀 (17장)] 전체 서술: 카르니틴 셔틀의 단계를 쓰고, malonyl-CoA가 CPT-1(carnitine acyltransferase 1)을 억제하는 생리적 의미를 설명하시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. 세포질에서 acyl-CoA synthetase가 지방산을 활성화하며 ATP를 AMP + PPi로 쓴다.\n2. 외막의 CPT-1(carnitine acyltransferase 1)이 acyl기를 carnitine으로 옮겨 acyl-carnitine을 만든다.\n3. 이 중간체는 내막의 acyl-carnitine/carnitine 공동수송체로 기질에 들어간다.\n4. 기질 쪽 CPT-2가 carnitine에서 지방산 사슬을 떼어 fatty acyl-CoA를 다시 만든다.\n5. 지방산 합성의 첫 산물 malonyl-CoA가 CPT-1을 억제해, 합성과 산화가 동시에 일어나지 않게 한다."
+      ],
+      "keywords": [
+        "acyl-CoA synthetase",
+        "AMP + PPi",
+        "CPT-1",
+        "acyl-carnitine",
+        "acyl-carnitine/carnitine 공동수송체",
+        "CPT-2",
+        "fatty acyl-CoA",
+        "malonyl-CoA",
+        "산화가 동시에"
+      ],
+      "explanation": "핵심어: acyl-CoA synthetase, AMP + PPi, CPT-1, acyl-carnitine, acyl-carnitine/carnitine 공동수송체, CPT-2, fatty acyl-CoA, malonyl-CoA, 산화가 동시에\n\n모범 답:\n1. 세포질에서 acyl-CoA synthetase가 지방산을 활성화하며 ATP를 AMP + PPi로 쓴다.\n2. 외막의 CPT-1(carnitine acyltransferase 1)이 acyl기를 carnitine으로 옮겨 acyl-carnitine을 만든다.\n3. 이 중간체는 내막의 acyl-carnitine/carnitine 공동수송체로 기질에 들어간다.\n4. 기질 쪽 CPT-2가 carnitine에서 지방산 사슬을 떼어 fatty acyl-CoA를 다시 만든다.\n5. 지방산 합성의 첫 산물 malonyl-CoA가 CPT-1을 억제해, 합성과 산화가 동시에 일어나지 않게 한다.\n\n— 개념 시트 —\n서술 문제 카르니틴 셔틀의 단계를 쓰고, malonyl-CoA가 CPT-1(carnitine acyltransferase 1)을 억제하는 생리적 의미를 설명하시오.\n원리 긴 acyl-CoA는 내막을 못 지나므로 carnitine에 잠시 옮겨 실어 들여보낸 뒤 다시 CoA에 붙인다.\n답안\n1. 세포질에서 acyl-CoA synthetase가 지방산을 활성화하며 ATP를 AMP + PPi로 쓴다.\n2. 외막의 CPT-1(carnitine acyltransferase 1)이 acyl기를 carnitine으로 옮겨 acyl-carnitine을 만든다.\n3. 이 중간체는 내막의 acyl-carnitine/carnitine 공동수송체로 기질에 들어간다.\n4. 기질 쪽 CPT-2가 carnitine에서 지방산 사슬을 떼어 fatty acyl-CoA를 다시 만든다.\n5. 지방산 합성의 첫 산물 malonyl-CoA가 CPT-1을 억제해, 합성과 산화가 동시에 일어나지 않게 한다.\n질문 사슬\n1. 세포질에서 지방산을 CoA에 붙이는 효소와, 그때 ATP가 쪼개지는 산물은? → 답: acyl-CoA synthetase이며 ATP는 AMP + PPi가 된다.\n2. 미토콘드리아 외막에서 acyl기를 carnitine으로 옮기는 효소와 그 산물은? → 답: CPT-1이 acyl-carnitine을 만든다.\n3. acyl-carnitine이 미토콘드리아 내막을 지나는 수송체는? → 답: acyl-carnitine/carnitine 공동수송체다.\n4. 미토콘드리아 기질 쪽에서 acyl기를 다시 CoA로 옮기는 효소와 그 산물은? → 답: CPT-2가 fatty acyl-CoA를 만든다.\n5. CPT-1을 억제하는 지방산 합성 중간체와, 그 억제가 막는 일은? → 답: malonyl-CoA가 합성과 산화가 동시에 일어나는 것을 막는다.\n📌 예상 ★★★\n⚠️ 함정: CPT-1이 β-산화의 속도조절 단계. 활성화에서 ATP → AMP라 고에너지 결합 2개를 쓴다(수율 계산 −2)."
+    },
+    {
+      "id": 13,
+      "question": "[53. β-산화 1회전의 4단계 (17장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. β-산화 첫 단계의 효소와, 그 보조인자와, 산물은?\n\n（①）가 （②）로 산화해 （③）를 만든다.",
+      "answer": [
+        "acyl-CoA dehydrogenase, FAD, trans-Δ²-enoyl-CoA",
+        "acyl-CoA dehydrogenase,FAD,trans-Δ²-enoyl-CoA",
+        "acyl-CoA dehydrogenase FAD trans-Δ²-enoyl-CoA",
+        "acyl-CoA dehydrogenaseFADtrans-Δ²-enoyl-CoA",
+        "acyl-CoAdehydrogenase,FAD,trans-Δ²-enoyl-CoA",
+        "acyl-CoAdehydrogenaseFADtrans-Δ²-enoyl-CoA"
+      ],
+      "keywords": [
+        "acyl-CoA dehydrogenase",
+        "FAD",
+        "trans-Δ²-enoyl-CoA"
+      ],
+      "explanation": "정답: acyl-CoA dehydrogenase, FAD, trans-Δ²-enoyl-CoA\n\n완성 문장: 「acyl-CoA dehydrogenase」가 「FAD」로 산화해 「trans-Δ²-enoyl-CoA」를 만든다.\n\n— 개념 시트 —\n서술 문제 β-산화 1회전의 4단계(효소·보조인자·산물)를 순서대로 쓰시오.\n원리 산화 → 물 첨가 → 산화 → 절단: 매 바퀴 β 탄소를 케톤으로 만든 뒤 2탄소를 잘라 낸다.\n답안\n1. acyl-CoA dehydrogenase가 FAD로 산화해 trans-Δ²-enoyl-CoA를 만든다.\n2. enoyl-CoA hydratase가 이중결합에 물을 더해 L-β-hydroxyacyl-CoA를 만든다.\n3. β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 산화해 β-ketoacyl-CoA를 만든다.\n4. thiolase가 CoA로 잘라 acetyl-CoA와 2탄소 짧아진 acyl-CoA를 낸다.\n질문 사슬\n1. β-산화 첫 단계의 효소와, 그 보조인자와, 산물은? → 답: acyl-CoA dehydrogenase가 FAD로 trans-Δ²-enoyl-CoA를 만든다.\n2. β-산화 둘째 단계의 효소와 그 산물은? → 답: enoyl-CoA hydratase가 L-β-hydroxyacyl-CoA를 만든다.\n3. β-산화 셋째 단계의 효소와, 그 보조인자와, 산물은? → 답: β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 β-ketoacyl-CoA를 만든다.\n4. β-산화 마지막 절단 단계의 효소와, 잘려 나오는 2탄소 산물은? → 답: thiolase가 acetyl-CoA를 낸다.\n📌 예상 ★★★\n⚠️ 함정: 산화 보조인자 순서는 FAD → NAD⁺(TCA의 succinate → malate 쪽과 같은 모양). 중간체는 L형(합성은 D형)."
+    },
+    {
+      "id": 14,
+      "question": "[53. β-산화 1회전의 4단계 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. β-산화 둘째 단계의 효소와 그 산물은?\n\n（①）가 이중결합에 물을 더해 （②）를 만든다.",
+      "answer": [
+        "enoyl-CoA hydratase, L-β-hydroxyacyl-CoA",
+        "enoyl-CoA hydratase,L-β-hydroxyacyl-CoA",
+        "enoyl-CoA hydratase L-β-hydroxyacyl-CoA",
+        "enoyl-CoA hydrataseL-β-hydroxyacyl-CoA",
+        "enoyl-CoAhydratase,L-β-hydroxyacyl-CoA",
+        "enoyl-CoAhydrataseL-β-hydroxyacyl-CoA"
+      ],
+      "keywords": [
+        "enoyl-CoA hydratase",
+        "L-β-hydroxyacyl-CoA"
+      ],
+      "explanation": "정답: enoyl-CoA hydratase, L-β-hydroxyacyl-CoA\n\n완성 문장: 「enoyl-CoA hydratase」가 이중결합에 물을 더해 「L-β-hydroxyacyl-CoA」를 만든다.\n\n— 개념 시트 —\n서술 문제 β-산화 1회전의 4단계(효소·보조인자·산물)를 순서대로 쓰시오.\n원리 산화 → 물 첨가 → 산화 → 절단: 매 바퀴 β 탄소를 케톤으로 만든 뒤 2탄소를 잘라 낸다.\n답안\n1. acyl-CoA dehydrogenase가 FAD로 산화해 trans-Δ²-enoyl-CoA를 만든다.\n2. enoyl-CoA hydratase가 이중결합에 물을 더해 L-β-hydroxyacyl-CoA를 만든다.\n3. β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 산화해 β-ketoacyl-CoA를 만든다.\n4. thiolase가 CoA로 잘라 acetyl-CoA와 2탄소 짧아진 acyl-CoA를 낸다.\n질문 사슬\n1. β-산화 첫 단계의 효소와, 그 보조인자와, 산물은? → 답: acyl-CoA dehydrogenase가 FAD로 trans-Δ²-enoyl-CoA를 만든다.\n2. β-산화 둘째 단계의 효소와 그 산물은? → 답: enoyl-CoA hydratase가 L-β-hydroxyacyl-CoA를 만든다.\n3. β-산화 셋째 단계의 효소와, 그 보조인자와, 산물은? → 답: β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 β-ketoacyl-CoA를 만든다.\n4. β-산화 마지막 절단 단계의 효소와, 잘려 나오는 2탄소 산물은? → 답: thiolase가 acetyl-CoA를 낸다.\n📌 예상 ★★★\n⚠️ 함정: 산화 보조인자 순서는 FAD → NAD⁺(TCA의 succinate → malate 쪽과 같은 모양). 중간체는 L형(합성은 D형)."
+    },
+    {
+      "id": 15,
+      "question": "[53. β-산화 1회전의 4단계 (17장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. β-산화 셋째 단계의 효소와, 그 보조인자와, 산물은?\n\n（①）가 （②）로 산화해 （③）를 만든다.",
+      "answer": [
+        "β-hydroxyacyl-CoA dehydrogenase, NAD⁺, β-ketoacyl-CoA",
+        "β-hydroxyacyl-CoA dehydrogenase,NAD⁺,β-ketoacyl-CoA",
+        "β-hydroxyacyl-CoA dehydrogenase NAD⁺ β-ketoacyl-CoA",
+        "β-hydroxyacyl-CoA dehydrogenaseNAD⁺β-ketoacyl-CoA",
+        "β-hydroxyacyl-CoAdehydrogenase,NAD⁺,β-ketoacyl-CoA",
+        "β-hydroxyacyl-CoAdehydrogenaseNAD⁺β-ketoacyl-CoA"
+      ],
+      "keywords": [
+        "β-hydroxyacyl-CoA dehydrogenase",
+        "NAD⁺",
+        "β-ketoacyl-CoA"
+      ],
+      "explanation": "정답: β-hydroxyacyl-CoA dehydrogenase, NAD⁺, β-ketoacyl-CoA\n\n완성 문장: 「β-hydroxyacyl-CoA dehydrogenase」가 「NAD⁺」로 산화해 「β-ketoacyl-CoA」를 만든다.\n\n— 개념 시트 —\n서술 문제 β-산화 1회전의 4단계(효소·보조인자·산물)를 순서대로 쓰시오.\n원리 산화 → 물 첨가 → 산화 → 절단: 매 바퀴 β 탄소를 케톤으로 만든 뒤 2탄소를 잘라 낸다.\n답안\n1. acyl-CoA dehydrogenase가 FAD로 산화해 trans-Δ²-enoyl-CoA를 만든다.\n2. enoyl-CoA hydratase가 이중결합에 물을 더해 L-β-hydroxyacyl-CoA를 만든다.\n3. β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 산화해 β-ketoacyl-CoA를 만든다.\n4. thiolase가 CoA로 잘라 acetyl-CoA와 2탄소 짧아진 acyl-CoA를 낸다.\n질문 사슬\n1. β-산화 첫 단계의 효소와, 그 보조인자와, 산물은? → 답: acyl-CoA dehydrogenase가 FAD로 trans-Δ²-enoyl-CoA를 만든다.\n2. β-산화 둘째 단계의 효소와 그 산물은? → 답: enoyl-CoA hydratase가 L-β-hydroxyacyl-CoA를 만든다.\n3. β-산화 셋째 단계의 효소와, 그 보조인자와, 산물은? → 답: β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 β-ketoacyl-CoA를 만든다.\n4. β-산화 마지막 절단 단계의 효소와, 잘려 나오는 2탄소 산물은? → 답: thiolase가 acetyl-CoA를 낸다.\n📌 예상 ★★★\n⚠️ 함정: 산화 보조인자 순서는 FAD → NAD⁺(TCA의 succinate → malate 쪽과 같은 모양). 중간체는 L형(합성은 D형)."
+    },
+    {
+      "id": 16,
+      "question": "[53. β-산화 1회전의 4단계 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. β-산화 마지막 절단 단계의 효소와, 잘려 나오는 2탄소 산물은?\n\n（①）가 CoA로 잘라 （②）와 2탄소 짧아진 acyl-CoA를 낸다.",
+      "answer": [
+        "thiolase, acetyl-CoA",
+        "thiolase,acetyl-CoA",
+        "thiolase acetyl-CoA",
+        "thiolaseacetyl-CoA"
+      ],
+      "keywords": [
+        "thiolase",
+        "acetyl-CoA"
+      ],
+      "explanation": "정답: thiolase, acetyl-CoA\n\n완성 문장: 「thiolase」가 CoA로 잘라 「acetyl-CoA」와 2탄소 짧아진 acyl-CoA를 낸다.\n\n— 개념 시트 —\n서술 문제 β-산화 1회전의 4단계(효소·보조인자·산물)를 순서대로 쓰시오.\n원리 산화 → 물 첨가 → 산화 → 절단: 매 바퀴 β 탄소를 케톤으로 만든 뒤 2탄소를 잘라 낸다.\n답안\n1. acyl-CoA dehydrogenase가 FAD로 산화해 trans-Δ²-enoyl-CoA를 만든다.\n2. enoyl-CoA hydratase가 이중결합에 물을 더해 L-β-hydroxyacyl-CoA를 만든다.\n3. β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 산화해 β-ketoacyl-CoA를 만든다.\n4. thiolase가 CoA로 잘라 acetyl-CoA와 2탄소 짧아진 acyl-CoA를 낸다.\n질문 사슬\n1. β-산화 첫 단계의 효소와, 그 보조인자와, 산물은? → 답: acyl-CoA dehydrogenase가 FAD로 trans-Δ²-enoyl-CoA를 만든다.\n2. β-산화 둘째 단계의 효소와 그 산물은? → 답: enoyl-CoA hydratase가 L-β-hydroxyacyl-CoA를 만든다.\n3. β-산화 셋째 단계의 효소와, 그 보조인자와, 산물은? → 답: β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 β-ketoacyl-CoA를 만든다.\n4. β-산화 마지막 절단 단계의 효소와, 잘려 나오는 2탄소 산물은? → 답: thiolase가 acetyl-CoA를 낸다.\n📌 예상 ★★★\n⚠️ 함정: 산화 보조인자 순서는 FAD → NAD⁺(TCA의 succinate → malate 쪽과 같은 모양). 중간체는 L형(합성은 D형)."
+    },
+    {
+      "id": 17,
+      "question": "[53. β-산화 1회전의 4단계 (17장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. β-산화 첫 단계의 효소와, 그 보조인자와, 산물은?",
+      "answer": [
+        "acyl-CoA dehydrogenase가 FAD로 trans-Δ²-enoyl-CoA를 만든다."
+      ],
+      "keywords": [
+        "acyl-CoA dehydrogenase",
+        "FAD",
+        "trans-Δ²-enoyl-CoA"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: acyl-CoA dehydrogenase, FAD, trans-Δ²-enoyl-CoA\n\n모범 답: acyl-CoA dehydrogenase가 FAD로 trans-Δ²-enoyl-CoA를 만든다.\n\n— 개념 시트 —\n서술 문제 β-산화 1회전의 4단계(효소·보조인자·산물)를 순서대로 쓰시오.\n원리 산화 → 물 첨가 → 산화 → 절단: 매 바퀴 β 탄소를 케톤으로 만든 뒤 2탄소를 잘라 낸다.\n답안\n1. acyl-CoA dehydrogenase가 FAD로 산화해 trans-Δ²-enoyl-CoA를 만든다.\n2. enoyl-CoA hydratase가 이중결합에 물을 더해 L-β-hydroxyacyl-CoA를 만든다.\n3. β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 산화해 β-ketoacyl-CoA를 만든다.\n4. thiolase가 CoA로 잘라 acetyl-CoA와 2탄소 짧아진 acyl-CoA를 낸다.\n질문 사슬\n1. β-산화 첫 단계의 효소와, 그 보조인자와, 산물은? → 답: acyl-CoA dehydrogenase가 FAD로 trans-Δ²-enoyl-CoA를 만든다.\n2. β-산화 둘째 단계의 효소와 그 산물은? → 답: enoyl-CoA hydratase가 L-β-hydroxyacyl-CoA를 만든다.\n3. β-산화 셋째 단계의 효소와, 그 보조인자와, 산물은? → 답: β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 β-ketoacyl-CoA를 만든다.\n4. β-산화 마지막 절단 단계의 효소와, 잘려 나오는 2탄소 산물은? → 답: thiolase가 acetyl-CoA를 낸다.\n📌 예상 ★★★\n⚠️ 함정: 산화 보조인자 순서는 FAD → NAD⁺(TCA의 succinate → malate 쪽과 같은 모양). 중간체는 L형(합성은 D형)."
+    },
+    {
+      "id": 18,
+      "question": "[53. β-산화 1회전의 4단계 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. β-산화 둘째 단계의 효소와 그 산물은?",
+      "answer": [
+        "enoyl-CoA hydratase가 L-β-hydroxyacyl-CoA를 만든다."
+      ],
+      "keywords": [
+        "enoyl-CoA hydratase",
+        "L-β-hydroxyacyl-CoA"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: enoyl-CoA hydratase, L-β-hydroxyacyl-CoA\n\n모범 답: enoyl-CoA hydratase가 L-β-hydroxyacyl-CoA를 만든다.\n\n— 개념 시트 —\n서술 문제 β-산화 1회전의 4단계(효소·보조인자·산물)를 순서대로 쓰시오.\n원리 산화 → 물 첨가 → 산화 → 절단: 매 바퀴 β 탄소를 케톤으로 만든 뒤 2탄소를 잘라 낸다.\n답안\n1. acyl-CoA dehydrogenase가 FAD로 산화해 trans-Δ²-enoyl-CoA를 만든다.\n2. enoyl-CoA hydratase가 이중결합에 물을 더해 L-β-hydroxyacyl-CoA를 만든다.\n3. β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 산화해 β-ketoacyl-CoA를 만든다.\n4. thiolase가 CoA로 잘라 acetyl-CoA와 2탄소 짧아진 acyl-CoA를 낸다.\n질문 사슬\n1. β-산화 첫 단계의 효소와, 그 보조인자와, 산물은? → 답: acyl-CoA dehydrogenase가 FAD로 trans-Δ²-enoyl-CoA를 만든다.\n2. β-산화 둘째 단계의 효소와 그 산물은? → 답: enoyl-CoA hydratase가 L-β-hydroxyacyl-CoA를 만든다.\n3. β-산화 셋째 단계의 효소와, 그 보조인자와, 산물은? → 답: β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 β-ketoacyl-CoA를 만든다.\n4. β-산화 마지막 절단 단계의 효소와, 잘려 나오는 2탄소 산물은? → 답: thiolase가 acetyl-CoA를 낸다.\n📌 예상 ★★★\n⚠️ 함정: 산화 보조인자 순서는 FAD → NAD⁺(TCA의 succinate → malate 쪽과 같은 모양). 중간체는 L형(합성은 D형)."
+    },
+    {
+      "id": 19,
+      "question": "[53. β-산화 1회전의 4단계 (17장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. β-산화 셋째 단계의 효소와, 그 보조인자와, 산물은?",
+      "answer": [
+        "β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 β-ketoacyl-CoA를 만든다."
+      ],
+      "keywords": [
+        "β-hydroxyacyl-CoA dehydrogenase",
+        "NAD⁺",
+        "β-ketoacyl-CoA"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: β-hydroxyacyl-CoA dehydrogenase, NAD⁺, β-ketoacyl-CoA\n\n모범 답: β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 β-ketoacyl-CoA를 만든다.\n\n— 개념 시트 —\n서술 문제 β-산화 1회전의 4단계(효소·보조인자·산물)를 순서대로 쓰시오.\n원리 산화 → 물 첨가 → 산화 → 절단: 매 바퀴 β 탄소를 케톤으로 만든 뒤 2탄소를 잘라 낸다.\n답안\n1. acyl-CoA dehydrogenase가 FAD로 산화해 trans-Δ²-enoyl-CoA를 만든다.\n2. enoyl-CoA hydratase가 이중결합에 물을 더해 L-β-hydroxyacyl-CoA를 만든다.\n3. β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 산화해 β-ketoacyl-CoA를 만든다.\n4. thiolase가 CoA로 잘라 acetyl-CoA와 2탄소 짧아진 acyl-CoA를 낸다.\n질문 사슬\n1. β-산화 첫 단계의 효소와, 그 보조인자와, 산물은? → 답: acyl-CoA dehydrogenase가 FAD로 trans-Δ²-enoyl-CoA를 만든다.\n2. β-산화 둘째 단계의 효소와 그 산물은? → 답: enoyl-CoA hydratase가 L-β-hydroxyacyl-CoA를 만든다.\n3. β-산화 셋째 단계의 효소와, 그 보조인자와, 산물은? → 답: β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 β-ketoacyl-CoA를 만든다.\n4. β-산화 마지막 절단 단계의 효소와, 잘려 나오는 2탄소 산물은? → 답: thiolase가 acetyl-CoA를 낸다.\n📌 예상 ★★★\n⚠️ 함정: 산화 보조인자 순서는 FAD → NAD⁺(TCA의 succinate → malate 쪽과 같은 모양). 중간체는 L형(합성은 D형)."
+    },
+    {
+      "id": 20,
+      "question": "[53. β-산화 1회전의 4단계 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. β-산화 마지막 절단 단계의 효소와, 잘려 나오는 2탄소 산물은?",
+      "answer": [
+        "thiolase가 acetyl-CoA를 낸다."
+      ],
+      "keywords": [
+        "thiolase",
+        "acetyl-CoA"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: thiolase, acetyl-CoA\n\n모범 답: thiolase가 acetyl-CoA를 낸다.\n\n— 개념 시트 —\n서술 문제 β-산화 1회전의 4단계(효소·보조인자·산물)를 순서대로 쓰시오.\n원리 산화 → 물 첨가 → 산화 → 절단: 매 바퀴 β 탄소를 케톤으로 만든 뒤 2탄소를 잘라 낸다.\n답안\n1. acyl-CoA dehydrogenase가 FAD로 산화해 trans-Δ²-enoyl-CoA를 만든다.\n2. enoyl-CoA hydratase가 이중결합에 물을 더해 L-β-hydroxyacyl-CoA를 만든다.\n3. β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 산화해 β-ketoacyl-CoA를 만든다.\n4. thiolase가 CoA로 잘라 acetyl-CoA와 2탄소 짧아진 acyl-CoA를 낸다.\n질문 사슬\n1. β-산화 첫 단계의 효소와, 그 보조인자와, 산물은? → 답: acyl-CoA dehydrogenase가 FAD로 trans-Δ²-enoyl-CoA를 만든다.\n2. β-산화 둘째 단계의 효소와 그 산물은? → 답: enoyl-CoA hydratase가 L-β-hydroxyacyl-CoA를 만든다.\n3. β-산화 셋째 단계의 효소와, 그 보조인자와, 산물은? → 답: β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 β-ketoacyl-CoA를 만든다.\n4. β-산화 마지막 절단 단계의 효소와, 잘려 나오는 2탄소 산물은? → 답: thiolase가 acetyl-CoA를 낸다.\n📌 예상 ★★★\n⚠️ 함정: 산화 보조인자 순서는 FAD → NAD⁺(TCA의 succinate → malate 쪽과 같은 모양). 중간체는 L형(합성은 D형)."
+    }
+  ],
+  "group": "생화학Ⅱ 중간 3 · PDH·TCA·지방산 산화"
+}

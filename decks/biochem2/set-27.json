@@ -1,0 +1,318 @@
+{
+  "deckId": "biochem2-27",
+  "subject": "생화학",
+  "title": "27. 홀수 탄소 지방산과 propionyl-CoA · 페록시솜 β-산화와 관련 질환 · Phytanic acid의 α-산화와 Refsum병",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[56. 홀수 탄소 지방산과 propionyl-CoA (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. D-methylmalonyl-CoA의 입체배치를 바꾸는 효소와, 바뀐 형태는?\n\n（①）가 D형을 （②）으로 바꾼다.",
+      "answer": [
+        "methylmalonyl-CoA epimerase, L형",
+        "methylmalonyl-CoA epimerase,L형",
+        "methylmalonyl-CoA epimerase L형",
+        "methylmalonyl-CoA epimeraseL형",
+        "methylmalonyl-CoAepimerase,L형",
+        "methylmalonyl-CoAepimeraseL형"
+      ],
+      "keywords": [
+        "methylmalonyl-CoA epimerase",
+        "L형"
+      ],
+      "explanation": "정답: methylmalonyl-CoA epimerase, L형\n\n완성 문장: 「methylmalonyl-CoA epimerase」가 D형을 「L형」으로 바꾼다.\n\n— 개념 시트 —\n서술 문제 홀수 탄소 지방산의 마지막 산물 propionyl-CoA가 succinyl-CoA로 바뀌는 3단계와 필요한 비타민, 결손 질환을 쓰시오.\n원리 마지막에 남는 3탄소에 CO₂를 하나 붙이고 뼈대를 재배열해 4탄소 TCA 중간체로 만든다.\n답안\n1. propionyl-CoA carboxylase가 biotin을 써서(ATP 소모) 카복실기를 붙여 D-methylmalonyl 중간체를 만든다.\n2. methylmalonyl-CoA epimerase가 D형을 L형으로 바꾼다.\n3. methylmalonyl-CoA mutase가 비타민 B12(5′-deoxyadenosylcobalamin)를 써서 succinyl-CoA를 만든다.\n4. B12 결핍(악성빈혈)이나 mutase 결손이면 methylmalonic acidemia가 온다.\n질문 사슬\n1. propionyl-CoA에 CO₂를 붙이는 효소와 그 보조인자는? → 답: propionyl-CoA carboxylase, biotin이다.\n2. D-methylmalonyl-CoA의 입체배치를 바꾸는 효소와, 바뀐 형태는? → 답: methylmalonyl-CoA epimerase가 L형으로 바꾼다.\n3. L-methylmalonyl-CoA를 재배열하는 효소와, 그 보조인자 비타민과, 산물은? → 답: methylmalonyl-CoA mutase가 비타민 B12로 succinyl-CoA를 만든다.\n4. 비타민 B12 결핍 질환과, 그때 propionyl-CoA 대사가 막혀 생기는 대사 질환은? → 답: 악성빈혈, methylmalonic acidemia다.\n📌 예상 ★★\n⚠️ 함정: 홀수 지방산의 propionyl-CoA는 succinyl-CoA(포도당 생성 가능)로 가므로, 지방산 중 이 3탄소만은 포도당을 순생성할 수 있다."
+    },
+    {
+      "id": 2,
+      "question": "[56. 홀수 탄소 지방산과 propionyl-CoA (17장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. L-methylmalonyl-CoA를 재배열하는 효소와, 그 보조인자 비타민과, 산물은?\n\n（①）가 （②）를 써서 （③）를 만든다.",
+      "answer": [
+        "methylmalonyl-CoA mutase, 비타민 B12, succinyl-CoA",
+        "methylmalonyl-CoA mutase,비타민 B12,succinyl-CoA",
+        "methylmalonyl-CoA mutase 비타민 B12 succinyl-CoA",
+        "methylmalonyl-CoA mutase비타민 B12succinyl-CoA",
+        "methylmalonyl-CoAmutase,비타민B12,succinyl-CoA",
+        "methylmalonyl-CoAmutase비타민B12succinyl-CoA"
+      ],
+      "keywords": [
+        "methylmalonyl-CoA mutase",
+        "비타민 B12",
+        "succinyl-CoA"
+      ],
+      "explanation": "정답: methylmalonyl-CoA mutase, 비타민 B12, succinyl-CoA\n\n완성 문장: 「methylmalonyl-CoA mutase」가 「비타민 B12」(5′-deoxyadenosylcobalamin)를 써서 「succinyl-CoA」를 만든다.\n\n— 개념 시트 —\n서술 문제 홀수 탄소 지방산의 마지막 산물 propionyl-CoA가 succinyl-CoA로 바뀌는 3단계와 필요한 비타민, 결손 질환을 쓰시오.\n원리 마지막에 남는 3탄소에 CO₂를 하나 붙이고 뼈대를 재배열해 4탄소 TCA 중간체로 만든다.\n답안\n1. propionyl-CoA carboxylase가 biotin을 써서(ATP 소모) 카복실기를 붙여 D-methylmalonyl 중간체를 만든다.\n2. methylmalonyl-CoA epimerase가 D형을 L형으로 바꾼다.\n3. methylmalonyl-CoA mutase가 비타민 B12(5′-deoxyadenosylcobalamin)를 써서 succinyl-CoA를 만든다.\n4. B12 결핍(악성빈혈)이나 mutase 결손이면 methylmalonic acidemia가 온다.\n질문 사슬\n1. propionyl-CoA에 CO₂를 붙이는 효소와 그 보조인자는? → 답: propionyl-CoA carboxylase, biotin이다.\n2. D-methylmalonyl-CoA의 입체배치를 바꾸는 효소와, 바뀐 형태는? → 답: methylmalonyl-CoA epimerase가 L형으로 바꾼다.\n3. L-methylmalonyl-CoA를 재배열하는 효소와, 그 보조인자 비타민과, 산물은? → 답: methylmalonyl-CoA mutase가 비타민 B12로 succinyl-CoA를 만든다.\n4. 비타민 B12 결핍 질환과, 그때 propionyl-CoA 대사가 막혀 생기는 대사 질환은? → 답: 악성빈혈, methylmalonic acidemia다.\n📌 예상 ★★\n⚠️ 함정: 홀수 지방산의 propionyl-CoA는 succinyl-CoA(포도당 생성 가능)로 가므로, 지방산 중 이 3탄소만은 포도당을 순생성할 수 있다."
+    },
+    {
+      "id": 3,
+      "question": "[56. 홀수 탄소 지방산과 propionyl-CoA (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 비타민 B12 결핍 질환과, 그때 propionyl-CoA 대사가 막혀 생기는 대사 질환은?\n\nB12 결핍(（①）)이나 mutase 결손이면 （②）가 온다.",
+      "answer": [
+        "악성빈혈, methylmalonic acidemia",
+        "악성빈혈,methylmalonic acidemia",
+        "악성빈혈 methylmalonic acidemia",
+        "악성빈혈methylmalonic acidemia",
+        "악성빈혈,methylmalonicacidemia",
+        "악성빈혈methylmalonicacidemia"
+      ],
+      "keywords": [
+        "악성빈혈",
+        "methylmalonic acidemia"
+      ],
+      "explanation": "정답: 악성빈혈, methylmalonic acidemia\n\n완성 문장: B12 결핍(「악성빈혈」)이나 mutase 결손이면 「methylmalonic acidemia」가 온다.\n\n— 개념 시트 —\n서술 문제 홀수 탄소 지방산의 마지막 산물 propionyl-CoA가 succinyl-CoA로 바뀌는 3단계와 필요한 비타민, 결손 질환을 쓰시오.\n원리 마지막에 남는 3탄소에 CO₂를 하나 붙이고 뼈대를 재배열해 4탄소 TCA 중간체로 만든다.\n답안\n1. propionyl-CoA carboxylase가 biotin을 써서(ATP 소모) 카복실기를 붙여 D-methylmalonyl 중간체를 만든다.\n2. methylmalonyl-CoA epimerase가 D형을 L형으로 바꾼다.\n3. methylmalonyl-CoA mutase가 비타민 B12(5′-deoxyadenosylcobalamin)를 써서 succinyl-CoA를 만든다.\n4. B12 결핍(악성빈혈)이나 mutase 결손이면 methylmalonic acidemia가 온다.\n질문 사슬\n1. propionyl-CoA에 CO₂를 붙이는 효소와 그 보조인자는? → 답: propionyl-CoA carboxylase, biotin이다.\n2. D-methylmalonyl-CoA의 입체배치를 바꾸는 효소와, 바뀐 형태는? → 답: methylmalonyl-CoA epimerase가 L형으로 바꾼다.\n3. L-methylmalonyl-CoA를 재배열하는 효소와, 그 보조인자 비타민과, 산물은? → 답: methylmalonyl-CoA mutase가 비타민 B12로 succinyl-CoA를 만든다.\n4. 비타민 B12 결핍 질환과, 그때 propionyl-CoA 대사가 막혀 생기는 대사 질환은? → 답: 악성빈혈, methylmalonic acidemia다.\n📌 예상 ★★\n⚠️ 함정: 홀수 지방산의 propionyl-CoA는 succinyl-CoA(포도당 생성 가능)로 가므로, 지방산 중 이 3탄소만은 포도당을 순생성할 수 있다."
+    },
+    {
+      "id": 4,
+      "question": "[56. 홀수 탄소 지방산과 propionyl-CoA (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. propionyl-CoA에 CO₂를 붙이는 효소와 그 보조인자는?",
+      "answer": [
+        "propionyl-CoA carboxylase, biotin이다."
+      ],
+      "keywords": [
+        "propionyl-CoA carboxylase",
+        "biotin"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: propionyl-CoA carboxylase, biotin\n\n모범 답: propionyl-CoA carboxylase, biotin이다.\n\n— 개념 시트 —\n서술 문제 홀수 탄소 지방산의 마지막 산물 propionyl-CoA가 succinyl-CoA로 바뀌는 3단계와 필요한 비타민, 결손 질환을 쓰시오.\n원리 마지막에 남는 3탄소에 CO₂를 하나 붙이고 뼈대를 재배열해 4탄소 TCA 중간체로 만든다.\n답안\n1. propionyl-CoA carboxylase가 biotin을 써서(ATP 소모) 카복실기를 붙여 D-methylmalonyl 중간체를 만든다.\n2. methylmalonyl-CoA epimerase가 D형을 L형으로 바꾼다.\n3. methylmalonyl-CoA mutase가 비타민 B12(5′-deoxyadenosylcobalamin)를 써서 succinyl-CoA를 만든다.\n4. B12 결핍(악성빈혈)이나 mutase 결손이면 methylmalonic acidemia가 온다.\n질문 사슬\n1. propionyl-CoA에 CO₂를 붙이는 효소와 그 보조인자는? → 답: propionyl-CoA carboxylase, biotin이다.\n2. D-methylmalonyl-CoA의 입체배치를 바꾸는 효소와, 바뀐 형태는? → 답: methylmalonyl-CoA epimerase가 L형으로 바꾼다.\n3. L-methylmalonyl-CoA를 재배열하는 효소와, 그 보조인자 비타민과, 산물은? → 답: methylmalonyl-CoA mutase가 비타민 B12로 succinyl-CoA를 만든다.\n4. 비타민 B12 결핍 질환과, 그때 propionyl-CoA 대사가 막혀 생기는 대사 질환은? → 답: 악성빈혈, methylmalonic acidemia다.\n📌 예상 ★★\n⚠️ 함정: 홀수 지방산의 propionyl-CoA는 succinyl-CoA(포도당 생성 가능)로 가므로, 지방산 중 이 3탄소만은 포도당을 순생성할 수 있다."
+    },
+    {
+      "id": 5,
+      "question": "[56. 홀수 탄소 지방산과 propionyl-CoA (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. D-methylmalonyl-CoA의 입체배치를 바꾸는 효소와, 바뀐 형태는?",
+      "answer": [
+        "methylmalonyl-CoA epimerase가 L형으로 바꾼다."
+      ],
+      "keywords": [
+        "methylmalonyl-CoA epimerase",
+        "L형"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: methylmalonyl-CoA epimerase, L형\n\n모범 답: methylmalonyl-CoA epimerase가 L형으로 바꾼다.\n\n— 개념 시트 —\n서술 문제 홀수 탄소 지방산의 마지막 산물 propionyl-CoA가 succinyl-CoA로 바뀌는 3단계와 필요한 비타민, 결손 질환을 쓰시오.\n원리 마지막에 남는 3탄소에 CO₂를 하나 붙이고 뼈대를 재배열해 4탄소 TCA 중간체로 만든다.\n답안\n1. propionyl-CoA carboxylase가 biotin을 써서(ATP 소모) 카복실기를 붙여 D-methylmalonyl 중간체를 만든다.\n2. methylmalonyl-CoA epimerase가 D형을 L형으로 바꾼다.\n3. methylmalonyl-CoA mutase가 비타민 B12(5′-deoxyadenosylcobalamin)를 써서 succinyl-CoA를 만든다.\n4. B12 결핍(악성빈혈)이나 mutase 결손이면 methylmalonic acidemia가 온다.\n질문 사슬\n1. propionyl-CoA에 CO₂를 붙이는 효소와 그 보조인자는? → 답: propionyl-CoA carboxylase, biotin이다.\n2. D-methylmalonyl-CoA의 입체배치를 바꾸는 효소와, 바뀐 형태는? → 답: methylmalonyl-CoA epimerase가 L형으로 바꾼다.\n3. L-methylmalonyl-CoA를 재배열하는 효소와, 그 보조인자 비타민과, 산물은? → 답: methylmalonyl-CoA mutase가 비타민 B12로 succinyl-CoA를 만든다.\n4. 비타민 B12 결핍 질환과, 그때 propionyl-CoA 대사가 막혀 생기는 대사 질환은? → 답: 악성빈혈, methylmalonic acidemia다.\n📌 예상 ★★\n⚠️ 함정: 홀수 지방산의 propionyl-CoA는 succinyl-CoA(포도당 생성 가능)로 가므로, 지방산 중 이 3탄소만은 포도당을 순생성할 수 있다."
+    },
+    {
+      "id": 6,
+      "question": "[56. 홀수 탄소 지방산과 propionyl-CoA (17장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. L-methylmalonyl-CoA를 재배열하는 효소와, 그 보조인자 비타민과, 산물은?",
+      "answer": [
+        "methylmalonyl-CoA mutase가 비타민 B12로 succinyl-CoA를 만든다."
+      ],
+      "keywords": [
+        "methylmalonyl-CoA mutase",
+        "비타민 B12",
+        "succinyl-CoA"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: methylmalonyl-CoA mutase, 비타민 B12, succinyl-CoA\n\n모범 답: methylmalonyl-CoA mutase가 비타민 B12로 succinyl-CoA를 만든다.\n\n— 개념 시트 —\n서술 문제 홀수 탄소 지방산의 마지막 산물 propionyl-CoA가 succinyl-CoA로 바뀌는 3단계와 필요한 비타민, 결손 질환을 쓰시오.\n원리 마지막에 남는 3탄소에 CO₂를 하나 붙이고 뼈대를 재배열해 4탄소 TCA 중간체로 만든다.\n답안\n1. propionyl-CoA carboxylase가 biotin을 써서(ATP 소모) 카복실기를 붙여 D-methylmalonyl 중간체를 만든다.\n2. methylmalonyl-CoA epimerase가 D형을 L형으로 바꾼다.\n3. methylmalonyl-CoA mutase가 비타민 B12(5′-deoxyadenosylcobalamin)를 써서 succinyl-CoA를 만든다.\n4. B12 결핍(악성빈혈)이나 mutase 결손이면 methylmalonic acidemia가 온다.\n질문 사슬\n1. propionyl-CoA에 CO₂를 붙이는 효소와 그 보조인자는? → 답: propionyl-CoA carboxylase, biotin이다.\n2. D-methylmalonyl-CoA의 입체배치를 바꾸는 효소와, 바뀐 형태는? → 답: methylmalonyl-CoA epimerase가 L형으로 바꾼다.\n3. L-methylmalonyl-CoA를 재배열하는 효소와, 그 보조인자 비타민과, 산물은? → 답: methylmalonyl-CoA mutase가 비타민 B12로 succinyl-CoA를 만든다.\n4. 비타민 B12 결핍 질환과, 그때 propionyl-CoA 대사가 막혀 생기는 대사 질환은? → 답: 악성빈혈, methylmalonic acidemia다.\n📌 예상 ★★\n⚠️ 함정: 홀수 지방산의 propionyl-CoA는 succinyl-CoA(포도당 생성 가능)로 가므로, 지방산 중 이 3탄소만은 포도당을 순생성할 수 있다."
+    },
+    {
+      "id": 7,
+      "question": "[56. 홀수 탄소 지방산과 propionyl-CoA (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 비타민 B12 결핍 질환과, 그때 propionyl-CoA 대사가 막혀 생기는 대사 질환은?",
+      "answer": [
+        "악성빈혈, methylmalonic acidemia다."
+      ],
+      "keywords": [
+        "악성빈혈",
+        "methylmalonic acidemia"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 악성빈혈, methylmalonic acidemia\n\n모범 답: 악성빈혈, methylmalonic acidemia다.\n\n— 개념 시트 —\n서술 문제 홀수 탄소 지방산의 마지막 산물 propionyl-CoA가 succinyl-CoA로 바뀌는 3단계와 필요한 비타민, 결손 질환을 쓰시오.\n원리 마지막에 남는 3탄소에 CO₂를 하나 붙이고 뼈대를 재배열해 4탄소 TCA 중간체로 만든다.\n답안\n1. propionyl-CoA carboxylase가 biotin을 써서(ATP 소모) 카복실기를 붙여 D-methylmalonyl 중간체를 만든다.\n2. methylmalonyl-CoA epimerase가 D형을 L형으로 바꾼다.\n3. methylmalonyl-CoA mutase가 비타민 B12(5′-deoxyadenosylcobalamin)를 써서 succinyl-CoA를 만든다.\n4. B12 결핍(악성빈혈)이나 mutase 결손이면 methylmalonic acidemia가 온다.\n질문 사슬\n1. propionyl-CoA에 CO₂를 붙이는 효소와 그 보조인자는? → 답: propionyl-CoA carboxylase, biotin이다.\n2. D-methylmalonyl-CoA의 입체배치를 바꾸는 효소와, 바뀐 형태는? → 답: methylmalonyl-CoA epimerase가 L형으로 바꾼다.\n3. L-methylmalonyl-CoA를 재배열하는 효소와, 그 보조인자 비타민과, 산물은? → 답: methylmalonyl-CoA mutase가 비타민 B12로 succinyl-CoA를 만든다.\n4. 비타민 B12 결핍 질환과, 그때 propionyl-CoA 대사가 막혀 생기는 대사 질환은? → 답: 악성빈혈, methylmalonic acidemia다.\n📌 예상 ★★\n⚠️ 함정: 홀수 지방산의 propionyl-CoA는 succinyl-CoA(포도당 생성 가능)로 가므로, 지방산 중 이 3탄소만은 포도당을 순생성할 수 있다."
+    },
+    {
+      "id": 8,
+      "question": "[56. 홀수 탄소 지방산과 propionyl-CoA (17장)] 전체 서술: 홀수 탄소 지방산의 마지막 산물 propionyl-CoA가 succinyl-CoA로 바뀌는 3단계와 필요한 비타민, 결손 질환을 쓰시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. propionyl-CoA carboxylase가 biotin을 써서(ATP 소모) 카복실기를 붙여 D-methylmalonyl 중간체를 만든다.\n2. methylmalonyl-CoA epimerase가 D형을 L형으로 바꾼다.\n3. methylmalonyl-CoA mutase가 비타민 B12(5′-deoxyadenosylcobalamin)를 써서 succinyl-CoA를 만든다.\n4. B12 결핍(악성빈혈)이나 mutase 결손이면 methylmalonic acidemia가 온다."
+      ],
+      "keywords": [
+        "propionyl-CoA carboxylase",
+        "biotin",
+        "methylmalonyl-CoA epimerase",
+        "L형",
+        "methylmalonyl-CoA mutase",
+        "비타민 B12",
+        "succinyl-CoA",
+        "악성빈혈",
+        "methylmalonic acidemia"
+      ],
+      "explanation": "핵심어: propionyl-CoA carboxylase, biotin, methylmalonyl-CoA epimerase, L형, methylmalonyl-CoA mutase, 비타민 B12, succinyl-CoA, 악성빈혈, methylmalonic acidemia\n\n모범 답:\n1. propionyl-CoA carboxylase가 biotin을 써서(ATP 소모) 카복실기를 붙여 D-methylmalonyl 중간체를 만든다.\n2. methylmalonyl-CoA epimerase가 D형을 L형으로 바꾼다.\n3. methylmalonyl-CoA mutase가 비타민 B12(5′-deoxyadenosylcobalamin)를 써서 succinyl-CoA를 만든다.\n4. B12 결핍(악성빈혈)이나 mutase 결손이면 methylmalonic acidemia가 온다.\n\n— 개념 시트 —\n서술 문제 홀수 탄소 지방산의 마지막 산물 propionyl-CoA가 succinyl-CoA로 바뀌는 3단계와 필요한 비타민, 결손 질환을 쓰시오.\n원리 마지막에 남는 3탄소에 CO₂를 하나 붙이고 뼈대를 재배열해 4탄소 TCA 중간체로 만든다.\n답안\n1. propionyl-CoA carboxylase가 biotin을 써서(ATP 소모) 카복실기를 붙여 D-methylmalonyl 중간체를 만든다.\n2. methylmalonyl-CoA epimerase가 D형을 L형으로 바꾼다.\n3. methylmalonyl-CoA mutase가 비타민 B12(5′-deoxyadenosylcobalamin)를 써서 succinyl-CoA를 만든다.\n4. B12 결핍(악성빈혈)이나 mutase 결손이면 methylmalonic acidemia가 온다.\n질문 사슬\n1. propionyl-CoA에 CO₂를 붙이는 효소와 그 보조인자는? → 답: propionyl-CoA carboxylase, biotin이다.\n2. D-methylmalonyl-CoA의 입체배치를 바꾸는 효소와, 바뀐 형태는? → 답: methylmalonyl-CoA epimerase가 L형으로 바꾼다.\n3. L-methylmalonyl-CoA를 재배열하는 효소와, 그 보조인자 비타민과, 산물은? → 답: methylmalonyl-CoA mutase가 비타민 B12로 succinyl-CoA를 만든다.\n4. 비타민 B12 결핍 질환과, 그때 propionyl-CoA 대사가 막혀 생기는 대사 질환은? → 답: 악성빈혈, methylmalonic acidemia다.\n📌 예상 ★★\n⚠️ 함정: 홀수 지방산의 propionyl-CoA는 succinyl-CoA(포도당 생성 가능)로 가므로, 지방산 중 이 3탄소만은 포도당을 순생성할 수 있다."
+    },
+    {
+      "id": 9,
+      "question": "[57. 페록시솜 β-산화와 관련 질환 (17장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 페록시솜 β-산화 첫 단계 효소와, 그 단계에서 생기는 산물과, 그 산물을 분해하는 효소는?\n\n페록시솜 첫 단계 （①）는 전자를 O₂로 바로 넘겨 （②）를 만들고, （③）가 이를 분해한다.",
+      "answer": [
+        "acyl-CoA oxidase, H₂O₂, catalase",
+        "acyl-CoA oxidase,H₂O₂,catalase",
+        "acyl-CoA oxidase H₂O₂ catalase",
+        "acyl-CoA oxidaseH₂O₂catalase",
+        "acyl-CoAoxidase,H₂O₂,catalase",
+        "acyl-CoAoxidaseH₂O₂catalase"
+      ],
+      "keywords": [
+        "acyl-CoA oxidase",
+        "H₂O₂",
+        "catalase"
+      ],
+      "explanation": "정답: acyl-CoA oxidase, H₂O₂, catalase\n\n완성 문장: 페록시솜 첫 단계 「acyl-CoA oxidase」는 전자를 O₂로 바로 넘겨 「H₂O₂」를 만들고, 「catalase」가 이를 분해한다.\n\n— 개념 시트 —\n서술 문제 페록시솜 β-산화가 미토콘드리아 β-산화와 다른 점(첫 단계·기질·에너지)을 쓰고 Zellweger 증후군·X-ALD를 설명하시오.\n원리 첫 단계 전자를 호흡사슬이 아닌 O₂로 바로 넘기므로 에너지는 열로 사라지고, 너무 긴 사슬을 줄이는 데 쓰인다.\n답안\n1. 페록시솜 첫 단계 acyl-CoA oxidase는 전자를 O₂로 바로 넘겨 H₂O₂를 만들고, catalase가 이를 분해한다.\n2. 그래서 첫 단계의 에너지는 ATP가 되지 못하고 열로 사라진다.\n3. 페록시솜은 탄소 26개 이상의 극장쇄 지방산(VLCFA)과 가지 지방산을 짧게 만들어 미토콘드리아로 넘긴다.\n4. Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 VLCFA를 페록시솜으로 들이는 운반체가 결손되어 VLCFA가 쌓인다.\n질문 사슬\n1. 페록시솜 β-산화 첫 단계 효소와, 그 단계에서 생기는 산물과, 그 산물을 분해하는 효소는? → 답: acyl-CoA oxidase가 H₂O₂를 만들고 catalase가 분해한다.\n2. 페록시솜 β-산화 첫 단계의 에너지가 ATP 대신 되는 형태는? → 답: 열이다.\n3. 페록시솜이 주로 줄이는 지방산과, 줄인 지방산을 넘기는 세포소기관은? → 답: 극장쇄 지방산을 줄여 미토콘드리아로 넘긴다.\n4. 페록시솜 자체가 생기지 않는 질환과, VLCFA를 페록시솜으로 들이는 단백질이 결손된 질환과, 그 결손 단백질의 종류는? → 답: Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 운반체 결손이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 10,
+      "question": "[57. 페록시솜 β-산화와 관련 질환 (17장)] 빈칸에 들어갈 말은?\nQ. 페록시솜 β-산화 첫 단계의 에너지가 ATP 대신 되는 형태는?\n\n그래서 첫 단계의 에너지는 ATP가 되지 못하고 （①）로 사라진다.",
+      "answer": [
+        "열"
+      ],
+      "keywords": [
+        "열"
+      ],
+      "explanation": "정답: 열\n\n완성 문장: 그래서 첫 단계의 에너지는 ATP가 되지 못하고 「열」로 사라진다.\n\n— 개념 시트 —\n서술 문제 페록시솜 β-산화가 미토콘드리아 β-산화와 다른 점(첫 단계·기질·에너지)을 쓰고 Zellweger 증후군·X-ALD를 설명하시오.\n원리 첫 단계 전자를 호흡사슬이 아닌 O₂로 바로 넘기므로 에너지는 열로 사라지고, 너무 긴 사슬을 줄이는 데 쓰인다.\n답안\n1. 페록시솜 첫 단계 acyl-CoA oxidase는 전자를 O₂로 바로 넘겨 H₂O₂를 만들고, catalase가 이를 분해한다.\n2. 그래서 첫 단계의 에너지는 ATP가 되지 못하고 열로 사라진다.\n3. 페록시솜은 탄소 26개 이상의 극장쇄 지방산(VLCFA)과 가지 지방산을 짧게 만들어 미토콘드리아로 넘긴다.\n4. Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 VLCFA를 페록시솜으로 들이는 운반체가 결손되어 VLCFA가 쌓인다.\n질문 사슬\n1. 페록시솜 β-산화 첫 단계 효소와, 그 단계에서 생기는 산물과, 그 산물을 분해하는 효소는? → 답: acyl-CoA oxidase가 H₂O₂를 만들고 catalase가 분해한다.\n2. 페록시솜 β-산화 첫 단계의 에너지가 ATP 대신 되는 형태는? → 답: 열이다.\n3. 페록시솜이 주로 줄이는 지방산과, 줄인 지방산을 넘기는 세포소기관은? → 답: 극장쇄 지방산을 줄여 미토콘드리아로 넘긴다.\n4. 페록시솜 자체가 생기지 않는 질환과, VLCFA를 페록시솜으로 들이는 단백질이 결손된 질환과, 그 결손 단백질의 종류는? → 답: Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 운반체 결손이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 11,
+      "question": "[57. 페록시솜 β-산화와 관련 질환 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 페록시솜이 주로 줄이는 지방산과, 줄인 지방산을 넘기는 세포소기관은?\n\n페록시솜은 탄소 26개 이상의 （①）과 가지 지방산을 짧게 만들어 （②）로 넘긴다.",
+      "answer": [
+        "극장쇄 지방산, 미토콘드리아",
+        "극장쇄 지방산,미토콘드리아",
+        "극장쇄 지방산 미토콘드리아",
+        "극장쇄 지방산미토콘드리아",
+        "극장쇄지방산,미토콘드리아",
+        "극장쇄지방산미토콘드리아"
+      ],
+      "keywords": [
+        "극장쇄 지방산",
+        "미토콘드리아"
+      ],
+      "explanation": "정답: 극장쇄 지방산, 미토콘드리아\n\n완성 문장: 페록시솜은 탄소 26개 이상의 「극장쇄 지방산」(VLCFA)과 가지 지방산을 짧게 만들어 「미토콘드리아」로 넘긴다.\n\n— 개념 시트 —\n서술 문제 페록시솜 β-산화가 미토콘드리아 β-산화와 다른 점(첫 단계·기질·에너지)을 쓰고 Zellweger 증후군·X-ALD를 설명하시오.\n원리 첫 단계 전자를 호흡사슬이 아닌 O₂로 바로 넘기므로 에너지는 열로 사라지고, 너무 긴 사슬을 줄이는 데 쓰인다.\n답안\n1. 페록시솜 첫 단계 acyl-CoA oxidase는 전자를 O₂로 바로 넘겨 H₂O₂를 만들고, catalase가 이를 분해한다.\n2. 그래서 첫 단계의 에너지는 ATP가 되지 못하고 열로 사라진다.\n3. 페록시솜은 탄소 26개 이상의 극장쇄 지방산(VLCFA)과 가지 지방산을 짧게 만들어 미토콘드리아로 넘긴다.\n4. Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 VLCFA를 페록시솜으로 들이는 운반체가 결손되어 VLCFA가 쌓인다.\n질문 사슬\n1. 페록시솜 β-산화 첫 단계 효소와, 그 단계에서 생기는 산물과, 그 산물을 분해하는 효소는? → 답: acyl-CoA oxidase가 H₂O₂를 만들고 catalase가 분해한다.\n2. 페록시솜 β-산화 첫 단계의 에너지가 ATP 대신 되는 형태는? → 답: 열이다.\n3. 페록시솜이 주로 줄이는 지방산과, 줄인 지방산을 넘기는 세포소기관은? → 답: 극장쇄 지방산을 줄여 미토콘드리아로 넘긴다.\n4. 페록시솜 자체가 생기지 않는 질환과, VLCFA를 페록시솜으로 들이는 단백질이 결손된 질환과, 그 결손 단백질의 종류는? → 답: Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 운반체 결손이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 12,
+      "question": "[57. 페록시솜 β-산화와 관련 질환 (17장)] 빈칸 4개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 페록시솜 자체가 생기지 않는 질환과, VLCFA를 페록시솜으로 들이는 단백질이 결손된 질환과, 그 결손 단백질의 종류는?\n\n（①）은 페록시솜이 （②）, （③）는 VLCFA를 페록시솜으로 들이는 （④）가 결손되어 VLCFA가 쌓인다.",
+      "answer": [
+        "Zellweger 증후군, 만들어지지 않고, X-ALD, 운반체",
+        "Zellweger 증후군,만들어지지 않고,X-ALD,운반체",
+        "Zellweger 증후군 만들어지지 않고 X-ALD 운반체",
+        "Zellweger 증후군만들어지지 않고X-ALD운반체",
+        "Zellweger증후군,만들어지지않고,X-ALD,운반체",
+        "Zellweger증후군만들어지지않고X-ALD운반체"
+      ],
+      "keywords": [
+        "Zellweger 증후군",
+        "만들어지지 않고",
+        "X-ALD",
+        "운반체"
+      ],
+      "explanation": "정답: Zellweger 증후군, 만들어지지 않고, X-ALD, 운반체\n\n완성 문장: 「Zellweger 증후군」은 페록시솜이 「만들어지지 않고」, 「X-ALD」는 VLCFA를 페록시솜으로 들이는 「운반체」가 결손되어 VLCFA가 쌓인다.\n\n— 개념 시트 —\n서술 문제 페록시솜 β-산화가 미토콘드리아 β-산화와 다른 점(첫 단계·기질·에너지)을 쓰고 Zellweger 증후군·X-ALD를 설명하시오.\n원리 첫 단계 전자를 호흡사슬이 아닌 O₂로 바로 넘기므로 에너지는 열로 사라지고, 너무 긴 사슬을 줄이는 데 쓰인다.\n답안\n1. 페록시솜 첫 단계 acyl-CoA oxidase는 전자를 O₂로 바로 넘겨 H₂O₂를 만들고, catalase가 이를 분해한다.\n2. 그래서 첫 단계의 에너지는 ATP가 되지 못하고 열로 사라진다.\n3. 페록시솜은 탄소 26개 이상의 극장쇄 지방산(VLCFA)과 가지 지방산을 짧게 만들어 미토콘드리아로 넘긴다.\n4. Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 VLCFA를 페록시솜으로 들이는 운반체가 결손되어 VLCFA가 쌓인다.\n질문 사슬\n1. 페록시솜 β-산화 첫 단계 효소와, 그 단계에서 생기는 산물과, 그 산물을 분해하는 효소는? → 답: acyl-CoA oxidase가 H₂O₂를 만들고 catalase가 분해한다.\n2. 페록시솜 β-산화 첫 단계의 에너지가 ATP 대신 되는 형태는? → 답: 열이다.\n3. 페록시솜이 주로 줄이는 지방산과, 줄인 지방산을 넘기는 세포소기관은? → 답: 극장쇄 지방산을 줄여 미토콘드리아로 넘긴다.\n4. 페록시솜 자체가 생기지 않는 질환과, VLCFA를 페록시솜으로 들이는 단백질이 결손된 질환과, 그 결손 단백질의 종류는? → 답: Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 운반체 결손이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 13,
+      "question": "[57. 페록시솜 β-산화와 관련 질환 (17장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 페록시솜 β-산화 첫 단계 효소와, 그 단계에서 생기는 산물과, 그 산물을 분해하는 효소는?",
+      "answer": [
+        "acyl-CoA oxidase가 H₂O₂를 만들고 catalase가 분해한다."
+      ],
+      "keywords": [
+        "acyl-CoA oxidase",
+        "H₂O₂",
+        "catalase"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: acyl-CoA oxidase, H₂O₂, catalase\n\n모범 답: acyl-CoA oxidase가 H₂O₂를 만들고 catalase가 분해한다.\n\n— 개념 시트 —\n서술 문제 페록시솜 β-산화가 미토콘드리아 β-산화와 다른 점(첫 단계·기질·에너지)을 쓰고 Zellweger 증후군·X-ALD를 설명하시오.\n원리 첫 단계 전자를 호흡사슬이 아닌 O₂로 바로 넘기므로 에너지는 열로 사라지고, 너무 긴 사슬을 줄이는 데 쓰인다.\n답안\n1. 페록시솜 첫 단계 acyl-CoA oxidase는 전자를 O₂로 바로 넘겨 H₂O₂를 만들고, catalase가 이를 분해한다.\n2. 그래서 첫 단계의 에너지는 ATP가 되지 못하고 열로 사라진다.\n3. 페록시솜은 탄소 26개 이상의 극장쇄 지방산(VLCFA)과 가지 지방산을 짧게 만들어 미토콘드리아로 넘긴다.\n4. Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 VLCFA를 페록시솜으로 들이는 운반체가 결손되어 VLCFA가 쌓인다.\n질문 사슬\n1. 페록시솜 β-산화 첫 단계 효소와, 그 단계에서 생기는 산물과, 그 산물을 분해하는 효소는? → 답: acyl-CoA oxidase가 H₂O₂를 만들고 catalase가 분해한다.\n2. 페록시솜 β-산화 첫 단계의 에너지가 ATP 대신 되는 형태는? → 답: 열이다.\n3. 페록시솜이 주로 줄이는 지방산과, 줄인 지방산을 넘기는 세포소기관은? → 답: 극장쇄 지방산을 줄여 미토콘드리아로 넘긴다.\n4. 페록시솜 자체가 생기지 않는 질환과, VLCFA를 페록시솜으로 들이는 단백질이 결손된 질환과, 그 결손 단백질의 종류는? → 답: Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 운반체 결손이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 14,
+      "question": "[57. 페록시솜 β-산화와 관련 질환 (17장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 페록시솜 β-산화 첫 단계의 에너지가 ATP 대신 되는 형태는?",
+      "answer": [
+        "열이다."
+      ],
+      "keywords": [
+        "열"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 열\n\n모범 답: 열이다.\n\n— 개념 시트 —\n서술 문제 페록시솜 β-산화가 미토콘드리아 β-산화와 다른 점(첫 단계·기질·에너지)을 쓰고 Zellweger 증후군·X-ALD를 설명하시오.\n원리 첫 단계 전자를 호흡사슬이 아닌 O₂로 바로 넘기므로 에너지는 열로 사라지고, 너무 긴 사슬을 줄이는 데 쓰인다.\n답안\n1. 페록시솜 첫 단계 acyl-CoA oxidase는 전자를 O₂로 바로 넘겨 H₂O₂를 만들고, catalase가 이를 분해한다.\n2. 그래서 첫 단계의 에너지는 ATP가 되지 못하고 열로 사라진다.\n3. 페록시솜은 탄소 26개 이상의 극장쇄 지방산(VLCFA)과 가지 지방산을 짧게 만들어 미토콘드리아로 넘긴다.\n4. Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 VLCFA를 페록시솜으로 들이는 운반체가 결손되어 VLCFA가 쌓인다.\n질문 사슬\n1. 페록시솜 β-산화 첫 단계 효소와, 그 단계에서 생기는 산물과, 그 산물을 분해하는 효소는? → 답: acyl-CoA oxidase가 H₂O₂를 만들고 catalase가 분해한다.\n2. 페록시솜 β-산화 첫 단계의 에너지가 ATP 대신 되는 형태는? → 답: 열이다.\n3. 페록시솜이 주로 줄이는 지방산과, 줄인 지방산을 넘기는 세포소기관은? → 답: 극장쇄 지방산을 줄여 미토콘드리아로 넘긴다.\n4. 페록시솜 자체가 생기지 않는 질환과, VLCFA를 페록시솜으로 들이는 단백질이 결손된 질환과, 그 결손 단백질의 종류는? → 답: Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 운반체 결손이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 15,
+      "question": "[57. 페록시솜 β-산화와 관련 질환 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 페록시솜이 주로 줄이는 지방산과, 줄인 지방산을 넘기는 세포소기관은?",
+      "answer": [
+        "극장쇄 지방산을 줄여 미토콘드리아로 넘긴다."
+      ],
+      "keywords": [
+        "극장쇄 지방산",
+        "미토콘드리아"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 극장쇄 지방산, 미토콘드리아\n\n모범 답: 극장쇄 지방산을 줄여 미토콘드리아로 넘긴다.\n\n— 개념 시트 —\n서술 문제 페록시솜 β-산화가 미토콘드리아 β-산화와 다른 점(첫 단계·기질·에너지)을 쓰고 Zellweger 증후군·X-ALD를 설명하시오.\n원리 첫 단계 전자를 호흡사슬이 아닌 O₂로 바로 넘기므로 에너지는 열로 사라지고, 너무 긴 사슬을 줄이는 데 쓰인다.\n답안\n1. 페록시솜 첫 단계 acyl-CoA oxidase는 전자를 O₂로 바로 넘겨 H₂O₂를 만들고, catalase가 이를 분해한다.\n2. 그래서 첫 단계의 에너지는 ATP가 되지 못하고 열로 사라진다.\n3. 페록시솜은 탄소 26개 이상의 극장쇄 지방산(VLCFA)과 가지 지방산을 짧게 만들어 미토콘드리아로 넘긴다.\n4. Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 VLCFA를 페록시솜으로 들이는 운반체가 결손되어 VLCFA가 쌓인다.\n질문 사슬\n1. 페록시솜 β-산화 첫 단계 효소와, 그 단계에서 생기는 산물과, 그 산물을 분해하는 효소는? → 답: acyl-CoA oxidase가 H₂O₂를 만들고 catalase가 분해한다.\n2. 페록시솜 β-산화 첫 단계의 에너지가 ATP 대신 되는 형태는? → 답: 열이다.\n3. 페록시솜이 주로 줄이는 지방산과, 줄인 지방산을 넘기는 세포소기관은? → 답: 극장쇄 지방산을 줄여 미토콘드리아로 넘긴다.\n4. 페록시솜 자체가 생기지 않는 질환과, VLCFA를 페록시솜으로 들이는 단백질이 결손된 질환과, 그 결손 단백질의 종류는? → 답: Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 운반체 결손이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 16,
+      "question": "[57. 페록시솜 β-산화와 관련 질환 (17장)] 질문에 답하시오 (핵심어 4개 중 3개 이상 들어가면 정답)\nQ. 페록시솜 자체가 생기지 않는 질환과, VLCFA를 페록시솜으로 들이는 단백질이 결손된 질환과, 그 결손 단백질의 종류는?",
+      "answer": [
+        "Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 운반체 결손이다."
+      ],
+      "keywords": [
+        "Zellweger 증후군",
+        "만들어지지 않고",
+        "X-ALD",
+        "운반체"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: Zellweger 증후군, 만들어지지 않고, X-ALD, 운반체\n\n모범 답: Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 운반체 결손이다.\n\n— 개념 시트 —\n서술 문제 페록시솜 β-산화가 미토콘드리아 β-산화와 다른 점(첫 단계·기질·에너지)을 쓰고 Zellweger 증후군·X-ALD를 설명하시오.\n원리 첫 단계 전자를 호흡사슬이 아닌 O₂로 바로 넘기므로 에너지는 열로 사라지고, 너무 긴 사슬을 줄이는 데 쓰인다.\n답안\n1. 페록시솜 첫 단계 acyl-CoA oxidase는 전자를 O₂로 바로 넘겨 H₂O₂를 만들고, catalase가 이를 분해한다.\n2. 그래서 첫 단계의 에너지는 ATP가 되지 못하고 열로 사라진다.\n3. 페록시솜은 탄소 26개 이상의 극장쇄 지방산(VLCFA)과 가지 지방산을 짧게 만들어 미토콘드리아로 넘긴다.\n4. Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 VLCFA를 페록시솜으로 들이는 운반체가 결손되어 VLCFA가 쌓인다.\n질문 사슬\n1. 페록시솜 β-산화 첫 단계 효소와, 그 단계에서 생기는 산물과, 그 산물을 분해하는 효소는? → 답: acyl-CoA oxidase가 H₂O₂를 만들고 catalase가 분해한다.\n2. 페록시솜 β-산화 첫 단계의 에너지가 ATP 대신 되는 형태는? → 답: 열이다.\n3. 페록시솜이 주로 줄이는 지방산과, 줄인 지방산을 넘기는 세포소기관은? → 답: 극장쇄 지방산을 줄여 미토콘드리아로 넘긴다.\n4. 페록시솜 자체가 생기지 않는 질환과, VLCFA를 페록시솜으로 들이는 단백질이 결손된 질환과, 그 결손 단백질의 종류는? → 답: Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 운반체 결손이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 17,
+      "question": "[57. 페록시솜 β-산화와 관련 질환 (17장)] 전체 서술: 페록시솜 β-산화가 미토콘드리아 β-산화와 다른 점(첫 단계·기질·에너지)을 쓰고 Zellweger 증후군·X-ALD를 설명하시오. (핵심어 10개 모두 들어가야 정답)",
+      "answer": [
+        "1. 페록시솜 첫 단계 acyl-CoA oxidase는 전자를 O₂로 바로 넘겨 H₂O₂를 만들고, catalase가 이를 분해한다.\n2. 그래서 첫 단계의 에너지는 ATP가 되지 못하고 열로 사라진다.\n3. 페록시솜은 탄소 26개 이상의 극장쇄 지방산(VLCFA)과 가지 지방산을 짧게 만들어 미토콘드리아로 넘긴다.\n4. Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 VLCFA를 페록시솜으로 들이는 운반체가 결손되어 VLCFA가 쌓인다."
+      ],
+      "keywords": [
+        "acyl-CoA oxidase",
+        "H₂O₂",
+        "catalase",
+        "열",
+        "극장쇄 지방산",
+        "미토콘드리아",
+        "Zellweger 증후군",
+        "만들어지지 않고",
+        "X-ALD",
+        "운반체"
+      ],
+      "explanation": "핵심어: acyl-CoA oxidase, H₂O₂, catalase, 열, 극장쇄 지방산, 미토콘드리아, Zellweger 증후군, 만들어지지 않고, X-ALD, 운반체\n\n모범 답:\n1. 페록시솜 첫 단계 acyl-CoA oxidase는 전자를 O₂로 바로 넘겨 H₂O₂를 만들고, catalase가 이를 분해한다.\n2. 그래서 첫 단계의 에너지는 ATP가 되지 못하고 열로 사라진다.\n3. 페록시솜은 탄소 26개 이상의 극장쇄 지방산(VLCFA)과 가지 지방산을 짧게 만들어 미토콘드리아로 넘긴다.\n4. Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 VLCFA를 페록시솜으로 들이는 운반체가 결손되어 VLCFA가 쌓인다.\n\n— 개념 시트 —\n서술 문제 페록시솜 β-산화가 미토콘드리아 β-산화와 다른 점(첫 단계·기질·에너지)을 쓰고 Zellweger 증후군·X-ALD를 설명하시오.\n원리 첫 단계 전자를 호흡사슬이 아닌 O₂로 바로 넘기므로 에너지는 열로 사라지고, 너무 긴 사슬을 줄이는 데 쓰인다.\n답안\n1. 페록시솜 첫 단계 acyl-CoA oxidase는 전자를 O₂로 바로 넘겨 H₂O₂를 만들고, catalase가 이를 분해한다.\n2. 그래서 첫 단계의 에너지는 ATP가 되지 못하고 열로 사라진다.\n3. 페록시솜은 탄소 26개 이상의 극장쇄 지방산(VLCFA)과 가지 지방산을 짧게 만들어 미토콘드리아로 넘긴다.\n4. Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 VLCFA를 페록시솜으로 들이는 운반체가 결손되어 VLCFA가 쌓인다.\n질문 사슬\n1. 페록시솜 β-산화 첫 단계 효소와, 그 단계에서 생기는 산물과, 그 산물을 분해하는 효소는? → 답: acyl-CoA oxidase가 H₂O₂를 만들고 catalase가 분해한다.\n2. 페록시솜 β-산화 첫 단계의 에너지가 ATP 대신 되는 형태는? → 답: 열이다.\n3. 페록시솜이 주로 줄이는 지방산과, 줄인 지방산을 넘기는 세포소기관은? → 답: 극장쇄 지방산을 줄여 미토콘드리아로 넘긴다.\n4. 페록시솜 자체가 생기지 않는 질환과, VLCFA를 페록시솜으로 들이는 단백질이 결손된 질환과, 그 결손 단백질의 종류는? → 답: Zellweger 증후군은 페록시솜이 만들어지지 않고, X-ALD는 운반체 결손이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 18,
+      "question": "[58. Phytanic acid의 α-산화와 Refsum병 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. phytanic acid가 β-산화되지 못하게 하는 구조의 위치와 종류는?\n\n엽록소에서 온 phytanic acid는 （①）에 （②）가 있어 β-산화가 막힌다.",
+      "answer": [
+        "β 탄소, methyl 가지",
+        "β 탄소,methyl 가지",
+        "β 탄소 methyl 가지",
+        "β 탄소methyl 가지",
+        "β탄소,methyl가지",
+        "β탄소methyl가지"
+      ],
+      "keywords": [
+        "β 탄소",
+        "methyl 가지"
+      ],
+      "explanation": "정답: β 탄소, methyl 가지\n\n완성 문장: 엽록소에서 온 phytanic acid는 「β 탄소」(C-3)에 「methyl 가지」가 있어 β-산화가 막힌다.\n\n— 개념 시트 —\n서술 문제 phytanic acid의 α-산화가 필요한 이유와 Refsum병을 설명하시오.\n원리 β 탄소에 가지가 있으면 β-산화가 막히므로, 먼저 탄소 하나를 떼어 가지 위치를 옮긴다.\n답안\n1. 엽록소에서 온 phytanic acid는 β 탄소(C-3)에 methyl 가지가 있어 β-산화가 막힌다.\n2. 페록시솜 α-산화는 phytanoyl-CoA hydroxylase로 α 탄소를 수산화한 뒤 탄소 1개를 뗀다.\n3. 그렇게 생긴 pristanic acid는 다시 β-산화로 분해된다.\n4. Refsum병은 phytanoyl-CoA hydroxylase 결손으로 phytanic acid가 쌓여 신경병증과 망막색소변성이 온다.\n질문 사슬\n1. phytanic acid가 β-산화되지 못하게 하는 구조의 위치와 종류는? → 답: β 탄소에 methyl 가지가 있다.\n2. phytanic acid를 처리하는 산화 경로와, 그 첫 효소와, 그 경로가 떼어 내는 탄소 수는? → 답: α-산화가 phytanoyl-CoA hydroxylase로 탄소 1개를 뗀다.\n3. phytanic acid의 α-산화 산물로, 다시 β-산화되는 지방산은? → 답: pristanic acid다.\n4. phytanoyl-CoA hydroxylase 결손 질환과, 그 대표적 신경 증상은? → 답: Refsum병, 신경병증이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 19,
+      "question": "[58. Phytanic acid의 α-산화와 Refsum병 (17장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. phytanic acid를 처리하는 산화 경로와, 그 첫 효소와, 그 경로가 떼어 내는 탄소 수는?\n\n페록시솜 （①）는 （②）로 α 탄소를 수산화한 뒤 （③）를 뗀다.",
+      "answer": [
+        "α-산화, phytanoyl-CoA hydroxylase, 탄소 1개",
+        "α-산화,phytanoyl-CoA hydroxylase,탄소 1개",
+        "α-산화 phytanoyl-CoA hydroxylase 탄소 1개",
+        "α-산화phytanoyl-CoA hydroxylase탄소 1개",
+        "α-산화,phytanoyl-CoAhydroxylase,탄소1개",
+        "α-산화phytanoyl-CoAhydroxylase탄소1개"
+      ],
+      "keywords": [
+        "α-산화",
+        "phytanoyl-CoA hydroxylase",
+        "탄소 1개"
+      ],
+      "explanation": "정답: α-산화, phytanoyl-CoA hydroxylase, 탄소 1개\n\n완성 문장: 페록시솜 「α-산화」는 「phytanoyl-CoA hydroxylase」로 α 탄소를 수산화한 뒤 「탄소 1개」를 뗀다.\n\n— 개념 시트 —\n서술 문제 phytanic acid의 α-산화가 필요한 이유와 Refsum병을 설명하시오.\n원리 β 탄소에 가지가 있으면 β-산화가 막히므로, 먼저 탄소 하나를 떼어 가지 위치를 옮긴다.\n답안\n1. 엽록소에서 온 phytanic acid는 β 탄소(C-3)에 methyl 가지가 있어 β-산화가 막힌다.\n2. 페록시솜 α-산화는 phytanoyl-CoA hydroxylase로 α 탄소를 수산화한 뒤 탄소 1개를 뗀다.\n3. 그렇게 생긴 pristanic acid는 다시 β-산화로 분해된다.\n4. Refsum병은 phytanoyl-CoA hydroxylase 결손으로 phytanic acid가 쌓여 신경병증과 망막색소변성이 온다.\n질문 사슬\n1. phytanic acid가 β-산화되지 못하게 하는 구조의 위치와 종류는? → 답: β 탄소에 methyl 가지가 있다.\n2. phytanic acid를 처리하는 산화 경로와, 그 첫 효소와, 그 경로가 떼어 내는 탄소 수는? → 답: α-산화가 phytanoyl-CoA hydroxylase로 탄소 1개를 뗀다.\n3. phytanic acid의 α-산화 산물로, 다시 β-산화되는 지방산은? → 답: pristanic acid다.\n4. phytanoyl-CoA hydroxylase 결손 질환과, 그 대표적 신경 증상은? → 답: Refsum병, 신경병증이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 20,
+      "question": "[58. Phytanic acid의 α-산화와 Refsum병 (17장)] 빈칸에 들어갈 말은?\nQ. phytanic acid의 α-산화 산물로, 다시 β-산화되는 지방산은?\n\n그렇게 생긴 （①）는 다시 β-산화로 분해된다.",
+      "answer": [
+        "pristanic acid",
+        "pristanicacid"
+      ],
+      "keywords": [
+        "pristanic acid"
+      ],
+      "explanation": "정답: pristanic acid\n\n완성 문장: 그렇게 생긴 「pristanic acid」는 다시 β-산화로 분해된다.\n\n— 개념 시트 —\n서술 문제 phytanic acid의 α-산화가 필요한 이유와 Refsum병을 설명하시오.\n원리 β 탄소에 가지가 있으면 β-산화가 막히므로, 먼저 탄소 하나를 떼어 가지 위치를 옮긴다.\n답안\n1. 엽록소에서 온 phytanic acid는 β 탄소(C-3)에 methyl 가지가 있어 β-산화가 막힌다.\n2. 페록시솜 α-산화는 phytanoyl-CoA hydroxylase로 α 탄소를 수산화한 뒤 탄소 1개를 뗀다.\n3. 그렇게 생긴 pristanic acid는 다시 β-산화로 분해된다.\n4. Refsum병은 phytanoyl-CoA hydroxylase 결손으로 phytanic acid가 쌓여 신경병증과 망막색소변성이 온다.\n질문 사슬\n1. phytanic acid가 β-산화되지 못하게 하는 구조의 위치와 종류는? → 답: β 탄소에 methyl 가지가 있다.\n2. phytanic acid를 처리하는 산화 경로와, 그 첫 효소와, 그 경로가 떼어 내는 탄소 수는? → 답: α-산화가 phytanoyl-CoA hydroxylase로 탄소 1개를 뗀다.\n3. phytanic acid의 α-산화 산물로, 다시 β-산화되는 지방산은? → 답: pristanic acid다.\n4. phytanoyl-CoA hydroxylase 결손 질환과, 그 대표적 신경 증상은? → 답: Refsum병, 신경병증이다.\n📌 예상 ★★"
+    }
+  ],
+  "group": "생화학Ⅱ 중간 3 · PDH·TCA·지방산 산화"
+}

@@ -1,0 +1,319 @@
+{
+  "deckId": "biochem2-20",
+  "subject": "생화학",
+  "title": "20. PDH 복합체의 조절 · 티아민 결핍 · TCA 회로 전반부",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[40. PDH 복합체의 조절 (16장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 에너지 부족을 알리며 PDH 복합체를 활성화하는 세 분자는?",
+      "answer": [
+        "AMP, CoA-SH, NAD⁺다."
+      ],
+      "keywords": [
+        "AMP",
+        "CoA-SH",
+        "NAD⁺"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: AMP, CoA-SH, NAD⁺\n\n모범 답: AMP, CoA-SH, NAD⁺다.\n\n— 개념 시트 —\n서술 문제 PDH 복합체의 산물 억제와 공유결합 수식(kinase·phosphatase) 조절, 그리고 활성 인자를 쓰시오.\n원리 에너지가 넉넉하다는 신호는 PDH를 끄고, 부족하다는 신호는 켠다.\n답안\n1. PDH 복합체는 자기 산물인 acetyl-CoA와 NADH에 의해 억제되고, 긴사슬 지방산도 이를 억제한다.\n2. PDH kinase가 E1을 인산화하면 복합체는 불활성이 된다.\n3. PDH kinase는 복합체의 산물인 ATP·NADH·acetyl-CoA가 활성화하고, 기질인 pyruvate가 억제한다.\n4. PDH phosphatase가 인산을 떼어 복합체를 다시 켜며, 근육에서는 Ca²⁺, 간·지방에서는 인슐린이 이를 촉진한다.\n5. 에너지가 부족하다는 신호인 AMP, CoA-SH, NAD⁺는 PDH 복합체를 활성화한다.\n질문 사슬\n1. PDH 복합체를 억제하는 그 자신의 두 산물과, 함께 억제하는 지방 연료는? → 답: acetyl-CoA, NADH, 긴사슬 지방산이다.\n2. PDH 복합체의 E1을 꺼 버리는 효소와, 그 효소가 E1에 일으키는 변화와, 그 결과 복합체의 상태는? → 답: PDH kinase가 인산화해 불활성이 된다.\n3. PDH kinase를 활성화하는 세 분자와, PDH kinase를 억제하는 기질은? → 답: ATP, NADH, acetyl-CoA가 활성화하고 pyruvate가 억제한다.\n4. 인산화된 PDH 복합체를 다시 켜는 효소와, 근육에서 그 효소를 촉진하는 이온과, 간·지방에서 촉진하는 호르몬은? → 답: PDH phosphatase, Ca²⁺, 인슐린이다.\n5. 에너지 부족을 알리며 PDH 복합체를 활성화하는 세 분자는? → 답: AMP, CoA-SH, NAD⁺다.\n📌 예상 ★★★\n⚠️ 함정: kinase가 붙이면 꺼지고(인산화 = 불활성), phosphatase가 떼면 켜진다. 글리코젠 phosphorylase(인산화 = 활성)와 반대."
+    },
+    {
+      "id": 2,
+      "question": "[40. PDH 복합체의 조절 (16장)] 전체 서술: PDH 복합체의 산물 억제와 공유결합 수식(kinase·phosphatase) 조절, 그리고 활성 인자를 쓰시오. (핵심어 14개 모두 들어가야 정답)",
+      "answer": [
+        "1. PDH 복합체는 자기 산물인 acetyl-CoA와 NADH에 의해 억제되고, 긴사슬 지방산도 이를 억제한다.\n2. PDH kinase가 E1을 인산화하면 복합체는 불활성이 된다.\n3. PDH kinase는 복합체의 산물인 ATP·NADH·acetyl-CoA가 활성화하고, 기질인 pyruvate가 억제한다.\n4. PDH phosphatase가 인산을 떼어 복합체를 다시 켜며, 근육에서는 Ca²⁺, 간·지방에서는 인슐린이 이를 촉진한다.\n5. 에너지가 부족하다는 신호인 AMP, CoA-SH, NAD⁺는 PDH 복합체를 활성화한다."
+      ],
+      "keywords": [
+        "acetyl-CoA",
+        "NADH",
+        "긴사슬 지방산",
+        "PDH kinase",
+        "인산화",
+        "불활성",
+        "ATP",
+        "pyruvate",
+        "PDH phosphatase",
+        "Ca²⁺",
+        "인슐린",
+        "AMP",
+        "CoA-SH",
+        "NAD⁺"
+      ],
+      "explanation": "핵심어: acetyl-CoA, NADH, 긴사슬 지방산, PDH kinase, 인산화, 불활성, ATP, pyruvate, PDH phosphatase, Ca²⁺, 인슐린, AMP, CoA-SH, NAD⁺\n\n모범 답:\n1. PDH 복합체는 자기 산물인 acetyl-CoA와 NADH에 의해 억제되고, 긴사슬 지방산도 이를 억제한다.\n2. PDH kinase가 E1을 인산화하면 복합체는 불활성이 된다.\n3. PDH kinase는 복합체의 산물인 ATP·NADH·acetyl-CoA가 활성화하고, 기질인 pyruvate가 억제한다.\n4. PDH phosphatase가 인산을 떼어 복합체를 다시 켜며, 근육에서는 Ca²⁺, 간·지방에서는 인슐린이 이를 촉진한다.\n5. 에너지가 부족하다는 신호인 AMP, CoA-SH, NAD⁺는 PDH 복합체를 활성화한다.\n\n— 개념 시트 —\n서술 문제 PDH 복합체의 산물 억제와 공유결합 수식(kinase·phosphatase) 조절, 그리고 활성 인자를 쓰시오.\n원리 에너지가 넉넉하다는 신호는 PDH를 끄고, 부족하다는 신호는 켠다.\n답안\n1. PDH 복합체는 자기 산물인 acetyl-CoA와 NADH에 의해 억제되고, 긴사슬 지방산도 이를 억제한다.\n2. PDH kinase가 E1을 인산화하면 복합체는 불활성이 된다.\n3. PDH kinase는 복합체의 산물인 ATP·NADH·acetyl-CoA가 활성화하고, 기질인 pyruvate가 억제한다.\n4. PDH phosphatase가 인산을 떼어 복합체를 다시 켜며, 근육에서는 Ca²⁺, 간·지방에서는 인슐린이 이를 촉진한다.\n5. 에너지가 부족하다는 신호인 AMP, CoA-SH, NAD⁺는 PDH 복합체를 활성화한다.\n질문 사슬\n1. PDH 복합체를 억제하는 그 자신의 두 산물과, 함께 억제하는 지방 연료는? → 답: acetyl-CoA, NADH, 긴사슬 지방산이다.\n2. PDH 복합체의 E1을 꺼 버리는 효소와, 그 효소가 E1에 일으키는 변화와, 그 결과 복합체의 상태는? → 답: PDH kinase가 인산화해 불활성이 된다.\n3. PDH kinase를 활성화하는 세 분자와, PDH kinase를 억제하는 기질은? → 답: ATP, NADH, acetyl-CoA가 활성화하고 pyruvate가 억제한다.\n4. 인산화된 PDH 복합체를 다시 켜는 효소와, 근육에서 그 효소를 촉진하는 이온과, 간·지방에서 촉진하는 호르몬은? → 답: PDH phosphatase, Ca²⁺, 인슐린이다.\n5. 에너지 부족을 알리며 PDH 복합체를 활성화하는 세 분자는? → 답: AMP, CoA-SH, NAD⁺다.\n📌 예상 ★★★\n⚠️ 함정: kinase가 붙이면 꺼지고(인산화 = 불활성), phosphatase가 떼면 켜진다. 글리코젠 phosphorylase(인산화 = 활성)와 반대."
+    },
+    {
+      "id": 3,
+      "question": "[41. 티아민 결핍 (16장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 티아민의 활성형 보조인자 이름과, pyruvate dehydrogenase 외에 그것을 쓰는 두 효소는?\n\n티아민의 활성형 （①）는 PDH 복합체, （②）, （③）의 보조인자다.",
+      "answer": [
+        "TPP, α-ketoglutarate dehydrogenase, transketolase",
+        "TPP,α-ketoglutarate dehydrogenase,transketolase",
+        "TPP α-ketoglutarate dehydrogenase transketolase",
+        "TPPα-ketoglutarate dehydrogenasetransketolase",
+        "TPP,α-ketoglutaratedehydrogenase,transketolase",
+        "TPPα-ketoglutaratedehydrogenasetransketolase"
+      ],
+      "keywords": [
+        "TPP",
+        "α-ketoglutarate dehydrogenase",
+        "transketolase"
+      ],
+      "explanation": "정답: TPP, α-ketoglutarate dehydrogenase, transketolase\n\n완성 문장: 티아민의 활성형 「TPP」는 PDH 복합체, 「α-ketoglutarate dehydrogenase」, 「transketolase」의 보조인자다.\n\n— 개념 시트 —\n서술 문제 티아민(비타민 B1) 결핍(각기병·Wernicke-Korsakoff)이 뇌에 특히 손상을 주는 이유를 TPP 의존 효소로 설명하시오.\n원리 TPP가 없으면 포도당 → acetyl-CoA → TCA 길목이 막혀, 포도당만 쓰는 뇌가 먼저 에너지 부족에 빠진다.\n답안\n1. 티아민의 활성형 TPP는 PDH 복합체, α-ketoglutarate dehydrogenase, transketolase의 보조인자다.\n2. 티아민이 부족하면 포도당 산화가 PDH 단계에서 막혀 혈중 pyruvate와 lactate가 쌓인다.\n3. 뇌는 연료를 거의 포도당에만 의존하므로 티아민 결핍에서 가장 먼저 손상된다.\n4. 티아민 결핍증은 각기병이며, 알코올 중독자에게는 Wernicke-Korsakoff 증후군으로 나타난다.\n질문 사슬\n1. 티아민의 활성형 보조인자 이름과, pyruvate dehydrogenase 외에 그것을 쓰는 두 효소는? → 답: TPP이며 α-ketoglutarate dehydrogenase와 transketolase도 쓴다.\n2. 티아민 결핍으로 PDH 단계가 막힐 때 혈중에 쌓이는 두 물질은? → 답: pyruvate와 lactate다.\n3. 티아민 결핍에서 가장 먼저 손상되는 장기와, 그 장기가 주로 의존하는 연료는? → 답: 뇌, 포도당이다.\n4. 티아민 결핍증의 이름과, 알코올 중독자에게 나타나는 티아민 결핍 신경 증후군은? → 답: 각기병, Wernicke-Korsakoff 증후군이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 4,
+      "question": "[41. 티아민 결핍 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 티아민 결핍으로 PDH 단계가 막힐 때 혈중에 쌓이는 두 물질은?\n\n티아민이 부족하면 포도당 산화가 PDH 단계에서 막혀 혈중 （①）와 （②）가 쌓인다.",
+      "answer": [
+        "pyruvate, lactate",
+        "pyruvate,lactate",
+        "pyruvate lactate",
+        "pyruvatelactate"
+      ],
+      "keywords": [
+        "pyruvate",
+        "lactate"
+      ],
+      "explanation": "정답: pyruvate, lactate\n\n완성 문장: 티아민이 부족하면 포도당 산화가 PDH 단계에서 막혀 혈중 「pyruvate」와 「lactate」가 쌓인다.\n\n— 개념 시트 —\n서술 문제 티아민(비타민 B1) 결핍(각기병·Wernicke-Korsakoff)이 뇌에 특히 손상을 주는 이유를 TPP 의존 효소로 설명하시오.\n원리 TPP가 없으면 포도당 → acetyl-CoA → TCA 길목이 막혀, 포도당만 쓰는 뇌가 먼저 에너지 부족에 빠진다.\n답안\n1. 티아민의 활성형 TPP는 PDH 복합체, α-ketoglutarate dehydrogenase, transketolase의 보조인자다.\n2. 티아민이 부족하면 포도당 산화가 PDH 단계에서 막혀 혈중 pyruvate와 lactate가 쌓인다.\n3. 뇌는 연료를 거의 포도당에만 의존하므로 티아민 결핍에서 가장 먼저 손상된다.\n4. 티아민 결핍증은 각기병이며, 알코올 중독자에게는 Wernicke-Korsakoff 증후군으로 나타난다.\n질문 사슬\n1. 티아민의 활성형 보조인자 이름과, pyruvate dehydrogenase 외에 그것을 쓰는 두 효소는? → 답: TPP이며 α-ketoglutarate dehydrogenase와 transketolase도 쓴다.\n2. 티아민 결핍으로 PDH 단계가 막힐 때 혈중에 쌓이는 두 물질은? → 답: pyruvate와 lactate다.\n3. 티아민 결핍에서 가장 먼저 손상되는 장기와, 그 장기가 주로 의존하는 연료는? → 답: 뇌, 포도당이다.\n4. 티아민 결핍증의 이름과, 알코올 중독자에게 나타나는 티아민 결핍 신경 증후군은? → 답: 각기병, Wernicke-Korsakoff 증후군이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 5,
+      "question": "[41. 티아민 결핍 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 티아민 결핍에서 가장 먼저 손상되는 장기와, 그 장기가 주로 의존하는 연료는?\n\n（①）는 연료를 거의 （②）에만 의존하므로 티아민 결핍에서 가장 먼저 손상된다.",
+      "answer": [
+        "뇌, 포도당",
+        "뇌,포도당",
+        "뇌 포도당",
+        "뇌포도당"
+      ],
+      "keywords": [
+        "뇌",
+        "포도당"
+      ],
+      "explanation": "정답: 뇌, 포도당\n\n완성 문장: 「뇌」는 연료를 거의 「포도당」에만 의존하므로 티아민 결핍에서 가장 먼저 손상된다.\n\n— 개념 시트 —\n서술 문제 티아민(비타민 B1) 결핍(각기병·Wernicke-Korsakoff)이 뇌에 특히 손상을 주는 이유를 TPP 의존 효소로 설명하시오.\n원리 TPP가 없으면 포도당 → acetyl-CoA → TCA 길목이 막혀, 포도당만 쓰는 뇌가 먼저 에너지 부족에 빠진다.\n답안\n1. 티아민의 활성형 TPP는 PDH 복합체, α-ketoglutarate dehydrogenase, transketolase의 보조인자다.\n2. 티아민이 부족하면 포도당 산화가 PDH 단계에서 막혀 혈중 pyruvate와 lactate가 쌓인다.\n3. 뇌는 연료를 거의 포도당에만 의존하므로 티아민 결핍에서 가장 먼저 손상된다.\n4. 티아민 결핍증은 각기병이며, 알코올 중독자에게는 Wernicke-Korsakoff 증후군으로 나타난다.\n질문 사슬\n1. 티아민의 활성형 보조인자 이름과, pyruvate dehydrogenase 외에 그것을 쓰는 두 효소는? → 답: TPP이며 α-ketoglutarate dehydrogenase와 transketolase도 쓴다.\n2. 티아민 결핍으로 PDH 단계가 막힐 때 혈중에 쌓이는 두 물질은? → 답: pyruvate와 lactate다.\n3. 티아민 결핍에서 가장 먼저 손상되는 장기와, 그 장기가 주로 의존하는 연료는? → 답: 뇌, 포도당이다.\n4. 티아민 결핍증의 이름과, 알코올 중독자에게 나타나는 티아민 결핍 신경 증후군은? → 답: 각기병, Wernicke-Korsakoff 증후군이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 6,
+      "question": "[41. 티아민 결핍 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 티아민 결핍증의 이름과, 알코올 중독자에게 나타나는 티아민 결핍 신경 증후군은?\n\n티아민 결핍증은 （①）이며, 알코올 중독자에게는 （②）으로 나타난다.",
+      "answer": [
+        "각기병, Wernicke-Korsakoff 증후군",
+        "각기병,Wernicke-Korsakoff 증후군",
+        "각기병 Wernicke-Korsakoff 증후군",
+        "각기병Wernicke-Korsakoff 증후군",
+        "각기병,Wernicke-Korsakoff증후군",
+        "각기병Wernicke-Korsakoff증후군"
+      ],
+      "keywords": [
+        "각기병",
+        "Wernicke-Korsakoff 증후군"
+      ],
+      "explanation": "정답: 각기병, Wernicke-Korsakoff 증후군\n\n완성 문장: 티아민 결핍증은 「각기병」이며, 알코올 중독자에게는 「Wernicke-Korsakoff 증후군」으로 나타난다.\n\n— 개념 시트 —\n서술 문제 티아민(비타민 B1) 결핍(각기병·Wernicke-Korsakoff)이 뇌에 특히 손상을 주는 이유를 TPP 의존 효소로 설명하시오.\n원리 TPP가 없으면 포도당 → acetyl-CoA → TCA 길목이 막혀, 포도당만 쓰는 뇌가 먼저 에너지 부족에 빠진다.\n답안\n1. 티아민의 활성형 TPP는 PDH 복합체, α-ketoglutarate dehydrogenase, transketolase의 보조인자다.\n2. 티아민이 부족하면 포도당 산화가 PDH 단계에서 막혀 혈중 pyruvate와 lactate가 쌓인다.\n3. 뇌는 연료를 거의 포도당에만 의존하므로 티아민 결핍에서 가장 먼저 손상된다.\n4. 티아민 결핍증은 각기병이며, 알코올 중독자에게는 Wernicke-Korsakoff 증후군으로 나타난다.\n질문 사슬\n1. 티아민의 활성형 보조인자 이름과, pyruvate dehydrogenase 외에 그것을 쓰는 두 효소는? → 답: TPP이며 α-ketoglutarate dehydrogenase와 transketolase도 쓴다.\n2. 티아민 결핍으로 PDH 단계가 막힐 때 혈중에 쌓이는 두 물질은? → 답: pyruvate와 lactate다.\n3. 티아민 결핍에서 가장 먼저 손상되는 장기와, 그 장기가 주로 의존하는 연료는? → 답: 뇌, 포도당이다.\n4. 티아민 결핍증의 이름과, 알코올 중독자에게 나타나는 티아민 결핍 신경 증후군은? → 답: 각기병, Wernicke-Korsakoff 증후군이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 7,
+      "question": "[41. 티아민 결핍 (16장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 티아민의 활성형 보조인자 이름과, pyruvate dehydrogenase 외에 그것을 쓰는 두 효소는?",
+      "answer": [
+        "TPP이며 α-ketoglutarate dehydrogenase와 transketolase도 쓴다."
+      ],
+      "keywords": [
+        "TPP",
+        "α-ketoglutarate dehydrogenase",
+        "transketolase"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: TPP, α-ketoglutarate dehydrogenase, transketolase\n\n모범 답: TPP이며 α-ketoglutarate dehydrogenase와 transketolase도 쓴다.\n\n— 개념 시트 —\n서술 문제 티아민(비타민 B1) 결핍(각기병·Wernicke-Korsakoff)이 뇌에 특히 손상을 주는 이유를 TPP 의존 효소로 설명하시오.\n원리 TPP가 없으면 포도당 → acetyl-CoA → TCA 길목이 막혀, 포도당만 쓰는 뇌가 먼저 에너지 부족에 빠진다.\n답안\n1. 티아민의 활성형 TPP는 PDH 복합체, α-ketoglutarate dehydrogenase, transketolase의 보조인자다.\n2. 티아민이 부족하면 포도당 산화가 PDH 단계에서 막혀 혈중 pyruvate와 lactate가 쌓인다.\n3. 뇌는 연료를 거의 포도당에만 의존하므로 티아민 결핍에서 가장 먼저 손상된다.\n4. 티아민 결핍증은 각기병이며, 알코올 중독자에게는 Wernicke-Korsakoff 증후군으로 나타난다.\n질문 사슬\n1. 티아민의 활성형 보조인자 이름과, pyruvate dehydrogenase 외에 그것을 쓰는 두 효소는? → 답: TPP이며 α-ketoglutarate dehydrogenase와 transketolase도 쓴다.\n2. 티아민 결핍으로 PDH 단계가 막힐 때 혈중에 쌓이는 두 물질은? → 답: pyruvate와 lactate다.\n3. 티아민 결핍에서 가장 먼저 손상되는 장기와, 그 장기가 주로 의존하는 연료는? → 답: 뇌, 포도당이다.\n4. 티아민 결핍증의 이름과, 알코올 중독자에게 나타나는 티아민 결핍 신경 증후군은? → 답: 각기병, Wernicke-Korsakoff 증후군이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 8,
+      "question": "[41. 티아민 결핍 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 티아민 결핍으로 PDH 단계가 막힐 때 혈중에 쌓이는 두 물질은?",
+      "answer": [
+        "pyruvate와 lactate다."
+      ],
+      "keywords": [
+        "pyruvate",
+        "lactate"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: pyruvate, lactate\n\n모범 답: pyruvate와 lactate다.\n\n— 개념 시트 —\n서술 문제 티아민(비타민 B1) 결핍(각기병·Wernicke-Korsakoff)이 뇌에 특히 손상을 주는 이유를 TPP 의존 효소로 설명하시오.\n원리 TPP가 없으면 포도당 → acetyl-CoA → TCA 길목이 막혀, 포도당만 쓰는 뇌가 먼저 에너지 부족에 빠진다.\n답안\n1. 티아민의 활성형 TPP는 PDH 복합체, α-ketoglutarate dehydrogenase, transketolase의 보조인자다.\n2. 티아민이 부족하면 포도당 산화가 PDH 단계에서 막혀 혈중 pyruvate와 lactate가 쌓인다.\n3. 뇌는 연료를 거의 포도당에만 의존하므로 티아민 결핍에서 가장 먼저 손상된다.\n4. 티아민 결핍증은 각기병이며, 알코올 중독자에게는 Wernicke-Korsakoff 증후군으로 나타난다.\n질문 사슬\n1. 티아민의 활성형 보조인자 이름과, pyruvate dehydrogenase 외에 그것을 쓰는 두 효소는? → 답: TPP이며 α-ketoglutarate dehydrogenase와 transketolase도 쓴다.\n2. 티아민 결핍으로 PDH 단계가 막힐 때 혈중에 쌓이는 두 물질은? → 답: pyruvate와 lactate다.\n3. 티아민 결핍에서 가장 먼저 손상되는 장기와, 그 장기가 주로 의존하는 연료는? → 답: 뇌, 포도당이다.\n4. 티아민 결핍증의 이름과, 알코올 중독자에게 나타나는 티아민 결핍 신경 증후군은? → 답: 각기병, Wernicke-Korsakoff 증후군이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 9,
+      "question": "[41. 티아민 결핍 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 티아민 결핍에서 가장 먼저 손상되는 장기와, 그 장기가 주로 의존하는 연료는?",
+      "answer": [
+        "뇌, 포도당이다."
+      ],
+      "keywords": [
+        "뇌",
+        "포도당"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 뇌, 포도당\n\n모범 답: 뇌, 포도당이다.\n\n— 개념 시트 —\n서술 문제 티아민(비타민 B1) 결핍(각기병·Wernicke-Korsakoff)이 뇌에 특히 손상을 주는 이유를 TPP 의존 효소로 설명하시오.\n원리 TPP가 없으면 포도당 → acetyl-CoA → TCA 길목이 막혀, 포도당만 쓰는 뇌가 먼저 에너지 부족에 빠진다.\n답안\n1. 티아민의 활성형 TPP는 PDH 복합체, α-ketoglutarate dehydrogenase, transketolase의 보조인자다.\n2. 티아민이 부족하면 포도당 산화가 PDH 단계에서 막혀 혈중 pyruvate와 lactate가 쌓인다.\n3. 뇌는 연료를 거의 포도당에만 의존하므로 티아민 결핍에서 가장 먼저 손상된다.\n4. 티아민 결핍증은 각기병이며, 알코올 중독자에게는 Wernicke-Korsakoff 증후군으로 나타난다.\n질문 사슬\n1. 티아민의 활성형 보조인자 이름과, pyruvate dehydrogenase 외에 그것을 쓰는 두 효소는? → 답: TPP이며 α-ketoglutarate dehydrogenase와 transketolase도 쓴다.\n2. 티아민 결핍으로 PDH 단계가 막힐 때 혈중에 쌓이는 두 물질은? → 답: pyruvate와 lactate다.\n3. 티아민 결핍에서 가장 먼저 손상되는 장기와, 그 장기가 주로 의존하는 연료는? → 답: 뇌, 포도당이다.\n4. 티아민 결핍증의 이름과, 알코올 중독자에게 나타나는 티아민 결핍 신경 증후군은? → 답: 각기병, Wernicke-Korsakoff 증후군이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 10,
+      "question": "[41. 티아민 결핍 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 티아민 결핍증의 이름과, 알코올 중독자에게 나타나는 티아민 결핍 신경 증후군은?",
+      "answer": [
+        "각기병, Wernicke-Korsakoff 증후군이다."
+      ],
+      "keywords": [
+        "각기병",
+        "Wernicke-Korsakoff 증후군"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 각기병, Wernicke-Korsakoff 증후군\n\n모범 답: 각기병, Wernicke-Korsakoff 증후군이다.\n\n— 개념 시트 —\n서술 문제 티아민(비타민 B1) 결핍(각기병·Wernicke-Korsakoff)이 뇌에 특히 손상을 주는 이유를 TPP 의존 효소로 설명하시오.\n원리 TPP가 없으면 포도당 → acetyl-CoA → TCA 길목이 막혀, 포도당만 쓰는 뇌가 먼저 에너지 부족에 빠진다.\n답안\n1. 티아민의 활성형 TPP는 PDH 복합체, α-ketoglutarate dehydrogenase, transketolase의 보조인자다.\n2. 티아민이 부족하면 포도당 산화가 PDH 단계에서 막혀 혈중 pyruvate와 lactate가 쌓인다.\n3. 뇌는 연료를 거의 포도당에만 의존하므로 티아민 결핍에서 가장 먼저 손상된다.\n4. 티아민 결핍증은 각기병이며, 알코올 중독자에게는 Wernicke-Korsakoff 증후군으로 나타난다.\n질문 사슬\n1. 티아민의 활성형 보조인자 이름과, pyruvate dehydrogenase 외에 그것을 쓰는 두 효소는? → 답: TPP이며 α-ketoglutarate dehydrogenase와 transketolase도 쓴다.\n2. 티아민 결핍으로 PDH 단계가 막힐 때 혈중에 쌓이는 두 물질은? → 답: pyruvate와 lactate다.\n3. 티아민 결핍에서 가장 먼저 손상되는 장기와, 그 장기가 주로 의존하는 연료는? → 답: 뇌, 포도당이다.\n4. 티아민 결핍증의 이름과, 알코올 중독자에게 나타나는 티아민 결핍 신경 증후군은? → 답: 각기병, Wernicke-Korsakoff 증후군이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 11,
+      "question": "[41. 티아민 결핍 (16장)] 전체 서술: 티아민(비타민 B1) 결핍(각기병·Wernicke-Korsakoff)이 뇌에 특히 손상을 주는 이유를 TPP 의존 효소로 설명하시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. 티아민의 활성형 TPP는 PDH 복합체, α-ketoglutarate dehydrogenase, transketolase의 보조인자다.\n2. 티아민이 부족하면 포도당 산화가 PDH 단계에서 막혀 혈중 pyruvate와 lactate가 쌓인다.\n3. 뇌는 연료를 거의 포도당에만 의존하므로 티아민 결핍에서 가장 먼저 손상된다.\n4. 티아민 결핍증은 각기병이며, 알코올 중독자에게는 Wernicke-Korsakoff 증후군으로 나타난다."
+      ],
+      "keywords": [
+        "TPP",
+        "α-ketoglutarate dehydrogenase",
+        "transketolase",
+        "pyruvate",
+        "lactate",
+        "뇌",
+        "포도당",
+        "각기병",
+        "Wernicke-Korsakoff 증후군"
+      ],
+      "explanation": "핵심어: TPP, α-ketoglutarate dehydrogenase, transketolase, pyruvate, lactate, 뇌, 포도당, 각기병, Wernicke-Korsakoff 증후군\n\n모범 답:\n1. 티아민의 활성형 TPP는 PDH 복합체, α-ketoglutarate dehydrogenase, transketolase의 보조인자다.\n2. 티아민이 부족하면 포도당 산화가 PDH 단계에서 막혀 혈중 pyruvate와 lactate가 쌓인다.\n3. 뇌는 연료를 거의 포도당에만 의존하므로 티아민 결핍에서 가장 먼저 손상된다.\n4. 티아민 결핍증은 각기병이며, 알코올 중독자에게는 Wernicke-Korsakoff 증후군으로 나타난다.\n\n— 개념 시트 —\n서술 문제 티아민(비타민 B1) 결핍(각기병·Wernicke-Korsakoff)이 뇌에 특히 손상을 주는 이유를 TPP 의존 효소로 설명하시오.\n원리 TPP가 없으면 포도당 → acetyl-CoA → TCA 길목이 막혀, 포도당만 쓰는 뇌가 먼저 에너지 부족에 빠진다.\n답안\n1. 티아민의 활성형 TPP는 PDH 복합체, α-ketoglutarate dehydrogenase, transketolase의 보조인자다.\n2. 티아민이 부족하면 포도당 산화가 PDH 단계에서 막혀 혈중 pyruvate와 lactate가 쌓인다.\n3. 뇌는 연료를 거의 포도당에만 의존하므로 티아민 결핍에서 가장 먼저 손상된다.\n4. 티아민 결핍증은 각기병이며, 알코올 중독자에게는 Wernicke-Korsakoff 증후군으로 나타난다.\n질문 사슬\n1. 티아민의 활성형 보조인자 이름과, pyruvate dehydrogenase 외에 그것을 쓰는 두 효소는? → 답: TPP이며 α-ketoglutarate dehydrogenase와 transketolase도 쓴다.\n2. 티아민 결핍으로 PDH 단계가 막힐 때 혈중에 쌓이는 두 물질은? → 답: pyruvate와 lactate다.\n3. 티아민 결핍에서 가장 먼저 손상되는 장기와, 그 장기가 주로 의존하는 연료는? → 답: 뇌, 포도당이다.\n4. 티아민 결핍증의 이름과, 알코올 중독자에게 나타나는 티아민 결핍 신경 증후군은? → 답: 각기병, Wernicke-Korsakoff 증후군이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 12,
+      "question": "[42. TCA 회로 전반부 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. TCA 회로에서 citrate를 만드는 효소와, acetyl-CoA와 축합하는 4탄소 분자는?\n\n（①）가 acetyl-CoA와 （②）를 축합한다.",
+      "answer": [
+        "citrate synthase, oxaloacetate",
+        "citrate synthase,oxaloacetate",
+        "citrate synthase oxaloacetate",
+        "citrate synthaseoxaloacetate",
+        "citratesynthase,oxaloacetate",
+        "citratesynthaseoxaloacetate"
+      ],
+      "keywords": [
+        "citrate synthase",
+        "oxaloacetate"
+      ],
+      "explanation": "정답: citrate synthase, oxaloacetate\n\n완성 문장: 「citrate synthase」가 acetyl-CoA와 「oxaloacetate」를 축합한다.\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 citrate 생성부터 succinyl-CoA 생성까지 네 단계의 효소와 산물을 쓰시오.\n원리 2탄소 acetyl기를 4탄소 oxaloacetate에 붙여 6탄소로 만든 뒤, 두 번 탈카복실화하며 NADH를 거둔다.\n답안\n1. citrate synthase가 acetyl-CoA와 oxaloacetate를 축합한다.\n2. aconitase는 citrate를 isocitrate로 바꾼다(cis-aconitate 경유).\n3. isocitrate dehydrogenase가 첫 CO₂와 NADH를 내며 α-ketoglutarate를 만든다.\n4. α-ketoglutarate dehydrogenase 복합체가 두 번째 CO₂를 떼어 succinyl-CoA를 만든다(PDH와 같은 보조인자).\n질문 사슬\n1. TCA 회로에서 citrate를 만드는 효소와, acetyl-CoA와 축합하는 4탄소 분자는? → 답: citrate synthase가 oxaloacetate와 축합한다.\n2. TCA 회로에서 citrate의 이성질체화를 맡는 효소와 그 산물은? → 답: aconitase가 isocitrate로 바꾼다.\n3. TCA 회로에서 첫 CO₂와 NADH를 내는 효소와 그 산물은? → 답: isocitrate dehydrogenase가 α-ketoglutarate를 만든다.\n4. TCA 회로에서 두 번째 CO₂를 떼는 효소 복합체와 그 산물은? → 답: α-ketoglutarate dehydrogenase 복합체가 succinyl-CoA를 만든다.\n📌 예상 ★★"
+    },
+    {
+      "id": 13,
+      "question": "[42. TCA 회로 전반부 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. TCA 회로에서 citrate의 이성질체화를 맡는 효소와 그 산물은?\n\n（①）는 citrate를 （②）로 바꾼다(cis-aconitate 경유).",
+      "answer": [
+        "aconitase, isocitrate",
+        "aconitase,isocitrate",
+        "aconitase isocitrate",
+        "aconitaseisocitrate"
+      ],
+      "keywords": [
+        "aconitase",
+        "isocitrate"
+      ],
+      "explanation": "정답: aconitase, isocitrate\n\n완성 문장: 「aconitase」는 citrate를 「isocitrate」로 바꾼다(cis-aconitate 경유).\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 citrate 생성부터 succinyl-CoA 생성까지 네 단계의 효소와 산물을 쓰시오.\n원리 2탄소 acetyl기를 4탄소 oxaloacetate에 붙여 6탄소로 만든 뒤, 두 번 탈카복실화하며 NADH를 거둔다.\n답안\n1. citrate synthase가 acetyl-CoA와 oxaloacetate를 축합한다.\n2. aconitase는 citrate를 isocitrate로 바꾼다(cis-aconitate 경유).\n3. isocitrate dehydrogenase가 첫 CO₂와 NADH를 내며 α-ketoglutarate를 만든다.\n4. α-ketoglutarate dehydrogenase 복합체가 두 번째 CO₂를 떼어 succinyl-CoA를 만든다(PDH와 같은 보조인자).\n질문 사슬\n1. TCA 회로에서 citrate를 만드는 효소와, acetyl-CoA와 축합하는 4탄소 분자는? → 답: citrate synthase가 oxaloacetate와 축합한다.\n2. TCA 회로에서 citrate의 이성질체화를 맡는 효소와 그 산물은? → 답: aconitase가 isocitrate로 바꾼다.\n3. TCA 회로에서 첫 CO₂와 NADH를 내는 효소와 그 산물은? → 답: isocitrate dehydrogenase가 α-ketoglutarate를 만든다.\n4. TCA 회로에서 두 번째 CO₂를 떼는 효소 복합체와 그 산물은? → 답: α-ketoglutarate dehydrogenase 복합체가 succinyl-CoA를 만든다.\n📌 예상 ★★"
+    },
+    {
+      "id": 14,
+      "question": "[42. TCA 회로 전반부 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. TCA 회로에서 첫 CO₂와 NADH를 내는 효소와 그 산물은?\n\n（①）가 첫 CO₂와 NADH를 내며 （②）를 만든다.",
+      "answer": [
+        "isocitrate dehydrogenase, α-ketoglutarate",
+        "isocitrate dehydrogenase,α-ketoglutarate",
+        "isocitrate dehydrogenase α-ketoglutarate",
+        "isocitrate dehydrogenaseα-ketoglutarate",
+        "isocitratedehydrogenase,α-ketoglutarate",
+        "isocitratedehydrogenaseα-ketoglutarate"
+      ],
+      "keywords": [
+        "isocitrate dehydrogenase",
+        "α-ketoglutarate"
+      ],
+      "explanation": "정답: isocitrate dehydrogenase, α-ketoglutarate\n\n완성 문장: 「isocitrate dehydrogenase」가 첫 CO₂와 NADH를 내며 「α-ketoglutarate」를 만든다.\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 citrate 생성부터 succinyl-CoA 생성까지 네 단계의 효소와 산물을 쓰시오.\n원리 2탄소 acetyl기를 4탄소 oxaloacetate에 붙여 6탄소로 만든 뒤, 두 번 탈카복실화하며 NADH를 거둔다.\n답안\n1. citrate synthase가 acetyl-CoA와 oxaloacetate를 축합한다.\n2. aconitase는 citrate를 isocitrate로 바꾼다(cis-aconitate 경유).\n3. isocitrate dehydrogenase가 첫 CO₂와 NADH를 내며 α-ketoglutarate를 만든다.\n4. α-ketoglutarate dehydrogenase 복합체가 두 번째 CO₂를 떼어 succinyl-CoA를 만든다(PDH와 같은 보조인자).\n질문 사슬\n1. TCA 회로에서 citrate를 만드는 효소와, acetyl-CoA와 축합하는 4탄소 분자는? → 답: citrate synthase가 oxaloacetate와 축합한다.\n2. TCA 회로에서 citrate의 이성질체화를 맡는 효소와 그 산물은? → 답: aconitase가 isocitrate로 바꾼다.\n3. TCA 회로에서 첫 CO₂와 NADH를 내는 효소와 그 산물은? → 답: isocitrate dehydrogenase가 α-ketoglutarate를 만든다.\n4. TCA 회로에서 두 번째 CO₂를 떼는 효소 복합체와 그 산물은? → 답: α-ketoglutarate dehydrogenase 복합체가 succinyl-CoA를 만든다.\n📌 예상 ★★"
+    },
+    {
+      "id": 15,
+      "question": "[42. TCA 회로 전반부 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. TCA 회로에서 두 번째 CO₂를 떼는 효소 복합체와 그 산물은?\n\n（①）가 두 번째 CO₂를 떼어 （②）를 만든다(PDH와 같은 보조인자).",
+      "answer": [
+        "α-ketoglutarate dehydrogenase 복합체, succinyl-CoA",
+        "α-ketoglutarate dehydrogenase 복합체,succinyl-CoA",
+        "α-ketoglutarate dehydrogenase 복합체 succinyl-CoA",
+        "α-ketoglutarate dehydrogenase 복합체succinyl-CoA",
+        "α-ketoglutaratedehydrogenase복합체,succinyl-CoA",
+        "α-ketoglutaratedehydrogenase복합체succinyl-CoA"
+      ],
+      "keywords": [
+        "α-ketoglutarate dehydrogenase 복합체",
+        "succinyl-CoA"
+      ],
+      "explanation": "정답: α-ketoglutarate dehydrogenase 복합체, succinyl-CoA\n\n완성 문장: 「α-ketoglutarate dehydrogenase 복합체」가 두 번째 CO₂를 떼어 「succinyl-CoA」를 만든다(PDH와 같은 보조인자).\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 citrate 생성부터 succinyl-CoA 생성까지 네 단계의 효소와 산물을 쓰시오.\n원리 2탄소 acetyl기를 4탄소 oxaloacetate에 붙여 6탄소로 만든 뒤, 두 번 탈카복실화하며 NADH를 거둔다.\n답안\n1. citrate synthase가 acetyl-CoA와 oxaloacetate를 축합한다.\n2. aconitase는 citrate를 isocitrate로 바꾼다(cis-aconitate 경유).\n3. isocitrate dehydrogenase가 첫 CO₂와 NADH를 내며 α-ketoglutarate를 만든다.\n4. α-ketoglutarate dehydrogenase 복합체가 두 번째 CO₂를 떼어 succinyl-CoA를 만든다(PDH와 같은 보조인자).\n질문 사슬\n1. TCA 회로에서 citrate를 만드는 효소와, acetyl-CoA와 축합하는 4탄소 분자는? → 답: citrate synthase가 oxaloacetate와 축합한다.\n2. TCA 회로에서 citrate의 이성질체화를 맡는 효소와 그 산물은? → 답: aconitase가 isocitrate로 바꾼다.\n3. TCA 회로에서 첫 CO₂와 NADH를 내는 효소와 그 산물은? → 답: isocitrate dehydrogenase가 α-ketoglutarate를 만든다.\n4. TCA 회로에서 두 번째 CO₂를 떼는 효소 복합체와 그 산물은? → 답: α-ketoglutarate dehydrogenase 복합체가 succinyl-CoA를 만든다.\n📌 예상 ★★"
+    },
+    {
+      "id": 16,
+      "question": "[42. TCA 회로 전반부 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. TCA 회로에서 citrate를 만드는 효소와, acetyl-CoA와 축합하는 4탄소 분자는?",
+      "answer": [
+        "citrate synthase가 oxaloacetate와 축합한다."
+      ],
+      "keywords": [
+        "citrate synthase",
+        "oxaloacetate"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: citrate synthase, oxaloacetate\n\n모범 답: citrate synthase가 oxaloacetate와 축합한다.\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 citrate 생성부터 succinyl-CoA 생성까지 네 단계의 효소와 산물을 쓰시오.\n원리 2탄소 acetyl기를 4탄소 oxaloacetate에 붙여 6탄소로 만든 뒤, 두 번 탈카복실화하며 NADH를 거둔다.\n답안\n1. citrate synthase가 acetyl-CoA와 oxaloacetate를 축합한다.\n2. aconitase는 citrate를 isocitrate로 바꾼다(cis-aconitate 경유).\n3. isocitrate dehydrogenase가 첫 CO₂와 NADH를 내며 α-ketoglutarate를 만든다.\n4. α-ketoglutarate dehydrogenase 복합체가 두 번째 CO₂를 떼어 succinyl-CoA를 만든다(PDH와 같은 보조인자).\n질문 사슬\n1. TCA 회로에서 citrate를 만드는 효소와, acetyl-CoA와 축합하는 4탄소 분자는? → 답: citrate synthase가 oxaloacetate와 축합한다.\n2. TCA 회로에서 citrate의 이성질체화를 맡는 효소와 그 산물은? → 답: aconitase가 isocitrate로 바꾼다.\n3. TCA 회로에서 첫 CO₂와 NADH를 내는 효소와 그 산물은? → 답: isocitrate dehydrogenase가 α-ketoglutarate를 만든다.\n4. TCA 회로에서 두 번째 CO₂를 떼는 효소 복합체와 그 산물은? → 답: α-ketoglutarate dehydrogenase 복합체가 succinyl-CoA를 만든다.\n📌 예상 ★★"
+    },
+    {
+      "id": 17,
+      "question": "[42. TCA 회로 전반부 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. TCA 회로에서 citrate의 이성질체화를 맡는 효소와 그 산물은?",
+      "answer": [
+        "aconitase가 isocitrate로 바꾼다."
+      ],
+      "keywords": [
+        "aconitase",
+        "isocitrate"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: aconitase, isocitrate\n\n모범 답: aconitase가 isocitrate로 바꾼다.\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 citrate 생성부터 succinyl-CoA 생성까지 네 단계의 효소와 산물을 쓰시오.\n원리 2탄소 acetyl기를 4탄소 oxaloacetate에 붙여 6탄소로 만든 뒤, 두 번 탈카복실화하며 NADH를 거둔다.\n답안\n1. citrate synthase가 acetyl-CoA와 oxaloacetate를 축합한다.\n2. aconitase는 citrate를 isocitrate로 바꾼다(cis-aconitate 경유).\n3. isocitrate dehydrogenase가 첫 CO₂와 NADH를 내며 α-ketoglutarate를 만든다.\n4. α-ketoglutarate dehydrogenase 복합체가 두 번째 CO₂를 떼어 succinyl-CoA를 만든다(PDH와 같은 보조인자).\n질문 사슬\n1. TCA 회로에서 citrate를 만드는 효소와, acetyl-CoA와 축합하는 4탄소 분자는? → 답: citrate synthase가 oxaloacetate와 축합한다.\n2. TCA 회로에서 citrate의 이성질체화를 맡는 효소와 그 산물은? → 답: aconitase가 isocitrate로 바꾼다.\n3. TCA 회로에서 첫 CO₂와 NADH를 내는 효소와 그 산물은? → 답: isocitrate dehydrogenase가 α-ketoglutarate를 만든다.\n4. TCA 회로에서 두 번째 CO₂를 떼는 효소 복합체와 그 산물은? → 답: α-ketoglutarate dehydrogenase 복합체가 succinyl-CoA를 만든다.\n📌 예상 ★★"
+    },
+    {
+      "id": 18,
+      "question": "[42. TCA 회로 전반부 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. TCA 회로에서 첫 CO₂와 NADH를 내는 효소와 그 산물은?",
+      "answer": [
+        "isocitrate dehydrogenase가 α-ketoglutarate를 만든다."
+      ],
+      "keywords": [
+        "isocitrate dehydrogenase",
+        "α-ketoglutarate"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: isocitrate dehydrogenase, α-ketoglutarate\n\n모범 답: isocitrate dehydrogenase가 α-ketoglutarate를 만든다.\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 citrate 생성부터 succinyl-CoA 생성까지 네 단계의 효소와 산물을 쓰시오.\n원리 2탄소 acetyl기를 4탄소 oxaloacetate에 붙여 6탄소로 만든 뒤, 두 번 탈카복실화하며 NADH를 거둔다.\n답안\n1. citrate synthase가 acetyl-CoA와 oxaloacetate를 축합한다.\n2. aconitase는 citrate를 isocitrate로 바꾼다(cis-aconitate 경유).\n3. isocitrate dehydrogenase가 첫 CO₂와 NADH를 내며 α-ketoglutarate를 만든다.\n4. α-ketoglutarate dehydrogenase 복합체가 두 번째 CO₂를 떼어 succinyl-CoA를 만든다(PDH와 같은 보조인자).\n질문 사슬\n1. TCA 회로에서 citrate를 만드는 효소와, acetyl-CoA와 축합하는 4탄소 분자는? → 답: citrate synthase가 oxaloacetate와 축합한다.\n2. TCA 회로에서 citrate의 이성질체화를 맡는 효소와 그 산물은? → 답: aconitase가 isocitrate로 바꾼다.\n3. TCA 회로에서 첫 CO₂와 NADH를 내는 효소와 그 산물은? → 답: isocitrate dehydrogenase가 α-ketoglutarate를 만든다.\n4. TCA 회로에서 두 번째 CO₂를 떼는 효소 복합체와 그 산물은? → 답: α-ketoglutarate dehydrogenase 복합체가 succinyl-CoA를 만든다.\n📌 예상 ★★"
+    },
+    {
+      "id": 19,
+      "question": "[42. TCA 회로 전반부 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. TCA 회로에서 두 번째 CO₂를 떼는 효소 복합체와 그 산물은?",
+      "answer": [
+        "α-ketoglutarate dehydrogenase 복합체가 succinyl-CoA를 만든다."
+      ],
+      "keywords": [
+        "α-ketoglutarate dehydrogenase 복합체",
+        "succinyl-CoA"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: α-ketoglutarate dehydrogenase 복합체, succinyl-CoA\n\n모범 답: α-ketoglutarate dehydrogenase 복합체가 succinyl-CoA를 만든다.\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 citrate 생성부터 succinyl-CoA 생성까지 네 단계의 효소와 산물을 쓰시오.\n원리 2탄소 acetyl기를 4탄소 oxaloacetate에 붙여 6탄소로 만든 뒤, 두 번 탈카복실화하며 NADH를 거둔다.\n답안\n1. citrate synthase가 acetyl-CoA와 oxaloacetate를 축합한다.\n2. aconitase는 citrate를 isocitrate로 바꾼다(cis-aconitate 경유).\n3. isocitrate dehydrogenase가 첫 CO₂와 NADH를 내며 α-ketoglutarate를 만든다.\n4. α-ketoglutarate dehydrogenase 복합체가 두 번째 CO₂를 떼어 succinyl-CoA를 만든다(PDH와 같은 보조인자).\n질문 사슬\n1. TCA 회로에서 citrate를 만드는 효소와, acetyl-CoA와 축합하는 4탄소 분자는? → 답: citrate synthase가 oxaloacetate와 축합한다.\n2. TCA 회로에서 citrate의 이성질체화를 맡는 효소와 그 산물은? → 답: aconitase가 isocitrate로 바꾼다.\n3. TCA 회로에서 첫 CO₂와 NADH를 내는 효소와 그 산물은? → 답: isocitrate dehydrogenase가 α-ketoglutarate를 만든다.\n4. TCA 회로에서 두 번째 CO₂를 떼는 효소 복합체와 그 산물은? → 답: α-ketoglutarate dehydrogenase 복합체가 succinyl-CoA를 만든다.\n📌 예상 ★★"
+    },
+    {
+      "id": 20,
+      "question": "[42. TCA 회로 전반부 (16장)] 전체 서술: TCA 회로에서 citrate 생성부터 succinyl-CoA 생성까지 네 단계의 효소와 산물을 쓰시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. citrate synthase가 acetyl-CoA와 oxaloacetate를 축합한다.\n2. aconitase는 citrate를 isocitrate로 바꾼다(cis-aconitate 경유).\n3. isocitrate dehydrogenase가 첫 CO₂와 NADH를 내며 α-ketoglutarate를 만든다.\n4. α-ketoglutarate dehydrogenase 복합체가 두 번째 CO₂를 떼어 succinyl-CoA를 만든다(PDH와 같은 보조인자)."
+      ],
+      "keywords": [
+        "citrate synthase",
+        "oxaloacetate",
+        "aconitase",
+        "isocitrate",
+        "isocitrate dehydrogenase",
+        "α-ketoglutarate",
+        "α-ketoglutarate dehydrogenase 복합체",
+        "succinyl-CoA"
+      ],
+      "explanation": "핵심어: citrate synthase, oxaloacetate, aconitase, isocitrate, isocitrate dehydrogenase, α-ketoglutarate, α-ketoglutarate dehydrogenase 복합체, succinyl-CoA\n\n모범 답:\n1. citrate synthase가 acetyl-CoA와 oxaloacetate를 축합한다.\n2. aconitase는 citrate를 isocitrate로 바꾼다(cis-aconitate 경유).\n3. isocitrate dehydrogenase가 첫 CO₂와 NADH를 내며 α-ketoglutarate를 만든다.\n4. α-ketoglutarate dehydrogenase 복합체가 두 번째 CO₂를 떼어 succinyl-CoA를 만든다(PDH와 같은 보조인자).\n\n— 개념 시트 —\n서술 문제 TCA 회로에서 citrate 생성부터 succinyl-CoA 생성까지 네 단계의 효소와 산물을 쓰시오.\n원리 2탄소 acetyl기를 4탄소 oxaloacetate에 붙여 6탄소로 만든 뒤, 두 번 탈카복실화하며 NADH를 거둔다.\n답안\n1. citrate synthase가 acetyl-CoA와 oxaloacetate를 축합한다.\n2. aconitase는 citrate를 isocitrate로 바꾼다(cis-aconitate 경유).\n3. isocitrate dehydrogenase가 첫 CO₂와 NADH를 내며 α-ketoglutarate를 만든다.\n4. α-ketoglutarate dehydrogenase 복합체가 두 번째 CO₂를 떼어 succinyl-CoA를 만든다(PDH와 같은 보조인자).\n질문 사슬\n1. TCA 회로에서 citrate를 만드는 효소와, acetyl-CoA와 축합하는 4탄소 분자는? → 답: citrate synthase가 oxaloacetate와 축합한다.\n2. TCA 회로에서 citrate의 이성질체화를 맡는 효소와 그 산물은? → 답: aconitase가 isocitrate로 바꾼다.\n3. TCA 회로에서 첫 CO₂와 NADH를 내는 효소와 그 산물은? → 답: isocitrate dehydrogenase가 α-ketoglutarate를 만든다.\n4. TCA 회로에서 두 번째 CO₂를 떼는 효소 복합체와 그 산물은? → 답: α-ketoglutarate dehydrogenase 복합체가 succinyl-CoA를 만든다.\n📌 예상 ★★"
+    }
+  ],
+  "group": "생화학Ⅱ 중간 3 · PDH·TCA·지방산 산화"
+}

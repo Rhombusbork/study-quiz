@@ -1,0 +1,329 @@
+{
+  "deckId": "biochem2-22",
+  "subject": "생화학",
+  "title": "22. 포도당 완전 산화의 ATP 수율 · TCA 회로의 조절 · 보충 반응",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[45. 포도당 완전 산화의 ATP 수율 (14·16·19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 산화적 인산화에서 NADH 1개와 FADH₂ 1개가 각각 만드는 ATP 수는?\n\n산화적 인산화에서 NADH 1개는 （①）, FADH₂ 1개는 （②）를 만든다.",
+      "answer": [
+        "2.5 ATP, 1.5 ATP",
+        "2.5 ATP,1.5 ATP",
+        "2.5 ATP 1.5 ATP",
+        "2.5 ATP1.5 ATP",
+        "2.5ATP,1.5ATP",
+        "2.5ATP1.5ATP"
+      ],
+      "keywords": [
+        "2.5 ATP",
+        "1.5 ATP"
+      ],
+      "explanation": "정답: 2.5 ATP, 1.5 ATP\n\n완성 문장: 산화적 인산화에서 NADH 1개는 「2.5 ATP」, FADH₂ 1개는 「1.5 ATP」를 만든다.\n\n— 개념 시트 —\n서술 문제 포도당 1분자 완전 산화의 ATP 수율(30 또는 32)을 계산 과정과 함께 쓰시오.\n원리 기질 수준 인산화로 얻는 ATP에, 환원 보조효소가 산화적 인산화로 만드는 ATP를 더한다.\n답안\n1. 포도당 1개가 해당을 거치면 ATP 2개와 세포질 NADH 2개가 생긴다.\n2. pyruvate 2분자는 PDH 반응과 TCA 두 바퀴에서 NADH 8개, FADH₂ 2개, GTP 2개를 만든다.\n3. 산화적 인산화에서 NADH 1개는 2.5 ATP, FADH₂ 1개는 1.5 ATP를 만든다.\n4. 세포질 NADH가 malate-aspartate 셔틀로 들어가면 총 32 ATP, glycerol 3-phosphate 셔틀로 들어가면 30 ATP다.\n질문 사슬\n1. 포도당 1개가 해당을 거칠 때 생기는 ATP 수와 세포질 NADH 수는? → 답: ATP 2개, NADH 2개다.\n2. pyruvate 2분자가 PDH 반응과 TCA 두 바퀴에서 만드는 NADH, FADH₂, GTP의 수는? → 답: NADH 8개, FADH₂ 2개, GTP 2개다.\n3. 산화적 인산화에서 NADH 1개와 FADH₂ 1개가 각각 만드는 ATP 수는? → 답: NADH는 2.5 ATP, FADH₂는 1.5 ATP다.\n4. 세포질 NADH를 미토콘드리아로 넣는 두 셔틀과, 각 셔틀일 때 포도당 1분자의 총 ATP 수율은? → 답: malate-aspartate 셔틀이면 32 ATP, glycerol 3-phosphate 셔틀이면 30 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 계산 = 기질 수준 4(해당 2 + GTP 2) + NADH 8×2.5 = 20 + FADH₂ 2×1.5 = 3 + 세포질 NADH 2개(5 또는 3) → 32 또는 30."
+    },
+    {
+      "id": 2,
+      "question": "[45. 포도당 완전 산화의 ATP 수율 (14·16·19장)] 빈칸 4개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 세포질 NADH를 미토콘드리아로 넣는 두 셔틀과, 각 셔틀일 때 포도당 1분자의 총 ATP 수율은?\n\n세포질 NADH가 （①）로 들어가면 총 （②）, （③）로 들어가면 （④）다.",
+      "answer": [
+        "malate-aspartate 셔틀, 32 ATP, glycerol 3-phosphate 셔틀, 30 ATP",
+        "malate-aspartate 셔틀,32 ATP,glycerol 3-phosphate 셔틀,30 ATP",
+        "malate-aspartate 셔틀 32 ATP glycerol 3-phosphate 셔틀 30 ATP",
+        "malate-aspartate 셔틀32 ATPglycerol 3-phosphate 셔틀30 ATP",
+        "malate-aspartate셔틀,32ATP,glycerol3-phosphate셔틀,30ATP",
+        "malate-aspartate셔틀32ATPglycerol3-phosphate셔틀30ATP"
+      ],
+      "keywords": [
+        "malate-aspartate 셔틀",
+        "32 ATP",
+        "glycerol 3-phosphate 셔틀",
+        "30 ATP"
+      ],
+      "explanation": "정답: malate-aspartate 셔틀, 32 ATP, glycerol 3-phosphate 셔틀, 30 ATP\n\n완성 문장: 세포질 NADH가 「malate-aspartate 셔틀」로 들어가면 총 「32 ATP」, 「glycerol 3-phosphate 셔틀」로 들어가면 「30 ATP」다.\n\n— 개념 시트 —\n서술 문제 포도당 1분자 완전 산화의 ATP 수율(30 또는 32)을 계산 과정과 함께 쓰시오.\n원리 기질 수준 인산화로 얻는 ATP에, 환원 보조효소가 산화적 인산화로 만드는 ATP를 더한다.\n답안\n1. 포도당 1개가 해당을 거치면 ATP 2개와 세포질 NADH 2개가 생긴다.\n2. pyruvate 2분자는 PDH 반응과 TCA 두 바퀴에서 NADH 8개, FADH₂ 2개, GTP 2개를 만든다.\n3. 산화적 인산화에서 NADH 1개는 2.5 ATP, FADH₂ 1개는 1.5 ATP를 만든다.\n4. 세포질 NADH가 malate-aspartate 셔틀로 들어가면 총 32 ATP, glycerol 3-phosphate 셔틀로 들어가면 30 ATP다.\n질문 사슬\n1. 포도당 1개가 해당을 거칠 때 생기는 ATP 수와 세포질 NADH 수는? → 답: ATP 2개, NADH 2개다.\n2. pyruvate 2분자가 PDH 반응과 TCA 두 바퀴에서 만드는 NADH, FADH₂, GTP의 수는? → 답: NADH 8개, FADH₂ 2개, GTP 2개다.\n3. 산화적 인산화에서 NADH 1개와 FADH₂ 1개가 각각 만드는 ATP 수는? → 답: NADH는 2.5 ATP, FADH₂는 1.5 ATP다.\n4. 세포질 NADH를 미토콘드리아로 넣는 두 셔틀과, 각 셔틀일 때 포도당 1분자의 총 ATP 수율은? → 답: malate-aspartate 셔틀이면 32 ATP, glycerol 3-phosphate 셔틀이면 30 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 계산 = 기질 수준 4(해당 2 + GTP 2) + NADH 8×2.5 = 20 + FADH₂ 2×1.5 = 3 + 세포질 NADH 2개(5 또는 3) → 32 또는 30."
+    },
+    {
+      "id": 3,
+      "question": "[45. 포도당 완전 산화의 ATP 수율 (14·16·19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 포도당 1개가 해당을 거칠 때 생기는 ATP 수와 세포질 NADH 수는?",
+      "answer": [
+        "ATP 2개, NADH 2개다."
+      ],
+      "keywords": [
+        "ATP 2개",
+        "NADH 2개"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: ATP 2개, NADH 2개\n\n모범 답: ATP 2개, NADH 2개다.\n\n— 개념 시트 —\n서술 문제 포도당 1분자 완전 산화의 ATP 수율(30 또는 32)을 계산 과정과 함께 쓰시오.\n원리 기질 수준 인산화로 얻는 ATP에, 환원 보조효소가 산화적 인산화로 만드는 ATP를 더한다.\n답안\n1. 포도당 1개가 해당을 거치면 ATP 2개와 세포질 NADH 2개가 생긴다.\n2. pyruvate 2분자는 PDH 반응과 TCA 두 바퀴에서 NADH 8개, FADH₂ 2개, GTP 2개를 만든다.\n3. 산화적 인산화에서 NADH 1개는 2.5 ATP, FADH₂ 1개는 1.5 ATP를 만든다.\n4. 세포질 NADH가 malate-aspartate 셔틀로 들어가면 총 32 ATP, glycerol 3-phosphate 셔틀로 들어가면 30 ATP다.\n질문 사슬\n1. 포도당 1개가 해당을 거칠 때 생기는 ATP 수와 세포질 NADH 수는? → 답: ATP 2개, NADH 2개다.\n2. pyruvate 2분자가 PDH 반응과 TCA 두 바퀴에서 만드는 NADH, FADH₂, GTP의 수는? → 답: NADH 8개, FADH₂ 2개, GTP 2개다.\n3. 산화적 인산화에서 NADH 1개와 FADH₂ 1개가 각각 만드는 ATP 수는? → 답: NADH는 2.5 ATP, FADH₂는 1.5 ATP다.\n4. 세포질 NADH를 미토콘드리아로 넣는 두 셔틀과, 각 셔틀일 때 포도당 1분자의 총 ATP 수율은? → 답: malate-aspartate 셔틀이면 32 ATP, glycerol 3-phosphate 셔틀이면 30 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 계산 = 기질 수준 4(해당 2 + GTP 2) + NADH 8×2.5 = 20 + FADH₂ 2×1.5 = 3 + 세포질 NADH 2개(5 또는 3) → 32 또는 30."
+    },
+    {
+      "id": 4,
+      "question": "[45. 포도당 완전 산화의 ATP 수율 (14·16·19장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. pyruvate 2분자가 PDH 반응과 TCA 두 바퀴에서 만드는 NADH, FADH₂, GTP의 수는?",
+      "answer": [
+        "NADH 8개, FADH₂ 2개, GTP 2개다."
+      ],
+      "keywords": [
+        "NADH 8개",
+        "FADH₂ 2개",
+        "GTP 2개"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: NADH 8개, FADH₂ 2개, GTP 2개\n\n모범 답: NADH 8개, FADH₂ 2개, GTP 2개다.\n\n— 개념 시트 —\n서술 문제 포도당 1분자 완전 산화의 ATP 수율(30 또는 32)을 계산 과정과 함께 쓰시오.\n원리 기질 수준 인산화로 얻는 ATP에, 환원 보조효소가 산화적 인산화로 만드는 ATP를 더한다.\n답안\n1. 포도당 1개가 해당을 거치면 ATP 2개와 세포질 NADH 2개가 생긴다.\n2. pyruvate 2분자는 PDH 반응과 TCA 두 바퀴에서 NADH 8개, FADH₂ 2개, GTP 2개를 만든다.\n3. 산화적 인산화에서 NADH 1개는 2.5 ATP, FADH₂ 1개는 1.5 ATP를 만든다.\n4. 세포질 NADH가 malate-aspartate 셔틀로 들어가면 총 32 ATP, glycerol 3-phosphate 셔틀로 들어가면 30 ATP다.\n질문 사슬\n1. 포도당 1개가 해당을 거칠 때 생기는 ATP 수와 세포질 NADH 수는? → 답: ATP 2개, NADH 2개다.\n2. pyruvate 2분자가 PDH 반응과 TCA 두 바퀴에서 만드는 NADH, FADH₂, GTP의 수는? → 답: NADH 8개, FADH₂ 2개, GTP 2개다.\n3. 산화적 인산화에서 NADH 1개와 FADH₂ 1개가 각각 만드는 ATP 수는? → 답: NADH는 2.5 ATP, FADH₂는 1.5 ATP다.\n4. 세포질 NADH를 미토콘드리아로 넣는 두 셔틀과, 각 셔틀일 때 포도당 1분자의 총 ATP 수율은? → 답: malate-aspartate 셔틀이면 32 ATP, glycerol 3-phosphate 셔틀이면 30 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 계산 = 기질 수준 4(해당 2 + GTP 2) + NADH 8×2.5 = 20 + FADH₂ 2×1.5 = 3 + 세포질 NADH 2개(5 또는 3) → 32 또는 30."
+    },
+    {
+      "id": 5,
+      "question": "[45. 포도당 완전 산화의 ATP 수율 (14·16·19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 산화적 인산화에서 NADH 1개와 FADH₂ 1개가 각각 만드는 ATP 수는?",
+      "answer": [
+        "NADH는 2.5 ATP, FADH₂는 1.5 ATP다."
+      ],
+      "keywords": [
+        "2.5 ATP",
+        "1.5 ATP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 2.5 ATP, 1.5 ATP\n\n모범 답: NADH는 2.5 ATP, FADH₂는 1.5 ATP다.\n\n— 개념 시트 —\n서술 문제 포도당 1분자 완전 산화의 ATP 수율(30 또는 32)을 계산 과정과 함께 쓰시오.\n원리 기질 수준 인산화로 얻는 ATP에, 환원 보조효소가 산화적 인산화로 만드는 ATP를 더한다.\n답안\n1. 포도당 1개가 해당을 거치면 ATP 2개와 세포질 NADH 2개가 생긴다.\n2. pyruvate 2분자는 PDH 반응과 TCA 두 바퀴에서 NADH 8개, FADH₂ 2개, GTP 2개를 만든다.\n3. 산화적 인산화에서 NADH 1개는 2.5 ATP, FADH₂ 1개는 1.5 ATP를 만든다.\n4. 세포질 NADH가 malate-aspartate 셔틀로 들어가면 총 32 ATP, glycerol 3-phosphate 셔틀로 들어가면 30 ATP다.\n질문 사슬\n1. 포도당 1개가 해당을 거칠 때 생기는 ATP 수와 세포질 NADH 수는? → 답: ATP 2개, NADH 2개다.\n2. pyruvate 2분자가 PDH 반응과 TCA 두 바퀴에서 만드는 NADH, FADH₂, GTP의 수는? → 답: NADH 8개, FADH₂ 2개, GTP 2개다.\n3. 산화적 인산화에서 NADH 1개와 FADH₂ 1개가 각각 만드는 ATP 수는? → 답: NADH는 2.5 ATP, FADH₂는 1.5 ATP다.\n4. 세포질 NADH를 미토콘드리아로 넣는 두 셔틀과, 각 셔틀일 때 포도당 1분자의 총 ATP 수율은? → 답: malate-aspartate 셔틀이면 32 ATP, glycerol 3-phosphate 셔틀이면 30 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 계산 = 기질 수준 4(해당 2 + GTP 2) + NADH 8×2.5 = 20 + FADH₂ 2×1.5 = 3 + 세포질 NADH 2개(5 또는 3) → 32 또는 30."
+    },
+    {
+      "id": 6,
+      "question": "[45. 포도당 완전 산화의 ATP 수율 (14·16·19장)] 질문에 답하시오 (핵심어 4개 중 3개 이상 들어가면 정답)\nQ. 세포질 NADH를 미토콘드리아로 넣는 두 셔틀과, 각 셔틀일 때 포도당 1분자의 총 ATP 수율은?",
+      "answer": [
+        "malate-aspartate 셔틀이면 32 ATP, glycerol 3-phosphate 셔틀이면 30 ATP다."
+      ],
+      "keywords": [
+        "malate-aspartate 셔틀",
+        "32 ATP",
+        "glycerol 3-phosphate 셔틀",
+        "30 ATP"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: malate-aspartate 셔틀, 32 ATP, glycerol 3-phosphate 셔틀, 30 ATP\n\n모범 답: malate-aspartate 셔틀이면 32 ATP, glycerol 3-phosphate 셔틀이면 30 ATP다.\n\n— 개념 시트 —\n서술 문제 포도당 1분자 완전 산화의 ATP 수율(30 또는 32)을 계산 과정과 함께 쓰시오.\n원리 기질 수준 인산화로 얻는 ATP에, 환원 보조효소가 산화적 인산화로 만드는 ATP를 더한다.\n답안\n1. 포도당 1개가 해당을 거치면 ATP 2개와 세포질 NADH 2개가 생긴다.\n2. pyruvate 2분자는 PDH 반응과 TCA 두 바퀴에서 NADH 8개, FADH₂ 2개, GTP 2개를 만든다.\n3. 산화적 인산화에서 NADH 1개는 2.5 ATP, FADH₂ 1개는 1.5 ATP를 만든다.\n4. 세포질 NADH가 malate-aspartate 셔틀로 들어가면 총 32 ATP, glycerol 3-phosphate 셔틀로 들어가면 30 ATP다.\n질문 사슬\n1. 포도당 1개가 해당을 거칠 때 생기는 ATP 수와 세포질 NADH 수는? → 답: ATP 2개, NADH 2개다.\n2. pyruvate 2분자가 PDH 반응과 TCA 두 바퀴에서 만드는 NADH, FADH₂, GTP의 수는? → 답: NADH 8개, FADH₂ 2개, GTP 2개다.\n3. 산화적 인산화에서 NADH 1개와 FADH₂ 1개가 각각 만드는 ATP 수는? → 답: NADH는 2.5 ATP, FADH₂는 1.5 ATP다.\n4. 세포질 NADH를 미토콘드리아로 넣는 두 셔틀과, 각 셔틀일 때 포도당 1분자의 총 ATP 수율은? → 답: malate-aspartate 셔틀이면 32 ATP, glycerol 3-phosphate 셔틀이면 30 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 계산 = 기질 수준 4(해당 2 + GTP 2) + NADH 8×2.5 = 20 + FADH₂ 2×1.5 = 3 + 세포질 NADH 2개(5 또는 3) → 32 또는 30."
+    },
+    {
+      "id": 7,
+      "question": "[45. 포도당 완전 산화의 ATP 수율 (14·16·19장)] 전체 서술: 포도당 1분자 완전 산화의 ATP 수율(30 또는 32)을 계산 과정과 함께 쓰시오. (핵심어 11개 모두 들어가야 정답)",
+      "answer": [
+        "1. 포도당 1개가 해당을 거치면 ATP 2개와 세포질 NADH 2개가 생긴다.\n2. pyruvate 2분자는 PDH 반응과 TCA 두 바퀴에서 NADH 8개, FADH₂ 2개, GTP 2개를 만든다.\n3. 산화적 인산화에서 NADH 1개는 2.5 ATP, FADH₂ 1개는 1.5 ATP를 만든다.\n4. 세포질 NADH가 malate-aspartate 셔틀로 들어가면 총 32 ATP, glycerol 3-phosphate 셔틀로 들어가면 30 ATP다."
+      ],
+      "keywords": [
+        "ATP 2개",
+        "NADH 2개",
+        "NADH 8개",
+        "FADH₂ 2개",
+        "GTP 2개",
+        "2.5 ATP",
+        "1.5 ATP",
+        "malate-aspartate 셔틀",
+        "32 ATP",
+        "glycerol 3-phosphate 셔틀",
+        "30 ATP"
+      ],
+      "explanation": "핵심어: ATP 2개, NADH 2개, NADH 8개, FADH₂ 2개, GTP 2개, 2.5 ATP, 1.5 ATP, malate-aspartate 셔틀, 32 ATP, glycerol 3-phosphate 셔틀, 30 ATP\n\n모범 답:\n1. 포도당 1개가 해당을 거치면 ATP 2개와 세포질 NADH 2개가 생긴다.\n2. pyruvate 2분자는 PDH 반응과 TCA 두 바퀴에서 NADH 8개, FADH₂ 2개, GTP 2개를 만든다.\n3. 산화적 인산화에서 NADH 1개는 2.5 ATP, FADH₂ 1개는 1.5 ATP를 만든다.\n4. 세포질 NADH가 malate-aspartate 셔틀로 들어가면 총 32 ATP, glycerol 3-phosphate 셔틀로 들어가면 30 ATP다.\n\n— 개념 시트 —\n서술 문제 포도당 1분자 완전 산화의 ATP 수율(30 또는 32)을 계산 과정과 함께 쓰시오.\n원리 기질 수준 인산화로 얻는 ATP에, 환원 보조효소가 산화적 인산화로 만드는 ATP를 더한다.\n답안\n1. 포도당 1개가 해당을 거치면 ATP 2개와 세포질 NADH 2개가 생긴다.\n2. pyruvate 2분자는 PDH 반응과 TCA 두 바퀴에서 NADH 8개, FADH₂ 2개, GTP 2개를 만든다.\n3. 산화적 인산화에서 NADH 1개는 2.5 ATP, FADH₂ 1개는 1.5 ATP를 만든다.\n4. 세포질 NADH가 malate-aspartate 셔틀로 들어가면 총 32 ATP, glycerol 3-phosphate 셔틀로 들어가면 30 ATP다.\n질문 사슬\n1. 포도당 1개가 해당을 거칠 때 생기는 ATP 수와 세포질 NADH 수는? → 답: ATP 2개, NADH 2개다.\n2. pyruvate 2분자가 PDH 반응과 TCA 두 바퀴에서 만드는 NADH, FADH₂, GTP의 수는? → 답: NADH 8개, FADH₂ 2개, GTP 2개다.\n3. 산화적 인산화에서 NADH 1개와 FADH₂ 1개가 각각 만드는 ATP 수는? → 답: NADH는 2.5 ATP, FADH₂는 1.5 ATP다.\n4. 세포질 NADH를 미토콘드리아로 넣는 두 셔틀과, 각 셔틀일 때 포도당 1분자의 총 ATP 수율은? → 답: malate-aspartate 셔틀이면 32 ATP, glycerol 3-phosphate 셔틀이면 30 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 계산 = 기질 수준 4(해당 2 + GTP 2) + NADH 8×2.5 = 20 + FADH₂ 2×1.5 = 3 + 세포질 NADH 2개(5 또는 3) → 32 또는 30."
+    },
+    {
+      "id": 8,
+      "question": "[46. TCA 회로의 조절 (16장)] 빈칸 5개를 순서대로 쓰시오 (쉼표로 구분)\nQ. citrate synthase를 억제하는 네 분자와 활성화하는 분자는?\n\ncitrate synthase는 （①）, （②）, 자기 산물인 （③）, （④）가 억제하고 （⑤）가 활성화한다.",
+      "answer": [
+        "NADH, succinyl-CoA, 시트르산, ATP, ADP",
+        "NADH,succinyl-CoA,시트르산,ATP,ADP",
+        "NADH succinyl-CoA 시트르산 ATP ADP",
+        "NADHsuccinyl-CoA시트르산ATPADP"
+      ],
+      "keywords": [
+        "NADH",
+        "succinyl-CoA",
+        "시트르산",
+        "ATP",
+        "ADP"
+      ],
+      "explanation": "정답: NADH, succinyl-CoA, 시트르산, ATP, ADP\n\n완성 문장: citrate synthase는 「NADH」, 「succinyl-CoA」, 자기 산물인 「시트르산」, 「ATP」가 억제하고 「ADP」가 활성화한다.\n\n— 개념 시트 —\n서술 문제 TCA 회로의 조절 단계 세 효소와 각각의 억제·활성 인자를 쓰시오.\n원리 에너지가 넉넉하면(ATP·NADH 많음) 회로가 느려지고, 근육 수축(Ca²⁺)과 ADP는 회로를 빠르게 한다.\n답안\n1. citrate synthase는 NADH, succinyl-CoA, 자기 산물인 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase는 ADP와 Ca²⁺가 활성화하고 ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase는 succinyl-CoA와 NADH가 억제하고 Ca²⁺가 활성화한다.\n4. 회로 전체의 속도는 기질인 acetyl-CoA·oxaloacetate의 공급과 NADH/NAD⁺ 비가 정한다.\n질문 사슬\n1. citrate synthase를 억제하는 네 분자와 활성화하는 분자는? → 답: NADH, succinyl-CoA, 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase를 활성화하는 두 인자와 억제하는 분자는? → 답: ADP와 Ca²⁺가 활성화, ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase를 억제하는 두 분자와 활성화하는 이온은? → 답: succinyl-CoA와 NADH가 억제, Ca²⁺가 활성화한다.\n4. TCA 회로 전체의 속도를 정하는 두 기질과, 산화환원 상태를 나타내는 비율은? → 답: acetyl-CoA와 oxaloacetate, NADH/NAD⁺ 비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 9,
+      "question": "[46. TCA 회로의 조절 (16장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. isocitrate dehydrogenase를 활성화하는 두 인자와 억제하는 분자는?\n\nisocitrate dehydrogenase는 （①）와 （②）가 활성화하고 （③）가 억제한다.",
+      "answer": [
+        "ADP, Ca²⁺, ATP",
+        "ADP,Ca²⁺,ATP",
+        "ADP Ca²⁺ ATP",
+        "ADPCa²⁺ATP"
+      ],
+      "keywords": [
+        "ADP",
+        "Ca²⁺",
+        "ATP"
+      ],
+      "explanation": "정답: ADP, Ca²⁺, ATP\n\n완성 문장: isocitrate dehydrogenase는 「ADP」와 「Ca²⁺」가 활성화하고 「ATP」가 억제한다.\n\n— 개념 시트 —\n서술 문제 TCA 회로의 조절 단계 세 효소와 각각의 억제·활성 인자를 쓰시오.\n원리 에너지가 넉넉하면(ATP·NADH 많음) 회로가 느려지고, 근육 수축(Ca²⁺)과 ADP는 회로를 빠르게 한다.\n답안\n1. citrate synthase는 NADH, succinyl-CoA, 자기 산물인 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase는 ADP와 Ca²⁺가 활성화하고 ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase는 succinyl-CoA와 NADH가 억제하고 Ca²⁺가 활성화한다.\n4. 회로 전체의 속도는 기질인 acetyl-CoA·oxaloacetate의 공급과 NADH/NAD⁺ 비가 정한다.\n질문 사슬\n1. citrate synthase를 억제하는 네 분자와 활성화하는 분자는? → 답: NADH, succinyl-CoA, 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase를 활성화하는 두 인자와 억제하는 분자는? → 답: ADP와 Ca²⁺가 활성화, ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase를 억제하는 두 분자와 활성화하는 이온은? → 답: succinyl-CoA와 NADH가 억제, Ca²⁺가 활성화한다.\n4. TCA 회로 전체의 속도를 정하는 두 기질과, 산화환원 상태를 나타내는 비율은? → 답: acetyl-CoA와 oxaloacetate, NADH/NAD⁺ 비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 10,
+      "question": "[46. TCA 회로의 조절 (16장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. α-ketoglutarate dehydrogenase를 억제하는 두 분자와 활성화하는 이온은?\n\nα-ketoglutarate dehydrogenase는 （①）와 （②）가 억제하고 （③）가 활성화한다.",
+      "answer": [
+        "succinyl-CoA, NADH, Ca²⁺",
+        "succinyl-CoA,NADH,Ca²⁺",
+        "succinyl-CoA NADH Ca²⁺",
+        "succinyl-CoANADHCa²⁺"
+      ],
+      "keywords": [
+        "succinyl-CoA",
+        "NADH",
+        "Ca²⁺"
+      ],
+      "explanation": "정답: succinyl-CoA, NADH, Ca²⁺\n\n완성 문장: α-ketoglutarate dehydrogenase는 「succinyl-CoA」와 「NADH」가 억제하고 「Ca²⁺」가 활성화한다.\n\n— 개념 시트 —\n서술 문제 TCA 회로의 조절 단계 세 효소와 각각의 억제·활성 인자를 쓰시오.\n원리 에너지가 넉넉하면(ATP·NADH 많음) 회로가 느려지고, 근육 수축(Ca²⁺)과 ADP는 회로를 빠르게 한다.\n답안\n1. citrate synthase는 NADH, succinyl-CoA, 자기 산물인 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase는 ADP와 Ca²⁺가 활성화하고 ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase는 succinyl-CoA와 NADH가 억제하고 Ca²⁺가 활성화한다.\n4. 회로 전체의 속도는 기질인 acetyl-CoA·oxaloacetate의 공급과 NADH/NAD⁺ 비가 정한다.\n질문 사슬\n1. citrate synthase를 억제하는 네 분자와 활성화하는 분자는? → 답: NADH, succinyl-CoA, 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase를 활성화하는 두 인자와 억제하는 분자는? → 답: ADP와 Ca²⁺가 활성화, ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase를 억제하는 두 분자와 활성화하는 이온은? → 답: succinyl-CoA와 NADH가 억제, Ca²⁺가 활성화한다.\n4. TCA 회로 전체의 속도를 정하는 두 기질과, 산화환원 상태를 나타내는 비율은? → 답: acetyl-CoA와 oxaloacetate, NADH/NAD⁺ 비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 11,
+      "question": "[46. TCA 회로의 조절 (16장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. TCA 회로 전체의 속도를 정하는 두 기질과, 산화환원 상태를 나타내는 비율은?\n\n회로 전체의 속도는 기질인 （①）·（②）의 공급과 （③）가 정한다.",
+      "answer": [
+        "acetyl-CoA, oxaloacetate, NADH/NAD⁺ 비",
+        "acetyl-CoA,oxaloacetate,NADH/NAD⁺ 비",
+        "acetyl-CoA oxaloacetate NADH/NAD⁺ 비",
+        "acetyl-CoAoxaloacetateNADH/NAD⁺ 비",
+        "acetyl-CoA,oxaloacetate,NADH/NAD⁺비",
+        "acetyl-CoAoxaloacetateNADH/NAD⁺비"
+      ],
+      "keywords": [
+        "acetyl-CoA",
+        "oxaloacetate",
+        "NADH/NAD⁺ 비"
+      ],
+      "explanation": "정답: acetyl-CoA, oxaloacetate, NADH/NAD⁺ 비\n\n완성 문장: 회로 전체의 속도는 기질인 「acetyl-CoA」·「oxaloacetate」의 공급과 「NADH/NAD⁺ 비」가 정한다.\n\n— 개념 시트 —\n서술 문제 TCA 회로의 조절 단계 세 효소와 각각의 억제·활성 인자를 쓰시오.\n원리 에너지가 넉넉하면(ATP·NADH 많음) 회로가 느려지고, 근육 수축(Ca²⁺)과 ADP는 회로를 빠르게 한다.\n답안\n1. citrate synthase는 NADH, succinyl-CoA, 자기 산물인 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase는 ADP와 Ca²⁺가 활성화하고 ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase는 succinyl-CoA와 NADH가 억제하고 Ca²⁺가 활성화한다.\n4. 회로 전체의 속도는 기질인 acetyl-CoA·oxaloacetate의 공급과 NADH/NAD⁺ 비가 정한다.\n질문 사슬\n1. citrate synthase를 억제하는 네 분자와 활성화하는 분자는? → 답: NADH, succinyl-CoA, 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase를 활성화하는 두 인자와 억제하는 분자는? → 답: ADP와 Ca²⁺가 활성화, ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase를 억제하는 두 분자와 활성화하는 이온은? → 답: succinyl-CoA와 NADH가 억제, Ca²⁺가 활성화한다.\n4. TCA 회로 전체의 속도를 정하는 두 기질과, 산화환원 상태를 나타내는 비율은? → 답: acetyl-CoA와 oxaloacetate, NADH/NAD⁺ 비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 12,
+      "question": "[46. TCA 회로의 조절 (16장)] 질문에 답하시오 (핵심어 5개 중 3개 이상 들어가면 정답)\nQ. citrate synthase를 억제하는 네 분자와 활성화하는 분자는?",
+      "answer": [
+        "NADH, succinyl-CoA, 시트르산, ATP가 억제하고 ADP가 활성화한다."
+      ],
+      "keywords": [
+        "NADH",
+        "succinyl-CoA",
+        "시트르산",
+        "ATP",
+        "ADP"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: NADH, succinyl-CoA, 시트르산, ATP, ADP\n\n모범 답: NADH, succinyl-CoA, 시트르산, ATP가 억제하고 ADP가 활성화한다.\n\n— 개념 시트 —\n서술 문제 TCA 회로의 조절 단계 세 효소와 각각의 억제·활성 인자를 쓰시오.\n원리 에너지가 넉넉하면(ATP·NADH 많음) 회로가 느려지고, 근육 수축(Ca²⁺)과 ADP는 회로를 빠르게 한다.\n답안\n1. citrate synthase는 NADH, succinyl-CoA, 자기 산물인 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase는 ADP와 Ca²⁺가 활성화하고 ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase는 succinyl-CoA와 NADH가 억제하고 Ca²⁺가 활성화한다.\n4. 회로 전체의 속도는 기질인 acetyl-CoA·oxaloacetate의 공급과 NADH/NAD⁺ 비가 정한다.\n질문 사슬\n1. citrate synthase를 억제하는 네 분자와 활성화하는 분자는? → 답: NADH, succinyl-CoA, 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase를 활성화하는 두 인자와 억제하는 분자는? → 답: ADP와 Ca²⁺가 활성화, ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase를 억제하는 두 분자와 활성화하는 이온은? → 답: succinyl-CoA와 NADH가 억제, Ca²⁺가 활성화한다.\n4. TCA 회로 전체의 속도를 정하는 두 기질과, 산화환원 상태를 나타내는 비율은? → 답: acetyl-CoA와 oxaloacetate, NADH/NAD⁺ 비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 13,
+      "question": "[46. TCA 회로의 조절 (16장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. isocitrate dehydrogenase를 활성화하는 두 인자와 억제하는 분자는?",
+      "answer": [
+        "ADP와 Ca²⁺가 활성화, ATP가 억제한다."
+      ],
+      "keywords": [
+        "ADP",
+        "Ca²⁺",
+        "ATP"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: ADP, Ca²⁺, ATP\n\n모범 답: ADP와 Ca²⁺가 활성화, ATP가 억제한다.\n\n— 개념 시트 —\n서술 문제 TCA 회로의 조절 단계 세 효소와 각각의 억제·활성 인자를 쓰시오.\n원리 에너지가 넉넉하면(ATP·NADH 많음) 회로가 느려지고, 근육 수축(Ca²⁺)과 ADP는 회로를 빠르게 한다.\n답안\n1. citrate synthase는 NADH, succinyl-CoA, 자기 산물인 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase는 ADP와 Ca²⁺가 활성화하고 ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase는 succinyl-CoA와 NADH가 억제하고 Ca²⁺가 활성화한다.\n4. 회로 전체의 속도는 기질인 acetyl-CoA·oxaloacetate의 공급과 NADH/NAD⁺ 비가 정한다.\n질문 사슬\n1. citrate synthase를 억제하는 네 분자와 활성화하는 분자는? → 답: NADH, succinyl-CoA, 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase를 활성화하는 두 인자와 억제하는 분자는? → 답: ADP와 Ca²⁺가 활성화, ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase를 억제하는 두 분자와 활성화하는 이온은? → 답: succinyl-CoA와 NADH가 억제, Ca²⁺가 활성화한다.\n4. TCA 회로 전체의 속도를 정하는 두 기질과, 산화환원 상태를 나타내는 비율은? → 답: acetyl-CoA와 oxaloacetate, NADH/NAD⁺ 비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 14,
+      "question": "[46. TCA 회로의 조절 (16장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. α-ketoglutarate dehydrogenase를 억제하는 두 분자와 활성화하는 이온은?",
+      "answer": [
+        "succinyl-CoA와 NADH가 억제, Ca²⁺가 활성화한다."
+      ],
+      "keywords": [
+        "succinyl-CoA",
+        "NADH",
+        "Ca²⁺"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: succinyl-CoA, NADH, Ca²⁺\n\n모범 답: succinyl-CoA와 NADH가 억제, Ca²⁺가 활성화한다.\n\n— 개념 시트 —\n서술 문제 TCA 회로의 조절 단계 세 효소와 각각의 억제·활성 인자를 쓰시오.\n원리 에너지가 넉넉하면(ATP·NADH 많음) 회로가 느려지고, 근육 수축(Ca²⁺)과 ADP는 회로를 빠르게 한다.\n답안\n1. citrate synthase는 NADH, succinyl-CoA, 자기 산물인 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase는 ADP와 Ca²⁺가 활성화하고 ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase는 succinyl-CoA와 NADH가 억제하고 Ca²⁺가 활성화한다.\n4. 회로 전체의 속도는 기질인 acetyl-CoA·oxaloacetate의 공급과 NADH/NAD⁺ 비가 정한다.\n질문 사슬\n1. citrate synthase를 억제하는 네 분자와 활성화하는 분자는? → 답: NADH, succinyl-CoA, 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase를 활성화하는 두 인자와 억제하는 분자는? → 답: ADP와 Ca²⁺가 활성화, ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase를 억제하는 두 분자와 활성화하는 이온은? → 답: succinyl-CoA와 NADH가 억제, Ca²⁺가 활성화한다.\n4. TCA 회로 전체의 속도를 정하는 두 기질과, 산화환원 상태를 나타내는 비율은? → 답: acetyl-CoA와 oxaloacetate, NADH/NAD⁺ 비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 15,
+      "question": "[46. TCA 회로의 조절 (16장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. TCA 회로 전체의 속도를 정하는 두 기질과, 산화환원 상태를 나타내는 비율은?",
+      "answer": [
+        "acetyl-CoA와 oxaloacetate, NADH/NAD⁺ 비다."
+      ],
+      "keywords": [
+        "acetyl-CoA",
+        "oxaloacetate",
+        "NADH/NAD⁺ 비"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: acetyl-CoA, oxaloacetate, NADH/NAD⁺ 비\n\n모범 답: acetyl-CoA와 oxaloacetate, NADH/NAD⁺ 비다.\n\n— 개념 시트 —\n서술 문제 TCA 회로의 조절 단계 세 효소와 각각의 억제·활성 인자를 쓰시오.\n원리 에너지가 넉넉하면(ATP·NADH 많음) 회로가 느려지고, 근육 수축(Ca²⁺)과 ADP는 회로를 빠르게 한다.\n답안\n1. citrate synthase는 NADH, succinyl-CoA, 자기 산물인 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase는 ADP와 Ca²⁺가 활성화하고 ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase는 succinyl-CoA와 NADH가 억제하고 Ca²⁺가 활성화한다.\n4. 회로 전체의 속도는 기질인 acetyl-CoA·oxaloacetate의 공급과 NADH/NAD⁺ 비가 정한다.\n질문 사슬\n1. citrate synthase를 억제하는 네 분자와 활성화하는 분자는? → 답: NADH, succinyl-CoA, 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase를 활성화하는 두 인자와 억제하는 분자는? → 답: ADP와 Ca²⁺가 활성화, ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase를 억제하는 두 분자와 활성화하는 이온은? → 답: succinyl-CoA와 NADH가 억제, Ca²⁺가 활성화한다.\n4. TCA 회로 전체의 속도를 정하는 두 기질과, 산화환원 상태를 나타내는 비율은? → 답: acetyl-CoA와 oxaloacetate, NADH/NAD⁺ 비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 16,
+      "question": "[46. TCA 회로의 조절 (16장)] 전체 서술: TCA 회로의 조절 단계 세 효소와 각각의 억제·활성 인자를 쓰시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. citrate synthase는 NADH, succinyl-CoA, 자기 산물인 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase는 ADP와 Ca²⁺가 활성화하고 ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase는 succinyl-CoA와 NADH가 억제하고 Ca²⁺가 활성화한다.\n4. 회로 전체의 속도는 기질인 acetyl-CoA·oxaloacetate의 공급과 NADH/NAD⁺ 비가 정한다."
+      ],
+      "keywords": [
+        "NADH",
+        "succinyl-CoA",
+        "시트르산",
+        "ATP",
+        "ADP",
+        "Ca²⁺",
+        "acetyl-CoA",
+        "oxaloacetate",
+        "NADH/NAD⁺ 비"
+      ],
+      "explanation": "핵심어: NADH, succinyl-CoA, 시트르산, ATP, ADP, Ca²⁺, acetyl-CoA, oxaloacetate, NADH/NAD⁺ 비\n\n모범 답:\n1. citrate synthase는 NADH, succinyl-CoA, 자기 산물인 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase는 ADP와 Ca²⁺가 활성화하고 ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase는 succinyl-CoA와 NADH가 억제하고 Ca²⁺가 활성화한다.\n4. 회로 전체의 속도는 기질인 acetyl-CoA·oxaloacetate의 공급과 NADH/NAD⁺ 비가 정한다.\n\n— 개념 시트 —\n서술 문제 TCA 회로의 조절 단계 세 효소와 각각의 억제·활성 인자를 쓰시오.\n원리 에너지가 넉넉하면(ATP·NADH 많음) 회로가 느려지고, 근육 수축(Ca²⁺)과 ADP는 회로를 빠르게 한다.\n답안\n1. citrate synthase는 NADH, succinyl-CoA, 자기 산물인 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase는 ADP와 Ca²⁺가 활성화하고 ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase는 succinyl-CoA와 NADH가 억제하고 Ca²⁺가 활성화한다.\n4. 회로 전체의 속도는 기질인 acetyl-CoA·oxaloacetate의 공급과 NADH/NAD⁺ 비가 정한다.\n질문 사슬\n1. citrate synthase를 억제하는 네 분자와 활성화하는 분자는? → 답: NADH, succinyl-CoA, 시트르산, ATP가 억제하고 ADP가 활성화한다.\n2. isocitrate dehydrogenase를 활성화하는 두 인자와 억제하는 분자는? → 답: ADP와 Ca²⁺가 활성화, ATP가 억제한다.\n3. α-ketoglutarate dehydrogenase를 억제하는 두 분자와 활성화하는 이온은? → 답: succinyl-CoA와 NADH가 억제, Ca²⁺가 활성화한다.\n4. TCA 회로 전체의 속도를 정하는 두 기질과, 산화환원 상태를 나타내는 비율은? → 답: acetyl-CoA와 oxaloacetate, NADH/NAD⁺ 비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 17,
+      "question": "[47. 보충 반응 (16장)] 빈칸에 들어갈 말은?\nQ. 생합성으로 빠져나간 TCA 회로 중간체를 다시 채우는 반응의 이름은?\n\n생합성으로 빠져나간 TCA 중간체를 다시 채우는 반응을 （①）이라 한다.",
+      "answer": [
+        "보충 반응",
+        "보충반응"
+      ],
+      "keywords": [
+        "보충 반응"
+      ],
+      "explanation": "정답: 보충 반응\n\n완성 문장: 생합성으로 빠져나간 TCA 중간체를 다시 채우는 반응을 「보충 반응」(anaplerotic reaction)이라 한다.\n\n— 개념 시트 —\n서술 문제 보충 반응(anaplerotic reaction)의 뜻과 대표 반응을 쓰고, pyruvate carboxylase가 acetyl-CoA로 활성화되는 의미를 설명하시오.\n원리 TCA 중간체가 아미노산·포도당 합성으로 빠져나가면 회로가 느려지므로, 4탄소 중간체를 따로 채워 넣는다.\n답안\n1. 생합성으로 빠져나간 TCA 중간체를 다시 채우는 반응을 보충 반응(anaplerotic reaction)이라 한다.\n2. 동물 간·신장의 주된 보충 반응은 pyruvate carboxylase가 biotin을 써서(ATP 소모) oxaloacetate를 만드는 반응이다.\n3. pyruvate carboxylase의 다른자리 활성자는 acetyl-CoA이며, 이 분자가 쌓였다는 것은 oxaloacetate 부족의 신호다.\n4. 그 밖의 보충 효소로 malic enzyme(→ malate)과 식물·세균의 PEP carboxylase(→ oxaloacetate)가 있다.\n질문 사슬\n1. 생합성으로 빠져나간 TCA 회로 중간체를 다시 채우는 반응의 이름은? → 답: 보충 반응이다.\n2. 동물 간·신장의 주된 보충 반응 효소와, 그 보조인자와, 산물은? → 답: pyruvate carboxylase가 biotin으로 oxaloacetate를 만든다.\n3. pyruvate carboxylase의 다른자리 활성자와, 그 분자가 쌓였다는 것이 알리는 TCA 회로의 상태는? → 답: acetyl-CoA이며 oxaloacetate 부족을 알린다.\n4. pyruvate carboxylase 외에, malate를 만드는 보충 효소와 식물·세균에서 oxaloacetate를 만드는 보충 효소는? → 답: malic enzyme, PEP carboxylase다.\n📌 예상 ★★"
+    },
+    {
+      "id": 18,
+      "question": "[47. 보충 반응 (16장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 동물 간·신장의 주된 보충 반응 효소와, 그 보조인자와, 산물은?\n\n동물 간·신장의 주된 보충 반응은 （①）가 （②）을 써서(ATP 소모) （③）를 만드는 반응이다.",
+      "answer": [
+        "pyruvate carboxylase, biotin, oxaloacetate",
+        "pyruvate carboxylase,biotin,oxaloacetate",
+        "pyruvate carboxylase biotin oxaloacetate",
+        "pyruvate carboxylasebiotinoxaloacetate",
+        "pyruvatecarboxylase,biotin,oxaloacetate",
+        "pyruvatecarboxylasebiotinoxaloacetate"
+      ],
+      "keywords": [
+        "pyruvate carboxylase",
+        "biotin",
+        "oxaloacetate"
+      ],
+      "explanation": "정답: pyruvate carboxylase, biotin, oxaloacetate\n\n완성 문장: 동물 간·신장의 주된 보충 반응은 「pyruvate carboxylase」가 「biotin」을 써서(ATP 소모) 「oxaloacetate」를 만드는 반응이다.\n\n— 개념 시트 —\n서술 문제 보충 반응(anaplerotic reaction)의 뜻과 대표 반응을 쓰고, pyruvate carboxylase가 acetyl-CoA로 활성화되는 의미를 설명하시오.\n원리 TCA 중간체가 아미노산·포도당 합성으로 빠져나가면 회로가 느려지므로, 4탄소 중간체를 따로 채워 넣는다.\n답안\n1. 생합성으로 빠져나간 TCA 중간체를 다시 채우는 반응을 보충 반응(anaplerotic reaction)이라 한다.\n2. 동물 간·신장의 주된 보충 반응은 pyruvate carboxylase가 biotin을 써서(ATP 소모) oxaloacetate를 만드는 반응이다.\n3. pyruvate carboxylase의 다른자리 활성자는 acetyl-CoA이며, 이 분자가 쌓였다는 것은 oxaloacetate 부족의 신호다.\n4. 그 밖의 보충 효소로 malic enzyme(→ malate)과 식물·세균의 PEP carboxylase(→ oxaloacetate)가 있다.\n질문 사슬\n1. 생합성으로 빠져나간 TCA 회로 중간체를 다시 채우는 반응의 이름은? → 답: 보충 반응이다.\n2. 동물 간·신장의 주된 보충 반응 효소와, 그 보조인자와, 산물은? → 답: pyruvate carboxylase가 biotin으로 oxaloacetate를 만든다.\n3. pyruvate carboxylase의 다른자리 활성자와, 그 분자가 쌓였다는 것이 알리는 TCA 회로의 상태는? → 답: acetyl-CoA이며 oxaloacetate 부족을 알린다.\n4. pyruvate carboxylase 외에, malate를 만드는 보충 효소와 식물·세균에서 oxaloacetate를 만드는 보충 효소는? → 답: malic enzyme, PEP carboxylase다.\n📌 예상 ★★"
+    },
+    {
+      "id": 19,
+      "question": "[47. 보충 반응 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. pyruvate carboxylase의 다른자리 활성자와, 그 분자가 쌓였다는 것이 알리는 TCA 회로의 상태는?\n\npyruvate carboxylase의 다른자리 활성자는 （①）이며, 이 분자가 쌓였다는 것은 （②）의 신호다.",
+      "answer": [
+        "acetyl-CoA, oxaloacetate 부족",
+        "acetyl-CoA,oxaloacetate 부족",
+        "acetyl-CoA oxaloacetate 부족",
+        "acetyl-CoAoxaloacetate 부족",
+        "acetyl-CoA,oxaloacetate부족",
+        "acetyl-CoAoxaloacetate부족"
+      ],
+      "keywords": [
+        "acetyl-CoA",
+        "oxaloacetate 부족"
+      ],
+      "explanation": "정답: acetyl-CoA, oxaloacetate 부족\n\n완성 문장: pyruvate carboxylase의 다른자리 활성자는 「acetyl-CoA」이며, 이 분자가 쌓였다는 것은 「oxaloacetate 부족」의 신호다.\n\n— 개념 시트 —\n서술 문제 보충 반응(anaplerotic reaction)의 뜻과 대표 반응을 쓰고, pyruvate carboxylase가 acetyl-CoA로 활성화되는 의미를 설명하시오.\n원리 TCA 중간체가 아미노산·포도당 합성으로 빠져나가면 회로가 느려지므로, 4탄소 중간체를 따로 채워 넣는다.\n답안\n1. 생합성으로 빠져나간 TCA 중간체를 다시 채우는 반응을 보충 반응(anaplerotic reaction)이라 한다.\n2. 동물 간·신장의 주된 보충 반응은 pyruvate carboxylase가 biotin을 써서(ATP 소모) oxaloacetate를 만드는 반응이다.\n3. pyruvate carboxylase의 다른자리 활성자는 acetyl-CoA이며, 이 분자가 쌓였다는 것은 oxaloacetate 부족의 신호다.\n4. 그 밖의 보충 효소로 malic enzyme(→ malate)과 식물·세균의 PEP carboxylase(→ oxaloacetate)가 있다.\n질문 사슬\n1. 생합성으로 빠져나간 TCA 회로 중간체를 다시 채우는 반응의 이름은? → 답: 보충 반응이다.\n2. 동물 간·신장의 주된 보충 반응 효소와, 그 보조인자와, 산물은? → 답: pyruvate carboxylase가 biotin으로 oxaloacetate를 만든다.\n3. pyruvate carboxylase의 다른자리 활성자와, 그 분자가 쌓였다는 것이 알리는 TCA 회로의 상태는? → 답: acetyl-CoA이며 oxaloacetate 부족을 알린다.\n4. pyruvate carboxylase 외에, malate를 만드는 보충 효소와 식물·세균에서 oxaloacetate를 만드는 보충 효소는? → 답: malic enzyme, PEP carboxylase다.\n📌 예상 ★★"
+    },
+    {
+      "id": 20,
+      "question": "[47. 보충 반응 (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. pyruvate carboxylase 외에, malate를 만드는 보충 효소와 식물·세균에서 oxaloacetate를 만드는 보충 효소는?\n\n그 밖의 보충 효소로 （①）과 식물·세균의 （②）가 있다.",
+      "answer": [
+        "malic enzyme, PEP carboxylase",
+        "malic enzyme,PEP carboxylase",
+        "malic enzyme PEP carboxylase",
+        "malic enzymePEP carboxylase",
+        "malicenzyme,PEPcarboxylase",
+        "malicenzymePEPcarboxylase"
+      ],
+      "keywords": [
+        "malic enzyme",
+        "PEP carboxylase"
+      ],
+      "explanation": "정답: malic enzyme, PEP carboxylase\n\n완성 문장: 그 밖의 보충 효소로 「malic enzyme」(→ malate)과 식물·세균의 「PEP carboxylase」(→ oxaloacetate)가 있다.\n\n— 개념 시트 —\n서술 문제 보충 반응(anaplerotic reaction)의 뜻과 대표 반응을 쓰고, pyruvate carboxylase가 acetyl-CoA로 활성화되는 의미를 설명하시오.\n원리 TCA 중간체가 아미노산·포도당 합성으로 빠져나가면 회로가 느려지므로, 4탄소 중간체를 따로 채워 넣는다.\n답안\n1. 생합성으로 빠져나간 TCA 중간체를 다시 채우는 반응을 보충 반응(anaplerotic reaction)이라 한다.\n2. 동물 간·신장의 주된 보충 반응은 pyruvate carboxylase가 biotin을 써서(ATP 소모) oxaloacetate를 만드는 반응이다.\n3. pyruvate carboxylase의 다른자리 활성자는 acetyl-CoA이며, 이 분자가 쌓였다는 것은 oxaloacetate 부족의 신호다.\n4. 그 밖의 보충 효소로 malic enzyme(→ malate)과 식물·세균의 PEP carboxylase(→ oxaloacetate)가 있다.\n질문 사슬\n1. 생합성으로 빠져나간 TCA 회로 중간체를 다시 채우는 반응의 이름은? → 답: 보충 반응이다.\n2. 동물 간·신장의 주된 보충 반응 효소와, 그 보조인자와, 산물은? → 답: pyruvate carboxylase가 biotin으로 oxaloacetate를 만든다.\n3. pyruvate carboxylase의 다른자리 활성자와, 그 분자가 쌓였다는 것이 알리는 TCA 회로의 상태는? → 답: acetyl-CoA이며 oxaloacetate 부족을 알린다.\n4. pyruvate carboxylase 외에, malate를 만드는 보충 효소와 식물·세균에서 oxaloacetate를 만드는 보충 효소는? → 답: malic enzyme, PEP carboxylase다.\n📌 예상 ★★"
+    }
+  ],
+  "group": "생화학Ⅱ 중간 3 · PDH·TCA·지방산 산화"
+}

@@ -1,0 +1,322 @@
+{
+  "deckId": "biochem2-26",
+  "subject": "생화학",
+  "title": "26. β-산화 1회전의 4단계 · Palmitate 완전 산화의 ATP 수율 · 불포화 지방산의 산화 · 홀수 탄소 지방산과 propionyl-CoA",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[53. β-산화 1회전의 4단계 (17장)] 전체 서술: β-산화 1회전의 4단계(효소·보조인자·산물)를 순서대로 쓰시오. (핵심어 10개 모두 들어가야 정답)",
+      "answer": [
+        "1. acyl-CoA dehydrogenase가 FAD로 산화해 trans-Δ²-enoyl-CoA를 만든다.\n2. enoyl-CoA hydratase가 이중결합에 물을 더해 L-β-hydroxyacyl-CoA를 만든다.\n3. β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 산화해 β-ketoacyl-CoA를 만든다.\n4. thiolase가 CoA로 잘라 acetyl-CoA와 2탄소 짧아진 acyl-CoA를 낸다."
+      ],
+      "keywords": [
+        "acyl-CoA dehydrogenase",
+        "FAD",
+        "trans-Δ²-enoyl-CoA",
+        "enoyl-CoA hydratase",
+        "L-β-hydroxyacyl-CoA",
+        "β-hydroxyacyl-CoA dehydrogenase",
+        "NAD⁺",
+        "β-ketoacyl-CoA",
+        "thiolase",
+        "acetyl-CoA"
+      ],
+      "explanation": "핵심어: acyl-CoA dehydrogenase, FAD, trans-Δ²-enoyl-CoA, enoyl-CoA hydratase, L-β-hydroxyacyl-CoA, β-hydroxyacyl-CoA dehydrogenase, NAD⁺, β-ketoacyl-CoA, thiolase, acetyl-CoA\n\n모범 답:\n1. acyl-CoA dehydrogenase가 FAD로 산화해 trans-Δ²-enoyl-CoA를 만든다.\n2. enoyl-CoA hydratase가 이중결합에 물을 더해 L-β-hydroxyacyl-CoA를 만든다.\n3. β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 산화해 β-ketoacyl-CoA를 만든다.\n4. thiolase가 CoA로 잘라 acetyl-CoA와 2탄소 짧아진 acyl-CoA를 낸다.\n\n— 개념 시트 —\n서술 문제 β-산화 1회전의 4단계(효소·보조인자·산물)를 순서대로 쓰시오.\n원리 산화 → 물 첨가 → 산화 → 절단: 매 바퀴 β 탄소를 케톤으로 만든 뒤 2탄소를 잘라 낸다.\n답안\n1. acyl-CoA dehydrogenase가 FAD로 산화해 trans-Δ²-enoyl-CoA를 만든다.\n2. enoyl-CoA hydratase가 이중결합에 물을 더해 L-β-hydroxyacyl-CoA를 만든다.\n3. β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 산화해 β-ketoacyl-CoA를 만든다.\n4. thiolase가 CoA로 잘라 acetyl-CoA와 2탄소 짧아진 acyl-CoA를 낸다.\n질문 사슬\n1. β-산화 첫 단계의 효소와, 그 보조인자와, 산물은? → 답: acyl-CoA dehydrogenase가 FAD로 trans-Δ²-enoyl-CoA를 만든다.\n2. β-산화 둘째 단계의 효소와 그 산물은? → 답: enoyl-CoA hydratase가 L-β-hydroxyacyl-CoA를 만든다.\n3. β-산화 셋째 단계의 효소와, 그 보조인자와, 산물은? → 답: β-hydroxyacyl-CoA dehydrogenase가 NAD⁺로 β-ketoacyl-CoA를 만든다.\n4. β-산화 마지막 절단 단계의 효소와, 잘려 나오는 2탄소 산물은? → 답: thiolase가 acetyl-CoA를 낸다.\n📌 예상 ★★★\n⚠️ 함정: 산화 보조인자 순서는 FAD → NAD⁺(TCA의 succinate → malate 쪽과 같은 모양). 중간체는 L형(합성은 D형)."
+    },
+    {
+      "id": 2,
+      "question": "[54. Palmitate 완전 산화의 ATP 수율 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. palmitate 1분자의 β-산화 회전 수와 생기는 acetyl-CoA 수는?\n\npalmitate는 β-산화를 （①） 해 （②）가 된다.",
+      "answer": [
+        "7회전, acetyl-CoA 8개",
+        "7회전,acetyl-CoA 8개",
+        "7회전 acetyl-CoA 8개",
+        "7회전acetyl-CoA 8개",
+        "7회전,acetyl-CoA8개",
+        "7회전acetyl-CoA8개"
+      ],
+      "keywords": [
+        "7회전",
+        "acetyl-CoA 8개"
+      ],
+      "explanation": "정답: 7회전, acetyl-CoA 8개\n\n완성 문장: palmitate는 β-산화를 「7회전」 해 「acetyl-CoA 8개」가 된다.\n\n— 개념 시트 —\n서술 문제 palmitate(16:0) 1분자의 완전 산화 ATP 수율을 계산하시오(활성화 비용 포함).\n원리 16탄소는 7번 잘려 acetyl-CoA 8개가 되고, 매 회전 FADH₂·NADH가 하나씩 나온다.\n답안\n1. palmitate는 β-산화를 7회전 해 acetyl-CoA 8개가 된다.\n2. 7회전에서 FADH₂ 7개(×1.5)와 NADH 7개(×2.5)가 나와 28 ATP가 된다.\n3. acetyl-CoA 8개가 TCA에서 1개당 10 ATP씩 80 ATP를 만든다.\n4. 합 108에서 활성화 비용 2 ATP를 빼 순수율은 106 ATP다.\n질문 사슬\n1. palmitate 1분자의 β-산화 회전 수와 생기는 acetyl-CoA 수는? → 답: 7회전, acetyl-CoA 8개다.\n2. palmitate의 β-산화 7회전에서 생기는 FADH₂·NADH 수와, 이들이 만드는 ATP 합은? → 답: FADH₂ 7개, NADH 7개, 28 ATP다.\n3. acetyl-CoA 1개가 TCA에서 만드는 ATP 수와, acetyl-CoA 8개의 ATP 합은? → 답: 1개당 10 ATP, 합 80 ATP다.\n4. palmitate 활성화 비용(ATP 당량)과 palmitate 1분자의 순 ATP 수율은? → 답: 2 ATP를 빼 106 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 활성화는 ATP 1개를 쓰지만 AMP가 되므로 ATP 2개 당량. 회전 수 = 탄소 수/2 − 1."
+    },
+    {
+      "id": 3,
+      "question": "[54. Palmitate 완전 산화의 ATP 수율 (17장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. palmitate의 β-산화 7회전에서 생기는 FADH₂·NADH 수와, 이들이 만드는 ATP 합은?\n\n7회전에서 （①）와 （②）가 나와 （③）가 된다.",
+      "answer": [
+        "FADH₂ 7개, NADH 7개, 28 ATP",
+        "FADH₂ 7개,NADH 7개,28 ATP",
+        "FADH₂ 7개 NADH 7개 28 ATP",
+        "FADH₂ 7개NADH 7개28 ATP",
+        "FADH₂7개,NADH7개,28ATP",
+        "FADH₂7개NADH7개28ATP"
+      ],
+      "keywords": [
+        "FADH₂ 7개",
+        "NADH 7개",
+        "28 ATP"
+      ],
+      "explanation": "정답: FADH₂ 7개, NADH 7개, 28 ATP\n\n완성 문장: 7회전에서 「FADH₂ 7개」(×1.5)와 「NADH 7개」(×2.5)가 나와 「28 ATP」가 된다.\n\n— 개념 시트 —\n서술 문제 palmitate(16:0) 1분자의 완전 산화 ATP 수율을 계산하시오(활성화 비용 포함).\n원리 16탄소는 7번 잘려 acetyl-CoA 8개가 되고, 매 회전 FADH₂·NADH가 하나씩 나온다.\n답안\n1. palmitate는 β-산화를 7회전 해 acetyl-CoA 8개가 된다.\n2. 7회전에서 FADH₂ 7개(×1.5)와 NADH 7개(×2.5)가 나와 28 ATP가 된다.\n3. acetyl-CoA 8개가 TCA에서 1개당 10 ATP씩 80 ATP를 만든다.\n4. 합 108에서 활성화 비용 2 ATP를 빼 순수율은 106 ATP다.\n질문 사슬\n1. palmitate 1분자의 β-산화 회전 수와 생기는 acetyl-CoA 수는? → 답: 7회전, acetyl-CoA 8개다.\n2. palmitate의 β-산화 7회전에서 생기는 FADH₂·NADH 수와, 이들이 만드는 ATP 합은? → 답: FADH₂ 7개, NADH 7개, 28 ATP다.\n3. acetyl-CoA 1개가 TCA에서 만드는 ATP 수와, acetyl-CoA 8개의 ATP 합은? → 답: 1개당 10 ATP, 합 80 ATP다.\n4. palmitate 활성화 비용(ATP 당량)과 palmitate 1분자의 순 ATP 수율은? → 답: 2 ATP를 빼 106 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 활성화는 ATP 1개를 쓰지만 AMP가 되므로 ATP 2개 당량. 회전 수 = 탄소 수/2 − 1."
+    },
+    {
+      "id": 4,
+      "question": "[54. Palmitate 완전 산화의 ATP 수율 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. acetyl-CoA 1개가 TCA에서 만드는 ATP 수와, acetyl-CoA 8개의 ATP 합은?\n\nacetyl-CoA 8개가 TCA에서 1개당 （①）씩 （②）를 만든다.",
+      "answer": [
+        "10 ATP, 80 ATP",
+        "10 ATP,80 ATP",
+        "10 ATP 80 ATP",
+        "10 ATP80 ATP",
+        "10ATP,80ATP",
+        "10ATP80ATP"
+      ],
+      "keywords": [
+        "10 ATP",
+        "80 ATP"
+      ],
+      "explanation": "정답: 10 ATP, 80 ATP\n\n완성 문장: acetyl-CoA 8개가 TCA에서 1개당 「10 ATP」씩 「80 ATP」를 만든다.\n\n— 개념 시트 —\n서술 문제 palmitate(16:0) 1분자의 완전 산화 ATP 수율을 계산하시오(활성화 비용 포함).\n원리 16탄소는 7번 잘려 acetyl-CoA 8개가 되고, 매 회전 FADH₂·NADH가 하나씩 나온다.\n답안\n1. palmitate는 β-산화를 7회전 해 acetyl-CoA 8개가 된다.\n2. 7회전에서 FADH₂ 7개(×1.5)와 NADH 7개(×2.5)가 나와 28 ATP가 된다.\n3. acetyl-CoA 8개가 TCA에서 1개당 10 ATP씩 80 ATP를 만든다.\n4. 합 108에서 활성화 비용 2 ATP를 빼 순수율은 106 ATP다.\n질문 사슬\n1. palmitate 1분자의 β-산화 회전 수와 생기는 acetyl-CoA 수는? → 답: 7회전, acetyl-CoA 8개다.\n2. palmitate의 β-산화 7회전에서 생기는 FADH₂·NADH 수와, 이들이 만드는 ATP 합은? → 답: FADH₂ 7개, NADH 7개, 28 ATP다.\n3. acetyl-CoA 1개가 TCA에서 만드는 ATP 수와, acetyl-CoA 8개의 ATP 합은? → 답: 1개당 10 ATP, 합 80 ATP다.\n4. palmitate 활성화 비용(ATP 당량)과 palmitate 1분자의 순 ATP 수율은? → 답: 2 ATP를 빼 106 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 활성화는 ATP 1개를 쓰지만 AMP가 되므로 ATP 2개 당량. 회전 수 = 탄소 수/2 − 1."
+    },
+    {
+      "id": 5,
+      "question": "[54. Palmitate 완전 산화의 ATP 수율 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. palmitate 활성화 비용(ATP 당량)과 palmitate 1분자의 순 ATP 수율은?\n\n합 108에서 활성화 비용 （①）를 빼 순수율은 （②）다.",
+      "answer": [
+        "2 ATP, 106 ATP",
+        "2 ATP,106 ATP",
+        "2 ATP 106 ATP",
+        "2 ATP106 ATP",
+        "2ATP,106ATP",
+        "2ATP106ATP"
+      ],
+      "keywords": [
+        "2 ATP",
+        "106 ATP"
+      ],
+      "explanation": "정답: 2 ATP, 106 ATP\n\n완성 문장: 합 108에서 활성화 비용 「2 ATP」를 빼 순수율은 「106 ATP」다.\n\n— 개념 시트 —\n서술 문제 palmitate(16:0) 1분자의 완전 산화 ATP 수율을 계산하시오(활성화 비용 포함).\n원리 16탄소는 7번 잘려 acetyl-CoA 8개가 되고, 매 회전 FADH₂·NADH가 하나씩 나온다.\n답안\n1. palmitate는 β-산화를 7회전 해 acetyl-CoA 8개가 된다.\n2. 7회전에서 FADH₂ 7개(×1.5)와 NADH 7개(×2.5)가 나와 28 ATP가 된다.\n3. acetyl-CoA 8개가 TCA에서 1개당 10 ATP씩 80 ATP를 만든다.\n4. 합 108에서 활성화 비용 2 ATP를 빼 순수율은 106 ATP다.\n질문 사슬\n1. palmitate 1분자의 β-산화 회전 수와 생기는 acetyl-CoA 수는? → 답: 7회전, acetyl-CoA 8개다.\n2. palmitate의 β-산화 7회전에서 생기는 FADH₂·NADH 수와, 이들이 만드는 ATP 합은? → 답: FADH₂ 7개, NADH 7개, 28 ATP다.\n3. acetyl-CoA 1개가 TCA에서 만드는 ATP 수와, acetyl-CoA 8개의 ATP 합은? → 답: 1개당 10 ATP, 합 80 ATP다.\n4. palmitate 활성화 비용(ATP 당량)과 palmitate 1분자의 순 ATP 수율은? → 답: 2 ATP를 빼 106 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 활성화는 ATP 1개를 쓰지만 AMP가 되므로 ATP 2개 당량. 회전 수 = 탄소 수/2 − 1."
+    },
+    {
+      "id": 6,
+      "question": "[54. Palmitate 완전 산화의 ATP 수율 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. palmitate 1분자의 β-산화 회전 수와 생기는 acetyl-CoA 수는?",
+      "answer": [
+        "7회전, acetyl-CoA 8개다."
+      ],
+      "keywords": [
+        "7회전",
+        "acetyl-CoA 8개"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 7회전, acetyl-CoA 8개\n\n모범 답: 7회전, acetyl-CoA 8개다.\n\n— 개념 시트 —\n서술 문제 palmitate(16:0) 1분자의 완전 산화 ATP 수율을 계산하시오(활성화 비용 포함).\n원리 16탄소는 7번 잘려 acetyl-CoA 8개가 되고, 매 회전 FADH₂·NADH가 하나씩 나온다.\n답안\n1. palmitate는 β-산화를 7회전 해 acetyl-CoA 8개가 된다.\n2. 7회전에서 FADH₂ 7개(×1.5)와 NADH 7개(×2.5)가 나와 28 ATP가 된다.\n3. acetyl-CoA 8개가 TCA에서 1개당 10 ATP씩 80 ATP를 만든다.\n4. 합 108에서 활성화 비용 2 ATP를 빼 순수율은 106 ATP다.\n질문 사슬\n1. palmitate 1분자의 β-산화 회전 수와 생기는 acetyl-CoA 수는? → 답: 7회전, acetyl-CoA 8개다.\n2. palmitate의 β-산화 7회전에서 생기는 FADH₂·NADH 수와, 이들이 만드는 ATP 합은? → 답: FADH₂ 7개, NADH 7개, 28 ATP다.\n3. acetyl-CoA 1개가 TCA에서 만드는 ATP 수와, acetyl-CoA 8개의 ATP 합은? → 답: 1개당 10 ATP, 합 80 ATP다.\n4. palmitate 활성화 비용(ATP 당량)과 palmitate 1분자의 순 ATP 수율은? → 답: 2 ATP를 빼 106 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 활성화는 ATP 1개를 쓰지만 AMP가 되므로 ATP 2개 당량. 회전 수 = 탄소 수/2 − 1."
+    },
+    {
+      "id": 7,
+      "question": "[54. Palmitate 완전 산화의 ATP 수율 (17장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. palmitate의 β-산화 7회전에서 생기는 FADH₂·NADH 수와, 이들이 만드는 ATP 합은?",
+      "answer": [
+        "FADH₂ 7개, NADH 7개, 28 ATP다."
+      ],
+      "keywords": [
+        "FADH₂ 7개",
+        "NADH 7개",
+        "28 ATP"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: FADH₂ 7개, NADH 7개, 28 ATP\n\n모범 답: FADH₂ 7개, NADH 7개, 28 ATP다.\n\n— 개념 시트 —\n서술 문제 palmitate(16:0) 1분자의 완전 산화 ATP 수율을 계산하시오(활성화 비용 포함).\n원리 16탄소는 7번 잘려 acetyl-CoA 8개가 되고, 매 회전 FADH₂·NADH가 하나씩 나온다.\n답안\n1. palmitate는 β-산화를 7회전 해 acetyl-CoA 8개가 된다.\n2. 7회전에서 FADH₂ 7개(×1.5)와 NADH 7개(×2.5)가 나와 28 ATP가 된다.\n3. acetyl-CoA 8개가 TCA에서 1개당 10 ATP씩 80 ATP를 만든다.\n4. 합 108에서 활성화 비용 2 ATP를 빼 순수율은 106 ATP다.\n질문 사슬\n1. palmitate 1분자의 β-산화 회전 수와 생기는 acetyl-CoA 수는? → 답: 7회전, acetyl-CoA 8개다.\n2. palmitate의 β-산화 7회전에서 생기는 FADH₂·NADH 수와, 이들이 만드는 ATP 합은? → 답: FADH₂ 7개, NADH 7개, 28 ATP다.\n3. acetyl-CoA 1개가 TCA에서 만드는 ATP 수와, acetyl-CoA 8개의 ATP 합은? → 답: 1개당 10 ATP, 합 80 ATP다.\n4. palmitate 활성화 비용(ATP 당량)과 palmitate 1분자의 순 ATP 수율은? → 답: 2 ATP를 빼 106 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 활성화는 ATP 1개를 쓰지만 AMP가 되므로 ATP 2개 당량. 회전 수 = 탄소 수/2 − 1."
+    },
+    {
+      "id": 8,
+      "question": "[54. Palmitate 완전 산화의 ATP 수율 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. acetyl-CoA 1개가 TCA에서 만드는 ATP 수와, acetyl-CoA 8개의 ATP 합은?",
+      "answer": [
+        "1개당 10 ATP, 합 80 ATP다."
+      ],
+      "keywords": [
+        "10 ATP",
+        "80 ATP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 10 ATP, 80 ATP\n\n모범 답: 1개당 10 ATP, 합 80 ATP다.\n\n— 개념 시트 —\n서술 문제 palmitate(16:0) 1분자의 완전 산화 ATP 수율을 계산하시오(활성화 비용 포함).\n원리 16탄소는 7번 잘려 acetyl-CoA 8개가 되고, 매 회전 FADH₂·NADH가 하나씩 나온다.\n답안\n1. palmitate는 β-산화를 7회전 해 acetyl-CoA 8개가 된다.\n2. 7회전에서 FADH₂ 7개(×1.5)와 NADH 7개(×2.5)가 나와 28 ATP가 된다.\n3. acetyl-CoA 8개가 TCA에서 1개당 10 ATP씩 80 ATP를 만든다.\n4. 합 108에서 활성화 비용 2 ATP를 빼 순수율은 106 ATP다.\n질문 사슬\n1. palmitate 1분자의 β-산화 회전 수와 생기는 acetyl-CoA 수는? → 답: 7회전, acetyl-CoA 8개다.\n2. palmitate의 β-산화 7회전에서 생기는 FADH₂·NADH 수와, 이들이 만드는 ATP 합은? → 답: FADH₂ 7개, NADH 7개, 28 ATP다.\n3. acetyl-CoA 1개가 TCA에서 만드는 ATP 수와, acetyl-CoA 8개의 ATP 합은? → 답: 1개당 10 ATP, 합 80 ATP다.\n4. palmitate 활성화 비용(ATP 당량)과 palmitate 1분자의 순 ATP 수율은? → 답: 2 ATP를 빼 106 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 활성화는 ATP 1개를 쓰지만 AMP가 되므로 ATP 2개 당량. 회전 수 = 탄소 수/2 − 1."
+    },
+    {
+      "id": 9,
+      "question": "[54. Palmitate 완전 산화의 ATP 수율 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. palmitate 활성화 비용(ATP 당량)과 palmitate 1분자의 순 ATP 수율은?",
+      "answer": [
+        "2 ATP를 빼 106 ATP다."
+      ],
+      "keywords": [
+        "2 ATP",
+        "106 ATP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 2 ATP, 106 ATP\n\n모범 답: 2 ATP를 빼 106 ATP다.\n\n— 개념 시트 —\n서술 문제 palmitate(16:0) 1분자의 완전 산화 ATP 수율을 계산하시오(활성화 비용 포함).\n원리 16탄소는 7번 잘려 acetyl-CoA 8개가 되고, 매 회전 FADH₂·NADH가 하나씩 나온다.\n답안\n1. palmitate는 β-산화를 7회전 해 acetyl-CoA 8개가 된다.\n2. 7회전에서 FADH₂ 7개(×1.5)와 NADH 7개(×2.5)가 나와 28 ATP가 된다.\n3. acetyl-CoA 8개가 TCA에서 1개당 10 ATP씩 80 ATP를 만든다.\n4. 합 108에서 활성화 비용 2 ATP를 빼 순수율은 106 ATP다.\n질문 사슬\n1. palmitate 1분자의 β-산화 회전 수와 생기는 acetyl-CoA 수는? → 답: 7회전, acetyl-CoA 8개다.\n2. palmitate의 β-산화 7회전에서 생기는 FADH₂·NADH 수와, 이들이 만드는 ATP 합은? → 답: FADH₂ 7개, NADH 7개, 28 ATP다.\n3. acetyl-CoA 1개가 TCA에서 만드는 ATP 수와, acetyl-CoA 8개의 ATP 합은? → 답: 1개당 10 ATP, 합 80 ATP다.\n4. palmitate 활성화 비용(ATP 당량)과 palmitate 1분자의 순 ATP 수율은? → 답: 2 ATP를 빼 106 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 활성화는 ATP 1개를 쓰지만 AMP가 되므로 ATP 2개 당량. 회전 수 = 탄소 수/2 − 1."
+    },
+    {
+      "id": 10,
+      "question": "[54. Palmitate 완전 산화의 ATP 수율 (17장)] 전체 서술: palmitate(16:0) 1분자의 완전 산화 ATP 수율을 계산하시오(활성화 비용 포함). (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. palmitate는 β-산화를 7회전 해 acetyl-CoA 8개가 된다.\n2. 7회전에서 FADH₂ 7개(×1.5)와 NADH 7개(×2.5)가 나와 28 ATP가 된다.\n3. acetyl-CoA 8개가 TCA에서 1개당 10 ATP씩 80 ATP를 만든다.\n4. 합 108에서 활성화 비용 2 ATP를 빼 순수율은 106 ATP다."
+      ],
+      "keywords": [
+        "7회전",
+        "acetyl-CoA 8개",
+        "FADH₂ 7개",
+        "NADH 7개",
+        "28 ATP",
+        "10 ATP",
+        "80 ATP",
+        "2 ATP",
+        "106 ATP"
+      ],
+      "explanation": "핵심어: 7회전, acetyl-CoA 8개, FADH₂ 7개, NADH 7개, 28 ATP, 10 ATP, 80 ATP, 2 ATP, 106 ATP\n\n모범 답:\n1. palmitate는 β-산화를 7회전 해 acetyl-CoA 8개가 된다.\n2. 7회전에서 FADH₂ 7개(×1.5)와 NADH 7개(×2.5)가 나와 28 ATP가 된다.\n3. acetyl-CoA 8개가 TCA에서 1개당 10 ATP씩 80 ATP를 만든다.\n4. 합 108에서 활성화 비용 2 ATP를 빼 순수율은 106 ATP다.\n\n— 개념 시트 —\n서술 문제 palmitate(16:0) 1분자의 완전 산화 ATP 수율을 계산하시오(활성화 비용 포함).\n원리 16탄소는 7번 잘려 acetyl-CoA 8개가 되고, 매 회전 FADH₂·NADH가 하나씩 나온다.\n답안\n1. palmitate는 β-산화를 7회전 해 acetyl-CoA 8개가 된다.\n2. 7회전에서 FADH₂ 7개(×1.5)와 NADH 7개(×2.5)가 나와 28 ATP가 된다.\n3. acetyl-CoA 8개가 TCA에서 1개당 10 ATP씩 80 ATP를 만든다.\n4. 합 108에서 활성화 비용 2 ATP를 빼 순수율은 106 ATP다.\n질문 사슬\n1. palmitate 1분자의 β-산화 회전 수와 생기는 acetyl-CoA 수는? → 답: 7회전, acetyl-CoA 8개다.\n2. palmitate의 β-산화 7회전에서 생기는 FADH₂·NADH 수와, 이들이 만드는 ATP 합은? → 답: FADH₂ 7개, NADH 7개, 28 ATP다.\n3. acetyl-CoA 1개가 TCA에서 만드는 ATP 수와, acetyl-CoA 8개의 ATP 합은? → 답: 1개당 10 ATP, 합 80 ATP다.\n4. palmitate 활성화 비용(ATP 당량)과 palmitate 1분자의 순 ATP 수율은? → 답: 2 ATP를 빼 106 ATP다.\n📌 예상 ★★★\n⚠️ 함정: 활성화는 ATP 1개를 쓰지만 AMP가 되므로 ATP 2개 당량. 회전 수 = 탄소 수/2 − 1."
+    },
+    {
+      "id": 11,
+      "question": "[55. 불포화 지방산의 산화 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 천연 불포화 지방산의 이중결합 배치와, 그 배치 때문에 반응하지 못하는 β-산화 효소는?\n\n천연 불포화 지방산은 （①） 이중결합이라 （②）가 반응하지 못한다.",
+      "answer": [
+        "cis, enoyl-CoA hydratase",
+        "cis,enoyl-CoA hydratase",
+        "cis enoyl-CoA hydratase",
+        "cisenoyl-CoA hydratase",
+        "cis,enoyl-CoAhydratase",
+        "cisenoyl-CoAhydratase"
+      ],
+      "keywords": [
+        "cis",
+        "enoyl-CoA hydratase"
+      ],
+      "explanation": "정답: cis, enoyl-CoA hydratase\n\n완성 문장: 천연 불포화 지방산은 「cis」 이중결합이라 「enoyl-CoA hydratase」가 반응하지 못한다.\n\n— 개념 시트 —\n서술 문제 불포화 지방산(oleate, linoleate) 산화에 추가로 필요한 두 효소와 그 이유를 쓰시오.\n원리 천연 이중결합은 cis이고 자리도 어긋나 있어, hydratase가 쓸 수 있는 trans-Δ² 모양으로 고쳐 줘야 한다.\n답안\n1. 천연 불포화 지방산은 cis 이중결합이라 enoyl-CoA hydratase가 반응하지 못한다.\n2. 단일불포화 oleate에는 enoyl-CoA isomerase가 cis-Δ³를 trans-Δ²로 옮긴다.\n3. 다불포화 linoleate에는 2,4-dienoyl-CoA reductase가 NADPH로 2,4-diene을 환원한다.\n4. 이중결합이 이미 있는 자리에서는 acyl-CoA dehydrogenase 단계를 건너뛰므로 FADH₂가 1개 덜 생겨 ATP가 1.5개 적다.\n질문 사슬\n1. 천연 불포화 지방산의 이중결합 배치와, 그 배치 때문에 반응하지 못하는 β-산화 효소는? → 답: cis라서 enoyl-CoA hydratase가 반응하지 못한다.\n2. oleate 산화에 필요한 추가 효소와, 그 효소가 cis-Δ³ 이중결합을 옮겨 만드는 모양은? → 답: enoyl-CoA isomerase가 trans-Δ²로 옮긴다.\n3. linoleate 같은 다불포화 지방산 산화에 필요한 추가 환원 효소와 그 전자 공여체는? → 답: 2,4-dienoyl-CoA reductase, NADPH다.\n4. 이미 있는 이중결합 하나 때문에 덜 생기는 환원 보조효소와, 줄어드는 ATP 수는? → 답: FADH₂가 덜 생겨 ATP가 1.5개 적다.\n📌 예상 ★★"
+    },
+    {
+      "id": 12,
+      "question": "[55. 불포화 지방산의 산화 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. oleate 산화에 필요한 추가 효소와, 그 효소가 cis-Δ³ 이중결합을 옮겨 만드는 모양은?\n\n단일불포화 oleate에는 （①）가 cis-Δ³를 （②）로 옮긴다.",
+      "answer": [
+        "enoyl-CoA isomerase, trans-Δ²",
+        "enoyl-CoA isomerase,trans-Δ²",
+        "enoyl-CoA isomerase trans-Δ²",
+        "enoyl-CoA isomerasetrans-Δ²",
+        "enoyl-CoAisomerase,trans-Δ²",
+        "enoyl-CoAisomerasetrans-Δ²"
+      ],
+      "keywords": [
+        "enoyl-CoA isomerase",
+        "trans-Δ²"
+      ],
+      "explanation": "정답: enoyl-CoA isomerase, trans-Δ²\n\n완성 문장: 단일불포화 oleate에는 「enoyl-CoA isomerase」가 cis-Δ³를 「trans-Δ²」로 옮긴다.\n\n— 개념 시트 —\n서술 문제 불포화 지방산(oleate, linoleate) 산화에 추가로 필요한 두 효소와 그 이유를 쓰시오.\n원리 천연 이중결합은 cis이고 자리도 어긋나 있어, hydratase가 쓸 수 있는 trans-Δ² 모양으로 고쳐 줘야 한다.\n답안\n1. 천연 불포화 지방산은 cis 이중결합이라 enoyl-CoA hydratase가 반응하지 못한다.\n2. 단일불포화 oleate에는 enoyl-CoA isomerase가 cis-Δ³를 trans-Δ²로 옮긴다.\n3. 다불포화 linoleate에는 2,4-dienoyl-CoA reductase가 NADPH로 2,4-diene을 환원한다.\n4. 이중결합이 이미 있는 자리에서는 acyl-CoA dehydrogenase 단계를 건너뛰므로 FADH₂가 1개 덜 생겨 ATP가 1.5개 적다.\n질문 사슬\n1. 천연 불포화 지방산의 이중결합 배치와, 그 배치 때문에 반응하지 못하는 β-산화 효소는? → 답: cis라서 enoyl-CoA hydratase가 반응하지 못한다.\n2. oleate 산화에 필요한 추가 효소와, 그 효소가 cis-Δ³ 이중결합을 옮겨 만드는 모양은? → 답: enoyl-CoA isomerase가 trans-Δ²로 옮긴다.\n3. linoleate 같은 다불포화 지방산 산화에 필요한 추가 환원 효소와 그 전자 공여체는? → 답: 2,4-dienoyl-CoA reductase, NADPH다.\n4. 이미 있는 이중결합 하나 때문에 덜 생기는 환원 보조효소와, 줄어드는 ATP 수는? → 답: FADH₂가 덜 생겨 ATP가 1.5개 적다.\n📌 예상 ★★"
+    },
+    {
+      "id": 13,
+      "question": "[55. 불포화 지방산의 산화 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. linoleate 같은 다불포화 지방산 산화에 필요한 추가 환원 효소와 그 전자 공여체는?\n\n다불포화 linoleate에는 （①）가 （②）로 2,4-diene을 환원한다.",
+      "answer": [
+        "2,4-dienoyl-CoA reductase, NADPH",
+        "2,4-dienoyl-CoA reductase,NADPH",
+        "2,4-dienoyl-CoA reductase NADPH",
+        "2,4-dienoyl-CoA reductaseNADPH",
+        "2,4-dienoyl-CoAreductase,NADPH",
+        "2,4-dienoyl-CoAreductaseNADPH"
+      ],
+      "keywords": [
+        "2,4-dienoyl-CoA reductase",
+        "NADPH"
+      ],
+      "explanation": "정답: 2,4-dienoyl-CoA reductase, NADPH\n\n완성 문장: 다불포화 linoleate에는 「2,4-dienoyl-CoA reductase」가 「NADPH」로 2,4-diene을 환원한다.\n\n— 개념 시트 —\n서술 문제 불포화 지방산(oleate, linoleate) 산화에 추가로 필요한 두 효소와 그 이유를 쓰시오.\n원리 천연 이중결합은 cis이고 자리도 어긋나 있어, hydratase가 쓸 수 있는 trans-Δ² 모양으로 고쳐 줘야 한다.\n답안\n1. 천연 불포화 지방산은 cis 이중결합이라 enoyl-CoA hydratase가 반응하지 못한다.\n2. 단일불포화 oleate에는 enoyl-CoA isomerase가 cis-Δ³를 trans-Δ²로 옮긴다.\n3. 다불포화 linoleate에는 2,4-dienoyl-CoA reductase가 NADPH로 2,4-diene을 환원한다.\n4. 이중결합이 이미 있는 자리에서는 acyl-CoA dehydrogenase 단계를 건너뛰므로 FADH₂가 1개 덜 생겨 ATP가 1.5개 적다.\n질문 사슬\n1. 천연 불포화 지방산의 이중결합 배치와, 그 배치 때문에 반응하지 못하는 β-산화 효소는? → 답: cis라서 enoyl-CoA hydratase가 반응하지 못한다.\n2. oleate 산화에 필요한 추가 효소와, 그 효소가 cis-Δ³ 이중결합을 옮겨 만드는 모양은? → 답: enoyl-CoA isomerase가 trans-Δ²로 옮긴다.\n3. linoleate 같은 다불포화 지방산 산화에 필요한 추가 환원 효소와 그 전자 공여체는? → 답: 2,4-dienoyl-CoA reductase, NADPH다.\n4. 이미 있는 이중결합 하나 때문에 덜 생기는 환원 보조효소와, 줄어드는 ATP 수는? → 답: FADH₂가 덜 생겨 ATP가 1.5개 적다.\n📌 예상 ★★"
+    },
+    {
+      "id": 14,
+      "question": "[55. 불포화 지방산의 산화 (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 이미 있는 이중결합 하나 때문에 덜 생기는 환원 보조효소와, 줄어드는 ATP 수는?\n\n이중결합이 이미 있는 자리에서는 acyl-CoA dehydrogenase 단계를 건너뛰므로 （①）가 1개 덜 생겨 ATP가 （②） 적다.",
+      "answer": [
+        "FADH₂, 1.5개",
+        "FADH₂,1.5개",
+        "FADH₂ 1.5개",
+        "FADH₂1.5개"
+      ],
+      "keywords": [
+        "FADH₂",
+        "1.5개"
+      ],
+      "explanation": "정답: FADH₂, 1.5개\n\n완성 문장: 이중결합이 이미 있는 자리에서는 acyl-CoA dehydrogenase 단계를 건너뛰므로 「FADH₂」가 1개 덜 생겨 ATP가 「1.5개」 적다.\n\n— 개념 시트 —\n서술 문제 불포화 지방산(oleate, linoleate) 산화에 추가로 필요한 두 효소와 그 이유를 쓰시오.\n원리 천연 이중결합은 cis이고 자리도 어긋나 있어, hydratase가 쓸 수 있는 trans-Δ² 모양으로 고쳐 줘야 한다.\n답안\n1. 천연 불포화 지방산은 cis 이중결합이라 enoyl-CoA hydratase가 반응하지 못한다.\n2. 단일불포화 oleate에는 enoyl-CoA isomerase가 cis-Δ³를 trans-Δ²로 옮긴다.\n3. 다불포화 linoleate에는 2,4-dienoyl-CoA reductase가 NADPH로 2,4-diene을 환원한다.\n4. 이중결합이 이미 있는 자리에서는 acyl-CoA dehydrogenase 단계를 건너뛰므로 FADH₂가 1개 덜 생겨 ATP가 1.5개 적다.\n질문 사슬\n1. 천연 불포화 지방산의 이중결합 배치와, 그 배치 때문에 반응하지 못하는 β-산화 효소는? → 답: cis라서 enoyl-CoA hydratase가 반응하지 못한다.\n2. oleate 산화에 필요한 추가 효소와, 그 효소가 cis-Δ³ 이중결합을 옮겨 만드는 모양은? → 답: enoyl-CoA isomerase가 trans-Δ²로 옮긴다.\n3. linoleate 같은 다불포화 지방산 산화에 필요한 추가 환원 효소와 그 전자 공여체는? → 답: 2,4-dienoyl-CoA reductase, NADPH다.\n4. 이미 있는 이중결합 하나 때문에 덜 생기는 환원 보조효소와, 줄어드는 ATP 수는? → 답: FADH₂가 덜 생겨 ATP가 1.5개 적다.\n📌 예상 ★★"
+    },
+    {
+      "id": 15,
+      "question": "[55. 불포화 지방산의 산화 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 천연 불포화 지방산의 이중결합 배치와, 그 배치 때문에 반응하지 못하는 β-산화 효소는?",
+      "answer": [
+        "cis라서 enoyl-CoA hydratase가 반응하지 못한다."
+      ],
+      "keywords": [
+        "cis",
+        "enoyl-CoA hydratase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: cis, enoyl-CoA hydratase\n\n모범 답: cis라서 enoyl-CoA hydratase가 반응하지 못한다.\n\n— 개념 시트 —\n서술 문제 불포화 지방산(oleate, linoleate) 산화에 추가로 필요한 두 효소와 그 이유를 쓰시오.\n원리 천연 이중결합은 cis이고 자리도 어긋나 있어, hydratase가 쓸 수 있는 trans-Δ² 모양으로 고쳐 줘야 한다.\n답안\n1. 천연 불포화 지방산은 cis 이중결합이라 enoyl-CoA hydratase가 반응하지 못한다.\n2. 단일불포화 oleate에는 enoyl-CoA isomerase가 cis-Δ³를 trans-Δ²로 옮긴다.\n3. 다불포화 linoleate에는 2,4-dienoyl-CoA reductase가 NADPH로 2,4-diene을 환원한다.\n4. 이중결합이 이미 있는 자리에서는 acyl-CoA dehydrogenase 단계를 건너뛰므로 FADH₂가 1개 덜 생겨 ATP가 1.5개 적다.\n질문 사슬\n1. 천연 불포화 지방산의 이중결합 배치와, 그 배치 때문에 반응하지 못하는 β-산화 효소는? → 답: cis라서 enoyl-CoA hydratase가 반응하지 못한다.\n2. oleate 산화에 필요한 추가 효소와, 그 효소가 cis-Δ³ 이중결합을 옮겨 만드는 모양은? → 답: enoyl-CoA isomerase가 trans-Δ²로 옮긴다.\n3. linoleate 같은 다불포화 지방산 산화에 필요한 추가 환원 효소와 그 전자 공여체는? → 답: 2,4-dienoyl-CoA reductase, NADPH다.\n4. 이미 있는 이중결합 하나 때문에 덜 생기는 환원 보조효소와, 줄어드는 ATP 수는? → 답: FADH₂가 덜 생겨 ATP가 1.5개 적다.\n📌 예상 ★★"
+    },
+    {
+      "id": 16,
+      "question": "[55. 불포화 지방산의 산화 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. oleate 산화에 필요한 추가 효소와, 그 효소가 cis-Δ³ 이중결합을 옮겨 만드는 모양은?",
+      "answer": [
+        "enoyl-CoA isomerase가 trans-Δ²로 옮긴다."
+      ],
+      "keywords": [
+        "enoyl-CoA isomerase",
+        "trans-Δ²"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: enoyl-CoA isomerase, trans-Δ²\n\n모범 답: enoyl-CoA isomerase가 trans-Δ²로 옮긴다.\n\n— 개념 시트 —\n서술 문제 불포화 지방산(oleate, linoleate) 산화에 추가로 필요한 두 효소와 그 이유를 쓰시오.\n원리 천연 이중결합은 cis이고 자리도 어긋나 있어, hydratase가 쓸 수 있는 trans-Δ² 모양으로 고쳐 줘야 한다.\n답안\n1. 천연 불포화 지방산은 cis 이중결합이라 enoyl-CoA hydratase가 반응하지 못한다.\n2. 단일불포화 oleate에는 enoyl-CoA isomerase가 cis-Δ³를 trans-Δ²로 옮긴다.\n3. 다불포화 linoleate에는 2,4-dienoyl-CoA reductase가 NADPH로 2,4-diene을 환원한다.\n4. 이중결합이 이미 있는 자리에서는 acyl-CoA dehydrogenase 단계를 건너뛰므로 FADH₂가 1개 덜 생겨 ATP가 1.5개 적다.\n질문 사슬\n1. 천연 불포화 지방산의 이중결합 배치와, 그 배치 때문에 반응하지 못하는 β-산화 효소는? → 답: cis라서 enoyl-CoA hydratase가 반응하지 못한다.\n2. oleate 산화에 필요한 추가 효소와, 그 효소가 cis-Δ³ 이중결합을 옮겨 만드는 모양은? → 답: enoyl-CoA isomerase가 trans-Δ²로 옮긴다.\n3. linoleate 같은 다불포화 지방산 산화에 필요한 추가 환원 효소와 그 전자 공여체는? → 답: 2,4-dienoyl-CoA reductase, NADPH다.\n4. 이미 있는 이중결합 하나 때문에 덜 생기는 환원 보조효소와, 줄어드는 ATP 수는? → 답: FADH₂가 덜 생겨 ATP가 1.5개 적다.\n📌 예상 ★★"
+    },
+    {
+      "id": 17,
+      "question": "[55. 불포화 지방산의 산화 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. linoleate 같은 다불포화 지방산 산화에 필요한 추가 환원 효소와 그 전자 공여체는?",
+      "answer": [
+        "2,4-dienoyl-CoA reductase, NADPH다."
+      ],
+      "keywords": [
+        "2,4-dienoyl-CoA reductase",
+        "NADPH"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 2,4-dienoyl-CoA reductase, NADPH\n\n모범 답: 2,4-dienoyl-CoA reductase, NADPH다.\n\n— 개념 시트 —\n서술 문제 불포화 지방산(oleate, linoleate) 산화에 추가로 필요한 두 효소와 그 이유를 쓰시오.\n원리 천연 이중결합은 cis이고 자리도 어긋나 있어, hydratase가 쓸 수 있는 trans-Δ² 모양으로 고쳐 줘야 한다.\n답안\n1. 천연 불포화 지방산은 cis 이중결합이라 enoyl-CoA hydratase가 반응하지 못한다.\n2. 단일불포화 oleate에는 enoyl-CoA isomerase가 cis-Δ³를 trans-Δ²로 옮긴다.\n3. 다불포화 linoleate에는 2,4-dienoyl-CoA reductase가 NADPH로 2,4-diene을 환원한다.\n4. 이중결합이 이미 있는 자리에서는 acyl-CoA dehydrogenase 단계를 건너뛰므로 FADH₂가 1개 덜 생겨 ATP가 1.5개 적다.\n질문 사슬\n1. 천연 불포화 지방산의 이중결합 배치와, 그 배치 때문에 반응하지 못하는 β-산화 효소는? → 답: cis라서 enoyl-CoA hydratase가 반응하지 못한다.\n2. oleate 산화에 필요한 추가 효소와, 그 효소가 cis-Δ³ 이중결합을 옮겨 만드는 모양은? → 답: enoyl-CoA isomerase가 trans-Δ²로 옮긴다.\n3. linoleate 같은 다불포화 지방산 산화에 필요한 추가 환원 효소와 그 전자 공여체는? → 답: 2,4-dienoyl-CoA reductase, NADPH다.\n4. 이미 있는 이중결합 하나 때문에 덜 생기는 환원 보조효소와, 줄어드는 ATP 수는? → 답: FADH₂가 덜 생겨 ATP가 1.5개 적다.\n📌 예상 ★★"
+    },
+    {
+      "id": 18,
+      "question": "[55. 불포화 지방산의 산화 (17장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 이미 있는 이중결합 하나 때문에 덜 생기는 환원 보조효소와, 줄어드는 ATP 수는?",
+      "answer": [
+        "FADH₂가 덜 생겨 ATP가 1.5개 적다."
+      ],
+      "keywords": [
+        "FADH₂",
+        "1.5개"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: FADH₂, 1.5개\n\n모범 답: FADH₂가 덜 생겨 ATP가 1.5개 적다.\n\n— 개념 시트 —\n서술 문제 불포화 지방산(oleate, linoleate) 산화에 추가로 필요한 두 효소와 그 이유를 쓰시오.\n원리 천연 이중결합은 cis이고 자리도 어긋나 있어, hydratase가 쓸 수 있는 trans-Δ² 모양으로 고쳐 줘야 한다.\n답안\n1. 천연 불포화 지방산은 cis 이중결합이라 enoyl-CoA hydratase가 반응하지 못한다.\n2. 단일불포화 oleate에는 enoyl-CoA isomerase가 cis-Δ³를 trans-Δ²로 옮긴다.\n3. 다불포화 linoleate에는 2,4-dienoyl-CoA reductase가 NADPH로 2,4-diene을 환원한다.\n4. 이중결합이 이미 있는 자리에서는 acyl-CoA dehydrogenase 단계를 건너뛰므로 FADH₂가 1개 덜 생겨 ATP가 1.5개 적다.\n질문 사슬\n1. 천연 불포화 지방산의 이중결합 배치와, 그 배치 때문에 반응하지 못하는 β-산화 효소는? → 답: cis라서 enoyl-CoA hydratase가 반응하지 못한다.\n2. oleate 산화에 필요한 추가 효소와, 그 효소가 cis-Δ³ 이중결합을 옮겨 만드는 모양은? → 답: enoyl-CoA isomerase가 trans-Δ²로 옮긴다.\n3. linoleate 같은 다불포화 지방산 산화에 필요한 추가 환원 효소와 그 전자 공여체는? → 답: 2,4-dienoyl-CoA reductase, NADPH다.\n4. 이미 있는 이중결합 하나 때문에 덜 생기는 환원 보조효소와, 줄어드는 ATP 수는? → 답: FADH₂가 덜 생겨 ATP가 1.5개 적다.\n📌 예상 ★★"
+    },
+    {
+      "id": 19,
+      "question": "[55. 불포화 지방산의 산화 (17장)] 전체 서술: 불포화 지방산(oleate, linoleate) 산화에 추가로 필요한 두 효소와 그 이유를 쓰시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. 천연 불포화 지방산은 cis 이중결합이라 enoyl-CoA hydratase가 반응하지 못한다.\n2. 단일불포화 oleate에는 enoyl-CoA isomerase가 cis-Δ³를 trans-Δ²로 옮긴다.\n3. 다불포화 linoleate에는 2,4-dienoyl-CoA reductase가 NADPH로 2,4-diene을 환원한다.\n4. 이중결합이 이미 있는 자리에서는 acyl-CoA dehydrogenase 단계를 건너뛰므로 FADH₂가 1개 덜 생겨 ATP가 1.5개 적다."
+      ],
+      "keywords": [
+        "cis",
+        "enoyl-CoA hydratase",
+        "enoyl-CoA isomerase",
+        "trans-Δ²",
+        "2,4-dienoyl-CoA reductase",
+        "NADPH",
+        "FADH₂",
+        "1.5개"
+      ],
+      "explanation": "핵심어: cis, enoyl-CoA hydratase, enoyl-CoA isomerase, trans-Δ², 2,4-dienoyl-CoA reductase, NADPH, FADH₂, 1.5개\n\n모범 답:\n1. 천연 불포화 지방산은 cis 이중결합이라 enoyl-CoA hydratase가 반응하지 못한다.\n2. 단일불포화 oleate에는 enoyl-CoA isomerase가 cis-Δ³를 trans-Δ²로 옮긴다.\n3. 다불포화 linoleate에는 2,4-dienoyl-CoA reductase가 NADPH로 2,4-diene을 환원한다.\n4. 이중결합이 이미 있는 자리에서는 acyl-CoA dehydrogenase 단계를 건너뛰므로 FADH₂가 1개 덜 생겨 ATP가 1.5개 적다.\n\n— 개념 시트 —\n서술 문제 불포화 지방산(oleate, linoleate) 산화에 추가로 필요한 두 효소와 그 이유를 쓰시오.\n원리 천연 이중결합은 cis이고 자리도 어긋나 있어, hydratase가 쓸 수 있는 trans-Δ² 모양으로 고쳐 줘야 한다.\n답안\n1. 천연 불포화 지방산은 cis 이중결합이라 enoyl-CoA hydratase가 반응하지 못한다.\n2. 단일불포화 oleate에는 enoyl-CoA isomerase가 cis-Δ³를 trans-Δ²로 옮긴다.\n3. 다불포화 linoleate에는 2,4-dienoyl-CoA reductase가 NADPH로 2,4-diene을 환원한다.\n4. 이중결합이 이미 있는 자리에서는 acyl-CoA dehydrogenase 단계를 건너뛰므로 FADH₂가 1개 덜 생겨 ATP가 1.5개 적다.\n질문 사슬\n1. 천연 불포화 지방산의 이중결합 배치와, 그 배치 때문에 반응하지 못하는 β-산화 효소는? → 답: cis라서 enoyl-CoA hydratase가 반응하지 못한다.\n2. oleate 산화에 필요한 추가 효소와, 그 효소가 cis-Δ³ 이중결합을 옮겨 만드는 모양은? → 답: enoyl-CoA isomerase가 trans-Δ²로 옮긴다.\n3. linoleate 같은 다불포화 지방산 산화에 필요한 추가 환원 효소와 그 전자 공여체는? → 답: 2,4-dienoyl-CoA reductase, NADPH다.\n4. 이미 있는 이중결합 하나 때문에 덜 생기는 환원 보조효소와, 줄어드는 ATP 수는? → 답: FADH₂가 덜 생겨 ATP가 1.5개 적다.\n📌 예상 ★★"
+    },
+    {
+      "id": 20,
+      "question": "[56. 홀수 탄소 지방산과 propionyl-CoA (17장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. propionyl-CoA에 CO₂를 붙이는 효소와 그 보조인자는?\n\n（①）가 （②）을 써서(ATP 소모) 카복실기를 붙여 D-methylmalonyl 중간체를 만든다.",
+      "answer": [
+        "propionyl-CoA carboxylase, biotin",
+        "propionyl-CoA carboxylase,biotin",
+        "propionyl-CoA carboxylase biotin",
+        "propionyl-CoA carboxylasebiotin",
+        "propionyl-CoAcarboxylase,biotin",
+        "propionyl-CoAcarboxylasebiotin"
+      ],
+      "keywords": [
+        "propionyl-CoA carboxylase",
+        "biotin"
+      ],
+      "explanation": "정답: propionyl-CoA carboxylase, biotin\n\n완성 문장: 「propionyl-CoA carboxylase」가 「biotin」을 써서(ATP 소모) 카복실기를 붙여 D-methylmalonyl 중간체를 만든다.\n\n— 개념 시트 —\n서술 문제 홀수 탄소 지방산의 마지막 산물 propionyl-CoA가 succinyl-CoA로 바뀌는 3단계와 필요한 비타민, 결손 질환을 쓰시오.\n원리 마지막에 남는 3탄소에 CO₂를 하나 붙이고 뼈대를 재배열해 4탄소 TCA 중간체로 만든다.\n답안\n1. propionyl-CoA carboxylase가 biotin을 써서(ATP 소모) 카복실기를 붙여 D-methylmalonyl 중간체를 만든다.\n2. methylmalonyl-CoA epimerase가 D형을 L형으로 바꾼다.\n3. methylmalonyl-CoA mutase가 비타민 B12(5′-deoxyadenosylcobalamin)를 써서 succinyl-CoA를 만든다.\n4. B12 결핍(악성빈혈)이나 mutase 결손이면 methylmalonic acidemia가 온다.\n질문 사슬\n1. propionyl-CoA에 CO₂를 붙이는 효소와 그 보조인자는? → 답: propionyl-CoA carboxylase, biotin이다.\n2. D-methylmalonyl-CoA의 입체배치를 바꾸는 효소와, 바뀐 형태는? → 답: methylmalonyl-CoA epimerase가 L형으로 바꾼다.\n3. L-methylmalonyl-CoA를 재배열하는 효소와, 그 보조인자 비타민과, 산물은? → 답: methylmalonyl-CoA mutase가 비타민 B12로 succinyl-CoA를 만든다.\n4. 비타민 B12 결핍 질환과, 그때 propionyl-CoA 대사가 막혀 생기는 대사 질환은? → 답: 악성빈혈, methylmalonic acidemia다.\n📌 예상 ★★\n⚠️ 함정: 홀수 지방산의 propionyl-CoA는 succinyl-CoA(포도당 생성 가능)로 가므로, 지방산 중 이 3탄소만은 포도당을 순생성할 수 있다."
+    }
+  ],
+  "group": "생화학Ⅱ 중간 3 · PDH·TCA·지방산 산화"
+}

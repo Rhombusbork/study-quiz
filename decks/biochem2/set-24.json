@@ -1,0 +1,302 @@
+{
+  "deckId": "biochem2-24",
+  "subject": "생화학",
+  "title": "24. Fluoroacetate와 치사 합성 · Arsenite와 lipoate · Malonate와 succinate dehydrogenase",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[49. Fluoroacetate와 치사 합성 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. fluorocitrate가 저해하는 TCA 효소와, 그 결과 쌓이는 물질은?",
+      "answer": [
+        "aconitase를 저해해 시트르산이 쌓인다."
+      ],
+      "keywords": [
+        "aconitase",
+        "시트르산"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: aconitase, 시트르산\n\n모범 답: aconitase를 저해해 시트르산이 쌓인다.\n\n— 개념 시트 —\n서술 문제 fluoroacetate(쥐약 1080)가 독성을 나타내는 과정을 '치사 합성(lethal synthesis)'의 의미와 함께 쓰시오.\n원리 무독한 물질이 정상 효소를 거치며 진짜 독으로 바뀐다.\n답안\n1. fluoroacetate는 그 자체로는 무독하지만 세포 안에서 fluoroacetyl-CoA로 활성화된다.\n2. citrate synthase가 이를 oxaloacetate와 축합해 fluorocitrate를 만든다.\n3. fluorocitrate는 aconitase를 강하게 저해해 시트르산이 쌓이고 회로가 멈춘다.\n4. 몸이 스스로 독을 만들어 내므로 이를 치사 합성(lethal synthesis)이라 하며, 쥐약 1080으로 쓰였다.\n질문 사슬\n1. fluoroacetate 자체의 독성 여부와, 세포 안에서 활성화된 형태는? → 답: 무독하며 fluoroacetyl-CoA로 활성화된다.\n2. fluoroacetyl-CoA가 citrate synthase에 의해 oxaloacetate와 축합해 생기는 산물은? → 답: fluorocitrate다.\n3. fluorocitrate가 저해하는 TCA 효소와, 그 결과 쌓이는 물질은? → 답: aconitase를 저해해 시트르산이 쌓인다.\n4. 무독한 물질을 몸이 스스로 독으로 바꾸는 독성 방식의 이름과, fluoroacetate가 쓰인 쥐약의 번호는? → 답: 치사 합성, 1080이다.\n📌 예상 ★★★\n⚠️ 함정: fluoroacetate가 직접 막는 효소는 없다. 막는 것은 fluorocitrate, 표적은 citrate synthase가 아니라 aconitase."
+    },
+    {
+      "id": 2,
+      "question": "[49. Fluoroacetate와 치사 합성 (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 무독한 물질을 몸이 스스로 독으로 바꾸는 독성 방식의 이름과, fluoroacetate가 쓰인 쥐약의 번호는?",
+      "answer": [
+        "치사 합성, 1080이다."
+      ],
+      "keywords": [
+        "치사 합성",
+        "1080"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 치사 합성, 1080\n\n모범 답: 치사 합성, 1080이다.\n\n— 개념 시트 —\n서술 문제 fluoroacetate(쥐약 1080)가 독성을 나타내는 과정을 '치사 합성(lethal synthesis)'의 의미와 함께 쓰시오.\n원리 무독한 물질이 정상 효소를 거치며 진짜 독으로 바뀐다.\n답안\n1. fluoroacetate는 그 자체로는 무독하지만 세포 안에서 fluoroacetyl-CoA로 활성화된다.\n2. citrate synthase가 이를 oxaloacetate와 축합해 fluorocitrate를 만든다.\n3. fluorocitrate는 aconitase를 강하게 저해해 시트르산이 쌓이고 회로가 멈춘다.\n4. 몸이 스스로 독을 만들어 내므로 이를 치사 합성(lethal synthesis)이라 하며, 쥐약 1080으로 쓰였다.\n질문 사슬\n1. fluoroacetate 자체의 독성 여부와, 세포 안에서 활성화된 형태는? → 답: 무독하며 fluoroacetyl-CoA로 활성화된다.\n2. fluoroacetyl-CoA가 citrate synthase에 의해 oxaloacetate와 축합해 생기는 산물은? → 답: fluorocitrate다.\n3. fluorocitrate가 저해하는 TCA 효소와, 그 결과 쌓이는 물질은? → 답: aconitase를 저해해 시트르산이 쌓인다.\n4. 무독한 물질을 몸이 스스로 독으로 바꾸는 독성 방식의 이름과, fluoroacetate가 쓰인 쥐약의 번호는? → 답: 치사 합성, 1080이다.\n📌 예상 ★★★\n⚠️ 함정: fluoroacetate가 직접 막는 효소는 없다. 막는 것은 fluorocitrate, 표적은 citrate synthase가 아니라 aconitase."
+    },
+    {
+      "id": 3,
+      "question": "[49. Fluoroacetate와 치사 합성 (16장)] 전체 서술: fluoroacetate(쥐약 1080)가 독성을 나타내는 과정을 '치사 합성(lethal synthesis)'의 의미와 함께 쓰시오. (핵심어 7개 모두 들어가야 정답)",
+      "answer": [
+        "1. fluoroacetate는 그 자체로는 무독하지만 세포 안에서 fluoroacetyl-CoA로 활성화된다.\n2. citrate synthase가 이를 oxaloacetate와 축합해 fluorocitrate를 만든다.\n3. fluorocitrate는 aconitase를 강하게 저해해 시트르산이 쌓이고 회로가 멈춘다.\n4. 몸이 스스로 독을 만들어 내므로 이를 치사 합성(lethal synthesis)이라 하며, 쥐약 1080으로 쓰였다."
+      ],
+      "keywords": [
+        "무독",
+        "fluoroacetyl-CoA",
+        "fluorocitrate",
+        "aconitase",
+        "시트르산",
+        "치사 합성",
+        "1080"
+      ],
+      "explanation": "핵심어: 무독, fluoroacetyl-CoA, fluorocitrate, aconitase, 시트르산, 치사 합성, 1080\n\n모범 답:\n1. fluoroacetate는 그 자체로는 무독하지만 세포 안에서 fluoroacetyl-CoA로 활성화된다.\n2. citrate synthase가 이를 oxaloacetate와 축합해 fluorocitrate를 만든다.\n3. fluorocitrate는 aconitase를 강하게 저해해 시트르산이 쌓이고 회로가 멈춘다.\n4. 몸이 스스로 독을 만들어 내므로 이를 치사 합성(lethal synthesis)이라 하며, 쥐약 1080으로 쓰였다.\n\n— 개념 시트 —\n서술 문제 fluoroacetate(쥐약 1080)가 독성을 나타내는 과정을 '치사 합성(lethal synthesis)'의 의미와 함께 쓰시오.\n원리 무독한 물질이 정상 효소를 거치며 진짜 독으로 바뀐다.\n답안\n1. fluoroacetate는 그 자체로는 무독하지만 세포 안에서 fluoroacetyl-CoA로 활성화된다.\n2. citrate synthase가 이를 oxaloacetate와 축합해 fluorocitrate를 만든다.\n3. fluorocitrate는 aconitase를 강하게 저해해 시트르산이 쌓이고 회로가 멈춘다.\n4. 몸이 스스로 독을 만들어 내므로 이를 치사 합성(lethal synthesis)이라 하며, 쥐약 1080으로 쓰였다.\n질문 사슬\n1. fluoroacetate 자체의 독성 여부와, 세포 안에서 활성화된 형태는? → 답: 무독하며 fluoroacetyl-CoA로 활성화된다.\n2. fluoroacetyl-CoA가 citrate synthase에 의해 oxaloacetate와 축합해 생기는 산물은? → 답: fluorocitrate다.\n3. fluorocitrate가 저해하는 TCA 효소와, 그 결과 쌓이는 물질은? → 답: aconitase를 저해해 시트르산이 쌓인다.\n4. 무독한 물질을 몸이 스스로 독으로 바꾸는 독성 방식의 이름과, fluoroacetate가 쓰인 쥐약의 번호는? → 답: 치사 합성, 1080이다.\n📌 예상 ★★★\n⚠️ 함정: fluoroacetate가 직접 막는 효소는 없다. 막는 것은 fluorocitrate, 표적은 citrate synthase가 아니라 aconitase."
+    },
+    {
+      "id": 4,
+      "question": "[50. Arsenite와 lipoate (16장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. arsenite가 결합하는 보조인자와, 그 보조인자의 결합 부위와, 생기는 화합물의 형태는?\n\narsenite는 환원형 （①）의 두 （②）와 결합해 안정한 （③）을 만든다.",
+      "answer": [
+        "lipoamide, -SH, 고리 화합물",
+        "lipoamide,-SH,고리 화합물",
+        "lipoamide -SH 고리 화합물",
+        "lipoamide-SH고리 화합물",
+        "lipoamide,-SH,고리화합물",
+        "lipoamide-SH고리화합물"
+      ],
+      "keywords": [
+        "lipoamide",
+        "-SH",
+        "고리 화합물"
+      ],
+      "explanation": "정답: lipoamide, -SH, 고리 화합물\n\n완성 문장: arsenite는 환원형 「lipoamide」의 두 「-SH」와 결합해 안정한 「고리 화합물」을 만든다.\n\n— 개념 시트 —\n서술 문제 arsenite(As³⁺)가 저해하는 효소들과 그 공통 보조인자를 쓰고 기전을 설명하시오.\n원리 두 -SH를 가진 보조인자에 비소가 집게처럼 물리면 그 보조인자를 쓰는 효소가 모두 멈춘다.\n답안\n1. arsenite는 환원형 lipoamide의 두 -SH와 결합해 안정한 고리 화합물을 만든다.\n2. 그래서 lipoate를 쓰는 pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체가 멈춘다. ⓘ\n3. pyruvate가 acetyl-CoA로 가지 못해 TCA 회로와 산화적 인산화로 가는 연료가 끊긴다.\n4. 같은 비소라도 arsenate(As⁵⁺)는 Pi를 흉내 내 GAPDH 단계에서 짝풀림을 일으켜 기전이 다르다.\n질문 사슬\n1. arsenite가 결합하는 보조인자와, 그 보조인자의 결합 부위와, 생기는 화합물의 형태는? → 답: 환원형 lipoamide의 두 -SH에 붙어 고리 화합물을 만든다.\n2. arsenite가 lipoate를 막아 멈추게 하는 두 효소 복합체는? → 답: pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체다.\n3. arsenite 중독에서 pyruvate가 가지 못하는 산물과, 연료가 끊기는 회로는? → 답: acetyl-CoA로 가지 못해 TCA 회로가 끊긴다.\n4. Pi를 흉내 내어 짝풀림을 일으키는 5가 비소 화합물과, 그것이 끼어드는 해당 효소는? → 답: arsenate, GAPDH다.\n📌 예상 ★★★\n⚠️ 함정: arsenite(3가) = lipoate(PDH·α-KG DH), arsenate(5가) = Pi 흉내(GAPDH). 서로 바꿔 쓰기 쉽다."
+    },
+    {
+      "id": 5,
+      "question": "[50. Arsenite와 lipoate (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. arsenite가 lipoate를 막아 멈추게 하는 두 효소 복합체는?\n\n그래서 lipoate를 쓰는 （①）와 （②）가 멈춘다. ⓘ",
+      "answer": [
+        "pyruvate dehydrogenase 복합체, α-ketoglutarate dehydrogenase 복합체",
+        "pyruvate dehydrogenase 복합체,α-ketoglutarate dehydrogenase 복합체",
+        "pyruvate dehydrogenase 복합체 α-ketoglutarate dehydrogenase 복합체",
+        "pyruvate dehydrogenase 복합체α-ketoglutarate dehydrogenase 복합체",
+        "pyruvatedehydrogenase복합체,α-ketoglutaratedehydrogenase복합체",
+        "pyruvatedehydrogenase복합체α-ketoglutaratedehydrogenase복합체"
+      ],
+      "keywords": [
+        "pyruvate dehydrogenase 복합체",
+        "α-ketoglutarate dehydrogenase 복합체"
+      ],
+      "explanation": "정답: pyruvate dehydrogenase 복합체, α-ketoglutarate dehydrogenase 복합체\n\n완성 문장: 그래서 lipoate를 쓰는 「pyruvate dehydrogenase 복합체」와 「α-ketoglutarate dehydrogenase 복합체」가 멈춘다. ⓘ\n\n— 개념 시트 —\n서술 문제 arsenite(As³⁺)가 저해하는 효소들과 그 공통 보조인자를 쓰고 기전을 설명하시오.\n원리 두 -SH를 가진 보조인자에 비소가 집게처럼 물리면 그 보조인자를 쓰는 효소가 모두 멈춘다.\n답안\n1. arsenite는 환원형 lipoamide의 두 -SH와 결합해 안정한 고리 화합물을 만든다.\n2. 그래서 lipoate를 쓰는 pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체가 멈춘다. ⓘ\n3. pyruvate가 acetyl-CoA로 가지 못해 TCA 회로와 산화적 인산화로 가는 연료가 끊긴다.\n4. 같은 비소라도 arsenate(As⁵⁺)는 Pi를 흉내 내 GAPDH 단계에서 짝풀림을 일으켜 기전이 다르다.\n질문 사슬\n1. arsenite가 결합하는 보조인자와, 그 보조인자의 결합 부위와, 생기는 화합물의 형태는? → 답: 환원형 lipoamide의 두 -SH에 붙어 고리 화합물을 만든다.\n2. arsenite가 lipoate를 막아 멈추게 하는 두 효소 복합체는? → 답: pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체다.\n3. arsenite 중독에서 pyruvate가 가지 못하는 산물과, 연료가 끊기는 회로는? → 답: acetyl-CoA로 가지 못해 TCA 회로가 끊긴다.\n4. Pi를 흉내 내어 짝풀림을 일으키는 5가 비소 화합물과, 그것이 끼어드는 해당 효소는? → 답: arsenate, GAPDH다.\n📌 예상 ★★★\n⚠️ 함정: arsenite(3가) = lipoate(PDH·α-KG DH), arsenate(5가) = Pi 흉내(GAPDH). 서로 바꿔 쓰기 쉽다."
+    },
+    {
+      "id": 6,
+      "question": "[50. Arsenite와 lipoate (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. arsenite 중독에서 pyruvate가 가지 못하는 산물과, 연료가 끊기는 회로는?\n\npyruvate가 （①）로 가지 못해 （②）와 산화적 인산화로 가는 연료가 끊긴다.",
+      "answer": [
+        "acetyl-CoA, TCA 회로",
+        "acetyl-CoA,TCA 회로",
+        "acetyl-CoA TCA 회로",
+        "acetyl-CoATCA 회로",
+        "acetyl-CoA,TCA회로",
+        "acetyl-CoATCA회로"
+      ],
+      "keywords": [
+        "acetyl-CoA",
+        "TCA 회로"
+      ],
+      "explanation": "정답: acetyl-CoA, TCA 회로\n\n완성 문장: pyruvate가 「acetyl-CoA」로 가지 못해 「TCA 회로」와 산화적 인산화로 가는 연료가 끊긴다.\n\n— 개념 시트 —\n서술 문제 arsenite(As³⁺)가 저해하는 효소들과 그 공통 보조인자를 쓰고 기전을 설명하시오.\n원리 두 -SH를 가진 보조인자에 비소가 집게처럼 물리면 그 보조인자를 쓰는 효소가 모두 멈춘다.\n답안\n1. arsenite는 환원형 lipoamide의 두 -SH와 결합해 안정한 고리 화합물을 만든다.\n2. 그래서 lipoate를 쓰는 pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체가 멈춘다. ⓘ\n3. pyruvate가 acetyl-CoA로 가지 못해 TCA 회로와 산화적 인산화로 가는 연료가 끊긴다.\n4. 같은 비소라도 arsenate(As⁵⁺)는 Pi를 흉내 내 GAPDH 단계에서 짝풀림을 일으켜 기전이 다르다.\n질문 사슬\n1. arsenite가 결합하는 보조인자와, 그 보조인자의 결합 부위와, 생기는 화합물의 형태는? → 답: 환원형 lipoamide의 두 -SH에 붙어 고리 화합물을 만든다.\n2. arsenite가 lipoate를 막아 멈추게 하는 두 효소 복합체는? → 답: pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체다.\n3. arsenite 중독에서 pyruvate가 가지 못하는 산물과, 연료가 끊기는 회로는? → 답: acetyl-CoA로 가지 못해 TCA 회로가 끊긴다.\n4. Pi를 흉내 내어 짝풀림을 일으키는 5가 비소 화합물과, 그것이 끼어드는 해당 효소는? → 답: arsenate, GAPDH다.\n📌 예상 ★★★\n⚠️ 함정: arsenite(3가) = lipoate(PDH·α-KG DH), arsenate(5가) = Pi 흉내(GAPDH). 서로 바꿔 쓰기 쉽다."
+    },
+    {
+      "id": 7,
+      "question": "[50. Arsenite와 lipoate (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. Pi를 흉내 내어 짝풀림을 일으키는 5가 비소 화합물과, 그것이 끼어드는 해당 효소는?\n\n같은 비소라도 （①）는 Pi를 흉내 내 （②） 단계에서 짝풀림을 일으켜 기전이 다르다.",
+      "answer": [
+        "arsenate, GAPDH",
+        "arsenate,GAPDH",
+        "arsenate GAPDH",
+        "arsenateGAPDH"
+      ],
+      "keywords": [
+        "arsenate",
+        "GAPDH"
+      ],
+      "explanation": "정답: arsenate, GAPDH\n\n완성 문장: 같은 비소라도 「arsenate」(As⁵⁺)는 Pi를 흉내 내 「GAPDH」 단계에서 짝풀림을 일으켜 기전이 다르다.\n\n— 개념 시트 —\n서술 문제 arsenite(As³⁺)가 저해하는 효소들과 그 공통 보조인자를 쓰고 기전을 설명하시오.\n원리 두 -SH를 가진 보조인자에 비소가 집게처럼 물리면 그 보조인자를 쓰는 효소가 모두 멈춘다.\n답안\n1. arsenite는 환원형 lipoamide의 두 -SH와 결합해 안정한 고리 화합물을 만든다.\n2. 그래서 lipoate를 쓰는 pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체가 멈춘다. ⓘ\n3. pyruvate가 acetyl-CoA로 가지 못해 TCA 회로와 산화적 인산화로 가는 연료가 끊긴다.\n4. 같은 비소라도 arsenate(As⁵⁺)는 Pi를 흉내 내 GAPDH 단계에서 짝풀림을 일으켜 기전이 다르다.\n질문 사슬\n1. arsenite가 결합하는 보조인자와, 그 보조인자의 결합 부위와, 생기는 화합물의 형태는? → 답: 환원형 lipoamide의 두 -SH에 붙어 고리 화합물을 만든다.\n2. arsenite가 lipoate를 막아 멈추게 하는 두 효소 복합체는? → 답: pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체다.\n3. arsenite 중독에서 pyruvate가 가지 못하는 산물과, 연료가 끊기는 회로는? → 답: acetyl-CoA로 가지 못해 TCA 회로가 끊긴다.\n4. Pi를 흉내 내어 짝풀림을 일으키는 5가 비소 화합물과, 그것이 끼어드는 해당 효소는? → 답: arsenate, GAPDH다.\n📌 예상 ★★★\n⚠️ 함정: arsenite(3가) = lipoate(PDH·α-KG DH), arsenate(5가) = Pi 흉내(GAPDH). 서로 바꿔 쓰기 쉽다."
+    },
+    {
+      "id": 8,
+      "question": "[50. Arsenite와 lipoate (16장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. arsenite가 결합하는 보조인자와, 그 보조인자의 결합 부위와, 생기는 화합물의 형태는?",
+      "answer": [
+        "환원형 lipoamide의 두 -SH에 붙어 고리 화합물을 만든다."
+      ],
+      "keywords": [
+        "lipoamide",
+        "-SH",
+        "고리 화합물"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: lipoamide, -SH, 고리 화합물\n\n모범 답: 환원형 lipoamide의 두 -SH에 붙어 고리 화합물을 만든다.\n\n— 개념 시트 —\n서술 문제 arsenite(As³⁺)가 저해하는 효소들과 그 공통 보조인자를 쓰고 기전을 설명하시오.\n원리 두 -SH를 가진 보조인자에 비소가 집게처럼 물리면 그 보조인자를 쓰는 효소가 모두 멈춘다.\n답안\n1. arsenite는 환원형 lipoamide의 두 -SH와 결합해 안정한 고리 화합물을 만든다.\n2. 그래서 lipoate를 쓰는 pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체가 멈춘다. ⓘ\n3. pyruvate가 acetyl-CoA로 가지 못해 TCA 회로와 산화적 인산화로 가는 연료가 끊긴다.\n4. 같은 비소라도 arsenate(As⁵⁺)는 Pi를 흉내 내 GAPDH 단계에서 짝풀림을 일으켜 기전이 다르다.\n질문 사슬\n1. arsenite가 결합하는 보조인자와, 그 보조인자의 결합 부위와, 생기는 화합물의 형태는? → 답: 환원형 lipoamide의 두 -SH에 붙어 고리 화합물을 만든다.\n2. arsenite가 lipoate를 막아 멈추게 하는 두 효소 복합체는? → 답: pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체다.\n3. arsenite 중독에서 pyruvate가 가지 못하는 산물과, 연료가 끊기는 회로는? → 답: acetyl-CoA로 가지 못해 TCA 회로가 끊긴다.\n4. Pi를 흉내 내어 짝풀림을 일으키는 5가 비소 화합물과, 그것이 끼어드는 해당 효소는? → 답: arsenate, GAPDH다.\n📌 예상 ★★★\n⚠️ 함정: arsenite(3가) = lipoate(PDH·α-KG DH), arsenate(5가) = Pi 흉내(GAPDH). 서로 바꿔 쓰기 쉽다."
+    },
+    {
+      "id": 9,
+      "question": "[50. Arsenite와 lipoate (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. arsenite가 lipoate를 막아 멈추게 하는 두 효소 복합체는?",
+      "answer": [
+        "pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체다."
+      ],
+      "keywords": [
+        "pyruvate dehydrogenase 복합체",
+        "α-ketoglutarate dehydrogenase 복합체"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: pyruvate dehydrogenase 복합체, α-ketoglutarate dehydrogenase 복합체\n\n모범 답: pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체다.\n\n— 개념 시트 —\n서술 문제 arsenite(As³⁺)가 저해하는 효소들과 그 공통 보조인자를 쓰고 기전을 설명하시오.\n원리 두 -SH를 가진 보조인자에 비소가 집게처럼 물리면 그 보조인자를 쓰는 효소가 모두 멈춘다.\n답안\n1. arsenite는 환원형 lipoamide의 두 -SH와 결합해 안정한 고리 화합물을 만든다.\n2. 그래서 lipoate를 쓰는 pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체가 멈춘다. ⓘ\n3. pyruvate가 acetyl-CoA로 가지 못해 TCA 회로와 산화적 인산화로 가는 연료가 끊긴다.\n4. 같은 비소라도 arsenate(As⁵⁺)는 Pi를 흉내 내 GAPDH 단계에서 짝풀림을 일으켜 기전이 다르다.\n질문 사슬\n1. arsenite가 결합하는 보조인자와, 그 보조인자의 결합 부위와, 생기는 화합물의 형태는? → 답: 환원형 lipoamide의 두 -SH에 붙어 고리 화합물을 만든다.\n2. arsenite가 lipoate를 막아 멈추게 하는 두 효소 복합체는? → 답: pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체다.\n3. arsenite 중독에서 pyruvate가 가지 못하는 산물과, 연료가 끊기는 회로는? → 답: acetyl-CoA로 가지 못해 TCA 회로가 끊긴다.\n4. Pi를 흉내 내어 짝풀림을 일으키는 5가 비소 화합물과, 그것이 끼어드는 해당 효소는? → 답: arsenate, GAPDH다.\n📌 예상 ★★★\n⚠️ 함정: arsenite(3가) = lipoate(PDH·α-KG DH), arsenate(5가) = Pi 흉내(GAPDH). 서로 바꿔 쓰기 쉽다."
+    },
+    {
+      "id": 10,
+      "question": "[50. Arsenite와 lipoate (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. arsenite 중독에서 pyruvate가 가지 못하는 산물과, 연료가 끊기는 회로는?",
+      "answer": [
+        "acetyl-CoA로 가지 못해 TCA 회로가 끊긴다."
+      ],
+      "keywords": [
+        "acetyl-CoA",
+        "TCA 회로"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: acetyl-CoA, TCA 회로\n\n모범 답: acetyl-CoA로 가지 못해 TCA 회로가 끊긴다.\n\n— 개념 시트 —\n서술 문제 arsenite(As³⁺)가 저해하는 효소들과 그 공통 보조인자를 쓰고 기전을 설명하시오.\n원리 두 -SH를 가진 보조인자에 비소가 집게처럼 물리면 그 보조인자를 쓰는 효소가 모두 멈춘다.\n답안\n1. arsenite는 환원형 lipoamide의 두 -SH와 결합해 안정한 고리 화합물을 만든다.\n2. 그래서 lipoate를 쓰는 pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체가 멈춘다. ⓘ\n3. pyruvate가 acetyl-CoA로 가지 못해 TCA 회로와 산화적 인산화로 가는 연료가 끊긴다.\n4. 같은 비소라도 arsenate(As⁵⁺)는 Pi를 흉내 내 GAPDH 단계에서 짝풀림을 일으켜 기전이 다르다.\n질문 사슬\n1. arsenite가 결합하는 보조인자와, 그 보조인자의 결합 부위와, 생기는 화합물의 형태는? → 답: 환원형 lipoamide의 두 -SH에 붙어 고리 화합물을 만든다.\n2. arsenite가 lipoate를 막아 멈추게 하는 두 효소 복합체는? → 답: pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체다.\n3. arsenite 중독에서 pyruvate가 가지 못하는 산물과, 연료가 끊기는 회로는? → 답: acetyl-CoA로 가지 못해 TCA 회로가 끊긴다.\n4. Pi를 흉내 내어 짝풀림을 일으키는 5가 비소 화합물과, 그것이 끼어드는 해당 효소는? → 답: arsenate, GAPDH다.\n📌 예상 ★★★\n⚠️ 함정: arsenite(3가) = lipoate(PDH·α-KG DH), arsenate(5가) = Pi 흉내(GAPDH). 서로 바꿔 쓰기 쉽다."
+    },
+    {
+      "id": 11,
+      "question": "[50. Arsenite와 lipoate (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. Pi를 흉내 내어 짝풀림을 일으키는 5가 비소 화합물과, 그것이 끼어드는 해당 효소는?",
+      "answer": [
+        "arsenate, GAPDH다."
+      ],
+      "keywords": [
+        "arsenate",
+        "GAPDH"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: arsenate, GAPDH\n\n모범 답: arsenate, GAPDH다.\n\n— 개념 시트 —\n서술 문제 arsenite(As³⁺)가 저해하는 효소들과 그 공통 보조인자를 쓰고 기전을 설명하시오.\n원리 두 -SH를 가진 보조인자에 비소가 집게처럼 물리면 그 보조인자를 쓰는 효소가 모두 멈춘다.\n답안\n1. arsenite는 환원형 lipoamide의 두 -SH와 결합해 안정한 고리 화합물을 만든다.\n2. 그래서 lipoate를 쓰는 pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체가 멈춘다. ⓘ\n3. pyruvate가 acetyl-CoA로 가지 못해 TCA 회로와 산화적 인산화로 가는 연료가 끊긴다.\n4. 같은 비소라도 arsenate(As⁵⁺)는 Pi를 흉내 내 GAPDH 단계에서 짝풀림을 일으켜 기전이 다르다.\n질문 사슬\n1. arsenite가 결합하는 보조인자와, 그 보조인자의 결합 부위와, 생기는 화합물의 형태는? → 답: 환원형 lipoamide의 두 -SH에 붙어 고리 화합물을 만든다.\n2. arsenite가 lipoate를 막아 멈추게 하는 두 효소 복합체는? → 답: pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체다.\n3. arsenite 중독에서 pyruvate가 가지 못하는 산물과, 연료가 끊기는 회로는? → 답: acetyl-CoA로 가지 못해 TCA 회로가 끊긴다.\n4. Pi를 흉내 내어 짝풀림을 일으키는 5가 비소 화합물과, 그것이 끼어드는 해당 효소는? → 답: arsenate, GAPDH다.\n📌 예상 ★★★\n⚠️ 함정: arsenite(3가) = lipoate(PDH·α-KG DH), arsenate(5가) = Pi 흉내(GAPDH). 서로 바꿔 쓰기 쉽다."
+    },
+    {
+      "id": 12,
+      "question": "[50. Arsenite와 lipoate (16장)] 전체 서술: arsenite(As³⁺)가 저해하는 효소들과 그 공통 보조인자를 쓰고 기전을 설명하시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. arsenite는 환원형 lipoamide의 두 -SH와 결합해 안정한 고리 화합물을 만든다.\n2. 그래서 lipoate를 쓰는 pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체가 멈춘다. ⓘ\n3. pyruvate가 acetyl-CoA로 가지 못해 TCA 회로와 산화적 인산화로 가는 연료가 끊긴다.\n4. 같은 비소라도 arsenate(As⁵⁺)는 Pi를 흉내 내 GAPDH 단계에서 짝풀림을 일으켜 기전이 다르다."
+      ],
+      "keywords": [
+        "lipoamide",
+        "-SH",
+        "고리 화합물",
+        "pyruvate dehydrogenase 복합체",
+        "α-ketoglutarate dehydrogenase 복합체",
+        "acetyl-CoA",
+        "TCA 회로",
+        "arsenate",
+        "GAPDH"
+      ],
+      "explanation": "핵심어: lipoamide, -SH, 고리 화합물, pyruvate dehydrogenase 복합체, α-ketoglutarate dehydrogenase 복합체, acetyl-CoA, TCA 회로, arsenate, GAPDH\n\n모범 답:\n1. arsenite는 환원형 lipoamide의 두 -SH와 결합해 안정한 고리 화합물을 만든다.\n2. 그래서 lipoate를 쓰는 pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체가 멈춘다. ⓘ\n3. pyruvate가 acetyl-CoA로 가지 못해 TCA 회로와 산화적 인산화로 가는 연료가 끊긴다.\n4. 같은 비소라도 arsenate(As⁵⁺)는 Pi를 흉내 내 GAPDH 단계에서 짝풀림을 일으켜 기전이 다르다.\n\n— 개념 시트 —\n서술 문제 arsenite(As³⁺)가 저해하는 효소들과 그 공통 보조인자를 쓰고 기전을 설명하시오.\n원리 두 -SH를 가진 보조인자에 비소가 집게처럼 물리면 그 보조인자를 쓰는 효소가 모두 멈춘다.\n답안\n1. arsenite는 환원형 lipoamide의 두 -SH와 결합해 안정한 고리 화합물을 만든다.\n2. 그래서 lipoate를 쓰는 pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체가 멈춘다. ⓘ\n3. pyruvate가 acetyl-CoA로 가지 못해 TCA 회로와 산화적 인산화로 가는 연료가 끊긴다.\n4. 같은 비소라도 arsenate(As⁵⁺)는 Pi를 흉내 내 GAPDH 단계에서 짝풀림을 일으켜 기전이 다르다.\n질문 사슬\n1. arsenite가 결합하는 보조인자와, 그 보조인자의 결합 부위와, 생기는 화합물의 형태는? → 답: 환원형 lipoamide의 두 -SH에 붙어 고리 화합물을 만든다.\n2. arsenite가 lipoate를 막아 멈추게 하는 두 효소 복합체는? → 답: pyruvate dehydrogenase 복합체와 α-ketoglutarate dehydrogenase 복합체다.\n3. arsenite 중독에서 pyruvate가 가지 못하는 산물과, 연료가 끊기는 회로는? → 답: acetyl-CoA로 가지 못해 TCA 회로가 끊긴다.\n4. Pi를 흉내 내어 짝풀림을 일으키는 5가 비소 화합물과, 그것이 끼어드는 해당 효소는? → 답: arsenate, GAPDH다.\n📌 예상 ★★★\n⚠️ 함정: arsenite(3가) = lipoate(PDH·α-KG DH), arsenate(5가) = Pi 흉내(GAPDH). 서로 바꿔 쓰기 쉽다."
+    },
+    {
+      "id": 13,
+      "question": "[51. Malonate와 succinate dehydrogenase (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. malonate가 succinate와 닮은 화학 구조와, malonate가 활성자리에서 겪지 않는 반응은?\n\nmalonate는 succinate와 닮은 （①）이라 활성자리에 붙지만 （②）.",
+      "answer": [
+        "디카복실산, 탈수소되지 않는다",
+        "디카복실산,탈수소되지 않는다",
+        "디카복실산 탈수소되지 않는다",
+        "디카복실산탈수소되지 않는다",
+        "디카복실산,탈수소되지않는다",
+        "디카복실산탈수소되지않는다"
+      ],
+      "keywords": [
+        "디카복실산",
+        "탈수소되지 않는다"
+      ],
+      "explanation": "정답: 디카복실산, 탈수소되지 않는다\n\n완성 문장: malonate는 succinate와 닮은 「디카복실산」이라 활성자리에 붙지만 「탈수소되지 않는다」.\n\n— 개념 시트 —\n서술 문제 malonate가 succinate dehydrogenase를 저해하는 방식과 Km·Vmax 변화를 쓰시오.\n원리 기질과 닮은 분자가 활성자리를 먼저 차지하면, 기질을 늘려 다시 밀어낼 수 있다.\n답안\n1. malonate는 succinate와 닮은 디카복실산이라 활성자리에 붙지만 탈수소되지 않는다.\n2. 그래서 malonate는 succinate dehydrogenase의 경쟁적 저해제다.\n3. 경쟁적 저해에서는 겉보기 Km이 증가하고 Vmax는 변하지 않으며, 기질 농도를 높이면 극복된다.\n4. Krebs는 malonate 저해 실험으로 TCA 경로가 회로임을 증명했다.\n질문 사슬\n1. malonate가 succinate와 닮은 화학 구조와, malonate가 활성자리에서 겪지 않는 반응은? → 답: 디카복실산이며 탈수소되지 않는다.\n2. malonate는 succinate dehydrogenase를 어떤 방식으로 저해하나? → 답: 경쟁적 저해제다.\n3. 경쟁적 저해에서 겉보기 Km과 Vmax의 변화는? → 답: Km이 증가하고 Vmax는 변하지 않는다.\n4. malonate를 써서 TCA를 증명한 과학자와, 그가 증명한 TCA 경로의 형태는? → 답: Krebs가 회로임을 증명했다.\n📌 예상 ★★"
+    },
+    {
+      "id": 14,
+      "question": "[51. Malonate와 succinate dehydrogenase (16장)] 빈칸에 들어갈 말은?\nQ. malonate는 succinate dehydrogenase를 어떤 방식으로 저해하나?\n\n그래서 malonate는 succinate dehydrogenase의 （①）다.",
+      "answer": [
+        "경쟁적 저해제",
+        "경쟁적저해제"
+      ],
+      "keywords": [
+        "경쟁적 저해제"
+      ],
+      "explanation": "정답: 경쟁적 저해제\n\n완성 문장: 그래서 malonate는 succinate dehydrogenase의 「경쟁적 저해제」다.\n\n— 개념 시트 —\n서술 문제 malonate가 succinate dehydrogenase를 저해하는 방식과 Km·Vmax 변화를 쓰시오.\n원리 기질과 닮은 분자가 활성자리를 먼저 차지하면, 기질을 늘려 다시 밀어낼 수 있다.\n답안\n1. malonate는 succinate와 닮은 디카복실산이라 활성자리에 붙지만 탈수소되지 않는다.\n2. 그래서 malonate는 succinate dehydrogenase의 경쟁적 저해제다.\n3. 경쟁적 저해에서는 겉보기 Km이 증가하고 Vmax는 변하지 않으며, 기질 농도를 높이면 극복된다.\n4. Krebs는 malonate 저해 실험으로 TCA 경로가 회로임을 증명했다.\n질문 사슬\n1. malonate가 succinate와 닮은 화학 구조와, malonate가 활성자리에서 겪지 않는 반응은? → 답: 디카복실산이며 탈수소되지 않는다.\n2. malonate는 succinate dehydrogenase를 어떤 방식으로 저해하나? → 답: 경쟁적 저해제다.\n3. 경쟁적 저해에서 겉보기 Km과 Vmax의 변화는? → 답: Km이 증가하고 Vmax는 변하지 않는다.\n4. malonate를 써서 TCA를 증명한 과학자와, 그가 증명한 TCA 경로의 형태는? → 답: Krebs가 회로임을 증명했다.\n📌 예상 ★★"
+    },
+    {
+      "id": 15,
+      "question": "[51. Malonate와 succinate dehydrogenase (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 경쟁적 저해에서 겉보기 Km과 Vmax의 변화는?\n\n경쟁적 저해에서는 겉보기 （①）하고 （②）, 기질 농도를 높이면 극복된다.",
+      "answer": [
+        "Km이 증가, Vmax는 변하지 않으며",
+        "Km이 증가,Vmax는 변하지 않으며",
+        "Km이 증가 Vmax는 변하지 않으며",
+        "Km이 증가Vmax는 변하지 않으며",
+        "Km이증가,Vmax는변하지않으며",
+        "Km이증가Vmax는변하지않으며"
+      ],
+      "keywords": [
+        "Km이 증가",
+        "Vmax는 변하지 않으며"
+      ],
+      "explanation": "정답: Km이 증가, Vmax는 변하지 않으며\n\n완성 문장: 경쟁적 저해에서는 겉보기 「Km이 증가」하고 「Vmax는 변하지 않으며」, 기질 농도를 높이면 극복된다.\n\n— 개념 시트 —\n서술 문제 malonate가 succinate dehydrogenase를 저해하는 방식과 Km·Vmax 변화를 쓰시오.\n원리 기질과 닮은 분자가 활성자리를 먼저 차지하면, 기질을 늘려 다시 밀어낼 수 있다.\n답안\n1. malonate는 succinate와 닮은 디카복실산이라 활성자리에 붙지만 탈수소되지 않는다.\n2. 그래서 malonate는 succinate dehydrogenase의 경쟁적 저해제다.\n3. 경쟁적 저해에서는 겉보기 Km이 증가하고 Vmax는 변하지 않으며, 기질 농도를 높이면 극복된다.\n4. Krebs는 malonate 저해 실험으로 TCA 경로가 회로임을 증명했다.\n질문 사슬\n1. malonate가 succinate와 닮은 화학 구조와, malonate가 활성자리에서 겪지 않는 반응은? → 답: 디카복실산이며 탈수소되지 않는다.\n2. malonate는 succinate dehydrogenase를 어떤 방식으로 저해하나? → 답: 경쟁적 저해제다.\n3. 경쟁적 저해에서 겉보기 Km과 Vmax의 변화는? → 답: Km이 증가하고 Vmax는 변하지 않는다.\n4. malonate를 써서 TCA를 증명한 과학자와, 그가 증명한 TCA 경로의 형태는? → 답: Krebs가 회로임을 증명했다.\n📌 예상 ★★"
+    },
+    {
+      "id": 16,
+      "question": "[51. Malonate와 succinate dehydrogenase (16장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. malonate를 써서 TCA를 증명한 과학자와, 그가 증명한 TCA 경로의 형태는?\n\n（①）는 malonate 저해 실험으로 TCA 경로가 （②）임을 증명했다.",
+      "answer": [
+        "Krebs, 회로",
+        "Krebs,회로",
+        "Krebs 회로",
+        "Krebs회로"
+      ],
+      "keywords": [
+        "Krebs",
+        "회로"
+      ],
+      "explanation": "정답: Krebs, 회로\n\n완성 문장: 「Krebs」는 malonate 저해 실험으로 TCA 경로가 「회로」임을 증명했다.\n\n— 개념 시트 —\n서술 문제 malonate가 succinate dehydrogenase를 저해하는 방식과 Km·Vmax 변화를 쓰시오.\n원리 기질과 닮은 분자가 활성자리를 먼저 차지하면, 기질을 늘려 다시 밀어낼 수 있다.\n답안\n1. malonate는 succinate와 닮은 디카복실산이라 활성자리에 붙지만 탈수소되지 않는다.\n2. 그래서 malonate는 succinate dehydrogenase의 경쟁적 저해제다.\n3. 경쟁적 저해에서는 겉보기 Km이 증가하고 Vmax는 변하지 않으며, 기질 농도를 높이면 극복된다.\n4. Krebs는 malonate 저해 실험으로 TCA 경로가 회로임을 증명했다.\n질문 사슬\n1. malonate가 succinate와 닮은 화학 구조와, malonate가 활성자리에서 겪지 않는 반응은? → 답: 디카복실산이며 탈수소되지 않는다.\n2. malonate는 succinate dehydrogenase를 어떤 방식으로 저해하나? → 답: 경쟁적 저해제다.\n3. 경쟁적 저해에서 겉보기 Km과 Vmax의 변화는? → 답: Km이 증가하고 Vmax는 변하지 않는다.\n4. malonate를 써서 TCA를 증명한 과학자와, 그가 증명한 TCA 경로의 형태는? → 답: Krebs가 회로임을 증명했다.\n📌 예상 ★★"
+    },
+    {
+      "id": 17,
+      "question": "[51. Malonate와 succinate dehydrogenase (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. malonate가 succinate와 닮은 화학 구조와, malonate가 활성자리에서 겪지 않는 반응은?",
+      "answer": [
+        "디카복실산이며 탈수소되지 않는다."
+      ],
+      "keywords": [
+        "디카복실산",
+        "탈수소되지 않는다"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 디카복실산, 탈수소되지 않는다\n\n모범 답: 디카복실산이며 탈수소되지 않는다.\n\n— 개념 시트 —\n서술 문제 malonate가 succinate dehydrogenase를 저해하는 방식과 Km·Vmax 변화를 쓰시오.\n원리 기질과 닮은 분자가 활성자리를 먼저 차지하면, 기질을 늘려 다시 밀어낼 수 있다.\n답안\n1. malonate는 succinate와 닮은 디카복실산이라 활성자리에 붙지만 탈수소되지 않는다.\n2. 그래서 malonate는 succinate dehydrogenase의 경쟁적 저해제다.\n3. 경쟁적 저해에서는 겉보기 Km이 증가하고 Vmax는 변하지 않으며, 기질 농도를 높이면 극복된다.\n4. Krebs는 malonate 저해 실험으로 TCA 경로가 회로임을 증명했다.\n질문 사슬\n1. malonate가 succinate와 닮은 화학 구조와, malonate가 활성자리에서 겪지 않는 반응은? → 답: 디카복실산이며 탈수소되지 않는다.\n2. malonate는 succinate dehydrogenase를 어떤 방식으로 저해하나? → 답: 경쟁적 저해제다.\n3. 경쟁적 저해에서 겉보기 Km과 Vmax의 변화는? → 답: Km이 증가하고 Vmax는 변하지 않는다.\n4. malonate를 써서 TCA를 증명한 과학자와, 그가 증명한 TCA 경로의 형태는? → 답: Krebs가 회로임을 증명했다.\n📌 예상 ★★"
+    },
+    {
+      "id": 18,
+      "question": "[51. Malonate와 succinate dehydrogenase (16장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. malonate는 succinate dehydrogenase를 어떤 방식으로 저해하나?",
+      "answer": [
+        "경쟁적 저해제다."
+      ],
+      "keywords": [
+        "경쟁적 저해제"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 경쟁적 저해제\n\n모범 답: 경쟁적 저해제다.\n\n— 개념 시트 —\n서술 문제 malonate가 succinate dehydrogenase를 저해하는 방식과 Km·Vmax 변화를 쓰시오.\n원리 기질과 닮은 분자가 활성자리를 먼저 차지하면, 기질을 늘려 다시 밀어낼 수 있다.\n답안\n1. malonate는 succinate와 닮은 디카복실산이라 활성자리에 붙지만 탈수소되지 않는다.\n2. 그래서 malonate는 succinate dehydrogenase의 경쟁적 저해제다.\n3. 경쟁적 저해에서는 겉보기 Km이 증가하고 Vmax는 변하지 않으며, 기질 농도를 높이면 극복된다.\n4. Krebs는 malonate 저해 실험으로 TCA 경로가 회로임을 증명했다.\n질문 사슬\n1. malonate가 succinate와 닮은 화학 구조와, malonate가 활성자리에서 겪지 않는 반응은? → 답: 디카복실산이며 탈수소되지 않는다.\n2. malonate는 succinate dehydrogenase를 어떤 방식으로 저해하나? → 답: 경쟁적 저해제다.\n3. 경쟁적 저해에서 겉보기 Km과 Vmax의 변화는? → 답: Km이 증가하고 Vmax는 변하지 않는다.\n4. malonate를 써서 TCA를 증명한 과학자와, 그가 증명한 TCA 경로의 형태는? → 답: Krebs가 회로임을 증명했다.\n📌 예상 ★★"
+    },
+    {
+      "id": 19,
+      "question": "[51. Malonate와 succinate dehydrogenase (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 경쟁적 저해에서 겉보기 Km과 Vmax의 변화는?",
+      "answer": [
+        "Km이 증가하고 Vmax는 변하지 않는다."
+      ],
+      "keywords": [
+        "Km이 증가",
+        "Vmax는 변하지 않는다"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: Km이 증가, Vmax는 변하지 않는다\n\n모범 답: Km이 증가하고 Vmax는 변하지 않는다.\n\n— 개념 시트 —\n서술 문제 malonate가 succinate dehydrogenase를 저해하는 방식과 Km·Vmax 변화를 쓰시오.\n원리 기질과 닮은 분자가 활성자리를 먼저 차지하면, 기질을 늘려 다시 밀어낼 수 있다.\n답안\n1. malonate는 succinate와 닮은 디카복실산이라 활성자리에 붙지만 탈수소되지 않는다.\n2. 그래서 malonate는 succinate dehydrogenase의 경쟁적 저해제다.\n3. 경쟁적 저해에서는 겉보기 Km이 증가하고 Vmax는 변하지 않으며, 기질 농도를 높이면 극복된다.\n4. Krebs는 malonate 저해 실험으로 TCA 경로가 회로임을 증명했다.\n질문 사슬\n1. malonate가 succinate와 닮은 화학 구조와, malonate가 활성자리에서 겪지 않는 반응은? → 답: 디카복실산이며 탈수소되지 않는다.\n2. malonate는 succinate dehydrogenase를 어떤 방식으로 저해하나? → 답: 경쟁적 저해제다.\n3. 경쟁적 저해에서 겉보기 Km과 Vmax의 변화는? → 답: Km이 증가하고 Vmax는 변하지 않는다.\n4. malonate를 써서 TCA를 증명한 과학자와, 그가 증명한 TCA 경로의 형태는? → 답: Krebs가 회로임을 증명했다.\n📌 예상 ★★"
+    },
+    {
+      "id": 20,
+      "question": "[51. Malonate와 succinate dehydrogenase (16장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. malonate를 써서 TCA를 증명한 과학자와, 그가 증명한 TCA 경로의 형태는?",
+      "answer": [
+        "Krebs가 회로임을 증명했다."
+      ],
+      "keywords": [
+        "Krebs",
+        "회로"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: Krebs, 회로\n\n모범 답: Krebs가 회로임을 증명했다.\n\n— 개념 시트 —\n서술 문제 malonate가 succinate dehydrogenase를 저해하는 방식과 Km·Vmax 변화를 쓰시오.\n원리 기질과 닮은 분자가 활성자리를 먼저 차지하면, 기질을 늘려 다시 밀어낼 수 있다.\n답안\n1. malonate는 succinate와 닮은 디카복실산이라 활성자리에 붙지만 탈수소되지 않는다.\n2. 그래서 malonate는 succinate dehydrogenase의 경쟁적 저해제다.\n3. 경쟁적 저해에서는 겉보기 Km이 증가하고 Vmax는 변하지 않으며, 기질 농도를 높이면 극복된다.\n4. Krebs는 malonate 저해 실험으로 TCA 경로가 회로임을 증명했다.\n질문 사슬\n1. malonate가 succinate와 닮은 화학 구조와, malonate가 활성자리에서 겪지 않는 반응은? → 답: 디카복실산이며 탈수소되지 않는다.\n2. malonate는 succinate dehydrogenase를 어떤 방식으로 저해하나? → 답: 경쟁적 저해제다.\n3. 경쟁적 저해에서 겉보기 Km과 Vmax의 변화는? → 답: Km이 증가하고 Vmax는 변하지 않는다.\n4. malonate를 써서 TCA를 증명한 과학자와, 그가 증명한 TCA 경로의 형태는? → 답: Krebs가 회로임을 증명했다.\n📌 예상 ★★"
+    }
+  ],
+  "group": "생화학Ⅱ 중간 3 · PDH·TCA·지방산 산화"
+}
