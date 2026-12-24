@@ -1,0 +1,311 @@
+{
+  "deckId": "biochem2-46",
+  "subject": "생화학",
+  "title": "46. 퓨린·피리미딘의 분해 · 통풍과 allopurinol · 퓨린 구제 경로와 Lesch-Nyhan 증후군 · ADA 결손과 중증 복합 면역결핍(SCID)",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[96. 퓨린·피리미딘의 분해 (22장)] 전체 서술: AMP와 GMP가 요산까지 분해되는 경로를 효소와 함께 쓰고, 사람과 다른 포유류의 최종 산물 차이를 쓰시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. AMP는 인산이 빠진 뒤 adenosine deaminase가 탈아미노해 inosine이 된다.\n2. inosine은 당이 떨어져 hypoxanthine이 되고, xanthine oxidase가 이를 두 번 산화해 요산으로 만든다.\n3. GMP 쪽은 guanosine → guanine을 거쳐 탈아미노되어 xanthine으로 합류한다.\n4. 사람·영장류는 요산을 그대로 배설하지만, 다른 포유류는 이를 allantoin으로 더 분해한다.\n5. 피리미딘은 고리가 열려 β-alanine(C·U)이나 β-aminoisobutyrate(T)와 NH₄⁺로 분해된다."
+      ],
+      "keywords": [
+        "adenosine deaminase",
+        "inosine",
+        "hypoxanthine",
+        "xanthine oxidase",
+        "guanine",
+        "xanthine",
+        "요산",
+        "allantoin",
+        "β-alanine"
+      ],
+      "explanation": "핵심어: adenosine deaminase, inosine, hypoxanthine, xanthine oxidase, guanine, xanthine, 요산, allantoin, β-alanine\n\n모범 답:\n1. AMP는 인산이 빠진 뒤 adenosine deaminase가 탈아미노해 inosine이 된다.\n2. inosine은 당이 떨어져 hypoxanthine이 되고, xanthine oxidase가 이를 두 번 산화해 요산으로 만든다.\n3. GMP 쪽은 guanosine → guanine을 거쳐 탈아미노되어 xanthine으로 합류한다.\n4. 사람·영장류는 요산을 그대로 배설하지만, 다른 포유류는 이를 allantoin으로 더 분해한다.\n5. 피리미딘은 고리가 열려 β-alanine(C·U)이나 β-aminoisobutyrate(T)와 NH₄⁺로 분해된다.\n\n— 개념 시트 —\n서술 문제 AMP와 GMP가 요산까지 분해되는 경로를 효소와 함께 쓰고, 사람과 다른 포유류의 최종 산물 차이를 쓰시오.\n원리 퓨린은 인산과 당을 떼어 낸 뒤 염기를 산화해 요산으로 버리고, 피리미딘은 고리를 열어 작은 분자로 쪼갠다.\n답안\n1. AMP는 인산이 빠진 뒤 adenosine deaminase가 탈아미노해 inosine이 된다.\n2. inosine은 당이 떨어져 hypoxanthine이 되고, xanthine oxidase가 이를 두 번 산화해 요산으로 만든다.\n3. GMP 쪽은 guanosine → guanine을 거쳐 탈아미노되어 xanthine으로 합류한다.\n4. 사람·영장류는 요산을 그대로 배설하지만, 다른 포유류는 이를 allantoin으로 더 분해한다.\n5. 피리미딘은 고리가 열려 β-alanine(C·U)이나 β-aminoisobutyrate(T)와 NH₄⁺로 분해된다.\n질문 사슬\n1. adenosine을 탈아미노하는 효소와, 그 산물인 뉴클레오사이드는? → 답: adenosine deaminase가 inosine을 만든다.\n2. inosine에서 당이 떨어져 생기는 염기와, 그 염기를 요산까지 산화하는 효소는? → 답: hypoxanthine이 생기고 xanthine oxidase가 산화한다.\n3. GMP 분해에서 guanosine 다음에 생기는 염기와, 그 염기가 탈아미노되어 합류하는 물질은? → 답: guanine이 탈아미노되어 xanthine으로 합류한다.\n4. 사람이 배설하는 퓨린 분해 최종 산물과, 다른 포유류가 요산을 더 분해해 만드는 물질은? → 답: 사람은 요산, 다른 포유류는 allantoin이다.\n5. 시토신·우라실 고리가 분해되어 생기는 아미노산은? → 답: β-alanine이다.\n📌 예상 ★\n⚠️ 함정: 피리미딘 분해 산물(β-alanine·NH₄⁺)은 물에 잘 녹아 통풍 같은 결정 질환을 만들지 않는다. thymine 쪽은 β-aminoisobutyrate다."
+    },
+    {
+      "id": 2,
+      "question": "[97. 통풍과 allopurinol (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 통풍에서 쌓이는 결정과, 그 결정이 주로 쌓이는 곳은?\n\n통풍은 혈중 요산이 높아져 （①）이 （②）과 신장에 쌓여 생기는 염증이다.",
+      "answer": [
+        "요산나트륨 결정, 관절",
+        "요산나트륨 결정,관절",
+        "요산나트륨 결정 관절",
+        "요산나트륨 결정관절",
+        "요산나트륨결정,관절",
+        "요산나트륨결정관절"
+      ],
+      "keywords": [
+        "요산나트륨 결정",
+        "관절"
+      ],
+      "explanation": "정답: 요산나트륨 결정, 관절\n\n완성 문장: 통풍은 혈중 요산이 높아져 「요산나트륨 결정」이 「관절」(특히 엄지발가락)과 신장에 쌓여 생기는 염증이다.\n\n— 개념 시트 —\n서술 문제 통풍의 생화학적 원인과 allopurinol의 작용 기전(자살 저해, alloxanthine)을 쓰시오.\n원리 요산은 잘 녹지 않아 많아지면 결정이 되고, allopurinol은 요산을 만드는 마지막 효소를 붙잡아 퓨린을 더 잘 녹는 앞 단계로 버리게 한다.\n답안\n1. 통풍은 혈중 요산이 높아져 요산나트륨 결정이 관절(특히 엄지발가락)과 신장에 쌓여 생기는 염증이다.\n2. allopurinol은 hypoxanthine 유사체로 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 oxypurinol(alloxanthine)로 산화하고, 이것이 효소의 환원된 활성자리에 단단히 붙어 효소를 끈다(자살 저해).\n4. 그 결과 퓨린은 요산보다 잘 녹는 hypoxanthine과 xanthine으로 배설된다.\n질문 사슬\n1. 통풍에서 쌓이는 결정과, 그 결정이 주로 쌓이는 곳은? → 답: 요산나트륨 결정이 관절에 쌓인다.\n2. 통풍 치료제 중 hypoxanthine 유사체인 약물과, 그 표적 효소는? → 답: allopurinol이 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 산화해 만드는 물질과, 그 물질에 의한 저해의 종류는? → 답: oxypurinol이 만들어져 자살 저해를 한다.\n4. allopurinol을 먹으면 요산 대신 배설되는 두 퓨린 염기는? → 답: hypoxanthine과 xanthine이다.\n📌 예상 ★★★ (A 약물 기전)\n⚠️ 함정: allopurinol은 그 자체보다 산화 산물(oxypurinol)이 진짜 저해제다. 통풍은 '사치병'으로 잘못 알려졌지만 원인은 요산 과생산·배설 저하(유전적)다."
+    },
+    {
+      "id": 3,
+      "question": "[97. 통풍과 allopurinol (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 통풍 치료제 중 hypoxanthine 유사체인 약물과, 그 표적 효소는?\n\n（①）은 hypoxanthine 유사체로 （②）를 저해한다.",
+      "answer": [
+        "allopurinol, xanthine oxidase",
+        "allopurinol,xanthine oxidase",
+        "allopurinol xanthine oxidase",
+        "allopurinolxanthine oxidase",
+        "allopurinol,xanthineoxidase",
+        "allopurinolxanthineoxidase"
+      ],
+      "keywords": [
+        "allopurinol",
+        "xanthine oxidase"
+      ],
+      "explanation": "정답: allopurinol, xanthine oxidase\n\n완성 문장: 「allopurinol」은 hypoxanthine 유사체로 「xanthine oxidase」를 저해한다.\n\n— 개념 시트 —\n서술 문제 통풍의 생화학적 원인과 allopurinol의 작용 기전(자살 저해, alloxanthine)을 쓰시오.\n원리 요산은 잘 녹지 않아 많아지면 결정이 되고, allopurinol은 요산을 만드는 마지막 효소를 붙잡아 퓨린을 더 잘 녹는 앞 단계로 버리게 한다.\n답안\n1. 통풍은 혈중 요산이 높아져 요산나트륨 결정이 관절(특히 엄지발가락)과 신장에 쌓여 생기는 염증이다.\n2. allopurinol은 hypoxanthine 유사체로 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 oxypurinol(alloxanthine)로 산화하고, 이것이 효소의 환원된 활성자리에 단단히 붙어 효소를 끈다(자살 저해).\n4. 그 결과 퓨린은 요산보다 잘 녹는 hypoxanthine과 xanthine으로 배설된다.\n질문 사슬\n1. 통풍에서 쌓이는 결정과, 그 결정이 주로 쌓이는 곳은? → 답: 요산나트륨 결정이 관절에 쌓인다.\n2. 통풍 치료제 중 hypoxanthine 유사체인 약물과, 그 표적 효소는? → 답: allopurinol이 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 산화해 만드는 물질과, 그 물질에 의한 저해의 종류는? → 답: oxypurinol이 만들어져 자살 저해를 한다.\n4. allopurinol을 먹으면 요산 대신 배설되는 두 퓨린 염기는? → 답: hypoxanthine과 xanthine이다.\n📌 예상 ★★★ (A 약물 기전)\n⚠️ 함정: allopurinol은 그 자체보다 산화 산물(oxypurinol)이 진짜 저해제다. 통풍은 '사치병'으로 잘못 알려졌지만 원인은 요산 과생산·배설 저하(유전적)다."
+    },
+    {
+      "id": 4,
+      "question": "[97. 통풍과 allopurinol (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. xanthine oxidase가 allopurinol을 산화해 만드는 물질과, 그 물질에 의한 저해의 종류는?\n\nxanthine oxidase가 allopurinol을 （①）로 산화하고, 이것이 효소의 환원된 활성자리에 단단히 붙어 효소를 끈다(（②）).",
+      "answer": [
+        "oxypurinol, 자살 저해",
+        "oxypurinol,자살 저해",
+        "oxypurinol 자살 저해",
+        "oxypurinol자살 저해",
+        "oxypurinol,자살저해",
+        "oxypurinol자살저해"
+      ],
+      "keywords": [
+        "oxypurinol",
+        "자살 저해"
+      ],
+      "explanation": "정답: oxypurinol, 자살 저해\n\n완성 문장: xanthine oxidase가 allopurinol을 「oxypurinol」(alloxanthine)로 산화하고, 이것이 효소의 환원된 활성자리에 단단히 붙어 효소를 끈다(「자살 저해」).\n\n— 개념 시트 —\n서술 문제 통풍의 생화학적 원인과 allopurinol의 작용 기전(자살 저해, alloxanthine)을 쓰시오.\n원리 요산은 잘 녹지 않아 많아지면 결정이 되고, allopurinol은 요산을 만드는 마지막 효소를 붙잡아 퓨린을 더 잘 녹는 앞 단계로 버리게 한다.\n답안\n1. 통풍은 혈중 요산이 높아져 요산나트륨 결정이 관절(특히 엄지발가락)과 신장에 쌓여 생기는 염증이다.\n2. allopurinol은 hypoxanthine 유사체로 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 oxypurinol(alloxanthine)로 산화하고, 이것이 효소의 환원된 활성자리에 단단히 붙어 효소를 끈다(자살 저해).\n4. 그 결과 퓨린은 요산보다 잘 녹는 hypoxanthine과 xanthine으로 배설된다.\n질문 사슬\n1. 통풍에서 쌓이는 결정과, 그 결정이 주로 쌓이는 곳은? → 답: 요산나트륨 결정이 관절에 쌓인다.\n2. 통풍 치료제 중 hypoxanthine 유사체인 약물과, 그 표적 효소는? → 답: allopurinol이 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 산화해 만드는 물질과, 그 물질에 의한 저해의 종류는? → 답: oxypurinol이 만들어져 자살 저해를 한다.\n4. allopurinol을 먹으면 요산 대신 배설되는 두 퓨린 염기는? → 답: hypoxanthine과 xanthine이다.\n📌 예상 ★★★ (A 약물 기전)\n⚠️ 함정: allopurinol은 그 자체보다 산화 산물(oxypurinol)이 진짜 저해제다. 통풍은 '사치병'으로 잘못 알려졌지만 원인은 요산 과생산·배설 저하(유전적)다."
+    },
+    {
+      "id": 5,
+      "question": "[97. 통풍과 allopurinol (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. allopurinol을 먹으면 요산 대신 배설되는 두 퓨린 염기는?\n\n그 결과 퓨린은 요산보다 잘 녹는 （①）과 （②）으로 배설된다.",
+      "answer": [
+        "hypoxanthine, xanthine",
+        "hypoxanthine,xanthine",
+        "hypoxanthine xanthine",
+        "hypoxanthinexanthine"
+      ],
+      "keywords": [
+        "hypoxanthine",
+        "xanthine"
+      ],
+      "explanation": "정답: hypoxanthine, xanthine\n\n완성 문장: 그 결과 퓨린은 요산보다 잘 녹는 「hypoxanthine」과 「xanthine」으로 배설된다.\n\n— 개념 시트 —\n서술 문제 통풍의 생화학적 원인과 allopurinol의 작용 기전(자살 저해, alloxanthine)을 쓰시오.\n원리 요산은 잘 녹지 않아 많아지면 결정이 되고, allopurinol은 요산을 만드는 마지막 효소를 붙잡아 퓨린을 더 잘 녹는 앞 단계로 버리게 한다.\n답안\n1. 통풍은 혈중 요산이 높아져 요산나트륨 결정이 관절(특히 엄지발가락)과 신장에 쌓여 생기는 염증이다.\n2. allopurinol은 hypoxanthine 유사체로 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 oxypurinol(alloxanthine)로 산화하고, 이것이 효소의 환원된 활성자리에 단단히 붙어 효소를 끈다(자살 저해).\n4. 그 결과 퓨린은 요산보다 잘 녹는 hypoxanthine과 xanthine으로 배설된다.\n질문 사슬\n1. 통풍에서 쌓이는 결정과, 그 결정이 주로 쌓이는 곳은? → 답: 요산나트륨 결정이 관절에 쌓인다.\n2. 통풍 치료제 중 hypoxanthine 유사체인 약물과, 그 표적 효소는? → 답: allopurinol이 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 산화해 만드는 물질과, 그 물질에 의한 저해의 종류는? → 답: oxypurinol이 만들어져 자살 저해를 한다.\n4. allopurinol을 먹으면 요산 대신 배설되는 두 퓨린 염기는? → 답: hypoxanthine과 xanthine이다.\n📌 예상 ★★★ (A 약물 기전)\n⚠️ 함정: allopurinol은 그 자체보다 산화 산물(oxypurinol)이 진짜 저해제다. 통풍은 '사치병'으로 잘못 알려졌지만 원인은 요산 과생산·배설 저하(유전적)다."
+    },
+    {
+      "id": 6,
+      "question": "[97. 통풍과 allopurinol (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 통풍에서 쌓이는 결정과, 그 결정이 주로 쌓이는 곳은?",
+      "answer": [
+        "요산나트륨 결정이 관절에 쌓인다."
+      ],
+      "keywords": [
+        "요산나트륨 결정",
+        "관절"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 요산나트륨 결정, 관절\n\n모범 답: 요산나트륨 결정이 관절에 쌓인다.\n\n— 개념 시트 —\n서술 문제 통풍의 생화학적 원인과 allopurinol의 작용 기전(자살 저해, alloxanthine)을 쓰시오.\n원리 요산은 잘 녹지 않아 많아지면 결정이 되고, allopurinol은 요산을 만드는 마지막 효소를 붙잡아 퓨린을 더 잘 녹는 앞 단계로 버리게 한다.\n답안\n1. 통풍은 혈중 요산이 높아져 요산나트륨 결정이 관절(특히 엄지발가락)과 신장에 쌓여 생기는 염증이다.\n2. allopurinol은 hypoxanthine 유사체로 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 oxypurinol(alloxanthine)로 산화하고, 이것이 효소의 환원된 활성자리에 단단히 붙어 효소를 끈다(자살 저해).\n4. 그 결과 퓨린은 요산보다 잘 녹는 hypoxanthine과 xanthine으로 배설된다.\n질문 사슬\n1. 통풍에서 쌓이는 결정과, 그 결정이 주로 쌓이는 곳은? → 답: 요산나트륨 결정이 관절에 쌓인다.\n2. 통풍 치료제 중 hypoxanthine 유사체인 약물과, 그 표적 효소는? → 답: allopurinol이 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 산화해 만드는 물질과, 그 물질에 의한 저해의 종류는? → 답: oxypurinol이 만들어져 자살 저해를 한다.\n4. allopurinol을 먹으면 요산 대신 배설되는 두 퓨린 염기는? → 답: hypoxanthine과 xanthine이다.\n📌 예상 ★★★ (A 약물 기전)\n⚠️ 함정: allopurinol은 그 자체보다 산화 산물(oxypurinol)이 진짜 저해제다. 통풍은 '사치병'으로 잘못 알려졌지만 원인은 요산 과생산·배설 저하(유전적)다."
+    },
+    {
+      "id": 7,
+      "question": "[97. 통풍과 allopurinol (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 통풍 치료제 중 hypoxanthine 유사체인 약물과, 그 표적 효소는?",
+      "answer": [
+        "allopurinol이 xanthine oxidase를 저해한다."
+      ],
+      "keywords": [
+        "allopurinol",
+        "xanthine oxidase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: allopurinol, xanthine oxidase\n\n모범 답: allopurinol이 xanthine oxidase를 저해한다.\n\n— 개념 시트 —\n서술 문제 통풍의 생화학적 원인과 allopurinol의 작용 기전(자살 저해, alloxanthine)을 쓰시오.\n원리 요산은 잘 녹지 않아 많아지면 결정이 되고, allopurinol은 요산을 만드는 마지막 효소를 붙잡아 퓨린을 더 잘 녹는 앞 단계로 버리게 한다.\n답안\n1. 통풍은 혈중 요산이 높아져 요산나트륨 결정이 관절(특히 엄지발가락)과 신장에 쌓여 생기는 염증이다.\n2. allopurinol은 hypoxanthine 유사체로 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 oxypurinol(alloxanthine)로 산화하고, 이것이 효소의 환원된 활성자리에 단단히 붙어 효소를 끈다(자살 저해).\n4. 그 결과 퓨린은 요산보다 잘 녹는 hypoxanthine과 xanthine으로 배설된다.\n질문 사슬\n1. 통풍에서 쌓이는 결정과, 그 결정이 주로 쌓이는 곳은? → 답: 요산나트륨 결정이 관절에 쌓인다.\n2. 통풍 치료제 중 hypoxanthine 유사체인 약물과, 그 표적 효소는? → 답: allopurinol이 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 산화해 만드는 물질과, 그 물질에 의한 저해의 종류는? → 답: oxypurinol이 만들어져 자살 저해를 한다.\n4. allopurinol을 먹으면 요산 대신 배설되는 두 퓨린 염기는? → 답: hypoxanthine과 xanthine이다.\n📌 예상 ★★★ (A 약물 기전)\n⚠️ 함정: allopurinol은 그 자체보다 산화 산물(oxypurinol)이 진짜 저해제다. 통풍은 '사치병'으로 잘못 알려졌지만 원인은 요산 과생산·배설 저하(유전적)다."
+    },
+    {
+      "id": 8,
+      "question": "[97. 통풍과 allopurinol (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. xanthine oxidase가 allopurinol을 산화해 만드는 물질과, 그 물질에 의한 저해의 종류는?",
+      "answer": [
+        "oxypurinol이 만들어져 자살 저해를 한다."
+      ],
+      "keywords": [
+        "oxypurinol",
+        "자살 저해"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: oxypurinol, 자살 저해\n\n모범 답: oxypurinol이 만들어져 자살 저해를 한다.\n\n— 개념 시트 —\n서술 문제 통풍의 생화학적 원인과 allopurinol의 작용 기전(자살 저해, alloxanthine)을 쓰시오.\n원리 요산은 잘 녹지 않아 많아지면 결정이 되고, allopurinol은 요산을 만드는 마지막 효소를 붙잡아 퓨린을 더 잘 녹는 앞 단계로 버리게 한다.\n답안\n1. 통풍은 혈중 요산이 높아져 요산나트륨 결정이 관절(특히 엄지발가락)과 신장에 쌓여 생기는 염증이다.\n2. allopurinol은 hypoxanthine 유사체로 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 oxypurinol(alloxanthine)로 산화하고, 이것이 효소의 환원된 활성자리에 단단히 붙어 효소를 끈다(자살 저해).\n4. 그 결과 퓨린은 요산보다 잘 녹는 hypoxanthine과 xanthine으로 배설된다.\n질문 사슬\n1. 통풍에서 쌓이는 결정과, 그 결정이 주로 쌓이는 곳은? → 답: 요산나트륨 결정이 관절에 쌓인다.\n2. 통풍 치료제 중 hypoxanthine 유사체인 약물과, 그 표적 효소는? → 답: allopurinol이 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 산화해 만드는 물질과, 그 물질에 의한 저해의 종류는? → 답: oxypurinol이 만들어져 자살 저해를 한다.\n4. allopurinol을 먹으면 요산 대신 배설되는 두 퓨린 염기는? → 답: hypoxanthine과 xanthine이다.\n📌 예상 ★★★ (A 약물 기전)\n⚠️ 함정: allopurinol은 그 자체보다 산화 산물(oxypurinol)이 진짜 저해제다. 통풍은 '사치병'으로 잘못 알려졌지만 원인은 요산 과생산·배설 저하(유전적)다."
+    },
+    {
+      "id": 9,
+      "question": "[97. 통풍과 allopurinol (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. allopurinol을 먹으면 요산 대신 배설되는 두 퓨린 염기는?",
+      "answer": [
+        "hypoxanthine과 xanthine이다."
+      ],
+      "keywords": [
+        "hypoxanthine",
+        "xanthine"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: hypoxanthine, xanthine\n\n모범 답: hypoxanthine과 xanthine이다.\n\n— 개념 시트 —\n서술 문제 통풍의 생화학적 원인과 allopurinol의 작용 기전(자살 저해, alloxanthine)을 쓰시오.\n원리 요산은 잘 녹지 않아 많아지면 결정이 되고, allopurinol은 요산을 만드는 마지막 효소를 붙잡아 퓨린을 더 잘 녹는 앞 단계로 버리게 한다.\n답안\n1. 통풍은 혈중 요산이 높아져 요산나트륨 결정이 관절(특히 엄지발가락)과 신장에 쌓여 생기는 염증이다.\n2. allopurinol은 hypoxanthine 유사체로 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 oxypurinol(alloxanthine)로 산화하고, 이것이 효소의 환원된 활성자리에 단단히 붙어 효소를 끈다(자살 저해).\n4. 그 결과 퓨린은 요산보다 잘 녹는 hypoxanthine과 xanthine으로 배설된다.\n질문 사슬\n1. 통풍에서 쌓이는 결정과, 그 결정이 주로 쌓이는 곳은? → 답: 요산나트륨 결정이 관절에 쌓인다.\n2. 통풍 치료제 중 hypoxanthine 유사체인 약물과, 그 표적 효소는? → 답: allopurinol이 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 산화해 만드는 물질과, 그 물질에 의한 저해의 종류는? → 답: oxypurinol이 만들어져 자살 저해를 한다.\n4. allopurinol을 먹으면 요산 대신 배설되는 두 퓨린 염기는? → 답: hypoxanthine과 xanthine이다.\n📌 예상 ★★★ (A 약물 기전)\n⚠️ 함정: allopurinol은 그 자체보다 산화 산물(oxypurinol)이 진짜 저해제다. 통풍은 '사치병'으로 잘못 알려졌지만 원인은 요산 과생산·배설 저하(유전적)다."
+    },
+    {
+      "id": 10,
+      "question": "[97. 통풍과 allopurinol (22장)] 전체 서술: 통풍의 생화학적 원인과 allopurinol의 작용 기전(자살 저해, alloxanthine)을 쓰시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. 통풍은 혈중 요산이 높아져 요산나트륨 결정이 관절(특히 엄지발가락)과 신장에 쌓여 생기는 염증이다.\n2. allopurinol은 hypoxanthine 유사체로 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 oxypurinol(alloxanthine)로 산화하고, 이것이 효소의 환원된 활성자리에 단단히 붙어 효소를 끈다(자살 저해).\n4. 그 결과 퓨린은 요산보다 잘 녹는 hypoxanthine과 xanthine으로 배설된다."
+      ],
+      "keywords": [
+        "요산나트륨 결정",
+        "관절",
+        "allopurinol",
+        "xanthine oxidase",
+        "oxypurinol",
+        "자살 저해",
+        "hypoxanthine",
+        "xanthine"
+      ],
+      "explanation": "핵심어: 요산나트륨 결정, 관절, allopurinol, xanthine oxidase, oxypurinol, 자살 저해, hypoxanthine, xanthine\n\n모범 답:\n1. 통풍은 혈중 요산이 높아져 요산나트륨 결정이 관절(특히 엄지발가락)과 신장에 쌓여 생기는 염증이다.\n2. allopurinol은 hypoxanthine 유사체로 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 oxypurinol(alloxanthine)로 산화하고, 이것이 효소의 환원된 활성자리에 단단히 붙어 효소를 끈다(자살 저해).\n4. 그 결과 퓨린은 요산보다 잘 녹는 hypoxanthine과 xanthine으로 배설된다.\n\n— 개념 시트 —\n서술 문제 통풍의 생화학적 원인과 allopurinol의 작용 기전(자살 저해, alloxanthine)을 쓰시오.\n원리 요산은 잘 녹지 않아 많아지면 결정이 되고, allopurinol은 요산을 만드는 마지막 효소를 붙잡아 퓨린을 더 잘 녹는 앞 단계로 버리게 한다.\n답안\n1. 통풍은 혈중 요산이 높아져 요산나트륨 결정이 관절(특히 엄지발가락)과 신장에 쌓여 생기는 염증이다.\n2. allopurinol은 hypoxanthine 유사체로 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 oxypurinol(alloxanthine)로 산화하고, 이것이 효소의 환원된 활성자리에 단단히 붙어 효소를 끈다(자살 저해).\n4. 그 결과 퓨린은 요산보다 잘 녹는 hypoxanthine과 xanthine으로 배설된다.\n질문 사슬\n1. 통풍에서 쌓이는 결정과, 그 결정이 주로 쌓이는 곳은? → 답: 요산나트륨 결정이 관절에 쌓인다.\n2. 통풍 치료제 중 hypoxanthine 유사체인 약물과, 그 표적 효소는? → 답: allopurinol이 xanthine oxidase를 저해한다.\n3. xanthine oxidase가 allopurinol을 산화해 만드는 물질과, 그 물질에 의한 저해의 종류는? → 답: oxypurinol이 만들어져 자살 저해를 한다.\n4. allopurinol을 먹으면 요산 대신 배설되는 두 퓨린 염기는? → 답: hypoxanthine과 xanthine이다.\n📌 예상 ★★★ (A 약물 기전)\n⚠️ 함정: allopurinol은 그 자체보다 산화 산물(oxypurinol)이 진짜 저해제다. 통풍은 '사치병'으로 잘못 알려졌지만 원인은 요산 과생산·배설 저하(유전적)다."
+    },
+    {
+      "id": 11,
+      "question": "[98. 퓨린 구제 경로와 Lesch-Nyhan 증후군 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 퓨린 구제 경로에서 adenine을 재활용하는 효소와, hypoxanthine·guanine을 재활용하는 효소는?\n\n구제 경로에서 （①）는 아데닌을, （②）는 hypoxanthine·guanine을 PRPP와 붙여 뉴클레오타이드로 되돌린다.",
+      "answer": [
+        "adenine phosphoribosyltransferase, HGPRT",
+        "adenine phosphoribosyltransferase,HGPRT",
+        "adenine phosphoribosyltransferase HGPRT",
+        "adenine phosphoribosyltransferaseHGPRT",
+        "adeninephosphoribosyltransferase,HGPRT",
+        "adeninephosphoribosyltransferaseHGPRT"
+      ],
+      "keywords": [
+        "adenine phosphoribosyltransferase",
+        "HGPRT"
+      ],
+      "explanation": "정답: adenine phosphoribosyltransferase, HGPRT\n\n완성 문장: 구제 경로에서 「adenine phosphoribosyltransferase」(APRT)는 아데닌을, 「HGPRT」는 hypoxanthine·guanine을 PRPP와 붙여 뉴클레오타이드로 되돌린다.\n\n— 개념 시트 —\n서술 문제 Lesch-Nyhan 증후군의 결손 효소와 퓨린 구제 경로를 설명하고, 이 환자에서 요산이 증가하는 이유를 쓰시오.\n원리 구제 경로는 버려질 염기를 PRPP에 다시 붙여 재활용하는데, 이 길이 막히면 남은 PRPP가 새 퓨린 합성을 부추겨 요산이 넘친다.\n답안\n1. 구제 경로에서 adenine phosphoribosyltransferase(APRT)는 아데닌을, HGPRT는 hypoxanthine·guanine을 PRPP와 붙여 뉴클레오타이드로 되돌린다.\n2. Lesch-Nyhan 증후군은 HGPRT 결손이며, X 연관 유전이라 주로 남아에게 나타난다.\n3. 구제가 안 되어 PRPP가 쌓이면 퓨린 de novo 합성이 늘어 요산이 과다해진다(통풍 같은 증상).\n4. 뇌는 구제 경로에 특히 의존하므로 운동 협조 장애·정신 발달 지연과 강박적 자해 행동이 나타난다.\n질문 사슬\n1. 퓨린 구제 경로에서 adenine을 재활용하는 효소와, hypoxanthine·guanine을 재활용하는 효소는? → 답: adenine은 adenine phosphoribosyltransferase, hypoxanthine·guanine은 HGPRT가 재활용한다.\n2. Lesch-Nyhan 증후군의 결손 효소와 유전 방식은? → 답: HGPRT 결손이며 X 연관 유전이다.\n3. Lesch-Nyhan 증후군에서 쌓이는 기질과, 그 기질 때문에 늘어나는 퓨린 합성 경로는? → 답: PRPP가 쌓여 de novo 합성이 는다.\n4. Lesch-Nyhan 증후군의 신경 증상을 설명하는 뇌의 대사 특징과, 대표적인 행동 증상은? → 답: 뇌가 구제 경로에 의존해 자해 행동이 나타난다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 6-mercaptopurine은 HGPRT로 활성화되므로 HGPRT가 없으면 듣지 않는다 ⓘ. allopurinol은 요산은 줄여도 신경 증상은 못 고친다 ⓘ."
+    },
+    {
+      "id": 12,
+      "question": "[98. 퓨린 구제 경로와 Lesch-Nyhan 증후군 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. Lesch-Nyhan 증후군의 결손 효소와 유전 방식은?\n\nLesch-Nyhan 증후군은 （①） 결손이며, （②） 유전이라 주로 남아에게 나타난다.",
+      "answer": [
+        "HGPRT, X 연관",
+        "HGPRT,X 연관",
+        "HGPRT X 연관",
+        "HGPRTX 연관",
+        "HGPRT,X연관",
+        "HGPRTX연관"
+      ],
+      "keywords": [
+        "HGPRT",
+        "X 연관"
+      ],
+      "explanation": "정답: HGPRT, X 연관\n\n완성 문장: Lesch-Nyhan 증후군은 「HGPRT」 결손이며, 「X 연관」 유전이라 주로 남아에게 나타난다.\n\n— 개념 시트 —\n서술 문제 Lesch-Nyhan 증후군의 결손 효소와 퓨린 구제 경로를 설명하고, 이 환자에서 요산이 증가하는 이유를 쓰시오.\n원리 구제 경로는 버려질 염기를 PRPP에 다시 붙여 재활용하는데, 이 길이 막히면 남은 PRPP가 새 퓨린 합성을 부추겨 요산이 넘친다.\n답안\n1. 구제 경로에서 adenine phosphoribosyltransferase(APRT)는 아데닌을, HGPRT는 hypoxanthine·guanine을 PRPP와 붙여 뉴클레오타이드로 되돌린다.\n2. Lesch-Nyhan 증후군은 HGPRT 결손이며, X 연관 유전이라 주로 남아에게 나타난다.\n3. 구제가 안 되어 PRPP가 쌓이면 퓨린 de novo 합성이 늘어 요산이 과다해진다(통풍 같은 증상).\n4. 뇌는 구제 경로에 특히 의존하므로 운동 협조 장애·정신 발달 지연과 강박적 자해 행동이 나타난다.\n질문 사슬\n1. 퓨린 구제 경로에서 adenine을 재활용하는 효소와, hypoxanthine·guanine을 재활용하는 효소는? → 답: adenine은 adenine phosphoribosyltransferase, hypoxanthine·guanine은 HGPRT가 재활용한다.\n2. Lesch-Nyhan 증후군의 결손 효소와 유전 방식은? → 답: HGPRT 결손이며 X 연관 유전이다.\n3. Lesch-Nyhan 증후군에서 쌓이는 기질과, 그 기질 때문에 늘어나는 퓨린 합성 경로는? → 답: PRPP가 쌓여 de novo 합성이 는다.\n4. Lesch-Nyhan 증후군의 신경 증상을 설명하는 뇌의 대사 특징과, 대표적인 행동 증상은? → 답: 뇌가 구제 경로에 의존해 자해 행동이 나타난다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 6-mercaptopurine은 HGPRT로 활성화되므로 HGPRT가 없으면 듣지 않는다 ⓘ. allopurinol은 요산은 줄여도 신경 증상은 못 고친다 ⓘ."
+    },
+    {
+      "id": 13,
+      "question": "[98. 퓨린 구제 경로와 Lesch-Nyhan 증후군 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. Lesch-Nyhan 증후군에서 쌓이는 기질과, 그 기질 때문에 늘어나는 퓨린 합성 경로는?\n\n구제가 안 되어 （①）가 쌓이면 퓨린 （②）이 늘어 요산이 과다해진다(통풍 같은 증상).",
+      "answer": [
+        "PRPP, de novo 합성",
+        "PRPP,de novo 합성",
+        "PRPP de novo 합성",
+        "PRPPde novo 합성",
+        "PRPP,denovo합성",
+        "PRPPdenovo합성"
+      ],
+      "keywords": [
+        "PRPP",
+        "de novo 합성"
+      ],
+      "explanation": "정답: PRPP, de novo 합성\n\n완성 문장: 구제가 안 되어 「PRPP」가 쌓이면 퓨린 「de novo 합성」이 늘어 요산이 과다해진다(통풍 같은 증상).\n\n— 개념 시트 —\n서술 문제 Lesch-Nyhan 증후군의 결손 효소와 퓨린 구제 경로를 설명하고, 이 환자에서 요산이 증가하는 이유를 쓰시오.\n원리 구제 경로는 버려질 염기를 PRPP에 다시 붙여 재활용하는데, 이 길이 막히면 남은 PRPP가 새 퓨린 합성을 부추겨 요산이 넘친다.\n답안\n1. 구제 경로에서 adenine phosphoribosyltransferase(APRT)는 아데닌을, HGPRT는 hypoxanthine·guanine을 PRPP와 붙여 뉴클레오타이드로 되돌린다.\n2. Lesch-Nyhan 증후군은 HGPRT 결손이며, X 연관 유전이라 주로 남아에게 나타난다.\n3. 구제가 안 되어 PRPP가 쌓이면 퓨린 de novo 합성이 늘어 요산이 과다해진다(통풍 같은 증상).\n4. 뇌는 구제 경로에 특히 의존하므로 운동 협조 장애·정신 발달 지연과 강박적 자해 행동이 나타난다.\n질문 사슬\n1. 퓨린 구제 경로에서 adenine을 재활용하는 효소와, hypoxanthine·guanine을 재활용하는 효소는? → 답: adenine은 adenine phosphoribosyltransferase, hypoxanthine·guanine은 HGPRT가 재활용한다.\n2. Lesch-Nyhan 증후군의 결손 효소와 유전 방식은? → 답: HGPRT 결손이며 X 연관 유전이다.\n3. Lesch-Nyhan 증후군에서 쌓이는 기질과, 그 기질 때문에 늘어나는 퓨린 합성 경로는? → 답: PRPP가 쌓여 de novo 합성이 는다.\n4. Lesch-Nyhan 증후군의 신경 증상을 설명하는 뇌의 대사 특징과, 대표적인 행동 증상은? → 답: 뇌가 구제 경로에 의존해 자해 행동이 나타난다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 6-mercaptopurine은 HGPRT로 활성화되므로 HGPRT가 없으면 듣지 않는다 ⓘ. allopurinol은 요산은 줄여도 신경 증상은 못 고친다 ⓘ."
+    },
+    {
+      "id": 14,
+      "question": "[98. 퓨린 구제 경로와 Lesch-Nyhan 증후군 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. Lesch-Nyhan 증후군의 신경 증상을 설명하는 뇌의 대사 특징과, 대표적인 행동 증상은?\n\n뇌는 （①）에 특히 의존하므로 운동 협조 장애·정신 발달 지연과 강박적 （②）이 나타난다.",
+      "answer": [
+        "구제 경로, 자해 행동",
+        "구제 경로,자해 행동",
+        "구제 경로 자해 행동",
+        "구제 경로자해 행동",
+        "구제경로,자해행동",
+        "구제경로자해행동"
+      ],
+      "keywords": [
+        "구제 경로",
+        "자해 행동"
+      ],
+      "explanation": "정답: 구제 경로, 자해 행동\n\n완성 문장: 뇌는 「구제 경로」에 특히 의존하므로 운동 협조 장애·정신 발달 지연과 강박적 「자해 행동」이 나타난다.\n\n— 개념 시트 —\n서술 문제 Lesch-Nyhan 증후군의 결손 효소와 퓨린 구제 경로를 설명하고, 이 환자에서 요산이 증가하는 이유를 쓰시오.\n원리 구제 경로는 버려질 염기를 PRPP에 다시 붙여 재활용하는데, 이 길이 막히면 남은 PRPP가 새 퓨린 합성을 부추겨 요산이 넘친다.\n답안\n1. 구제 경로에서 adenine phosphoribosyltransferase(APRT)는 아데닌을, HGPRT는 hypoxanthine·guanine을 PRPP와 붙여 뉴클레오타이드로 되돌린다.\n2. Lesch-Nyhan 증후군은 HGPRT 결손이며, X 연관 유전이라 주로 남아에게 나타난다.\n3. 구제가 안 되어 PRPP가 쌓이면 퓨린 de novo 합성이 늘어 요산이 과다해진다(통풍 같은 증상).\n4. 뇌는 구제 경로에 특히 의존하므로 운동 협조 장애·정신 발달 지연과 강박적 자해 행동이 나타난다.\n질문 사슬\n1. 퓨린 구제 경로에서 adenine을 재활용하는 효소와, hypoxanthine·guanine을 재활용하는 효소는? → 답: adenine은 adenine phosphoribosyltransferase, hypoxanthine·guanine은 HGPRT가 재활용한다.\n2. Lesch-Nyhan 증후군의 결손 효소와 유전 방식은? → 답: HGPRT 결손이며 X 연관 유전이다.\n3. Lesch-Nyhan 증후군에서 쌓이는 기질과, 그 기질 때문에 늘어나는 퓨린 합성 경로는? → 답: PRPP가 쌓여 de novo 합성이 는다.\n4. Lesch-Nyhan 증후군의 신경 증상을 설명하는 뇌의 대사 특징과, 대표적인 행동 증상은? → 답: 뇌가 구제 경로에 의존해 자해 행동이 나타난다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 6-mercaptopurine은 HGPRT로 활성화되므로 HGPRT가 없으면 듣지 않는다 ⓘ. allopurinol은 요산은 줄여도 신경 증상은 못 고친다 ⓘ."
+    },
+    {
+      "id": 15,
+      "question": "[98. 퓨린 구제 경로와 Lesch-Nyhan 증후군 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 퓨린 구제 경로에서 adenine을 재활용하는 효소와, hypoxanthine·guanine을 재활용하는 효소는?",
+      "answer": [
+        "adenine은 adenine phosphoribosyltransferase, hypoxanthine·guanine은 HGPRT가 재활용한다."
+      ],
+      "keywords": [
+        "adenine phosphoribosyltransferase",
+        "HGPRT"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: adenine phosphoribosyltransferase, HGPRT\n\n모범 답: adenine은 adenine phosphoribosyltransferase, hypoxanthine·guanine은 HGPRT가 재활용한다.\n\n— 개념 시트 —\n서술 문제 Lesch-Nyhan 증후군의 결손 효소와 퓨린 구제 경로를 설명하고, 이 환자에서 요산이 증가하는 이유를 쓰시오.\n원리 구제 경로는 버려질 염기를 PRPP에 다시 붙여 재활용하는데, 이 길이 막히면 남은 PRPP가 새 퓨린 합성을 부추겨 요산이 넘친다.\n답안\n1. 구제 경로에서 adenine phosphoribosyltransferase(APRT)는 아데닌을, HGPRT는 hypoxanthine·guanine을 PRPP와 붙여 뉴클레오타이드로 되돌린다.\n2. Lesch-Nyhan 증후군은 HGPRT 결손이며, X 연관 유전이라 주로 남아에게 나타난다.\n3. 구제가 안 되어 PRPP가 쌓이면 퓨린 de novo 합성이 늘어 요산이 과다해진다(통풍 같은 증상).\n4. 뇌는 구제 경로에 특히 의존하므로 운동 협조 장애·정신 발달 지연과 강박적 자해 행동이 나타난다.\n질문 사슬\n1. 퓨린 구제 경로에서 adenine을 재활용하는 효소와, hypoxanthine·guanine을 재활용하는 효소는? → 답: adenine은 adenine phosphoribosyltransferase, hypoxanthine·guanine은 HGPRT가 재활용한다.\n2. Lesch-Nyhan 증후군의 결손 효소와 유전 방식은? → 답: HGPRT 결손이며 X 연관 유전이다.\n3. Lesch-Nyhan 증후군에서 쌓이는 기질과, 그 기질 때문에 늘어나는 퓨린 합성 경로는? → 답: PRPP가 쌓여 de novo 합성이 는다.\n4. Lesch-Nyhan 증후군의 신경 증상을 설명하는 뇌의 대사 특징과, 대표적인 행동 증상은? → 답: 뇌가 구제 경로에 의존해 자해 행동이 나타난다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 6-mercaptopurine은 HGPRT로 활성화되므로 HGPRT가 없으면 듣지 않는다 ⓘ. allopurinol은 요산은 줄여도 신경 증상은 못 고친다 ⓘ."
+    },
+    {
+      "id": 16,
+      "question": "[98. 퓨린 구제 경로와 Lesch-Nyhan 증후군 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. Lesch-Nyhan 증후군의 결손 효소와 유전 방식은?",
+      "answer": [
+        "HGPRT 결손이며 X 연관 유전이다."
+      ],
+      "keywords": [
+        "HGPRT",
+        "X 연관"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: HGPRT, X 연관\n\n모범 답: HGPRT 결손이며 X 연관 유전이다.\n\n— 개념 시트 —\n서술 문제 Lesch-Nyhan 증후군의 결손 효소와 퓨린 구제 경로를 설명하고, 이 환자에서 요산이 증가하는 이유를 쓰시오.\n원리 구제 경로는 버려질 염기를 PRPP에 다시 붙여 재활용하는데, 이 길이 막히면 남은 PRPP가 새 퓨린 합성을 부추겨 요산이 넘친다.\n답안\n1. 구제 경로에서 adenine phosphoribosyltransferase(APRT)는 아데닌을, HGPRT는 hypoxanthine·guanine을 PRPP와 붙여 뉴클레오타이드로 되돌린다.\n2. Lesch-Nyhan 증후군은 HGPRT 결손이며, X 연관 유전이라 주로 남아에게 나타난다.\n3. 구제가 안 되어 PRPP가 쌓이면 퓨린 de novo 합성이 늘어 요산이 과다해진다(통풍 같은 증상).\n4. 뇌는 구제 경로에 특히 의존하므로 운동 협조 장애·정신 발달 지연과 강박적 자해 행동이 나타난다.\n질문 사슬\n1. 퓨린 구제 경로에서 adenine을 재활용하는 효소와, hypoxanthine·guanine을 재활용하는 효소는? → 답: adenine은 adenine phosphoribosyltransferase, hypoxanthine·guanine은 HGPRT가 재활용한다.\n2. Lesch-Nyhan 증후군의 결손 효소와 유전 방식은? → 답: HGPRT 결손이며 X 연관 유전이다.\n3. Lesch-Nyhan 증후군에서 쌓이는 기질과, 그 기질 때문에 늘어나는 퓨린 합성 경로는? → 답: PRPP가 쌓여 de novo 합성이 는다.\n4. Lesch-Nyhan 증후군의 신경 증상을 설명하는 뇌의 대사 특징과, 대표적인 행동 증상은? → 답: 뇌가 구제 경로에 의존해 자해 행동이 나타난다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 6-mercaptopurine은 HGPRT로 활성화되므로 HGPRT가 없으면 듣지 않는다 ⓘ. allopurinol은 요산은 줄여도 신경 증상은 못 고친다 ⓘ."
+    },
+    {
+      "id": 17,
+      "question": "[98. 퓨린 구제 경로와 Lesch-Nyhan 증후군 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. Lesch-Nyhan 증후군에서 쌓이는 기질과, 그 기질 때문에 늘어나는 퓨린 합성 경로는?",
+      "answer": [
+        "PRPP가 쌓여 de novo 합성이 는다."
+      ],
+      "keywords": [
+        "PRPP",
+        "de novo 합성"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: PRPP, de novo 합성\n\n모범 답: PRPP가 쌓여 de novo 합성이 는다.\n\n— 개념 시트 —\n서술 문제 Lesch-Nyhan 증후군의 결손 효소와 퓨린 구제 경로를 설명하고, 이 환자에서 요산이 증가하는 이유를 쓰시오.\n원리 구제 경로는 버려질 염기를 PRPP에 다시 붙여 재활용하는데, 이 길이 막히면 남은 PRPP가 새 퓨린 합성을 부추겨 요산이 넘친다.\n답안\n1. 구제 경로에서 adenine phosphoribosyltransferase(APRT)는 아데닌을, HGPRT는 hypoxanthine·guanine을 PRPP와 붙여 뉴클레오타이드로 되돌린다.\n2. Lesch-Nyhan 증후군은 HGPRT 결손이며, X 연관 유전이라 주로 남아에게 나타난다.\n3. 구제가 안 되어 PRPP가 쌓이면 퓨린 de novo 합성이 늘어 요산이 과다해진다(통풍 같은 증상).\n4. 뇌는 구제 경로에 특히 의존하므로 운동 협조 장애·정신 발달 지연과 강박적 자해 행동이 나타난다.\n질문 사슬\n1. 퓨린 구제 경로에서 adenine을 재활용하는 효소와, hypoxanthine·guanine을 재활용하는 효소는? → 답: adenine은 adenine phosphoribosyltransferase, hypoxanthine·guanine은 HGPRT가 재활용한다.\n2. Lesch-Nyhan 증후군의 결손 효소와 유전 방식은? → 답: HGPRT 결손이며 X 연관 유전이다.\n3. Lesch-Nyhan 증후군에서 쌓이는 기질과, 그 기질 때문에 늘어나는 퓨린 합성 경로는? → 답: PRPP가 쌓여 de novo 합성이 는다.\n4. Lesch-Nyhan 증후군의 신경 증상을 설명하는 뇌의 대사 특징과, 대표적인 행동 증상은? → 답: 뇌가 구제 경로에 의존해 자해 행동이 나타난다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 6-mercaptopurine은 HGPRT로 활성화되므로 HGPRT가 없으면 듣지 않는다 ⓘ. allopurinol은 요산은 줄여도 신경 증상은 못 고친다 ⓘ."
+    },
+    {
+      "id": 18,
+      "question": "[98. 퓨린 구제 경로와 Lesch-Nyhan 증후군 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. Lesch-Nyhan 증후군의 신경 증상을 설명하는 뇌의 대사 특징과, 대표적인 행동 증상은?",
+      "answer": [
+        "뇌가 구제 경로에 의존해 자해 행동이 나타난다."
+      ],
+      "keywords": [
+        "구제 경로",
+        "자해 행동"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 구제 경로, 자해 행동\n\n모범 답: 뇌가 구제 경로에 의존해 자해 행동이 나타난다.\n\n— 개념 시트 —\n서술 문제 Lesch-Nyhan 증후군의 결손 효소와 퓨린 구제 경로를 설명하고, 이 환자에서 요산이 증가하는 이유를 쓰시오.\n원리 구제 경로는 버려질 염기를 PRPP에 다시 붙여 재활용하는데, 이 길이 막히면 남은 PRPP가 새 퓨린 합성을 부추겨 요산이 넘친다.\n답안\n1. 구제 경로에서 adenine phosphoribosyltransferase(APRT)는 아데닌을, HGPRT는 hypoxanthine·guanine을 PRPP와 붙여 뉴클레오타이드로 되돌린다.\n2. Lesch-Nyhan 증후군은 HGPRT 결손이며, X 연관 유전이라 주로 남아에게 나타난다.\n3. 구제가 안 되어 PRPP가 쌓이면 퓨린 de novo 합성이 늘어 요산이 과다해진다(통풍 같은 증상).\n4. 뇌는 구제 경로에 특히 의존하므로 운동 협조 장애·정신 발달 지연과 강박적 자해 행동이 나타난다.\n질문 사슬\n1. 퓨린 구제 경로에서 adenine을 재활용하는 효소와, hypoxanthine·guanine을 재활용하는 효소는? → 답: adenine은 adenine phosphoribosyltransferase, hypoxanthine·guanine은 HGPRT가 재활용한다.\n2. Lesch-Nyhan 증후군의 결손 효소와 유전 방식은? → 답: HGPRT 결손이며 X 연관 유전이다.\n3. Lesch-Nyhan 증후군에서 쌓이는 기질과, 그 기질 때문에 늘어나는 퓨린 합성 경로는? → 답: PRPP가 쌓여 de novo 합성이 는다.\n4. Lesch-Nyhan 증후군의 신경 증상을 설명하는 뇌의 대사 특징과, 대표적인 행동 증상은? → 답: 뇌가 구제 경로에 의존해 자해 행동이 나타난다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 6-mercaptopurine은 HGPRT로 활성화되므로 HGPRT가 없으면 듣지 않는다 ⓘ. allopurinol은 요산은 줄여도 신경 증상은 못 고친다 ⓘ."
+    },
+    {
+      "id": 19,
+      "question": "[98. 퓨린 구제 경로와 Lesch-Nyhan 증후군 (22장)] 전체 서술: Lesch-Nyhan 증후군의 결손 효소와 퓨린 구제 경로를 설명하고, 이 환자에서 요산이 증가하는 이유를 쓰시오. (핵심어 7개 모두 들어가야 정답)",
+      "answer": [
+        "1. 구제 경로에서 adenine phosphoribosyltransferase(APRT)는 아데닌을, HGPRT는 hypoxanthine·guanine을 PRPP와 붙여 뉴클레오타이드로 되돌린다.\n2. Lesch-Nyhan 증후군은 HGPRT 결손이며, X 연관 유전이라 주로 남아에게 나타난다.\n3. 구제가 안 되어 PRPP가 쌓이면 퓨린 de novo 합성이 늘어 요산이 과다해진다(통풍 같은 증상).\n4. 뇌는 구제 경로에 특히 의존하므로 운동 협조 장애·정신 발달 지연과 강박적 자해 행동이 나타난다."
+      ],
+      "keywords": [
+        "adenine phosphoribosyltransferase",
+        "HGPRT",
+        "X 연관",
+        "PRPP",
+        "de novo 합성",
+        "구제 경로",
+        "자해 행동"
+      ],
+      "explanation": "핵심어: adenine phosphoribosyltransferase, HGPRT, X 연관, PRPP, de novo 합성, 구제 경로, 자해 행동\n\n모범 답:\n1. 구제 경로에서 adenine phosphoribosyltransferase(APRT)는 아데닌을, HGPRT는 hypoxanthine·guanine을 PRPP와 붙여 뉴클레오타이드로 되돌린다.\n2. Lesch-Nyhan 증후군은 HGPRT 결손이며, X 연관 유전이라 주로 남아에게 나타난다.\n3. 구제가 안 되어 PRPP가 쌓이면 퓨린 de novo 합성이 늘어 요산이 과다해진다(통풍 같은 증상).\n4. 뇌는 구제 경로에 특히 의존하므로 운동 협조 장애·정신 발달 지연과 강박적 자해 행동이 나타난다.\n\n— 개념 시트 —\n서술 문제 Lesch-Nyhan 증후군의 결손 효소와 퓨린 구제 경로를 설명하고, 이 환자에서 요산이 증가하는 이유를 쓰시오.\n원리 구제 경로는 버려질 염기를 PRPP에 다시 붙여 재활용하는데, 이 길이 막히면 남은 PRPP가 새 퓨린 합성을 부추겨 요산이 넘친다.\n답안\n1. 구제 경로에서 adenine phosphoribosyltransferase(APRT)는 아데닌을, HGPRT는 hypoxanthine·guanine을 PRPP와 붙여 뉴클레오타이드로 되돌린다.\n2. Lesch-Nyhan 증후군은 HGPRT 결손이며, X 연관 유전이라 주로 남아에게 나타난다.\n3. 구제가 안 되어 PRPP가 쌓이면 퓨린 de novo 합성이 늘어 요산이 과다해진다(통풍 같은 증상).\n4. 뇌는 구제 경로에 특히 의존하므로 운동 협조 장애·정신 발달 지연과 강박적 자해 행동이 나타난다.\n질문 사슬\n1. 퓨린 구제 경로에서 adenine을 재활용하는 효소와, hypoxanthine·guanine을 재활용하는 효소는? → 답: adenine은 adenine phosphoribosyltransferase, hypoxanthine·guanine은 HGPRT가 재활용한다.\n2. Lesch-Nyhan 증후군의 결손 효소와 유전 방식은? → 답: HGPRT 결손이며 X 연관 유전이다.\n3. Lesch-Nyhan 증후군에서 쌓이는 기질과, 그 기질 때문에 늘어나는 퓨린 합성 경로는? → 답: PRPP가 쌓여 de novo 합성이 는다.\n4. Lesch-Nyhan 증후군의 신경 증상을 설명하는 뇌의 대사 특징과, 대표적인 행동 증상은? → 답: 뇌가 구제 경로에 의존해 자해 행동이 나타난다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 6-mercaptopurine은 HGPRT로 활성화되므로 HGPRT가 없으면 듣지 않는다 ⓘ. allopurinol은 요산은 줄여도 신경 증상은 못 고친다 ⓘ."
+    },
+    {
+      "id": 20,
+      "question": "[99. ADA 결손과 중증 복합 면역결핍(SCID) (22장)] 빈칸에 들어갈 말은?\nQ. ADA 결손 림프구에 쌓이는 데옥시뉴클레오타이드는?\n\nADA가 없으면 deoxyadenosine이 분해되지 못하고 림프구에서 （①）로 쌓인다(정상의 약 100배).",
+      "answer": [
+        "dATP"
+      ],
+      "keywords": [
+        "dATP"
+      ],
+      "explanation": "정답: dATP\n\n완성 문장: ADA가 없으면 deoxyadenosine이 분해되지 못하고 림프구에서 「dATP」로 쌓인다(정상의 약 100배).\n\n— 개념 시트 —\n서술 문제 ADA(adenosine deaminase) 결손에 의한 중증 복합 면역결핍(SCID)의 기전과 치료(최초 유전자 치료)를 쓰시오.\n원리 ADA가 없으면 deoxyadenosine이 dATP로 쌓이고, dATP가 ribonucleotide reductase를 꺼서 림프구가 DNA를 못 만든다.\n답안\n1. ADA가 없으면 deoxyadenosine이 분해되지 못하고 림프구에서 dATP로 쌓인다(정상의 약 100배).\n2. 쌓인 dATP가 ribonucleotide reductase를 억제해 다른 dNTP가 부족해지고 DNA 합성이 멈춘다.\n3. 그 결과 T 림프구와 B 림프구가 모두 죽어 중증 복합 면역결핍(SCID)이 된다.\n4. ADA 결손은 1990년 최초의 유전자 치료가 시도된 질환이며, PEG를 붙인 효소 대체요법도 쓴다 ⓘ.\n질문 사슬\n1. ADA 결손 림프구에 쌓이는 데옥시뉴클레오타이드는? → 답: dATP다.\n2. ADA 결손에서 쌓인 dATP가 억제하는 효소는? → 답: ribonucleotide reductase를 억제한다.\n3. ADA 결손 SCID에서 죽는 두 종류의 림프구는? → 답: T 림프구와 B 림프구다.\n4. ADA 결손이 1990년 의학사에서 차지하는 의미는? → 답: 최초의 유전자 치료가 시도된 질환이다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 활성 조절 자리 기억 — ATP는 켜고 dATP는 끈다(91번). dATP를 줄이는 게 아니라 '쌓여서' 문제다."
+    }
+  ],
+  "group": "생화학Ⅱ 기말 1 · 뉴클레오타이드·아미노산 유래 물질"
+}

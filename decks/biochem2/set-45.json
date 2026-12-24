@@ -1,0 +1,293 @@
+{
+  "deckId": "biochem2-45",
+  "subject": "생화학",
+  "title": "45. DHFR 저해제 — methotrexate·aminopterin·trimethoprim · Glutamine 유사체·6-mercaptopurine·sulfonamide · 퓨린·피리미딘의 분해",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[94. DHFR 저해제 — methotrexate·aminopterin·trimethoprim (22장)] 전체 서술: methotrexate, aminopterin, trimethoprim의 표적과 억제 방식을 쓰고, 두 약물(methotrexate·trimethoprim)의 선택성 차이를 쓰시오. (핵심어 7개 모두 들어가야 정답)",
+      "answer": [
+        "1. methotrexate와 aminopterin은 엽산 유사체로, dihydrofolate reductase(DHFR)에 강하게 결합하는 경쟁적 저해제다.\n2. DHFR이 막히면 THF가 재생되지 않아 dTMP 합성이 멈추고, 빨리 분열하는 암세포가 가장 큰 타격을 받는다.\n3. trimethoprim은 세균의 DHFR에 사람 효소보다 훨씬 강하게 결합하는 항균제다.\n4. methotrexate의 정상세포 독성은 THF 형태의 엽산인 leucovorin(folinic acid)으로 덜어 준다 ⓘ."
+      ],
+      "keywords": [
+        "dihydrofolate reductase",
+        "경쟁적 저해제",
+        "dTMP",
+        "암세포",
+        "trimethoprim",
+        "세균의 DHFR",
+        "leucovorin"
+      ],
+      "explanation": "핵심어: dihydrofolate reductase, 경쟁적 저해제, dTMP, 암세포, trimethoprim, 세균의 DHFR, leucovorin\n\n모범 답:\n1. methotrexate와 aminopterin은 엽산 유사체로, dihydrofolate reductase(DHFR)에 강하게 결합하는 경쟁적 저해제다.\n2. DHFR이 막히면 THF가 재생되지 않아 dTMP 합성이 멈추고, 빨리 분열하는 암세포가 가장 큰 타격을 받는다.\n3. trimethoprim은 세균의 DHFR에 사람 효소보다 훨씬 강하게 결합하는 항균제다.\n4. methotrexate의 정상세포 독성은 THF 형태의 엽산인 leucovorin(folinic acid)으로 덜어 준다 ⓘ.\n\n— 개념 시트 —\n서술 문제 methotrexate, aminopterin, trimethoprim의 표적과 억제 방식을 쓰고, 두 약물(methotrexate·trimethoprim)의 선택성 차이를 쓰시오.\n원리 DHF를 THF로 되돌리지 못하면 thymidylate synthase가 쓸 methylene-THF가 바닥나 빨리 분열하는 세포가 먼저 멈춘다.\n답안\n1. methotrexate와 aminopterin은 엽산 유사체로, dihydrofolate reductase(DHFR)에 강하게 결합하는 경쟁적 저해제다.\n2. DHFR이 막히면 THF가 재생되지 않아 dTMP 합성이 멈추고, 빨리 분열하는 암세포가 가장 큰 타격을 받는다.\n3. trimethoprim은 세균의 DHFR에 사람 효소보다 훨씬 강하게 결합하는 항균제다.\n4. methotrexate의 정상세포 독성은 THF 형태의 엽산인 leucovorin(folinic acid)으로 덜어 준다 ⓘ.\n질문 사슬\n1. methotrexate·aminopterin의 표적 효소와 억제 방식은? → 답: dihydrofolate reductase를 경쟁적 저해제로 막는다.\n2. DHFR이 막히면 합성이 멈추는 데옥시뉴클레오타이드와, 가장 큰 타격을 받는 세포는? → 답: dTMP 합성이 멈추고 암세포가 가장 타격을 받는다.\n3. DHFR 저해제 중 항균제로 쓰이는 약물과, 그 약물이 선택적으로 결합하는 효소는? → 답: trimethoprim이 세균의 DHFR에 선택적으로 결합한다.\n4. methotrexate의 정상세포 독성을 덜어 주는 THF 형태 엽산 제제는? → 답: leucovorin이다.\n📌 예상 ★★★ (A 약물 기전)\n⚠️ 함정: methotrexate는 thymidylate synthase가 아니라 DHFR을 막는다(5-FU와 표적 혼동 주의). trimethoprim은 sulfonamide와 함께 쓴다(95번) ⓘ."
+    },
+    {
+      "id": 2,
+      "question": "[95. Glutamine 유사체·6-mercaptopurine·sulfonamide (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. azaserine·acivicin은 어떤 아미노산의 유사체이며, 어떤 종류의 효소를 저해하는가?\n\nazaserine과 acivicin은 （①）로, 아마이드 N을 옮기는 （②）들을 비가역 저해한다.",
+      "answer": [
+        "glutamine 유사체, amidotransferase",
+        "glutamine 유사체,amidotransferase",
+        "glutamine 유사체 amidotransferase",
+        "glutamine 유사체amidotransferase",
+        "glutamine유사체,amidotransferase",
+        "glutamine유사체amidotransferase"
+      ],
+      "keywords": [
+        "glutamine 유사체",
+        "amidotransferase"
+      ],
+      "explanation": "정답: glutamine 유사체, amidotransferase\n\n완성 문장: azaserine과 acivicin은 「glutamine 유사체」로, 아마이드 N을 옮기는 「amidotransferase」들을 비가역 저해한다.\n\n— 개념 시트 —\n서술 문제 azaserine·acivicin, 6-mercaptopurine, sulfonamide가 뉴클레오타이드(또는 엽산) 합성의 어디를 막는지 쓰시오.\n원리 뉴클레오타이드 합성에 쓰이는 재료(glutamine·퓨린 염기·엽산 원료)를 흉내 낸 가짜가 각 단계를 막는다.\n답안\n1. azaserine과 acivicin은 glutamine 유사체로, 아마이드 N을 옮기는 amidotransferase들을 비가역 저해한다.\n2. 6-mercaptopurine은 HGPRT에 의해 thio-IMP로 활성화되어 IMP의 AMP·GMP 전환을 막는 백혈병 치료제다 ⓘ.\n3. sulfonamide는 p-aminobenzoate(PABA) 유사체로 세균의 엽산 합성을 막는다.\n4. 사람은 엽산을 음식에서 섭취하므로 sulfonamide의 영향을 받지 않는다 ⓘ.\n질문 사슬\n1. azaserine·acivicin은 어떤 아미노산의 유사체이며, 어떤 종류의 효소를 저해하는가? → 답: glutamine 유사체이며 amidotransferase를 저해한다.\n2. 6-mercaptopurine을 thio-IMP로 활성화하는 효소와, 이 약의 대표 적응증은? → 답: HGPRT가 활성화하며 백혈병에 쓴다.\n3. sulfonamide가 흉내 내는 물질과, 그 결과 막히는 세균의 합성 경로는? → 답: p-aminobenzoate를 흉내 내 엽산 합성을 막는다.\n4. 사람이 sulfonamide의 영향을 받지 않는 이유는? → 답: 엽산을 음식에서 섭취하기 때문이다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: glutamine amidotransferase는 퓨린 합성 두 단계, CTP synthetase, GMP synthetase, CPS II에 다 있어 azaserine은 여러 곳을 한꺼번에 막는다."
+    },
+    {
+      "id": 3,
+      "question": "[95. Glutamine 유사체·6-mercaptopurine·sulfonamide (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 6-mercaptopurine을 thio-IMP로 활성화하는 효소와, 이 약의 대표 적응증은?\n\n6-mercaptopurine은 （①）에 의해 thio-IMP로 활성화되어 IMP의 AMP·GMP 전환을 막는 （②） 치료제다 ⓘ.",
+      "answer": [
+        "HGPRT, 백혈병",
+        "HGPRT,백혈병",
+        "HGPRT 백혈병",
+        "HGPRT백혈병"
+      ],
+      "keywords": [
+        "HGPRT",
+        "백혈병"
+      ],
+      "explanation": "정답: HGPRT, 백혈병\n\n완성 문장: 6-mercaptopurine은 「HGPRT」에 의해 thio-IMP로 활성화되어 IMP의 AMP·GMP 전환을 막는 「백혈병」 치료제다 ⓘ.\n\n— 개념 시트 —\n서술 문제 azaserine·acivicin, 6-mercaptopurine, sulfonamide가 뉴클레오타이드(또는 엽산) 합성의 어디를 막는지 쓰시오.\n원리 뉴클레오타이드 합성에 쓰이는 재료(glutamine·퓨린 염기·엽산 원료)를 흉내 낸 가짜가 각 단계를 막는다.\n답안\n1. azaserine과 acivicin은 glutamine 유사체로, 아마이드 N을 옮기는 amidotransferase들을 비가역 저해한다.\n2. 6-mercaptopurine은 HGPRT에 의해 thio-IMP로 활성화되어 IMP의 AMP·GMP 전환을 막는 백혈병 치료제다 ⓘ.\n3. sulfonamide는 p-aminobenzoate(PABA) 유사체로 세균의 엽산 합성을 막는다.\n4. 사람은 엽산을 음식에서 섭취하므로 sulfonamide의 영향을 받지 않는다 ⓘ.\n질문 사슬\n1. azaserine·acivicin은 어떤 아미노산의 유사체이며, 어떤 종류의 효소를 저해하는가? → 답: glutamine 유사체이며 amidotransferase를 저해한다.\n2. 6-mercaptopurine을 thio-IMP로 활성화하는 효소와, 이 약의 대표 적응증은? → 답: HGPRT가 활성화하며 백혈병에 쓴다.\n3. sulfonamide가 흉내 내는 물질과, 그 결과 막히는 세균의 합성 경로는? → 답: p-aminobenzoate를 흉내 내 엽산 합성을 막는다.\n4. 사람이 sulfonamide의 영향을 받지 않는 이유는? → 답: 엽산을 음식에서 섭취하기 때문이다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: glutamine amidotransferase는 퓨린 합성 두 단계, CTP synthetase, GMP synthetase, CPS II에 다 있어 azaserine은 여러 곳을 한꺼번에 막는다."
+    },
+    {
+      "id": 4,
+      "question": "[95. Glutamine 유사체·6-mercaptopurine·sulfonamide (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. sulfonamide가 흉내 내는 물질과, 그 결과 막히는 세균의 합성 경로는?\n\nsulfonamide는 （①） 유사체로 세균의 （②）을 막는다.",
+      "answer": [
+        "p-aminobenzoate, 엽산 합성",
+        "p-aminobenzoate,엽산 합성",
+        "p-aminobenzoate 엽산 합성",
+        "p-aminobenzoate엽산 합성",
+        "p-aminobenzoate,엽산합성",
+        "p-aminobenzoate엽산합성"
+      ],
+      "keywords": [
+        "p-aminobenzoate",
+        "엽산 합성"
+      ],
+      "explanation": "정답: p-aminobenzoate, 엽산 합성\n\n완성 문장: sulfonamide는 「p-aminobenzoate」(PABA) 유사체로 세균의 「엽산 합성」을 막는다.\n\n— 개념 시트 —\n서술 문제 azaserine·acivicin, 6-mercaptopurine, sulfonamide가 뉴클레오타이드(또는 엽산) 합성의 어디를 막는지 쓰시오.\n원리 뉴클레오타이드 합성에 쓰이는 재료(glutamine·퓨린 염기·엽산 원료)를 흉내 낸 가짜가 각 단계를 막는다.\n답안\n1. azaserine과 acivicin은 glutamine 유사체로, 아마이드 N을 옮기는 amidotransferase들을 비가역 저해한다.\n2. 6-mercaptopurine은 HGPRT에 의해 thio-IMP로 활성화되어 IMP의 AMP·GMP 전환을 막는 백혈병 치료제다 ⓘ.\n3. sulfonamide는 p-aminobenzoate(PABA) 유사체로 세균의 엽산 합성을 막는다.\n4. 사람은 엽산을 음식에서 섭취하므로 sulfonamide의 영향을 받지 않는다 ⓘ.\n질문 사슬\n1. azaserine·acivicin은 어떤 아미노산의 유사체이며, 어떤 종류의 효소를 저해하는가? → 답: glutamine 유사체이며 amidotransferase를 저해한다.\n2. 6-mercaptopurine을 thio-IMP로 활성화하는 효소와, 이 약의 대표 적응증은? → 답: HGPRT가 활성화하며 백혈병에 쓴다.\n3. sulfonamide가 흉내 내는 물질과, 그 결과 막히는 세균의 합성 경로는? → 답: p-aminobenzoate를 흉내 내 엽산 합성을 막는다.\n4. 사람이 sulfonamide의 영향을 받지 않는 이유는? → 답: 엽산을 음식에서 섭취하기 때문이다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: glutamine amidotransferase는 퓨린 합성 두 단계, CTP synthetase, GMP synthetase, CPS II에 다 있어 azaserine은 여러 곳을 한꺼번에 막는다."
+    },
+    {
+      "id": 5,
+      "question": "[95. Glutamine 유사체·6-mercaptopurine·sulfonamide (22장)] 빈칸에 들어갈 말은?\nQ. 사람이 sulfonamide의 영향을 받지 않는 이유는?\n\n사람은 엽산을 （①）하므로 sulfonamide의 영향을 받지 않는다 ⓘ.",
+      "answer": [
+        "음식에서 섭취",
+        "음식에서섭취"
+      ],
+      "keywords": [
+        "음식에서 섭취"
+      ],
+      "explanation": "정답: 음식에서 섭취\n\n완성 문장: 사람은 엽산을 「음식에서 섭취」하므로 sulfonamide의 영향을 받지 않는다 ⓘ.\n\n— 개념 시트 —\n서술 문제 azaserine·acivicin, 6-mercaptopurine, sulfonamide가 뉴클레오타이드(또는 엽산) 합성의 어디를 막는지 쓰시오.\n원리 뉴클레오타이드 합성에 쓰이는 재료(glutamine·퓨린 염기·엽산 원료)를 흉내 낸 가짜가 각 단계를 막는다.\n답안\n1. azaserine과 acivicin은 glutamine 유사체로, 아마이드 N을 옮기는 amidotransferase들을 비가역 저해한다.\n2. 6-mercaptopurine은 HGPRT에 의해 thio-IMP로 활성화되어 IMP의 AMP·GMP 전환을 막는 백혈병 치료제다 ⓘ.\n3. sulfonamide는 p-aminobenzoate(PABA) 유사체로 세균의 엽산 합성을 막는다.\n4. 사람은 엽산을 음식에서 섭취하므로 sulfonamide의 영향을 받지 않는다 ⓘ.\n질문 사슬\n1. azaserine·acivicin은 어떤 아미노산의 유사체이며, 어떤 종류의 효소를 저해하는가? → 답: glutamine 유사체이며 amidotransferase를 저해한다.\n2. 6-mercaptopurine을 thio-IMP로 활성화하는 효소와, 이 약의 대표 적응증은? → 답: HGPRT가 활성화하며 백혈병에 쓴다.\n3. sulfonamide가 흉내 내는 물질과, 그 결과 막히는 세균의 합성 경로는? → 답: p-aminobenzoate를 흉내 내 엽산 합성을 막는다.\n4. 사람이 sulfonamide의 영향을 받지 않는 이유는? → 답: 엽산을 음식에서 섭취하기 때문이다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: glutamine amidotransferase는 퓨린 합성 두 단계, CTP synthetase, GMP synthetase, CPS II에 다 있어 azaserine은 여러 곳을 한꺼번에 막는다."
+    },
+    {
+      "id": 6,
+      "question": "[95. Glutamine 유사체·6-mercaptopurine·sulfonamide (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. azaserine·acivicin은 어떤 아미노산의 유사체이며, 어떤 종류의 효소를 저해하는가?",
+      "answer": [
+        "glutamine 유사체이며 amidotransferase를 저해한다."
+      ],
+      "keywords": [
+        "glutamine 유사체",
+        "amidotransferase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: glutamine 유사체, amidotransferase\n\n모범 답: glutamine 유사체이며 amidotransferase를 저해한다.\n\n— 개념 시트 —\n서술 문제 azaserine·acivicin, 6-mercaptopurine, sulfonamide가 뉴클레오타이드(또는 엽산) 합성의 어디를 막는지 쓰시오.\n원리 뉴클레오타이드 합성에 쓰이는 재료(glutamine·퓨린 염기·엽산 원료)를 흉내 낸 가짜가 각 단계를 막는다.\n답안\n1. azaserine과 acivicin은 glutamine 유사체로, 아마이드 N을 옮기는 amidotransferase들을 비가역 저해한다.\n2. 6-mercaptopurine은 HGPRT에 의해 thio-IMP로 활성화되어 IMP의 AMP·GMP 전환을 막는 백혈병 치료제다 ⓘ.\n3. sulfonamide는 p-aminobenzoate(PABA) 유사체로 세균의 엽산 합성을 막는다.\n4. 사람은 엽산을 음식에서 섭취하므로 sulfonamide의 영향을 받지 않는다 ⓘ.\n질문 사슬\n1. azaserine·acivicin은 어떤 아미노산의 유사체이며, 어떤 종류의 효소를 저해하는가? → 답: glutamine 유사체이며 amidotransferase를 저해한다.\n2. 6-mercaptopurine을 thio-IMP로 활성화하는 효소와, 이 약의 대표 적응증은? → 답: HGPRT가 활성화하며 백혈병에 쓴다.\n3. sulfonamide가 흉내 내는 물질과, 그 결과 막히는 세균의 합성 경로는? → 답: p-aminobenzoate를 흉내 내 엽산 합성을 막는다.\n4. 사람이 sulfonamide의 영향을 받지 않는 이유는? → 답: 엽산을 음식에서 섭취하기 때문이다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: glutamine amidotransferase는 퓨린 합성 두 단계, CTP synthetase, GMP synthetase, CPS II에 다 있어 azaserine은 여러 곳을 한꺼번에 막는다."
+    },
+    {
+      "id": 7,
+      "question": "[95. Glutamine 유사체·6-mercaptopurine·sulfonamide (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 6-mercaptopurine을 thio-IMP로 활성화하는 효소와, 이 약의 대표 적응증은?",
+      "answer": [
+        "HGPRT가 활성화하며 백혈병에 쓴다."
+      ],
+      "keywords": [
+        "HGPRT",
+        "백혈병"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: HGPRT, 백혈병\n\n모범 답: HGPRT가 활성화하며 백혈병에 쓴다.\n\n— 개념 시트 —\n서술 문제 azaserine·acivicin, 6-mercaptopurine, sulfonamide가 뉴클레오타이드(또는 엽산) 합성의 어디를 막는지 쓰시오.\n원리 뉴클레오타이드 합성에 쓰이는 재료(glutamine·퓨린 염기·엽산 원료)를 흉내 낸 가짜가 각 단계를 막는다.\n답안\n1. azaserine과 acivicin은 glutamine 유사체로, 아마이드 N을 옮기는 amidotransferase들을 비가역 저해한다.\n2. 6-mercaptopurine은 HGPRT에 의해 thio-IMP로 활성화되어 IMP의 AMP·GMP 전환을 막는 백혈병 치료제다 ⓘ.\n3. sulfonamide는 p-aminobenzoate(PABA) 유사체로 세균의 엽산 합성을 막는다.\n4. 사람은 엽산을 음식에서 섭취하므로 sulfonamide의 영향을 받지 않는다 ⓘ.\n질문 사슬\n1. azaserine·acivicin은 어떤 아미노산의 유사체이며, 어떤 종류의 효소를 저해하는가? → 답: glutamine 유사체이며 amidotransferase를 저해한다.\n2. 6-mercaptopurine을 thio-IMP로 활성화하는 효소와, 이 약의 대표 적응증은? → 답: HGPRT가 활성화하며 백혈병에 쓴다.\n3. sulfonamide가 흉내 내는 물질과, 그 결과 막히는 세균의 합성 경로는? → 답: p-aminobenzoate를 흉내 내 엽산 합성을 막는다.\n4. 사람이 sulfonamide의 영향을 받지 않는 이유는? → 답: 엽산을 음식에서 섭취하기 때문이다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: glutamine amidotransferase는 퓨린 합성 두 단계, CTP synthetase, GMP synthetase, CPS II에 다 있어 azaserine은 여러 곳을 한꺼번에 막는다."
+    },
+    {
+      "id": 8,
+      "question": "[95. Glutamine 유사체·6-mercaptopurine·sulfonamide (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. sulfonamide가 흉내 내는 물질과, 그 결과 막히는 세균의 합성 경로는?",
+      "answer": [
+        "p-aminobenzoate를 흉내 내 엽산 합성을 막는다."
+      ],
+      "keywords": [
+        "p-aminobenzoate",
+        "엽산 합성"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: p-aminobenzoate, 엽산 합성\n\n모범 답: p-aminobenzoate를 흉내 내 엽산 합성을 막는다.\n\n— 개념 시트 —\n서술 문제 azaserine·acivicin, 6-mercaptopurine, sulfonamide가 뉴클레오타이드(또는 엽산) 합성의 어디를 막는지 쓰시오.\n원리 뉴클레오타이드 합성에 쓰이는 재료(glutamine·퓨린 염기·엽산 원료)를 흉내 낸 가짜가 각 단계를 막는다.\n답안\n1. azaserine과 acivicin은 glutamine 유사체로, 아마이드 N을 옮기는 amidotransferase들을 비가역 저해한다.\n2. 6-mercaptopurine은 HGPRT에 의해 thio-IMP로 활성화되어 IMP의 AMP·GMP 전환을 막는 백혈병 치료제다 ⓘ.\n3. sulfonamide는 p-aminobenzoate(PABA) 유사체로 세균의 엽산 합성을 막는다.\n4. 사람은 엽산을 음식에서 섭취하므로 sulfonamide의 영향을 받지 않는다 ⓘ.\n질문 사슬\n1. azaserine·acivicin은 어떤 아미노산의 유사체이며, 어떤 종류의 효소를 저해하는가? → 답: glutamine 유사체이며 amidotransferase를 저해한다.\n2. 6-mercaptopurine을 thio-IMP로 활성화하는 효소와, 이 약의 대표 적응증은? → 답: HGPRT가 활성화하며 백혈병에 쓴다.\n3. sulfonamide가 흉내 내는 물질과, 그 결과 막히는 세균의 합성 경로는? → 답: p-aminobenzoate를 흉내 내 엽산 합성을 막는다.\n4. 사람이 sulfonamide의 영향을 받지 않는 이유는? → 답: 엽산을 음식에서 섭취하기 때문이다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: glutamine amidotransferase는 퓨린 합성 두 단계, CTP synthetase, GMP synthetase, CPS II에 다 있어 azaserine은 여러 곳을 한꺼번에 막는다."
+    },
+    {
+      "id": 9,
+      "question": "[95. Glutamine 유사체·6-mercaptopurine·sulfonamide (22장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 사람이 sulfonamide의 영향을 받지 않는 이유는?",
+      "answer": [
+        "엽산을 음식에서 섭취하기 때문이다."
+      ],
+      "keywords": [
+        "음식에서 섭취"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 음식에서 섭취\n\n모범 답: 엽산을 음식에서 섭취하기 때문이다.\n\n— 개념 시트 —\n서술 문제 azaserine·acivicin, 6-mercaptopurine, sulfonamide가 뉴클레오타이드(또는 엽산) 합성의 어디를 막는지 쓰시오.\n원리 뉴클레오타이드 합성에 쓰이는 재료(glutamine·퓨린 염기·엽산 원료)를 흉내 낸 가짜가 각 단계를 막는다.\n답안\n1. azaserine과 acivicin은 glutamine 유사체로, 아마이드 N을 옮기는 amidotransferase들을 비가역 저해한다.\n2. 6-mercaptopurine은 HGPRT에 의해 thio-IMP로 활성화되어 IMP의 AMP·GMP 전환을 막는 백혈병 치료제다 ⓘ.\n3. sulfonamide는 p-aminobenzoate(PABA) 유사체로 세균의 엽산 합성을 막는다.\n4. 사람은 엽산을 음식에서 섭취하므로 sulfonamide의 영향을 받지 않는다 ⓘ.\n질문 사슬\n1. azaserine·acivicin은 어떤 아미노산의 유사체이며, 어떤 종류의 효소를 저해하는가? → 답: glutamine 유사체이며 amidotransferase를 저해한다.\n2. 6-mercaptopurine을 thio-IMP로 활성화하는 효소와, 이 약의 대표 적응증은? → 답: HGPRT가 활성화하며 백혈병에 쓴다.\n3. sulfonamide가 흉내 내는 물질과, 그 결과 막히는 세균의 합성 경로는? → 답: p-aminobenzoate를 흉내 내 엽산 합성을 막는다.\n4. 사람이 sulfonamide의 영향을 받지 않는 이유는? → 답: 엽산을 음식에서 섭취하기 때문이다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: glutamine amidotransferase는 퓨린 합성 두 단계, CTP synthetase, GMP synthetase, CPS II에 다 있어 azaserine은 여러 곳을 한꺼번에 막는다."
+    },
+    {
+      "id": 10,
+      "question": "[95. Glutamine 유사체·6-mercaptopurine·sulfonamide (22장)] 전체 서술: azaserine·acivicin, 6-mercaptopurine, sulfonamide가 뉴클레오타이드(또는 엽산) 합성의 어디를 막는지 쓰시오. (핵심어 7개 모두 들어가야 정답)",
+      "answer": [
+        "1. azaserine과 acivicin은 glutamine 유사체로, 아마이드 N을 옮기는 amidotransferase들을 비가역 저해한다.\n2. 6-mercaptopurine은 HGPRT에 의해 thio-IMP로 활성화되어 IMP의 AMP·GMP 전환을 막는 백혈병 치료제다 ⓘ.\n3. sulfonamide는 p-aminobenzoate(PABA) 유사체로 세균의 엽산 합성을 막는다.\n4. 사람은 엽산을 음식에서 섭취하므로 sulfonamide의 영향을 받지 않는다 ⓘ."
+      ],
+      "keywords": [
+        "glutamine 유사체",
+        "amidotransferase",
+        "HGPRT",
+        "백혈병",
+        "p-aminobenzoate",
+        "엽산 합성",
+        "음식에서 섭취"
+      ],
+      "explanation": "핵심어: glutamine 유사체, amidotransferase, HGPRT, 백혈병, p-aminobenzoate, 엽산 합성, 음식에서 섭취\n\n모범 답:\n1. azaserine과 acivicin은 glutamine 유사체로, 아마이드 N을 옮기는 amidotransferase들을 비가역 저해한다.\n2. 6-mercaptopurine은 HGPRT에 의해 thio-IMP로 활성화되어 IMP의 AMP·GMP 전환을 막는 백혈병 치료제다 ⓘ.\n3. sulfonamide는 p-aminobenzoate(PABA) 유사체로 세균의 엽산 합성을 막는다.\n4. 사람은 엽산을 음식에서 섭취하므로 sulfonamide의 영향을 받지 않는다 ⓘ.\n\n— 개념 시트 —\n서술 문제 azaserine·acivicin, 6-mercaptopurine, sulfonamide가 뉴클레오타이드(또는 엽산) 합성의 어디를 막는지 쓰시오.\n원리 뉴클레오타이드 합성에 쓰이는 재료(glutamine·퓨린 염기·엽산 원료)를 흉내 낸 가짜가 각 단계를 막는다.\n답안\n1. azaserine과 acivicin은 glutamine 유사체로, 아마이드 N을 옮기는 amidotransferase들을 비가역 저해한다.\n2. 6-mercaptopurine은 HGPRT에 의해 thio-IMP로 활성화되어 IMP의 AMP·GMP 전환을 막는 백혈병 치료제다 ⓘ.\n3. sulfonamide는 p-aminobenzoate(PABA) 유사체로 세균의 엽산 합성을 막는다.\n4. 사람은 엽산을 음식에서 섭취하므로 sulfonamide의 영향을 받지 않는다 ⓘ.\n질문 사슬\n1. azaserine·acivicin은 어떤 아미노산의 유사체이며, 어떤 종류의 효소를 저해하는가? → 답: glutamine 유사체이며 amidotransferase를 저해한다.\n2. 6-mercaptopurine을 thio-IMP로 활성화하는 효소와, 이 약의 대표 적응증은? → 답: HGPRT가 활성화하며 백혈병에 쓴다.\n3. sulfonamide가 흉내 내는 물질과, 그 결과 막히는 세균의 합성 경로는? → 답: p-aminobenzoate를 흉내 내 엽산 합성을 막는다.\n4. 사람이 sulfonamide의 영향을 받지 않는 이유는? → 답: 엽산을 음식에서 섭취하기 때문이다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: glutamine amidotransferase는 퓨린 합성 두 단계, CTP synthetase, GMP synthetase, CPS II에 다 있어 azaserine은 여러 곳을 한꺼번에 막는다."
+    },
+    {
+      "id": 11,
+      "question": "[96. 퓨린·피리미딘의 분해 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. adenosine을 탈아미노하는 효소와, 그 산물인 뉴클레오사이드는?\n\nAMP는 인산이 빠진 뒤 （①）가 탈아미노해 （②）이 된다.",
+      "answer": [
+        "adenosine deaminase, inosine",
+        "adenosine deaminase,inosine",
+        "adenosine deaminase inosine",
+        "adenosine deaminaseinosine",
+        "adenosinedeaminase,inosine",
+        "adenosinedeaminaseinosine"
+      ],
+      "keywords": [
+        "adenosine deaminase",
+        "inosine"
+      ],
+      "explanation": "정답: adenosine deaminase, inosine\n\n완성 문장: AMP는 인산이 빠진 뒤 「adenosine deaminase」가 탈아미노해 「inosine」이 된다.\n\n— 개념 시트 —\n서술 문제 AMP와 GMP가 요산까지 분해되는 경로를 효소와 함께 쓰고, 사람과 다른 포유류의 최종 산물 차이를 쓰시오.\n원리 퓨린은 인산과 당을 떼어 낸 뒤 염기를 산화해 요산으로 버리고, 피리미딘은 고리를 열어 작은 분자로 쪼갠다.\n답안\n1. AMP는 인산이 빠진 뒤 adenosine deaminase가 탈아미노해 inosine이 된다.\n2. inosine은 당이 떨어져 hypoxanthine이 되고, xanthine oxidase가 이를 두 번 산화해 요산으로 만든다.\n3. GMP 쪽은 guanosine → guanine을 거쳐 탈아미노되어 xanthine으로 합류한다.\n4. 사람·영장류는 요산을 그대로 배설하지만, 다른 포유류는 이를 allantoin으로 더 분해한다.\n5. 피리미딘은 고리가 열려 β-alanine(C·U)이나 β-aminoisobutyrate(T)와 NH₄⁺로 분해된다.\n질문 사슬\n1. adenosine을 탈아미노하는 효소와, 그 산물인 뉴클레오사이드는? → 답: adenosine deaminase가 inosine을 만든다.\n2. inosine에서 당이 떨어져 생기는 염기와, 그 염기를 요산까지 산화하는 효소는? → 답: hypoxanthine이 생기고 xanthine oxidase가 산화한다.\n3. GMP 분해에서 guanosine 다음에 생기는 염기와, 그 염기가 탈아미노되어 합류하는 물질은? → 답: guanine이 탈아미노되어 xanthine으로 합류한다.\n4. 사람이 배설하는 퓨린 분해 최종 산물과, 다른 포유류가 요산을 더 분해해 만드는 물질은? → 답: 사람은 요산, 다른 포유류는 allantoin이다.\n5. 시토신·우라실 고리가 분해되어 생기는 아미노산은? → 답: β-alanine이다.\n📌 예상 ★\n⚠️ 함정: 피리미딘 분해 산물(β-alanine·NH₄⁺)은 물에 잘 녹아 통풍 같은 결정 질환을 만들지 않는다. thymine 쪽은 β-aminoisobutyrate다."
+    },
+    {
+      "id": 12,
+      "question": "[96. 퓨린·피리미딘의 분해 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. inosine에서 당이 떨어져 생기는 염기와, 그 염기를 요산까지 산화하는 효소는?\n\ninosine은 당이 떨어져 （①）이 되고, （②）가 이를 두 번 산화해 요산으로 만든다.",
+      "answer": [
+        "hypoxanthine, xanthine oxidase",
+        "hypoxanthine,xanthine oxidase",
+        "hypoxanthine xanthine oxidase",
+        "hypoxanthinexanthine oxidase",
+        "hypoxanthine,xanthineoxidase",
+        "hypoxanthinexanthineoxidase"
+      ],
+      "keywords": [
+        "hypoxanthine",
+        "xanthine oxidase"
+      ],
+      "explanation": "정답: hypoxanthine, xanthine oxidase\n\n완성 문장: inosine은 당이 떨어져 「hypoxanthine」이 되고, 「xanthine oxidase」가 이를 두 번 산화해 요산으로 만든다.\n\n— 개념 시트 —\n서술 문제 AMP와 GMP가 요산까지 분해되는 경로를 효소와 함께 쓰고, 사람과 다른 포유류의 최종 산물 차이를 쓰시오.\n원리 퓨린은 인산과 당을 떼어 낸 뒤 염기를 산화해 요산으로 버리고, 피리미딘은 고리를 열어 작은 분자로 쪼갠다.\n답안\n1. AMP는 인산이 빠진 뒤 adenosine deaminase가 탈아미노해 inosine이 된다.\n2. inosine은 당이 떨어져 hypoxanthine이 되고, xanthine oxidase가 이를 두 번 산화해 요산으로 만든다.\n3. GMP 쪽은 guanosine → guanine을 거쳐 탈아미노되어 xanthine으로 합류한다.\n4. 사람·영장류는 요산을 그대로 배설하지만, 다른 포유류는 이를 allantoin으로 더 분해한다.\n5. 피리미딘은 고리가 열려 β-alanine(C·U)이나 β-aminoisobutyrate(T)와 NH₄⁺로 분해된다.\n질문 사슬\n1. adenosine을 탈아미노하는 효소와, 그 산물인 뉴클레오사이드는? → 답: adenosine deaminase가 inosine을 만든다.\n2. inosine에서 당이 떨어져 생기는 염기와, 그 염기를 요산까지 산화하는 효소는? → 답: hypoxanthine이 생기고 xanthine oxidase가 산화한다.\n3. GMP 분해에서 guanosine 다음에 생기는 염기와, 그 염기가 탈아미노되어 합류하는 물질은? → 답: guanine이 탈아미노되어 xanthine으로 합류한다.\n4. 사람이 배설하는 퓨린 분해 최종 산물과, 다른 포유류가 요산을 더 분해해 만드는 물질은? → 답: 사람은 요산, 다른 포유류는 allantoin이다.\n5. 시토신·우라실 고리가 분해되어 생기는 아미노산은? → 답: β-alanine이다.\n📌 예상 ★\n⚠️ 함정: 피리미딘 분해 산물(β-alanine·NH₄⁺)은 물에 잘 녹아 통풍 같은 결정 질환을 만들지 않는다. thymine 쪽은 β-aminoisobutyrate다."
+    },
+    {
+      "id": 13,
+      "question": "[96. 퓨린·피리미딘의 분해 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. GMP 분해에서 guanosine 다음에 생기는 염기와, 그 염기가 탈아미노되어 합류하는 물질은?\n\nGMP 쪽은 guanosine → （①）을 거쳐 탈아미노되어 （②）으로 합류한다.",
+      "answer": [
+        "guanine, xanthine",
+        "guanine,xanthine",
+        "guanine xanthine",
+        "guaninexanthine"
+      ],
+      "keywords": [
+        "guanine",
+        "xanthine"
+      ],
+      "explanation": "정답: guanine, xanthine\n\n완성 문장: GMP 쪽은 guanosine → 「guanine」을 거쳐 탈아미노되어 「xanthine」으로 합류한다.\n\n— 개념 시트 —\n서술 문제 AMP와 GMP가 요산까지 분해되는 경로를 효소와 함께 쓰고, 사람과 다른 포유류의 최종 산물 차이를 쓰시오.\n원리 퓨린은 인산과 당을 떼어 낸 뒤 염기를 산화해 요산으로 버리고, 피리미딘은 고리를 열어 작은 분자로 쪼갠다.\n답안\n1. AMP는 인산이 빠진 뒤 adenosine deaminase가 탈아미노해 inosine이 된다.\n2. inosine은 당이 떨어져 hypoxanthine이 되고, xanthine oxidase가 이를 두 번 산화해 요산으로 만든다.\n3. GMP 쪽은 guanosine → guanine을 거쳐 탈아미노되어 xanthine으로 합류한다.\n4. 사람·영장류는 요산을 그대로 배설하지만, 다른 포유류는 이를 allantoin으로 더 분해한다.\n5. 피리미딘은 고리가 열려 β-alanine(C·U)이나 β-aminoisobutyrate(T)와 NH₄⁺로 분해된다.\n질문 사슬\n1. adenosine을 탈아미노하는 효소와, 그 산물인 뉴클레오사이드는? → 답: adenosine deaminase가 inosine을 만든다.\n2. inosine에서 당이 떨어져 생기는 염기와, 그 염기를 요산까지 산화하는 효소는? → 답: hypoxanthine이 생기고 xanthine oxidase가 산화한다.\n3. GMP 분해에서 guanosine 다음에 생기는 염기와, 그 염기가 탈아미노되어 합류하는 물질은? → 답: guanine이 탈아미노되어 xanthine으로 합류한다.\n4. 사람이 배설하는 퓨린 분해 최종 산물과, 다른 포유류가 요산을 더 분해해 만드는 물질은? → 답: 사람은 요산, 다른 포유류는 allantoin이다.\n5. 시토신·우라실 고리가 분해되어 생기는 아미노산은? → 답: β-alanine이다.\n📌 예상 ★\n⚠️ 함정: 피리미딘 분해 산물(β-alanine·NH₄⁺)은 물에 잘 녹아 통풍 같은 결정 질환을 만들지 않는다. thymine 쪽은 β-aminoisobutyrate다."
+    },
+    {
+      "id": 14,
+      "question": "[96. 퓨린·피리미딘의 분해 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\n\n사람·영장류는 （①）을 그대로 배설하지만, 다른 포유류는 이를 （②）으로 더 분해한다.",
+      "answer": [
+        "요산, allantoin",
+        "요산,allantoin",
+        "요산 allantoin",
+        "요산allantoin"
+      ],
+      "keywords": [
+        "요산",
+        "allantoin"
+      ],
+      "explanation": "정답: 요산, allantoin\n\n완성 문장: 사람·영장류는 「요산」을 그대로 배설하지만, 다른 포유류는 이를 「allantoin」으로 더 분해한다.\n\n— 개념 시트 —\n서술 문제 AMP와 GMP가 요산까지 분해되는 경로를 효소와 함께 쓰고, 사람과 다른 포유류의 최종 산물 차이를 쓰시오.\n원리 퓨린은 인산과 당을 떼어 낸 뒤 염기를 산화해 요산으로 버리고, 피리미딘은 고리를 열어 작은 분자로 쪼갠다.\n답안\n1. AMP는 인산이 빠진 뒤 adenosine deaminase가 탈아미노해 inosine이 된다.\n2. inosine은 당이 떨어져 hypoxanthine이 되고, xanthine oxidase가 이를 두 번 산화해 요산으로 만든다.\n3. GMP 쪽은 guanosine → guanine을 거쳐 탈아미노되어 xanthine으로 합류한다.\n4. 사람·영장류는 요산을 그대로 배설하지만, 다른 포유류는 이를 allantoin으로 더 분해한다.\n5. 피리미딘은 고리가 열려 β-alanine(C·U)이나 β-aminoisobutyrate(T)와 NH₄⁺로 분해된다.\n질문 사슬\n1. adenosine을 탈아미노하는 효소와, 그 산물인 뉴클레오사이드는? → 답: adenosine deaminase가 inosine을 만든다.\n2. inosine에서 당이 떨어져 생기는 염기와, 그 염기를 요산까지 산화하는 효소는? → 답: hypoxanthine이 생기고 xanthine oxidase가 산화한다.\n3. GMP 분해에서 guanosine 다음에 생기는 염기와, 그 염기가 탈아미노되어 합류하는 물질은? → 답: guanine이 탈아미노되어 xanthine으로 합류한다.\n4. 사람이 배설하는 퓨린 분해 최종 산물과, 다른 포유류가 요산을 더 분해해 만드는 물질은? → 답: 사람은 요산, 다른 포유류는 allantoin이다.\n5. 시토신·우라실 고리가 분해되어 생기는 아미노산은? → 답: β-alanine이다.\n📌 예상 ★\n⚠️ 함정: 피리미딘 분해 산물(β-alanine·NH₄⁺)은 물에 잘 녹아 통풍 같은 결정 질환을 만들지 않는다. thymine 쪽은 β-aminoisobutyrate다."
+    },
+    {
+      "id": 15,
+      "question": "[96. 퓨린·피리미딘의 분해 (22장)] 빈칸에 들어갈 말은?\nQ. 시토신·우라실 고리가 분해되어 생기는 아미노산은?\n\n피리미딘은 고리가 열려 （①）이나 β-aminoisobutyrate(T)와 NH₄⁺로 분해된다.",
+      "answer": [
+        "β-alanine"
+      ],
+      "keywords": [
+        "β-alanine"
+      ],
+      "explanation": "정답: β-alanine\n\n완성 문장: 피리미딘은 고리가 열려 「β-alanine」(C·U)이나 β-aminoisobutyrate(T)와 NH₄⁺로 분해된다.\n\n— 개념 시트 —\n서술 문제 AMP와 GMP가 요산까지 분해되는 경로를 효소와 함께 쓰고, 사람과 다른 포유류의 최종 산물 차이를 쓰시오.\n원리 퓨린은 인산과 당을 떼어 낸 뒤 염기를 산화해 요산으로 버리고, 피리미딘은 고리를 열어 작은 분자로 쪼갠다.\n답안\n1. AMP는 인산이 빠진 뒤 adenosine deaminase가 탈아미노해 inosine이 된다.\n2. inosine은 당이 떨어져 hypoxanthine이 되고, xanthine oxidase가 이를 두 번 산화해 요산으로 만든다.\n3. GMP 쪽은 guanosine → guanine을 거쳐 탈아미노되어 xanthine으로 합류한다.\n4. 사람·영장류는 요산을 그대로 배설하지만, 다른 포유류는 이를 allantoin으로 더 분해한다.\n5. 피리미딘은 고리가 열려 β-alanine(C·U)이나 β-aminoisobutyrate(T)와 NH₄⁺로 분해된다.\n질문 사슬\n1. adenosine을 탈아미노하는 효소와, 그 산물인 뉴클레오사이드는? → 답: adenosine deaminase가 inosine을 만든다.\n2. inosine에서 당이 떨어져 생기는 염기와, 그 염기를 요산까지 산화하는 효소는? → 답: hypoxanthine이 생기고 xanthine oxidase가 산화한다.\n3. GMP 분해에서 guanosine 다음에 생기는 염기와, 그 염기가 탈아미노되어 합류하는 물질은? → 답: guanine이 탈아미노되어 xanthine으로 합류한다.\n4. 사람이 배설하는 퓨린 분해 최종 산물과, 다른 포유류가 요산을 더 분해해 만드는 물질은? → 답: 사람은 요산, 다른 포유류는 allantoin이다.\n5. 시토신·우라실 고리가 분해되어 생기는 아미노산은? → 답: β-alanine이다.\n📌 예상 ★\n⚠️ 함정: 피리미딘 분해 산물(β-alanine·NH₄⁺)은 물에 잘 녹아 통풍 같은 결정 질환을 만들지 않는다. thymine 쪽은 β-aminoisobutyrate다."
+    },
+    {
+      "id": 16,
+      "question": "[96. 퓨린·피리미딘의 분해 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. adenosine을 탈아미노하는 효소와, 그 산물인 뉴클레오사이드는?",
+      "answer": [
+        "adenosine deaminase가 inosine을 만든다."
+      ],
+      "keywords": [
+        "adenosine deaminase",
+        "inosine"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: adenosine deaminase, inosine\n\n모범 답: adenosine deaminase가 inosine을 만든다.\n\n— 개념 시트 —\n서술 문제 AMP와 GMP가 요산까지 분해되는 경로를 효소와 함께 쓰고, 사람과 다른 포유류의 최종 산물 차이를 쓰시오.\n원리 퓨린은 인산과 당을 떼어 낸 뒤 염기를 산화해 요산으로 버리고, 피리미딘은 고리를 열어 작은 분자로 쪼갠다.\n답안\n1. AMP는 인산이 빠진 뒤 adenosine deaminase가 탈아미노해 inosine이 된다.\n2. inosine은 당이 떨어져 hypoxanthine이 되고, xanthine oxidase가 이를 두 번 산화해 요산으로 만든다.\n3. GMP 쪽은 guanosine → guanine을 거쳐 탈아미노되어 xanthine으로 합류한다.\n4. 사람·영장류는 요산을 그대로 배설하지만, 다른 포유류는 이를 allantoin으로 더 분해한다.\n5. 피리미딘은 고리가 열려 β-alanine(C·U)이나 β-aminoisobutyrate(T)와 NH₄⁺로 분해된다.\n질문 사슬\n1. adenosine을 탈아미노하는 효소와, 그 산물인 뉴클레오사이드는? → 답: adenosine deaminase가 inosine을 만든다.\n2. inosine에서 당이 떨어져 생기는 염기와, 그 염기를 요산까지 산화하는 효소는? → 답: hypoxanthine이 생기고 xanthine oxidase가 산화한다.\n3. GMP 분해에서 guanosine 다음에 생기는 염기와, 그 염기가 탈아미노되어 합류하는 물질은? → 답: guanine이 탈아미노되어 xanthine으로 합류한다.\n4. 사람이 배설하는 퓨린 분해 최종 산물과, 다른 포유류가 요산을 더 분해해 만드는 물질은? → 답: 사람은 요산, 다른 포유류는 allantoin이다.\n5. 시토신·우라실 고리가 분해되어 생기는 아미노산은? → 답: β-alanine이다.\n📌 예상 ★\n⚠️ 함정: 피리미딘 분해 산물(β-alanine·NH₄⁺)은 물에 잘 녹아 통풍 같은 결정 질환을 만들지 않는다. thymine 쪽은 β-aminoisobutyrate다."
+    },
+    {
+      "id": 17,
+      "question": "[96. 퓨린·피리미딘의 분해 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. inosine에서 당이 떨어져 생기는 염기와, 그 염기를 요산까지 산화하는 효소는?",
+      "answer": [
+        "hypoxanthine이 생기고 xanthine oxidase가 산화한다."
+      ],
+      "keywords": [
+        "hypoxanthine",
+        "xanthine oxidase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: hypoxanthine, xanthine oxidase\n\n모범 답: hypoxanthine이 생기고 xanthine oxidase가 산화한다.\n\n— 개념 시트 —\n서술 문제 AMP와 GMP가 요산까지 분해되는 경로를 효소와 함께 쓰고, 사람과 다른 포유류의 최종 산물 차이를 쓰시오.\n원리 퓨린은 인산과 당을 떼어 낸 뒤 염기를 산화해 요산으로 버리고, 피리미딘은 고리를 열어 작은 분자로 쪼갠다.\n답안\n1. AMP는 인산이 빠진 뒤 adenosine deaminase가 탈아미노해 inosine이 된다.\n2. inosine은 당이 떨어져 hypoxanthine이 되고, xanthine oxidase가 이를 두 번 산화해 요산으로 만든다.\n3. GMP 쪽은 guanosine → guanine을 거쳐 탈아미노되어 xanthine으로 합류한다.\n4. 사람·영장류는 요산을 그대로 배설하지만, 다른 포유류는 이를 allantoin으로 더 분해한다.\n5. 피리미딘은 고리가 열려 β-alanine(C·U)이나 β-aminoisobutyrate(T)와 NH₄⁺로 분해된다.\n질문 사슬\n1. adenosine을 탈아미노하는 효소와, 그 산물인 뉴클레오사이드는? → 답: adenosine deaminase가 inosine을 만든다.\n2. inosine에서 당이 떨어져 생기는 염기와, 그 염기를 요산까지 산화하는 효소는? → 답: hypoxanthine이 생기고 xanthine oxidase가 산화한다.\n3. GMP 분해에서 guanosine 다음에 생기는 염기와, 그 염기가 탈아미노되어 합류하는 물질은? → 답: guanine이 탈아미노되어 xanthine으로 합류한다.\n4. 사람이 배설하는 퓨린 분해 최종 산물과, 다른 포유류가 요산을 더 분해해 만드는 물질은? → 답: 사람은 요산, 다른 포유류는 allantoin이다.\n5. 시토신·우라실 고리가 분해되어 생기는 아미노산은? → 답: β-alanine이다.\n📌 예상 ★\n⚠️ 함정: 피리미딘 분해 산물(β-alanine·NH₄⁺)은 물에 잘 녹아 통풍 같은 결정 질환을 만들지 않는다. thymine 쪽은 β-aminoisobutyrate다."
+    },
+    {
+      "id": 18,
+      "question": "[96. 퓨린·피리미딘의 분해 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. GMP 분해에서 guanosine 다음에 생기는 염기와, 그 염기가 탈아미노되어 합류하는 물질은?",
+      "answer": [
+        "guanine이 탈아미노되어 xanthine으로 합류한다."
+      ],
+      "keywords": [
+        "guanine",
+        "xanthine"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: guanine, xanthine\n\n모범 답: guanine이 탈아미노되어 xanthine으로 합류한다.\n\n— 개념 시트 —\n서술 문제 AMP와 GMP가 요산까지 분해되는 경로를 효소와 함께 쓰고, 사람과 다른 포유류의 최종 산물 차이를 쓰시오.\n원리 퓨린은 인산과 당을 떼어 낸 뒤 염기를 산화해 요산으로 버리고, 피리미딘은 고리를 열어 작은 분자로 쪼갠다.\n답안\n1. AMP는 인산이 빠진 뒤 adenosine deaminase가 탈아미노해 inosine이 된다.\n2. inosine은 당이 떨어져 hypoxanthine이 되고, xanthine oxidase가 이를 두 번 산화해 요산으로 만든다.\n3. GMP 쪽은 guanosine → guanine을 거쳐 탈아미노되어 xanthine으로 합류한다.\n4. 사람·영장류는 요산을 그대로 배설하지만, 다른 포유류는 이를 allantoin으로 더 분해한다.\n5. 피리미딘은 고리가 열려 β-alanine(C·U)이나 β-aminoisobutyrate(T)와 NH₄⁺로 분해된다.\n질문 사슬\n1. adenosine을 탈아미노하는 효소와, 그 산물인 뉴클레오사이드는? → 답: adenosine deaminase가 inosine을 만든다.\n2. inosine에서 당이 떨어져 생기는 염기와, 그 염기를 요산까지 산화하는 효소는? → 답: hypoxanthine이 생기고 xanthine oxidase가 산화한다.\n3. GMP 분해에서 guanosine 다음에 생기는 염기와, 그 염기가 탈아미노되어 합류하는 물질은? → 답: guanine이 탈아미노되어 xanthine으로 합류한다.\n4. 사람이 배설하는 퓨린 분해 최종 산물과, 다른 포유류가 요산을 더 분해해 만드는 물질은? → 답: 사람은 요산, 다른 포유류는 allantoin이다.\n5. 시토신·우라실 고리가 분해되어 생기는 아미노산은? → 답: β-alanine이다.\n📌 예상 ★\n⚠️ 함정: 피리미딘 분해 산물(β-alanine·NH₄⁺)은 물에 잘 녹아 통풍 같은 결정 질환을 만들지 않는다. thymine 쪽은 β-aminoisobutyrate다."
+    },
+    {
+      "id": 19,
+      "question": "[96. 퓨린·피리미딘의 분해 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 사람이 배설하는 퓨린 분해 최종 산물과, 다른 포유류가 요산을 더 분해해 만드는 물질은?",
+      "answer": [
+        "사람은 요산, 다른 포유류는 allantoin이다."
+      ],
+      "keywords": [
+        "요산",
+        "allantoin"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 요산, allantoin\n\n모범 답: 사람은 요산, 다른 포유류는 allantoin이다.\n\n— 개념 시트 —\n서술 문제 AMP와 GMP가 요산까지 분해되는 경로를 효소와 함께 쓰고, 사람과 다른 포유류의 최종 산물 차이를 쓰시오.\n원리 퓨린은 인산과 당을 떼어 낸 뒤 염기를 산화해 요산으로 버리고, 피리미딘은 고리를 열어 작은 분자로 쪼갠다.\n답안\n1. AMP는 인산이 빠진 뒤 adenosine deaminase가 탈아미노해 inosine이 된다.\n2. inosine은 당이 떨어져 hypoxanthine이 되고, xanthine oxidase가 이를 두 번 산화해 요산으로 만든다.\n3. GMP 쪽은 guanosine → guanine을 거쳐 탈아미노되어 xanthine으로 합류한다.\n4. 사람·영장류는 요산을 그대로 배설하지만, 다른 포유류는 이를 allantoin으로 더 분해한다.\n5. 피리미딘은 고리가 열려 β-alanine(C·U)이나 β-aminoisobutyrate(T)와 NH₄⁺로 분해된다.\n질문 사슬\n1. adenosine을 탈아미노하는 효소와, 그 산물인 뉴클레오사이드는? → 답: adenosine deaminase가 inosine을 만든다.\n2. inosine에서 당이 떨어져 생기는 염기와, 그 염기를 요산까지 산화하는 효소는? → 답: hypoxanthine이 생기고 xanthine oxidase가 산화한다.\n3. GMP 분해에서 guanosine 다음에 생기는 염기와, 그 염기가 탈아미노되어 합류하는 물질은? → 답: guanine이 탈아미노되어 xanthine으로 합류한다.\n4. 사람이 배설하는 퓨린 분해 최종 산물과, 다른 포유류가 요산을 더 분해해 만드는 물질은? → 답: 사람은 요산, 다른 포유류는 allantoin이다.\n5. 시토신·우라실 고리가 분해되어 생기는 아미노산은? → 답: β-alanine이다.\n📌 예상 ★\n⚠️ 함정: 피리미딘 분해 산물(β-alanine·NH₄⁺)은 물에 잘 녹아 통풍 같은 결정 질환을 만들지 않는다. thymine 쪽은 β-aminoisobutyrate다."
+    },
+    {
+      "id": 20,
+      "question": "[96. 퓨린·피리미딘의 분해 (22장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 시토신·우라실 고리가 분해되어 생기는 아미노산은?",
+      "answer": [
+        "β-alanine이다."
+      ],
+      "keywords": [
+        "β-alanine"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: β-alanine\n\n모범 답: β-alanine이다.\n\n— 개념 시트 —\n서술 문제 AMP와 GMP가 요산까지 분해되는 경로를 효소와 함께 쓰고, 사람과 다른 포유류의 최종 산물 차이를 쓰시오.\n원리 퓨린은 인산과 당을 떼어 낸 뒤 염기를 산화해 요산으로 버리고, 피리미딘은 고리를 열어 작은 분자로 쪼갠다.\n답안\n1. AMP는 인산이 빠진 뒤 adenosine deaminase가 탈아미노해 inosine이 된다.\n2. inosine은 당이 떨어져 hypoxanthine이 되고, xanthine oxidase가 이를 두 번 산화해 요산으로 만든다.\n3. GMP 쪽은 guanosine → guanine을 거쳐 탈아미노되어 xanthine으로 합류한다.\n4. 사람·영장류는 요산을 그대로 배설하지만, 다른 포유류는 이를 allantoin으로 더 분해한다.\n5. 피리미딘은 고리가 열려 β-alanine(C·U)이나 β-aminoisobutyrate(T)와 NH₄⁺로 분해된다.\n질문 사슬\n1. adenosine을 탈아미노하는 효소와, 그 산물인 뉴클레오사이드는? → 답: adenosine deaminase가 inosine을 만든다.\n2. inosine에서 당이 떨어져 생기는 염기와, 그 염기를 요산까지 산화하는 효소는? → 답: hypoxanthine이 생기고 xanthine oxidase가 산화한다.\n3. GMP 분해에서 guanosine 다음에 생기는 염기와, 그 염기가 탈아미노되어 합류하는 물질은? → 답: guanine이 탈아미노되어 xanthine으로 합류한다.\n4. 사람이 배설하는 퓨린 분해 최종 산물과, 다른 포유류가 요산을 더 분해해 만드는 물질은? → 답: 사람은 요산, 다른 포유류는 allantoin이다.\n5. 시토신·우라실 고리가 분해되어 생기는 아미노산은? → 답: β-alanine이다.\n📌 예상 ★\n⚠️ 함정: 피리미딘 분해 산물(β-alanine·NH₄⁺)은 물에 잘 녹아 통풍 같은 결정 질환을 만들지 않는다. thymine 쪽은 β-aminoisobutyrate다."
+    }
+  ],
+  "group": "생화학Ⅱ 기말 1 · 뉴클레오타이드·아미노산 유래 물질"
+}

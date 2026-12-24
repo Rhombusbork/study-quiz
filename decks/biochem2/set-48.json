@@ -1,0 +1,300 @@
+{
+  "deckId": "biochem2-48",
+  "subject": "생화학",
+  "title": "48. Glutathione의 구조와 기능 · Heme 합성과 포르피린증 · Heme 분해와 황달",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[101. Glutathione의 구조와 기능 (22장)] 빈칸에 들어갈 말은?\nQ. glutathione S-transferase가 GSH를 이물질에 붙이는 목적은?\n\nglutathione S-transferase가 GSH를 약물·독성물질에 붙여 （①）한다(acetaminophen 대사물 ⓘ).",
+      "answer": [
+        "해독"
+      ],
+      "keywords": [
+        "해독"
+      ],
+      "explanation": "정답: 해독\n\n완성 문장: glutathione S-transferase가 GSH를 약물·독성물질에 붙여 「해독」한다(acetaminophen 대사물 ⓘ).\n\n— 개념 시트 —\n서술 문제 glutathione의 구조(구성 아미노산·특이 결합)와 기능 3가지를 쓰시오.\n원리 glutathione은 Cys의 -SH를 가진 작은 펩타이드로, 세포 안의 '환원 완충제' 역할을 한다.\n답안\n1. glutathione(GSH)은 γ-Glu-Cys-Gly 트리펩타이드로, glutamate의 γ-카복실기가 cysteine과 펩타이드 결합한다.\n2. Cys의 -SH가 환원제로 작용해 단백질 -SH를 보호하고, glutathione peroxidase가 GSH로 H₂O₂를 물로 바꾼다.\n3. 산화된 GSSG는 glutathione reductase가 NADPH로 다시 GSH로 환원한다.\n4. glutathione S-transferase가 GSH를 약물·독성물질에 붙여 해독한다(acetaminophen 대사물 ⓘ).\n질문 사슬\n1. glutathione을 이루는 세 아미노산과, glutamate 쪽에서 펩타이드 결합에 쓰이는 작용기는? → 답: γ-Glu-Cys-Gly이며 γ-카복실기가 결합한다.\n2. glutathione의 -SH가 하는 화학적 역할과, GSH로 H₂O₂를 물로 바꾸는 효소는? → 답: 환원제로 작용하며 glutathione peroxidase가 H₂O₂를 없앤다.\n3. GSSG를 GSH로 되돌리는 효소와, 그 효소의 환원제는? → 답: glutathione reductase가 NADPH로 되돌린다.\n4. glutathione S-transferase가 GSH를 이물질에 붙이는 목적은? → 답: 해독이다.\n📌 예상 ★\n⚠️ 함정: γ-결합이라 일반 펩티데이스에 잘 안 잘린다. NADPH가 PPP에서 오므로 G6PD 결핍 → GSH 부족 → 용혈(중간 2 묶음 G6PD와 연결)."
+    },
+    {
+      "id": 2,
+      "question": "[101. Glutathione의 구조와 기능 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. glutathione을 이루는 세 아미노산과, glutamate 쪽에서 펩타이드 결합에 쓰이는 작용기는?",
+      "answer": [
+        "γ-Glu-Cys-Gly이며 γ-카복실기가 결합한다."
+      ],
+      "keywords": [
+        "γ-Glu-Cys-Gly",
+        "γ-카복실기"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: γ-Glu-Cys-Gly, γ-카복실기\n\n모범 답: γ-Glu-Cys-Gly이며 γ-카복실기가 결합한다.\n\n— 개념 시트 —\n서술 문제 glutathione의 구조(구성 아미노산·특이 결합)와 기능 3가지를 쓰시오.\n원리 glutathione은 Cys의 -SH를 가진 작은 펩타이드로, 세포 안의 '환원 완충제' 역할을 한다.\n답안\n1. glutathione(GSH)은 γ-Glu-Cys-Gly 트리펩타이드로, glutamate의 γ-카복실기가 cysteine과 펩타이드 결합한다.\n2. Cys의 -SH가 환원제로 작용해 단백질 -SH를 보호하고, glutathione peroxidase가 GSH로 H₂O₂를 물로 바꾼다.\n3. 산화된 GSSG는 glutathione reductase가 NADPH로 다시 GSH로 환원한다.\n4. glutathione S-transferase가 GSH를 약물·독성물질에 붙여 해독한다(acetaminophen 대사물 ⓘ).\n질문 사슬\n1. glutathione을 이루는 세 아미노산과, glutamate 쪽에서 펩타이드 결합에 쓰이는 작용기는? → 답: γ-Glu-Cys-Gly이며 γ-카복실기가 결합한다.\n2. glutathione의 -SH가 하는 화학적 역할과, GSH로 H₂O₂를 물로 바꾸는 효소는? → 답: 환원제로 작용하며 glutathione peroxidase가 H₂O₂를 없앤다.\n3. GSSG를 GSH로 되돌리는 효소와, 그 효소의 환원제는? → 답: glutathione reductase가 NADPH로 되돌린다.\n4. glutathione S-transferase가 GSH를 이물질에 붙이는 목적은? → 답: 해독이다.\n📌 예상 ★\n⚠️ 함정: γ-결합이라 일반 펩티데이스에 잘 안 잘린다. NADPH가 PPP에서 오므로 G6PD 결핍 → GSH 부족 → 용혈(중간 2 묶음 G6PD와 연결)."
+    },
+    {
+      "id": 3,
+      "question": "[101. Glutathione의 구조와 기능 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. glutathione의 -SH가 하는 화학적 역할과, GSH로 H₂O₂를 물로 바꾸는 효소는?",
+      "answer": [
+        "환원제로 작용하며 glutathione peroxidase가 H₂O₂를 없앤다."
+      ],
+      "keywords": [
+        "환원제",
+        "glutathione peroxidase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 환원제, glutathione peroxidase\n\n모범 답: 환원제로 작용하며 glutathione peroxidase가 H₂O₂를 없앤다.\n\n— 개념 시트 —\n서술 문제 glutathione의 구조(구성 아미노산·특이 결합)와 기능 3가지를 쓰시오.\n원리 glutathione은 Cys의 -SH를 가진 작은 펩타이드로, 세포 안의 '환원 완충제' 역할을 한다.\n답안\n1. glutathione(GSH)은 γ-Glu-Cys-Gly 트리펩타이드로, glutamate의 γ-카복실기가 cysteine과 펩타이드 결합한다.\n2. Cys의 -SH가 환원제로 작용해 단백질 -SH를 보호하고, glutathione peroxidase가 GSH로 H₂O₂를 물로 바꾼다.\n3. 산화된 GSSG는 glutathione reductase가 NADPH로 다시 GSH로 환원한다.\n4. glutathione S-transferase가 GSH를 약물·독성물질에 붙여 해독한다(acetaminophen 대사물 ⓘ).\n질문 사슬\n1. glutathione을 이루는 세 아미노산과, glutamate 쪽에서 펩타이드 결합에 쓰이는 작용기는? → 답: γ-Glu-Cys-Gly이며 γ-카복실기가 결합한다.\n2. glutathione의 -SH가 하는 화학적 역할과, GSH로 H₂O₂를 물로 바꾸는 효소는? → 답: 환원제로 작용하며 glutathione peroxidase가 H₂O₂를 없앤다.\n3. GSSG를 GSH로 되돌리는 효소와, 그 효소의 환원제는? → 답: glutathione reductase가 NADPH로 되돌린다.\n4. glutathione S-transferase가 GSH를 이물질에 붙이는 목적은? → 답: 해독이다.\n📌 예상 ★\n⚠️ 함정: γ-결합이라 일반 펩티데이스에 잘 안 잘린다. NADPH가 PPP에서 오므로 G6PD 결핍 → GSH 부족 → 용혈(중간 2 묶음 G6PD와 연결)."
+    },
+    {
+      "id": 4,
+      "question": "[101. Glutathione의 구조와 기능 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. GSSG를 GSH로 되돌리는 효소와, 그 효소의 환원제는?",
+      "answer": [
+        "glutathione reductase가 NADPH로 되돌린다."
+      ],
+      "keywords": [
+        "glutathione reductase",
+        "NADPH"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: glutathione reductase, NADPH\n\n모범 답: glutathione reductase가 NADPH로 되돌린다.\n\n— 개념 시트 —\n서술 문제 glutathione의 구조(구성 아미노산·특이 결합)와 기능 3가지를 쓰시오.\n원리 glutathione은 Cys의 -SH를 가진 작은 펩타이드로, 세포 안의 '환원 완충제' 역할을 한다.\n답안\n1. glutathione(GSH)은 γ-Glu-Cys-Gly 트리펩타이드로, glutamate의 γ-카복실기가 cysteine과 펩타이드 결합한다.\n2. Cys의 -SH가 환원제로 작용해 단백질 -SH를 보호하고, glutathione peroxidase가 GSH로 H₂O₂를 물로 바꾼다.\n3. 산화된 GSSG는 glutathione reductase가 NADPH로 다시 GSH로 환원한다.\n4. glutathione S-transferase가 GSH를 약물·독성물질에 붙여 해독한다(acetaminophen 대사물 ⓘ).\n질문 사슬\n1. glutathione을 이루는 세 아미노산과, glutamate 쪽에서 펩타이드 결합에 쓰이는 작용기는? → 답: γ-Glu-Cys-Gly이며 γ-카복실기가 결합한다.\n2. glutathione의 -SH가 하는 화학적 역할과, GSH로 H₂O₂를 물로 바꾸는 효소는? → 답: 환원제로 작용하며 glutathione peroxidase가 H₂O₂를 없앤다.\n3. GSSG를 GSH로 되돌리는 효소와, 그 효소의 환원제는? → 답: glutathione reductase가 NADPH로 되돌린다.\n4. glutathione S-transferase가 GSH를 이물질에 붙이는 목적은? → 답: 해독이다.\n📌 예상 ★\n⚠️ 함정: γ-결합이라 일반 펩티데이스에 잘 안 잘린다. NADPH가 PPP에서 오므로 G6PD 결핍 → GSH 부족 → 용혈(중간 2 묶음 G6PD와 연결)."
+    },
+    {
+      "id": 5,
+      "question": "[101. Glutathione의 구조와 기능 (22장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. glutathione S-transferase가 GSH를 이물질에 붙이는 목적은?",
+      "answer": [
+        "해독이다."
+      ],
+      "keywords": [
+        "해독"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 해독\n\n모범 답: 해독이다.\n\n— 개념 시트 —\n서술 문제 glutathione의 구조(구성 아미노산·특이 결합)와 기능 3가지를 쓰시오.\n원리 glutathione은 Cys의 -SH를 가진 작은 펩타이드로, 세포 안의 '환원 완충제' 역할을 한다.\n답안\n1. glutathione(GSH)은 γ-Glu-Cys-Gly 트리펩타이드로, glutamate의 γ-카복실기가 cysteine과 펩타이드 결합한다.\n2. Cys의 -SH가 환원제로 작용해 단백질 -SH를 보호하고, glutathione peroxidase가 GSH로 H₂O₂를 물로 바꾼다.\n3. 산화된 GSSG는 glutathione reductase가 NADPH로 다시 GSH로 환원한다.\n4. glutathione S-transferase가 GSH를 약물·독성물질에 붙여 해독한다(acetaminophen 대사물 ⓘ).\n질문 사슬\n1. glutathione을 이루는 세 아미노산과, glutamate 쪽에서 펩타이드 결합에 쓰이는 작용기는? → 답: γ-Glu-Cys-Gly이며 γ-카복실기가 결합한다.\n2. glutathione의 -SH가 하는 화학적 역할과, GSH로 H₂O₂를 물로 바꾸는 효소는? → 답: 환원제로 작용하며 glutathione peroxidase가 H₂O₂를 없앤다.\n3. GSSG를 GSH로 되돌리는 효소와, 그 효소의 환원제는? → 답: glutathione reductase가 NADPH로 되돌린다.\n4. glutathione S-transferase가 GSH를 이물질에 붙이는 목적은? → 답: 해독이다.\n📌 예상 ★\n⚠️ 함정: γ-결합이라 일반 펩티데이스에 잘 안 잘린다. NADPH가 PPP에서 오므로 G6PD 결핍 → GSH 부족 → 용혈(중간 2 묶음 G6PD와 연결)."
+    },
+    {
+      "id": 6,
+      "question": "[101. Glutathione의 구조와 기능 (22장)] 전체 서술: glutathione의 구조(구성 아미노산·특이 결합)와 기능 3가지를 쓰시오. (핵심어 7개 모두 들어가야 정답)",
+      "answer": [
+        "1. glutathione(GSH)은 γ-Glu-Cys-Gly 트리펩타이드로, glutamate의 γ-카복실기가 cysteine과 펩타이드 결합한다.\n2. Cys의 -SH가 환원제로 작용해 단백질 -SH를 보호하고, glutathione peroxidase가 GSH로 H₂O₂를 물로 바꾼다.\n3. 산화된 GSSG는 glutathione reductase가 NADPH로 다시 GSH로 환원한다.\n4. glutathione S-transferase가 GSH를 약물·독성물질에 붙여 해독한다(acetaminophen 대사물 ⓘ)."
+      ],
+      "keywords": [
+        "γ-Glu-Cys-Gly",
+        "γ-카복실기",
+        "환원제",
+        "glutathione peroxidase",
+        "glutathione reductase",
+        "NADPH",
+        "해독"
+      ],
+      "explanation": "핵심어: γ-Glu-Cys-Gly, γ-카복실기, 환원제, glutathione peroxidase, glutathione reductase, NADPH, 해독\n\n모범 답:\n1. glutathione(GSH)은 γ-Glu-Cys-Gly 트리펩타이드로, glutamate의 γ-카복실기가 cysteine과 펩타이드 결합한다.\n2. Cys의 -SH가 환원제로 작용해 단백질 -SH를 보호하고, glutathione peroxidase가 GSH로 H₂O₂를 물로 바꾼다.\n3. 산화된 GSSG는 glutathione reductase가 NADPH로 다시 GSH로 환원한다.\n4. glutathione S-transferase가 GSH를 약물·독성물질에 붙여 해독한다(acetaminophen 대사물 ⓘ).\n\n— 개념 시트 —\n서술 문제 glutathione의 구조(구성 아미노산·특이 결합)와 기능 3가지를 쓰시오.\n원리 glutathione은 Cys의 -SH를 가진 작은 펩타이드로, 세포 안의 '환원 완충제' 역할을 한다.\n답안\n1. glutathione(GSH)은 γ-Glu-Cys-Gly 트리펩타이드로, glutamate의 γ-카복실기가 cysteine과 펩타이드 결합한다.\n2. Cys의 -SH가 환원제로 작용해 단백질 -SH를 보호하고, glutathione peroxidase가 GSH로 H₂O₂를 물로 바꾼다.\n3. 산화된 GSSG는 glutathione reductase가 NADPH로 다시 GSH로 환원한다.\n4. glutathione S-transferase가 GSH를 약물·독성물질에 붙여 해독한다(acetaminophen 대사물 ⓘ).\n질문 사슬\n1. glutathione을 이루는 세 아미노산과, glutamate 쪽에서 펩타이드 결합에 쓰이는 작용기는? → 답: γ-Glu-Cys-Gly이며 γ-카복실기가 결합한다.\n2. glutathione의 -SH가 하는 화학적 역할과, GSH로 H₂O₂를 물로 바꾸는 효소는? → 답: 환원제로 작용하며 glutathione peroxidase가 H₂O₂를 없앤다.\n3. GSSG를 GSH로 되돌리는 효소와, 그 효소의 환원제는? → 답: glutathione reductase가 NADPH로 되돌린다.\n4. glutathione S-transferase가 GSH를 이물질에 붙이는 목적은? → 답: 해독이다.\n📌 예상 ★\n⚠️ 함정: γ-결합이라 일반 펩티데이스에 잘 안 잘린다. NADPH가 PPP에서 오므로 G6PD 결핍 → GSH 부족 → 용혈(중간 2 묶음 G6PD와 연결)."
+    },
+    {
+      "id": 7,
+      "question": "[102. Heme 합성과 포르피린증 (22장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 동물 heme 합성 첫 단계에서 축합하는 두 기질과, 그 반응의 효소는?\n\n동물 heme 합성의 첫 단계는 （①）과 （②）가 축합해 δ-aminolevulinate를 만드는 반응으로, （③）가 미토콘드리아에서 촉매한다.",
+      "answer": [
+        "glycine, succinyl-CoA, ALA synthase",
+        "glycine,succinyl-CoA,ALA synthase",
+        "glycine succinyl-CoA ALA synthase",
+        "glycinesuccinyl-CoAALA synthase",
+        "glycine,succinyl-CoA,ALAsynthase",
+        "glycinesuccinyl-CoAALAsynthase"
+      ],
+      "keywords": [
+        "glycine",
+        "succinyl-CoA",
+        "ALA synthase"
+      ],
+      "explanation": "정답: glycine, succinyl-CoA, ALA synthase\n\n완성 문장: 동물 heme 합성의 첫 단계는 「glycine」과 「succinyl-CoA」가 축합해 δ-aminolevulinate를 만드는 반응으로, 「ALA synthase」(PLP 필요)가 미토콘드리아에서 촉매한다.\n\n— 개념 시트 —\n서술 문제 heme 합성의 첫 단계·마지막 단계 효소와 장소, 납 중독이 저해하는 효소, 포르피린증의 원인을 쓰시오.\n원리 heme 합성은 미토콘드리아에서 시작해 세포질을 거쳐 다시 미토콘드리아에서 끝나며, 중간 효소가 하나 빠지면 그 앞 전구체가 쌓인다.\n답안\n1. 동물 heme 합성의 첫 단계는 glycine과 succinyl-CoA가 축합해 δ-aminolevulinate를 만드는 반응으로, ALA synthase(PLP 필요)가 미토콘드리아에서 촉매한다.\n2. δ-aminolevulinate 두 분자는 세포질의 ALA dehydratase에서 축합해 porphobilinogen이 되고, 이것 네 개가 모여 포르피린 고리가 된다.\n3. 마지막 단계에서 ferrochelatase가 protoporphyrin IX에 Fe²⁺를 넣어 heme을 만든다(미토콘드리아).\n4. 납은 ALA dehydratase와 ferrochelatase를 저해한다 ⓘ.\n5. 포르피린증은 경로 중간 효소의 유전적 결함으로 그 앞의 포르피린 전구체가 쌓이는 병이다.\n질문 사슬\n1. 동물 heme 합성 첫 단계에서 축합하는 두 기질과, 그 반응의 효소는? → 답: glycine과 succinyl-CoA가 ALA synthase로 축합한다.\n2. ALA 두 분자를 축합하는 효소와, 그 산물인 피롤 화합물은? → 답: ALA dehydratase가 porphobilinogen을 만든다.\n3. heme 합성 마지막 단계 효소와, 그 효소가 protoporphyrin IX에 넣는 이온은? → 답: ferrochelatase가 Fe²⁺를 넣는다.\n4. 납 중독에서 저해되는 heme 합성 효소 두 가지는? → 답: ALA dehydratase와 ferrochelatase다.\n5. heme 합성 경로 중간 효소의 유전적 결함으로 전구체가 쌓이는 병의 이름은? → 답: 포르피린증이다.\n📌 예상 ★★ (B 질병 ↔ 효소)\n⚠️ 함정: 식물·세균은 glycine이 아닌 glutamate에서 ALA를 만든다. ALA synthase는 heme이 피드백 억제한다. 급성 간헐성 포르피린증 = PBG deaminase 결손 ⓘ, 선천성 적혈구 생성 포르피린증 = 붉은 치아·광과민."
+    },
+    {
+      "id": 8,
+      "question": "[102. Heme 합성과 포르피린증 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. ALA 두 분자를 축합하는 효소와, 그 산물인 피롤 화합물은?\n\nδ-aminolevulinate 두 분자는 세포질의 （①）에서 축합해 （②）이 되고, 이것 네 개가 모여 포르피린 고리가 된다.",
+      "answer": [
+        "ALA dehydratase, porphobilinogen",
+        "ALA dehydratase,porphobilinogen",
+        "ALA dehydratase porphobilinogen",
+        "ALA dehydrataseporphobilinogen",
+        "ALAdehydratase,porphobilinogen",
+        "ALAdehydrataseporphobilinogen"
+      ],
+      "keywords": [
+        "ALA dehydratase",
+        "porphobilinogen"
+      ],
+      "explanation": "정답: ALA dehydratase, porphobilinogen\n\n완성 문장: δ-aminolevulinate 두 분자는 세포질의 「ALA dehydratase」에서 축합해 「porphobilinogen」이 되고, 이것 네 개가 모여 포르피린 고리가 된다.\n\n— 개념 시트 —\n서술 문제 heme 합성의 첫 단계·마지막 단계 효소와 장소, 납 중독이 저해하는 효소, 포르피린증의 원인을 쓰시오.\n원리 heme 합성은 미토콘드리아에서 시작해 세포질을 거쳐 다시 미토콘드리아에서 끝나며, 중간 효소가 하나 빠지면 그 앞 전구체가 쌓인다.\n답안\n1. 동물 heme 합성의 첫 단계는 glycine과 succinyl-CoA가 축합해 δ-aminolevulinate를 만드는 반응으로, ALA synthase(PLP 필요)가 미토콘드리아에서 촉매한다.\n2. δ-aminolevulinate 두 분자는 세포질의 ALA dehydratase에서 축합해 porphobilinogen이 되고, 이것 네 개가 모여 포르피린 고리가 된다.\n3. 마지막 단계에서 ferrochelatase가 protoporphyrin IX에 Fe²⁺를 넣어 heme을 만든다(미토콘드리아).\n4. 납은 ALA dehydratase와 ferrochelatase를 저해한다 ⓘ.\n5. 포르피린증은 경로 중간 효소의 유전적 결함으로 그 앞의 포르피린 전구체가 쌓이는 병이다.\n질문 사슬\n1. 동물 heme 합성 첫 단계에서 축합하는 두 기질과, 그 반응의 효소는? → 답: glycine과 succinyl-CoA가 ALA synthase로 축합한다.\n2. ALA 두 분자를 축합하는 효소와, 그 산물인 피롤 화합물은? → 답: ALA dehydratase가 porphobilinogen을 만든다.\n3. heme 합성 마지막 단계 효소와, 그 효소가 protoporphyrin IX에 넣는 이온은? → 답: ferrochelatase가 Fe²⁺를 넣는다.\n4. 납 중독에서 저해되는 heme 합성 효소 두 가지는? → 답: ALA dehydratase와 ferrochelatase다.\n5. heme 합성 경로 중간 효소의 유전적 결함으로 전구체가 쌓이는 병의 이름은? → 답: 포르피린증이다.\n📌 예상 ★★ (B 질병 ↔ 효소)\n⚠️ 함정: 식물·세균은 glycine이 아닌 glutamate에서 ALA를 만든다. ALA synthase는 heme이 피드백 억제한다. 급성 간헐성 포르피린증 = PBG deaminase 결손 ⓘ, 선천성 적혈구 생성 포르피린증 = 붉은 치아·광과민."
+    },
+    {
+      "id": 9,
+      "question": "[102. Heme 합성과 포르피린증 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. heme 합성 마지막 단계 효소와, 그 효소가 protoporphyrin IX에 넣는 이온은?\n\n마지막 단계에서 （①）가 protoporphyrin IX에 （②）를 넣어 heme을 만든다(미토콘드리아).",
+      "answer": [
+        "ferrochelatase, Fe²⁺",
+        "ferrochelatase,Fe²⁺",
+        "ferrochelatase Fe²⁺",
+        "ferrochelataseFe²⁺"
+      ],
+      "keywords": [
+        "ferrochelatase",
+        "Fe²⁺"
+      ],
+      "explanation": "정답: ferrochelatase, Fe²⁺\n\n완성 문장: 마지막 단계에서 「ferrochelatase」가 protoporphyrin IX에 「Fe²⁺」를 넣어 heme을 만든다(미토콘드리아).\n\n— 개념 시트 —\n서술 문제 heme 합성의 첫 단계·마지막 단계 효소와 장소, 납 중독이 저해하는 효소, 포르피린증의 원인을 쓰시오.\n원리 heme 합성은 미토콘드리아에서 시작해 세포질을 거쳐 다시 미토콘드리아에서 끝나며, 중간 효소가 하나 빠지면 그 앞 전구체가 쌓인다.\n답안\n1. 동물 heme 합성의 첫 단계는 glycine과 succinyl-CoA가 축합해 δ-aminolevulinate를 만드는 반응으로, ALA synthase(PLP 필요)가 미토콘드리아에서 촉매한다.\n2. δ-aminolevulinate 두 분자는 세포질의 ALA dehydratase에서 축합해 porphobilinogen이 되고, 이것 네 개가 모여 포르피린 고리가 된다.\n3. 마지막 단계에서 ferrochelatase가 protoporphyrin IX에 Fe²⁺를 넣어 heme을 만든다(미토콘드리아).\n4. 납은 ALA dehydratase와 ferrochelatase를 저해한다 ⓘ.\n5. 포르피린증은 경로 중간 효소의 유전적 결함으로 그 앞의 포르피린 전구체가 쌓이는 병이다.\n질문 사슬\n1. 동물 heme 합성 첫 단계에서 축합하는 두 기질과, 그 반응의 효소는? → 답: glycine과 succinyl-CoA가 ALA synthase로 축합한다.\n2. ALA 두 분자를 축합하는 효소와, 그 산물인 피롤 화합물은? → 답: ALA dehydratase가 porphobilinogen을 만든다.\n3. heme 합성 마지막 단계 효소와, 그 효소가 protoporphyrin IX에 넣는 이온은? → 답: ferrochelatase가 Fe²⁺를 넣는다.\n4. 납 중독에서 저해되는 heme 합성 효소 두 가지는? → 답: ALA dehydratase와 ferrochelatase다.\n5. heme 합성 경로 중간 효소의 유전적 결함으로 전구체가 쌓이는 병의 이름은? → 답: 포르피린증이다.\n📌 예상 ★★ (B 질병 ↔ 효소)\n⚠️ 함정: 식물·세균은 glycine이 아닌 glutamate에서 ALA를 만든다. ALA synthase는 heme이 피드백 억제한다. 급성 간헐성 포르피린증 = PBG deaminase 결손 ⓘ, 선천성 적혈구 생성 포르피린증 = 붉은 치아·광과민."
+    },
+    {
+      "id": 10,
+      "question": "[102. Heme 합성과 포르피린증 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 납 중독에서 저해되는 heme 합성 효소 두 가지는?\n\n납은 （①）와 （②）를 저해한다 ⓘ.",
+      "answer": [
+        "ALA dehydratase, ferrochelatase",
+        "ALA dehydratase,ferrochelatase",
+        "ALA dehydratase ferrochelatase",
+        "ALA dehydrataseferrochelatase",
+        "ALAdehydratase,ferrochelatase",
+        "ALAdehydrataseferrochelatase"
+      ],
+      "keywords": [
+        "ALA dehydratase",
+        "ferrochelatase"
+      ],
+      "explanation": "정답: ALA dehydratase, ferrochelatase\n\n완성 문장: 납은 「ALA dehydratase」와 「ferrochelatase」를 저해한다 ⓘ.\n\n— 개념 시트 —\n서술 문제 heme 합성의 첫 단계·마지막 단계 효소와 장소, 납 중독이 저해하는 효소, 포르피린증의 원인을 쓰시오.\n원리 heme 합성은 미토콘드리아에서 시작해 세포질을 거쳐 다시 미토콘드리아에서 끝나며, 중간 효소가 하나 빠지면 그 앞 전구체가 쌓인다.\n답안\n1. 동물 heme 합성의 첫 단계는 glycine과 succinyl-CoA가 축합해 δ-aminolevulinate를 만드는 반응으로, ALA synthase(PLP 필요)가 미토콘드리아에서 촉매한다.\n2. δ-aminolevulinate 두 분자는 세포질의 ALA dehydratase에서 축합해 porphobilinogen이 되고, 이것 네 개가 모여 포르피린 고리가 된다.\n3. 마지막 단계에서 ferrochelatase가 protoporphyrin IX에 Fe²⁺를 넣어 heme을 만든다(미토콘드리아).\n4. 납은 ALA dehydratase와 ferrochelatase를 저해한다 ⓘ.\n5. 포르피린증은 경로 중간 효소의 유전적 결함으로 그 앞의 포르피린 전구체가 쌓이는 병이다.\n질문 사슬\n1. 동물 heme 합성 첫 단계에서 축합하는 두 기질과, 그 반응의 효소는? → 답: glycine과 succinyl-CoA가 ALA synthase로 축합한다.\n2. ALA 두 분자를 축합하는 효소와, 그 산물인 피롤 화합물은? → 답: ALA dehydratase가 porphobilinogen을 만든다.\n3. heme 합성 마지막 단계 효소와, 그 효소가 protoporphyrin IX에 넣는 이온은? → 답: ferrochelatase가 Fe²⁺를 넣는다.\n4. 납 중독에서 저해되는 heme 합성 효소 두 가지는? → 답: ALA dehydratase와 ferrochelatase다.\n5. heme 합성 경로 중간 효소의 유전적 결함으로 전구체가 쌓이는 병의 이름은? → 답: 포르피린증이다.\n📌 예상 ★★ (B 질병 ↔ 효소)\n⚠️ 함정: 식물·세균은 glycine이 아닌 glutamate에서 ALA를 만든다. ALA synthase는 heme이 피드백 억제한다. 급성 간헐성 포르피린증 = PBG deaminase 결손 ⓘ, 선천성 적혈구 생성 포르피린증 = 붉은 치아·광과민."
+    },
+    {
+      "id": 11,
+      "question": "[102. Heme 합성과 포르피린증 (22장)] 빈칸에 들어갈 말은?\nQ. heme 합성 경로 중간 효소의 유전적 결함으로 전구체가 쌓이는 병의 이름은?\n\n（①）은 경로 중간 효소의 유전적 결함으로 그 앞의 포르피린 전구체가 쌓이는 병이다.",
+      "answer": [
+        "포르피린증"
+      ],
+      "keywords": [
+        "포르피린증"
+      ],
+      "explanation": "정답: 포르피린증\n\n완성 문장: 「포르피린증」은 경로 중간 효소의 유전적 결함으로 그 앞의 포르피린 전구체가 쌓이는 병이다.\n\n— 개념 시트 —\n서술 문제 heme 합성의 첫 단계·마지막 단계 효소와 장소, 납 중독이 저해하는 효소, 포르피린증의 원인을 쓰시오.\n원리 heme 합성은 미토콘드리아에서 시작해 세포질을 거쳐 다시 미토콘드리아에서 끝나며, 중간 효소가 하나 빠지면 그 앞 전구체가 쌓인다.\n답안\n1. 동물 heme 합성의 첫 단계는 glycine과 succinyl-CoA가 축합해 δ-aminolevulinate를 만드는 반응으로, ALA synthase(PLP 필요)가 미토콘드리아에서 촉매한다.\n2. δ-aminolevulinate 두 분자는 세포질의 ALA dehydratase에서 축합해 porphobilinogen이 되고, 이것 네 개가 모여 포르피린 고리가 된다.\n3. 마지막 단계에서 ferrochelatase가 protoporphyrin IX에 Fe²⁺를 넣어 heme을 만든다(미토콘드리아).\n4. 납은 ALA dehydratase와 ferrochelatase를 저해한다 ⓘ.\n5. 포르피린증은 경로 중간 효소의 유전적 결함으로 그 앞의 포르피린 전구체가 쌓이는 병이다.\n질문 사슬\n1. 동물 heme 합성 첫 단계에서 축합하는 두 기질과, 그 반응의 효소는? → 답: glycine과 succinyl-CoA가 ALA synthase로 축합한다.\n2. ALA 두 분자를 축합하는 효소와, 그 산물인 피롤 화합물은? → 답: ALA dehydratase가 porphobilinogen을 만든다.\n3. heme 합성 마지막 단계 효소와, 그 효소가 protoporphyrin IX에 넣는 이온은? → 답: ferrochelatase가 Fe²⁺를 넣는다.\n4. 납 중독에서 저해되는 heme 합성 효소 두 가지는? → 답: ALA dehydratase와 ferrochelatase다.\n5. heme 합성 경로 중간 효소의 유전적 결함으로 전구체가 쌓이는 병의 이름은? → 답: 포르피린증이다.\n📌 예상 ★★ (B 질병 ↔ 효소)\n⚠️ 함정: 식물·세균은 glycine이 아닌 glutamate에서 ALA를 만든다. ALA synthase는 heme이 피드백 억제한다. 급성 간헐성 포르피린증 = PBG deaminase 결손 ⓘ, 선천성 적혈구 생성 포르피린증 = 붉은 치아·광과민."
+    },
+    {
+      "id": 12,
+      "question": "[102. Heme 합성과 포르피린증 (22장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 동물 heme 합성 첫 단계에서 축합하는 두 기질과, 그 반응의 효소는?",
+      "answer": [
+        "glycine과 succinyl-CoA가 ALA synthase로 축합한다."
+      ],
+      "keywords": [
+        "glycine",
+        "succinyl-CoA",
+        "ALA synthase"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: glycine, succinyl-CoA, ALA synthase\n\n모범 답: glycine과 succinyl-CoA가 ALA synthase로 축합한다.\n\n— 개념 시트 —\n서술 문제 heme 합성의 첫 단계·마지막 단계 효소와 장소, 납 중독이 저해하는 효소, 포르피린증의 원인을 쓰시오.\n원리 heme 합성은 미토콘드리아에서 시작해 세포질을 거쳐 다시 미토콘드리아에서 끝나며, 중간 효소가 하나 빠지면 그 앞 전구체가 쌓인다.\n답안\n1. 동물 heme 합성의 첫 단계는 glycine과 succinyl-CoA가 축합해 δ-aminolevulinate를 만드는 반응으로, ALA synthase(PLP 필요)가 미토콘드리아에서 촉매한다.\n2. δ-aminolevulinate 두 분자는 세포질의 ALA dehydratase에서 축합해 porphobilinogen이 되고, 이것 네 개가 모여 포르피린 고리가 된다.\n3. 마지막 단계에서 ferrochelatase가 protoporphyrin IX에 Fe²⁺를 넣어 heme을 만든다(미토콘드리아).\n4. 납은 ALA dehydratase와 ferrochelatase를 저해한다 ⓘ.\n5. 포르피린증은 경로 중간 효소의 유전적 결함으로 그 앞의 포르피린 전구체가 쌓이는 병이다.\n질문 사슬\n1. 동물 heme 합성 첫 단계에서 축합하는 두 기질과, 그 반응의 효소는? → 답: glycine과 succinyl-CoA가 ALA synthase로 축합한다.\n2. ALA 두 분자를 축합하는 효소와, 그 산물인 피롤 화합물은? → 답: ALA dehydratase가 porphobilinogen을 만든다.\n3. heme 합성 마지막 단계 효소와, 그 효소가 protoporphyrin IX에 넣는 이온은? → 답: ferrochelatase가 Fe²⁺를 넣는다.\n4. 납 중독에서 저해되는 heme 합성 효소 두 가지는? → 답: ALA dehydratase와 ferrochelatase다.\n5. heme 합성 경로 중간 효소의 유전적 결함으로 전구체가 쌓이는 병의 이름은? → 답: 포르피린증이다.\n📌 예상 ★★ (B 질병 ↔ 효소)\n⚠️ 함정: 식물·세균은 glycine이 아닌 glutamate에서 ALA를 만든다. ALA synthase는 heme이 피드백 억제한다. 급성 간헐성 포르피린증 = PBG deaminase 결손 ⓘ, 선천성 적혈구 생성 포르피린증 = 붉은 치아·광과민."
+    },
+    {
+      "id": 13,
+      "question": "[102. Heme 합성과 포르피린증 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. ALA 두 분자를 축합하는 효소와, 그 산물인 피롤 화합물은?",
+      "answer": [
+        "ALA dehydratase가 porphobilinogen을 만든다."
+      ],
+      "keywords": [
+        "ALA dehydratase",
+        "porphobilinogen"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: ALA dehydratase, porphobilinogen\n\n모범 답: ALA dehydratase가 porphobilinogen을 만든다.\n\n— 개념 시트 —\n서술 문제 heme 합성의 첫 단계·마지막 단계 효소와 장소, 납 중독이 저해하는 효소, 포르피린증의 원인을 쓰시오.\n원리 heme 합성은 미토콘드리아에서 시작해 세포질을 거쳐 다시 미토콘드리아에서 끝나며, 중간 효소가 하나 빠지면 그 앞 전구체가 쌓인다.\n답안\n1. 동물 heme 합성의 첫 단계는 glycine과 succinyl-CoA가 축합해 δ-aminolevulinate를 만드는 반응으로, ALA synthase(PLP 필요)가 미토콘드리아에서 촉매한다.\n2. δ-aminolevulinate 두 분자는 세포질의 ALA dehydratase에서 축합해 porphobilinogen이 되고, 이것 네 개가 모여 포르피린 고리가 된다.\n3. 마지막 단계에서 ferrochelatase가 protoporphyrin IX에 Fe²⁺를 넣어 heme을 만든다(미토콘드리아).\n4. 납은 ALA dehydratase와 ferrochelatase를 저해한다 ⓘ.\n5. 포르피린증은 경로 중간 효소의 유전적 결함으로 그 앞의 포르피린 전구체가 쌓이는 병이다.\n질문 사슬\n1. 동물 heme 합성 첫 단계에서 축합하는 두 기질과, 그 반응의 효소는? → 답: glycine과 succinyl-CoA가 ALA synthase로 축합한다.\n2. ALA 두 분자를 축합하는 효소와, 그 산물인 피롤 화합물은? → 답: ALA dehydratase가 porphobilinogen을 만든다.\n3. heme 합성 마지막 단계 효소와, 그 효소가 protoporphyrin IX에 넣는 이온은? → 답: ferrochelatase가 Fe²⁺를 넣는다.\n4. 납 중독에서 저해되는 heme 합성 효소 두 가지는? → 답: ALA dehydratase와 ferrochelatase다.\n5. heme 합성 경로 중간 효소의 유전적 결함으로 전구체가 쌓이는 병의 이름은? → 답: 포르피린증이다.\n📌 예상 ★★ (B 질병 ↔ 효소)\n⚠️ 함정: 식물·세균은 glycine이 아닌 glutamate에서 ALA를 만든다. ALA synthase는 heme이 피드백 억제한다. 급성 간헐성 포르피린증 = PBG deaminase 결손 ⓘ, 선천성 적혈구 생성 포르피린증 = 붉은 치아·광과민."
+    },
+    {
+      "id": 14,
+      "question": "[102. Heme 합성과 포르피린증 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. heme 합성 마지막 단계 효소와, 그 효소가 protoporphyrin IX에 넣는 이온은?",
+      "answer": [
+        "ferrochelatase가 Fe²⁺를 넣는다."
+      ],
+      "keywords": [
+        "ferrochelatase",
+        "Fe²⁺"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: ferrochelatase, Fe²⁺\n\n모범 답: ferrochelatase가 Fe²⁺를 넣는다.\n\n— 개념 시트 —\n서술 문제 heme 합성의 첫 단계·마지막 단계 효소와 장소, 납 중독이 저해하는 효소, 포르피린증의 원인을 쓰시오.\n원리 heme 합성은 미토콘드리아에서 시작해 세포질을 거쳐 다시 미토콘드리아에서 끝나며, 중간 효소가 하나 빠지면 그 앞 전구체가 쌓인다.\n답안\n1. 동물 heme 합성의 첫 단계는 glycine과 succinyl-CoA가 축합해 δ-aminolevulinate를 만드는 반응으로, ALA synthase(PLP 필요)가 미토콘드리아에서 촉매한다.\n2. δ-aminolevulinate 두 분자는 세포질의 ALA dehydratase에서 축합해 porphobilinogen이 되고, 이것 네 개가 모여 포르피린 고리가 된다.\n3. 마지막 단계에서 ferrochelatase가 protoporphyrin IX에 Fe²⁺를 넣어 heme을 만든다(미토콘드리아).\n4. 납은 ALA dehydratase와 ferrochelatase를 저해한다 ⓘ.\n5. 포르피린증은 경로 중간 효소의 유전적 결함으로 그 앞의 포르피린 전구체가 쌓이는 병이다.\n질문 사슬\n1. 동물 heme 합성 첫 단계에서 축합하는 두 기질과, 그 반응의 효소는? → 답: glycine과 succinyl-CoA가 ALA synthase로 축합한다.\n2. ALA 두 분자를 축합하는 효소와, 그 산물인 피롤 화합물은? → 답: ALA dehydratase가 porphobilinogen을 만든다.\n3. heme 합성 마지막 단계 효소와, 그 효소가 protoporphyrin IX에 넣는 이온은? → 답: ferrochelatase가 Fe²⁺를 넣는다.\n4. 납 중독에서 저해되는 heme 합성 효소 두 가지는? → 답: ALA dehydratase와 ferrochelatase다.\n5. heme 합성 경로 중간 효소의 유전적 결함으로 전구체가 쌓이는 병의 이름은? → 답: 포르피린증이다.\n📌 예상 ★★ (B 질병 ↔ 효소)\n⚠️ 함정: 식물·세균은 glycine이 아닌 glutamate에서 ALA를 만든다. ALA synthase는 heme이 피드백 억제한다. 급성 간헐성 포르피린증 = PBG deaminase 결손 ⓘ, 선천성 적혈구 생성 포르피린증 = 붉은 치아·광과민."
+    },
+    {
+      "id": 15,
+      "question": "[102. Heme 합성과 포르피린증 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 납 중독에서 저해되는 heme 합성 효소 두 가지는?",
+      "answer": [
+        "ALA dehydratase와 ferrochelatase다."
+      ],
+      "keywords": [
+        "ALA dehydratase",
+        "ferrochelatase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: ALA dehydratase, ferrochelatase\n\n모범 답: ALA dehydratase와 ferrochelatase다.\n\n— 개념 시트 —\n서술 문제 heme 합성의 첫 단계·마지막 단계 효소와 장소, 납 중독이 저해하는 효소, 포르피린증의 원인을 쓰시오.\n원리 heme 합성은 미토콘드리아에서 시작해 세포질을 거쳐 다시 미토콘드리아에서 끝나며, 중간 효소가 하나 빠지면 그 앞 전구체가 쌓인다.\n답안\n1. 동물 heme 합성의 첫 단계는 glycine과 succinyl-CoA가 축합해 δ-aminolevulinate를 만드는 반응으로, ALA synthase(PLP 필요)가 미토콘드리아에서 촉매한다.\n2. δ-aminolevulinate 두 분자는 세포질의 ALA dehydratase에서 축합해 porphobilinogen이 되고, 이것 네 개가 모여 포르피린 고리가 된다.\n3. 마지막 단계에서 ferrochelatase가 protoporphyrin IX에 Fe²⁺를 넣어 heme을 만든다(미토콘드리아).\n4. 납은 ALA dehydratase와 ferrochelatase를 저해한다 ⓘ.\n5. 포르피린증은 경로 중간 효소의 유전적 결함으로 그 앞의 포르피린 전구체가 쌓이는 병이다.\n질문 사슬\n1. 동물 heme 합성 첫 단계에서 축합하는 두 기질과, 그 반응의 효소는? → 답: glycine과 succinyl-CoA가 ALA synthase로 축합한다.\n2. ALA 두 분자를 축합하는 효소와, 그 산물인 피롤 화합물은? → 답: ALA dehydratase가 porphobilinogen을 만든다.\n3. heme 합성 마지막 단계 효소와, 그 효소가 protoporphyrin IX에 넣는 이온은? → 답: ferrochelatase가 Fe²⁺를 넣는다.\n4. 납 중독에서 저해되는 heme 합성 효소 두 가지는? → 답: ALA dehydratase와 ferrochelatase다.\n5. heme 합성 경로 중간 효소의 유전적 결함으로 전구체가 쌓이는 병의 이름은? → 답: 포르피린증이다.\n📌 예상 ★★ (B 질병 ↔ 효소)\n⚠️ 함정: 식물·세균은 glycine이 아닌 glutamate에서 ALA를 만든다. ALA synthase는 heme이 피드백 억제한다. 급성 간헐성 포르피린증 = PBG deaminase 결손 ⓘ, 선천성 적혈구 생성 포르피린증 = 붉은 치아·광과민."
+    },
+    {
+      "id": 16,
+      "question": "[102. Heme 합성과 포르피린증 (22장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. heme 합성 경로 중간 효소의 유전적 결함으로 전구체가 쌓이는 병의 이름은?",
+      "answer": [
+        "포르피린증이다."
+      ],
+      "keywords": [
+        "포르피린증"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 포르피린증\n\n모범 답: 포르피린증이다.\n\n— 개념 시트 —\n서술 문제 heme 합성의 첫 단계·마지막 단계 효소와 장소, 납 중독이 저해하는 효소, 포르피린증의 원인을 쓰시오.\n원리 heme 합성은 미토콘드리아에서 시작해 세포질을 거쳐 다시 미토콘드리아에서 끝나며, 중간 효소가 하나 빠지면 그 앞 전구체가 쌓인다.\n답안\n1. 동물 heme 합성의 첫 단계는 glycine과 succinyl-CoA가 축합해 δ-aminolevulinate를 만드는 반응으로, ALA synthase(PLP 필요)가 미토콘드리아에서 촉매한다.\n2. δ-aminolevulinate 두 분자는 세포질의 ALA dehydratase에서 축합해 porphobilinogen이 되고, 이것 네 개가 모여 포르피린 고리가 된다.\n3. 마지막 단계에서 ferrochelatase가 protoporphyrin IX에 Fe²⁺를 넣어 heme을 만든다(미토콘드리아).\n4. 납은 ALA dehydratase와 ferrochelatase를 저해한다 ⓘ.\n5. 포르피린증은 경로 중간 효소의 유전적 결함으로 그 앞의 포르피린 전구체가 쌓이는 병이다.\n질문 사슬\n1. 동물 heme 합성 첫 단계에서 축합하는 두 기질과, 그 반응의 효소는? → 답: glycine과 succinyl-CoA가 ALA synthase로 축합한다.\n2. ALA 두 분자를 축합하는 효소와, 그 산물인 피롤 화합물은? → 답: ALA dehydratase가 porphobilinogen을 만든다.\n3. heme 합성 마지막 단계 효소와, 그 효소가 protoporphyrin IX에 넣는 이온은? → 답: ferrochelatase가 Fe²⁺를 넣는다.\n4. 납 중독에서 저해되는 heme 합성 효소 두 가지는? → 답: ALA dehydratase와 ferrochelatase다.\n5. heme 합성 경로 중간 효소의 유전적 결함으로 전구체가 쌓이는 병의 이름은? → 답: 포르피린증이다.\n📌 예상 ★★ (B 질병 ↔ 효소)\n⚠️ 함정: 식물·세균은 glycine이 아닌 glutamate에서 ALA를 만든다. ALA synthase는 heme이 피드백 억제한다. 급성 간헐성 포르피린증 = PBG deaminase 결손 ⓘ, 선천성 적혈구 생성 포르피린증 = 붉은 치아·광과민."
+    },
+    {
+      "id": 17,
+      "question": "[102. Heme 합성과 포르피린증 (22장)] 전체 서술: heme 합성의 첫 단계·마지막 단계 효소와 장소, 납 중독이 저해하는 효소, 포르피린증의 원인을 쓰시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. 동물 heme 합성의 첫 단계는 glycine과 succinyl-CoA가 축합해 δ-aminolevulinate를 만드는 반응으로, ALA synthase(PLP 필요)가 미토콘드리아에서 촉매한다.\n2. δ-aminolevulinate 두 분자는 세포질의 ALA dehydratase에서 축합해 porphobilinogen이 되고, 이것 네 개가 모여 포르피린 고리가 된다.\n3. 마지막 단계에서 ferrochelatase가 protoporphyrin IX에 Fe²⁺를 넣어 heme을 만든다(미토콘드리아).\n4. 납은 ALA dehydratase와 ferrochelatase를 저해한다 ⓘ.\n5. 포르피린증은 경로 중간 효소의 유전적 결함으로 그 앞의 포르피린 전구체가 쌓이는 병이다."
+      ],
+      "keywords": [
+        "glycine",
+        "succinyl-CoA",
+        "ALA synthase",
+        "ALA dehydratase",
+        "porphobilinogen",
+        "ferrochelatase",
+        "Fe²⁺",
+        "포르피린증"
+      ],
+      "explanation": "핵심어: glycine, succinyl-CoA, ALA synthase, ALA dehydratase, porphobilinogen, ferrochelatase, Fe²⁺, 포르피린증\n\n모범 답:\n1. 동물 heme 합성의 첫 단계는 glycine과 succinyl-CoA가 축합해 δ-aminolevulinate를 만드는 반응으로, ALA synthase(PLP 필요)가 미토콘드리아에서 촉매한다.\n2. δ-aminolevulinate 두 분자는 세포질의 ALA dehydratase에서 축합해 porphobilinogen이 되고, 이것 네 개가 모여 포르피린 고리가 된다.\n3. 마지막 단계에서 ferrochelatase가 protoporphyrin IX에 Fe²⁺를 넣어 heme을 만든다(미토콘드리아).\n4. 납은 ALA dehydratase와 ferrochelatase를 저해한다 ⓘ.\n5. 포르피린증은 경로 중간 효소의 유전적 결함으로 그 앞의 포르피린 전구체가 쌓이는 병이다.\n\n— 개념 시트 —\n서술 문제 heme 합성의 첫 단계·마지막 단계 효소와 장소, 납 중독이 저해하는 효소, 포르피린증의 원인을 쓰시오.\n원리 heme 합성은 미토콘드리아에서 시작해 세포질을 거쳐 다시 미토콘드리아에서 끝나며, 중간 효소가 하나 빠지면 그 앞 전구체가 쌓인다.\n답안\n1. 동물 heme 합성의 첫 단계는 glycine과 succinyl-CoA가 축합해 δ-aminolevulinate를 만드는 반응으로, ALA synthase(PLP 필요)가 미토콘드리아에서 촉매한다.\n2. δ-aminolevulinate 두 분자는 세포질의 ALA dehydratase에서 축합해 porphobilinogen이 되고, 이것 네 개가 모여 포르피린 고리가 된다.\n3. 마지막 단계에서 ferrochelatase가 protoporphyrin IX에 Fe²⁺를 넣어 heme을 만든다(미토콘드리아).\n4. 납은 ALA dehydratase와 ferrochelatase를 저해한다 ⓘ.\n5. 포르피린증은 경로 중간 효소의 유전적 결함으로 그 앞의 포르피린 전구체가 쌓이는 병이다.\n질문 사슬\n1. 동물 heme 합성 첫 단계에서 축합하는 두 기질과, 그 반응의 효소는? → 답: glycine과 succinyl-CoA가 ALA synthase로 축합한다.\n2. ALA 두 분자를 축합하는 효소와, 그 산물인 피롤 화합물은? → 답: ALA dehydratase가 porphobilinogen을 만든다.\n3. heme 합성 마지막 단계 효소와, 그 효소가 protoporphyrin IX에 넣는 이온은? → 답: ferrochelatase가 Fe²⁺를 넣는다.\n4. 납 중독에서 저해되는 heme 합성 효소 두 가지는? → 답: ALA dehydratase와 ferrochelatase다.\n5. heme 합성 경로 중간 효소의 유전적 결함으로 전구체가 쌓이는 병의 이름은? → 답: 포르피린증이다.\n📌 예상 ★★ (B 질병 ↔ 효소)\n⚠️ 함정: 식물·세균은 glycine이 아닌 glutamate에서 ALA를 만든다. ALA synthase는 heme이 피드백 억제한다. 급성 간헐성 포르피린증 = PBG deaminase 결손 ⓘ, 선천성 적혈구 생성 포르피린증 = 붉은 치아·광과민."
+    },
+    {
+      "id": 18,
+      "question": "[103. Heme 분해와 황달 (22장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. heme 고리를 여는 효소와, 그 반응에서 생기는 녹색 색소와 기체 분자는?\n\n지라 등의 대식세포에서 （①）가 포르피린 고리를 열어 （②）, Fe²⁺, （③）를 만든다.",
+      "answer": [
+        "heme oxygenase, biliverdin, CO",
+        "heme oxygenase,biliverdin,CO",
+        "heme oxygenase biliverdin CO",
+        "heme oxygenasebiliverdinCO",
+        "hemeoxygenase,biliverdin,CO",
+        "hemeoxygenasebiliverdinCO"
+      ],
+      "keywords": [
+        "heme oxygenase",
+        "biliverdin",
+        "CO"
+      ],
+      "explanation": "정답: heme oxygenase, biliverdin, CO\n\n완성 문장: 지라 등의 대식세포에서 「heme oxygenase」가 포르피린 고리를 열어 「biliverdin」, Fe²⁺, 「CO」를 만든다.\n\n— 개념 시트 —\n서술 문제 heme 분해 과정(biliverdin → bilirubin → 배설)과 신생아 황달·광선요법의 원리를 쓰시오.\n원리 낡은 적혈구의 heme은 열려서 색소가 되고, 간이 물에 녹게 바꿔 담즙으로 내보낸다 — 이 길 어디가 막히면 황달이 된다.\n답안\n1. 지라 등의 대식세포에서 heme oxygenase가 포르피린 고리를 열어 biliverdin, Fe²⁺, CO를 만든다.\n2. 이 녹색 색소는 biliverdin reductase가 환원해 bilirubin이 된다.\n3. 물에 잘 안 녹는 이 색소는 혈청 알부민에 실려 간으로 가고, 간에서 bilirubin diglucuronide가 되어 담즙으로 나간다.\n4. 장 세균이 이를 urobilinogen으로 바꾸고, 이것이 산화되어 대변의 갈색(stercobilin)과 소변의 노란색(urobilin)을 낸다.\n5. 신생아는 간의 glucuronyltransferase가 미숙해 황달이 생기며, 청색광이 bilirubin을 수용성 이성질체로 바꿔 배설시킨다 ⓘ.\n질문 사슬\n1. heme 고리를 여는 효소와, 그 반응에서 생기는 녹색 색소와 기체 분자는? → 답: heme oxygenase가 biliverdin과 CO를 만든다.\n2. biliverdin을 환원하는 효소와 그 산물은? → 답: biliverdin reductase가 bilirubin을 만든다.\n3. bilirubin을 혈액에서 간으로 운반하는 단백질과, 간에서 바뀌는 수용성 형태는? → 답: 알부민이 운반하고 간에서 bilirubin diglucuronide가 된다.\n4. 장 세균이 bilirubin 포합체를 바꿔 만드는 물질은? → 답: urobilinogen이다.\n5. 신생아 황달의 원인 효소와, 광선요법에 쓰는 빛은? → 답: glucuronyltransferase가 미숙하고 청색광을 쓴다.\n📌 예상 ★★\n⚠️ 함정: bilirubin은 독성만 있는 것이 아니라 혈청에서 가장 풍부한 항산화제 중 하나다. heme oxygenase가 내는 CO는 신호 분자로도 쓰인다."
+    },
+    {
+      "id": 19,
+      "question": "[103. Heme 분해와 황달 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. biliverdin을 환원하는 효소와 그 산물은?\n\n이 녹색 색소는 （①）가 환원해 （②）이 된다.",
+      "answer": [
+        "biliverdin reductase, bilirubin",
+        "biliverdin reductase,bilirubin",
+        "biliverdin reductase bilirubin",
+        "biliverdin reductasebilirubin",
+        "biliverdinreductase,bilirubin",
+        "biliverdinreductasebilirubin"
+      ],
+      "keywords": [
+        "biliverdin reductase",
+        "bilirubin"
+      ],
+      "explanation": "정답: biliverdin reductase, bilirubin\n\n완성 문장: 이 녹색 색소는 「biliverdin reductase」가 환원해 「bilirubin」이 된다.\n\n— 개념 시트 —\n서술 문제 heme 분해 과정(biliverdin → bilirubin → 배설)과 신생아 황달·광선요법의 원리를 쓰시오.\n원리 낡은 적혈구의 heme은 열려서 색소가 되고, 간이 물에 녹게 바꿔 담즙으로 내보낸다 — 이 길 어디가 막히면 황달이 된다.\n답안\n1. 지라 등의 대식세포에서 heme oxygenase가 포르피린 고리를 열어 biliverdin, Fe²⁺, CO를 만든다.\n2. 이 녹색 색소는 biliverdin reductase가 환원해 bilirubin이 된다.\n3. 물에 잘 안 녹는 이 색소는 혈청 알부민에 실려 간으로 가고, 간에서 bilirubin diglucuronide가 되어 담즙으로 나간다.\n4. 장 세균이 이를 urobilinogen으로 바꾸고, 이것이 산화되어 대변의 갈색(stercobilin)과 소변의 노란색(urobilin)을 낸다.\n5. 신생아는 간의 glucuronyltransferase가 미숙해 황달이 생기며, 청색광이 bilirubin을 수용성 이성질체로 바꿔 배설시킨다 ⓘ.\n질문 사슬\n1. heme 고리를 여는 효소와, 그 반응에서 생기는 녹색 색소와 기체 분자는? → 답: heme oxygenase가 biliverdin과 CO를 만든다.\n2. biliverdin을 환원하는 효소와 그 산물은? → 답: biliverdin reductase가 bilirubin을 만든다.\n3. bilirubin을 혈액에서 간으로 운반하는 단백질과, 간에서 바뀌는 수용성 형태는? → 답: 알부민이 운반하고 간에서 bilirubin diglucuronide가 된다.\n4. 장 세균이 bilirubin 포합체를 바꿔 만드는 물질은? → 답: urobilinogen이다.\n5. 신생아 황달의 원인 효소와, 광선요법에 쓰는 빛은? → 답: glucuronyltransferase가 미숙하고 청색광을 쓴다.\n📌 예상 ★★\n⚠️ 함정: bilirubin은 독성만 있는 것이 아니라 혈청에서 가장 풍부한 항산화제 중 하나다. heme oxygenase가 내는 CO는 신호 분자로도 쓰인다."
+    },
+    {
+      "id": 20,
+      "question": "[103. Heme 분해와 황달 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. bilirubin을 혈액에서 간으로 운반하는 단백질과, 간에서 바뀌는 수용성 형태는?\n\n물에 잘 안 녹는 이 색소는 혈청 （①）에 실려 간으로 가고, 간에서 （②）가 되어 담즙으로 나간다.",
+      "answer": [
+        "알부민, bilirubin diglucuronide",
+        "알부민,bilirubin diglucuronide",
+        "알부민 bilirubin diglucuronide",
+        "알부민bilirubin diglucuronide",
+        "알부민,bilirubindiglucuronide",
+        "알부민bilirubindiglucuronide"
+      ],
+      "keywords": [
+        "알부민",
+        "bilirubin diglucuronide"
+      ],
+      "explanation": "정답: 알부민, bilirubin diglucuronide\n\n완성 문장: 물에 잘 안 녹는 이 색소는 혈청 「알부민」에 실려 간으로 가고, 간에서 「bilirubin diglucuronide」가 되어 담즙으로 나간다.\n\n— 개념 시트 —\n서술 문제 heme 분해 과정(biliverdin → bilirubin → 배설)과 신생아 황달·광선요법의 원리를 쓰시오.\n원리 낡은 적혈구의 heme은 열려서 색소가 되고, 간이 물에 녹게 바꿔 담즙으로 내보낸다 — 이 길 어디가 막히면 황달이 된다.\n답안\n1. 지라 등의 대식세포에서 heme oxygenase가 포르피린 고리를 열어 biliverdin, Fe²⁺, CO를 만든다.\n2. 이 녹색 색소는 biliverdin reductase가 환원해 bilirubin이 된다.\n3. 물에 잘 안 녹는 이 색소는 혈청 알부민에 실려 간으로 가고, 간에서 bilirubin diglucuronide가 되어 담즙으로 나간다.\n4. 장 세균이 이를 urobilinogen으로 바꾸고, 이것이 산화되어 대변의 갈색(stercobilin)과 소변의 노란색(urobilin)을 낸다.\n5. 신생아는 간의 glucuronyltransferase가 미숙해 황달이 생기며, 청색광이 bilirubin을 수용성 이성질체로 바꿔 배설시킨다 ⓘ.\n질문 사슬\n1. heme 고리를 여는 효소와, 그 반응에서 생기는 녹색 색소와 기체 분자는? → 답: heme oxygenase가 biliverdin과 CO를 만든다.\n2. biliverdin을 환원하는 효소와 그 산물은? → 답: biliverdin reductase가 bilirubin을 만든다.\n3. bilirubin을 혈액에서 간으로 운반하는 단백질과, 간에서 바뀌는 수용성 형태는? → 답: 알부민이 운반하고 간에서 bilirubin diglucuronide가 된다.\n4. 장 세균이 bilirubin 포합체를 바꿔 만드는 물질은? → 답: urobilinogen이다.\n5. 신생아 황달의 원인 효소와, 광선요법에 쓰는 빛은? → 답: glucuronyltransferase가 미숙하고 청색광을 쓴다.\n📌 예상 ★★\n⚠️ 함정: bilirubin은 독성만 있는 것이 아니라 혈청에서 가장 풍부한 항산화제 중 하나다. heme oxygenase가 내는 CO는 신호 분자로도 쓰인다."
+    }
+  ],
+  "group": "생화학Ⅱ 기말 1 · 뉴클레오타이드·아미노산 유래 물질"
+}

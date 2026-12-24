@@ -1,0 +1,296 @@
+{
+  "deckId": "biochem2-43",
+  "subject": "생화학",
+  "title": "43. Ribonucleotide reductase — 반응과 라디칼 기전 · Ribonucleotide reductase의 조절과 hydroxyurea · Thymidylate(dTMP) 합성과 엽산 회로",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[90. Ribonucleotide reductase — 반응과 라디칼 기전 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 대장균 ribonucleotide reductase의 R2 소단위에 있는 라디칼과, 그것이 R1 활성자리 Cys에서 만드는 라디칼은?\n\n대장균 효소의 R2(β) 소단위에는 이핵 Fe 중심 옆에 （①）이 있고, 이것이 R1(α) 활성자리 Cys를 （②）로 만들어 반응을 시작한다.",
+      "answer": [
+        "Tyr 자유라디칼, thiyl 라디칼",
+        "Tyr 자유라디칼,thiyl 라디칼",
+        "Tyr 자유라디칼 thiyl 라디칼",
+        "Tyr 자유라디칼thiyl 라디칼",
+        "Tyr자유라디칼,thiyl라디칼",
+        "Tyr자유라디칼thiyl라디칼"
+      ],
+      "keywords": [
+        "Tyr 자유라디칼",
+        "thiyl 라디칼"
+      ],
+      "explanation": "정답: Tyr 자유라디칼, thiyl 라디칼\n\n완성 문장: 대장균 효소의 R2(β) 소단위에는 이핵 Fe 중심 옆에 「Tyr 자유라디칼」이 있고, 이것이 R1(α) 활성자리 Cys를 「thiyl 라디칼」로 만들어 반응을 시작한다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase가 촉매하는 반응과 전자 공급 경로, 라디칼 기전을 쓰시오.\n원리 DNA용 데옥시뉴클레오타이드는 따로 만들지 않고, 리보뉴클레오타이드의 2′-OH를 H로 바꿔 얻는다.\n답안\n1. ribonucleotide reductase는 이인산 리보뉴클레오사이드(ADP·GDP·CDP·UDP)의 리보스 2′-OH를 H로 환원해 dNDP를 만든다.\n2. 환원에 필요한 수소는 NADPH에서 환원효소를 거쳐 thioredoxin이 전달한다.\n3. 대장균 효소의 R2(β) 소단위에는 이핵 Fe 중심 옆에 Tyr 자유라디칼이 있고, 이것이 R1(α) 활성자리 Cys를 thiyl 라디칼로 만들어 반응을 시작한다.\n질문 사슬\n1. ribonucleotide reductase의 기질 형태와, 그 2′-OH가 환원되어 생기는 산물은? → 답: 이인산 리보뉴클레오사이드가 기질이고 dNDP가 생긴다.\n2. ribonucleotide reductase에 수소를 주는 최초 공급체와, 그 수소를 효소로 직접 나르는 작은 단백질은? → 답: NADPH가 공급하고 thioredoxin이 나른다.\n3. 대장균 ribonucleotide reductase의 R2 소단위에 있는 라디칼과, 그것이 R1 활성자리 Cys에서 만드는 라디칼은? → 답: Tyr 자유라디칼이 Cys를 thiyl 라디칼로 만든다.\n📌 예상 ★★\n⚠️ 함정: 기질은 NTP가 아니라 NDP다(dTMP는 이 효소가 바로 만들지 않는다 → 92번). 글루타레독신도 전자를 줄 수 있다."
+    },
+    {
+      "id": 2,
+      "question": "[90. Ribonucleotide reductase — 반응과 라디칼 기전 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. ribonucleotide reductase의 기질 형태와, 그 2′-OH가 환원되어 생기는 산물은?",
+      "answer": [
+        "이인산 리보뉴클레오사이드가 기질이고 dNDP가 생긴다."
+      ],
+      "keywords": [
+        "이인산 리보뉴클레오사이드",
+        "dNDP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 이인산 리보뉴클레오사이드, dNDP\n\n모범 답: 이인산 리보뉴클레오사이드가 기질이고 dNDP가 생긴다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase가 촉매하는 반응과 전자 공급 경로, 라디칼 기전을 쓰시오.\n원리 DNA용 데옥시뉴클레오타이드는 따로 만들지 않고, 리보뉴클레오타이드의 2′-OH를 H로 바꿔 얻는다.\n답안\n1. ribonucleotide reductase는 이인산 리보뉴클레오사이드(ADP·GDP·CDP·UDP)의 리보스 2′-OH를 H로 환원해 dNDP를 만든다.\n2. 환원에 필요한 수소는 NADPH에서 환원효소를 거쳐 thioredoxin이 전달한다.\n3. 대장균 효소의 R2(β) 소단위에는 이핵 Fe 중심 옆에 Tyr 자유라디칼이 있고, 이것이 R1(α) 활성자리 Cys를 thiyl 라디칼로 만들어 반응을 시작한다.\n질문 사슬\n1. ribonucleotide reductase의 기질 형태와, 그 2′-OH가 환원되어 생기는 산물은? → 답: 이인산 리보뉴클레오사이드가 기질이고 dNDP가 생긴다.\n2. ribonucleotide reductase에 수소를 주는 최초 공급체와, 그 수소를 효소로 직접 나르는 작은 단백질은? → 답: NADPH가 공급하고 thioredoxin이 나른다.\n3. 대장균 ribonucleotide reductase의 R2 소단위에 있는 라디칼과, 그것이 R1 활성자리 Cys에서 만드는 라디칼은? → 답: Tyr 자유라디칼이 Cys를 thiyl 라디칼로 만든다.\n📌 예상 ★★\n⚠️ 함정: 기질은 NTP가 아니라 NDP다(dTMP는 이 효소가 바로 만들지 않는다 → 92번). 글루타레독신도 전자를 줄 수 있다."
+    },
+    {
+      "id": 3,
+      "question": "[90. Ribonucleotide reductase — 반응과 라디칼 기전 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. ribonucleotide reductase에 수소를 주는 최초 공급체와, 그 수소를 효소로 직접 나르는 작은 단백질은?",
+      "answer": [
+        "NADPH가 공급하고 thioredoxin이 나른다."
+      ],
+      "keywords": [
+        "NADPH",
+        "thioredoxin"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: NADPH, thioredoxin\n\n모범 답: NADPH가 공급하고 thioredoxin이 나른다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase가 촉매하는 반응과 전자 공급 경로, 라디칼 기전을 쓰시오.\n원리 DNA용 데옥시뉴클레오타이드는 따로 만들지 않고, 리보뉴클레오타이드의 2′-OH를 H로 바꿔 얻는다.\n답안\n1. ribonucleotide reductase는 이인산 리보뉴클레오사이드(ADP·GDP·CDP·UDP)의 리보스 2′-OH를 H로 환원해 dNDP를 만든다.\n2. 환원에 필요한 수소는 NADPH에서 환원효소를 거쳐 thioredoxin이 전달한다.\n3. 대장균 효소의 R2(β) 소단위에는 이핵 Fe 중심 옆에 Tyr 자유라디칼이 있고, 이것이 R1(α) 활성자리 Cys를 thiyl 라디칼로 만들어 반응을 시작한다.\n질문 사슬\n1. ribonucleotide reductase의 기질 형태와, 그 2′-OH가 환원되어 생기는 산물은? → 답: 이인산 리보뉴클레오사이드가 기질이고 dNDP가 생긴다.\n2. ribonucleotide reductase에 수소를 주는 최초 공급체와, 그 수소를 효소로 직접 나르는 작은 단백질은? → 답: NADPH가 공급하고 thioredoxin이 나른다.\n3. 대장균 ribonucleotide reductase의 R2 소단위에 있는 라디칼과, 그것이 R1 활성자리 Cys에서 만드는 라디칼은? → 답: Tyr 자유라디칼이 Cys를 thiyl 라디칼로 만든다.\n📌 예상 ★★\n⚠️ 함정: 기질은 NTP가 아니라 NDP다(dTMP는 이 효소가 바로 만들지 않는다 → 92번). 글루타레독신도 전자를 줄 수 있다."
+    },
+    {
+      "id": 4,
+      "question": "[90. Ribonucleotide reductase — 반응과 라디칼 기전 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 대장균 ribonucleotide reductase의 R2 소단위에 있는 라디칼과, 그것이 R1 활성자리 Cys에서 만드는 라디칼은?",
+      "answer": [
+        "Tyr 자유라디칼이 Cys를 thiyl 라디칼로 만든다."
+      ],
+      "keywords": [
+        "Tyr 자유라디칼",
+        "thiyl 라디칼"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: Tyr 자유라디칼, thiyl 라디칼\n\n모범 답: Tyr 자유라디칼이 Cys를 thiyl 라디칼로 만든다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase가 촉매하는 반응과 전자 공급 경로, 라디칼 기전을 쓰시오.\n원리 DNA용 데옥시뉴클레오타이드는 따로 만들지 않고, 리보뉴클레오타이드의 2′-OH를 H로 바꿔 얻는다.\n답안\n1. ribonucleotide reductase는 이인산 리보뉴클레오사이드(ADP·GDP·CDP·UDP)의 리보스 2′-OH를 H로 환원해 dNDP를 만든다.\n2. 환원에 필요한 수소는 NADPH에서 환원효소를 거쳐 thioredoxin이 전달한다.\n3. 대장균 효소의 R2(β) 소단위에는 이핵 Fe 중심 옆에 Tyr 자유라디칼이 있고, 이것이 R1(α) 활성자리 Cys를 thiyl 라디칼로 만들어 반응을 시작한다.\n질문 사슬\n1. ribonucleotide reductase의 기질 형태와, 그 2′-OH가 환원되어 생기는 산물은? → 답: 이인산 리보뉴클레오사이드가 기질이고 dNDP가 생긴다.\n2. ribonucleotide reductase에 수소를 주는 최초 공급체와, 그 수소를 효소로 직접 나르는 작은 단백질은? → 답: NADPH가 공급하고 thioredoxin이 나른다.\n3. 대장균 ribonucleotide reductase의 R2 소단위에 있는 라디칼과, 그것이 R1 활성자리 Cys에서 만드는 라디칼은? → 답: Tyr 자유라디칼이 Cys를 thiyl 라디칼로 만든다.\n📌 예상 ★★\n⚠️ 함정: 기질은 NTP가 아니라 NDP다(dTMP는 이 효소가 바로 만들지 않는다 → 92번). 글루타레독신도 전자를 줄 수 있다."
+    },
+    {
+      "id": 5,
+      "question": "[90. Ribonucleotide reductase — 반응과 라디칼 기전 (22장)] 전체 서술: ribonucleotide reductase가 촉매하는 반응과 전자 공급 경로, 라디칼 기전을 쓰시오. (핵심어 6개 모두 들어가야 정답)",
+      "answer": [
+        "1. ribonucleotide reductase는 이인산 리보뉴클레오사이드(ADP·GDP·CDP·UDP)의 리보스 2′-OH를 H로 환원해 dNDP를 만든다.\n2. 환원에 필요한 수소는 NADPH에서 환원효소를 거쳐 thioredoxin이 전달한다.\n3. 대장균 효소의 R2(β) 소단위에는 이핵 Fe 중심 옆에 Tyr 자유라디칼이 있고, 이것이 R1(α) 활성자리 Cys를 thiyl 라디칼로 만들어 반응을 시작한다."
+      ],
+      "keywords": [
+        "이인산 리보뉴클레오사이드",
+        "dNDP",
+        "NADPH",
+        "thioredoxin",
+        "Tyr 자유라디칼",
+        "thiyl 라디칼"
+      ],
+      "explanation": "핵심어: 이인산 리보뉴클레오사이드, dNDP, NADPH, thioredoxin, Tyr 자유라디칼, thiyl 라디칼\n\n모범 답:\n1. ribonucleotide reductase는 이인산 리보뉴클레오사이드(ADP·GDP·CDP·UDP)의 리보스 2′-OH를 H로 환원해 dNDP를 만든다.\n2. 환원에 필요한 수소는 NADPH에서 환원효소를 거쳐 thioredoxin이 전달한다.\n3. 대장균 효소의 R2(β) 소단위에는 이핵 Fe 중심 옆에 Tyr 자유라디칼이 있고, 이것이 R1(α) 활성자리 Cys를 thiyl 라디칼로 만들어 반응을 시작한다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase가 촉매하는 반응과 전자 공급 경로, 라디칼 기전을 쓰시오.\n원리 DNA용 데옥시뉴클레오타이드는 따로 만들지 않고, 리보뉴클레오타이드의 2′-OH를 H로 바꿔 얻는다.\n답안\n1. ribonucleotide reductase는 이인산 리보뉴클레오사이드(ADP·GDP·CDP·UDP)의 리보스 2′-OH를 H로 환원해 dNDP를 만든다.\n2. 환원에 필요한 수소는 NADPH에서 환원효소를 거쳐 thioredoxin이 전달한다.\n3. 대장균 효소의 R2(β) 소단위에는 이핵 Fe 중심 옆에 Tyr 자유라디칼이 있고, 이것이 R1(α) 활성자리 Cys를 thiyl 라디칼로 만들어 반응을 시작한다.\n질문 사슬\n1. ribonucleotide reductase의 기질 형태와, 그 2′-OH가 환원되어 생기는 산물은? → 답: 이인산 리보뉴클레오사이드가 기질이고 dNDP가 생긴다.\n2. ribonucleotide reductase에 수소를 주는 최초 공급체와, 그 수소를 효소로 직접 나르는 작은 단백질은? → 답: NADPH가 공급하고 thioredoxin이 나른다.\n3. 대장균 ribonucleotide reductase의 R2 소단위에 있는 라디칼과, 그것이 R1 활성자리 Cys에서 만드는 라디칼은? → 답: Tyr 자유라디칼이 Cys를 thiyl 라디칼로 만든다.\n📌 예상 ★★\n⚠️ 함정: 기질은 NTP가 아니라 NDP다(dTMP는 이 효소가 바로 만들지 않는다 → 92번). 글루타레독신도 전자를 줄 수 있다."
+    },
+    {
+      "id": 6,
+      "question": "[91. Ribonucleotide reductase의 조절과 hydroxyurea (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. ribonucleotide reductase의 활성 조절 자리를 켜는 뉴클레오타이드와 끄는 뉴클레오타이드는?\n\n주 조절 자리(활성 자리)에 （①）가 붙으면 효소가 켜지고 （②）가 붙으면 꺼진다.",
+      "answer": [
+        "ATP, dATP",
+        "ATP,dATP",
+        "ATP dATP",
+        "ATPdATP"
+      ],
+      "keywords": [
+        "ATP",
+        "dATP"
+      ],
+      "explanation": "정답: ATP, dATP\n\n완성 문장: 주 조절 자리(활성 자리)에 「ATP」가 붙으면 효소가 켜지고 「dATP」가 붙으면 꺼진다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase의 두 조절 자리(활성 자리·특이성 자리)가 dNTP 균형을 맞추는 방식과 hydroxyurea의 작용을 쓰시오.\n원리 한 효소가 네 가지 dNTP를 모두 만들므로, 얼마나 만들지(활성)와 무엇을 만들지(특이성)를 두 자리에서 따로 정한다.\n답안\n1. 주 조절 자리(활성 자리)에 ATP가 붙으면 효소가 켜지고 dATP가 붙으면 꺼진다.\n2. 특이성 자리에 붙은 (d)NTP 종류가 어느 NDP를 환원할지 정해 네 가지 dNTP의 균형을 맞춘다.\n3. 특이성 자리에서 ATP·dATP는 피리미딘(UDP·CDP) 환원을, dTTP는 GDP 환원을, dGTP는 ADP 환원을 돕는다.\n4. hydroxyurea는 R2의 Tyr 라디칼을 없애 dNTP 합성을 멈추므로 항암제로 쓰인다.\n질문 사슬\n1. ribonucleotide reductase의 활성 조절 자리를 켜는 뉴클레오타이드와 끄는 뉴클레오타이드는? → 답: ATP가 켜고 dATP가 끈다.\n2. ribonucleotide reductase가 어느 NDP를 환원할지 정하는 조절 자리와, 그 결과 맞춰지는 것은? → 답: 특이성 자리가 정해 dNTP의 균형을 맞춘다.\n3. ribonucleotide reductase 특이성 자리에서 ATP·dATP, dTTP, dGTP는 각각 어떤 기질의 환원을 돕는가? → 답: ATP·dATP는 피리미딘, dTTP는 GDP, dGTP는 ADP 환원을 돕는다.\n4. ribonucleotide reductase의 Tyr 라디칼을 없애는 약물과, 그 약물의 용도는? → 답: hydroxyurea이며 항암제로 쓰인다.\n📌 예상 ★★\n⚠️ 함정: 높은 dATP는 효소를 α₆β₂ 고리 구조로 묶어 라디칼 전달 경로를 끊는다. hydroxyurea는 겸상적혈구빈혈에서 HbF를 늘리는 데도 쓴다 ⓘ."
+    },
+    {
+      "id": 7,
+      "question": "[91. Ribonucleotide reductase의 조절과 hydroxyurea (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. ribonucleotide reductase가 어느 NDP를 환원할지 정하는 조절 자리와, 그 결과 맞춰지는 것은?\n\n（①）에 붙은 (d)NTP 종류가 어느 NDP를 환원할지 정해 네 가지 （②）을 맞춘다.",
+      "answer": [
+        "특이성 자리, dNTP의 균형",
+        "특이성 자리,dNTP의 균형",
+        "특이성 자리 dNTP의 균형",
+        "특이성 자리dNTP의 균형",
+        "특이성자리,dNTP의균형",
+        "특이성자리dNTP의균형"
+      ],
+      "keywords": [
+        "특이성 자리",
+        "dNTP의 균형"
+      ],
+      "explanation": "정답: 특이성 자리, dNTP의 균형\n\n완성 문장: 「특이성 자리」에 붙은 (d)NTP 종류가 어느 NDP를 환원할지 정해 네 가지 「dNTP의 균형」을 맞춘다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase의 두 조절 자리(활성 자리·특이성 자리)가 dNTP 균형을 맞추는 방식과 hydroxyurea의 작용을 쓰시오.\n원리 한 효소가 네 가지 dNTP를 모두 만들므로, 얼마나 만들지(활성)와 무엇을 만들지(특이성)를 두 자리에서 따로 정한다.\n답안\n1. 주 조절 자리(활성 자리)에 ATP가 붙으면 효소가 켜지고 dATP가 붙으면 꺼진다.\n2. 특이성 자리에 붙은 (d)NTP 종류가 어느 NDP를 환원할지 정해 네 가지 dNTP의 균형을 맞춘다.\n3. 특이성 자리에서 ATP·dATP는 피리미딘(UDP·CDP) 환원을, dTTP는 GDP 환원을, dGTP는 ADP 환원을 돕는다.\n4. hydroxyurea는 R2의 Tyr 라디칼을 없애 dNTP 합성을 멈추므로 항암제로 쓰인다.\n질문 사슬\n1. ribonucleotide reductase의 활성 조절 자리를 켜는 뉴클레오타이드와 끄는 뉴클레오타이드는? → 답: ATP가 켜고 dATP가 끈다.\n2. ribonucleotide reductase가 어느 NDP를 환원할지 정하는 조절 자리와, 그 결과 맞춰지는 것은? → 답: 특이성 자리가 정해 dNTP의 균형을 맞춘다.\n3. ribonucleotide reductase 특이성 자리에서 ATP·dATP, dTTP, dGTP는 각각 어떤 기질의 환원을 돕는가? → 답: ATP·dATP는 피리미딘, dTTP는 GDP, dGTP는 ADP 환원을 돕는다.\n4. ribonucleotide reductase의 Tyr 라디칼을 없애는 약물과, 그 약물의 용도는? → 답: hydroxyurea이며 항암제로 쓰인다.\n📌 예상 ★★\n⚠️ 함정: 높은 dATP는 효소를 α₆β₂ 고리 구조로 묶어 라디칼 전달 경로를 끊는다. hydroxyurea는 겸상적혈구빈혈에서 HbF를 늘리는 데도 쓴다 ⓘ."
+    },
+    {
+      "id": 8,
+      "question": "[91. Ribonucleotide reductase의 조절과 hydroxyurea (22장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. ribonucleotide reductase 특이성 자리에서 ATP·dATP, dTTP, dGTP는 각각 어떤 기질의 환원을 돕는가?\n\n특이성 자리에서 ATP·dATP는 （①） 환원을, dTTP는 （②） 환원을, dGTP는 （③） 환원을 돕는다.",
+      "answer": [
+        "피리미딘, GDP, ADP",
+        "피리미딘,GDP,ADP",
+        "피리미딘 GDP ADP",
+        "피리미딘GDPADP"
+      ],
+      "keywords": [
+        "피리미딘",
+        "GDP",
+        "ADP"
+      ],
+      "explanation": "정답: 피리미딘, GDP, ADP\n\n완성 문장: 특이성 자리에서 ATP·dATP는 「피리미딘」(UDP·CDP) 환원을, dTTP는 「GDP」 환원을, dGTP는 「ADP」 환원을 돕는다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase의 두 조절 자리(활성 자리·특이성 자리)가 dNTP 균형을 맞추는 방식과 hydroxyurea의 작용을 쓰시오.\n원리 한 효소가 네 가지 dNTP를 모두 만들므로, 얼마나 만들지(활성)와 무엇을 만들지(특이성)를 두 자리에서 따로 정한다.\n답안\n1. 주 조절 자리(활성 자리)에 ATP가 붙으면 효소가 켜지고 dATP가 붙으면 꺼진다.\n2. 특이성 자리에 붙은 (d)NTP 종류가 어느 NDP를 환원할지 정해 네 가지 dNTP의 균형을 맞춘다.\n3. 특이성 자리에서 ATP·dATP는 피리미딘(UDP·CDP) 환원을, dTTP는 GDP 환원을, dGTP는 ADP 환원을 돕는다.\n4. hydroxyurea는 R2의 Tyr 라디칼을 없애 dNTP 합성을 멈추므로 항암제로 쓰인다.\n질문 사슬\n1. ribonucleotide reductase의 활성 조절 자리를 켜는 뉴클레오타이드와 끄는 뉴클레오타이드는? → 답: ATP가 켜고 dATP가 끈다.\n2. ribonucleotide reductase가 어느 NDP를 환원할지 정하는 조절 자리와, 그 결과 맞춰지는 것은? → 답: 특이성 자리가 정해 dNTP의 균형을 맞춘다.\n3. ribonucleotide reductase 특이성 자리에서 ATP·dATP, dTTP, dGTP는 각각 어떤 기질의 환원을 돕는가? → 답: ATP·dATP는 피리미딘, dTTP는 GDP, dGTP는 ADP 환원을 돕는다.\n4. ribonucleotide reductase의 Tyr 라디칼을 없애는 약물과, 그 약물의 용도는? → 답: hydroxyurea이며 항암제로 쓰인다.\n📌 예상 ★★\n⚠️ 함정: 높은 dATP는 효소를 α₆β₂ 고리 구조로 묶어 라디칼 전달 경로를 끊는다. hydroxyurea는 겸상적혈구빈혈에서 HbF를 늘리는 데도 쓴다 ⓘ."
+    },
+    {
+      "id": 9,
+      "question": "[91. Ribonucleotide reductase의 조절과 hydroxyurea (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. ribonucleotide reductase의 Tyr 라디칼을 없애는 약물과, 그 약물의 용도는?\n\n（①）는 R2의 Tyr 라디칼을 없애 dNTP 합성을 멈추므로 （②）로 쓰인다.",
+      "answer": [
+        "hydroxyurea, 항암제",
+        "hydroxyurea,항암제",
+        "hydroxyurea 항암제",
+        "hydroxyurea항암제"
+      ],
+      "keywords": [
+        "hydroxyurea",
+        "항암제"
+      ],
+      "explanation": "정답: hydroxyurea, 항암제\n\n완성 문장: 「hydroxyurea」는 R2의 Tyr 라디칼을 없애 dNTP 합성을 멈추므로 「항암제」로 쓰인다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase의 두 조절 자리(활성 자리·특이성 자리)가 dNTP 균형을 맞추는 방식과 hydroxyurea의 작용을 쓰시오.\n원리 한 효소가 네 가지 dNTP를 모두 만들므로, 얼마나 만들지(활성)와 무엇을 만들지(특이성)를 두 자리에서 따로 정한다.\n답안\n1. 주 조절 자리(활성 자리)에 ATP가 붙으면 효소가 켜지고 dATP가 붙으면 꺼진다.\n2. 특이성 자리에 붙은 (d)NTP 종류가 어느 NDP를 환원할지 정해 네 가지 dNTP의 균형을 맞춘다.\n3. 특이성 자리에서 ATP·dATP는 피리미딘(UDP·CDP) 환원을, dTTP는 GDP 환원을, dGTP는 ADP 환원을 돕는다.\n4. hydroxyurea는 R2의 Tyr 라디칼을 없애 dNTP 합성을 멈추므로 항암제로 쓰인다.\n질문 사슬\n1. ribonucleotide reductase의 활성 조절 자리를 켜는 뉴클레오타이드와 끄는 뉴클레오타이드는? → 답: ATP가 켜고 dATP가 끈다.\n2. ribonucleotide reductase가 어느 NDP를 환원할지 정하는 조절 자리와, 그 결과 맞춰지는 것은? → 답: 특이성 자리가 정해 dNTP의 균형을 맞춘다.\n3. ribonucleotide reductase 특이성 자리에서 ATP·dATP, dTTP, dGTP는 각각 어떤 기질의 환원을 돕는가? → 답: ATP·dATP는 피리미딘, dTTP는 GDP, dGTP는 ADP 환원을 돕는다.\n4. ribonucleotide reductase의 Tyr 라디칼을 없애는 약물과, 그 약물의 용도는? → 답: hydroxyurea이며 항암제로 쓰인다.\n📌 예상 ★★\n⚠️ 함정: 높은 dATP는 효소를 α₆β₂ 고리 구조로 묶어 라디칼 전달 경로를 끊는다. hydroxyurea는 겸상적혈구빈혈에서 HbF를 늘리는 데도 쓴다 ⓘ."
+    },
+    {
+      "id": 10,
+      "question": "[91. Ribonucleotide reductase의 조절과 hydroxyurea (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. ribonucleotide reductase의 활성 조절 자리를 켜는 뉴클레오타이드와 끄는 뉴클레오타이드는?",
+      "answer": [
+        "ATP가 켜고 dATP가 끈다."
+      ],
+      "keywords": [
+        "ATP",
+        "dATP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: ATP, dATP\n\n모범 답: ATP가 켜고 dATP가 끈다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase의 두 조절 자리(활성 자리·특이성 자리)가 dNTP 균형을 맞추는 방식과 hydroxyurea의 작용을 쓰시오.\n원리 한 효소가 네 가지 dNTP를 모두 만들므로, 얼마나 만들지(활성)와 무엇을 만들지(특이성)를 두 자리에서 따로 정한다.\n답안\n1. 주 조절 자리(활성 자리)에 ATP가 붙으면 효소가 켜지고 dATP가 붙으면 꺼진다.\n2. 특이성 자리에 붙은 (d)NTP 종류가 어느 NDP를 환원할지 정해 네 가지 dNTP의 균형을 맞춘다.\n3. 특이성 자리에서 ATP·dATP는 피리미딘(UDP·CDP) 환원을, dTTP는 GDP 환원을, dGTP는 ADP 환원을 돕는다.\n4. hydroxyurea는 R2의 Tyr 라디칼을 없애 dNTP 합성을 멈추므로 항암제로 쓰인다.\n질문 사슬\n1. ribonucleotide reductase의 활성 조절 자리를 켜는 뉴클레오타이드와 끄는 뉴클레오타이드는? → 답: ATP가 켜고 dATP가 끈다.\n2. ribonucleotide reductase가 어느 NDP를 환원할지 정하는 조절 자리와, 그 결과 맞춰지는 것은? → 답: 특이성 자리가 정해 dNTP의 균형을 맞춘다.\n3. ribonucleotide reductase 특이성 자리에서 ATP·dATP, dTTP, dGTP는 각각 어떤 기질의 환원을 돕는가? → 답: ATP·dATP는 피리미딘, dTTP는 GDP, dGTP는 ADP 환원을 돕는다.\n4. ribonucleotide reductase의 Tyr 라디칼을 없애는 약물과, 그 약물의 용도는? → 답: hydroxyurea이며 항암제로 쓰인다.\n📌 예상 ★★\n⚠️ 함정: 높은 dATP는 효소를 α₆β₂ 고리 구조로 묶어 라디칼 전달 경로를 끊는다. hydroxyurea는 겸상적혈구빈혈에서 HbF를 늘리는 데도 쓴다 ⓘ."
+    },
+    {
+      "id": 11,
+      "question": "[91. Ribonucleotide reductase의 조절과 hydroxyurea (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. ribonucleotide reductase가 어느 NDP를 환원할지 정하는 조절 자리와, 그 결과 맞춰지는 것은?",
+      "answer": [
+        "특이성 자리가 정해 dNTP의 균형을 맞춘다."
+      ],
+      "keywords": [
+        "특이성 자리",
+        "dNTP의 균형"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 특이성 자리, dNTP의 균형\n\n모범 답: 특이성 자리가 정해 dNTP의 균형을 맞춘다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase의 두 조절 자리(활성 자리·특이성 자리)가 dNTP 균형을 맞추는 방식과 hydroxyurea의 작용을 쓰시오.\n원리 한 효소가 네 가지 dNTP를 모두 만들므로, 얼마나 만들지(활성)와 무엇을 만들지(특이성)를 두 자리에서 따로 정한다.\n답안\n1. 주 조절 자리(활성 자리)에 ATP가 붙으면 효소가 켜지고 dATP가 붙으면 꺼진다.\n2. 특이성 자리에 붙은 (d)NTP 종류가 어느 NDP를 환원할지 정해 네 가지 dNTP의 균형을 맞춘다.\n3. 특이성 자리에서 ATP·dATP는 피리미딘(UDP·CDP) 환원을, dTTP는 GDP 환원을, dGTP는 ADP 환원을 돕는다.\n4. hydroxyurea는 R2의 Tyr 라디칼을 없애 dNTP 합성을 멈추므로 항암제로 쓰인다.\n질문 사슬\n1. ribonucleotide reductase의 활성 조절 자리를 켜는 뉴클레오타이드와 끄는 뉴클레오타이드는? → 답: ATP가 켜고 dATP가 끈다.\n2. ribonucleotide reductase가 어느 NDP를 환원할지 정하는 조절 자리와, 그 결과 맞춰지는 것은? → 답: 특이성 자리가 정해 dNTP의 균형을 맞춘다.\n3. ribonucleotide reductase 특이성 자리에서 ATP·dATP, dTTP, dGTP는 각각 어떤 기질의 환원을 돕는가? → 답: ATP·dATP는 피리미딘, dTTP는 GDP, dGTP는 ADP 환원을 돕는다.\n4. ribonucleotide reductase의 Tyr 라디칼을 없애는 약물과, 그 약물의 용도는? → 답: hydroxyurea이며 항암제로 쓰인다.\n📌 예상 ★★\n⚠️ 함정: 높은 dATP는 효소를 α₆β₂ 고리 구조로 묶어 라디칼 전달 경로를 끊는다. hydroxyurea는 겸상적혈구빈혈에서 HbF를 늘리는 데도 쓴다 ⓘ."
+    },
+    {
+      "id": 12,
+      "question": "[91. Ribonucleotide reductase의 조절과 hydroxyurea (22장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. ribonucleotide reductase 특이성 자리에서 ATP·dATP, dTTP, dGTP는 각각 어떤 기질의 환원을 돕는가?",
+      "answer": [
+        "ATP·dATP는 피리미딘, dTTP는 GDP, dGTP는 ADP 환원을 돕는다."
+      ],
+      "keywords": [
+        "피리미딘",
+        "GDP",
+        "ADP"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: 피리미딘, GDP, ADP\n\n모범 답: ATP·dATP는 피리미딘, dTTP는 GDP, dGTP는 ADP 환원을 돕는다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase의 두 조절 자리(활성 자리·특이성 자리)가 dNTP 균형을 맞추는 방식과 hydroxyurea의 작용을 쓰시오.\n원리 한 효소가 네 가지 dNTP를 모두 만들므로, 얼마나 만들지(활성)와 무엇을 만들지(특이성)를 두 자리에서 따로 정한다.\n답안\n1. 주 조절 자리(활성 자리)에 ATP가 붙으면 효소가 켜지고 dATP가 붙으면 꺼진다.\n2. 특이성 자리에 붙은 (d)NTP 종류가 어느 NDP를 환원할지 정해 네 가지 dNTP의 균형을 맞춘다.\n3. 특이성 자리에서 ATP·dATP는 피리미딘(UDP·CDP) 환원을, dTTP는 GDP 환원을, dGTP는 ADP 환원을 돕는다.\n4. hydroxyurea는 R2의 Tyr 라디칼을 없애 dNTP 합성을 멈추므로 항암제로 쓰인다.\n질문 사슬\n1. ribonucleotide reductase의 활성 조절 자리를 켜는 뉴클레오타이드와 끄는 뉴클레오타이드는? → 답: ATP가 켜고 dATP가 끈다.\n2. ribonucleotide reductase가 어느 NDP를 환원할지 정하는 조절 자리와, 그 결과 맞춰지는 것은? → 답: 특이성 자리가 정해 dNTP의 균형을 맞춘다.\n3. ribonucleotide reductase 특이성 자리에서 ATP·dATP, dTTP, dGTP는 각각 어떤 기질의 환원을 돕는가? → 답: ATP·dATP는 피리미딘, dTTP는 GDP, dGTP는 ADP 환원을 돕는다.\n4. ribonucleotide reductase의 Tyr 라디칼을 없애는 약물과, 그 약물의 용도는? → 답: hydroxyurea이며 항암제로 쓰인다.\n📌 예상 ★★\n⚠️ 함정: 높은 dATP는 효소를 α₆β₂ 고리 구조로 묶어 라디칼 전달 경로를 끊는다. hydroxyurea는 겸상적혈구빈혈에서 HbF를 늘리는 데도 쓴다 ⓘ."
+    },
+    {
+      "id": 13,
+      "question": "[91. Ribonucleotide reductase의 조절과 hydroxyurea (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. ribonucleotide reductase의 Tyr 라디칼을 없애는 약물과, 그 약물의 용도는?",
+      "answer": [
+        "hydroxyurea이며 항암제로 쓰인다."
+      ],
+      "keywords": [
+        "hydroxyurea",
+        "항암제"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: hydroxyurea, 항암제\n\n모범 답: hydroxyurea이며 항암제로 쓰인다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase의 두 조절 자리(활성 자리·특이성 자리)가 dNTP 균형을 맞추는 방식과 hydroxyurea의 작용을 쓰시오.\n원리 한 효소가 네 가지 dNTP를 모두 만들므로, 얼마나 만들지(활성)와 무엇을 만들지(특이성)를 두 자리에서 따로 정한다.\n답안\n1. 주 조절 자리(활성 자리)에 ATP가 붙으면 효소가 켜지고 dATP가 붙으면 꺼진다.\n2. 특이성 자리에 붙은 (d)NTP 종류가 어느 NDP를 환원할지 정해 네 가지 dNTP의 균형을 맞춘다.\n3. 특이성 자리에서 ATP·dATP는 피리미딘(UDP·CDP) 환원을, dTTP는 GDP 환원을, dGTP는 ADP 환원을 돕는다.\n4. hydroxyurea는 R2의 Tyr 라디칼을 없애 dNTP 합성을 멈추므로 항암제로 쓰인다.\n질문 사슬\n1. ribonucleotide reductase의 활성 조절 자리를 켜는 뉴클레오타이드와 끄는 뉴클레오타이드는? → 답: ATP가 켜고 dATP가 끈다.\n2. ribonucleotide reductase가 어느 NDP를 환원할지 정하는 조절 자리와, 그 결과 맞춰지는 것은? → 답: 특이성 자리가 정해 dNTP의 균형을 맞춘다.\n3. ribonucleotide reductase 특이성 자리에서 ATP·dATP, dTTP, dGTP는 각각 어떤 기질의 환원을 돕는가? → 답: ATP·dATP는 피리미딘, dTTP는 GDP, dGTP는 ADP 환원을 돕는다.\n4. ribonucleotide reductase의 Tyr 라디칼을 없애는 약물과, 그 약물의 용도는? → 답: hydroxyurea이며 항암제로 쓰인다.\n📌 예상 ★★\n⚠️ 함정: 높은 dATP는 효소를 α₆β₂ 고리 구조로 묶어 라디칼 전달 경로를 끊는다. hydroxyurea는 겸상적혈구빈혈에서 HbF를 늘리는 데도 쓴다 ⓘ."
+    },
+    {
+      "id": 14,
+      "question": "[91. Ribonucleotide reductase의 조절과 hydroxyurea (22장)] 전체 서술: ribonucleotide reductase의 두 조절 자리(활성 자리·특이성 자리)가 dNTP 균형을 맞추는 방식과 hydroxyurea의 작용을 쓰시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. 주 조절 자리(활성 자리)에 ATP가 붙으면 효소가 켜지고 dATP가 붙으면 꺼진다.\n2. 특이성 자리에 붙은 (d)NTP 종류가 어느 NDP를 환원할지 정해 네 가지 dNTP의 균형을 맞춘다.\n3. 특이성 자리에서 ATP·dATP는 피리미딘(UDP·CDP) 환원을, dTTP는 GDP 환원을, dGTP는 ADP 환원을 돕는다.\n4. hydroxyurea는 R2의 Tyr 라디칼을 없애 dNTP 합성을 멈추므로 항암제로 쓰인다."
+      ],
+      "keywords": [
+        "ATP",
+        "dATP",
+        "특이성 자리",
+        "dNTP의 균형",
+        "피리미딘",
+        "GDP",
+        "ADP",
+        "hydroxyurea",
+        "항암제"
+      ],
+      "explanation": "핵심어: ATP, dATP, 특이성 자리, dNTP의 균형, 피리미딘, GDP, ADP, hydroxyurea, 항암제\n\n모범 답:\n1. 주 조절 자리(활성 자리)에 ATP가 붙으면 효소가 켜지고 dATP가 붙으면 꺼진다.\n2. 특이성 자리에 붙은 (d)NTP 종류가 어느 NDP를 환원할지 정해 네 가지 dNTP의 균형을 맞춘다.\n3. 특이성 자리에서 ATP·dATP는 피리미딘(UDP·CDP) 환원을, dTTP는 GDP 환원을, dGTP는 ADP 환원을 돕는다.\n4. hydroxyurea는 R2의 Tyr 라디칼을 없애 dNTP 합성을 멈추므로 항암제로 쓰인다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase의 두 조절 자리(활성 자리·특이성 자리)가 dNTP 균형을 맞추는 방식과 hydroxyurea의 작용을 쓰시오.\n원리 한 효소가 네 가지 dNTP를 모두 만들므로, 얼마나 만들지(활성)와 무엇을 만들지(특이성)를 두 자리에서 따로 정한다.\n답안\n1. 주 조절 자리(활성 자리)에 ATP가 붙으면 효소가 켜지고 dATP가 붙으면 꺼진다.\n2. 특이성 자리에 붙은 (d)NTP 종류가 어느 NDP를 환원할지 정해 네 가지 dNTP의 균형을 맞춘다.\n3. 특이성 자리에서 ATP·dATP는 피리미딘(UDP·CDP) 환원을, dTTP는 GDP 환원을, dGTP는 ADP 환원을 돕는다.\n4. hydroxyurea는 R2의 Tyr 라디칼을 없애 dNTP 합성을 멈추므로 항암제로 쓰인다.\n질문 사슬\n1. ribonucleotide reductase의 활성 조절 자리를 켜는 뉴클레오타이드와 끄는 뉴클레오타이드는? → 답: ATP가 켜고 dATP가 끈다.\n2. ribonucleotide reductase가 어느 NDP를 환원할지 정하는 조절 자리와, 그 결과 맞춰지는 것은? → 답: 특이성 자리가 정해 dNTP의 균형을 맞춘다.\n3. ribonucleotide reductase 특이성 자리에서 ATP·dATP, dTTP, dGTP는 각각 어떤 기질의 환원을 돕는가? → 답: ATP·dATP는 피리미딘, dTTP는 GDP, dGTP는 ADP 환원을 돕는다.\n4. ribonucleotide reductase의 Tyr 라디칼을 없애는 약물과, 그 약물의 용도는? → 답: hydroxyurea이며 항암제로 쓰인다.\n📌 예상 ★★\n⚠️ 함정: 높은 dATP는 효소를 α₆β₂ 고리 구조로 묶어 라디칼 전달 경로를 끊는다. hydroxyurea는 겸상적혈구빈혈에서 HbF를 늘리는 데도 쓴다 ⓘ."
+    },
+    {
+      "id": 15,
+      "question": "[92. Thymidylate(dTMP) 합성과 엽산 회로 (22장)] 빈칸에 들어갈 말은?\nQ. dTMP의 직접 전구체인 뉴클레오타이드는?\n\ndTMP는 （①）에 메틸기가 붙어 만들어지며, 이 기질은 dUTP(dUTPase)나 dCMP(탈아미노)에서 온다.",
+      "answer": [
+        "dUMP"
+      ],
+      "keywords": [
+        "dUMP"
+      ],
+      "explanation": "정답: dUMP\n\n완성 문장: dTMP는 「dUMP」에 메틸기가 붙어 만들어지며, 이 기질은 dUTP(dUTPase)나 dCMP(탈아미노)에서 온다.\n\n— 개념 시트 —\n서술 문제 dUMP에서 dTMP가 만들어지는 반응과, 이 반응 뒤 엽산 보조효소가 재생되는 과정을 쓰시오.\n원리 thymidylate synthase는 메틸기만 주는 것이 아니라 THF의 수소음이온까지 빼앗아, 쓰고 난 엽산을 DHF로 산화시킨다.\n답안\n1. dTMP는 dUMP에 메틸기가 붙어 만들어지며, 이 기질은 dUTP(dUTPase)나 dCMP(탈아미노)에서 온다.\n2. thymidylate synthase가 N⁵,N¹⁰-methylene-THF의 일탄소를 dUMP의 C-5에 옮긴다.\n3. 이때 엽산은 메틸기 환원에 수소음이온을 내주고 DHF(dihydrofolate)로 산화된다.\n4. DHF는 dihydrofolate reductase가 NADPH로 THF로 되돌리고, serine hydroxymethyltransferase가 다시 methylene-THF를 만든다.\n질문 사슬\n1. dTMP의 직접 전구체인 뉴클레오타이드는? → 답: dUMP다.\n2. dUMP를 dTMP로 바꾸는 효소와, 메틸렌기를 주는 엽산 보조효소는? → 답: thymidylate synthase가 N⁵,N¹⁰-methylene-THF의 일탄소를 쓴다.\n3. thymidylate synthase 반응에서 methylene-THF가 산화되어 생기는 형태는? → 답: DHF가 된다.\n4. DHF를 THF로 되돌리는 효소와, 그 효소의 환원제는? → 답: dihydrofolate reductase가 NADPH로 되돌린다.\n📌 예상 ★★\n⚠️ 함정: 다른 일탄소 전달 반응은 THF를 THF로 돌려주지만, thymidylate synthase만 DHF를 남긴다 → 그래서 DHFR 저해가 dTMP 합성을 막는다(93·94번)."
+    },
+    {
+      "id": 16,
+      "question": "[92. Thymidylate(dTMP) 합성과 엽산 회로 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. dUMP를 dTMP로 바꾸는 효소와, 메틸렌기를 주는 엽산 보조효소는?\n\n（①）가 （②）의 일탄소를 dUMP의 C-5에 옮긴다.",
+      "answer": [
+        "thymidylate synthase, N⁵,N¹⁰-methylene-THF",
+        "thymidylate synthase,N⁵,N¹⁰-methylene-THF",
+        "thymidylate synthase N⁵,N¹⁰-methylene-THF",
+        "thymidylate synthaseN⁵,N¹⁰-methylene-THF",
+        "thymidylatesynthase,N⁵,N¹⁰-methylene-THF",
+        "thymidylatesynthaseN⁵,N¹⁰-methylene-THF"
+      ],
+      "keywords": [
+        "thymidylate synthase",
+        "N⁵,N¹⁰-methylene-THF"
+      ],
+      "explanation": "정답: thymidylate synthase, N⁵,N¹⁰-methylene-THF\n\n완성 문장: 「thymidylate synthase」가 「N⁵,N¹⁰-methylene-THF」의 일탄소를 dUMP의 C-5에 옮긴다.\n\n— 개념 시트 —\n서술 문제 dUMP에서 dTMP가 만들어지는 반응과, 이 반응 뒤 엽산 보조효소가 재생되는 과정을 쓰시오.\n원리 thymidylate synthase는 메틸기만 주는 것이 아니라 THF의 수소음이온까지 빼앗아, 쓰고 난 엽산을 DHF로 산화시킨다.\n답안\n1. dTMP는 dUMP에 메틸기가 붙어 만들어지며, 이 기질은 dUTP(dUTPase)나 dCMP(탈아미노)에서 온다.\n2. thymidylate synthase가 N⁵,N¹⁰-methylene-THF의 일탄소를 dUMP의 C-5에 옮긴다.\n3. 이때 엽산은 메틸기 환원에 수소음이온을 내주고 DHF(dihydrofolate)로 산화된다.\n4. DHF는 dihydrofolate reductase가 NADPH로 THF로 되돌리고, serine hydroxymethyltransferase가 다시 methylene-THF를 만든다.\n질문 사슬\n1. dTMP의 직접 전구체인 뉴클레오타이드는? → 답: dUMP다.\n2. dUMP를 dTMP로 바꾸는 효소와, 메틸렌기를 주는 엽산 보조효소는? → 답: thymidylate synthase가 N⁵,N¹⁰-methylene-THF의 일탄소를 쓴다.\n3. thymidylate synthase 반응에서 methylene-THF가 산화되어 생기는 형태는? → 답: DHF가 된다.\n4. DHF를 THF로 되돌리는 효소와, 그 효소의 환원제는? → 답: dihydrofolate reductase가 NADPH로 되돌린다.\n📌 예상 ★★\n⚠️ 함정: 다른 일탄소 전달 반응은 THF를 THF로 돌려주지만, thymidylate synthase만 DHF를 남긴다 → 그래서 DHFR 저해가 dTMP 합성을 막는다(93·94번)."
+    },
+    {
+      "id": 17,
+      "question": "[92. Thymidylate(dTMP) 합성과 엽산 회로 (22장)] 빈칸에 들어갈 말은?\nQ. thymidylate synthase 반응에서 methylene-THF가 산화되어 생기는 형태는?\n\n이때 엽산은 메틸기 환원에 수소음이온을 내주고 （①）로 산화된다.",
+      "answer": [
+        "DHF"
+      ],
+      "keywords": [
+        "DHF"
+      ],
+      "explanation": "정답: DHF\n\n완성 문장: 이때 엽산은 메틸기 환원에 수소음이온을 내주고 「DHF」(dihydrofolate)로 산화된다.\n\n— 개념 시트 —\n서술 문제 dUMP에서 dTMP가 만들어지는 반응과, 이 반응 뒤 엽산 보조효소가 재생되는 과정을 쓰시오.\n원리 thymidylate synthase는 메틸기만 주는 것이 아니라 THF의 수소음이온까지 빼앗아, 쓰고 난 엽산을 DHF로 산화시킨다.\n답안\n1. dTMP는 dUMP에 메틸기가 붙어 만들어지며, 이 기질은 dUTP(dUTPase)나 dCMP(탈아미노)에서 온다.\n2. thymidylate synthase가 N⁵,N¹⁰-methylene-THF의 일탄소를 dUMP의 C-5에 옮긴다.\n3. 이때 엽산은 메틸기 환원에 수소음이온을 내주고 DHF(dihydrofolate)로 산화된다.\n4. DHF는 dihydrofolate reductase가 NADPH로 THF로 되돌리고, serine hydroxymethyltransferase가 다시 methylene-THF를 만든다.\n질문 사슬\n1. dTMP의 직접 전구체인 뉴클레오타이드는? → 답: dUMP다.\n2. dUMP를 dTMP로 바꾸는 효소와, 메틸렌기를 주는 엽산 보조효소는? → 답: thymidylate synthase가 N⁵,N¹⁰-methylene-THF의 일탄소를 쓴다.\n3. thymidylate synthase 반응에서 methylene-THF가 산화되어 생기는 형태는? → 답: DHF가 된다.\n4. DHF를 THF로 되돌리는 효소와, 그 효소의 환원제는? → 답: dihydrofolate reductase가 NADPH로 되돌린다.\n📌 예상 ★★\n⚠️ 함정: 다른 일탄소 전달 반응은 THF를 THF로 돌려주지만, thymidylate synthase만 DHF를 남긴다 → 그래서 DHFR 저해가 dTMP 합성을 막는다(93·94번)."
+    },
+    {
+      "id": 18,
+      "question": "[92. Thymidylate(dTMP) 합성과 엽산 회로 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. DHF를 THF로 되돌리는 효소와, 그 효소의 환원제는?\n\nDHF는 （①）가 （②）로 THF로 되돌리고, serine hydroxymethyltransferase가 다시 methylene-THF를 만든다.",
+      "answer": [
+        "dihydrofolate reductase, NADPH",
+        "dihydrofolate reductase,NADPH",
+        "dihydrofolate reductase NADPH",
+        "dihydrofolate reductaseNADPH",
+        "dihydrofolatereductase,NADPH",
+        "dihydrofolatereductaseNADPH"
+      ],
+      "keywords": [
+        "dihydrofolate reductase",
+        "NADPH"
+      ],
+      "explanation": "정답: dihydrofolate reductase, NADPH\n\n완성 문장: DHF는 「dihydrofolate reductase」가 「NADPH」로 THF로 되돌리고, serine hydroxymethyltransferase가 다시 methylene-THF를 만든다.\n\n— 개념 시트 —\n서술 문제 dUMP에서 dTMP가 만들어지는 반응과, 이 반응 뒤 엽산 보조효소가 재생되는 과정을 쓰시오.\n원리 thymidylate synthase는 메틸기만 주는 것이 아니라 THF의 수소음이온까지 빼앗아, 쓰고 난 엽산을 DHF로 산화시킨다.\n답안\n1. dTMP는 dUMP에 메틸기가 붙어 만들어지며, 이 기질은 dUTP(dUTPase)나 dCMP(탈아미노)에서 온다.\n2. thymidylate synthase가 N⁵,N¹⁰-methylene-THF의 일탄소를 dUMP의 C-5에 옮긴다.\n3. 이때 엽산은 메틸기 환원에 수소음이온을 내주고 DHF(dihydrofolate)로 산화된다.\n4. DHF는 dihydrofolate reductase가 NADPH로 THF로 되돌리고, serine hydroxymethyltransferase가 다시 methylene-THF를 만든다.\n질문 사슬\n1. dTMP의 직접 전구체인 뉴클레오타이드는? → 답: dUMP다.\n2. dUMP를 dTMP로 바꾸는 효소와, 메틸렌기를 주는 엽산 보조효소는? → 답: thymidylate synthase가 N⁵,N¹⁰-methylene-THF의 일탄소를 쓴다.\n3. thymidylate synthase 반응에서 methylene-THF가 산화되어 생기는 형태는? → 답: DHF가 된다.\n4. DHF를 THF로 되돌리는 효소와, 그 효소의 환원제는? → 답: dihydrofolate reductase가 NADPH로 되돌린다.\n📌 예상 ★★\n⚠️ 함정: 다른 일탄소 전달 반응은 THF를 THF로 돌려주지만, thymidylate synthase만 DHF를 남긴다 → 그래서 DHFR 저해가 dTMP 합성을 막는다(93·94번)."
+    },
+    {
+      "id": 19,
+      "question": "[92. Thymidylate(dTMP) 합성과 엽산 회로 (22장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. dTMP의 직접 전구체인 뉴클레오타이드는?",
+      "answer": [
+        "dUMP다."
+      ],
+      "keywords": [
+        "dUMP"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: dUMP\n\n모범 답: dUMP다.\n\n— 개념 시트 —\n서술 문제 dUMP에서 dTMP가 만들어지는 반응과, 이 반응 뒤 엽산 보조효소가 재생되는 과정을 쓰시오.\n원리 thymidylate synthase는 메틸기만 주는 것이 아니라 THF의 수소음이온까지 빼앗아, 쓰고 난 엽산을 DHF로 산화시킨다.\n답안\n1. dTMP는 dUMP에 메틸기가 붙어 만들어지며, 이 기질은 dUTP(dUTPase)나 dCMP(탈아미노)에서 온다.\n2. thymidylate synthase가 N⁵,N¹⁰-methylene-THF의 일탄소를 dUMP의 C-5에 옮긴다.\n3. 이때 엽산은 메틸기 환원에 수소음이온을 내주고 DHF(dihydrofolate)로 산화된다.\n4. DHF는 dihydrofolate reductase가 NADPH로 THF로 되돌리고, serine hydroxymethyltransferase가 다시 methylene-THF를 만든다.\n질문 사슬\n1. dTMP의 직접 전구체인 뉴클레오타이드는? → 답: dUMP다.\n2. dUMP를 dTMP로 바꾸는 효소와, 메틸렌기를 주는 엽산 보조효소는? → 답: thymidylate synthase가 N⁵,N¹⁰-methylene-THF의 일탄소를 쓴다.\n3. thymidylate synthase 반응에서 methylene-THF가 산화되어 생기는 형태는? → 답: DHF가 된다.\n4. DHF를 THF로 되돌리는 효소와, 그 효소의 환원제는? → 답: dihydrofolate reductase가 NADPH로 되돌린다.\n📌 예상 ★★\n⚠️ 함정: 다른 일탄소 전달 반응은 THF를 THF로 돌려주지만, thymidylate synthase만 DHF를 남긴다 → 그래서 DHFR 저해가 dTMP 합성을 막는다(93·94번)."
+    },
+    {
+      "id": 20,
+      "question": "[92. Thymidylate(dTMP) 합성과 엽산 회로 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. dUMP를 dTMP로 바꾸는 효소와, 메틸렌기를 주는 엽산 보조효소는?",
+      "answer": [
+        "thymidylate synthase가 N⁵,N¹⁰-methylene-THF의 일탄소를 쓴다."
+      ],
+      "keywords": [
+        "thymidylate synthase",
+        "N⁵,N¹⁰-methylene-THF"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: thymidylate synthase, N⁵,N¹⁰-methylene-THF\n\n모범 답: thymidylate synthase가 N⁵,N¹⁰-methylene-THF의 일탄소를 쓴다.\n\n— 개념 시트 —\n서술 문제 dUMP에서 dTMP가 만들어지는 반응과, 이 반응 뒤 엽산 보조효소가 재생되는 과정을 쓰시오.\n원리 thymidylate synthase는 메틸기만 주는 것이 아니라 THF의 수소음이온까지 빼앗아, 쓰고 난 엽산을 DHF로 산화시킨다.\n답안\n1. dTMP는 dUMP에 메틸기가 붙어 만들어지며, 이 기질은 dUTP(dUTPase)나 dCMP(탈아미노)에서 온다.\n2. thymidylate synthase가 N⁵,N¹⁰-methylene-THF의 일탄소를 dUMP의 C-5에 옮긴다.\n3. 이때 엽산은 메틸기 환원에 수소음이온을 내주고 DHF(dihydrofolate)로 산화된다.\n4. DHF는 dihydrofolate reductase가 NADPH로 THF로 되돌리고, serine hydroxymethyltransferase가 다시 methylene-THF를 만든다.\n질문 사슬\n1. dTMP의 직접 전구체인 뉴클레오타이드는? → 답: dUMP다.\n2. dUMP를 dTMP로 바꾸는 효소와, 메틸렌기를 주는 엽산 보조효소는? → 답: thymidylate synthase가 N⁵,N¹⁰-methylene-THF의 일탄소를 쓴다.\n3. thymidylate synthase 반응에서 methylene-THF가 산화되어 생기는 형태는? → 답: DHF가 된다.\n4. DHF를 THF로 되돌리는 효소와, 그 효소의 환원제는? → 답: dihydrofolate reductase가 NADPH로 되돌린다.\n📌 예상 ★★\n⚠️ 함정: 다른 일탄소 전달 반응은 THF를 THF로 돌려주지만, thymidylate synthase만 DHF를 남긴다 → 그래서 DHFR 저해가 dTMP 합성을 막는다(93·94번)."
+    }
+  ],
+  "group": "생화학Ⅱ 기말 1 · 뉴클레오타이드·아미노산 유래 물질"
+}

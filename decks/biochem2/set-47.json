@@ -1,0 +1,292 @@
+{
+  "deckId": "biochem2-47",
+  "subject": "생화학",
+  "title": "47. ADA 결손과 중증 복합 면역결핍(SCID) · 질소 고정 — nitrogenase 복합체 · Glutathione의 구조와 기능",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[99. ADA 결손과 중증 복합 면역결핍(SCID) (22장)] 빈칸에 들어갈 말은?\nQ. ADA 결손에서 쌓인 dATP가 억제하는 효소는?\n\n쌓인 dATP가 （①）를 억제해 다른 dNTP가 부족해지고 DNA 합성이 멈춘다.",
+      "answer": [
+        "ribonucleotide reductase",
+        "ribonucleotidereductase"
+      ],
+      "keywords": [
+        "ribonucleotide reductase"
+      ],
+      "explanation": "정답: ribonucleotide reductase\n\n완성 문장: 쌓인 dATP가 「ribonucleotide reductase」를 억제해 다른 dNTP가 부족해지고 DNA 합성이 멈춘다.\n\n— 개념 시트 —\n서술 문제 ADA(adenosine deaminase) 결손에 의한 중증 복합 면역결핍(SCID)의 기전과 치료(최초 유전자 치료)를 쓰시오.\n원리 ADA가 없으면 deoxyadenosine이 dATP로 쌓이고, dATP가 ribonucleotide reductase를 꺼서 림프구가 DNA를 못 만든다.\n답안\n1. ADA가 없으면 deoxyadenosine이 분해되지 못하고 림프구에서 dATP로 쌓인다(정상의 약 100배).\n2. 쌓인 dATP가 ribonucleotide reductase를 억제해 다른 dNTP가 부족해지고 DNA 합성이 멈춘다.\n3. 그 결과 T 림프구와 B 림프구가 모두 죽어 중증 복합 면역결핍(SCID)이 된다.\n4. ADA 결손은 1990년 최초의 유전자 치료가 시도된 질환이며, PEG를 붙인 효소 대체요법도 쓴다 ⓘ.\n질문 사슬\n1. ADA 결손 림프구에 쌓이는 데옥시뉴클레오타이드는? → 답: dATP다.\n2. ADA 결손에서 쌓인 dATP가 억제하는 효소는? → 답: ribonucleotide reductase를 억제한다.\n3. ADA 결손 SCID에서 죽는 두 종류의 림프구는? → 답: T 림프구와 B 림프구다.\n4. ADA 결손이 1990년 의학사에서 차지하는 의미는? → 답: 최초의 유전자 치료가 시도된 질환이다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 활성 조절 자리 기억 — ATP는 켜고 dATP는 끈다(91번). dATP를 줄이는 게 아니라 '쌓여서' 문제다."
+    },
+    {
+      "id": 2,
+      "question": "[99. ADA 결손과 중증 복합 면역결핍(SCID) (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. ADA 결손 SCID에서 죽는 두 종류의 림프구는?\n\n그 결과 （①）와 （②）가 모두 죽어 중증 복합 면역결핍(SCID)이 된다.",
+      "answer": [
+        "T 림프구, B 림프구",
+        "T 림프구,B 림프구",
+        "T 림프구 B 림프구",
+        "T 림프구B 림프구",
+        "T림프구,B림프구",
+        "T림프구B림프구"
+      ],
+      "keywords": [
+        "T 림프구",
+        "B 림프구"
+      ],
+      "explanation": "정답: T 림프구, B 림프구\n\n완성 문장: 그 결과 「T 림프구」와 「B 림프구」가 모두 죽어 중증 복합 면역결핍(SCID)이 된다.\n\n— 개념 시트 —\n서술 문제 ADA(adenosine deaminase) 결손에 의한 중증 복합 면역결핍(SCID)의 기전과 치료(최초 유전자 치료)를 쓰시오.\n원리 ADA가 없으면 deoxyadenosine이 dATP로 쌓이고, dATP가 ribonucleotide reductase를 꺼서 림프구가 DNA를 못 만든다.\n답안\n1. ADA가 없으면 deoxyadenosine이 분해되지 못하고 림프구에서 dATP로 쌓인다(정상의 약 100배).\n2. 쌓인 dATP가 ribonucleotide reductase를 억제해 다른 dNTP가 부족해지고 DNA 합성이 멈춘다.\n3. 그 결과 T 림프구와 B 림프구가 모두 죽어 중증 복합 면역결핍(SCID)이 된다.\n4. ADA 결손은 1990년 최초의 유전자 치료가 시도된 질환이며, PEG를 붙인 효소 대체요법도 쓴다 ⓘ.\n질문 사슬\n1. ADA 결손 림프구에 쌓이는 데옥시뉴클레오타이드는? → 답: dATP다.\n2. ADA 결손에서 쌓인 dATP가 억제하는 효소는? → 답: ribonucleotide reductase를 억제한다.\n3. ADA 결손 SCID에서 죽는 두 종류의 림프구는? → 답: T 림프구와 B 림프구다.\n4. ADA 결손이 1990년 의학사에서 차지하는 의미는? → 답: 최초의 유전자 치료가 시도된 질환이다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 활성 조절 자리 기억 — ATP는 켜고 dATP는 끈다(91번). dATP를 줄이는 게 아니라 '쌓여서' 문제다."
+    },
+    {
+      "id": 3,
+      "question": "[99. ADA 결손과 중증 복합 면역결핍(SCID) (22장)] 빈칸에 들어갈 말은?\nQ. ADA 결손이 1990년 의학사에서 차지하는 의미는?\n\nADA 결손은 1990년 （①）가 시도된 질환이며, PEG를 붙인 효소 대체요법도 쓴다 ⓘ.",
+      "answer": [
+        "최초의 유전자 치료",
+        "최초의유전자치료"
+      ],
+      "keywords": [
+        "최초의 유전자 치료"
+      ],
+      "explanation": "정답: 최초의 유전자 치료\n\n완성 문장: ADA 결손은 1990년 「최초의 유전자 치료」가 시도된 질환이며, PEG를 붙인 효소 대체요법도 쓴다 ⓘ.\n\n— 개념 시트 —\n서술 문제 ADA(adenosine deaminase) 결손에 의한 중증 복합 면역결핍(SCID)의 기전과 치료(최초 유전자 치료)를 쓰시오.\n원리 ADA가 없으면 deoxyadenosine이 dATP로 쌓이고, dATP가 ribonucleotide reductase를 꺼서 림프구가 DNA를 못 만든다.\n답안\n1. ADA가 없으면 deoxyadenosine이 분해되지 못하고 림프구에서 dATP로 쌓인다(정상의 약 100배).\n2. 쌓인 dATP가 ribonucleotide reductase를 억제해 다른 dNTP가 부족해지고 DNA 합성이 멈춘다.\n3. 그 결과 T 림프구와 B 림프구가 모두 죽어 중증 복합 면역결핍(SCID)이 된다.\n4. ADA 결손은 1990년 최초의 유전자 치료가 시도된 질환이며, PEG를 붙인 효소 대체요법도 쓴다 ⓘ.\n질문 사슬\n1. ADA 결손 림프구에 쌓이는 데옥시뉴클레오타이드는? → 답: dATP다.\n2. ADA 결손에서 쌓인 dATP가 억제하는 효소는? → 답: ribonucleotide reductase를 억제한다.\n3. ADA 결손 SCID에서 죽는 두 종류의 림프구는? → 답: T 림프구와 B 림프구다.\n4. ADA 결손이 1990년 의학사에서 차지하는 의미는? → 답: 최초의 유전자 치료가 시도된 질환이다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 활성 조절 자리 기억 — ATP는 켜고 dATP는 끈다(91번). dATP를 줄이는 게 아니라 '쌓여서' 문제다."
+    },
+    {
+      "id": 4,
+      "question": "[99. ADA 결손과 중증 복합 면역결핍(SCID) (22장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. ADA 결손 림프구에 쌓이는 데옥시뉴클레오타이드는?",
+      "answer": [
+        "dATP다."
+      ],
+      "keywords": [
+        "dATP"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: dATP\n\n모범 답: dATP다.\n\n— 개념 시트 —\n서술 문제 ADA(adenosine deaminase) 결손에 의한 중증 복합 면역결핍(SCID)의 기전과 치료(최초 유전자 치료)를 쓰시오.\n원리 ADA가 없으면 deoxyadenosine이 dATP로 쌓이고, dATP가 ribonucleotide reductase를 꺼서 림프구가 DNA를 못 만든다.\n답안\n1. ADA가 없으면 deoxyadenosine이 분해되지 못하고 림프구에서 dATP로 쌓인다(정상의 약 100배).\n2. 쌓인 dATP가 ribonucleotide reductase를 억제해 다른 dNTP가 부족해지고 DNA 합성이 멈춘다.\n3. 그 결과 T 림프구와 B 림프구가 모두 죽어 중증 복합 면역결핍(SCID)이 된다.\n4. ADA 결손은 1990년 최초의 유전자 치료가 시도된 질환이며, PEG를 붙인 효소 대체요법도 쓴다 ⓘ.\n질문 사슬\n1. ADA 결손 림프구에 쌓이는 데옥시뉴클레오타이드는? → 답: dATP다.\n2. ADA 결손에서 쌓인 dATP가 억제하는 효소는? → 답: ribonucleotide reductase를 억제한다.\n3. ADA 결손 SCID에서 죽는 두 종류의 림프구는? → 답: T 림프구와 B 림프구다.\n4. ADA 결손이 1990년 의학사에서 차지하는 의미는? → 답: 최초의 유전자 치료가 시도된 질환이다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 활성 조절 자리 기억 — ATP는 켜고 dATP는 끈다(91번). dATP를 줄이는 게 아니라 '쌓여서' 문제다."
+    },
+    {
+      "id": 5,
+      "question": "[99. ADA 결손과 중증 복합 면역결핍(SCID) (22장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. ADA 결손에서 쌓인 dATP가 억제하는 효소는?",
+      "answer": [
+        "ribonucleotide reductase를 억제한다."
+      ],
+      "keywords": [
+        "ribonucleotide reductase"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: ribonucleotide reductase\n\n모범 답: ribonucleotide reductase를 억제한다.\n\n— 개념 시트 —\n서술 문제 ADA(adenosine deaminase) 결손에 의한 중증 복합 면역결핍(SCID)의 기전과 치료(최초 유전자 치료)를 쓰시오.\n원리 ADA가 없으면 deoxyadenosine이 dATP로 쌓이고, dATP가 ribonucleotide reductase를 꺼서 림프구가 DNA를 못 만든다.\n답안\n1. ADA가 없으면 deoxyadenosine이 분해되지 못하고 림프구에서 dATP로 쌓인다(정상의 약 100배).\n2. 쌓인 dATP가 ribonucleotide reductase를 억제해 다른 dNTP가 부족해지고 DNA 합성이 멈춘다.\n3. 그 결과 T 림프구와 B 림프구가 모두 죽어 중증 복합 면역결핍(SCID)이 된다.\n4. ADA 결손은 1990년 최초의 유전자 치료가 시도된 질환이며, PEG를 붙인 효소 대체요법도 쓴다 ⓘ.\n질문 사슬\n1. ADA 결손 림프구에 쌓이는 데옥시뉴클레오타이드는? → 답: dATP다.\n2. ADA 결손에서 쌓인 dATP가 억제하는 효소는? → 답: ribonucleotide reductase를 억제한다.\n3. ADA 결손 SCID에서 죽는 두 종류의 림프구는? → 답: T 림프구와 B 림프구다.\n4. ADA 결손이 1990년 의학사에서 차지하는 의미는? → 답: 최초의 유전자 치료가 시도된 질환이다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 활성 조절 자리 기억 — ATP는 켜고 dATP는 끈다(91번). dATP를 줄이는 게 아니라 '쌓여서' 문제다."
+    },
+    {
+      "id": 6,
+      "question": "[99. ADA 결손과 중증 복합 면역결핍(SCID) (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. ADA 결손 SCID에서 죽는 두 종류의 림프구는?",
+      "answer": [
+        "T 림프구와 B 림프구다."
+      ],
+      "keywords": [
+        "T 림프구",
+        "B 림프구"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: T 림프구, B 림프구\n\n모범 답: T 림프구와 B 림프구다.\n\n— 개념 시트 —\n서술 문제 ADA(adenosine deaminase) 결손에 의한 중증 복합 면역결핍(SCID)의 기전과 치료(최초 유전자 치료)를 쓰시오.\n원리 ADA가 없으면 deoxyadenosine이 dATP로 쌓이고, dATP가 ribonucleotide reductase를 꺼서 림프구가 DNA를 못 만든다.\n답안\n1. ADA가 없으면 deoxyadenosine이 분해되지 못하고 림프구에서 dATP로 쌓인다(정상의 약 100배).\n2. 쌓인 dATP가 ribonucleotide reductase를 억제해 다른 dNTP가 부족해지고 DNA 합성이 멈춘다.\n3. 그 결과 T 림프구와 B 림프구가 모두 죽어 중증 복합 면역결핍(SCID)이 된다.\n4. ADA 결손은 1990년 최초의 유전자 치료가 시도된 질환이며, PEG를 붙인 효소 대체요법도 쓴다 ⓘ.\n질문 사슬\n1. ADA 결손 림프구에 쌓이는 데옥시뉴클레오타이드는? → 답: dATP다.\n2. ADA 결손에서 쌓인 dATP가 억제하는 효소는? → 답: ribonucleotide reductase를 억제한다.\n3. ADA 결손 SCID에서 죽는 두 종류의 림프구는? → 답: T 림프구와 B 림프구다.\n4. ADA 결손이 1990년 의학사에서 차지하는 의미는? → 답: 최초의 유전자 치료가 시도된 질환이다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 활성 조절 자리 기억 — ATP는 켜고 dATP는 끈다(91번). dATP를 줄이는 게 아니라 '쌓여서' 문제다."
+    },
+    {
+      "id": 7,
+      "question": "[99. ADA 결손과 중증 복합 면역결핍(SCID) (22장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. ADA 결손이 1990년 의학사에서 차지하는 의미는?",
+      "answer": [
+        "최초의 유전자 치료가 시도된 질환이다."
+      ],
+      "keywords": [
+        "최초의 유전자 치료"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 최초의 유전자 치료\n\n모범 답: 최초의 유전자 치료가 시도된 질환이다.\n\n— 개념 시트 —\n서술 문제 ADA(adenosine deaminase) 결손에 의한 중증 복합 면역결핍(SCID)의 기전과 치료(최초 유전자 치료)를 쓰시오.\n원리 ADA가 없으면 deoxyadenosine이 dATP로 쌓이고, dATP가 ribonucleotide reductase를 꺼서 림프구가 DNA를 못 만든다.\n답안\n1. ADA가 없으면 deoxyadenosine이 분해되지 못하고 림프구에서 dATP로 쌓인다(정상의 약 100배).\n2. 쌓인 dATP가 ribonucleotide reductase를 억제해 다른 dNTP가 부족해지고 DNA 합성이 멈춘다.\n3. 그 결과 T 림프구와 B 림프구가 모두 죽어 중증 복합 면역결핍(SCID)이 된다.\n4. ADA 결손은 1990년 최초의 유전자 치료가 시도된 질환이며, PEG를 붙인 효소 대체요법도 쓴다 ⓘ.\n질문 사슬\n1. ADA 결손 림프구에 쌓이는 데옥시뉴클레오타이드는? → 답: dATP다.\n2. ADA 결손에서 쌓인 dATP가 억제하는 효소는? → 답: ribonucleotide reductase를 억제한다.\n3. ADA 결손 SCID에서 죽는 두 종류의 림프구는? → 답: T 림프구와 B 림프구다.\n4. ADA 결손이 1990년 의학사에서 차지하는 의미는? → 답: 최초의 유전자 치료가 시도된 질환이다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 활성 조절 자리 기억 — ATP는 켜고 dATP는 끈다(91번). dATP를 줄이는 게 아니라 '쌓여서' 문제다."
+    },
+    {
+      "id": 8,
+      "question": "[99. ADA 결손과 중증 복합 면역결핍(SCID) (22장)] 전체 서술: ADA(adenosine deaminase) 결손에 의한 중증 복합 면역결핍(SCID)의 기전과 치료(최초 유전자 치료)를 쓰시오. (핵심어 5개 모두 들어가야 정답)",
+      "answer": [
+        "1. ADA가 없으면 deoxyadenosine이 분해되지 못하고 림프구에서 dATP로 쌓인다(정상의 약 100배).\n2. 쌓인 dATP가 ribonucleotide reductase를 억제해 다른 dNTP가 부족해지고 DNA 합성이 멈춘다.\n3. 그 결과 T 림프구와 B 림프구가 모두 죽어 중증 복합 면역결핍(SCID)이 된다.\n4. ADA 결손은 1990년 최초의 유전자 치료가 시도된 질환이며, PEG를 붙인 효소 대체요법도 쓴다 ⓘ."
+      ],
+      "keywords": [
+        "dATP",
+        "ribonucleotide reductase",
+        "T 림프구",
+        "B 림프구",
+        "최초의 유전자 치료"
+      ],
+      "explanation": "핵심어: dATP, ribonucleotide reductase, T 림프구, B 림프구, 최초의 유전자 치료\n\n모범 답:\n1. ADA가 없으면 deoxyadenosine이 분해되지 못하고 림프구에서 dATP로 쌓인다(정상의 약 100배).\n2. 쌓인 dATP가 ribonucleotide reductase를 억제해 다른 dNTP가 부족해지고 DNA 합성이 멈춘다.\n3. 그 결과 T 림프구와 B 림프구가 모두 죽어 중증 복합 면역결핍(SCID)이 된다.\n4. ADA 결손은 1990년 최초의 유전자 치료가 시도된 질환이며, PEG를 붙인 효소 대체요법도 쓴다 ⓘ.\n\n— 개념 시트 —\n서술 문제 ADA(adenosine deaminase) 결손에 의한 중증 복합 면역결핍(SCID)의 기전과 치료(최초 유전자 치료)를 쓰시오.\n원리 ADA가 없으면 deoxyadenosine이 dATP로 쌓이고, dATP가 ribonucleotide reductase를 꺼서 림프구가 DNA를 못 만든다.\n답안\n1. ADA가 없으면 deoxyadenosine이 분해되지 못하고 림프구에서 dATP로 쌓인다(정상의 약 100배).\n2. 쌓인 dATP가 ribonucleotide reductase를 억제해 다른 dNTP가 부족해지고 DNA 합성이 멈춘다.\n3. 그 결과 T 림프구와 B 림프구가 모두 죽어 중증 복합 면역결핍(SCID)이 된다.\n4. ADA 결손은 1990년 최초의 유전자 치료가 시도된 질환이며, PEG를 붙인 효소 대체요법도 쓴다 ⓘ.\n질문 사슬\n1. ADA 결손 림프구에 쌓이는 데옥시뉴클레오타이드는? → 답: dATP다.\n2. ADA 결손에서 쌓인 dATP가 억제하는 효소는? → 답: ribonucleotide reductase를 억제한다.\n3. ADA 결손 SCID에서 죽는 두 종류의 림프구는? → 답: T 림프구와 B 림프구다.\n4. ADA 결손이 1990년 의학사에서 차지하는 의미는? → 답: 최초의 유전자 치료가 시도된 질환이다.\n📌 예상 ★★★ (B 질병 ↔ 효소)\n⚠️ 함정: 활성 조절 자리 기억 — ATP는 켜고 dATP는 끈다(91번). dATP를 줄이는 게 아니라 '쌓여서' 문제다."
+    },
+    {
+      "id": 9,
+      "question": "[100. 질소 고정 — nitrogenase 복합체 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. nitrogenase 복합체에서 전자를 주는 단백질과, N₂를 환원하는 단백질은?\n\nnitrogenase 복합체는 전자를 주는 （①）와 N₂를 환원하는 （②）로 이루어진다.",
+      "answer": [
+        "dinitrogenase reductase, dinitrogenase",
+        "dinitrogenase reductase,dinitrogenase",
+        "dinitrogenase reductase dinitrogenase",
+        "dinitrogenase reductasedinitrogenase",
+        "dinitrogenasereductase,dinitrogenase",
+        "dinitrogenasereductasedinitrogenase"
+      ],
+      "keywords": [
+        "dinitrogenase reductase",
+        "dinitrogenase"
+      ],
+      "explanation": "정답: dinitrogenase reductase, dinitrogenase\n\n완성 문장: nitrogenase 복합체는 전자를 주는 「dinitrogenase reductase」(Fe 단백질)와 N₂를 환원하는 「dinitrogenase」(MoFe 단백질)로 이루어진다.\n\n— 개념 시트 —\n서술 문제 질소고정 효소(nitrogenase) 복합체의 구성과 반응, O₂에 민감한 문제를 뿌리혹이 해결하는 방법을 쓰시오.\n원리 N≡N 삼중 결합을 끊는 데 ATP를 아주 많이 쓰며, 효소가 O₂에 망가지므로 산소를 가두는 구조가 따로 필요하다.\n답안\n1. nitrogenase 복합체는 전자를 주는 dinitrogenase reductase(Fe 단백질)와 N₂를 환원하는 dinitrogenase(MoFe 단백질)로 이루어진다.\n2. dinitrogenase의 활성자리는 Mo와 Fe를 가진 FeMo 보조인자다.\n3. N₂ 1분자를 환원하는 데 전자 8개와 ATP 16개가 들고, 부산물로 H₂가 1분자 나온다.\n4. nitrogenase는 O₂에 비가역적으로 망가지므로, 콩과 뿌리혹은 leghemoglobin으로 산소를 붙잡아 박테로이드 주변 농도를 낮춘다.\n질문 사슬\n1. nitrogenase 복합체에서 전자를 주는 단백질과, N₂를 환원하는 단백질은? → 답: dinitrogenase reductase가 전자를 주고 dinitrogenase가 N₂를 환원한다.\n2. dinitrogenase의 활성자리 보조인자는? → 답: FeMo 보조인자다.\n3. N₂ 1분자 환원에 드는 전자 수와 ATP 수, 그리고 함께 생기는 기체 부산물은? → 답: 전자 8개, ATP 16개가 들고 H₂가 나온다.\n4. nitrogenase를 망가뜨리는 기체와, 콩과 뿌리혹에서 그 기체를 붙잡는 단백질은? → 답: O₂가 망가뜨리며 leghemoglobin이 붙잡는다.\n📌 예상 ★\n⚠️ 함정: 전자 8개 중 6개만 N₂ → 2NH₃에 쓰이고 2개는 H₂를 만든다. 남세균은 이형세포(heterocyst)로 O₂를 피한다."
+    },
+    {
+      "id": 10,
+      "question": "[100. 질소 고정 — nitrogenase 복합체 (22장)] 빈칸에 들어갈 말은?\nQ. dinitrogenase의 활성자리 보조인자는?\n\ndinitrogenase의 활성자리는 Mo와 Fe를 가진 （①）다.",
+      "answer": [
+        "FeMo 보조인자",
+        "FeMo보조인자"
+      ],
+      "keywords": [
+        "FeMo 보조인자"
+      ],
+      "explanation": "정답: FeMo 보조인자\n\n완성 문장: dinitrogenase의 활성자리는 Mo와 Fe를 가진 「FeMo 보조인자」다.\n\n— 개념 시트 —\n서술 문제 질소고정 효소(nitrogenase) 복합체의 구성과 반응, O₂에 민감한 문제를 뿌리혹이 해결하는 방법을 쓰시오.\n원리 N≡N 삼중 결합을 끊는 데 ATP를 아주 많이 쓰며, 효소가 O₂에 망가지므로 산소를 가두는 구조가 따로 필요하다.\n답안\n1. nitrogenase 복합체는 전자를 주는 dinitrogenase reductase(Fe 단백질)와 N₂를 환원하는 dinitrogenase(MoFe 단백질)로 이루어진다.\n2. dinitrogenase의 활성자리는 Mo와 Fe를 가진 FeMo 보조인자다.\n3. N₂ 1분자를 환원하는 데 전자 8개와 ATP 16개가 들고, 부산물로 H₂가 1분자 나온다.\n4. nitrogenase는 O₂에 비가역적으로 망가지므로, 콩과 뿌리혹은 leghemoglobin으로 산소를 붙잡아 박테로이드 주변 농도를 낮춘다.\n질문 사슬\n1. nitrogenase 복합체에서 전자를 주는 단백질과, N₂를 환원하는 단백질은? → 답: dinitrogenase reductase가 전자를 주고 dinitrogenase가 N₂를 환원한다.\n2. dinitrogenase의 활성자리 보조인자는? → 답: FeMo 보조인자다.\n3. N₂ 1분자 환원에 드는 전자 수와 ATP 수, 그리고 함께 생기는 기체 부산물은? → 답: 전자 8개, ATP 16개가 들고 H₂가 나온다.\n4. nitrogenase를 망가뜨리는 기체와, 콩과 뿌리혹에서 그 기체를 붙잡는 단백질은? → 답: O₂가 망가뜨리며 leghemoglobin이 붙잡는다.\n📌 예상 ★\n⚠️ 함정: 전자 8개 중 6개만 N₂ → 2NH₃에 쓰이고 2개는 H₂를 만든다. 남세균은 이형세포(heterocyst)로 O₂를 피한다."
+    },
+    {
+      "id": 11,
+      "question": "[100. 질소 고정 — nitrogenase 복합체 (22장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. N₂ 1분자 환원에 드는 전자 수와 ATP 수, 그리고 함께 생기는 기체 부산물은?\n\nN₂ 1분자를 환원하는 데 전자 （①）와 ATP （②）가 들고, 부산물로 （③）가 1분자 나온다.",
+      "answer": [
+        "8개, 16개, H₂",
+        "8개,16개,H₂",
+        "8개 16개 H₂",
+        "8개16개H₂"
+      ],
+      "keywords": [
+        "8개",
+        "16개",
+        "H₂"
+      ],
+      "explanation": "정답: 8개, 16개, H₂\n\n완성 문장: N₂ 1분자를 환원하는 데 전자 「8개」와 ATP 「16개」가 들고, 부산물로 「H₂」가 1분자 나온다.\n\n— 개념 시트 —\n서술 문제 질소고정 효소(nitrogenase) 복합체의 구성과 반응, O₂에 민감한 문제를 뿌리혹이 해결하는 방법을 쓰시오.\n원리 N≡N 삼중 결합을 끊는 데 ATP를 아주 많이 쓰며, 효소가 O₂에 망가지므로 산소를 가두는 구조가 따로 필요하다.\n답안\n1. nitrogenase 복합체는 전자를 주는 dinitrogenase reductase(Fe 단백질)와 N₂를 환원하는 dinitrogenase(MoFe 단백질)로 이루어진다.\n2. dinitrogenase의 활성자리는 Mo와 Fe를 가진 FeMo 보조인자다.\n3. N₂ 1분자를 환원하는 데 전자 8개와 ATP 16개가 들고, 부산물로 H₂가 1분자 나온다.\n4. nitrogenase는 O₂에 비가역적으로 망가지므로, 콩과 뿌리혹은 leghemoglobin으로 산소를 붙잡아 박테로이드 주변 농도를 낮춘다.\n질문 사슬\n1. nitrogenase 복합체에서 전자를 주는 단백질과, N₂를 환원하는 단백질은? → 답: dinitrogenase reductase가 전자를 주고 dinitrogenase가 N₂를 환원한다.\n2. dinitrogenase의 활성자리 보조인자는? → 답: FeMo 보조인자다.\n3. N₂ 1분자 환원에 드는 전자 수와 ATP 수, 그리고 함께 생기는 기체 부산물은? → 답: 전자 8개, ATP 16개가 들고 H₂가 나온다.\n4. nitrogenase를 망가뜨리는 기체와, 콩과 뿌리혹에서 그 기체를 붙잡는 단백질은? → 답: O₂가 망가뜨리며 leghemoglobin이 붙잡는다.\n📌 예상 ★\n⚠️ 함정: 전자 8개 중 6개만 N₂ → 2NH₃에 쓰이고 2개는 H₂를 만든다. 남세균은 이형세포(heterocyst)로 O₂를 피한다."
+    },
+    {
+      "id": 12,
+      "question": "[100. 질소 고정 — nitrogenase 복합체 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. nitrogenase를 망가뜨리는 기체와, 콩과 뿌리혹에서 그 기체를 붙잡는 단백질은?\n\nnitrogenase는 （①）에 비가역적으로 망가지므로, 콩과 뿌리혹은 （②）으로 산소를 붙잡아 박테로이드 주변 농도를 낮춘다.",
+      "answer": [
+        "O₂, leghemoglobin",
+        "O₂,leghemoglobin",
+        "O₂ leghemoglobin",
+        "O₂leghemoglobin"
+      ],
+      "keywords": [
+        "O₂",
+        "leghemoglobin"
+      ],
+      "explanation": "정답: O₂, leghemoglobin\n\n완성 문장: nitrogenase는 「O₂」에 비가역적으로 망가지므로, 콩과 뿌리혹은 「leghemoglobin」으로 산소를 붙잡아 박테로이드 주변 농도를 낮춘다.\n\n— 개념 시트 —\n서술 문제 질소고정 효소(nitrogenase) 복합체의 구성과 반응, O₂에 민감한 문제를 뿌리혹이 해결하는 방법을 쓰시오.\n원리 N≡N 삼중 결합을 끊는 데 ATP를 아주 많이 쓰며, 효소가 O₂에 망가지므로 산소를 가두는 구조가 따로 필요하다.\n답안\n1. nitrogenase 복합체는 전자를 주는 dinitrogenase reductase(Fe 단백질)와 N₂를 환원하는 dinitrogenase(MoFe 단백질)로 이루어진다.\n2. dinitrogenase의 활성자리는 Mo와 Fe를 가진 FeMo 보조인자다.\n3. N₂ 1분자를 환원하는 데 전자 8개와 ATP 16개가 들고, 부산물로 H₂가 1분자 나온다.\n4. nitrogenase는 O₂에 비가역적으로 망가지므로, 콩과 뿌리혹은 leghemoglobin으로 산소를 붙잡아 박테로이드 주변 농도를 낮춘다.\n질문 사슬\n1. nitrogenase 복합체에서 전자를 주는 단백질과, N₂를 환원하는 단백질은? → 답: dinitrogenase reductase가 전자를 주고 dinitrogenase가 N₂를 환원한다.\n2. dinitrogenase의 활성자리 보조인자는? → 답: FeMo 보조인자다.\n3. N₂ 1분자 환원에 드는 전자 수와 ATP 수, 그리고 함께 생기는 기체 부산물은? → 답: 전자 8개, ATP 16개가 들고 H₂가 나온다.\n4. nitrogenase를 망가뜨리는 기체와, 콩과 뿌리혹에서 그 기체를 붙잡는 단백질은? → 답: O₂가 망가뜨리며 leghemoglobin이 붙잡는다.\n📌 예상 ★\n⚠️ 함정: 전자 8개 중 6개만 N₂ → 2NH₃에 쓰이고 2개는 H₂를 만든다. 남세균은 이형세포(heterocyst)로 O₂를 피한다."
+    },
+    {
+      "id": 13,
+      "question": "[100. 질소 고정 — nitrogenase 복합체 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. nitrogenase 복합체에서 전자를 주는 단백질과, N₂를 환원하는 단백질은?",
+      "answer": [
+        "dinitrogenase reductase가 전자를 주고 dinitrogenase가 N₂를 환원한다."
+      ],
+      "keywords": [
+        "dinitrogenase reductase",
+        "dinitrogenase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: dinitrogenase reductase, dinitrogenase\n\n모범 답: dinitrogenase reductase가 전자를 주고 dinitrogenase가 N₂를 환원한다.\n\n— 개념 시트 —\n서술 문제 질소고정 효소(nitrogenase) 복합체의 구성과 반응, O₂에 민감한 문제를 뿌리혹이 해결하는 방법을 쓰시오.\n원리 N≡N 삼중 결합을 끊는 데 ATP를 아주 많이 쓰며, 효소가 O₂에 망가지므로 산소를 가두는 구조가 따로 필요하다.\n답안\n1. nitrogenase 복합체는 전자를 주는 dinitrogenase reductase(Fe 단백질)와 N₂를 환원하는 dinitrogenase(MoFe 단백질)로 이루어진다.\n2. dinitrogenase의 활성자리는 Mo와 Fe를 가진 FeMo 보조인자다.\n3. N₂ 1분자를 환원하는 데 전자 8개와 ATP 16개가 들고, 부산물로 H₂가 1분자 나온다.\n4. nitrogenase는 O₂에 비가역적으로 망가지므로, 콩과 뿌리혹은 leghemoglobin으로 산소를 붙잡아 박테로이드 주변 농도를 낮춘다.\n질문 사슬\n1. nitrogenase 복합체에서 전자를 주는 단백질과, N₂를 환원하는 단백질은? → 답: dinitrogenase reductase가 전자를 주고 dinitrogenase가 N₂를 환원한다.\n2. dinitrogenase의 활성자리 보조인자는? → 답: FeMo 보조인자다.\n3. N₂ 1분자 환원에 드는 전자 수와 ATP 수, 그리고 함께 생기는 기체 부산물은? → 답: 전자 8개, ATP 16개가 들고 H₂가 나온다.\n4. nitrogenase를 망가뜨리는 기체와, 콩과 뿌리혹에서 그 기체를 붙잡는 단백질은? → 답: O₂가 망가뜨리며 leghemoglobin이 붙잡는다.\n📌 예상 ★\n⚠️ 함정: 전자 8개 중 6개만 N₂ → 2NH₃에 쓰이고 2개는 H₂를 만든다. 남세균은 이형세포(heterocyst)로 O₂를 피한다."
+    },
+    {
+      "id": 14,
+      "question": "[100. 질소 고정 — nitrogenase 복합체 (22장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. dinitrogenase의 활성자리 보조인자는?",
+      "answer": [
+        "FeMo 보조인자다."
+      ],
+      "keywords": [
+        "FeMo 보조인자"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: FeMo 보조인자\n\n모범 답: FeMo 보조인자다.\n\n— 개념 시트 —\n서술 문제 질소고정 효소(nitrogenase) 복합체의 구성과 반응, O₂에 민감한 문제를 뿌리혹이 해결하는 방법을 쓰시오.\n원리 N≡N 삼중 결합을 끊는 데 ATP를 아주 많이 쓰며, 효소가 O₂에 망가지므로 산소를 가두는 구조가 따로 필요하다.\n답안\n1. nitrogenase 복합체는 전자를 주는 dinitrogenase reductase(Fe 단백질)와 N₂를 환원하는 dinitrogenase(MoFe 단백질)로 이루어진다.\n2. dinitrogenase의 활성자리는 Mo와 Fe를 가진 FeMo 보조인자다.\n3. N₂ 1분자를 환원하는 데 전자 8개와 ATP 16개가 들고, 부산물로 H₂가 1분자 나온다.\n4. nitrogenase는 O₂에 비가역적으로 망가지므로, 콩과 뿌리혹은 leghemoglobin으로 산소를 붙잡아 박테로이드 주변 농도를 낮춘다.\n질문 사슬\n1. nitrogenase 복합체에서 전자를 주는 단백질과, N₂를 환원하는 단백질은? → 답: dinitrogenase reductase가 전자를 주고 dinitrogenase가 N₂를 환원한다.\n2. dinitrogenase의 활성자리 보조인자는? → 답: FeMo 보조인자다.\n3. N₂ 1분자 환원에 드는 전자 수와 ATP 수, 그리고 함께 생기는 기체 부산물은? → 답: 전자 8개, ATP 16개가 들고 H₂가 나온다.\n4. nitrogenase를 망가뜨리는 기체와, 콩과 뿌리혹에서 그 기체를 붙잡는 단백질은? → 답: O₂가 망가뜨리며 leghemoglobin이 붙잡는다.\n📌 예상 ★\n⚠️ 함정: 전자 8개 중 6개만 N₂ → 2NH₃에 쓰이고 2개는 H₂를 만든다. 남세균은 이형세포(heterocyst)로 O₂를 피한다."
+    },
+    {
+      "id": 15,
+      "question": "[100. 질소 고정 — nitrogenase 복합체 (22장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. N₂ 1분자 환원에 드는 전자 수와 ATP 수, 그리고 함께 생기는 기체 부산물은?",
+      "answer": [
+        "전자 8개, ATP 16개가 들고 H₂가 나온다."
+      ],
+      "keywords": [
+        "8개",
+        "16개",
+        "H₂"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: 8개, 16개, H₂\n\n모범 답: 전자 8개, ATP 16개가 들고 H₂가 나온다.\n\n— 개념 시트 —\n서술 문제 질소고정 효소(nitrogenase) 복합체의 구성과 반응, O₂에 민감한 문제를 뿌리혹이 해결하는 방법을 쓰시오.\n원리 N≡N 삼중 결합을 끊는 데 ATP를 아주 많이 쓰며, 효소가 O₂에 망가지므로 산소를 가두는 구조가 따로 필요하다.\n답안\n1. nitrogenase 복합체는 전자를 주는 dinitrogenase reductase(Fe 단백질)와 N₂를 환원하는 dinitrogenase(MoFe 단백질)로 이루어진다.\n2. dinitrogenase의 활성자리는 Mo와 Fe를 가진 FeMo 보조인자다.\n3. N₂ 1분자를 환원하는 데 전자 8개와 ATP 16개가 들고, 부산물로 H₂가 1분자 나온다.\n4. nitrogenase는 O₂에 비가역적으로 망가지므로, 콩과 뿌리혹은 leghemoglobin으로 산소를 붙잡아 박테로이드 주변 농도를 낮춘다.\n질문 사슬\n1. nitrogenase 복합체에서 전자를 주는 단백질과, N₂를 환원하는 단백질은? → 답: dinitrogenase reductase가 전자를 주고 dinitrogenase가 N₂를 환원한다.\n2. dinitrogenase의 활성자리 보조인자는? → 답: FeMo 보조인자다.\n3. N₂ 1분자 환원에 드는 전자 수와 ATP 수, 그리고 함께 생기는 기체 부산물은? → 답: 전자 8개, ATP 16개가 들고 H₂가 나온다.\n4. nitrogenase를 망가뜨리는 기체와, 콩과 뿌리혹에서 그 기체를 붙잡는 단백질은? → 답: O₂가 망가뜨리며 leghemoglobin이 붙잡는다.\n📌 예상 ★\n⚠️ 함정: 전자 8개 중 6개만 N₂ → 2NH₃에 쓰이고 2개는 H₂를 만든다. 남세균은 이형세포(heterocyst)로 O₂를 피한다."
+    },
+    {
+      "id": 16,
+      "question": "[100. 질소 고정 — nitrogenase 복합체 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. nitrogenase를 망가뜨리는 기체와, 콩과 뿌리혹에서 그 기체를 붙잡는 단백질은?",
+      "answer": [
+        "O₂가 망가뜨리며 leghemoglobin이 붙잡는다."
+      ],
+      "keywords": [
+        "O₂",
+        "leghemoglobin"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: O₂, leghemoglobin\n\n모범 답: O₂가 망가뜨리며 leghemoglobin이 붙잡는다.\n\n— 개념 시트 —\n서술 문제 질소고정 효소(nitrogenase) 복합체의 구성과 반응, O₂에 민감한 문제를 뿌리혹이 해결하는 방법을 쓰시오.\n원리 N≡N 삼중 결합을 끊는 데 ATP를 아주 많이 쓰며, 효소가 O₂에 망가지므로 산소를 가두는 구조가 따로 필요하다.\n답안\n1. nitrogenase 복합체는 전자를 주는 dinitrogenase reductase(Fe 단백질)와 N₂를 환원하는 dinitrogenase(MoFe 단백질)로 이루어진다.\n2. dinitrogenase의 활성자리는 Mo와 Fe를 가진 FeMo 보조인자다.\n3. N₂ 1분자를 환원하는 데 전자 8개와 ATP 16개가 들고, 부산물로 H₂가 1분자 나온다.\n4. nitrogenase는 O₂에 비가역적으로 망가지므로, 콩과 뿌리혹은 leghemoglobin으로 산소를 붙잡아 박테로이드 주변 농도를 낮춘다.\n질문 사슬\n1. nitrogenase 복합체에서 전자를 주는 단백질과, N₂를 환원하는 단백질은? → 답: dinitrogenase reductase가 전자를 주고 dinitrogenase가 N₂를 환원한다.\n2. dinitrogenase의 활성자리 보조인자는? → 답: FeMo 보조인자다.\n3. N₂ 1분자 환원에 드는 전자 수와 ATP 수, 그리고 함께 생기는 기체 부산물은? → 답: 전자 8개, ATP 16개가 들고 H₂가 나온다.\n4. nitrogenase를 망가뜨리는 기체와, 콩과 뿌리혹에서 그 기체를 붙잡는 단백질은? → 답: O₂가 망가뜨리며 leghemoglobin이 붙잡는다.\n📌 예상 ★\n⚠️ 함정: 전자 8개 중 6개만 N₂ → 2NH₃에 쓰이고 2개는 H₂를 만든다. 남세균은 이형세포(heterocyst)로 O₂를 피한다."
+    },
+    {
+      "id": 17,
+      "question": "[100. 질소 고정 — nitrogenase 복합체 (22장)] 전체 서술: 질소고정 효소(nitrogenase) 복합체의 구성과 반응, O₂에 민감한 문제를 뿌리혹이 해결하는 방법을 쓰시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. nitrogenase 복합체는 전자를 주는 dinitrogenase reductase(Fe 단백질)와 N₂를 환원하는 dinitrogenase(MoFe 단백질)로 이루어진다.\n2. dinitrogenase의 활성자리는 Mo와 Fe를 가진 FeMo 보조인자다.\n3. N₂ 1분자를 환원하는 데 전자 8개와 ATP 16개가 들고, 부산물로 H₂가 1분자 나온다.\n4. nitrogenase는 O₂에 비가역적으로 망가지므로, 콩과 뿌리혹은 leghemoglobin으로 산소를 붙잡아 박테로이드 주변 농도를 낮춘다."
+      ],
+      "keywords": [
+        "dinitrogenase reductase",
+        "dinitrogenase",
+        "FeMo 보조인자",
+        "8개",
+        "16개",
+        "H₂",
+        "O₂",
+        "leghemoglobin"
+      ],
+      "explanation": "핵심어: dinitrogenase reductase, dinitrogenase, FeMo 보조인자, 8개, 16개, H₂, O₂, leghemoglobin\n\n모범 답:\n1. nitrogenase 복합체는 전자를 주는 dinitrogenase reductase(Fe 단백질)와 N₂를 환원하는 dinitrogenase(MoFe 단백질)로 이루어진다.\n2. dinitrogenase의 활성자리는 Mo와 Fe를 가진 FeMo 보조인자다.\n3. N₂ 1분자를 환원하는 데 전자 8개와 ATP 16개가 들고, 부산물로 H₂가 1분자 나온다.\n4. nitrogenase는 O₂에 비가역적으로 망가지므로, 콩과 뿌리혹은 leghemoglobin으로 산소를 붙잡아 박테로이드 주변 농도를 낮춘다.\n\n— 개념 시트 —\n서술 문제 질소고정 효소(nitrogenase) 복합체의 구성과 반응, O₂에 민감한 문제를 뿌리혹이 해결하는 방법을 쓰시오.\n원리 N≡N 삼중 결합을 끊는 데 ATP를 아주 많이 쓰며, 효소가 O₂에 망가지므로 산소를 가두는 구조가 따로 필요하다.\n답안\n1. nitrogenase 복합체는 전자를 주는 dinitrogenase reductase(Fe 단백질)와 N₂를 환원하는 dinitrogenase(MoFe 단백질)로 이루어진다.\n2. dinitrogenase의 활성자리는 Mo와 Fe를 가진 FeMo 보조인자다.\n3. N₂ 1분자를 환원하는 데 전자 8개와 ATP 16개가 들고, 부산물로 H₂가 1분자 나온다.\n4. nitrogenase는 O₂에 비가역적으로 망가지므로, 콩과 뿌리혹은 leghemoglobin으로 산소를 붙잡아 박테로이드 주변 농도를 낮춘다.\n질문 사슬\n1. nitrogenase 복합체에서 전자를 주는 단백질과, N₂를 환원하는 단백질은? → 답: dinitrogenase reductase가 전자를 주고 dinitrogenase가 N₂를 환원한다.\n2. dinitrogenase의 활성자리 보조인자는? → 답: FeMo 보조인자다.\n3. N₂ 1분자 환원에 드는 전자 수와 ATP 수, 그리고 함께 생기는 기체 부산물은? → 답: 전자 8개, ATP 16개가 들고 H₂가 나온다.\n4. nitrogenase를 망가뜨리는 기체와, 콩과 뿌리혹에서 그 기체를 붙잡는 단백질은? → 답: O₂가 망가뜨리며 leghemoglobin이 붙잡는다.\n📌 예상 ★\n⚠️ 함정: 전자 8개 중 6개만 N₂ → 2NH₃에 쓰이고 2개는 H₂를 만든다. 남세균은 이형세포(heterocyst)로 O₂를 피한다."
+    },
+    {
+      "id": 18,
+      "question": "[101. Glutathione의 구조와 기능 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. glutathione을 이루는 세 아미노산과, glutamate 쪽에서 펩타이드 결합에 쓰이는 작용기는?\n\nglutathione(GSH)은 （①） 트리펩타이드로, glutamate의 （②）가 cysteine과 펩타이드 결합한다.",
+      "answer": [
+        "γ-Glu-Cys-Gly, γ-카복실기",
+        "γ-Glu-Cys-Gly,γ-카복실기",
+        "γ-Glu-Cys-Gly γ-카복실기",
+        "γ-Glu-Cys-Glyγ-카복실기"
+      ],
+      "keywords": [
+        "γ-Glu-Cys-Gly",
+        "γ-카복실기"
+      ],
+      "explanation": "정답: γ-Glu-Cys-Gly, γ-카복실기\n\n완성 문장: glutathione(GSH)은 「γ-Glu-Cys-Gly」 트리펩타이드로, glutamate의 「γ-카복실기」가 cysteine과 펩타이드 결합한다.\n\n— 개념 시트 —\n서술 문제 glutathione의 구조(구성 아미노산·특이 결합)와 기능 3가지를 쓰시오.\n원리 glutathione은 Cys의 -SH를 가진 작은 펩타이드로, 세포 안의 '환원 완충제' 역할을 한다.\n답안\n1. glutathione(GSH)은 γ-Glu-Cys-Gly 트리펩타이드로, glutamate의 γ-카복실기가 cysteine과 펩타이드 결합한다.\n2. Cys의 -SH가 환원제로 작용해 단백질 -SH를 보호하고, glutathione peroxidase가 GSH로 H₂O₂를 물로 바꾼다.\n3. 산화된 GSSG는 glutathione reductase가 NADPH로 다시 GSH로 환원한다.\n4. glutathione S-transferase가 GSH를 약물·독성물질에 붙여 해독한다(acetaminophen 대사물 ⓘ).\n질문 사슬\n1. glutathione을 이루는 세 아미노산과, glutamate 쪽에서 펩타이드 결합에 쓰이는 작용기는? → 답: γ-Glu-Cys-Gly이며 γ-카복실기가 결합한다.\n2. glutathione의 -SH가 하는 화학적 역할과, GSH로 H₂O₂를 물로 바꾸는 효소는? → 답: 환원제로 작용하며 glutathione peroxidase가 H₂O₂를 없앤다.\n3. GSSG를 GSH로 되돌리는 효소와, 그 효소의 환원제는? → 답: glutathione reductase가 NADPH로 되돌린다.\n4. glutathione S-transferase가 GSH를 이물질에 붙이는 목적은? → 답: 해독이다.\n📌 예상 ★\n⚠️ 함정: γ-결합이라 일반 펩티데이스에 잘 안 잘린다. NADPH가 PPP에서 오므로 G6PD 결핍 → GSH 부족 → 용혈(중간 2 묶음 G6PD와 연결)."
+    },
+    {
+      "id": 19,
+      "question": "[101. Glutathione의 구조와 기능 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. glutathione의 -SH가 하는 화학적 역할과, GSH로 H₂O₂를 물로 바꾸는 효소는?\n\nCys의 -SH가 （①）로 작용해 단백질 -SH를 보호하고, （②）가 GSH로 H₂O₂를 물로 바꾼다.",
+      "answer": [
+        "환원제, glutathione peroxidase",
+        "환원제,glutathione peroxidase",
+        "환원제 glutathione peroxidase",
+        "환원제glutathione peroxidase",
+        "환원제,glutathioneperoxidase",
+        "환원제glutathioneperoxidase"
+      ],
+      "keywords": [
+        "환원제",
+        "glutathione peroxidase"
+      ],
+      "explanation": "정답: 환원제, glutathione peroxidase\n\n완성 문장: Cys의 -SH가 「환원제」로 작용해 단백질 -SH를 보호하고, 「glutathione peroxidase」가 GSH로 H₂O₂를 물로 바꾼다.\n\n— 개념 시트 —\n서술 문제 glutathione의 구조(구성 아미노산·특이 결합)와 기능 3가지를 쓰시오.\n원리 glutathione은 Cys의 -SH를 가진 작은 펩타이드로, 세포 안의 '환원 완충제' 역할을 한다.\n답안\n1. glutathione(GSH)은 γ-Glu-Cys-Gly 트리펩타이드로, glutamate의 γ-카복실기가 cysteine과 펩타이드 결합한다.\n2. Cys의 -SH가 환원제로 작용해 단백질 -SH를 보호하고, glutathione peroxidase가 GSH로 H₂O₂를 물로 바꾼다.\n3. 산화된 GSSG는 glutathione reductase가 NADPH로 다시 GSH로 환원한다.\n4. glutathione S-transferase가 GSH를 약물·독성물질에 붙여 해독한다(acetaminophen 대사물 ⓘ).\n질문 사슬\n1. glutathione을 이루는 세 아미노산과, glutamate 쪽에서 펩타이드 결합에 쓰이는 작용기는? → 답: γ-Glu-Cys-Gly이며 γ-카복실기가 결합한다.\n2. glutathione의 -SH가 하는 화학적 역할과, GSH로 H₂O₂를 물로 바꾸는 효소는? → 답: 환원제로 작용하며 glutathione peroxidase가 H₂O₂를 없앤다.\n3. GSSG를 GSH로 되돌리는 효소와, 그 효소의 환원제는? → 답: glutathione reductase가 NADPH로 되돌린다.\n4. glutathione S-transferase가 GSH를 이물질에 붙이는 목적은? → 답: 해독이다.\n📌 예상 ★\n⚠️ 함정: γ-결합이라 일반 펩티데이스에 잘 안 잘린다. NADPH가 PPP에서 오므로 G6PD 결핍 → GSH 부족 → 용혈(중간 2 묶음 G6PD와 연결)."
+    },
+    {
+      "id": 20,
+      "question": "[101. Glutathione의 구조와 기능 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. GSSG를 GSH로 되돌리는 효소와, 그 효소의 환원제는?\n\n산화된 GSSG는 （①）가 （②）로 다시 GSH로 환원한다.",
+      "answer": [
+        "glutathione reductase, NADPH",
+        "glutathione reductase,NADPH",
+        "glutathione reductase NADPH",
+        "glutathione reductaseNADPH",
+        "glutathionereductase,NADPH",
+        "glutathionereductaseNADPH"
+      ],
+      "keywords": [
+        "glutathione reductase",
+        "NADPH"
+      ],
+      "explanation": "정답: glutathione reductase, NADPH\n\n완성 문장: 산화된 GSSG는 「glutathione reductase」가 「NADPH」로 다시 GSH로 환원한다.\n\n— 개념 시트 —\n서술 문제 glutathione의 구조(구성 아미노산·특이 결합)와 기능 3가지를 쓰시오.\n원리 glutathione은 Cys의 -SH를 가진 작은 펩타이드로, 세포 안의 '환원 완충제' 역할을 한다.\n답안\n1. glutathione(GSH)은 γ-Glu-Cys-Gly 트리펩타이드로, glutamate의 γ-카복실기가 cysteine과 펩타이드 결합한다.\n2. Cys의 -SH가 환원제로 작용해 단백질 -SH를 보호하고, glutathione peroxidase가 GSH로 H₂O₂를 물로 바꾼다.\n3. 산화된 GSSG는 glutathione reductase가 NADPH로 다시 GSH로 환원한다.\n4. glutathione S-transferase가 GSH를 약물·독성물질에 붙여 해독한다(acetaminophen 대사물 ⓘ).\n질문 사슬\n1. glutathione을 이루는 세 아미노산과, glutamate 쪽에서 펩타이드 결합에 쓰이는 작용기는? → 답: γ-Glu-Cys-Gly이며 γ-카복실기가 결합한다.\n2. glutathione의 -SH가 하는 화학적 역할과, GSH로 H₂O₂를 물로 바꾸는 효소는? → 답: 환원제로 작용하며 glutathione peroxidase가 H₂O₂를 없앤다.\n3. GSSG를 GSH로 되돌리는 효소와, 그 효소의 환원제는? → 답: glutathione reductase가 NADPH로 되돌린다.\n4. glutathione S-transferase가 GSH를 이물질에 붙이는 목적은? → 답: 해독이다.\n📌 예상 ★\n⚠️ 함정: γ-결합이라 일반 펩티데이스에 잘 안 잘린다. NADPH가 PPP에서 오므로 G6PD 결핍 → GSH 부족 → 용혈(중간 2 묶음 G6PD와 연결)."
+    }
+  ],
+  "group": "생화학Ⅱ 기말 1 · 뉴클레오타이드·아미노산 유래 물질"
+}

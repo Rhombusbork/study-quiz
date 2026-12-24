@@ -1,0 +1,299 @@
+{
+  "deckId": "biochem2-50",
+  "subject": "생화학",
+  "title": "50. 일산화질소(NO) 합성과 혈관 이완 약물 · 카테콜아민 합성과 L-DOPA·carbidopa · Serotonin·histamine·GABA의 합성",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[105. 일산화질소(NO) 합성과 혈관 이완 약물 (22장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 협심증에 NO 공여체로 쓰는 약물과, 발기부전에 쓰는 약물과, 그 약물의 표적 효소는?\n\n（①）은 몸 안에서 NO를 내놓아 협심증을 덜고, （②）은 cGMP를 분해하는 （③）를 저해한다.",
+      "answer": [
+        "nitroglycerin, sildenafil, PDE5",
+        "nitroglycerin,sildenafil,PDE5",
+        "nitroglycerin sildenafil PDE5",
+        "nitroglycerinsildenafilPDE5"
+      ],
+      "keywords": [
+        "nitroglycerin",
+        "sildenafil",
+        "PDE5"
+      ],
+      "explanation": "정답: nitroglycerin, sildenafil, PDE5\n\n완성 문장: 「nitroglycerin」은 몸 안에서 NO를 내놓아 협심증을 덜고, 「sildenafil」은 cGMP를 분해하는 「PDE5」를 저해한다.\n\n— 개념 시트 —\n서술 문제 arginine에서 NO가 합성되는 반응(NOS)과 NO가 혈관을 이완시키는 기전, nitroglycerin·sildenafil의 작용을 쓰시오.\n원리 NO는 막을 그냥 통과하는 기체 신호로, 옆 평활근의 cGMP를 올려 혈관을 넓힌다.\n답안\n1. NO synthase는 arginine을 O₂와 NADPH로 산화해 일산화질소와 citrulline을 만든다.\n2. NO synthase는 FMN·FAD·heme·BH₄(tetrahydrobiopterin)를 보조인자로 쓴다.\n3. NO는 평활근으로 확산해 가용성 guanylyl cyclase의 heme에 결합하고, cGMP를 올려 PKG를 통해 근육을 이완시킨다.\n4. nitroglycerin은 몸 안에서 NO를 내놓아 협심증을 덜고, sildenafil은 cGMP를 분해하는 PDE5를 저해한다.\n질문 사슬\n1. arginine에서 NO를 만드는 효소와, NO와 함께 생기는 아미노산은? → 답: NO synthase가 NO와 citrulline을 만든다.\n2. NO synthase가 쓰는 보조인자 중 방향족 아미노산 수산화효소들과 공유하는 프테린 보조인자는? → 답: BH₄다.\n3. NO가 평활근에서 결합하는 효소와, 그 결과 올라가는 2차 전달자는? → 답: 가용성 guanylyl cyclase에 결합해 cGMP를 올린다.\n4. 협심증에 NO 공여체로 쓰는 약물과, 발기부전에 쓰는 약물과, 그 약물의 표적 효소는? → 답: nitroglycerin이 NO 공여체이고 sildenafil이 PDE5를 저해한다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: NO 표적은 막 수용체형이 아니라 '가용성'(세포질) guanylyl cyclase다. citrulline은 요소 회로로 arginine으로 재생될 수 있다."
+    },
+    {
+      "id": 2,
+      "question": "[105. 일산화질소(NO) 합성과 혈관 이완 약물 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. arginine에서 NO를 만드는 효소와, NO와 함께 생기는 아미노산은?",
+      "answer": [
+        "NO synthase가 NO와 citrulline을 만든다."
+      ],
+      "keywords": [
+        "NO synthase",
+        "citrulline"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: NO synthase, citrulline\n\n모범 답: NO synthase가 NO와 citrulline을 만든다.\n\n— 개념 시트 —\n서술 문제 arginine에서 NO가 합성되는 반응(NOS)과 NO가 혈관을 이완시키는 기전, nitroglycerin·sildenafil의 작용을 쓰시오.\n원리 NO는 막을 그냥 통과하는 기체 신호로, 옆 평활근의 cGMP를 올려 혈관을 넓힌다.\n답안\n1. NO synthase는 arginine을 O₂와 NADPH로 산화해 일산화질소와 citrulline을 만든다.\n2. NO synthase는 FMN·FAD·heme·BH₄(tetrahydrobiopterin)를 보조인자로 쓴다.\n3. NO는 평활근으로 확산해 가용성 guanylyl cyclase의 heme에 결합하고, cGMP를 올려 PKG를 통해 근육을 이완시킨다.\n4. nitroglycerin은 몸 안에서 NO를 내놓아 협심증을 덜고, sildenafil은 cGMP를 분해하는 PDE5를 저해한다.\n질문 사슬\n1. arginine에서 NO를 만드는 효소와, NO와 함께 생기는 아미노산은? → 답: NO synthase가 NO와 citrulline을 만든다.\n2. NO synthase가 쓰는 보조인자 중 방향족 아미노산 수산화효소들과 공유하는 프테린 보조인자는? → 답: BH₄다.\n3. NO가 평활근에서 결합하는 효소와, 그 결과 올라가는 2차 전달자는? → 답: 가용성 guanylyl cyclase에 결합해 cGMP를 올린다.\n4. 협심증에 NO 공여체로 쓰는 약물과, 발기부전에 쓰는 약물과, 그 약물의 표적 효소는? → 답: nitroglycerin이 NO 공여체이고 sildenafil이 PDE5를 저해한다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: NO 표적은 막 수용체형이 아니라 '가용성'(세포질) guanylyl cyclase다. citrulline은 요소 회로로 arginine으로 재생될 수 있다."
+    },
+    {
+      "id": 3,
+      "question": "[105. 일산화질소(NO) 합성과 혈관 이완 약물 (22장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. NO synthase가 쓰는 보조인자 중 방향족 아미노산 수산화효소들과 공유하는 프테린 보조인자는?",
+      "answer": [
+        "BH₄다."
+      ],
+      "keywords": [
+        "BH₄"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: BH₄\n\n모범 답: BH₄다.\n\n— 개념 시트 —\n서술 문제 arginine에서 NO가 합성되는 반응(NOS)과 NO가 혈관을 이완시키는 기전, nitroglycerin·sildenafil의 작용을 쓰시오.\n원리 NO는 막을 그냥 통과하는 기체 신호로, 옆 평활근의 cGMP를 올려 혈관을 넓힌다.\n답안\n1. NO synthase는 arginine을 O₂와 NADPH로 산화해 일산화질소와 citrulline을 만든다.\n2. NO synthase는 FMN·FAD·heme·BH₄(tetrahydrobiopterin)를 보조인자로 쓴다.\n3. NO는 평활근으로 확산해 가용성 guanylyl cyclase의 heme에 결합하고, cGMP를 올려 PKG를 통해 근육을 이완시킨다.\n4. nitroglycerin은 몸 안에서 NO를 내놓아 협심증을 덜고, sildenafil은 cGMP를 분해하는 PDE5를 저해한다.\n질문 사슬\n1. arginine에서 NO를 만드는 효소와, NO와 함께 생기는 아미노산은? → 답: NO synthase가 NO와 citrulline을 만든다.\n2. NO synthase가 쓰는 보조인자 중 방향족 아미노산 수산화효소들과 공유하는 프테린 보조인자는? → 답: BH₄다.\n3. NO가 평활근에서 결합하는 효소와, 그 결과 올라가는 2차 전달자는? → 답: 가용성 guanylyl cyclase에 결합해 cGMP를 올린다.\n4. 협심증에 NO 공여체로 쓰는 약물과, 발기부전에 쓰는 약물과, 그 약물의 표적 효소는? → 답: nitroglycerin이 NO 공여체이고 sildenafil이 PDE5를 저해한다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: NO 표적은 막 수용체형이 아니라 '가용성'(세포질) guanylyl cyclase다. citrulline은 요소 회로로 arginine으로 재생될 수 있다."
+    },
+    {
+      "id": 4,
+      "question": "[105. 일산화질소(NO) 합성과 혈관 이완 약물 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. NO가 평활근에서 결합하는 효소와, 그 결과 올라가는 2차 전달자는?",
+      "answer": [
+        "가용성 guanylyl cyclase에 결합해 cGMP를 올린다."
+      ],
+      "keywords": [
+        "가용성 guanylyl cyclase",
+        "cGMP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 가용성 guanylyl cyclase, cGMP\n\n모범 답: 가용성 guanylyl cyclase에 결합해 cGMP를 올린다.\n\n— 개념 시트 —\n서술 문제 arginine에서 NO가 합성되는 반응(NOS)과 NO가 혈관을 이완시키는 기전, nitroglycerin·sildenafil의 작용을 쓰시오.\n원리 NO는 막을 그냥 통과하는 기체 신호로, 옆 평활근의 cGMP를 올려 혈관을 넓힌다.\n답안\n1. NO synthase는 arginine을 O₂와 NADPH로 산화해 일산화질소와 citrulline을 만든다.\n2. NO synthase는 FMN·FAD·heme·BH₄(tetrahydrobiopterin)를 보조인자로 쓴다.\n3. NO는 평활근으로 확산해 가용성 guanylyl cyclase의 heme에 결합하고, cGMP를 올려 PKG를 통해 근육을 이완시킨다.\n4. nitroglycerin은 몸 안에서 NO를 내놓아 협심증을 덜고, sildenafil은 cGMP를 분해하는 PDE5를 저해한다.\n질문 사슬\n1. arginine에서 NO를 만드는 효소와, NO와 함께 생기는 아미노산은? → 답: NO synthase가 NO와 citrulline을 만든다.\n2. NO synthase가 쓰는 보조인자 중 방향족 아미노산 수산화효소들과 공유하는 프테린 보조인자는? → 답: BH₄다.\n3. NO가 평활근에서 결합하는 효소와, 그 결과 올라가는 2차 전달자는? → 답: 가용성 guanylyl cyclase에 결합해 cGMP를 올린다.\n4. 협심증에 NO 공여체로 쓰는 약물과, 발기부전에 쓰는 약물과, 그 약물의 표적 효소는? → 답: nitroglycerin이 NO 공여체이고 sildenafil이 PDE5를 저해한다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: NO 표적은 막 수용체형이 아니라 '가용성'(세포질) guanylyl cyclase다. citrulline은 요소 회로로 arginine으로 재생될 수 있다."
+    },
+    {
+      "id": 5,
+      "question": "[105. 일산화질소(NO) 합성과 혈관 이완 약물 (22장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 협심증에 NO 공여체로 쓰는 약물과, 발기부전에 쓰는 약물과, 그 약물의 표적 효소는?",
+      "answer": [
+        "nitroglycerin이 NO 공여체이고 sildenafil이 PDE5를 저해한다."
+      ],
+      "keywords": [
+        "nitroglycerin",
+        "sildenafil",
+        "PDE5"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: nitroglycerin, sildenafil, PDE5\n\n모범 답: nitroglycerin이 NO 공여체이고 sildenafil이 PDE5를 저해한다.\n\n— 개념 시트 —\n서술 문제 arginine에서 NO가 합성되는 반응(NOS)과 NO가 혈관을 이완시키는 기전, nitroglycerin·sildenafil의 작용을 쓰시오.\n원리 NO는 막을 그냥 통과하는 기체 신호로, 옆 평활근의 cGMP를 올려 혈관을 넓힌다.\n답안\n1. NO synthase는 arginine을 O₂와 NADPH로 산화해 일산화질소와 citrulline을 만든다.\n2. NO synthase는 FMN·FAD·heme·BH₄(tetrahydrobiopterin)를 보조인자로 쓴다.\n3. NO는 평활근으로 확산해 가용성 guanylyl cyclase의 heme에 결합하고, cGMP를 올려 PKG를 통해 근육을 이완시킨다.\n4. nitroglycerin은 몸 안에서 NO를 내놓아 협심증을 덜고, sildenafil은 cGMP를 분해하는 PDE5를 저해한다.\n질문 사슬\n1. arginine에서 NO를 만드는 효소와, NO와 함께 생기는 아미노산은? → 답: NO synthase가 NO와 citrulline을 만든다.\n2. NO synthase가 쓰는 보조인자 중 방향족 아미노산 수산화효소들과 공유하는 프테린 보조인자는? → 답: BH₄다.\n3. NO가 평활근에서 결합하는 효소와, 그 결과 올라가는 2차 전달자는? → 답: 가용성 guanylyl cyclase에 결합해 cGMP를 올린다.\n4. 협심증에 NO 공여체로 쓰는 약물과, 발기부전에 쓰는 약물과, 그 약물의 표적 효소는? → 답: nitroglycerin이 NO 공여체이고 sildenafil이 PDE5를 저해한다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: NO 표적은 막 수용체형이 아니라 '가용성'(세포질) guanylyl cyclase다. citrulline은 요소 회로로 arginine으로 재생될 수 있다."
+    },
+    {
+      "id": 6,
+      "question": "[105. 일산화질소(NO) 합성과 혈관 이완 약물 (22장)] 전체 서술: arginine에서 NO가 합성되는 반응(NOS)과 NO가 혈관을 이완시키는 기전, nitroglycerin·sildenafil의 작용을 쓰시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. NO synthase는 arginine을 O₂와 NADPH로 산화해 일산화질소와 citrulline을 만든다.\n2. NO synthase는 FMN·FAD·heme·BH₄(tetrahydrobiopterin)를 보조인자로 쓴다.\n3. NO는 평활근으로 확산해 가용성 guanylyl cyclase의 heme에 결합하고, cGMP를 올려 PKG를 통해 근육을 이완시킨다.\n4. nitroglycerin은 몸 안에서 NO를 내놓아 협심증을 덜고, sildenafil은 cGMP를 분해하는 PDE5를 저해한다."
+      ],
+      "keywords": [
+        "NO synthase",
+        "citrulline",
+        "BH₄",
+        "가용성 guanylyl cyclase",
+        "cGMP",
+        "nitroglycerin",
+        "sildenafil",
+        "PDE5"
+      ],
+      "explanation": "핵심어: NO synthase, citrulline, BH₄, 가용성 guanylyl cyclase, cGMP, nitroglycerin, sildenafil, PDE5\n\n모범 답:\n1. NO synthase는 arginine을 O₂와 NADPH로 산화해 일산화질소와 citrulline을 만든다.\n2. NO synthase는 FMN·FAD·heme·BH₄(tetrahydrobiopterin)를 보조인자로 쓴다.\n3. NO는 평활근으로 확산해 가용성 guanylyl cyclase의 heme에 결합하고, cGMP를 올려 PKG를 통해 근육을 이완시킨다.\n4. nitroglycerin은 몸 안에서 NO를 내놓아 협심증을 덜고, sildenafil은 cGMP를 분해하는 PDE5를 저해한다.\n\n— 개념 시트 —\n서술 문제 arginine에서 NO가 합성되는 반응(NOS)과 NO가 혈관을 이완시키는 기전, nitroglycerin·sildenafil의 작용을 쓰시오.\n원리 NO는 막을 그냥 통과하는 기체 신호로, 옆 평활근의 cGMP를 올려 혈관을 넓힌다.\n답안\n1. NO synthase는 arginine을 O₂와 NADPH로 산화해 일산화질소와 citrulline을 만든다.\n2. NO synthase는 FMN·FAD·heme·BH₄(tetrahydrobiopterin)를 보조인자로 쓴다.\n3. NO는 평활근으로 확산해 가용성 guanylyl cyclase의 heme에 결합하고, cGMP를 올려 PKG를 통해 근육을 이완시킨다.\n4. nitroglycerin은 몸 안에서 NO를 내놓아 협심증을 덜고, sildenafil은 cGMP를 분해하는 PDE5를 저해한다.\n질문 사슬\n1. arginine에서 NO를 만드는 효소와, NO와 함께 생기는 아미노산은? → 답: NO synthase가 NO와 citrulline을 만든다.\n2. NO synthase가 쓰는 보조인자 중 방향족 아미노산 수산화효소들과 공유하는 프테린 보조인자는? → 답: BH₄다.\n3. NO가 평활근에서 결합하는 효소와, 그 결과 올라가는 2차 전달자는? → 답: 가용성 guanylyl cyclase에 결합해 cGMP를 올린다.\n4. 협심증에 NO 공여체로 쓰는 약물과, 발기부전에 쓰는 약물과, 그 약물의 표적 효소는? → 답: nitroglycerin이 NO 공여체이고 sildenafil이 PDE5를 저해한다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: NO 표적은 막 수용체형이 아니라 '가용성'(세포질) guanylyl cyclase다. citrulline은 요소 회로로 arginine으로 재생될 수 있다."
+    },
+    {
+      "id": 7,
+      "question": "[106. 카테콜아민 합성과 L-DOPA·carbidopa (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. tyrosine을 수산화하는 속도조절 효소와 그 산물은?\n\nTyr은 （①）로 （②）가 된다.",
+      "answer": [
+        "tyrosine hydroxylase, L-DOPA",
+        "tyrosine hydroxylase,L-DOPA",
+        "tyrosine hydroxylase L-DOPA",
+        "tyrosine hydroxylaseL-DOPA",
+        "tyrosinehydroxylase,L-DOPA",
+        "tyrosinehydroxylaseL-DOPA"
+      ],
+      "keywords": [
+        "tyrosine hydroxylase",
+        "L-DOPA"
+      ],
+      "explanation": "정답: tyrosine hydroxylase, L-DOPA\n\n완성 문장: Tyr은 「tyrosine hydroxylase」(BH₄ 필요, 속도조절 단계)로 「L-DOPA」가 된다.\n\n— 개념 시트 —\n서술 문제 카테콜아민(dopamine·norepinephrine·epinephrine)의 Tyr로부터의 합성 경로를 효소와 함께 쓰고, 파킨슨병의 L-DOPA·carbidopa 병용 이유를 쓰시오.\n원리 Tyr에 OH를 붙이고, 카복실기를 떼고, 다시 OH와 메틸기를 붙이면 차례로 L-DOPA → dopamine → norepinephrine → epinephrine이 된다.\n답안\n1. Tyr은 tyrosine hydroxylase(BH₄ 필요, 속도조절 단계)로 L-DOPA가 된다.\n2. L-DOPA는 방향족 아미노산 탈탄산효소(PLP 필요)로 dopamine이 된다.\n3. dopamine은 dopamine β-hydroxylase(ascorbate 필요)로 norepinephrine이 되고, PNMT가 SAM의 메틸기를 붙여 epinephrine을 만든다.\n4. dopamine은 혈액-뇌 장벽을 못 지나므로 파킨슨병에는 L-DOPA를 주고, 뇌로 못 들어가는 탈탄산효소 저해제 carbidopa를 함께 줘 말초 전환을 막는다 ⓘ.\n질문 사슬\n1. tyrosine을 수산화하는 속도조절 효소와 그 산물은? → 답: tyrosine hydroxylase가 L-DOPA를 만든다.\n2. L-DOPA를 탈탄산하는 효소와 그 산물은? → 답: 방향족 아미노산 탈탄산효소가 dopamine을 만든다.\n3. dopamine β-hydroxylase의 산물과, 그 산물에 메틸기를 붙여 epinephrine을 만드는 효소는? → 답: norepinephrine이 생기고 PNMT가 메틸기를 붙인다.\n4. 파킨슨병에 dopamine 대신 L-DOPA를 주는 이유가 되는 구조와, L-DOPA와 함께 주는 말초 탈탄산효소 저해제는? → 답: dopamine은 혈액-뇌 장벽을 못 지나며 carbidopa를 함께 준다.\n📌 예상 ★★ (C 경로 단계별)\n⚠️ 함정: carbidopa 자신도 뇌로 못 들어가서 뇌 안의 L-DOPA → dopamine 전환은 막지 않는다 — 그래서 병용이 된다. 카테콜아민 분해 = MAO·COMT ⓘ."
+    },
+    {
+      "id": 8,
+      "question": "[106. 카테콜아민 합성과 L-DOPA·carbidopa (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. L-DOPA를 탈탄산하는 효소와 그 산물은?\n\nL-DOPA는 （①）로 （②）이 된다.",
+      "answer": [
+        "방향족 아미노산 탈탄산효소, dopamine",
+        "방향족 아미노산 탈탄산효소,dopamine",
+        "방향족 아미노산 탈탄산효소 dopamine",
+        "방향족 아미노산 탈탄산효소dopamine",
+        "방향족아미노산탈탄산효소,dopamine",
+        "방향족아미노산탈탄산효소dopamine"
+      ],
+      "keywords": [
+        "방향족 아미노산 탈탄산효소",
+        "dopamine"
+      ],
+      "explanation": "정답: 방향족 아미노산 탈탄산효소, dopamine\n\n완성 문장: L-DOPA는 「방향족 아미노산 탈탄산효소」(PLP 필요)로 「dopamine」이 된다.\n\n— 개념 시트 —\n서술 문제 카테콜아민(dopamine·norepinephrine·epinephrine)의 Tyr로부터의 합성 경로를 효소와 함께 쓰고, 파킨슨병의 L-DOPA·carbidopa 병용 이유를 쓰시오.\n원리 Tyr에 OH를 붙이고, 카복실기를 떼고, 다시 OH와 메틸기를 붙이면 차례로 L-DOPA → dopamine → norepinephrine → epinephrine이 된다.\n답안\n1. Tyr은 tyrosine hydroxylase(BH₄ 필요, 속도조절 단계)로 L-DOPA가 된다.\n2. L-DOPA는 방향족 아미노산 탈탄산효소(PLP 필요)로 dopamine이 된다.\n3. dopamine은 dopamine β-hydroxylase(ascorbate 필요)로 norepinephrine이 되고, PNMT가 SAM의 메틸기를 붙여 epinephrine을 만든다.\n4. dopamine은 혈액-뇌 장벽을 못 지나므로 파킨슨병에는 L-DOPA를 주고, 뇌로 못 들어가는 탈탄산효소 저해제 carbidopa를 함께 줘 말초 전환을 막는다 ⓘ.\n질문 사슬\n1. tyrosine을 수산화하는 속도조절 효소와 그 산물은? → 답: tyrosine hydroxylase가 L-DOPA를 만든다.\n2. L-DOPA를 탈탄산하는 효소와 그 산물은? → 답: 방향족 아미노산 탈탄산효소가 dopamine을 만든다.\n3. dopamine β-hydroxylase의 산물과, 그 산물에 메틸기를 붙여 epinephrine을 만드는 효소는? → 답: norepinephrine이 생기고 PNMT가 메틸기를 붙인다.\n4. 파킨슨병에 dopamine 대신 L-DOPA를 주는 이유가 되는 구조와, L-DOPA와 함께 주는 말초 탈탄산효소 저해제는? → 답: dopamine은 혈액-뇌 장벽을 못 지나며 carbidopa를 함께 준다.\n📌 예상 ★★ (C 경로 단계별)\n⚠️ 함정: carbidopa 자신도 뇌로 못 들어가서 뇌 안의 L-DOPA → dopamine 전환은 막지 않는다 — 그래서 병용이 된다. 카테콜아민 분해 = MAO·COMT ⓘ."
+    },
+    {
+      "id": 9,
+      "question": "[106. 카테콜아민 합성과 L-DOPA·carbidopa (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. dopamine β-hydroxylase의 산물과, 그 산물에 메틸기를 붙여 epinephrine을 만드는 효소는?\n\ndopamine은 dopamine β-hydroxylase(ascorbate 필요)로 （①）이 되고, （②）가 SAM의 메틸기를 붙여 epinephrine을 만든다.",
+      "answer": [
+        "norepinephrine, PNMT",
+        "norepinephrine,PNMT",
+        "norepinephrine PNMT",
+        "norepinephrinePNMT"
+      ],
+      "keywords": [
+        "norepinephrine",
+        "PNMT"
+      ],
+      "explanation": "정답: norepinephrine, PNMT\n\n완성 문장: dopamine은 dopamine β-hydroxylase(ascorbate 필요)로 「norepinephrine」이 되고, 「PNMT」가 SAM의 메틸기를 붙여 epinephrine을 만든다.\n\n— 개념 시트 —\n서술 문제 카테콜아민(dopamine·norepinephrine·epinephrine)의 Tyr로부터의 합성 경로를 효소와 함께 쓰고, 파킨슨병의 L-DOPA·carbidopa 병용 이유를 쓰시오.\n원리 Tyr에 OH를 붙이고, 카복실기를 떼고, 다시 OH와 메틸기를 붙이면 차례로 L-DOPA → dopamine → norepinephrine → epinephrine이 된다.\n답안\n1. Tyr은 tyrosine hydroxylase(BH₄ 필요, 속도조절 단계)로 L-DOPA가 된다.\n2. L-DOPA는 방향족 아미노산 탈탄산효소(PLP 필요)로 dopamine이 된다.\n3. dopamine은 dopamine β-hydroxylase(ascorbate 필요)로 norepinephrine이 되고, PNMT가 SAM의 메틸기를 붙여 epinephrine을 만든다.\n4. dopamine은 혈액-뇌 장벽을 못 지나므로 파킨슨병에는 L-DOPA를 주고, 뇌로 못 들어가는 탈탄산효소 저해제 carbidopa를 함께 줘 말초 전환을 막는다 ⓘ.\n질문 사슬\n1. tyrosine을 수산화하는 속도조절 효소와 그 산물은? → 답: tyrosine hydroxylase가 L-DOPA를 만든다.\n2. L-DOPA를 탈탄산하는 효소와 그 산물은? → 답: 방향족 아미노산 탈탄산효소가 dopamine을 만든다.\n3. dopamine β-hydroxylase의 산물과, 그 산물에 메틸기를 붙여 epinephrine을 만드는 효소는? → 답: norepinephrine이 생기고 PNMT가 메틸기를 붙인다.\n4. 파킨슨병에 dopamine 대신 L-DOPA를 주는 이유가 되는 구조와, L-DOPA와 함께 주는 말초 탈탄산효소 저해제는? → 답: dopamine은 혈액-뇌 장벽을 못 지나며 carbidopa를 함께 준다.\n📌 예상 ★★ (C 경로 단계별)\n⚠️ 함정: carbidopa 자신도 뇌로 못 들어가서 뇌 안의 L-DOPA → dopamine 전환은 막지 않는다 — 그래서 병용이 된다. 카테콜아민 분해 = MAO·COMT ⓘ."
+    },
+    {
+      "id": 10,
+      "question": "[106. 카테콜아민 합성과 L-DOPA·carbidopa (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 파킨슨병에 dopamine 대신 L-DOPA를 주는 이유가 되는 구조와, L-DOPA와 함께 주는 말초 탈탄산효소 저해제는?\n\ndopamine은 （①）을 못 지나므로 파킨슨병에는 L-DOPA를 주고, 뇌로 못 들어가는 탈탄산효소 저해제 （②）를 함께 줘 말초 전환을 막는다 ⓘ.",
+      "answer": [
+        "혈액-뇌 장벽, carbidopa",
+        "혈액-뇌 장벽,carbidopa",
+        "혈액-뇌 장벽 carbidopa",
+        "혈액-뇌 장벽carbidopa",
+        "혈액-뇌장벽,carbidopa",
+        "혈액-뇌장벽carbidopa"
+      ],
+      "keywords": [
+        "혈액-뇌 장벽",
+        "carbidopa"
+      ],
+      "explanation": "정답: 혈액-뇌 장벽, carbidopa\n\n완성 문장: dopamine은 「혈액-뇌 장벽」을 못 지나므로 파킨슨병에는 L-DOPA를 주고, 뇌로 못 들어가는 탈탄산효소 저해제 「carbidopa」를 함께 줘 말초 전환을 막는다 ⓘ.\n\n— 개념 시트 —\n서술 문제 카테콜아민(dopamine·norepinephrine·epinephrine)의 Tyr로부터의 합성 경로를 효소와 함께 쓰고, 파킨슨병의 L-DOPA·carbidopa 병용 이유를 쓰시오.\n원리 Tyr에 OH를 붙이고, 카복실기를 떼고, 다시 OH와 메틸기를 붙이면 차례로 L-DOPA → dopamine → norepinephrine → epinephrine이 된다.\n답안\n1. Tyr은 tyrosine hydroxylase(BH₄ 필요, 속도조절 단계)로 L-DOPA가 된다.\n2. L-DOPA는 방향족 아미노산 탈탄산효소(PLP 필요)로 dopamine이 된다.\n3. dopamine은 dopamine β-hydroxylase(ascorbate 필요)로 norepinephrine이 되고, PNMT가 SAM의 메틸기를 붙여 epinephrine을 만든다.\n4. dopamine은 혈액-뇌 장벽을 못 지나므로 파킨슨병에는 L-DOPA를 주고, 뇌로 못 들어가는 탈탄산효소 저해제 carbidopa를 함께 줘 말초 전환을 막는다 ⓘ.\n질문 사슬\n1. tyrosine을 수산화하는 속도조절 효소와 그 산물은? → 답: tyrosine hydroxylase가 L-DOPA를 만든다.\n2. L-DOPA를 탈탄산하는 효소와 그 산물은? → 답: 방향족 아미노산 탈탄산효소가 dopamine을 만든다.\n3. dopamine β-hydroxylase의 산물과, 그 산물에 메틸기를 붙여 epinephrine을 만드는 효소는? → 답: norepinephrine이 생기고 PNMT가 메틸기를 붙인다.\n4. 파킨슨병에 dopamine 대신 L-DOPA를 주는 이유가 되는 구조와, L-DOPA와 함께 주는 말초 탈탄산효소 저해제는? → 답: dopamine은 혈액-뇌 장벽을 못 지나며 carbidopa를 함께 준다.\n📌 예상 ★★ (C 경로 단계별)\n⚠️ 함정: carbidopa 자신도 뇌로 못 들어가서 뇌 안의 L-DOPA → dopamine 전환은 막지 않는다 — 그래서 병용이 된다. 카테콜아민 분해 = MAO·COMT ⓘ."
+    },
+    {
+      "id": 11,
+      "question": "[106. 카테콜아민 합성과 L-DOPA·carbidopa (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. tyrosine을 수산화하는 속도조절 효소와 그 산물은?",
+      "answer": [
+        "tyrosine hydroxylase가 L-DOPA를 만든다."
+      ],
+      "keywords": [
+        "tyrosine hydroxylase",
+        "L-DOPA"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: tyrosine hydroxylase, L-DOPA\n\n모범 답: tyrosine hydroxylase가 L-DOPA를 만든다.\n\n— 개념 시트 —\n서술 문제 카테콜아민(dopamine·norepinephrine·epinephrine)의 Tyr로부터의 합성 경로를 효소와 함께 쓰고, 파킨슨병의 L-DOPA·carbidopa 병용 이유를 쓰시오.\n원리 Tyr에 OH를 붙이고, 카복실기를 떼고, 다시 OH와 메틸기를 붙이면 차례로 L-DOPA → dopamine → norepinephrine → epinephrine이 된다.\n답안\n1. Tyr은 tyrosine hydroxylase(BH₄ 필요, 속도조절 단계)로 L-DOPA가 된다.\n2. L-DOPA는 방향족 아미노산 탈탄산효소(PLP 필요)로 dopamine이 된다.\n3. dopamine은 dopamine β-hydroxylase(ascorbate 필요)로 norepinephrine이 되고, PNMT가 SAM의 메틸기를 붙여 epinephrine을 만든다.\n4. dopamine은 혈액-뇌 장벽을 못 지나므로 파킨슨병에는 L-DOPA를 주고, 뇌로 못 들어가는 탈탄산효소 저해제 carbidopa를 함께 줘 말초 전환을 막는다 ⓘ.\n질문 사슬\n1. tyrosine을 수산화하는 속도조절 효소와 그 산물은? → 답: tyrosine hydroxylase가 L-DOPA를 만든다.\n2. L-DOPA를 탈탄산하는 효소와 그 산물은? → 답: 방향족 아미노산 탈탄산효소가 dopamine을 만든다.\n3. dopamine β-hydroxylase의 산물과, 그 산물에 메틸기를 붙여 epinephrine을 만드는 효소는? → 답: norepinephrine이 생기고 PNMT가 메틸기를 붙인다.\n4. 파킨슨병에 dopamine 대신 L-DOPA를 주는 이유가 되는 구조와, L-DOPA와 함께 주는 말초 탈탄산효소 저해제는? → 답: dopamine은 혈액-뇌 장벽을 못 지나며 carbidopa를 함께 준다.\n📌 예상 ★★ (C 경로 단계별)\n⚠️ 함정: carbidopa 자신도 뇌로 못 들어가서 뇌 안의 L-DOPA → dopamine 전환은 막지 않는다 — 그래서 병용이 된다. 카테콜아민 분해 = MAO·COMT ⓘ."
+    },
+    {
+      "id": 12,
+      "question": "[106. 카테콜아민 합성과 L-DOPA·carbidopa (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. L-DOPA를 탈탄산하는 효소와 그 산물은?",
+      "answer": [
+        "방향족 아미노산 탈탄산효소가 dopamine을 만든다."
+      ],
+      "keywords": [
+        "방향족 아미노산 탈탄산효소",
+        "dopamine"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 방향족 아미노산 탈탄산효소, dopamine\n\n모범 답: 방향족 아미노산 탈탄산효소가 dopamine을 만든다.\n\n— 개념 시트 —\n서술 문제 카테콜아민(dopamine·norepinephrine·epinephrine)의 Tyr로부터의 합성 경로를 효소와 함께 쓰고, 파킨슨병의 L-DOPA·carbidopa 병용 이유를 쓰시오.\n원리 Tyr에 OH를 붙이고, 카복실기를 떼고, 다시 OH와 메틸기를 붙이면 차례로 L-DOPA → dopamine → norepinephrine → epinephrine이 된다.\n답안\n1. Tyr은 tyrosine hydroxylase(BH₄ 필요, 속도조절 단계)로 L-DOPA가 된다.\n2. L-DOPA는 방향족 아미노산 탈탄산효소(PLP 필요)로 dopamine이 된다.\n3. dopamine은 dopamine β-hydroxylase(ascorbate 필요)로 norepinephrine이 되고, PNMT가 SAM의 메틸기를 붙여 epinephrine을 만든다.\n4. dopamine은 혈액-뇌 장벽을 못 지나므로 파킨슨병에는 L-DOPA를 주고, 뇌로 못 들어가는 탈탄산효소 저해제 carbidopa를 함께 줘 말초 전환을 막는다 ⓘ.\n질문 사슬\n1. tyrosine을 수산화하는 속도조절 효소와 그 산물은? → 답: tyrosine hydroxylase가 L-DOPA를 만든다.\n2. L-DOPA를 탈탄산하는 효소와 그 산물은? → 답: 방향족 아미노산 탈탄산효소가 dopamine을 만든다.\n3. dopamine β-hydroxylase의 산물과, 그 산물에 메틸기를 붙여 epinephrine을 만드는 효소는? → 답: norepinephrine이 생기고 PNMT가 메틸기를 붙인다.\n4. 파킨슨병에 dopamine 대신 L-DOPA를 주는 이유가 되는 구조와, L-DOPA와 함께 주는 말초 탈탄산효소 저해제는? → 답: dopamine은 혈액-뇌 장벽을 못 지나며 carbidopa를 함께 준다.\n📌 예상 ★★ (C 경로 단계별)\n⚠️ 함정: carbidopa 자신도 뇌로 못 들어가서 뇌 안의 L-DOPA → dopamine 전환은 막지 않는다 — 그래서 병용이 된다. 카테콜아민 분해 = MAO·COMT ⓘ."
+    },
+    {
+      "id": 13,
+      "question": "[106. 카테콜아민 합성과 L-DOPA·carbidopa (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. dopamine β-hydroxylase의 산물과, 그 산물에 메틸기를 붙여 epinephrine을 만드는 효소는?",
+      "answer": [
+        "norepinephrine이 생기고 PNMT가 메틸기를 붙인다."
+      ],
+      "keywords": [
+        "norepinephrine",
+        "PNMT"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: norepinephrine, PNMT\n\n모범 답: norepinephrine이 생기고 PNMT가 메틸기를 붙인다.\n\n— 개념 시트 —\n서술 문제 카테콜아민(dopamine·norepinephrine·epinephrine)의 Tyr로부터의 합성 경로를 효소와 함께 쓰고, 파킨슨병의 L-DOPA·carbidopa 병용 이유를 쓰시오.\n원리 Tyr에 OH를 붙이고, 카복실기를 떼고, 다시 OH와 메틸기를 붙이면 차례로 L-DOPA → dopamine → norepinephrine → epinephrine이 된다.\n답안\n1. Tyr은 tyrosine hydroxylase(BH₄ 필요, 속도조절 단계)로 L-DOPA가 된다.\n2. L-DOPA는 방향족 아미노산 탈탄산효소(PLP 필요)로 dopamine이 된다.\n3. dopamine은 dopamine β-hydroxylase(ascorbate 필요)로 norepinephrine이 되고, PNMT가 SAM의 메틸기를 붙여 epinephrine을 만든다.\n4. dopamine은 혈액-뇌 장벽을 못 지나므로 파킨슨병에는 L-DOPA를 주고, 뇌로 못 들어가는 탈탄산효소 저해제 carbidopa를 함께 줘 말초 전환을 막는다 ⓘ.\n질문 사슬\n1. tyrosine을 수산화하는 속도조절 효소와 그 산물은? → 답: tyrosine hydroxylase가 L-DOPA를 만든다.\n2. L-DOPA를 탈탄산하는 효소와 그 산물은? → 답: 방향족 아미노산 탈탄산효소가 dopamine을 만든다.\n3. dopamine β-hydroxylase의 산물과, 그 산물에 메틸기를 붙여 epinephrine을 만드는 효소는? → 답: norepinephrine이 생기고 PNMT가 메틸기를 붙인다.\n4. 파킨슨병에 dopamine 대신 L-DOPA를 주는 이유가 되는 구조와, L-DOPA와 함께 주는 말초 탈탄산효소 저해제는? → 답: dopamine은 혈액-뇌 장벽을 못 지나며 carbidopa를 함께 준다.\n📌 예상 ★★ (C 경로 단계별)\n⚠️ 함정: carbidopa 자신도 뇌로 못 들어가서 뇌 안의 L-DOPA → dopamine 전환은 막지 않는다 — 그래서 병용이 된다. 카테콜아민 분해 = MAO·COMT ⓘ."
+    },
+    {
+      "id": 14,
+      "question": "[106. 카테콜아민 합성과 L-DOPA·carbidopa (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 파킨슨병에 dopamine 대신 L-DOPA를 주는 이유가 되는 구조와, L-DOPA와 함께 주는 말초 탈탄산효소 저해제는?",
+      "answer": [
+        "dopamine은 혈액-뇌 장벽을 못 지나며 carbidopa를 함께 준다."
+      ],
+      "keywords": [
+        "혈액-뇌 장벽",
+        "carbidopa"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 혈액-뇌 장벽, carbidopa\n\n모범 답: dopamine은 혈액-뇌 장벽을 못 지나며 carbidopa를 함께 준다.\n\n— 개념 시트 —\n서술 문제 카테콜아민(dopamine·norepinephrine·epinephrine)의 Tyr로부터의 합성 경로를 효소와 함께 쓰고, 파킨슨병의 L-DOPA·carbidopa 병용 이유를 쓰시오.\n원리 Tyr에 OH를 붙이고, 카복실기를 떼고, 다시 OH와 메틸기를 붙이면 차례로 L-DOPA → dopamine → norepinephrine → epinephrine이 된다.\n답안\n1. Tyr은 tyrosine hydroxylase(BH₄ 필요, 속도조절 단계)로 L-DOPA가 된다.\n2. L-DOPA는 방향족 아미노산 탈탄산효소(PLP 필요)로 dopamine이 된다.\n3. dopamine은 dopamine β-hydroxylase(ascorbate 필요)로 norepinephrine이 되고, PNMT가 SAM의 메틸기를 붙여 epinephrine을 만든다.\n4. dopamine은 혈액-뇌 장벽을 못 지나므로 파킨슨병에는 L-DOPA를 주고, 뇌로 못 들어가는 탈탄산효소 저해제 carbidopa를 함께 줘 말초 전환을 막는다 ⓘ.\n질문 사슬\n1. tyrosine을 수산화하는 속도조절 효소와 그 산물은? → 답: tyrosine hydroxylase가 L-DOPA를 만든다.\n2. L-DOPA를 탈탄산하는 효소와 그 산물은? → 답: 방향족 아미노산 탈탄산효소가 dopamine을 만든다.\n3. dopamine β-hydroxylase의 산물과, 그 산물에 메틸기를 붙여 epinephrine을 만드는 효소는? → 답: norepinephrine이 생기고 PNMT가 메틸기를 붙인다.\n4. 파킨슨병에 dopamine 대신 L-DOPA를 주는 이유가 되는 구조와, L-DOPA와 함께 주는 말초 탈탄산효소 저해제는? → 답: dopamine은 혈액-뇌 장벽을 못 지나며 carbidopa를 함께 준다.\n📌 예상 ★★ (C 경로 단계별)\n⚠️ 함정: carbidopa 자신도 뇌로 못 들어가서 뇌 안의 L-DOPA → dopamine 전환은 막지 않는다 — 그래서 병용이 된다. 카테콜아민 분해 = MAO·COMT ⓘ."
+    },
+    {
+      "id": 15,
+      "question": "[106. 카테콜아민 합성과 L-DOPA·carbidopa (22장)] 전체 서술: 카테콜아민(dopamine·norepinephrine·epinephrine)의 Tyr로부터의 합성 경로를 효소와 함께 쓰고, 파킨슨병의 L-DOPA·carbidopa 병용 이유를 쓰시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. Tyr은 tyrosine hydroxylase(BH₄ 필요, 속도조절 단계)로 L-DOPA가 된다.\n2. L-DOPA는 방향족 아미노산 탈탄산효소(PLP 필요)로 dopamine이 된다.\n3. dopamine은 dopamine β-hydroxylase(ascorbate 필요)로 norepinephrine이 되고, PNMT가 SAM의 메틸기를 붙여 epinephrine을 만든다.\n4. dopamine은 혈액-뇌 장벽을 못 지나므로 파킨슨병에는 L-DOPA를 주고, 뇌로 못 들어가는 탈탄산효소 저해제 carbidopa를 함께 줘 말초 전환을 막는다 ⓘ."
+      ],
+      "keywords": [
+        "tyrosine hydroxylase",
+        "L-DOPA",
+        "방향족 아미노산 탈탄산효소",
+        "dopamine",
+        "norepinephrine",
+        "PNMT",
+        "혈액-뇌 장벽",
+        "carbidopa"
+      ],
+      "explanation": "핵심어: tyrosine hydroxylase, L-DOPA, 방향족 아미노산 탈탄산효소, dopamine, norepinephrine, PNMT, 혈액-뇌 장벽, carbidopa\n\n모범 답:\n1. Tyr은 tyrosine hydroxylase(BH₄ 필요, 속도조절 단계)로 L-DOPA가 된다.\n2. L-DOPA는 방향족 아미노산 탈탄산효소(PLP 필요)로 dopamine이 된다.\n3. dopamine은 dopamine β-hydroxylase(ascorbate 필요)로 norepinephrine이 되고, PNMT가 SAM의 메틸기를 붙여 epinephrine을 만든다.\n4. dopamine은 혈액-뇌 장벽을 못 지나므로 파킨슨병에는 L-DOPA를 주고, 뇌로 못 들어가는 탈탄산효소 저해제 carbidopa를 함께 줘 말초 전환을 막는다 ⓘ.\n\n— 개념 시트 —\n서술 문제 카테콜아민(dopamine·norepinephrine·epinephrine)의 Tyr로부터의 합성 경로를 효소와 함께 쓰고, 파킨슨병의 L-DOPA·carbidopa 병용 이유를 쓰시오.\n원리 Tyr에 OH를 붙이고, 카복실기를 떼고, 다시 OH와 메틸기를 붙이면 차례로 L-DOPA → dopamine → norepinephrine → epinephrine이 된다.\n답안\n1. Tyr은 tyrosine hydroxylase(BH₄ 필요, 속도조절 단계)로 L-DOPA가 된다.\n2. L-DOPA는 방향족 아미노산 탈탄산효소(PLP 필요)로 dopamine이 된다.\n3. dopamine은 dopamine β-hydroxylase(ascorbate 필요)로 norepinephrine이 되고, PNMT가 SAM의 메틸기를 붙여 epinephrine을 만든다.\n4. dopamine은 혈액-뇌 장벽을 못 지나므로 파킨슨병에는 L-DOPA를 주고, 뇌로 못 들어가는 탈탄산효소 저해제 carbidopa를 함께 줘 말초 전환을 막는다 ⓘ.\n질문 사슬\n1. tyrosine을 수산화하는 속도조절 효소와 그 산물은? → 답: tyrosine hydroxylase가 L-DOPA를 만든다.\n2. L-DOPA를 탈탄산하는 효소와 그 산물은? → 답: 방향족 아미노산 탈탄산효소가 dopamine을 만든다.\n3. dopamine β-hydroxylase의 산물과, 그 산물에 메틸기를 붙여 epinephrine을 만드는 효소는? → 답: norepinephrine이 생기고 PNMT가 메틸기를 붙인다.\n4. 파킨슨병에 dopamine 대신 L-DOPA를 주는 이유가 되는 구조와, L-DOPA와 함께 주는 말초 탈탄산효소 저해제는? → 답: dopamine은 혈액-뇌 장벽을 못 지나며 carbidopa를 함께 준다.\n📌 예상 ★★ (C 경로 단계별)\n⚠️ 함정: carbidopa 자신도 뇌로 못 들어가서 뇌 안의 L-DOPA → dopamine 전환은 막지 않는다 — 그래서 병용이 된다. 카테콜아민 분해 = MAO·COMT ⓘ."
+    },
+    {
+      "id": 16,
+      "question": "[107. Serotonin·histamine·GABA의 합성 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\n\n（①）은 tryptophan이 수산화(5-hydroxytryptophan)된 뒤 （②）되어 만들어진다.",
+      "answer": [
+        "serotonin, 탈탄산",
+        "serotonin,탈탄산",
+        "serotonin 탈탄산",
+        "serotonin탈탄산"
+      ],
+      "keywords": [
+        "serotonin",
+        "탈탄산"
+      ],
+      "explanation": "정답: serotonin, 탈탄산\n\n완성 문장: 「serotonin」은 tryptophan이 수산화(5-hydroxytryptophan)된 뒤 「탈탄산」되어 만들어진다.\n\n— 개념 시트 —\n서술 문제 serotonin, histamine, GABA가 어떤 아미노산에서 어떤 반응으로 만들어지는지 쓰시오.\n원리 아미노산의 카복실기를 PLP 효소로 떼어 내면 생리활성 아민이 된다.\n답안\n1. serotonin은 tryptophan이 수산화(5-hydroxytryptophan)된 뒤 탈탄산되어 만들어진다.\n2. histamine은 histidine의 탈탄산으로 만들어진다.\n3. GABA(γ-aminobutyrate)는 glutamate의 탈탄산으로 만들어지는 억제성 신경전달물질이다.\n4. 세 아민을 만드는 탈탄산효소는 모두 PLP를 보조인자로 쓴다.\n질문 사슬\n1. tryptophan이 수산화된 뒤 탈탄산되어 생기는 신경전달물질과, 마지막 단계 반응의 종류는? → 답: serotonin이 탈탄산으로 만들어진다.\n2. histidine의 탈탄산으로 생기는 아민은? → 답: histamine이다.\n3. glutamate의 탈탄산으로 생기는 억제성 신경전달물질은? → 답: GABA다.\n4. serotonin·histamine·GABA를 만드는 탈탄산효소가 공통으로 쓰는 보조인자는? → 답: PLP다.\n📌 예상 ★\n⚠️ 함정: serotonin = 5-hydroxytryptamine(5-HT). GABA는 glutamate(흥분성)에서 COO⁻ 하나만 떼어 낸 억제성 물질이다. 위산 분비의 histamine H₂ 수용체 차단제 = cimetidine ⓘ."
+    },
+    {
+      "id": 17,
+      "question": "[107. Serotonin·histamine·GABA의 합성 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\n\n（①）은 （②）의 탈탄산으로 만들어진다.",
+      "answer": [
+        "histamine, histidine",
+        "histamine,histidine",
+        "histamine histidine",
+        "histaminehistidine"
+      ],
+      "keywords": [
+        "histamine",
+        "histidine"
+      ],
+      "explanation": "정답: histamine, histidine\n\n완성 문장: 「histamine」은 「histidine」의 탈탄산으로 만들어진다.\n\n— 개념 시트 —\n서술 문제 serotonin, histamine, GABA가 어떤 아미노산에서 어떤 반응으로 만들어지는지 쓰시오.\n원리 아미노산의 카복실기를 PLP 효소로 떼어 내면 생리활성 아민이 된다.\n답안\n1. serotonin은 tryptophan이 수산화(5-hydroxytryptophan)된 뒤 탈탄산되어 만들어진다.\n2. histamine은 histidine의 탈탄산으로 만들어진다.\n3. GABA(γ-aminobutyrate)는 glutamate의 탈탄산으로 만들어지는 억제성 신경전달물질이다.\n4. 세 아민을 만드는 탈탄산효소는 모두 PLP를 보조인자로 쓴다.\n질문 사슬\n1. tryptophan이 수산화된 뒤 탈탄산되어 생기는 신경전달물질과, 마지막 단계 반응의 종류는? → 답: serotonin이 탈탄산으로 만들어진다.\n2. histidine의 탈탄산으로 생기는 아민은? → 답: histamine이다.\n3. glutamate의 탈탄산으로 생기는 억제성 신경전달물질은? → 답: GABA다.\n4. serotonin·histamine·GABA를 만드는 탈탄산효소가 공통으로 쓰는 보조인자는? → 답: PLP다.\n📌 예상 ★\n⚠️ 함정: serotonin = 5-hydroxytryptamine(5-HT). GABA는 glutamate(흥분성)에서 COO⁻ 하나만 떼어 낸 억제성 물질이다. 위산 분비의 histamine H₂ 수용체 차단제 = cimetidine ⓘ."
+    },
+    {
+      "id": 18,
+      "question": "[107. Serotonin·histamine·GABA의 합성 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\n\n（①）는 （②）의 탈탄산으로 만들어지는 억제성 신경전달물질이다.",
+      "answer": [
+        "GABA, glutamate",
+        "GABA,glutamate",
+        "GABA glutamate",
+        "GABAglutamate"
+      ],
+      "keywords": [
+        "GABA",
+        "glutamate"
+      ],
+      "explanation": "정답: GABA, glutamate\n\n완성 문장: 「GABA」(γ-aminobutyrate)는 「glutamate」의 탈탄산으로 만들어지는 억제성 신경전달물질이다.\n\n— 개념 시트 —\n서술 문제 serotonin, histamine, GABA가 어떤 아미노산에서 어떤 반응으로 만들어지는지 쓰시오.\n원리 아미노산의 카복실기를 PLP 효소로 떼어 내면 생리활성 아민이 된다.\n답안\n1. serotonin은 tryptophan이 수산화(5-hydroxytryptophan)된 뒤 탈탄산되어 만들어진다.\n2. histamine은 histidine의 탈탄산으로 만들어진다.\n3. GABA(γ-aminobutyrate)는 glutamate의 탈탄산으로 만들어지는 억제성 신경전달물질이다.\n4. 세 아민을 만드는 탈탄산효소는 모두 PLP를 보조인자로 쓴다.\n질문 사슬\n1. tryptophan이 수산화된 뒤 탈탄산되어 생기는 신경전달물질과, 마지막 단계 반응의 종류는? → 답: serotonin이 탈탄산으로 만들어진다.\n2. histidine의 탈탄산으로 생기는 아민은? → 답: histamine이다.\n3. glutamate의 탈탄산으로 생기는 억제성 신경전달물질은? → 답: GABA다.\n4. serotonin·histamine·GABA를 만드는 탈탄산효소가 공통으로 쓰는 보조인자는? → 답: PLP다.\n📌 예상 ★\n⚠️ 함정: serotonin = 5-hydroxytryptamine(5-HT). GABA는 glutamate(흥분성)에서 COO⁻ 하나만 떼어 낸 억제성 물질이다. 위산 분비의 histamine H₂ 수용체 차단제 = cimetidine ⓘ."
+    },
+    {
+      "id": 19,
+      "question": "[107. Serotonin·histamine·GABA의 합성 (22장)] 빈칸에 들어갈 말은?\nQ. serotonin·histamine·GABA를 만드는 탈탄산효소가 공통으로 쓰는 보조인자는?\n\n세 아민을 만드는 탈탄산효소는 모두 （①）를 보조인자로 쓴다.",
+      "answer": [
+        "PLP"
+      ],
+      "keywords": [
+        "PLP"
+      ],
+      "explanation": "정답: PLP\n\n완성 문장: 세 아민을 만드는 탈탄산효소는 모두 「PLP」를 보조인자로 쓴다.\n\n— 개념 시트 —\n서술 문제 serotonin, histamine, GABA가 어떤 아미노산에서 어떤 반응으로 만들어지는지 쓰시오.\n원리 아미노산의 카복실기를 PLP 효소로 떼어 내면 생리활성 아민이 된다.\n답안\n1. serotonin은 tryptophan이 수산화(5-hydroxytryptophan)된 뒤 탈탄산되어 만들어진다.\n2. histamine은 histidine의 탈탄산으로 만들어진다.\n3. GABA(γ-aminobutyrate)는 glutamate의 탈탄산으로 만들어지는 억제성 신경전달물질이다.\n4. 세 아민을 만드는 탈탄산효소는 모두 PLP를 보조인자로 쓴다.\n질문 사슬\n1. tryptophan이 수산화된 뒤 탈탄산되어 생기는 신경전달물질과, 마지막 단계 반응의 종류는? → 답: serotonin이 탈탄산으로 만들어진다.\n2. histidine의 탈탄산으로 생기는 아민은? → 답: histamine이다.\n3. glutamate의 탈탄산으로 생기는 억제성 신경전달물질은? → 답: GABA다.\n4. serotonin·histamine·GABA를 만드는 탈탄산효소가 공통으로 쓰는 보조인자는? → 답: PLP다.\n📌 예상 ★\n⚠️ 함정: serotonin = 5-hydroxytryptamine(5-HT). GABA는 glutamate(흥분성)에서 COO⁻ 하나만 떼어 낸 억제성 물질이다. 위산 분비의 histamine H₂ 수용체 차단제 = cimetidine ⓘ."
+    },
+    {
+      "id": 20,
+      "question": "[107. Serotonin·histamine·GABA의 합성 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. tryptophan이 수산화된 뒤 탈탄산되어 생기는 신경전달물질과, 마지막 단계 반응의 종류는?",
+      "answer": [
+        "serotonin이 탈탄산으로 만들어진다."
+      ],
+      "keywords": [
+        "serotonin",
+        "탈탄산"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: serotonin, 탈탄산\n\n모범 답: serotonin이 탈탄산으로 만들어진다.\n\n— 개념 시트 —\n서술 문제 serotonin, histamine, GABA가 어떤 아미노산에서 어떤 반응으로 만들어지는지 쓰시오.\n원리 아미노산의 카복실기를 PLP 효소로 떼어 내면 생리활성 아민이 된다.\n답안\n1. serotonin은 tryptophan이 수산화(5-hydroxytryptophan)된 뒤 탈탄산되어 만들어진다.\n2. histamine은 histidine의 탈탄산으로 만들어진다.\n3. GABA(γ-aminobutyrate)는 glutamate의 탈탄산으로 만들어지는 억제성 신경전달물질이다.\n4. 세 아민을 만드는 탈탄산효소는 모두 PLP를 보조인자로 쓴다.\n질문 사슬\n1. tryptophan이 수산화된 뒤 탈탄산되어 생기는 신경전달물질과, 마지막 단계 반응의 종류는? → 답: serotonin이 탈탄산으로 만들어진다.\n2. histidine의 탈탄산으로 생기는 아민은? → 답: histamine이다.\n3. glutamate의 탈탄산으로 생기는 억제성 신경전달물질은? → 답: GABA다.\n4. serotonin·histamine·GABA를 만드는 탈탄산효소가 공통으로 쓰는 보조인자는? → 답: PLP다.\n📌 예상 ★\n⚠️ 함정: serotonin = 5-hydroxytryptamine(5-HT). GABA는 glutamate(흥분성)에서 COO⁻ 하나만 떼어 낸 억제성 물질이다. 위산 분비의 histamine H₂ 수용체 차단제 = cimetidine ⓘ."
+    }
+  ],
+  "group": "생화학Ⅱ 기말 1 · 뉴클레오타이드·아미노산 유래 물질"
+}

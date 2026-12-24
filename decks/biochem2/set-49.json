@@ -1,0 +1,303 @@
+{
+  "deckId": "biochem2-49",
+  "subject": "생화학",
+  "title": "49. Heme 분해와 황달 · Creatine·polyamine 합성과 DFMO · 일산화질소(NO) 합성과 혈관 이완 약물",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[103. Heme 분해와 황달 (22장)] 빈칸에 들어갈 말은?\nQ. 장 세균이 bilirubin 포합체를 바꿔 만드는 물질은?\n\n장 세균이 이를 （①）으로 바꾸고, 이것이 산화되어 대변의 갈색(stercobilin)과 소변의 노란색(urobilin)을 낸다.",
+      "answer": [
+        "urobilinogen"
+      ],
+      "keywords": [
+        "urobilinogen"
+      ],
+      "explanation": "정답: urobilinogen\n\n완성 문장: 장 세균이 이를 「urobilinogen」으로 바꾸고, 이것이 산화되어 대변의 갈색(stercobilin)과 소변의 노란색(urobilin)을 낸다.\n\n— 개념 시트 —\n서술 문제 heme 분해 과정(biliverdin → bilirubin → 배설)과 신생아 황달·광선요법의 원리를 쓰시오.\n원리 낡은 적혈구의 heme은 열려서 색소가 되고, 간이 물에 녹게 바꿔 담즙으로 내보낸다 — 이 길 어디가 막히면 황달이 된다.\n답안\n1. 지라 등의 대식세포에서 heme oxygenase가 포르피린 고리를 열어 biliverdin, Fe²⁺, CO를 만든다.\n2. 이 녹색 색소는 biliverdin reductase가 환원해 bilirubin이 된다.\n3. 물에 잘 안 녹는 이 색소는 혈청 알부민에 실려 간으로 가고, 간에서 bilirubin diglucuronide가 되어 담즙으로 나간다.\n4. 장 세균이 이를 urobilinogen으로 바꾸고, 이것이 산화되어 대변의 갈색(stercobilin)과 소변의 노란색(urobilin)을 낸다.\n5. 신생아는 간의 glucuronyltransferase가 미숙해 황달이 생기며, 청색광이 bilirubin을 수용성 이성질체로 바꿔 배설시킨다 ⓘ.\n질문 사슬\n1. heme 고리를 여는 효소와, 그 반응에서 생기는 녹색 색소와 기체 분자는? → 답: heme oxygenase가 biliverdin과 CO를 만든다.\n2. biliverdin을 환원하는 효소와 그 산물은? → 답: biliverdin reductase가 bilirubin을 만든다.\n3. bilirubin을 혈액에서 간으로 운반하는 단백질과, 간에서 바뀌는 수용성 형태는? → 답: 알부민이 운반하고 간에서 bilirubin diglucuronide가 된다.\n4. 장 세균이 bilirubin 포합체를 바꿔 만드는 물질은? → 답: urobilinogen이다.\n5. 신생아 황달의 원인 효소와, 광선요법에 쓰는 빛은? → 답: glucuronyltransferase가 미숙하고 청색광을 쓴다.\n📌 예상 ★★\n⚠️ 함정: bilirubin은 독성만 있는 것이 아니라 혈청에서 가장 풍부한 항산화제 중 하나다. heme oxygenase가 내는 CO는 신호 분자로도 쓰인다."
+    },
+    {
+      "id": 2,
+      "question": "[103. Heme 분해와 황달 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 신생아 황달의 원인 효소와, 광선요법에 쓰는 빛은?\n\n신생아는 간의 （①）가 미숙해 황달이 생기며, （②）이 bilirubin을 수용성 이성질체로 바꿔 배설시킨다 ⓘ.",
+      "answer": [
+        "glucuronyltransferase, 청색광",
+        "glucuronyltransferase,청색광",
+        "glucuronyltransferase 청색광",
+        "glucuronyltransferase청색광"
+      ],
+      "keywords": [
+        "glucuronyltransferase",
+        "청색광"
+      ],
+      "explanation": "정답: glucuronyltransferase, 청색광\n\n완성 문장: 신생아는 간의 「glucuronyltransferase」가 미숙해 황달이 생기며, 「청색광」이 bilirubin을 수용성 이성질체로 바꿔 배설시킨다 ⓘ.\n\n— 개념 시트 —\n서술 문제 heme 분해 과정(biliverdin → bilirubin → 배설)과 신생아 황달·광선요법의 원리를 쓰시오.\n원리 낡은 적혈구의 heme은 열려서 색소가 되고, 간이 물에 녹게 바꿔 담즙으로 내보낸다 — 이 길 어디가 막히면 황달이 된다.\n답안\n1. 지라 등의 대식세포에서 heme oxygenase가 포르피린 고리를 열어 biliverdin, Fe²⁺, CO를 만든다.\n2. 이 녹색 색소는 biliverdin reductase가 환원해 bilirubin이 된다.\n3. 물에 잘 안 녹는 이 색소는 혈청 알부민에 실려 간으로 가고, 간에서 bilirubin diglucuronide가 되어 담즙으로 나간다.\n4. 장 세균이 이를 urobilinogen으로 바꾸고, 이것이 산화되어 대변의 갈색(stercobilin)과 소변의 노란색(urobilin)을 낸다.\n5. 신생아는 간의 glucuronyltransferase가 미숙해 황달이 생기며, 청색광이 bilirubin을 수용성 이성질체로 바꿔 배설시킨다 ⓘ.\n질문 사슬\n1. heme 고리를 여는 효소와, 그 반응에서 생기는 녹색 색소와 기체 분자는? → 답: heme oxygenase가 biliverdin과 CO를 만든다.\n2. biliverdin을 환원하는 효소와 그 산물은? → 답: biliverdin reductase가 bilirubin을 만든다.\n3. bilirubin을 혈액에서 간으로 운반하는 단백질과, 간에서 바뀌는 수용성 형태는? → 답: 알부민이 운반하고 간에서 bilirubin diglucuronide가 된다.\n4. 장 세균이 bilirubin 포합체를 바꿔 만드는 물질은? → 답: urobilinogen이다.\n5. 신생아 황달의 원인 효소와, 광선요법에 쓰는 빛은? → 답: glucuronyltransferase가 미숙하고 청색광을 쓴다.\n📌 예상 ★★\n⚠️ 함정: bilirubin은 독성만 있는 것이 아니라 혈청에서 가장 풍부한 항산화제 중 하나다. heme oxygenase가 내는 CO는 신호 분자로도 쓰인다."
+    },
+    {
+      "id": 3,
+      "question": "[103. Heme 분해와 황달 (22장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. heme 고리를 여는 효소와, 그 반응에서 생기는 녹색 색소와 기체 분자는?",
+      "answer": [
+        "heme oxygenase가 biliverdin과 CO를 만든다."
+      ],
+      "keywords": [
+        "heme oxygenase",
+        "biliverdin",
+        "CO"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: heme oxygenase, biliverdin, CO\n\n모범 답: heme oxygenase가 biliverdin과 CO를 만든다.\n\n— 개념 시트 —\n서술 문제 heme 분해 과정(biliverdin → bilirubin → 배설)과 신생아 황달·광선요법의 원리를 쓰시오.\n원리 낡은 적혈구의 heme은 열려서 색소가 되고, 간이 물에 녹게 바꿔 담즙으로 내보낸다 — 이 길 어디가 막히면 황달이 된다.\n답안\n1. 지라 등의 대식세포에서 heme oxygenase가 포르피린 고리를 열어 biliverdin, Fe²⁺, CO를 만든다.\n2. 이 녹색 색소는 biliverdin reductase가 환원해 bilirubin이 된다.\n3. 물에 잘 안 녹는 이 색소는 혈청 알부민에 실려 간으로 가고, 간에서 bilirubin diglucuronide가 되어 담즙으로 나간다.\n4. 장 세균이 이를 urobilinogen으로 바꾸고, 이것이 산화되어 대변의 갈색(stercobilin)과 소변의 노란색(urobilin)을 낸다.\n5. 신생아는 간의 glucuronyltransferase가 미숙해 황달이 생기며, 청색광이 bilirubin을 수용성 이성질체로 바꿔 배설시킨다 ⓘ.\n질문 사슬\n1. heme 고리를 여는 효소와, 그 반응에서 생기는 녹색 색소와 기체 분자는? → 답: heme oxygenase가 biliverdin과 CO를 만든다.\n2. biliverdin을 환원하는 효소와 그 산물은? → 답: biliverdin reductase가 bilirubin을 만든다.\n3. bilirubin을 혈액에서 간으로 운반하는 단백질과, 간에서 바뀌는 수용성 형태는? → 답: 알부민이 운반하고 간에서 bilirubin diglucuronide가 된다.\n4. 장 세균이 bilirubin 포합체를 바꿔 만드는 물질은? → 답: urobilinogen이다.\n5. 신생아 황달의 원인 효소와, 광선요법에 쓰는 빛은? → 답: glucuronyltransferase가 미숙하고 청색광을 쓴다.\n📌 예상 ★★\n⚠️ 함정: bilirubin은 독성만 있는 것이 아니라 혈청에서 가장 풍부한 항산화제 중 하나다. heme oxygenase가 내는 CO는 신호 분자로도 쓰인다."
+    },
+    {
+      "id": 4,
+      "question": "[103. Heme 분해와 황달 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. biliverdin을 환원하는 효소와 그 산물은?",
+      "answer": [
+        "biliverdin reductase가 bilirubin을 만든다."
+      ],
+      "keywords": [
+        "biliverdin reductase",
+        "bilirubin"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: biliverdin reductase, bilirubin\n\n모범 답: biliverdin reductase가 bilirubin을 만든다.\n\n— 개념 시트 —\n서술 문제 heme 분해 과정(biliverdin → bilirubin → 배설)과 신생아 황달·광선요법의 원리를 쓰시오.\n원리 낡은 적혈구의 heme은 열려서 색소가 되고, 간이 물에 녹게 바꿔 담즙으로 내보낸다 — 이 길 어디가 막히면 황달이 된다.\n답안\n1. 지라 등의 대식세포에서 heme oxygenase가 포르피린 고리를 열어 biliverdin, Fe²⁺, CO를 만든다.\n2. 이 녹색 색소는 biliverdin reductase가 환원해 bilirubin이 된다.\n3. 물에 잘 안 녹는 이 색소는 혈청 알부민에 실려 간으로 가고, 간에서 bilirubin diglucuronide가 되어 담즙으로 나간다.\n4. 장 세균이 이를 urobilinogen으로 바꾸고, 이것이 산화되어 대변의 갈색(stercobilin)과 소변의 노란색(urobilin)을 낸다.\n5. 신생아는 간의 glucuronyltransferase가 미숙해 황달이 생기며, 청색광이 bilirubin을 수용성 이성질체로 바꿔 배설시킨다 ⓘ.\n질문 사슬\n1. heme 고리를 여는 효소와, 그 반응에서 생기는 녹색 색소와 기체 분자는? → 답: heme oxygenase가 biliverdin과 CO를 만든다.\n2. biliverdin을 환원하는 효소와 그 산물은? → 답: biliverdin reductase가 bilirubin을 만든다.\n3. bilirubin을 혈액에서 간으로 운반하는 단백질과, 간에서 바뀌는 수용성 형태는? → 답: 알부민이 운반하고 간에서 bilirubin diglucuronide가 된다.\n4. 장 세균이 bilirubin 포합체를 바꿔 만드는 물질은? → 답: urobilinogen이다.\n5. 신생아 황달의 원인 효소와, 광선요법에 쓰는 빛은? → 답: glucuronyltransferase가 미숙하고 청색광을 쓴다.\n📌 예상 ★★\n⚠️ 함정: bilirubin은 독성만 있는 것이 아니라 혈청에서 가장 풍부한 항산화제 중 하나다. heme oxygenase가 내는 CO는 신호 분자로도 쓰인다."
+    },
+    {
+      "id": 5,
+      "question": "[103. Heme 분해와 황달 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. bilirubin을 혈액에서 간으로 운반하는 단백질과, 간에서 바뀌는 수용성 형태는?",
+      "answer": [
+        "알부민이 운반하고 간에서 bilirubin diglucuronide가 된다."
+      ],
+      "keywords": [
+        "알부민",
+        "bilirubin diglucuronide"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 알부민, bilirubin diglucuronide\n\n모범 답: 알부민이 운반하고 간에서 bilirubin diglucuronide가 된다.\n\n— 개념 시트 —\n서술 문제 heme 분해 과정(biliverdin → bilirubin → 배설)과 신생아 황달·광선요법의 원리를 쓰시오.\n원리 낡은 적혈구의 heme은 열려서 색소가 되고, 간이 물에 녹게 바꿔 담즙으로 내보낸다 — 이 길 어디가 막히면 황달이 된다.\n답안\n1. 지라 등의 대식세포에서 heme oxygenase가 포르피린 고리를 열어 biliverdin, Fe²⁺, CO를 만든다.\n2. 이 녹색 색소는 biliverdin reductase가 환원해 bilirubin이 된다.\n3. 물에 잘 안 녹는 이 색소는 혈청 알부민에 실려 간으로 가고, 간에서 bilirubin diglucuronide가 되어 담즙으로 나간다.\n4. 장 세균이 이를 urobilinogen으로 바꾸고, 이것이 산화되어 대변의 갈색(stercobilin)과 소변의 노란색(urobilin)을 낸다.\n5. 신생아는 간의 glucuronyltransferase가 미숙해 황달이 생기며, 청색광이 bilirubin을 수용성 이성질체로 바꿔 배설시킨다 ⓘ.\n질문 사슬\n1. heme 고리를 여는 효소와, 그 반응에서 생기는 녹색 색소와 기체 분자는? → 답: heme oxygenase가 biliverdin과 CO를 만든다.\n2. biliverdin을 환원하는 효소와 그 산물은? → 답: biliverdin reductase가 bilirubin을 만든다.\n3. bilirubin을 혈액에서 간으로 운반하는 단백질과, 간에서 바뀌는 수용성 형태는? → 답: 알부민이 운반하고 간에서 bilirubin diglucuronide가 된다.\n4. 장 세균이 bilirubin 포합체를 바꿔 만드는 물질은? → 답: urobilinogen이다.\n5. 신생아 황달의 원인 효소와, 광선요법에 쓰는 빛은? → 답: glucuronyltransferase가 미숙하고 청색광을 쓴다.\n📌 예상 ★★\n⚠️ 함정: bilirubin은 독성만 있는 것이 아니라 혈청에서 가장 풍부한 항산화제 중 하나다. heme oxygenase가 내는 CO는 신호 분자로도 쓰인다."
+    },
+    {
+      "id": 6,
+      "question": "[103. Heme 분해와 황달 (22장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 장 세균이 bilirubin 포합체를 바꿔 만드는 물질은?",
+      "answer": [
+        "urobilinogen이다."
+      ],
+      "keywords": [
+        "urobilinogen"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: urobilinogen\n\n모범 답: urobilinogen이다.\n\n— 개념 시트 —\n서술 문제 heme 분해 과정(biliverdin → bilirubin → 배설)과 신생아 황달·광선요법의 원리를 쓰시오.\n원리 낡은 적혈구의 heme은 열려서 색소가 되고, 간이 물에 녹게 바꿔 담즙으로 내보낸다 — 이 길 어디가 막히면 황달이 된다.\n답안\n1. 지라 등의 대식세포에서 heme oxygenase가 포르피린 고리를 열어 biliverdin, Fe²⁺, CO를 만든다.\n2. 이 녹색 색소는 biliverdin reductase가 환원해 bilirubin이 된다.\n3. 물에 잘 안 녹는 이 색소는 혈청 알부민에 실려 간으로 가고, 간에서 bilirubin diglucuronide가 되어 담즙으로 나간다.\n4. 장 세균이 이를 urobilinogen으로 바꾸고, 이것이 산화되어 대변의 갈색(stercobilin)과 소변의 노란색(urobilin)을 낸다.\n5. 신생아는 간의 glucuronyltransferase가 미숙해 황달이 생기며, 청색광이 bilirubin을 수용성 이성질체로 바꿔 배설시킨다 ⓘ.\n질문 사슬\n1. heme 고리를 여는 효소와, 그 반응에서 생기는 녹색 색소와 기체 분자는? → 답: heme oxygenase가 biliverdin과 CO를 만든다.\n2. biliverdin을 환원하는 효소와 그 산물은? → 답: biliverdin reductase가 bilirubin을 만든다.\n3. bilirubin을 혈액에서 간으로 운반하는 단백질과, 간에서 바뀌는 수용성 형태는? → 답: 알부민이 운반하고 간에서 bilirubin diglucuronide가 된다.\n4. 장 세균이 bilirubin 포합체를 바꿔 만드는 물질은? → 답: urobilinogen이다.\n5. 신생아 황달의 원인 효소와, 광선요법에 쓰는 빛은? → 답: glucuronyltransferase가 미숙하고 청색광을 쓴다.\n📌 예상 ★★\n⚠️ 함정: bilirubin은 독성만 있는 것이 아니라 혈청에서 가장 풍부한 항산화제 중 하나다. heme oxygenase가 내는 CO는 신호 분자로도 쓰인다."
+    },
+    {
+      "id": 7,
+      "question": "[103. Heme 분해와 황달 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 신생아 황달의 원인 효소와, 광선요법에 쓰는 빛은?",
+      "answer": [
+        "glucuronyltransferase가 미숙하고 청색광을 쓴다."
+      ],
+      "keywords": [
+        "glucuronyltransferase",
+        "청색광"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: glucuronyltransferase, 청색광\n\n모범 답: glucuronyltransferase가 미숙하고 청색광을 쓴다.\n\n— 개념 시트 —\n서술 문제 heme 분해 과정(biliverdin → bilirubin → 배설)과 신생아 황달·광선요법의 원리를 쓰시오.\n원리 낡은 적혈구의 heme은 열려서 색소가 되고, 간이 물에 녹게 바꿔 담즙으로 내보낸다 — 이 길 어디가 막히면 황달이 된다.\n답안\n1. 지라 등의 대식세포에서 heme oxygenase가 포르피린 고리를 열어 biliverdin, Fe²⁺, CO를 만든다.\n2. 이 녹색 색소는 biliverdin reductase가 환원해 bilirubin이 된다.\n3. 물에 잘 안 녹는 이 색소는 혈청 알부민에 실려 간으로 가고, 간에서 bilirubin diglucuronide가 되어 담즙으로 나간다.\n4. 장 세균이 이를 urobilinogen으로 바꾸고, 이것이 산화되어 대변의 갈색(stercobilin)과 소변의 노란색(urobilin)을 낸다.\n5. 신생아는 간의 glucuronyltransferase가 미숙해 황달이 생기며, 청색광이 bilirubin을 수용성 이성질체로 바꿔 배설시킨다 ⓘ.\n질문 사슬\n1. heme 고리를 여는 효소와, 그 반응에서 생기는 녹색 색소와 기체 분자는? → 답: heme oxygenase가 biliverdin과 CO를 만든다.\n2. biliverdin을 환원하는 효소와 그 산물은? → 답: biliverdin reductase가 bilirubin을 만든다.\n3. bilirubin을 혈액에서 간으로 운반하는 단백질과, 간에서 바뀌는 수용성 형태는? → 답: 알부민이 운반하고 간에서 bilirubin diglucuronide가 된다.\n4. 장 세균이 bilirubin 포합체를 바꿔 만드는 물질은? → 답: urobilinogen이다.\n5. 신생아 황달의 원인 효소와, 광선요법에 쓰는 빛은? → 답: glucuronyltransferase가 미숙하고 청색광을 쓴다.\n📌 예상 ★★\n⚠️ 함정: bilirubin은 독성만 있는 것이 아니라 혈청에서 가장 풍부한 항산화제 중 하나다. heme oxygenase가 내는 CO는 신호 분자로도 쓰인다."
+    },
+    {
+      "id": 8,
+      "question": "[103. Heme 분해와 황달 (22장)] 전체 서술: heme 분해 과정(biliverdin → bilirubin → 배설)과 신생아 황달·광선요법의 원리를 쓰시오. (핵심어 10개 모두 들어가야 정답)",
+      "answer": [
+        "1. 지라 등의 대식세포에서 heme oxygenase가 포르피린 고리를 열어 biliverdin, Fe²⁺, CO를 만든다.\n2. 이 녹색 색소는 biliverdin reductase가 환원해 bilirubin이 된다.\n3. 물에 잘 안 녹는 이 색소는 혈청 알부민에 실려 간으로 가고, 간에서 bilirubin diglucuronide가 되어 담즙으로 나간다.\n4. 장 세균이 이를 urobilinogen으로 바꾸고, 이것이 산화되어 대변의 갈색(stercobilin)과 소변의 노란색(urobilin)을 낸다.\n5. 신생아는 간의 glucuronyltransferase가 미숙해 황달이 생기며, 청색광이 bilirubin을 수용성 이성질체로 바꿔 배설시킨다 ⓘ."
+      ],
+      "keywords": [
+        "heme oxygenase",
+        "biliverdin",
+        "CO",
+        "biliverdin reductase",
+        "bilirubin",
+        "알부민",
+        "bilirubin diglucuronide",
+        "urobilinogen",
+        "glucuronyltransferase",
+        "청색광"
+      ],
+      "explanation": "핵심어: heme oxygenase, biliverdin, CO, biliverdin reductase, bilirubin, 알부민, bilirubin diglucuronide, urobilinogen, glucuronyltransferase, 청색광\n\n모범 답:\n1. 지라 등의 대식세포에서 heme oxygenase가 포르피린 고리를 열어 biliverdin, Fe²⁺, CO를 만든다.\n2. 이 녹색 색소는 biliverdin reductase가 환원해 bilirubin이 된다.\n3. 물에 잘 안 녹는 이 색소는 혈청 알부민에 실려 간으로 가고, 간에서 bilirubin diglucuronide가 되어 담즙으로 나간다.\n4. 장 세균이 이를 urobilinogen으로 바꾸고, 이것이 산화되어 대변의 갈색(stercobilin)과 소변의 노란색(urobilin)을 낸다.\n5. 신생아는 간의 glucuronyltransferase가 미숙해 황달이 생기며, 청색광이 bilirubin을 수용성 이성질체로 바꿔 배설시킨다 ⓘ.\n\n— 개념 시트 —\n서술 문제 heme 분해 과정(biliverdin → bilirubin → 배설)과 신생아 황달·광선요법의 원리를 쓰시오.\n원리 낡은 적혈구의 heme은 열려서 색소가 되고, 간이 물에 녹게 바꿔 담즙으로 내보낸다 — 이 길 어디가 막히면 황달이 된다.\n답안\n1. 지라 등의 대식세포에서 heme oxygenase가 포르피린 고리를 열어 biliverdin, Fe²⁺, CO를 만든다.\n2. 이 녹색 색소는 biliverdin reductase가 환원해 bilirubin이 된다.\n3. 물에 잘 안 녹는 이 색소는 혈청 알부민에 실려 간으로 가고, 간에서 bilirubin diglucuronide가 되어 담즙으로 나간다.\n4. 장 세균이 이를 urobilinogen으로 바꾸고, 이것이 산화되어 대변의 갈색(stercobilin)과 소변의 노란색(urobilin)을 낸다.\n5. 신생아는 간의 glucuronyltransferase가 미숙해 황달이 생기며, 청색광이 bilirubin을 수용성 이성질체로 바꿔 배설시킨다 ⓘ.\n질문 사슬\n1. heme 고리를 여는 효소와, 그 반응에서 생기는 녹색 색소와 기체 분자는? → 답: heme oxygenase가 biliverdin과 CO를 만든다.\n2. biliverdin을 환원하는 효소와 그 산물은? → 답: biliverdin reductase가 bilirubin을 만든다.\n3. bilirubin을 혈액에서 간으로 운반하는 단백질과, 간에서 바뀌는 수용성 형태는? → 답: 알부민이 운반하고 간에서 bilirubin diglucuronide가 된다.\n4. 장 세균이 bilirubin 포합체를 바꿔 만드는 물질은? → 답: urobilinogen이다.\n5. 신생아 황달의 원인 효소와, 광선요법에 쓰는 빛은? → 답: glucuronyltransferase가 미숙하고 청색광을 쓴다.\n📌 예상 ★★\n⚠️ 함정: bilirubin은 독성만 있는 것이 아니라 혈청에서 가장 풍부한 항산화제 중 하나다. heme oxygenase가 내는 CO는 신호 분자로도 쓰인다."
+    },
+    {
+      "id": 9,
+      "question": "[104. Creatine·polyamine 합성과 DFMO (22장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. creatine을 만드는 두 아미노산과, 메틸기 공급원은?\n\ncreatine은 （①）과 （②）에서 만들어지며, 메틸기는 （③）이 준다.",
+      "answer": [
+        "glycine, arginine, S-adenosylmethionine",
+        "glycine,arginine,S-adenosylmethionine",
+        "glycine arginine S-adenosylmethionine",
+        "glycinearginineS-adenosylmethionine"
+      ],
+      "keywords": [
+        "glycine",
+        "arginine",
+        "S-adenosylmethionine"
+      ],
+      "explanation": "정답: glycine, arginine, S-adenosylmethionine\n\n완성 문장: creatine은 「glycine」과 「arginine」에서 만들어지며, 메틸기는 「S-adenosylmethionine」이 준다.\n\n— 개념 시트 —\n서술 문제 creatine이 만들어지는 재료와 메틸기 공급원을 쓰고, polyamine 합성의 첫 효소와 그 저해제(DFMO)의 용도를 쓰시오.\n원리 아미노산은 단백질 재료일 뿐 아니라 에너지 완충물(phosphocreatine)과 세포 성장 물질(polyamine)의 원료다.\n답안\n1. creatine은 glycine과 arginine에서 만들어지며, 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 phosphocreatine은 골격근의 에너지 완충물이다.\n3. polyamine(spermidine·spermine) 합성의 첫 단계는 ornithine decarboxylase가 탈탄산해 putrescine을 만드는 반응이다(PLP 필요).\n4. ornithine decarboxylase의 자살 저해제 DFMO(eflornithine)는 아프리카 수면병(trypanosome) 치료에 쓰인다.\n질문 사슬\n1. creatine을 만드는 두 아미노산과, 메틸기 공급원은? → 답: glycine과 arginine에서 만들고 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 형태와, 골격근에서 그 역할은? → 답: phosphocreatine이며 에너지 완충물이다.\n3. polyamine 합성 첫 단계 효소와, 그 반응 산물은? → 답: ornithine decarboxylase가 putrescine을 만든다.\n4. ornithine decarboxylase의 자살 저해제와, 그 약물로 치료하는 감염병은? → 답: DFMO이며 아프리카 수면병에 쓴다.\n📌 예상 ★\n⚠️ 함정: creatine의 분해 산물 creatinine은 신장 기능 지표다 ⓘ. polyamine 합성에서 aminopropyl기는 탈탄산된 SAM이 준다."
+    },
+    {
+      "id": 10,
+      "question": "[104. Creatine·polyamine 합성과 DFMO (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. creatine이 인산화된 형태와, 골격근에서 그 역할은?\n\ncreatine이 인산화된 （①）은 골격근의 （②）이다.",
+      "answer": [
+        "phosphocreatine, 에너지 완충물",
+        "phosphocreatine,에너지 완충물",
+        "phosphocreatine 에너지 완충물",
+        "phosphocreatine에너지 완충물",
+        "phosphocreatine,에너지완충물",
+        "phosphocreatine에너지완충물"
+      ],
+      "keywords": [
+        "phosphocreatine",
+        "에너지 완충물"
+      ],
+      "explanation": "정답: phosphocreatine, 에너지 완충물\n\n완성 문장: creatine이 인산화된 「phosphocreatine」은 골격근의 「에너지 완충물」이다.\n\n— 개념 시트 —\n서술 문제 creatine이 만들어지는 재료와 메틸기 공급원을 쓰고, polyamine 합성의 첫 효소와 그 저해제(DFMO)의 용도를 쓰시오.\n원리 아미노산은 단백질 재료일 뿐 아니라 에너지 완충물(phosphocreatine)과 세포 성장 물질(polyamine)의 원료다.\n답안\n1. creatine은 glycine과 arginine에서 만들어지며, 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 phosphocreatine은 골격근의 에너지 완충물이다.\n3. polyamine(spermidine·spermine) 합성의 첫 단계는 ornithine decarboxylase가 탈탄산해 putrescine을 만드는 반응이다(PLP 필요).\n4. ornithine decarboxylase의 자살 저해제 DFMO(eflornithine)는 아프리카 수면병(trypanosome) 치료에 쓰인다.\n질문 사슬\n1. creatine을 만드는 두 아미노산과, 메틸기 공급원은? → 답: glycine과 arginine에서 만들고 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 형태와, 골격근에서 그 역할은? → 답: phosphocreatine이며 에너지 완충물이다.\n3. polyamine 합성 첫 단계 효소와, 그 반응 산물은? → 답: ornithine decarboxylase가 putrescine을 만든다.\n4. ornithine decarboxylase의 자살 저해제와, 그 약물로 치료하는 감염병은? → 답: DFMO이며 아프리카 수면병에 쓴다.\n📌 예상 ★\n⚠️ 함정: creatine의 분해 산물 creatinine은 신장 기능 지표다 ⓘ. polyamine 합성에서 aminopropyl기는 탈탄산된 SAM이 준다."
+    },
+    {
+      "id": 11,
+      "question": "[104. Creatine·polyamine 합성과 DFMO (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. polyamine 합성 첫 단계 효소와, 그 반응 산물은?\n\npolyamine(spermidine·spermine) 합성의 첫 단계는 （①）가 탈탄산해 （②）을 만드는 반응이다(PLP 필요).",
+      "answer": [
+        "ornithine decarboxylase, putrescine",
+        "ornithine decarboxylase,putrescine",
+        "ornithine decarboxylase putrescine",
+        "ornithine decarboxylaseputrescine",
+        "ornithinedecarboxylase,putrescine",
+        "ornithinedecarboxylaseputrescine"
+      ],
+      "keywords": [
+        "ornithine decarboxylase",
+        "putrescine"
+      ],
+      "explanation": "정답: ornithine decarboxylase, putrescine\n\n완성 문장: polyamine(spermidine·spermine) 합성의 첫 단계는 「ornithine decarboxylase」가 탈탄산해 「putrescine」을 만드는 반응이다(PLP 필요).\n\n— 개념 시트 —\n서술 문제 creatine이 만들어지는 재료와 메틸기 공급원을 쓰고, polyamine 합성의 첫 효소와 그 저해제(DFMO)의 용도를 쓰시오.\n원리 아미노산은 단백질 재료일 뿐 아니라 에너지 완충물(phosphocreatine)과 세포 성장 물질(polyamine)의 원료다.\n답안\n1. creatine은 glycine과 arginine에서 만들어지며, 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 phosphocreatine은 골격근의 에너지 완충물이다.\n3. polyamine(spermidine·spermine) 합성의 첫 단계는 ornithine decarboxylase가 탈탄산해 putrescine을 만드는 반응이다(PLP 필요).\n4. ornithine decarboxylase의 자살 저해제 DFMO(eflornithine)는 아프리카 수면병(trypanosome) 치료에 쓰인다.\n질문 사슬\n1. creatine을 만드는 두 아미노산과, 메틸기 공급원은? → 답: glycine과 arginine에서 만들고 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 형태와, 골격근에서 그 역할은? → 답: phosphocreatine이며 에너지 완충물이다.\n3. polyamine 합성 첫 단계 효소와, 그 반응 산물은? → 답: ornithine decarboxylase가 putrescine을 만든다.\n4. ornithine decarboxylase의 자살 저해제와, 그 약물로 치료하는 감염병은? → 답: DFMO이며 아프리카 수면병에 쓴다.\n📌 예상 ★\n⚠️ 함정: creatine의 분해 산물 creatinine은 신장 기능 지표다 ⓘ. polyamine 합성에서 aminopropyl기는 탈탄산된 SAM이 준다."
+    },
+    {
+      "id": 12,
+      "question": "[104. Creatine·polyamine 합성과 DFMO (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. ornithine decarboxylase의 자살 저해제와, 그 약물로 치료하는 감염병은?\n\nornithine decarboxylase의 자살 저해제 （①）는 （②） 치료에 쓰인다.",
+      "answer": [
+        "DFMO, 아프리카 수면병",
+        "DFMO,아프리카 수면병",
+        "DFMO 아프리카 수면병",
+        "DFMO아프리카 수면병",
+        "DFMO,아프리카수면병",
+        "DFMO아프리카수면병"
+      ],
+      "keywords": [
+        "DFMO",
+        "아프리카 수면병"
+      ],
+      "explanation": "정답: DFMO, 아프리카 수면병\n\n완성 문장: ornithine decarboxylase의 자살 저해제 「DFMO」(eflornithine)는 「아프리카 수면병」(trypanosome) 치료에 쓰인다.\n\n— 개념 시트 —\n서술 문제 creatine이 만들어지는 재료와 메틸기 공급원을 쓰고, polyamine 합성의 첫 효소와 그 저해제(DFMO)의 용도를 쓰시오.\n원리 아미노산은 단백질 재료일 뿐 아니라 에너지 완충물(phosphocreatine)과 세포 성장 물질(polyamine)의 원료다.\n답안\n1. creatine은 glycine과 arginine에서 만들어지며, 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 phosphocreatine은 골격근의 에너지 완충물이다.\n3. polyamine(spermidine·spermine) 합성의 첫 단계는 ornithine decarboxylase가 탈탄산해 putrescine을 만드는 반응이다(PLP 필요).\n4. ornithine decarboxylase의 자살 저해제 DFMO(eflornithine)는 아프리카 수면병(trypanosome) 치료에 쓰인다.\n질문 사슬\n1. creatine을 만드는 두 아미노산과, 메틸기 공급원은? → 답: glycine과 arginine에서 만들고 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 형태와, 골격근에서 그 역할은? → 답: phosphocreatine이며 에너지 완충물이다.\n3. polyamine 합성 첫 단계 효소와, 그 반응 산물은? → 답: ornithine decarboxylase가 putrescine을 만든다.\n4. ornithine decarboxylase의 자살 저해제와, 그 약물로 치료하는 감염병은? → 답: DFMO이며 아프리카 수면병에 쓴다.\n📌 예상 ★\n⚠️ 함정: creatine의 분해 산물 creatinine은 신장 기능 지표다 ⓘ. polyamine 합성에서 aminopropyl기는 탈탄산된 SAM이 준다."
+    },
+    {
+      "id": 13,
+      "question": "[104. Creatine·polyamine 합성과 DFMO (22장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. creatine을 만드는 두 아미노산과, 메틸기 공급원은?",
+      "answer": [
+        "glycine과 arginine에서 만들고 메틸기는 S-adenosylmethionine이 준다."
+      ],
+      "keywords": [
+        "glycine",
+        "arginine",
+        "S-adenosylmethionine"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: glycine, arginine, S-adenosylmethionine\n\n모범 답: glycine과 arginine에서 만들고 메틸기는 S-adenosylmethionine이 준다.\n\n— 개념 시트 —\n서술 문제 creatine이 만들어지는 재료와 메틸기 공급원을 쓰고, polyamine 합성의 첫 효소와 그 저해제(DFMO)의 용도를 쓰시오.\n원리 아미노산은 단백질 재료일 뿐 아니라 에너지 완충물(phosphocreatine)과 세포 성장 물질(polyamine)의 원료다.\n답안\n1. creatine은 glycine과 arginine에서 만들어지며, 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 phosphocreatine은 골격근의 에너지 완충물이다.\n3. polyamine(spermidine·spermine) 합성의 첫 단계는 ornithine decarboxylase가 탈탄산해 putrescine을 만드는 반응이다(PLP 필요).\n4. ornithine decarboxylase의 자살 저해제 DFMO(eflornithine)는 아프리카 수면병(trypanosome) 치료에 쓰인다.\n질문 사슬\n1. creatine을 만드는 두 아미노산과, 메틸기 공급원은? → 답: glycine과 arginine에서 만들고 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 형태와, 골격근에서 그 역할은? → 답: phosphocreatine이며 에너지 완충물이다.\n3. polyamine 합성 첫 단계 효소와, 그 반응 산물은? → 답: ornithine decarboxylase가 putrescine을 만든다.\n4. ornithine decarboxylase의 자살 저해제와, 그 약물로 치료하는 감염병은? → 답: DFMO이며 아프리카 수면병에 쓴다.\n📌 예상 ★\n⚠️ 함정: creatine의 분해 산물 creatinine은 신장 기능 지표다 ⓘ. polyamine 합성에서 aminopropyl기는 탈탄산된 SAM이 준다."
+    },
+    {
+      "id": 14,
+      "question": "[104. Creatine·polyamine 합성과 DFMO (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. creatine이 인산화된 형태와, 골격근에서 그 역할은?",
+      "answer": [
+        "phosphocreatine이며 에너지 완충물이다."
+      ],
+      "keywords": [
+        "phosphocreatine",
+        "에너지 완충물"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: phosphocreatine, 에너지 완충물\n\n모범 답: phosphocreatine이며 에너지 완충물이다.\n\n— 개념 시트 —\n서술 문제 creatine이 만들어지는 재료와 메틸기 공급원을 쓰고, polyamine 합성의 첫 효소와 그 저해제(DFMO)의 용도를 쓰시오.\n원리 아미노산은 단백질 재료일 뿐 아니라 에너지 완충물(phosphocreatine)과 세포 성장 물질(polyamine)의 원료다.\n답안\n1. creatine은 glycine과 arginine에서 만들어지며, 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 phosphocreatine은 골격근의 에너지 완충물이다.\n3. polyamine(spermidine·spermine) 합성의 첫 단계는 ornithine decarboxylase가 탈탄산해 putrescine을 만드는 반응이다(PLP 필요).\n4. ornithine decarboxylase의 자살 저해제 DFMO(eflornithine)는 아프리카 수면병(trypanosome) 치료에 쓰인다.\n질문 사슬\n1. creatine을 만드는 두 아미노산과, 메틸기 공급원은? → 답: glycine과 arginine에서 만들고 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 형태와, 골격근에서 그 역할은? → 답: phosphocreatine이며 에너지 완충물이다.\n3. polyamine 합성 첫 단계 효소와, 그 반응 산물은? → 답: ornithine decarboxylase가 putrescine을 만든다.\n4. ornithine decarboxylase의 자살 저해제와, 그 약물로 치료하는 감염병은? → 답: DFMO이며 아프리카 수면병에 쓴다.\n📌 예상 ★\n⚠️ 함정: creatine의 분해 산물 creatinine은 신장 기능 지표다 ⓘ. polyamine 합성에서 aminopropyl기는 탈탄산된 SAM이 준다."
+    },
+    {
+      "id": 15,
+      "question": "[104. Creatine·polyamine 합성과 DFMO (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. polyamine 합성 첫 단계 효소와, 그 반응 산물은?",
+      "answer": [
+        "ornithine decarboxylase가 putrescine을 만든다."
+      ],
+      "keywords": [
+        "ornithine decarboxylase",
+        "putrescine"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: ornithine decarboxylase, putrescine\n\n모범 답: ornithine decarboxylase가 putrescine을 만든다.\n\n— 개념 시트 —\n서술 문제 creatine이 만들어지는 재료와 메틸기 공급원을 쓰고, polyamine 합성의 첫 효소와 그 저해제(DFMO)의 용도를 쓰시오.\n원리 아미노산은 단백질 재료일 뿐 아니라 에너지 완충물(phosphocreatine)과 세포 성장 물질(polyamine)의 원료다.\n답안\n1. creatine은 glycine과 arginine에서 만들어지며, 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 phosphocreatine은 골격근의 에너지 완충물이다.\n3. polyamine(spermidine·spermine) 합성의 첫 단계는 ornithine decarboxylase가 탈탄산해 putrescine을 만드는 반응이다(PLP 필요).\n4. ornithine decarboxylase의 자살 저해제 DFMO(eflornithine)는 아프리카 수면병(trypanosome) 치료에 쓰인다.\n질문 사슬\n1. creatine을 만드는 두 아미노산과, 메틸기 공급원은? → 답: glycine과 arginine에서 만들고 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 형태와, 골격근에서 그 역할은? → 답: phosphocreatine이며 에너지 완충물이다.\n3. polyamine 합성 첫 단계 효소와, 그 반응 산물은? → 답: ornithine decarboxylase가 putrescine을 만든다.\n4. ornithine decarboxylase의 자살 저해제와, 그 약물로 치료하는 감염병은? → 답: DFMO이며 아프리카 수면병에 쓴다.\n📌 예상 ★\n⚠️ 함정: creatine의 분해 산물 creatinine은 신장 기능 지표다 ⓘ. polyamine 합성에서 aminopropyl기는 탈탄산된 SAM이 준다."
+    },
+    {
+      "id": 16,
+      "question": "[104. Creatine·polyamine 합성과 DFMO (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. ornithine decarboxylase의 자살 저해제와, 그 약물로 치료하는 감염병은?",
+      "answer": [
+        "DFMO이며 아프리카 수면병에 쓴다."
+      ],
+      "keywords": [
+        "DFMO",
+        "아프리카 수면병"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: DFMO, 아프리카 수면병\n\n모범 답: DFMO이며 아프리카 수면병에 쓴다.\n\n— 개념 시트 —\n서술 문제 creatine이 만들어지는 재료와 메틸기 공급원을 쓰고, polyamine 합성의 첫 효소와 그 저해제(DFMO)의 용도를 쓰시오.\n원리 아미노산은 단백질 재료일 뿐 아니라 에너지 완충물(phosphocreatine)과 세포 성장 물질(polyamine)의 원료다.\n답안\n1. creatine은 glycine과 arginine에서 만들어지며, 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 phosphocreatine은 골격근의 에너지 완충물이다.\n3. polyamine(spermidine·spermine) 합성의 첫 단계는 ornithine decarboxylase가 탈탄산해 putrescine을 만드는 반응이다(PLP 필요).\n4. ornithine decarboxylase의 자살 저해제 DFMO(eflornithine)는 아프리카 수면병(trypanosome) 치료에 쓰인다.\n질문 사슬\n1. creatine을 만드는 두 아미노산과, 메틸기 공급원은? → 답: glycine과 arginine에서 만들고 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 형태와, 골격근에서 그 역할은? → 답: phosphocreatine이며 에너지 완충물이다.\n3. polyamine 합성 첫 단계 효소와, 그 반응 산물은? → 답: ornithine decarboxylase가 putrescine을 만든다.\n4. ornithine decarboxylase의 자살 저해제와, 그 약물로 치료하는 감염병은? → 답: DFMO이며 아프리카 수면병에 쓴다.\n📌 예상 ★\n⚠️ 함정: creatine의 분해 산물 creatinine은 신장 기능 지표다 ⓘ. polyamine 합성에서 aminopropyl기는 탈탄산된 SAM이 준다."
+    },
+    {
+      "id": 17,
+      "question": "[104. Creatine·polyamine 합성과 DFMO (22장)] 전체 서술: creatine이 만들어지는 재료와 메틸기 공급원을 쓰고, polyamine 합성의 첫 효소와 그 저해제(DFMO)의 용도를 쓰시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. creatine은 glycine과 arginine에서 만들어지며, 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 phosphocreatine은 골격근의 에너지 완충물이다.\n3. polyamine(spermidine·spermine) 합성의 첫 단계는 ornithine decarboxylase가 탈탄산해 putrescine을 만드는 반응이다(PLP 필요).\n4. ornithine decarboxylase의 자살 저해제 DFMO(eflornithine)는 아프리카 수면병(trypanosome) 치료에 쓰인다."
+      ],
+      "keywords": [
+        "glycine",
+        "arginine",
+        "S-adenosylmethionine",
+        "phosphocreatine",
+        "에너지 완충물",
+        "ornithine decarboxylase",
+        "putrescine",
+        "DFMO",
+        "아프리카 수면병"
+      ],
+      "explanation": "핵심어: glycine, arginine, S-adenosylmethionine, phosphocreatine, 에너지 완충물, ornithine decarboxylase, putrescine, DFMO, 아프리카 수면병\n\n모범 답:\n1. creatine은 glycine과 arginine에서 만들어지며, 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 phosphocreatine은 골격근의 에너지 완충물이다.\n3. polyamine(spermidine·spermine) 합성의 첫 단계는 ornithine decarboxylase가 탈탄산해 putrescine을 만드는 반응이다(PLP 필요).\n4. ornithine decarboxylase의 자살 저해제 DFMO(eflornithine)는 아프리카 수면병(trypanosome) 치료에 쓰인다.\n\n— 개념 시트 —\n서술 문제 creatine이 만들어지는 재료와 메틸기 공급원을 쓰고, polyamine 합성의 첫 효소와 그 저해제(DFMO)의 용도를 쓰시오.\n원리 아미노산은 단백질 재료일 뿐 아니라 에너지 완충물(phosphocreatine)과 세포 성장 물질(polyamine)의 원료다.\n답안\n1. creatine은 glycine과 arginine에서 만들어지며, 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 phosphocreatine은 골격근의 에너지 완충물이다.\n3. polyamine(spermidine·spermine) 합성의 첫 단계는 ornithine decarboxylase가 탈탄산해 putrescine을 만드는 반응이다(PLP 필요).\n4. ornithine decarboxylase의 자살 저해제 DFMO(eflornithine)는 아프리카 수면병(trypanosome) 치료에 쓰인다.\n질문 사슬\n1. creatine을 만드는 두 아미노산과, 메틸기 공급원은? → 답: glycine과 arginine에서 만들고 메틸기는 S-adenosylmethionine이 준다.\n2. creatine이 인산화된 형태와, 골격근에서 그 역할은? → 답: phosphocreatine이며 에너지 완충물이다.\n3. polyamine 합성 첫 단계 효소와, 그 반응 산물은? → 답: ornithine decarboxylase가 putrescine을 만든다.\n4. ornithine decarboxylase의 자살 저해제와, 그 약물로 치료하는 감염병은? → 답: DFMO이며 아프리카 수면병에 쓴다.\n📌 예상 ★\n⚠️ 함정: creatine의 분해 산물 creatinine은 신장 기능 지표다 ⓘ. polyamine 합성에서 aminopropyl기는 탈탄산된 SAM이 준다."
+    },
+    {
+      "id": 18,
+      "question": "[105. 일산화질소(NO) 합성과 혈관 이완 약물 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. arginine에서 NO를 만드는 효소와, NO와 함께 생기는 아미노산은?\n\n（①）는 arginine을 O₂와 NADPH로 산화해 일산화질소와 （②）을 만든다.",
+      "answer": [
+        "NO synthase, citrulline",
+        "NO synthase,citrulline",
+        "NO synthase citrulline",
+        "NO synthasecitrulline",
+        "NOsynthase,citrulline",
+        "NOsynthasecitrulline"
+      ],
+      "keywords": [
+        "NO synthase",
+        "citrulline"
+      ],
+      "explanation": "정답: NO synthase, citrulline\n\n완성 문장: 「NO synthase」는 arginine을 O₂와 NADPH로 산화해 일산화질소와 「citrulline」을 만든다.\n\n— 개념 시트 —\n서술 문제 arginine에서 NO가 합성되는 반응(NOS)과 NO가 혈관을 이완시키는 기전, nitroglycerin·sildenafil의 작용을 쓰시오.\n원리 NO는 막을 그냥 통과하는 기체 신호로, 옆 평활근의 cGMP를 올려 혈관을 넓힌다.\n답안\n1. NO synthase는 arginine을 O₂와 NADPH로 산화해 일산화질소와 citrulline을 만든다.\n2. NO synthase는 FMN·FAD·heme·BH₄(tetrahydrobiopterin)를 보조인자로 쓴다.\n3. NO는 평활근으로 확산해 가용성 guanylyl cyclase의 heme에 결합하고, cGMP를 올려 PKG를 통해 근육을 이완시킨다.\n4. nitroglycerin은 몸 안에서 NO를 내놓아 협심증을 덜고, sildenafil은 cGMP를 분해하는 PDE5를 저해한다.\n질문 사슬\n1. arginine에서 NO를 만드는 효소와, NO와 함께 생기는 아미노산은? → 답: NO synthase가 NO와 citrulline을 만든다.\n2. NO synthase가 쓰는 보조인자 중 방향족 아미노산 수산화효소들과 공유하는 프테린 보조인자는? → 답: BH₄다.\n3. NO가 평활근에서 결합하는 효소와, 그 결과 올라가는 2차 전달자는? → 답: 가용성 guanylyl cyclase에 결합해 cGMP를 올린다.\n4. 협심증에 NO 공여체로 쓰는 약물과, 발기부전에 쓰는 약물과, 그 약물의 표적 효소는? → 답: nitroglycerin이 NO 공여체이고 sildenafil이 PDE5를 저해한다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: NO 표적은 막 수용체형이 아니라 '가용성'(세포질) guanylyl cyclase다. citrulline은 요소 회로로 arginine으로 재생될 수 있다."
+    },
+    {
+      "id": 19,
+      "question": "[105. 일산화질소(NO) 합성과 혈관 이완 약물 (22장)] 빈칸에 들어갈 말은?\nQ. NO synthase가 쓰는 보조인자 중 방향족 아미노산 수산화효소들과 공유하는 프테린 보조인자는?\n\nNO synthase는 FMN·FAD·heme·（①）를 보조인자로 쓴다.",
+      "answer": [
+        "BH₄"
+      ],
+      "keywords": [
+        "BH₄"
+      ],
+      "explanation": "정답: BH₄\n\n완성 문장: NO synthase는 FMN·FAD·heme·「BH₄」(tetrahydrobiopterin)를 보조인자로 쓴다.\n\n— 개념 시트 —\n서술 문제 arginine에서 NO가 합성되는 반응(NOS)과 NO가 혈관을 이완시키는 기전, nitroglycerin·sildenafil의 작용을 쓰시오.\n원리 NO는 막을 그냥 통과하는 기체 신호로, 옆 평활근의 cGMP를 올려 혈관을 넓힌다.\n답안\n1. NO synthase는 arginine을 O₂와 NADPH로 산화해 일산화질소와 citrulline을 만든다.\n2. NO synthase는 FMN·FAD·heme·BH₄(tetrahydrobiopterin)를 보조인자로 쓴다.\n3. NO는 평활근으로 확산해 가용성 guanylyl cyclase의 heme에 결합하고, cGMP를 올려 PKG를 통해 근육을 이완시킨다.\n4. nitroglycerin은 몸 안에서 NO를 내놓아 협심증을 덜고, sildenafil은 cGMP를 분해하는 PDE5를 저해한다.\n질문 사슬\n1. arginine에서 NO를 만드는 효소와, NO와 함께 생기는 아미노산은? → 답: NO synthase가 NO와 citrulline을 만든다.\n2. NO synthase가 쓰는 보조인자 중 방향족 아미노산 수산화효소들과 공유하는 프테린 보조인자는? → 답: BH₄다.\n3. NO가 평활근에서 결합하는 효소와, 그 결과 올라가는 2차 전달자는? → 답: 가용성 guanylyl cyclase에 결합해 cGMP를 올린다.\n4. 협심증에 NO 공여체로 쓰는 약물과, 발기부전에 쓰는 약물과, 그 약물의 표적 효소는? → 답: nitroglycerin이 NO 공여체이고 sildenafil이 PDE5를 저해한다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: NO 표적은 막 수용체형이 아니라 '가용성'(세포질) guanylyl cyclase다. citrulline은 요소 회로로 arginine으로 재생될 수 있다."
+    },
+    {
+      "id": 20,
+      "question": "[105. 일산화질소(NO) 합성과 혈관 이완 약물 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. NO가 평활근에서 결합하는 효소와, 그 결과 올라가는 2차 전달자는?\n\nNO는 평활근으로 확산해 （①）의 heme에 결합하고, （②）를 올려 PKG를 통해 근육을 이완시킨다.",
+      "answer": [
+        "가용성 guanylyl cyclase, cGMP",
+        "가용성 guanylyl cyclase,cGMP",
+        "가용성 guanylyl cyclase cGMP",
+        "가용성 guanylyl cyclasecGMP",
+        "가용성guanylylcyclase,cGMP",
+        "가용성guanylylcyclasecGMP"
+      ],
+      "keywords": [
+        "가용성 guanylyl cyclase",
+        "cGMP"
+      ],
+      "explanation": "정답: 가용성 guanylyl cyclase, cGMP\n\n완성 문장: NO는 평활근으로 확산해 「가용성 guanylyl cyclase」의 heme에 결합하고, 「cGMP」를 올려 PKG를 통해 근육을 이완시킨다.\n\n— 개념 시트 —\n서술 문제 arginine에서 NO가 합성되는 반응(NOS)과 NO가 혈관을 이완시키는 기전, nitroglycerin·sildenafil의 작용을 쓰시오.\n원리 NO는 막을 그냥 통과하는 기체 신호로, 옆 평활근의 cGMP를 올려 혈관을 넓힌다.\n답안\n1. NO synthase는 arginine을 O₂와 NADPH로 산화해 일산화질소와 citrulline을 만든다.\n2. NO synthase는 FMN·FAD·heme·BH₄(tetrahydrobiopterin)를 보조인자로 쓴다.\n3. NO는 평활근으로 확산해 가용성 guanylyl cyclase의 heme에 결합하고, cGMP를 올려 PKG를 통해 근육을 이완시킨다.\n4. nitroglycerin은 몸 안에서 NO를 내놓아 협심증을 덜고, sildenafil은 cGMP를 분해하는 PDE5를 저해한다.\n질문 사슬\n1. arginine에서 NO를 만드는 효소와, NO와 함께 생기는 아미노산은? → 답: NO synthase가 NO와 citrulline을 만든다.\n2. NO synthase가 쓰는 보조인자 중 방향족 아미노산 수산화효소들과 공유하는 프테린 보조인자는? → 답: BH₄다.\n3. NO가 평활근에서 결합하는 효소와, 그 결과 올라가는 2차 전달자는? → 답: 가용성 guanylyl cyclase에 결합해 cGMP를 올린다.\n4. 협심증에 NO 공여체로 쓰는 약물과, 발기부전에 쓰는 약물과, 그 약물의 표적 효소는? → 답: nitroglycerin이 NO 공여체이고 sildenafil이 PDE5를 저해한다.\n📌 예상 ★★ (A 약물 기전)\n⚠️ 함정: NO 표적은 막 수용체형이 아니라 '가용성'(세포질) guanylyl cyclase다. citrulline은 요소 회로로 arginine으로 재생될 수 있다."
+    }
+  ],
+  "group": "생화학Ⅱ 기말 1 · 뉴클레오타이드·아미노산 유래 물질"
+}

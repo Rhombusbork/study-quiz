@@ -1,0 +1,306 @@
+{
+  "deckId": "biochem2-42",
+  "subject": "생화학",
+  "title": "42. IMP에서 AMP·GMP로 — 교차 에너지 사용 · 피리미딘 de novo 합성 · Ribonucleotide reductase — 반응과 라디칼 기전",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[88. IMP에서 AMP·GMP로 — 교차 에너지 사용 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. AMP 합성에 GTP, GMP 합성에 ATP를 쓰는 방식의 이름과, 그 결과는?\n\nAMP를 만드는 데 GTP, GMP를 만드는 데 ATP를 쓰는 （①）으로 두 퓨린 뉴클레오타이드의 （②）이 맞춰진다.",
+      "answer": [
+        "교차 사용, 균형",
+        "교차 사용,균형",
+        "교차 사용 균형",
+        "교차 사용균형",
+        "교차사용,균형",
+        "교차사용균형"
+      ],
+      "keywords": [
+        "교차 사용",
+        "균형"
+      ],
+      "explanation": "정답: 교차 사용, 균형\n\n완성 문장: AMP를 만드는 데 GTP, GMP를 만드는 데 ATP를 쓰는 「교차 사용」으로 두 퓨린 뉴클레오타이드의 「균형」이 맞춰진다.\n\n— 개념 시트 —\n서술 문제 IMP에서 AMP와 GMP가 각각 만들어지는 2단계와 에너지원을 쓰고, 에너지원을 교차해 쓰는 의미를 설명하시오.\n원리 AMP를 만드는 데는 GTP, GMP를 만드는 데는 ATP를 써서 한쪽이 많으면 다른 쪽 합성이 저절로 빨라진다.\n답안\n1. IMP는 aspartate와 GTP를 써서 adenylosuccinate가 되고, fumarate가 빠지며 AMP가 된다.\n2. IMP는 NAD⁺로 산화되어 XMP가 되고, glutamine의 N과 ATP를 써서 GMP가 된다.\n3. AMP를 만드는 데 GTP, GMP를 만드는 데 ATP를 쓰는 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. 각 분기는 자기 산물이 첫 효소를 억제한다: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n질문 사슬\n1. IMP가 AMP로 바뀔 때 들어오는 아미노산과 에너지원, 그리고 빠져나가는 산물은? → 답: aspartate와 GTP를 쓰고 fumarate가 빠진다.\n2. IMP가 GMP로 바뀔 때 IMP를 산화하는 보조효소와, 그 중간체와, 마지막 단계의 에너지원은? → 답: NAD⁺로 산화되어 XMP가 되고 ATP를 써서 GMP가 된다.\n3. AMP 합성에 GTP, GMP 합성에 ATP를 쓰는 방식의 이름과, 그 결과는? → 답: 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. AMP와 GMP가 각각 피드백 억제하는 분기 첫 효소는? → 답: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n📌 예상 ★\n⚠️ 함정: AMP 쪽이 GTP, GMP 쪽이 ATP — 이름과 반대로 엇갈린다. IMP dehydrogenase 저해제 mycophenolate는 면역억제제다 ⓘ."
+    },
+    {
+      "id": 2,
+      "question": "[88. IMP에서 AMP·GMP로 — 교차 에너지 사용 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. AMP와 GMP가 각각 피드백 억제하는 분기 첫 효소는?\n\n각 분기는 자기 산물이 첫 효소를 억제한다: AMP는 （①）, GMP는 （②）를 억제한다.",
+      "answer": [
+        "adenylosuccinate synthetase, IMP dehydrogenase",
+        "adenylosuccinate synthetase,IMP dehydrogenase",
+        "adenylosuccinate synthetase IMP dehydrogenase",
+        "adenylosuccinate synthetaseIMP dehydrogenase",
+        "adenylosuccinatesynthetase,IMPdehydrogenase",
+        "adenylosuccinatesynthetaseIMPdehydrogenase"
+      ],
+      "keywords": [
+        "adenylosuccinate synthetase",
+        "IMP dehydrogenase"
+      ],
+      "explanation": "정답: adenylosuccinate synthetase, IMP dehydrogenase\n\n완성 문장: 각 분기는 자기 산물이 첫 효소를 억제한다: AMP는 「adenylosuccinate synthetase」, GMP는 「IMP dehydrogenase」를 억제한다.\n\n— 개념 시트 —\n서술 문제 IMP에서 AMP와 GMP가 각각 만들어지는 2단계와 에너지원을 쓰고, 에너지원을 교차해 쓰는 의미를 설명하시오.\n원리 AMP를 만드는 데는 GTP, GMP를 만드는 데는 ATP를 써서 한쪽이 많으면 다른 쪽 합성이 저절로 빨라진다.\n답안\n1. IMP는 aspartate와 GTP를 써서 adenylosuccinate가 되고, fumarate가 빠지며 AMP가 된다.\n2. IMP는 NAD⁺로 산화되어 XMP가 되고, glutamine의 N과 ATP를 써서 GMP가 된다.\n3. AMP를 만드는 데 GTP, GMP를 만드는 데 ATP를 쓰는 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. 각 분기는 자기 산물이 첫 효소를 억제한다: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n질문 사슬\n1. IMP가 AMP로 바뀔 때 들어오는 아미노산과 에너지원, 그리고 빠져나가는 산물은? → 답: aspartate와 GTP를 쓰고 fumarate가 빠진다.\n2. IMP가 GMP로 바뀔 때 IMP를 산화하는 보조효소와, 그 중간체와, 마지막 단계의 에너지원은? → 답: NAD⁺로 산화되어 XMP가 되고 ATP를 써서 GMP가 된다.\n3. AMP 합성에 GTP, GMP 합성에 ATP를 쓰는 방식의 이름과, 그 결과는? → 답: 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. AMP와 GMP가 각각 피드백 억제하는 분기 첫 효소는? → 답: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n📌 예상 ★\n⚠️ 함정: AMP 쪽이 GTP, GMP 쪽이 ATP — 이름과 반대로 엇갈린다. IMP dehydrogenase 저해제 mycophenolate는 면역억제제다 ⓘ."
+    },
+    {
+      "id": 3,
+      "question": "[88. IMP에서 AMP·GMP로 — 교차 에너지 사용 (22장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. IMP가 AMP로 바뀔 때 들어오는 아미노산과 에너지원, 그리고 빠져나가는 산물은?",
+      "answer": [
+        "aspartate와 GTP를 쓰고 fumarate가 빠진다."
+      ],
+      "keywords": [
+        "aspartate",
+        "GTP",
+        "fumarate"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: aspartate, GTP, fumarate\n\n모범 답: aspartate와 GTP를 쓰고 fumarate가 빠진다.\n\n— 개념 시트 —\n서술 문제 IMP에서 AMP와 GMP가 각각 만들어지는 2단계와 에너지원을 쓰고, 에너지원을 교차해 쓰는 의미를 설명하시오.\n원리 AMP를 만드는 데는 GTP, GMP를 만드는 데는 ATP를 써서 한쪽이 많으면 다른 쪽 합성이 저절로 빨라진다.\n답안\n1. IMP는 aspartate와 GTP를 써서 adenylosuccinate가 되고, fumarate가 빠지며 AMP가 된다.\n2. IMP는 NAD⁺로 산화되어 XMP가 되고, glutamine의 N과 ATP를 써서 GMP가 된다.\n3. AMP를 만드는 데 GTP, GMP를 만드는 데 ATP를 쓰는 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. 각 분기는 자기 산물이 첫 효소를 억제한다: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n질문 사슬\n1. IMP가 AMP로 바뀔 때 들어오는 아미노산과 에너지원, 그리고 빠져나가는 산물은? → 답: aspartate와 GTP를 쓰고 fumarate가 빠진다.\n2. IMP가 GMP로 바뀔 때 IMP를 산화하는 보조효소와, 그 중간체와, 마지막 단계의 에너지원은? → 답: NAD⁺로 산화되어 XMP가 되고 ATP를 써서 GMP가 된다.\n3. AMP 합성에 GTP, GMP 합성에 ATP를 쓰는 방식의 이름과, 그 결과는? → 답: 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. AMP와 GMP가 각각 피드백 억제하는 분기 첫 효소는? → 답: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n📌 예상 ★\n⚠️ 함정: AMP 쪽이 GTP, GMP 쪽이 ATP — 이름과 반대로 엇갈린다. IMP dehydrogenase 저해제 mycophenolate는 면역억제제다 ⓘ."
+    },
+    {
+      "id": 4,
+      "question": "[88. IMP에서 AMP·GMP로 — 교차 에너지 사용 (22장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. IMP가 GMP로 바뀔 때 IMP를 산화하는 보조효소와, 그 중간체와, 마지막 단계의 에너지원은?",
+      "answer": [
+        "NAD⁺로 산화되어 XMP가 되고 ATP를 써서 GMP가 된다."
+      ],
+      "keywords": [
+        "NAD⁺",
+        "XMP",
+        "ATP"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: NAD⁺, XMP, ATP\n\n모범 답: NAD⁺로 산화되어 XMP가 되고 ATP를 써서 GMP가 된다.\n\n— 개념 시트 —\n서술 문제 IMP에서 AMP와 GMP가 각각 만들어지는 2단계와 에너지원을 쓰고, 에너지원을 교차해 쓰는 의미를 설명하시오.\n원리 AMP를 만드는 데는 GTP, GMP를 만드는 데는 ATP를 써서 한쪽이 많으면 다른 쪽 합성이 저절로 빨라진다.\n답안\n1. IMP는 aspartate와 GTP를 써서 adenylosuccinate가 되고, fumarate가 빠지며 AMP가 된다.\n2. IMP는 NAD⁺로 산화되어 XMP가 되고, glutamine의 N과 ATP를 써서 GMP가 된다.\n3. AMP를 만드는 데 GTP, GMP를 만드는 데 ATP를 쓰는 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. 각 분기는 자기 산물이 첫 효소를 억제한다: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n질문 사슬\n1. IMP가 AMP로 바뀔 때 들어오는 아미노산과 에너지원, 그리고 빠져나가는 산물은? → 답: aspartate와 GTP를 쓰고 fumarate가 빠진다.\n2. IMP가 GMP로 바뀔 때 IMP를 산화하는 보조효소와, 그 중간체와, 마지막 단계의 에너지원은? → 답: NAD⁺로 산화되어 XMP가 되고 ATP를 써서 GMP가 된다.\n3. AMP 합성에 GTP, GMP 합성에 ATP를 쓰는 방식의 이름과, 그 결과는? → 답: 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. AMP와 GMP가 각각 피드백 억제하는 분기 첫 효소는? → 답: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n📌 예상 ★\n⚠️ 함정: AMP 쪽이 GTP, GMP 쪽이 ATP — 이름과 반대로 엇갈린다. IMP dehydrogenase 저해제 mycophenolate는 면역억제제다 ⓘ."
+    },
+    {
+      "id": 5,
+      "question": "[88. IMP에서 AMP·GMP로 — 교차 에너지 사용 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. AMP 합성에 GTP, GMP 합성에 ATP를 쓰는 방식의 이름과, 그 결과는?",
+      "answer": [
+        "교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다."
+      ],
+      "keywords": [
+        "교차 사용",
+        "균형"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 교차 사용, 균형\n\n모범 답: 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n\n— 개념 시트 —\n서술 문제 IMP에서 AMP와 GMP가 각각 만들어지는 2단계와 에너지원을 쓰고, 에너지원을 교차해 쓰는 의미를 설명하시오.\n원리 AMP를 만드는 데는 GTP, GMP를 만드는 데는 ATP를 써서 한쪽이 많으면 다른 쪽 합성이 저절로 빨라진다.\n답안\n1. IMP는 aspartate와 GTP를 써서 adenylosuccinate가 되고, fumarate가 빠지며 AMP가 된다.\n2. IMP는 NAD⁺로 산화되어 XMP가 되고, glutamine의 N과 ATP를 써서 GMP가 된다.\n3. AMP를 만드는 데 GTP, GMP를 만드는 데 ATP를 쓰는 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. 각 분기는 자기 산물이 첫 효소를 억제한다: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n질문 사슬\n1. IMP가 AMP로 바뀔 때 들어오는 아미노산과 에너지원, 그리고 빠져나가는 산물은? → 답: aspartate와 GTP를 쓰고 fumarate가 빠진다.\n2. IMP가 GMP로 바뀔 때 IMP를 산화하는 보조효소와, 그 중간체와, 마지막 단계의 에너지원은? → 답: NAD⁺로 산화되어 XMP가 되고 ATP를 써서 GMP가 된다.\n3. AMP 합성에 GTP, GMP 합성에 ATP를 쓰는 방식의 이름과, 그 결과는? → 답: 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. AMP와 GMP가 각각 피드백 억제하는 분기 첫 효소는? → 답: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n📌 예상 ★\n⚠️ 함정: AMP 쪽이 GTP, GMP 쪽이 ATP — 이름과 반대로 엇갈린다. IMP dehydrogenase 저해제 mycophenolate는 면역억제제다 ⓘ."
+    },
+    {
+      "id": 6,
+      "question": "[88. IMP에서 AMP·GMP로 — 교차 에너지 사용 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. AMP와 GMP가 각각 피드백 억제하는 분기 첫 효소는?",
+      "answer": [
+        "AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다."
+      ],
+      "keywords": [
+        "adenylosuccinate synthetase",
+        "IMP dehydrogenase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: adenylosuccinate synthetase, IMP dehydrogenase\n\n모범 답: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n\n— 개념 시트 —\n서술 문제 IMP에서 AMP와 GMP가 각각 만들어지는 2단계와 에너지원을 쓰고, 에너지원을 교차해 쓰는 의미를 설명하시오.\n원리 AMP를 만드는 데는 GTP, GMP를 만드는 데는 ATP를 써서 한쪽이 많으면 다른 쪽 합성이 저절로 빨라진다.\n답안\n1. IMP는 aspartate와 GTP를 써서 adenylosuccinate가 되고, fumarate가 빠지며 AMP가 된다.\n2. IMP는 NAD⁺로 산화되어 XMP가 되고, glutamine의 N과 ATP를 써서 GMP가 된다.\n3. AMP를 만드는 데 GTP, GMP를 만드는 데 ATP를 쓰는 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. 각 분기는 자기 산물이 첫 효소를 억제한다: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n질문 사슬\n1. IMP가 AMP로 바뀔 때 들어오는 아미노산과 에너지원, 그리고 빠져나가는 산물은? → 답: aspartate와 GTP를 쓰고 fumarate가 빠진다.\n2. IMP가 GMP로 바뀔 때 IMP를 산화하는 보조효소와, 그 중간체와, 마지막 단계의 에너지원은? → 답: NAD⁺로 산화되어 XMP가 되고 ATP를 써서 GMP가 된다.\n3. AMP 합성에 GTP, GMP 합성에 ATP를 쓰는 방식의 이름과, 그 결과는? → 답: 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. AMP와 GMP가 각각 피드백 억제하는 분기 첫 효소는? → 답: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n📌 예상 ★\n⚠️ 함정: AMP 쪽이 GTP, GMP 쪽이 ATP — 이름과 반대로 엇갈린다. IMP dehydrogenase 저해제 mycophenolate는 면역억제제다 ⓘ."
+    },
+    {
+      "id": 7,
+      "question": "[88. IMP에서 AMP·GMP로 — 교차 에너지 사용 (22장)] 전체 서술: IMP에서 AMP와 GMP가 각각 만들어지는 2단계와 에너지원을 쓰고, 에너지원을 교차해 쓰는 의미를 설명하시오. (핵심어 10개 모두 들어가야 정답)",
+      "answer": [
+        "1. IMP는 aspartate와 GTP를 써서 adenylosuccinate가 되고, fumarate가 빠지며 AMP가 된다.\n2. IMP는 NAD⁺로 산화되어 XMP가 되고, glutamine의 N과 ATP를 써서 GMP가 된다.\n3. AMP를 만드는 데 GTP, GMP를 만드는 데 ATP를 쓰는 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. 각 분기는 자기 산물이 첫 효소를 억제한다: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다."
+      ],
+      "keywords": [
+        "aspartate",
+        "GTP",
+        "fumarate",
+        "NAD⁺",
+        "XMP",
+        "ATP",
+        "교차 사용",
+        "균형",
+        "adenylosuccinate synthetase",
+        "IMP dehydrogenase"
+      ],
+      "explanation": "핵심어: aspartate, GTP, fumarate, NAD⁺, XMP, ATP, 교차 사용, 균형, adenylosuccinate synthetase, IMP dehydrogenase\n\n모범 답:\n1. IMP는 aspartate와 GTP를 써서 adenylosuccinate가 되고, fumarate가 빠지며 AMP가 된다.\n2. IMP는 NAD⁺로 산화되어 XMP가 되고, glutamine의 N과 ATP를 써서 GMP가 된다.\n3. AMP를 만드는 데 GTP, GMP를 만드는 데 ATP를 쓰는 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. 각 분기는 자기 산물이 첫 효소를 억제한다: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n\n— 개념 시트 —\n서술 문제 IMP에서 AMP와 GMP가 각각 만들어지는 2단계와 에너지원을 쓰고, 에너지원을 교차해 쓰는 의미를 설명하시오.\n원리 AMP를 만드는 데는 GTP, GMP를 만드는 데는 ATP를 써서 한쪽이 많으면 다른 쪽 합성이 저절로 빨라진다.\n답안\n1. IMP는 aspartate와 GTP를 써서 adenylosuccinate가 되고, fumarate가 빠지며 AMP가 된다.\n2. IMP는 NAD⁺로 산화되어 XMP가 되고, glutamine의 N과 ATP를 써서 GMP가 된다.\n3. AMP를 만드는 데 GTP, GMP를 만드는 데 ATP를 쓰는 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. 각 분기는 자기 산물이 첫 효소를 억제한다: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n질문 사슬\n1. IMP가 AMP로 바뀔 때 들어오는 아미노산과 에너지원, 그리고 빠져나가는 산물은? → 답: aspartate와 GTP를 쓰고 fumarate가 빠진다.\n2. IMP가 GMP로 바뀔 때 IMP를 산화하는 보조효소와, 그 중간체와, 마지막 단계의 에너지원은? → 답: NAD⁺로 산화되어 XMP가 되고 ATP를 써서 GMP가 된다.\n3. AMP 합성에 GTP, GMP 합성에 ATP를 쓰는 방식의 이름과, 그 결과는? → 답: 교차 사용으로 두 퓨린 뉴클레오타이드의 균형이 맞춰진다.\n4. AMP와 GMP가 각각 피드백 억제하는 분기 첫 효소는? → 답: AMP는 adenylosuccinate synthetase, GMP는 IMP dehydrogenase를 억제한다.\n📌 예상 ★\n⚠️ 함정: AMP 쪽이 GTP, GMP 쪽이 ATP — 이름과 반대로 엇갈린다. IMP dehydrogenase 저해제 mycophenolate는 면역억제제다 ⓘ."
+    },
+    {
+      "id": 8,
+      "question": "[89. 피리미딘 de novo 합성 (22장)] 빈칸에 들어갈 말은?\nQ. 피리미딘 합성용 carbamoyl phosphate를 세포질에서 만드는 효소는?\n\n세포질의 （①）가 glutamine의 N을 써서 피리미딘 고리의 첫 재료를 만든다(요소 회로용 효소는 미토콘드리아에서 NH₄⁺ 사용).",
+      "answer": [
+        "carbamoyl phosphate synthetase II",
+        "carbamoylphosphatesynthetaseII"
+      ],
+      "keywords": [
+        "carbamoyl phosphate synthetase II"
+      ],
+      "explanation": "정답: carbamoyl phosphate synthetase II\n\n완성 문장: 세포질의 「carbamoyl phosphate synthetase II」가 glutamine의 N을 써서 피리미딘 고리의 첫 재료를 만든다(요소 회로용 효소는 미토콘드리아에서 NH₄⁺ 사용).\n\n— 개념 시트 —\n서술 문제 피리미딘 뉴클레오타이드 de novo 합성 경로를 carbamoyl phosphate에서 UMP·CTP까지 쓰고, 퓨린 합성과 다른 점을 쓰시오.\n원리 피리미딘은 고리(orotate)를 먼저 다 만든 뒤에 PRPP의 리보스 인산을 붙인다 — 퓨린과 순서가 반대다.\n답안\n1. 세포질의 carbamoyl phosphate synthetase II가 glutamine의 N을 써서 피리미딘 고리의 첫 재료를 만든다(요소 회로용 효소는 미토콘드리아에서 NH₄⁺ 사용).\n2. aspartate transcarbamoylase가 carbamoyl phosphate에 Asp를 붙이고, 고리가 닫히고 산화되어 orotate가 된다.\n3. orotate에 PRPP가 붙어 orotidylate가 되고, 탈탄산되어 첫 피리미딘 뉴클레오타이드 UMP가 된다.\n4. UMP는 UTP까지 인산화되고, CTP synthetase가 glutamine의 N을 붙여 CTP를 만든다.\n5. 세균의 aspartate transcarbamoylase는 CTP가 억제하고 ATP가 활성화하는 대표적 다른자리 효소다.\n질문 사슬\n1. 피리미딘 합성용 carbamoyl phosphate를 세포질에서 만드는 효소는? → 답: carbamoyl phosphate synthetase II다.\n2. carbamoyl phosphate와 aspartate를 붙이는 효소와, 고리가 닫히고 산화되어 생기는 피리미딘 고리 화합물은? → 답: aspartate transcarbamoylase가 붙이고 orotate가 된다.\n3. orotate에 붙는 리보스 인산 공급체와, 그 뒤 탈탄산으로 생기는 첫 피리미딘 뉴클레오타이드는? → 답: PRPP가 붙고 UMP가 생긴다.\n4. UTP에 glutamine의 N을 붙이는 효소와 그 산물은? → 답: CTP synthetase가 CTP를 만든다.\n5. 세균 aspartate transcarbamoylase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: CTP가 억제하고 ATP가 활성화한다.\n📌 예상 ★★ (E 비교 — 퓨린과 비교)\n⚠️ 함정: 진핵세포에서는 처음 세 효소(CPS II·ATCase·dihydroorotase)가 한 개의 3기능 단백질(CAD)이다. 사람에서 주된 조절점은 CPS II다(UTP 억제, PRPP 활성 ⓘ)."
+    },
+    {
+      "id": 9,
+      "question": "[89. 피리미딘 de novo 합성 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. carbamoyl phosphate와 aspartate를 붙이는 효소와, 고리가 닫히고 산화되어 생기는 피리미딘 고리 화합물은?\n\n（①）가 carbamoyl phosphate에 Asp를 붙이고, 고리가 닫히고 산화되어 （②）가 된다.",
+      "answer": [
+        "aspartate transcarbamoylase, orotate",
+        "aspartate transcarbamoylase,orotate",
+        "aspartate transcarbamoylase orotate",
+        "aspartate transcarbamoylaseorotate",
+        "aspartatetranscarbamoylase,orotate",
+        "aspartatetranscarbamoylaseorotate"
+      ],
+      "keywords": [
+        "aspartate transcarbamoylase",
+        "orotate"
+      ],
+      "explanation": "정답: aspartate transcarbamoylase, orotate\n\n완성 문장: 「aspartate transcarbamoylase」가 carbamoyl phosphate에 Asp를 붙이고, 고리가 닫히고 산화되어 「orotate」가 된다.\n\n— 개념 시트 —\n서술 문제 피리미딘 뉴클레오타이드 de novo 합성 경로를 carbamoyl phosphate에서 UMP·CTP까지 쓰고, 퓨린 합성과 다른 점을 쓰시오.\n원리 피리미딘은 고리(orotate)를 먼저 다 만든 뒤에 PRPP의 리보스 인산을 붙인다 — 퓨린과 순서가 반대다.\n답안\n1. 세포질의 carbamoyl phosphate synthetase II가 glutamine의 N을 써서 피리미딘 고리의 첫 재료를 만든다(요소 회로용 효소는 미토콘드리아에서 NH₄⁺ 사용).\n2. aspartate transcarbamoylase가 carbamoyl phosphate에 Asp를 붙이고, 고리가 닫히고 산화되어 orotate가 된다.\n3. orotate에 PRPP가 붙어 orotidylate가 되고, 탈탄산되어 첫 피리미딘 뉴클레오타이드 UMP가 된다.\n4. UMP는 UTP까지 인산화되고, CTP synthetase가 glutamine의 N을 붙여 CTP를 만든다.\n5. 세균의 aspartate transcarbamoylase는 CTP가 억제하고 ATP가 활성화하는 대표적 다른자리 효소다.\n질문 사슬\n1. 피리미딘 합성용 carbamoyl phosphate를 세포질에서 만드는 효소는? → 답: carbamoyl phosphate synthetase II다.\n2. carbamoyl phosphate와 aspartate를 붙이는 효소와, 고리가 닫히고 산화되어 생기는 피리미딘 고리 화합물은? → 답: aspartate transcarbamoylase가 붙이고 orotate가 된다.\n3. orotate에 붙는 리보스 인산 공급체와, 그 뒤 탈탄산으로 생기는 첫 피리미딘 뉴클레오타이드는? → 답: PRPP가 붙고 UMP가 생긴다.\n4. UTP에 glutamine의 N을 붙이는 효소와 그 산물은? → 답: CTP synthetase가 CTP를 만든다.\n5. 세균 aspartate transcarbamoylase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: CTP가 억제하고 ATP가 활성화한다.\n📌 예상 ★★ (E 비교 — 퓨린과 비교)\n⚠️ 함정: 진핵세포에서는 처음 세 효소(CPS II·ATCase·dihydroorotase)가 한 개의 3기능 단백질(CAD)이다. 사람에서 주된 조절점은 CPS II다(UTP 억제, PRPP 활성 ⓘ)."
+    },
+    {
+      "id": 10,
+      "question": "[89. 피리미딘 de novo 합성 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. orotate에 붙는 리보스 인산 공급체와, 그 뒤 탈탄산으로 생기는 첫 피리미딘 뉴클레오타이드는?\n\norotate에 （①）가 붙어 orotidylate가 되고, 탈탄산되어 첫 피리미딘 뉴클레오타이드 （②）가 된다.",
+      "answer": [
+        "PRPP, UMP",
+        "PRPP,UMP",
+        "PRPP UMP",
+        "PRPPUMP"
+      ],
+      "keywords": [
+        "PRPP",
+        "UMP"
+      ],
+      "explanation": "정답: PRPP, UMP\n\n완성 문장: orotate에 「PRPP」가 붙어 orotidylate가 되고, 탈탄산되어 첫 피리미딘 뉴클레오타이드 「UMP」가 된다.\n\n— 개념 시트 —\n서술 문제 피리미딘 뉴클레오타이드 de novo 합성 경로를 carbamoyl phosphate에서 UMP·CTP까지 쓰고, 퓨린 합성과 다른 점을 쓰시오.\n원리 피리미딘은 고리(orotate)를 먼저 다 만든 뒤에 PRPP의 리보스 인산을 붙인다 — 퓨린과 순서가 반대다.\n답안\n1. 세포질의 carbamoyl phosphate synthetase II가 glutamine의 N을 써서 피리미딘 고리의 첫 재료를 만든다(요소 회로용 효소는 미토콘드리아에서 NH₄⁺ 사용).\n2. aspartate transcarbamoylase가 carbamoyl phosphate에 Asp를 붙이고, 고리가 닫히고 산화되어 orotate가 된다.\n3. orotate에 PRPP가 붙어 orotidylate가 되고, 탈탄산되어 첫 피리미딘 뉴클레오타이드 UMP가 된다.\n4. UMP는 UTP까지 인산화되고, CTP synthetase가 glutamine의 N을 붙여 CTP를 만든다.\n5. 세균의 aspartate transcarbamoylase는 CTP가 억제하고 ATP가 활성화하는 대표적 다른자리 효소다.\n질문 사슬\n1. 피리미딘 합성용 carbamoyl phosphate를 세포질에서 만드는 효소는? → 답: carbamoyl phosphate synthetase II다.\n2. carbamoyl phosphate와 aspartate를 붙이는 효소와, 고리가 닫히고 산화되어 생기는 피리미딘 고리 화합물은? → 답: aspartate transcarbamoylase가 붙이고 orotate가 된다.\n3. orotate에 붙는 리보스 인산 공급체와, 그 뒤 탈탄산으로 생기는 첫 피리미딘 뉴클레오타이드는? → 답: PRPP가 붙고 UMP가 생긴다.\n4. UTP에 glutamine의 N을 붙이는 효소와 그 산물은? → 답: CTP synthetase가 CTP를 만든다.\n5. 세균 aspartate transcarbamoylase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: CTP가 억제하고 ATP가 활성화한다.\n📌 예상 ★★ (E 비교 — 퓨린과 비교)\n⚠️ 함정: 진핵세포에서는 처음 세 효소(CPS II·ATCase·dihydroorotase)가 한 개의 3기능 단백질(CAD)이다. 사람에서 주된 조절점은 CPS II다(UTP 억제, PRPP 활성 ⓘ)."
+    },
+    {
+      "id": 11,
+      "question": "[89. 피리미딘 de novo 합성 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. UTP에 glutamine의 N을 붙이는 효소와 그 산물은?\n\nUMP는 UTP까지 인산화되고, （①）가 glutamine의 N을 붙여 （②）를 만든다.",
+      "answer": [
+        "CTP synthetase, CTP",
+        "CTP synthetase,CTP",
+        "CTP synthetase CTP",
+        "CTP synthetaseCTP",
+        "CTPsynthetase,CTP",
+        "CTPsynthetaseCTP"
+      ],
+      "keywords": [
+        "CTP synthetase",
+        "CTP"
+      ],
+      "explanation": "정답: CTP synthetase, CTP\n\n완성 문장: UMP는 UTP까지 인산화되고, 「CTP synthetase」가 glutamine의 N을 붙여 「CTP」를 만든다.\n\n— 개념 시트 —\n서술 문제 피리미딘 뉴클레오타이드 de novo 합성 경로를 carbamoyl phosphate에서 UMP·CTP까지 쓰고, 퓨린 합성과 다른 점을 쓰시오.\n원리 피리미딘은 고리(orotate)를 먼저 다 만든 뒤에 PRPP의 리보스 인산을 붙인다 — 퓨린과 순서가 반대다.\n답안\n1. 세포질의 carbamoyl phosphate synthetase II가 glutamine의 N을 써서 피리미딘 고리의 첫 재료를 만든다(요소 회로용 효소는 미토콘드리아에서 NH₄⁺ 사용).\n2. aspartate transcarbamoylase가 carbamoyl phosphate에 Asp를 붙이고, 고리가 닫히고 산화되어 orotate가 된다.\n3. orotate에 PRPP가 붙어 orotidylate가 되고, 탈탄산되어 첫 피리미딘 뉴클레오타이드 UMP가 된다.\n4. UMP는 UTP까지 인산화되고, CTP synthetase가 glutamine의 N을 붙여 CTP를 만든다.\n5. 세균의 aspartate transcarbamoylase는 CTP가 억제하고 ATP가 활성화하는 대표적 다른자리 효소다.\n질문 사슬\n1. 피리미딘 합성용 carbamoyl phosphate를 세포질에서 만드는 효소는? → 답: carbamoyl phosphate synthetase II다.\n2. carbamoyl phosphate와 aspartate를 붙이는 효소와, 고리가 닫히고 산화되어 생기는 피리미딘 고리 화합물은? → 답: aspartate transcarbamoylase가 붙이고 orotate가 된다.\n3. orotate에 붙는 리보스 인산 공급체와, 그 뒤 탈탄산으로 생기는 첫 피리미딘 뉴클레오타이드는? → 답: PRPP가 붙고 UMP가 생긴다.\n4. UTP에 glutamine의 N을 붙이는 효소와 그 산물은? → 답: CTP synthetase가 CTP를 만든다.\n5. 세균 aspartate transcarbamoylase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: CTP가 억제하고 ATP가 활성화한다.\n📌 예상 ★★ (E 비교 — 퓨린과 비교)\n⚠️ 함정: 진핵세포에서는 처음 세 효소(CPS II·ATCase·dihydroorotase)가 한 개의 3기능 단백질(CAD)이다. 사람에서 주된 조절점은 CPS II다(UTP 억제, PRPP 활성 ⓘ)."
+    },
+    {
+      "id": 12,
+      "question": "[89. 피리미딘 de novo 합성 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 세균 aspartate transcarbamoylase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는?\n\n세균의 aspartate transcarbamoylase는 （①）가 억제하고 （②）가 활성화하는 대표적 다른자리 효소다.",
+      "answer": [
+        "CTP, ATP",
+        "CTP,ATP",
+        "CTP ATP",
+        "CTPATP"
+      ],
+      "keywords": [
+        "CTP",
+        "ATP"
+      ],
+      "explanation": "정답: CTP, ATP\n\n완성 문장: 세균의 aspartate transcarbamoylase는 「CTP」가 억제하고 「ATP」가 활성화하는 대표적 다른자리 효소다.\n\n— 개념 시트 —\n서술 문제 피리미딘 뉴클레오타이드 de novo 합성 경로를 carbamoyl phosphate에서 UMP·CTP까지 쓰고, 퓨린 합성과 다른 점을 쓰시오.\n원리 피리미딘은 고리(orotate)를 먼저 다 만든 뒤에 PRPP의 리보스 인산을 붙인다 — 퓨린과 순서가 반대다.\n답안\n1. 세포질의 carbamoyl phosphate synthetase II가 glutamine의 N을 써서 피리미딘 고리의 첫 재료를 만든다(요소 회로용 효소는 미토콘드리아에서 NH₄⁺ 사용).\n2. aspartate transcarbamoylase가 carbamoyl phosphate에 Asp를 붙이고, 고리가 닫히고 산화되어 orotate가 된다.\n3. orotate에 PRPP가 붙어 orotidylate가 되고, 탈탄산되어 첫 피리미딘 뉴클레오타이드 UMP가 된다.\n4. UMP는 UTP까지 인산화되고, CTP synthetase가 glutamine의 N을 붙여 CTP를 만든다.\n5. 세균의 aspartate transcarbamoylase는 CTP가 억제하고 ATP가 활성화하는 대표적 다른자리 효소다.\n질문 사슬\n1. 피리미딘 합성용 carbamoyl phosphate를 세포질에서 만드는 효소는? → 답: carbamoyl phosphate synthetase II다.\n2. carbamoyl phosphate와 aspartate를 붙이는 효소와, 고리가 닫히고 산화되어 생기는 피리미딘 고리 화합물은? → 답: aspartate transcarbamoylase가 붙이고 orotate가 된다.\n3. orotate에 붙는 리보스 인산 공급체와, 그 뒤 탈탄산으로 생기는 첫 피리미딘 뉴클레오타이드는? → 답: PRPP가 붙고 UMP가 생긴다.\n4. UTP에 glutamine의 N을 붙이는 효소와 그 산물은? → 답: CTP synthetase가 CTP를 만든다.\n5. 세균 aspartate transcarbamoylase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: CTP가 억제하고 ATP가 활성화한다.\n📌 예상 ★★ (E 비교 — 퓨린과 비교)\n⚠️ 함정: 진핵세포에서는 처음 세 효소(CPS II·ATCase·dihydroorotase)가 한 개의 3기능 단백질(CAD)이다. 사람에서 주된 조절점은 CPS II다(UTP 억제, PRPP 활성 ⓘ)."
+    },
+    {
+      "id": 13,
+      "question": "[89. 피리미딘 de novo 합성 (22장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 피리미딘 합성용 carbamoyl phosphate를 세포질에서 만드는 효소는?",
+      "answer": [
+        "carbamoyl phosphate synthetase II다."
+      ],
+      "keywords": [
+        "carbamoyl phosphate synthetase II"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: carbamoyl phosphate synthetase II\n\n모범 답: carbamoyl phosphate synthetase II다.\n\n— 개념 시트 —\n서술 문제 피리미딘 뉴클레오타이드 de novo 합성 경로를 carbamoyl phosphate에서 UMP·CTP까지 쓰고, 퓨린 합성과 다른 점을 쓰시오.\n원리 피리미딘은 고리(orotate)를 먼저 다 만든 뒤에 PRPP의 리보스 인산을 붙인다 — 퓨린과 순서가 반대다.\n답안\n1. 세포질의 carbamoyl phosphate synthetase II가 glutamine의 N을 써서 피리미딘 고리의 첫 재료를 만든다(요소 회로용 효소는 미토콘드리아에서 NH₄⁺ 사용).\n2. aspartate transcarbamoylase가 carbamoyl phosphate에 Asp를 붙이고, 고리가 닫히고 산화되어 orotate가 된다.\n3. orotate에 PRPP가 붙어 orotidylate가 되고, 탈탄산되어 첫 피리미딘 뉴클레오타이드 UMP가 된다.\n4. UMP는 UTP까지 인산화되고, CTP synthetase가 glutamine의 N을 붙여 CTP를 만든다.\n5. 세균의 aspartate transcarbamoylase는 CTP가 억제하고 ATP가 활성화하는 대표적 다른자리 효소다.\n질문 사슬\n1. 피리미딘 합성용 carbamoyl phosphate를 세포질에서 만드는 효소는? → 답: carbamoyl phosphate synthetase II다.\n2. carbamoyl phosphate와 aspartate를 붙이는 효소와, 고리가 닫히고 산화되어 생기는 피리미딘 고리 화합물은? → 답: aspartate transcarbamoylase가 붙이고 orotate가 된다.\n3. orotate에 붙는 리보스 인산 공급체와, 그 뒤 탈탄산으로 생기는 첫 피리미딘 뉴클레오타이드는? → 답: PRPP가 붙고 UMP가 생긴다.\n4. UTP에 glutamine의 N을 붙이는 효소와 그 산물은? → 답: CTP synthetase가 CTP를 만든다.\n5. 세균 aspartate transcarbamoylase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: CTP가 억제하고 ATP가 활성화한다.\n📌 예상 ★★ (E 비교 — 퓨린과 비교)\n⚠️ 함정: 진핵세포에서는 처음 세 효소(CPS II·ATCase·dihydroorotase)가 한 개의 3기능 단백질(CAD)이다. 사람에서 주된 조절점은 CPS II다(UTP 억제, PRPP 활성 ⓘ)."
+    },
+    {
+      "id": 14,
+      "question": "[89. 피리미딘 de novo 합성 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. carbamoyl phosphate와 aspartate를 붙이는 효소와, 고리가 닫히고 산화되어 생기는 피리미딘 고리 화합물은?",
+      "answer": [
+        "aspartate transcarbamoylase가 붙이고 orotate가 된다."
+      ],
+      "keywords": [
+        "aspartate transcarbamoylase",
+        "orotate"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: aspartate transcarbamoylase, orotate\n\n모범 답: aspartate transcarbamoylase가 붙이고 orotate가 된다.\n\n— 개념 시트 —\n서술 문제 피리미딘 뉴클레오타이드 de novo 합성 경로를 carbamoyl phosphate에서 UMP·CTP까지 쓰고, 퓨린 합성과 다른 점을 쓰시오.\n원리 피리미딘은 고리(orotate)를 먼저 다 만든 뒤에 PRPP의 리보스 인산을 붙인다 — 퓨린과 순서가 반대다.\n답안\n1. 세포질의 carbamoyl phosphate synthetase II가 glutamine의 N을 써서 피리미딘 고리의 첫 재료를 만든다(요소 회로용 효소는 미토콘드리아에서 NH₄⁺ 사용).\n2. aspartate transcarbamoylase가 carbamoyl phosphate에 Asp를 붙이고, 고리가 닫히고 산화되어 orotate가 된다.\n3. orotate에 PRPP가 붙어 orotidylate가 되고, 탈탄산되어 첫 피리미딘 뉴클레오타이드 UMP가 된다.\n4. UMP는 UTP까지 인산화되고, CTP synthetase가 glutamine의 N을 붙여 CTP를 만든다.\n5. 세균의 aspartate transcarbamoylase는 CTP가 억제하고 ATP가 활성화하는 대표적 다른자리 효소다.\n질문 사슬\n1. 피리미딘 합성용 carbamoyl phosphate를 세포질에서 만드는 효소는? → 답: carbamoyl phosphate synthetase II다.\n2. carbamoyl phosphate와 aspartate를 붙이는 효소와, 고리가 닫히고 산화되어 생기는 피리미딘 고리 화합물은? → 답: aspartate transcarbamoylase가 붙이고 orotate가 된다.\n3. orotate에 붙는 리보스 인산 공급체와, 그 뒤 탈탄산으로 생기는 첫 피리미딘 뉴클레오타이드는? → 답: PRPP가 붙고 UMP가 생긴다.\n4. UTP에 glutamine의 N을 붙이는 효소와 그 산물은? → 답: CTP synthetase가 CTP를 만든다.\n5. 세균 aspartate transcarbamoylase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: CTP가 억제하고 ATP가 활성화한다.\n📌 예상 ★★ (E 비교 — 퓨린과 비교)\n⚠️ 함정: 진핵세포에서는 처음 세 효소(CPS II·ATCase·dihydroorotase)가 한 개의 3기능 단백질(CAD)이다. 사람에서 주된 조절점은 CPS II다(UTP 억제, PRPP 활성 ⓘ)."
+    },
+    {
+      "id": 15,
+      "question": "[89. 피리미딘 de novo 합성 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. orotate에 붙는 리보스 인산 공급체와, 그 뒤 탈탄산으로 생기는 첫 피리미딘 뉴클레오타이드는?",
+      "answer": [
+        "PRPP가 붙고 UMP가 생긴다."
+      ],
+      "keywords": [
+        "PRPP",
+        "UMP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: PRPP, UMP\n\n모범 답: PRPP가 붙고 UMP가 생긴다.\n\n— 개념 시트 —\n서술 문제 피리미딘 뉴클레오타이드 de novo 합성 경로를 carbamoyl phosphate에서 UMP·CTP까지 쓰고, 퓨린 합성과 다른 점을 쓰시오.\n원리 피리미딘은 고리(orotate)를 먼저 다 만든 뒤에 PRPP의 리보스 인산을 붙인다 — 퓨린과 순서가 반대다.\n답안\n1. 세포질의 carbamoyl phosphate synthetase II가 glutamine의 N을 써서 피리미딘 고리의 첫 재료를 만든다(요소 회로용 효소는 미토콘드리아에서 NH₄⁺ 사용).\n2. aspartate transcarbamoylase가 carbamoyl phosphate에 Asp를 붙이고, 고리가 닫히고 산화되어 orotate가 된다.\n3. orotate에 PRPP가 붙어 orotidylate가 되고, 탈탄산되어 첫 피리미딘 뉴클레오타이드 UMP가 된다.\n4. UMP는 UTP까지 인산화되고, CTP synthetase가 glutamine의 N을 붙여 CTP를 만든다.\n5. 세균의 aspartate transcarbamoylase는 CTP가 억제하고 ATP가 활성화하는 대표적 다른자리 효소다.\n질문 사슬\n1. 피리미딘 합성용 carbamoyl phosphate를 세포질에서 만드는 효소는? → 답: carbamoyl phosphate synthetase II다.\n2. carbamoyl phosphate와 aspartate를 붙이는 효소와, 고리가 닫히고 산화되어 생기는 피리미딘 고리 화합물은? → 답: aspartate transcarbamoylase가 붙이고 orotate가 된다.\n3. orotate에 붙는 리보스 인산 공급체와, 그 뒤 탈탄산으로 생기는 첫 피리미딘 뉴클레오타이드는? → 답: PRPP가 붙고 UMP가 생긴다.\n4. UTP에 glutamine의 N을 붙이는 효소와 그 산물은? → 답: CTP synthetase가 CTP를 만든다.\n5. 세균 aspartate transcarbamoylase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: CTP가 억제하고 ATP가 활성화한다.\n📌 예상 ★★ (E 비교 — 퓨린과 비교)\n⚠️ 함정: 진핵세포에서는 처음 세 효소(CPS II·ATCase·dihydroorotase)가 한 개의 3기능 단백질(CAD)이다. 사람에서 주된 조절점은 CPS II다(UTP 억제, PRPP 활성 ⓘ)."
+    },
+    {
+      "id": 16,
+      "question": "[89. 피리미딘 de novo 합성 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. UTP에 glutamine의 N을 붙이는 효소와 그 산물은?",
+      "answer": [
+        "CTP synthetase가 CTP를 만든다."
+      ],
+      "keywords": [
+        "CTP synthetase",
+        "CTP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: CTP synthetase, CTP\n\n모범 답: CTP synthetase가 CTP를 만든다.\n\n— 개념 시트 —\n서술 문제 피리미딘 뉴클레오타이드 de novo 합성 경로를 carbamoyl phosphate에서 UMP·CTP까지 쓰고, 퓨린 합성과 다른 점을 쓰시오.\n원리 피리미딘은 고리(orotate)를 먼저 다 만든 뒤에 PRPP의 리보스 인산을 붙인다 — 퓨린과 순서가 반대다.\n답안\n1. 세포질의 carbamoyl phosphate synthetase II가 glutamine의 N을 써서 피리미딘 고리의 첫 재료를 만든다(요소 회로용 효소는 미토콘드리아에서 NH₄⁺ 사용).\n2. aspartate transcarbamoylase가 carbamoyl phosphate에 Asp를 붙이고, 고리가 닫히고 산화되어 orotate가 된다.\n3. orotate에 PRPP가 붙어 orotidylate가 되고, 탈탄산되어 첫 피리미딘 뉴클레오타이드 UMP가 된다.\n4. UMP는 UTP까지 인산화되고, CTP synthetase가 glutamine의 N을 붙여 CTP를 만든다.\n5. 세균의 aspartate transcarbamoylase는 CTP가 억제하고 ATP가 활성화하는 대표적 다른자리 효소다.\n질문 사슬\n1. 피리미딘 합성용 carbamoyl phosphate를 세포질에서 만드는 효소는? → 답: carbamoyl phosphate synthetase II다.\n2. carbamoyl phosphate와 aspartate를 붙이는 효소와, 고리가 닫히고 산화되어 생기는 피리미딘 고리 화합물은? → 답: aspartate transcarbamoylase가 붙이고 orotate가 된다.\n3. orotate에 붙는 리보스 인산 공급체와, 그 뒤 탈탄산으로 생기는 첫 피리미딘 뉴클레오타이드는? → 답: PRPP가 붙고 UMP가 생긴다.\n4. UTP에 glutamine의 N을 붙이는 효소와 그 산물은? → 답: CTP synthetase가 CTP를 만든다.\n5. 세균 aspartate transcarbamoylase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: CTP가 억제하고 ATP가 활성화한다.\n📌 예상 ★★ (E 비교 — 퓨린과 비교)\n⚠️ 함정: 진핵세포에서는 처음 세 효소(CPS II·ATCase·dihydroorotase)가 한 개의 3기능 단백질(CAD)이다. 사람에서 주된 조절점은 CPS II다(UTP 억제, PRPP 활성 ⓘ)."
+    },
+    {
+      "id": 17,
+      "question": "[89. 피리미딘 de novo 합성 (22장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 세균 aspartate transcarbamoylase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는?",
+      "answer": [
+        "CTP가 억제하고 ATP가 활성화한다."
+      ],
+      "keywords": [
+        "CTP",
+        "ATP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: CTP, ATP\n\n모범 답: CTP가 억제하고 ATP가 활성화한다.\n\n— 개념 시트 —\n서술 문제 피리미딘 뉴클레오타이드 de novo 합성 경로를 carbamoyl phosphate에서 UMP·CTP까지 쓰고, 퓨린 합성과 다른 점을 쓰시오.\n원리 피리미딘은 고리(orotate)를 먼저 다 만든 뒤에 PRPP의 리보스 인산을 붙인다 — 퓨린과 순서가 반대다.\n답안\n1. 세포질의 carbamoyl phosphate synthetase II가 glutamine의 N을 써서 피리미딘 고리의 첫 재료를 만든다(요소 회로용 효소는 미토콘드리아에서 NH₄⁺ 사용).\n2. aspartate transcarbamoylase가 carbamoyl phosphate에 Asp를 붙이고, 고리가 닫히고 산화되어 orotate가 된다.\n3. orotate에 PRPP가 붙어 orotidylate가 되고, 탈탄산되어 첫 피리미딘 뉴클레오타이드 UMP가 된다.\n4. UMP는 UTP까지 인산화되고, CTP synthetase가 glutamine의 N을 붙여 CTP를 만든다.\n5. 세균의 aspartate transcarbamoylase는 CTP가 억제하고 ATP가 활성화하는 대표적 다른자리 효소다.\n질문 사슬\n1. 피리미딘 합성용 carbamoyl phosphate를 세포질에서 만드는 효소는? → 답: carbamoyl phosphate synthetase II다.\n2. carbamoyl phosphate와 aspartate를 붙이는 효소와, 고리가 닫히고 산화되어 생기는 피리미딘 고리 화합물은? → 답: aspartate transcarbamoylase가 붙이고 orotate가 된다.\n3. orotate에 붙는 리보스 인산 공급체와, 그 뒤 탈탄산으로 생기는 첫 피리미딘 뉴클레오타이드는? → 답: PRPP가 붙고 UMP가 생긴다.\n4. UTP에 glutamine의 N을 붙이는 효소와 그 산물은? → 답: CTP synthetase가 CTP를 만든다.\n5. 세균 aspartate transcarbamoylase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: CTP가 억제하고 ATP가 활성화한다.\n📌 예상 ★★ (E 비교 — 퓨린과 비교)\n⚠️ 함정: 진핵세포에서는 처음 세 효소(CPS II·ATCase·dihydroorotase)가 한 개의 3기능 단백질(CAD)이다. 사람에서 주된 조절점은 CPS II다(UTP 억제, PRPP 활성 ⓘ)."
+    },
+    {
+      "id": 18,
+      "question": "[89. 피리미딘 de novo 합성 (22장)] 전체 서술: 피리미딘 뉴클레오타이드 de novo 합성 경로를 carbamoyl phosphate에서 UMP·CTP까지 쓰고, 퓨린 합성과 다른 점을 쓰시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. 세포질의 carbamoyl phosphate synthetase II가 glutamine의 N을 써서 피리미딘 고리의 첫 재료를 만든다(요소 회로용 효소는 미토콘드리아에서 NH₄⁺ 사용).\n2. aspartate transcarbamoylase가 carbamoyl phosphate에 Asp를 붙이고, 고리가 닫히고 산화되어 orotate가 된다.\n3. orotate에 PRPP가 붙어 orotidylate가 되고, 탈탄산되어 첫 피리미딘 뉴클레오타이드 UMP가 된다.\n4. UMP는 UTP까지 인산화되고, CTP synthetase가 glutamine의 N을 붙여 CTP를 만든다.\n5. 세균의 aspartate transcarbamoylase는 CTP가 억제하고 ATP가 활성화하는 대표적 다른자리 효소다."
+      ],
+      "keywords": [
+        "carbamoyl phosphate synthetase II",
+        "aspartate transcarbamoylase",
+        "orotate",
+        "PRPP",
+        "UMP",
+        "CTP synthetase",
+        "CTP",
+        "ATP"
+      ],
+      "explanation": "핵심어: carbamoyl phosphate synthetase II, aspartate transcarbamoylase, orotate, PRPP, UMP, CTP synthetase, CTP, ATP\n\n모범 답:\n1. 세포질의 carbamoyl phosphate synthetase II가 glutamine의 N을 써서 피리미딘 고리의 첫 재료를 만든다(요소 회로용 효소는 미토콘드리아에서 NH₄⁺ 사용).\n2. aspartate transcarbamoylase가 carbamoyl phosphate에 Asp를 붙이고, 고리가 닫히고 산화되어 orotate가 된다.\n3. orotate에 PRPP가 붙어 orotidylate가 되고, 탈탄산되어 첫 피리미딘 뉴클레오타이드 UMP가 된다.\n4. UMP는 UTP까지 인산화되고, CTP synthetase가 glutamine의 N을 붙여 CTP를 만든다.\n5. 세균의 aspartate transcarbamoylase는 CTP가 억제하고 ATP가 활성화하는 대표적 다른자리 효소다.\n\n— 개념 시트 —\n서술 문제 피리미딘 뉴클레오타이드 de novo 합성 경로를 carbamoyl phosphate에서 UMP·CTP까지 쓰고, 퓨린 합성과 다른 점을 쓰시오.\n원리 피리미딘은 고리(orotate)를 먼저 다 만든 뒤에 PRPP의 리보스 인산을 붙인다 — 퓨린과 순서가 반대다.\n답안\n1. 세포질의 carbamoyl phosphate synthetase II가 glutamine의 N을 써서 피리미딘 고리의 첫 재료를 만든다(요소 회로용 효소는 미토콘드리아에서 NH₄⁺ 사용).\n2. aspartate transcarbamoylase가 carbamoyl phosphate에 Asp를 붙이고, 고리가 닫히고 산화되어 orotate가 된다.\n3. orotate에 PRPP가 붙어 orotidylate가 되고, 탈탄산되어 첫 피리미딘 뉴클레오타이드 UMP가 된다.\n4. UMP는 UTP까지 인산화되고, CTP synthetase가 glutamine의 N을 붙여 CTP를 만든다.\n5. 세균의 aspartate transcarbamoylase는 CTP가 억제하고 ATP가 활성화하는 대표적 다른자리 효소다.\n질문 사슬\n1. 피리미딘 합성용 carbamoyl phosphate를 세포질에서 만드는 효소는? → 답: carbamoyl phosphate synthetase II다.\n2. carbamoyl phosphate와 aspartate를 붙이는 효소와, 고리가 닫히고 산화되어 생기는 피리미딘 고리 화합물은? → 답: aspartate transcarbamoylase가 붙이고 orotate가 된다.\n3. orotate에 붙는 리보스 인산 공급체와, 그 뒤 탈탄산으로 생기는 첫 피리미딘 뉴클레오타이드는? → 답: PRPP가 붙고 UMP가 생긴다.\n4. UTP에 glutamine의 N을 붙이는 효소와 그 산물은? → 답: CTP synthetase가 CTP를 만든다.\n5. 세균 aspartate transcarbamoylase를 억제하는 뉴클레오타이드와 활성화하는 뉴클레오타이드는? → 답: CTP가 억제하고 ATP가 활성화한다.\n📌 예상 ★★ (E 비교 — 퓨린과 비교)\n⚠️ 함정: 진핵세포에서는 처음 세 효소(CPS II·ATCase·dihydroorotase)가 한 개의 3기능 단백질(CAD)이다. 사람에서 주된 조절점은 CPS II다(UTP 억제, PRPP 활성 ⓘ)."
+    },
+    {
+      "id": 19,
+      "question": "[90. Ribonucleotide reductase — 반응과 라디칼 기전 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. ribonucleotide reductase의 기질 형태와, 그 2′-OH가 환원되어 생기는 산물은?\n\nribonucleotide reductase는 （①）의 리보스 2′-OH를 H로 환원해 （②）를 만든다.",
+      "answer": [
+        "이인산 리보뉴클레오사이드, dNDP",
+        "이인산 리보뉴클레오사이드,dNDP",
+        "이인산 리보뉴클레오사이드 dNDP",
+        "이인산 리보뉴클레오사이드dNDP",
+        "이인산리보뉴클레오사이드,dNDP",
+        "이인산리보뉴클레오사이드dNDP"
+      ],
+      "keywords": [
+        "이인산 리보뉴클레오사이드",
+        "dNDP"
+      ],
+      "explanation": "정답: 이인산 리보뉴클레오사이드, dNDP\n\n완성 문장: ribonucleotide reductase는 「이인산 리보뉴클레오사이드」(ADP·GDP·CDP·UDP)의 리보스 2′-OH를 H로 환원해 「dNDP」를 만든다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase가 촉매하는 반응과 전자 공급 경로, 라디칼 기전을 쓰시오.\n원리 DNA용 데옥시뉴클레오타이드는 따로 만들지 않고, 리보뉴클레오타이드의 2′-OH를 H로 바꿔 얻는다.\n답안\n1. ribonucleotide reductase는 이인산 리보뉴클레오사이드(ADP·GDP·CDP·UDP)의 리보스 2′-OH를 H로 환원해 dNDP를 만든다.\n2. 환원에 필요한 수소는 NADPH에서 환원효소를 거쳐 thioredoxin이 전달한다.\n3. 대장균 효소의 R2(β) 소단위에는 이핵 Fe 중심 옆에 Tyr 자유라디칼이 있고, 이것이 R1(α) 활성자리 Cys를 thiyl 라디칼로 만들어 반응을 시작한다.\n질문 사슬\n1. ribonucleotide reductase의 기질 형태와, 그 2′-OH가 환원되어 생기는 산물은? → 답: 이인산 리보뉴클레오사이드가 기질이고 dNDP가 생긴다.\n2. ribonucleotide reductase에 수소를 주는 최초 공급체와, 그 수소를 효소로 직접 나르는 작은 단백질은? → 답: NADPH가 공급하고 thioredoxin이 나른다.\n3. 대장균 ribonucleotide reductase의 R2 소단위에 있는 라디칼과, 그것이 R1 활성자리 Cys에서 만드는 라디칼은? → 답: Tyr 자유라디칼이 Cys를 thiyl 라디칼로 만든다.\n📌 예상 ★★\n⚠️ 함정: 기질은 NTP가 아니라 NDP다(dTMP는 이 효소가 바로 만들지 않는다 → 92번). 글루타레독신도 전자를 줄 수 있다."
+    },
+    {
+      "id": 20,
+      "question": "[90. Ribonucleotide reductase — 반응과 라디칼 기전 (22장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. ribonucleotide reductase에 수소를 주는 최초 공급체와, 그 수소를 효소로 직접 나르는 작은 단백질은?\n\n환원에 필요한 수소는 （①）에서 환원효소를 거쳐 （②）이 전달한다.",
+      "answer": [
+        "NADPH, thioredoxin",
+        "NADPH,thioredoxin",
+        "NADPH thioredoxin",
+        "NADPHthioredoxin"
+      ],
+      "keywords": [
+        "NADPH",
+        "thioredoxin"
+      ],
+      "explanation": "정답: NADPH, thioredoxin\n\n완성 문장: 환원에 필요한 수소는 「NADPH」에서 환원효소를 거쳐 「thioredoxin」이 전달한다.\n\n— 개념 시트 —\n서술 문제 ribonucleotide reductase가 촉매하는 반응과 전자 공급 경로, 라디칼 기전을 쓰시오.\n원리 DNA용 데옥시뉴클레오타이드는 따로 만들지 않고, 리보뉴클레오타이드의 2′-OH를 H로 바꿔 얻는다.\n답안\n1. ribonucleotide reductase는 이인산 리보뉴클레오사이드(ADP·GDP·CDP·UDP)의 리보스 2′-OH를 H로 환원해 dNDP를 만든다.\n2. 환원에 필요한 수소는 NADPH에서 환원효소를 거쳐 thioredoxin이 전달한다.\n3. 대장균 효소의 R2(β) 소단위에는 이핵 Fe 중심 옆에 Tyr 자유라디칼이 있고, 이것이 R1(α) 활성자리 Cys를 thiyl 라디칼로 만들어 반응을 시작한다.\n질문 사슬\n1. ribonucleotide reductase의 기질 형태와, 그 2′-OH가 환원되어 생기는 산물은? → 답: 이인산 리보뉴클레오사이드가 기질이고 dNDP가 생긴다.\n2. ribonucleotide reductase에 수소를 주는 최초 공급체와, 그 수소를 효소로 직접 나르는 작은 단백질은? → 답: NADPH가 공급하고 thioredoxin이 나른다.\n3. 대장균 ribonucleotide reductase의 R2 소단위에 있는 라디칼과, 그것이 R1 활성자리 Cys에서 만드는 라디칼은? → 답: Tyr 자유라디칼이 Cys를 thiyl 라디칼로 만든다.\n📌 예상 ★★\n⚠️ 함정: 기질은 NTP가 아니라 NDP다(dTMP는 이 효소가 바로 만들지 않는다 → 92번). 글루타레독신도 전자를 줄 수 있다."
+    }
+  ],
+  "group": "생화학Ⅱ 기말 1 · 뉴클레오타이드·아미노산 유래 물질"
+}
