@@ -8,24 +8,24 @@
    "id": 1,
    "question": "구기자의 기원식물(학명)은?",
    "choices": [
-    "Capsicum annuum",
-    "Citrus aurantium · Citrus natsudaidai",
     "Citrus unshiu · Citrus reticulata",
-    "Illicium verum",
-    "Lycium chinense · Lycium barbarum"
+    "Lycium chinense · Lycium barbarum",
+    "Rosa multiflora",
+    "Capsicum annuum",
+    "Illicium verum"
    ],
    "answer": "Lycium chinense · Lycium barbarum",
-   "explanation": "✔ 구기자: 구기자나무(Lycium chinense) · 영하구기(Lycium barbarum)\n✗ 고추: 고추(Capsicum annuum)\n✗ 지각: 광귤나무(Citrus aurantium) · 하귤(Citrus natsudaidai)\n✗ 팔각회향: 팔각회향(Illicium verum)\n✗ 청피: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)"
+   "explanation": "✔ 구기자: 구기자나무(Lycium chinense) · 영하구기(Lycium barbarum)\n✗ 고추: 고추(Capsicum annuum)\n✗ 팔각회향: 팔각회향(Illicium verum)\n✗ 영실: 찔레꽃(Rosa multiflora)\n✗ 진피: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)"
   },
   {
    "id": 2,
    "question": "Lycium chinense에서 얻는 생약은?",
    "choices": [
-    "지각",
-    "고추",
-    "치자",
-    "지실",
-    "구기자"
+    "오매",
+    "등피",
+    "청피",
+    "구기자",
+    "시라자"
    ],
    "answer": "구기자",
    "explanation": "구기자나무 Lycium chinense → 구기자 (열매)"
@@ -35,35 +35,35 @@
    "question": "구기자(Lycii Fructus)의 약용부위는?",
    "choices": [
     "덜 익은 열매를 연기에 쬔 것",
+    "잘 익은 열매껍질",
     "열매",
     "잘 익은 씨",
-    "열매자루가 달린 열매 또는 씨",
-    "잘 익은 열매껍질(과피)"
+    "잘 익은 열매 또는 씨의 덩어리"
    ],
    "answer": "열매",
-   "explanation": "구기자: 열매\n귤핵: 잘 익은 씨\n산초: 잘 익은 열매껍질(과피)\n오매: 덜 익은 열매를 연기에 쬔 것\n지구자: 열매자루가 달린 열매 또는 씨"
+   "explanation": "구기자: 열매\n사인: 잘 익은 열매 또는 씨의 덩어리\n귤핵: 잘 익은 씨\n오매: 덜 익은 열매를 연기에 쬔 것\n진피: 잘 익은 열매껍질"
   },
   {
    "id": 4,
    "question": "복분자의 기원식물(학명)은?",
    "choices": [
-    "Tribulus terrestris",
-    "Rubus coreanus",
+    "Prunus mume",
     "Crataegus pinnatifida",
+    "Rubus coreanus",
     "Rosa multiflora",
-    "Prunus mume"
+    "Humulus lupulus"
    ],
    "answer": "Rubus coreanus",
-   "explanation": "✔ 복분자: 복분자딸기(Rubus coreanus)\n✗ 오매: 매실나무(Prunus mume)\n✗ 영실: 찔레꽃(Rosa multiflora)\n✗ 산사: 산사나무(Crataegus pinnatifida)\n✗ 백질려: 남가새(Tribulus terrestris) ⓘ"
+   "explanation": "✔ 복분자: 복분자딸기(Rubus coreanus)\n✗ 산사: 산사나무(Crataegus pinnatifida)\n✗ 오매: 매실나무(Prunus mume)\n✗ 영실: 찔레꽃(Rosa multiflora)\n✗ 홉: 홉(Humulus lupulus) ⓘ"
   },
   {
    "id": 5,
    "question": "Rubus coreanus에서 얻는 생약은?",
    "choices": [
     "오매",
-    "산초",
-    "산사",
+    "지각",
     "영실",
+    "산사",
     "복분자"
    ],
    "answer": "복분자",
@@ -73,37 +73,36 @@
    "id": 6,
    "question": "복분자(Rubi Fructus)의 약용부위는?",
    "choices": [
-    "씨의 덩어리",
+    "덜 익은 열매",
     "덜 익은 열매를 연기에 쬔 것",
-    "잘 익은 열매 또는 씨의 덩어리",
     "잘 익은 열매껍질",
-    "덜 익은 열매"
+    "잘 익은 열매껍질(과피)",
+    "씨"
    ],
    "answer": "덜 익은 열매",
-   "explanation": "복분자: 덜 익은 열매\n오매: 덜 익은 열매를 연기에 쬔 것\n초두구: 씨의 덩어리\n사인: 잘 익은 열매 또는 씨의 덩어리\n진피: 잘 익은 열매껍질"
+   "explanation": "복분자: 덜 익은 열매\n오매: 덜 익은 열매를 연기에 쬔 것\n여지핵: 씨\n산초: 잘 익은 열매껍질(과피)\n진피: 잘 익은 열매껍질"
   },
   {
    "id": 7,
    "question": "부소맥의 기원식물(학명)은?",
    "choices": [
-    "Torilis japonica · Cnidium monnieri",
-    "Alpinia katsumadai",
-    "Citrus unshiu · Citrus reticulata",
+    "Hovenia dulcis",
+    "Cornus officinalis",
     "Triticum aestivum",
-    "Foeniculum vulgare"
+    "Citrus unshiu · Citrus reticulata"
    ],
    "answer": "Triticum aestivum",
-   "explanation": "✔ 부소맥: 밀(Triticum aestivum)\n✗ 초두구: 초두구(Alpinia katsumadai)\n✗ 사상자: 사상자(Torilis japonica) · 벌사상자(Cnidium monnieri)\n✗ 회향: 회향(Foeniculum vulgare)\n✗ 청피: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)"
+   "explanation": "✔ 부소맥: 밀(Triticum aestivum)\n✗ 지구자: 헛개나무(Hovenia dulcis)\n✗ 산수유: 산수유나무(Cornus officinalis)\n✗ 귤핵: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 진피: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)"
   },
   {
    "id": 8,
    "question": "Triticum aestivum(밀)에서 얻는 생약은?",
    "choices": [
-    "창이자",
-    "영실",
-    "시라자",
+    "연교",
+    "지실",
     "부소맥",
-    "홉"
+    "진피",
+    "등피"
    ],
    "answer": "부소맥",
    "explanation": "밀 Triticum aestivum → 부소맥 (불완전 성숙한 열매(물에 뜨는 것))"
@@ -112,36 +111,37 @@
    "id": 9,
    "question": "부소맥(Tritici Immaturi Fructus)의 약용부위는?",
    "choices": [
+    "씨",
     "불완전 성숙한 열매(물에 뜨는 것)",
-    "열매자루가 달린 열매 또는 씨",
-    "잘 익은 구과(球果)",
-    "잘 익은 열매껍질"
+    "잘 익은 열매껍질",
+    "헛씨껍질(가종피)",
+    "잘 익은 열매껍질(과피)"
    ],
    "answer": "불완전 성숙한 열매(물에 뜨는 것)",
-   "explanation": "부소맥: 불완전 성숙한 열매(물에 뜨는 것)\n등피: 잘 익은 열매껍질\n진피: 잘 익은 열매껍질\n지구자: 열매자루가 달린 열매 또는 씨\n홉: 잘 익은 구과(球果)"
+   "explanation": "부소맥: 불완전 성숙한 열매(물에 뜨는 것)\n진피: 잘 익은 열매껍질\n용안육: 헛씨껍질(가종피)\n여지핵: 씨\n산초: 잘 익은 열매껍질(과피)"
   },
   {
    "id": 10,
    "question": "사군자의 기원식물(학명)은?",
    "choices": [
+    "Catalpa ovata",
     "Quisqualis indica",
-    "Amomum villosum · Amomum villosum var. xanthioides",
-    "Citrus aurantium · Citrus natsudaidai",
-    "Torilis japonica · Cnidium monnieri",
-    "Evodia rutaecarpa · Evodia rutaecarpa var. officinalis"
+    "Crataegus pinnatifida",
+    "Evodia rutaecarpa · Evodia rutaecarpa var. officinalis",
+    "Illicium verum"
    ],
    "answer": "Quisqualis indica",
-   "explanation": "✔ 사군자: 사군자(Quisqualis indica)\n✗ 오수유: 오수유(Evodia rutaecarpa) · 석호(Evodia rutaecarpa var. officinalis)\n✗ 사상자: 사상자(Torilis japonica) · 벌사상자(Cnidium monnieri)\n✗ 지각: 광귤나무(Citrus aurantium) · 하귤(Citrus natsudaidai)\n✗ 사인: 양춘사(Amomum villosum) · 녹각사(Amomum villosum var. xanthioides)"
+   "explanation": "✔ 사군자: 사군자(Quisqualis indica)\n✗ 산사: 산사나무(Crataegus pinnatifida)\n✗ 자실: 개오동나무(Catalpa ovata)\n✗ 팔각회향: 팔각회향(Illicium verum)\n✗ 오수유: 오수유(Evodia rutaecarpa) · 석호(Evodia rutaecarpa var. officinalis)"
   },
   {
    "id": 11,
    "question": "Quisqualis indica에서 얻는 생약은?",
    "choices": [
     "사군자",
-    "산사",
-    "부소맥",
-    "시라자",
-    "구기자"
+    "마리아엉겅퀴",
+    "청피",
+    "후추",
+    "산수유"
    ],
    "answer": "사군자",
    "explanation": "사군자 Quisqualis indica → 사군자 (열매)"
@@ -150,37 +150,37 @@
    "id": 12,
    "question": "사군자(Quisqualis Fructus)의 약용부위는?",
    "choices": [
+    "헛씨껍질(가종피)",
     "잘 익은 구과(球果)",
-    "씨",
-    "잘 익은 열매껍질",
     "열매",
-    "덜 익은 열매껍질"
+    "잘 익은 씨",
+    "잘 익은 열매껍질(과피)"
    ],
    "answer": "열매",
-   "explanation": "사군자: 열매\n홉: 잘 익은 구과(球果)\n여지핵: 씨\n등피: 잘 익은 열매껍질\n청피: 덜 익은 열매껍질"
+   "explanation": "사군자: 열매\n용안육: 헛씨껍질(가종피)\n홉: 잘 익은 구과(球果)\n산초: 잘 익은 열매껍질(과피)\n귤핵: 잘 익은 씨"
   },
   {
    "id": 13,
    "question": "사상자의 기원식물(학명)은?",
    "choices": [
-    "Torilis japonica · Cnidium monnieri",
-    "Quisqualis indica",
-    "Foeniculum vulgare",
     "Anethum graveolens",
-    "Catalpa ovata"
+    "Crataegus pinnatifida",
+    "Foeniculum vulgare",
+    "Dimocarpus longan",
+    "Torilis japonica · Cnidium monnieri"
    ],
    "answer": "Torilis japonica · Cnidium monnieri",
-   "explanation": "✔ 사상자: 사상자(Torilis japonica) · 벌사상자(Cnidium monnieri)\n✗ 시라자: 시라(Anethum graveolens)\n✗ 회향: 회향(Foeniculum vulgare)\n✗ 자실: 개오동나무(Catalpa ovata)\n✗ 사군자: 사군자(Quisqualis indica)"
+   "explanation": "✔ 사상자: 사상자(Torilis japonica) · 벌사상자(Cnidium monnieri)\n✗ 회향: 회향(Foeniculum vulgare)\n✗ 산사: 산사나무(Crataegus pinnatifida)\n✗ 시라자: 시라(Anethum graveolens)\n✗ 용안육: 용안(Dimocarpus longan)"
   },
   {
    "id": 14,
    "question": "Torilis japonica에서 얻는 생약은?",
    "choices": [
-    "산사",
-    "오매",
-    "회향",
+    "영실",
+    "청피",
     "시라자",
-    "사상자"
+    "사상자",
+    "회향"
    ],
    "answer": "사상자",
    "explanation": "사상자 Torilis japonica → 사상자 (열매)"
@@ -189,37 +189,37 @@
    "id": 15,
    "question": "사상자(Cnidii Fructus)의 약용부위는?",
    "choices": [
-    "잘 익은 열매에서 씨를 제거한 것(과육)",
-    "잘 익은 열매껍질",
-    "열매",
+    "덜 익은 열매를 연기에 쬔 것",
+    "씨의 덩어리",
+    "잘 익은 열매껍질(과피)",
     "덜 익은 열매껍질",
-    "열매자루가 달린 열매 또는 씨"
+    "열매"
    ],
    "answer": "열매",
-   "explanation": "사상자: 열매\n청피: 덜 익은 열매껍질\n지구자: 열매자루가 달린 열매 또는 씨\n진피: 잘 익은 열매껍질\n산수유: 잘 익은 열매에서 씨를 제거한 것(과육)"
+   "explanation": "사상자: 열매\n청피: 덜 익은 열매껍질\n산초: 잘 익은 열매껍질(과피)\n오매: 덜 익은 열매를 연기에 쬔 것\n초두구: 씨의 덩어리"
   },
   {
    "id": 16,
    "question": "사인의 기원식물(학명)은?",
    "choices": [
-    "Alpinia oxyphylla",
     "Elettaria cardamomum",
-    "Amomum kravanh · Amomum compactum",
-    "Amomum villosum · Amomum villosum var. xanthioides",
-    "Amomum tsao-ko"
+    "Alpinia katsumadai",
+    "Amomum tsao-ko",
+    "Alpinia oxyphylla",
+    "Amomum villosum · Amomum villosum var. xanthioides"
    ],
    "answer": "Amomum villosum · Amomum villosum var. xanthioides",
-   "explanation": "✔ 사인: 양춘사(Amomum villosum) · 녹각사(Amomum villosum var. xanthioides)\n✗ 소두구: 소두구(Elettaria cardamomum)\n✗ 백두구: 백두구(Amomum kravanh) · 자바백두구(Amomum compactum)\n✗ 초과: 초과(Amomum tsao-ko)\n✗ 익지: 익지(Alpinia oxyphylla)"
+   "explanation": "✔ 사인: 양춘사(Amomum villosum) · 녹각사(Amomum villosum var. xanthioides)\n✗ 초과: 초과(Amomum tsao-ko)\n✗ 익지: 익지(Alpinia oxyphylla)\n✗ 소두구: 소두구(Elettaria cardamomum)\n✗ 초두구: 초두구(Alpinia katsumadai)"
   },
   {
    "id": 17,
    "question": "Amomum villosum(양춘사)에서 얻는 생약은?",
    "choices": [
+    "소두구",
     "사인",
-    "익지",
     "초과",
     "초두구",
-    "소두구"
+    "익지"
    ],
    "answer": "사인",
    "explanation": "양춘사 Amomum villosum → 사인 (잘 익은 열매 또는 씨의 덩어리)"
@@ -229,36 +229,36 @@
    "question": "사인(Amomi Fructus)의 약용부위는?",
    "choices": [
     "잘 익은 열매 또는 씨의 덩어리",
-    "잘 익은 열매",
+    "잘 익은 열매(쓸 때는 씨만)",
     "열매",
-    "잘 익은 열매(쓰기 전까지 삭과 안에 든 채)",
-    "잘 익은 열매(쓸 때는 씨만)"
+    "잘 익은 열매",
+    "잘 익은 열매(쓰기 전까지 삭과 안에 든 채)"
    ],
    "answer": "잘 익은 열매 또는 씨의 덩어리",
-   "explanation": "사인: 잘 익은 열매 또는 씨의 덩어리\n초과: 잘 익은 열매\n익지: 열매\n소두구: 잘 익은 열매(쓸 때는 씨만)\n백두구: 잘 익은 열매(쓰기 전까지 삭과 안에 든 채)"
+   "explanation": "사인: 잘 익은 열매 또는 씨의 덩어리\n소두구: 잘 익은 열매(쓸 때는 씨만)\n초과: 잘 익은 열매\n백두구: 잘 익은 열매(쓰기 전까지 삭과 안에 든 채)\n익지: 열매"
   },
   {
    "id": 19,
    "question": "소두구의 기원식물(학명)은?",
    "choices": [
-    "Elettaria cardamomum",
     "Amomum villosum · Amomum villosum var. xanthioides",
-    "Amomum tsao-ko",
-    "Alpinia katsumadai",
-    "Amomum kravanh · Amomum compactum"
+    "Elettaria cardamomum",
+    "Alpinia oxyphylla",
+    "Amomum kravanh · Amomum compactum",
+    "Amomum tsao-ko"
    ],
    "answer": "Elettaria cardamomum",
-   "explanation": "✔ 소두구: 소두구(Elettaria cardamomum)\n✗ 초과: 초과(Amomum tsao-ko)\n✗ 사인: 양춘사(Amomum villosum) · 녹각사(Amomum villosum var. xanthioides)\n✗ 백두구: 백두구(Amomum kravanh) · 자바백두구(Amomum compactum)\n✗ 초두구: 초두구(Alpinia katsumadai)"
+   "explanation": "✔ 소두구: 소두구(Elettaria cardamomum)\n✗ 초과: 초과(Amomum tsao-ko)\n✗ 익지: 익지(Alpinia oxyphylla)\n✗ 백두구: 백두구(Amomum kravanh) · 자바백두구(Amomum compactum)\n✗ 사인: 양춘사(Amomum villosum) · 녹각사(Amomum villosum var. xanthioides)"
   },
   {
    "id": 20,
    "question": "Elettaria cardamomum에서 얻는 생약은?",
    "choices": [
-    "사인",
-    "소두구",
     "백두구",
+    "소두구",
     "익지",
-    "초과"
+    "초과",
+    "사인"
    ],
    "answer": "소두구",
    "explanation": "소두구 Elettaria cardamomum → 소두구 (잘 익은 열매(쓸 때는 씨만))"

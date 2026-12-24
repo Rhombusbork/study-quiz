@@ -8,258 +8,258 @@
    "id": 1,
    "question": "Cistanchis Herba 의 생약명은?",
    "choices": [
-    "음양곽",
-    "대계",
-    "용아초",
+    "인진호",
+    "광곽향",
+    "어성초",
     "육종용",
-    "마황"
+    "사향초"
    ],
    "answer": "육종용",
-   "explanation": "Cistanchis Herba = 육종용\n\n보기 풀이\n✔ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid"
+   "explanation": "Cistanchis Herba = 육종용\n\n보기 풀이\n✔ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)"
   },
   {
    "id": 2,
    "question": "육종용의 라틴 생약명은?",
    "choices": [
-    "Epimedii Herba",
-    "Agrimoniae Herba",
-    "Ephedrae Herba",
-    "Cirsii Herba",
-    "Cistanchis Herba"
+    "Cistanchis Herba",
+    "Thymi Quinquecostati Herba",
+    "Artemisiae Capillaris Herba",
+    "Houttuyniae Herba",
+    "Pogostemonis Herba"
    ],
    "answer": "Cistanchis Herba",
-   "explanation": "Cistanchis Herba = 육종용\nEpimedii Herba = 음양곽\nAgrimoniae Herba = 용아초\nCirsii Herba = 대계\nEphedrae Herba = 마황"
+   "explanation": "Cistanchis Herba = 육종용\nArtemisiae Capillaris Herba = 인진호\nPogostemonis Herba = 광곽향\nHouttuyniae Herba = 어성초\nThymi Quinquecostati Herba = 사향초"
   },
   {
    "id": 3,
    "question": "Leonuri Herba 의 생약명은?",
    "choices": [
-    "광곽향",
+    "박하",
+    "사향초",
     "향유",
-    "자소엽",
     "익모초",
-    "박하"
+    "광곽향"
    ],
    "answer": "익모초",
-   "explanation": "Leonuri Herba = 익모초\n\n보기 풀이\n✔ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)"
+   "explanation": "Leonuri Herba = 익모초\n\n보기 풀이\n✔ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)"
   },
   {
    "id": 4,
    "question": "익모초의 라틴 생약명은?",
    "choices": [
+    "Thymi Quinquecostati Herba",
     "Leonuri Herba",
-    "Pogostemonis Herba",
     "Elsholtziae Herba",
-    "Perillae Herba",
-    "Menthae Herba"
+    "Menthae Herba",
+    "Pogostemonis Herba"
    ],
    "answer": "Leonuri Herba",
-   "explanation": "Leonuri Herba = 익모초\nMenthae Herba = 박하\nElsholtziae Herba = 향유\nPogostemonis Herba = 광곽향\nPerillae Herba = 자소엽"
+   "explanation": "Leonuri Herba = 익모초\nPogostemonis Herba = 광곽향\nElsholtziae Herba = 향유\nMenthae Herba = 박하\nThymi Quinquecostati Herba = 사향초"
   },
   {
    "id": 5,
    "question": "Artemisiae Argyi Folium 의 생약명은?",
    "choices": [
     "인진호",
+    "포공영",
     "애엽",
     "소계",
-    "포공영",
-    "청호"
+    "대계"
    ],
    "answer": "애엽",
-   "explanation": "Artemisiae Argyi Folium = 애엽\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone"
+   "explanation": "Artemisiae Argyi Folium = 애엽\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin"
   },
   {
    "id": 6,
    "question": "애엽의 라틴 생약명은?",
    "choices": [
-    "Artemisiae Capillaris Herba",
-    "Artemisiae Argyi Folium",
-    "Taraxaci Herba",
     "Cephalonoplosi Herba",
-    "Artemisiae Annuae Herba"
+    "Cirsii Herba",
+    "Taraxaci Herba",
+    "Artemisiae Capillaris Herba",
+    "Artemisiae Argyi Folium"
    ],
    "answer": "Artemisiae Argyi Folium",
-   "explanation": "Artemisiae Argyi Folium = 애엽\nArtemisiae Capillaris Herba = 인진호\nCephalonoplosi Herba = 소계\nTaraxaci Herba = 포공영\nArtemisiae Annuae Herba = 청호"
+   "explanation": "Artemisiae Argyi Folium = 애엽\nCirsii Herba = 대계\nTaraxaci Herba = 포공영\nCephalonoplosi Herba = 소계\nArtemisiae Capillaris Herba = 인진호"
   },
   {
    "id": 7,
    "question": "Artemisiae Annuae Herba 의 생약명은?",
    "choices": [
-    "소계",
-    "대계",
     "포공영",
-    "청호",
-    "애엽"
+    "인진호",
+    "대계",
+    "소계",
+    "청호"
    ],
    "answer": "청호",
-   "explanation": "Artemisiae Annuae Herba = 청호\n\n보기 풀이\n✔ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)"
+   "explanation": "Artemisiae Annuae Herba = 청호\n\n보기 풀이\n✔ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid"
   },
   {
    "id": 8,
    "question": "청호의 라틴 생약명은?",
    "choices": [
-    "Artemisiae Annuae Herba",
-    "Artemisiae Argyi Folium",
-    "Cirsii Herba",
     "Cephalonoplosi Herba",
+    "Artemisiae Annuae Herba",
+    "Cirsii Herba",
+    "Artemisiae Capillaris Herba",
     "Taraxaci Herba"
    ],
    "answer": "Artemisiae Annuae Herba",
-   "explanation": "Artemisiae Annuae Herba = 청호\nCephalonoplosi Herba = 소계\nTaraxaci Herba = 포공영\nCirsii Herba = 대계\nArtemisiae Argyi Folium = 애엽"
+   "explanation": "Artemisiae Annuae Herba = 청호\nTaraxaci Herba = 포공영\nCirsii Herba = 대계\nArtemisiae Capillaris Herba = 인진호\nCephalonoplosi Herba = 소계"
   },
   {
    "id": 9,
    "question": "Perillae Herba 의 생약명은?",
    "choices": [
+    "향유",
     "광곽향",
     "박하",
-    "향유",
     "익모초",
     "자소엽"
    ],
    "answer": "자소엽",
-   "explanation": "Perillae Herba = 자소엽\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)"
+   "explanation": "Perillae Herba = 자소엽\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)"
   },
   {
    "id": 10,
    "question": "자소엽의 라틴 생약명은?",
    "choices": [
+    "Pogostemonis Herba",
     "Perillae Herba",
     "Elsholtziae Herba",
     "Leonuri Herba",
-    "Menthae Herba",
-    "Pogostemonis Herba"
+    "Menthae Herba"
    ],
    "answer": "Perillae Herba",
-   "explanation": "Perillae Herba = 자소엽\nPogostemonis Herba = 광곽향\nLeonuri Herba = 익모초\nMenthae Herba = 박하\nElsholtziae Herba = 향유"
+   "explanation": "Perillae Herba = 자소엽\nPogostemonis Herba = 광곽향\nElsholtziae Herba = 향유\nMenthae Herba = 박하\nLeonuri Herba = 익모초"
   },
   {
    "id": 11,
    "question": "Houttuyniae Herba 의 생약명은?",
    "choices": [
-    "삼백초",
-    "인진호",
+    "익모초",
+    "박하",
     "어성초",
-    "석곡",
-    "음양곽"
+    "사향초",
+    "삼백초"
    ],
    "answer": "어성초",
-   "explanation": "Houttuyniae Herba = 어성초\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
+   "explanation": "Houttuyniae Herba = 어성초\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)"
   },
   {
    "id": 12,
    "question": "어성초의 라틴 생약명은?",
    "choices": [
-    "Artemisiae Capillaris Herba",
+    "Thymi Quinquecostati Herba",
+    "Leonuri Herba",
     "Saururi Herba",
     "Houttuyniae Herba",
-    "Dendrobii Herba",
-    "Epimedii Herba"
+    "Menthae Herba"
    ],
    "answer": "Houttuyniae Herba",
-   "explanation": "Houttuyniae Herba = 어성초\nSaururi Herba = 삼백초\nArtemisiae Capillaris Herba = 인진호\nDendrobii Herba = 석곡\nEpimedii Herba = 음양곽"
+   "explanation": "Houttuyniae Herba = 어성초\nSaururi Herba = 삼백초\nMenthae Herba = 박하\nLeonuri Herba = 익모초\nThymi Quinquecostati Herba = 사향초"
   },
   {
    "id": 13,
    "question": "Taraxaci Herba 의 생약명은?",
    "choices": [
-    "청호",
     "포공영",
-    "소계",
+    "청호",
+    "구절초",
     "인진호",
-    "구절초"
+    "소계"
    ],
    "answer": "포공영",
-   "explanation": "Taraxaci Herba = 포공영\n\n보기 풀이\n✔ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid"
+   "explanation": "Taraxaci Herba = 포공영\n\n보기 풀이\n✔ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone"
   },
   {
    "id": 14,
    "question": "포공영의 라틴 생약명은?",
    "choices": [
-    "Cephalonoplosi Herba",
-    "Chrysanthemi Zawadskii Herba",
-    "Artemisiae Annuae Herba",
     "Taraxaci Herba",
-    "Artemisiae Capillaris Herba"
+    "Artemisiae Annuae Herba",
+    "Chrysanthemi Zawadskii Herba",
+    "Artemisiae Capillaris Herba",
+    "Cephalonoplosi Herba"
    ],
    "answer": "Taraxaci Herba",
-   "explanation": "Taraxaci Herba = 포공영\nChrysanthemi Zawadskii Herba = 구절초\nArtemisiae Annuae Herba = 청호\nArtemisiae Capillaris Herba = 인진호\nCephalonoplosi Herba = 소계"
+   "explanation": "Taraxaci Herba = 포공영\nChrysanthemi Zawadskii Herba = 구절초\nCephalonoplosi Herba = 소계\nArtemisiae Capillaris Herba = 인진호\nArtemisiae Annuae Herba = 청호"
   },
   {
    "id": 15,
    "question": "Elsholtziae Herba 의 생약명은?",
    "choices": [
-    "향유",
     "익모초",
     "사향초",
+    "박하",
     "광곽향",
-    "자소엽"
+    "향유"
    ],
    "answer": "향유",
-   "explanation": "Elsholtziae Herba = 향유\n\n보기 풀이\n✔ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)"
+   "explanation": "Elsholtziae Herba = 향유\n\n보기 풀이\n✔ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid"
   },
   {
    "id": 16,
    "question": "향유의 라틴 생약명은?",
    "choices": [
-    "Perillae Herba",
+    "Thymi Quinquecostati Herba",
     "Leonuri Herba",
     "Elsholtziae Herba",
-    "Thymi Quinquecostati Herba",
+    "Menthae Herba",
     "Pogostemonis Herba"
    ],
    "answer": "Elsholtziae Herba",
-   "explanation": "Elsholtziae Herba = 향유\nPogostemonis Herba = 광곽향\nThymi Quinquecostati Herba = 사향초\nLeonuri Herba = 익모초\nPerillae Herba = 자소엽"
+   "explanation": "Elsholtziae Herba = 향유\nMenthae Herba = 박하\nThymi Quinquecostati Herba = 사향초\nLeonuri Herba = 익모초\nPogostemonis Herba = 광곽향"
   },
   {
    "id": 17,
    "question": "Agrimoniae Herba 의 생약명은?",
    "choices": [
-    "현초",
-    "익모초",
-    "음양곽",
     "사향초",
-    "용아초"
+    "로벨리아초",
+    "용아초",
+    "빈카",
+    "상기생"
    ],
    "answer": "용아초",
-   "explanation": "Agrimoniae Herba = 용아초\n\n보기 풀이\n✔ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
+   "explanation": "Agrimoniae Herba = 용아초\n\n보기 풀이\n✔ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid"
   },
   {
    "id": 18,
    "question": "용아초의 라틴 생약명은?",
    "choices": [
-    "Epimedii Herba",
+    "Loranthi Ramulus",
     "Agrimoniae Herba",
-    "Thymi Quinquecostati Herba",
-    "Geranii Herba",
-    "Leonuri Herba"
+    "Lobeliae Herba",
+    "Catharanthi Herba",
+    "Thymi Quinquecostati Herba"
    ],
    "answer": "Agrimoniae Herba",
-   "explanation": "Agrimoniae Herba = 용아초\nGeranii Herba = 현초\nThymi Quinquecostati Herba = 사향초\nLeonuri Herba = 익모초\nEpimedii Herba = 음양곽"
+   "explanation": "Agrimoniae Herba = 용아초\nThymi Quinquecostati Herba = 사향초\nLobeliae Herba = 로벨리아초\nCatharanthi Herba = 빈카\nLoranthi Ramulus = 상기생"
   },
   {
    "id": 19,
    "question": "육종용의 기원식물(학명)은?",
    "choices": [
     "Solanum nigrum",
+    "Cirsium japonicum var. ussuriense",
     "Thymus quinquecostatus · Thymus vulgaris",
-    "Cistanche deserticola · Cistanche tubulosa",
-    "Catharanthus roseus",
-    "Saururus chinensis"
+    "Saururus chinensis",
+    "Cistanche deserticola · Cistanche tubulosa"
    ],
    "answer": "Cistanche deserticola · Cistanche tubulosa",
-   "explanation": "✔ 육종용: 종용(Cistanche deserticola) · 관화육종용(Cistanche tubulosa)\n✗ 빈카: 일일초(Catharanthus roseus)\n✗ 용규: 까마중(Solanum nigrum)\n✗ 사향초: 백리향(Thymus quinquecostatus) · 타임(Thymus vulgaris)\n✗ 삼백초: 삼백초(Saururus chinensis)"
+   "explanation": "✔ 육종용: 종용(Cistanche deserticola) · 관화육종용(Cistanche tubulosa)\n✗ 삼백초: 삼백초(Saururus chinensis)\n✗ 사향초: 백리향(Thymus quinquecostatus) · 타임(Thymus vulgaris)\n✗ 용규: 까마중(Solanum nigrum)\n✗ 대계: 엉겅퀴(Cirsium japonicum var. ussuriense)"
   },
   {
    "id": 20,
    "question": "Cistanche deserticola(종용)에서 얻는 생약은?",
    "choices": [
-    "광곽향",
     "육종용",
+    "로벨리아초",
+    "빈카",
     "소계",
-    "박하",
-    "어성초"
+    "인진호"
    ],
    "answer": "육종용",
    "explanation": "종용 Cistanche deserticola → 육종용 (육질경)"

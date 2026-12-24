@@ -138,7 +138,7 @@ def gen(NN, term):
             continue  # 정유는 모두 '…을 수증기 증류한 정유'라 약용부위 보기가 서로 겹친다
         pw = [o for o in near(d, [o for o in P2 if C[o]["part"] != C[d]["part"]
                                   and not (term != "중간" and last(o) == last(d) and last(d) != "것")], 8)]
-        add("② 기원·약용부위", d, f"{d}({C[d]['latin']})의 약용부위는?", C[d]["part"], [C[o]["part"] for o in pw][:4],
+        add("② 기원·약용부위", d, f"{d}({C[d]['latin']})의 약용부위는?", C[d]["part"], (list(dict.fromkeys(C[o]["part"] for o in pw)) if term == "교재" else [C[o]["part"] for o in pw])[:4],  # 교재: 같은 부위 보기 중복으로 문항이 빠지지 않게
             "\n".join(f"{o}: {C[o]['part']}" for o in [d] + pw[:4]))
 
     # ③ 과
@@ -210,6 +210,7 @@ def gen(NN, term):
                 f"{d}: {st}" + (f" ({comp})" if comp else "") + "\n\n보기 풀이\n" + why([d] + w))
             if comp:
                 own = {x.split("(")[0].strip().lower() for x in allc(d)}
+                own |= {k.split("(")[0].strip().lower() for k in C[d]["comps"]} | {base(C[d]["cls"])}  # ⑩ 교재: 정답 생약의 성분 계열 이름(예: 강심배당체)도 오답으로 안 씀
                 mine = lambda c2: term == "교재" and any(x.split("(")[0].strip().lower() in own for x in c2.split("·"))  # ⑨ 교재: 정답 생약에도 있는 성분은 오답으로 안 씀
                 wc = [c2 for o in near(d, N, 12) for s2, c2 in C[o]["ph"] if c2 and c2 != comp and not mine(c2)]
                 wc = (list(dict.fromkeys(wc)) if term == "교재" else wc)[:4]
@@ -221,13 +222,13 @@ def gen(NN, term):
             w = drug_opts(d, skip=(lambda o: also_true(C[d]["use"], o)) if term != "중간" else None)
             add("⑦ 응용·확인", d, f"다음 용도로 쓰는 생약은?\n— {C[d]['use']}", d, w, f"{d}: {C[d]['use']}\n\n보기 풀이\n" + why([d] + w))
         if C[d]["test"] and sum(1 for o in N if C[o]["test"] == C[d]["test"]) == 1:
-            w = drug_opts(d, skip=(lambda o: bool(rg(C[d]["test"]) & rg(C[o]["test"]))) if term == "교재" else None)
+            w = drug_opts(d, skip=(lambda o: bool(rg(C[d]["test"]) & rg(C[o]["test"])) or any(d in g and o in g for g in OVERLAP)) if term == "교재" else None)  # OVERLAP 짝은 교재에 같은 시험이 있을 수 있다
             add("⑦ 응용·확인", d, f"다음 확인시험을 하는 생약은?\n— {C[d]['test']}", d, w, f"{d}: {C[d]['test']}\n\n보기 풀이\n" + why([d] + w))
 
     # ⑧ 특기 사항(note)
     for d in N:
         if C[d]["note"]:
-            w = drug_opts(d, skip=(lambda o: o in C[d]["note"]) if term == "교재" else None)  # 설명에 이름이 나온 생약은 오답에서 뺌
+            w = drug_opts(d, skip=(lambda o: o in C[d]["note"] or any(d in g and o in g for g in OVERLAP)) if term == "교재" else None)  # 설명에 이름이 나온 생약은 오답에서 뺌
             nt = re.sub(r"\s*\(G\)", "", re.sub(re.escape(d), "이 생약", C[d]["note"]))
             add("⑧ 특기·관련", d, f"다음 설명에 해당하는 생약은?\n— {nt}", d, w, f"{d}: {C[d]['note']}\n\n보기 풀이\n" + why([d] + w))
 
@@ -251,7 +252,8 @@ GROUPS_OF = [("중간", "생약학Ⅱ 기본 암기 · 라틴명·기원·약용
              ("교재", "생약학Ⅱ 중간 교재 추가 · 과실류 2", "①②③④⑤⑥⑦⑧", {"과실 2"}),
              ("교재", "생약학Ⅱ 중간 교재 추가 · 과실류 3", "①②③④⑤⑥⑦⑧", {"과실 3"}),
              ("교재", "생약학Ⅱ 중간 교재 추가 · 전초류 1", "①②③④⑤⑥⑦⑧", {"전초 1"}),
-             ("교재", "생약학Ⅱ 중간 교재 추가 · 전초류 2", "①②③④⑤⑥⑦⑧", {"전초 2"})]  # 150~220문항이 되게 축을 묶음
+             ("교재", "생약학Ⅱ 중간 교재 추가 · 전초류 2", "①②③④⑤⑥⑦⑧", {"전초 2"}),
+             ("교재", "생약학Ⅱ 중간 교재 추가 · 엽류", "①②③④⑤⑥⑦⑧", {"엽"})]  # 150~220문항이 되게 축을 묶음
 MAXG = 220  # 묶음이 이보다 크면 덱 경계에서 (1)(2)…로 나눈다
 EX = lambda d: C[d].get("extra")
 QT = {t: gen([d for d in C if TERM[C[d]["grp"]] == t and not EX(d)], t) for t in ("중간", "기말")}

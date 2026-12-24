@@ -2,72 +2,137 @@
  "deckId": "pharmacognosy2-122",
  "subject": "생약학",
  "group": "생약학Ⅱ 중간 교재 추가 · 전초류 2",
- "title": "122. ⑧ 특기·관련 · 전초류",
+ "title": "122. ⑦ 응용·확인 / ⑧ 특기·관련 · 전초류",
  "questions": [
   {
    "id": 1,
-   "question": "다음 설명에 해당하는 생약은?\n— 잎 양면 또는 뒷면이 자색. 특유한 냄새는 perillaldehyde. 정유함량 0.2 mL 이상(50 g)",
+   "question": "다음 용도로 쓰는 생약은?\n— 지혈·지사·소염·강장약 — 모든 출혈에 특효: 월경부조, 적백대하, 토혈, 혈변, 혈뇨",
    "choices": [
-    "광곽향",
-    "향유",
-    "자소엽",
-    "박하",
-    "사향초"
+    "빈카",
+    "구절초",
+    "인진호",
+    "용아초",
+    "백굴채"
    ],
-   "answer": "자소엽",
-   "explanation": "자소엽: 잎 양면 또는 뒷면이 자색. 특유한 냄새는 perillaldehyde. 정유함량 0.2 mL 이상(50 g)\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)"
+   "answer": "용아초",
+   "explanation": "용아초: 지혈·지사·소염·강장약 — 모든 출혈에 특효: 월경부조, 적백대하, 토혈, 혈변, 혈뇨\n\n보기 풀이\n✔ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin"
   },
   {
    "id": 2,
-   "question": "다음 설명에 해당하는 생약은?\n— 잎은 펴면 심장형. 정유를 함유하므로 오래 달이지 않는다. 삼백초와 혼동하기 쉽다",
+   "question": "다음 설명에 해당하는 생약은?\n— 원기둥모양 육질 줄기가 기와처럼 겹친 비늘조각으로 싸여 있다. 충실하고 갈색이며 부드러운 것이 좋다. 맛은 달고 뒤에 약간 쓰다",
    "choices": [
-    "빈카",
+    "용아초",
+    "애엽",
+    "대계",
     "어성초",
-    "백굴채",
-    "구절초",
-    "당약"
+    "육종용"
    ],
-   "answer": "어성초",
-   "explanation": "어성초: 잎은 펴면 심장형. 정유를 함유하므로 오래 달이지 않는다. 삼백초와 혼동하기 쉽다\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
+   "answer": "육종용",
+   "explanation": "육종용: 원기둥모양 육질 줄기가 기와처럼 겹친 비늘조각으로 싸여 있다. 충실하고 갈색이며 부드러운 것이 좋다. 맛은 달고 뒤에 약간 쓰다\n\n보기 풀이\n✔ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene"
   },
   {
    "id": 3,
-   "question": "다음 설명에 해당하는 생약은?\n— 긴 방추형 뿌리에 날개 모양으로 갈라진 잎이 붙는다. 맛은 쓰다. 꽃과 열매가 달린 것도 있다",
+   "question": "다음 설명에 해당하는 생약은?\n— 줄기가 네모나고 흰 털이 빽빽하다. 건조품은 stachydrine 0.05% 이상. 임부에게는 쓰지 않는다",
    "choices": [
-    "청호",
-    "구절초",
-    "포공영",
-    "인진호",
-    "애엽"
+    "광곽향",
+    "익모초",
+    "향유",
+    "사향초",
+    "박하"
    ],
-   "answer": "포공영",
-   "explanation": "포공영: 긴 방추형 뿌리에 날개 모양으로 갈라진 잎이 붙는다. 맛은 쓰다. 꽃과 열매가 달린 것도 있다\n\n보기 풀이\n✔ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin"
+   "answer": "익모초",
+   "explanation": "익모초: 줄기가 네모나고 흰 털이 빽빽하다. 건조품은 stachydrine 0.05% 이상. 임부에게는 쓰지 않는다\n\n보기 풀이\n✔ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid"
   },
   {
    "id": 4,
-   "question": "다음 설명에 해당하는 생약은?\n— 꽃필 때 전초를 채취한다. 중국은 같은 꿀풀과의 Mosla chinensis 지상부를 대신 쓴다",
+   "question": "다음 설명에 해당하는 생약은?\n— 잎 아랫면에 회백색 솜털이 빽빽해 부드럽다. 중국은 황해쑥만 쓴다",
    "choices": [
-    "자소엽",
-    "향유",
-    "사향초",
-    "광곽향",
-    "익모초"
+    "애엽",
+    "음양곽",
+    "대계",
+    "소계",
+    "구절초"
    ],
-   "answer": "향유",
-   "explanation": "향유: 꽃필 때 전초를 채취한다. 중국은 같은 꿀풀과의 Mosla chinensis 지상부를 대신 쓴다\n\n보기 풀이\n✔ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)"
+   "answer": "애엽",
+   "explanation": "애엽: 잎 아랫면에 회백색 솜털이 빽빽해 부드럽다. 중국은 황해쑥만 쓴다\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
   },
   {
    "id": 5,
+   "question": "다음 설명에 해당하는 생약은?\n— 중국은 개똥쑥만 쓴다. artemisinin은 항말라리아약의 원료",
+   "choices": [
+    "소계",
+    "구절초",
+    "포공영",
+    "청호",
+    "대계"
+   ],
+   "answer": "청호",
+   "explanation": "청호: 중국은 개똥쑥만 쓴다. artemisinin은 항말라리아약의 원료\n\n보기 풀이\n✔ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid"
+  },
+  {
+   "id": 6,
+   "question": "다음 설명에 해당하는 생약은?\n— 잎 양면 또는 뒷면이 자색. 특유한 냄새는 perillaldehyde. 정유함량 0.2 mL 이상(50 g)",
+   "choices": [
+    "히페리시초",
+    "자소엽",
+    "익모초",
+    "음양곽",
+    "석곡"
+   ],
+   "answer": "자소엽",
+   "explanation": "자소엽: 잎 양면 또는 뒷면이 자색. 특유한 냄새는 perillaldehyde. 정유함량 0.2 mL 이상(50 g)\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone"
+  },
+  {
+   "id": 7,
+   "question": "다음 설명에 해당하는 생약은?\n— 잎은 펴면 심장형. 정유를 함유하므로 오래 달이지 않는다. 삼백초와 혼동하기 쉽다",
+   "choices": [
+    "음양곽",
+    "대마",
+    "대계",
+    "어성초",
+    "자소엽"
+   ],
+   "answer": "어성초",
+   "explanation": "어성초: 잎은 펴면 심장형. 정유를 함유하므로 오래 달이지 않는다. 삼백초와 혼동하기 쉽다\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid"
+  },
+  {
+   "id": 8,
+   "question": "다음 설명에 해당하는 생약은?\n— 긴 방추형 뿌리에 날개 모양으로 갈라진 잎이 붙는다. 맛은 쓰다. 꽃과 열매가 달린 것도 있다",
+   "choices": [
+    "포공영",
+    "소계",
+    "대계",
+    "구절초",
+    "대마"
+   ],
+   "answer": "포공영",
+   "explanation": "포공영: 긴 방추형 뿌리에 날개 모양으로 갈라진 잎이 붙는다. 맛은 쓰다. 꽃과 열매가 달린 것도 있다\n\n보기 풀이\n✔ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid"
+  },
+  {
+   "id": 9,
+   "question": "다음 설명에 해당하는 생약은?\n— 꽃필 때 전초를 채취한다. 중국은 같은 꿀풀과의 Mosla chinensis 지상부를 대신 쓴다",
+   "choices": [
+    "청호",
+    "향유",
+    "익모초",
+    "히페리시초",
+    "어성초"
+   ],
+   "answer": "향유",
+   "explanation": "향유: 꽃필 때 전초를 채취한다. 중국은 같은 꿀풀과의 Mosla chinensis 지상부를 대신 쓴다\n\n보기 풀이\n✔ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone"
+  },
+  {
+   "id": 10,
    "question": "다음 설명에 해당하는 생약은?\n— 이명 선학초·낭아. 전체에 흰 털, 꽃잎은 노란색, 우상복엽. 물추출물이 출혈시간을 늘리는 반대 결과도 있다",
    "choices": [
-    "사향초",
     "현초",
-    "대마",
-    "음양곽",
-    "용아초"
+    "용아초",
+    "로벨리아초",
+    "히페리시초",
+    "삼백초"
    ],
    "answer": "용아초",
-   "explanation": "용아초: 이명 선학초·낭아. 전체에 흰 털, 꽃잎은 노란색, 우상복엽. 물추출물이 출혈시간을 늘리는 반대 결과도 있다\n\n보기 풀이\n✔ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
+   "explanation": "용아초: 이명 선학초·낭아. 전체에 흰 털, 꽃잎은 노란색, 우상복엽. 물추출물이 출혈시간을 늘리는 반대 결과도 있다\n\n보기 풀이\n✔ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone"
   }
  ]
 }

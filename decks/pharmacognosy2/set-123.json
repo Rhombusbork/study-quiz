@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-123",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 엽류",
+ "title": "123. ① 라틴명 / ② 기원·약용부위 · 엽류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "Hydrangeae Folium Dulcis 의 생약명은?",
+   "choices": [
+    "청대",
+    "월귤엽",
+    "우바우르시",
+    "은행엽",
+    "감다"
+   ],
+   "answer": "감다",
+   "explanation": "Hydrangeae Folium Dulcis = 감다\n\n보기 풀이\n✔ 감다(Hydrangeae Folium Dulcis) = 범의귀과 Saxifragaceae, 잎 및 가지끝, 주성분 dihydroisocoumarin(감미 성분)\n✗ 청대(Indigo Pulverata Levis) = 마디풀과 Polygonaceae, 잎을 발효시켜 얻은 가루, 주성분 indigo계 색소\n✗ 월귤엽(Vitis Idaeae Folium) = 진달래과 Ericaceae, 잎(가열 건조), 주성분 phenolic glycoside(arbutin)\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone"
+  },
+  {
+   "id": 2,
+   "question": "감다의 라틴 생약명은?",
+   "choices": [
+    "Vitis Idaeae Folium",
+    "Uvae Ursi Folium",
+    "Indigo Pulverata Levis",
+    "Hydrangeae Folium Dulcis",
+    "Ginkgo Folium"
+   ],
+   "answer": "Hydrangeae Folium Dulcis",
+   "explanation": "Hydrangeae Folium Dulcis = 감다\nIndigo Pulverata Levis = 청대\nVitis Idaeae Folium = 월귤엽\nUvae Ursi Folium = 우바우르시\nGinkgo Folium = 은행엽"
+  },
+  {
+   "id": 3,
+   "question": "Convallariae Herba 의 생약명은?",
+   "choices": [
+    "영란",
+    "디기탈리스엽",
+    "다엽",
+    "해총",
+    "은행엽"
+   ],
+   "answer": "영란",
+   "explanation": "Convallariae Herba = 영란\n\n보기 풀이\n✔ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)\n✗ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid"
+  },
+  {
+   "id": 4,
+   "question": "영란의 라틴 생약명은?",
+   "choices": [
+    "Theae Folium",
+    "Convallariae Herba",
+    "Ginkgo Folium",
+    "Digitalis Folium",
+    "Scillae Bulbus"
+   ],
+   "answer": "Convallariae Herba",
+   "explanation": "Convallariae Herba = 영란\nScillae Bulbus = 해총\nDigitalis Folium = 디기탈리스엽\nGinkgo Folium = 은행엽\nTheae Folium = 다엽"
+  },
+  {
+   "id": 5,
+   "question": "Scillae Bulbus 의 생약명은?",
+   "choices": [
+    "영란",
+    "해총",
+    "감다",
+    "연초",
+    "다엽"
+   ],
+   "answer": "해총",
+   "explanation": "Scillae Bulbus = 해총\n\n보기 풀이\n✔ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)\n✗ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)\n✗ 연초(Nicotianae Folium) = 가지과 Solanaceae, 잎, 주성분 pyridine alkaloid(nicotine)\n✗ 감다(Hydrangeae Folium Dulcis) = 범의귀과 Saxifragaceae, 잎 및 가지끝, 주성분 dihydroisocoumarin(감미 성분)\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid"
+  },
+  {
+   "id": 6,
+   "question": "해총의 라틴 생약명은?",
+   "choices": [
+    "Nicotianae Folium",
+    "Scillae Bulbus",
+    "Theae Folium",
+    "Hydrangeae Folium Dulcis",
+    "Convallariae Herba"
+   ],
+   "answer": "Scillae Bulbus",
+   "explanation": "Scillae Bulbus = 해총\nConvallariae Herba = 영란\nNicotianae Folium = 연초\nHydrangeae Folium Dulcis = 감다\nTheae Folium = 다엽"
+  },
+  {
+   "id": 7,
+   "question": "Nicotianae Folium 의 생약명은?",
+   "choices": [
+    "청대",
+    "야보란디엽",
+    "다엽",
+    "우바우르시",
+    "연초"
+   ],
+   "answer": "연초",
+   "explanation": "Nicotianae Folium = 연초\n\n보기 풀이\n✔ 연초(Nicotianae Folium) = 가지과 Solanaceae, 잎, 주성분 pyridine alkaloid(nicotine)\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 청대(Indigo Pulverata Levis) = 마디풀과 Polygonaceae, 잎을 발효시켜 얻은 가루, 주성분 indigo계 색소"
+  },
+  {
+   "id": 8,
+   "question": "연초의 라틴 생약명은?",
+   "choices": [
+    "Nicotianae Folium",
+    "Indigo Pulverata Levis",
+    "Jaborandi Folium",
+    "Theae Folium",
+    "Uvae Ursi Folium"
+   ],
+   "answer": "Nicotianae Folium",
+   "explanation": "Nicotianae Folium = 연초\nUvae Ursi Folium = 우바우르시\nTheae Folium = 다엽\nJaborandi Folium = 야보란디엽\nIndigo Pulverata Levis = 청대"
+  },
+  {
+   "id": 9,
+   "question": "Vitis Idaeae Folium 의 생약명은?",
+   "choices": [
+    "월귤엽",
+    "야보란디엽",
+    "우바우르시",
+    "감다",
+    "연초"
+   ],
+   "answer": "월귤엽",
+   "explanation": "Vitis Idaeae Folium = 월귤엽\n\n보기 풀이\n✔ 월귤엽(Vitis Idaeae Folium) = 진달래과 Ericaceae, 잎(가열 건조), 주성분 phenolic glycoside(arbutin)\n✗ 감다(Hydrangeae Folium Dulcis) = 범의귀과 Saxifragaceae, 잎 및 가지끝, 주성분 dihydroisocoumarin(감미 성분)\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 연초(Nicotianae Folium) = 가지과 Solanaceae, 잎, 주성분 pyridine alkaloid(nicotine)"
+  },
+  {
+   "id": 10,
+   "question": "월귤엽의 라틴 생약명은?",
+   "choices": [
+    "Vitis Idaeae Folium",
+    "Uvae Ursi Folium",
+    "Jaborandi Folium",
+    "Hydrangeae Folium Dulcis",
+    "Nicotianae Folium"
+   ],
+   "answer": "Vitis Idaeae Folium",
+   "explanation": "Vitis Idaeae Folium = 월귤엽\nHydrangeae Folium Dulcis = 감다\nUvae Ursi Folium = 우바우르시\nJaborandi Folium = 야보란디엽\nNicotianae Folium = 연초"
+  },
+  {
+   "id": 11,
+   "question": "Indigo Pulverata Levis 의 생약명은?",
+   "choices": [
+    "영란",
+    "청대",
+    "연초",
+    "디기탈리스엽",
+    "우바우르시"
+   ],
+   "answer": "청대",
+   "explanation": "Indigo Pulverata Levis = 청대\n\n보기 풀이\n✔ 청대(Indigo Pulverata Levis) = 마디풀과 Polygonaceae, 잎을 발효시켜 얻은 가루, 주성분 indigo계 색소\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 연초(Nicotianae Folium) = 가지과 Solanaceae, 잎, 주성분 pyridine alkaloid(nicotine)\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)"
+  },
+  {
+   "id": 12,
+   "question": "청대의 라틴 생약명은?",
+   "choices": [
+    "Convallariae Herba",
+    "Digitalis Folium",
+    "Uvae Ursi Folium",
+    "Indigo Pulverata Levis",
+    "Nicotianae Folium"
+   ],
+   "answer": "Indigo Pulverata Levis",
+   "explanation": "Indigo Pulverata Levis = 청대\nDigitalis Folium = 디기탈리스엽\nNicotianae Folium = 연초\nUvae Ursi Folium = 우바우르시\nConvallariae Herba = 영란"
+  },
+  {
+   "id": 13,
+   "question": "Thujae Orientalis Folium 의 생약명은?",
+   "choices": [
+    "야보란디엽",
+    "코카엽",
+    "청대",
+    "연초",
+    "측백엽"
+   ],
+   "answer": "측백엽",
+   "explanation": "Thujae Orientalis Folium = 측백엽\n\n보기 풀이\n✔ 측백엽(Thujae Orientalis Folium) = 측백나무과 Cupressaceae, 어린 가지와 잎, 주성분 diterpene(pinusolide)·flavone\n✗ 청대(Indigo Pulverata Levis) = 마디풀과 Polygonaceae, 잎을 발효시켜 얻은 가루, 주성분 indigo계 색소\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 연초(Nicotianae Folium) = 가지과 Solanaceae, 잎, 주성분 pyridine alkaloid(nicotine)"
+  },
+  {
+   "id": 14,
+   "question": "측백엽의 라틴 생약명은?",
+   "choices": [
+    "Cocae Folium",
+    "Nicotianae Folium",
+    "Indigo Pulverata Levis",
+    "Thujae Orientalis Folium",
+    "Jaborandi Folium"
+   ],
+   "answer": "Thujae Orientalis Folium",
+   "explanation": "Thujae Orientalis Folium = 측백엽\nIndigo Pulverata Levis = 청대\nJaborandi Folium = 야보란디엽\nCocae Folium = 코카엽\nNicotianae Folium = 연초"
+  },
+  {
+   "id": 15,
+   "question": "감다의 기원식물(학명)은?",
+   "choices": [
+    "Arctostaphylos uva-ursi",
+    "Hydrangea macrophylla var. thunbergii",
+    "Pilocarpus jaborandi · Pilocarpus pennatifolius",
+    "Thuja orientalis",
+    "Ginkgo biloba"
+   ],
+   "answer": "Hydrangea macrophylla var. thunbergii",
+   "explanation": "✔ 감다: 수국(Hydrangea macrophylla var. thunbergii)\n✗ 야보란디엽: 야보란디(Pilocarpus jaborandi) · 야보란디(Pilocarpus pennatifolius)\n✗ 은행엽: 은행나무(Ginkgo biloba)\n✗ 우바우르시: 우바우르시(Arctostaphylos uva-ursi)\n✗ 측백엽: 측백나무(Thuja orientalis) ⓘ"
+  },
+  {
+   "id": 16,
+   "question": "Hydrangea macrophylla var. thunbergii(수국)에서 얻는 생약은?",
+   "choices": [
+    "해총",
+    "다엽",
+    "연초",
+    "센나엽",
+    "감다"
+   ],
+   "answer": "감다",
+   "explanation": "수국 Hydrangea macrophylla var. thunbergii → 감다 (잎 및 가지끝)"
+  },
+  {
+   "id": 17,
+   "question": "감다(Hydrangeae Folium Dulcis)의 약용부위는?",
+   "choices": [
+    "작은 잎",
+    "잎 및 가지끝",
+    "잎",
+    "잎(개화기 4–6월 수집)",
+    "잎(60℃ 이하에서 말리고 잎자루·주맥 제거)"
+   ],
+   "answer": "잎 및 가지끝",
+   "explanation": "감다: 잎 및 가지끝\n디기탈리스엽: 잎(60℃ 이하에서 말리고 잎자루·주맥 제거)\n연초: 잎\n센나엽: 작은 잎\n우바우르시: 잎(개화기 4–6월 수집)"
+  },
+  {
+   "id": 18,
+   "question": "영란의 기원식물(학명)은?",
+   "choices": [
+    "Digitalis purpurea · Digitalis lanata",
+    "Convallaria keiskei",
+    "Urginea scilla",
+    "Arctostaphylos uva-ursi",
+    "Pilocarpus jaborandi · Pilocarpus pennatifolius"
+   ],
+   "answer": "Convallaria keiskei",
+   "explanation": "✔ 영란: 은방울꽃(Convallaria keiskei)\n✗ 디기탈리스엽: 디기탈리스(Digitalis purpurea) · 털디기탈리스(Digitalis lanata)\n✗ 해총: 해총(Urginea scilla)\n✗ 야보란디엽: 야보란디(Pilocarpus jaborandi) · 야보란디(Pilocarpus pennatifolius)\n✗ 우바우르시: 우바우르시(Arctostaphylos uva-ursi)"
+  },
+  {
+   "id": 19,
+   "question": "Convallaria keiskei(은방울꽃)에서 얻는 생약은?",
+   "choices": [
+    "다엽",
+    "영란",
+    "디기탈리스엽",
+    "해총",
+    "야보란디엽"
+   ],
+   "answer": "영란",
+   "explanation": "은방울꽃 Convallaria keiskei → 영란 (전초)"
+  },
+  {
+   "id": 20,
+   "question": "영란(Convallariae Herba)의 약용부위는?",
+   "choices": [
+    "전초",
+    "잎",
+    "잎(60℃ 이하에서 말리고 잎자루·주맥 제거)",
+    "육질의 비늘잎(인편)",
+    "잎(개화기 4–6월 수집)"
+   ],
+   "answer": "전초",
+   "explanation": "영란: 전초\n해총: 육질의 비늘잎(인편)\n디기탈리스엽: 잎(60℃ 이하에서 말리고 잎자루·주맥 제거)\n코카엽: 잎\n우바우르시: 잎(개화기 4–6월 수집)"
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-124",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 엽류",
+ "title": "124. ② 기원·약용부위 / ③ 과 · 엽류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "해총의 기원식물(학명)은?",
+   "choices": [
+    "Arctostaphylos uva-ursi",
+    "Urginea scilla",
+    "Convallaria keiskei",
+    "Pilocarpus jaborandi · Pilocarpus pennatifolius",
+    "Camellia sinensis"
+   ],
+   "answer": "Urginea scilla",
+   "explanation": "✔ 해총: 해총(Urginea scilla)\n✗ 영란: 은방울꽃(Convallaria keiskei)\n✗ 야보란디엽: 야보란디(Pilocarpus jaborandi) · 야보란디(Pilocarpus pennatifolius)\n✗ 우바우르시: 우바우르시(Arctostaphylos uva-ursi)\n✗ 다엽: 차나무(Camellia sinensis) ⓘ"
+  },
+  {
+   "id": 2,
+   "question": "Urginea scilla에서 얻는 생약은?",
+   "choices": [
+    "코카엽",
+    "감다",
+    "야보란디엽",
+    "해총",
+    "영란"
+   ],
+   "answer": "해총",
+   "explanation": "해총 Urginea scilla → 해총 (육질의 비늘잎(인편))"
+  },
+  {
+   "id": 3,
+   "question": "해총(Scillae Bulbus)의 약용부위는?",
+   "choices": [
+    "작은 잎",
+    "잎(개화기 4–6월 수집)",
+    "전초",
+    "육질의 비늘잎(인편)",
+    "잎"
+   ],
+   "answer": "육질의 비늘잎(인편)",
+   "explanation": "해총: 육질의 비늘잎(인편)\n영란: 전초\n센나엽: 작은 잎\n야보란디엽: 작은 잎\n우바우르시: 잎(개화기 4–6월 수집)"
+  },
+  {
+   "id": 4,
+   "question": "연초의 기원식물(학명)은?",
+   "choices": [
+    "Urginea scilla",
+    "Nicotiana tabacum",
+    "Hydrangea macrophylla var. thunbergii",
+    "Ginkgo biloba",
+    "Pilocarpus jaborandi · Pilocarpus pennatifolius"
+   ],
+   "answer": "Nicotiana tabacum",
+   "explanation": "✔ 연초: 담배(Nicotiana tabacum)\n✗ 야보란디엽: 야보란디(Pilocarpus jaborandi) · 야보란디(Pilocarpus pennatifolius)\n✗ 은행엽: 은행나무(Ginkgo biloba)\n✗ 감다: 수국(Hydrangea macrophylla var. thunbergii)\n✗ 해총: 해총(Urginea scilla) ⓘ"
+  },
+  {
+   "id": 5,
+   "question": "Nicotiana tabacum(담배)에서 얻는 생약은?",
+   "choices": [
+    "측백엽",
+    "월귤엽",
+    "연초",
+    "영란",
+    "야보란디엽"
+   ],
+   "answer": "연초",
+   "explanation": "담배 Nicotiana tabacum → 연초 (잎)"
+  },
+  {
+   "id": 6,
+   "question": "연초(Nicotianae Folium)의 약용부위는?",
+   "choices": [
+    "잎 및 가지끝",
+    "잎",
+    "잎을 발효시켜 얻은 가루",
+    "육질의 비늘잎(인편)",
+    "열매"
+   ],
+   "answer": "잎",
+   "explanation": "연초: 잎\n청대: 잎을 발효시켜 얻은 가루\n감다: 잎 및 가지끝\n해총: 육질의 비늘잎(인편)\n구기자: 열매"
+  },
+  {
+   "id": 7,
+   "question": "월귤엽의 기원식물(학명)은?",
+   "choices": [
+    "Arctostaphylos uva-ursi",
+    "Vaccinium vitis-idaea",
+    "Ginkgo biloba",
+    "Nicotiana tabacum",
+    "Pilocarpus jaborandi · Pilocarpus pennatifolius"
+   ],
+   "answer": "Vaccinium vitis-idaea",
+   "explanation": "✔ 월귤엽: 월귤(Vaccinium vitis-idaea)\n✗ 우바우르시: 우바우르시(Arctostaphylos uva-ursi)\n✗ 연초: 담배(Nicotiana tabacum)\n✗ 야보란디엽: 야보란디(Pilocarpus jaborandi) · 야보란디(Pilocarpus pennatifolius)\n✗ 은행엽: 은행나무(Ginkgo biloba)"
+  },
+  {
+   "id": 8,
+   "question": "Vaccinium vitis-idaea(월귤)에서 얻는 생약은?",
+   "choices": [
+    "영란",
+    "센나엽",
+    "월귤엽",
+    "우바우르시",
+    "감다"
+   ],
+   "answer": "월귤엽",
+   "explanation": "월귤 Vaccinium vitis-idaea → 월귤엽 (잎(가열 건조))"
+  },
+  {
+   "id": 9,
+   "question": "월귤엽(Vitis Idaeae Folium)의 약용부위는?",
+   "choices": [
+    "전초",
+    "잎을 발효시켜 얻은 가루",
+    "잎(가열 건조)",
+    "육질의 비늘잎(인편)",
+    "잎 및 가지끝"
+   ],
+   "answer": "잎(가열 건조)",
+   "explanation": "월귤엽: 잎(가열 건조)\n청대: 잎을 발효시켜 얻은 가루\n영란: 전초\n감다: 잎 및 가지끝\n해총: 육질의 비늘잎(인편)"
+  },
+  {
+   "id": 10,
+   "question": "청대의 기원식물(학명)은?",
+   "choices": [
+    "Erythroxylon coca",
+    "Camellia sinensis",
+    "Convallaria keiskei",
+    "Nicotiana tabacum",
+    "Persicaria tinctoria · Baphicacanthus cusia"
+   ],
+   "answer": "Persicaria tinctoria · Baphicacanthus cusia",
+   "explanation": "✔ 청대: 쪽(Persicaria tinctoria) · 마람(Baphicacanthus cusia)\n✗ 연초: 담배(Nicotiana tabacum)\n✗ 다엽: 차나무(Camellia sinensis)\n✗ 영란: 은방울꽃(Convallaria keiskei)\n✗ 코카엽: 코카(Erythroxylon coca) ⓘ"
+  },
+  {
+   "id": 11,
+   "question": "Persicaria tinctoria(쪽)에서 얻는 생약은?",
+   "choices": [
+    "은행엽",
+    "다엽",
+    "청대",
+    "디기탈리스엽",
+    "영란"
+   ],
+   "answer": "청대",
+   "explanation": "쪽 Persicaria tinctoria → 청대 (잎을 발효시켜 얻은 가루)"
+  },
+  {
+   "id": 12,
+   "question": "청대(Indigo Pulverata Levis)의 약용부위는?",
+   "choices": [
+    "잎(가열 건조)",
+    "잎을 발효시켜 얻은 가루",
+    "어린 가지와 잎",
+    "잎",
+    "잎(개화기 4–6월 수집)"
+   ],
+   "answer": "잎을 발효시켜 얻은 가루",
+   "explanation": "청대: 잎을 발효시켜 얻은 가루\n측백엽: 어린 가지와 잎\n우바우르시: 잎(개화기 4–6월 수집)\n월귤엽: 잎(가열 건조)\n연초: 잎"
+  },
+  {
+   "id": 13,
+   "question": "측백엽의 기원식물(학명)은?",
+   "choices": [
+    "Persicaria tinctoria · Baphicacanthus cusia",
+    "Thuja orientalis",
+    "Erythroxylon coca",
+    "Arctostaphylos uva-ursi",
+    "Convallaria keiskei"
+   ],
+   "answer": "Thuja orientalis",
+   "explanation": "✔ 측백엽: 측백나무(Thuja orientalis)\n✗ 코카엽: 코카(Erythroxylon coca)\n✗ 청대: 쪽(Persicaria tinctoria) · 마람(Baphicacanthus cusia)\n✗ 우바우르시: 우바우르시(Arctostaphylos uva-ursi)\n✗ 영란: 은방울꽃(Convallaria keiskei)"
+  },
+  {
+   "id": 14,
+   "question": "Thuja orientalis(측백나무)에서 얻는 생약은?",
+   "choices": [
+    "측백엽",
+    "월귤엽",
+    "연초",
+    "다엽",
+    "감다"
+   ],
+   "answer": "측백엽",
+   "explanation": "측백나무 Thuja orientalis → 측백엽 (어린 가지와 잎)"
+  },
+  {
+   "id": 15,
+   "question": "측백엽(Thujae Orientalis Folium)의 약용부위는?",
+   "choices": [
+    "잎을 발효시켜 얻은 가루",
+    "어린 가지와 잎",
+    "전초",
+    "잎 및 가지끝",
+    "육질의 비늘잎(인편)"
+   ],
+   "answer": "어린 가지와 잎",
+   "explanation": "측백엽: 어린 가지와 잎\n영란: 전초\n해총: 육질의 비늘잎(인편)\n청대: 잎을 발효시켜 얻은 가루\n감다: 잎 및 가지끝"
+  },
+  {
+   "id": 16,
+   "question": "감다(Hydrangeae Folium Dulcis)의 과명은?",
+   "choices": [
+    "진달래과 Ericaceae",
+    "가지과 Solanaceae",
+    "범의귀과 Saxifragaceae",
+    "코카과 Erythroxylaceae",
+    "백합과 Liliaceae"
+   ],
+   "answer": "범의귀과 Saxifragaceae",
+   "explanation": "감다 → 범의귀과 Saxifragaceae\n같은 과(중간 범위): 감다"
+  },
+  {
+   "id": 17,
+   "question": "다음 중 범의귀과 Saxifragaceae 생약은?",
+   "choices": [
+    "다엽",
+    "감다",
+    "연초",
+    "은행엽",
+    "해총"
+   ],
+   "answer": "감다",
+   "explanation": "보기 풀이\n✔ 감다 = 범의귀과 Saxifragaceae\n✗ 은행엽 = 은행나무과 Ginkgoaceae\n✗ 다엽 = 차나무과 Theaceae\n✗ 연초 = 가지과 Solanaceae\n✗ 해총 = 백합과 Liliaceae"
+  },
+  {
+   "id": 18,
+   "question": "영란(Convallariae Herba)의 과명은?",
+   "choices": [
+    "코카과 Erythroxylaceae",
+    "진달래과 Ericaceae",
+    "백합과 Liliaceae",
+    "마디풀과 Polygonaceae",
+    "현삼과 Scrophulariaceae"
+   ],
+   "answer": "백합과 Liliaceae",
+   "explanation": "영란 → 백합과 Liliaceae\n같은 과(중간 범위): 영란, 해총"
+  },
+  {
+   "id": 19,
+   "question": "다음 중 백합과 Liliaceae 생약은?",
+   "choices": [
+    "연초",
+    "측백엽",
+    "디기탈리스엽",
+    "다엽",
+    "영란"
+   ],
+   "answer": "영란",
+   "explanation": "보기 풀이\n✔ 영란 = 백합과 Liliaceae\n✗ 디기탈리스엽 = 현삼과 Scrophulariaceae\n✗ 측백엽 = 측백나무과 Cupressaceae\n✗ 연초 = 가지과 Solanaceae\n✗ 다엽 = 차나무과 Theaceae"
+  },
+  {
+   "id": 20,
+   "question": "해총(Scillae Bulbus)의 과명은?",
+   "choices": [
+    "진달래과 Ericaceae",
+    "코카과 Erythroxylaceae",
+    "은행나무과 Ginkgoaceae",
+    "백합과 Liliaceae",
+    "콩과 Leguminosae"
+   ],
+   "answer": "백합과 Liliaceae",
+   "explanation": "해총 → 백합과 Liliaceae\n같은 과(중간 범위): 영란, 해총"
+  }
+ ]
+}

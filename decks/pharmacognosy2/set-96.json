@@ -6,263 +6,263 @@
  "questions": [
   {
    "id": 1,
+   "question": "창이자의 기원식물(학명)은?",
+   "choices": [
+    "Xanthium strumarium",
+    "Dimocarpus longan",
+    "Arctium lappa",
+    "Zanthoxylum piperitum · Zanthoxylum schinifolium",
+    "Silybum marianum"
+   ],
+   "answer": "Xanthium strumarium",
+   "explanation": "✔ 창이자: 도꼬마리(Xanthium strumarium)\n✗ 마리아엉겅퀴: 마리아엉겅퀴(Silybum marianum)\n✗ 우방자: 우엉(Arctium lappa)\n✗ 용안육: 용안(Dimocarpus longan)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)"
+  },
+  {
+   "id": 2,
    "question": "Xanthium strumarium(도꼬마리)에서 얻는 생약은?",
    "choices": [
-    "창이자",
-    "지실",
-    "마리아엉겅퀴",
+    "산초",
     "우방자",
-    "초두구"
+    "영실",
+    "마리아엉겅퀴",
+    "창이자"
    ],
    "answer": "창이자",
    "explanation": "도꼬마리 Xanthium strumarium → 창이자 (잘 익은 열매)"
   },
   {
-   "id": 2,
+   "id": 3,
    "question": "창이자(Xanthii Fructus)의 약용부위는?",
    "choices": [
-    "열매자루가 달린 열매 또는 씨",
-    "덜 익은 열매껍질",
-    "잘 익은 열매 또는 씨의 덩어리",
+    "잘 익은 열매에서 씨를 제거한 것(과육)",
     "잘 익은 열매껍질",
+    "헛씨껍질(가종피)",
+    "덜 익은 열매껍질",
     "잘 익은 열매"
    ],
    "answer": "잘 익은 열매",
-   "explanation": "창이자: 잘 익은 열매\n청피: 덜 익은 열매껍질\n등피: 잘 익은 열매껍질\n지구자: 열매자루가 달린 열매 또는 씨\n사인: 잘 익은 열매 또는 씨의 덩어리"
-  },
-  {
-   "id": 3,
-   "question": "천련자의 기원식물(학명)은?",
-   "choices": [
-    "Alpinia katsumadai",
-    "Torilis japonica · Cnidium monnieri",
-    "Cornus officinalis",
-    "Melia toosendan · Melia azedarach",
-    "Poncirus trifoliata"
-   ],
-   "answer": "Melia toosendan · Melia azedarach",
-   "explanation": "✔ 천련자: 천련(Melia toosendan) · 멀구슬나무(Melia azedarach)\n✗ 초두구: 초두구(Alpinia katsumadai)\n✗ 산수유: 산수유나무(Cornus officinalis)\n✗ 사상자: 사상자(Torilis japonica) · 벌사상자(Cnidium monnieri)\n✗ 지실: 탱자나무(Poncirus trifoliata)"
+   "explanation": "창이자: 잘 익은 열매\n용안육: 헛씨껍질(가종피)\n산수유: 잘 익은 열매에서 씨를 제거한 것(과육)\n청피: 덜 익은 열매껍질\n등피: 잘 익은 열매껍질"
   },
   {
    "id": 4,
+   "question": "천련자의 기원식물(학명)은?",
+   "choices": [
+    "Zanthoxylum piperitum · Zanthoxylum schinifolium",
+    "Crataegus pinnatifida",
+    "Melia toosendan · Melia azedarach",
+    "Zizyphus jujuba var. inermis · Zizyphus jujuba var. hoonensis",
+    "Ligustrum lucidum · Ligustrum japonicum"
+   ],
+   "answer": "Melia toosendan · Melia azedarach",
+   "explanation": "✔ 천련자: 천련(Melia toosendan) · 멀구슬나무(Melia azedarach)\n✗ 대추: 대추나무(Zizyphus jujuba var. inermis) · 보은대추나무(Zizyphus jujuba var. hoonensis)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)\n✗ 여정실: 당광나무(Ligustrum lucidum) · 광나무(Ligustrum japonicum)\n✗ 산사: 산사나무(Crataegus pinnatifida)"
+  },
+  {
+   "id": 5,
    "question": "Melia toosendan(천련)에서 얻는 생약은?",
    "choices": [
-    "여지핵",
-    "진피",
+    "홉",
+    "산수유",
     "천련자",
-    "초두구",
-    "치자"
+    "오매",
+    "등피"
    ],
    "answer": "천련자",
    "explanation": "천련 Melia toosendan → 천련자 (열매)"
   },
   {
-   "id": 5,
+   "id": 6,
    "question": "천련자(Meliae Fructus)의 약용부위는?",
    "choices": [
+    "잘 익은 열매껍질",
     "잘 익은 씨",
     "열매",
-    "열매자루가 달린 열매 또는 씨",
-    "잘 익은 열매껍질(과피)",
-    "씨"
+    "헛씨껍질(가종피)",
+    "씨의 덩어리"
    ],
    "answer": "열매",
-   "explanation": "천련자: 열매\n산초: 잘 익은 열매껍질(과피)\n귤핵: 잘 익은 씨\n지구자: 열매자루가 달린 열매 또는 씨\n여지핵: 씨"
-  },
-  {
-   "id": 6,
-   "question": "시라자의 기원식물(학명)은?",
-   "choices": [
-    "Foeniculum vulgare",
-    "Prunus mume",
-    "Anethum graveolens",
-    "Amomum villosum · Amomum villosum var. xanthioides",
-    "Torilis japonica · Cnidium monnieri"
-   ],
-   "answer": "Anethum graveolens",
-   "explanation": "✔ 시라자: 시라(Anethum graveolens)\n✗ 사상자: 사상자(Torilis japonica) · 벌사상자(Cnidium monnieri)\n✗ 회향: 회향(Foeniculum vulgare)\n✗ 사인: 양춘사(Amomum villosum) · 녹각사(Amomum villosum var. xanthioides)\n✗ 오매: 매실나무(Prunus mume)"
+   "explanation": "천련자: 열매\n용안육: 헛씨껍질(가종피)\n귤핵: 잘 익은 씨\n진피: 잘 익은 열매껍질\n초두구: 씨의 덩어리"
   },
   {
    "id": 7,
+   "question": "시라자의 기원식물(학명)은?",
+   "choices": [
+    "Evodia rutaecarpa · Evodia rutaecarpa var. officinalis",
+    "Lycium chinense · Lycium barbarum",
+    "Anethum graveolens",
+    "Foeniculum vulgare",
+    "Torilis japonica · Cnidium monnieri"
+   ],
+   "answer": "Anethum graveolens",
+   "explanation": "✔ 시라자: 시라(Anethum graveolens)\n✗ 회향: 회향(Foeniculum vulgare)\n✗ 사상자: 사상자(Torilis japonica) · 벌사상자(Cnidium monnieri)\n✗ 구기자: 구기자나무(Lycium chinense) · 영하구기(Lycium barbarum)\n✗ 오수유: 오수유(Evodia rutaecarpa) · 석호(Evodia rutaecarpa var. officinalis)"
+  },
+  {
+   "id": 8,
    "question": "Anethum graveolens(시라)에서 얻는 생약은?",
    "choices": [
-    "자실",
-    "회향",
+    "연교",
     "시라자",
-    "귤핵",
-    "사상자"
+    "사상자",
+    "회향",
+    "예지자"
    ],
    "answer": "시라자",
    "explanation": "시라 Anethum graveolens → 시라자 (열매)"
   },
   {
-   "id": 8,
+   "id": 9,
    "question": "시라자(Anethi Fructus)의 약용부위는?",
    "choices": [
-    "덜 익은 열매를 연기에 쬔 것",
-    "잘 익은 열매 또는 씨의 덩어리",
     "잘 익은 구과(球果)",
-    "열매자루가 달린 열매 또는 씨",
-    "열매"
+    "열매",
+    "잘 익은 열매에서 씨를 제거한 것(과육)",
+    "씨의 덩어리",
+    "잘 익은 씨"
    ],
    "answer": "열매",
-   "explanation": "시라자: 열매\n지구자: 열매자루가 달린 열매 또는 씨\n오매: 덜 익은 열매를 연기에 쬔 것\n홉: 잘 익은 구과(球果)\n사인: 잘 익은 열매 또는 씨의 덩어리"
+   "explanation": "시라자: 열매\n초두구: 씨의 덩어리\n산수유: 잘 익은 열매에서 씨를 제거한 것(과육)\n귤핵: 잘 익은 씨\n홉: 잘 익은 구과(球果)"
   },
   {
-   "id": 9,
+   "id": 10,
    "question": "자실(Catalpae Fructus)의 과명은?",
    "choices": [
-    "무환자나무과 Sapindaceae",
-    "오미자과 Schisandraceae",
-    "운향과 Rutaceae",
-    "산형과 Umbelliferae",
-    "능소화과 Bignoniaceae"
+    "물푸레나무과 Oleaceae",
+    "생강과 Zingiberaceae",
+    "능소화과 Bignoniaceae",
+    "장미과 Rosaceae",
+    "가지과 Solanaceae"
    ],
    "answer": "능소화과 Bignoniaceae",
    "explanation": "자실 → 능소화과 Bignoniaceae\n같은 과(중간 범위): 자실"
   },
   {
-   "id": 10,
+   "id": 11,
    "question": "다음 중 능소화과 Bignoniaceae 생약은?",
    "choices": [
-    "홉",
-    "예지자",
-    "마리아엉겅퀴",
     "자실",
-    "시라자"
+    "창이자",
+    "연교",
+    "마리아엉겅퀴",
+    "팔각회향"
    ],
    "answer": "자실",
-   "explanation": "보기 풀이\n✔ 자실 = 능소화과 Bignoniaceae\n✗ 시라자 = 산형과 Umbelliferae\n✗ 예지자 = 으름덩굴과 Lardizabalaceae\n✗ 홉 = 삼과 Cannabaceae\n✗ 마리아엉겅퀴 = 국화과 Compositae"
+   "explanation": "보기 풀이\n✔ 자실 = 능소화과 Bignoniaceae\n✗ 창이자 = 국화과 Compositae\n✗ 팔각회향 = 붓순나무과 Illiciaceae\n✗ 연교 = 물푸레나무과 Oleaceae\n✗ 마리아엉겅퀴 = 국화과 Compositae"
   },
   {
-   "id": 11,
+   "id": 12,
    "question": "지구자(Hoveniae Semen seu Fructus)의 과명은?",
    "choices": [
     "갈매나무과 Rhamnaceae",
-    "후추과 Piperaceae",
     "생강과 Zingiberaceae",
-    "층층나무과 Cornaceae",
-    "남가새과 Zygophyllaceae"
+    "으름덩굴과 Lardizabalaceae",
+    "장미과 Rosaceae",
+    "운향과 Rutaceae"
    ],
    "answer": "갈매나무과 Rhamnaceae",
    "explanation": "지구자 → 갈매나무과 Rhamnaceae\n같은 과(중간 범위): 대추, 지구자"
   },
   {
-   "id": 12,
+   "id": 13,
    "question": "다음 중 갈매나무과 Rhamnaceae 생약은?",
    "choices": [
-    "사인",
+    "등피",
+    "시라자",
+    "산초",
     "지구자",
-    "천련자",
-    "치자",
-    "자실"
+    "복분자"
    ],
    "answer": "지구자",
-   "explanation": "보기 풀이\n✔ 지구자 = 갈매나무과 Rhamnaceae\n✗ 자실 = 능소화과 Bignoniaceae\n✗ 사인 = 생강과 Zingiberaceae\n✗ 치자 = 꼭두서니과 Rubiaceae\n✗ 천련자 = 멀구슬나무과 Meliaceae"
+   "explanation": "보기 풀이\n✔ 지구자 = 갈매나무과 Rhamnaceae\n✗ 복분자 = 장미과 Rosaceae\n✗ 산초 = 운향과 Rutaceae\n✗ 등피 = 운향과 Rutaceae\n✗ 시라자 = 산형과 Umbelliferae"
   },
   {
-   "id": 13,
+   "id": 14,
    "question": "청피(Citri Unshiu Pericarpium Immaturus)의 과명은?",
    "choices": [
-    "국화과 Compositae",
-    "사군자과 Combretaceae",
-    "운향과 Rutaceae",
     "산형과 Umbelliferae",
-    "생강과 Zingiberaceae"
+    "운향과 Rutaceae",
+    "능소화과 Bignoniaceae",
+    "생강과 Zingiberaceae",
+    "벼과 Gramineae"
    ],
    "answer": "운향과 Rutaceae",
    "explanation": "청피 → 운향과 Rutaceae\n같은 과(중간 범위): 산초, 지실, 진피, 야보란디엽, 황백, 오수유, 청피, 귤핵, 등피, 지각"
   },
   {
-   "id": 14,
+   "id": 15,
    "question": "다음 중 운향과 Rutaceae 생약은?",
    "choices": [
-    "백두구",
-    "천련자",
-    "청피",
-    "치자",
-    "구기자"
+    "예지자",
+    "사군자",
+    "초두구",
+    "고추",
+    "청피"
    ],
    "answer": "청피",
-   "explanation": "보기 풀이\n✔ 청피 = 운향과 Rutaceae\n✗ 치자 = 꼭두서니과 Rubiaceae\n✗ 천련자 = 멀구슬나무과 Meliaceae\n✗ 백두구 = 생강과 Zingiberaceae\n✗ 구기자 = 가지과 Solanaceae"
+   "explanation": "보기 풀이\n✔ 청피 = 운향과 Rutaceae\n✗ 사군자 = 사군자과 Combretaceae\n✗ 예지자 = 으름덩굴과 Lardizabalaceae\n✗ 고추 = 가지과 Solanaceae\n✗ 초두구 = 생강과 Zingiberaceae"
   },
   {
-   "id": 15,
+   "id": 16,
    "question": "귤핵(Citri Unshiu Semen)의 과명은?",
    "choices": [
-    "으름덩굴과 Lardizabalaceae",
+    "산형과 Umbelliferae",
+    "생강과 Zingiberaceae",
+    "남가새과 Zygophyllaceae",
     "운향과 Rutaceae",
-    "벼과 Gramineae",
-    "가지과 Solanaceae",
-    "생강과 Zingiberaceae"
+    "물푸레나무과 Oleaceae"
    ],
    "answer": "운향과 Rutaceae",
    "explanation": "귤핵 → 운향과 Rutaceae\n같은 과(중간 범위): 산초, 지실, 진피, 야보란디엽, 황백, 오수유, 청피, 귤핵, 등피, 지각"
   },
   {
-   "id": 16,
+   "id": 17,
    "question": "다음 중 운향과 Rutaceae 생약은?",
    "choices": [
-    "백두구",
-    "용안육",
-    "복분자",
     "귤핵",
-    "오매"
+    "여정실",
+    "홉",
+    "팔각회향",
+    "산수유"
    ],
    "answer": "귤핵",
-   "explanation": "보기 풀이\n✔ 귤핵 = 운향과 Rutaceae\n✗ 오매 = 장미과 Rosaceae\n✗ 복분자 = 장미과 Rosaceae\n✗ 백두구 = 생강과 Zingiberaceae\n✗ 용안육 = 무환자나무과 Sapindaceae"
+   "explanation": "보기 풀이\n✔ 귤핵 = 운향과 Rutaceae\n✗ 홉 = 삼과 Cannabaceae\n✗ 여정실 = 물푸레나무과 Oleaceae\n✗ 팔각회향 = 붓순나무과 Illiciaceae\n✗ 산수유 = 층층나무과 Cornaceae"
   },
   {
-   "id": 17,
+   "id": 18,
    "question": "등피(Aurantii Pericarpium)의 과명은?",
    "choices": [
+    "가지과 Solanaceae",
+    "생강과 Zingiberaceae",
     "운향과 Rutaceae",
-    "산형과 Umbelliferae",
-    "국화과 Compositae",
-    "후추과 Piperaceae",
-    "남가새과 Zygophyllaceae"
+    "오미자과 Schisandraceae",
+    "장미과 Rosaceae"
    ],
    "answer": "운향과 Rutaceae",
    "explanation": "등피 → 운향과 Rutaceae\n같은 과(중간 범위): 산초, 지실, 진피, 야보란디엽, 황백, 오수유, 청피, 귤핵, 등피, 지각"
   },
   {
-   "id": 18,
+   "id": 19,
    "question": "다음 중 운향과 Rutaceae 생약은?",
    "choices": [
-    "시라자",
-    "부소맥",
-    "여정실",
+    "후추",
+    "지구자",
+    "천련자",
     "등피",
-    "영실"
+    "마리아엉겅퀴"
    ],
    "answer": "등피",
-   "explanation": "보기 풀이\n✔ 등피 = 운향과 Rutaceae\n✗ 영실 = 장미과 Rosaceae\n✗ 여정실 = 물푸레나무과 Oleaceae\n✗ 시라자 = 산형과 Umbelliferae\n✗ 부소맥 = 벼과 Gramineae"
-  },
-  {
-   "id": 19,
-   "question": "지각(Aurantii Fructus Immaturus)의 과명은?",
-   "choices": [
-    "무환자나무과 Sapindaceae",
-    "생강과 Zingiberaceae",
-    "오미자과 Schisandraceae",
-    "운향과 Rutaceae",
-    "장미과 Rosaceae"
-   ],
-   "answer": "운향과 Rutaceae",
-   "explanation": "지각 → 운향과 Rutaceae\n같은 과(중간 범위): 산초, 지실, 진피, 야보란디엽, 황백, 오수유, 청피, 귤핵, 등피, 지각"
+   "explanation": "보기 풀이\n✔ 등피 = 운향과 Rutaceae\n✗ 천련자 = 멀구슬나무과 Meliaceae\n✗ 지구자 = 갈매나무과 Rhamnaceae\n✗ 마리아엉겅퀴 = 국화과 Compositae\n✗ 후추 = 후추과 Piperaceae"
   },
   {
    "id": 20,
-   "question": "다음 중 운향과 Rutaceae 생약은?",
+   "question": "지각(Aurantii Fructus Immaturus)의 과명은?",
    "choices": [
-    "마리아엉겅퀴",
-    "예지자",
-    "홉",
-    "지각",
-    "복분자"
+    "운향과 Rutaceae",
+    "산형과 Umbelliferae",
+    "벼과 Gramineae",
+    "국화과 Compositae",
+    "멀구슬나무과 Meliaceae"
    ],
-   "answer": "지각",
-   "explanation": "보기 풀이\n✔ 지각 = 운향과 Rutaceae\n✗ 예지자 = 으름덩굴과 Lardizabalaceae\n✗ 복분자 = 장미과 Rosaceae\n✗ 홉 = 삼과 Cannabaceae\n✗ 마리아엉겅퀴 = 국화과 Compositae"
+   "answer": "운향과 Rutaceae",
+   "explanation": "지각 → 운향과 Rutaceae\n같은 과(중간 범위): 산초, 지실, 진피, 야보란디엽, 황백, 오수유, 청피, 귤핵, 등피, 지각"
   }
  ]
 }

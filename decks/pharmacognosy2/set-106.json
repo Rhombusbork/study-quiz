@@ -6,263 +6,263 @@
  "questions": [
   {
    "id": 1,
+   "question": "다음 중 가지과 Solanaceae 생약은?",
+   "choices": [
+    "히페리시초",
+    "상기생",
+    "로벨리아초",
+    "어성초",
+    "용규"
+   ],
+   "answer": "용규",
+   "explanation": "보기 풀이\n✔ 용규 = 가지과 Solanaceae\n✗ 히페리시초 = 물레나물과 Hypericaceae\n✗ 로벨리아초 = 초롱꽃과 Campanulaceae\n✗ 어성초 = 삼백초과 Saururaceae\n✗ 상기생 = 뽕나무겨우살이과 Loranthaceae"
+  },
+  {
+   "id": 2,
    "question": "난초과의 라틴 과명은?",
    "choices": [
-    "Leguminosae",
-    "Orchidaceae",
-    "Rutaceae",
-    "Umbelliferae",
-    "Papaveraceae"
+    "Compositae",
+    "Cornaceae",
+    "Lardizabalaceae",
+    "Gramineae",
+    "Orchidaceae"
    ],
    "answer": "Orchidaceae",
    "explanation": "난초과 = Orchidaceae"
   },
   {
-   "id": 2,
+   "id": 3,
    "question": "뽕나무겨우살이과의 라틴 과명은?",
    "choices": [
-    "Loranthaceae",
-    "Cornaceae",
-    "Sapindaceae",
-    "Zingiberaceae",
-    "Piperaceae"
+    "Saururaceae",
+    "Compositae",
+    "Solanaceae",
+    "Combretaceae",
+    "Loranthaceae"
    ],
    "answer": "Loranthaceae",
    "explanation": "뽕나무겨우살이과 = Loranthaceae"
   },
   {
-   "id": 3,
+   "id": 4,
    "question": "삼백초과의 라틴 과명은?",
    "choices": [
-    "Berberidaceae",
-    "Geraniaceae",
+    "Rhamnaceae",
+    "Lauraceae",
     "Saururaceae",
-    "Iridaceae",
-    "Sapindaceae"
+    "Moraceae",
+    "Zingiberaceae"
    ],
    "answer": "Saururaceae",
    "explanation": "삼백초과 = Saururaceae"
   },
   {
-   "id": 4,
+   "id": 5,
    "question": "양귀비과의 라틴 과명은?",
    "choices": [
-    "Taxaceae",
-    "Araliaceae",
-    "Simaroubaceae",
+    "Geraniaceae",
     "Papaveraceae",
-    "Gramineae"
+    "Rhamnaceae",
+    "Ericaceae",
+    "Bignoniaceae"
    ],
    "answer": "Papaveraceae",
    "explanation": "양귀비과 = Papaveraceae"
   },
   {
-   "id": 5,
+   "id": 6,
    "question": "crepenynic acid을(를) 함유하는 생약은?",
    "choices": [
-    "포공영",
-    "상기생",
     "인진호",
-    "애엽",
-    "구절초"
-   ],
-   "answer": "구절초",
-   "explanation": "crepenynic acid = 구절초의 polyacetylene\n\n보기 풀이\n✔ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid"
-  },
-  {
-   "id": 6,
-   "question": "Z,Z,Z-octadeca-3,9,12-trienoic acid을(를) 함유하는 생약은?",
-   "choices": [
-    "포공영",
-    "애엽",
     "소계",
-    "청호",
-    "구절초"
+    "포공영",
+    "구절초",
+    "청호"
    ],
    "answer": "구절초",
-   "explanation": "Z,Z,Z-octadeca-3,9,12-trienoic acid = 구절초의 polyacetylene\n\n보기 풀이\n✔ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid"
+   "explanation": "crepenynic acid = 구절초의 polyacetylene\n\n보기 풀이\n✔ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone"
   },
   {
    "id": 7,
-   "question": "구절초의 성분으로 옳은 것은?",
+   "question": "Z,Z,Z-octadeca-3,9,12-trienoic acid을(를) 함유하는 생약은?",
    "choices": [
-    "pectolinarin",
-    "capillin",
-    "eupatilin",
-    "desacetylmatricarin(austricin)",
-    "crepenynic acid"
+    "구절초",
+    "인진호",
+    "청호",
+    "대계",
+    "소계"
    ],
-   "answer": "crepenynic acid",
-   "explanation": "crepenynic acid → 구절초\neupatilin → 애엽\ndesacetylmatricarin(austricin) → 포공영\ncapillin → 인진호\npectolinarin → 대계"
+   "answer": "구절초",
+   "explanation": "Z,Z,Z-octadeca-3,9,12-trienoic acid = 구절초의 polyacetylene\n\n보기 풀이\n✔ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin"
   },
   {
    "id": 8,
+   "question": "구절초의 성분으로 옳은 것은?",
+   "choices": [
+    "desacetylmatricarin(austricin)",
+    "crepenynic acid",
+    "eupatilin",
+    "capillin",
+    "6,7-dimethoxycoumarin"
+   ],
+   "answer": "crepenynic acid",
+   "explanation": "crepenynic acid → 구절초\n6,7-dimethoxycoumarin → 청호\ncapillin → 인진호\ndesacetylmatricarin(austricin) → 포공영\neupatilin → 애엽"
+  },
+  {
+   "id": 9,
    "question": "pectolinarin을(를) 함유하는 생약은?",
    "choices": [
+    "소계",
     "구절초",
+    "인진호",
+    "애엽",
+    "대계"
+   ],
+   "answer": "대계",
+   "explanation": "pectolinarin = 대계의 flavonoid\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid"
+  },
+  {
+   "id": 10,
+   "question": "hispidulin 7-neohesperidoside을(를) 함유하는 생약은?",
+   "choices": [
+    "포공영",
+    "청호",
+    "애엽",
+    "대계",
+    "인진호"
+   ],
+   "answer": "대계",
+   "explanation": "hispidulin 7-neohesperidoside = 대계의 flavonoid\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid"
+  },
+  {
+   "id": 11,
+   "question": "cirsimaritin-4'-glucoside을(를) 함유하는 생약은?",
+   "choices": [
+    "인진호",
     "애엽",
     "소계",
     "포공영",
     "대계"
    ],
    "answer": "대계",
-   "explanation": "pectolinarin = 대계의 flavonoid\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid"
-  },
-  {
-   "id": 9,
-   "question": "hispidulin 7-neohesperidoside을(를) 함유하는 생약은?",
-   "choices": [
-    "대계",
-    "청호",
-    "포공영",
-    "소계",
-    "구절초"
-   ],
-   "answer": "대계",
-   "explanation": "hispidulin 7-neohesperidoside = 대계의 flavonoid\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone"
-  },
-  {
-   "id": 10,
-   "question": "cirsimaritin-4'-glucoside을(를) 함유하는 생약은?",
-   "choices": [
-    "구절초",
-    "애엽",
-    "대계",
-    "인진호",
-    "포공영"
-   ],
-   "answer": "대계",
-   "explanation": "cirsimaritin-4'-glucoside = 대계의 flavonoid\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid"
-  },
-  {
-   "id": 11,
-   "question": "대계의 성분으로 옳은 것은?",
-   "choices": [
-    "capillin",
-    "pectolinarin",
-    "patchouli alcohol",
-    "6,7-dimethoxycoumarin",
-    "desacetylmatricarin(austricin)"
-   ],
-   "answer": "pectolinarin",
-   "explanation": "pectolinarin → 대계\ncapillin → 인진호\ndesacetylmatricarin(austricin) → 포공영\n6,7-dimethoxycoumarin → 청호\npatchouli alcohol → 광곽향"
+   "explanation": "cirsimaritin-4'-glucoside = 대계의 flavonoid\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid"
   },
   {
    "id": 12,
-   "question": "chelidonine을(를) 함유하는 생약은?",
+   "question": "대계의 성분으로 옳은 것은?",
    "choices": [
-    "음양곽",
-    "대마",
-    "백굴채",
-    "애엽",
-    "삼백초"
+    "crepenynic acid",
+    "6,7-dimethoxycoumarin",
+    "pectolinarin",
+    "eupatilin",
+    "capillin"
    ],
-   "answer": "백굴채",
-   "explanation": "chelidonine = 백굴채의 benzophenanthridine alkaloid\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid"
+   "answer": "pectolinarin",
+   "explanation": "pectolinarin → 대계\ncapillin → 인진호\ncrepenynic acid → 구절초\n6,7-dimethoxycoumarin → 청호\neupatilin → 애엽"
   },
   {
    "id": 13,
-   "question": "sanguinarine을(를) 함유하는 생약은?",
+   "question": "chelidonine을(를) 함유하는 생약은?",
    "choices": [
-    "어성초",
-    "마황",
-    "대계",
-    "용규",
-    "백굴채"
+    "구절초",
+    "히페리시초",
+    "백굴채",
+    "당약",
+    "애엽"
    ],
    "answer": "백굴채",
-   "explanation": "sanguinarine = 백굴채의 benzophenanthridine alkaloid\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid"
+   "explanation": "chelidonine = 백굴채의 benzophenanthridine alkaloid\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone"
   },
   {
    "id": 14,
-   "question": "chelerythrine을(를) 함유하는 생약은?",
+   "question": "sanguinarine을(를) 함유하는 생약은?",
    "choices": [
-    "광곽향",
-    "청호",
-    "구절초",
     "백굴채",
-    "용아초"
+    "애엽",
+    "히페리시초",
+    "용아초",
+    "로벨리아초"
    ],
    "answer": "백굴채",
-   "explanation": "chelerythrine = 백굴채의 benzophenanthridine alkaloid\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid"
+   "explanation": "sanguinarine = 백굴채의 benzophenanthridine alkaloid\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin"
   },
   {
    "id": 15,
-   "question": "백굴채의 성분으로 옳은 것은?",
+   "question": "chelerythrine을(를) 함유하는 생약은?",
    "choices": [
-    "thymol",
-    "echinacoside",
-    "solasodine",
-    "chelidonine",
-    "desacetylmatricarin(austricin)"
+    "자소엽",
+    "백굴채",
+    "익모초",
+    "인진호",
+    "현초"
    ],
-   "answer": "chelidonine",
-   "explanation": "chelidonine → 백굴채\nsolasodine → 용규\nthymol → 사향초\ndesacetylmatricarin(austricin) → 포공영\nechinacoside → 육종용"
+   "answer": "백굴채",
+   "explanation": "chelerythrine = 백굴채의 benzophenanthridine alkaloid\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)"
   },
   {
    "id": 16,
-   "question": "thymol을(를) 함유하는 생약은?",
+   "question": "백굴채의 성분으로 옳은 것은?",
    "choices": [
-    "익모초",
-    "향유",
-    "사향초",
-    "광곽향",
-    "박하"
+    "geraniin",
+    "chelidonine",
+    "icariin",
+    "hypericin",
+    "ephedrine"
    ],
-   "answer": "사향초",
-   "explanation": "thymol = 사향초의 정유(phenol성 monoterpene)\n\n보기 풀이\n✔ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid"
+   "answer": "chelidonine",
+   "explanation": "chelidonine → 백굴채\ngeraniin → 현초\nhypericin → 히페리시초\nephedrine → 마황\nicariin → 음양곽"
   },
   {
    "id": 17,
-   "question": "사향초의 성분으로 옳은 것은?",
+   "question": "thymol을(를) 함유하는 생약은?",
    "choices": [
-    "eupatilin",
-    "patchouli alcohol",
-    "perillaldehyde",
-    "leonurine",
-    "thymol"
+    "박하",
+    "광곽향",
+    "사향초",
+    "자소엽",
+    "향유"
    ],
-   "answer": "thymol",
-   "explanation": "thymol → 사향초\npatchouli alcohol → 광곽향\nperillaldehyde → 자소엽\nleonurine → 익모초\neupatilin → 애엽"
+   "answer": "사향초",
+   "explanation": "thymol = 사향초의 정유(phenol성 monoterpene)\n\n보기 풀이\n✔ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)"
   },
   {
    "id": 18,
-   "question": "sauchinone을(를) 함유하는 생약은?",
+   "question": "사향초의 성분으로 옳은 것은?",
    "choices": [
-    "로벨리아초",
-    "사향초",
-    "삼백초",
-    "어성초",
-    "육종용"
+    "isomenthone",
+    "thymol",
+    "patchouli alcohol",
+    "leonurine",
+    "swertiamarin"
    ],
-   "answer": "삼백초",
-   "explanation": "sauchinone = 삼백초의 lignan ⓘ\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside"
+   "answer": "thymol",
+   "explanation": "thymol → 사향초\nleonurine → 익모초\nisomenthone → 박하\npatchouli alcohol → 광곽향\nswertiamarin → 당약"
   },
   {
    "id": 19,
-   "question": "manassantin A을(를) 함유하는 생약은?",
+   "question": "sauchinone을(를) 함유하는 생약은?",
    "choices": [
-    "음양곽",
-    "대계",
-    "자소엽",
+    "어성초",
+    "당약",
+    "용규",
     "삼백초",
-    "어성초"
+    "향유"
    ],
    "answer": "삼백초",
-   "explanation": "manassantin A = 삼백초의 lignan ⓘ\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
+   "explanation": "sauchinone = 삼백초의 lignan ⓘ\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
   },
   {
    "id": 20,
-   "question": "manassantin B을(를) 함유하는 생약은?",
+   "question": "manassantin A을(를) 함유하는 생약은?",
    "choices": [
-    "삼백초",
-    "소계",
     "어성초",
-    "박하",
+    "삼백초",
+    "상기생",
+    "포공영",
     "애엽"
    ],
    "answer": "삼백초",
-   "explanation": "manassantin B = 삼백초의 lignan ⓘ\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)"
+   "explanation": "manassantin A = 삼백초의 lignan ⓘ\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid"
   }
  ]
 }

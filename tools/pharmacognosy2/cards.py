@@ -667,6 +667,57 @@ t("용아초", "Agrimoniae Herba", "전초", [("짚신나물", "Agrimonia pilosa
   "지혈·지사·소염·강장약 — 모든 출혈에 특효: 월경부조, 적백대하, 토혈, 혈변, 혈뇨", "",
   "이명 선학초·낭아. 전체에 흰 털, 꽃잎은 노란색, 우상복엽. 물추출물이 출혈시간을 늘리는 반대 결과도 있다", src="T+G")
 
+# 엽류 (교재 539–561쪽, ocr p155–177). 상엽·아티초크엽은 교재 엽류에 없고, 백과(은행 씨)는 한 줄뿐이라 뺌
+SL = "엽"
+t("감다", "Hydrangeae Folium Dulcis", "엽", [("수국", "Hydrangea macrophylla var. thunbergii")], "잎 및 가지끝", ("범의귀과", "Saxifragaceae"), "dihydroisocoumarin(감미 성분)",
+  {"dihydroisocoumarin": ["phyllodulcin", "hydrangenol", "thunberginol A~G"], "phenolic glycoside": ["hydrangea glucoside A~C"],
+   "alkaloid": ["febrifugine", "isofebrifugine"], "iridoid glycoside": ["hydramacroside A·B"], "flavonoid": ["kaempferol", "isoquercitrin", "rutin"]},
+  [("말라리아 원충에 항말라리아 작용(뿌리 열탕추출물에는 없음)", "febrifugine·isofebrifugine"), ("비만세포의 histamine 유리 억제(면역억제)", "hydramacroside A·B"),
+   ("concanavalin A 유도 T 임파구·LPS 유도 B 임파구 증식 억제", "thunberginol A·hydrangenol"),
+   ("피동적 피부과민반응(PCA) 억제(항알러지)", "thunberginol A·F·hydrangenol 8-O-glucoside"),
+   ("adiponectin·PPARγ2·GLUT4를 높이고 IL-6을 낮춰 항비만", "hydrangenol"), ("식물 병원진균의 성장 억제", "phyllodulcin")],
+  "감미료, 교미제, 구내 청량제", "ether 추출 잔류물의 EtOH 용액에 묽은 FeCl₃ → 적자색, 묽은 H₂SO₄를 넣으면 색이 없어짐(phyllodulcin)",
+  "생약 속에는 phyllodulcin 8-glucoside로 있다가 가공·조제할 때 가수분해되어 단맛 성분 phyllodulcin(설탕의 약 400배)이 생긴다. 약한 냄새와 특이한 감미. 일본 산",
+  src="T+G")
+t("영란", "Convallariae Herba", "엽", [("은방울꽃", "Convallaria keiskei")], "전초", ("백합과", "Liliaceae"), "강심배당체(cardenolide)",
+  {"강심배당체": ["convallatoxin", "convallatoxol", "convalloside"], "saponin": ["convallasaponin A~C"], "기타": ["strophanthidiol rhamnosylglucoside"]},
+  [("디기탈리스처럼 심근 수축력을 높이나 장관 흡수율이 아주 낮고 배설이 빨라 축적이 극히 적음(K-strophanthin과 비슷)", "convallatoxin"),
+   ("심질환 환자의 이뇨작용이 digitalis 배당체보다 우수해 수종을 없앰", ""), ("수면을 개선하고 정서불안을 줄임(진정작용)", "")],
+  "강심·이뇨약 — 심부전", "",
+  "유독하므로 정해진 용량을 넘기면 안 되고 급성심근염·심장내막염에는 쓰지 않는다. 중독 증상은 오심·구토·위장관 장애")
+t("해총", "Scillae Bulbus", "엽", [("해총", "Urginea scilla")], "육질의 비늘잎(인편)", ("백합과", "Liliaceae"), "강심배당체(bufadienolide)",
+  {"강심배당체(백색해총)": ["scillaren A", "proscillaridin A", "glucoscillaren A", "scilliglaucoside", "scillicyanoside"], "강심배당체(적색해총)": ["scilliroside", "scillirubroside"]},
+  [("경구로 흡수되고 빨리 배설돼 안전한 강심배당체 — 수축력을 높여 이뇨, 심박수·자극전도 영향은 적음", "proscillaridin A")],
+  "강심·이뇨약 — 심장쇠약, 부종. 유럽에서는 거담제로도 씀", "",
+  "흰 품종(white squill)을 약으로 쓰고, 붉은 품종(red squill)은 독성이 심해 살서제(쥐약)로 쓴다. 지중해 연안 산. 반투명한 각질 절편으로 맛은 점성이 있고 쓰다",
+  src="T+G")
+t("연초", "Nicotianae Folium", "엽", [("담배", "Nicotiana tabacum")], "잎", ("가지과", "Solanaceae"), "pyridine alkaloid(nicotine)",
+  {"pyridine alkaloid": ["nicotine", "nornicotine", "anabasine", "anatabine"]},
+  [("중추신경에 작용해 진전·경련, 항이뇨호르몬 유리를 일으킴", "nicotine"), ("교감신경 흥분처럼 심박·박출 증가, 혈압 상승", ""),
+   ("호흡을 촉진하나 중독량에서는 호흡중추를 억제", ""), ("위산분비·위장관운동 증가(부교감신경 흥분 작용)", "")],
+  "기호 흡연료, nicotine sulfate(농업용 살충제) 제조 원료", "",
+  "L-nicotine은 맹독성(치사량 20~160 mg). 신경절을 처음엔 흥분시킨 뒤 마비시키고, 흡액곤충에 접촉독·가스독으로 작용한다. 남미~중미 원산",
+  src="T+G")
+t("월귤엽", "Vitis Idaeae Folium", "엽", [("월귤", "Vaccinium vitis-idaea")], "잎(가열 건조)", ("진달래과", "Ericaceae"), "phenolic glycoside(arbutin)",
+  {"phenolic glycoside": ["6-O-acetylarbutin", "2-O-caffeoylarbutin", "salidroside", "arbutin(4~6%)"], "proanthocyanidin": ["cinnamtannin B·D2", "procyanidin A-1·B-1"],
+   "기타": ["vaccinin", "pyroside", "ursolic acid", "tannin(약 10%)"]},
+  [("arbutin이 가수분해된 hydroquinone의 요로방부·이뇨", "arbutin"), ("치주균 Porphyromonas gingivalis·Prevotella intermedia에 항균", "proanthocyanidin 삼량체")],
+  "요로질환(요로결석), 우바우르시의 대용품", "승화시험에서 hydroquinone 긴 바늘모양 결정, FeCl₃로 암자색(tannin이 많아서)",
+  "잎은 길이 1 cm 안팎의 타원형으로 약간 거치가 있고 가장자리가 뒤로 말려 있어 우바우르시와 다르다. 우리나라 고산지대·일본 북부 산")
+t("청대", "Indigo Pulverata Levis", "엽", [("쪽", "Persicaria tinctoria"), ("마람", "Baphicacanthus cusia")], "잎을 발효시켜 얻은 가루", ("마디풀과", "Polygonaceae"), "indigo계 색소",
+  {"indigo계 색소": ["indigo", "indirubin"]},
+  [("만성과립구백혈병에 효과", "indirubin"), ("Walker 종양 형성 억제(rat)", "indirubin")],
+  "해독약 — 발진, 토혈, 객혈, 구창, 습진, 오래된 기침", "",
+  "아주 곱고 가벼운 진한 파란색 가루. 물·묽은 산·묽은 알칼리에 녹지 않고 햇빛·공기 중에서 변하지 않는다. 염료 자원으로 재배. 마람은 쥐꼬리망초과(G)",
+  src="T+G")
+t("측백엽", "Thujae Orientalis Folium", "엽", [("측백나무", "Thuja orientalis")], "어린 가지와 잎", ("측백나무과", "Cupressaceae"), "diterpene(pinusolide)·flavone",
+  {"diterpene": ["pinusolide", "pinusolidic acid", "15-methoxypinusolidic acid", "lambertianic acid", "totarol"], "flavone": ["hinokiflavone", "amentoflavone", "aromadendrin", "quercetin", "rutin"],
+   "정유(0.6~1%)": ["thujene", "thujone", "fenchone", "cedrol"], "lignan": ["deoxypodophyllotoxin"], "phenylpropanoid": ["ethyl-p-methoxy-trans-cinnamate"]},
+  [("지혈작용", "quercetin"), ("추출물에 진해·거담 작용이 있음", ""), ("강력한 혈소판활성화인자(PAF) 억제 — 항혈전", "pinusolide"), ("glutamate가 유도한 대뇌피질 세포 손상을 막음(뇌세포 보호)", "15-methoxypinusolidic acid"),
+   ("PMA·calcimycin이 유도한 알러지 반응 억제", "lambertianic acid"), ("간 성상세포의 섬유화 억제(간보호)", "totarol"), ("암세포주에 대한 세포독성(in vitro)", "deoxypodophyllotoxin")],
+  "수렴·진통·지혈약 — 각종 출혈(혈변·혈뇨 등). 처방: 백엽탕", "",
+  "작은 가지가 납작하고 잎은 비늘 모양으로 엇갈려 마주난다. 특유한 냄새, 맛은 쓰고 약간 떫고 맵다. 우리나라 각지 산")
+
 # 기말·교재 추가: 약리·용도가 서로 겹쳐 오답으로 쓰면 복수 정답이 될 수 있는 묶음(⑥⑦에서 서로 오답으로 안 씀)
 OVERLAP = [{"동록유", "박하유", "장뇌", "테레빈유", "유칼리유"}, {"유칼리유", "장뇌", "정향유"}, {"계피유", "오렌지유", "동록유", "박하유"},
            {"천연규산알루미늄", "카올린"}, {"오배자", "명반"}, {"주사", "영사"}, {"우황", "웅담"}, {"동충하초", "영지", "복령"},
@@ -676,7 +727,8 @@ OVERLAP = [{"동록유", "박하유", "장뇌", "테레빈유", "유칼리유"},
            {"지실", "진피", "청피", "등피", "지각", "귤핵"}, {"등피", "시라자", "회향", "지실"}, {"지구자", "여정실"},
            {"구절초", "대계", "소계"}, {"대계", "소계"}, {"상기생", "삼백초"},
            {"자소엽", "향유"}, {"애엽", "청호", "인진호"}, {"어성초", "삼백초"}, {"용아초", "대계", "소계"}, {"포공영", "인진호"}, {"익모초", "육종용"}, {"자소엽", "향유", "사향초", "박하", "광곽향"},
-           {"애엽", "포공영"}, {"육종용", "자소엽", "구절초"}]  # 전초 2: 같은 균 항균, hexobarbital 수면 연장  # 중간 교재 추가: 생강과 방향성 건위약끼리
+           {"애엽", "포공영"}, {"육종용", "자소엽", "구절초"},
+           {"영란", "해총", "디기탈리스엽"}, {"월귤엽", "우바우르시"}, {"측백엽", "용아초", "대계", "소계"}, {"측백엽", "해총"}]  # 엽: 강심이뇨, arbutin 요로방부, 지혈, 거담  # 전초 2: 같은 균 항균, hexobarbital 수면 연장  # 중간 교재 추가: 생강과 방향성 건위약끼리
 
 GROUPS = ["과실", "전초", "엽", "피", "화", "목", "수지", "은화", "동물", "유지", "정유", "탄수", "광물"]
 GNAME = {"과실": "과실류", "전초": "전초류", "엽": "엽류", "피": "피류", "화": "화류", "목": "목류",

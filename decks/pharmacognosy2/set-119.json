@@ -6,263 +6,263 @@
  "questions": [
   {
    "id": 1,
-   "question": "다음 작용이 있는 생약은?\n— cimetidine보다 약 5배 강한 항위염·항위궤양",
+   "question": "다음 작용이 있는 생약은?\n— PAF 수용체 길항",
    "choices": [
-    "소계",
-    "구절초",
-    "대계",
-    "빈카",
-    "애엽"
+    "박하",
+    "향유",
+    "익모초",
+    "자소엽",
+    "사향초"
    ],
-   "answer": "애엽",
-   "explanation": "애엽: cimetidine보다 약 5배 강한 항위염·항위궤양 (eupatilin)\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid"
+   "answer": "익모초",
+   "explanation": "익모초: PAF 수용체 길항 (prehispanolone)\n\n보기 풀이\n✔ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)"
   },
   {
    "id": 2,
+   "question": "익모초에서 다음 작용을 내는 성분은?\n— PAF 수용체 길항",
+   "choices": [
+    "thymol·carvacrol",
+    "avicularin",
+    "thymol",
+    "menthol",
+    "prehispanolone"
+   ],
+   "answer": "prehispanolone",
+   "explanation": "익모초 — PAF 수용체 길항: prehispanolone"
+  },
+  {
+   "id": 3,
+   "question": "다음 작용이 있는 생약은?\n— guanidine 화합물로 당 대사에 작용해 혈당저하",
+   "choices": [
+    "박하",
+    "익모초",
+    "자소엽",
+    "향유",
+    "광곽향"
+   ],
+   "answer": "익모초",
+   "explanation": "익모초: guanidine 화합물로 당 대사에 작용해 혈당저하 (leonurine)\n\n보기 풀이\n✔ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)"
+  },
+  {
+   "id": 4,
+   "question": "익모초에서 다음 작용을 내는 성분은?\n— guanidine 화합물로 당 대사에 작용해 혈당저하",
+   "choices": [
+    "menthol",
+    "leonurine",
+    "perillaketone",
+    "thymol",
+    "thymol·carvacrol"
+   ],
+   "answer": "leonurine",
+   "explanation": "익모초 — guanidine 화합물로 당 대사에 작용해 혈당저하: leonurine"
+  },
+  {
+   "id": 5,
+   "question": "다음 작용이 있는 생약은?\n— 물추출물이 혈액응고를 촉진(지혈)",
+   "choices": [
+    "애엽",
+    "박하",
+    "구절초",
+    "히페리시초",
+    "마황"
+   ],
+   "answer": "애엽",
+   "explanation": "애엽: 물추출물이 혈액응고를 촉진(지혈)\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid"
+  },
+  {
+   "id": 6,
+   "question": "다음 작용이 있는 생약은?\n— cimetidine보다 약 5배 강한 항위염·항위궤양",
+   "choices": [
+    "구절초",
+    "애엽",
+    "빈카",
+    "현초",
+    "소계"
+   ],
+   "answer": "애엽",
+   "explanation": "애엽: cimetidine보다 약 5배 강한 항위염·항위궤양 (eupatilin)\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid"
+  },
+  {
+   "id": 7,
    "question": "애엽에서 다음 작용을 내는 성분은?\n— cimetidine보다 약 5배 강한 항위염·항위궤양",
    "choices": [
-    "eupatilin",
-    "linarin",
+    "capillarisin",
     "scoparone·capillarisin",
     "desacetylmatricarin",
-    "capillarisin"
+    "linarin",
+    "eupatilin"
    ],
    "answer": "eupatilin",
    "explanation": "애엽 — cimetidine보다 약 5배 강한 항위염·항위궤양: eupatilin"
   },
   {
-   "id": 3,
+   "id": 8,
    "question": "다음 작용이 있는 생약은?\n— CCl₄·acetaminophen 간손상에서 간세포 보호",
    "choices": [
-    "소계",
     "애엽",
-    "빈카",
+    "대마",
     "로벨리아초",
-    "자소엽"
+    "백굴채",
+    "소계"
    ],
    "answer": "애엽",
-   "explanation": "애엽: CCl₄·acetaminophen 간손상에서 간세포 보호\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid"
+   "explanation": "애엽: CCl₄·acetaminophen 간손상에서 간세포 보호\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)"
   },
   {
-   "id": 4,
+   "id": 9,
    "question": "다음 작용이 있는 생약은?\n— 정유의 항세균·항진균(monoterpene alcohol 분획이 가장 강함)",
    "choices": [
+    "음양곽",
     "구절초",
-    "소계",
-    "당약",
+    "박하",
     "애엽",
-    "음양곽"
+    "소계"
    ],
    "answer": "애엽",
-   "explanation": "애엽: 정유의 항세균·항진균(monoterpene alcohol 분획이 가장 강함)\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
+   "explanation": "애엽: 정유의 항세균·항진균(monoterpene alcohol 분획이 가장 강함)\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
   },
   {
-   "id": 5,
+   "id": 10,
    "question": "다음 작용이 있는 생약은?\n— carrageenan 유도 염증 억제",
    "choices": [
     "상기생",
-    "대계",
-    "음양곽",
+    "석곡",
     "소계",
-    "애엽"
+    "애엽",
+    "대계"
    ],
    "answer": "애엽",
-   "explanation": "애엽: carrageenan 유도 염증 억제 (eupatilin·jaceosidin)\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
+   "explanation": "애엽: carrageenan 유도 염증 억제 (eupatilin·jaceosidin)\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid"
   },
   {
-   "id": 6,
+   "id": 11,
    "question": "애엽에서 다음 작용을 내는 성분은?\n— carrageenan 유도 염증 억제",
    "choices": [
+    "pectolinarin",
+    "desacetylmatricarin",
     "hispidulin 7-O-neohesperidoside",
     "eupatilin·jaceosidin",
-    "desacetylmatricarin",
-    "linarin",
-    "pectolinarin"
+    "linarin"
    ],
    "answer": "eupatilin·jaceosidin",
    "explanation": "애엽 — carrageenan 유도 염증 억제: eupatilin·jaceosidin"
   },
   {
-   "id": 7,
+   "id": 12,
    "question": "다음 작용이 있는 생약은?\n— 백혈병 세포주(HL-60) 세포사멸 유도",
    "choices": [
-    "소계",
     "대계",
     "애엽",
-    "로벨리아초",
-    "사향초"
+    "백굴채",
+    "용아초",
+    "익모초"
    ],
    "answer": "애엽",
-   "explanation": "애엽: 백혈병 세포주(HL-60) 세포사멸 유도 (eupatilin)\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)"
+   "explanation": "애엽: 백혈병 세포주(HL-60) 세포사멸 유도 (eupatilin)\n\n보기 풀이\n✔ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin"
   },
   {
-   "id": 8,
+   "id": 13,
    "question": "애엽에서 다음 작용을 내는 성분은?\n— 백혈병 세포주(HL-60) 세포사멸 유도",
    "choices": [
-    "hispidulin 7-O-neohesperidoside",
     "eupatilin",
-    "linarin",
-    "pectolinarin",
-    "leonurine"
+    "scoparone·capillarisin",
+    "desacetylmatricarin",
+    "capillarisin",
+    "linarin"
    ],
    "answer": "eupatilin",
    "explanation": "애엽 — 백혈병 세포주(HL-60) 세포사멸 유도: eupatilin"
   },
   {
-   "id": 9,
+   "id": 14,
    "question": "다음 작용이 있는 생약은?\n— Leptospira 성장 억제(효과는 연교·황백과 비슷)",
    "choices": [
-    "용규",
     "소계",
-    "구절초",
+    "포공영",
+    "삼백초",
     "청호",
-    "포공영"
+    "음양곽"
    ],
    "answer": "청호",
-   "explanation": "청호: Leptospira 성장 억제(효과는 연교·황백과 비슷)\n\n보기 풀이\n✔ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid"
+   "explanation": "청호: Leptospira 성장 억제(효과는 연교·황백과 비슷)\n\n보기 풀이\n✔ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
   },
   {
-   "id": 10,
+   "id": 15,
    "question": "다음 작용이 있는 생약은?\n— n-BuOH 분획이 CCl₄ 간독성 동물의 간 항산화효소 수치를 높임",
    "choices": [
-    "대계",
-    "히페리시초",
+    "마황",
+    "현초",
     "청호",
-    "박하",
+    "대계",
     "소계"
    ],
    "answer": "청호",
-   "explanation": "청호: n-BuOH 분획이 CCl₄ 간독성 동물의 간 항산화효소 수치를 높임\n\n보기 풀이\n✔ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone"
+   "explanation": "청호: n-BuOH 분획이 CCl₄ 간독성 동물의 간 항산화효소 수치를 높임\n\n보기 풀이\n✔ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin"
   },
   {
-   "id": 11,
+   "id": 16,
    "question": "다음 작용이 있는 생약은?\n— 소장 연동운동 촉진",
    "choices": [
-    "상기생",
-    "백굴채",
     "용규",
     "자소엽",
+    "소계",
+    "빈카",
     "익모초"
    ],
    "answer": "자소엽",
-   "explanation": "자소엽: 소장 연동운동 촉진 (perillaketone)\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)"
+   "explanation": "자소엽: 소장 연동운동 촉진 (perillaketone)\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid"
   },
   {
-   "id": 12,
+   "id": 17,
    "question": "자소엽에서 다음 작용을 내는 성분은?\n— 소장 연동운동 촉진",
    "choices": [
+    "perillaketone",
     "prehispanolone",
-    "menthol",
     "thymol",
     "leonurine",
-    "perillaketone"
+    "menthol"
    ],
    "answer": "perillaketone",
    "explanation": "자소엽 — 소장 연동운동 촉진: perillaketone"
   },
   {
-   "id": 13,
+   "id": 18,
    "question": "다음 작용이 있는 생약은?\n— HIV-1의 침입·초기 복제 방해",
    "choices": [
-    "대마",
-    "마황",
-    "익모초",
-    "상기생",
-    "자소엽"
+    "히페리시초",
+    "자소엽",
+    "석곡",
+    "어성초",
+    "익모초"
    ],
    "answer": "자소엽",
-   "explanation": "자소엽: HIV-1의 침입·초기 복제 방해 (Pf-gp6)\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid"
+   "explanation": "자소엽: HIV-1의 침입·초기 복제 방해 (Pf-gp6)\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone"
   },
   {
-   "id": 14,
+   "id": 19,
    "question": "자소엽에서 다음 작용을 내는 성분은?\n— HIV-1의 침입·초기 복제 방해",
    "choices": [
+    "menthol",
     "leonurine",
     "prehispanolone",
-    "Pf-gp6",
-    "thymol·carvacrol",
-    "thymol"
+    "thymol",
+    "Pf-gp6"
    ],
    "answer": "Pf-gp6",
    "explanation": "자소엽 — HIV-1의 침입·초기 복제 방해: Pf-gp6"
   },
   {
-   "id": 15,
+   "id": 20,
    "question": "다음 작용이 있는 생약은?\n— 항백선균·강한 방부 작용",
    "choices": [
-    "어성초",
+    "대계",
     "익모초",
-    "상기생",
     "자소엽",
-    "대마"
-   ],
-   "answer": "자소엽",
-   "explanation": "자소엽: 항백선균·강한 방부 작용 (perillaldehyde)\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)"
-  },
-  {
-   "id": 16,
-   "question": "자소엽에서 다음 작용을 내는 성분은?\n— 항백선균·강한 방부 작용",
-   "choices": [
-    "prehispanolone",
-    "menthol",
-    "leonurine",
-    "thymol",
-    "perillaldehyde"
-   ],
-   "answer": "perillaldehyde",
-   "explanation": "자소엽 — 항백선균·강한 방부 작용: perillaldehyde"
-  },
-  {
-   "id": 17,
-   "question": "다음 작용이 있는 생약은?\n— 사구체 혈관간세포 과다증식을 막아 사구체신염 억제",
-   "choices": [
-    "석곡",
-    "자소엽",
-    "음양곽",
-    "상기생",
-    "백굴채"
-   ],
-   "answer": "자소엽",
-   "explanation": "자소엽: 사구체 혈관간세포 과다증식을 막아 사구체신염 억제 (rosmarinic acid)\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
-  },
-  {
-   "id": 18,
-   "question": "자소엽에서 다음 작용을 내는 성분은?\n— 사구체 혈관간세포 과다증식을 막아 사구체신염 억제",
-   "choices": [
-    "hispidulin 7-O-neohesperidoside",
-    "rosmarinic acid",
-    "thymol",
-    "menthol",
-    "thymol·carvacrol"
-   ],
-   "answer": "rosmarinic acid",
-   "explanation": "자소엽 — 사구체 혈관간세포 과다증식을 막아 사구체신염 억제: rosmarinic acid"
-  },
-  {
-   "id": 19,
-   "question": "다음 작용이 있는 생약은?\n— 항알러지(tranilast보다 강함)",
-   "choices": [
     "마황",
-    "당약",
-    "음양곽",
-    "자소엽",
-    "익모초"
+    "석곡"
    ],
    "answer": "자소엽",
-   "explanation": "자소엽: 항알러지(tranilast보다 강함) (rosmarinic acid)\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid"
-  },
-  {
-   "id": 20,
-   "question": "자소엽에서 다음 작용을 내는 성분은?\n— 항알러지(tranilast보다 강함)",
-   "choices": [
-    "menthol",
-    "thymol",
-    "leonurine",
-    "prehispanolone",
-    "rosmarinic acid"
-   ],
-   "answer": "rosmarinic acid",
-   "explanation": "자소엽 — 항알러지(tranilast보다 강함): rosmarinic acid"
+   "explanation": "자소엽: 항백선균·강한 방부 작용 (perillaldehyde)\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid"
   }
  ]
 }

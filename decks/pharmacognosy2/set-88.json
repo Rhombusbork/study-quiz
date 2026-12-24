@@ -8,24 +8,24 @@
    "id": 1,
    "question": "다음 중 국화과 Compositae 생약은?",
    "choices": [
-    "연교",
     "오미자",
-    "사군자",
-    "부소맥",
-    "우방자"
+    "우방자",
+    "등피",
+    "지실",
+    "고추"
    ],
    "answer": "우방자",
-   "explanation": "보기 풀이\n✔ 우방자 = 국화과 Compositae\n✗ 연교 = 물푸레나무과 Oleaceae\n✗ 부소맥 = 벼과 Gramineae\n✗ 사군자 = 사군자과 Combretaceae\n✗ 오미자 = 오미자과 Schisandraceae"
+   "explanation": "보기 풀이\n✔ 우방자 = 국화과 Compositae\n✗ 등피 = 운향과 Rutaceae\n✗ 고추 = 가지과 Solanaceae\n✗ 오미자 = 오미자과 Schisandraceae\n✗ 지실 = 운향과 Rutaceae"
   },
   {
    "id": 2,
    "question": "익지(Alpiniae Oxyphyllae Fructus)의 과명은?",
    "choices": [
-    "갈매나무과 Rhamnaceae",
-    "운향과 Rutaceae",
+    "사군자과 Combretaceae",
+    "장미과 Rosaceae",
     "생강과 Zingiberaceae",
-    "국화과 Compositae",
-    "장미과 Rosaceae"
+    "운향과 Rutaceae",
+    "남가새과 Zygophyllaceae"
    ],
    "answer": "생강과 Zingiberaceae",
    "explanation": "익지 → 생강과 Zingiberaceae\n같은 과(중간 범위): 사인, 소두구, 백두구, 초과, 초두구, 익지"
@@ -34,24 +34,24 @@
    "id": 3,
    "question": "다음 중 생강과 Zingiberaceae 생약은?",
    "choices": [
-    "구기자",
-    "익지",
-    "오수유",
-    "산초",
-    "후추"
+    "등피",
+    "사군자",
+    "영실",
+    "여정실",
+    "익지"
    ],
    "answer": "익지",
-   "explanation": "보기 풀이\n✔ 익지 = 생강과 Zingiberaceae\n✗ 산초 = 운향과 Rutaceae\n✗ 후추 = 후추과 Piperaceae\n✗ 오수유 = 운향과 Rutaceae\n✗ 구기자 = 가지과 Solanaceae"
+   "explanation": "보기 풀이\n✔ 익지 = 생강과 Zingiberaceae\n✗ 등피 = 운향과 Rutaceae\n✗ 여정실 = 물푸레나무과 Oleaceae\n✗ 영실 = 장미과 Rosaceae\n✗ 사군자 = 사군자과 Combretaceae"
   },
   {
    "id": 4,
    "question": "무환자나무과의 라틴 과명은?",
    "choices": [
-    "Magnoliaceae",
     "Sapindaceae",
-    "Gramineae",
-    "Combretaceae",
-    "Apocynaceae"
+    "Orobanchaceae",
+    "Simaroubaceae",
+    "Campanulaceae",
+    "Schisandraceae"
    ],
    "answer": "Sapindaceae",
    "explanation": "무환자나무과 = Sapindaceae"
@@ -60,53 +60,53 @@
    "id": 5,
    "question": "nuezhenide을(를) 함유하는 생약은?",
    "choices": [
-    "지각",
+    "연교",
+    "오매",
     "여정실",
-    "오수유",
-    "오미자",
-    "연교"
+    "우방자",
+    "사군자"
    ],
    "answer": "여정실",
-   "explanation": "nuezhenide = 여정실의 secoiridoid glycoside\n\n보기 풀이\n✔ 여정실(Ligustri Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 iridoid(secoiridoid 배당체)\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan\n✗ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid"
+   "explanation": "nuezhenide = 여정실의 secoiridoid glycoside\n\n보기 풀이\n✔ 여정실(Ligustri Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 iridoid(secoiridoid 배당체)\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)\n✗ 우방자(Arctii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 lignan"
   },
   {
    "id": 6,
    "question": "specnuezhenide을(를) 함유하는 생약은?",
    "choices": [
-    "고추",
-    "연교",
+    "대추",
     "여정실",
-    "용안육",
-    "사군자"
+    "청피",
+    "사상자",
+    "연교"
    ],
    "answer": "여정실",
-   "explanation": "specnuezhenide = 여정실의 secoiridoid glycoside\n\n보기 풀이\n✔ 여정실(Ligustri Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 iridoid(secoiridoid 배당체)\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)"
+   "explanation": "specnuezhenide = 여정실의 secoiridoid glycoside\n\n보기 풀이\n✔ 여정실(Ligustri Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 iridoid(secoiridoid 배당체)\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유"
   },
   {
    "id": 7,
    "question": "ligustroside을(를) 함유하는 생약은?",
    "choices": [
-    "여정실",
-    "연교",
-    "대추",
-    "마리아엉겅퀴",
-    "창이자"
+    "산초",
+    "청피",
+    "초두구",
+    "지실",
+    "여정실"
    ],
    "answer": "여정실",
-   "explanation": "ligustroside = 여정실의 secoiridoid glycoside\n\n보기 풀이\n✔ 여정실(Ligustri Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 iridoid(secoiridoid 배당체)\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 창이자(Xanthii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 sesquiterpenoid(xanthanolide)\n✗ 마리아엉겅퀴(Silybi Mariani Fructus) = 국화과 Compositae, 열매, 주성분 flavonolignan"
+   "explanation": "ligustroside = 여정실의 secoiridoid glycoside\n\n보기 풀이\n✔ 여정실(Ligustri Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 iridoid(secoiridoid 배당체)\n✗ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone"
   },
   {
    "id": 8,
    "question": "여정실의 성분으로 옳은 것은?",
    "choices": [
-    "tsaokoin",
-    "torilin",
-    "nuezhenide",
-    "capsaicin",
-    "matairesinol"
+    "α-sanshool",
+    "catalposide",
+    "humulone",
+    "matairesinol",
+    "nuezhenide"
    ],
    "answer": "nuezhenide",
-   "explanation": "nuezhenide → 여정실\nmatairesinol → 연교\ntsaokoin → 초과\ntorilin → 사상자\ncapsaicin → 고추"
+   "explanation": "nuezhenide → 여정실\nmatairesinol → 연교\nα-sanshool → 산초\nhumulone → 홉\ncatalposide → 자실"
   },
   {
    "id": 9,
@@ -115,154 +115,154 @@
     "영실",
     "오매",
     "산사",
-    "초과",
-    "복분자"
+    "복분자",
+    "자실"
    ],
    "answer": "영실",
-   "explanation": "multiflorin A = 영실의 flavonoid glycoside\n\n보기 풀이\n✔ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)"
+   "explanation": "multiflorin A = 영실의 flavonoid glycoside\n\n보기 풀이\n✔ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 자실(Catalpae Fructus) = 능소화과 Bignoniaceae, 열매, 주성분 iridoid(배당체)\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)"
   },
   {
    "id": 10,
    "question": "multiflorin B을(를) 함유하는 생약은?",
    "choices": [
-    "산사",
-    "복분자",
+    "홉",
+    "귤핵",
     "오매",
-    "산수유",
+    "복분자",
     "영실"
    ],
    "answer": "영실",
-   "explanation": "multiflorin B = 영실의 flavonoid glycoside\n\n보기 풀이\n✔ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 산수유(Corni Fructus) = 층층나무과 Cornaceae, 잘 익은 열매에서 씨를 제거한 것(과육), 주성분 iridoid"
+   "explanation": "multiflorin B = 영실의 flavonoid glycoside\n\n보기 풀이\n✔ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)\n✗ 귤핵(Citri Unshiu Semen) = 운향과 Rutaceae, 잘 익은 씨, 주성분 limonoid(고미 성분)·지방유"
   },
   {
    "id": 11,
    "question": "multinoside A을(를) 함유하는 생약은?",
    "choices": [
-    "영실",
-    "오매",
-    "치자",
+    "복분자",
     "산사",
-    "복분자"
+    "오매",
+    "영실",
+    "지구자"
    ],
    "answer": "영실",
-   "explanation": "multinoside A = 영실의 flavonoid glycoside\n\n보기 풀이\n✔ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 치자(Gardeniae Fructus) = 꼭두서니과 Rubiaceae, 잘 익은 열매(그대로 또는 데치거나 찐 것), 주성분 iridoid"
+   "explanation": "multinoside A = 영실의 flavonoid glycoside\n\n보기 풀이\n✔ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 지구자(Hoveniae Semen seu Fructus) = 갈매나무과 Rhamnaceae, 열매자루가 달린 열매 또는 씨, 주성분 flavonoid·triterpenoid saponin"
   },
   {
    "id": 12,
    "question": "영실의 성분으로 옳은 것은?",
    "choices": [
-    "quercetin glycoside",
-    "citrusin I",
-    "coreanoside F1",
+    "capsaicin",
     "succinic acid",
+    "quercetin glycoside",
+    "coreanoside F1",
     "multiflorin A"
    ],
    "answer": "multiflorin A",
-   "explanation": "multiflorin A → 영실\nsuccinic acid → 오매\nquercetin glycoside → 산사\ncoreanoside F1 → 복분자\ncitrusin I → 청피"
+   "explanation": "multiflorin A → 영실\ncoreanoside F1 → 복분자\ncapsaicin → 고추\nsuccinic acid → 오매\nquercetin glycoside → 산사"
   },
   {
    "id": 13,
    "question": "hederagenin을(를) 함유하는 생약은?",
    "choices": [
-    "우방자",
-    "오수유",
-    "팔각회향",
+    "초과",
+    "진피",
     "예지자",
-    "청피"
+    "익지",
+    "지구자"
    ],
    "answer": "예지자",
-   "explanation": "hederagenin = 예지자의 triterpenoid saponin ⓘ\n\n보기 풀이\n✔ 예지자(Akebiae Fructus) = 으름덩굴과 Lardizabalaceae, 잘 익은 열매, 주성분 triterpenoid saponin\n✗ 우방자(Arctii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 lignan\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유"
+   "explanation": "hederagenin = 예지자의 triterpenoid saponin ⓘ\n\n보기 풀이\n✔ 예지자(Akebiae Fructus) = 으름덩굴과 Lardizabalaceae, 잘 익은 열매, 주성분 triterpenoid saponin\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 익지(Alpiniae Oxyphyllae Fructus) = 생강과 Zingiberaceae, 열매, 주성분 정유(sesquiterpenoid)·diarylheptanoid\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 지구자(Hoveniae Semen seu Fructus) = 갈매나무과 Rhamnaceae, 열매자루가 달린 열매 또는 씨, 주성분 flavonoid·triterpenoid saponin"
   },
   {
    "id": 14,
    "question": "collinsonidin을(를) 함유하는 생약은?",
    "choices": [
-    "귤핵",
+    "지실",
+    "지구자",
+    "사상자",
     "구기자",
-    "예지자",
-    "초두구",
-    "치자"
+    "예지자"
    ],
    "answer": "예지자",
-   "explanation": "collinsonidin = 예지자의 triterpenoid saponin ⓘ\n\n보기 풀이\n✔ 예지자(Akebiae Fructus) = 으름덩굴과 Lardizabalaceae, 잘 익은 열매, 주성분 triterpenoid saponin\n✗ 귤핵(Citri Unshiu Semen) = 운향과 Rutaceae, 잘 익은 씨, 주성분 limonoid(고미 성분)·지방유\n✗ 치자(Gardeniae Fructus) = 꼭두서니과 Rubiaceae, 잘 익은 열매(그대로 또는 데치거나 찐 것), 주성분 iridoid\n✗ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)"
+   "explanation": "collinsonidin = 예지자의 triterpenoid saponin ⓘ\n\n보기 풀이\n✔ 예지자(Akebiae Fructus) = 으름덩굴과 Lardizabalaceae, 잘 익은 열매, 주성분 triterpenoid saponin\n✗ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 지구자(Hoveniae Semen seu Fructus) = 갈매나무과 Rhamnaceae, 열매자루가 달린 열매 또는 씨, 주성분 flavonoid·triterpenoid saponin\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)"
   },
   {
    "id": 15,
    "question": "kalopanaxsaponin A을(를) 함유하는 생약은?",
    "choices": [
+    "산사",
     "예지자",
-    "익지",
-    "연교",
-    "천련자",
-    "초과"
+    "자실",
+    "후추",
+    "우방자"
    ],
    "answer": "예지자",
-   "explanation": "kalopanaxsaponin A = 예지자의 triterpenoid saponin ⓘ\n\n보기 풀이\n✔ 예지자(Akebiae Fructus) = 으름덩굴과 Lardizabalaceae, 잘 익은 열매, 주성분 triterpenoid saponin\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 천련자(Meliae Fructus) = 멀구슬나무과 Meliaceae, 열매, 주성분 limonoid\n✗ 익지(Alpiniae Oxyphyllae Fructus) = 생강과 Zingiberaceae, 열매, 주성분 정유(sesquiterpenoid)·diarylheptanoid\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)"
+   "explanation": "kalopanaxsaponin A = 예지자의 triterpenoid saponin ⓘ\n\n보기 풀이\n✔ 예지자(Akebiae Fructus) = 으름덩굴과 Lardizabalaceae, 잘 익은 열매, 주성분 triterpenoid saponin\n✗ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide\n✗ 우방자(Arctii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 lignan\n✗ 자실(Catalpae Fructus) = 능소화과 Bignoniaceae, 열매, 주성분 iridoid(배당체)\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid"
   },
   {
    "id": 16,
    "question": "예지자의 성분으로 옳은 것은?",
    "choices": [
-    "toosendanin",
-    "multiflorin A",
-    "evodiamine",
-    "hederagenin",
-    "1,4-cineole"
+    "α-sanshool",
+    "nobiletin",
+    "quercetin glycoside",
+    "schisandrin A~C",
+    "hederagenin"
    ],
    "answer": "hederagenin",
-   "explanation": "hederagenin → 예지자\nevodiamine → 오수유\nmultiflorin A → 영실\ntoosendanin → 천련자\n1,4-cineole → 백두구"
+   "explanation": "hederagenin → 예지자\nnobiletin → 진피\nα-sanshool → 산초\nquercetin glycoside → 산사\nschisandrin A~C → 오미자"
   },
   {
    "id": 17,
    "question": "succinic acid을(를) 함유하는 생약은?",
    "choices": [
-    "복분자",
+    "구기자",
+    "대추",
+    "산사",
     "오매",
-    "영실",
-    "우방자",
-    "산사"
+    "복분자"
    ],
    "answer": "오매",
-   "explanation": "succinic acid = 오매의 유기산\n\n보기 풀이\n✔ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 우방자(Arctii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 lignan"
+   "explanation": "succinic acid = 오매의 유기산\n\n보기 풀이\n✔ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)"
   },
   {
    "id": 18,
    "question": "tartaric acid을(를) 함유하는 생약은?",
    "choices": [
-    "산사",
-    "백두구",
-    "영실",
     "오매",
+    "연교",
+    "자실",
+    "산사",
     "복분자"
    ],
    "answer": "오매",
-   "explanation": "tartaric acid = 오매의 유기산\n\n보기 풀이\n✔ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)"
+   "explanation": "tartaric acid = 오매의 유기산\n\n보기 풀이\n✔ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 자실(Catalpae Fructus) = 능소화과 Bignoniaceae, 열매, 주성분 iridoid(배당체)"
   },
   {
    "id": 19,
    "question": "mumefural을(를) 함유하는 생약은?",
    "choices": [
-    "산사",
     "오매",
+    "영실",
+    "진피",
     "복분자",
-    "구기자",
-    "영실"
+    "산사"
    ],
    "answer": "오매",
-   "explanation": "mumefural = 오매의 가열 생성물\n\n보기 풀이\n✔ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)"
+   "explanation": "mumefural = 오매의 가열 생성물\n\n보기 풀이\n✔ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone"
   },
   {
    "id": 20,
    "question": "오매의 성분으로 옳은 것은?",
    "choices": [
+    "nobiletin",
     "coreanoside F1",
     "succinic acid",
-    "multiflorin A",
-    "quercetin glycoside",
-    "1,4-cineole"
+    "katsumadain A",
+    "multiflorin A"
    ],
    "answer": "succinic acid",
-   "explanation": "succinic acid → 오매\nmultiflorin A → 영실\nquercetin glycoside → 산사\ncoreanoside F1 → 복분자\n1,4-cineole → 백두구"
+   "explanation": "succinic acid → 오매\ncoreanoside F1 → 복분자\nmultiflorin A → 영실\nkatsumadain A → 초두구\nnobiletin → 진피"
   }
  ]
 }
