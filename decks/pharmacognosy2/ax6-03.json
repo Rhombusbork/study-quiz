@@ -1,0 +1,267 @@
+{
+ "deckId": "pharmacognosy2-ax6-03",
+ "subject": "생약학Ⅱ 중간 · ⑥ 약리",
+ "title": "⑥ 약리 03 · 과실류~전초류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "홉에서 다음 작용을 내는 성분은?\n— phytoestrogen 작용",
+   "choices": [
+    "forsythiaside·suspensoside",
+    "8-prenylnaringenin",
+    "capsaicin",
+    "silymarin",
+    "oleamide"
+   ],
+   "answer": "8-prenylnaringenin",
+   "explanation": "홉 — phytoestrogen 작용: 8-prenylnaringenin"
+  },
+  {
+   "id": 2,
+   "question": "다음 작용이 있는 생약은?\n— 항균·살충",
+   "choices": [
+    "오미자",
+    "연교",
+    "대추",
+    "팔각회향",
+    "회향"
+   ],
+   "answer": "회향",
+   "explanation": "회향: 항균·살충 ((+)-fenchone)\n\n보기 풀이\n✔ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan"
+  },
+  {
+   "id": 3,
+   "question": "회향에서 다음 작용을 내는 성분은?\n— 항균·살충",
+   "choices": [
+    "forsythiaside·suspensoside",
+    "oleanolic acid·ursolic acid",
+    "정유·flavonoid",
+    "oleamide",
+    "(+)-fenchone"
+   ],
+   "answer": "(+)-fenchone",
+   "explanation": "회향 — 항균·살충: (+)-fenchone"
+  },
+  {
+   "id": 4,
+   "question": "다음 작용이 있는 생약은?\n— 에스트로겐 유사 작용",
+   "choices": [
+    "팔각회향",
+    "오미자",
+    "회향",
+    "연교",
+    "지실"
+   ],
+   "answer": "회향",
+   "explanation": "회향: 에스트로겐 유사 작용 (dianethole·photoanethole)\n\n보기 풀이\n✔ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan"
+  },
+  {
+   "id": 5,
+   "question": "회향에서 다음 작용을 내는 성분은?\n— 에스트로겐 유사 작용",
+   "choices": [
+    "capsaicin",
+    "flavonoid",
+    "dianethole·photoanethole",
+    "genipin·crocin·crocetin",
+    "crataegolic acid"
+   ],
+   "answer": "dianethole·photoanethole",
+   "explanation": "회향 — 에스트로겐 유사 작용: dianethole·photoanethole"
+  },
+  {
+   "id": 6,
+   "question": "다음 작용이 있는 생약은?\n— 건위 — 연동운동·위산분비 촉진",
+   "choices": [
+    "대추",
+    "산초",
+    "후추",
+    "홉",
+    "고추"
+   ],
+   "answer": "후추",
+   "explanation": "후추: 건위 — 연동운동·위산분비 촉진\n\n보기 풀이\n✔ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)"
+  },
+  {
+   "id": 7,
+   "question": "다음 작용이 있는 생약은?\n— 살충·항세균",
+   "choices": [
+    "대추",
+    "오미자",
+    "후추",
+    "마리아엉겅퀴",
+    "진피"
+   ],
+   "answer": "후추",
+   "explanation": "후추: 살충·항세균 (piperine·retrofractamide A)\n\n보기 풀이\n✔ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide\n✗ 마리아엉겅퀴(Silybi Mariani Fructus) = 국화과 Compositae, 열매, 주성분 flavonolignan\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone"
+  },
+  {
+   "id": 8,
+   "question": "후추에서 다음 작용을 내는 성분은?\n— 살충·항세균",
+   "choices": [
+    "piperine·retrofractamide A",
+    "crataegolic acid",
+    "nobiletin",
+    "정유·flavonoid",
+    "hesperidin"
+   ],
+   "answer": "piperine·retrofractamide A",
+   "explanation": "후추 — 살충·항세균: piperine·retrofractamide A"
+  },
+  {
+   "id": 9,
+   "question": "다음 작용이 있는 생약은?\n— 건위 — 소화액 분비 촉진, 구토 억제",
+   "choices": [
+    "현초",
+    "광곽향",
+    "박하",
+    "마황",
+    "히페리시초"
+   ],
+   "answer": "광곽향",
+   "explanation": "광곽향: 건위 — 소화액 분비 촉진, 구토 억제\n\n보기 풀이\n✔ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin"
+  },
+  {
+   "id": 10,
+   "question": "다음 작용이 있는 생약은?\n— 위액·담즙·췌액 분비 증가",
+   "choices": [
+    "빈카",
+    "대마",
+    "인진호",
+    "당약",
+    "마황"
+   ],
+   "answer": "당약",
+   "explanation": "당약: 위액·담즙·췌액 분비 증가 (swertiamarin)\n\n보기 풀이\n✔ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid"
+  },
+  {
+   "id": 11,
+   "question": "당약에서 다음 작용을 내는 성분은?\n— 위액·담즙·췌액 분비 증가",
+   "choices": [
+    "vincamine",
+    "swertiamarin",
+    "menthol",
+    "geraniin",
+    "vinblastine·vincristine"
+   ],
+   "answer": "swertiamarin",
+   "explanation": "당약 — 위액·담즙·췌액 분비 증가: swertiamarin"
+  },
+  {
+   "id": 12,
+   "question": "다음 작용이 있는 생약은?\n— 행복감·환각·감각 이상 — 약리작용은 주로 THC",
+   "choices": [
+    "빈카",
+    "대마",
+    "히페리시초",
+    "박하",
+    "인진호"
+   ],
+   "answer": "대마",
+   "explanation": "대마: 행복감·환각·감각 이상 — 약리작용은 주로 THC (THC)\n\n보기 풀이\n✔ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone"
+  },
+  {
+   "id": 13,
+   "question": "다음 작용이 있는 생약은?\n— 기관지 확장·안압 저하·진토",
+   "choices": [
+    "대마",
+    "당약",
+    "히페리시초",
+    "로벨리아초",
+    "박하"
+   ],
+   "answer": "대마",
+   "explanation": "대마: 기관지 확장·안압 저하·진토 (THC)\n\n보기 풀이\n✔ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone"
+  },
+  {
+   "id": 14,
+   "question": "대마에서 다음 작용을 내는 성분은?\n— 기관지 확장·안압 저하·진토",
+   "choices": [
+    "THC",
+    "capillarisin",
+    "swertiamarin",
+    "scoparone·capillarisin",
+    "amarogentin·bellidifolin"
+   ],
+   "answer": "THC",
+   "explanation": "대마 — 기관지 확장·안압 저하·진토: THC"
+  },
+  {
+   "id": 15,
+   "question": "다음 작용이 있는 생약은?\n— 호흡 흥분",
+   "choices": [
+    "빈카",
+    "마황",
+    "음양곽",
+    "로벨리아초",
+    "당약"
+   ],
+   "answer": "로벨리아초",
+   "explanation": "로벨리아초: 호흡 흥분 (lobeline)\n\n보기 풀이\n✔ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
+  },
+  {
+   "id": 16,
+   "question": "로벨리아초에서 다음 작용을 내는 성분은?\n— 호흡 흥분",
+   "choices": [
+    "lobeline",
+    "pseudoephedrine",
+    "menthol",
+    "ephedradine",
+    "ephedrine"
+   ],
+   "answer": "lobeline",
+   "explanation": "로벨리아초 — 호흡 흥분: lobeline"
+  },
+  {
+   "id": 17,
+   "question": "다음 작용이 있는 생약은?\n— 기관지 확장(β-adrenergic)",
+   "choices": [
+    "음양곽",
+    "히페리시초",
+    "당약",
+    "로벨리아초",
+    "빈카"
+   ],
+   "answer": "로벨리아초",
+   "explanation": "로벨리아초: 기관지 확장(β-adrenergic) (lobeline)\n\n보기 풀이\n✔ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid"
+  },
+  {
+   "id": 18,
+   "question": "로벨리아초에서 다음 작용을 내는 성분은?\n— 기관지 확장(β-adrenergic)",
+   "choices": [
+    "hypericin",
+    "lobeline",
+    "THC",
+    "hyperforin",
+    "geraniin"
+   ],
+   "answer": "lobeline",
+   "explanation": "로벨리아초 — 기관지 확장(β-adrenergic): lobeline"
+  },
+  {
+   "id": 19,
+   "question": "다음 작용이 있는 생약은?\n— 발한·해열·기관지 평활근 이완(진해)·혈압 상승",
+   "choices": [
+    "마황",
+    "당약",
+    "박하",
+    "광곽향",
+    "대마"
+   ],
+   "answer": "마황",
+   "explanation": "마황: 발한·해열·기관지 평활근 이완(진해)·혈압 상승 (ephedrine)\n\n보기 풀이\n✔ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid"
+  },
+  {
+   "id": 20,
+   "question": "마황에서 다음 작용을 내는 성분은?\n— 발한·해열·기관지 평활근 이완(진해)·혈압 상승",
+   "choices": [
+    "ephedrine",
+    "geraniin",
+    "hyperforin",
+    "THC",
+    "hypericin"
+   ],
+   "answer": "ephedrine",
+   "explanation": "마황 — 발한·해열·기관지 평활근 이완(진해)·혈압 상승: ephedrine"
+  }
+ ]
+}

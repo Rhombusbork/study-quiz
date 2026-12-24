@@ -1,0 +1,267 @@
+{
+ "deckId": "pharmacognosy2-ax7-02",
+ "subject": "생약학Ⅱ 중간 · ⑦ 응용·확인",
+ "title": "⑦ 응용·확인 02 · 전초류~엽류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "다음 용도로 쓰는 생약은?\n— 방향성 건위약 — 여름철 식체·감기, 구토, 설사",
+   "choices": [
+    "대마",
+    "박하",
+    "히페리시초",
+    "광곽향",
+    "로벨리아초"
+   ],
+   "answer": "광곽향",
+   "explanation": "광곽향: 방향성 건위약 — 여름철 식체·감기, 구토, 설사\n\n보기 풀이\n✔ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone"
+  },
+  {
+   "id": 2,
+   "question": "다음 용도로 쓰는 생약은?\n— 고미건위약 — 소화불량, 식욕부진",
+   "choices": [
+    "로벨리아초",
+    "대마",
+    "인진호",
+    "마황",
+    "당약"
+   ],
+   "answer": "당약",
+   "explanation": "당약: 고미건위약 — 소화불량, 식욕부진\n\n보기 풀이\n✔ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid"
+  },
+  {
+   "id": 3,
+   "question": "다음 확인시험을 하는 생약은?\n— TLC로 swertiamarin 확인",
+   "choices": [
+    "음양곽",
+    "로벨리아초",
+    "당약",
+    "대마",
+    "박하"
+   ],
+   "answer": "당약",
+   "explanation": "당약: TLC로 swertiamarin 확인\n\n보기 풀이\n✔ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)"
+  },
+  {
+   "id": 4,
+   "question": "다음 용도로 쓰는 생약은?\n— 환각제(법으로 금지·제한), 진정·진통·최면",
+   "choices": [
+    "대마",
+    "광곽향",
+    "현초",
+    "당약",
+    "히페리시초"
+   ],
+   "answer": "대마",
+   "explanation": "대마: 환각제(법으로 금지·제한), 진정·진통·최면\n\n보기 풀이\n✔ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
+  },
+  {
+   "id": 5,
+   "question": "다음 용도로 쓰는 생약은?\n— lobeline(호흡흥분약) 원료 — 신생아 가사, 가스·마취제 중독, 금연보조제",
+   "choices": [
+    "빈카",
+    "대마",
+    "로벨리아초",
+    "광곽향",
+    "인진호"
+   ],
+   "answer": "로벨리아초",
+   "explanation": "로벨리아초: lobeline(호흡흥분약) 원료 — 신생아 가사, 가스·마취제 중독, 금연보조제\n\n보기 풀이\n✔ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid"
+  },
+  {
+   "id": 6,
+   "question": "다음 용도로 쓰는 생약은?\n— 발한, 진해, 이뇨약",
+   "choices": [
+    "로벨리아초",
+    "현초",
+    "빈카",
+    "마황",
+    "박하"
+   ],
+   "answer": "마황",
+   "explanation": "마황: 발한, 진해, 이뇨약\n\n보기 풀이\n✔ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)"
+  },
+  {
+   "id": 7,
+   "question": "다음 용도로 쓰는 생약은?\n— 방향성 건위·구풍약, 멘톨 원료, 구강청결제",
+   "choices": [
+    "빈카",
+    "음양곽",
+    "박하",
+    "히페리시초",
+    "광곽향"
+   ],
+   "answer": "박하",
+   "explanation": "박하: 방향성 건위·구풍약, 멘톨 원료, 구강청결제\n\n보기 풀이\n✔ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
+  },
+  {
+   "id": 8,
+   "question": "다음 용도로 쓰는 생약은?\n— Hodgkin병·백혈병 치료(vincristine·vinblastine), 반합성 vindesine·vinorelbine 원료",
+   "choices": [
+    "박하",
+    "광곽향",
+    "로벨리아초",
+    "당약",
+    "빈카"
+   ],
+   "answer": "빈카",
+   "explanation": "빈카: Hodgkin병·백혈병 치료(vincristine·vinblastine), 반합성 vindesine·vinorelbine 원료\n\n보기 풀이\n✔ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid"
+  },
+  {
+   "id": 9,
+   "question": "다음 용도로 쓰는 생약은?\n— 강정, 강심, 이뇨, 신경성 강장제 — 발기부전, 갱년기 고혈압",
+   "choices": [
+    "음양곽",
+    "로벨리아초",
+    "광곽향",
+    "마황",
+    "당약"
+   ],
+   "answer": "음양곽",
+   "explanation": "음양곽: 강정, 강심, 이뇨, 신경성 강장제 — 발기부전, 갱년기 고혈압\n\n보기 풀이\n✔ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid"
+  },
+  {
+   "id": 10,
+   "question": "다음 확인시험을 하는 생약은?\n— TLC로 icariin 확인",
+   "choices": [
+    "로벨리아초",
+    "음양곽",
+    "당약",
+    "인진호",
+    "히페리시초"
+   ],
+   "answer": "음양곽",
+   "explanation": "음양곽: TLC로 icariin 확인\n\n보기 풀이\n✔ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
+  },
+  {
+   "id": 11,
+   "question": "다음 용도로 쓰는 생약은?\n— 소염성 이뇨·이담약 — 황달, 간염, 담낭염",
+   "choices": [
+    "박하",
+    "당약",
+    "현초",
+    "인진호",
+    "음양곽"
+   ],
+   "answer": "인진호",
+   "explanation": "인진호: 소염성 이뇨·이담약 — 황달, 간염, 담낭염\n\n보기 풀이\n✔ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
+  },
+  {
+   "id": 12,
+   "question": "다음 용도로 쓰는 생약은?\n— 건위·정장약 — 대장염 등의 설사, 수렴",
+   "choices": [
+    "당약",
+    "음양곽",
+    "현초",
+    "히페리시초",
+    "빈카"
+   ],
+   "answer": "현초",
+   "explanation": "현초: 건위·정장약 — 대장염 등의 설사, 수렴\n\n보기 풀이\n✔ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
+  },
+  {
+   "id": 13,
+   "question": "다음 확인시험을 하는 생약은?\n— 물로 끓인 여액 + FeCl3 → 흑청색(tannin)",
+   "choices": [
+    "대마",
+    "광곽향",
+    "당약",
+    "현초",
+    "인진호"
+   ],
+   "answer": "현초",
+   "explanation": "현초: 물로 끓인 여액 + FeCl3 → 흑청색(tannin)\n\n보기 풀이\n✔ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
+  },
+  {
+   "id": 14,
+   "question": "다음 용도로 쓰는 생약은?\n— 항우울제, 국소 화상·피부소양증",
+   "choices": [
+    "인진호",
+    "히페리시초",
+    "광곽향",
+    "당약",
+    "대마"
+   ],
+   "answer": "히페리시초",
+   "explanation": "히페리시초: 항우울제, 국소 화상·피부소양증\n\n보기 풀이\n✔ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid"
+  },
+  {
+   "id": 15,
+   "question": "다음 용도로 쓰는 생약은?\n— caffeine 제조원료, 기호음료, 소화불량·이질",
+   "choices": [
+    "은행엽",
+    "우바우르시",
+    "코카엽",
+    "디기탈리스엽",
+    "다엽"
+   ],
+   "answer": "다엽",
+   "explanation": "다엽: caffeine 제조원료, 기호음료, 소화불량·이질\n\n보기 풀이\n✔ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)"
+  },
+  {
+   "id": 16,
+   "question": "다음 용도로 쓰는 생약은?\n— 강심이뇨약 — 울혈성 심부전",
+   "choices": [
+    "디기탈리스엽",
+    "야보란디엽",
+    "코카엽",
+    "다엽",
+    "우바우르시"
+   ],
+   "answer": "디기탈리스엽",
+   "explanation": "디기탈리스엽: 강심이뇨약 — 울혈성 심부전\n\n보기 풀이\n✔ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid"
+  },
+  {
+   "id": 17,
+   "question": "다음 확인시험을 하는 생약은?\n— Keller-Kiliani 반응: 접계면 적갈색 띠, 윗층 녹색(2,6-dideoxy sugar = digitoxose)",
+   "choices": [
+    "다엽",
+    "은행엽",
+    "디기탈리스엽",
+    "우바우르시",
+    "야보란디엽"
+   ],
+   "answer": "디기탈리스엽",
+   "explanation": "디기탈리스엽: Keller-Kiliani 반응: 접계면 적갈색 띠, 윗층 녹색(2,6-dideoxy sugar = digitoxose)\n\n보기 풀이\n✔ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside"
+  },
+  {
+   "id": 18,
+   "question": "다음 용도로 쓰는 생약은?\n— 완하제(sennoside + alginic acid 배합 제품)",
+   "choices": [
+    "은행엽",
+    "다엽",
+    "디기탈리스엽",
+    "센나엽",
+    "야보란디엽"
+   ],
+   "answer": "센나엽",
+   "explanation": "센나엽: 완하제(sennoside + alginic acid 배합 제품)\n\n보기 풀이\n✔ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid"
+  },
+  {
+   "id": 19,
+   "question": "다음 용도로 쓰는 생약은?\n— 녹내장 점안액(timolol 복합), 방사선 치료 후 구강건조증, pilocarpine HCl 원료",
+   "choices": [
+    "야보란디엽",
+    "다엽",
+    "센나엽",
+    "코카엽",
+    "우바우르시"
+   ],
+   "answer": "야보란디엽",
+   "explanation": "야보란디엽: 녹내장 점안액(timolol 복합), 방사선 치료 후 구강건조증, pilocarpine HCl 원료\n\n보기 풀이\n✔ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside"
+  },
+  {
+   "id": 20,
+   "question": "다음 용도로 쓰는 생약은?\n— 요로방부제, 잔뇨감·배뇨 불쾌감, 유동엑스 원료",
+   "choices": [
+    "야보란디엽",
+    "은행엽",
+    "디기탈리스엽",
+    "우바우르시",
+    "다엽"
+   ],
+   "answer": "우바우르시",
+   "explanation": "우바우르시: 요로방부제, 잔뇨감·배뇨 불쾌감, 유동엑스 원료\n\n보기 풀이\n✔ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid"
+  }
+ ]
+}

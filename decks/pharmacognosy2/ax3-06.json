@@ -1,0 +1,267 @@
+{
+ "deckId": "pharmacognosy2-ax3-06",
+ "subject": "생약학Ⅱ 중간 · ③ 과",
+ "title": "③ 과 06 · 피류~화류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "키나피(Cinchonae Cortex)의 과명은?",
+   "choices": [
+    "주목과 Taxaceae",
+    "녹나무과 Lauraceae",
+    "꼭두서니과 Rubiaceae",
+    "목련과 Magnoliaceae",
+    "운향과 Rutaceae"
+   ],
+   "answer": "꼭두서니과 Rubiaceae",
+   "explanation": "키나피 → 꼭두서니과 Rubiaceae\n같은 과(중간 범위): 치자, 요힘베피, 키나피"
+  },
+  {
+   "id": 2,
+   "question": "다음 중 꼭두서니과 Rubiaceae 생약은?",
+   "choices": [
+    "키나피",
+    "후박",
+    "계피",
+    "주목",
+    "두충"
+   ],
+   "answer": "키나피",
+   "explanation": "보기 풀이\n✔ 키나피 = 꼭두서니과 Rubiaceae\n✗ 주목 = 주목과 Taxaceae\n✗ 후박 = 목련과 Magnoliaceae\n✗ 두충 = 두충과 Eucommiaceae\n✗ 계피 = 녹나무과 Lauraceae"
+  },
+  {
+   "id": 3,
+   "question": "황백(Phellodendri Cortex)의 과명은?",
+   "choices": [
+    "꼭두서니과 Rubiaceae",
+    "뽕나무과 Moraceae",
+    "녹나무과 Lauraceae",
+    "두충과 Eucommiaceae",
+    "운향과 Rutaceae"
+   ],
+   "answer": "운향과 Rutaceae",
+   "explanation": "황백 → 운향과 Rutaceae\n같은 과(중간 범위): 산초, 지실, 진피, 야보란디엽, 황백"
+  },
+  {
+   "id": 4,
+   "question": "다음 중 운향과 Rutaceae 생약은?",
+   "choices": [
+    "키나피",
+    "두충",
+    "주목",
+    "후박",
+    "황백"
+   ],
+   "answer": "황백",
+   "explanation": "보기 풀이\n✔ 황백 = 운향과 Rutaceae\n✗ 후박 = 목련과 Magnoliaceae\n✗ 두충 = 두충과 Eucommiaceae\n✗ 주목 = 주목과 Taxaceae\n✗ 키나피 = 꼭두서니과 Rubiaceae"
+  },
+  {
+   "id": 5,
+   "question": "후박(Magnoliae Cortex)의 과명은?",
+   "choices": [
+    "주목과 Taxaceae",
+    "두충과 Eucommiaceae",
+    "녹나무과 Lauraceae",
+    "두릅나무과 Araliaceae",
+    "목련과 Magnoliaceae"
+   ],
+   "answer": "목련과 Magnoliaceae",
+   "explanation": "후박 → 목련과 Magnoliaceae\n같은 과(중간 범위): 후박, 신이"
+  },
+  {
+   "id": 6,
+   "question": "다음 중 목련과 Magnoliaceae 생약은?",
+   "choices": [
+    "황백",
+    "요힘베피",
+    "두충",
+    "계피",
+    "후박"
+   ],
+   "answer": "후박",
+   "explanation": "보기 풀이\n✔ 후박 = 목련과 Magnoliaceae\n✗ 요힘베피 = 꼭두서니과 Rubiaceae\n✗ 두충 = 두충과 Eucommiaceae\n✗ 계피 = 녹나무과 Lauraceae\n✗ 황백 = 운향과 Rutaceae"
+  },
+  {
+   "id": 7,
+   "question": "녹나무과의 라틴 과명은?",
+   "choices": [
+    "Scrophulariaceae",
+    "Erythroxylaceae",
+    "Cornaceae",
+    "Lauraceae",
+    "Hypericaceae"
+   ],
+   "answer": "Lauraceae",
+   "explanation": "녹나무과 = Lauraceae"
+  },
+  {
+   "id": 8,
+   "question": "두릅나무과의 라틴 과명은?",
+   "choices": [
+    "Gentianaceae",
+    "Araliaceae",
+    "Umbelliferae",
+    "Simaroubaceae",
+    "Compositae"
+   ],
+   "answer": "Araliaceae",
+   "explanation": "두릅나무과 = Araliaceae"
+  },
+  {
+   "id": 9,
+   "question": "두충과의 라틴 과명은?",
+   "choices": [
+    "Leguminosae",
+    "Eucommiaceae",
+    "Ericaceae",
+    "Ginkgoaceae",
+    "Solanaceae"
+   ],
+   "answer": "Eucommiaceae",
+   "explanation": "두충과 = Eucommiaceae"
+  },
+  {
+   "id": 10,
+   "question": "목련과의 라틴 과명은?",
+   "choices": [
+    "Labiatae",
+    "Lauraceae",
+    "Magnoliaceae",
+    "Leguminosae",
+    "Rhamnaceae"
+   ],
+   "answer": "Magnoliaceae",
+   "explanation": "목련과 = Magnoliaceae"
+  },
+  {
+   "id": 11,
+   "question": "뽕나무과의 라틴 과명은?",
+   "choices": [
+    "Simaroubaceae",
+    "Lauraceae",
+    "Scrophulariaceae",
+    "Ginkgoaceae",
+    "Moraceae"
+   ],
+   "answer": "Moraceae",
+   "explanation": "뽕나무과 = Moraceae"
+  },
+  {
+   "id": 12,
+   "question": "주목과의 라틴 과명은?",
+   "choices": [
+    "Taxaceae",
+    "Lardizabalaceae",
+    "Solanaceae",
+    "Rubiaceae",
+    "Labiatae"
+   ],
+   "answer": "Taxaceae",
+   "explanation": "주목과 = Taxaceae"
+  },
+  {
+   "id": 13,
+   "question": "괴화(Sophorae Flos)의 과명은?",
+   "choices": [
+    "국화과 Compositae",
+    "붓꽃과 Iridaceae",
+    "정향나무과 Myrtaceae",
+    "목련과 Magnoliaceae",
+    "콩과 Leguminosae"
+   ],
+   "answer": "콩과 Leguminosae",
+   "explanation": "괴화 → 콩과 Leguminosae\n같은 과(중간 범위): 센나엽, 괴화"
+  },
+  {
+   "id": 14,
+   "question": "다음 중 콩과 Leguminosae 생약은?",
+   "choices": [
+    "괴화",
+    "카모밀라",
+    "제충국",
+    "정향",
+    "시나화"
+   ],
+   "answer": "괴화",
+   "explanation": "보기 풀이\n✔ 괴화 = 콩과 Leguminosae\n✗ 카모밀라 = 국화과 Compositae\n✗ 정향 = 정향나무과 Myrtaceae\n✗ 시나화 = 국화과 Compositae\n✗ 제충국 = 국화과 Compositae"
+  },
+  {
+   "id": 15,
+   "question": "사프란(Croci Stigma)의 과명은?",
+   "choices": [
+    "붓꽃과 Iridaceae",
+    "목련과 Magnoliaceae",
+    "국화과 Compositae",
+    "꿀풀과 Labiatae",
+    "정향나무과 Myrtaceae"
+   ],
+   "answer": "붓꽃과 Iridaceae",
+   "explanation": "사프란 → 붓꽃과 Iridaceae\n같은 과(중간 범위): 사프란"
+  },
+  {
+   "id": 16,
+   "question": "다음 중 붓꽃과 Iridaceae 생약은?",
+   "choices": [
+    "시나화",
+    "정향",
+    "신이",
+    "사프란",
+    "제충국"
+   ],
+   "answer": "사프란",
+   "explanation": "보기 풀이\n✔ 사프란 = 붓꽃과 Iridaceae\n✗ 신이 = 목련과 Magnoliaceae\n✗ 정향 = 정향나무과 Myrtaceae\n✗ 제충국 = 국화과 Compositae\n✗ 시나화 = 국화과 Compositae"
+  },
+  {
+   "id": 17,
+   "question": "시나화(Cinae Flos)의 과명은?",
+   "choices": [
+    "목련과 Magnoliaceae",
+    "국화과 Compositae",
+    "콩과 Leguminosae",
+    "붓꽃과 Iridaceae",
+    "꿀풀과 Labiatae"
+   ],
+   "answer": "국화과 Compositae",
+   "explanation": "시나화 → 국화과 Compositae\n같은 과(중간 범위): 마리아엉겅퀴, 인진호, 시나화, 제충국, 카모밀라, 홍화"
+  },
+  {
+   "id": 18,
+   "question": "다음 중 국화과 Compositae 생약은?",
+   "choices": [
+    "괴화",
+    "사프란",
+    "하고초",
+    "시나화",
+    "신이"
+   ],
+   "answer": "시나화",
+   "explanation": "보기 풀이\n✔ 시나화 = 국화과 Compositae\n✗ 사프란 = 붓꽃과 Iridaceae\n✗ 하고초 = 꿀풀과 Labiatae\n✗ 신이 = 목련과 Magnoliaceae\n✗ 괴화 = 콩과 Leguminosae"
+  },
+  {
+   "id": 19,
+   "question": "신이(Magnoliae Flos)의 과명은?",
+   "choices": [
+    "목련과 Magnoliaceae",
+    "붓꽃과 Iridaceae",
+    "정향나무과 Myrtaceae",
+    "국화과 Compositae",
+    "꿀풀과 Labiatae"
+   ],
+   "answer": "목련과 Magnoliaceae",
+   "explanation": "신이 → 목련과 Magnoliaceae\n같은 과(중간 범위): 후박, 신이"
+  },
+  {
+   "id": 20,
+   "question": "다음 중 목련과 Magnoliaceae 생약은?",
+   "choices": [
+    "제충국",
+    "하고초",
+    "카모밀라",
+    "신이",
+    "사프란"
+   ],
+   "answer": "신이",
+   "explanation": "보기 풀이\n✔ 신이 = 목련과 Magnoliaceae\n✗ 하고초 = 꿀풀과 Labiatae\n✗ 사프란 = 붓꽃과 Iridaceae\n✗ 제충국 = 국화과 Compositae\n✗ 카모밀라 = 국화과 Compositae"
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "deckId": "pharmacognosy2-ax2-06",
+ "subject": "생약학Ⅱ 중간 · ② 기원·약용부위",
+ "title": "② 기원·약용부위 06 · 피류~화류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "Phellodendron amurense(황벽나무)에서 얻는 생약은?",
+   "choices": [
+    "두충",
+    "황백",
+    "계피",
+    "후박",
+    "요힘베피"
+   ],
+   "answer": "황백",
+   "explanation": "황벽나무 Phellodendron amurense → 황백 (줄기껍질(주피 제거))"
+  },
+  {
+   "id": 2,
+   "question": "황백(Phellodendri Cortex)의 약용부위는?",
+   "choices": [
+    "뿌리껍질 및 줄기껍질",
+    "뿌리껍질(주피 제거)",
+    "줄기껍질(주피 제거)",
+    "줄기껍질(그대로 또는 주피를 약간 제거)",
+    "주피(서양: 줄기껍질)"
+   ],
+   "answer": "줄기껍질(주피 제거)",
+   "explanation": "황백: 줄기껍질(주피 제거)\n계피: 줄기껍질(그대로 또는 주피를 약간 제거)\n상백피: 뿌리껍질(주피 제거)\n주목: 주피(서양: 줄기껍질)\n오가피: 뿌리껍질 및 줄기껍질"
+  },
+  {
+   "id": 3,
+   "question": "후박의 기원식물(학명)은?",
+   "choices": [
+    "Cinchona succirubra · Cinchona ledgeriana",
+    "Magnolia obovata · Magnolia officinalis",
+    "Taxus cuspidata · Taxus brevifolia",
+    "Eucommia ulmoides",
+    "Cinnamomum cassia"
+   ],
+   "answer": "Magnolia obovata · Magnolia officinalis",
+   "explanation": "✔ 후박: 일본목련(Magnolia obovata) · 후박(Magnolia officinalis)\n✗ 키나피: 키나나무(Cinchona succirubra) · 키나나무(Cinchona ledgeriana)\n✗ 계피: 육계(Cinnamomum cassia)\n✗ 두충: 두충(Eucommia ulmoides)\n✗ 주목: 주목(Taxus cuspidata) · 태평양주목(Taxus brevifolia)"
+  },
+  {
+   "id": 4,
+   "question": "Magnolia obovata(일본목련)에서 얻는 생약은?",
+   "choices": [
+    "주목",
+    "계피",
+    "황백",
+    "두충",
+    "후박"
+   ],
+   "answer": "후박",
+   "explanation": "일본목련 Magnolia obovata → 후박 (줄기껍질)"
+  },
+  {
+   "id": 5,
+   "question": "후박(Magnoliae Cortex)의 약용부위는?",
+   "choices": [
+    "줄기껍질",
+    "뿌리껍질 및 줄기껍질",
+    "줄기껍질(주피 제거)",
+    "뿌리껍질(주피 제거)"
+   ],
+   "answer": "줄기껍질",
+   "explanation": "후박: 줄기껍질\n황백: 줄기껍질(주피 제거)\n상백피: 뿌리껍질(주피 제거)\n오가피: 뿌리껍질 및 줄기껍질\n두충: 줄기껍질(주피 제거)"
+  },
+  {
+   "id": 6,
+   "question": "괴화의 기원식물(학명)은?",
+   "choices": [
+    "Syzygium aromaticum",
+    "Artemisia cina",
+    "Chrysanthemum cinerariaefolium",
+    "Sophora japonica",
+    "Carthamus tinctorius"
+   ],
+   "answer": "Sophora japonica",
+   "explanation": "✔ 괴화: 회화나무(Sophora japonica)\n✗ 정향: 정향나무(Syzygium aromaticum)\n✗ 제충국: 제충국(Chrysanthemum cinerariaefolium)\n✗ 홍화: 잇꽃(Carthamus tinctorius)\n✗ 시나화: 시나(Artemisia cina)"
+  },
+  {
+   "id": 7,
+   "question": "Sophora japonica(회화나무)에서 얻는 생약은?",
+   "choices": [
+    "홍화",
+    "괴화",
+    "신이",
+    "하고초",
+    "사프란"
+   ],
+   "answer": "괴화",
+   "explanation": "회화나무 Sophora japonica → 괴화 (꽃봉오리와 꽃)"
+  },
+  {
+   "id": 8,
+   "question": "괴화(Sophorae Flos)의 약용부위는?",
+   "choices": [
+    "꽃봉오리와 꽃",
+    "완전히 피기 전의 소화두",
+    "꽃봉오리",
+    "관상화",
+    "활짝 핀 두상화"
+   ],
+   "answer": "꽃봉오리와 꽃",
+   "explanation": "괴화: 꽃봉오리와 꽃\n홍화: 관상화\n정향: 꽃봉오리\n카모밀라: 활짝 핀 두상화\n시나화: 완전히 피기 전의 소화두"
+  },
+  {
+   "id": 9,
+   "question": "사프란의 기원식물(학명)은?",
+   "choices": [
+    "Chrysanthemum cinerariaefolium",
+    "Crocus sativus",
+    "Artemisia cina",
+    "Sophora japonica",
+    "Carthamus tinctorius"
+   ],
+   "answer": "Crocus sativus",
+   "explanation": "✔ 사프란: 사프란(Crocus sativus)\n✗ 괴화: 회화나무(Sophora japonica)\n✗ 제충국: 제충국(Chrysanthemum cinerariaefolium)\n✗ 시나화: 시나(Artemisia cina)\n✗ 홍화: 잇꽃(Carthamus tinctorius)"
+  },
+  {
+   "id": 10,
+   "question": "사프란(Croci Stigma)의 약용부위는?",
+   "choices": [
+    "완전히 피기 전의 소화두",
+    "꽃대(꽃이삭, 화수)",
+    "암술머리(주두)",
+    "개화기의 두상화",
+    "활짝 핀 두상화"
+   ],
+   "answer": "암술머리(주두)",
+   "explanation": "사프란: 암술머리(주두)\n제충국: 개화기의 두상화\n시나화: 완전히 피기 전의 소화두\n하고초: 꽃대(꽃이삭, 화수)\n카모밀라: 활짝 핀 두상화"
+  },
+  {
+   "id": 11,
+   "question": "시나화의 기원식물(학명)은?",
+   "choices": [
+    "Chrysanthemum cinerariaefolium",
+    "Syzygium aromaticum",
+    "Carthamus tinctorius",
+    "Matricaria chamomilla",
+    "Artemisia cina"
+   ],
+   "answer": "Artemisia cina",
+   "explanation": "✔ 시나화: 시나(Artemisia cina)\n✗ 카모밀라: 카밀레(Matricaria chamomilla)\n✗ 홍화: 잇꽃(Carthamus tinctorius)\n✗ 정향: 정향나무(Syzygium aromaticum)\n✗ 제충국: 제충국(Chrysanthemum cinerariaefolium)"
+  },
+  {
+   "id": 12,
+   "question": "Artemisia cina(시나)에서 얻는 생약은?",
+   "choices": [
+    "제충국",
+    "사프란",
+    "카모밀라",
+    "홍화",
+    "시나화"
+   ],
+   "answer": "시나화",
+   "explanation": "시나 Artemisia cina → 시나화 (완전히 피기 전의 소화두)"
+  },
+  {
+   "id": 13,
+   "question": "시나화(Cinae Flos)의 약용부위는?",
+   "choices": [
+    "개화기의 두상화",
+    "관상화",
+    "완전히 피기 전의 소화두",
+    "활짝 핀 두상화",
+    "꽃봉오리와 꽃"
+   ],
+   "answer": "완전히 피기 전의 소화두",
+   "explanation": "시나화: 완전히 피기 전의 소화두\n카모밀라: 활짝 핀 두상화\n제충국: 개화기의 두상화\n홍화: 관상화\n괴화: 꽃봉오리와 꽃"
+  },
+  {
+   "id": 14,
+   "question": "신이의 기원식물(학명)은?",
+   "choices": [
+    "Magnolia biondii · Magnolia denudata",
+    "Carthamus tinctorius",
+    "Chrysanthemum cinerariaefolium",
+    "Sophora japonica",
+    "Crocus sativus"
+   ],
+   "answer": "Magnolia biondii · Magnolia denudata",
+   "explanation": "✔ 신이: 망춘화(Magnolia biondii) · 백목련(Magnolia denudata)\n✗ 사프란: 사프란(Crocus sativus)\n✗ 홍화: 잇꽃(Carthamus tinctorius)\n✗ 제충국: 제충국(Chrysanthemum cinerariaefolium)\n✗ 괴화: 회화나무(Sophora japonica)"
+  },
+  {
+   "id": 15,
+   "question": "Magnolia biondii(망춘화)에서 얻는 생약은?",
+   "choices": [
+    "정향",
+    "시나화",
+    "사프란",
+    "제충국",
+    "신이"
+   ],
+   "answer": "신이",
+   "explanation": "망춘화 Magnolia biondii → 신이 (꽃봉오리)"
+  },
+  {
+   "id": 16,
+   "question": "신이(Magnoliae Flos)의 약용부위는?",
+   "choices": [
+    "활짝 핀 두상화",
+    "꽃봉오리",
+    "관상화",
+    "꽃대(꽃이삭, 화수)",
+    "꽃봉오리와 꽃"
+   ],
+   "answer": "꽃봉오리",
+   "explanation": "신이: 꽃봉오리\n홍화: 관상화\n하고초: 꽃대(꽃이삭, 화수)\n카모밀라: 활짝 핀 두상화\n괴화: 꽃봉오리와 꽃"
+  },
+  {
+   "id": 17,
+   "question": "정향의 기원식물(학명)은?",
+   "choices": [
+    "Crocus sativus",
+    "Artemisia cina",
+    "Magnolia biondii · Magnolia denudata",
+    "Syzygium aromaticum",
+    "Matricaria chamomilla"
+   ],
+   "answer": "Syzygium aromaticum",
+   "explanation": "✔ 정향: 정향나무(Syzygium aromaticum)\n✗ 사프란: 사프란(Crocus sativus)\n✗ 시나화: 시나(Artemisia cina)\n✗ 카모밀라: 카밀레(Matricaria chamomilla)\n✗ 신이: 망춘화(Magnolia biondii) · 백목련(Magnolia denudata)"
+  },
+  {
+   "id": 18,
+   "question": "정향(Syzygii Flos)의 약용부위는?",
+   "choices": [
+    "완전히 피기 전의 소화두",
+    "꽃대(꽃이삭, 화수)",
+    "개화기의 두상화",
+    "꽃봉오리",
+    "활짝 핀 두상화"
+   ],
+   "answer": "꽃봉오리",
+   "explanation": "정향: 꽃봉오리\n카모밀라: 활짝 핀 두상화\n시나화: 완전히 피기 전의 소화두\n제충국: 개화기의 두상화\n하고초: 꽃대(꽃이삭, 화수)"
+  },
+  {
+   "id": 19,
+   "question": "제충국의 기원식물(학명)은?",
+   "choices": [
+    "Carthamus tinctorius",
+    "Matricaria chamomilla",
+    "Chrysanthemum cinerariaefolium",
+    "Syzygium aromaticum",
+    "Artemisia cina"
+   ],
+   "answer": "Chrysanthemum cinerariaefolium",
+   "explanation": "✔ 제충국: 제충국(Chrysanthemum cinerariaefolium)\n✗ 홍화: 잇꽃(Carthamus tinctorius)\n✗ 카모밀라: 카밀레(Matricaria chamomilla)\n✗ 시나화: 시나(Artemisia cina)\n✗ 정향: 정향나무(Syzygium aromaticum)"
+  },
+  {
+   "id": 20,
+   "question": "제충국(Pyrethri Flos)의 약용부위는?",
+   "choices": [
+    "암술머리(주두)",
+    "활짝 핀 두상화",
+    "완전히 피기 전의 소화두",
+    "관상화",
+    "개화기의 두상화"
+   ],
+   "answer": "개화기의 두상화",
+   "explanation": "제충국: 개화기의 두상화\n시나화: 완전히 피기 전의 소화두\n카모밀라: 활짝 핀 두상화\n홍화: 관상화\n사프란: 암술머리(주두)"
+  }
+ ]
+}

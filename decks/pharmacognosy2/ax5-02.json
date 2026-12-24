@@ -1,0 +1,267 @@
+{
+ "deckId": "pharmacognosy2-ax5-02",
+ "subject": "생약학Ⅱ 중간 · ⑤ 성분 계열",
+ "title": "⑤ 성분 계열 02 · 전초류~엽류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "주성분이 secoiridoid인 생약은?",
+   "choices": [
+    "당약",
+    "박하",
+    "로벨리아초",
+    "음양곽",
+    "빈카"
+   ],
+   "answer": "당약",
+   "explanation": "보기 풀이\n✔ 당약: secoiridoid\n✗ 빈카: indole alkaloid\n✗ 로벨리아초: piperidine alkaloid\n✗ 박하: monoterpenoid(정유)\n✗ 음양곽: flavonoid glycoside"
+  },
+  {
+   "id": 2,
+   "question": "대마의 주성분 계열은?",
+   "choices": [
+    "monoterpenoid(정유)",
+    "flavonoid glycoside",
+    "cannabinoid",
+    "chromone·coumarin",
+    "phenylethylamine alkaloid"
+   ],
+   "answer": "cannabinoid",
+   "explanation": "대마 → cannabinoid: THCA, CBDA, CBCA, Δ9-THC"
+  },
+  {
+   "id": 3,
+   "question": "주성분이 cannabinoid인 생약은?",
+   "choices": [
+    "대마",
+    "인진호",
+    "마황",
+    "빈카",
+    "당약"
+   ],
+   "answer": "대마",
+   "explanation": "보기 풀이\n✔ 대마: cannabinoid\n✗ 마황: phenylethylamine alkaloid\n✗ 인진호: chromone·coumarin\n✗ 당약: secoiridoid\n✗ 빈카: indole alkaloid"
+  },
+  {
+   "id": 4,
+   "question": "로벨리아초의 주성분 계열은?",
+   "choices": [
+    "chromone·coumarin",
+    "tannin",
+    "monoterpenoid(정유)",
+    "piperidine alkaloid",
+    "secoiridoid"
+   ],
+   "answer": "piperidine alkaloid",
+   "explanation": "로벨리아초 → piperidine alkaloid: lobeline, lobelidine, lobelanine"
+  },
+  {
+   "id": 5,
+   "question": "주성분이 piperidine alkaloid인 생약은?",
+   "choices": [
+    "마황",
+    "히페리시초",
+    "빈카",
+    "로벨리아초",
+    "현초"
+   ],
+   "answer": "로벨리아초",
+   "explanation": "보기 풀이\n✔ 로벨리아초: piperidine alkaloid\n✗ 마황: phenylethylamine alkaloid\n✗ 현초: tannin\n✗ 빈카: indole alkaloid\n✗ 히페리시초: naphthodianthrone"
+  },
+  {
+   "id": 6,
+   "question": "마황의 주성분 계열은?",
+   "choices": [
+    "sesquiterpenoid",
+    "secoiridoid",
+    "piperidine alkaloid",
+    "naphthodianthrone",
+    "phenylethylamine alkaloid"
+   ],
+   "answer": "phenylethylamine alkaloid",
+   "explanation": "마황 → phenylethylamine alkaloid: ephedrine, pseudoephedrine, norephedrine, methylephedrine"
+  },
+  {
+   "id": 7,
+   "question": "주성분이 phenylethylamine alkaloid인 생약은?",
+   "choices": [
+    "인진호",
+    "마황",
+    "현초",
+    "당약",
+    "음양곽"
+   ],
+   "answer": "마황",
+   "explanation": "보기 풀이\n✔ 마황: phenylethylamine alkaloid\n✗ 음양곽: flavonoid glycoside\n✗ 인진호: chromone·coumarin\n✗ 현초: tannin\n✗ 당약: secoiridoid"
+  },
+  {
+   "id": 8,
+   "question": "박하의 주성분 계열은?",
+   "choices": [
+    "piperidine alkaloid",
+    "sesquiterpenoid",
+    "phenylethylamine alkaloid",
+    "monoterpenoid(정유)",
+    "cannabinoid"
+   ],
+   "answer": "monoterpenoid(정유)",
+   "explanation": "박하 → monoterpenoid(정유): (-)-menthol, (-)-menthone, isomenthone, menthol glucoside"
+  },
+  {
+   "id": 9,
+   "question": "주성분이 monoterpenoid(정유)인 생약은?",
+   "choices": [
+    "마황",
+    "박하",
+    "빈카",
+    "대마",
+    "광곽향"
+   ],
+   "answer": "박하",
+   "explanation": "보기 풀이\n✔ 박하: monoterpenoid(정유)\n✗ 광곽향: sesquiterpenoid\n✗ 빈카: indole alkaloid\n✗ 마황: phenylethylamine alkaloid\n✗ 대마: cannabinoid"
+  },
+  {
+   "id": 10,
+   "question": "빈카의 주성분 계열은?",
+   "choices": [
+    "phenylethylamine alkaloid",
+    "cannabinoid",
+    "monoterpenoid(정유)",
+    "chromone·coumarin",
+    "indole alkaloid"
+   ],
+   "answer": "indole alkaloid",
+   "explanation": "빈카 → indole alkaloid: vinblastine, vincristine, ajmalicine, serpentine"
+  },
+  {
+   "id": 11,
+   "question": "음양곽의 주성분 계열은?",
+   "choices": [
+    "chromone·coumarin",
+    "flavonoid glycoside",
+    "indole alkaloid",
+    "secoiridoid",
+    "cannabinoid"
+   ],
+   "answer": "flavonoid glycoside",
+   "explanation": "음양곽 → flavonoid glycoside: icariin, icariside, epimedin A~C"
+  },
+  {
+   "id": 12,
+   "question": "주성분이 flavonoid glycoside인 생약은?",
+   "choices": [
+    "음양곽",
+    "현초",
+    "빈카",
+    "당약",
+    "로벨리아초"
+   ],
+   "answer": "음양곽",
+   "explanation": "보기 풀이\n✔ 음양곽: flavonoid glycoside\n✗ 현초: tannin\n✗ 로벨리아초: piperidine alkaloid\n✗ 당약: secoiridoid\n✗ 빈카: indole alkaloid"
+  },
+  {
+   "id": 13,
+   "question": "인진호의 주성분 계열은?",
+   "choices": [
+    "sesquiterpenoid",
+    "tannin",
+    "secoiridoid",
+    "chromone·coumarin",
+    "monoterpenoid(정유)"
+   ],
+   "answer": "chromone·coumarin",
+   "explanation": "인진호 → chromone·coumarin: capillin, capillene, esculetin, scoparone"
+  },
+  {
+   "id": 14,
+   "question": "주성분이 chromone·coumarin인 생약은?",
+   "choices": [
+    "음양곽",
+    "빈카",
+    "대마",
+    "박하",
+    "인진호"
+   ],
+   "answer": "인진호",
+   "explanation": "보기 풀이\n✔ 인진호: chromone·coumarin\n✗ 박하: monoterpenoid(정유)\n✗ 대마: cannabinoid\n✗ 음양곽: flavonoid glycoside\n✗ 빈카: indole alkaloid"
+  },
+  {
+   "id": 15,
+   "question": "현초의 주성분 계열은?",
+   "choices": [
+    "piperidine alkaloid",
+    "sesquiterpenoid",
+    "tannin",
+    "indole alkaloid",
+    "chromone·coumarin"
+   ],
+   "answer": "tannin",
+   "explanation": "현초 → tannin: geraniin, corilagin, ellagitannin, quercetin"
+  },
+  {
+   "id": 16,
+   "question": "주성분이 tannin인 생약은?",
+   "choices": [
+    "인진호",
+    "현초",
+    "박하",
+    "마황",
+    "음양곽"
+   ],
+   "answer": "현초",
+   "explanation": "보기 풀이\n✔ 현초: tannin\n✗ 마황: phenylethylamine alkaloid\n✗ 인진호: chromone·coumarin\n✗ 음양곽: flavonoid glycoside\n✗ 박하: monoterpenoid(정유)"
+  },
+  {
+   "id": 17,
+   "question": "히페리시초의 주성분 계열은?",
+   "choices": [
+    "cannabinoid",
+    "piperidine alkaloid",
+    "tannin",
+    "indole alkaloid",
+    "naphthodianthrone"
+   ],
+   "answer": "naphthodianthrone",
+   "explanation": "히페리시초 → naphthodianthrone: hypericin, pseudohypericin, hyperforin, hyperoside"
+  },
+  {
+   "id": 18,
+   "question": "주성분이 naphthodianthrone인 생약은?",
+   "choices": [
+    "로벨리아초",
+    "히페리시초",
+    "음양곽",
+    "인진호",
+    "박하"
+   ],
+   "answer": "히페리시초",
+   "explanation": "보기 풀이\n✔ 히페리시초: naphthodianthrone\n✗ 음양곽: flavonoid glycoside\n✗ 로벨리아초: piperidine alkaloid\n✗ 박하: monoterpenoid(정유)\n✗ 인진호: chromone·coumarin"
+  },
+  {
+   "id": 19,
+   "question": "다엽의 주성분 계열은?",
+   "choices": [
+    "강심배당체(cardenolide)",
+    "biflavonoid·diterpene lactone",
+    "catechin·purine alkaloid",
+    "imidazole alkaloid",
+    "phenolic glycoside"
+   ],
+   "answer": "catechin·purine alkaloid",
+   "explanation": "다엽 → catechin·purine alkaloid: (+)-catechin, (-)-epicatechin, (-)-epigallocatechin gallate(EGCG), theaflavin"
+  },
+  {
+   "id": 20,
+   "question": "주성분이 catechin·purine alkaloid인 생약은?",
+   "choices": [
+    "센나엽",
+    "다엽",
+    "코카엽",
+    "야보란디엽",
+    "은행엽"
+   ],
+   "answer": "다엽",
+   "explanation": "보기 풀이\n✔ 다엽: catechin·purine alkaloid\n✗ 은행엽: biflavonoid·diterpene lactone\n✗ 코카엽: tropane alkaloid\n✗ 센나엽: dianthrone glycoside\n✗ 야보란디엽: imidazole alkaloid"
+  }
+ ]
+}

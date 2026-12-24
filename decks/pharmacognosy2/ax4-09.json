@@ -1,0 +1,267 @@
+{
+ "deckId": "pharmacognosy2-ax4-09",
+ "subject": "생약학Ⅱ 중간 · ④ 성분",
+ "title": "④ 성분 09 · 피류~화류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "황백의 성분으로 옳은 것은?",
+   "choices": [
+    "syringaresinol",
+    "berberine",
+    "cinnamaldehyde",
+    "paclitaxel(taxol)",
+    "quinine"
+   ],
+   "answer": "berberine",
+   "explanation": "berberine → 황백\npaclitaxel(taxol) → 주목\nsyringaresinol → 오가피\nquinine → 키나피\ncinnamaldehyde → 계피"
+  },
+  {
+   "id": 2,
+   "question": "magnolol을(를) 함유하는 생약은?",
+   "choices": [
+    "오가피",
+    "황백",
+    "후박",
+    "주목",
+    "두충"
+   ],
+   "answer": "후박",
+   "explanation": "magnolol = 후박의 neolignan\n\n보기 풀이\n✔ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)"
+  },
+  {
+   "id": 3,
+   "question": "honokiol을(를) 함유하는 생약은?",
+   "choices": [
+    "오가피",
+    "후박",
+    "상백피",
+    "키나피",
+    "주목"
+   ],
+   "answer": "후박",
+   "explanation": "honokiol = 후박의 neolignan\n\n보기 풀이\n✔ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran"
+  },
+  {
+   "id": 4,
+   "question": "obovatol을(를) 함유하는 생약은?",
+   "choices": [
+    "주목",
+    "계피",
+    "후박",
+    "오가피",
+    "두충"
+   ],
+   "answer": "후박",
+   "explanation": "obovatol = 후박의 neolignan\n\n보기 풀이\n✔ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan"
+  },
+  {
+   "id": 5,
+   "question": "후박의 성분으로 옳은 것은?",
+   "choices": [
+    "paclitaxel(taxol)",
+    "cinnamaldehyde",
+    "berberine",
+    "magnolol",
+    "yohimbine"
+   ],
+   "answer": "magnolol",
+   "explanation": "magnolol → 후박\ncinnamaldehyde → 계피\nberberine → 황백\nyohimbine → 요힘베피\npaclitaxel(taxol) → 주목"
+  },
+  {
+   "id": 6,
+   "question": "sophoricoside을(를) 함유하는 생약은?",
+   "choices": [
+    "괴화",
+    "사프란",
+    "홍화",
+    "정향",
+    "신이"
+   ],
+   "answer": "괴화",
+   "explanation": "sophoricoside = 괴화의 isoflavonoid\n\n보기 풀이\n✔ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 7,
+   "question": "biochanin A을(를) 함유하는 생약은?",
+   "choices": [
+    "하고초",
+    "시나화",
+    "사프란",
+    "괴화",
+    "카모밀라"
+   ],
+   "answer": "괴화",
+   "explanation": "biochanin A = 괴화의 isoflavonoid\n\n보기 풀이\n✔ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid"
+  },
+  {
+   "id": 8,
+   "question": "betulin을(를) 함유하는 생약은?",
+   "choices": [
+    "정향",
+    "카모밀라",
+    "신이",
+    "괴화",
+    "사프란"
+   ],
+   "answer": "괴화",
+   "explanation": "betulin = 괴화의 triterpenoid\n\n보기 풀이\n✔ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 9,
+   "question": "괴화의 성분으로 옳은 것은?",
+   "choices": [
+    "pyrethrin I·II",
+    "sophoricoside",
+    "carthamin(홍색)",
+    "rosmarinic acid",
+    "chamazulene"
+   ],
+   "answer": "sophoricoside",
+   "explanation": "sophoricoside → 괴화\nrosmarinic acid → 하고초\npyrethrin I·II → 제충국\ncarthamin(홍색) → 홍화\nchamazulene → 카모밀라"
+  },
+  {
+   "id": 10,
+   "question": "picrocrocin을(를) 함유하는 생약은?",
+   "choices": [
+    "사프란",
+    "제충국",
+    "하고초",
+    "괴화",
+    "카모밀라"
+   ],
+   "answer": "사프란",
+   "explanation": "picrocrocin = 사프란의 고미성분\n\n보기 풀이\n✔ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid"
+  },
+  {
+   "id": 11,
+   "question": "safranal을(를) 함유하는 생약은?",
+   "choices": [
+    "시나화",
+    "제충국",
+    "정향",
+    "사프란",
+    "신이"
+   ],
+   "answer": "사프란",
+   "explanation": "safranal = 사프란의 정유\n\n보기 풀이\n✔ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid"
+  },
+  {
+   "id": 12,
+   "question": "사프란의 성분으로 옳은 것은?",
+   "choices": [
+    "picrocrocin",
+    "acetyleugenol",
+    "chamazulene",
+    "carthamin(홍색)",
+    "santonin"
+   ],
+   "answer": "picrocrocin",
+   "explanation": "picrocrocin → 사프란\ncarthamin(홍색) → 홍화\nacetyleugenol → 정향\nsantonin → 시나화\nchamazulene → 카모밀라"
+  },
+  {
+   "id": 13,
+   "question": "santonin을(를) 함유하는 생약은?",
+   "choices": [
+    "시나화",
+    "홍화",
+    "카모밀라",
+    "제충국",
+    "정향"
+   ],
+   "answer": "시나화",
+   "explanation": "santonin = 시나화의 sesquiterpene lactone\n\n보기 풀이\n✔ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 14,
+   "question": "artemisin을(를) 함유하는 생약은?",
+   "choices": [
+    "시나화",
+    "제충국",
+    "카모밀라",
+    "홍화",
+    "신이"
+   ],
+   "answer": "시나화",
+   "explanation": "artemisin = 시나화의 sesquiterpene lactone\n\n보기 풀이\n✔ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan"
+  },
+  {
+   "id": 15,
+   "question": "cineol을(를) 함유하는 생약은?",
+   "choices": [
+    "제충국",
+    "시나화",
+    "카모밀라",
+    "괴화",
+    "홍화"
+   ],
+   "answer": "시나화",
+   "explanation": "cineol = 시나화의 정유\n\n보기 풀이\n✔ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 16,
+   "question": "시나화의 성분으로 옳은 것은?",
+   "choices": [
+    "chamazulene",
+    "carthamin(홍색)",
+    "acetyleugenol",
+    "santonin",
+    "pyrethrin I·II"
+   ],
+   "answer": "santonin",
+   "explanation": "santonin → 시나화\npyrethrin I·II → 제충국\nchamazulene → 카모밀라\ncarthamin(홍색) → 홍화\nacetyleugenol → 정향"
+  },
+  {
+   "id": 17,
+   "question": "magnosalin을(를) 함유하는 생약은?",
+   "choices": [
+    "신이",
+    "정향",
+    "괴화",
+    "카모밀라",
+    "시나화"
+   ],
+   "answer": "신이",
+   "explanation": "magnosalin = 신이의 lignan\n\n보기 풀이\n✔ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 18,
+   "question": "magnolin을(를) 함유하는 생약은?",
+   "choices": [
+    "제충국",
+    "괴화",
+    "신이",
+    "정향",
+    "홍화"
+   ],
+   "answer": "신이",
+   "explanation": "magnolin = 신이의 lignan\n\n보기 풀이\n✔ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 19,
+   "question": "magnone A·B을(를) 함유하는 생약은?",
+   "choices": [
+    "카모밀라",
+    "홍화",
+    "시나화",
+    "신이",
+    "제충국"
+   ],
+   "answer": "신이",
+   "explanation": "magnone A·B = 신이의 lignan\n\n보기 풀이\n✔ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone"
+  },
+  {
+   "id": 20,
+   "question": "신이의 성분으로 옳은 것은?",
+   "choices": [
+    "pyrethrin I·II",
+    "carthamin(홍색)",
+    "santonin",
+    "picrocrocin",
+    "magnosalin"
+   ],
+   "answer": "magnosalin",
+   "explanation": "magnosalin → 신이\npyrethrin I·II → 제충국\nsantonin → 시나화\ncarthamin(홍색) → 홍화\npicrocrocin → 사프란"
+  }
+ ]
+}

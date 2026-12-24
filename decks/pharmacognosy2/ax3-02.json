@@ -1,0 +1,267 @@
+{
+ "deckId": "pharmacognosy2-ax3-02",
+ "subject": "생약학Ⅱ 중간 · ③ 과",
+ "title": "③ 과 02 · 과실류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "다음 중 꼭두서니과 Rubiaceae 생약은?",
+   "choices": [
+    "치자",
+    "오미자",
+    "마리아엉겅퀴",
+    "산수유",
+    "고추"
+   ],
+   "answer": "치자",
+   "explanation": "보기 풀이\n✔ 치자 = 꼭두서니과 Rubiaceae\n✗ 마리아엉겅퀴 = 국화과 Compositae\n✗ 오미자 = 오미자과 Schisandraceae\n✗ 산수유 = 층층나무과 Cornaceae\n✗ 고추 = 가지과 Solanaceae"
+  },
+  {
+   "id": 2,
+   "question": "홉(Humuli Strobilus)의 과명은?",
+   "choices": [
+    "운향과 Rutaceae",
+    "가지과 Solanaceae",
+    "국화과 Compositae",
+    "삼과 Cannabaceae",
+    "오미자과 Schisandraceae"
+   ],
+   "answer": "삼과 Cannabaceae",
+   "explanation": "홉 → 삼과 Cannabaceae\n같은 과(중간 범위): 홉, 대마"
+  },
+  {
+   "id": 3,
+   "question": "다음 중 삼과 Cannabaceae 생약은?",
+   "choices": [
+    "산수유",
+    "홉",
+    "마리아엉겅퀴",
+    "산사",
+    "회향"
+   ],
+   "answer": "홉",
+   "explanation": "보기 풀이\n✔ 홉 = 삼과 Cannabaceae\n✗ 마리아엉겅퀴 = 국화과 Compositae\n✗ 산사 = 장미과 Rosaceae\n✗ 산수유 = 층층나무과 Cornaceae\n✗ 회향 = 산형과 Umbelliferae"
+  },
+  {
+   "id": 4,
+   "question": "회향(Foeniculi Fructus)의 과명은?",
+   "choices": [
+    "산형과 Umbelliferae",
+    "운향과 Rutaceae",
+    "가지과 Solanaceae",
+    "붓순나무과 Illiciaceae",
+    "국화과 Compositae"
+   ],
+   "answer": "산형과 Umbelliferae",
+   "explanation": "회향 → 산형과 Umbelliferae\n같은 과(중간 범위): 회향"
+  },
+  {
+   "id": 5,
+   "question": "다음 중 산형과 Umbelliferae 생약은?",
+   "choices": [
+    "산사",
+    "회향",
+    "대추",
+    "산수유",
+    "진피"
+   ],
+   "answer": "회향",
+   "explanation": "보기 풀이\n✔ 회향 = 산형과 Umbelliferae\n✗ 산사 = 장미과 Rosaceae\n✗ 산수유 = 층층나무과 Cornaceae\n✗ 대추 = 갈매나무과 Rhamnaceae\n✗ 진피 = 운향과 Rutaceae"
+  },
+  {
+   "id": 6,
+   "question": "팔각회향(Illicii Veri Fructus)의 과명은?",
+   "choices": [
+    "붓순나무과 Illiciaceae",
+    "운향과 Rutaceae",
+    "장미과 Rosaceae",
+    "오미자과 Schisandraceae",
+    "삼과 Cannabaceae"
+   ],
+   "answer": "붓순나무과 Illiciaceae",
+   "explanation": "팔각회향 → 붓순나무과 Illiciaceae\n같은 과(중간 범위): 팔각회향"
+  },
+  {
+   "id": 7,
+   "question": "다음 중 붓순나무과 Illiciaceae 생약은?",
+   "choices": [
+    "회향",
+    "연교",
+    "진피",
+    "팔각회향",
+    "지실"
+   ],
+   "answer": "팔각회향",
+   "explanation": "보기 풀이\n✔ 팔각회향 = 붓순나무과 Illiciaceae\n✗ 회향 = 산형과 Umbelliferae\n✗ 연교 = 물푸레나무과 Oleaceae\n✗ 진피 = 운향과 Rutaceae\n✗ 지실 = 운향과 Rutaceae"
+  },
+  {
+   "id": 8,
+   "question": "후추(Piperis Nigri Fructus)의 과명은?",
+   "choices": [
+    "후추과 Piperaceae",
+    "운향과 Rutaceae",
+    "장미과 Rosaceae",
+    "갈매나무과 Rhamnaceae",
+    "산형과 Umbelliferae"
+   ],
+   "answer": "후추과 Piperaceae",
+   "explanation": "후추 → 후추과 Piperaceae\n같은 과(중간 범위): 후추"
+  },
+  {
+   "id": 9,
+   "question": "가지과의 라틴 과명은?",
+   "choices": [
+    "Lauraceae",
+    "Solanaceae",
+    "Oleaceae",
+    "Compositae",
+    "Hypericaceae"
+   ],
+   "answer": "Solanaceae",
+   "explanation": "가지과 = Solanaceae"
+  },
+  {
+   "id": 10,
+   "question": "갈매나무과의 라틴 과명은?",
+   "choices": [
+    "Compositae",
+    "Rhamnaceae",
+    "Solanaceae",
+    "Rutaceae",
+    "Labiatae"
+   ],
+   "answer": "Rhamnaceae",
+   "explanation": "갈매나무과 = Rhamnaceae"
+  },
+  {
+   "id": 11,
+   "question": "국화과의 라틴 과명은?",
+   "choices": [
+    "Compositae",
+    "Schisandraceae",
+    "Geraniaceae",
+    "Rosaceae",
+    "Myrtaceae"
+   ],
+   "answer": "Compositae",
+   "explanation": "국화과 = Compositae"
+  },
+  {
+   "id": 12,
+   "question": "꼭두서니과의 라틴 과명은?",
+   "choices": [
+    "Araliaceae",
+    "Geraniaceae",
+    "Iridaceae",
+    "Ephedraceae",
+    "Rubiaceae"
+   ],
+   "answer": "Rubiaceae",
+   "explanation": "꼭두서니과 = Rubiaceae"
+  },
+  {
+   "id": 13,
+   "question": "물푸레나무과의 라틴 과명은?",
+   "choices": [
+    "Ginkgoaceae",
+    "Oleaceae",
+    "Taxaceae",
+    "Umbelliferae",
+    "Erythroxylaceae"
+   ],
+   "answer": "Oleaceae",
+   "explanation": "물푸레나무과 = Oleaceae"
+  },
+  {
+   "id": 14,
+   "question": "붓순나무과의 라틴 과명은?",
+   "choices": [
+    "Cornaceae",
+    "Gentianaceae",
+    "Illiciaceae",
+    "Schisandraceae",
+    "Rubiaceae"
+   ],
+   "answer": "Illiciaceae",
+   "explanation": "붓순나무과 = Illiciaceae"
+  },
+  {
+   "id": 15,
+   "question": "산형과의 라틴 과명은?",
+   "choices": [
+    "Apocynaceae",
+    "Cannabaceae",
+    "Cornaceae",
+    "Gentianaceae",
+    "Umbelliferae"
+   ],
+   "answer": "Umbelliferae",
+   "explanation": "산형과 = Umbelliferae"
+  },
+  {
+   "id": 16,
+   "question": "삼과의 라틴 과명은?",
+   "choices": [
+    "Erythroxylaceae",
+    "Cannabaceae",
+    "Eucommiaceae",
+    "Illiciaceae",
+    "Rhamnaceae"
+   ],
+   "answer": "Cannabaceae",
+   "explanation": "삼과 = Cannabaceae"
+  },
+  {
+   "id": 17,
+   "question": "오미자과의 라틴 과명은?",
+   "choices": [
+    "Schisandraceae",
+    "Lauraceae",
+    "Leguminosae",
+    "Illiciaceae",
+    "Taxaceae"
+   ],
+   "answer": "Schisandraceae",
+   "explanation": "오미자과 = Schisandraceae"
+  },
+  {
+   "id": 18,
+   "question": "운향과의 라틴 과명은?",
+   "choices": [
+    "Eucommiaceae",
+    "Cornaceae",
+    "Scrophulariaceae",
+    "Myrtaceae",
+    "Rutaceae"
+   ],
+   "answer": "Rutaceae",
+   "explanation": "운향과 = Rutaceae"
+  },
+  {
+   "id": 19,
+   "question": "장미과의 라틴 과명은?",
+   "choices": [
+    "Rosaceae",
+    "Umbelliferae",
+    "Moraceae",
+    "Taxaceae",
+    "Compositae"
+   ],
+   "answer": "Rosaceae",
+   "explanation": "장미과 = Rosaceae"
+  },
+  {
+   "id": 20,
+   "question": "층층나무과의 라틴 과명은?",
+   "choices": [
+    "Myrtaceae",
+    "Iridaceae",
+    "Umbelliferae",
+    "Cornaceae",
+    "Ericaceae"
+   ],
+   "answer": "Cornaceae",
+   "explanation": "층층나무과 = Cornaceae"
+  }
+ ]
+}

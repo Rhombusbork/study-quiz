@@ -1,0 +1,262 @@
+{
+ "deckId": "pharmacognosy2-ax2-02",
+ "subject": "생약학Ⅱ 중간 · ② 기원·약용부위",
+ "title": "② 기원·약용부위 02 · 과실류~전초류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "진피의 기원식물(학명)은?",
+   "choices": [
+    "Zanthoxylum piperitum · Zanthoxylum schinifolium",
+    "Citrus unshiu · Citrus reticulata",
+    "Gardenia jasminoides",
+    "Crataegus pinnatifida",
+    "Poncirus trifoliata"
+   ],
+   "answer": "Citrus unshiu · Citrus reticulata",
+   "explanation": "✔ 진피: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 지실: 탱자나무(Poncirus trifoliata)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)\n✗ 치자: 치자나무(Gardenia jasminoides)\n✗ 산사: 산사나무(Crataegus pinnatifida)"
+  },
+  {
+   "id": 2,
+   "question": "Citrus unshiu(귤나무)에서 얻는 생약은?",
+   "choices": [
+    "진피",
+    "산수유",
+    "산초",
+    "지실",
+    "후추"
+   ],
+   "answer": "진피",
+   "explanation": "귤나무 Citrus unshiu → 진피 (잘 익은 열매껍질)"
+  },
+  {
+   "id": 3,
+   "question": "진피(Citri Unshiu Pericarpium)의 약용부위는?",
+   "choices": [
+    "잘 익은 열매",
+    "열매(그대로 또는 데쳐서 말린 것)",
+    "익지 않은 열매",
+    "잘 익은 열매껍질(과피)",
+    "잘 익은 열매껍질"
+   ],
+   "answer": "잘 익은 열매껍질",
+   "explanation": "진피: 잘 익은 열매껍질\n지실: 익지 않은 열매\n산초: 잘 익은 열매껍질(과피)\n대추: 잘 익은 열매\n팔각회향: 열매(그대로 또는 데쳐서 말린 것)"
+  },
+  {
+   "id": 4,
+   "question": "치자의 기원식물(학명)은?",
+   "choices": [
+    "Capsicum annuum",
+    "Gardenia jasminoides",
+    "Humulus lupulus",
+    "Illicium verum",
+    "Cornus officinalis"
+   ],
+   "answer": "Gardenia jasminoides",
+   "explanation": "✔ 치자: 치자나무(Gardenia jasminoides)\n✗ 고추: 고추(Capsicum annuum)\n✗ 팔각회향: 팔각회향(Illicium verum)\n✗ 홉: 홉(Humulus lupulus)\n✗ 산수유: 산수유나무(Cornus officinalis)"
+  },
+  {
+   "id": 5,
+   "question": "치자(Gardeniae Fructus)의 약용부위는?",
+   "choices": [
+    "열매",
+    "잘 익은 열매(그대로 또는 데치거나 찐 것)",
+    "잘 익은 열매껍질",
+    "채 익기 전의 열매",
+    "잘 익은 열매"
+   ],
+   "answer": "잘 익은 열매(그대로 또는 데치거나 찐 것)",
+   "explanation": "치자: 잘 익은 열매(그대로 또는 데치거나 찐 것)\n마리아엉겅퀴: 열매\n진피: 잘 익은 열매껍질\n회향: 잘 익은 열매\n후추: 채 익기 전의 열매"
+  },
+  {
+   "id": 6,
+   "question": "홉의 기원식물(학명)은?",
+   "choices": [
+    "Foeniculum vulgare",
+    "Crataegus pinnatifida",
+    "Poncirus trifoliata",
+    "Humulus lupulus",
+    "Cornus officinalis"
+   ],
+   "answer": "Humulus lupulus",
+   "explanation": "✔ 홉: 홉(Humulus lupulus)\n✗ 회향: 회향(Foeniculum vulgare)\n✗ 지실: 탱자나무(Poncirus trifoliata)\n✗ 산사: 산사나무(Crataegus pinnatifida)\n✗ 산수유: 산수유나무(Cornus officinalis)"
+  },
+  {
+   "id": 7,
+   "question": "Humulus lupulus(홉)에서 얻는 생약은?",
+   "choices": [
+    "치자",
+    "홉",
+    "연교",
+    "산사",
+    "산초"
+   ],
+   "answer": "홉",
+   "explanation": "홉 Humulus lupulus → 홉 (잘 익은 구과(球果))"
+  },
+  {
+   "id": 8,
+   "question": "홉(Humuli Strobilus)의 약용부위는?",
+   "choices": [
+    "잘 익은 열매에서 씨를 제거한 것(과육)",
+    "잘 익은 구과(球果)",
+    "열매",
+    "잘 익은 열매"
+   ],
+   "answer": "잘 익은 구과(球果)",
+   "explanation": "홉: 잘 익은 구과(球果)\n산사: 잘 익은 열매\n산수유: 잘 익은 열매에서 씨를 제거한 것(과육)\n마리아엉겅퀴: 열매\n회향: 잘 익은 열매"
+  },
+  {
+   "id": 9,
+   "question": "회향의 기원식물(학명)은?",
+   "choices": [
+    "Illicium verum",
+    "Humulus lupulus",
+    "Capsicum annuum",
+    "Gardenia jasminoides",
+    "Foeniculum vulgare"
+   ],
+   "answer": "Foeniculum vulgare",
+   "explanation": "✔ 회향: 회향(Foeniculum vulgare)\n✗ 팔각회향: 팔각회향(Illicium verum)\n✗ 치자: 치자나무(Gardenia jasminoides)\n✗ 홉: 홉(Humulus lupulus)\n✗ 고추: 고추(Capsicum annuum)"
+  },
+  {
+   "id": 10,
+   "question": "회향(Foeniculi Fructus)의 약용부위는?",
+   "choices": [
+    "잘 익은 열매(그대로 또는 데치거나 찐 것)",
+    "열매",
+    "잘 익은 열매",
+    "잘 익은 열매에서 씨를 제거한 것(과육)"
+   ],
+   "answer": "잘 익은 열매",
+   "explanation": "회향: 잘 익은 열매\n산수유: 잘 익은 열매에서 씨를 제거한 것(과육)\n고추: 열매\n마리아엉겅퀴: 열매\n치자: 잘 익은 열매(그대로 또는 데치거나 찐 것)"
+  },
+  {
+   "id": 11,
+   "question": "팔각회향의 기원식물(학명)은?",
+   "choices": [
+    "Schisandra chinensis",
+    "Crataegus pinnatifida",
+    "Forsythia viridissima · Forsythia suspensa",
+    "Illicium verum",
+    "Silybum marianum"
+   ],
+   "answer": "Illicium verum",
+   "explanation": "✔ 팔각회향: 팔각회향(Illicium verum)\n✗ 연교: 의성개나리(Forsythia viridissima) · 연교(중국개나리)(Forsythia suspensa)\n✗ 마리아엉겅퀴: 마리아엉겅퀴(Silybum marianum)\n✗ 오미자: 오미자(Schisandra chinensis)\n✗ 산사: 산사나무(Crataegus pinnatifida)"
+  },
+  {
+   "id": 12,
+   "question": "팔각회향(Illicii Veri Fructus)의 약용부위는?",
+   "choices": [
+    "잘 익은 열매껍질",
+    "열매",
+    "잘 익은 열매",
+    "열매(그대로 또는 데쳐서 말린 것)"
+   ],
+   "answer": "열매(그대로 또는 데쳐서 말린 것)",
+   "explanation": "팔각회향: 열매(그대로 또는 데쳐서 말린 것)\n회향: 잘 익은 열매\n연교: 열매\n산사: 잘 익은 열매\n진피: 잘 익은 열매껍질"
+  },
+  {
+   "id": 13,
+   "question": "후추의 기원식물(학명)은?",
+   "choices": [
+    "Zanthoxylum piperitum · Zanthoxylum schinifolium",
+    "Humulus lupulus",
+    "Crataegus pinnatifida",
+    "Forsythia viridissima · Forsythia suspensa",
+    "Piper nigrum"
+   ],
+   "answer": "Piper nigrum",
+   "explanation": "✔ 후추: 후추(Piper nigrum)\n✗ 산사: 산사나무(Crataegus pinnatifida)\n✗ 홉: 홉(Humulus lupulus)\n✗ 연교: 의성개나리(Forsythia viridissima) · 연교(중국개나리)(Forsythia suspensa)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)"
+  },
+  {
+   "id": 14,
+   "question": "후추(Piperis Nigri Fructus)의 약용부위는?",
+   "choices": [
+    "채 익기 전의 열매",
+    "잘 익은 열매껍질",
+    "잘 익은 열매껍질(과피)",
+    "열매(그대로 또는 데쳐서 말린 것)",
+    "잘 익은 열매"
+   ],
+   "answer": "채 익기 전의 열매",
+   "explanation": "후추: 채 익기 전의 열매\n산초: 잘 익은 열매껍질(과피)\n산사: 잘 익은 열매\n진피: 잘 익은 열매껍질\n팔각회향: 열매(그대로 또는 데쳐서 말린 것)"
+  },
+  {
+   "id": 15,
+   "question": "광곽향의 기원식물(학명)은?",
+   "choices": [
+    "Pogostemon cablin",
+    "Mentha arvensis var. piperascens",
+    "Catharanthus roseus",
+    "Ephedra sinica · Ephedra intermedia",
+    "Geranium thunbergii"
+   ],
+   "answer": "Pogostemon cablin",
+   "explanation": "✔ 광곽향: 광곽향(Pogostemon cablin)\n✗ 현초: 이질풀(Geranium thunbergii)\n✗ 마황: 초마황(Ephedra sinica) · 중마황(Ephedra intermedia)\n✗ 빈카: 일일초(Catharanthus roseus)\n✗ 박하: 박하(Mentha arvensis var. piperascens)"
+  },
+  {
+   "id": 16,
+   "question": "광곽향(Pogostemonis Herba)의 약용부위는?",
+   "choices": [
+    "미숙 과수(암꽃이삭) 및 잎",
+    "꽃이 필 때의 전초",
+    "전초",
+    "지상부"
+   ],
+   "answer": "지상부",
+   "explanation": "광곽향: 지상부\n히페리시초: 전초\n빈카: 전초\n당약: 꽃이 필 때의 전초\n대마: 미숙 과수(암꽃이삭) 및 잎"
+  },
+  {
+   "id": 17,
+   "question": "당약의 기원식물(학명)은?",
+   "choices": [
+    "Cannabis sativa",
+    "Ephedra sinica · Ephedra intermedia",
+    "Mentha arvensis var. piperascens",
+    "Swertia japonica",
+    "Pogostemon cablin"
+   ],
+   "answer": "Swertia japonica",
+   "explanation": "✔ 당약: 쓴풀(Swertia japonica)\n✗ 광곽향: 광곽향(Pogostemon cablin)\n✗ 박하: 박하(Mentha arvensis var. piperascens)\n✗ 대마: 대마(Cannabis sativa)\n✗ 마황: 초마황(Ephedra sinica) · 중마황(Ephedra intermedia)"
+  },
+  {
+   "id": 18,
+   "question": "Swertia japonica(쓴풀)에서 얻는 생약은?",
+   "choices": [
+    "음양곽",
+    "인진호",
+    "당약",
+    "빈카",
+    "박하"
+   ],
+   "answer": "당약",
+   "explanation": "쓴풀 Swertia japonica → 당약 (꽃이 필 때의 전초)"
+  },
+  {
+   "id": 19,
+   "question": "당약(Swertiae Herba)의 약용부위는?",
+   "choices": [
+    "초질경(草質莖)",
+    "꽃이 필 때의 전초",
+    "전초",
+    "꽃 피기 전·필 때의 지상부"
+   ],
+   "answer": "꽃이 필 때의 전초",
+   "explanation": "당약: 꽃이 필 때의 전초\n현초: 꽃 피기 전·필 때의 지상부\n마황: 초질경(草質莖)\n빈카: 전초\n로벨리아초: 전초"
+  },
+  {
+   "id": 20,
+   "question": "대마의 기원식물(학명)은?",
+   "choices": [
+    "Pogostemon cablin",
+    "Catharanthus roseus",
+    "Artemisia capillaris",
+    "Hypericum perforatum",
+    "Cannabis sativa"
+   ],
+   "answer": "Cannabis sativa",
+   "explanation": "✔ 대마: 대마(Cannabis sativa)\n✗ 광곽향: 광곽향(Pogostemon cablin)\n✗ 빈카: 일일초(Catharanthus roseus)\n✗ 인진호: 사철쑥(Artemisia capillaris)\n✗ 히페리시초: 서양고추나물(Hypericum perforatum)"
+  }
+ ]
+}

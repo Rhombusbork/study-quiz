@@ -1,0 +1,267 @@
+{
+ "deckId": "pharmacognosy2-ax1-02",
+ "subject": "생약학Ⅱ 중간 · ① 라틴명",
+ "title": "① 라틴명 02 · 과실류~전초류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "Gardeniae Fructus 의 생약명은?",
+   "choices": [
+    "오미자",
+    "치자",
+    "회향",
+    "지실",
+    "산수유"
+   ],
+   "answer": "치자",
+   "explanation": "Gardeniae Fructus = 치자\n\n보기 풀이\n✔ 치자(Gardeniae Fructus) = 꼭두서니과 Rubiaceae, 잘 익은 열매(그대로 또는 데치거나 찐 것), 주성분 iridoid\n✗ 산수유(Corni Fructus) = 층층나무과 Cornaceae, 잘 익은 열매에서 씨를 제거한 것(과육), 주성분 iridoid\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone"
+  },
+  {
+   "id": 2,
+   "question": "치자의 라틴 생약명은?",
+   "choices": [
+    "Gardeniae Fructus",
+    "Ponciri Fructus Immaturus",
+    "Corni Fructus",
+    "Foeniculi Fructus",
+    "Schisandrae Fructus"
+   ],
+   "answer": "Gardeniae Fructus",
+   "explanation": "Gardeniae Fructus = 치자\nCorni Fructus = 산수유\nFoeniculi Fructus = 회향\nSchisandrae Fructus = 오미자\nPonciri Fructus Immaturus = 지실"
+  },
+  {
+   "id": 3,
+   "question": "Humuli Strobilus 의 생약명은?",
+   "choices": [
+    "마리아엉겅퀴",
+    "후추",
+    "연교",
+    "홉",
+    "팔각회향"
+   ],
+   "answer": "홉",
+   "explanation": "Humuli Strobilus = 홉\n\n보기 풀이\n✔ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide\n✗ 마리아엉겅퀴(Silybi Mariani Fructus) = 국화과 Compositae, 열매, 주성분 flavonolignan"
+  },
+  {
+   "id": 4,
+   "question": "홉의 라틴 생약명은?",
+   "choices": [
+    "Piperis Nigri Fructus",
+    "Illicii Veri Fructus",
+    "Humuli Strobilus",
+    "Silybi Mariani Fructus",
+    "Forsythiae Fructus"
+   ],
+   "answer": "Humuli Strobilus",
+   "explanation": "Humuli Strobilus = 홉\nIllicii Veri Fructus = 팔각회향\nForsythiae Fructus = 연교\nPiperis Nigri Fructus = 후추\nSilybi Mariani Fructus = 마리아엉겅퀴"
+  },
+  {
+   "id": 5,
+   "question": "Foeniculi Fructus 의 생약명은?",
+   "choices": [
+    "산사",
+    "산수유",
+    "팔각회향",
+    "지실",
+    "회향"
+   ],
+   "answer": "회향",
+   "explanation": "Foeniculi Fructus = 회향\n\n보기 풀이\n✔ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 산수유(Corni Fructus) = 층층나무과 Cornaceae, 잘 익은 열매에서 씨를 제거한 것(과육), 주성분 iridoid\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone"
+  },
+  {
+   "id": 6,
+   "question": "회향의 라틴 생약명은?",
+   "choices": [
+    "Foeniculi Fructus",
+    "Crataegi Fructus",
+    "Ponciri Fructus Immaturus",
+    "Corni Fructus",
+    "Illicii Veri Fructus"
+   ],
+   "answer": "Foeniculi Fructus",
+   "explanation": "Foeniculi Fructus = 회향\nIllicii Veri Fructus = 팔각회향\nCrataegi Fructus = 산사\nCorni Fructus = 산수유\nPonciri Fructus Immaturus = 지실"
+  },
+  {
+   "id": 7,
+   "question": "Illicii Veri Fructus 의 생약명은?",
+   "choices": [
+    "치자",
+    "마리아엉겅퀴",
+    "대추",
+    "지실",
+    "팔각회향"
+   ],
+   "answer": "팔각회향",
+   "explanation": "Illicii Veri Fructus = 팔각회향\n\n보기 풀이\n✔ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 마리아엉겅퀴(Silybi Mariani Fructus) = 국화과 Compositae, 열매, 주성분 flavonolignan\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 치자(Gardeniae Fructus) = 꼭두서니과 Rubiaceae, 잘 익은 열매(그대로 또는 데치거나 찐 것), 주성분 iridoid"
+  },
+  {
+   "id": 8,
+   "question": "팔각회향의 라틴 생약명은?",
+   "choices": [
+    "Ponciri Fructus Immaturus",
+    "Illicii Veri Fructus",
+    "Silybi Mariani Fructus",
+    "Gardeniae Fructus",
+    "Zizyphi Fructus"
+   ],
+   "answer": "Illicii Veri Fructus",
+   "explanation": "Illicii Veri Fructus = 팔각회향\nSilybi Mariani Fructus = 마리아엉겅퀴\nZizyphi Fructus = 대추\nPonciri Fructus Immaturus = 지실\nGardeniae Fructus = 치자"
+  },
+  {
+   "id": 9,
+   "question": "Piperis Nigri Fructus 의 생약명은?",
+   "choices": [
+    "후추",
+    "지실",
+    "마리아엉겅퀴",
+    "팔각회향",
+    "진피"
+   ],
+   "answer": "후추",
+   "explanation": "Piperis Nigri Fructus = 후추\n\n보기 풀이\n✔ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 마리아엉겅퀴(Silybi Mariani Fructus) = 국화과 Compositae, 열매, 주성분 flavonolignan"
+  },
+  {
+   "id": 10,
+   "question": "후추의 라틴 생약명은?",
+   "choices": [
+    "Silybi Mariani Fructus",
+    "Ponciri Fructus Immaturus",
+    "Citri Unshiu Pericarpium",
+    "Illicii Veri Fructus",
+    "Piperis Nigri Fructus"
+   ],
+   "answer": "Piperis Nigri Fructus",
+   "explanation": "Piperis Nigri Fructus = 후추\nIllicii Veri Fructus = 팔각회향\nCitri Unshiu Pericarpium = 진피\nPonciri Fructus Immaturus = 지실\nSilybi Mariani Fructus = 마리아엉겅퀴"
+  },
+  {
+   "id": 11,
+   "question": "Pogostemonis Herba 의 생약명은?",
+   "choices": [
+    "인진호",
+    "마황",
+    "대마",
+    "박하",
+    "광곽향"
+   ],
+   "answer": "광곽향",
+   "explanation": "Pogostemonis Herba = 광곽향\n\n보기 풀이\n✔ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin"
+  },
+  {
+   "id": 12,
+   "question": "광곽향의 라틴 생약명은?",
+   "choices": [
+    "Artemisiae Capillaris Herba",
+    "Menthae Herba",
+    "Cannabis Herba",
+    "Pogostemonis Herba",
+    "Ephedrae Herba"
+   ],
+   "answer": "Pogostemonis Herba",
+   "explanation": "Pogostemonis Herba = 광곽향\nMenthae Herba = 박하\nEphedrae Herba = 마황\nCannabis Herba = 대마\nArtemisiae Capillaris Herba = 인진호"
+  },
+  {
+   "id": 13,
+   "question": "Swertiae Herba 의 생약명은?",
+   "choices": [
+    "빈카",
+    "히페리시초",
+    "마황",
+    "당약",
+    "음양곽"
+   ],
+   "answer": "당약",
+   "explanation": "Swertiae Herba = 당약\n\n보기 풀이\n✔ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
+  },
+  {
+   "id": 14,
+   "question": "당약의 라틴 생약명은?",
+   "choices": [
+    "Hyperici Herba",
+    "Epimedii Herba",
+    "Ephedrae Herba",
+    "Catharanthi Herba",
+    "Swertiae Herba"
+   ],
+   "answer": "Swertiae Herba",
+   "explanation": "Swertiae Herba = 당약\nCatharanthi Herba = 빈카\nHyperici Herba = 히페리시초\nEphedrae Herba = 마황\nEpimedii Herba = 음양곽"
+  },
+  {
+   "id": 15,
+   "question": "Cannabis Herba 의 생약명은?",
+   "choices": [
+    "대마",
+    "빈카",
+    "음양곽",
+    "인진호",
+    "마황"
+   ],
+   "answer": "대마",
+   "explanation": "Cannabis Herba = 대마\n\n보기 풀이\n✔ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
+  },
+  {
+   "id": 16,
+   "question": "대마의 라틴 생약명은?",
+   "choices": [
+    "Artemisiae Capillaris Herba",
+    "Catharanthi Herba",
+    "Epimedii Herba",
+    "Ephedrae Herba",
+    "Cannabis Herba"
+   ],
+   "answer": "Cannabis Herba",
+   "explanation": "Cannabis Herba = 대마\nCatharanthi Herba = 빈카\nEphedrae Herba = 마황\nArtemisiae Capillaris Herba = 인진호\nEpimedii Herba = 음양곽"
+  },
+  {
+   "id": 17,
+   "question": "Lobeliae Herba 의 생약명은?",
+   "choices": [
+    "로벨리아초",
+    "인진호",
+    "마황",
+    "현초",
+    "박하"
+   ],
+   "answer": "로벨리아초",
+   "explanation": "Lobeliae Herba = 로벨리아초\n\n보기 풀이\n✔ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)"
+  },
+  {
+   "id": 18,
+   "question": "로벨리아초의 라틴 생약명은?",
+   "choices": [
+    "Artemisiae Capillaris Herba",
+    "Geranii Herba",
+    "Lobeliae Herba",
+    "Ephedrae Herba",
+    "Menthae Herba"
+   ],
+   "answer": "Lobeliae Herba",
+   "explanation": "Lobeliae Herba = 로벨리아초\nArtemisiae Capillaris Herba = 인진호\nGeranii Herba = 현초\nEphedrae Herba = 마황\nMenthae Herba = 박하"
+  },
+  {
+   "id": 19,
+   "question": "Ephedrae Herba 의 생약명은?",
+   "choices": [
+    "박하",
+    "로벨리아초",
+    "음양곽",
+    "마황",
+    "인진호"
+   ],
+   "answer": "마황",
+   "explanation": "Ephedrae Herba = 마황\n\n보기 풀이\n✔ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
+  },
+  {
+   "id": 20,
+   "question": "마황의 라틴 생약명은?",
+   "choices": [
+    "Menthae Herba",
+    "Ephedrae Herba",
+    "Lobeliae Herba",
+    "Epimedii Herba",
+    "Artemisiae Capillaris Herba"
+   ],
+   "answer": "Ephedrae Herba",
+   "explanation": "Ephedrae Herba = 마황\nLobeliae Herba = 로벨리아초\nArtemisiae Capillaris Herba = 인진호\nMenthae Herba = 박하\nEpimedii Herba = 음양곽"
+  }
+ ]
+}

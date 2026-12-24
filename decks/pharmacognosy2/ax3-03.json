@@ -1,0 +1,267 @@
+{
+ "deckId": "pharmacognosy2-ax3-03",
+ "subject": "생약학Ⅱ 중간 · ③ 과",
+ "title": "③ 과 03 · 과실류~전초류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "후추과의 라틴 과명은?",
+   "choices": [
+    "Piperaceae",
+    "Campanulaceae",
+    "Moraceae",
+    "Leguminosae",
+    "Labiatae"
+   ],
+   "answer": "Piperaceae",
+   "explanation": "후추과 = Piperaceae"
+  },
+  {
+   "id": 2,
+   "question": "광곽향(Pogostemonis Herba)의 과명은?",
+   "choices": [
+    "꿀풀과 Labiatae",
+    "물레나물과 Hypericaceae",
+    "매자나무과 Berberidaceae",
+    "삼과 Cannabaceae",
+    "쥐손이풀과 Geraniaceae"
+   ],
+   "answer": "꿀풀과 Labiatae",
+   "explanation": "광곽향 → 꿀풀과 Labiatae\n같은 과(중간 범위): 광곽향, 박하, 하고초"
+  },
+  {
+   "id": 3,
+   "question": "다음 중 꿀풀과 Labiatae 생약은?",
+   "choices": [
+    "대마",
+    "당약",
+    "광곽향",
+    "마황",
+    "빈카"
+   ],
+   "answer": "광곽향",
+   "explanation": "보기 풀이\n✔ 광곽향 = 꿀풀과 Labiatae\n✗ 당약 = 용담과 Gentianaceae\n✗ 대마 = 삼과 Cannabaceae\n✗ 빈카 = 협죽도과 Apocynaceae\n✗ 마황 = 마황과 Ephedraceae"
+  },
+  {
+   "id": 4,
+   "question": "당약(Swertiae Herba)의 과명은?",
+   "choices": [
+    "꿀풀과 Labiatae",
+    "용담과 Gentianaceae",
+    "쥐손이풀과 Geraniaceae",
+    "물레나물과 Hypericaceae",
+    "매자나무과 Berberidaceae"
+   ],
+   "answer": "용담과 Gentianaceae",
+   "explanation": "당약 → 용담과 Gentianaceae\n같은 과(중간 범위): 당약"
+  },
+  {
+   "id": 5,
+   "question": "다음 중 용담과 Gentianaceae 생약은?",
+   "choices": [
+    "인진호",
+    "당약",
+    "음양곽",
+    "대마",
+    "마황"
+   ],
+   "answer": "당약",
+   "explanation": "보기 풀이\n✔ 당약 = 용담과 Gentianaceae\n✗ 대마 = 삼과 Cannabaceae\n✗ 마황 = 마황과 Ephedraceae\n✗ 음양곽 = 매자나무과 Berberidaceae\n✗ 인진호 = 국화과 Compositae"
+  },
+  {
+   "id": 6,
+   "question": "대마(Cannabis Herba)의 과명은?",
+   "choices": [
+    "매자나무과 Berberidaceae",
+    "삼과 Cannabaceae",
+    "꿀풀과 Labiatae",
+    "물레나물과 Hypericaceae",
+    "국화과 Compositae"
+   ],
+   "answer": "삼과 Cannabaceae",
+   "explanation": "대마 → 삼과 Cannabaceae\n같은 과(중간 범위): 홉, 대마"
+  },
+  {
+   "id": 7,
+   "question": "다음 중 삼과 Cannabaceae 생약은?",
+   "choices": [
+    "광곽향",
+    "박하",
+    "인진호",
+    "대마",
+    "음양곽"
+   ],
+   "answer": "대마",
+   "explanation": "보기 풀이\n✔ 대마 = 삼과 Cannabaceae\n✗ 인진호 = 국화과 Compositae\n✗ 광곽향 = 꿀풀과 Labiatae\n✗ 박하 = 꿀풀과 Labiatae\n✗ 음양곽 = 매자나무과 Berberidaceae"
+  },
+  {
+   "id": 8,
+   "question": "로벨리아초(Lobeliae Herba)의 과명은?",
+   "choices": [
+    "국화과 Compositae",
+    "초롱꽃과 Campanulaceae",
+    "쥐손이풀과 Geraniaceae",
+    "매자나무과 Berberidaceae",
+    "마황과 Ephedraceae"
+   ],
+   "answer": "초롱꽃과 Campanulaceae",
+   "explanation": "로벨리아초 → 초롱꽃과 Campanulaceae\n같은 과(중간 범위): 로벨리아초"
+  },
+  {
+   "id": 9,
+   "question": "다음 중 초롱꽃과 Campanulaceae 생약은?",
+   "choices": [
+    "광곽향",
+    "히페리시초",
+    "빈카",
+    "현초",
+    "로벨리아초"
+   ],
+   "answer": "로벨리아초",
+   "explanation": "보기 풀이\n✔ 로벨리아초 = 초롱꽃과 Campanulaceae\n✗ 히페리시초 = 물레나물과 Hypericaceae\n✗ 현초 = 쥐손이풀과 Geraniaceae\n✗ 광곽향 = 꿀풀과 Labiatae\n✗ 빈카 = 협죽도과 Apocynaceae"
+  },
+  {
+   "id": 10,
+   "question": "마황(Ephedrae Herba)의 과명은?",
+   "choices": [
+    "쥐손이풀과 Geraniaceae",
+    "용담과 Gentianaceae",
+    "초롱꽃과 Campanulaceae",
+    "마황과 Ephedraceae",
+    "국화과 Compositae"
+   ],
+   "answer": "마황과 Ephedraceae",
+   "explanation": "마황 → 마황과 Ephedraceae\n같은 과(중간 범위): 마황"
+  },
+  {
+   "id": 11,
+   "question": "박하(Menthae Herba)의 과명은?",
+   "choices": [
+    "삼과 Cannabaceae",
+    "꿀풀과 Labiatae",
+    "물레나물과 Hypericaceae",
+    "국화과 Compositae",
+    "용담과 Gentianaceae"
+   ],
+   "answer": "꿀풀과 Labiatae",
+   "explanation": "박하 → 꿀풀과 Labiatae\n같은 과(중간 범위): 광곽향, 박하, 하고초"
+  },
+  {
+   "id": 12,
+   "question": "다음 중 꿀풀과 Labiatae 생약은?",
+   "choices": [
+    "현초",
+    "박하",
+    "히페리시초",
+    "인진호",
+    "당약"
+   ],
+   "answer": "박하",
+   "explanation": "보기 풀이\n✔ 박하 = 꿀풀과 Labiatae\n✗ 히페리시초 = 물레나물과 Hypericaceae\n✗ 당약 = 용담과 Gentianaceae\n✗ 인진호 = 국화과 Compositae\n✗ 현초 = 쥐손이풀과 Geraniaceae"
+  },
+  {
+   "id": 13,
+   "question": "빈카(Catharanthi Herba)의 과명은?",
+   "choices": [
+    "쥐손이풀과 Geraniaceae",
+    "꿀풀과 Labiatae",
+    "매자나무과 Berberidaceae",
+    "마황과 Ephedraceae",
+    "협죽도과 Apocynaceae"
+   ],
+   "answer": "협죽도과 Apocynaceae",
+   "explanation": "빈카 → 협죽도과 Apocynaceae\n같은 과(중간 범위): 빈카"
+  },
+  {
+   "id": 14,
+   "question": "다음 중 협죽도과 Apocynaceae 생약은?",
+   "choices": [
+    "음양곽",
+    "빈카",
+    "현초",
+    "대마",
+    "로벨리아초"
+   ],
+   "answer": "빈카",
+   "explanation": "보기 풀이\n✔ 빈카 = 협죽도과 Apocynaceae\n✗ 로벨리아초 = 초롱꽃과 Campanulaceae\n✗ 음양곽 = 매자나무과 Berberidaceae\n✗ 대마 = 삼과 Cannabaceae\n✗ 현초 = 쥐손이풀과 Geraniaceae"
+  },
+  {
+   "id": 15,
+   "question": "음양곽(Epimedii Herba)의 과명은?",
+   "choices": [
+    "매자나무과 Berberidaceae",
+    "용담과 Gentianaceae",
+    "쥐손이풀과 Geraniaceae",
+    "초롱꽃과 Campanulaceae",
+    "물레나물과 Hypericaceae"
+   ],
+   "answer": "매자나무과 Berberidaceae",
+   "explanation": "음양곽 → 매자나무과 Berberidaceae\n같은 과(중간 범위): 음양곽"
+  },
+  {
+   "id": 16,
+   "question": "다음 중 매자나무과 Berberidaceae 생약은?",
+   "choices": [
+    "히페리시초",
+    "음양곽",
+    "대마",
+    "빈카",
+    "로벨리아초"
+   ],
+   "answer": "음양곽",
+   "explanation": "보기 풀이\n✔ 음양곽 = 매자나무과 Berberidaceae\n✗ 빈카 = 협죽도과 Apocynaceae\n✗ 히페리시초 = 물레나물과 Hypericaceae\n✗ 로벨리아초 = 초롱꽃과 Campanulaceae\n✗ 대마 = 삼과 Cannabaceae"
+  },
+  {
+   "id": 17,
+   "question": "인진호(Artemisiae Capillaris Herba)의 과명은?",
+   "choices": [
+    "용담과 Gentianaceae",
+    "삼과 Cannabaceae",
+    "물레나물과 Hypericaceae",
+    "국화과 Compositae",
+    "꿀풀과 Labiatae"
+   ],
+   "answer": "국화과 Compositae",
+   "explanation": "인진호 → 국화과 Compositae\n같은 과(중간 범위): 마리아엉겅퀴, 인진호, 시나화, 제충국, 카모밀라, 홍화"
+  },
+  {
+   "id": 18,
+   "question": "다음 중 국화과 Compositae 생약은?",
+   "choices": [
+    "현초",
+    "광곽향",
+    "인진호",
+    "히페리시초",
+    "대마"
+   ],
+   "answer": "인진호",
+   "explanation": "보기 풀이\n✔ 인진호 = 국화과 Compositae\n✗ 광곽향 = 꿀풀과 Labiatae\n✗ 현초 = 쥐손이풀과 Geraniaceae\n✗ 대마 = 삼과 Cannabaceae\n✗ 히페리시초 = 물레나물과 Hypericaceae"
+  },
+  {
+   "id": 19,
+   "question": "현초(Geranii Herba)의 과명은?",
+   "choices": [
+    "매자나무과 Berberidaceae",
+    "쥐손이풀과 Geraniaceae",
+    "꿀풀과 Labiatae",
+    "용담과 Gentianaceae",
+    "협죽도과 Apocynaceae"
+   ],
+   "answer": "쥐손이풀과 Geraniaceae",
+   "explanation": "현초 → 쥐손이풀과 Geraniaceae\n같은 과(중간 범위): 현초"
+  },
+  {
+   "id": 20,
+   "question": "다음 중 쥐손이풀과 Geraniaceae 생약은?",
+   "choices": [
+    "당약",
+    "히페리시초",
+    "대마",
+    "인진호",
+    "현초"
+   ],
+   "answer": "현초",
+   "explanation": "보기 풀이\n✔ 현초 = 쥐손이풀과 Geraniaceae\n✗ 인진호 = 국화과 Compositae\n✗ 당약 = 용담과 Gentianaceae\n✗ 대마 = 삼과 Cannabaceae\n✗ 히페리시초 = 물레나물과 Hypericaceae"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "deckId": "pharmacognosy2-ax8-02",
+ "subject": "생약학Ⅱ 중간 · ⑧ 특기·관련",
+ "title": "⑧ 특기·관련 02 · 피류~화류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "다음 설명에 해당하는 생약은?\n— 성분은 요약집 글자 누락 → 교재·일반 지식",
+   "choices": [
+    "두충",
+    "황백",
+    "주목",
+    "계피",
+    "키나피"
+   ],
+   "answer": "황백",
+   "explanation": "황백: 성분은 요약집 글자 누락 → 교재·일반 지식(G)\n\n보기 풀이\n✔ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 2,
+   "question": "다음 설명에 해당하는 생약은?\n— 로마이 생약(Anthemidis Flos) = Anthemis nobilis 두상화",
+   "choices": [
+    "제충국",
+    "시나화",
+    "홍화",
+    "카모밀라",
+    "하고초"
+   ],
+   "answer": "카모밀라",
+   "explanation": "카모밀라: 로마카모밀라(Anthemidis Flos) = Anthemis nobilis 두상화\n\n보기 풀이\n✔ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid"
+  }
+ ]
+}
