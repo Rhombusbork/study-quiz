@@ -432,3 +432,7 @@ h2 {
 .recent-wrong-buttons button:hover,
 .recent-wrong-main:hover { border-color: #d9534f; }
 .source-note { color: #666; font-size: 0.85rem; margin: 0 0 0.4rem; }
+
+/* [[code:...]] 블럭: R 코드·출력을 줄맞춤 그대로(좁은 화면은 가로 스크롤) */
+.code-block { display: block; margin: 0.5rem 0; padding: 0.5rem 0.7rem; background: #f4f5f7; border-radius: 6px;
+  font-family: ui-monospace, Consolas, "D2Coding", monospace; font-size: 0.85em; white-space: pre; overflow-x: auto; text-align: left; line-height: 1.4; }

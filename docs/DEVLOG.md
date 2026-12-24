@@ -833,3 +833,9 @@ SMILES로 표현할 수 없는 전자 이동(굽은) 화살표, 반응 메커니
 ## 2026-12-21 · selfcheck 힌트 여닫기 (유기반응메커니즘 유형 덱)
 - `js/renderers/selfcheck.js`: 선택 필드 `hint`(+`hintLabel`)를 [💡] 버튼·H 키로 여닫음. short.js의 hint와 같은 스타일(`hint-btn`, `hint-text`).
 - `decks/orgmech-types/`: 문제 그림은 생성물을 가리고(출발물 → 시약 → *), 힌트를 열면 생성물까지 보이는 그림. 생성기 `~/study/system/tools/orgmech_explain.py build_type_decks()`.
+
+## 추가: 코드 블럭 `[[code:...]]` (2026-12-25)
+- 이유: 의약통계학 R 출력 해석 문제. 기존 글자는 `pre-line` + 일반 글꼴이라 출력 칸이 어긋남.
+- 바꾼 파일: `js/ui/richtext.js`(TOKEN에 code 추가, 여러 줄 허용, code는 앞 공백 유지, `span.code-block`에 textContent로 넣어 HTML 해석 없음), `css/style.css`(.code-block: 고정폭, white-space: pre, 가로 스크롤).
+- 검사: node로 정규식이 여러 줄 code와 smi를 각각 뽑는지 확인, `node --check` 통과.
+- 확인 방법: 의약통계학 덱의 출력 해석 문제에서 R 출력이 회색 상자에 줄맞춤으로 보이면 정상.

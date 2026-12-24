@@ -3,12 +3,13 @@
 //   [[rxn:반응물>>생성물|화살표 위|화살표 아래]] → 반응식 (위·아래 글자는 생략 가능)
 //   [[rxn:반응물>>?|화살표 위|화살표 아래]]     → 생성물 자리에 "?"를 그린 반응식(생성물 고르기 문제용)
 //   [[img:경로|설명]]                        → 그림 파일 (경로는 decks/ 기준, 설명은 생략 가능)
+//   [[code:여러 줄 글자]]                    → 고정폭 글꼴 블럭(R 코드·출력, 공백·줄 그대로)
 // 그림은 외부 라이브러리 SmilesDrawer(js/vendor/smiles-drawer.min.js, MIT)가 그리며,
 // index.html에서 일반 <script>로 먼저 읽어 window.SmilesDrawer로 쓸 수 있다.
 
 // [[smi:...]] / [[rxn:...]] 를 찾는 규칙. SMILES 안에도 ]가 들어갈 수 있으므로(예: [C@@H], [NH4+])
 // "]]" 뒤에 ]가 더 이어지지 않는 첫 지점을 끝으로 본다.
-const TOKEN = /\[\[(smi|rxn|img):(.+?)\]\](?!\])/g;
+const TOKEN = /\[\[(smi|rxn|img|code):([\s\S]+?)\]\](?!\])/g;
 
 // 글자 속 표시들을 [{ kind: "smi" | "rxn", value }] 로 뽑아 돌려준다(validator.js가 검사에 사용).
 export function findStructures(text) {
@@ -51,6 +52,7 @@ const DRAW_OPTIONS = { bondThickness: 1.2, compactDrawing: false };
 // 표시가 올바른지 확인한다(구조식·반응식은 라이브러리로 해석해 봄). 해석 실패 이유(문자열) 또는 null을 돌려준다.
 // 라이브러리를 못 읽은 경우에는 검사하지 않는다(null).
 export function checkStructure(kind, value) {
+  if (kind === "code") return null;
   if (kind === "img") return checkImagePath(splitImage(value).path);
   const lib = window.SmilesDrawer;
   if (!lib) return null;
@@ -83,7 +85,9 @@ export function renderRichText(el, text) {
     if (match.index > last) {
       el.appendChild(document.createTextNode(str.slice(last, match.index)));
     }
-    el.appendChild(createStructure(match[1], match[2].trim()));
+    // code는 앞 공백(출력 줄맞춤)을 살리고 앞뒤 줄바꿈만 뗀다
+    const value = match[1] === "code" ? match[2].replace(/^\n+|\s+$/g, "") : match[2].trim();
+    el.appendChild(createStructure(match[1], value));
     last = match.index + match[0].length;
   }
   if (last < str.length) {
@@ -94,6 +98,13 @@ export function renderRichText(el, text) {
 // 구조식/반응식 하나를 그림으로 만든다. 라이브러리가 없거나 표기가 잘못되어도
 // 앱이 멈추지 않도록, 실패하면 원래 글자를 대신 보여준다.
 function createStructure(kind, value) {
+  if (kind === "code") {
+    // R 코드·출력: 공백과 줄을 그대로, 고정폭 글꼴로 보여 준다(글자로만 넣어 HTML로 해석되지 않음)
+    const block = document.createElement("span");
+    block.className = "code-block";
+    block.textContent = value;
+    return block;
+  }
   if (kind === "img") return createImage(value);
   if (kind === "rxn" && window.SmilesDrawer && !checkStructure(kind, value)) {
     const { smiles, above, below } = splitReaction(value);

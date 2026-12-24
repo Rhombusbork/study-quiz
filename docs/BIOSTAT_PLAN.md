@@ -1,6 +1,6 @@
 # 의약통계학 (2027-1, 전범위) — plan
 
-> Status: **draft, waiting for user approval** (2026-12-25). Study method: `~/study/system/method/의약통계.md`. Style: `QUIZ_PLANNING_METHOD.md` 1-3-1.
+> Status: **approved 2026-12-25** (user: "이대로 다 만들어줘. 끝까지. 자동으로."), built by auto rounds (`tools/biostat/자동진행.md`). Study method: `~/study/system/method/의약통계.md`. Style: `QUIZ_PLANNING_METHOD.md` 1-3-1.
 > Branch `2027-1-midterm`. Decks in `decks/biostat/`, `subject` "의약통계학", `group` = rotation. Every deck title gets `(일반지식 기반)` until aligned to slides.
 
 ## 1-1. Scope and material
@@ -72,9 +72,27 @@ Option-length check (1-3-1 7) on every build.
 - E: `[U6 · 대응 t]` 전후 자료 before, after로 대응 t검정: `t.test(before, after, ____ = TRUE)` → `paired`
 Every explanation ends with `핵심: <key sentence>` (identical each time).
 
-## 1-6. Open points for the user
-1. R output display: the app shows text with `white-space: pre-line` in a proportional font, so R output columns don't line up. Type B needs a small format addition (e.g. a `[[code:...]]` block in monospace) — **format change, needs the user's OK** (CLAUDE.md rule).
-2. Approve concept list, types, rotations, deck count.
+## 1-6. Decisions (user approved 2026-12-25)
+1. R output: `[[code:...]]` monospace block added to the app (`docs/덱_형식.md`). No `]]` inside.
+2. Learning-theory rules (all decks):
+   - **Type A in a 2×2**: same story / different structure (혈압: 전후 → 대응 t, 두 병원 → 독립 t, 정상화 여부 → χ²) and different story / same structure. Every A set has both.
+   - **Cumulative test-choice**: every deck from B3 on ends with 5 type-A questions mixing this block's tests with earlier blocks'.
+   - **Type D explanations = refutation**: `흔한 오해 → 왜 틀렸나 → 옳은 문장` (then `핵심:`). The six core misconceptions (p = P(H₀), p > 0.05 proves H₀, small p = big effect, CI = 95% probability, SD ↔ SE, correlation = causation) recur in every rotation with new sentences.
+   - **Subgoal labels** in calculation/output explanations: ① 자료 형태 ② 가정 ③ H₀ ④ 통계량 ⑤ p/CI 읽기 ⑥ 결론.
+   - **Type B crosses representations**: output → which area/number → conclusion sentence.
+   - **One running dataset per unit** reused across that unit's questions inside a deck where it fits.
+3. Difficulty curve: rotations 1–2 easy (MC, a hint line inside the stem like "(힌트: 같은 사람 전후 → 짝)"); rotation 3 no hints; rotation 4 and 꼼꼼 decks typed, exact.
+
+## Deck list (build order = content file keys)
+| Key | Title | Group |
+|---|---|---|
+| r1_b1 … r1_b6 | 1회전 각인 · B1 기초 … B6 생존 | 1회전 각인 |
+| r2_b1 … r2_b6 | 2회전 구별 · B1 … B6 | 2회전 구별 |
+| r3_b1 … r3_b6 | 3회전 적용 · B1 … B6 | 3회전 적용 |
+| d1, d2 | 검정 고르기 1 (B1–B3) / 2 (전체), 30 each | 검정 고르기 |
+| r4_1 … r4_3 | 4회전 섞기 1–3, 30 each, units hidden (label "섞기") | 4회전 섞기 |
+| k_b1 … k_b6 | 꼼꼼 점검 · B1 … B6 (typed: test card cells, every output line, full calculation, exact R) | 꼼꼼 점검 |
+Generator: `tools/biostat/build.py` + `concepts.py` (key sentences) + `content/<key>.py`.
 
 ## 1-7. Progress
 - [ ] plan approved
