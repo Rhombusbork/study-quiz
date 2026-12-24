@@ -1,0 +1,200 @@
+{
+ "deckId": "pharmacognosy2-55",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 라틴명·기원·약용부위",
+ "title": "55. ② 기원·약용부위 · 탄수화물류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "아라비아고무의 기원식물(학명)은?",
+   "choices": [
+    "Triticum aestivum",
+    "Acacia senegal",
+    "Zea mays",
+    "Astragalus gummifer",
+    "Gossypium herbaceum"
+   ],
+   "answer": "Acacia senegal",
+   "explanation": "✔ 아라비아고무: 아라비아고무나무(Acacia senegal)\n✗ 트라가칸타: 트라가칸타(Astragalus gummifer)\n✗ 밀전분: 밀(Triticum aestivum)\n✗ 옥수수전분: 옥수수(Zea mays)\n✗ 탈지면: 목화(Gossypium herbaceum)"
+  },
+  {
+   "id": 2,
+   "question": "Acacia senegal에서 얻는 생약은?",
+   "choices": [
+    "트라가칸타",
+    "아라비아고무",
+    "밀전분",
+    "옥수수전분",
+    "탈지면"
+   ],
+   "answer": "아라비아고무",
+   "explanation": "아라비아고무나무 Acacia senegal → 아라비아고무 (줄기·가지에서 얻은 분비물)"
+  },
+  {
+   "id": 3,
+   "question": "아라비아고무(Gummi Arabicum)의 약용부위는?",
+   "choices": [
+    "씨에서 얻은 전분",
+    "신선한 간장(또는 유문수)에서 얻은 지방유",
+    "줄기·가지에서 얻은 분비물",
+    "씨의 털을 탈지·표백한 것"
+   ],
+   "answer": "줄기·가지에서 얻은 분비물",
+   "explanation": "아라비아고무: 줄기·가지에서 얻은 분비물\n밀전분: 씨에서 얻은 전분\n옥수수전분: 씨에서 얻은 전분\n탈지면: 씨의 털을 탈지·표백한 것\n간유: 신선한 간장(또는 유문수)에서 얻은 지방유"
+  },
+  {
+   "id": 4,
+   "question": "트라가칸타의 기원식물(학명)은?",
+   "choices": [
+    "Zea mays",
+    "Gossypium herbaceum",
+    "Triticum aestivum",
+    "Acacia senegal",
+    "Astragalus gummifer"
+   ],
+   "answer": "Astragalus gummifer",
+   "explanation": "✔ 트라가칸타: 트라가칸타(Astragalus gummifer)\n✗ 아라비아고무: 아라비아고무나무(Acacia senegal)\n✗ 탈지면: 목화(Gossypium herbaceum)\n✗ 밀전분: 밀(Triticum aestivum)\n✗ 옥수수전분: 옥수수(Zea mays)"
+  },
+  {
+   "id": 5,
+   "question": "Astragalus gummifer에서 얻는 생약은?",
+   "choices": [
+    "트라가칸타",
+    "아라비아고무",
+    "옥수수전분",
+    "탈지면",
+    "밀전분"
+   ],
+   "answer": "트라가칸타",
+   "explanation": "트라가칸타 Astragalus gummifer → 트라가칸타 (줄기에서 얻은 분비물(응결된 고무질))"
+  },
+  {
+   "id": 6,
+   "question": "트라가칸타(Tragacantha)의 약용부위는?",
+   "choices": [
+    "씨의 털을 탈지·표백한 것",
+    "씨에서 얻은 전분",
+    "줄기에서 얻은 분비물(응결된 고무질)",
+    "열매껍질을 냉압해 얻은 정유"
+   ],
+   "answer": "줄기에서 얻은 분비물(응결된 고무질)",
+   "explanation": "트라가칸타: 줄기에서 얻은 분비물(응결된 고무질)\n밀전분: 씨에서 얻은 전분\n옥수수전분: 씨에서 얻은 전분\n탈지면: 씨의 털을 탈지·표백한 것\n오렌지유: 열매껍질을 냉압해 얻은 정유"
+  },
+  {
+   "id": 7,
+   "question": "밀전분의 기원식물(학명)은?",
+   "choices": [
+    "Triticum aestivum",
+    "Zea mays",
+    "Gossypium herbaceum",
+    "Astragalus gummifer",
+    "Acacia senegal"
+   ],
+   "answer": "Triticum aestivum",
+   "explanation": "✔ 밀전분: 밀(Triticum aestivum)\n✗ 옥수수전분: 옥수수(Zea mays)\n✗ 트라가칸타: 트라가칸타(Astragalus gummifer)\n✗ 탈지면: 목화(Gossypium herbaceum)\n✗ 아라비아고무: 아라비아고무나무(Acacia senegal)"
+  },
+  {
+   "id": 8,
+   "question": "Triticum aestivum(밀)에서 얻는 생약은?",
+   "choices": [
+    "탈지면",
+    "옥수수전분",
+    "트라가칸타",
+    "아라비아고무",
+    "밀전분"
+   ],
+   "answer": "밀전분",
+   "explanation": "밀 Triticum aestivum → 밀전분 (씨에서 얻은 전분)"
+  },
+  {
+   "id": 9,
+   "question": "밀전분(Amylum Tritici)의 약용부위는?",
+   "choices": [
+    "씨에서 얻은 전분",
+    "씨의 털을 탈지·표백한 것",
+    "줄기에서 얻은 분비물(응결된 고무질)",
+    "줄기·가지에서 얻은 분비물",
+    "신선한 잎을 수증기 증류한 정유"
+   ],
+   "answer": "씨에서 얻은 전분",
+   "explanation": "밀전분: 씨에서 얻은 전분\n아라비아고무: 줄기·가지에서 얻은 분비물\n탈지면: 씨의 털을 탈지·표백한 것\n트라가칸타: 줄기에서 얻은 분비물(응결된 고무질)\n동록유: 신선한 잎을 수증기 증류한 정유"
+  },
+  {
+   "id": 10,
+   "question": "옥수수전분의 기원식물(학명)은?",
+   "choices": [
+    "Zea mays",
+    "Gossypium herbaceum",
+    "Acacia senegal",
+    "Astragalus gummifer",
+    "Triticum aestivum"
+   ],
+   "answer": "Zea mays",
+   "explanation": "✔ 옥수수전분: 옥수수(Zea mays)\n✗ 밀전분: 밀(Triticum aestivum)\n✗ 아라비아고무: 아라비아고무나무(Acacia senegal)\n✗ 탈지면: 목화(Gossypium herbaceum)\n✗ 트라가칸타: 트라가칸타(Astragalus gummifer)"
+  },
+  {
+   "id": 11,
+   "question": "Zea mays(옥수수)에서 얻는 생약은?",
+   "choices": [
+    "트라가칸타",
+    "밀전분",
+    "아라비아고무",
+    "옥수수전분",
+    "탈지면"
+   ],
+   "answer": "옥수수전분",
+   "explanation": "옥수수 Zea mays → 옥수수전분 (씨에서 얻은 전분)"
+  },
+  {
+   "id": 12,
+   "question": "옥수수전분(Amylum Maydis)의 약용부위는?",
+   "choices": [
+    "씨의 털을 탈지·표백한 것",
+    "씨에서 얻은 전분",
+    "줄기에서 얻은 분비물(응결된 고무질)",
+    "담낭 속에 생긴 결석",
+    "줄기·가지에서 얻은 분비물"
+   ],
+   "answer": "씨에서 얻은 전분",
+   "explanation": "옥수수전분: 씨에서 얻은 전분\n트라가칸타: 줄기에서 얻은 분비물(응결된 고무질)\n탈지면: 씨의 털을 탈지·표백한 것\n아라비아고무: 줄기·가지에서 얻은 분비물\n우황: 담낭 속에 생긴 결석"
+  },
+  {
+   "id": 13,
+   "question": "탈지면의 기원식물(학명)은?",
+   "choices": [
+    "Astragalus gummifer",
+    "Zea mays",
+    "Acacia senegal",
+    "Triticum aestivum",
+    "Gossypium herbaceum"
+   ],
+   "answer": "Gossypium herbaceum",
+   "explanation": "✔ 탈지면: 목화(Gossypium herbaceum)\n✗ 아라비아고무: 아라비아고무나무(Acacia senegal)\n✗ 옥수수전분: 옥수수(Zea mays)\n✗ 트라가칸타: 트라가칸타(Astragalus gummifer)\n✗ 밀전분: 밀(Triticum aestivum)"
+  },
+  {
+   "id": 14,
+   "question": "Gossypium herbaceum(목화)에서 얻는 생약은?",
+   "choices": [
+    "탈지면",
+    "트라가칸타",
+    "밀전분",
+    "옥수수전분",
+    "아라비아고무"
+   ],
+   "answer": "탈지면",
+   "explanation": "목화 Gossypium herbaceum → 탈지면 (씨의 털을 탈지·표백한 것)"
+  },
+  {
+   "id": 15,
+   "question": "탈지면(Gossypium Absorbens)의 약용부위는?",
+   "choices": [
+    "씨의 털을 탈지·표백한 것",
+    "줄기에서 얻은 분비물(응결된 고무질)",
+    "줄기·가지에서 얻은 분비물",
+    "씨에서 얻은 전분"
+   ],
+   "answer": "씨의 털을 탈지·표백한 것",
+   "explanation": "탈지면: 씨의 털을 탈지·표백한 것\n아라비아고무: 줄기·가지에서 얻은 분비물\n밀전분: 씨에서 얻은 전분\n옥수수전분: 씨에서 얻은 전분\n트라가칸타: 줄기에서 얻은 분비물(응결된 고무질)"
+  }
+ ]
+}

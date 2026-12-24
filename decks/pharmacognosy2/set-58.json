@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-58",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 과·성분",
+ "title": "58. ③ 과 · 유지류~식물정유류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "참기름(Oleum Sesami)의 과명은?",
+   "choices": [
+    "아욱과 Malvaceae",
+    "참깨과 Pedaliaceae",
+    "콩과 Leguminosae",
+    "맥각균과 Hypocreaceae",
+    "운향과 Rutaceae"
+   ],
+   "answer": "참깨과 Pedaliaceae",
+   "explanation": "참기름 → 참깨과 Pedaliaceae\n같은 과(기말 범위): 참기름"
+  },
+  {
+   "id": 2,
+   "question": "다음 중 참깨과 Pedaliaceae 생약은?",
+   "choices": [
+    "유칼리유",
+    "참기름",
+    "오배자",
+    "면실유",
+    "사향"
+   ],
+   "answer": "참기름",
+   "explanation": "보기 풀이\n✔ 참기름 = 참깨과 Pedaliaceae\n✗ 면실유 = 아욱과 Malvaceae\n✗ 유칼리유 = 정향나무과 Myrtaceae\n✗ 사향 = 사향노루과 Moschidae\n✗ 오배자 = 옻나무과 Anacardiaceae"
+  },
+  {
+   "id": 3,
+   "question": "아욱과의 라틴 과명은?",
+   "choices": [
+    "Malvaceae",
+    "Menispermaceae",
+    "Gramineae",
+    "Rutaceae",
+    "Pedaliaceae"
+   ],
+   "answer": "Malvaceae",
+   "explanation": "아욱과 = Malvaceae"
+  },
+  {
+   "id": 4,
+   "question": "참깨과의 라틴 과명은?",
+   "choices": [
+    "Leguminosae",
+    "Hypocreaceae",
+    "Gadidae",
+    "Pedaliaceae",
+    "Lauraceae"
+   ],
+   "answer": "Pedaliaceae",
+   "explanation": "참깨과 = Pedaliaceae"
+  },
+  {
+   "id": 5,
+   "question": "계피유(Oleum Cinnamomi)의 과명은?",
+   "choices": [
+    "녹나무과 Lauraceae",
+    "정향나무과 Myrtaceae",
+    "명아주과 Chenopodiaceae",
+    "소나무과 Pinaceae",
+    "운향과 Rutaceae"
+   ],
+   "answer": "녹나무과 Lauraceae",
+   "explanation": "계피유 → 녹나무과 Lauraceae\n같은 과(기말 범위): 계피유, 장뇌"
+  },
+  {
+   "id": 6,
+   "question": "다음 중 녹나무과 Lauraceae 생약은?",
+   "choices": [
+    "정향유",
+    "오렌지유",
+    "테레빈유",
+    "계피유",
+    "동록유"
+   ],
+   "answer": "계피유",
+   "explanation": "보기 풀이\n✔ 계피유 = 녹나무과 Lauraceae\n✗ 동록유 = 진달래과 Ericaceae\n✗ 테레빈유 = 소나무과 Pinaceae\n✗ 오렌지유 = 운향과 Rutaceae\n✗ 정향유 = 정향나무과 Myrtaceae"
+  },
+  {
+   "id": 7,
+   "question": "동록유(Oleum Gaultheriae)의 과명은?",
+   "choices": [
+    "진달래과 Ericaceae",
+    "소나무과 Pinaceae",
+    "운향과 Rutaceae",
+    "정향나무과 Myrtaceae",
+    "녹나무과 Lauraceae"
+   ],
+   "answer": "진달래과 Ericaceae",
+   "explanation": "동록유 → 진달래과 Ericaceae\n같은 과(기말 범위): 동록유"
+  },
+  {
+   "id": 8,
+   "question": "다음 중 진달래과 Ericaceae 생약은?",
+   "choices": [
+    "장뇌",
+    "박하유",
+    "동록유",
+    "정향유",
+    "유칼리유"
+   ],
+   "answer": "동록유",
+   "explanation": "보기 풀이\n✔ 동록유 = 진달래과 Ericaceae\n✗ 유칼리유 = 정향나무과 Myrtaceae\n✗ 박하유 = 꿀풀과 Labiatae\n✗ 장뇌 = 녹나무과 Lauraceae\n✗ 정향유 = 정향나무과 Myrtaceae"
+  },
+  {
+   "id": 9,
+   "question": "박하유(Oleum Menthae Japonicae)의 과명은?",
+   "choices": [
+    "명아주과 Chenopodiaceae",
+    "운향과 Rutaceae",
+    "진달래과 Ericaceae",
+    "정향나무과 Myrtaceae",
+    "꿀풀과 Labiatae"
+   ],
+   "answer": "꿀풀과 Labiatae",
+   "explanation": "박하유 → 꿀풀과 Labiatae\n같은 과(기말 범위): 박하유"
+  },
+  {
+   "id": 10,
+   "question": "다음 중 꿀풀과 Labiatae 생약은?",
+   "choices": [
+    "동록유",
+    "박하유",
+    "테레빈유",
+    "계피유",
+    "헤노포디유"
+   ],
+   "answer": "박하유",
+   "explanation": "보기 풀이\n✔ 박하유 = 꿀풀과 Labiatae\n✗ 계피유 = 녹나무과 Lauraceae\n✗ 동록유 = 진달래과 Ericaceae\n✗ 헤노포디유 = 명아주과 Chenopodiaceae\n✗ 테레빈유 = 소나무과 Pinaceae"
+  },
+  {
+   "id": 11,
+   "question": "오렌지유(Oleum Aurantii)의 과명은?",
+   "choices": [
+    "소나무과 Pinaceae",
+    "진달래과 Ericaceae",
+    "운향과 Rutaceae",
+    "녹나무과 Lauraceae",
+    "정향나무과 Myrtaceae"
+   ],
+   "answer": "운향과 Rutaceae",
+   "explanation": "오렌지유 → 운향과 Rutaceae\n같은 과(기말 범위): 오렌지유"
+  },
+  {
+   "id": 12,
+   "question": "다음 중 운향과 Rutaceae 생약은?",
+   "choices": [
+    "정향유",
+    "동록유",
+    "박하유",
+    "장뇌",
+    "오렌지유"
+   ],
+   "answer": "오렌지유",
+   "explanation": "보기 풀이\n✔ 오렌지유 = 운향과 Rutaceae\n✗ 박하유 = 꿀풀과 Labiatae\n✗ 장뇌 = 녹나무과 Lauraceae\n✗ 정향유 = 정향나무과 Myrtaceae\n✗ 동록유 = 진달래과 Ericaceae"
+  },
+  {
+   "id": 13,
+   "question": "유칼리유(Oleum Eucalypti)의 과명은?",
+   "choices": [
+    "정향나무과 Myrtaceae",
+    "운향과 Rutaceae",
+    "진달래과 Ericaceae",
+    "녹나무과 Lauraceae",
+    "꿀풀과 Labiatae"
+   ],
+   "answer": "정향나무과 Myrtaceae",
+   "explanation": "유칼리유 → 정향나무과 Myrtaceae\n같은 과(기말 범위): 유칼리유, 정향유"
+  },
+  {
+   "id": 14,
+   "question": "다음 중 정향나무과 Myrtaceae 생약은?",
+   "choices": [
+    "박하유",
+    "계피유",
+    "유칼리유",
+    "오렌지유",
+    "헤노포디유"
+   ],
+   "answer": "유칼리유",
+   "explanation": "보기 풀이\n✔ 유칼리유 = 정향나무과 Myrtaceae\n✗ 헤노포디유 = 명아주과 Chenopodiaceae\n✗ 오렌지유 = 운향과 Rutaceae\n✗ 박하유 = 꿀풀과 Labiatae\n✗ 계피유 = 녹나무과 Lauraceae"
+  },
+  {
+   "id": 15,
+   "question": "장뇌(Camphora)의 과명은?",
+   "choices": [
+    "녹나무과 Lauraceae",
+    "운향과 Rutaceae",
+    "소나무과 Pinaceae",
+    "정향나무과 Myrtaceae",
+    "꿀풀과 Labiatae"
+   ],
+   "answer": "녹나무과 Lauraceae",
+   "explanation": "장뇌 → 녹나무과 Lauraceae\n같은 과(기말 범위): 계피유, 장뇌"
+  },
+  {
+   "id": 16,
+   "question": "다음 중 녹나무과 Lauraceae 생약은?",
+   "choices": [
+    "동록유",
+    "테레빈유",
+    "장뇌",
+    "유칼리유",
+    "정향유"
+   ],
+   "answer": "장뇌",
+   "explanation": "보기 풀이\n✔ 장뇌 = 녹나무과 Lauraceae\n✗ 테레빈유 = 소나무과 Pinaceae\n✗ 동록유 = 진달래과 Ericaceae\n✗ 유칼리유 = 정향나무과 Myrtaceae\n✗ 정향유 = 정향나무과 Myrtaceae"
+  },
+  {
+   "id": 17,
+   "question": "정향유(Oleum Syzygii)의 과명은?",
+   "choices": [
+    "정향나무과 Myrtaceae",
+    "운향과 Rutaceae",
+    "녹나무과 Lauraceae",
+    "명아주과 Chenopodiaceae",
+    "꿀풀과 Labiatae"
+   ],
+   "answer": "정향나무과 Myrtaceae",
+   "explanation": "정향유 → 정향나무과 Myrtaceae\n같은 과(기말 범위): 유칼리유, 정향유"
+  },
+  {
+   "id": 18,
+   "question": "다음 중 정향나무과 Myrtaceae 생약은?",
+   "choices": [
+    "정향유",
+    "헤노포디유",
+    "장뇌",
+    "테레빈유",
+    "오렌지유"
+   ],
+   "answer": "정향유",
+   "explanation": "보기 풀이\n✔ 정향유 = 정향나무과 Myrtaceae\n✗ 오렌지유 = 운향과 Rutaceae\n✗ 장뇌 = 녹나무과 Lauraceae\n✗ 헤노포디유 = 명아주과 Chenopodiaceae\n✗ 테레빈유 = 소나무과 Pinaceae"
+  },
+  {
+   "id": 19,
+   "question": "테레빈유(Oleum Terebinthinae)의 과명은?",
+   "choices": [
+    "운향과 Rutaceae",
+    "소나무과 Pinaceae",
+    "꿀풀과 Labiatae",
+    "명아주과 Chenopodiaceae",
+    "정향나무과 Myrtaceae"
+   ],
+   "answer": "소나무과 Pinaceae",
+   "explanation": "테레빈유 → 소나무과 Pinaceae\n같은 과(기말 범위): 테레빈유"
+  },
+  {
+   "id": 20,
+   "question": "다음 중 소나무과 Pinaceae 생약은?",
+   "choices": [
+    "계피유",
+    "유칼리유",
+    "헤노포디유",
+    "테레빈유",
+    "오렌지유"
+   ],
+   "answer": "테레빈유",
+   "explanation": "보기 풀이\n✔ 테레빈유 = 소나무과 Pinaceae\n✗ 유칼리유 = 정향나무과 Myrtaceae\n✗ 계피유 = 녹나무과 Lauraceae\n✗ 헤노포디유 = 명아주과 Chenopodiaceae\n✗ 오렌지유 = 운향과 Rutaceae"
+  }
+ ]
+}

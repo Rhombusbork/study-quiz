@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-53",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 라틴명·기원·약용부위",
+ "title": "53. ② 기원·약용부위 · 동물류~유지류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "간유(Oleum Jecoris)의 약용부위는?",
+   "choices": [
+    "독선의 분비물을 모은 것",
+    "담즙(담낭)을 말린 것",
+    "담낭 속에 생긴 결석",
+    "숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔",
+    "신선한 간장(또는 유문수)에서 얻은 지방유"
+   ],
+   "answer": "신선한 간장(또는 유문수)에서 얻은 지방유",
+   "explanation": "간유: 신선한 간장(또는 유문수)에서 얻은 지방유\n녹용: 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔\n웅담: 담즙(담낭)을 말린 것\n우황: 담낭 속에 생긴 결석\n섬수: 독선의 분비물을 모은 것"
+  },
+  {
+   "id": 2,
+   "question": "녹용의 기원동물(학명)은?",
+   "choices": [
+    "Ursus arctos",
+    "Gadus macrocephalus · Theragra chalcogramma",
+    "Bos taurus var. domesticus",
+    "Moschus moschiferus · Moschus berezovskii",
+    "Cervus nippon · Cervus elaphus"
+   ],
+   "answer": "Cervus nippon · Cervus elaphus",
+   "explanation": "✔ 녹용: 매화록(Cervus nippon) · 마록(Cervus elaphus)\n✗ 사향: 사향노루(Moschus moschiferus) · 난쟁이사향노루(Moschus berezovskii)\n✗ 웅담: 불곰(Ursus arctos)\n✗ 우황: 소(Bos taurus var. domesticus)\n✗ 간유: 대구(Gadus macrocephalus) · 명태(Theragra chalcogramma)"
+  },
+  {
+   "id": 3,
+   "question": "Cervus nippon(매화록)에서 얻는 생약은?",
+   "choices": [
+    "섬수",
+    "사향",
+    "녹용",
+    "간유",
+    "웅담"
+   ],
+   "answer": "녹용",
+   "explanation": "매화록 Cervus nippon → 녹용 (숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔)"
+  },
+  {
+   "id": 4,
+   "question": "녹용(Cervi Parvum Cornu)의 약용부위는?",
+   "choices": [
+    "신선한 간장(또는 유문수)에서 얻은 지방유",
+    "수컷 사향선 분비물을 말린 것",
+    "담즙(담낭)을 말린 것",
+    "숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔",
+    "담낭 속에 생긴 결석"
+   ],
+   "answer": "숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔",
+   "explanation": "녹용: 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔\n웅담: 담즙(담낭)을 말린 것\n우황: 담낭 속에 생긴 결석\n사향: 수컷 사향선 분비물을 말린 것\n간유: 신선한 간장(또는 유문수)에서 얻은 지방유"
+  },
+  {
+   "id": 5,
+   "question": "사향의 기원동물(학명)은?",
+   "choices": [
+    "Bufo bufo gargarizans · Bufo melanostictus",
+    "Gadus macrocephalus · Theragra chalcogramma",
+    "Moschus moschiferus · Moschus berezovskii",
+    "Bos taurus var. domesticus",
+    "Cervus nippon · Cervus elaphus"
+   ],
+   "answer": "Moschus moschiferus · Moschus berezovskii",
+   "explanation": "✔ 사향: 사향노루(Moschus moschiferus) · 난쟁이사향노루(Moschus berezovskii)\n✗ 녹용: 매화록(Cervus nippon) · 마록(Cervus elaphus)\n✗ 우황: 소(Bos taurus var. domesticus)\n✗ 섬수: 두꺼비(Bufo bufo gargarizans) · 흑광섬서(Bufo melanostictus)\n✗ 간유: 대구(Gadus macrocephalus) · 명태(Theragra chalcogramma)"
+  },
+  {
+   "id": 6,
+   "question": "Moschus moschiferus에서 얻는 생약은?",
+   "choices": [
+    "녹용",
+    "섬수",
+    "우황",
+    "간유",
+    "사향"
+   ],
+   "answer": "사향",
+   "explanation": "사향노루 Moschus moschiferus → 사향 (수컷 사향선 분비물을 말린 것)"
+  },
+  {
+   "id": 7,
+   "question": "사향(Moschus)의 약용부위는?",
+   "choices": [
+    "수컷 사향선 분비물을 말린 것",
+    "담즙(담낭)을 말린 것",
+    "독선의 분비물을 모은 것",
+    "담낭 속에 생긴 결석",
+    "신선한 간장(또는 유문수)에서 얻은 지방유"
+   ],
+   "answer": "수컷 사향선 분비물을 말린 것",
+   "explanation": "사향: 수컷 사향선 분비물을 말린 것\n웅담: 담즙(담낭)을 말린 것\n간유: 신선한 간장(또는 유문수)에서 얻은 지방유\n섬수: 독선의 분비물을 모은 것\n우황: 담낭 속에 생긴 결석"
+  },
+  {
+   "id": 8,
+   "question": "섬수의 기원동물(학명)은?",
+   "choices": [
+    "Moschus moschiferus · Moschus berezovskii",
+    "Gadus macrocephalus · Theragra chalcogramma",
+    "Bufo bufo gargarizans · Bufo melanostictus",
+    "Bos taurus var. domesticus",
+    "Ursus arctos"
+   ],
+   "answer": "Bufo bufo gargarizans · Bufo melanostictus",
+   "explanation": "✔ 섬수: 두꺼비(Bufo bufo gargarizans) · 흑광섬서(Bufo melanostictus)\n✗ 웅담: 불곰(Ursus arctos)\n✗ 우황: 소(Bos taurus var. domesticus)\n✗ 사향: 사향노루(Moschus moschiferus) · 난쟁이사향노루(Moschus berezovskii)\n✗ 간유: 대구(Gadus macrocephalus) · 명태(Theragra chalcogramma)"
+  },
+  {
+   "id": 9,
+   "question": "Bufo bufo gargarizans(두꺼비)에서 얻는 생약은?",
+   "choices": [
+    "간유",
+    "사향",
+    "우황",
+    "섬수",
+    "웅담"
+   ],
+   "answer": "섬수",
+   "explanation": "두꺼비 Bufo bufo gargarizans → 섬수 (독선의 분비물을 모은 것)"
+  },
+  {
+   "id": 10,
+   "question": "섬수(Bufonis Venenum)의 약용부위는?",
+   "choices": [
+    "담즙(담낭)을 말린 것",
+    "수컷 사향선 분비물을 말린 것",
+    "담낭 속에 생긴 결석",
+    "신선한 간장(또는 유문수)에서 얻은 지방유",
+    "독선의 분비물을 모은 것"
+   ],
+   "answer": "독선의 분비물을 모은 것",
+   "explanation": "섬수: 독선의 분비물을 모은 것\n우황: 담낭 속에 생긴 결석\n사향: 수컷 사향선 분비물을 말린 것\n간유: 신선한 간장(또는 유문수)에서 얻은 지방유\n웅담: 담즙(담낭)을 말린 것"
+  },
+  {
+   "id": 11,
+   "question": "우황의 기원동물(학명)은?",
+   "choices": [
+    "Ursus arctos",
+    "Bufo bufo gargarizans · Bufo melanostictus",
+    "Moschus moschiferus · Moschus berezovskii",
+    "Cervus nippon · Cervus elaphus",
+    "Bos taurus var. domesticus"
+   ],
+   "answer": "Bos taurus var. domesticus",
+   "explanation": "✔ 우황: 소(Bos taurus var. domesticus)\n✗ 사향: 사향노루(Moschus moschiferus) · 난쟁이사향노루(Moschus berezovskii)\n✗ 녹용: 매화록(Cervus nippon) · 마록(Cervus elaphus)\n✗ 섬수: 두꺼비(Bufo bufo gargarizans) · 흑광섬서(Bufo melanostictus)\n✗ 웅담: 불곰(Ursus arctos)"
+  },
+  {
+   "id": 12,
+   "question": "Bos taurus var. domesticus(소)에서 얻는 생약은?",
+   "choices": [
+    "녹용",
+    "간유",
+    "우황",
+    "웅담",
+    "사향"
+   ],
+   "answer": "우황",
+   "explanation": "소 Bos taurus var. domesticus → 우황 (담낭 속에 생긴 결석)"
+  },
+  {
+   "id": 13,
+   "question": "우황(Bezoar Bovis)의 약용부위는?",
+   "choices": [
+    "담즙(담낭)을 말린 것",
+    "신선한 간장(또는 유문수)에서 얻은 지방유",
+    "수컷 사향선 분비물을 말린 것",
+    "독선의 분비물을 모은 것",
+    "담낭 속에 생긴 결석"
+   ],
+   "answer": "담낭 속에 생긴 결석",
+   "explanation": "우황: 담낭 속에 생긴 결석\n간유: 신선한 간장(또는 유문수)에서 얻은 지방유\n섬수: 독선의 분비물을 모은 것\n웅담: 담즙(담낭)을 말린 것\n사향: 수컷 사향선 분비물을 말린 것"
+  },
+  {
+   "id": 14,
+   "question": "웅담의 기원동물(학명)은?",
+   "choices": [
+    "Bufo bufo gargarizans · Bufo melanostictus",
+    "Moschus moschiferus · Moschus berezovskii",
+    "Ursus arctos",
+    "Bos taurus var. domesticus",
+    "Cervus nippon · Cervus elaphus"
+   ],
+   "answer": "Ursus arctos",
+   "explanation": "✔ 웅담: 불곰(Ursus arctos)\n✗ 사향: 사향노루(Moschus moschiferus) · 난쟁이사향노루(Moschus berezovskii)\n✗ 녹용: 매화록(Cervus nippon) · 마록(Cervus elaphus)\n✗ 섬수: 두꺼비(Bufo bufo gargarizans) · 흑광섬서(Bufo melanostictus)\n✗ 우황: 소(Bos taurus var. domesticus)"
+  },
+  {
+   "id": 15,
+   "question": "Ursus arctos(불곰)에서 얻는 생약은?",
+   "choices": [
+    "간유",
+    "우황",
+    "웅담",
+    "녹용",
+    "섬수"
+   ],
+   "answer": "웅담",
+   "explanation": "불곰 Ursus arctos → 웅담 (담즙(담낭)을 말린 것)"
+  },
+  {
+   "id": 16,
+   "question": "웅담(Fel Ursi)의 약용부위는?",
+   "choices": [
+    "담낭 속에 생긴 결석",
+    "수컷 사향선 분비물을 말린 것",
+    "신선한 간장(또는 유문수)에서 얻은 지방유",
+    "담즙(담낭)을 말린 것",
+    "숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔"
+   ],
+   "answer": "담즙(담낭)을 말린 것",
+   "explanation": "웅담: 담즙(담낭)을 말린 것\n우황: 담낭 속에 생긴 결석\n간유: 신선한 간장(또는 유문수)에서 얻은 지방유\n사향: 수컷 사향선 분비물을 말린 것\n녹용: 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔"
+  },
+  {
+   "id": 17,
+   "question": "면실유의 기원식물(학명)은?",
+   "choices": [
+    "Sesamum indicum",
+    "Poria cocos",
+    "Gossypium herbaceum",
+    "Gossypium herbaceum · Gossypium barbadense",
+    "Aloe ferox · Aloe barbadensis"
+   ],
+   "answer": "Gossypium herbaceum · Gossypium barbadense",
+   "explanation": "✔ 면실유: 흰꽃목화(Gossypium herbaceum) · 분홍꽃목화(Gossypium barbadense)\n✗ 참기름: 참깨(Sesamum indicum)\n✗ 탈지면: 목화(Gossypium herbaceum)\n✗ 복령: 복령균(Poria cocos)\n✗ 알로에: 알로에(케이프알로에)(Aloe ferox) · 알로에베라(Aloe barbadensis)"
+  },
+  {
+   "id": 18,
+   "question": "Gossypium herbaceum(흰꽃목화)에서 얻는 생약은?",
+   "choices": [
+    "알로에",
+    "면실유",
+    "오렌지유",
+    "참기름",
+    "트라가칸타"
+   ],
+   "answer": "면실유",
+   "explanation": "흰꽃목화 Gossypium herbaceum → 면실유 (목화 씨를 압착한 지방유)"
+  },
+  {
+   "id": 19,
+   "question": "면실유(Oleum Gossypii)의 약용부위는?",
+   "choices": [
+    "씨에서 얻은 전분",
+    "씨의 털을 탈지·표백한 것",
+    "꽃봉오리 또는 잎을 수증기 증류한 정유",
+    "목화 씨를 압착한 지방유",
+    "소나무 뿌리에 기생한 균의 균핵"
+   ],
+   "answer": "목화 씨를 압착한 지방유",
+   "explanation": "면실유: 목화 씨를 압착한 지방유\n탈지면: 씨의 털을 탈지·표백한 것\n밀전분: 씨에서 얻은 전분\n정향유: 꽃봉오리 또는 잎을 수증기 증류한 정유\n복령: 소나무 뿌리에 기생한 균의 균핵"
+  },
+  {
+   "id": 20,
+   "question": "참기름의 기원식물(학명)은?",
+   "choices": [
+    "Cervus nippon · Cervus elaphus",
+    "Cordyceps sinensis · Hepialus armoricanus",
+    "Sesamum indicum",
+    "Rhus javanica · Rhus potaninii",
+    "Gossypium herbaceum · Gossypium barbadense"
+   ],
+   "answer": "Sesamum indicum",
+   "explanation": "✔ 참기름: 참깨(Sesamum indicum)\n✗ 면실유: 흰꽃목화(Gossypium herbaceum) · 분홍꽃목화(Gossypium barbadense)\n✗ 동충하초: 동충하초균(Cordyceps sinensis) · 박쥐나방 유충(숙주)(Hepialus armoricanus)\n✗ 오배자: 붉나무(Rhus javanica) · 청부양(Rhus potaninii)\n✗ 녹용: 매화록(Cervus nippon) · 마록(Cervus elaphus)"
+  }
+ ]
+}

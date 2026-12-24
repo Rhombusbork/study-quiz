@@ -1,0 +1,267 @@
+{
+ "deckId": "pharmacognosy2-69",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 성분 계열·약리·응용·특기",
+ "title": "69. ⑥ 약리 · 수지·엑스·유액류~은화식물류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "다음 작용이 있는 생약은?\n— 상처치유작용",
+   "choices": [
+    "오배자",
+    "큐라레",
+    "맥각",
+    "아편가루",
+    "알로에"
+   ],
+   "answer": "알로에",
+   "explanation": "알로에: 상처치유작용 (polyuronide 등 다당류)\n\n보기 풀이\n✔ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)"
+  },
+  {
+   "id": 2,
+   "question": "알로에에서 다음 작용을 내는 성분은?\n— 상처치유작용",
+   "choices": [
+    "tubocurarine",
+    "papaverine",
+    "gallotannin",
+    "polyuronide 등 다당류",
+    "morphine"
+   ],
+   "answer": "polyuronide 등 다당류",
+   "explanation": "알로에 — 상처치유작용: polyuronide 등 다당류"
+  },
+  {
+   "id": 3,
+   "question": "다음 작용이 있는 생약은?\n— 수렴·지사작용",
+   "choices": [
+    "알로에",
+    "오배자",
+    "옥수수전분",
+    "맥각",
+    "큐라레"
+   ],
+   "answer": "오배자",
+   "explanation": "오배자: 수렴·지사작용 (gallotannin)\n\n보기 풀이\n✔ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 옥수수전분(Amylum Maydis) = 벼과 Gramineae, 씨에서 얻은 전분, 주성분 저장 다당류(전분)"
+  },
+  {
+   "id": 4,
+   "question": "오배자에서 다음 작용을 내는 성분은?\n— 수렴·지사작용",
+   "choices": [
+    "polyuronide 등 다당류",
+    "morphine",
+    "barbaloin",
+    "tubocurarine",
+    "gallotannin"
+   ],
+   "answer": "gallotannin",
+   "explanation": "오배자 — 수렴·지사작용: gallotannin"
+  },
+  {
+   "id": 5,
+   "question": "다음 작용이 있는 생약은?\n— 말초성 골격근 이완작용",
+   "choices": [
+    "알로에",
+    "아편가루",
+    "오배자",
+    "큐라레",
+    "정향유"
+   ],
+   "answer": "큐라레",
+   "explanation": "큐라레: 말초성 골격근 이완작용 (tubocurarine)\n\n보기 풀이\n✔ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)"
+  },
+  {
+   "id": 6,
+   "question": "큐라레에서 다음 작용을 내는 성분은?\n— 말초성 골격근 이완작용",
+   "choices": [
+    "tubocurarine",
+    "morphine",
+    "polyuronide 등 다당류",
+    "gallotannin",
+    "barbaloin"
+   ],
+   "answer": "tubocurarine",
+   "explanation": "큐라레 — 말초성 골격근 이완작용: tubocurarine"
+  },
+  {
+   "id": 7,
+   "question": "다음 작용이 있는 생약은?\n— 진통작용",
+   "choices": [
+    "아편가루",
+    "오배자",
+    "큐라레",
+    "면실유",
+    "알로에"
+   ],
+   "answer": "아편가루",
+   "explanation": "아편가루: 진통작용 (morphine)\n\n보기 풀이\n✔ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 면실유(Oleum Gossypii) = 아욱과 Malvaceae, 목화 씨를 압착한 지방유, 주성분 sesquiterpene dimer"
+  },
+  {
+   "id": 8,
+   "question": "아편가루에서 다음 작용을 내는 성분은?\n— 진통작용",
+   "choices": [
+    "tubocurarine",
+    "polyuronide 등 다당류",
+    "gallotannin",
+    "morphine",
+    "barbaloin"
+   ],
+   "answer": "morphine",
+   "explanation": "아편가루 — 진통작용: morphine"
+  },
+  {
+   "id": 9,
+   "question": "다음 작용이 있는 생약은?\n— 진경작용",
+   "choices": [
+    "아편가루",
+    "옥수수전분",
+    "큐라레",
+    "알로에",
+    "오배자"
+   ],
+   "answer": "아편가루",
+   "explanation": "아편가루: 진경작용 (papaverine)\n\n보기 풀이\n✔ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 옥수수전분(Amylum Maydis) = 벼과 Gramineae, 씨에서 얻은 전분, 주성분 저장 다당류(전분)"
+  },
+  {
+   "id": 10,
+   "question": "아편가루에서 다음 작용을 내는 성분은?\n— 진경작용",
+   "choices": [
+    "papaverine",
+    "barbaloin",
+    "polyuronide 등 다당류",
+    "tubocurarine",
+    "gallotannin"
+   ],
+   "answer": "papaverine",
+   "explanation": "아편가루 — 진경작용: papaverine"
+  },
+  {
+   "id": 11,
+   "question": "다음 작용이 있는 생약은?\n— 진해작용",
+   "choices": [
+    "큐라레",
+    "녹용",
+    "알로에",
+    "아편가루",
+    "유칼리유"
+   ],
+   "answer": "아편가루",
+   "explanation": "아편가루: 진해작용 (codeine·noscapine)\n\n보기 풀이\n✔ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)\n✗ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염"
+  },
+  {
+   "id": 12,
+   "question": "아편가루에서 다음 작용을 내는 성분은?\n— 진해작용",
+   "choices": [
+    "tubocurarine",
+    "gallotannin",
+    "codeine·noscapine",
+    "barbaloin",
+    "polyuronide 등 다당류"
+   ],
+   "answer": "codeine·noscapine",
+   "explanation": "아편가루 — 진해작용: codeine·noscapine"
+  },
+  {
+   "id": 13,
+   "question": "다음 작용이 있는 생약은?\n— 혈중 콜레스테롤 저하·혈압강하·혈관확장",
+   "choices": [
+    "오배자",
+    "밀전분",
+    "동충하초",
+    "맥각",
+    "아편가루"
+   ],
+   "answer": "동충하초",
+   "explanation": "동충하초: 혈중 콜레스테롤 저하·혈압강하·혈관확장\n\n보기 풀이\n✔ 동충하초(Cordyceps) = 맥각균과 Hypocreaceae, 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체, 주성분 nucleoside\n✗ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 밀전분(Amylum Tritici) = 벼과 Gramineae, 씨에서 얻은 전분, 주성분 저장 다당류(전분)\n✗ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid"
+  },
+  {
+   "id": 14,
+   "question": "다음 작용이 있는 생약은?\n— 자궁수축작용",
+   "choices": [
+    "영지",
+    "복령",
+    "오배자",
+    "동충하초",
+    "맥각"
+   ],
+   "answer": "맥각",
+   "explanation": "맥각: 자궁수축작용 (ergometrine)\n\n보기 풀이\n✔ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 동충하초(Cordyceps) = 맥각균과 Hypocreaceae, 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체, 주성분 nucleoside\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid\n✗ 영지(Ganoderma) = 구멍장이버섯과 Polyporaceae, 자실체(버섯 전체), 주성분 lanostane triterpenoid\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin"
+  },
+  {
+   "id": 15,
+   "question": "맥각에서 다음 작용을 내는 성분은?\n— 자궁수축작용",
+   "choices": [
+    "ergometrine",
+    "morphine",
+    "ganoderan B·C",
+    "papaverine",
+    "codeine·noscapine"
+   ],
+   "answer": "ergometrine",
+   "explanation": "맥각 — 자궁수축작용: ergometrine"
+  },
+  {
+   "id": 16,
+   "question": "다음 작용이 있는 생약은?\n— 말초혈관 평활근 수축(편두통 치료)",
+   "choices": [
+    "맥각",
+    "복령",
+    "오렌지유",
+    "동충하초",
+    "영지"
+   ],
+   "answer": "맥각",
+   "explanation": "맥각: 말초혈관 평활근 수축(편두통 치료) (ergotamine)\n\n보기 풀이\n✔ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid\n✗ 동충하초(Cordyceps) = 맥각균과 Hypocreaceae, 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체, 주성분 nucleoside\n✗ 영지(Ganoderma) = 구멍장이버섯과 Polyporaceae, 자실체(버섯 전체), 주성분 lanostane triterpenoid\n✗ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon"
+  },
+  {
+   "id": 17,
+   "question": "맥각에서 다음 작용을 내는 성분은?\n— 말초혈관 평활근 수축(편두통 치료)",
+   "choices": [
+    "ergotamine",
+    "ganoderan B·C",
+    "camphor",
+    "cineole"
+   ],
+   "answer": "ergotamine",
+   "explanation": "맥각 — 말초혈관 평활근 수축(편두통 치료): ergotamine"
+  },
+  {
+   "id": 18,
+   "question": "다음 작용이 있는 생약은?\n— 자양강장·진정·항염·항암 작용",
+   "choices": [
+    "복령",
+    "아라비아고무",
+    "헤노포디유",
+    "맥각",
+    "정향유"
+   ],
+   "answer": "복령",
+   "explanation": "복령: 자양강장·진정·항염·항암 작용\n\n보기 풀이\n✔ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid\n✗ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 아라비아고무(Gummi Arabicum) = 콩과 Leguminosae, 줄기·가지에서 얻은 분비물, 주성분 고무질 다당류(arabic acid)\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)"
+  },
+  {
+   "id": 19,
+   "question": "다음 작용이 있는 생약은?\n— 다당류 GL-1에 의한 항종양 작용",
+   "choices": [
+    "맥각",
+    "옥수수전분",
+    "영지",
+    "섬수",
+    "탈지면"
+   ],
+   "answer": "영지",
+   "explanation": "영지: 다당류 GL-1에 의한 항종양 작용\n\n보기 풀이\n✔ 영지(Ganoderma) = 구멍장이버섯과 Polyporaceae, 자실체(버섯 전체), 주성분 lanostane triterpenoid\n✗ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 옥수수전분(Amylum Maydis) = 벼과 Gramineae, 씨에서 얻은 전분, 주성분 저장 다당류(전분)\n✗ 섬수(Bufonis Venenum) = 두꺼비과 Bufonidae, 독선의 분비물을 모은 것, 주성분 bufadienolide\n✗ 탈지면(Gossypium Absorbens) = 아욱과 Malvaceae, 씨의 털을 탈지·표백한 것, 주성분 cellulose"
+  },
+  {
+   "id": 20,
+   "question": "다음 작용이 있는 생약은?\n— 혈당강하 작용",
+   "choices": [
+    "면실유",
+    "영지",
+    "오렌지유",
+    "맥각",
+    "박하유"
+   ],
+   "answer": "영지",
+   "explanation": "영지: 혈당강하 작용 (ganoderan B·C)\n\n보기 풀이\n✔ 영지(Ganoderma) = 구멍장이버섯과 Polyporaceae, 자실체(버섯 전체), 주성분 lanostane triterpenoid\n✗ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol\n✗ 면실유(Oleum Gossypii) = 아욱과 Malvaceae, 목화 씨를 압착한 지방유, 주성분 sesquiterpene dimer\n✗ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon"
+  }
+ ]
+}

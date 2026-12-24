@@ -1,0 +1,266 @@
+{
+ "deckId": "pharmacognosy2-70",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 성분 계열·약리·응용·특기",
+ "title": "70. ⑥ 약리 · 은화식물류~식물정유류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "영지에서 다음 작용을 내는 성분은?\n— 혈당강하 작용",
+   "choices": [
+    "ergometrine",
+    "camphor",
+    "ganoderan B·C",
+    "ergotamine"
+   ],
+   "answer": "ganoderan B·C",
+   "explanation": "영지 — 혈당강하 작용: ganoderan B·C"
+  },
+  {
+   "id": 2,
+   "question": "다음 작용이 있는 생약은?\n— 구루병·각막연화증·야맹증 치료",
+   "choices": [
+    "우황",
+    "간유",
+    "녹용",
+    "섬수",
+    "사향"
+   ],
+   "answer": "간유",
+   "explanation": "간유: 구루병·각막연화증·야맹증 치료 (vitamin A·D)\n\n보기 풀이\n✔ 간유(Oleum Jecoris) = 대구어과 Gadidae, 신선한 간장(또는 유문수)에서 얻은 지방유, 주성분 지용성 vitamin\n✗ 섬수(Bufonis Venenum) = 두꺼비과 Bufonidae, 독선의 분비물을 모은 것, 주성분 bufadienolide\n✗ 우황(Bezoar Bovis) = 소과 Bovidae, 담낭 속에 생긴 결석, 주성분 담즙 성분(담즙색소 bilirubin)\n✗ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염\n✗ 사향(Moschus) = 사향노루과 Moschidae, 수컷 사향선 분비물을 말린 것, 주성분 macrocyclic ketone"
+  },
+  {
+   "id": 3,
+   "question": "간유에서 다음 작용을 내는 성분은?\n— 구루병·각막연화증·야맹증 치료",
+   "choices": [
+    "bufotenine",
+    "bufalin",
+    "suberic acid",
+    "vitamin A·D",
+    "bufadienolide"
+   ],
+   "answer": "vitamin A·D",
+   "explanation": "간유 — 구루병·각막연화증·야맹증 치료: vitamin A·D"
+  },
+  {
+   "id": 4,
+   "question": "다음 작용이 있는 생약은?\n— 발육촉진·강장·조혈·강심 작용",
+   "choices": [
+    "탈지면",
+    "웅담",
+    "녹용",
+    "참기름",
+    "간유"
+   ],
+   "answer": "녹용",
+   "explanation": "녹용: 발육촉진·강장·조혈·강심 작용\n\n보기 풀이\n✔ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염\n✗ 웅담(Fel Ursi) = 곰과 Ursidae, 담즙(담낭)을 말린 것, 주성분 담즙 성분(담즙산 UDCA)\n✗ 간유(Oleum Jecoris) = 대구어과 Gadidae, 신선한 간장(또는 유문수)에서 얻은 지방유, 주성분 지용성 vitamin\n✗ 탈지면(Gossypium Absorbens) = 아욱과 Malvaceae, 씨의 털을 탈지·표백한 것, 주성분 cellulose\n✗ 참기름(Oleum Sesami) = 참깨과 Pedaliaceae, 참깨 씨에서 얻은 지방유, 주성분 lignan"
+  },
+  {
+   "id": 5,
+   "question": "다음 작용이 있는 생약은?\n— Na⁺,K⁺-ATPase 억제 강심작용 — digitalis보다 속효성, 축적 적음",
+   "choices": [
+    "간유",
+    "섬수",
+    "오배자",
+    "웅담",
+    "장뇌"
+   ],
+   "answer": "섬수",
+   "explanation": "섬수: Na⁺,K⁺-ATPase 억제 강심작용 — digitalis보다 속효성, 축적 적음 (bufadienolide)\n\n보기 풀이\n✔ 섬수(Bufonis Venenum) = 두꺼비과 Bufonidae, 독선의 분비물을 모은 것, 주성분 bufadienolide\n✗ 웅담(Fel Ursi) = 곰과 Ursidae, 담즙(담낭)을 말린 것, 주성분 담즙 성분(담즙산 UDCA)\n✗ 간유(Oleum Jecoris) = 대구어과 Gadidae, 신선한 간장(또는 유문수)에서 얻은 지방유, 주성분 지용성 vitamin\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone"
+  },
+  {
+   "id": 6,
+   "question": "섬수에서 다음 작용을 내는 성분은?\n— Na⁺,K⁺-ATPase 억제 강심작용 — digitalis보다 속효성, 축적 적음",
+   "choices": [
+    "bufadienolide",
+    "ergometrine",
+    "vitamin A·D",
+    "tauro-ursodeoxycholic acid",
+    "ergotamine"
+   ],
+   "answer": "bufadienolide",
+   "explanation": "섬수 — Na⁺,K⁺-ATPase 억제 강심작용 — digitalis보다 속효성, 축적 적음: bufadienolide"
+  },
+  {
+   "id": 7,
+   "question": "다음 작용이 있는 생약은?\n— 국소마취작용(cocaine보다 100배 이상 강함)",
+   "choices": [
+    "녹용",
+    "사향",
+    "간유",
+    "우황",
+    "섬수"
+   ],
+   "answer": "섬수",
+   "explanation": "섬수: 국소마취작용(cocaine보다 100배 이상 강함) (bufalin)\n\n보기 풀이\n✔ 섬수(Bufonis Venenum) = 두꺼비과 Bufonidae, 독선의 분비물을 모은 것, 주성분 bufadienolide\n✗ 간유(Oleum Jecoris) = 대구어과 Gadidae, 신선한 간장(또는 유문수)에서 얻은 지방유, 주성분 지용성 vitamin\n✗ 우황(Bezoar Bovis) = 소과 Bovidae, 담낭 속에 생긴 결석, 주성분 담즙 성분(담즙색소 bilirubin)\n✗ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염\n✗ 사향(Moschus) = 사향노루과 Moschidae, 수컷 사향선 분비물을 말린 것, 주성분 macrocyclic ketone"
+  },
+  {
+   "id": 8,
+   "question": "섬수에서 다음 작용을 내는 성분은?\n— 국소마취작용(cocaine보다 100배 이상 강함)",
+   "choices": [
+    "bufalin",
+    "papaverine",
+    "vitamin A·D",
+    "tauro-ursodeoxycholic acid",
+    "morphine"
+   ],
+   "answer": "bufalin",
+   "explanation": "섬수 — 국소마취작용(cocaine보다 100배 이상 강함): bufalin"
+  },
+  {
+   "id": 9,
+   "question": "다음 작용이 있는 생약은?\n— 환각작용",
+   "choices": [
+    "녹용",
+    "간유",
+    "웅담",
+    "우황",
+    "섬수"
+   ],
+   "answer": "섬수",
+   "explanation": "섬수: 환각작용 (bufotenine)\n\n보기 풀이\n✔ 섬수(Bufonis Venenum) = 두꺼비과 Bufonidae, 독선의 분비물을 모은 것, 주성분 bufadienolide\n✗ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염\n✗ 간유(Oleum Jecoris) = 대구어과 Gadidae, 신선한 간장(또는 유문수)에서 얻은 지방유, 주성분 지용성 vitamin\n✗ 웅담(Fel Ursi) = 곰과 Ursidae, 담즙(담낭)을 말린 것, 주성분 담즙 성분(담즙산 UDCA)\n✗ 우황(Bezoar Bovis) = 소과 Bovidae, 담낭 속에 생긴 결석, 주성분 담즙 성분(담즙색소 bilirubin)"
+  },
+  {
+   "id": 10,
+   "question": "섬수에서 다음 작용을 내는 성분은?\n— 환각작용",
+   "choices": [
+    "tauro-ursodeoxycholic acid",
+    "bufotenine",
+    "morphine",
+    "vitamin A·D",
+    "sesamolin·sesamol·sesamolinol"
+   ],
+   "answer": "bufotenine",
+   "explanation": "섬수 — 환각작용: bufotenine"
+  },
+  {
+   "id": 11,
+   "question": "다음 작용이 있는 생약은?\n— 이뇨작용",
+   "choices": [
+    "섬수",
+    "우황",
+    "간유",
+    "녹용",
+    "사향"
+   ],
+   "answer": "섬수",
+   "explanation": "섬수: 이뇨작용 (suberic acid)\n\n보기 풀이\n✔ 섬수(Bufonis Venenum) = 두꺼비과 Bufonidae, 독선의 분비물을 모은 것, 주성분 bufadienolide\n✗ 사향(Moschus) = 사향노루과 Moschidae, 수컷 사향선 분비물을 말린 것, 주성분 macrocyclic ketone\n✗ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염\n✗ 간유(Oleum Jecoris) = 대구어과 Gadidae, 신선한 간장(또는 유문수)에서 얻은 지방유, 주성분 지용성 vitamin\n✗ 우황(Bezoar Bovis) = 소과 Bovidae, 담낭 속에 생긴 결석, 주성분 담즙 성분(담즙색소 bilirubin)"
+  },
+  {
+   "id": 12,
+   "question": "섬수에서 다음 작용을 내는 성분은?\n— 이뇨작용",
+   "choices": [
+    "tauro-ursodeoxycholic acid",
+    "suberic acid",
+    "vitamin A·D",
+    "barbaloin",
+    "polyuronide 등 다당류"
+   ],
+   "answer": "suberic acid",
+   "explanation": "섬수 — 이뇨작용: suberic acid"
+  },
+  {
+   "id": 13,
+   "question": "다음 작용이 있는 생약은?\n— 혈압강하·담즙분비 촉진·해열",
+   "choices": [
+    "녹용",
+    "사향",
+    "섬수",
+    "우황",
+    "간유"
+   ],
+   "answer": "우황",
+   "explanation": "우황: 혈압강하·담즙분비 촉진·해열\n\n보기 풀이\n✔ 우황(Bezoar Bovis) = 소과 Bovidae, 담낭 속에 생긴 결석, 주성분 담즙 성분(담즙색소 bilirubin)\n✗ 섬수(Bufonis Venenum) = 두꺼비과 Bufonidae, 독선의 분비물을 모은 것, 주성분 bufadienolide\n✗ 사향(Moschus) = 사향노루과 Moschidae, 수컷 사향선 분비물을 말린 것, 주성분 macrocyclic ketone\n✗ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염\n✗ 간유(Oleum Jecoris) = 대구어과 Gadidae, 신선한 간장(또는 유문수)에서 얻은 지방유, 주성분 지용성 vitamin"
+  },
+  {
+   "id": 14,
+   "question": "다음 작용이 있는 생약은?\n— 이담작용(deoxycholate > ursodeoxycholate > chenodeoxycholate)",
+   "choices": [
+    "녹용",
+    "사향",
+    "섬수",
+    "웅담",
+    "간유"
+   ],
+   "answer": "웅담",
+   "explanation": "웅담: 이담작용(deoxycholate > ursodeoxycholate > chenodeoxycholate)\n\n보기 풀이\n✔ 웅담(Fel Ursi) = 곰과 Ursidae, 담즙(담낭)을 말린 것, 주성분 담즙 성분(담즙산 UDCA)\n✗ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염\n✗ 섬수(Bufonis Venenum) = 두꺼비과 Bufonidae, 독선의 분비물을 모은 것, 주성분 bufadienolide\n✗ 간유(Oleum Jecoris) = 대구어과 Gadidae, 신선한 간장(또는 유문수)에서 얻은 지방유, 주성분 지용성 vitamin\n✗ 사향(Moschus) = 사향노루과 Moschidae, 수컷 사향선 분비물을 말린 것, 주성분 macrocyclic ketone"
+  },
+  {
+   "id": 15,
+   "question": "다음 작용이 있는 생약은?\n— 피임·항바이러스·항암 작용",
+   "choices": [
+    "녹용",
+    "트라가칸타",
+    "탈지면",
+    "면실유",
+    "참기름"
+   ],
+   "answer": "면실유",
+   "explanation": "면실유: 피임·항바이러스·항암 작용 (gossypol)\n\n보기 풀이\n✔ 면실유(Oleum Gossypii) = 아욱과 Malvaceae, 목화 씨를 압착한 지방유, 주성분 sesquiterpene dimer\n✗ 참기름(Oleum Sesami) = 참깨과 Pedaliaceae, 참깨 씨에서 얻은 지방유, 주성분 lignan\n✗ 탈지면(Gossypium Absorbens) = 아욱과 Malvaceae, 씨의 털을 탈지·표백한 것, 주성분 cellulose\n✗ 트라가칸타(Tragacantha) = 콩과 Leguminosae, 줄기에서 얻은 분비물(응결된 고무질), 주성분 고무질 다당류(bassorin·tragacanthin)\n✗ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염"
+  },
+  {
+   "id": 16,
+   "question": "면실유에서 다음 작용을 내는 성분은?\n— 피임·항바이러스·항암 작용",
+   "choices": [
+    "tubocurarine",
+    "gossypol",
+    "camphor",
+    "sesamolin·sesamol·sesamolinol"
+   ],
+   "answer": "gossypol",
+   "explanation": "면실유 — 피임·항바이러스·항암 작용: gossypol"
+  },
+  {
+   "id": 17,
+   "question": "다음 작용이 있는 생약은?\n— 지방 과산화 억제(항산화)",
+   "choices": [
+    "계피유",
+    "면실유",
+    "참기름",
+    "녹용",
+    "정향유"
+   ],
+   "answer": "참기름",
+   "explanation": "참기름: 지방 과산화 억제(항산화) (sesamolin·sesamol·sesamolinol)\n\n보기 풀이\n✔ 참기름(Oleum Sesami) = 참깨과 Pedaliaceae, 참깨 씨에서 얻은 지방유, 주성분 lignan\n✗ 면실유(Oleum Gossypii) = 아욱과 Malvaceae, 목화 씨를 압착한 지방유, 주성분 sesquiterpene dimer\n✗ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)"
+  },
+  {
+   "id": 18,
+   "question": "참기름에서 다음 작용을 내는 성분은?\n— 지방 과산화 억제(항산화)",
+   "choices": [
+    "tauro-ursodeoxycholic acid",
+    "methyl salicylate",
+    "tubocurarine",
+    "sesamolin·sesamol·sesamolinol",
+    "gossypol"
+   ],
+   "answer": "sesamolin·sesamol·sesamolinol",
+   "explanation": "참기름 — 지방 과산화 억제(항산화): sesamolin·sesamol·sesamolinol"
+  },
+  {
+   "id": 19,
+   "question": "다음 작용이 있는 생약은?\n— 국소를 자극해 혈류 개선 — 반사자극으로 진통",
+   "choices": [
+    "큐라레",
+    "헤노포디유",
+    "참기름",
+    "동록유",
+    "정향유"
+   ],
+   "answer": "동록유",
+   "explanation": "동록유: 국소를 자극해 혈류 개선 — 반사자극으로 진통 (methyl salicylate)\n\n보기 풀이\n✔ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 참기름(Oleum Sesami) = 참깨과 Pedaliaceae, 참깨 씨에서 얻은 지방유, 주성분 lignan"
+  },
+  {
+   "id": 20,
+   "question": "동록유에서 다음 작용을 내는 성분은?\n— 국소를 자극해 혈류 개선 — 반사자극으로 진통",
+   "choices": [
+    "(+)-limonene",
+    "cineole",
+    "camphor",
+    "ascaridol",
+    "methyl salicylate"
+   ],
+   "answer": "methyl salicylate",
+   "explanation": "동록유 — 국소를 자극해 혈류 개선 — 반사자극으로 진통: methyl salicylate"
+  }
+ ]
+}

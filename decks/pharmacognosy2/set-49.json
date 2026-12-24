@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-49",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 라틴명·기원·약용부위",
+ "title": "49. ① 라틴명 · 동물류~식물정유류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "Moschus 의 생약명은?",
+   "choices": [
+    "우황",
+    "웅담",
+    "섬수",
+    "사향",
+    "간유"
+   ],
+   "answer": "사향",
+   "explanation": "Moschus = 사향\n\n보기 풀이\n✔ 사향(Moschus) = 사향노루과 Moschidae, 수컷 사향선 분비물을 말린 것, 주성분 macrocyclic ketone\n✗ 섬수(Bufonis Venenum) = 두꺼비과 Bufonidae, 독선의 분비물을 모은 것, 주성분 bufadienolide\n✗ 간유(Oleum Jecoris) = 대구어과 Gadidae, 신선한 간장(또는 유문수)에서 얻은 지방유, 주성분 지용성 vitamin\n✗ 웅담(Fel Ursi) = 곰과 Ursidae, 담즙(담낭)을 말린 것, 주성분 담즙 성분(담즙산 UDCA)\n✗ 우황(Bezoar Bovis) = 소과 Bovidae, 담낭 속에 생긴 결석, 주성분 담즙 성분(담즙색소 bilirubin)"
+  },
+  {
+   "id": 2,
+   "question": "사향의 라틴 생약명은?",
+   "choices": [
+    "Moschus",
+    "Bezoar Bovis",
+    "Fel Ursi",
+    "Bufonis Venenum",
+    "Oleum Jecoris"
+   ],
+   "answer": "Moschus",
+   "explanation": "Moschus = 사향\nBufonis Venenum = 섬수\nOleum Jecoris = 간유\nFel Ursi = 웅담\nBezoar Bovis = 우황"
+  },
+  {
+   "id": 3,
+   "question": "Bufonis Venenum 의 생약명은?",
+   "choices": [
+    "녹용",
+    "사향",
+    "우황",
+    "웅담",
+    "섬수"
+   ],
+   "answer": "섬수",
+   "explanation": "Bufonis Venenum = 섬수\n\n보기 풀이\n✔ 섬수(Bufonis Venenum) = 두꺼비과 Bufonidae, 독선의 분비물을 모은 것, 주성분 bufadienolide\n✗ 사향(Moschus) = 사향노루과 Moschidae, 수컷 사향선 분비물을 말린 것, 주성분 macrocyclic ketone\n✗ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염\n✗ 우황(Bezoar Bovis) = 소과 Bovidae, 담낭 속에 생긴 결석, 주성분 담즙 성분(담즙색소 bilirubin)\n✗ 웅담(Fel Ursi) = 곰과 Ursidae, 담즙(담낭)을 말린 것, 주성분 담즙 성분(담즙산 UDCA)"
+  },
+  {
+   "id": 4,
+   "question": "섬수의 라틴 생약명은?",
+   "choices": [
+    "Bezoar Bovis",
+    "Bufonis Venenum",
+    "Fel Ursi",
+    "Moschus",
+    "Cervi Parvum Cornu"
+   ],
+   "answer": "Bufonis Venenum",
+   "explanation": "Bufonis Venenum = 섬수\nMoschus = 사향\nCervi Parvum Cornu = 녹용\nBezoar Bovis = 우황\nFel Ursi = 웅담"
+  },
+  {
+   "id": 5,
+   "question": "Bezoar Bovis 의 생약명은?",
+   "choices": [
+    "섬수",
+    "사향",
+    "간유",
+    "우황",
+    "녹용"
+   ],
+   "answer": "우황",
+   "explanation": "Bezoar Bovis = 우황\n\n보기 풀이\n✔ 우황(Bezoar Bovis) = 소과 Bovidae, 담낭 속에 생긴 결석, 주성분 담즙 성분(담즙색소 bilirubin)\n✗ 간유(Oleum Jecoris) = 대구어과 Gadidae, 신선한 간장(또는 유문수)에서 얻은 지방유, 주성분 지용성 vitamin\n✗ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염\n✗ 사향(Moschus) = 사향노루과 Moschidae, 수컷 사향선 분비물을 말린 것, 주성분 macrocyclic ketone\n✗ 섬수(Bufonis Venenum) = 두꺼비과 Bufonidae, 독선의 분비물을 모은 것, 주성분 bufadienolide"
+  },
+  {
+   "id": 6,
+   "question": "우황의 라틴 생약명은?",
+   "choices": [
+    "Oleum Jecoris",
+    "Bezoar Bovis",
+    "Bufonis Venenum",
+    "Moschus",
+    "Cervi Parvum Cornu"
+   ],
+   "answer": "Bezoar Bovis",
+   "explanation": "Bezoar Bovis = 우황\nOleum Jecoris = 간유\nCervi Parvum Cornu = 녹용\nMoschus = 사향\nBufonis Venenum = 섬수"
+  },
+  {
+   "id": 7,
+   "question": "Fel Ursi 의 생약명은?",
+   "choices": [
+    "간유",
+    "웅담",
+    "녹용",
+    "섬수",
+    "사향"
+   ],
+   "answer": "웅담",
+   "explanation": "Fel Ursi = 웅담\n\n보기 풀이\n✔ 웅담(Fel Ursi) = 곰과 Ursidae, 담즙(담낭)을 말린 것, 주성분 담즙 성분(담즙산 UDCA)\n✗ 사향(Moschus) = 사향노루과 Moschidae, 수컷 사향선 분비물을 말린 것, 주성분 macrocyclic ketone\n✗ 간유(Oleum Jecoris) = 대구어과 Gadidae, 신선한 간장(또는 유문수)에서 얻은 지방유, 주성분 지용성 vitamin\n✗ 섬수(Bufonis Venenum) = 두꺼비과 Bufonidae, 독선의 분비물을 모은 것, 주성분 bufadienolide\n✗ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염"
+  },
+  {
+   "id": 8,
+   "question": "웅담의 라틴 생약명은?",
+   "choices": [
+    "Cervi Parvum Cornu",
+    "Moschus",
+    "Fel Ursi",
+    "Bufonis Venenum",
+    "Oleum Jecoris"
+   ],
+   "answer": "Fel Ursi",
+   "explanation": "Fel Ursi = 웅담\nMoschus = 사향\nOleum Jecoris = 간유\nBufonis Venenum = 섬수\nCervi Parvum Cornu = 녹용"
+  },
+  {
+   "id": 9,
+   "question": "Oleum Gossypii 의 생약명은?",
+   "choices": [
+    "간유",
+    "복령",
+    "참기름",
+    "우황",
+    "면실유"
+   ],
+   "answer": "면실유",
+   "explanation": "Oleum Gossypii = 면실유\n\n보기 풀이\n✔ 면실유(Oleum Gossypii) = 아욱과 Malvaceae, 목화 씨를 압착한 지방유, 주성분 sesquiterpene dimer\n✗ 참기름(Oleum Sesami) = 참깨과 Pedaliaceae, 참깨 씨에서 얻은 지방유, 주성분 lignan\n✗ 우황(Bezoar Bovis) = 소과 Bovidae, 담낭 속에 생긴 결석, 주성분 담즙 성분(담즙색소 bilirubin)\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid\n✗ 간유(Oleum Jecoris) = 대구어과 Gadidae, 신선한 간장(또는 유문수)에서 얻은 지방유, 주성분 지용성 vitamin"
+  },
+  {
+   "id": 10,
+   "question": "면실유의 라틴 생약명은?",
+   "choices": [
+    "Bezoar Bovis",
+    "Oleum Sesami",
+    "Oleum Gossypii",
+    "Poria Sclerotium",
+    "Oleum Jecoris"
+   ],
+   "answer": "Oleum Gossypii",
+   "explanation": "Oleum Gossypii = 면실유\nOleum Sesami = 참기름\nBezoar Bovis = 우황\nPoria Sclerotium = 복령\nOleum Jecoris = 간유"
+  },
+  {
+   "id": 11,
+   "question": "Oleum Sesami 의 생약명은?",
+   "choices": [
+    "복령",
+    "간유",
+    "면실유",
+    "참기름",
+    "맥각"
+   ],
+   "answer": "참기름",
+   "explanation": "Oleum Sesami = 참기름\n\n보기 풀이\n✔ 참기름(Oleum Sesami) = 참깨과 Pedaliaceae, 참깨 씨에서 얻은 지방유, 주성분 lignan\n✗ 면실유(Oleum Gossypii) = 아욱과 Malvaceae, 목화 씨를 압착한 지방유, 주성분 sesquiterpene dimer\n✗ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 간유(Oleum Jecoris) = 대구어과 Gadidae, 신선한 간장(또는 유문수)에서 얻은 지방유, 주성분 지용성 vitamin\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid"
+  },
+  {
+   "id": 12,
+   "question": "참기름의 라틴 생약명은?",
+   "choices": [
+    "Oleum Gossypii",
+    "Poria Sclerotium",
+    "Oleum Sesami",
+    "Oleum Jecoris",
+    "Ergota"
+   ],
+   "answer": "Oleum Sesami",
+   "explanation": "Oleum Sesami = 참기름\nOleum Gossypii = 면실유\nErgota = 맥각\nOleum Jecoris = 간유\nPoria Sclerotium = 복령"
+  },
+  {
+   "id": 13,
+   "question": "Oleum Cinnamomi 의 생약명은?",
+   "choices": [
+    "장뇌",
+    "테레빈유",
+    "동록유",
+    "계피유",
+    "박하유"
+   ],
+   "answer": "계피유",
+   "explanation": "Oleum Cinnamomi = 계피유\n\n보기 풀이\n✔ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol\n✗ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester"
+  },
+  {
+   "id": 14,
+   "question": "계피유의 라틴 생약명은?",
+   "choices": [
+    "Oleum Terebinthinae",
+    "Oleum Cinnamomi",
+    "Oleum Menthae Japonicae",
+    "Oleum Gaultheriae",
+    "Camphora"
+   ],
+   "answer": "Oleum Cinnamomi",
+   "explanation": "Oleum Cinnamomi = 계피유\nCamphora = 장뇌\nOleum Terebinthinae = 테레빈유\nOleum Menthae Japonicae = 박하유\nOleum Gaultheriae = 동록유"
+  },
+  {
+   "id": 15,
+   "question": "Oleum Gaultheriae 의 생약명은?",
+   "choices": [
+    "테레빈유",
+    "박하유",
+    "장뇌",
+    "정향유",
+    "동록유"
+   ],
+   "answer": "동록유",
+   "explanation": "Oleum Gaultheriae = 동록유\n\n보기 풀이\n✔ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)"
+  },
+  {
+   "id": 16,
+   "question": "동록유의 라틴 생약명은?",
+   "choices": [
+    "Camphora",
+    "Oleum Syzygii",
+    "Oleum Menthae Japonicae",
+    "Oleum Gaultheriae",
+    "Oleum Terebinthinae"
+   ],
+   "answer": "Oleum Gaultheriae",
+   "explanation": "Oleum Gaultheriae = 동록유\nOleum Syzygii = 정향유\nOleum Menthae Japonicae = 박하유\nCamphora = 장뇌\nOleum Terebinthinae = 테레빈유"
+  },
+  {
+   "id": 17,
+   "question": "Oleum Menthae Japonicae 의 생약명은?",
+   "choices": [
+    "정향유",
+    "박하유",
+    "유칼리유",
+    "장뇌",
+    "테레빈유"
+   ],
+   "answer": "박하유",
+   "explanation": "Oleum Menthae Japonicae = 박하유\n\n보기 풀이\n✔ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)"
+  },
+  {
+   "id": 18,
+   "question": "박하유의 라틴 생약명은?",
+   "choices": [
+    "Oleum Syzygii",
+    "Oleum Eucalypti",
+    "Oleum Menthae Japonicae",
+    "Oleum Terebinthinae",
+    "Camphora"
+   ],
+   "answer": "Oleum Menthae Japonicae",
+   "explanation": "Oleum Menthae Japonicae = 박하유\nCamphora = 장뇌\nOleum Terebinthinae = 테레빈유\nOleum Syzygii = 정향유\nOleum Eucalypti = 유칼리유"
+  },
+  {
+   "id": 19,
+   "question": "Oleum Aurantii 의 생약명은?",
+   "choices": [
+    "테레빈유",
+    "박하유",
+    "정향유",
+    "오렌지유",
+    "헤노포디유"
+   ],
+   "answer": "오렌지유",
+   "explanation": "Oleum Aurantii = 오렌지유\n\n보기 풀이\n✔ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol"
+  },
+  {
+   "id": 20,
+   "question": "오렌지유의 라틴 생약명은?",
+   "choices": [
+    "Oleum Syzygii",
+    "Oleum Terebinthinae",
+    "Oleum Chenopodii",
+    "Oleum Menthae Japonicae",
+    "Oleum Aurantii"
+   ],
+   "answer": "Oleum Aurantii",
+   "explanation": "Oleum Aurantii = 오렌지유\nOleum Chenopodii = 헤노포디유\nOleum Terebinthinae = 테레빈유\nOleum Syzygii = 정향유\nOleum Menthae Japonicae = 박하유"
+  }
+ ]
+}

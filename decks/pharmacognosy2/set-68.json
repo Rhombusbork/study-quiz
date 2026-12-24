@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-68",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 성분 계열·약리·응용·특기",
+ "title": "68. ⑤ 성분 계열 / ⑥ 약리 · 수지·엑스·유액류~광물류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "헤노포디유의 주성분 계열은?",
+   "choices": [
+    "monoterpene hydrocarbon",
+    "phenylpropanoid(aldehyde)",
+    "salicylate ester",
+    "monoterpene ketone",
+    "monoterpene peroxide"
+   ],
+   "answer": "monoterpene peroxide",
+   "explanation": "헤노포디유 → monoterpene peroxide: ascaridol(40~70%), p-cymene"
+  },
+  {
+   "id": 2,
+   "question": "주성분이 monoterpene peroxide인 생약은?",
+   "choices": [
+    "헤노포디유",
+    "계피유",
+    "유칼리유",
+    "오렌지유",
+    "테레빈유"
+   ],
+   "answer": "헤노포디유",
+   "explanation": "보기 풀이\n✔ 헤노포디유: monoterpene peroxide\n✗ 계피유: phenylpropanoid(aldehyde)\n✗ 오렌지유: monoterpene hydrocarbon\n✗ 유칼리유: monoterpene ether(oxide)\n✗ 테레빈유: monoterpene hydrocarbon(pinene)"
+  },
+  {
+   "id": 3,
+   "question": "아라비아고무의 주성분 계열은?",
+   "choices": [
+    "lanostane triterpenoid",
+    "저장 다당류(전분)",
+    "고무질 다당류(arabic acid)",
+    "지용성 vitamin",
+    "cellulose"
+   ],
+   "answer": "고무질 다당류(arabic acid)",
+   "explanation": "아라비아고무 → 고무질 다당류(arabic acid): arabic acid(Ca·Mg·K 염), oxidase, peroxidase"
+  },
+  {
+   "id": 4,
+   "question": "트라가칸타의 주성분 계열은?",
+   "choices": [
+    "저장 다당류(전분)",
+    "monoterpene alcohol",
+    "고무질 다당류(bassorin·tragacanthin)",
+    "nucleoside",
+    "cellulose"
+   ],
+   "answer": "고무질 다당류(bassorin·tragacanthin)",
+   "explanation": "트라가칸타 → 고무질 다당류(bassorin·tragacanthin): bassorin, tragacanthin(tragacanthic acid)"
+  },
+  {
+   "id": 5,
+   "question": "밀전분의 주성분 계열은?",
+   "choices": [
+    "고무질 다당류(bassorin·tragacanthin)",
+    "lanostane triterpenoid",
+    "저장 다당류(전분)",
+    "고무질 다당류(arabic acid)",
+    "cellulose"
+   ],
+   "answer": "저장 다당류(전분)",
+   "explanation": "밀전분 → 저장 다당류(전분): amylose(α1→4, 20~25%), amylopectin(α1→4·α1→6, 75~85%)"
+  },
+  {
+   "id": 6,
+   "question": "옥수수전분의 주성분 계열은?",
+   "choices": [
+    "고무질 다당류(bassorin·tragacanthin)",
+    "고무질 다당류(arabic acid)",
+    "cellulose",
+    "sesquiterpene dimer",
+    "저장 다당류(전분)"
+   ],
+   "answer": "저장 다당류(전분)",
+   "explanation": "옥수수전분 → 저장 다당류(전분): amylose, amylopectin"
+  },
+  {
+   "id": 7,
+   "question": "탈지면의 주성분 계열은?",
+   "choices": [
+    "sesquiterpene dimer",
+    "고무질 다당류(arabic acid)",
+    "고무질 다당류(bassorin·tragacanthin)",
+    "저장 다당류(전분)",
+    "cellulose"
+   ],
+   "answer": "cellulose",
+   "explanation": "탈지면 → cellulose: cellulose"
+  },
+  {
+   "id": 8,
+   "question": "주성분이 cellulose인 생약은?",
+   "choices": [
+    "트라가칸타",
+    "밀전분",
+    "옥수수전분",
+    "아라비아고무",
+    "탈지면"
+   ],
+   "answer": "탈지면",
+   "explanation": "보기 풀이\n✔ 탈지면: cellulose\n✗ 아라비아고무: 고무질 다당류(arabic acid)\n✗ 밀전분: 저장 다당류(전분)\n✗ 트라가칸타: 고무질 다당류(bassorin·tragacanthin)\n✗ 옥수수전분: 저장 다당류(전분)"
+  },
+  {
+   "id": 9,
+   "question": "명반의 주성분(화학식)은?",
+   "choices": [
+    "함수규산마그네슘(3MgO·4SiO₂·H₂O)",
+    "규산알루미늄(천연, 산성백토)",
+    "황화수은(HgS, 천연)",
+    "황화수은(HgS, 합성)",
+    "황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)"
+   ],
+   "answer": "황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)",
+   "explanation": "명반 → 황산알루미늄칼륨(KAl(SO₄)₂·12H₂O): 황산알루미늄칼륨수화물"
+  },
+  {
+   "id": 10,
+   "question": "주성분이 황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)인 생약은?",
+   "choices": [
+    "영사",
+    "천연규산알루미늄",
+    "주사",
+    "카올린",
+    "명반"
+   ],
+   "answer": "명반",
+   "explanation": "보기 풀이\n✔ 명반: 황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)\n✗ 주사: 황화수은(HgS, 천연)\n✗ 카올린: 규산알루미늄(함수, kaolinite)\n✗ 영사: 황화수은(HgS, 합성)\n✗ 천연규산알루미늄: 규산알루미늄(천연, 산성백토)"
+  },
+  {
+   "id": 11,
+   "question": "석고의 주성분(화학식)은?",
+   "choices": [
+    "규산알루미늄(천연, 산성백토)",
+    "황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)",
+    "함수황산칼슘(CaSO₄·2H₂O)",
+    "함수규산마그네슘(3MgO·4SiO₂·H₂O)",
+    "규산알루미늄(함수, kaolinite)"
+   ],
+   "answer": "함수황산칼슘(CaSO₄·2H₂O)",
+   "explanation": "석고 → 함수황산칼슘(CaSO₄·2H₂O): 함수황산칼슘"
+  },
+  {
+   "id": 12,
+   "question": "주성분이 함수황산칼슘(CaSO₄·2H₂O)인 생약은?",
+   "choices": [
+    "활석",
+    "카올린",
+    "천연규산알루미늄",
+    "석고",
+    "명반"
+   ],
+   "answer": "석고",
+   "explanation": "보기 풀이\n✔ 석고: 함수황산칼슘(CaSO₄·2H₂O)\n✗ 카올린: 규산알루미늄(함수, kaolinite)\n✗ 천연규산알루미늄: 규산알루미늄(천연, 산성백토)\n✗ 활석: 함수규산마그네슘(3MgO·4SiO₂·H₂O)\n✗ 명반: 황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)"
+  },
+  {
+   "id": 13,
+   "question": "주사의 주성분(화학식)은?",
+   "choices": [
+    "함수황산칼슘(CaSO₄·2H₂O)",
+    "규산알루미늄(함수, kaolinite)",
+    "함수규산마그네슘(3MgO·4SiO₂·H₂O)",
+    "황화수은(HgS, 천연)",
+    "황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)"
+   ],
+   "answer": "황화수은(HgS, 천연)",
+   "explanation": "주사 → 황화수은(HgS, 천연): 황화수은"
+  },
+  {
+   "id": 14,
+   "question": "영사의 주성분(화학식)은?",
+   "choices": [
+    "규산알루미늄(함수, kaolinite)",
+    "황화수은(HgS, 합성)",
+    "함수황산칼슘(CaSO₄·2H₂O)",
+    "황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)",
+    "규산알루미늄(천연, 산성백토)"
+   ],
+   "answer": "황화수은(HgS, 합성)",
+   "explanation": "영사 → 황화수은(HgS, 합성): 적색 황화제이수은"
+  },
+  {
+   "id": 15,
+   "question": "천연규산알루미늄의 주성분(화학식)은?",
+   "choices": [
+    "함수황산칼슘(CaSO₄·2H₂O)",
+    "황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)",
+    "함수규산마그네슘(3MgO·4SiO₂·H₂O)",
+    "황화수은(HgS, 천연)",
+    "규산알루미늄(천연, 산성백토)"
+   ],
+   "answer": "규산알루미늄(천연, 산성백토)",
+   "explanation": "천연규산알루미늄 → 규산알루미늄(천연, 산성백토): 천연 규산알루미늄"
+  },
+  {
+   "id": 16,
+   "question": "카올린의 주성분(화학식)은?",
+   "choices": [
+    "함수황산칼슘(CaSO₄·2H₂O)",
+    "규산알루미늄(함수, kaolinite)",
+    "함수규산마그네슘(3MgO·4SiO₂·H₂O)",
+    "황화수은(HgS, 합성)",
+    "황화수은(HgS, 천연)"
+   ],
+   "answer": "규산알루미늄(함수, kaolinite)",
+   "explanation": "카올린 → 규산알루미늄(함수, kaolinite): 함수규산알루미늄"
+  },
+  {
+   "id": 17,
+   "question": "활석의 주성분(화학식)은?",
+   "choices": [
+    "규산알루미늄(천연, 산성백토)",
+    "규산알루미늄(함수, kaolinite)",
+    "함수황산칼슘(CaSO₄·2H₂O)",
+    "황화수은(HgS, 합성)",
+    "함수규산마그네슘(3MgO·4SiO₂·H₂O)"
+   ],
+   "answer": "함수규산마그네슘(3MgO·4SiO₂·H₂O)",
+   "explanation": "활석 → 함수규산마그네슘(3MgO·4SiO₂·H₂O): 함수규산마그네슘"
+  },
+  {
+   "id": 18,
+   "question": "주성분이 함수규산마그네슘(3MgO·4SiO₂·H₂O)인 생약은?",
+   "choices": [
+    "석고",
+    "영사",
+    "활석",
+    "명반",
+    "주사"
+   ],
+   "answer": "활석",
+   "explanation": "보기 풀이\n✔ 활석: 함수규산마그네슘(3MgO·4SiO₂·H₂O)\n✗ 주사: 황화수은(HgS, 천연)\n✗ 영사: 황화수은(HgS, 합성)\n✗ 명반: 황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)\n✗ 석고: 함수황산칼슘(CaSO₄·2H₂O)"
+  },
+  {
+   "id": 19,
+   "question": "다음 작용이 있는 생약은?\n— 건위·사하작용",
+   "choices": [
+    "큐라레",
+    "사향",
+    "오배자",
+    "알로에",
+    "아편가루"
+   ],
+   "answer": "알로에",
+   "explanation": "알로에: 건위·사하작용 (barbaloin)\n\n보기 풀이\n✔ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 사향(Moschus) = 사향노루과 Moschidae, 수컷 사향선 분비물을 말린 것, 주성분 macrocyclic ketone"
+  },
+  {
+   "id": 20,
+   "question": "알로에에서 다음 작용을 내는 성분은?\n— 건위·사하작용",
+   "choices": [
+    "codeine·noscapine",
+    "barbaloin",
+    "papaverine",
+    "gallotannin",
+    "morphine"
+   ],
+   "answer": "barbaloin",
+   "explanation": "알로에 — 건위·사하작용: barbaloin"
+  }
+ ]
+}

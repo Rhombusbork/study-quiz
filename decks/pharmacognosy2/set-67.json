@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-67",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 성분 계열·약리·응용·특기",
+ "title": "67. ⑤ 성분 계열 · 동물류~식물정유류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "섬수의 주성분 계열은?",
+   "choices": [
+    "지용성 vitamin",
+    "담즙 성분(담즙산 UDCA)",
+    "담즙 성분(담즙색소 bilirubin)",
+    "bufadienolide",
+    "인지질·무기염"
+   ],
+   "answer": "bufadienolide",
+   "explanation": "섬수 → bufadienolide: bufalin, bufotalin, bufotoxin, digitoxigenin"
+  },
+  {
+   "id": 2,
+   "question": "주성분이 bufadienolide인 생약은?",
+   "choices": [
+    "녹용",
+    "웅담",
+    "섬수",
+    "사향",
+    "간유"
+   ],
+   "answer": "섬수",
+   "explanation": "보기 풀이\n✔ 섬수: bufadienolide\n✗ 사향: macrocyclic ketone\n✗ 간유: 지용성 vitamin\n✗ 웅담: 담즙 성분(담즙산 UDCA)\n✗ 녹용: 인지질·무기염"
+  },
+  {
+   "id": 3,
+   "question": "우황의 주성분 계열은?",
+   "choices": [
+    "bufadienolide",
+    "인지질·무기염",
+    "지용성 vitamin",
+    "담즙 성분(담즙색소 bilirubin)",
+    "macrocyclic ketone"
+   ],
+   "answer": "담즙 성분(담즙색소 bilirubin)",
+   "explanation": "우황 → 담즙 성분(담즙색소 bilirubin): bilirubin, biliverdin, cholic acid, deoxycholic acid"
+  },
+  {
+   "id": 4,
+   "question": "웅담의 주성분 계열은?",
+   "choices": [
+    "인지질·무기염",
+    "macrocyclic ketone",
+    "bufadienolide",
+    "지용성 vitamin",
+    "담즙 성분(담즙산 UDCA)"
+   ],
+   "answer": "담즙 성분(담즙산 UDCA)",
+   "explanation": "웅담 → 담즙 성분(담즙산 UDCA): tauro-ursodeoxycholic acid, chenodeoxycholic acid, cholic acid, cholesterol"
+  },
+  {
+   "id": 5,
+   "question": "면실유의 주성분 계열은?",
+   "choices": [
+    "sesquiterpene dimer",
+    "cellulose",
+    "lignan",
+    "고무질 다당류(arabic acid)",
+    "salicylate ester"
+   ],
+   "answer": "sesquiterpene dimer",
+   "explanation": "면실유 → sesquiterpene dimer: gossypol, 6-methoxygossypol, 6,6'-dimethoxygossypol, sterculic acid"
+  },
+  {
+   "id": 6,
+   "question": "주성분이 sesquiterpene dimer인 생약은?",
+   "choices": [
+    "참기름",
+    "면실유",
+    "트라가칸타",
+    "녹용",
+    "탈지면"
+   ],
+   "answer": "면실유",
+   "explanation": "보기 풀이\n✔ 면실유: sesquiterpene dimer\n✗ 참기름: lignan\n✗ 탈지면: cellulose\n✗ 녹용: 인지질·무기염\n✗ 트라가칸타: 고무질 다당류(bassorin·tragacanthin)"
+  },
+  {
+   "id": 7,
+   "question": "참기름의 주성분 계열은?",
+   "choices": [
+    "sesquiterpene dimer",
+    "monoterpene hydrocarbon",
+    "lignan",
+    "monoterpene peroxide",
+    "인지질·무기염"
+   ],
+   "answer": "lignan",
+   "explanation": "참기름 → lignan: oleic acid, linoleic acid, sesamin, sesamolin"
+  },
+  {
+   "id": 8,
+   "question": "주성분이 lignan인 생약은?",
+   "choices": [
+    "박하유",
+    "면실유",
+    "복령",
+    "옥수수전분",
+    "참기름"
+   ],
+   "answer": "참기름",
+   "explanation": "보기 풀이\n✔ 참기름: lignan\n✗ 면실유: sesquiterpene dimer\n✗ 옥수수전분: 저장 다당류(전분)\n✗ 박하유: monoterpene alcohol\n✗ 복령: lanostane triterpenoid"
+  },
+  {
+   "id": 9,
+   "question": "계피유의 주성분 계열은?",
+   "choices": [
+    "monoterpene ketone",
+    "monoterpene hydrocarbon(pinene)",
+    "monoterpene alcohol",
+    "phenylpropanoid(aldehyde)",
+    "monoterpene peroxide"
+   ],
+   "answer": "phenylpropanoid(aldehyde)",
+   "explanation": "계피유 → phenylpropanoid(aldehyde): cinnamaldehyde(약 85%), cinnamic alcohol"
+  },
+  {
+   "id": 10,
+   "question": "동록유의 주성분 계열은?",
+   "choices": [
+    "salicylate ester",
+    "monoterpene ketone",
+    "monoterpene peroxide",
+    "monoterpene ether(oxide)",
+    "monoterpene hydrocarbon(pinene)"
+   ],
+   "answer": "salicylate ester",
+   "explanation": "동록유 → salicylate ester: methyl salicylate(약 90%), gaultherin"
+  },
+  {
+   "id": 11,
+   "question": "주성분이 salicylate ester인 생약은?",
+   "choices": [
+    "헤노포디유",
+    "장뇌",
+    "동록유",
+    "오렌지유",
+    "박하유"
+   ],
+   "answer": "동록유",
+   "explanation": "보기 풀이\n✔ 동록유: salicylate ester\n✗ 장뇌: monoterpene ketone\n✗ 박하유: monoterpene alcohol\n✗ 헤노포디유: monoterpene peroxide\n✗ 오렌지유: monoterpene hydrocarbon"
+  },
+  {
+   "id": 12,
+   "question": "박하유의 주성분 계열은?",
+   "choices": [
+    "monoterpene hydrocarbon(pinene)",
+    "phenylpropanoid(phenol)",
+    "monoterpene alcohol",
+    "monoterpene ether(oxide)",
+    "monoterpene hydrocarbon"
+   ],
+   "answer": "monoterpene alcohol",
+   "explanation": "박하유 → monoterpene alcohol: menthol(총 50% 이상)"
+  },
+  {
+   "id": 13,
+   "question": "주성분이 monoterpene alcohol인 생약은?",
+   "choices": [
+    "헤노포디유",
+    "유칼리유",
+    "박하유",
+    "정향유",
+    "장뇌"
+   ],
+   "answer": "박하유",
+   "explanation": "보기 풀이\n✔ 박하유: monoterpene alcohol\n✗ 유칼리유: monoterpene ether(oxide)\n✗ 장뇌: monoterpene ketone\n✗ 헤노포디유: monoterpene peroxide\n✗ 정향유: phenylpropanoid(phenol)"
+  },
+  {
+   "id": 14,
+   "question": "오렌지유의 주성분 계열은?",
+   "choices": [
+    "salicylate ester",
+    "phenylpropanoid(aldehyde)",
+    "monoterpene hydrocarbon",
+    "monoterpene peroxide",
+    "monoterpene ether(oxide)"
+   ],
+   "answer": "monoterpene hydrocarbon",
+   "explanation": "오렌지유 → monoterpene hydrocarbon: (+)-limonene(약 90%), n-decylaldehyde, citral, auraptene"
+  },
+  {
+   "id": 15,
+   "question": "유칼리유의 주성분 계열은?",
+   "choices": [
+    "phenylpropanoid(phenol)",
+    "monoterpene hydrocarbon(pinene)",
+    "monoterpene ether(oxide)",
+    "monoterpene alcohol",
+    "salicylate ester"
+   ],
+   "answer": "monoterpene ether(oxide)",
+   "explanation": "유칼리유 → monoterpene ether(oxide): cineole(eucalyptol, 70~85%), p-cymene, phellandrene"
+  },
+  {
+   "id": 16,
+   "question": "주성분이 monoterpene ether(oxide)인 생약은?",
+   "choices": [
+    "유칼리유",
+    "정향유",
+    "오렌지유",
+    "장뇌",
+    "계피유"
+   ],
+   "answer": "유칼리유",
+   "explanation": "보기 풀이\n✔ 유칼리유: monoterpene ether(oxide)\n✗ 정향유: phenylpropanoid(phenol)\n✗ 오렌지유: monoterpene hydrocarbon\n✗ 장뇌: monoterpene ketone\n✗ 계피유: phenylpropanoid(aldehyde)"
+  },
+  {
+   "id": 17,
+   "question": "장뇌의 주성분 계열은?",
+   "choices": [
+    "phenylpropanoid(aldehyde)",
+    "monoterpene alcohol",
+    "monoterpene ether(oxide)",
+    "monoterpene ketone",
+    "monoterpene peroxide"
+   ],
+   "answer": "monoterpene ketone",
+   "explanation": "장뇌 → monoterpene ketone: d-camphor, safrole, cadinene"
+  },
+  {
+   "id": 18,
+   "question": "주성분이 monoterpene ketone인 생약은?",
+   "choices": [
+    "헤노포디유",
+    "테레빈유",
+    "장뇌",
+    "계피유",
+    "박하유"
+   ],
+   "answer": "장뇌",
+   "explanation": "보기 풀이\n✔ 장뇌: monoterpene ketone\n✗ 계피유: phenylpropanoid(aldehyde)\n✗ 테레빈유: monoterpene hydrocarbon(pinene)\n✗ 헤노포디유: monoterpene peroxide\n✗ 박하유: monoterpene alcohol"
+  },
+  {
+   "id": 19,
+   "question": "정향유의 주성분 계열은?",
+   "choices": [
+    "monoterpene ether(oxide)",
+    "monoterpene hydrocarbon",
+    "salicylate ester",
+    "monoterpene alcohol",
+    "phenylpropanoid(phenol)"
+   ],
+   "answer": "phenylpropanoid(phenol)",
+   "explanation": "정향유 → phenylpropanoid(phenol): eugenol"
+  },
+  {
+   "id": 20,
+   "question": "테레빈유의 주성분 계열은?",
+   "choices": [
+    "phenylpropanoid(phenol)",
+    "monoterpene ether(oxide)",
+    "salicylate ester",
+    "monoterpene hydrocarbon(pinene)",
+    "monoterpene peroxide"
+   ],
+   "answer": "monoterpene hydrocarbon(pinene)",
+   "explanation": "테레빈유 → monoterpene hydrocarbon(pinene): (−)-α-pinene, (−)-β-pinene, dipentene"
+  }
+ ]
+}

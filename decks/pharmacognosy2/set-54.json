@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-54",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 라틴명·기원·약용부위",
+ "title": "54. ② 기원·약용부위 · 유지류~식물정유류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "Sesamum indicum(참깨)에서 얻는 생약은?",
+   "choices": [
+    "면실유",
+    "섬수",
+    "유칼리유",
+    "참기름",
+    "계피유"
+   ],
+   "answer": "참기름",
+   "explanation": "참깨 Sesamum indicum → 참기름 (참깨 씨에서 얻은 지방유)"
+  },
+  {
+   "id": 2,
+   "question": "참기름(Oleum Sesami)의 약용부위는?",
+   "choices": [
+    "열매껍질을 냉압해 얻은 정유",
+    "참깨 씨에서 얻은 지방유",
+    "씨의 털을 탈지·표백한 것",
+    "꽃봉오리 또는 잎을 수증기 증류한 정유",
+    "잎에 진딧물(오배자면충)이 기생하여 만든 벌레집"
+   ],
+   "answer": "참깨 씨에서 얻은 지방유",
+   "explanation": "참기름: 참깨 씨에서 얻은 지방유\n정향유: 꽃봉오리 또는 잎을 수증기 증류한 정유\n오렌지유: 열매껍질을 냉압해 얻은 정유\n탈지면: 씨의 털을 탈지·표백한 것\n오배자: 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집"
+  },
+  {
+   "id": 3,
+   "question": "계피유의 기원식물(학명)은?",
+   "choices": [
+    "Cinnamomum cassia · Cinnamomum zeylanicum",
+    "Mentha arvensis var. piperascens",
+    "Cinnamomum camphora",
+    "Citrus sinensis",
+    "Syzygium aromaticum"
+   ],
+   "answer": "Cinnamomum cassia · Cinnamomum zeylanicum",
+   "explanation": "✔ 계피유: 계피나무(Cinnamomum cassia) · 실론계피나무(Cinnamomum zeylanicum)\n✗ 장뇌: 녹나무(Cinnamomum camphora)\n✗ 오렌지유: 오렌지(Citrus 속)(Citrus sinensis)\n✗ 박하유: 박하(Mentha arvensis var. piperascens)\n✗ 정향유: 정향나무(Syzygium aromaticum)"
+  },
+  {
+   "id": 4,
+   "question": "Cinnamomum cassia(계피나무)에서 얻는 생약은?",
+   "choices": [
+    "계피유",
+    "테레빈유",
+    "장뇌",
+    "박하유",
+    "유칼리유"
+   ],
+   "answer": "계피유",
+   "explanation": "계피나무 Cinnamomum cassia → 계피유 (잎·작은 가지 등을 수증기 증류한 정유)"
+  },
+  {
+   "id": 5,
+   "question": "동록유의 기원식물(학명)은?",
+   "choices": [
+    "Chenopodium ambrosioides var. anthelminticum",
+    "Syzygium aromaticum",
+    "Pinus palustris",
+    "Gaultheria procumbens",
+    "Cinnamomum camphora"
+   ],
+   "answer": "Gaultheria procumbens",
+   "explanation": "✔ 동록유: 동록(윈터그린)(Gaultheria procumbens)\n✗ 정향유: 정향나무(Syzygium aromaticum)\n✗ 테레빈유: 소나무(Pinus 속)(Pinus palustris)\n✗ 장뇌: 녹나무(Cinnamomum camphora)\n✗ 헤노포디유: 헤노포디(Chenopodium ambrosioides var. anthelminticum)"
+  },
+  {
+   "id": 6,
+   "question": "Gaultheria procumbens(동록(윈터그린))에서 얻는 생약은?",
+   "choices": [
+    "장뇌",
+    "동록유",
+    "테레빈유",
+    "유칼리유",
+    "오렌지유"
+   ],
+   "answer": "동록유",
+   "explanation": "동록(윈터그린) Gaultheria procumbens → 동록유 (신선한 잎을 수증기 증류한 정유)"
+  },
+  {
+   "id": 7,
+   "question": "박하유의 기원식물(학명)은?",
+   "choices": [
+    "Syzygium aromaticum",
+    "Cinnamomum cassia · Cinnamomum zeylanicum",
+    "Mentha arvensis var. piperascens",
+    "Pinus palustris",
+    "Cinnamomum camphora"
+   ],
+   "answer": "Mentha arvensis var. piperascens",
+   "explanation": "✔ 박하유: 박하(Mentha arvensis var. piperascens)\n✗ 계피유: 계피나무(Cinnamomum cassia) · 실론계피나무(Cinnamomum zeylanicum)\n✗ 테레빈유: 소나무(Pinus 속)(Pinus palustris)\n✗ 장뇌: 녹나무(Cinnamomum camphora)\n✗ 정향유: 정향나무(Syzygium aromaticum)"
+  },
+  {
+   "id": 8,
+   "question": "Mentha arvensis var. piperascens(박하)에서 얻는 생약은?",
+   "choices": [
+    "계피유",
+    "정향유",
+    "동록유",
+    "박하유",
+    "테레빈유"
+   ],
+   "answer": "박하유",
+   "explanation": "박하 Mentha arvensis var. piperascens → 박하유 (지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유)"
+  },
+  {
+   "id": 9,
+   "question": "오렌지유의 기원식물(학명)은?",
+   "choices": [
+    "Gaultheria procumbens",
+    "Syzygium aromaticum",
+    "Cinnamomum camphora",
+    "Mentha arvensis var. piperascens",
+    "Citrus sinensis"
+   ],
+   "answer": "Citrus sinensis",
+   "explanation": "✔ 오렌지유: 오렌지(Citrus 속)(Citrus sinensis)\n✗ 동록유: 동록(윈터그린)(Gaultheria procumbens)\n✗ 박하유: 박하(Mentha arvensis var. piperascens)\n✗ 장뇌: 녹나무(Cinnamomum camphora)\n✗ 정향유: 정향나무(Syzygium aromaticum)"
+  },
+  {
+   "id": 10,
+   "question": "Citrus sinensis(오렌지(Citrus 속))에서 얻는 생약은?",
+   "choices": [
+    "장뇌",
+    "계피유",
+    "유칼리유",
+    "오렌지유",
+    "헤노포디유"
+   ],
+   "answer": "오렌지유",
+   "explanation": "오렌지(Citrus 속) Citrus sinensis → 오렌지유 (열매껍질을 냉압해 얻은 정유)"
+  },
+  {
+   "id": 11,
+   "question": "유칼리유의 기원식물(학명)은?",
+   "choices": [
+    "Chenopodium ambrosioides var. anthelminticum",
+    "Citrus sinensis",
+    "Syzygium aromaticum",
+    "Eucalyptus globulus",
+    "Gaultheria procumbens"
+   ],
+   "answer": "Eucalyptus globulus",
+   "explanation": "✔ 유칼리유: 유칼리나무(Eucalyptus globulus)\n✗ 정향유: 정향나무(Syzygium aromaticum)\n✗ 동록유: 동록(윈터그린)(Gaultheria procumbens)\n✗ 헤노포디유: 헤노포디(Chenopodium ambrosioides var. anthelminticum)\n✗ 오렌지유: 오렌지(Citrus 속)(Citrus sinensis)"
+  },
+  {
+   "id": 12,
+   "question": "Eucalyptus globulus(유칼리나무)에서 얻는 생약은?",
+   "choices": [
+    "유칼리유",
+    "정향유",
+    "계피유",
+    "동록유",
+    "박하유"
+   ],
+   "answer": "유칼리유",
+   "explanation": "유칼리나무 Eucalyptus globulus → 유칼리유 (잎을 수증기 증류한 정유)"
+  },
+  {
+   "id": 13,
+   "question": "장뇌의 기원식물(학명)은?",
+   "choices": [
+    "Chenopodium ambrosioides var. anthelminticum",
+    "Cinnamomum cassia · Cinnamomum zeylanicum",
+    "Cinnamomum camphora",
+    "Citrus sinensis",
+    "Syzygium aromaticum"
+   ],
+   "answer": "Cinnamomum camphora",
+   "explanation": "✔ 장뇌: 녹나무(Cinnamomum camphora)\n✗ 계피유: 계피나무(Cinnamomum cassia) · 실론계피나무(Cinnamomum zeylanicum)\n✗ 정향유: 정향나무(Syzygium aromaticum)\n✗ 헤노포디유: 헤노포디(Chenopodium ambrosioides var. anthelminticum)\n✗ 오렌지유: 오렌지(Citrus 속)(Citrus sinensis)"
+  },
+  {
+   "id": 14,
+   "question": "Cinnamomum camphora(녹나무)에서 얻는 생약은?",
+   "choices": [
+    "장뇌",
+    "유칼리유",
+    "오렌지유",
+    "정향유",
+    "계피유"
+   ],
+   "answer": "장뇌",
+   "explanation": "녹나무 Cinnamomum camphora → 장뇌 (목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정)"
+  },
+  {
+   "id": 15,
+   "question": "정향유의 기원식물(학명)은?",
+   "choices": [
+    "Mentha arvensis var. piperascens",
+    "Eucalyptus globulus",
+    "Cinnamomum camphora",
+    "Cinnamomum cassia · Cinnamomum zeylanicum",
+    "Syzygium aromaticum"
+   ],
+   "answer": "Syzygium aromaticum",
+   "explanation": "✔ 정향유: 정향나무(Syzygium aromaticum)\n✗ 유칼리유: 유칼리나무(Eucalyptus globulus)\n✗ 계피유: 계피나무(Cinnamomum cassia) · 실론계피나무(Cinnamomum zeylanicum)\n✗ 장뇌: 녹나무(Cinnamomum camphora)\n✗ 박하유: 박하(Mentha arvensis var. piperascens) ⓘ"
+  },
+  {
+   "id": 16,
+   "question": "Syzygium aromaticum(정향나무)에서 얻는 생약은?",
+   "choices": [
+    "헤노포디유",
+    "유칼리유",
+    "박하유",
+    "정향유",
+    "장뇌"
+   ],
+   "answer": "정향유",
+   "explanation": "정향나무 Syzygium aromaticum → 정향유 (꽃봉오리 또는 잎을 수증기 증류한 정유)"
+  },
+  {
+   "id": 17,
+   "question": "테레빈유의 기원식물(학명)은?",
+   "choices": [
+    "Eucalyptus globulus",
+    "Cinnamomum cassia · Cinnamomum zeylanicum",
+    "Pinus palustris",
+    "Cinnamomum camphora",
+    "Chenopodium ambrosioides var. anthelminticum"
+   ],
+   "answer": "Pinus palustris",
+   "explanation": "✔ 테레빈유: 소나무(Pinus 속)(Pinus palustris)\n✗ 유칼리유: 유칼리나무(Eucalyptus globulus)\n✗ 계피유: 계피나무(Cinnamomum cassia) · 실론계피나무(Cinnamomum zeylanicum)\n✗ 헤노포디유: 헤노포디(Chenopodium ambrosioides var. anthelminticum)\n✗ 장뇌: 녹나무(Cinnamomum camphora)"
+  },
+  {
+   "id": 18,
+   "question": "Pinus palustris(소나무(Pinus 속))에서 얻는 생약은?",
+   "choices": [
+    "계피유",
+    "헤노포디유",
+    "유칼리유",
+    "정향유",
+    "테레빈유"
+   ],
+   "answer": "테레빈유",
+   "explanation": "소나무(Pinus 속) Pinus palustris → 테레빈유 (생송지(balsam)를 수증기 증류한 정유)"
+  },
+  {
+   "id": 19,
+   "question": "헤노포디유의 기원식물(학명)은?",
+   "choices": [
+    "Chenopodium ambrosioides var. anthelminticum",
+    "Mentha arvensis var. piperascens",
+    "Cinnamomum cassia · Cinnamomum zeylanicum",
+    "Gaultheria procumbens",
+    "Pinus palustris"
+   ],
+   "answer": "Chenopodium ambrosioides var. anthelminticum",
+   "explanation": "✔ 헤노포디유: 헤노포디(Chenopodium ambrosioides var. anthelminticum)\n✗ 박하유: 박하(Mentha arvensis var. piperascens)\n✗ 계피유: 계피나무(Cinnamomum cassia) · 실론계피나무(Cinnamomum zeylanicum)\n✗ 동록유: 동록(윈터그린)(Gaultheria procumbens)\n✗ 테레빈유: 소나무(Pinus 속)(Pinus palustris)"
+  },
+  {
+   "id": 20,
+   "question": "Chenopodium ambrosioides var. anthelminticum(헤노포디)에서 얻는 생약은?",
+   "choices": [
+    "정향유",
+    "장뇌",
+    "계피유",
+    "헤노포디유",
+    "오렌지유"
+   ],
+   "answer": "헤노포디유",
+   "explanation": "헤노포디 Chenopodium ambrosioides var. anthelminticum → 헤노포디유 (열매가 달린 신선한 전초를 수증기 증류한 정유)"
+  }
+ ]
+}

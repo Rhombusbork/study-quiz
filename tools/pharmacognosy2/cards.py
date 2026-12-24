@@ -5,9 +5,9 @@
 C = {}
 
 
-def c(name, latin, grp, plants, part, fam, cls, comps, ph=(), use="", test="", note="", src="Y"):
+def c(name, latin, grp, plants, part, fam, cls, comps, ph=(), use="", test="", note="", src="Y", kind="식물"):
     C[name] = dict(latin=latin, grp=grp, plants=plants, part=part, fam=fam, cls=cls, comps=comps,
-                   ph=list(ph), use=use, test=test, note=note, src=src)
+                   ph=list(ph), use=use, test=test, note=note, src=src, kind=kind)
 
 
 # ── 과실류 ──
@@ -233,5 +233,165 @@ c("목통", "Akebiae Caulis", "목", [("으름덩굴", "Akebia quinata")], "줄�
   [("이뇨", ""), ("진정·해열·진통", "")],
   "소염성 이뇨(소변불리), 류마티스 관절염, 월경불통, 통유", "물과 끓여 흔들면 지속성 미세 거품(saponin)")
 
-GROUPS = ["과실", "전초", "엽", "피", "화", "목"]
-GNAME = {"과실": "과실류", "전초": "전초류", "엽": "엽류", "피": "피류", "화": "화류", "목": "목류"}
+# ════════ 생약학Ⅱ 기말 범위 ════════
+# 출처: 요약집 114–124쪽(Y: 수지·엑스·유액류, 은화식물류, 동물류, 유지류) + 교재 각론 14–16장(T: 식물정유류·탄수화물류·광물류, 책 779–800쪽).
+# kind: 식물 / 균 / 동물 / 광물. 광물은 plants·part·fam 없이 cls = 주성분(화학식).
+# ── 수지·엑스·유액류 ──
+c("알로에", "Aloe", "수지", [("알로에(케이프알로에)", "Aloe ferox"), ("알로에베라", "Aloe barbadensis")], "잎의 액즙을 건조한 것", ("백합과", "Liliaceae"), "anthrone C-glycoside",
+  {"anthrone C-glycoside": ["barbaloin(aloin A)", "isobarbaloin(aloin B)", "aloinoside A·B", "homonataloin"], "anthraquinone": ["aloe-emodin", "nataloe-emodin", "chrysophanol"], "chromone": ["aloesone", "aloeresin A~D"]},
+  [("건위·사하작용", "barbaloin"), ("상처치유작용", "polyuronide 등 다당류")],
+  "완하약, 강장약", "물추출액 + 붕사 가열 → 물에 떨어뜨리면 녹색 형광(Schoutelen 반응)", "노회라고도 함. 잎에서 얻은 액즙을 말린 것")
+c("오배자", "Galla Rhois", "수지", [("붉나무", "Rhus javanica"), ("청부양", "Rhus potaninii")], "잎에 진딧물(오배자면충)이 기생하여 만든 벌레집", ("옻나무과", "Anacardiaceae"), "gallotannin",
+  {"gallotannin": ["penta-m-digalloyl glucose", "pentagalloyl glucose", "gallic acid"]},
+  [("수렴·지사작용", "gallotannin"), ("항세균·지혈작용", "")],
+  "수렴지사약, 진해, 지혈, 지한약", "FeCl₃ 시액에 남색(tannin)", "관련생약 몰식자(Galla Halepensis). 기생 곤충은 오배자면충(면충과 Pemphigidae)")
+c("큐라레", "Curare", "수지", [("큐라레", "Chondrodendron tomentosum")], "수피에서 얻은 수성 엑스", ("방기과", "Menispermaceae"), "bisbenzylisoquinoline alkaloid",
+  {"bisbenzyltetrahydroisoquinoline alkaloid": ["(+)-tubocurarine"]},
+  [("말초성 골격근 이완작용", "tubocurarine")],
+  "말초성 근이완약")
+c("아편가루", "Pulvis Opii", "수지", [("양귀비(앵속)", "Papaver somniferum")], "미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것", ("양귀비과", "Papaveraceae"), "morphinane alkaloid",
+  {"phenanthrene(morphinane) alkaloid": ["morphine", "codeine", "thebaine"], "isoquinoline alkaloid": ["papaverine", "narcotine(noscapine)"], "기타": ["meconic acid"]},
+  [("진통작용", "morphine"), ("진경작용", "papaverine"), ("진해작용", "codeine·noscapine")],
+  "진통, 진정, 진경, 지사, 진해약", "Marquis 시액(formalin-황산)에 적자색 → 자색(morphine·codeine)",
+  "morphine 중독 3대 특징 = 혼수, 동공축소, 호흡억제")
+# ── 은화식물류(균류) ──
+c("동충하초", "Cordyceps", "은화", [("동충하초균", "Cordyceps sinensis"), ("박쥐나방 유충(숙주)", "Hepialus armoricanus")], "박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체", ("맥각균과", "Hypocreaceae"), "nucleoside",
+  {"nucleic acid 유도체": ["adenine", "adenosine", "cordycepin"], "기타": ["steroid", "다당류"]},
+  [("강장·면역조절·항암 작용", ""), ("혈중 콜레스테롤 저하·혈압강하·혈관확장", ""), ("혈당강하·세포보호 작용", "")],
+  "강장, 진정, 진해약", "", "균(맥각균과)이 박쥐나방과(Hepialidae) 유충에 기생한 것", src="Y+G", kind="균")
+c("맥각", "Ergota", "은화", [("맥각균", "Claviceps purpurea"), ("호밀(숙주)", "Secale cereale")], "호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium)", ("맥각균과", "Hypocreaceae"), "ergot alkaloid(indole)",
+  {"수용성 amide alkaloid": ["ergometrine(ergonovine)", "lysergic acid amide(ergine)"], "비수용성 peptide alkaloid": ["ergotamine", "ergotoxine"], "기타": ["d-lysergic acid"]},
+  [("자궁수축작용", "ergometrine"), ("말초혈관 평활근 수축(편두통 치료)", "ergotamine")],
+  "산과에서 진통 촉진, 자궁출혈 지혈", "", "LSD(lysergic acid diethylamide)는 합성 향정신성의약품. 라틴명 Secale Cornutum이라고도 함", src="Y+G", kind="균")
+c("복령", "Poria Sclerotium", "은화", [("복령균", "Poria cocos")], "소나무 뿌리에 기생한 균의 균핵", ("구멍장이버섯과", "Polyporaceae"), "lanostane triterpenoid",
+  {"다당체": ["pachyman"], "lanostane triterpenoid": ["pachymic acid", "eburicoic acid"]},
+  [("물추출물의 이뇨작용", ""), ("자양강장·진정·항염·항암 작용", "")],
+  "건위, 이뇨, 진정약", "요오드 시액에 진한 적갈색(pachyman)", "관련생약 저령(Polyporus Sclerotium) = 저령(Polyporus umbellatus)의 균핵", src="Y+G", kind="균")
+c("영지", "Ganoderma", "은화", [("영지", "Ganoderma lucidum")], "자실체(버섯 전체)", ("구멍장이버섯과", "Polyporaceae"), "lanostane triterpenoid",
+  {"triterpene": ["ganoderic acid", "lucidenic acid"], "steroid": ["ergosterol"], "polysaccharide": ["GL-1(항종양)", "ganoderan B·C(혈당강하)"]},
+  [("다당류 GL-1에 의한 항종양 작용", ""), ("혈당강하 작용", "ganoderan B·C"), ("혈소판 응집억제·강심 효과", "")],
+  "강장·진정약 — 불면, 신경쇠약, 노인성 기관지염 기침 등 만성질환", "Liebermann-Burchard 반응", kind="균")
+# ── 동물류 ──
+c("간유", "Oleum Jecoris", "동물", [("대구", "Gadus macrocephalus"), ("명태", "Theragra chalcogramma")], "신선한 간장(또는 유문수)에서 얻은 지방유", ("대구어과", "Gadidae"), "지용성 vitamin",
+  {"vitamin": ["retinol(vitamin A)", "cholecalciferol(vitamin D₃)"]},
+  [("구루병·각막연화증·야맹증 치료", "vitamin A·D")],
+  "vitamin A·D 결핍증 예방·치료, 자양제", "Carr-Price 반응: SbCl₃ 시액에 곧 청색, 빠르게 퇴색(vitamin A)", kind="동물")
+c("녹용", "Cervi Parvum Cornu", "동물", [("매화록", "Cervus nippon"), ("마록", "Cervus elaphus")], "숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔", ("사슴과", "Cervidae"), "인지질·무기염",
+  {"인지질": ["lysophosphatidylcholine(LPC)"], "무기염": ["인산칼슘", "탄산칼슘"], "단백질": ["collagen"]},
+  [("발육촉진·강장·조혈·강심 작용", "")],
+  "강장, 보혈, 강정, 강심 흥분약 — 쇠약, 무기력, 저혈압, 갱년기 장애", "", "대록(Cervus canadensis)의 어린 뿔도 씀", kind="동물")
+c("사향", "Moschus", "동물", [("사향노루", "Moschus moschiferus"), ("난쟁이사향노루", "Moschus berezovskii")], "수컷 사향선 분비물을 말린 것", ("사향노루과", "Moschidae"), "macrocyclic ketone",
+  {"향기 성분": ["muscone", "normuscone", "muscopyridine"]},
+  [("호흡중추와 심장 흥분", ""), ("자궁의 자발 운동성 증가", ""), ("남성호르몬 유사 작용", "")],
+  "흥분, 강심, 강장, 진정, 진경, 배농, 해독약", "", "내용물만 꺼내 말린 것 = 가루사향, 주머니째 말린 것 = 주머니사향. muscone = 3-methylcyclopentadecanone", kind="동물")
+c("섬수", "Bufonis Venenum", "동물", [("두꺼비", "Bufo bufo gargarizans"), ("흑광섬서", "Bufo melanostictus")], "독선의 분비물을 모은 것", ("두꺼비과", "Bufonidae"), "bufadienolide",
+  {"bufadienolide 강심 steroid": ["bufalin", "bufotalin", "bufotoxin"], "cardenolide": ["digitoxigenin"], "indole alkaloid": ["bufotenine"], "기타": ["suberic acid"]},
+  [("Na⁺,K⁺-ATPase 억제 강심작용 — digitalis보다 속효성, 축적 적음", "bufadienolide"), ("국소마취작용(cocaine보다 100배 이상 강함)", "bufalin"), ("환각작용", "bufotenine"), ("이뇨작용", "suberic acid")],
+  "강심·이뇨약(digitalis 배당체 휴약기에 투여), 진통·지혈약", "steroid 정색반응(Salkowski, Liebermann-Burchard)", kind="동물")
+c("우황", "Bezoar Bovis", "동물", [("소", "Bos taurus var. domesticus")], "담낭 속에 생긴 결석", ("소과", "Bovidae"), "담즙 성분(담즙색소 bilirubin)",
+  {"담즙색소": ["bilirubin", "biliverdin"], "담즙산": ["cholic acid", "deoxycholic acid", "chenodeoxycholic acid"]},
+  [("진경·진정 작용", ""), ("조혈작용", ""), ("혈압강하·담즙분비 촉진·해열", "")],
+  "강심, 진정, 진경, 해열, 해독약", "", "담즙색소 bilirubin을 주성분으로 하는 결석(웅담은 말린 담즙)", kind="동물")
+c("웅담", "Fel Ursi", "동물", [("불곰", "Ursus arctos")], "담즙(담낭)을 말린 것", ("곰과", "Ursidae"), "담즙 성분(담즙산 UDCA)",
+  {"담즙산": ["tauro-ursodeoxycholic acid", "chenodeoxycholic acid", "cholic acid"], "기타": ["cholesterol", "bilirubin", "taurine"]},
+  [("이담작용(deoxycholate > ursodeoxycholate > chenodeoxycholate)", ""), ("진경·진정 작용", "tauro-ursodeoxycholic acid")],
+  "고미건위, 진통, 진경, 이담, 소염, 해열약 — 위통, 설사, 황달", "", "곰 담즙의 특징 성분 = tauro-ursodeoxycholic acid", kind="동물")
+# ── 유지류 ──
+c("면실유", "Oleum Gossypii", "유지", [("흰꽃목화", "Gossypium herbaceum"), ("분홍꽃목화", "Gossypium barbadense")], "목화 씨를 압착한 지방유", ("아욱과", "Malvaceae"), "sesquiterpene dimer",
+  {"sesquiterpene dimer": ["gossypol", "6-methoxygossypol", "6,6'-dimethoxygossypol"], "지방산": ["sterculic acid"]},
+  [("피임·항바이러스·항암 작용", "gossypol")],
+  "비누 경화유, 도료, 식용", "Halphen 반응: amyl alcohol + 유황 CS₂ 용액, 수욕 가열 → 홍색(sterculic acid)")
+c("참기름", "Oleum Sesami", "유지", [("참깨", "Sesamum indicum")], "참깨 씨에서 얻은 지방유", ("참깨과", "Pedaliaceae"), "lignan",
+  {"지방산": ["oleic acid", "linoleic acid"], "lignan": ["sesamin", "sesamolin"]},
+  [("지방 과산화 억제(항산화)", "sesamolin·sesamol·sesamolinol")],
+  "연고·경고·리니멘트제 기제, 주사용 용제, 식용", "Baudouin 반응: 백당 + 염산 → 산층 담홍~적색(sesamol + sucrose)")
+# ── 식물정유류(교재 14장) ──
+c("계피유", "Oleum Cinnamomi", "정유", [("계피나무", "Cinnamomum cassia"), ("실론계피나무", "Cinnamomum zeylanicum")], "잎·작은 가지 등을 수증기 증류한 정유", ("녹나무과", "Lauraceae"), "phenylpropanoid(aldehyde)",
+  {"aldehyde": ["cinnamaldehyde(약 85%)"], "기타": ["cinnamic alcohol"]},
+  [], "교미교취제, 방향성 건위약", "질산을 넣고 흔들면 흰색~담황색 결정(cinnamaldehyde)", "정량할 때 총 aldehyde 60% 이상. 로진 혼입은 초산납 EtOH 용액으로 시험", src="T")
+c("동록유", "Oleum Gaultheriae", "정유", [("동록(윈터그린)", "Gaultheria procumbens")], "신선한 잎을 수증기 증류한 정유", ("진달래과", "Ericaceae"), "salicylate ester",
+  {"ester": ["methyl salicylate(약 90%)"], "배당체(잎)": ["gaultherin"]},
+  [("국소를 자극해 혈류 개선 — 반사자극으로 진통", "methyl salicylate")],
+  "진통·해열·소염 외용도포제, 과자·치약 향료", "FeCl₃ 시액에 자색(phenol 수산기)", "외용에만 쓰며 피부로 잘 흡수(15분 뒤 소변에서 검출). 비중 1.18로 물보다 무거움", src="T")
+c("박하유", "Oleum Menthae Japonicae", "정유", [("박하", "Mentha arvensis var. piperascens")], "지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유", ("꿀풀과", "Labiatae"), "monoterpene alcohol",
+  {"monoterpene alcohol": ["menthol(총 50% 이상)"]},
+  [], "방향성 건위약, 국소자극약 원료 — 복부팽만, 근육통·신경통 외용", "", "어린아이 얼굴, 특히 코 주위에 쓰면 안 됨. 녹박하유(spearmint oil)는 (−)-carvone이 주성분이고 menthol이 없음", src="T")
+c("오렌지유", "Oleum Aurantii", "정유", [("오렌지(Citrus 속)", "Citrus sinensis")], "열매껍질을 냉압해 얻은 정유", ("운향과", "Rutaceae"), "monoterpene hydrocarbon",
+  {"monoterpene": ["(+)-limonene(약 90%)", "n-decylaldehyde", "citral"], "furanocoumarin(압착유)": ["auraptene"]},
+  [("유방암세포 증식 억제", "(+)-limonene")],
+  "교미·부향료, 청량음료·화장품", "", "압착법 = Citrus 과피처럼 정유가 많고 원료가 싼 경우, 향기가 가장 신선함", src="T")
+c("유칼리유", "Oleum Eucalypti", "정유", [("유칼리나무", "Eucalyptus globulus")], "잎을 수증기 증류한 정유", ("정향나무과", "Myrtaceae"), "monoterpene ether(oxide)",
+  {"monoterpene oxide": ["cineole(eucalyptol, 70~85%)"], "기타": ["p-cymene", "phellandrene"]},
+  [("거담작용 — 가래 배출, 기관지 분비물 분해", "cineole"), ("방부·살충 작용", "")],
+  "소염·방부·거담·함수제(가글), 감기시럽·흡입제", "인산과 흔들면 30분 안에 굳어짐(cineole phosphate 백색 결정)", "신생아·유아의 얼굴, 특히 코에 쓰지 않음. 10~30 mL 복용은 치명적", src="T")
+c("장뇌", "Camphora", "정유", [("녹나무", "Cinnamomum camphora")], "목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정", ("녹나무과", "Lauraceae"), "monoterpene ketone",
+  {"monoterpene ketone": ["d-camphor"], "장뇌유 성분": ["safrole", "cadinene"]},
+  [("국소자극·방부 작용", "camphor"), ("연수의 호흡중추·혈관운동중추 흥분", "camphor")],
+  "외용 연고(신경통·타박상), 호흡·혈관중추 흥분 주사", "", "강심흥분제로는 부작용이 적은 부분산화물 trans-π-oxocamphor·π-oxocamphor를 씀. 실온에서 천천히 휘산", src="T")
+c("정향유", "Oleum Syzygii", "정유", [("정향나무", "Syzygium aromaticum")], "꽃봉오리 또는 잎을 수증기 증류한 정유", ("정향나무과", "Myrtaceae"), "phenylpropanoid(phenol)",
+  {"phenylpropanoid": ["eugenol"]},
+  [], "방부·국소마취약(치과용), vanillin 제조 원료", "Ca(OH)₂ 시액과 흔들면 솜 모양 침전(백색~담황색)", "물보다 무거운(비중 1 이상) 정유. 성분은 교재가 정향 항목 참조로만 적음 → eugenol(G)", src="T+G")
+c("테레빈유", "Oleum Terebinthinae", "정유", [("소나무(Pinus 속)", "Pinus palustris")], "생송지(balsam)를 수증기 증류한 정유", ("소나무과", "Pinaceae"), "monoterpene hydrocarbon(pinene)",
+  {"monoterpene": ["(−)-α-pinene", "(−)-β-pinene", "dipentene"]},
+  [("피부에 바르면 충혈·발적(피부자극)", "")],
+  "피부자극약·인적약 — 류머티스, 신경통 외용, paint 용제", "", "넓은 부위에 바르지 않음(신장·중추신경 손상 우려)", src="T")
+c("헤노포디유", "Oleum Chenopodii", "정유", [("헤노포디", "Chenopodium ambrosioides var. anthelminticum")], "열매가 달린 신선한 전초를 수증기 증류한 정유", ("명아주과", "Chenopodiaceae"), "monoterpene peroxide",
+  {"monoterpene peroxide": ["ascaridol(40~70%)"], "기타": ["p-cymene"]},
+  [("회충 구제 — 충체에 강직성 경련을 일으켜 마비", "ascaridol")],
+  "구충약(회충·구충·요충)", "구아약지 EtOH 액 + 황산철 → 수욕 가온 시 즉시 청자색(ascaridol)", "독성이 커서 정유보다 전초 달인 액(전제)이 더 안전", src="T")
+# ── 탄수화물류(교재 15장) ──
+c("아라비아고무", "Gummi Arabicum", "탄수", [("아라비아고무나무", "Acacia senegal")], "줄기·가지에서 얻은 분비물", ("콩과", "Leguminosae"), "고무질 다당류(arabic acid)",
+  {"다당류": ["arabic acid(Ca·Mg·K 염)"], "효소": ["oxidase", "peroxidase"]},
+  [("점막 염증 완화(위장 카타르)", "")],
+  "유화제(간유유제), 환제 결합제", "TLC로 galactose·arabinose·rhamnose 확인. 순도: tannin 함유 고무는 FeCl₃에 어두운 색", "물에 투명하게 녹음, 전분 없음(트라가칸타와 구별)", src="T")
+c("트라가칸타", "Tragacantha", "탄수", [("트라가칸타", "Astragalus gummifer")], "줄기에서 얻은 분비물(응결된 고무질)", ("콩과", "Leguminosae"), "고무질 다당류(bassorin·tragacanthin)",
+  {"다당류": ["bassorin", "tragacanthin(tragacanthic acid)"]},
+  [], "크림·리니멘트 부형제, 현탁화제, 정제·환제 결합제·붕해제", "요오드 시액으로 현미경 → 청색 전분립(아라비아고무엔 없음)",
+  "bassorin(60~70%)은 물에 안 녹고 팽윤해 겔, tragacanthin(약 30%)은 물에 녹음. 물에 넣으면 약간 혼탁한 점조성 겔", src="T")
+c("밀전분", "Amylum Tritici", "탄수", [("밀", "Triticum aestivum")], "씨에서 얻은 전분", ("벼과", "Gramineae"), "저장 다당류(전분)",
+  {"전분": ["amylose(α1→4, 20~25%)", "amylopectin(α1→4·α1→6, 75~85%)"]},
+  [], "부형제, 결합제, 붕해제, 살포제", "요오드 시액에 어두운 청자색", "현미경: 크기가 고르지 않은 구형·렌즈형 알갱이, 배꼽점(hilum)·층문이 뚜렷하지 않음", src="T")
+c("옥수수전분", "Amylum Maydis", "탄수", [("옥수수", "Zea mays")], "씨에서 얻은 전분", ("벼과", "Gramineae"), "저장 다당류(전분)",
+  {"전분": ["amylose", "amylopectin"]},
+  [], "", "", "현미경: 대부분 단립(simple starch grain), 배꼽점은 중심성", src="T")
+c("탈지면", "Gossypium Absorbens", "탄수", [("목화", "Gossypium herbaceum")], "씨의 털을 탈지·표백한 것", ("아욱과", "Malvaceae"), "cellulose",
+  {"세포막 다당류": ["cellulose"]},
+  [], "위생재료(의약외품)", "", "현미경: 편평하고 꼬인 속 빈 리본 모양. 암모니아동 시액(구리암모니아)에 녹음", src="T")
+# ── 광물류(교재 16장) ──
+c("명반", "Alumen", "광물", [], "", None, "황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)",
+  {"주성분": ["황산알루미늄칼륨수화물"]},
+  [("수용액이 단백질을 응고시키는 수렴작용", "")],
+  "수렴약(점막·피부 염증), 정수장 청징제", "", "백반이라고도 함. 명반석(alunite)을 구워 녹여 결정시킨 것. 결정수를 날린 것 = 고반(枯礬)", src="T", kind="광물")
+c("석고", "Gypsum Fibrosum", "광물", [], "", None, "함수황산칼슘(CaSO₄·2H₂O)",
+  {"주성분": ["함수황산칼슘"]},
+  [("구갈 해소 — 목마른 동물의 음수량을 줄임", "")],
+  "해열, 진정, 지갈 — 구갈, 천식(월비가출탕)", "", "섬유석고라고도 함. 소석고(Gypsum Exsiccatum)는 따로 있음", src="T", kind="광물")
+c("주사", "Cinnabaris", "광물", [], "", None, "황화수은(HgS, 천연)",
+  {"주성분": ["황화수은"]},
+  [("대뇌 중추신경 흥분성 저하(진정)", "")],
+  "진정·진통·해독약 — 정신불안증, 불면, 개선 외용", "HCl로 적셔 구리판에 문지르면 은백색 광택. 백금판 가열 → 남색 불꽃·아황산가스",
+  "진사(辰砂) 광석. 곱게 갈아 수비한 뒤 자석으로 철분 제거. 과량·장기 복용 시 수은중독", src="T", kind="광물")
+c("영사", "Vermilion", "광물", [], "", None, "황화수은(HgS, 합성)",
+  {"주성분": ["적색 황화제이수은"]},
+  [], "진정·진통·해독약(한방), 외용", "", "수은과 황으로 만든 합성품(인공 주사)", src="T", kind="광물")
+c("천연규산알루미늄", "Aluminii Silicas Naturalis", "광물", [], "", None, "규산알루미늄(천연, 산성백토)",
+  {"주성분": ["천연 규산알루미늄"]},
+  [("위장관의 유해물질·수분·가스 흡착, 점막 보호피막 형성", "")],
+  "흡착제(위장관)", "NaOH 용액과 가열하면 일부만 분해되고 대부분 안 녹음(합성품과 구별)", "산성백토에서 광물질을 골라 정제", src="T", kind="광물")
+c("카올린", "Kaolinum", "광물", [], "", None, "규산알루미늄(함수, kaolinite)",
+  {"주성분": ["함수규산알루미늄"]},
+  [], "카올린파프(소염 외용), 설사 흡착제, 약품 부형제·화장품", "", "장석을 품은 암석이 풍화해 생김. 수비해 콜로이드카올린으로 씀", src="T", kind="광물")
+c("활석", "Talcum", "광물", [], "", None, "함수규산마그네슘(3MgO·4SiO₂·H₂O)",
+  {"주성분": ["함수규산마그네슘"]},
+  [("상처 보호, 분비물 흡수로 딱지 생성 촉진", "")],
+  "소염·이뇨·지갈약 — 구갈, 배뇨통, 급성방광염", "", "진주 같은 광택, 경도 1.0으로 매우 무름", src="T", kind="광물")
+
+# 기말: 약리·용도가 서로 겹쳐 오답으로 쓰면 복수 정답이 될 수 있는 묶음(⑥⑦에서 서로 오답으로 안 씀)
+OVERLAP = [{"동록유", "박하유", "장뇌", "테레빈유", "유칼리유"}, {"유칼리유", "장뇌", "정향유"}, {"계피유", "오렌지유", "동록유", "박하유"},
+           {"천연규산알루미늄", "카올린"}, {"오배자", "명반"}, {"주사", "영사"}, {"우황", "웅담"}, {"동충하초", "영지", "복령"},
+           {"밀전분", "옥수수전분"}]
+
+GROUPS = ["과실", "전초", "엽", "피", "화", "목", "수지", "은화", "동물", "유지", "정유", "탄수", "광물"]
+GNAME = {"과실": "과실류", "전초": "전초류", "엽": "엽류", "피": "피류", "화": "화류", "목": "목류",
+         "수지": "수지·엑스·유액류", "은화": "은화식물류", "동물": "동물류", "유지": "유지류", "정유": "식물정유류", "탄수": "탄수화물류", "광물": "광물류"}
+TERM = {g: ("중간" if i < 6 else "기말") for i, g in enumerate(GROUPS)}

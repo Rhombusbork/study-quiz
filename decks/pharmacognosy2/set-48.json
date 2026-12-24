@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-48",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 라틴명·기원·약용부위",
+ "title": "48. ① 라틴명 · 수지·엑스·유액류~동물류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "Aloe 의 생약명은?",
+   "choices": [
+    "오배자",
+    "알로에",
+    "아편가루",
+    "큐라레",
+    "오렌지유"
+   ],
+   "answer": "알로에",
+   "explanation": "Aloe = 알로에\n\n보기 풀이\n✔ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon"
+  },
+  {
+   "id": 2,
+   "question": "알로에의 라틴 생약명은?",
+   "choices": [
+    "Pulvis Opii",
+    "Aloe",
+    "Oleum Aurantii",
+    "Curare",
+    "Galla Rhois"
+   ],
+   "answer": "Aloe",
+   "explanation": "Aloe = 알로에\nCurare = 큐라레\nPulvis Opii = 아편가루\nGalla Rhois = 오배자\nOleum Aurantii = 오렌지유"
+  },
+  {
+   "id": 3,
+   "question": "Galla Rhois 의 생약명은?",
+   "choices": [
+    "오배자",
+    "아편가루",
+    "큐라레",
+    "알로에",
+    "웅담"
+   ],
+   "answer": "오배자",
+   "explanation": "Galla Rhois = 오배자\n\n보기 풀이\n✔ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 웅담(Fel Ursi) = 곰과 Ursidae, 담즙(담낭)을 말린 것, 주성분 담즙 성분(담즙산 UDCA)"
+  },
+  {
+   "id": 4,
+   "question": "오배자의 라틴 생약명은?",
+   "choices": [
+    "Galla Rhois",
+    "Pulvis Opii",
+    "Aloe",
+    "Curare",
+    "Fel Ursi"
+   ],
+   "answer": "Galla Rhois",
+   "explanation": "Galla Rhois = 오배자\nCurare = 큐라레\nAloe = 알로에\nPulvis Opii = 아편가루\nFel Ursi = 웅담"
+  },
+  {
+   "id": 5,
+   "question": "Curare 의 생약명은?",
+   "choices": [
+    "아편가루",
+    "알로에",
+    "큐라레",
+    "오렌지유",
+    "오배자"
+   ],
+   "answer": "큐라레",
+   "explanation": "Curare = 큐라레\n\n보기 풀이\n✔ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon"
+  },
+  {
+   "id": 6,
+   "question": "큐라레의 라틴 생약명은?",
+   "choices": [
+    "Pulvis Opii",
+    "Curare",
+    "Aloe",
+    "Galla Rhois",
+    "Oleum Aurantii"
+   ],
+   "answer": "Curare",
+   "explanation": "Curare = 큐라레\nAloe = 알로에\nGalla Rhois = 오배자\nPulvis Opii = 아편가루\nOleum Aurantii = 오렌지유"
+  },
+  {
+   "id": 7,
+   "question": "Pulvis Opii 의 생약명은?",
+   "choices": [
+    "오배자",
+    "큐라레",
+    "아편가루",
+    "알로에",
+    "탈지면"
+   ],
+   "answer": "아편가루",
+   "explanation": "Pulvis Opii = 아편가루\n\n보기 풀이\n✔ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 탈지면(Gossypium Absorbens) = 아욱과 Malvaceae, 씨의 털을 탈지·표백한 것, 주성분 cellulose"
+  },
+  {
+   "id": 8,
+   "question": "아편가루의 라틴 생약명은?",
+   "choices": [
+    "Galla Rhois",
+    "Aloe",
+    "Pulvis Opii",
+    "Gossypium Absorbens",
+    "Curare"
+   ],
+   "answer": "Pulvis Opii",
+   "explanation": "Pulvis Opii = 아편가루\nAloe = 알로에\nCurare = 큐라레\nGalla Rhois = 오배자\nGossypium Absorbens = 탈지면"
+  },
+  {
+   "id": 9,
+   "question": "Cordyceps 의 생약명은?",
+   "choices": [
+    "복령",
+    "동충하초",
+    "영지",
+    "박하유",
+    "맥각"
+   ],
+   "answer": "동충하초",
+   "explanation": "Cordyceps = 동충하초\n\n보기 풀이\n✔ 동충하초(Cordyceps) = 맥각균과 Hypocreaceae, 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체, 주성분 nucleoside\n✗ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid\n✗ 영지(Ganoderma) = 구멍장이버섯과 Polyporaceae, 자실체(버섯 전체), 주성분 lanostane triterpenoid\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol"
+  },
+  {
+   "id": 10,
+   "question": "동충하초의 라틴 생약명은?",
+   "choices": [
+    "Oleum Menthae Japonicae",
+    "Cordyceps",
+    "Ganoderma",
+    "Ergota",
+    "Poria Sclerotium"
+   ],
+   "answer": "Cordyceps",
+   "explanation": "Cordyceps = 동충하초\nErgota = 맥각\nPoria Sclerotium = 복령\nGanoderma = 영지\nOleum Menthae Japonicae = 박하유"
+  },
+  {
+   "id": 11,
+   "question": "Ergota 의 생약명은?",
+   "choices": [
+    "복령",
+    "계피유",
+    "동충하초",
+    "영지",
+    "맥각"
+   ],
+   "answer": "맥각",
+   "explanation": "Ergota = 맥각\n\n보기 풀이\n✔ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 동충하초(Cordyceps) = 맥각균과 Hypocreaceae, 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체, 주성분 nucleoside\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid\n✗ 영지(Ganoderma) = 구멍장이버섯과 Polyporaceae, 자실체(버섯 전체), 주성분 lanostane triterpenoid\n✗ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)"
+  },
+  {
+   "id": 12,
+   "question": "맥각의 라틴 생약명은?",
+   "choices": [
+    "Cordyceps",
+    "Ganoderma",
+    "Poria Sclerotium",
+    "Ergota",
+    "Oleum Cinnamomi"
+   ],
+   "answer": "Ergota",
+   "explanation": "Ergota = 맥각\nCordyceps = 동충하초\nPoria Sclerotium = 복령\nGanoderma = 영지\nOleum Cinnamomi = 계피유"
+  },
+  {
+   "id": 13,
+   "question": "Poria Sclerotium 의 생약명은?",
+   "choices": [
+    "영지",
+    "맥각",
+    "정향유",
+    "복령",
+    "동충하초"
+   ],
+   "answer": "복령",
+   "explanation": "Poria Sclerotium = 복령\n\n보기 풀이\n✔ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid\n✗ 영지(Ganoderma) = 구멍장이버섯과 Polyporaceae, 자실체(버섯 전체), 주성분 lanostane triterpenoid\n✗ 동충하초(Cordyceps) = 맥각균과 Hypocreaceae, 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체, 주성분 nucleoside\n✗ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)"
+  },
+  {
+   "id": 14,
+   "question": "복령의 라틴 생약명은?",
+   "choices": [
+    "Poria Sclerotium",
+    "Ergota",
+    "Cordyceps",
+    "Ganoderma",
+    "Oleum Syzygii"
+   ],
+   "answer": "Poria Sclerotium",
+   "explanation": "Poria Sclerotium = 복령\nGanoderma = 영지\nCordyceps = 동충하초\nErgota = 맥각\nOleum Syzygii = 정향유"
+  },
+  {
+   "id": 15,
+   "question": "Ganoderma 의 생약명은?",
+   "choices": [
+    "맥각",
+    "복령",
+    "동충하초",
+    "사향",
+    "영지"
+   ],
+   "answer": "영지",
+   "explanation": "Ganoderma = 영지\n\n보기 풀이\n✔ 영지(Ganoderma) = 구멍장이버섯과 Polyporaceae, 자실체(버섯 전체), 주성분 lanostane triterpenoid\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid\n✗ 동충하초(Cordyceps) = 맥각균과 Hypocreaceae, 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체, 주성분 nucleoside\n✗ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 사향(Moschus) = 사향노루과 Moschidae, 수컷 사향선 분비물을 말린 것, 주성분 macrocyclic ketone"
+  },
+  {
+   "id": 16,
+   "question": "영지의 라틴 생약명은?",
+   "choices": [
+    "Poria Sclerotium",
+    "Cordyceps",
+    "Moschus",
+    "Ergota",
+    "Ganoderma"
+   ],
+   "answer": "Ganoderma",
+   "explanation": "Ganoderma = 영지\nPoria Sclerotium = 복령\nCordyceps = 동충하초\nErgota = 맥각\nMoschus = 사향"
+  },
+  {
+   "id": 17,
+   "question": "Oleum Jecoris 의 생약명은?",
+   "choices": [
+    "사향",
+    "섬수",
+    "간유",
+    "녹용",
+    "웅담"
+   ],
+   "answer": "간유",
+   "explanation": "Oleum Jecoris = 간유\n\n보기 풀이\n✔ 간유(Oleum Jecoris) = 대구어과 Gadidae, 신선한 간장(또는 유문수)에서 얻은 지방유, 주성분 지용성 vitamin\n✗ 섬수(Bufonis Venenum) = 두꺼비과 Bufonidae, 독선의 분비물을 모은 것, 주성분 bufadienolide\n✗ 사향(Moschus) = 사향노루과 Moschidae, 수컷 사향선 분비물을 말린 것, 주성분 macrocyclic ketone\n✗ 웅담(Fel Ursi) = 곰과 Ursidae, 담즙(담낭)을 말린 것, 주성분 담즙 성분(담즙산 UDCA)\n✗ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염"
+  },
+  {
+   "id": 18,
+   "question": "간유의 라틴 생약명은?",
+   "choices": [
+    "Cervi Parvum Cornu",
+    "Bufonis Venenum",
+    "Moschus",
+    "Fel Ursi",
+    "Oleum Jecoris"
+   ],
+   "answer": "Oleum Jecoris",
+   "explanation": "Oleum Jecoris = 간유\nBufonis Venenum = 섬수\nMoschus = 사향\nFel Ursi = 웅담\nCervi Parvum Cornu = 녹용"
+  },
+  {
+   "id": 19,
+   "question": "Cervi Parvum Cornu 의 생약명은?",
+   "choices": [
+    "간유",
+    "우황",
+    "섬수",
+    "녹용",
+    "사향"
+   ],
+   "answer": "녹용",
+   "explanation": "Cervi Parvum Cornu = 녹용\n\n보기 풀이\n✔ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염\n✗ 간유(Oleum Jecoris) = 대구어과 Gadidae, 신선한 간장(또는 유문수)에서 얻은 지방유, 주성분 지용성 vitamin\n✗ 사향(Moschus) = 사향노루과 Moschidae, 수컷 사향선 분비물을 말린 것, 주성분 macrocyclic ketone\n✗ 섬수(Bufonis Venenum) = 두꺼비과 Bufonidae, 독선의 분비물을 모은 것, 주성분 bufadienolide\n✗ 우황(Bezoar Bovis) = 소과 Bovidae, 담낭 속에 생긴 결석, 주성분 담즙 성분(담즙색소 bilirubin)"
+  },
+  {
+   "id": 20,
+   "question": "녹용의 라틴 생약명은?",
+   "choices": [
+    "Cervi Parvum Cornu",
+    "Oleum Jecoris",
+    "Bufonis Venenum",
+    "Bezoar Bovis",
+    "Moschus"
+   ],
+   "answer": "Cervi Parvum Cornu",
+   "explanation": "Cervi Parvum Cornu = 녹용\nOleum Jecoris = 간유\nMoschus = 사향\nBufonis Venenum = 섬수\nBezoar Bovis = 우황"
+  }
+ ]
+}

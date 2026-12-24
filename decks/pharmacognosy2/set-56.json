@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-56",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 과·성분",
+ "title": "56. ③ 과 · 수지·엑스·유액류~은화식물류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "알로에(Aloe)의 과명은?",
+   "choices": [
+    "양귀비과 Papaveraceae",
+    "백합과 Liliaceae",
+    "방기과 Menispermaceae",
+    "벼과 Gramineae",
+    "옻나무과 Anacardiaceae"
+   ],
+   "answer": "백합과 Liliaceae",
+   "explanation": "알로에 → 백합과 Liliaceae\n같은 과(기말 범위): 알로에"
+  },
+  {
+   "id": 2,
+   "question": "다음 중 백합과 Liliaceae 생약은?",
+   "choices": [
+    "아편가루",
+    "큐라레",
+    "오배자",
+    "알로에",
+    "아라비아고무"
+   ],
+   "answer": "알로에",
+   "explanation": "보기 풀이\n✔ 알로에 = 백합과 Liliaceae\n✗ 큐라레 = 방기과 Menispermaceae\n✗ 아편가루 = 양귀비과 Papaveraceae\n✗ 오배자 = 옻나무과 Anacardiaceae\n✗ 아라비아고무 = 콩과 Leguminosae"
+  },
+  {
+   "id": 3,
+   "question": "오배자(Galla Rhois)의 과명은?",
+   "choices": [
+    "방기과 Menispermaceae",
+    "정향나무과 Myrtaceae",
+    "옻나무과 Anacardiaceae",
+    "양귀비과 Papaveraceae",
+    "백합과 Liliaceae"
+   ],
+   "answer": "옻나무과 Anacardiaceae",
+   "explanation": "오배자 → 옻나무과 Anacardiaceae\n같은 과(기말 범위): 오배자"
+  },
+  {
+   "id": 4,
+   "question": "다음 중 옻나무과 Anacardiaceae 생약은?",
+   "choices": [
+    "참기름",
+    "큐라레",
+    "아편가루",
+    "알로에",
+    "오배자"
+   ],
+   "answer": "오배자",
+   "explanation": "보기 풀이\n✔ 오배자 = 옻나무과 Anacardiaceae\n✗ 아편가루 = 양귀비과 Papaveraceae\n✗ 알로에 = 백합과 Liliaceae\n✗ 큐라레 = 방기과 Menispermaceae\n✗ 참기름 = 참깨과 Pedaliaceae"
+  },
+  {
+   "id": 5,
+   "question": "큐라레(Curare)의 과명은?",
+   "choices": [
+    "벼과 Gramineae",
+    "양귀비과 Papaveraceae",
+    "옻나무과 Anacardiaceae",
+    "백합과 Liliaceae",
+    "방기과 Menispermaceae"
+   ],
+   "answer": "방기과 Menispermaceae",
+   "explanation": "큐라레 → 방기과 Menispermaceae\n같은 과(기말 범위): 큐라레"
+  },
+  {
+   "id": 6,
+   "question": "다음 중 방기과 Menispermaceae 생약은?",
+   "choices": [
+    "큐라레",
+    "알로에",
+    "정향유",
+    "아편가루",
+    "오배자"
+   ],
+   "answer": "큐라레",
+   "explanation": "보기 풀이\n✔ 큐라레 = 방기과 Menispermaceae\n✗ 알로에 = 백합과 Liliaceae\n✗ 아편가루 = 양귀비과 Papaveraceae\n✗ 오배자 = 옻나무과 Anacardiaceae\n✗ 정향유 = 정향나무과 Myrtaceae"
+  },
+  {
+   "id": 7,
+   "question": "아편가루(Pulvis Opii)의 과명은?",
+   "choices": [
+    "양귀비과 Papaveraceae",
+    "옻나무과 Anacardiaceae",
+    "맥각균과 Hypocreaceae",
+    "방기과 Menispermaceae",
+    "백합과 Liliaceae"
+   ],
+   "answer": "양귀비과 Papaveraceae",
+   "explanation": "아편가루 → 양귀비과 Papaveraceae\n같은 과(기말 범위): 아편가루"
+  },
+  {
+   "id": 8,
+   "question": "다음 중 양귀비과 Papaveraceae 생약은?",
+   "choices": [
+    "동록유",
+    "큐라레",
+    "아편가루",
+    "오배자",
+    "알로에"
+   ],
+   "answer": "아편가루",
+   "explanation": "보기 풀이\n✔ 아편가루 = 양귀비과 Papaveraceae\n✗ 큐라레 = 방기과 Menispermaceae\n✗ 오배자 = 옻나무과 Anacardiaceae\n✗ 알로에 = 백합과 Liliaceae\n✗ 동록유 = 진달래과 Ericaceae"
+  },
+  {
+   "id": 9,
+   "question": "방기과의 라틴 과명은?",
+   "choices": [
+    "Papaveraceae",
+    "Gadidae",
+    "Lauraceae",
+    "Chenopodiaceae",
+    "Menispermaceae"
+   ],
+   "answer": "Menispermaceae",
+   "explanation": "방기과 = Menispermaceae"
+  },
+  {
+   "id": 10,
+   "question": "백합과의 라틴 과명은?",
+   "choices": [
+    "Anacardiaceae",
+    "Hypocreaceae",
+    "Moschidae",
+    "Liliaceae",
+    "Gadidae"
+   ],
+   "answer": "Liliaceae",
+   "explanation": "백합과 = Liliaceae"
+  },
+  {
+   "id": 11,
+   "question": "양귀비과의 라틴 과명은?",
+   "choices": [
+    "Rutaceae",
+    "Papaveraceae",
+    "Malvaceae",
+    "Myrtaceae",
+    "Anacardiaceae"
+   ],
+   "answer": "Papaveraceae",
+   "explanation": "양귀비과 = Papaveraceae"
+  },
+  {
+   "id": 12,
+   "question": "옻나무과의 라틴 과명은?",
+   "choices": [
+    "Leguminosae",
+    "Moschidae",
+    "Pedaliaceae",
+    "Rutaceae",
+    "Anacardiaceae"
+   ],
+   "answer": "Anacardiaceae",
+   "explanation": "옻나무과 = Anacardiaceae"
+  },
+  {
+   "id": 13,
+   "question": "동충하초(Cordyceps)의 과명은?",
+   "choices": [
+    "맥각균과 Hypocreaceae",
+    "소과 Bovidae",
+    "벼과 Gramineae",
+    "옻나무과 Anacardiaceae",
+    "구멍장이버섯과 Polyporaceae"
+   ],
+   "answer": "맥각균과 Hypocreaceae",
+   "explanation": "동충하초 → 맥각균과 Hypocreaceae\n같은 과(기말 범위): 동충하초, 맥각"
+  },
+  {
+   "id": 14,
+   "question": "다음 중 맥각균과 Hypocreaceae 생약은?",
+   "choices": [
+    "복령",
+    "영지",
+    "동충하초",
+    "옥수수전분",
+    "오렌지유"
+   ],
+   "answer": "동충하초",
+   "explanation": "보기 풀이\n✔ 동충하초 = 맥각균과 Hypocreaceae\n✗ 복령 = 구멍장이버섯과 Polyporaceae\n✗ 영지 = 구멍장이버섯과 Polyporaceae\n✗ 오렌지유 = 운향과 Rutaceae\n✗ 옥수수전분 = 벼과 Gramineae"
+  },
+  {
+   "id": 15,
+   "question": "맥각(Ergota)의 과명은?",
+   "choices": [
+    "구멍장이버섯과 Polyporaceae",
+    "아욱과 Malvaceae",
+    "맥각균과 Hypocreaceae",
+    "곰과 Ursidae",
+    "대구어과 Gadidae"
+   ],
+   "answer": "맥각균과 Hypocreaceae",
+   "explanation": "맥각 → 맥각균과 Hypocreaceae\n같은 과(기말 범위): 동충하초, 맥각"
+  },
+  {
+   "id": 16,
+   "question": "복령(Poria Sclerotium)의 과명은?",
+   "choices": [
+    "아욱과 Malvaceae",
+    "구멍장이버섯과 Polyporaceae",
+    "맥각균과 Hypocreaceae",
+    "콩과 Leguminosae",
+    "곰과 Ursidae"
+   ],
+   "answer": "구멍장이버섯과 Polyporaceae",
+   "explanation": "복령 → 구멍장이버섯과 Polyporaceae\n같은 과(기말 범위): 복령, 영지"
+  },
+  {
+   "id": 17,
+   "question": "다음 중 구멍장이버섯과 Polyporaceae 생약은?",
+   "choices": [
+    "섬수",
+    "복령",
+    "오렌지유",
+    "동충하초",
+    "맥각"
+   ],
+   "answer": "복령",
+   "explanation": "보기 풀이\n✔ 복령 = 구멍장이버섯과 Polyporaceae\n✗ 동충하초 = 맥각균과 Hypocreaceae\n✗ 맥각 = 맥각균과 Hypocreaceae\n✗ 오렌지유 = 운향과 Rutaceae\n✗ 섬수 = 두꺼비과 Bufonidae"
+  },
+  {
+   "id": 18,
+   "question": "영지(Ganoderma)의 과명은?",
+   "choices": [
+    "맥각균과 Hypocreaceae",
+    "사향노루과 Moschidae",
+    "구멍장이버섯과 Polyporaceae",
+    "콩과 Leguminosae",
+    "곰과 Ursidae"
+   ],
+   "answer": "구멍장이버섯과 Polyporaceae",
+   "explanation": "영지 → 구멍장이버섯과 Polyporaceae\n같은 과(기말 범위): 복령, 영지"
+  },
+  {
+   "id": 19,
+   "question": "다음 중 구멍장이버섯과 Polyporaceae 생약은?",
+   "choices": [
+    "큐라레",
+    "맥각",
+    "동충하초",
+    "영지",
+    "유칼리유"
+   ],
+   "answer": "영지",
+   "explanation": "보기 풀이\n✔ 영지 = 구멍장이버섯과 Polyporaceae\n✗ 맥각 = 맥각균과 Hypocreaceae\n✗ 동충하초 = 맥각균과 Hypocreaceae\n✗ 유칼리유 = 정향나무과 Myrtaceae\n✗ 큐라레 = 방기과 Menispermaceae"
+  },
+  {
+   "id": 20,
+   "question": "구멍장이버섯과의 라틴 과명은?",
+   "choices": [
+    "Leguminosae",
+    "Hypocreaceae",
+    "Papaveraceae",
+    "Bufonidae",
+    "Polyporaceae"
+   ],
+   "answer": "Polyporaceae",
+   "explanation": "구멍장이버섯과 = Polyporaceae"
+  }
+ ]
+}

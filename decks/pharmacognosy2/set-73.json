@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-73",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 성분 계열·약리·응용·특기",
+ "title": "73. ⑦ 응용·확인 · 유지류~탄수화물류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "다음 용도로 쓰는 생약은?\n— 연고·경고·리니멘트제 기제, 주사용 용제, 식용",
+   "choices": [
+    "참기름",
+    "밀전분",
+    "헤노포디유",
+    "사향",
+    "맥각"
+   ],
+   "answer": "참기름",
+   "explanation": "참기름: 연고·경고·리니멘트제 기제, 주사용 용제, 식용\n\n보기 풀이\n✔ 참기름(Oleum Sesami) = 참깨과 Pedaliaceae, 참깨 씨에서 얻은 지방유, 주성분 lignan\n✗ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 사향(Moschus) = 사향노루과 Moschidae, 수컷 사향선 분비물을 말린 것, 주성분 macrocyclic ketone\n✗ 밀전분(Amylum Tritici) = 벼과 Gramineae, 씨에서 얻은 전분, 주성분 저장 다당류(전분)"
+  },
+  {
+   "id": 2,
+   "question": "다음 확인시험을 하는 생약은?\n— Baudouin 반응: 백당 + 염산 → 산층 담홍~적색(sesamol + sucrose)",
+   "choices": [
+    "박하유",
+    "면실유",
+    "동충하초",
+    "웅담",
+    "참기름"
+   ],
+   "answer": "참기름",
+   "explanation": "참기름: Baudouin 반응: 백당 + 염산 → 산층 담홍~적색(sesamol + sucrose)\n\n보기 풀이\n✔ 참기름(Oleum Sesami) = 참깨과 Pedaliaceae, 참깨 씨에서 얻은 지방유, 주성분 lignan\n✗ 면실유(Oleum Gossypii) = 아욱과 Malvaceae, 목화 씨를 압착한 지방유, 주성분 sesquiterpene dimer\n✗ 동충하초(Cordyceps) = 맥각균과 Hypocreaceae, 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체, 주성분 nucleoside\n✗ 웅담(Fel Ursi) = 곰과 Ursidae, 담즙(담낭)을 말린 것, 주성분 담즙 성분(담즙산 UDCA)\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol"
+  },
+  {
+   "id": 3,
+   "question": "다음 용도로 쓰는 생약은?\n— 교미교취제, 방향성 건위약",
+   "choices": [
+    "테레빈유",
+    "유칼리유",
+    "장뇌",
+    "헤노포디유",
+    "계피유"
+   ],
+   "answer": "계피유",
+   "explanation": "계피유: 교미교취제, 방향성 건위약\n\n보기 풀이\n✔ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)"
+  },
+  {
+   "id": 4,
+   "question": "다음 확인시험을 하는 생약은?\n— 질산을 넣고 흔들면 흰색~담황색 결정(cinnamaldehyde)",
+   "choices": [
+    "동록유",
+    "장뇌",
+    "박하유",
+    "테레빈유",
+    "계피유"
+   ],
+   "answer": "계피유",
+   "explanation": "계피유: 질산을 넣고 흔들면 흰색~담황색 결정(cinnamaldehyde)\n\n보기 풀이\n✔ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol\n✗ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)"
+  },
+  {
+   "id": 5,
+   "question": "다음 용도로 쓰는 생약은?\n— 진통·해열·소염 외용도포제, 과자·치약 향료",
+   "choices": [
+    "면실유",
+    "동록유",
+    "사향",
+    "헤노포디유",
+    "정향유"
+   ],
+   "answer": "동록유",
+   "explanation": "동록유: 진통·해열·소염 외용도포제, 과자·치약 향료\n\n보기 풀이\n✔ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 사향(Moschus) = 사향노루과 Moschidae, 수컷 사향선 분비물을 말린 것, 주성분 macrocyclic ketone\n✗ 면실유(Oleum Gossypii) = 아욱과 Malvaceae, 목화 씨를 압착한 지방유, 주성분 sesquiterpene dimer"
+  },
+  {
+   "id": 6,
+   "question": "다음 확인시험을 하는 생약은?\n— FeCl₃ 시액에 자색(phenol 수산기)",
+   "choices": [
+    "정향유",
+    "동록유",
+    "오렌지유",
+    "테레빈유",
+    "장뇌"
+   ],
+   "answer": "동록유",
+   "explanation": "동록유: FeCl₃ 시액에 자색(phenol 수산기)\n\n보기 풀이\n✔ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone\n✗ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)"
+  },
+  {
+   "id": 7,
+   "question": "다음 용도로 쓰는 생약은?\n— 방향성 건위약, 국소자극약 원료 — 복부팽만, 근육통·신경통 외용",
+   "choices": [
+    "큐라레",
+    "아편가루",
+    "탈지면",
+    "박하유",
+    "헤노포디유"
+   ],
+   "answer": "박하유",
+   "explanation": "박하유: 방향성 건위약, 국소자극약 원료 — 복부팽만, 근육통·신경통 외용\n\n보기 풀이\n✔ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 탈지면(Gossypium Absorbens) = 아욱과 Malvaceae, 씨의 털을 탈지·표백한 것, 주성분 cellulose"
+  },
+  {
+   "id": 8,
+   "question": "다음 용도로 쓰는 생약은?\n— 교미·부향료, 청량음료·화장품",
+   "choices": [
+    "오렌지유",
+    "정향유",
+    "유칼리유",
+    "장뇌",
+    "헤노포디유"
+   ],
+   "answer": "오렌지유",
+   "explanation": "오렌지유: 교미·부향료, 청량음료·화장품\n\n보기 풀이\n✔ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon\n✗ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone"
+  },
+  {
+   "id": 9,
+   "question": "다음 용도로 쓰는 생약은?\n— 소염·방부·거담·함수제(가글), 감기시럽·흡입제",
+   "choices": [
+    "계피유",
+    "유칼리유",
+    "탈지면",
+    "헤노포디유",
+    "오렌지유"
+   ],
+   "answer": "유칼리유",
+   "explanation": "유칼리유: 소염·방부·거담·함수제(가글), 감기시럽·흡입제\n\n보기 풀이\n✔ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)\n✗ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon\n✗ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 탈지면(Gossypium Absorbens) = 아욱과 Malvaceae, 씨의 털을 탈지·표백한 것, 주성분 cellulose"
+  },
+  {
+   "id": 10,
+   "question": "다음 확인시험을 하는 생약은?\n— 인산과 흔들면 30분 안에 굳어짐(cineole phosphate 백색 결정)",
+   "choices": [
+    "계피유",
+    "동록유",
+    "장뇌",
+    "헤노포디유",
+    "유칼리유"
+   ],
+   "answer": "유칼리유",
+   "explanation": "유칼리유: 인산과 흔들면 30분 안에 굳어짐(cineole phosphate 백색 결정)\n\n보기 풀이\n✔ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone"
+  },
+  {
+   "id": 11,
+   "question": "다음 용도로 쓰는 생약은?\n— 외용 연고(신경통·타박상), 호흡·혈관중추 흥분 주사",
+   "choices": [
+    "계피유",
+    "헤노포디유",
+    "트라가칸타",
+    "장뇌",
+    "오렌지유"
+   ],
+   "answer": "장뇌",
+   "explanation": "장뇌: 외용 연고(신경통·타박상), 호흡·혈관중추 흥분 주사\n\n보기 풀이\n✔ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone\n✗ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 트라가칸타(Tragacantha) = 콩과 Leguminosae, 줄기에서 얻은 분비물(응결된 고무질), 주성분 고무질 다당류(bassorin·tragacanthin)"
+  },
+  {
+   "id": 12,
+   "question": "다음 용도로 쓰는 생약은?\n— 방부·국소마취약(치과용), vanillin 제조 원료",
+   "choices": [
+    "테레빈유",
+    "정향유",
+    "동록유",
+    "헤노포디유",
+    "계피유"
+   ],
+   "answer": "정향유",
+   "explanation": "정향유: 방부·국소마취약(치과용), vanillin 제조 원료\n\n보기 풀이\n✔ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester"
+  },
+  {
+   "id": 13,
+   "question": "다음 확인시험을 하는 생약은?\n— Ca(OH)₂ 시액과 흔들면 솜 모양 침전(백색~담황색)",
+   "choices": [
+    "장뇌",
+    "헤노포디유",
+    "정향유",
+    "유칼리유",
+    "박하유"
+   ],
+   "answer": "정향유",
+   "explanation": "정향유: Ca(OH)₂ 시액과 흔들면 솜 모양 침전(백색~담황색)\n\n보기 풀이\n✔ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone"
+  },
+  {
+   "id": 14,
+   "question": "다음 용도로 쓰는 생약은?\n— 피부자극약·인적약 — 류머티스, 신경통 외용, paint 용제",
+   "choices": [
+    "정향유",
+    "오렌지유",
+    "테레빈유",
+    "헤노포디유",
+    "계피유"
+   ],
+   "answer": "테레빈유",
+   "explanation": "테레빈유: 피부자극약·인적약 — 류머티스, 신경통 외용, paint 용제\n\n보기 풀이\n✔ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon"
+  },
+  {
+   "id": 15,
+   "question": "다음 용도로 쓰는 생약은?\n— 구충약(회충·구충·요충)",
+   "choices": [
+    "오렌지유",
+    "유칼리유",
+    "계피유",
+    "헤노포디유",
+    "박하유"
+   ],
+   "answer": "헤노포디유",
+   "explanation": "헤노포디유: 구충약(회충·구충·요충)\n\n보기 풀이\n✔ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol\n✗ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon\n✗ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)"
+  },
+  {
+   "id": 16,
+   "question": "다음 확인시험을 하는 생약은?\n— 구아약지 EtOH 액 + 황산철 → 수욕 가온 시 즉시 청자색(ascaridol)",
+   "choices": [
+    "계피유",
+    "박하유",
+    "헤노포디유",
+    "오렌지유",
+    "동록유"
+   ],
+   "answer": "헤노포디유",
+   "explanation": "헤노포디유: 구아약지 EtOH 액 + 황산철 → 수욕 가온 시 즉시 청자색(ascaridol)\n\n보기 풀이\n✔ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol\n✗ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester\n✗ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon"
+  },
+  {
+   "id": 17,
+   "question": "다음 용도로 쓰는 생약은?\n— 유화제(간유유제), 환제 결합제",
+   "choices": [
+    "우황",
+    "탈지면",
+    "복령",
+    "옥수수전분",
+    "아라비아고무"
+   ],
+   "answer": "아라비아고무",
+   "explanation": "아라비아고무: 유화제(간유유제), 환제 결합제\n\n보기 풀이\n✔ 아라비아고무(Gummi Arabicum) = 콩과 Leguminosae, 줄기·가지에서 얻은 분비물, 주성분 고무질 다당류(arabic acid)\n✗ 옥수수전분(Amylum Maydis) = 벼과 Gramineae, 씨에서 얻은 전분, 주성분 저장 다당류(전분)\n✗ 탈지면(Gossypium Absorbens) = 아욱과 Malvaceae, 씨의 털을 탈지·표백한 것, 주성분 cellulose\n✗ 우황(Bezoar Bovis) = 소과 Bovidae, 담낭 속에 생긴 결석, 주성분 담즙 성분(담즙색소 bilirubin)\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid"
+  },
+  {
+   "id": 18,
+   "question": "다음 확인시험을 하는 생약은?\n— TLC로 galactose·arabinose·rhamnose 확인. 순도: tannin 함유 고무는 FeCl₃에 어두운 색",
+   "choices": [
+    "탈지면",
+    "밀전분",
+    "트라가칸타",
+    "아라비아고무",
+    "옥수수전분"
+   ],
+   "answer": "아라비아고무",
+   "explanation": "아라비아고무: TLC로 galactose·arabinose·rhamnose 확인. 순도: tannin 함유 고무는 FeCl₃에 어두운 색\n\n보기 풀이\n✔ 아라비아고무(Gummi Arabicum) = 콩과 Leguminosae, 줄기·가지에서 얻은 분비물, 주성분 고무질 다당류(arabic acid)\n✗ 옥수수전분(Amylum Maydis) = 벼과 Gramineae, 씨에서 얻은 전분, 주성분 저장 다당류(전분)\n✗ 트라가칸타(Tragacantha) = 콩과 Leguminosae, 줄기에서 얻은 분비물(응결된 고무질), 주성분 고무질 다당류(bassorin·tragacanthin)\n✗ 밀전분(Amylum Tritici) = 벼과 Gramineae, 씨에서 얻은 전분, 주성분 저장 다당류(전분)\n✗ 탈지면(Gossypium Absorbens) = 아욱과 Malvaceae, 씨의 털을 탈지·표백한 것, 주성분 cellulose"
+  },
+  {
+   "id": 19,
+   "question": "다음 용도로 쓰는 생약은?\n— 크림·리니멘트 부형제, 현탁화제, 정제·환제 결합제·붕해제",
+   "choices": [
+    "옥수수전분",
+    "탈지면",
+    "트라가칸타",
+    "녹용",
+    "맥각"
+   ],
+   "answer": "트라가칸타",
+   "explanation": "트라가칸타: 크림·리니멘트 부형제, 현탁화제, 정제·환제 결합제·붕해제\n\n보기 풀이\n✔ 트라가칸타(Tragacantha) = 콩과 Leguminosae, 줄기에서 얻은 분비물(응결된 고무질), 주성분 고무질 다당류(bassorin·tragacanthin)\n✗ 탈지면(Gossypium Absorbens) = 아욱과 Malvaceae, 씨의 털을 탈지·표백한 것, 주성분 cellulose\n✗ 옥수수전분(Amylum Maydis) = 벼과 Gramineae, 씨에서 얻은 전분, 주성분 저장 다당류(전분)\n✗ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염"
+  },
+  {
+   "id": 20,
+   "question": "다음 확인시험을 하는 생약은?\n— 요오드 시액으로 현미경 → 청색 전분립(아라비아고무엔 없음)",
+   "choices": [
+    "옥수수전분",
+    "트라가칸타",
+    "탈지면",
+    "밀전분",
+    "아라비아고무"
+   ],
+   "answer": "트라가칸타",
+   "explanation": "트라가칸타: 요오드 시액으로 현미경 → 청색 전분립(아라비아고무엔 없음)\n\n보기 풀이\n✔ 트라가칸타(Tragacantha) = 콩과 Leguminosae, 줄기에서 얻은 분비물(응결된 고무질), 주성분 고무질 다당류(bassorin·tragacanthin)\n✗ 아라비아고무(Gummi Arabicum) = 콩과 Leguminosae, 줄기·가지에서 얻은 분비물, 주성분 고무질 다당류(arabic acid)\n✗ 옥수수전분(Amylum Maydis) = 벼과 Gramineae, 씨에서 얻은 전분, 주성분 저장 다당류(전분)\n✗ 탈지면(Gossypium Absorbens) = 아욱과 Malvaceae, 씨의 털을 탈지·표백한 것, 주성분 cellulose\n✗ 밀전분(Amylum Tritici) = 벼과 Gramineae, 씨에서 얻은 전분, 주성분 저장 다당류(전분)"
+  }
+ ]
+}

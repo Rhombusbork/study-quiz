@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-66",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 성분 계열·약리·응용·특기",
+ "title": "66. ⑤ 성분 계열 · 수지·엑스·유액류~동물류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "알로에의 주성분 계열은?",
+   "choices": [
+    "gallotannin",
+    "anthrone C-glycoside",
+    "지용성 vitamin",
+    "bisbenzylisoquinoline alkaloid",
+    "morphinane alkaloid"
+   ],
+   "answer": "anthrone C-glycoside",
+   "explanation": "알로에 → anthrone C-glycoside: barbaloin(aloin A), isobarbaloin(aloin B), aloinoside A·B, homonataloin"
+  },
+  {
+   "id": 2,
+   "question": "주성분이 anthrone C-glycoside인 생약은?",
+   "choices": [
+    "알로에",
+    "큐라레",
+    "테레빈유",
+    "아편가루",
+    "오배자"
+   ],
+   "answer": "알로에",
+   "explanation": "보기 풀이\n✔ 알로에: anthrone C-glycoside\n✗ 오배자: gallotannin\n✗ 아편가루: morphinane alkaloid\n✗ 큐라레: bisbenzylisoquinoline alkaloid\n✗ 테레빈유: monoterpene hydrocarbon(pinene)"
+  },
+  {
+   "id": 3,
+   "question": "오배자의 주성분 계열은?",
+   "choices": [
+    "bisbenzylisoquinoline alkaloid",
+    "ergot alkaloid(indole)",
+    "morphinane alkaloid",
+    "gallotannin",
+    "anthrone C-glycoside"
+   ],
+   "answer": "gallotannin",
+   "explanation": "오배자 → gallotannin: penta-m-digalloyl glucose, pentagalloyl glucose, gallic acid"
+  },
+  {
+   "id": 4,
+   "question": "주성분이 gallotannin인 생약은?",
+   "choices": [
+    "아편가루",
+    "큐라레",
+    "트라가칸타",
+    "오배자",
+    "알로에"
+   ],
+   "answer": "오배자",
+   "explanation": "보기 풀이\n✔ 오배자: gallotannin\n✗ 큐라레: bisbenzylisoquinoline alkaloid\n✗ 아편가루: morphinane alkaloid\n✗ 알로에: anthrone C-glycoside\n✗ 트라가칸타: 고무질 다당류(bassorin·tragacanthin)"
+  },
+  {
+   "id": 5,
+   "question": "큐라레의 주성분 계열은?",
+   "choices": [
+    "bisbenzylisoquinoline alkaloid",
+    "gallotannin",
+    "anthrone C-glycoside",
+    "morphinane alkaloid",
+    "lanostane triterpenoid"
+   ],
+   "answer": "bisbenzylisoquinoline alkaloid",
+   "explanation": "큐라레 → bisbenzylisoquinoline alkaloid: (+)-tubocurarine"
+  },
+  {
+   "id": 6,
+   "question": "주성분이 bisbenzylisoquinoline alkaloid인 생약은?",
+   "choices": [
+    "알로에",
+    "아편가루",
+    "큐라레",
+    "오배자",
+    "헤노포디유"
+   ],
+   "answer": "큐라레",
+   "explanation": "보기 풀이\n✔ 큐라레: bisbenzylisoquinoline alkaloid\n✗ 아편가루: morphinane alkaloid\n✗ 오배자: gallotannin\n✗ 알로에: anthrone C-glycoside\n✗ 헤노포디유: monoterpene peroxide"
+  },
+  {
+   "id": 7,
+   "question": "아편가루의 주성분 계열은?",
+   "choices": [
+    "bisbenzylisoquinoline alkaloid",
+    "gallotannin",
+    "anthrone C-glycoside",
+    "lanostane triterpenoid",
+    "morphinane alkaloid"
+   ],
+   "answer": "morphinane alkaloid",
+   "explanation": "아편가루 → morphinane alkaloid: morphine, codeine, thebaine, papaverine"
+  },
+  {
+   "id": 8,
+   "question": "주성분이 morphinane alkaloid인 생약은?",
+   "choices": [
+    "큐라레",
+    "아편가루",
+    "알로에",
+    "오배자",
+    "영지"
+   ],
+   "answer": "아편가루",
+   "explanation": "보기 풀이\n✔ 아편가루: morphinane alkaloid\n✗ 알로에: anthrone C-glycoside\n✗ 큐라레: bisbenzylisoquinoline alkaloid\n✗ 오배자: gallotannin\n✗ 영지: lanostane triterpenoid"
+  },
+  {
+   "id": 9,
+   "question": "동충하초의 주성분 계열은?",
+   "choices": [
+    "nucleoside",
+    "monoterpene hydrocarbon(pinene)",
+    "monoterpene ether(oxide)",
+    "ergot alkaloid(indole)",
+    "lanostane triterpenoid"
+   ],
+   "answer": "nucleoside",
+   "explanation": "동충하초 → nucleoside: adenine, adenosine, cordycepin, steroid"
+  },
+  {
+   "id": 10,
+   "question": "주성분이 nucleoside인 생약은?",
+   "choices": [
+    "동충하초",
+    "맥각",
+    "헤노포디유",
+    "복령",
+    "영지"
+   ],
+   "answer": "동충하초",
+   "explanation": "보기 풀이\n✔ 동충하초: nucleoside\n✗ 맥각: ergot alkaloid(indole)\n✗ 복령: lanostane triterpenoid\n✗ 영지: lanostane triterpenoid\n✗ 헤노포디유: monoterpene peroxide"
+  },
+  {
+   "id": 11,
+   "question": "맥각의 주성분 계열은?",
+   "choices": [
+    "nucleoside",
+    "monoterpene hydrocarbon",
+    "ergot alkaloid(indole)",
+    "sesquiterpene dimer",
+    "lanostane triterpenoid"
+   ],
+   "answer": "ergot alkaloid(indole)",
+   "explanation": "맥각 → ergot alkaloid(indole): ergometrine(ergonovine), lysergic acid amide(ergine), ergotamine, ergotoxine"
+  },
+  {
+   "id": 12,
+   "question": "주성분이 ergot alkaloid(indole)인 생약은?",
+   "choices": [
+    "맥각",
+    "영지",
+    "밀전분",
+    "동충하초",
+    "복령"
+   ],
+   "answer": "맥각",
+   "explanation": "보기 풀이\n✔ 맥각: ergot alkaloid(indole)\n✗ 동충하초: nucleoside\n✗ 영지: lanostane triterpenoid\n✗ 복령: lanostane triterpenoid\n✗ 밀전분: 저장 다당류(전분)"
+  },
+  {
+   "id": 13,
+   "question": "복령의 주성분 계열은?",
+   "choices": [
+    "ergot alkaloid(indole)",
+    "lanostane triterpenoid",
+    "저장 다당류(전분)",
+    "nucleoside",
+    "macrocyclic ketone"
+   ],
+   "answer": "lanostane triterpenoid",
+   "explanation": "복령 → lanostane triterpenoid: pachyman, pachymic acid, eburicoic acid"
+  },
+  {
+   "id": 14,
+   "question": "영지의 주성분 계열은?",
+   "choices": [
+    "ergot alkaloid(indole)",
+    "lanostane triterpenoid",
+    "nucleoside",
+    "인지질·무기염",
+    "monoterpene ketone"
+   ],
+   "answer": "lanostane triterpenoid",
+   "explanation": "영지 → lanostane triterpenoid: ganoderic acid, lucidenic acid, ergosterol, GL-1(항종양)"
+  },
+  {
+   "id": 15,
+   "question": "간유의 주성분 계열은?",
+   "choices": [
+    "지용성 vitamin",
+    "인지질·무기염",
+    "담즙 성분(담즙색소 bilirubin)",
+    "bufadienolide",
+    "담즙 성분(담즙산 UDCA)"
+   ],
+   "answer": "지용성 vitamin",
+   "explanation": "간유 → 지용성 vitamin: retinol(vitamin A), cholecalciferol(vitamin D₃)"
+  },
+  {
+   "id": 16,
+   "question": "주성분이 지용성 vitamin인 생약은?",
+   "choices": [
+    "녹용",
+    "간유",
+    "사향",
+    "우황",
+    "섬수"
+   ],
+   "answer": "간유",
+   "explanation": "보기 풀이\n✔ 간유: 지용성 vitamin\n✗ 우황: 담즙 성분(담즙색소 bilirubin)\n✗ 녹용: 인지질·무기염\n✗ 섬수: bufadienolide\n✗ 사향: macrocyclic ketone"
+  },
+  {
+   "id": 17,
+   "question": "녹용의 주성분 계열은?",
+   "choices": [
+    "인지질·무기염",
+    "macrocyclic ketone",
+    "담즙 성분(담즙산 UDCA)",
+    "담즙 성분(담즙색소 bilirubin)",
+    "지용성 vitamin"
+   ],
+   "answer": "인지질·무기염",
+   "explanation": "녹용 → 인지질·무기염: lysophosphatidylcholine(LPC), 인산칼슘, 탄산칼슘, collagen"
+  },
+  {
+   "id": 18,
+   "question": "주성분이 인지질·무기염인 생약은?",
+   "choices": [
+    "간유",
+    "사향",
+    "녹용",
+    "웅담",
+    "우황"
+   ],
+   "answer": "녹용",
+   "explanation": "보기 풀이\n✔ 녹용: 인지질·무기염\n✗ 사향: macrocyclic ketone\n✗ 간유: 지용성 vitamin\n✗ 우황: 담즙 성분(담즙색소 bilirubin)\n✗ 웅담: 담즙 성분(담즙산 UDCA)"
+  },
+  {
+   "id": 19,
+   "question": "사향의 주성분 계열은?",
+   "choices": [
+    "bufadienolide",
+    "담즙 성분(담즙산 UDCA)",
+    "담즙 성분(담즙색소 bilirubin)",
+    "macrocyclic ketone",
+    "지용성 vitamin"
+   ],
+   "answer": "macrocyclic ketone",
+   "explanation": "사향 → macrocyclic ketone: muscone, normuscone, muscopyridine"
+  },
+  {
+   "id": 20,
+   "question": "주성분이 macrocyclic ketone인 생약은?",
+   "choices": [
+    "섬수",
+    "사향",
+    "녹용",
+    "웅담",
+    "간유"
+   ],
+   "answer": "사향",
+   "explanation": "보기 풀이\n✔ 사향: macrocyclic ketone\n✗ 녹용: 인지질·무기염\n✗ 섬수: bufadienolide\n✗ 웅담: 담즙 성분(담즙산 UDCA)\n✗ 간유: 지용성 vitamin"
+  }
+ ]
+}

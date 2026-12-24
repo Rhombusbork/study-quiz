@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-52",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 라틴명·기원·약용부위",
+ "title": "52. ② 기원·약용부위 · 수지·엑스·유액류~동물류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "큐라레의 기원식물(학명)은?",
+   "choices": [
+    "Aloe ferox · Aloe barbadensis",
+    "Syzygium aromaticum",
+    "Rhus javanica · Rhus potaninii",
+    "Chondrodendron tomentosum",
+    "Papaver somniferum"
+   ],
+   "answer": "Chondrodendron tomentosum",
+   "explanation": "✔ 큐라레: 큐라레(Chondrodendron tomentosum)\n✗ 알로에: 알로에(케이프알로에)(Aloe ferox) · 알로에베라(Aloe barbadensis)\n✗ 아편가루: 양귀비(앵속)(Papaver somniferum)\n✗ 오배자: 붉나무(Rhus javanica) · 청부양(Rhus potaninii)\n✗ 정향유: 정향나무(Syzygium aromaticum)"
+  },
+  {
+   "id": 2,
+   "question": "Chondrodendron tomentosum에서 얻는 생약은?",
+   "choices": [
+    "오배자",
+    "오렌지유",
+    "큐라레",
+    "알로에",
+    "아편가루"
+   ],
+   "answer": "큐라레",
+   "explanation": "큐라레 Chondrodendron tomentosum → 큐라레 (수피에서 얻은 수성 엑스)"
+  },
+  {
+   "id": 3,
+   "question": "큐라레(Curare)의 약용부위는?",
+   "choices": [
+    "수피에서 얻은 수성 엑스",
+    "씨에서 얻은 전분",
+    "잎에 진딧물(오배자면충)이 기생하여 만든 벌레집",
+    "미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것",
+    "잎의 액즙을 건조한 것"
+   ],
+   "answer": "수피에서 얻은 수성 엑스",
+   "explanation": "큐라레: 수피에서 얻은 수성 엑스\n아편가루: 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것\n오배자: 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집\n알로에: 잎의 액즙을 건조한 것\n밀전분: 씨에서 얻은 전분"
+  },
+  {
+   "id": 4,
+   "question": "아편가루의 기원식물(학명)은?",
+   "choices": [
+    "Bos taurus var. domesticus",
+    "Papaver somniferum",
+    "Rhus javanica · Rhus potaninii",
+    "Aloe ferox · Aloe barbadensis",
+    "Chondrodendron tomentosum"
+   ],
+   "answer": "Papaver somniferum",
+   "explanation": "✔ 아편가루: 양귀비(앵속)(Papaver somniferum)\n✗ 오배자: 붉나무(Rhus javanica) · 청부양(Rhus potaninii)\n✗ 알로에: 알로에(케이프알로에)(Aloe ferox) · 알로에베라(Aloe barbadensis)\n✗ 큐라레: 큐라레(Chondrodendron tomentosum)\n✗ 우황: 소(Bos taurus var. domesticus)"
+  },
+  {
+   "id": 5,
+   "question": "Papaver somniferum(양귀비(앵속))에서 얻는 생약은?",
+   "choices": [
+    "옥수수전분",
+    "아편가루",
+    "알로에",
+    "큐라레",
+    "오배자"
+   ],
+   "answer": "아편가루",
+   "explanation": "양귀비(앵속) Papaver somniferum → 아편가루 (미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것)"
+  },
+  {
+   "id": 6,
+   "question": "아편가루(Pulvis Opii)의 약용부위는?",
+   "choices": [
+    "수피에서 얻은 수성 엑스",
+    "미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것",
+    "잎을 수증기 증류한 정유",
+    "잎에 진딧물(오배자면충)이 기생하여 만든 벌레집",
+    "잎의 액즙을 건조한 것"
+   ],
+   "answer": "미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것",
+   "explanation": "아편가루: 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것\n오배자: 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집\n알로에: 잎의 액즙을 건조한 것\n큐라레: 수피에서 얻은 수성 엑스\n유칼리유: 잎을 수증기 증류한 정유"
+  },
+  {
+   "id": 7,
+   "question": "동충하초의 기원 균(학명)은?",
+   "choices": [
+    "Ganoderma lucidum",
+    "Cordyceps sinensis · Hepialus armoricanus",
+    "Astragalus gummifer",
+    "Poria cocos",
+    "Claviceps purpurea · Secale cereale"
+   ],
+   "answer": "Cordyceps sinensis · Hepialus armoricanus",
+   "explanation": "✔ 동충하초: 동충하초균(Cordyceps sinensis) · 박쥐나방 유충(숙주)(Hepialus armoricanus)\n✗ 맥각: 맥각균(Claviceps purpurea) · 호밀(숙주)(Secale cereale)\n✗ 영지: 영지(Ganoderma lucidum)\n✗ 복령: 복령균(Poria cocos)\n✗ 트라가칸타: 트라가칸타(Astragalus gummifer) ⓘ"
+  },
+  {
+   "id": 8,
+   "question": "Cordyceps sinensis에서 얻는 생약은?",
+   "choices": [
+    "영지",
+    "복령",
+    "유칼리유",
+    "동충하초",
+    "맥각"
+   ],
+   "answer": "동충하초",
+   "explanation": "동충하초균 Cordyceps sinensis → 동충하초 (박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체)"
+  },
+  {
+   "id": 9,
+   "question": "동충하초(Cordyceps)의 약용부위는?",
+   "choices": [
+    "소나무 뿌리에 기생한 균의 균핵",
+    "박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체",
+    "호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium)",
+    "독선의 분비물을 모은 것",
+    "자실체(버섯 전체)"
+   ],
+   "answer": "박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체",
+   "explanation": "동충하초: 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체\n맥각: 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium)\n영지: 자실체(버섯 전체)\n복령: 소나무 뿌리에 기생한 균의 균핵\n섬수: 독선의 분비물을 모은 것"
+  },
+  {
+   "id": 10,
+   "question": "맥각의 기원 균(학명)은?",
+   "choices": [
+    "Bufo bufo gargarizans · Bufo melanostictus",
+    "Claviceps purpurea · Secale cereale",
+    "Poria cocos",
+    "Cordyceps sinensis · Hepialus armoricanus",
+    "Ganoderma lucidum"
+   ],
+   "answer": "Claviceps purpurea · Secale cereale",
+   "explanation": "✔ 맥각: 맥각균(Claviceps purpurea) · 호밀(숙주)(Secale cereale)\n✗ 동충하초: 동충하초균(Cordyceps sinensis) · 박쥐나방 유충(숙주)(Hepialus armoricanus)\n✗ 복령: 복령균(Poria cocos)\n✗ 영지: 영지(Ganoderma lucidum)\n✗ 섬수: 두꺼비(Bufo bufo gargarizans) · 흑광섬서(Bufo melanostictus) ⓘ"
+  },
+  {
+   "id": 11,
+   "question": "Claviceps purpurea에서 얻는 생약은?",
+   "choices": [
+    "영지",
+    "알로에",
+    "복령",
+    "동충하초",
+    "맥각"
+   ],
+   "answer": "맥각",
+   "explanation": "맥각균 Claviceps purpurea → 맥각 (호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium))"
+  },
+  {
+   "id": 12,
+   "question": "맥각(Ergota)의 약용부위는?",
+   "choices": [
+    "호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium)",
+    "자실체(버섯 전체)",
+    "열매껍질을 냉압해 얻은 정유",
+    "꽃봉오리 또는 잎을 수증기 증류한 정유",
+    "박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체"
+   ],
+   "answer": "호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium)",
+   "explanation": "맥각: 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium)\n동충하초: 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체\n영지: 자실체(버섯 전체)\n오렌지유: 열매껍질을 냉압해 얻은 정유\n정향유: 꽃봉오리 또는 잎을 수증기 증류한 정유"
+  },
+  {
+   "id": 13,
+   "question": "복령의 기원 균(학명)은?",
+   "choices": [
+    "Poria cocos",
+    "Gossypium herbaceum · Gossypium barbadense",
+    "Cordyceps sinensis · Hepialus armoricanus",
+    "Claviceps purpurea · Secale cereale",
+    "Ganoderma lucidum"
+   ],
+   "answer": "Poria cocos",
+   "explanation": "✔ 복령: 복령균(Poria cocos)\n✗ 영지: 영지(Ganoderma lucidum)\n✗ 맥각: 맥각균(Claviceps purpurea) · 호밀(숙주)(Secale cereale)\n✗ 동충하초: 동충하초균(Cordyceps sinensis) · 박쥐나방 유충(숙주)(Hepialus armoricanus)\n✗ 면실유: 흰꽃목화(Gossypium herbaceum) · 분홍꽃목화(Gossypium barbadense) ⓘ"
+  },
+  {
+   "id": 14,
+   "question": "Poria cocos에서 얻는 생약은?",
+   "choices": [
+    "동충하초",
+    "복령",
+    "맥각",
+    "영지",
+    "정향유"
+   ],
+   "answer": "복령",
+   "explanation": "복령균 Poria cocos → 복령 (소나무 뿌리에 기생한 균의 균핵)"
+  },
+  {
+   "id": 15,
+   "question": "복령(Poria Sclerotium)의 약용부위는?",
+   "choices": [
+    "목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정",
+    "생송지(balsam)를 수증기 증류한 정유",
+    "자실체(버섯 전체)",
+    "박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체",
+    "소나무 뿌리에 기생한 균의 균핵"
+   ],
+   "answer": "소나무 뿌리에 기생한 균의 균핵",
+   "explanation": "복령: 소나무 뿌리에 기생한 균의 균핵\n영지: 자실체(버섯 전체)\n동충하초: 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체\n장뇌: 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정\n테레빈유: 생송지(balsam)를 수증기 증류한 정유"
+  },
+  {
+   "id": 16,
+   "question": "영지의 기원 균(학명)은?",
+   "choices": [
+    "Poria cocos",
+    "Ganoderma lucidum",
+    "Cordyceps sinensis · Hepialus armoricanus",
+    "Sesamum indicum",
+    "Claviceps purpurea · Secale cereale"
+   ],
+   "answer": "Ganoderma lucidum",
+   "explanation": "✔ 영지: 영지(Ganoderma lucidum)\n✗ 복령: 복령균(Poria cocos)\n✗ 맥각: 맥각균(Claviceps purpurea) · 호밀(숙주)(Secale cereale)\n✗ 동충하초: 동충하초균(Cordyceps sinensis) · 박쥐나방 유충(숙주)(Hepialus armoricanus)\n✗ 참기름: 참깨(Sesamum indicum)"
+  },
+  {
+   "id": 17,
+   "question": "Ganoderma lucidum에서 얻는 생약은?",
+   "choices": [
+    "영지",
+    "동충하초",
+    "맥각",
+    "복령",
+    "장뇌"
+   ],
+   "answer": "영지",
+   "explanation": "영지 Ganoderma lucidum → 영지 (자실체(버섯 전체))"
+  },
+  {
+   "id": 18,
+   "question": "영지(Ganoderma)의 약용부위는?",
+   "choices": [
+    "자실체(버섯 전체)",
+    "호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium)",
+    "소나무 뿌리에 기생한 균의 균핵",
+    "박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체",
+    "목화 씨를 압착한 지방유"
+   ],
+   "answer": "자실체(버섯 전체)",
+   "explanation": "영지: 자실체(버섯 전체)\n복령: 소나무 뿌리에 기생한 균의 균핵\n동충하초: 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체\n맥각: 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium)\n면실유: 목화 씨를 압착한 지방유"
+  },
+  {
+   "id": 19,
+   "question": "간유의 기원동물(학명)은?",
+   "choices": [
+    "Moschus moschiferus · Moschus berezovskii",
+    "Gadus macrocephalus · Theragra chalcogramma",
+    "Cervus nippon · Cervus elaphus",
+    "Ursus arctos",
+    "Bos taurus var. domesticus"
+   ],
+   "answer": "Gadus macrocephalus · Theragra chalcogramma",
+   "explanation": "✔ 간유: 대구(Gadus macrocephalus) · 명태(Theragra chalcogramma)\n✗ 사향: 사향노루(Moschus moschiferus) · 난쟁이사향노루(Moschus berezovskii)\n✗ 우황: 소(Bos taurus var. domesticus)\n✗ 녹용: 매화록(Cervus nippon) · 마록(Cervus elaphus)\n✗ 웅담: 불곰(Ursus arctos)"
+  },
+  {
+   "id": 20,
+   "question": "Gadus macrocephalus(대구)에서 얻는 생약은?",
+   "choices": [
+    "녹용",
+    "섬수",
+    "웅담",
+    "사향",
+    "간유"
+   ],
+   "answer": "간유",
+   "explanation": "대구 Gadus macrocephalus → 간유 (신선한 간장(또는 유문수)에서 얻은 지방유)"
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-57",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 과·성분",
+ "title": "57. ③ 과 · 은화식물류~유지류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "맥각균과의 라틴 과명은?",
+   "choices": [
+    "Hypocreaceae",
+    "Cervidae",
+    "Myrtaceae",
+    "Pedaliaceae",
+    "Ericaceae"
+   ],
+   "answer": "Hypocreaceae",
+   "explanation": "맥각균과 = Hypocreaceae"
+  },
+  {
+   "id": 2,
+   "question": "간유(Oleum Jecoris)의 과명은?",
+   "choices": [
+    "사슴과 Cervidae",
+    "대구어과 Gadidae",
+    "사향노루과 Moschidae",
+    "소과 Bovidae",
+    "곰과 Ursidae"
+   ],
+   "answer": "대구어과 Gadidae",
+   "explanation": "간유 → 대구어과 Gadidae\n같은 과(기말 범위): 간유"
+  },
+  {
+   "id": 3,
+   "question": "다음 중 대구어과 Gadidae 생약은?",
+   "choices": [
+    "녹용",
+    "섬수",
+    "우황",
+    "사향",
+    "간유"
+   ],
+   "answer": "간유",
+   "explanation": "보기 풀이\n✔ 간유 = 대구어과 Gadidae\n✗ 녹용 = 사슴과 Cervidae\n✗ 사향 = 사향노루과 Moschidae\n✗ 우황 = 소과 Bovidae\n✗ 섬수 = 두꺼비과 Bufonidae"
+  },
+  {
+   "id": 4,
+   "question": "녹용(Cervi Parvum Cornu)의 과명은?",
+   "choices": [
+    "대구어과 Gadidae",
+    "두꺼비과 Bufonidae",
+    "곰과 Ursidae",
+    "사슴과 Cervidae",
+    "소과 Bovidae"
+   ],
+   "answer": "사슴과 Cervidae",
+   "explanation": "녹용 → 사슴과 Cervidae\n같은 과(기말 범위): 녹용"
+  },
+  {
+   "id": 5,
+   "question": "다음 중 사슴과 Cervidae 생약은?",
+   "choices": [
+    "사향",
+    "간유",
+    "녹용",
+    "웅담",
+    "섬수"
+   ],
+   "answer": "녹용",
+   "explanation": "보기 풀이\n✔ 녹용 = 사슴과 Cervidae\n✗ 간유 = 대구어과 Gadidae\n✗ 섬수 = 두꺼비과 Bufonidae\n✗ 웅담 = 곰과 Ursidae\n✗ 사향 = 사향노루과 Moschidae"
+  },
+  {
+   "id": 6,
+   "question": "사향(Moschus)의 과명은?",
+   "choices": [
+    "두꺼비과 Bufonidae",
+    "사향노루과 Moschidae",
+    "곰과 Ursidae",
+    "대구어과 Gadidae",
+    "소과 Bovidae"
+   ],
+   "answer": "사향노루과 Moschidae",
+   "explanation": "사향 → 사향노루과 Moschidae\n같은 과(기말 범위): 사향"
+  },
+  {
+   "id": 7,
+   "question": "섬수(Bufonis Venenum)의 과명은?",
+   "choices": [
+    "두꺼비과 Bufonidae",
+    "곰과 Ursidae",
+    "대구어과 Gadidae",
+    "사향노루과 Moschidae",
+    "소과 Bovidae"
+   ],
+   "answer": "두꺼비과 Bufonidae",
+   "explanation": "섬수 → 두꺼비과 Bufonidae\n같은 과(기말 범위): 섬수"
+  },
+  {
+   "id": 8,
+   "question": "다음 중 두꺼비과 Bufonidae 생약은?",
+   "choices": [
+    "간유",
+    "우황",
+    "사향",
+    "섬수",
+    "녹용"
+   ],
+   "answer": "섬수",
+   "explanation": "보기 풀이\n✔ 섬수 = 두꺼비과 Bufonidae\n✗ 우황 = 소과 Bovidae\n✗ 간유 = 대구어과 Gadidae\n✗ 녹용 = 사슴과 Cervidae\n✗ 사향 = 사향노루과 Moschidae"
+  },
+  {
+   "id": 9,
+   "question": "우황(Bezoar Bovis)의 과명은?",
+   "choices": [
+    "소과 Bovidae",
+    "대구어과 Gadidae",
+    "사향노루과 Moschidae",
+    "곰과 Ursidae",
+    "사슴과 Cervidae"
+   ],
+   "answer": "소과 Bovidae",
+   "explanation": "우황 → 소과 Bovidae\n같은 과(기말 범위): 우황"
+  },
+  {
+   "id": 10,
+   "question": "다음 중 소과 Bovidae 생약은?",
+   "choices": [
+    "웅담",
+    "녹용",
+    "간유",
+    "우황",
+    "사향"
+   ],
+   "answer": "우황",
+   "explanation": "보기 풀이\n✔ 우황 = 소과 Bovidae\n✗ 간유 = 대구어과 Gadidae\n✗ 웅담 = 곰과 Ursidae\n✗ 녹용 = 사슴과 Cervidae\n✗ 사향 = 사향노루과 Moschidae"
+  },
+  {
+   "id": 11,
+   "question": "웅담(Fel Ursi)의 과명은?",
+   "choices": [
+    "두꺼비과 Bufonidae",
+    "사향노루과 Moschidae",
+    "곰과 Ursidae",
+    "소과 Bovidae",
+    "사슴과 Cervidae"
+   ],
+   "answer": "곰과 Ursidae",
+   "explanation": "웅담 → 곰과 Ursidae\n같은 과(기말 범위): 웅담"
+  },
+  {
+   "id": 12,
+   "question": "다음 중 곰과 Ursidae 생약은?",
+   "choices": [
+    "웅담",
+    "녹용",
+    "사향",
+    "우황",
+    "섬수"
+   ],
+   "answer": "웅담",
+   "explanation": "보기 풀이\n✔ 웅담 = 곰과 Ursidae\n✗ 우황 = 소과 Bovidae\n✗ 사향 = 사향노루과 Moschidae\n✗ 섬수 = 두꺼비과 Bufonidae\n✗ 녹용 = 사슴과 Cervidae"
+  },
+  {
+   "id": 13,
+   "question": "곰과의 라틴 과명은?",
+   "choices": [
+    "Chenopodiaceae",
+    "Pinaceae",
+    "Rutaceae",
+    "Ursidae",
+    "Bovidae"
+   ],
+   "answer": "Ursidae",
+   "explanation": "곰과 = Ursidae"
+  },
+  {
+   "id": 14,
+   "question": "대구어과의 라틴 과명은?",
+   "choices": [
+    "Gadidae",
+    "Labiatae",
+    "Anacardiaceae",
+    "Malvaceae",
+    "Liliaceae"
+   ],
+   "answer": "Gadidae",
+   "explanation": "대구어과 = Gadidae"
+  },
+  {
+   "id": 15,
+   "question": "두꺼비과의 라틴 과명은?",
+   "choices": [
+    "Moschidae",
+    "Liliaceae",
+    "Malvaceae",
+    "Bufonidae",
+    "Ursidae"
+   ],
+   "answer": "Bufonidae",
+   "explanation": "두꺼비과 = Bufonidae"
+  },
+  {
+   "id": 16,
+   "question": "사슴과의 라틴 과명은?",
+   "choices": [
+    "Lauraceae",
+    "Rutaceae",
+    "Chenopodiaceae",
+    "Anacardiaceae",
+    "Cervidae"
+   ],
+   "answer": "Cervidae",
+   "explanation": "사슴과 = Cervidae"
+  },
+  {
+   "id": 17,
+   "question": "사향노루과의 라틴 과명은?",
+   "choices": [
+    "Gadidae",
+    "Labiatae",
+    "Myrtaceae",
+    "Hypocreaceae",
+    "Moschidae"
+   ],
+   "answer": "Moschidae",
+   "explanation": "사향노루과 = Moschidae"
+  },
+  {
+   "id": 18,
+   "question": "소과의 라틴 과명은?",
+   "choices": [
+    "Papaveraceae",
+    "Bovidae",
+    "Chenopodiaceae",
+    "Liliaceae",
+    "Menispermaceae"
+   ],
+   "answer": "Bovidae",
+   "explanation": "소과 = Bovidae"
+  },
+  {
+   "id": 19,
+   "question": "면실유(Oleum Gossypii)의 과명은?",
+   "choices": [
+    "참깨과 Pedaliaceae",
+    "아욱과 Malvaceae",
+    "대구어과 Gadidae",
+    "명아주과 Chenopodiaceae",
+    "콩과 Leguminosae"
+   ],
+   "answer": "아욱과 Malvaceae",
+   "explanation": "면실유 → 아욱과 Malvaceae\n같은 과(기말 범위): 면실유, 탈지면"
+  },
+  {
+   "id": 20,
+   "question": "다음 중 아욱과 Malvaceae 생약은?",
+   "choices": [
+    "복령",
+    "장뇌",
+    "영지",
+    "참기름",
+    "면실유"
+   ],
+   "answer": "면실유",
+   "explanation": "보기 풀이\n✔ 면실유 = 아욱과 Malvaceae\n✗ 참기름 = 참깨과 Pedaliaceae\n✗ 장뇌 = 녹나무과 Lauraceae\n✗ 복령 = 구멍장이버섯과 Polyporaceae\n✗ 영지 = 구멍장이버섯과 Polyporaceae"
+  }
+ ]
+}

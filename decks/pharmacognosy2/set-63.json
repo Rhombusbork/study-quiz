@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-63",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 과·성분",
+ "title": "63. ④ 성분 · 식물정유류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "cinnamic alcohol을(를) 함유하는 생약은?",
+   "choices": [
+    "장뇌",
+    "동록유",
+    "테레빈유",
+    "박하유",
+    "계피유"
+   ],
+   "answer": "계피유",
+   "explanation": "cinnamic alcohol = 계피유의 기타\n\n보기 풀이\n✔ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)\n✗ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester"
+  },
+  {
+   "id": 2,
+   "question": "계피유의 성분으로 옳은 것은?",
+   "choices": [
+    "n-decylaldehyde",
+    "cinnamaldehyde(약 85%)",
+    "cineole(eucalyptol, 70~85%)",
+    "d-camphor",
+    "methyl salicylate(약 90%)"
+   ],
+   "answer": "cinnamaldehyde(약 85%)",
+   "explanation": "cinnamaldehyde(약 85%) → 계피유\nd-camphor → 장뇌\nmethyl salicylate(약 90%) → 동록유\nn-decylaldehyde → 오렌지유\ncineole(eucalyptol, 70~85%) → 유칼리유"
+  },
+  {
+   "id": 3,
+   "question": "methyl salicylate(약 90%)을(를) 함유하는 생약은?",
+   "choices": [
+    "헤노포디유",
+    "정향유",
+    "장뇌",
+    "오렌지유",
+    "동록유"
+   ],
+   "answer": "동록유",
+   "explanation": "methyl salicylate(약 90%) = 동록유의 ester\n\n보기 풀이\n✔ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone\n✗ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)"
+  },
+  {
+   "id": 4,
+   "question": "gaultherin을(를) 함유하는 생약은?",
+   "choices": [
+    "오렌지유",
+    "테레빈유",
+    "정향유",
+    "헤노포디유",
+    "동록유"
+   ],
+   "answer": "동록유",
+   "explanation": "gaultherin = 동록유의 배당체(잎)\n\n보기 풀이\n✔ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)\n✗ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)"
+  },
+  {
+   "id": 5,
+   "question": "동록유의 성분으로 옳은 것은?",
+   "choices": [
+    "cineole(eucalyptol, 70~85%)",
+    "n-decylaldehyde",
+    "d-camphor",
+    "methyl salicylate(약 90%)",
+    "dipentene"
+   ],
+   "answer": "methyl salicylate(약 90%)",
+   "explanation": "methyl salicylate(약 90%) → 동록유\ndipentene → 테레빈유\nn-decylaldehyde → 오렌지유\nd-camphor → 장뇌\ncineole(eucalyptol, 70~85%) → 유칼리유"
+  },
+  {
+   "id": 6,
+   "question": "menthol(총 50% 이상)을(를) 함유하는 생약은?",
+   "choices": [
+    "헤노포디유",
+    "테레빈유",
+    "장뇌",
+    "박하유",
+    "정향유"
+   ],
+   "answer": "박하유",
+   "explanation": "menthol(총 50% 이상) = 박하유의 monoterpene alcohol\n\n보기 풀이\n✔ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)"
+  },
+  {
+   "id": 7,
+   "question": "박하유의 성분으로 옳은 것은?",
+   "choices": [
+    "cinnamaldehyde(약 85%)",
+    "dipentene",
+    "cineole(eucalyptol, 70~85%)",
+    "ascaridol(40~70%)",
+    "menthol(총 50% 이상)"
+   ],
+   "answer": "menthol(총 50% 이상)",
+   "explanation": "menthol(총 50% 이상) → 박하유\ndipentene → 테레빈유\ncinnamaldehyde(약 85%) → 계피유\ncineole(eucalyptol, 70~85%) → 유칼리유\nascaridol(40~70%) → 헤노포디유"
+  },
+  {
+   "id": 8,
+   "question": "n-decylaldehyde을(를) 함유하는 생약은?",
+   "choices": [
+    "정향유",
+    "테레빈유",
+    "동록유",
+    "계피유",
+    "오렌지유"
+   ],
+   "answer": "오렌지유",
+   "explanation": "n-decylaldehyde = 오렌지유의 monoterpene\n\n보기 풀이\n✔ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon\n✗ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)"
+  },
+  {
+   "id": 9,
+   "question": "citral을(를) 함유하는 생약은?",
+   "choices": [
+    "장뇌",
+    "테레빈유",
+    "오렌지유",
+    "계피유",
+    "박하유"
+   ],
+   "answer": "오렌지유",
+   "explanation": "citral = 오렌지유의 monoterpene\n\n보기 풀이\n✔ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone\n✗ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol"
+  },
+  {
+   "id": 10,
+   "question": "auraptene을(를) 함유하는 생약은?",
+   "choices": [
+    "헤노포디유",
+    "오렌지유",
+    "계피유",
+    "유칼리유",
+    "장뇌"
+   ],
+   "answer": "오렌지유",
+   "explanation": "auraptene = 오렌지유의 furanocoumarin(압착유)\n\n보기 풀이\n✔ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone"
+  },
+  {
+   "id": 11,
+   "question": "오렌지유의 성분으로 옳은 것은?",
+   "choices": [
+    "menthol(총 50% 이상)",
+    "cineole(eucalyptol, 70~85%)",
+    "cinnamaldehyde(약 85%)",
+    "n-decylaldehyde",
+    "d-camphor"
+   ],
+   "answer": "n-decylaldehyde",
+   "explanation": "n-decylaldehyde → 오렌지유\ncinnamaldehyde(약 85%) → 계피유\ncineole(eucalyptol, 70~85%) → 유칼리유\nd-camphor → 장뇌\nmenthol(총 50% 이상) → 박하유"
+  },
+  {
+   "id": 12,
+   "question": "cineole(eucalyptol, 70~85%)을(를) 함유하는 생약은?",
+   "choices": [
+    "유칼리유",
+    "박하유",
+    "오렌지유",
+    "동록유",
+    "정향유"
+   ],
+   "answer": "유칼리유",
+   "explanation": "cineole(eucalyptol, 70~85%) = 유칼리유의 monoterpene oxide\n\n보기 풀이\n✔ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon\n✗ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol"
+  },
+  {
+   "id": 13,
+   "question": "phellandrene을(를) 함유하는 생약은?",
+   "choices": [
+    "정향유",
+    "유칼리유",
+    "오렌지유",
+    "테레빈유",
+    "박하유"
+   ],
+   "answer": "유칼리유",
+   "explanation": "phellandrene = 유칼리유의 기타\n\n보기 풀이\n✔ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 오렌지유(Oleum Aurantii) = 운향과 Rutaceae, 열매껍질을 냉압해 얻은 정유, 주성분 monoterpene hydrocarbon\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)"
+  },
+  {
+   "id": 14,
+   "question": "유칼리유의 성분으로 옳은 것은?",
+   "choices": [
+    "eugenol",
+    "cineole(eucalyptol, 70~85%)",
+    "methyl salicylate(약 90%)",
+    "dipentene",
+    "d-camphor"
+   ],
+   "answer": "cineole(eucalyptol, 70~85%)",
+   "explanation": "cineole(eucalyptol, 70~85%) → 유칼리유\neugenol → 정향유\nd-camphor → 장뇌\nmethyl salicylate(약 90%) → 동록유\ndipentene → 테레빈유"
+  },
+  {
+   "id": 15,
+   "question": "d-camphor을(를) 함유하는 생약은?",
+   "choices": [
+    "계피유",
+    "유칼리유",
+    "박하유",
+    "장뇌",
+    "테레빈유"
+   ],
+   "answer": "장뇌",
+   "explanation": "d-camphor = 장뇌의 monoterpene ketone\n\n보기 풀이\n✔ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone\n✗ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)"
+  },
+  {
+   "id": 16,
+   "question": "safrole을(를) 함유하는 생약은?",
+   "choices": [
+    "정향유",
+    "장뇌",
+    "동록유",
+    "계피유",
+    "유칼리유"
+   ],
+   "answer": "장뇌",
+   "explanation": "safrole = 장뇌의 장뇌유 성분\n\n보기 풀이\n✔ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone\n✗ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)\n✗ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester"
+  },
+  {
+   "id": 17,
+   "question": "cadinene을(를) 함유하는 생약은?",
+   "choices": [
+    "장뇌",
+    "유칼리유",
+    "계피유",
+    "정향유",
+    "헤노포디유"
+   ],
+   "answer": "장뇌",
+   "explanation": "cadinene = 장뇌의 장뇌유 성분\n\n보기 풀이\n✔ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone\n✗ 계피유(Oleum Cinnamomi) = 녹나무과 Lauraceae, 잎·작은 가지 등을 수증기 증류한 정유, 주성분 phenylpropanoid(aldehyde)\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide\n✗ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)"
+  },
+  {
+   "id": 18,
+   "question": "장뇌의 성분으로 옳은 것은?",
+   "choices": [
+    "n-decylaldehyde",
+    "methyl salicylate(약 90%)",
+    "menthol(총 50% 이상)",
+    "d-camphor",
+    "cinnamaldehyde(약 85%)"
+   ],
+   "answer": "d-camphor",
+   "explanation": "d-camphor → 장뇌\ncinnamaldehyde(약 85%) → 계피유\nmenthol(총 50% 이상) → 박하유\nn-decylaldehyde → 오렌지유\nmethyl salicylate(약 90%) → 동록유"
+  },
+  {
+   "id": 19,
+   "question": "eugenol을(를) 함유하는 생약은?",
+   "choices": [
+    "유칼리유",
+    "정향유",
+    "동록유",
+    "박하유",
+    "장뇌"
+   ],
+   "answer": "정향유",
+   "explanation": "eugenol = 정향유의 phenylpropanoid ⓘ\n\n보기 풀이\n✔ 정향유(Oleum Syzygii) = 정향나무과 Myrtaceae, 꽃봉오리 또는 잎을 수증기 증류한 정유, 주성분 phenylpropanoid(phenol)\n✗ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone\n✗ 동록유(Oleum Gaultheriae) = 진달래과 Ericaceae, 신선한 잎을 수증기 증류한 정유, 주성분 salicylate ester\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol"
+  },
+  {
+   "id": 20,
+   "question": "정향유의 성분으로 옳은 것은?",
+   "choices": [
+    "d-camphor",
+    "eugenol",
+    "cineole(eucalyptol, 70~85%)",
+    "methyl salicylate(약 90%)",
+    "cinnamaldehyde(약 85%)"
+   ],
+   "answer": "eugenol",
+   "explanation": "eugenol → 정향유\ncineole(eucalyptol, 70~85%) → 유칼리유\nmethyl salicylate(약 90%) → 동록유\ncinnamaldehyde(약 85%) → 계피유\nd-camphor → 장뇌"
+  }
+ ]
+}

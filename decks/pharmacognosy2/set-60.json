@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-60",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기말 · 과·성분",
+ "title": "60. ③ 과 / ④ 성분 · 수지·엑스·유액류~탄수화물류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "콩과의 라틴 과명은?",
+   "choices": [
+    "Leguminosae",
+    "Cervidae",
+    "Liliaceae",
+    "Bufonidae",
+    "Menispermaceae"
+   ],
+   "answer": "Leguminosae",
+   "explanation": "콩과 = Leguminosae"
+  },
+  {
+   "id": 2,
+   "question": "barbaloin(aloin A)을(를) 함유하는 생약은?",
+   "choices": [
+    "아편가루",
+    "알로에",
+    "우황",
+    "큐라레",
+    "오배자"
+   ],
+   "answer": "알로에",
+   "explanation": "barbaloin(aloin A) = 알로에의 anthrone C-glycoside\n\n보기 풀이\n✔ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 우황(Bezoar Bovis) = 소과 Bovidae, 담낭 속에 생긴 결석, 주성분 담즙 성분(담즙색소 bilirubin)"
+  },
+  {
+   "id": 3,
+   "question": "isobarbaloin(aloin B)을(를) 함유하는 생약은?",
+   "choices": [
+    "알로에",
+    "오배자",
+    "큐라레",
+    "아편가루",
+    "테레빈유"
+   ],
+   "answer": "알로에",
+   "explanation": "isobarbaloin(aloin B) = 알로에의 anthrone C-glycoside\n\n보기 풀이\n✔ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)"
+  },
+  {
+   "id": 4,
+   "question": "aloinoside A·B을(를) 함유하는 생약은?",
+   "choices": [
+    "아편가루",
+    "알로에",
+    "오배자",
+    "큐라레",
+    "테레빈유"
+   ],
+   "answer": "알로에",
+   "explanation": "aloinoside A·B = 알로에의 anthrone C-glycoside\n\n보기 풀이\n✔ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 테레빈유(Oleum Terebinthinae) = 소나무과 Pinaceae, 생송지(balsam)를 수증기 증류한 정유, 주성분 monoterpene hydrocarbon(pinene)"
+  },
+  {
+   "id": 5,
+   "question": "알로에의 성분으로 옳은 것은?",
+   "choices": [
+    "barbaloin(aloin A)",
+    "bassorin",
+    "morphine",
+    "cellulose",
+    "penta-m-digalloyl glucose"
+   ],
+   "answer": "barbaloin(aloin A)",
+   "explanation": "barbaloin(aloin A) → 알로에\npenta-m-digalloyl glucose → 오배자\nmorphine → 아편가루\ncellulose → 탈지면\nbassorin → 트라가칸타"
+  },
+  {
+   "id": 6,
+   "question": "penta-m-digalloyl glucose을(를) 함유하는 생약은?",
+   "choices": [
+    "알로에",
+    "면실유",
+    "아편가루",
+    "큐라레",
+    "오배자"
+   ],
+   "answer": "오배자",
+   "explanation": "penta-m-digalloyl glucose = 오배자의 gallotannin\n\n보기 풀이\n✔ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 면실유(Oleum Gossypii) = 아욱과 Malvaceae, 목화 씨를 압착한 지방유, 주성분 sesquiterpene dimer"
+  },
+  {
+   "id": 7,
+   "question": "pentagalloyl glucose을(를) 함유하는 생약은?",
+   "choices": [
+    "알로에",
+    "복령",
+    "큐라레",
+    "아편가루",
+    "오배자"
+   ],
+   "answer": "오배자",
+   "explanation": "pentagalloyl glucose = 오배자의 gallotannin\n\n보기 풀이\n✔ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid"
+  },
+  {
+   "id": 8,
+   "question": "gallic acid을(를) 함유하는 생약은?",
+   "choices": [
+    "오배자",
+    "탈지면",
+    "큐라레",
+    "아편가루",
+    "알로에"
+   ],
+   "answer": "오배자",
+   "explanation": "gallic acid = 오배자의 gallotannin\n\n보기 풀이\n✔ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 탈지면(Gossypium Absorbens) = 아욱과 Malvaceae, 씨의 털을 탈지·표백한 것, 주성분 cellulose"
+  },
+  {
+   "id": 9,
+   "question": "오배자의 성분으로 옳은 것은?",
+   "choices": [
+    "muscone",
+    "morphine",
+    "penta-m-digalloyl glucose",
+    "menthol(총 50% 이상)",
+    "barbaloin(aloin A)"
+   ],
+   "answer": "penta-m-digalloyl glucose",
+   "explanation": "penta-m-digalloyl glucose → 오배자\nmorphine → 아편가루\nbarbaloin(aloin A) → 알로에\nmuscone → 사향\nmenthol(총 50% 이상) → 박하유"
+  },
+  {
+   "id": 10,
+   "question": "morphine을(를) 함유하는 생약은?",
+   "choices": [
+    "복령",
+    "아편가루",
+    "오배자",
+    "알로에",
+    "큐라레"
+   ],
+   "answer": "아편가루",
+   "explanation": "morphine = 아편가루의 phenanthrene(morphinane) alkaloid\n\n보기 풀이\n✔ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid"
+  },
+  {
+   "id": 11,
+   "question": "codeine을(를) 함유하는 생약은?",
+   "choices": [
+    "큐라레",
+    "오배자",
+    "헤노포디유",
+    "알로에",
+    "아편가루"
+   ],
+   "answer": "아편가루",
+   "explanation": "codeine = 아편가루의 phenanthrene(morphinane) alkaloid\n\n보기 풀이\n✔ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 헤노포디유(Oleum Chenopodii) = 명아주과 Chenopodiaceae, 열매가 달린 신선한 전초를 수증기 증류한 정유, 주성분 monoterpene peroxide"
+  },
+  {
+   "id": 12,
+   "question": "thebaine을(를) 함유하는 생약은?",
+   "choices": [
+    "아편가루",
+    "박하유",
+    "오배자",
+    "큐라레",
+    "알로에"
+   ],
+   "answer": "아편가루",
+   "explanation": "thebaine = 아편가루의 phenanthrene(morphinane) alkaloid\n\n보기 풀이\n✔ 아편가루(Pulvis Opii) = 양귀비과 Papaveraceae, 미숙 과실 과피에 상처를 내 얻은 유액이 굳은 아편을 균일한 가루로 한 것, 주성분 morphinane alkaloid\n✗ 큐라레(Curare) = 방기과 Menispermaceae, 수피에서 얻은 수성 엑스, 주성분 bisbenzylisoquinoline alkaloid\n✗ 알로에(Aloe) = 백합과 Liliaceae, 잎의 액즙을 건조한 것, 주성분 anthrone C-glycoside\n✗ 오배자(Galla Rhois) = 옻나무과 Anacardiaceae, 잎에 진딧물(오배자면충)이 기생하여 만든 벌레집, 주성분 gallotannin\n✗ 박하유(Oleum Menthae Japonicae) = 꿀풀과 Labiatae, 지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유, 주성분 monoterpene alcohol"
+  },
+  {
+   "id": 13,
+   "question": "아편가루의 성분으로 옳은 것은?",
+   "choices": [
+    "barbaloin(aloin A)",
+    "bufalin",
+    "penta-m-digalloyl glucose",
+    "d-camphor",
+    "morphine"
+   ],
+   "answer": "morphine",
+   "explanation": "morphine → 아편가루\nbarbaloin(aloin A) → 알로에\npenta-m-digalloyl glucose → 오배자\nbufalin → 섬수\nd-camphor → 장뇌"
+  },
+  {
+   "id": 14,
+   "question": "adenine을(를) 함유하는 생약은?",
+   "choices": [
+    "맥각",
+    "섬수",
+    "복령",
+    "동충하초",
+    "영지"
+   ],
+   "answer": "동충하초",
+   "explanation": "adenine = 동충하초의 nucleic acid 유도체 ⓘ\n\n보기 풀이\n✔ 동충하초(Cordyceps) = 맥각균과 Hypocreaceae, 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체, 주성분 nucleoside\n✗ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid\n✗ 영지(Ganoderma) = 구멍장이버섯과 Polyporaceae, 자실체(버섯 전체), 주성분 lanostane triterpenoid\n✗ 섬수(Bufonis Venenum) = 두꺼비과 Bufonidae, 독선의 분비물을 모은 것, 주성분 bufadienolide"
+  },
+  {
+   "id": 15,
+   "question": "adenosine을(를) 함유하는 생약은?",
+   "choices": [
+    "복령",
+    "영지",
+    "동충하초",
+    "녹용",
+    "맥각"
+   ],
+   "answer": "동충하초",
+   "explanation": "adenosine = 동충하초의 nucleic acid 유도체 ⓘ\n\n보기 풀이\n✔ 동충하초(Cordyceps) = 맥각균과 Hypocreaceae, 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체, 주성분 nucleoside\n✗ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 영지(Ganoderma) = 구멍장이버섯과 Polyporaceae, 자실체(버섯 전체), 주성분 lanostane triterpenoid\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid\n✗ 녹용(Cervi Parvum Cornu) = 사슴과 Cervidae, 숫사슴의 골질화되지 않은(또는 약간 골질화된) 어린 뿔, 주성분 인지질·무기염"
+  },
+  {
+   "id": 16,
+   "question": "cordycepin을(를) 함유하는 생약은?",
+   "choices": [
+    "동충하초",
+    "영지",
+    "트라가칸타",
+    "맥각",
+    "복령"
+   ],
+   "answer": "동충하초",
+   "explanation": "cordycepin = 동충하초의 nucleic acid 유도체 ⓘ\n\n보기 풀이\n✔ 동충하초(Cordyceps) = 맥각균과 Hypocreaceae, 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체, 주성분 nucleoside\n✗ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid\n✗ 영지(Ganoderma) = 구멍장이버섯과 Polyporaceae, 자실체(버섯 전체), 주성분 lanostane triterpenoid\n✗ 트라가칸타(Tragacantha) = 콩과 Leguminosae, 줄기에서 얻은 분비물(응결된 고무질), 주성분 고무질 다당류(bassorin·tragacanthin)"
+  },
+  {
+   "id": 17,
+   "question": "동충하초의 성분으로 옳은 것은?",
+   "choices": [
+    "adenine",
+    "pachyman",
+    "ganoderic acid",
+    "ergometrine(ergonovine)",
+    "biliverdin"
+   ],
+   "answer": "adenine",
+   "explanation": "adenine → 동충하초\nergometrine(ergonovine) → 맥각\npachyman → 복령\nganoderic acid → 영지\nbiliverdin → 우황"
+  },
+  {
+   "id": 18,
+   "question": "ergometrine(ergonovine)을(를) 함유하는 생약은?",
+   "choices": [
+    "장뇌",
+    "영지",
+    "동충하초",
+    "복령",
+    "맥각"
+   ],
+   "answer": "맥각",
+   "explanation": "ergometrine(ergonovine) = 맥각의 수용성 amide alkaloid ⓘ\n\n보기 풀이\n✔ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 동충하초(Cordyceps) = 맥각균과 Hypocreaceae, 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체, 주성분 nucleoside\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid\n✗ 영지(Ganoderma) = 구멍장이버섯과 Polyporaceae, 자실체(버섯 전체), 주성분 lanostane triterpenoid\n✗ 장뇌(Camphora) = 녹나무과 Lauraceae, 목부·가지를 수증기 증류한 장뇌유를 냉각해 석출한 결정, 주성분 monoterpene ketone"
+  },
+  {
+   "id": 19,
+   "question": "lysergic acid amide(ergine)을(를) 함유하는 생약은?",
+   "choices": [
+    "영지",
+    "맥각",
+    "복령",
+    "우황",
+    "동충하초"
+   ],
+   "answer": "맥각",
+   "explanation": "lysergic acid amide(ergine) = 맥각의 수용성 amide alkaloid ⓘ\n\n보기 풀이\n✔ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 동충하초(Cordyceps) = 맥각균과 Hypocreaceae, 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체, 주성분 nucleoside\n✗ 영지(Ganoderma) = 구멍장이버섯과 Polyporaceae, 자실체(버섯 전체), 주성분 lanostane triterpenoid\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid\n✗ 우황(Bezoar Bovis) = 소과 Bovidae, 담낭 속에 생긴 결석, 주성분 담즙 성분(담즙색소 bilirubin)"
+  },
+  {
+   "id": 20,
+   "question": "ergotamine을(를) 함유하는 생약은?",
+   "choices": [
+    "영지",
+    "맥각",
+    "유칼리유",
+    "복령",
+    "동충하초"
+   ],
+   "answer": "맥각",
+   "explanation": "ergotamine = 맥각의 비수용성 peptide alkaloid ⓘ\n\n보기 풀이\n✔ 맥각(Ergota) = 맥각균과 Hypocreaceae, 호밀 등 벼과 식물의 씨방에 맥각균이 기생해 생긴 균핵(sclerotium), 주성분 ergot alkaloid(indole)\n✗ 동충하초(Cordyceps) = 맥각균과 Hypocreaceae, 박쥐나방 유충에 기생해 자란 자실체와 유충의 몸체, 주성분 nucleoside\n✗ 영지(Ganoderma) = 구멍장이버섯과 Polyporaceae, 자실체(버섯 전체), 주성분 lanostane triterpenoid\n✗ 복령(Poria Sclerotium) = 구멍장이버섯과 Polyporaceae, 소나무 뿌리에 기생한 균의 균핵, 주성분 lanostane triterpenoid\n✗ 유칼리유(Oleum Eucalypti) = 정향나무과 Myrtaceae, 잎을 수증기 증류한 정유, 주성분 monoterpene ether(oxide)"
+  }
+ ]
+}
