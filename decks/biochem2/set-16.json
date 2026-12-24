@@ -1,0 +1,309 @@
+{
+  "deckId": "biochem2-16",
+  "subject": "생화학",
+  "title": "16. 글리코젠 분해 · 에피네프린·글루카곤의 글리코젠 분해 신호 · 인슐린의 글리코젠 합성 신호",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[33. 글리코젠 분해 (15장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. glucose 1-phosphate를 G6P로 바꾸는 효소와, 간에서 G6P를 포도당으로 바꾸는 효소는?",
+      "answer": [
+        "phosphoglucomutase, glucose 6-phosphatase다."
+      ],
+      "keywords": [
+        "phosphoglucomutase",
+        "glucose 6-phosphatase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: phosphoglucomutase, glucose 6-phosphatase\n\n모범 답: phosphoglucomutase, glucose 6-phosphatase다.\n\n— 개념 시트 —\n서술 문제 글리코젠 분해에서 glycogen phosphorylase와 debranching enzyme의 작용을 설명하고 최종 산물을 쓰시오.\n원리 가수분해가 아니라 가인산분해라서 ATP 없이 인산당이 바로 나온다.\n답안\n1. glycogen phosphorylase는 PLP를 보조인자로 비환원 끝의 α1→4 결합을 가인산분해해 glucose 1-phosphate를 떼어 낸다.\n2. glycogen phosphorylase는 가지점 4잔기 앞에서 멈춘다(limit dextrin).\n3. debranching enzyme의 transferase 활성이 3잔기를 다른 가지로 옮기고, α1→6 glucosidase 활성이 남은 1잔기를 유리 포도당으로 뗀다.\n4. G1P는 phosphoglucomutase가 G6P로 바꾸고, 간에서만 glucose 6-phosphatase가 포도당으로 만들어 내보낸다.\n질문 사슬\n1. glycogen phosphorylase의 보조인자와 반응 방식은? → 답: PLP를 써서 가인산분해한다.\n2. glycogen phosphorylase는 가지점 몇 잔기 앞에서 멈추나? → 답: 4잔기 앞이다.\n3. debranching enzyme의 두 활성과, 가지점에서 나오는 산물은? → 답: transferase와 α1→6 glucosidase 활성이 있고 유리 포도당이 나온다.\n4. glucose 1-phosphate를 G6P로 바꾸는 효소와, 간에서 G6P를 포도당으로 바꾸는 효소는? → 답: phosphoglucomutase, glucose 6-phosphatase다.\n📌 예상 ★★"
+    },
+    {
+      "id": 2,
+      "question": "[33. 글리코젠 분해 (15장)] 전체 서술: 글리코젠 분해에서 glycogen phosphorylase와 debranching enzyme의 작용을 설명하고 최종 산물을 쓰시오. (핵심어 10개 모두 들어가야 정답)",
+      "answer": [
+        "1. glycogen phosphorylase는 PLP를 보조인자로 비환원 끝의 α1→4 결합을 가인산분해해 glucose 1-phosphate를 떼어 낸다.\n2. glycogen phosphorylase는 가지점 4잔기 앞에서 멈춘다(limit dextrin).\n3. debranching enzyme의 transferase 활성이 3잔기를 다른 가지로 옮기고, α1→6 glucosidase 활성이 남은 1잔기를 유리 포도당으로 뗀다.\n4. G1P는 phosphoglucomutase가 G6P로 바꾸고, 간에서만 glucose 6-phosphatase가 포도당으로 만들어 내보낸다."
+      ],
+      "keywords": [
+        "glycogen phosphorylase",
+        "PLP",
+        "가인산분해",
+        "4잔기",
+        "debranching enzyme",
+        "transferase",
+        "α1→6 glucosidase",
+        "유리 포도당",
+        "phosphoglucomutase",
+        "glucose 6-phosphatase"
+      ],
+      "explanation": "핵심어: glycogen phosphorylase, PLP, 가인산분해, 4잔기, debranching enzyme, transferase, α1→6 glucosidase, 유리 포도당, phosphoglucomutase, glucose 6-phosphatase\n\n모범 답:\n1. glycogen phosphorylase는 PLP를 보조인자로 비환원 끝의 α1→4 결합을 가인산분해해 glucose 1-phosphate를 떼어 낸다.\n2. glycogen phosphorylase는 가지점 4잔기 앞에서 멈춘다(limit dextrin).\n3. debranching enzyme의 transferase 활성이 3잔기를 다른 가지로 옮기고, α1→6 glucosidase 활성이 남은 1잔기를 유리 포도당으로 뗀다.\n4. G1P는 phosphoglucomutase가 G6P로 바꾸고, 간에서만 glucose 6-phosphatase가 포도당으로 만들어 내보낸다.\n\n— 개념 시트 —\n서술 문제 글리코젠 분해에서 glycogen phosphorylase와 debranching enzyme의 작용을 설명하고 최종 산물을 쓰시오.\n원리 가수분해가 아니라 가인산분해라서 ATP 없이 인산당이 바로 나온다.\n답안\n1. glycogen phosphorylase는 PLP를 보조인자로 비환원 끝의 α1→4 결합을 가인산분해해 glucose 1-phosphate를 떼어 낸다.\n2. glycogen phosphorylase는 가지점 4잔기 앞에서 멈춘다(limit dextrin).\n3. debranching enzyme의 transferase 활성이 3잔기를 다른 가지로 옮기고, α1→6 glucosidase 활성이 남은 1잔기를 유리 포도당으로 뗀다.\n4. G1P는 phosphoglucomutase가 G6P로 바꾸고, 간에서만 glucose 6-phosphatase가 포도당으로 만들어 내보낸다.\n질문 사슬\n1. glycogen phosphorylase의 보조인자와 반응 방식은? → 답: PLP를 써서 가인산분해한다.\n2. glycogen phosphorylase는 가지점 몇 잔기 앞에서 멈추나? → 답: 4잔기 앞이다.\n3. debranching enzyme의 두 활성과, 가지점에서 나오는 산물은? → 답: transferase와 α1→6 glucosidase 활성이 있고 유리 포도당이 나온다.\n4. glucose 1-phosphate를 G6P로 바꾸는 효소와, 간에서 G6P를 포도당으로 바꾸는 효소는? → 답: phosphoglucomutase, glucose 6-phosphatase다.\n📌 예상 ★★"
+    },
+    {
+      "id": 3,
+      "question": "[34. 에피네프린·글루카곤의 글리코젠 분해 신호 (15장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 에피네프린 수용체 다음의 G 단백질 소단위, 효소, 이차 전달자는?\n\n에피네프린·글루카곤 → GPCR → （①） → （②） → （③）가 생긴다.",
+      "answer": [
+        "Gsα, adenylyl cyclase, cAMP",
+        "Gsα,adenylyl cyclase,cAMP",
+        "Gsα adenylyl cyclase cAMP",
+        "Gsαadenylyl cyclasecAMP",
+        "Gsα,adenylylcyclase,cAMP",
+        "GsαadenylylcyclasecAMP"
+      ],
+      "keywords": [
+        "Gsα",
+        "adenylyl cyclase",
+        "cAMP"
+      ],
+      "explanation": "정답: Gsα, adenylyl cyclase, cAMP\n\n완성 문장: 에피네프린·글루카곤 → GPCR → 「Gsα」(GTP) → 「adenylyl cyclase」 → 「cAMP」가 생긴다.\n\n— 개념 시트 —\n서술 문제 에피네프린(근육)·글루카곤(간)이 글리코젠 분해를 활성화하는 신호 증폭 과정을 receptor, G protein, enzyme, second messenger를 넣어 단계별로 쓰시오.\n원리 효소가 효소를 켜는 연쇄라 호르몬 몇 분자로 포도당이 수천 배 나온다.\n답안\n1. 에피네프린·글루카곤 → GPCR → Gsα(GTP) → adenylyl cyclase → cAMP가 생긴다.\n2. cAMP가 PKA를 켜고, 이 키나아제는 phosphorylase kinase를 인산화해 활성화한다.\n3. phosphorylase kinase는 glycogen phosphorylase의 Ser14를 인산화해 b형 → a형(활성)으로 바꾼다.\n4. 동시에 PKA는 glycogen synthase를 인산화해 불활성화하고, 각 단계가 효소라 신호가 수천 배 증폭된다.\n질문 사슬\n1. 에피네프린 수용체 다음의 G 단백질 소단위, 효소, 이차 전달자는? → 답: Gsα, adenylyl cyclase, cAMP다.\n2. cAMP가 켜는 키나아제와, 그 키나아제가 인산화하는 다음 키나아제는? → 답: PKA가 phosphorylase kinase를 인산화한다.\n3. phosphorylase kinase가 glycogen phosphorylase에서 인산화하는 잔기와, 그 결과의 형태 변화는? → 답: Ser14를 인산화해 b형 → a형으로 바꾼다.\n4. PKA가 glycogen synthase에 주는 영향과, 효소 연쇄의 이점은? → 답: glycogen synthase를 불활성화하고 신호를 증폭한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 4,
+      "question": "[34. 에피네프린·글루카곤의 글리코젠 분해 신호 (15장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. cAMP가 켜는 키나아제와, 그 키나아제가 인산화하는 다음 키나아제는?\n\ncAMP가 （①）를 켜고, 이 키나아제는 （②）를 인산화해 활성화한다.",
+      "answer": [
+        "PKA, phosphorylase kinase",
+        "PKA,phosphorylase kinase",
+        "PKA phosphorylase kinase",
+        "PKAphosphorylase kinase",
+        "PKA,phosphorylasekinase",
+        "PKAphosphorylasekinase"
+      ],
+      "keywords": [
+        "PKA",
+        "phosphorylase kinase"
+      ],
+      "explanation": "정답: PKA, phosphorylase kinase\n\n완성 문장: cAMP가 「PKA」를 켜고, 이 키나아제는 「phosphorylase kinase」를 인산화해 활성화한다.\n\n— 개념 시트 —\n서술 문제 에피네프린(근육)·글루카곤(간)이 글리코젠 분해를 활성화하는 신호 증폭 과정을 receptor, G protein, enzyme, second messenger를 넣어 단계별로 쓰시오.\n원리 효소가 효소를 켜는 연쇄라 호르몬 몇 분자로 포도당이 수천 배 나온다.\n답안\n1. 에피네프린·글루카곤 → GPCR → Gsα(GTP) → adenylyl cyclase → cAMP가 생긴다.\n2. cAMP가 PKA를 켜고, 이 키나아제는 phosphorylase kinase를 인산화해 활성화한다.\n3. phosphorylase kinase는 glycogen phosphorylase의 Ser14를 인산화해 b형 → a형(활성)으로 바꾼다.\n4. 동시에 PKA는 glycogen synthase를 인산화해 불활성화하고, 각 단계가 효소라 신호가 수천 배 증폭된다.\n질문 사슬\n1. 에피네프린 수용체 다음의 G 단백질 소단위, 효소, 이차 전달자는? → 답: Gsα, adenylyl cyclase, cAMP다.\n2. cAMP가 켜는 키나아제와, 그 키나아제가 인산화하는 다음 키나아제는? → 답: PKA가 phosphorylase kinase를 인산화한다.\n3. phosphorylase kinase가 glycogen phosphorylase에서 인산화하는 잔기와, 그 결과의 형태 변화는? → 답: Ser14를 인산화해 b형 → a형으로 바꾼다.\n4. PKA가 glycogen synthase에 주는 영향과, 효소 연쇄의 이점은? → 답: glycogen synthase를 불활성화하고 신호를 증폭한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 5,
+      "question": "[34. 에피네프린·글루카곤의 글리코젠 분해 신호 (15장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. phosphorylase kinase가 glycogen phosphorylase에서 인산화하는 잔기와, 그 결과의 형태 변화는?\n\nphosphorylase kinase는 glycogen phosphorylase의 （①）를 인산화해 （②）으로 바꾼다.",
+      "answer": [
+        "Ser14, b형 → a형",
+        "Ser14,b형 → a형",
+        "Ser14 b형 → a형",
+        "Ser14b형 → a형",
+        "Ser14,b형→a형",
+        "Ser14b형→a형"
+      ],
+      "keywords": [
+        "Ser14",
+        "b형 → a형"
+      ],
+      "explanation": "정답: Ser14, b형 → a형\n\n완성 문장: phosphorylase kinase는 glycogen phosphorylase의 「Ser14」를 인산화해 「b형 → a형」(활성)으로 바꾼다.\n\n— 개념 시트 —\n서술 문제 에피네프린(근육)·글루카곤(간)이 글리코젠 분해를 활성화하는 신호 증폭 과정을 receptor, G protein, enzyme, second messenger를 넣어 단계별로 쓰시오.\n원리 효소가 효소를 켜는 연쇄라 호르몬 몇 분자로 포도당이 수천 배 나온다.\n답안\n1. 에피네프린·글루카곤 → GPCR → Gsα(GTP) → adenylyl cyclase → cAMP가 생긴다.\n2. cAMP가 PKA를 켜고, 이 키나아제는 phosphorylase kinase를 인산화해 활성화한다.\n3. phosphorylase kinase는 glycogen phosphorylase의 Ser14를 인산화해 b형 → a형(활성)으로 바꾼다.\n4. 동시에 PKA는 glycogen synthase를 인산화해 불활성화하고, 각 단계가 효소라 신호가 수천 배 증폭된다.\n질문 사슬\n1. 에피네프린 수용체 다음의 G 단백질 소단위, 효소, 이차 전달자는? → 답: Gsα, adenylyl cyclase, cAMP다.\n2. cAMP가 켜는 키나아제와, 그 키나아제가 인산화하는 다음 키나아제는? → 답: PKA가 phosphorylase kinase를 인산화한다.\n3. phosphorylase kinase가 glycogen phosphorylase에서 인산화하는 잔기와, 그 결과의 형태 변화는? → 답: Ser14를 인산화해 b형 → a형으로 바꾼다.\n4. PKA가 glycogen synthase에 주는 영향과, 효소 연쇄의 이점은? → 답: glycogen synthase를 불활성화하고 신호를 증폭한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 6,
+      "question": "[34. 에피네프린·글루카곤의 글리코젠 분해 신호 (15장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. PKA가 glycogen synthase에 주는 영향과, 효소 연쇄의 이점은?\n\n동시에 PKA는 glycogen synthase를 인산화해 （①）하고, 각 단계가 효소라 신호가 수천 배 （②）된다.",
+      "answer": [
+        "불활성화, 증폭",
+        "불활성화,증폭",
+        "불활성화 증폭",
+        "불활성화증폭"
+      ],
+      "keywords": [
+        "불활성화",
+        "증폭"
+      ],
+      "explanation": "정답: 불활성화, 증폭\n\n완성 문장: 동시에 PKA는 glycogen synthase를 인산화해 「불활성화」하고, 각 단계가 효소라 신호가 수천 배 「증폭」된다.\n\n— 개념 시트 —\n서술 문제 에피네프린(근육)·글루카곤(간)이 글리코젠 분해를 활성화하는 신호 증폭 과정을 receptor, G protein, enzyme, second messenger를 넣어 단계별로 쓰시오.\n원리 효소가 효소를 켜는 연쇄라 호르몬 몇 분자로 포도당이 수천 배 나온다.\n답안\n1. 에피네프린·글루카곤 → GPCR → Gsα(GTP) → adenylyl cyclase → cAMP가 생긴다.\n2. cAMP가 PKA를 켜고, 이 키나아제는 phosphorylase kinase를 인산화해 활성화한다.\n3. phosphorylase kinase는 glycogen phosphorylase의 Ser14를 인산화해 b형 → a형(활성)으로 바꾼다.\n4. 동시에 PKA는 glycogen synthase를 인산화해 불활성화하고, 각 단계가 효소라 신호가 수천 배 증폭된다.\n질문 사슬\n1. 에피네프린 수용체 다음의 G 단백질 소단위, 효소, 이차 전달자는? → 답: Gsα, adenylyl cyclase, cAMP다.\n2. cAMP가 켜는 키나아제와, 그 키나아제가 인산화하는 다음 키나아제는? → 답: PKA가 phosphorylase kinase를 인산화한다.\n3. phosphorylase kinase가 glycogen phosphorylase에서 인산화하는 잔기와, 그 결과의 형태 변화는? → 답: Ser14를 인산화해 b형 → a형으로 바꾼다.\n4. PKA가 glycogen synthase에 주는 영향과, 효소 연쇄의 이점은? → 답: glycogen synthase를 불활성화하고 신호를 증폭한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 7,
+      "question": "[34. 에피네프린·글루카곤의 글리코젠 분해 신호 (15장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 에피네프린 수용체 다음의 G 단백질 소단위, 효소, 이차 전달자는?",
+      "answer": [
+        "Gsα, adenylyl cyclase, cAMP다."
+      ],
+      "keywords": [
+        "Gsα",
+        "adenylyl cyclase",
+        "cAMP"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: Gsα, adenylyl cyclase, cAMP\n\n모범 답: Gsα, adenylyl cyclase, cAMP다.\n\n— 개념 시트 —\n서술 문제 에피네프린(근육)·글루카곤(간)이 글리코젠 분해를 활성화하는 신호 증폭 과정을 receptor, G protein, enzyme, second messenger를 넣어 단계별로 쓰시오.\n원리 효소가 효소를 켜는 연쇄라 호르몬 몇 분자로 포도당이 수천 배 나온다.\n답안\n1. 에피네프린·글루카곤 → GPCR → Gsα(GTP) → adenylyl cyclase → cAMP가 생긴다.\n2. cAMP가 PKA를 켜고, 이 키나아제는 phosphorylase kinase를 인산화해 활성화한다.\n3. phosphorylase kinase는 glycogen phosphorylase의 Ser14를 인산화해 b형 → a형(활성)으로 바꾼다.\n4. 동시에 PKA는 glycogen synthase를 인산화해 불활성화하고, 각 단계가 효소라 신호가 수천 배 증폭된다.\n질문 사슬\n1. 에피네프린 수용체 다음의 G 단백질 소단위, 효소, 이차 전달자는? → 답: Gsα, adenylyl cyclase, cAMP다.\n2. cAMP가 켜는 키나아제와, 그 키나아제가 인산화하는 다음 키나아제는? → 답: PKA가 phosphorylase kinase를 인산화한다.\n3. phosphorylase kinase가 glycogen phosphorylase에서 인산화하는 잔기와, 그 결과의 형태 변화는? → 답: Ser14를 인산화해 b형 → a형으로 바꾼다.\n4. PKA가 glycogen synthase에 주는 영향과, 효소 연쇄의 이점은? → 답: glycogen synthase를 불활성화하고 신호를 증폭한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 8,
+      "question": "[34. 에피네프린·글루카곤의 글리코젠 분해 신호 (15장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. cAMP가 켜는 키나아제와, 그 키나아제가 인산화하는 다음 키나아제는?",
+      "answer": [
+        "PKA가 phosphorylase kinase를 인산화한다."
+      ],
+      "keywords": [
+        "PKA",
+        "phosphorylase kinase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: PKA, phosphorylase kinase\n\n모범 답: PKA가 phosphorylase kinase를 인산화한다.\n\n— 개념 시트 —\n서술 문제 에피네프린(근육)·글루카곤(간)이 글리코젠 분해를 활성화하는 신호 증폭 과정을 receptor, G protein, enzyme, second messenger를 넣어 단계별로 쓰시오.\n원리 효소가 효소를 켜는 연쇄라 호르몬 몇 분자로 포도당이 수천 배 나온다.\n답안\n1. 에피네프린·글루카곤 → GPCR → Gsα(GTP) → adenylyl cyclase → cAMP가 생긴다.\n2. cAMP가 PKA를 켜고, 이 키나아제는 phosphorylase kinase를 인산화해 활성화한다.\n3. phosphorylase kinase는 glycogen phosphorylase의 Ser14를 인산화해 b형 → a형(활성)으로 바꾼다.\n4. 동시에 PKA는 glycogen synthase를 인산화해 불활성화하고, 각 단계가 효소라 신호가 수천 배 증폭된다.\n질문 사슬\n1. 에피네프린 수용체 다음의 G 단백질 소단위, 효소, 이차 전달자는? → 답: Gsα, adenylyl cyclase, cAMP다.\n2. cAMP가 켜는 키나아제와, 그 키나아제가 인산화하는 다음 키나아제는? → 답: PKA가 phosphorylase kinase를 인산화한다.\n3. phosphorylase kinase가 glycogen phosphorylase에서 인산화하는 잔기와, 그 결과의 형태 변화는? → 답: Ser14를 인산화해 b형 → a형으로 바꾼다.\n4. PKA가 glycogen synthase에 주는 영향과, 효소 연쇄의 이점은? → 답: glycogen synthase를 불활성화하고 신호를 증폭한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 9,
+      "question": "[34. 에피네프린·글루카곤의 글리코젠 분해 신호 (15장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. phosphorylase kinase가 glycogen phosphorylase에서 인산화하는 잔기와, 그 결과의 형태 변화는?",
+      "answer": [
+        "Ser14를 인산화해 b형 → a형으로 바꾼다."
+      ],
+      "keywords": [
+        "Ser14",
+        "b형 → a형"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: Ser14, b형 → a형\n\n모범 답: Ser14를 인산화해 b형 → a형으로 바꾼다.\n\n— 개념 시트 —\n서술 문제 에피네프린(근육)·글루카곤(간)이 글리코젠 분해를 활성화하는 신호 증폭 과정을 receptor, G protein, enzyme, second messenger를 넣어 단계별로 쓰시오.\n원리 효소가 효소를 켜는 연쇄라 호르몬 몇 분자로 포도당이 수천 배 나온다.\n답안\n1. 에피네프린·글루카곤 → GPCR → Gsα(GTP) → adenylyl cyclase → cAMP가 생긴다.\n2. cAMP가 PKA를 켜고, 이 키나아제는 phosphorylase kinase를 인산화해 활성화한다.\n3. phosphorylase kinase는 glycogen phosphorylase의 Ser14를 인산화해 b형 → a형(활성)으로 바꾼다.\n4. 동시에 PKA는 glycogen synthase를 인산화해 불활성화하고, 각 단계가 효소라 신호가 수천 배 증폭된다.\n질문 사슬\n1. 에피네프린 수용체 다음의 G 단백질 소단위, 효소, 이차 전달자는? → 답: Gsα, adenylyl cyclase, cAMP다.\n2. cAMP가 켜는 키나아제와, 그 키나아제가 인산화하는 다음 키나아제는? → 답: PKA가 phosphorylase kinase를 인산화한다.\n3. phosphorylase kinase가 glycogen phosphorylase에서 인산화하는 잔기와, 그 결과의 형태 변화는? → 답: Ser14를 인산화해 b형 → a형으로 바꾼다.\n4. PKA가 glycogen synthase에 주는 영향과, 효소 연쇄의 이점은? → 답: glycogen synthase를 불활성화하고 신호를 증폭한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 10,
+      "question": "[34. 에피네프린·글루카곤의 글리코젠 분해 신호 (15장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. PKA가 glycogen synthase에 주는 영향과, 효소 연쇄의 이점은?",
+      "answer": [
+        "glycogen synthase를 불활성화하고 신호를 증폭한다."
+      ],
+      "keywords": [
+        "불활성화",
+        "증폭"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 불활성화, 증폭\n\n모범 답: glycogen synthase를 불활성화하고 신호를 증폭한다.\n\n— 개념 시트 —\n서술 문제 에피네프린(근육)·글루카곤(간)이 글리코젠 분해를 활성화하는 신호 증폭 과정을 receptor, G protein, enzyme, second messenger를 넣어 단계별로 쓰시오.\n원리 효소가 효소를 켜는 연쇄라 호르몬 몇 분자로 포도당이 수천 배 나온다.\n답안\n1. 에피네프린·글루카곤 → GPCR → Gsα(GTP) → adenylyl cyclase → cAMP가 생긴다.\n2. cAMP가 PKA를 켜고, 이 키나아제는 phosphorylase kinase를 인산화해 활성화한다.\n3. phosphorylase kinase는 glycogen phosphorylase의 Ser14를 인산화해 b형 → a형(활성)으로 바꾼다.\n4. 동시에 PKA는 glycogen synthase를 인산화해 불활성화하고, 각 단계가 효소라 신호가 수천 배 증폭된다.\n질문 사슬\n1. 에피네프린 수용체 다음의 G 단백질 소단위, 효소, 이차 전달자는? → 답: Gsα, adenylyl cyclase, cAMP다.\n2. cAMP가 켜는 키나아제와, 그 키나아제가 인산화하는 다음 키나아제는? → 답: PKA가 phosphorylase kinase를 인산화한다.\n3. phosphorylase kinase가 glycogen phosphorylase에서 인산화하는 잔기와, 그 결과의 형태 변화는? → 답: Ser14를 인산화해 b형 → a형으로 바꾼다.\n4. PKA가 glycogen synthase에 주는 영향과, 효소 연쇄의 이점은? → 답: glycogen synthase를 불활성화하고 신호를 증폭한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 11,
+      "question": "[34. 에피네프린·글루카곤의 글리코젠 분해 신호 (15장)] 전체 서술: 에피네프린(근육)·글루카곤(간)이 글리코젠 분해를 활성화하는 신호 증폭 과정을 receptor, G protein, enzyme, second messenger를 넣어 단계별로 쓰시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. 에피네프린·글루카곤 → GPCR → Gsα(GTP) → adenylyl cyclase → cAMP가 생긴다.\n2. cAMP가 PKA를 켜고, 이 키나아제는 phosphorylase kinase를 인산화해 활성화한다.\n3. phosphorylase kinase는 glycogen phosphorylase의 Ser14를 인산화해 b형 → a형(활성)으로 바꾼다.\n4. 동시에 PKA는 glycogen synthase를 인산화해 불활성화하고, 각 단계가 효소라 신호가 수천 배 증폭된다."
+      ],
+      "keywords": [
+        "Gsα",
+        "adenylyl cyclase",
+        "cAMP",
+        "PKA",
+        "phosphorylase kinase",
+        "Ser14",
+        "b형 → a형",
+        "불활성화",
+        "증폭"
+      ],
+      "explanation": "핵심어: Gsα, adenylyl cyclase, cAMP, PKA, phosphorylase kinase, Ser14, b형 → a형, 불활성화, 증폭\n\n모범 답:\n1. 에피네프린·글루카곤 → GPCR → Gsα(GTP) → adenylyl cyclase → cAMP가 생긴다.\n2. cAMP가 PKA를 켜고, 이 키나아제는 phosphorylase kinase를 인산화해 활성화한다.\n3. phosphorylase kinase는 glycogen phosphorylase의 Ser14를 인산화해 b형 → a형(활성)으로 바꾼다.\n4. 동시에 PKA는 glycogen synthase를 인산화해 불활성화하고, 각 단계가 효소라 신호가 수천 배 증폭된다.\n\n— 개념 시트 —\n서술 문제 에피네프린(근육)·글루카곤(간)이 글리코젠 분해를 활성화하는 신호 증폭 과정을 receptor, G protein, enzyme, second messenger를 넣어 단계별로 쓰시오.\n원리 효소가 효소를 켜는 연쇄라 호르몬 몇 분자로 포도당이 수천 배 나온다.\n답안\n1. 에피네프린·글루카곤 → GPCR → Gsα(GTP) → adenylyl cyclase → cAMP가 생긴다.\n2. cAMP가 PKA를 켜고, 이 키나아제는 phosphorylase kinase를 인산화해 활성화한다.\n3. phosphorylase kinase는 glycogen phosphorylase의 Ser14를 인산화해 b형 → a형(활성)으로 바꾼다.\n4. 동시에 PKA는 glycogen synthase를 인산화해 불활성화하고, 각 단계가 효소라 신호가 수천 배 증폭된다.\n질문 사슬\n1. 에피네프린 수용체 다음의 G 단백질 소단위, 효소, 이차 전달자는? → 답: Gsα, adenylyl cyclase, cAMP다.\n2. cAMP가 켜는 키나아제와, 그 키나아제가 인산화하는 다음 키나아제는? → 답: PKA가 phosphorylase kinase를 인산화한다.\n3. phosphorylase kinase가 glycogen phosphorylase에서 인산화하는 잔기와, 그 결과의 형태 변화는? → 답: Ser14를 인산화해 b형 → a형으로 바꾼다.\n4. PKA가 glycogen synthase에 주는 영향과, 효소 연쇄의 이점은? → 답: glycogen synthase를 불활성화하고 신호를 증폭한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 12,
+      "question": "[35. 인슐린의 글리코젠 합성 신호 (15장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 인슐린 수용체에서 PKB까지 가는 사이의 신호 분자 두 가지는?\n\n인슐린 → 수용체 tyrosine kinase → （①） → （②） → PIP₃ → （③）가 켜진다.",
+      "answer": [
+        "IRS-1, PI3K, PKB(Akt)",
+        "IRS-1,PI3K,PKB(Akt)",
+        "IRS-1 PI3K PKB(Akt)",
+        "IRS-1PI3KPKB(Akt)"
+      ],
+      "keywords": [
+        "IRS-1",
+        "PI3K",
+        "PKB(Akt)"
+      ],
+      "explanation": "정답: IRS-1, PI3K, PKB(Akt)\n\n완성 문장: 인슐린 → 수용체 tyrosine kinase → 「IRS-1」 → 「PI3K」 → PIP₃ → 「PKB(Akt)」가 켜진다.\n\n— 개념 시트 —\n서술 문제 인슐린이 글리코젠 합성을 활성화하는 과정을 GSK3와 PP1을 넣어 설명하시오.\n원리 인슐린은 synthase를 끄는 키나아제는 끄고, 켜는 인산가수분해효소는 켠다.\n답안\n1. 인슐린 → 수용체 tyrosine kinase → IRS-1 → PI3K → PIP₃ → PKB(Akt)가 켜진다.\n2. PKB는 GSK3를 인산화해 불활성화하므로 glycogen synthase가 꺼지지 않는다.\n3. PP1이 glycogen synthase를 탈인산화해 활성화하고, phosphorylase a도 b로 바꿔 끈다.\n4. 근육과 지방에서는 GLUT4가 세포막으로 옮겨 가 포도당 섭취가 늘어난다.\n질문 사슬\n1. 인슐린 수용체에서 PKB까지 가는 사이의 신호 분자 두 가지는? → 답: IRS-1과 PI3K다.\n2. PKB가 인산화해 불활성화하는 키나아제는? → 답: GSK3다.\n3. glycogen synthase를 탈인산화해 활성화하는 인산가수분해효소는? → 답: PP1이다.\n4. 인슐린이 근육·지방에서 세포막으로 옮기는 포도당 수송체는? → 답: GLUT4다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 13,
+      "question": "[35. 인슐린의 글리코젠 합성 신호 (15장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\n\nPKB는 （①）를 （②）해 불활성화하므로 glycogen synthase가 꺼지지 않는다.",
+      "answer": [
+        "GSK3, 인산화",
+        "GSK3,인산화",
+        "GSK3 인산화",
+        "GSK3인산화"
+      ],
+      "keywords": [
+        "GSK3",
+        "인산화"
+      ],
+      "explanation": "정답: GSK3, 인산화\n\n완성 문장: PKB는 「GSK3」를 「인산화」해 불활성화하므로 glycogen synthase가 꺼지지 않는다.\n\n— 개념 시트 —\n서술 문제 인슐린이 글리코젠 합성을 활성화하는 과정을 GSK3와 PP1을 넣어 설명하시오.\n원리 인슐린은 synthase를 끄는 키나아제는 끄고, 켜는 인산가수분해효소는 켠다.\n답안\n1. 인슐린 → 수용체 tyrosine kinase → IRS-1 → PI3K → PIP₃ → PKB(Akt)가 켜진다.\n2. PKB는 GSK3를 인산화해 불활성화하므로 glycogen synthase가 꺼지지 않는다.\n3. PP1이 glycogen synthase를 탈인산화해 활성화하고, phosphorylase a도 b로 바꿔 끈다.\n4. 근육과 지방에서는 GLUT4가 세포막으로 옮겨 가 포도당 섭취가 늘어난다.\n질문 사슬\n1. 인슐린 수용체에서 PKB까지 가는 사이의 신호 분자 두 가지는? → 답: IRS-1과 PI3K다.\n2. PKB가 인산화해 불활성화하는 키나아제는? → 답: GSK3다.\n3. glycogen synthase를 탈인산화해 활성화하는 인산가수분해효소는? → 답: PP1이다.\n4. 인슐린이 근육·지방에서 세포막으로 옮기는 포도당 수송체는? → 답: GLUT4다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 14,
+      "question": "[35. 인슐린의 글리코젠 합성 신호 (15장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\n\n（①）이 glycogen synthase를 （②）해 활성화하고, phosphorylase a도 b로 바꿔 끈다.",
+      "answer": [
+        "PP1, 탈인산화",
+        "PP1,탈인산화",
+        "PP1 탈인산화",
+        "PP1탈인산화"
+      ],
+      "keywords": [
+        "PP1",
+        "탈인산화"
+      ],
+      "explanation": "정답: PP1, 탈인산화\n\n완성 문장: 「PP1」이 glycogen synthase를 「탈인산화」해 활성화하고, phosphorylase a도 b로 바꿔 끈다.\n\n— 개념 시트 —\n서술 문제 인슐린이 글리코젠 합성을 활성화하는 과정을 GSK3와 PP1을 넣어 설명하시오.\n원리 인슐린은 synthase를 끄는 키나아제는 끄고, 켜는 인산가수분해효소는 켠다.\n답안\n1. 인슐린 → 수용체 tyrosine kinase → IRS-1 → PI3K → PIP₃ → PKB(Akt)가 켜진다.\n2. PKB는 GSK3를 인산화해 불활성화하므로 glycogen synthase가 꺼지지 않는다.\n3. PP1이 glycogen synthase를 탈인산화해 활성화하고, phosphorylase a도 b로 바꿔 끈다.\n4. 근육과 지방에서는 GLUT4가 세포막으로 옮겨 가 포도당 섭취가 늘어난다.\n질문 사슬\n1. 인슐린 수용체에서 PKB까지 가는 사이의 신호 분자 두 가지는? → 답: IRS-1과 PI3K다.\n2. PKB가 인산화해 불활성화하는 키나아제는? → 답: GSK3다.\n3. glycogen synthase를 탈인산화해 활성화하는 인산가수분해효소는? → 답: PP1이다.\n4. 인슐린이 근육·지방에서 세포막으로 옮기는 포도당 수송체는? → 답: GLUT4다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 15,
+      "question": "[35. 인슐린의 글리코젠 합성 신호 (15장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 인슐린이 근육·지방에서 세포막으로 옮기는 포도당 수송체는?\n\n근육과 지방에서는 （①）가 세포막으로 옮겨 가 포도당 （②）가 늘어난다.",
+      "answer": [
+        "GLUT4, 섭취",
+        "GLUT4,섭취",
+        "GLUT4 섭취",
+        "GLUT4섭취"
+      ],
+      "keywords": [
+        "GLUT4",
+        "섭취"
+      ],
+      "explanation": "정답: GLUT4, 섭취\n\n완성 문장: 근육과 지방에서는 「GLUT4」가 세포막으로 옮겨 가 포도당 「섭취」가 늘어난다.\n\n— 개념 시트 —\n서술 문제 인슐린이 글리코젠 합성을 활성화하는 과정을 GSK3와 PP1을 넣어 설명하시오.\n원리 인슐린은 synthase를 끄는 키나아제는 끄고, 켜는 인산가수분해효소는 켠다.\n답안\n1. 인슐린 → 수용체 tyrosine kinase → IRS-1 → PI3K → PIP₃ → PKB(Akt)가 켜진다.\n2. PKB는 GSK3를 인산화해 불활성화하므로 glycogen synthase가 꺼지지 않는다.\n3. PP1이 glycogen synthase를 탈인산화해 활성화하고, phosphorylase a도 b로 바꿔 끈다.\n4. 근육과 지방에서는 GLUT4가 세포막으로 옮겨 가 포도당 섭취가 늘어난다.\n질문 사슬\n1. 인슐린 수용체에서 PKB까지 가는 사이의 신호 분자 두 가지는? → 답: IRS-1과 PI3K다.\n2. PKB가 인산화해 불활성화하는 키나아제는? → 답: GSK3다.\n3. glycogen synthase를 탈인산화해 활성화하는 인산가수분해효소는? → 답: PP1이다.\n4. 인슐린이 근육·지방에서 세포막으로 옮기는 포도당 수송체는? → 답: GLUT4다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 16,
+      "question": "[35. 인슐린의 글리코젠 합성 신호 (15장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 인슐린 수용체에서 PKB까지 가는 사이의 신호 분자 두 가지는?",
+      "answer": [
+        "IRS-1과 PI3K다."
+      ],
+      "keywords": [
+        "IRS-1",
+        "PI3K"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: IRS-1, PI3K\n\n모범 답: IRS-1과 PI3K다.\n\n— 개념 시트 —\n서술 문제 인슐린이 글리코젠 합성을 활성화하는 과정을 GSK3와 PP1을 넣어 설명하시오.\n원리 인슐린은 synthase를 끄는 키나아제는 끄고, 켜는 인산가수분해효소는 켠다.\n답안\n1. 인슐린 → 수용체 tyrosine kinase → IRS-1 → PI3K → PIP₃ → PKB(Akt)가 켜진다.\n2. PKB는 GSK3를 인산화해 불활성화하므로 glycogen synthase가 꺼지지 않는다.\n3. PP1이 glycogen synthase를 탈인산화해 활성화하고, phosphorylase a도 b로 바꿔 끈다.\n4. 근육과 지방에서는 GLUT4가 세포막으로 옮겨 가 포도당 섭취가 늘어난다.\n질문 사슬\n1. 인슐린 수용체에서 PKB까지 가는 사이의 신호 분자 두 가지는? → 답: IRS-1과 PI3K다.\n2. PKB가 인산화해 불활성화하는 키나아제는? → 답: GSK3다.\n3. glycogen synthase를 탈인산화해 활성화하는 인산가수분해효소는? → 답: PP1이다.\n4. 인슐린이 근육·지방에서 세포막으로 옮기는 포도당 수송체는? → 답: GLUT4다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 17,
+      "question": "[35. 인슐린의 글리코젠 합성 신호 (15장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. PKB가 인산화해 불활성화하는 키나아제는?",
+      "answer": [
+        "GSK3다."
+      ],
+      "keywords": [
+        "GSK3"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: GSK3\n\n모범 답: GSK3다.\n\n— 개념 시트 —\n서술 문제 인슐린이 글리코젠 합성을 활성화하는 과정을 GSK3와 PP1을 넣어 설명하시오.\n원리 인슐린은 synthase를 끄는 키나아제는 끄고, 켜는 인산가수분해효소는 켠다.\n답안\n1. 인슐린 → 수용체 tyrosine kinase → IRS-1 → PI3K → PIP₃ → PKB(Akt)가 켜진다.\n2. PKB는 GSK3를 인산화해 불활성화하므로 glycogen synthase가 꺼지지 않는다.\n3. PP1이 glycogen synthase를 탈인산화해 활성화하고, phosphorylase a도 b로 바꿔 끈다.\n4. 근육과 지방에서는 GLUT4가 세포막으로 옮겨 가 포도당 섭취가 늘어난다.\n질문 사슬\n1. 인슐린 수용체에서 PKB까지 가는 사이의 신호 분자 두 가지는? → 답: IRS-1과 PI3K다.\n2. PKB가 인산화해 불활성화하는 키나아제는? → 답: GSK3다.\n3. glycogen synthase를 탈인산화해 활성화하는 인산가수분해효소는? → 답: PP1이다.\n4. 인슐린이 근육·지방에서 세포막으로 옮기는 포도당 수송체는? → 답: GLUT4다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 18,
+      "question": "[35. 인슐린의 글리코젠 합성 신호 (15장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. glycogen synthase를 탈인산화해 활성화하는 인산가수분해효소는?",
+      "answer": [
+        "PP1이다."
+      ],
+      "keywords": [
+        "PP1"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: PP1\n\n모범 답: PP1이다.\n\n— 개념 시트 —\n서술 문제 인슐린이 글리코젠 합성을 활성화하는 과정을 GSK3와 PP1을 넣어 설명하시오.\n원리 인슐린은 synthase를 끄는 키나아제는 끄고, 켜는 인산가수분해효소는 켠다.\n답안\n1. 인슐린 → 수용체 tyrosine kinase → IRS-1 → PI3K → PIP₃ → PKB(Akt)가 켜진다.\n2. PKB는 GSK3를 인산화해 불활성화하므로 glycogen synthase가 꺼지지 않는다.\n3. PP1이 glycogen synthase를 탈인산화해 활성화하고, phosphorylase a도 b로 바꿔 끈다.\n4. 근육과 지방에서는 GLUT4가 세포막으로 옮겨 가 포도당 섭취가 늘어난다.\n질문 사슬\n1. 인슐린 수용체에서 PKB까지 가는 사이의 신호 분자 두 가지는? → 답: IRS-1과 PI3K다.\n2. PKB가 인산화해 불활성화하는 키나아제는? → 답: GSK3다.\n3. glycogen synthase를 탈인산화해 활성화하는 인산가수분해효소는? → 답: PP1이다.\n4. 인슐린이 근육·지방에서 세포막으로 옮기는 포도당 수송체는? → 답: GLUT4다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 19,
+      "question": "[35. 인슐린의 글리코젠 합성 신호 (15장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 인슐린이 근육·지방에서 세포막으로 옮기는 포도당 수송체는?",
+      "answer": [
+        "GLUT4다."
+      ],
+      "keywords": [
+        "GLUT4"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: GLUT4\n\n모범 답: GLUT4다.\n\n— 개념 시트 —\n서술 문제 인슐린이 글리코젠 합성을 활성화하는 과정을 GSK3와 PP1을 넣어 설명하시오.\n원리 인슐린은 synthase를 끄는 키나아제는 끄고, 켜는 인산가수분해효소는 켠다.\n답안\n1. 인슐린 → 수용체 tyrosine kinase → IRS-1 → PI3K → PIP₃ → PKB(Akt)가 켜진다.\n2. PKB는 GSK3를 인산화해 불활성화하므로 glycogen synthase가 꺼지지 않는다.\n3. PP1이 glycogen synthase를 탈인산화해 활성화하고, phosphorylase a도 b로 바꿔 끈다.\n4. 근육과 지방에서는 GLUT4가 세포막으로 옮겨 가 포도당 섭취가 늘어난다.\n질문 사슬\n1. 인슐린 수용체에서 PKB까지 가는 사이의 신호 분자 두 가지는? → 답: IRS-1과 PI3K다.\n2. PKB가 인산화해 불활성화하는 키나아제는? → 답: GSK3다.\n3. glycogen synthase를 탈인산화해 활성화하는 인산가수분해효소는? → 답: PP1이다.\n4. 인슐린이 근육·지방에서 세포막으로 옮기는 포도당 수송체는? → 답: GLUT4다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 20,
+      "question": "[35. 인슐린의 글리코젠 합성 신호 (15장)] 전체 서술: 인슐린이 글리코젠 합성을 활성화하는 과정을 GSK3와 PP1을 넣어 설명하시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. 인슐린 → 수용체 tyrosine kinase → IRS-1 → PI3K → PIP₃ → PKB(Akt)가 켜진다.\n2. PKB는 GSK3를 인산화해 불활성화하므로 glycogen synthase가 꺼지지 않는다.\n3. PP1이 glycogen synthase를 탈인산화해 활성화하고, phosphorylase a도 b로 바꿔 끈다.\n4. 근육과 지방에서는 GLUT4가 세포막으로 옮겨 가 포도당 섭취가 늘어난다."
+      ],
+      "keywords": [
+        "IRS-1",
+        "PI3K",
+        "PKB(Akt)",
+        "GSK3",
+        "인산화",
+        "PP1",
+        "탈인산화",
+        "GLUT4",
+        "섭취"
+      ],
+      "explanation": "핵심어: IRS-1, PI3K, PKB(Akt), GSK3, 인산화, PP1, 탈인산화, GLUT4, 섭취\n\n모범 답:\n1. 인슐린 → 수용체 tyrosine kinase → IRS-1 → PI3K → PIP₃ → PKB(Akt)가 켜진다.\n2. PKB는 GSK3를 인산화해 불활성화하므로 glycogen synthase가 꺼지지 않는다.\n3. PP1이 glycogen synthase를 탈인산화해 활성화하고, phosphorylase a도 b로 바꿔 끈다.\n4. 근육과 지방에서는 GLUT4가 세포막으로 옮겨 가 포도당 섭취가 늘어난다.\n\n— 개념 시트 —\n서술 문제 인슐린이 글리코젠 합성을 활성화하는 과정을 GSK3와 PP1을 넣어 설명하시오.\n원리 인슐린은 synthase를 끄는 키나아제는 끄고, 켜는 인산가수분해효소는 켠다.\n답안\n1. 인슐린 → 수용체 tyrosine kinase → IRS-1 → PI3K → PIP₃ → PKB(Akt)가 켜진다.\n2. PKB는 GSK3를 인산화해 불활성화하므로 glycogen synthase가 꺼지지 않는다.\n3. PP1이 glycogen synthase를 탈인산화해 활성화하고, phosphorylase a도 b로 바꿔 끈다.\n4. 근육과 지방에서는 GLUT4가 세포막으로 옮겨 가 포도당 섭취가 늘어난다.\n질문 사슬\n1. 인슐린 수용체에서 PKB까지 가는 사이의 신호 분자 두 가지는? → 답: IRS-1과 PI3K다.\n2. PKB가 인산화해 불활성화하는 키나아제는? → 답: GSK3다.\n3. glycogen synthase를 탈인산화해 활성화하는 인산가수분해효소는? → 답: PP1이다.\n4. 인슐린이 근육·지방에서 세포막으로 옮기는 포도당 수송체는? → 답: GLUT4다.\n📌 예상 ★★★"
+    }
+  ],
+  "group": "생화학Ⅱ 중간 2 · 해당·포도당신생·글리코젠"
+}

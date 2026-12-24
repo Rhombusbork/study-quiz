@@ -1,0 +1,287 @@
+{
+  "deckId": "biochem2-14",
+  "subject": "생화학",
+  "title": "14. 오탄당 인산 경로의 비산화적 단계 · G6PD 결핍증 · 갈락토오스혈증과 유전성 과당 불내증",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[29. 오탄당 인산 경로의 비산화적 단계 (14장)] 빈칸에 들어갈 말은?\nQ. 빨리 분열하는 세포가 비산화적 단계를 거꾸로 돌려 얻는 오탄당은?\n\n빨리 분열하는 세포는 비산화적 단계를 거꾸로 돌려 해당 중간체에서 뉴클레오타이드용 （①）를 만든다.",
+      "answer": [
+        "ribose 5-phosphate",
+        "ribose5-phosphate"
+      ],
+      "keywords": [
+        "ribose 5-phosphate"
+      ],
+      "explanation": "정답: ribose 5-phosphate\n\n완성 문장: 빨리 분열하는 세포는 비산화적 단계를 거꾸로 돌려 해당 중간체에서 뉴클레오타이드용 「ribose 5-phosphate」를 만든다.\n\n— 개념 시트 —\n서술 문제 오탄당 인산 경로의 비산화적 단계 효소와, 세포의 필요(NADPH 또는 ribose 5-phosphate)에 따라 경로가 달라지는 점을 쓰시오.\n원리 탄소 단위를 이리저리 옮겨 오탄당과 해당 중간체를 서로 바꾼다.\n답안\n1. 비산화적 단계에서 transketolase는 TPP를 써서 2탄소 단위를 옮긴다.\n2. transaldolase는 3탄소 단위를 옮긴다.\n3. 두 효소는 오탄당 6개를 fructose 6-phosphate와 glyceraldehyde 3-phosphate로 되돌려 해당으로 보낸다.\n4. 빨리 분열하는 세포는 비산화적 단계를 거꾸로 돌려 해당 중간체에서 뉴클레오타이드용 ribose 5-phosphate를 만든다.\n질문 사슬\n1. 2탄소 단위를 옮기는 비산화적 단계 효소와 그 보조인자는? → 답: transketolase, TPP다.\n2. 비산화적 단계에서 3탄소 단위를 옮기는 효소는? → 답: transaldolase다.\n3. 비산화적 단계가 오탄당을 되돌려 만드는 해당 중간체 두 가지는? → 답: fructose 6-phosphate와 glyceraldehyde 3-phosphate다.\n4. 빨리 분열하는 세포가 비산화적 단계를 거꾸로 돌려 얻는 오탄당은? → 답: ribose 5-phosphate다.\n📌 예상 ★★"
+    },
+    {
+      "id": 2,
+      "question": "[29. 오탄당 인산 경로의 비산화적 단계 (14장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 2탄소 단위를 옮기는 비산화적 단계 효소와 그 보조인자는?",
+      "answer": [
+        "transketolase, TPP다."
+      ],
+      "keywords": [
+        "transketolase",
+        "TPP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: transketolase, TPP\n\n모범 답: transketolase, TPP다.\n\n— 개념 시트 —\n서술 문제 오탄당 인산 경로의 비산화적 단계 효소와, 세포의 필요(NADPH 또는 ribose 5-phosphate)에 따라 경로가 달라지는 점을 쓰시오.\n원리 탄소 단위를 이리저리 옮겨 오탄당과 해당 중간체를 서로 바꾼다.\n답안\n1. 비산화적 단계에서 transketolase는 TPP를 써서 2탄소 단위를 옮긴다.\n2. transaldolase는 3탄소 단위를 옮긴다.\n3. 두 효소는 오탄당 6개를 fructose 6-phosphate와 glyceraldehyde 3-phosphate로 되돌려 해당으로 보낸다.\n4. 빨리 분열하는 세포는 비산화적 단계를 거꾸로 돌려 해당 중간체에서 뉴클레오타이드용 ribose 5-phosphate를 만든다.\n질문 사슬\n1. 2탄소 단위를 옮기는 비산화적 단계 효소와 그 보조인자는? → 답: transketolase, TPP다.\n2. 비산화적 단계에서 3탄소 단위를 옮기는 효소는? → 답: transaldolase다.\n3. 비산화적 단계가 오탄당을 되돌려 만드는 해당 중간체 두 가지는? → 답: fructose 6-phosphate와 glyceraldehyde 3-phosphate다.\n4. 빨리 분열하는 세포가 비산화적 단계를 거꾸로 돌려 얻는 오탄당은? → 답: ribose 5-phosphate다.\n📌 예상 ★★"
+    },
+    {
+      "id": 3,
+      "question": "[29. 오탄당 인산 경로의 비산화적 단계 (14장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 비산화적 단계에서 3탄소 단위를 옮기는 효소는?",
+      "answer": [
+        "transaldolase다."
+      ],
+      "keywords": [
+        "transaldolase"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: transaldolase\n\n모범 답: transaldolase다.\n\n— 개념 시트 —\n서술 문제 오탄당 인산 경로의 비산화적 단계 효소와, 세포의 필요(NADPH 또는 ribose 5-phosphate)에 따라 경로가 달라지는 점을 쓰시오.\n원리 탄소 단위를 이리저리 옮겨 오탄당과 해당 중간체를 서로 바꾼다.\n답안\n1. 비산화적 단계에서 transketolase는 TPP를 써서 2탄소 단위를 옮긴다.\n2. transaldolase는 3탄소 단위를 옮긴다.\n3. 두 효소는 오탄당 6개를 fructose 6-phosphate와 glyceraldehyde 3-phosphate로 되돌려 해당으로 보낸다.\n4. 빨리 분열하는 세포는 비산화적 단계를 거꾸로 돌려 해당 중간체에서 뉴클레오타이드용 ribose 5-phosphate를 만든다.\n질문 사슬\n1. 2탄소 단위를 옮기는 비산화적 단계 효소와 그 보조인자는? → 답: transketolase, TPP다.\n2. 비산화적 단계에서 3탄소 단위를 옮기는 효소는? → 답: transaldolase다.\n3. 비산화적 단계가 오탄당을 되돌려 만드는 해당 중간체 두 가지는? → 답: fructose 6-phosphate와 glyceraldehyde 3-phosphate다.\n4. 빨리 분열하는 세포가 비산화적 단계를 거꾸로 돌려 얻는 오탄당은? → 답: ribose 5-phosphate다.\n📌 예상 ★★"
+    },
+    {
+      "id": 4,
+      "question": "[29. 오탄당 인산 경로의 비산화적 단계 (14장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 비산화적 단계가 오탄당을 되돌려 만드는 해당 중간체 두 가지는?",
+      "answer": [
+        "fructose 6-phosphate와 glyceraldehyde 3-phosphate다."
+      ],
+      "keywords": [
+        "fructose 6-phosphate",
+        "glyceraldehyde 3-phosphate"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: fructose 6-phosphate, glyceraldehyde 3-phosphate\n\n모범 답: fructose 6-phosphate와 glyceraldehyde 3-phosphate다.\n\n— 개념 시트 —\n서술 문제 오탄당 인산 경로의 비산화적 단계 효소와, 세포의 필요(NADPH 또는 ribose 5-phosphate)에 따라 경로가 달라지는 점을 쓰시오.\n원리 탄소 단위를 이리저리 옮겨 오탄당과 해당 중간체를 서로 바꾼다.\n답안\n1. 비산화적 단계에서 transketolase는 TPP를 써서 2탄소 단위를 옮긴다.\n2. transaldolase는 3탄소 단위를 옮긴다.\n3. 두 효소는 오탄당 6개를 fructose 6-phosphate와 glyceraldehyde 3-phosphate로 되돌려 해당으로 보낸다.\n4. 빨리 분열하는 세포는 비산화적 단계를 거꾸로 돌려 해당 중간체에서 뉴클레오타이드용 ribose 5-phosphate를 만든다.\n질문 사슬\n1. 2탄소 단위를 옮기는 비산화적 단계 효소와 그 보조인자는? → 답: transketolase, TPP다.\n2. 비산화적 단계에서 3탄소 단위를 옮기는 효소는? → 답: transaldolase다.\n3. 비산화적 단계가 오탄당을 되돌려 만드는 해당 중간체 두 가지는? → 답: fructose 6-phosphate와 glyceraldehyde 3-phosphate다.\n4. 빨리 분열하는 세포가 비산화적 단계를 거꾸로 돌려 얻는 오탄당은? → 답: ribose 5-phosphate다.\n📌 예상 ★★"
+    },
+    {
+      "id": 5,
+      "question": "[29. 오탄당 인산 경로의 비산화적 단계 (14장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 빨리 분열하는 세포가 비산화적 단계를 거꾸로 돌려 얻는 오탄당은?",
+      "answer": [
+        "ribose 5-phosphate다."
+      ],
+      "keywords": [
+        "ribose 5-phosphate"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: ribose 5-phosphate\n\n모범 답: ribose 5-phosphate다.\n\n— 개념 시트 —\n서술 문제 오탄당 인산 경로의 비산화적 단계 효소와, 세포의 필요(NADPH 또는 ribose 5-phosphate)에 따라 경로가 달라지는 점을 쓰시오.\n원리 탄소 단위를 이리저리 옮겨 오탄당과 해당 중간체를 서로 바꾼다.\n답안\n1. 비산화적 단계에서 transketolase는 TPP를 써서 2탄소 단위를 옮긴다.\n2. transaldolase는 3탄소 단위를 옮긴다.\n3. 두 효소는 오탄당 6개를 fructose 6-phosphate와 glyceraldehyde 3-phosphate로 되돌려 해당으로 보낸다.\n4. 빨리 분열하는 세포는 비산화적 단계를 거꾸로 돌려 해당 중간체에서 뉴클레오타이드용 ribose 5-phosphate를 만든다.\n질문 사슬\n1. 2탄소 단위를 옮기는 비산화적 단계 효소와 그 보조인자는? → 답: transketolase, TPP다.\n2. 비산화적 단계에서 3탄소 단위를 옮기는 효소는? → 답: transaldolase다.\n3. 비산화적 단계가 오탄당을 되돌려 만드는 해당 중간체 두 가지는? → 답: fructose 6-phosphate와 glyceraldehyde 3-phosphate다.\n4. 빨리 분열하는 세포가 비산화적 단계를 거꾸로 돌려 얻는 오탄당은? → 답: ribose 5-phosphate다.\n📌 예상 ★★"
+    },
+    {
+      "id": 6,
+      "question": "[29. 오탄당 인산 경로의 비산화적 단계 (14장)] 전체 서술: 오탄당 인산 경로의 비산화적 단계 효소와, 세포의 필요(NADPH 또는 ribose 5-phosphate)에 따라 경로가 달라지는 점을 쓰시오. (핵심어 6개 모두 들어가야 정답)",
+      "answer": [
+        "1. 비산화적 단계에서 transketolase는 TPP를 써서 2탄소 단위를 옮긴다.\n2. transaldolase는 3탄소 단위를 옮긴다.\n3. 두 효소는 오탄당 6개를 fructose 6-phosphate와 glyceraldehyde 3-phosphate로 되돌려 해당으로 보낸다.\n4. 빨리 분열하는 세포는 비산화적 단계를 거꾸로 돌려 해당 중간체에서 뉴클레오타이드용 ribose 5-phosphate를 만든다."
+      ],
+      "keywords": [
+        "transketolase",
+        "TPP",
+        "transaldolase",
+        "fructose 6-phosphate",
+        "glyceraldehyde 3-phosphate",
+        "ribose 5-phosphate"
+      ],
+      "explanation": "핵심어: transketolase, TPP, transaldolase, fructose 6-phosphate, glyceraldehyde 3-phosphate, ribose 5-phosphate\n\n모범 답:\n1. 비산화적 단계에서 transketolase는 TPP를 써서 2탄소 단위를 옮긴다.\n2. transaldolase는 3탄소 단위를 옮긴다.\n3. 두 효소는 오탄당 6개를 fructose 6-phosphate와 glyceraldehyde 3-phosphate로 되돌려 해당으로 보낸다.\n4. 빨리 분열하는 세포는 비산화적 단계를 거꾸로 돌려 해당 중간체에서 뉴클레오타이드용 ribose 5-phosphate를 만든다.\n\n— 개념 시트 —\n서술 문제 오탄당 인산 경로의 비산화적 단계 효소와, 세포의 필요(NADPH 또는 ribose 5-phosphate)에 따라 경로가 달라지는 점을 쓰시오.\n원리 탄소 단위를 이리저리 옮겨 오탄당과 해당 중간체를 서로 바꾼다.\n답안\n1. 비산화적 단계에서 transketolase는 TPP를 써서 2탄소 단위를 옮긴다.\n2. transaldolase는 3탄소 단위를 옮긴다.\n3. 두 효소는 오탄당 6개를 fructose 6-phosphate와 glyceraldehyde 3-phosphate로 되돌려 해당으로 보낸다.\n4. 빨리 분열하는 세포는 비산화적 단계를 거꾸로 돌려 해당 중간체에서 뉴클레오타이드용 ribose 5-phosphate를 만든다.\n질문 사슬\n1. 2탄소 단위를 옮기는 비산화적 단계 효소와 그 보조인자는? → 답: transketolase, TPP다.\n2. 비산화적 단계에서 3탄소 단위를 옮기는 효소는? → 답: transaldolase다.\n3. 비산화적 단계가 오탄당을 되돌려 만드는 해당 중간체 두 가지는? → 답: fructose 6-phosphate와 glyceraldehyde 3-phosphate다.\n4. 빨리 분열하는 세포가 비산화적 단계를 거꾸로 돌려 얻는 오탄당은? → 답: ribose 5-phosphate다.\n📌 예상 ★★"
+    },
+    {
+      "id": 7,
+      "question": "[30. G6PD 결핍증 (14장)] 빈칸에 들어갈 말은?\nQ. 적혈구가 NADPH를 얻는 유일한 경로는?\n\n적혈구는 NADPH를 （①）로만 얻는다.",
+      "answer": [
+        "오탄당 인산 경로",
+        "오탄당인산경로"
+      ],
+      "keywords": [
+        "오탄당 인산 경로"
+      ],
+      "explanation": "정답: 오탄당 인산 경로\n\n완성 문장: 적혈구는 NADPH를 「오탄당 인산 경로」로만 얻는다.\n\n— 개념 시트 —\n서술 문제 G6PD 결핍증에서 primaquine·잠두(fava bean)가 용혈을 일으키는 기전을 NADPH와 glutathione을 넣어 설명하시오.\n원리 적혈구에는 미토콘드리아가 없어 NADPH를 만들 길이 하나뿐이다.\n답안\n1. 적혈구는 NADPH를 오탄당 인산 경로로만 얻는다.\n2. G6PD가 결손되면 NADPH가 모자라 glutathione reductase가 GSH를 재생하지 못한다.\n3. primaquine이나 잠두의 divicine이 만든 과산화물을 없애지 못해 막이 산화되고 Heinz body와 용혈이 생긴다.\n4. 이 결손은 말라리아 원충의 증식을 막아 유행 지역에 흔하다.\n질문 사슬\n1. 적혈구가 NADPH를 얻는 유일한 경로는? → 답: 오탄당 인산 경로다.\n2. G6PD 결손 때 재생되지 못하는 항산화 분자와 그 재생 효소는? → 답: glutathione reductase가 GSH를 재생하지 못한다.\n3. G6PD 결핍 환자에게 용혈을 일으키는 항말라리아제와 잠두 성분은? → 답: primaquine과 divicine이다.\n4. G6PD 결핍이 유행 지역에 흔한 이유가 되는 감염병은? → 답: 말라리아다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 8,
+      "question": "[30. G6PD 결핍증 (14장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\n\n（①）가 결손되면 NADPH가 모자라 （②）가 （③）를 재생하지 못한다.",
+      "answer": [
+        "G6PD, glutathione reductase, GSH",
+        "G6PD,glutathione reductase,GSH",
+        "G6PD glutathione reductase GSH",
+        "G6PDglutathione reductaseGSH",
+        "G6PD,glutathionereductase,GSH",
+        "G6PDglutathionereductaseGSH"
+      ],
+      "keywords": [
+        "G6PD",
+        "glutathione reductase",
+        "GSH"
+      ],
+      "explanation": "정답: G6PD, glutathione reductase, GSH\n\n완성 문장: 「G6PD」가 결손되면 NADPH가 모자라 「glutathione reductase」가 「GSH」를 재생하지 못한다.\n\n— 개념 시트 —\n서술 문제 G6PD 결핍증에서 primaquine·잠두(fava bean)가 용혈을 일으키는 기전을 NADPH와 glutathione을 넣어 설명하시오.\n원리 적혈구에는 미토콘드리아가 없어 NADPH를 만들 길이 하나뿐이다.\n답안\n1. 적혈구는 NADPH를 오탄당 인산 경로로만 얻는다.\n2. G6PD가 결손되면 NADPH가 모자라 glutathione reductase가 GSH를 재생하지 못한다.\n3. primaquine이나 잠두의 divicine이 만든 과산화물을 없애지 못해 막이 산화되고 Heinz body와 용혈이 생긴다.\n4. 이 결손은 말라리아 원충의 증식을 막아 유행 지역에 흔하다.\n질문 사슬\n1. 적혈구가 NADPH를 얻는 유일한 경로는? → 답: 오탄당 인산 경로다.\n2. G6PD 결손 때 재생되지 못하는 항산화 분자와 그 재생 효소는? → 답: glutathione reductase가 GSH를 재생하지 못한다.\n3. G6PD 결핍 환자에게 용혈을 일으키는 항말라리아제와 잠두 성분은? → 답: primaquine과 divicine이다.\n4. G6PD 결핍이 유행 지역에 흔한 이유가 되는 감염병은? → 답: 말라리아다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 9,
+      "question": "[30. G6PD 결핍증 (14장)] 빈칸 4개를 순서대로 쓰시오 (쉼표로 구분)\n\n（①）이나 잠두의 （②）이 만든 과산화물을 없애지 못해 막이 산화되고 （③）와 （④）이 생긴다.",
+      "answer": [
+        "primaquine, divicine, Heinz body, 용혈",
+        "primaquine,divicine,Heinz body,용혈",
+        "primaquine divicine Heinz body 용혈",
+        "primaquinedivicineHeinz body용혈",
+        "primaquine,divicine,Heinzbody,용혈",
+        "primaquinedivicineHeinzbody용혈"
+      ],
+      "keywords": [
+        "primaquine",
+        "divicine",
+        "Heinz body",
+        "용혈"
+      ],
+      "explanation": "정답: primaquine, divicine, Heinz body, 용혈\n\n완성 문장: 「primaquine」이나 잠두의 「divicine」이 만든 과산화물을 없애지 못해 막이 산화되고 「Heinz body」와 「용혈」이 생긴다.\n\n— 개념 시트 —\n서술 문제 G6PD 결핍증에서 primaquine·잠두(fava bean)가 용혈을 일으키는 기전을 NADPH와 glutathione을 넣어 설명하시오.\n원리 적혈구에는 미토콘드리아가 없어 NADPH를 만들 길이 하나뿐이다.\n답안\n1. 적혈구는 NADPH를 오탄당 인산 경로로만 얻는다.\n2. G6PD가 결손되면 NADPH가 모자라 glutathione reductase가 GSH를 재생하지 못한다.\n3. primaquine이나 잠두의 divicine이 만든 과산화물을 없애지 못해 막이 산화되고 Heinz body와 용혈이 생긴다.\n4. 이 결손은 말라리아 원충의 증식을 막아 유행 지역에 흔하다.\n질문 사슬\n1. 적혈구가 NADPH를 얻는 유일한 경로는? → 답: 오탄당 인산 경로다.\n2. G6PD 결손 때 재생되지 못하는 항산화 분자와 그 재생 효소는? → 답: glutathione reductase가 GSH를 재생하지 못한다.\n3. G6PD 결핍 환자에게 용혈을 일으키는 항말라리아제와 잠두 성분은? → 답: primaquine과 divicine이다.\n4. G6PD 결핍이 유행 지역에 흔한 이유가 되는 감염병은? → 답: 말라리아다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 10,
+      "question": "[30. G6PD 결핍증 (14장)] 빈칸에 들어갈 말은?\nQ. G6PD 결핍이 유행 지역에 흔한 이유가 되는 감염병은?\n\n이 결손은 （①） 원충의 증식을 막아 유행 지역에 흔하다.",
+      "answer": [
+        "말라리아"
+      ],
+      "keywords": [
+        "말라리아"
+      ],
+      "explanation": "정답: 말라리아\n\n완성 문장: 이 결손은 「말라리아」 원충의 증식을 막아 유행 지역에 흔하다.\n\n— 개념 시트 —\n서술 문제 G6PD 결핍증에서 primaquine·잠두(fava bean)가 용혈을 일으키는 기전을 NADPH와 glutathione을 넣어 설명하시오.\n원리 적혈구에는 미토콘드리아가 없어 NADPH를 만들 길이 하나뿐이다.\n답안\n1. 적혈구는 NADPH를 오탄당 인산 경로로만 얻는다.\n2. G6PD가 결손되면 NADPH가 모자라 glutathione reductase가 GSH를 재생하지 못한다.\n3. primaquine이나 잠두의 divicine이 만든 과산화물을 없애지 못해 막이 산화되고 Heinz body와 용혈이 생긴다.\n4. 이 결손은 말라리아 원충의 증식을 막아 유행 지역에 흔하다.\n질문 사슬\n1. 적혈구가 NADPH를 얻는 유일한 경로는? → 답: 오탄당 인산 경로다.\n2. G6PD 결손 때 재생되지 못하는 항산화 분자와 그 재생 효소는? → 답: glutathione reductase가 GSH를 재생하지 못한다.\n3. G6PD 결핍 환자에게 용혈을 일으키는 항말라리아제와 잠두 성분은? → 답: primaquine과 divicine이다.\n4. G6PD 결핍이 유행 지역에 흔한 이유가 되는 감염병은? → 답: 말라리아다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 11,
+      "question": "[30. G6PD 결핍증 (14장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 적혈구가 NADPH를 얻는 유일한 경로는?",
+      "answer": [
+        "오탄당 인산 경로다."
+      ],
+      "keywords": [
+        "오탄당 인산 경로"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 오탄당 인산 경로\n\n모범 답: 오탄당 인산 경로다.\n\n— 개념 시트 —\n서술 문제 G6PD 결핍증에서 primaquine·잠두(fava bean)가 용혈을 일으키는 기전을 NADPH와 glutathione을 넣어 설명하시오.\n원리 적혈구에는 미토콘드리아가 없어 NADPH를 만들 길이 하나뿐이다.\n답안\n1. 적혈구는 NADPH를 오탄당 인산 경로로만 얻는다.\n2. G6PD가 결손되면 NADPH가 모자라 glutathione reductase가 GSH를 재생하지 못한다.\n3. primaquine이나 잠두의 divicine이 만든 과산화물을 없애지 못해 막이 산화되고 Heinz body와 용혈이 생긴다.\n4. 이 결손은 말라리아 원충의 증식을 막아 유행 지역에 흔하다.\n질문 사슬\n1. 적혈구가 NADPH를 얻는 유일한 경로는? → 답: 오탄당 인산 경로다.\n2. G6PD 결손 때 재생되지 못하는 항산화 분자와 그 재생 효소는? → 답: glutathione reductase가 GSH를 재생하지 못한다.\n3. G6PD 결핍 환자에게 용혈을 일으키는 항말라리아제와 잠두 성분은? → 답: primaquine과 divicine이다.\n4. G6PD 결핍이 유행 지역에 흔한 이유가 되는 감염병은? → 답: 말라리아다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 12,
+      "question": "[30. G6PD 결핍증 (14장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. G6PD 결손 때 재생되지 못하는 항산화 분자와 그 재생 효소는?",
+      "answer": [
+        "glutathione reductase가 GSH를 재생하지 못한다."
+      ],
+      "keywords": [
+        "glutathione reductase",
+        "GSH"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: glutathione reductase, GSH\n\n모범 답: glutathione reductase가 GSH를 재생하지 못한다.\n\n— 개념 시트 —\n서술 문제 G6PD 결핍증에서 primaquine·잠두(fava bean)가 용혈을 일으키는 기전을 NADPH와 glutathione을 넣어 설명하시오.\n원리 적혈구에는 미토콘드리아가 없어 NADPH를 만들 길이 하나뿐이다.\n답안\n1. 적혈구는 NADPH를 오탄당 인산 경로로만 얻는다.\n2. G6PD가 결손되면 NADPH가 모자라 glutathione reductase가 GSH를 재생하지 못한다.\n3. primaquine이나 잠두의 divicine이 만든 과산화물을 없애지 못해 막이 산화되고 Heinz body와 용혈이 생긴다.\n4. 이 결손은 말라리아 원충의 증식을 막아 유행 지역에 흔하다.\n질문 사슬\n1. 적혈구가 NADPH를 얻는 유일한 경로는? → 답: 오탄당 인산 경로다.\n2. G6PD 결손 때 재생되지 못하는 항산화 분자와 그 재생 효소는? → 답: glutathione reductase가 GSH를 재생하지 못한다.\n3. G6PD 결핍 환자에게 용혈을 일으키는 항말라리아제와 잠두 성분은? → 답: primaquine과 divicine이다.\n4. G6PD 결핍이 유행 지역에 흔한 이유가 되는 감염병은? → 답: 말라리아다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 13,
+      "question": "[30. G6PD 결핍증 (14장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. G6PD 결핍 환자에게 용혈을 일으키는 항말라리아제와 잠두 성분은?",
+      "answer": [
+        "primaquine과 divicine이다."
+      ],
+      "keywords": [
+        "primaquine",
+        "divicine"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: primaquine, divicine\n\n모범 답: primaquine과 divicine이다.\n\n— 개념 시트 —\n서술 문제 G6PD 결핍증에서 primaquine·잠두(fava bean)가 용혈을 일으키는 기전을 NADPH와 glutathione을 넣어 설명하시오.\n원리 적혈구에는 미토콘드리아가 없어 NADPH를 만들 길이 하나뿐이다.\n답안\n1. 적혈구는 NADPH를 오탄당 인산 경로로만 얻는다.\n2. G6PD가 결손되면 NADPH가 모자라 glutathione reductase가 GSH를 재생하지 못한다.\n3. primaquine이나 잠두의 divicine이 만든 과산화물을 없애지 못해 막이 산화되고 Heinz body와 용혈이 생긴다.\n4. 이 결손은 말라리아 원충의 증식을 막아 유행 지역에 흔하다.\n질문 사슬\n1. 적혈구가 NADPH를 얻는 유일한 경로는? → 답: 오탄당 인산 경로다.\n2. G6PD 결손 때 재생되지 못하는 항산화 분자와 그 재생 효소는? → 답: glutathione reductase가 GSH를 재생하지 못한다.\n3. G6PD 결핍 환자에게 용혈을 일으키는 항말라리아제와 잠두 성분은? → 답: primaquine과 divicine이다.\n4. G6PD 결핍이 유행 지역에 흔한 이유가 되는 감염병은? → 답: 말라리아다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 14,
+      "question": "[30. G6PD 결핍증 (14장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. G6PD 결핍이 유행 지역에 흔한 이유가 되는 감염병은?",
+      "answer": [
+        "말라리아다."
+      ],
+      "keywords": [
+        "말라리아"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 말라리아\n\n모범 답: 말라리아다.\n\n— 개념 시트 —\n서술 문제 G6PD 결핍증에서 primaquine·잠두(fava bean)가 용혈을 일으키는 기전을 NADPH와 glutathione을 넣어 설명하시오.\n원리 적혈구에는 미토콘드리아가 없어 NADPH를 만들 길이 하나뿐이다.\n답안\n1. 적혈구는 NADPH를 오탄당 인산 경로로만 얻는다.\n2. G6PD가 결손되면 NADPH가 모자라 glutathione reductase가 GSH를 재생하지 못한다.\n3. primaquine이나 잠두의 divicine이 만든 과산화물을 없애지 못해 막이 산화되고 Heinz body와 용혈이 생긴다.\n4. 이 결손은 말라리아 원충의 증식을 막아 유행 지역에 흔하다.\n질문 사슬\n1. 적혈구가 NADPH를 얻는 유일한 경로는? → 답: 오탄당 인산 경로다.\n2. G6PD 결손 때 재생되지 못하는 항산화 분자와 그 재생 효소는? → 답: glutathione reductase가 GSH를 재생하지 못한다.\n3. G6PD 결핍 환자에게 용혈을 일으키는 항말라리아제와 잠두 성분은? → 답: primaquine과 divicine이다.\n4. G6PD 결핍이 유행 지역에 흔한 이유가 되는 감염병은? → 답: 말라리아다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 15,
+      "question": "[30. G6PD 결핍증 (14장)] 전체 서술: G6PD 결핍증에서 primaquine·잠두(fava bean)가 용혈을 일으키는 기전을 NADPH와 glutathione을 넣어 설명하시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. 적혈구는 NADPH를 오탄당 인산 경로로만 얻는다.\n2. G6PD가 결손되면 NADPH가 모자라 glutathione reductase가 GSH를 재생하지 못한다.\n3. primaquine이나 잠두의 divicine이 만든 과산화물을 없애지 못해 막이 산화되고 Heinz body와 용혈이 생긴다.\n4. 이 결손은 말라리아 원충의 증식을 막아 유행 지역에 흔하다."
+      ],
+      "keywords": [
+        "오탄당 인산 경로",
+        "G6PD",
+        "glutathione reductase",
+        "GSH",
+        "primaquine",
+        "divicine",
+        "Heinz body",
+        "용혈",
+        "말라리아"
+      ],
+      "explanation": "핵심어: 오탄당 인산 경로, G6PD, glutathione reductase, GSH, primaquine, divicine, Heinz body, 용혈, 말라리아\n\n모범 답:\n1. 적혈구는 NADPH를 오탄당 인산 경로로만 얻는다.\n2. G6PD가 결손되면 NADPH가 모자라 glutathione reductase가 GSH를 재생하지 못한다.\n3. primaquine이나 잠두의 divicine이 만든 과산화물을 없애지 못해 막이 산화되고 Heinz body와 용혈이 생긴다.\n4. 이 결손은 말라리아 원충의 증식을 막아 유행 지역에 흔하다.\n\n— 개념 시트 —\n서술 문제 G6PD 결핍증에서 primaquine·잠두(fava bean)가 용혈을 일으키는 기전을 NADPH와 glutathione을 넣어 설명하시오.\n원리 적혈구에는 미토콘드리아가 없어 NADPH를 만들 길이 하나뿐이다.\n답안\n1. 적혈구는 NADPH를 오탄당 인산 경로로만 얻는다.\n2. G6PD가 결손되면 NADPH가 모자라 glutathione reductase가 GSH를 재생하지 못한다.\n3. primaquine이나 잠두의 divicine이 만든 과산화물을 없애지 못해 막이 산화되고 Heinz body와 용혈이 생긴다.\n4. 이 결손은 말라리아 원충의 증식을 막아 유행 지역에 흔하다.\n질문 사슬\n1. 적혈구가 NADPH를 얻는 유일한 경로는? → 답: 오탄당 인산 경로다.\n2. G6PD 결손 때 재생되지 못하는 항산화 분자와 그 재생 효소는? → 답: glutathione reductase가 GSH를 재생하지 못한다.\n3. G6PD 결핍 환자에게 용혈을 일으키는 항말라리아제와 잠두 성분은? → 답: primaquine과 divicine이다.\n4. G6PD 결핍이 유행 지역에 흔한 이유가 되는 감염병은? → 답: 말라리아다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 16,
+      "question": "[31. 갈락토오스혈증과 유전성 과당 불내증 (14장)] 빈칸에 들어갈 말은?\nQ. 고전적 갈락토오스혈증의 결손 효소는?\n\n고전적 갈락토오스혈증은 （①） 결손이다.",
+      "answer": [
+        "galactose 1-phosphate uridylyltransferase(GALT)",
+        "galactose1-phosphateuridylyltransferase(GALT)"
+      ],
+      "keywords": [
+        "galactose 1-phosphate uridylyltransferase(GALT)"
+      ],
+      "explanation": "정답: galactose 1-phosphate uridylyltransferase(GALT)\n\n완성 문장: 고전적 갈락토오스혈증은 「galactose 1-phosphate uridylyltransferase(GALT)」 결손이다.\n\n— 개념 시트 —\n서술 문제 갈락토오스혈증과 유전성 과당 불내증의 결손 효소와 증상, 식이 대처를 쓰시오.\n원리 당을 인산화한 뒤 다음 효소가 없으면 당인산이 쌓여 독이 된다.\n답안\n1. 고전적 갈락토오스혈증은 galactose 1-phosphate uridylyltransferase(GALT) 결손이다.\n2. 쌓인 galactose가 galactitol로 환원되어 백내장을 일으키고 간 손상·지적 장애가 오므로 유당을 끊는다.\n3. 유전성 과당 불내증은 간 aldolase B 결손으로 fructose 1-phosphate가 쌓인다. ⓘ\n4. Pi가 F1P에 묶여 ATP가 고갈되고 저혈당이 오므로 과당과 자당을 끊는다. ⓘ\n질문 사슬\n1. 고전적 갈락토오스혈증의 결손 효소는? → 답: galactose 1-phosphate uridylyltransferase(GALT)다.\n2. 갈락토오스혈증에서 백내장을 일으키는 물질과, 식사에서 끊어야 할 당은? → 답: galactitol이 원인이며 유당을 끊는다.\n3. 유전성 과당 불내증의 결손 효소와 쌓이는 물질은? → 답: aldolase B 결손으로 fructose 1-phosphate가 쌓인다.\n4. 유전성 과당 불내증에서 Pi가 묶여 생기는 두 결과는? → 답: ATP 고갈과 저혈당이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 17,
+      "question": "[31. 갈락토오스혈증과 유전성 과당 불내증 (14장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\n\n쌓인 galactose가 （①）로 환원되어 （②）을 일으키고 간 손상·지적 장애가 오므로 （③）을 끊는다.",
+      "answer": [
+        "galactitol, 백내장, 유당",
+        "galactitol,백내장,유당",
+        "galactitol 백내장 유당",
+        "galactitol백내장유당"
+      ],
+      "keywords": [
+        "galactitol",
+        "백내장",
+        "유당"
+      ],
+      "explanation": "정답: galactitol, 백내장, 유당\n\n완성 문장: 쌓인 galactose가 「galactitol」로 환원되어 「백내장」을 일으키고 간 손상·지적 장애가 오므로 「유당」을 끊는다.\n\n— 개념 시트 —\n서술 문제 갈락토오스혈증과 유전성 과당 불내증의 결손 효소와 증상, 식이 대처를 쓰시오.\n원리 당을 인산화한 뒤 다음 효소가 없으면 당인산이 쌓여 독이 된다.\n답안\n1. 고전적 갈락토오스혈증은 galactose 1-phosphate uridylyltransferase(GALT) 결손이다.\n2. 쌓인 galactose가 galactitol로 환원되어 백내장을 일으키고 간 손상·지적 장애가 오므로 유당을 끊는다.\n3. 유전성 과당 불내증은 간 aldolase B 결손으로 fructose 1-phosphate가 쌓인다. ⓘ\n4. Pi가 F1P에 묶여 ATP가 고갈되고 저혈당이 오므로 과당과 자당을 끊는다. ⓘ\n질문 사슬\n1. 고전적 갈락토오스혈증의 결손 효소는? → 답: galactose 1-phosphate uridylyltransferase(GALT)다.\n2. 갈락토오스혈증에서 백내장을 일으키는 물질과, 식사에서 끊어야 할 당은? → 답: galactitol이 원인이며 유당을 끊는다.\n3. 유전성 과당 불내증의 결손 효소와 쌓이는 물질은? → 답: aldolase B 결손으로 fructose 1-phosphate가 쌓인다.\n4. 유전성 과당 불내증에서 Pi가 묶여 생기는 두 결과는? → 답: ATP 고갈과 저혈당이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 18,
+      "question": "[31. 갈락토오스혈증과 유전성 과당 불내증 (14장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 유전성 과당 불내증의 결손 효소와 쌓이는 물질은?\n\n유전성 과당 불내증은 간 （①） 결손으로 （②）가 쌓인다. ⓘ",
+      "answer": [
+        "aldolase B, fructose 1-phosphate",
+        "aldolase B,fructose 1-phosphate",
+        "aldolase B fructose 1-phosphate",
+        "aldolase Bfructose 1-phosphate",
+        "aldolaseB,fructose1-phosphate",
+        "aldolaseBfructose1-phosphate"
+      ],
+      "keywords": [
+        "aldolase B",
+        "fructose 1-phosphate"
+      ],
+      "explanation": "정답: aldolase B, fructose 1-phosphate\n\n완성 문장: 유전성 과당 불내증은 간 「aldolase B」 결손으로 「fructose 1-phosphate」가 쌓인다. ⓘ\n\n— 개념 시트 —\n서술 문제 갈락토오스혈증과 유전성 과당 불내증의 결손 효소와 증상, 식이 대처를 쓰시오.\n원리 당을 인산화한 뒤 다음 효소가 없으면 당인산이 쌓여 독이 된다.\n답안\n1. 고전적 갈락토오스혈증은 galactose 1-phosphate uridylyltransferase(GALT) 결손이다.\n2. 쌓인 galactose가 galactitol로 환원되어 백내장을 일으키고 간 손상·지적 장애가 오므로 유당을 끊는다.\n3. 유전성 과당 불내증은 간 aldolase B 결손으로 fructose 1-phosphate가 쌓인다. ⓘ\n4. Pi가 F1P에 묶여 ATP가 고갈되고 저혈당이 오므로 과당과 자당을 끊는다. ⓘ\n질문 사슬\n1. 고전적 갈락토오스혈증의 결손 효소는? → 답: galactose 1-phosphate uridylyltransferase(GALT)다.\n2. 갈락토오스혈증에서 백내장을 일으키는 물질과, 식사에서 끊어야 할 당은? → 답: galactitol이 원인이며 유당을 끊는다.\n3. 유전성 과당 불내증의 결손 효소와 쌓이는 물질은? → 답: aldolase B 결손으로 fructose 1-phosphate가 쌓인다.\n4. 유전성 과당 불내증에서 Pi가 묶여 생기는 두 결과는? → 답: ATP 고갈과 저혈당이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 19,
+      "question": "[31. 갈락토오스혈증과 유전성 과당 불내증 (14장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 유전성 과당 불내증에서 Pi가 묶여 생기는 두 결과는?\n\nPi가 F1P에 묶여 （①）가 고갈되고 （②）이 오므로 과당과 자당을 끊는다. ⓘ",
+      "answer": [
+        "ATP, 저혈당",
+        "ATP,저혈당",
+        "ATP 저혈당",
+        "ATP저혈당"
+      ],
+      "keywords": [
+        "ATP",
+        "저혈당"
+      ],
+      "explanation": "정답: ATP, 저혈당\n\n완성 문장: Pi가 F1P에 묶여 「ATP」가 고갈되고 「저혈당」이 오므로 과당과 자당을 끊는다. ⓘ\n\n— 개념 시트 —\n서술 문제 갈락토오스혈증과 유전성 과당 불내증의 결손 효소와 증상, 식이 대처를 쓰시오.\n원리 당을 인산화한 뒤 다음 효소가 없으면 당인산이 쌓여 독이 된다.\n답안\n1. 고전적 갈락토오스혈증은 galactose 1-phosphate uridylyltransferase(GALT) 결손이다.\n2. 쌓인 galactose가 galactitol로 환원되어 백내장을 일으키고 간 손상·지적 장애가 오므로 유당을 끊는다.\n3. 유전성 과당 불내증은 간 aldolase B 결손으로 fructose 1-phosphate가 쌓인다. ⓘ\n4. Pi가 F1P에 묶여 ATP가 고갈되고 저혈당이 오므로 과당과 자당을 끊는다. ⓘ\n질문 사슬\n1. 고전적 갈락토오스혈증의 결손 효소는? → 답: galactose 1-phosphate uridylyltransferase(GALT)다.\n2. 갈락토오스혈증에서 백내장을 일으키는 물질과, 식사에서 끊어야 할 당은? → 답: galactitol이 원인이며 유당을 끊는다.\n3. 유전성 과당 불내증의 결손 효소와 쌓이는 물질은? → 답: aldolase B 결손으로 fructose 1-phosphate가 쌓인다.\n4. 유전성 과당 불내증에서 Pi가 묶여 생기는 두 결과는? → 답: ATP 고갈과 저혈당이다.\n📌 예상 ★★"
+    },
+    {
+      "id": 20,
+      "question": "[31. 갈락토오스혈증과 유전성 과당 불내증 (14장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 고전적 갈락토오스혈증의 결손 효소는?",
+      "answer": [
+        "galactose 1-phosphate uridylyltransferase(GALT)다."
+      ],
+      "keywords": [
+        "galactose 1-phosphate uridylyltransferase(GALT)"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: galactose 1-phosphate uridylyltransferase(GALT)\n\n모범 답: galactose 1-phosphate uridylyltransferase(GALT)다.\n\n— 개념 시트 —\n서술 문제 갈락토오스혈증과 유전성 과당 불내증의 결손 효소와 증상, 식이 대처를 쓰시오.\n원리 당을 인산화한 뒤 다음 효소가 없으면 당인산이 쌓여 독이 된다.\n답안\n1. 고전적 갈락토오스혈증은 galactose 1-phosphate uridylyltransferase(GALT) 결손이다.\n2. 쌓인 galactose가 galactitol로 환원되어 백내장을 일으키고 간 손상·지적 장애가 오므로 유당을 끊는다.\n3. 유전성 과당 불내증은 간 aldolase B 결손으로 fructose 1-phosphate가 쌓인다. ⓘ\n4. Pi가 F1P에 묶여 ATP가 고갈되고 저혈당이 오므로 과당과 자당을 끊는다. ⓘ\n질문 사슬\n1. 고전적 갈락토오스혈증의 결손 효소는? → 답: galactose 1-phosphate uridylyltransferase(GALT)다.\n2. 갈락토오스혈증에서 백내장을 일으키는 물질과, 식사에서 끊어야 할 당은? → 답: galactitol이 원인이며 유당을 끊는다.\n3. 유전성 과당 불내증의 결손 효소와 쌓이는 물질은? → 답: aldolase B 결손으로 fructose 1-phosphate가 쌓인다.\n4. 유전성 과당 불내증에서 Pi가 묶여 생기는 두 결과는? → 답: ATP 고갈과 저혈당이다.\n📌 예상 ★★"
+    }
+  ],
+  "group": "생화학Ⅱ 중간 2 · 해당·포도당신생·글리코젠"
+}
