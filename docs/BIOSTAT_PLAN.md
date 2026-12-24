@@ -45,7 +45,8 @@ None. Types below are all "제안"; weights to be re-set when a past exam appear
 | 3 적용 | V7·V9, A, B | 2–3 | 6 decks |
 | 4 섞기 | all, across blocks, units hidden | 1–2 | 3 decks of 30 |
 | + 검정 고르기 drill | A only, after B3 and after B6 | — | 2 × 30 |
-≈ 23 decks, ≈ 550 questions. Built block by block in study order (B1 rotation 1 first), not all at once.
+≈ 23 decks, ≈ 550 questions.
+Difficulty curve (user 2026-12-25, `method/의약통계.md`): rotations 1–2 easy and plentiful (MC, hint lines in the stem, more cases per concept); rotation 3 hints removed; rotation 4 + a final 꼼꼼 점검 deck per block = typed answers, every output line, full calculations, all misconceptions. Built block by block in study order (B1 rotation 1 first), not all at once.
 
 ## 1-4. Wrong-option system
 Wrong options come from **confusable neighbors** (2-2) and from the common misreadings below (2-1):
