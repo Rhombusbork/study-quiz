@@ -1,0 +1,296 @@
+{
+  "deckId": "biochem2-65",
+  "subject": "생화학",
+  "title": "65. mRNA의 5′ cap과 3′ poly(A) · Splicing — spliceosome과 lariat · 대체 splicing과 β-thalassemia",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[137. mRNA의 5′ cap과 3′ poly(A) (26장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. mRNA 5′ cap을 이루는 변형 뉴클레오사이드와, 그것이 첫 뉴클레오타이드와 이어지는 결합은?",
+      "answer": [
+        "7-methylguanosine이 5′,5′-삼인산 결합으로 이어진다."
+      ],
+      "keywords": [
+        "7-methylguanosine",
+        "5′,5′-삼인산"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 7-methylguanosine, 5′,5′-삼인산\n\n모범 답: 7-methylguanosine이 5′,5′-삼인산 결합으로 이어진다.\n\n— 개념 시트 —\n서술 문제 진핵 mRNA의 5′ cap과 3′ poly(A) 꼬리의 구조·형성 과정·기능을 쓰시오.\n원리 막 만든 mRNA는 양 끝에 모자와 꼬리를 달아 분해 효소를 피하고 번역 장치에 알아보게 한다.\n답안\n1. 5′ cap은 7-methylguanosine이 mRNA 첫 뉴클레오타이드와 5′,5′-삼인산 결합으로 이어진 구조다.\n2. 5′ cap은 mRNA를 5′ exonuclease로부터 보호하고 번역 개시 때 리보솜 결합을 돕는다.\n3. 3′ 끝은 AAUAAA 서열 하류에서 잘린 뒤 poly(A) polymerase가 A를 80~250개 붙인다.\n4. 이 가공 효소들은 RNA Pol II의 CTD에 실려 전사와 동시에 일한다.\n질문 사슬\n1. mRNA 5′ cap을 이루는 변형 뉴클레오사이드와, 그것이 첫 뉴클레오타이드와 이어지는 결합은? → 답: 7-methylguanosine이 5′,5′-삼인산 결합으로 이어진다.\n2. 5′ cap이 mRNA를 보호하는 분해 효소와, 5′ cap이 돕는 번역 단계는? → 답: 5′ exonuclease로부터 보호하고 번역 개시를 돕는다.\n3. mRNA 3′ 절단 위치를 알리는 상류 보존 서열과, A를 붙이는 효소와, 붙는 A의 개수는? → 답: AAUAAA 서열이며 poly(A) polymerase가 80~250개를 붙인다.\n4. cap·poly(A) 가공 효소들을 실어 나르는 RNA Pol II 부위와, 이 가공이 일어나는 시점은? → 답: CTD에 실려 전사와 동시에 일어난다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 5′–5′ 결합이라 보통 3′–5′ 인산다이에스터와 방향이 반대. poly(A)는 주형 없이 붙는다. 세균 mRNA에는 cap이 없다."
+    },
+    {
+      "id": 2,
+      "question": "[137. mRNA의 5′ cap과 3′ poly(A) (26장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 5′ cap이 mRNA를 보호하는 분해 효소와, 5′ cap이 돕는 번역 단계는?",
+      "answer": [
+        "5′ exonuclease로부터 보호하고 번역 개시를 돕는다."
+      ],
+      "keywords": [
+        "5′ exonuclease",
+        "번역 개시"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 5′ exonuclease, 번역 개시\n\n모범 답: 5′ exonuclease로부터 보호하고 번역 개시를 돕는다.\n\n— 개념 시트 —\n서술 문제 진핵 mRNA의 5′ cap과 3′ poly(A) 꼬리의 구조·형성 과정·기능을 쓰시오.\n원리 막 만든 mRNA는 양 끝에 모자와 꼬리를 달아 분해 효소를 피하고 번역 장치에 알아보게 한다.\n답안\n1. 5′ cap은 7-methylguanosine이 mRNA 첫 뉴클레오타이드와 5′,5′-삼인산 결합으로 이어진 구조다.\n2. 5′ cap은 mRNA를 5′ exonuclease로부터 보호하고 번역 개시 때 리보솜 결합을 돕는다.\n3. 3′ 끝은 AAUAAA 서열 하류에서 잘린 뒤 poly(A) polymerase가 A를 80~250개 붙인다.\n4. 이 가공 효소들은 RNA Pol II의 CTD에 실려 전사와 동시에 일한다.\n질문 사슬\n1. mRNA 5′ cap을 이루는 변형 뉴클레오사이드와, 그것이 첫 뉴클레오타이드와 이어지는 결합은? → 답: 7-methylguanosine이 5′,5′-삼인산 결합으로 이어진다.\n2. 5′ cap이 mRNA를 보호하는 분해 효소와, 5′ cap이 돕는 번역 단계는? → 답: 5′ exonuclease로부터 보호하고 번역 개시를 돕는다.\n3. mRNA 3′ 절단 위치를 알리는 상류 보존 서열과, A를 붙이는 효소와, 붙는 A의 개수는? → 답: AAUAAA 서열이며 poly(A) polymerase가 80~250개를 붙인다.\n4. cap·poly(A) 가공 효소들을 실어 나르는 RNA Pol II 부위와, 이 가공이 일어나는 시점은? → 답: CTD에 실려 전사와 동시에 일어난다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 5′–5′ 결합이라 보통 3′–5′ 인산다이에스터와 방향이 반대. poly(A)는 주형 없이 붙는다. 세균 mRNA에는 cap이 없다."
+    },
+    {
+      "id": 3,
+      "question": "[137. mRNA의 5′ cap과 3′ poly(A) (26장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. mRNA 3′ 절단 위치를 알리는 상류 보존 서열과, A를 붙이는 효소와, 붙는 A의 개수는?",
+      "answer": [
+        "AAUAAA 서열이며 poly(A) polymerase가 80~250개를 붙인다."
+      ],
+      "keywords": [
+        "AAUAAA",
+        "poly(A) polymerase",
+        "80~250"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: AAUAAA, poly(A) polymerase, 80~250\n\n모범 답: AAUAAA 서열이며 poly(A) polymerase가 80~250개를 붙인다.\n\n— 개념 시트 —\n서술 문제 진핵 mRNA의 5′ cap과 3′ poly(A) 꼬리의 구조·형성 과정·기능을 쓰시오.\n원리 막 만든 mRNA는 양 끝에 모자와 꼬리를 달아 분해 효소를 피하고 번역 장치에 알아보게 한다.\n답안\n1. 5′ cap은 7-methylguanosine이 mRNA 첫 뉴클레오타이드와 5′,5′-삼인산 결합으로 이어진 구조다.\n2. 5′ cap은 mRNA를 5′ exonuclease로부터 보호하고 번역 개시 때 리보솜 결합을 돕는다.\n3. 3′ 끝은 AAUAAA 서열 하류에서 잘린 뒤 poly(A) polymerase가 A를 80~250개 붙인다.\n4. 이 가공 효소들은 RNA Pol II의 CTD에 실려 전사와 동시에 일한다.\n질문 사슬\n1. mRNA 5′ cap을 이루는 변형 뉴클레오사이드와, 그것이 첫 뉴클레오타이드와 이어지는 결합은? → 답: 7-methylguanosine이 5′,5′-삼인산 결합으로 이어진다.\n2. 5′ cap이 mRNA를 보호하는 분해 효소와, 5′ cap이 돕는 번역 단계는? → 답: 5′ exonuclease로부터 보호하고 번역 개시를 돕는다.\n3. mRNA 3′ 절단 위치를 알리는 상류 보존 서열과, A를 붙이는 효소와, 붙는 A의 개수는? → 답: AAUAAA 서열이며 poly(A) polymerase가 80~250개를 붙인다.\n4. cap·poly(A) 가공 효소들을 실어 나르는 RNA Pol II 부위와, 이 가공이 일어나는 시점은? → 답: CTD에 실려 전사와 동시에 일어난다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 5′–5′ 결합이라 보통 3′–5′ 인산다이에스터와 방향이 반대. poly(A)는 주형 없이 붙는다. 세균 mRNA에는 cap이 없다."
+    },
+    {
+      "id": 4,
+      "question": "[137. mRNA의 5′ cap과 3′ poly(A) (26장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. cap·poly(A) 가공 효소들을 실어 나르는 RNA Pol II 부위와, 이 가공이 일어나는 시점은?",
+      "answer": [
+        "CTD에 실려 전사와 동시에 일어난다."
+      ],
+      "keywords": [
+        "CTD",
+        "전사와 동시에"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: CTD, 전사와 동시에\n\n모범 답: CTD에 실려 전사와 동시에 일어난다.\n\n— 개념 시트 —\n서술 문제 진핵 mRNA의 5′ cap과 3′ poly(A) 꼬리의 구조·형성 과정·기능을 쓰시오.\n원리 막 만든 mRNA는 양 끝에 모자와 꼬리를 달아 분해 효소를 피하고 번역 장치에 알아보게 한다.\n답안\n1. 5′ cap은 7-methylguanosine이 mRNA 첫 뉴클레오타이드와 5′,5′-삼인산 결합으로 이어진 구조다.\n2. 5′ cap은 mRNA를 5′ exonuclease로부터 보호하고 번역 개시 때 리보솜 결합을 돕는다.\n3. 3′ 끝은 AAUAAA 서열 하류에서 잘린 뒤 poly(A) polymerase가 A를 80~250개 붙인다.\n4. 이 가공 효소들은 RNA Pol II의 CTD에 실려 전사와 동시에 일한다.\n질문 사슬\n1. mRNA 5′ cap을 이루는 변형 뉴클레오사이드와, 그것이 첫 뉴클레오타이드와 이어지는 결합은? → 답: 7-methylguanosine이 5′,5′-삼인산 결합으로 이어진다.\n2. 5′ cap이 mRNA를 보호하는 분해 효소와, 5′ cap이 돕는 번역 단계는? → 답: 5′ exonuclease로부터 보호하고 번역 개시를 돕는다.\n3. mRNA 3′ 절단 위치를 알리는 상류 보존 서열과, A를 붙이는 효소와, 붙는 A의 개수는? → 답: AAUAAA 서열이며 poly(A) polymerase가 80~250개를 붙인다.\n4. cap·poly(A) 가공 효소들을 실어 나르는 RNA Pol II 부위와, 이 가공이 일어나는 시점은? → 답: CTD에 실려 전사와 동시에 일어난다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 5′–5′ 결합이라 보통 3′–5′ 인산다이에스터와 방향이 반대. poly(A)는 주형 없이 붙는다. 세균 mRNA에는 cap이 없다."
+    },
+    {
+      "id": 5,
+      "question": "[137. mRNA의 5′ cap과 3′ poly(A) (26장)] 전체 서술: 진핵 mRNA의 5′ cap과 3′ poly(A) 꼬리의 구조·형성 과정·기능을 쓰시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. 5′ cap은 7-methylguanosine이 mRNA 첫 뉴클레오타이드와 5′,5′-삼인산 결합으로 이어진 구조다.\n2. 5′ cap은 mRNA를 5′ exonuclease로부터 보호하고 번역 개시 때 리보솜 결합을 돕는다.\n3. 3′ 끝은 AAUAAA 서열 하류에서 잘린 뒤 poly(A) polymerase가 A를 80~250개 붙인다.\n4. 이 가공 효소들은 RNA Pol II의 CTD에 실려 전사와 동시에 일한다."
+      ],
+      "keywords": [
+        "7-methylguanosine",
+        "5′,5′-삼인산",
+        "5′ exonuclease",
+        "번역 개시",
+        "AAUAAA",
+        "poly(A) polymerase",
+        "80~250",
+        "CTD",
+        "전사와 동시에"
+      ],
+      "explanation": "핵심어: 7-methylguanosine, 5′,5′-삼인산, 5′ exonuclease, 번역 개시, AAUAAA, poly(A) polymerase, 80~250, CTD, 전사와 동시에\n\n모범 답:\n1. 5′ cap은 7-methylguanosine이 mRNA 첫 뉴클레오타이드와 5′,5′-삼인산 결합으로 이어진 구조다.\n2. 5′ cap은 mRNA를 5′ exonuclease로부터 보호하고 번역 개시 때 리보솜 결합을 돕는다.\n3. 3′ 끝은 AAUAAA 서열 하류에서 잘린 뒤 poly(A) polymerase가 A를 80~250개 붙인다.\n4. 이 가공 효소들은 RNA Pol II의 CTD에 실려 전사와 동시에 일한다.\n\n— 개념 시트 —\n서술 문제 진핵 mRNA의 5′ cap과 3′ poly(A) 꼬리의 구조·형성 과정·기능을 쓰시오.\n원리 막 만든 mRNA는 양 끝에 모자와 꼬리를 달아 분해 효소를 피하고 번역 장치에 알아보게 한다.\n답안\n1. 5′ cap은 7-methylguanosine이 mRNA 첫 뉴클레오타이드와 5′,5′-삼인산 결합으로 이어진 구조다.\n2. 5′ cap은 mRNA를 5′ exonuclease로부터 보호하고 번역 개시 때 리보솜 결합을 돕는다.\n3. 3′ 끝은 AAUAAA 서열 하류에서 잘린 뒤 poly(A) polymerase가 A를 80~250개 붙인다.\n4. 이 가공 효소들은 RNA Pol II의 CTD에 실려 전사와 동시에 일한다.\n질문 사슬\n1. mRNA 5′ cap을 이루는 변형 뉴클레오사이드와, 그것이 첫 뉴클레오타이드와 이어지는 결합은? → 답: 7-methylguanosine이 5′,5′-삼인산 결합으로 이어진다.\n2. 5′ cap이 mRNA를 보호하는 분해 효소와, 5′ cap이 돕는 번역 단계는? → 답: 5′ exonuclease로부터 보호하고 번역 개시를 돕는다.\n3. mRNA 3′ 절단 위치를 알리는 상류 보존 서열과, A를 붙이는 효소와, 붙는 A의 개수는? → 답: AAUAAA 서열이며 poly(A) polymerase가 80~250개를 붙인다.\n4. cap·poly(A) 가공 효소들을 실어 나르는 RNA Pol II 부위와, 이 가공이 일어나는 시점은? → 답: CTD에 실려 전사와 동시에 일어난다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 5′–5′ 결합이라 보통 3′–5′ 인산다이에스터와 방향이 반대. poly(A)는 주형 없이 붙는다. 세균 mRNA에는 cap이 없다."
+    },
+    {
+      "id": 6,
+      "question": "[138. Splicing — spliceosome과 lariat (26장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 핵 pre-mRNA의 인트론을 제거하는 복합체와, 그것을 이루는 작은 핵 RNA–단백질 입자는?\n\n핵 pre-mRNA의 인트론은 （①） U1·U2·U4·U5·U6로 된 （②）이 제거한다.",
+      "answer": [
+        "snRNP, spliceosome",
+        "snRNP,spliceosome",
+        "snRNP spliceosome",
+        "snRNPspliceosome"
+      ],
+      "keywords": [
+        "snRNP",
+        "spliceosome"
+      ],
+      "explanation": "정답: snRNP, spliceosome\n\n완성 문장: 핵 pre-mRNA의 인트론은 「snRNP」 U1·U2·U4·U5·U6로 된 「spliceosome」이 제거한다.\n\n— 개념 시트 —\n서술 문제 spliceosome에 의한 pre-mRNA splicing의 두 단계 에스터 교환 반응을 설명하시오.\n원리 인트론은 두 번의 에스터 교환으로 잘려 나가는데, 인산다이에스터 결합 수가 그대로라 ATP 없이도 결합은 이어진다.\n답안\n1. 핵 pre-mRNA의 인트론은 snRNP U1·U2·U4·U5·U6로 된 spliceosome이 제거한다.\n2. 첫 단계에서 인트론 안 가지점 A의 2′-OH가 5′ splice site를 공격해 lariat(올가미) 중간체를 만든다.\n3. 둘째 단계에서 상류 쪽 조각 끝의 3′-OH가 3′ splice site를 공격해 두 엑손이 이어지고 인트론은 풀려난다.\n4. 인트론은 대개 5′ 끝이 GU, 3′ 끝이 AG다.\n질문 사슬\n1. 핵 pre-mRNA의 인트론을 제거하는 복합체와, 그것을 이루는 작은 핵 RNA–단백질 입자는? → 답: spliceosome이며 snRNP로 이루어진다.\n2. splicing 첫 단계에서 5′ splice site를 공격하는 인트론 안 뉴클레오타이드와 그 작용기, 그 결과 생기는 중간체는? → 답: 가지점 A의 2′-OH가 공격해 lariat(올가미)가 생긴다.\n3. splicing 둘째 단계에서 3′ splice site를 공격하는 작용기와, 그 결과 이어지는 것은? → 답: 상류 쪽 조각 끝의 3′-OH가 공격해 엑손이 이어진다.\n4. 핵 mRNA 인트론의 5′ 끝과 3′ 끝 두 염기는? → 답: 5′ 끝은 GU, 3′ 끝은 AG다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 가지점은 A(2′-OH), group I 인트론은 외부 guanosine의 3′-OH가 공격한다. spliceosome 조립·재배열에는 ATP가 쓰인다."
+    },
+    {
+      "id": 7,
+      "question": "[138. Splicing — spliceosome과 lariat (26장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. splicing 첫 단계에서 5′ splice site를 공격하는 인트론 안 뉴클레오타이드와 그 작용기, 그 결과 생기는 중간체는?\n\n첫 단계에서 인트론 안 （①）의 （②）가 5′ splice site를 공격해 （③） 중간체를 만든다.",
+      "answer": [
+        "가지점 A, 2′-OH, lariat(올가미)",
+        "가지점 A,2′-OH,lariat(올가미)",
+        "가지점 A 2′-OH lariat(올가미)",
+        "가지점 A2′-OHlariat(올가미)",
+        "가지점A,2′-OH,lariat(올가미)",
+        "가지점A2′-OHlariat(올가미)"
+      ],
+      "keywords": [
+        "가지점 A",
+        "2′-OH",
+        "lariat(올가미)"
+      ],
+      "explanation": "정답: 가지점 A, 2′-OH, lariat(올가미)\n\n완성 문장: 첫 단계에서 인트론 안 「가지점 A」의 「2′-OH」가 5′ splice site를 공격해 「lariat(올가미)」 중간체를 만든다.\n\n— 개념 시트 —\n서술 문제 spliceosome에 의한 pre-mRNA splicing의 두 단계 에스터 교환 반응을 설명하시오.\n원리 인트론은 두 번의 에스터 교환으로 잘려 나가는데, 인산다이에스터 결합 수가 그대로라 ATP 없이도 결합은 이어진다.\n답안\n1. 핵 pre-mRNA의 인트론은 snRNP U1·U2·U4·U5·U6로 된 spliceosome이 제거한다.\n2. 첫 단계에서 인트론 안 가지점 A의 2′-OH가 5′ splice site를 공격해 lariat(올가미) 중간체를 만든다.\n3. 둘째 단계에서 상류 쪽 조각 끝의 3′-OH가 3′ splice site를 공격해 두 엑손이 이어지고 인트론은 풀려난다.\n4. 인트론은 대개 5′ 끝이 GU, 3′ 끝이 AG다.\n질문 사슬\n1. 핵 pre-mRNA의 인트론을 제거하는 복합체와, 그것을 이루는 작은 핵 RNA–단백질 입자는? → 답: spliceosome이며 snRNP로 이루어진다.\n2. splicing 첫 단계에서 5′ splice site를 공격하는 인트론 안 뉴클레오타이드와 그 작용기, 그 결과 생기는 중간체는? → 답: 가지점 A의 2′-OH가 공격해 lariat(올가미)가 생긴다.\n3. splicing 둘째 단계에서 3′ splice site를 공격하는 작용기와, 그 결과 이어지는 것은? → 답: 상류 쪽 조각 끝의 3′-OH가 공격해 엑손이 이어진다.\n4. 핵 mRNA 인트론의 5′ 끝과 3′ 끝 두 염기는? → 답: 5′ 끝은 GU, 3′ 끝은 AG다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 가지점은 A(2′-OH), group I 인트론은 외부 guanosine의 3′-OH가 공격한다. spliceosome 조립·재배열에는 ATP가 쓰인다."
+    },
+    {
+      "id": 8,
+      "question": "[138. Splicing — spliceosome과 lariat (26장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. splicing 둘째 단계에서 3′ splice site를 공격하는 작용기와, 그 결과 이어지는 것은?\n\n둘째 단계에서 상류 쪽 조각 끝의 （①）가 3′ splice site를 공격해 두 （②）이 이어지고 인트론은 풀려난다.",
+      "answer": [
+        "3′-OH, 엑손",
+        "3′-OH,엑손",
+        "3′-OH 엑손",
+        "3′-OH엑손"
+      ],
+      "keywords": [
+        "3′-OH",
+        "엑손"
+      ],
+      "explanation": "정답: 3′-OH, 엑손\n\n완성 문장: 둘째 단계에서 상류 쪽 조각 끝의 「3′-OH」가 3′ splice site를 공격해 두 「엑손」이 이어지고 인트론은 풀려난다.\n\n— 개념 시트 —\n서술 문제 spliceosome에 의한 pre-mRNA splicing의 두 단계 에스터 교환 반응을 설명하시오.\n원리 인트론은 두 번의 에스터 교환으로 잘려 나가는데, 인산다이에스터 결합 수가 그대로라 ATP 없이도 결합은 이어진다.\n답안\n1. 핵 pre-mRNA의 인트론은 snRNP U1·U2·U4·U5·U6로 된 spliceosome이 제거한다.\n2. 첫 단계에서 인트론 안 가지점 A의 2′-OH가 5′ splice site를 공격해 lariat(올가미) 중간체를 만든다.\n3. 둘째 단계에서 상류 쪽 조각 끝의 3′-OH가 3′ splice site를 공격해 두 엑손이 이어지고 인트론은 풀려난다.\n4. 인트론은 대개 5′ 끝이 GU, 3′ 끝이 AG다.\n질문 사슬\n1. 핵 pre-mRNA의 인트론을 제거하는 복합체와, 그것을 이루는 작은 핵 RNA–단백질 입자는? → 답: spliceosome이며 snRNP로 이루어진다.\n2. splicing 첫 단계에서 5′ splice site를 공격하는 인트론 안 뉴클레오타이드와 그 작용기, 그 결과 생기는 중간체는? → 답: 가지점 A의 2′-OH가 공격해 lariat(올가미)가 생긴다.\n3. splicing 둘째 단계에서 3′ splice site를 공격하는 작용기와, 그 결과 이어지는 것은? → 답: 상류 쪽 조각 끝의 3′-OH가 공격해 엑손이 이어진다.\n4. 핵 mRNA 인트론의 5′ 끝과 3′ 끝 두 염기는? → 답: 5′ 끝은 GU, 3′ 끝은 AG다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 가지점은 A(2′-OH), group I 인트론은 외부 guanosine의 3′-OH가 공격한다. spliceosome 조립·재배열에는 ATP가 쓰인다."
+    },
+    {
+      "id": 9,
+      "question": "[138. Splicing — spliceosome과 lariat (26장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 핵 mRNA 인트론의 5′ 끝과 3′ 끝 두 염기는?\n\n인트론은 대개 5′ 끝이 （①）, 3′ 끝이 （②）다.",
+      "answer": [
+        "GU, AG",
+        "GU,AG",
+        "GU AG",
+        "GUAG"
+      ],
+      "keywords": [
+        "GU",
+        "AG"
+      ],
+      "explanation": "정답: GU, AG\n\n완성 문장: 인트론은 대개 5′ 끝이 「GU」, 3′ 끝이 「AG」다.\n\n— 개념 시트 —\n서술 문제 spliceosome에 의한 pre-mRNA splicing의 두 단계 에스터 교환 반응을 설명하시오.\n원리 인트론은 두 번의 에스터 교환으로 잘려 나가는데, 인산다이에스터 결합 수가 그대로라 ATP 없이도 결합은 이어진다.\n답안\n1. 핵 pre-mRNA의 인트론은 snRNP U1·U2·U4·U5·U6로 된 spliceosome이 제거한다.\n2. 첫 단계에서 인트론 안 가지점 A의 2′-OH가 5′ splice site를 공격해 lariat(올가미) 중간체를 만든다.\n3. 둘째 단계에서 상류 쪽 조각 끝의 3′-OH가 3′ splice site를 공격해 두 엑손이 이어지고 인트론은 풀려난다.\n4. 인트론은 대개 5′ 끝이 GU, 3′ 끝이 AG다.\n질문 사슬\n1. 핵 pre-mRNA의 인트론을 제거하는 복합체와, 그것을 이루는 작은 핵 RNA–단백질 입자는? → 답: spliceosome이며 snRNP로 이루어진다.\n2. splicing 첫 단계에서 5′ splice site를 공격하는 인트론 안 뉴클레오타이드와 그 작용기, 그 결과 생기는 중간체는? → 답: 가지점 A의 2′-OH가 공격해 lariat(올가미)가 생긴다.\n3. splicing 둘째 단계에서 3′ splice site를 공격하는 작용기와, 그 결과 이어지는 것은? → 답: 상류 쪽 조각 끝의 3′-OH가 공격해 엑손이 이어진다.\n4. 핵 mRNA 인트론의 5′ 끝과 3′ 끝 두 염기는? → 답: 5′ 끝은 GU, 3′ 끝은 AG다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 가지점은 A(2′-OH), group I 인트론은 외부 guanosine의 3′-OH가 공격한다. spliceosome 조립·재배열에는 ATP가 쓰인다."
+    },
+    {
+      "id": 10,
+      "question": "[138. Splicing — spliceosome과 lariat (26장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 핵 pre-mRNA의 인트론을 제거하는 복합체와, 그것을 이루는 작은 핵 RNA–단백질 입자는?",
+      "answer": [
+        "spliceosome이며 snRNP로 이루어진다."
+      ],
+      "keywords": [
+        "spliceosome",
+        "snRNP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: spliceosome, snRNP\n\n모범 답: spliceosome이며 snRNP로 이루어진다.\n\n— 개념 시트 —\n서술 문제 spliceosome에 의한 pre-mRNA splicing의 두 단계 에스터 교환 반응을 설명하시오.\n원리 인트론은 두 번의 에스터 교환으로 잘려 나가는데, 인산다이에스터 결합 수가 그대로라 ATP 없이도 결합은 이어진다.\n답안\n1. 핵 pre-mRNA의 인트론은 snRNP U1·U2·U4·U5·U6로 된 spliceosome이 제거한다.\n2. 첫 단계에서 인트론 안 가지점 A의 2′-OH가 5′ splice site를 공격해 lariat(올가미) 중간체를 만든다.\n3. 둘째 단계에서 상류 쪽 조각 끝의 3′-OH가 3′ splice site를 공격해 두 엑손이 이어지고 인트론은 풀려난다.\n4. 인트론은 대개 5′ 끝이 GU, 3′ 끝이 AG다.\n질문 사슬\n1. 핵 pre-mRNA의 인트론을 제거하는 복합체와, 그것을 이루는 작은 핵 RNA–단백질 입자는? → 답: spliceosome이며 snRNP로 이루어진다.\n2. splicing 첫 단계에서 5′ splice site를 공격하는 인트론 안 뉴클레오타이드와 그 작용기, 그 결과 생기는 중간체는? → 답: 가지점 A의 2′-OH가 공격해 lariat(올가미)가 생긴다.\n3. splicing 둘째 단계에서 3′ splice site를 공격하는 작용기와, 그 결과 이어지는 것은? → 답: 상류 쪽 조각 끝의 3′-OH가 공격해 엑손이 이어진다.\n4. 핵 mRNA 인트론의 5′ 끝과 3′ 끝 두 염기는? → 답: 5′ 끝은 GU, 3′ 끝은 AG다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 가지점은 A(2′-OH), group I 인트론은 외부 guanosine의 3′-OH가 공격한다. spliceosome 조립·재배열에는 ATP가 쓰인다."
+    },
+    {
+      "id": 11,
+      "question": "[138. Splicing — spliceosome과 lariat (26장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. splicing 첫 단계에서 5′ splice site를 공격하는 인트론 안 뉴클레오타이드와 그 작용기, 그 결과 생기는 중간체는?",
+      "answer": [
+        "가지점 A의 2′-OH가 공격해 lariat(올가미)가 생긴다."
+      ],
+      "keywords": [
+        "가지점 A",
+        "2′-OH",
+        "lariat(올가미)"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: 가지점 A, 2′-OH, lariat(올가미)\n\n모범 답: 가지점 A의 2′-OH가 공격해 lariat(올가미)가 생긴다.\n\n— 개념 시트 —\n서술 문제 spliceosome에 의한 pre-mRNA splicing의 두 단계 에스터 교환 반응을 설명하시오.\n원리 인트론은 두 번의 에스터 교환으로 잘려 나가는데, 인산다이에스터 결합 수가 그대로라 ATP 없이도 결합은 이어진다.\n답안\n1. 핵 pre-mRNA의 인트론은 snRNP U1·U2·U4·U5·U6로 된 spliceosome이 제거한다.\n2. 첫 단계에서 인트론 안 가지점 A의 2′-OH가 5′ splice site를 공격해 lariat(올가미) 중간체를 만든다.\n3. 둘째 단계에서 상류 쪽 조각 끝의 3′-OH가 3′ splice site를 공격해 두 엑손이 이어지고 인트론은 풀려난다.\n4. 인트론은 대개 5′ 끝이 GU, 3′ 끝이 AG다.\n질문 사슬\n1. 핵 pre-mRNA의 인트론을 제거하는 복합체와, 그것을 이루는 작은 핵 RNA–단백질 입자는? → 답: spliceosome이며 snRNP로 이루어진다.\n2. splicing 첫 단계에서 5′ splice site를 공격하는 인트론 안 뉴클레오타이드와 그 작용기, 그 결과 생기는 중간체는? → 답: 가지점 A의 2′-OH가 공격해 lariat(올가미)가 생긴다.\n3. splicing 둘째 단계에서 3′ splice site를 공격하는 작용기와, 그 결과 이어지는 것은? → 답: 상류 쪽 조각 끝의 3′-OH가 공격해 엑손이 이어진다.\n4. 핵 mRNA 인트론의 5′ 끝과 3′ 끝 두 염기는? → 답: 5′ 끝은 GU, 3′ 끝은 AG다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 가지점은 A(2′-OH), group I 인트론은 외부 guanosine의 3′-OH가 공격한다. spliceosome 조립·재배열에는 ATP가 쓰인다."
+    },
+    {
+      "id": 12,
+      "question": "[138. Splicing — spliceosome과 lariat (26장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. splicing 둘째 단계에서 3′ splice site를 공격하는 작용기와, 그 결과 이어지는 것은?",
+      "answer": [
+        "상류 쪽 조각 끝의 3′-OH가 공격해 엑손이 이어진다."
+      ],
+      "keywords": [
+        "3′-OH",
+        "엑손"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 3′-OH, 엑손\n\n모범 답: 상류 쪽 조각 끝의 3′-OH가 공격해 엑손이 이어진다.\n\n— 개념 시트 —\n서술 문제 spliceosome에 의한 pre-mRNA splicing의 두 단계 에스터 교환 반응을 설명하시오.\n원리 인트론은 두 번의 에스터 교환으로 잘려 나가는데, 인산다이에스터 결합 수가 그대로라 ATP 없이도 결합은 이어진다.\n답안\n1. 핵 pre-mRNA의 인트론은 snRNP U1·U2·U4·U5·U6로 된 spliceosome이 제거한다.\n2. 첫 단계에서 인트론 안 가지점 A의 2′-OH가 5′ splice site를 공격해 lariat(올가미) 중간체를 만든다.\n3. 둘째 단계에서 상류 쪽 조각 끝의 3′-OH가 3′ splice site를 공격해 두 엑손이 이어지고 인트론은 풀려난다.\n4. 인트론은 대개 5′ 끝이 GU, 3′ 끝이 AG다.\n질문 사슬\n1. 핵 pre-mRNA의 인트론을 제거하는 복합체와, 그것을 이루는 작은 핵 RNA–단백질 입자는? → 답: spliceosome이며 snRNP로 이루어진다.\n2. splicing 첫 단계에서 5′ splice site를 공격하는 인트론 안 뉴클레오타이드와 그 작용기, 그 결과 생기는 중간체는? → 답: 가지점 A의 2′-OH가 공격해 lariat(올가미)가 생긴다.\n3. splicing 둘째 단계에서 3′ splice site를 공격하는 작용기와, 그 결과 이어지는 것은? → 답: 상류 쪽 조각 끝의 3′-OH가 공격해 엑손이 이어진다.\n4. 핵 mRNA 인트론의 5′ 끝과 3′ 끝 두 염기는? → 답: 5′ 끝은 GU, 3′ 끝은 AG다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 가지점은 A(2′-OH), group I 인트론은 외부 guanosine의 3′-OH가 공격한다. spliceosome 조립·재배열에는 ATP가 쓰인다."
+    },
+    {
+      "id": 13,
+      "question": "[138. Splicing — spliceosome과 lariat (26장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 핵 mRNA 인트론의 5′ 끝과 3′ 끝 두 염기는?",
+      "answer": [
+        "5′ 끝은 GU, 3′ 끝은 AG다."
+      ],
+      "keywords": [
+        "GU",
+        "AG"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: GU, AG\n\n모범 답: 5′ 끝은 GU, 3′ 끝은 AG다.\n\n— 개념 시트 —\n서술 문제 spliceosome에 의한 pre-mRNA splicing의 두 단계 에스터 교환 반응을 설명하시오.\n원리 인트론은 두 번의 에스터 교환으로 잘려 나가는데, 인산다이에스터 결합 수가 그대로라 ATP 없이도 결합은 이어진다.\n답안\n1. 핵 pre-mRNA의 인트론은 snRNP U1·U2·U4·U5·U6로 된 spliceosome이 제거한다.\n2. 첫 단계에서 인트론 안 가지점 A의 2′-OH가 5′ splice site를 공격해 lariat(올가미) 중간체를 만든다.\n3. 둘째 단계에서 상류 쪽 조각 끝의 3′-OH가 3′ splice site를 공격해 두 엑손이 이어지고 인트론은 풀려난다.\n4. 인트론은 대개 5′ 끝이 GU, 3′ 끝이 AG다.\n질문 사슬\n1. 핵 pre-mRNA의 인트론을 제거하는 복합체와, 그것을 이루는 작은 핵 RNA–단백질 입자는? → 답: spliceosome이며 snRNP로 이루어진다.\n2. splicing 첫 단계에서 5′ splice site를 공격하는 인트론 안 뉴클레오타이드와 그 작용기, 그 결과 생기는 중간체는? → 답: 가지점 A의 2′-OH가 공격해 lariat(올가미)가 생긴다.\n3. splicing 둘째 단계에서 3′ splice site를 공격하는 작용기와, 그 결과 이어지는 것은? → 답: 상류 쪽 조각 끝의 3′-OH가 공격해 엑손이 이어진다.\n4. 핵 mRNA 인트론의 5′ 끝과 3′ 끝 두 염기는? → 답: 5′ 끝은 GU, 3′ 끝은 AG다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 가지점은 A(2′-OH), group I 인트론은 외부 guanosine의 3′-OH가 공격한다. spliceosome 조립·재배열에는 ATP가 쓰인다."
+    },
+    {
+      "id": 14,
+      "question": "[138. Splicing — spliceosome과 lariat (26장)] 전체 서술: spliceosome에 의한 pre-mRNA splicing의 두 단계 에스터 교환 반응을 설명하시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. 핵 pre-mRNA의 인트론은 snRNP U1·U2·U4·U5·U6로 된 spliceosome이 제거한다.\n2. 첫 단계에서 인트론 안 가지점 A의 2′-OH가 5′ splice site를 공격해 lariat(올가미) 중간체를 만든다.\n3. 둘째 단계에서 상류 쪽 조각 끝의 3′-OH가 3′ splice site를 공격해 두 엑손이 이어지고 인트론은 풀려난다.\n4. 인트론은 대개 5′ 끝이 GU, 3′ 끝이 AG다."
+      ],
+      "keywords": [
+        "snRNP",
+        "spliceosome",
+        "가지점 A",
+        "2′-OH",
+        "lariat(올가미)",
+        "3′-OH",
+        "엑손",
+        "GU",
+        "AG"
+      ],
+      "explanation": "핵심어: snRNP, spliceosome, 가지점 A, 2′-OH, lariat(올가미), 3′-OH, 엑손, GU, AG\n\n모범 답:\n1. 핵 pre-mRNA의 인트론은 snRNP U1·U2·U4·U5·U6로 된 spliceosome이 제거한다.\n2. 첫 단계에서 인트론 안 가지점 A의 2′-OH가 5′ splice site를 공격해 lariat(올가미) 중간체를 만든다.\n3. 둘째 단계에서 상류 쪽 조각 끝의 3′-OH가 3′ splice site를 공격해 두 엑손이 이어지고 인트론은 풀려난다.\n4. 인트론은 대개 5′ 끝이 GU, 3′ 끝이 AG다.\n\n— 개념 시트 —\n서술 문제 spliceosome에 의한 pre-mRNA splicing의 두 단계 에스터 교환 반응을 설명하시오.\n원리 인트론은 두 번의 에스터 교환으로 잘려 나가는데, 인산다이에스터 결합 수가 그대로라 ATP 없이도 결합은 이어진다.\n답안\n1. 핵 pre-mRNA의 인트론은 snRNP U1·U2·U4·U5·U6로 된 spliceosome이 제거한다.\n2. 첫 단계에서 인트론 안 가지점 A의 2′-OH가 5′ splice site를 공격해 lariat(올가미) 중간체를 만든다.\n3. 둘째 단계에서 상류 쪽 조각 끝의 3′-OH가 3′ splice site를 공격해 두 엑손이 이어지고 인트론은 풀려난다.\n4. 인트론은 대개 5′ 끝이 GU, 3′ 끝이 AG다.\n질문 사슬\n1. 핵 pre-mRNA의 인트론을 제거하는 복합체와, 그것을 이루는 작은 핵 RNA–단백질 입자는? → 답: spliceosome이며 snRNP로 이루어진다.\n2. splicing 첫 단계에서 5′ splice site를 공격하는 인트론 안 뉴클레오타이드와 그 작용기, 그 결과 생기는 중간체는? → 답: 가지점 A의 2′-OH가 공격해 lariat(올가미)가 생긴다.\n3. splicing 둘째 단계에서 3′ splice site를 공격하는 작용기와, 그 결과 이어지는 것은? → 답: 상류 쪽 조각 끝의 3′-OH가 공격해 엑손이 이어진다.\n4. 핵 mRNA 인트론의 5′ 끝과 3′ 끝 두 염기는? → 답: 5′ 끝은 GU, 3′ 끝은 AG다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 가지점은 A(2′-OH), group I 인트론은 외부 guanosine의 3′-OH가 공격한다. spliceosome 조립·재배열에는 ATP가 쓰인다."
+    },
+    {
+      "id": 15,
+      "question": "[139. 대체 splicing과 β-thalassemia (26장)] 빈칸에 들어갈 말은?\nQ. 한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 과정은?\n\n한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 것을 （①）이라 한다.",
+      "answer": [
+        "대체 splicing",
+        "대체splicing"
+      ],
+      "keywords": [
+        "대체 splicing"
+      ],
+      "explanation": "정답: 대체 splicing\n\n완성 문장: 한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 것을 「대체 splicing」이라 한다.\n\n— 개념 시트 —\n서술 문제 대체 splicing의 의미를 예와 함께 쓰고, β-thalassemia 일부가 splice site 돌연변이로 생기는 이유를 설명하시오.\n원리 엑손을 어떻게 잇느냐에 따라 한 유전자에서 여러 단백질이 나오고, 잇는 자리가 망가지면 단백질이 제대로 나오지 않는다.\n답안\n1. 한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 것을 대체 splicing이라 한다.\n2. 같은 유전자에서 갑상선은 calcitonin을, 뇌는 CGRP를 만든다.\n3. β-globin 유전자의 splice site 돌연변이는 인트론을 남기거나 숨은 자리를 써서 β 사슬을 모자라게 해 β-thalassemia를 일으킨다 ⓘ.\n4. 대체 splicing 덕분에 사람은 유전자 수보다 단백질 종류가 훨씬 많다.\n질문 사슬\n1. 한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 과정은? → 답: 대체 splicing이다.\n2. calcitonin 유전자가 갑상선과 뇌에서 각각 만드는 산물은? → 답: 갑상선은 calcitonin, 뇌는 CGRP를 만든다.\n3. β 사슬 부족 질환을 일으키는 β-globin 유전자 돌연변이 자리와, 그 질환은? → 답: splice site 돌연변이이며 질환은 β-thalassemia다.\n4. 대체 splicing 덕분에 사람에서 유전자 수보다 훨씬 많아지는 것은? → 답: 단백질 종류다.\n📌 예상 ★★ (전사·RNA 가공·저해제)\n⚠️ 함정: CGRP = calcitonin 유전자 관련 펩타이드(혈관 확장, 편두통 표적 ⓘ). 대체 splicing은 엑손 선택이고, 같은 엑손 순서는 바뀌지 않는다."
+    },
+    {
+      "id": 16,
+      "question": "[139. 대체 splicing과 β-thalassemia (26장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\n\n같은 유전자에서 갑상선은 （①）을, 뇌는 （②）를 만든다.",
+      "answer": [
+        "calcitonin, CGRP",
+        "calcitonin,CGRP",
+        "calcitonin CGRP",
+        "calcitoninCGRP"
+      ],
+      "keywords": [
+        "calcitonin",
+        "CGRP"
+      ],
+      "explanation": "정답: calcitonin, CGRP\n\n완성 문장: 같은 유전자에서 갑상선은 「calcitonin」을, 뇌는 「CGRP」를 만든다.\n\n— 개념 시트 —\n서술 문제 대체 splicing의 의미를 예와 함께 쓰고, β-thalassemia 일부가 splice site 돌연변이로 생기는 이유를 설명하시오.\n원리 엑손을 어떻게 잇느냐에 따라 한 유전자에서 여러 단백질이 나오고, 잇는 자리가 망가지면 단백질이 제대로 나오지 않는다.\n답안\n1. 한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 것을 대체 splicing이라 한다.\n2. 같은 유전자에서 갑상선은 calcitonin을, 뇌는 CGRP를 만든다.\n3. β-globin 유전자의 splice site 돌연변이는 인트론을 남기거나 숨은 자리를 써서 β 사슬을 모자라게 해 β-thalassemia를 일으킨다 ⓘ.\n4. 대체 splicing 덕분에 사람은 유전자 수보다 단백질 종류가 훨씬 많다.\n질문 사슬\n1. 한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 과정은? → 답: 대체 splicing이다.\n2. calcitonin 유전자가 갑상선과 뇌에서 각각 만드는 산물은? → 답: 갑상선은 calcitonin, 뇌는 CGRP를 만든다.\n3. β 사슬 부족 질환을 일으키는 β-globin 유전자 돌연변이 자리와, 그 질환은? → 답: splice site 돌연변이이며 질환은 β-thalassemia다.\n4. 대체 splicing 덕분에 사람에서 유전자 수보다 훨씬 많아지는 것은? → 답: 단백질 종류다.\n📌 예상 ★★ (전사·RNA 가공·저해제)\n⚠️ 함정: CGRP = calcitonin 유전자 관련 펩타이드(혈관 확장, 편두통 표적 ⓘ). 대체 splicing은 엑손 선택이고, 같은 엑손 순서는 바뀌지 않는다."
+    },
+    {
+      "id": 17,
+      "question": "[139. 대체 splicing과 β-thalassemia (26장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. β 사슬 부족 질환을 일으키는 β-globin 유전자 돌연변이 자리와, 그 질환은?\n\nβ-globin 유전자의 （①） 돌연변이는 인트론을 남기거나 숨은 자리를 써서 β 사슬을 모자라게 해 （②）를 일으킨다 ⓘ.",
+      "answer": [
+        "splice site, β-thalassemia",
+        "splice site,β-thalassemia",
+        "splice site β-thalassemia",
+        "splice siteβ-thalassemia",
+        "splicesite,β-thalassemia",
+        "splicesiteβ-thalassemia"
+      ],
+      "keywords": [
+        "splice site",
+        "β-thalassemia"
+      ],
+      "explanation": "정답: splice site, β-thalassemia\n\n완성 문장: β-globin 유전자의 「splice site」 돌연변이는 인트론을 남기거나 숨은 자리를 써서 β 사슬을 모자라게 해 「β-thalassemia」를 일으킨다 ⓘ.\n\n— 개념 시트 —\n서술 문제 대체 splicing의 의미를 예와 함께 쓰고, β-thalassemia 일부가 splice site 돌연변이로 생기는 이유를 설명하시오.\n원리 엑손을 어떻게 잇느냐에 따라 한 유전자에서 여러 단백질이 나오고, 잇는 자리가 망가지면 단백질이 제대로 나오지 않는다.\n답안\n1. 한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 것을 대체 splicing이라 한다.\n2. 같은 유전자에서 갑상선은 calcitonin을, 뇌는 CGRP를 만든다.\n3. β-globin 유전자의 splice site 돌연변이는 인트론을 남기거나 숨은 자리를 써서 β 사슬을 모자라게 해 β-thalassemia를 일으킨다 ⓘ.\n4. 대체 splicing 덕분에 사람은 유전자 수보다 단백질 종류가 훨씬 많다.\n질문 사슬\n1. 한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 과정은? → 답: 대체 splicing이다.\n2. calcitonin 유전자가 갑상선과 뇌에서 각각 만드는 산물은? → 답: 갑상선은 calcitonin, 뇌는 CGRP를 만든다.\n3. β 사슬 부족 질환을 일으키는 β-globin 유전자 돌연변이 자리와, 그 질환은? → 답: splice site 돌연변이이며 질환은 β-thalassemia다.\n4. 대체 splicing 덕분에 사람에서 유전자 수보다 훨씬 많아지는 것은? → 답: 단백질 종류다.\n📌 예상 ★★ (전사·RNA 가공·저해제)\n⚠️ 함정: CGRP = calcitonin 유전자 관련 펩타이드(혈관 확장, 편두통 표적 ⓘ). 대체 splicing은 엑손 선택이고, 같은 엑손 순서는 바뀌지 않는다."
+    },
+    {
+      "id": 18,
+      "question": "[139. 대체 splicing과 β-thalassemia (26장)] 빈칸에 들어갈 말은?\nQ. 대체 splicing 덕분에 사람에서 유전자 수보다 훨씬 많아지는 것은?\n\n대체 splicing 덕분에 사람은 유전자 수보다 （①）가 훨씬 많다.",
+      "answer": [
+        "단백질 종류",
+        "단백질종류"
+      ],
+      "keywords": [
+        "단백질 종류"
+      ],
+      "explanation": "정답: 단백질 종류\n\n완성 문장: 대체 splicing 덕분에 사람은 유전자 수보다 「단백질 종류」가 훨씬 많다.\n\n— 개념 시트 —\n서술 문제 대체 splicing의 의미를 예와 함께 쓰고, β-thalassemia 일부가 splice site 돌연변이로 생기는 이유를 설명하시오.\n원리 엑손을 어떻게 잇느냐에 따라 한 유전자에서 여러 단백질이 나오고, 잇는 자리가 망가지면 단백질이 제대로 나오지 않는다.\n답안\n1. 한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 것을 대체 splicing이라 한다.\n2. 같은 유전자에서 갑상선은 calcitonin을, 뇌는 CGRP를 만든다.\n3. β-globin 유전자의 splice site 돌연변이는 인트론을 남기거나 숨은 자리를 써서 β 사슬을 모자라게 해 β-thalassemia를 일으킨다 ⓘ.\n4. 대체 splicing 덕분에 사람은 유전자 수보다 단백질 종류가 훨씬 많다.\n질문 사슬\n1. 한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 과정은? → 답: 대체 splicing이다.\n2. calcitonin 유전자가 갑상선과 뇌에서 각각 만드는 산물은? → 답: 갑상선은 calcitonin, 뇌는 CGRP를 만든다.\n3. β 사슬 부족 질환을 일으키는 β-globin 유전자 돌연변이 자리와, 그 질환은? → 답: splice site 돌연변이이며 질환은 β-thalassemia다.\n4. 대체 splicing 덕분에 사람에서 유전자 수보다 훨씬 많아지는 것은? → 답: 단백질 종류다.\n📌 예상 ★★ (전사·RNA 가공·저해제)\n⚠️ 함정: CGRP = calcitonin 유전자 관련 펩타이드(혈관 확장, 편두통 표적 ⓘ). 대체 splicing은 엑손 선택이고, 같은 엑손 순서는 바뀌지 않는다."
+    },
+    {
+      "id": 19,
+      "question": "[139. 대체 splicing과 β-thalassemia (26장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 과정은?",
+      "answer": [
+        "대체 splicing이다."
+      ],
+      "keywords": [
+        "대체 splicing"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 대체 splicing\n\n모범 답: 대체 splicing이다.\n\n— 개념 시트 —\n서술 문제 대체 splicing의 의미를 예와 함께 쓰고, β-thalassemia 일부가 splice site 돌연변이로 생기는 이유를 설명하시오.\n원리 엑손을 어떻게 잇느냐에 따라 한 유전자에서 여러 단백질이 나오고, 잇는 자리가 망가지면 단백질이 제대로 나오지 않는다.\n답안\n1. 한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 것을 대체 splicing이라 한다.\n2. 같은 유전자에서 갑상선은 calcitonin을, 뇌는 CGRP를 만든다.\n3. β-globin 유전자의 splice site 돌연변이는 인트론을 남기거나 숨은 자리를 써서 β 사슬을 모자라게 해 β-thalassemia를 일으킨다 ⓘ.\n4. 대체 splicing 덕분에 사람은 유전자 수보다 단백질 종류가 훨씬 많다.\n질문 사슬\n1. 한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 과정은? → 답: 대체 splicing이다.\n2. calcitonin 유전자가 갑상선과 뇌에서 각각 만드는 산물은? → 답: 갑상선은 calcitonin, 뇌는 CGRP를 만든다.\n3. β 사슬 부족 질환을 일으키는 β-globin 유전자 돌연변이 자리와, 그 질환은? → 답: splice site 돌연변이이며 질환은 β-thalassemia다.\n4. 대체 splicing 덕분에 사람에서 유전자 수보다 훨씬 많아지는 것은? → 답: 단백질 종류다.\n📌 예상 ★★ (전사·RNA 가공·저해제)\n⚠️ 함정: CGRP = calcitonin 유전자 관련 펩타이드(혈관 확장, 편두통 표적 ⓘ). 대체 splicing은 엑손 선택이고, 같은 엑손 순서는 바뀌지 않는다."
+    },
+    {
+      "id": 20,
+      "question": "[139. 대체 splicing과 β-thalassemia (26장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. calcitonin 유전자가 갑상선과 뇌에서 각각 만드는 산물은?",
+      "answer": [
+        "갑상선은 calcitonin, 뇌는 CGRP를 만든다."
+      ],
+      "keywords": [
+        "calcitonin",
+        "CGRP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: calcitonin, CGRP\n\n모범 답: 갑상선은 calcitonin, 뇌는 CGRP를 만든다.\n\n— 개념 시트 —\n서술 문제 대체 splicing의 의미를 예와 함께 쓰고, β-thalassemia 일부가 splice site 돌연변이로 생기는 이유를 설명하시오.\n원리 엑손을 어떻게 잇느냐에 따라 한 유전자에서 여러 단백질이 나오고, 잇는 자리가 망가지면 단백질이 제대로 나오지 않는다.\n답안\n1. 한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 것을 대체 splicing이라 한다.\n2. 같은 유전자에서 갑상선은 calcitonin을, 뇌는 CGRP를 만든다.\n3. β-globin 유전자의 splice site 돌연변이는 인트론을 남기거나 숨은 자리를 써서 β 사슬을 모자라게 해 β-thalassemia를 일으킨다 ⓘ.\n4. 대체 splicing 덕분에 사람은 유전자 수보다 단백질 종류가 훨씬 많다.\n질문 사슬\n1. 한 pre-mRNA의 엑손을 다르게 이어 여러 mRNA를 만드는 과정은? → 답: 대체 splicing이다.\n2. calcitonin 유전자가 갑상선과 뇌에서 각각 만드는 산물은? → 답: 갑상선은 calcitonin, 뇌는 CGRP를 만든다.\n3. β 사슬 부족 질환을 일으키는 β-globin 유전자 돌연변이 자리와, 그 질환은? → 답: splice site 돌연변이이며 질환은 β-thalassemia다.\n4. 대체 splicing 덕분에 사람에서 유전자 수보다 훨씬 많아지는 것은? → 답: 단백질 종류다.\n📌 예상 ★★ (전사·RNA 가공·저해제)\n⚠️ 함정: CGRP = calcitonin 유전자 관련 펩타이드(혈관 확장, 편두통 표적 ⓘ). 대체 splicing은 엑손 선택이고, 같은 엑손 순서는 바뀌지 않는다."
+    }
+  ],
+  "group": "생화학Ⅱ 기말 3 · 전사·번역·저해제"
+}

@@ -1,0 +1,325 @@
+{
+  "deckId": "biochem2-71",
+  "subject": "생화학",
+  "title": "71. 유비퀴틴–프로테아솜과 bortezomib · 세균 단백질 합성 저해 항생제 · Puromycin",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[150. 유비퀴틴–프로테아솜과 bortezomib (27장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 유비퀴틴 표지 단백질을 분해하는 복합체와, 실제로 자르는 핵심 입자는?\n\n（①）은 19S 조절 입자가 표적을 알아보고 펼치며, （②） 핵심 입자가 짧은 펩타이드로 자른다.",
+      "answer": [
+        "26S 프로테아솜, 20S",
+        "26S 프로테아솜,20S",
+        "26S 프로테아솜 20S",
+        "26S 프로테아솜20S",
+        "26S프로테아솜,20S",
+        "26S프로테아솜20S"
+      ],
+      "keywords": [
+        "26S 프로테아솜",
+        "20S"
+      ],
+      "explanation": "정답: 26S 프로테아솜, 20S\n\n완성 문장: 「26S 프로테아솜」은 19S 조절 입자가 표적을 알아보고 펼치며, 「20S」 핵심 입자가 짧은 펩타이드로 자른다.\n\n— 개념 시트 —\n서술 문제 유비퀴틴–프로테아솜에 의한 단백질 분해 과정을 E1·E2·E3와 26S 프로테아솜으로 쓰고, bortezomib의 표적을 쓰시오.\n원리 버릴 단백질에 유비퀴틴 꼬리표를 사슬로 달면, 프로테아솜이 그 꼬리표를 보고 ATP를 써서 잘게 썬다.\n답안\n1. 76개 아미노산의 유비퀴틴은 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 유비퀴틴은 E2로 넘겨지고, E3가 기질을 골라 그 Lys에 유비퀴틴을 잇는다.\n3. 이를 반복해 Lys48로 이어진 다중유비퀴틴 사슬이 달린 단백질이 분해 표적이 된다.\n4. 26S 프로테아솜은 19S 조절 입자가 표적을 알아보고 펼치며, 20S 핵심 입자가 짧은 펩타이드로 자른다.\n5. 항암제 bortezomib은 20S의 β5 활성을 막아 다발성 골수종 치료에 쓴다 ⓘ.\n질문 사슬\n1. 76개 아미노산의 분해 표지 단백질과, 그것을 활성화하는 효소와 에너지원과, 활성화 때 생기는 결합은? → 답: 유비퀴틴을 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 활성화된 유비퀴틴을 넘겨받는 효소와, 기질을 골라 유비퀴틴을 잇는 효소와, 유비퀴틴이 붙는 기질 아미노산은? → 답: E2가 넘겨받고 E3가 기질의 Lys에 잇는다.\n3. 분해 표적이 되는 유비퀴틴 사슬의 종류와, 그 사슬의 연결 잔기는? → 답: 다중유비퀴틴 사슬이며 Lys48로 이어진다.\n4. 유비퀴틴 표지 단백질을 분해하는 복합체와, 실제로 자르는 핵심 입자는? → 답: 26S 프로테아솜이며 20S 핵심 입자가 자른다.\n5. 20S 프로테아솜을 막는 항암제와, 그 표적 활성과, 치료 질환은? → 답: bortezomib이 β5 활성을 막아 다발성 골수종을 치료한다.\n📌 예상 ★★★ (단백질 합성 기전)\n⚠️ 함정: 기질 특이성은 E3가 정한다(E3가 가장 많다). N말단 아미노산에 따라 반감기가 달라진다(N-end rule). 세균에는 유비퀴틴이 없다."
+    },
+    {
+      "id": 2,
+      "question": "[150. 유비퀴틴–프로테아솜과 bortezomib (27장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 20S 프로테아솜을 막는 항암제와, 그 표적 활성과, 치료 질환은?\n\n항암제 （①）은 20S의 （②） 활성을 막아 （③） 치료에 쓴다 ⓘ.",
+      "answer": [
+        "bortezomib, β5, 다발성 골수종",
+        "bortezomib,β5,다발성 골수종",
+        "bortezomib β5 다발성 골수종",
+        "bortezomibβ5다발성 골수종",
+        "bortezomib,β5,다발성골수종",
+        "bortezomibβ5다발성골수종"
+      ],
+      "keywords": [
+        "bortezomib",
+        "β5",
+        "다발성 골수종"
+      ],
+      "explanation": "정답: bortezomib, β5, 다발성 골수종\n\n완성 문장: 항암제 「bortezomib」은 20S의 「β5」 활성을 막아 「다발성 골수종」 치료에 쓴다 ⓘ.\n\n— 개념 시트 —\n서술 문제 유비퀴틴–프로테아솜에 의한 단백질 분해 과정을 E1·E2·E3와 26S 프로테아솜으로 쓰고, bortezomib의 표적을 쓰시오.\n원리 버릴 단백질에 유비퀴틴 꼬리표를 사슬로 달면, 프로테아솜이 그 꼬리표를 보고 ATP를 써서 잘게 썬다.\n답안\n1. 76개 아미노산의 유비퀴틴은 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 유비퀴틴은 E2로 넘겨지고, E3가 기질을 골라 그 Lys에 유비퀴틴을 잇는다.\n3. 이를 반복해 Lys48로 이어진 다중유비퀴틴 사슬이 달린 단백질이 분해 표적이 된다.\n4. 26S 프로테아솜은 19S 조절 입자가 표적을 알아보고 펼치며, 20S 핵심 입자가 짧은 펩타이드로 자른다.\n5. 항암제 bortezomib은 20S의 β5 활성을 막아 다발성 골수종 치료에 쓴다 ⓘ.\n질문 사슬\n1. 76개 아미노산의 분해 표지 단백질과, 그것을 활성화하는 효소와 에너지원과, 활성화 때 생기는 결합은? → 답: 유비퀴틴을 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 활성화된 유비퀴틴을 넘겨받는 효소와, 기질을 골라 유비퀴틴을 잇는 효소와, 유비퀴틴이 붙는 기질 아미노산은? → 답: E2가 넘겨받고 E3가 기질의 Lys에 잇는다.\n3. 분해 표적이 되는 유비퀴틴 사슬의 종류와, 그 사슬의 연결 잔기는? → 답: 다중유비퀴틴 사슬이며 Lys48로 이어진다.\n4. 유비퀴틴 표지 단백질을 분해하는 복합체와, 실제로 자르는 핵심 입자는? → 답: 26S 프로테아솜이며 20S 핵심 입자가 자른다.\n5. 20S 프로테아솜을 막는 항암제와, 그 표적 활성과, 치료 질환은? → 답: bortezomib이 β5 활성을 막아 다발성 골수종을 치료한다.\n📌 예상 ★★★ (단백질 합성 기전)\n⚠️ 함정: 기질 특이성은 E3가 정한다(E3가 가장 많다). N말단 아미노산에 따라 반감기가 달라진다(N-end rule). 세균에는 유비퀴틴이 없다."
+    },
+    {
+      "id": 3,
+      "question": "[150. 유비퀴틴–프로테아솜과 bortezomib (27장)] 질문에 답하시오 (핵심어 4개 중 3개 이상 들어가면 정답)\nQ. 76개 아미노산의 분해 표지 단백질과, 그것을 활성화하는 효소와 에너지원과, 활성화 때 생기는 결합은?",
+      "answer": [
+        "유비퀴틴을 E1이 ATP로 활성화해 thioester로 붙든다."
+      ],
+      "keywords": [
+        "유비퀴틴",
+        "E1",
+        "ATP",
+        "thioester"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: 유비퀴틴, E1, ATP, thioester\n\n모범 답: 유비퀴틴을 E1이 ATP로 활성화해 thioester로 붙든다.\n\n— 개념 시트 —\n서술 문제 유비퀴틴–프로테아솜에 의한 단백질 분해 과정을 E1·E2·E3와 26S 프로테아솜으로 쓰고, bortezomib의 표적을 쓰시오.\n원리 버릴 단백질에 유비퀴틴 꼬리표를 사슬로 달면, 프로테아솜이 그 꼬리표를 보고 ATP를 써서 잘게 썬다.\n답안\n1. 76개 아미노산의 유비퀴틴은 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 유비퀴틴은 E2로 넘겨지고, E3가 기질을 골라 그 Lys에 유비퀴틴을 잇는다.\n3. 이를 반복해 Lys48로 이어진 다중유비퀴틴 사슬이 달린 단백질이 분해 표적이 된다.\n4. 26S 프로테아솜은 19S 조절 입자가 표적을 알아보고 펼치며, 20S 핵심 입자가 짧은 펩타이드로 자른다.\n5. 항암제 bortezomib은 20S의 β5 활성을 막아 다발성 골수종 치료에 쓴다 ⓘ.\n질문 사슬\n1. 76개 아미노산의 분해 표지 단백질과, 그것을 활성화하는 효소와 에너지원과, 활성화 때 생기는 결합은? → 답: 유비퀴틴을 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 활성화된 유비퀴틴을 넘겨받는 효소와, 기질을 골라 유비퀴틴을 잇는 효소와, 유비퀴틴이 붙는 기질 아미노산은? → 답: E2가 넘겨받고 E3가 기질의 Lys에 잇는다.\n3. 분해 표적이 되는 유비퀴틴 사슬의 종류와, 그 사슬의 연결 잔기는? → 답: 다중유비퀴틴 사슬이며 Lys48로 이어진다.\n4. 유비퀴틴 표지 단백질을 분해하는 복합체와, 실제로 자르는 핵심 입자는? → 답: 26S 프로테아솜이며 20S 핵심 입자가 자른다.\n5. 20S 프로테아솜을 막는 항암제와, 그 표적 활성과, 치료 질환은? → 답: bortezomib이 β5 활성을 막아 다발성 골수종을 치료한다.\n📌 예상 ★★★ (단백질 합성 기전)\n⚠️ 함정: 기질 특이성은 E3가 정한다(E3가 가장 많다). N말단 아미노산에 따라 반감기가 달라진다(N-end rule). 세균에는 유비퀴틴이 없다."
+    },
+    {
+      "id": 4,
+      "question": "[150. 유비퀴틴–프로테아솜과 bortezomib (27장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 활성화된 유비퀴틴을 넘겨받는 효소와, 기질을 골라 유비퀴틴을 잇는 효소와, 유비퀴틴이 붙는 기질 아미노산은?",
+      "answer": [
+        "E2가 넘겨받고 E3가 기질의 Lys에 잇는다."
+      ],
+      "keywords": [
+        "E2",
+        "E3",
+        "Lys"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: E2, E3, Lys\n\n모범 답: E2가 넘겨받고 E3가 기질의 Lys에 잇는다.\n\n— 개념 시트 —\n서술 문제 유비퀴틴–프로테아솜에 의한 단백질 분해 과정을 E1·E2·E3와 26S 프로테아솜으로 쓰고, bortezomib의 표적을 쓰시오.\n원리 버릴 단백질에 유비퀴틴 꼬리표를 사슬로 달면, 프로테아솜이 그 꼬리표를 보고 ATP를 써서 잘게 썬다.\n답안\n1. 76개 아미노산의 유비퀴틴은 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 유비퀴틴은 E2로 넘겨지고, E3가 기질을 골라 그 Lys에 유비퀴틴을 잇는다.\n3. 이를 반복해 Lys48로 이어진 다중유비퀴틴 사슬이 달린 단백질이 분해 표적이 된다.\n4. 26S 프로테아솜은 19S 조절 입자가 표적을 알아보고 펼치며, 20S 핵심 입자가 짧은 펩타이드로 자른다.\n5. 항암제 bortezomib은 20S의 β5 활성을 막아 다발성 골수종 치료에 쓴다 ⓘ.\n질문 사슬\n1. 76개 아미노산의 분해 표지 단백질과, 그것을 활성화하는 효소와 에너지원과, 활성화 때 생기는 결합은? → 답: 유비퀴틴을 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 활성화된 유비퀴틴을 넘겨받는 효소와, 기질을 골라 유비퀴틴을 잇는 효소와, 유비퀴틴이 붙는 기질 아미노산은? → 답: E2가 넘겨받고 E3가 기질의 Lys에 잇는다.\n3. 분해 표적이 되는 유비퀴틴 사슬의 종류와, 그 사슬의 연결 잔기는? → 답: 다중유비퀴틴 사슬이며 Lys48로 이어진다.\n4. 유비퀴틴 표지 단백질을 분해하는 복합체와, 실제로 자르는 핵심 입자는? → 답: 26S 프로테아솜이며 20S 핵심 입자가 자른다.\n5. 20S 프로테아솜을 막는 항암제와, 그 표적 활성과, 치료 질환은? → 답: bortezomib이 β5 활성을 막아 다발성 골수종을 치료한다.\n📌 예상 ★★★ (단백질 합성 기전)\n⚠️ 함정: 기질 특이성은 E3가 정한다(E3가 가장 많다). N말단 아미노산에 따라 반감기가 달라진다(N-end rule). 세균에는 유비퀴틴이 없다."
+    },
+    {
+      "id": 5,
+      "question": "[150. 유비퀴틴–프로테아솜과 bortezomib (27장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 분해 표적이 되는 유비퀴틴 사슬의 종류와, 그 사슬의 연결 잔기는?",
+      "answer": [
+        "다중유비퀴틴 사슬이며 Lys48로 이어진다."
+      ],
+      "keywords": [
+        "다중유비퀴틴",
+        "Lys48"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 다중유비퀴틴, Lys48\n\n모범 답: 다중유비퀴틴 사슬이며 Lys48로 이어진다.\n\n— 개념 시트 —\n서술 문제 유비퀴틴–프로테아솜에 의한 단백질 분해 과정을 E1·E2·E3와 26S 프로테아솜으로 쓰고, bortezomib의 표적을 쓰시오.\n원리 버릴 단백질에 유비퀴틴 꼬리표를 사슬로 달면, 프로테아솜이 그 꼬리표를 보고 ATP를 써서 잘게 썬다.\n답안\n1. 76개 아미노산의 유비퀴틴은 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 유비퀴틴은 E2로 넘겨지고, E3가 기질을 골라 그 Lys에 유비퀴틴을 잇는다.\n3. 이를 반복해 Lys48로 이어진 다중유비퀴틴 사슬이 달린 단백질이 분해 표적이 된다.\n4. 26S 프로테아솜은 19S 조절 입자가 표적을 알아보고 펼치며, 20S 핵심 입자가 짧은 펩타이드로 자른다.\n5. 항암제 bortezomib은 20S의 β5 활성을 막아 다발성 골수종 치료에 쓴다 ⓘ.\n질문 사슬\n1. 76개 아미노산의 분해 표지 단백질과, 그것을 활성화하는 효소와 에너지원과, 활성화 때 생기는 결합은? → 답: 유비퀴틴을 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 활성화된 유비퀴틴을 넘겨받는 효소와, 기질을 골라 유비퀴틴을 잇는 효소와, 유비퀴틴이 붙는 기질 아미노산은? → 답: E2가 넘겨받고 E3가 기질의 Lys에 잇는다.\n3. 분해 표적이 되는 유비퀴틴 사슬의 종류와, 그 사슬의 연결 잔기는? → 답: 다중유비퀴틴 사슬이며 Lys48로 이어진다.\n4. 유비퀴틴 표지 단백질을 분해하는 복합체와, 실제로 자르는 핵심 입자는? → 답: 26S 프로테아솜이며 20S 핵심 입자가 자른다.\n5. 20S 프로테아솜을 막는 항암제와, 그 표적 활성과, 치료 질환은? → 답: bortezomib이 β5 활성을 막아 다발성 골수종을 치료한다.\n📌 예상 ★★★ (단백질 합성 기전)\n⚠️ 함정: 기질 특이성은 E3가 정한다(E3가 가장 많다). N말단 아미노산에 따라 반감기가 달라진다(N-end rule). 세균에는 유비퀴틴이 없다."
+    },
+    {
+      "id": 6,
+      "question": "[150. 유비퀴틴–프로테아솜과 bortezomib (27장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 유비퀴틴 표지 단백질을 분해하는 복합체와, 실제로 자르는 핵심 입자는?",
+      "answer": [
+        "26S 프로테아솜이며 20S 핵심 입자가 자른다."
+      ],
+      "keywords": [
+        "26S 프로테아솜",
+        "20S"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 26S 프로테아솜, 20S\n\n모범 답: 26S 프로테아솜이며 20S 핵심 입자가 자른다.\n\n— 개념 시트 —\n서술 문제 유비퀴틴–프로테아솜에 의한 단백질 분해 과정을 E1·E2·E3와 26S 프로테아솜으로 쓰고, bortezomib의 표적을 쓰시오.\n원리 버릴 단백질에 유비퀴틴 꼬리표를 사슬로 달면, 프로테아솜이 그 꼬리표를 보고 ATP를 써서 잘게 썬다.\n답안\n1. 76개 아미노산의 유비퀴틴은 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 유비퀴틴은 E2로 넘겨지고, E3가 기질을 골라 그 Lys에 유비퀴틴을 잇는다.\n3. 이를 반복해 Lys48로 이어진 다중유비퀴틴 사슬이 달린 단백질이 분해 표적이 된다.\n4. 26S 프로테아솜은 19S 조절 입자가 표적을 알아보고 펼치며, 20S 핵심 입자가 짧은 펩타이드로 자른다.\n5. 항암제 bortezomib은 20S의 β5 활성을 막아 다발성 골수종 치료에 쓴다 ⓘ.\n질문 사슬\n1. 76개 아미노산의 분해 표지 단백질과, 그것을 활성화하는 효소와 에너지원과, 활성화 때 생기는 결합은? → 답: 유비퀴틴을 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 활성화된 유비퀴틴을 넘겨받는 효소와, 기질을 골라 유비퀴틴을 잇는 효소와, 유비퀴틴이 붙는 기질 아미노산은? → 답: E2가 넘겨받고 E3가 기질의 Lys에 잇는다.\n3. 분해 표적이 되는 유비퀴틴 사슬의 종류와, 그 사슬의 연결 잔기는? → 답: 다중유비퀴틴 사슬이며 Lys48로 이어진다.\n4. 유비퀴틴 표지 단백질을 분해하는 복합체와, 실제로 자르는 핵심 입자는? → 답: 26S 프로테아솜이며 20S 핵심 입자가 자른다.\n5. 20S 프로테아솜을 막는 항암제와, 그 표적 활성과, 치료 질환은? → 답: bortezomib이 β5 활성을 막아 다발성 골수종을 치료한다.\n📌 예상 ★★★ (단백질 합성 기전)\n⚠️ 함정: 기질 특이성은 E3가 정한다(E3가 가장 많다). N말단 아미노산에 따라 반감기가 달라진다(N-end rule). 세균에는 유비퀴틴이 없다."
+    },
+    {
+      "id": 7,
+      "question": "[150. 유비퀴틴–프로테아솜과 bortezomib (27장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 20S 프로테아솜을 막는 항암제와, 그 표적 활성과, 치료 질환은?",
+      "answer": [
+        "bortezomib이 β5 활성을 막아 다발성 골수종을 치료한다."
+      ],
+      "keywords": [
+        "bortezomib",
+        "β5",
+        "다발성 골수종"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: bortezomib, β5, 다발성 골수종\n\n모범 답: bortezomib이 β5 활성을 막아 다발성 골수종을 치료한다.\n\n— 개념 시트 —\n서술 문제 유비퀴틴–프로테아솜에 의한 단백질 분해 과정을 E1·E2·E3와 26S 프로테아솜으로 쓰고, bortezomib의 표적을 쓰시오.\n원리 버릴 단백질에 유비퀴틴 꼬리표를 사슬로 달면, 프로테아솜이 그 꼬리표를 보고 ATP를 써서 잘게 썬다.\n답안\n1. 76개 아미노산의 유비퀴틴은 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 유비퀴틴은 E2로 넘겨지고, E3가 기질을 골라 그 Lys에 유비퀴틴을 잇는다.\n3. 이를 반복해 Lys48로 이어진 다중유비퀴틴 사슬이 달린 단백질이 분해 표적이 된다.\n4. 26S 프로테아솜은 19S 조절 입자가 표적을 알아보고 펼치며, 20S 핵심 입자가 짧은 펩타이드로 자른다.\n5. 항암제 bortezomib은 20S의 β5 활성을 막아 다발성 골수종 치료에 쓴다 ⓘ.\n질문 사슬\n1. 76개 아미노산의 분해 표지 단백질과, 그것을 활성화하는 효소와 에너지원과, 활성화 때 생기는 결합은? → 답: 유비퀴틴을 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 활성화된 유비퀴틴을 넘겨받는 효소와, 기질을 골라 유비퀴틴을 잇는 효소와, 유비퀴틴이 붙는 기질 아미노산은? → 답: E2가 넘겨받고 E3가 기질의 Lys에 잇는다.\n3. 분해 표적이 되는 유비퀴틴 사슬의 종류와, 그 사슬의 연결 잔기는? → 답: 다중유비퀴틴 사슬이며 Lys48로 이어진다.\n4. 유비퀴틴 표지 단백질을 분해하는 복합체와, 실제로 자르는 핵심 입자는? → 답: 26S 프로테아솜이며 20S 핵심 입자가 자른다.\n5. 20S 프로테아솜을 막는 항암제와, 그 표적 활성과, 치료 질환은? → 답: bortezomib이 β5 활성을 막아 다발성 골수종을 치료한다.\n📌 예상 ★★★ (단백질 합성 기전)\n⚠️ 함정: 기질 특이성은 E3가 정한다(E3가 가장 많다). N말단 아미노산에 따라 반감기가 달라진다(N-end rule). 세균에는 유비퀴틴이 없다."
+    },
+    {
+      "id": 8,
+      "question": "[150. 유비퀴틴–프로테아솜과 bortezomib (27장)] 전체 서술: 유비퀴틴–프로테아솜에 의한 단백질 분해 과정을 E1·E2·E3와 26S 프로테아솜으로 쓰고, bortezomib의 표적을 쓰시오. (핵심어 14개 모두 들어가야 정답)",
+      "answer": [
+        "1. 76개 아미노산의 유비퀴틴은 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 유비퀴틴은 E2로 넘겨지고, E3가 기질을 골라 그 Lys에 유비퀴틴을 잇는다.\n3. 이를 반복해 Lys48로 이어진 다중유비퀴틴 사슬이 달린 단백질이 분해 표적이 된다.\n4. 26S 프로테아솜은 19S 조절 입자가 표적을 알아보고 펼치며, 20S 핵심 입자가 짧은 펩타이드로 자른다.\n5. 항암제 bortezomib은 20S의 β5 활성을 막아 다발성 골수종 치료에 쓴다 ⓘ."
+      ],
+      "keywords": [
+        "유비퀴틴",
+        "E1",
+        "ATP",
+        "thioester",
+        "E2",
+        "E3",
+        "Lys",
+        "Lys48",
+        "다중유비퀴틴",
+        "26S 프로테아솜",
+        "20S",
+        "bortezomib",
+        "β5",
+        "다발성 골수종"
+      ],
+      "explanation": "핵심어: 유비퀴틴, E1, ATP, thioester, E2, E3, Lys, Lys48, 다중유비퀴틴, 26S 프로테아솜, 20S, bortezomib, β5, 다발성 골수종\n\n모범 답:\n1. 76개 아미노산의 유비퀴틴은 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 유비퀴틴은 E2로 넘겨지고, E3가 기질을 골라 그 Lys에 유비퀴틴을 잇는다.\n3. 이를 반복해 Lys48로 이어진 다중유비퀴틴 사슬이 달린 단백질이 분해 표적이 된다.\n4. 26S 프로테아솜은 19S 조절 입자가 표적을 알아보고 펼치며, 20S 핵심 입자가 짧은 펩타이드로 자른다.\n5. 항암제 bortezomib은 20S의 β5 활성을 막아 다발성 골수종 치료에 쓴다 ⓘ.\n\n— 개념 시트 —\n서술 문제 유비퀴틴–프로테아솜에 의한 단백질 분해 과정을 E1·E2·E3와 26S 프로테아솜으로 쓰고, bortezomib의 표적을 쓰시오.\n원리 버릴 단백질에 유비퀴틴 꼬리표를 사슬로 달면, 프로테아솜이 그 꼬리표를 보고 ATP를 써서 잘게 썬다.\n답안\n1. 76개 아미노산의 유비퀴틴은 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 유비퀴틴은 E2로 넘겨지고, E3가 기질을 골라 그 Lys에 유비퀴틴을 잇는다.\n3. 이를 반복해 Lys48로 이어진 다중유비퀴틴 사슬이 달린 단백질이 분해 표적이 된다.\n4. 26S 프로테아솜은 19S 조절 입자가 표적을 알아보고 펼치며, 20S 핵심 입자가 짧은 펩타이드로 자른다.\n5. 항암제 bortezomib은 20S의 β5 활성을 막아 다발성 골수종 치료에 쓴다 ⓘ.\n질문 사슬\n1. 76개 아미노산의 분해 표지 단백질과, 그것을 활성화하는 효소와 에너지원과, 활성화 때 생기는 결합은? → 답: 유비퀴틴을 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 활성화된 유비퀴틴을 넘겨받는 효소와, 기질을 골라 유비퀴틴을 잇는 효소와, 유비퀴틴이 붙는 기질 아미노산은? → 답: E2가 넘겨받고 E3가 기질의 Lys에 잇는다.\n3. 분해 표적이 되는 유비퀴틴 사슬의 종류와, 그 사슬의 연결 잔기는? → 답: 다중유비퀴틴 사슬이며 Lys48로 이어진다.\n4. 유비퀴틴 표지 단백질을 분해하는 복합체와, 실제로 자르는 핵심 입자는? → 답: 26S 프로테아솜이며 20S 핵심 입자가 자른다.\n5. 20S 프로테아솜을 막는 항암제와, 그 표적 활성과, 치료 질환은? → 답: bortezomib이 β5 활성을 막아 다발성 골수종을 치료한다.\n📌 예상 ★★★ (단백질 합성 기전)\n⚠️ 함정: 기질 특이성은 E3가 정한다(E3가 가장 많다). N말단 아미노산에 따라 반감기가 달라진다(N-end rule). 세균에는 유비퀴틴이 없다."
+    },
+    {
+      "id": 9,
+      "question": "[151. 세균 단백질 합성 저해 항생제 (27장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\n\n（①）은 30S의 （②）에 aminoacyl-tRNA가 들어오는 것을 막는다.",
+      "answer": [
+        "tetracycline, A 자리",
+        "tetracycline,A 자리",
+        "tetracycline A 자리",
+        "tetracyclineA 자리",
+        "tetracycline,A자리",
+        "tetracyclineA자리"
+      ],
+      "keywords": [
+        "tetracycline",
+        "A 자리"
+      ],
+      "explanation": "정답: tetracycline, A 자리\n\n완성 문장: 「tetracycline」은 30S의 「A 자리」에 aminoacyl-tRNA가 들어오는 것을 막는다.\n\n— 개념 시트 —\n서술 문제 tetracycline, streptomycin, chloramphenicol, erythromycin의 표적(리보솜 소단위)과 저해 단계를 각각 쓰시오.\n원리 세균 70S와 진핵 80S 리보솜의 작은 차이를 노린 약이라 사람 세포질 단백질 합성은 거의 건드리지 않는다.\n답안\n1. tetracycline은 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는다.\n2. aminoglycoside인 streptomycin은 30S에 붙어 낮은 농도에서 암호 오독을, 높은 농도에서 개시 억제를 일으킨다.\n3. chloramphenicol은 50S의 peptidyl transferase를 막으며, 세균과 미토콘드리아·엽록체 리보솜엔 듣지만 진핵 세포질 리보솜엔 듣지 않는다.\n4. macrolide인 erythromycin은 50S의 출구 터널에 붙어 사슬 연장을 막는다 ⓘ.\n질문 사슬\n1. 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는 항생제는? → 답: tetracycline이다.\n2. 30S에 붙는 aminoglycoside 항생제와, 그것이 낮은 농도와 높은 농도에서 일으키는 작용은? → 답: streptomycin이며 낮은 농도에서 암호 오독, 높은 농도에서 개시 억제를 일으킨다.\n3. 50S의 펩타이드 결합 형성 활성을 막는 항생제와, 그 활성의 이름과, 이 약이 함께 막는 진핵 세포소기관의 리보솜은? → 답: chloramphenicol이 peptidyl transferase를 막고 미토콘드리아 리보솜도 막는다.\n4. 50S 출구 터널에 붙어 사슬 연장을 막는 macrolide 항생제와, 그것이 붙는 자리는? → 답: erythromycin이 출구 터널에 붙는다.\n📌 예상 ★★★ (단백질 합성 저해제·독소)\n⚠️ 함정: 30S = tetracycline·streptomycin(aminoglycoside), 50S = chloramphenicol·erythromycin(macrolide). chloramphenicol의 미토콘드리아 저해 → 골수 억제·회색아기증후군 ⓘ."
+    },
+    {
+      "id": 10,
+      "question": "[151. 세균 단백질 합성 저해 항생제 (27장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 30S에 붙는 aminoglycoside 항생제와, 그것이 낮은 농도와 높은 농도에서 일으키는 작용은?\n\naminoglycoside인 （①）은 30S에 붙어 낮은 농도에서 （②）을, 높은 농도에서 （③） 억제를 일으킨다.",
+      "answer": [
+        "streptomycin, 암호 오독, 개시",
+        "streptomycin,암호 오독,개시",
+        "streptomycin 암호 오독 개시",
+        "streptomycin암호 오독개시",
+        "streptomycin,암호오독,개시",
+        "streptomycin암호오독개시"
+      ],
+      "keywords": [
+        "streptomycin",
+        "암호 오독",
+        "개시"
+      ],
+      "explanation": "정답: streptomycin, 암호 오독, 개시\n\n완성 문장: aminoglycoside인 「streptomycin」은 30S에 붙어 낮은 농도에서 「암호 오독」을, 높은 농도에서 「개시」 억제를 일으킨다.\n\n— 개념 시트 —\n서술 문제 tetracycline, streptomycin, chloramphenicol, erythromycin의 표적(리보솜 소단위)과 저해 단계를 각각 쓰시오.\n원리 세균 70S와 진핵 80S 리보솜의 작은 차이를 노린 약이라 사람 세포질 단백질 합성은 거의 건드리지 않는다.\n답안\n1. tetracycline은 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는다.\n2. aminoglycoside인 streptomycin은 30S에 붙어 낮은 농도에서 암호 오독을, 높은 농도에서 개시 억제를 일으킨다.\n3. chloramphenicol은 50S의 peptidyl transferase를 막으며, 세균과 미토콘드리아·엽록체 리보솜엔 듣지만 진핵 세포질 리보솜엔 듣지 않는다.\n4. macrolide인 erythromycin은 50S의 출구 터널에 붙어 사슬 연장을 막는다 ⓘ.\n질문 사슬\n1. 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는 항생제는? → 답: tetracycline이다.\n2. 30S에 붙는 aminoglycoside 항생제와, 그것이 낮은 농도와 높은 농도에서 일으키는 작용은? → 답: streptomycin이며 낮은 농도에서 암호 오독, 높은 농도에서 개시 억제를 일으킨다.\n3. 50S의 펩타이드 결합 형성 활성을 막는 항생제와, 그 활성의 이름과, 이 약이 함께 막는 진핵 세포소기관의 리보솜은? → 답: chloramphenicol이 peptidyl transferase를 막고 미토콘드리아 리보솜도 막는다.\n4. 50S 출구 터널에 붙어 사슬 연장을 막는 macrolide 항생제와, 그것이 붙는 자리는? → 답: erythromycin이 출구 터널에 붙는다.\n📌 예상 ★★★ (단백질 합성 저해제·독소)\n⚠️ 함정: 30S = tetracycline·streptomycin(aminoglycoside), 50S = chloramphenicol·erythromycin(macrolide). chloramphenicol의 미토콘드리아 저해 → 골수 억제·회색아기증후군 ⓘ."
+    },
+    {
+      "id": 11,
+      "question": "[151. 세균 단백질 합성 저해 항생제 (27장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 50S의 펩타이드 결합 형성 활성을 막는 항생제와, 그 활성의 이름과, 이 약이 함께 막는 진핵 세포소기관의 리보솜은?\n\n（①）은 50S의 （②）를 막으며, 세균과 （③）·엽록체 리보솜엔 듣지만 진핵 세포질 리보솜엔 듣지 않는다.",
+      "answer": [
+        "chloramphenicol, peptidyl transferase, 미토콘드리아",
+        "chloramphenicol,peptidyl transferase,미토콘드리아",
+        "chloramphenicol peptidyl transferase 미토콘드리아",
+        "chloramphenicolpeptidyl transferase미토콘드리아",
+        "chloramphenicol,peptidyltransferase,미토콘드리아",
+        "chloramphenicolpeptidyltransferase미토콘드리아"
+      ],
+      "keywords": [
+        "chloramphenicol",
+        "peptidyl transferase",
+        "미토콘드리아"
+      ],
+      "explanation": "정답: chloramphenicol, peptidyl transferase, 미토콘드리아\n\n완성 문장: 「chloramphenicol」은 50S의 「peptidyl transferase」를 막으며, 세균과 「미토콘드리아」·엽록체 리보솜엔 듣지만 진핵 세포질 리보솜엔 듣지 않는다.\n\n— 개념 시트 —\n서술 문제 tetracycline, streptomycin, chloramphenicol, erythromycin의 표적(리보솜 소단위)과 저해 단계를 각각 쓰시오.\n원리 세균 70S와 진핵 80S 리보솜의 작은 차이를 노린 약이라 사람 세포질 단백질 합성은 거의 건드리지 않는다.\n답안\n1. tetracycline은 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는다.\n2. aminoglycoside인 streptomycin은 30S에 붙어 낮은 농도에서 암호 오독을, 높은 농도에서 개시 억제를 일으킨다.\n3. chloramphenicol은 50S의 peptidyl transferase를 막으며, 세균과 미토콘드리아·엽록체 리보솜엔 듣지만 진핵 세포질 리보솜엔 듣지 않는다.\n4. macrolide인 erythromycin은 50S의 출구 터널에 붙어 사슬 연장을 막는다 ⓘ.\n질문 사슬\n1. 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는 항생제는? → 답: tetracycline이다.\n2. 30S에 붙는 aminoglycoside 항생제와, 그것이 낮은 농도와 높은 농도에서 일으키는 작용은? → 답: streptomycin이며 낮은 농도에서 암호 오독, 높은 농도에서 개시 억제를 일으킨다.\n3. 50S의 펩타이드 결합 형성 활성을 막는 항생제와, 그 활성의 이름과, 이 약이 함께 막는 진핵 세포소기관의 리보솜은? → 답: chloramphenicol이 peptidyl transferase를 막고 미토콘드리아 리보솜도 막는다.\n4. 50S 출구 터널에 붙어 사슬 연장을 막는 macrolide 항생제와, 그것이 붙는 자리는? → 답: erythromycin이 출구 터널에 붙는다.\n📌 예상 ★★★ (단백질 합성 저해제·독소)\n⚠️ 함정: 30S = tetracycline·streptomycin(aminoglycoside), 50S = chloramphenicol·erythromycin(macrolide). chloramphenicol의 미토콘드리아 저해 → 골수 억제·회색아기증후군 ⓘ."
+    },
+    {
+      "id": 12,
+      "question": "[151. 세균 단백질 합성 저해 항생제 (27장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\n\nmacrolide인 （①）은 50S의 （②）에 붙어 사슬 연장을 막는다 ⓘ.",
+      "answer": [
+        "erythromycin, 출구 터널",
+        "erythromycin,출구 터널",
+        "erythromycin 출구 터널",
+        "erythromycin출구 터널",
+        "erythromycin,출구터널",
+        "erythromycin출구터널"
+      ],
+      "keywords": [
+        "erythromycin",
+        "출구 터널"
+      ],
+      "explanation": "정답: erythromycin, 출구 터널\n\n완성 문장: macrolide인 「erythromycin」은 50S의 「출구 터널」에 붙어 사슬 연장을 막는다 ⓘ.\n\n— 개념 시트 —\n서술 문제 tetracycline, streptomycin, chloramphenicol, erythromycin의 표적(리보솜 소단위)과 저해 단계를 각각 쓰시오.\n원리 세균 70S와 진핵 80S 리보솜의 작은 차이를 노린 약이라 사람 세포질 단백질 합성은 거의 건드리지 않는다.\n답안\n1. tetracycline은 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는다.\n2. aminoglycoside인 streptomycin은 30S에 붙어 낮은 농도에서 암호 오독을, 높은 농도에서 개시 억제를 일으킨다.\n3. chloramphenicol은 50S의 peptidyl transferase를 막으며, 세균과 미토콘드리아·엽록체 리보솜엔 듣지만 진핵 세포질 리보솜엔 듣지 않는다.\n4. macrolide인 erythromycin은 50S의 출구 터널에 붙어 사슬 연장을 막는다 ⓘ.\n질문 사슬\n1. 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는 항생제는? → 답: tetracycline이다.\n2. 30S에 붙는 aminoglycoside 항생제와, 그것이 낮은 농도와 높은 농도에서 일으키는 작용은? → 답: streptomycin이며 낮은 농도에서 암호 오독, 높은 농도에서 개시 억제를 일으킨다.\n3. 50S의 펩타이드 결합 형성 활성을 막는 항생제와, 그 활성의 이름과, 이 약이 함께 막는 진핵 세포소기관의 리보솜은? → 답: chloramphenicol이 peptidyl transferase를 막고 미토콘드리아 리보솜도 막는다.\n4. 50S 출구 터널에 붙어 사슬 연장을 막는 macrolide 항생제와, 그것이 붙는 자리는? → 답: erythromycin이 출구 터널에 붙는다.\n📌 예상 ★★★ (단백질 합성 저해제·독소)\n⚠️ 함정: 30S = tetracycline·streptomycin(aminoglycoside), 50S = chloramphenicol·erythromycin(macrolide). chloramphenicol의 미토콘드리아 저해 → 골수 억제·회색아기증후군 ⓘ."
+    },
+    {
+      "id": 13,
+      "question": "[151. 세균 단백질 합성 저해 항생제 (27장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는 항생제는?",
+      "answer": [
+        "tetracycline이다."
+      ],
+      "keywords": [
+        "tetracycline"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: tetracycline\n\n모범 답: tetracycline이다.\n\n— 개념 시트 —\n서술 문제 tetracycline, streptomycin, chloramphenicol, erythromycin의 표적(리보솜 소단위)과 저해 단계를 각각 쓰시오.\n원리 세균 70S와 진핵 80S 리보솜의 작은 차이를 노린 약이라 사람 세포질 단백질 합성은 거의 건드리지 않는다.\n답안\n1. tetracycline은 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는다.\n2. aminoglycoside인 streptomycin은 30S에 붙어 낮은 농도에서 암호 오독을, 높은 농도에서 개시 억제를 일으킨다.\n3. chloramphenicol은 50S의 peptidyl transferase를 막으며, 세균과 미토콘드리아·엽록체 리보솜엔 듣지만 진핵 세포질 리보솜엔 듣지 않는다.\n4. macrolide인 erythromycin은 50S의 출구 터널에 붙어 사슬 연장을 막는다 ⓘ.\n질문 사슬\n1. 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는 항생제는? → 답: tetracycline이다.\n2. 30S에 붙는 aminoglycoside 항생제와, 그것이 낮은 농도와 높은 농도에서 일으키는 작용은? → 답: streptomycin이며 낮은 농도에서 암호 오독, 높은 농도에서 개시 억제를 일으킨다.\n3. 50S의 펩타이드 결합 형성 활성을 막는 항생제와, 그 활성의 이름과, 이 약이 함께 막는 진핵 세포소기관의 리보솜은? → 답: chloramphenicol이 peptidyl transferase를 막고 미토콘드리아 리보솜도 막는다.\n4. 50S 출구 터널에 붙어 사슬 연장을 막는 macrolide 항생제와, 그것이 붙는 자리는? → 답: erythromycin이 출구 터널에 붙는다.\n📌 예상 ★★★ (단백질 합성 저해제·독소)\n⚠️ 함정: 30S = tetracycline·streptomycin(aminoglycoside), 50S = chloramphenicol·erythromycin(macrolide). chloramphenicol의 미토콘드리아 저해 → 골수 억제·회색아기증후군 ⓘ."
+    },
+    {
+      "id": 14,
+      "question": "[151. 세균 단백질 합성 저해 항생제 (27장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 30S에 붙는 aminoglycoside 항생제와, 그것이 낮은 농도와 높은 농도에서 일으키는 작용은?",
+      "answer": [
+        "streptomycin이며 낮은 농도에서 암호 오독, 높은 농도에서 개시 억제를 일으킨다."
+      ],
+      "keywords": [
+        "streptomycin",
+        "암호 오독",
+        "개시"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: streptomycin, 암호 오독, 개시\n\n모범 답: streptomycin이며 낮은 농도에서 암호 오독, 높은 농도에서 개시 억제를 일으킨다.\n\n— 개념 시트 —\n서술 문제 tetracycline, streptomycin, chloramphenicol, erythromycin의 표적(리보솜 소단위)과 저해 단계를 각각 쓰시오.\n원리 세균 70S와 진핵 80S 리보솜의 작은 차이를 노린 약이라 사람 세포질 단백질 합성은 거의 건드리지 않는다.\n답안\n1. tetracycline은 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는다.\n2. aminoglycoside인 streptomycin은 30S에 붙어 낮은 농도에서 암호 오독을, 높은 농도에서 개시 억제를 일으킨다.\n3. chloramphenicol은 50S의 peptidyl transferase를 막으며, 세균과 미토콘드리아·엽록체 리보솜엔 듣지만 진핵 세포질 리보솜엔 듣지 않는다.\n4. macrolide인 erythromycin은 50S의 출구 터널에 붙어 사슬 연장을 막는다 ⓘ.\n질문 사슬\n1. 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는 항생제는? → 답: tetracycline이다.\n2. 30S에 붙는 aminoglycoside 항생제와, 그것이 낮은 농도와 높은 농도에서 일으키는 작용은? → 답: streptomycin이며 낮은 농도에서 암호 오독, 높은 농도에서 개시 억제를 일으킨다.\n3. 50S의 펩타이드 결합 형성 활성을 막는 항생제와, 그 활성의 이름과, 이 약이 함께 막는 진핵 세포소기관의 리보솜은? → 답: chloramphenicol이 peptidyl transferase를 막고 미토콘드리아 리보솜도 막는다.\n4. 50S 출구 터널에 붙어 사슬 연장을 막는 macrolide 항생제와, 그것이 붙는 자리는? → 답: erythromycin이 출구 터널에 붙는다.\n📌 예상 ★★★ (단백질 합성 저해제·독소)\n⚠️ 함정: 30S = tetracycline·streptomycin(aminoglycoside), 50S = chloramphenicol·erythromycin(macrolide). chloramphenicol의 미토콘드리아 저해 → 골수 억제·회색아기증후군 ⓘ."
+    },
+    {
+      "id": 15,
+      "question": "[151. 세균 단백질 합성 저해 항생제 (27장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 50S의 펩타이드 결합 형성 활성을 막는 항생제와, 그 활성의 이름과, 이 약이 함께 막는 진핵 세포소기관의 리보솜은?",
+      "answer": [
+        "chloramphenicol이 peptidyl transferase를 막고 미토콘드리아 리보솜도 막는다."
+      ],
+      "keywords": [
+        "chloramphenicol",
+        "peptidyl transferase",
+        "미토콘드리아"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: chloramphenicol, peptidyl transferase, 미토콘드리아\n\n모범 답: chloramphenicol이 peptidyl transferase를 막고 미토콘드리아 리보솜도 막는다.\n\n— 개념 시트 —\n서술 문제 tetracycline, streptomycin, chloramphenicol, erythromycin의 표적(리보솜 소단위)과 저해 단계를 각각 쓰시오.\n원리 세균 70S와 진핵 80S 리보솜의 작은 차이를 노린 약이라 사람 세포질 단백질 합성은 거의 건드리지 않는다.\n답안\n1. tetracycline은 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는다.\n2. aminoglycoside인 streptomycin은 30S에 붙어 낮은 농도에서 암호 오독을, 높은 농도에서 개시 억제를 일으킨다.\n3. chloramphenicol은 50S의 peptidyl transferase를 막으며, 세균과 미토콘드리아·엽록체 리보솜엔 듣지만 진핵 세포질 리보솜엔 듣지 않는다.\n4. macrolide인 erythromycin은 50S의 출구 터널에 붙어 사슬 연장을 막는다 ⓘ.\n질문 사슬\n1. 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는 항생제는? → 답: tetracycline이다.\n2. 30S에 붙는 aminoglycoside 항생제와, 그것이 낮은 농도와 높은 농도에서 일으키는 작용은? → 답: streptomycin이며 낮은 농도에서 암호 오독, 높은 농도에서 개시 억제를 일으킨다.\n3. 50S의 펩타이드 결합 형성 활성을 막는 항생제와, 그 활성의 이름과, 이 약이 함께 막는 진핵 세포소기관의 리보솜은? → 답: chloramphenicol이 peptidyl transferase를 막고 미토콘드리아 리보솜도 막는다.\n4. 50S 출구 터널에 붙어 사슬 연장을 막는 macrolide 항생제와, 그것이 붙는 자리는? → 답: erythromycin이 출구 터널에 붙는다.\n📌 예상 ★★★ (단백질 합성 저해제·독소)\n⚠️ 함정: 30S = tetracycline·streptomycin(aminoglycoside), 50S = chloramphenicol·erythromycin(macrolide). chloramphenicol의 미토콘드리아 저해 → 골수 억제·회색아기증후군 ⓘ."
+    },
+    {
+      "id": 16,
+      "question": "[151. 세균 단백질 합성 저해 항생제 (27장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 50S 출구 터널에 붙어 사슬 연장을 막는 macrolide 항생제와, 그것이 붙는 자리는?",
+      "answer": [
+        "erythromycin이 출구 터널에 붙는다."
+      ],
+      "keywords": [
+        "erythromycin",
+        "출구 터널"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: erythromycin, 출구 터널\n\n모범 답: erythromycin이 출구 터널에 붙는다.\n\n— 개념 시트 —\n서술 문제 tetracycline, streptomycin, chloramphenicol, erythromycin의 표적(리보솜 소단위)과 저해 단계를 각각 쓰시오.\n원리 세균 70S와 진핵 80S 리보솜의 작은 차이를 노린 약이라 사람 세포질 단백질 합성은 거의 건드리지 않는다.\n답안\n1. tetracycline은 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는다.\n2. aminoglycoside인 streptomycin은 30S에 붙어 낮은 농도에서 암호 오독을, 높은 농도에서 개시 억제를 일으킨다.\n3. chloramphenicol은 50S의 peptidyl transferase를 막으며, 세균과 미토콘드리아·엽록체 리보솜엔 듣지만 진핵 세포질 리보솜엔 듣지 않는다.\n4. macrolide인 erythromycin은 50S의 출구 터널에 붙어 사슬 연장을 막는다 ⓘ.\n질문 사슬\n1. 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는 항생제는? → 답: tetracycline이다.\n2. 30S에 붙는 aminoglycoside 항생제와, 그것이 낮은 농도와 높은 농도에서 일으키는 작용은? → 답: streptomycin이며 낮은 농도에서 암호 오독, 높은 농도에서 개시 억제를 일으킨다.\n3. 50S의 펩타이드 결합 형성 활성을 막는 항생제와, 그 활성의 이름과, 이 약이 함께 막는 진핵 세포소기관의 리보솜은? → 답: chloramphenicol이 peptidyl transferase를 막고 미토콘드리아 리보솜도 막는다.\n4. 50S 출구 터널에 붙어 사슬 연장을 막는 macrolide 항생제와, 그것이 붙는 자리는? → 답: erythromycin이 출구 터널에 붙는다.\n📌 예상 ★★★ (단백질 합성 저해제·독소)\n⚠️ 함정: 30S = tetracycline·streptomycin(aminoglycoside), 50S = chloramphenicol·erythromycin(macrolide). chloramphenicol의 미토콘드리아 저해 → 골수 억제·회색아기증후군 ⓘ."
+    },
+    {
+      "id": 17,
+      "question": "[151. 세균 단백질 합성 저해 항생제 (27장)] 전체 서술: tetracycline, streptomycin, chloramphenicol, erythromycin의 표적(리보솜 소단위)과 저해 단계를 각각 쓰시오. (핵심어 10개 모두 들어가야 정답)",
+      "answer": [
+        "1. tetracycline은 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는다.\n2. aminoglycoside인 streptomycin은 30S에 붙어 낮은 농도에서 암호 오독을, 높은 농도에서 개시 억제를 일으킨다.\n3. chloramphenicol은 50S의 peptidyl transferase를 막으며, 세균과 미토콘드리아·엽록체 리보솜엔 듣지만 진핵 세포질 리보솜엔 듣지 않는다.\n4. macrolide인 erythromycin은 50S의 출구 터널에 붙어 사슬 연장을 막는다 ⓘ."
+      ],
+      "keywords": [
+        "tetracycline",
+        "A 자리",
+        "streptomycin",
+        "암호 오독",
+        "개시",
+        "chloramphenicol",
+        "peptidyl transferase",
+        "미토콘드리아",
+        "erythromycin",
+        "출구 터널"
+      ],
+      "explanation": "핵심어: tetracycline, A 자리, streptomycin, 암호 오독, 개시, chloramphenicol, peptidyl transferase, 미토콘드리아, erythromycin, 출구 터널\n\n모범 답:\n1. tetracycline은 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는다.\n2. aminoglycoside인 streptomycin은 30S에 붙어 낮은 농도에서 암호 오독을, 높은 농도에서 개시 억제를 일으킨다.\n3. chloramphenicol은 50S의 peptidyl transferase를 막으며, 세균과 미토콘드리아·엽록체 리보솜엔 듣지만 진핵 세포질 리보솜엔 듣지 않는다.\n4. macrolide인 erythromycin은 50S의 출구 터널에 붙어 사슬 연장을 막는다 ⓘ.\n\n— 개념 시트 —\n서술 문제 tetracycline, streptomycin, chloramphenicol, erythromycin의 표적(리보솜 소단위)과 저해 단계를 각각 쓰시오.\n원리 세균 70S와 진핵 80S 리보솜의 작은 차이를 노린 약이라 사람 세포질 단백질 합성은 거의 건드리지 않는다.\n답안\n1. tetracycline은 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는다.\n2. aminoglycoside인 streptomycin은 30S에 붙어 낮은 농도에서 암호 오독을, 높은 농도에서 개시 억제를 일으킨다.\n3. chloramphenicol은 50S의 peptidyl transferase를 막으며, 세균과 미토콘드리아·엽록체 리보솜엔 듣지만 진핵 세포질 리보솜엔 듣지 않는다.\n4. macrolide인 erythromycin은 50S의 출구 터널에 붙어 사슬 연장을 막는다 ⓘ.\n질문 사슬\n1. 30S의 A 자리에 aminoacyl-tRNA가 들어오는 것을 막는 항생제는? → 답: tetracycline이다.\n2. 30S에 붙는 aminoglycoside 항생제와, 그것이 낮은 농도와 높은 농도에서 일으키는 작용은? → 답: streptomycin이며 낮은 농도에서 암호 오독, 높은 농도에서 개시 억제를 일으킨다.\n3. 50S의 펩타이드 결합 형성 활성을 막는 항생제와, 그 활성의 이름과, 이 약이 함께 막는 진핵 세포소기관의 리보솜은? → 답: chloramphenicol이 peptidyl transferase를 막고 미토콘드리아 리보솜도 막는다.\n4. 50S 출구 터널에 붙어 사슬 연장을 막는 macrolide 항생제와, 그것이 붙는 자리는? → 답: erythromycin이 출구 터널에 붙는다.\n📌 예상 ★★★ (단백질 합성 저해제·독소)\n⚠️ 함정: 30S = tetracycline·streptomycin(aminoglycoside), 50S = chloramphenicol·erythromycin(macrolide). chloramphenicol의 미토콘드리아 저해 → 골수 억제·회색아기증후군 ⓘ."
+    },
+    {
+      "id": 18,
+      "question": "[152. Puromycin (27장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. aminoacyl-tRNA의 끝과 닮아 리보솜에 들어가는 항생제와, 그것이 닮은 tRNA 부위와, 들어가는 리보솜 자리는?\n\n（①）은 aminoacyl-tRNA의 （②）과 닮은 구조로 리보솜 （③）에 들어간다.",
+      "answer": [
+        "puromycin, 3′ 끝, A 자리",
+        "puromycin,3′ 끝,A 자리",
+        "puromycin 3′ 끝 A 자리",
+        "puromycin3′ 끝A 자리",
+        "puromycin,3′끝,A자리",
+        "puromycin3′끝A자리"
+      ],
+      "keywords": [
+        "puromycin",
+        "3′ 끝",
+        "A 자리"
+      ],
+      "explanation": "정답: puromycin, 3′ 끝, A 자리\n\n완성 문장: 「puromycin」은 aminoacyl-tRNA의 「3′ 끝」과 닮은 구조로 리보솜 「A 자리」에 들어간다.\n\n— 개념 시트 —\n서술 문제 puromycin이 단백질 합성을 조기 종결시키는 기전을 구조(aminoacyl-tRNA 유사체)와 함께 설명하시오.\n원리 puromycin은 aminoacyl-tRNA의 꼬리 끝만 흉내 낸 가짜라, 사슬을 받아 들고는 tRNA 몸체가 없어 리보솜에서 빠져나간다.\n답안\n1. puromycin은 aminoacyl-tRNA의 3′ 끝과 닮은 구조로 리보솜 A 자리에 들어간다.\n2. peptidyl transferase가 자라던 사슬을 이 약에 옮겨 peptidyl-puromycin이 생긴다.\n3. 이 산물은 tRNA 몸체가 없어 전위되지 못하고 리보솜에서 떨어져 나가 조기 종결을 일으킨다.\n4. 이 약은 원핵·진핵 리보솜을 모두 저해해 치료제로 못 쓰고 연구 도구로 쓴다 ⓘ.\n질문 사슬\n1. aminoacyl-tRNA의 끝과 닮아 리보솜에 들어가는 항생제와, 그것이 닮은 tRNA 부위와, 들어가는 리보솜 자리는? → 답: puromycin이 3′ 끝을 닮아 A 자리에 들어간다.\n2. puromycin이 있을 때 peptidyl transferase 반응으로 생기는 산물은? → 답: peptidyl-puromycin이다.\n3. peptidyl-puromycin이 하지 못하는 연장 단계와, 그 결과 일어나는 일은? → 답: 전위되지 못해 조기 종결이 일어난다.\n4. puromycin이 저해하는 리보솜의 범위와, 그래서 쓰이는 용도는? → 답: 원핵·진핵 리보솜을 모두 저해해 연구 도구로 쓴다.\n📌 예상 ★★★ (단백질 합성 저해제·독소)\n⚠️ 함정: puromycin은 tyrosyl-tRNA 끝을 닮았고, 결합이 ester가 아닌 amide라 다시 옮길 수 없다 ⓘ. Streptomyces에서 얻는다."
+    },
+    {
+      "id": 19,
+      "question": "[152. Puromycin (27장)] 빈칸에 들어갈 말은?\nQ. puromycin이 있을 때 peptidyl transferase 반응으로 생기는 산물은?\n\npeptidyl transferase가 자라던 사슬을 이 약에 옮겨 （①）이 생긴다.",
+      "answer": [
+        "peptidyl-puromycin"
+      ],
+      "keywords": [
+        "peptidyl-puromycin"
+      ],
+      "explanation": "정답: peptidyl-puromycin\n\n완성 문장: peptidyl transferase가 자라던 사슬을 이 약에 옮겨 「peptidyl-puromycin」이 생긴다.\n\n— 개념 시트 —\n서술 문제 puromycin이 단백질 합성을 조기 종결시키는 기전을 구조(aminoacyl-tRNA 유사체)와 함께 설명하시오.\n원리 puromycin은 aminoacyl-tRNA의 꼬리 끝만 흉내 낸 가짜라, 사슬을 받아 들고는 tRNA 몸체가 없어 리보솜에서 빠져나간다.\n답안\n1. puromycin은 aminoacyl-tRNA의 3′ 끝과 닮은 구조로 리보솜 A 자리에 들어간다.\n2. peptidyl transferase가 자라던 사슬을 이 약에 옮겨 peptidyl-puromycin이 생긴다.\n3. 이 산물은 tRNA 몸체가 없어 전위되지 못하고 리보솜에서 떨어져 나가 조기 종결을 일으킨다.\n4. 이 약은 원핵·진핵 리보솜을 모두 저해해 치료제로 못 쓰고 연구 도구로 쓴다 ⓘ.\n질문 사슬\n1. aminoacyl-tRNA의 끝과 닮아 리보솜에 들어가는 항생제와, 그것이 닮은 tRNA 부위와, 들어가는 리보솜 자리는? → 답: puromycin이 3′ 끝을 닮아 A 자리에 들어간다.\n2. puromycin이 있을 때 peptidyl transferase 반응으로 생기는 산물은? → 답: peptidyl-puromycin이다.\n3. peptidyl-puromycin이 하지 못하는 연장 단계와, 그 결과 일어나는 일은? → 답: 전위되지 못해 조기 종결이 일어난다.\n4. puromycin이 저해하는 리보솜의 범위와, 그래서 쓰이는 용도는? → 답: 원핵·진핵 리보솜을 모두 저해해 연구 도구로 쓴다.\n📌 예상 ★★★ (단백질 합성 저해제·독소)\n⚠️ 함정: puromycin은 tyrosyl-tRNA 끝을 닮았고, 결합이 ester가 아닌 amide라 다시 옮길 수 없다 ⓘ. Streptomyces에서 얻는다."
+    },
+    {
+      "id": 20,
+      "question": "[152. Puromycin (27장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. peptidyl-puromycin이 하지 못하는 연장 단계와, 그 결과 일어나는 일은?\n\n이 산물은 tRNA 몸체가 없어 （①）되지 못하고 리보솜에서 떨어져 나가 （②）을 일으킨다.",
+      "answer": [
+        "전위, 조기 종결",
+        "전위,조기 종결",
+        "전위 조기 종결",
+        "전위조기 종결",
+        "전위,조기종결",
+        "전위조기종결"
+      ],
+      "keywords": [
+        "전위",
+        "조기 종결"
+      ],
+      "explanation": "정답: 전위, 조기 종결\n\n완성 문장: 이 산물은 tRNA 몸체가 없어 「전위」되지 못하고 리보솜에서 떨어져 나가 「조기 종결」을 일으킨다.\n\n— 개념 시트 —\n서술 문제 puromycin이 단백질 합성을 조기 종결시키는 기전을 구조(aminoacyl-tRNA 유사체)와 함께 설명하시오.\n원리 puromycin은 aminoacyl-tRNA의 꼬리 끝만 흉내 낸 가짜라, 사슬을 받아 들고는 tRNA 몸체가 없어 리보솜에서 빠져나간다.\n답안\n1. puromycin은 aminoacyl-tRNA의 3′ 끝과 닮은 구조로 리보솜 A 자리에 들어간다.\n2. peptidyl transferase가 자라던 사슬을 이 약에 옮겨 peptidyl-puromycin이 생긴다.\n3. 이 산물은 tRNA 몸체가 없어 전위되지 못하고 리보솜에서 떨어져 나가 조기 종결을 일으킨다.\n4. 이 약은 원핵·진핵 리보솜을 모두 저해해 치료제로 못 쓰고 연구 도구로 쓴다 ⓘ.\n질문 사슬\n1. aminoacyl-tRNA의 끝과 닮아 리보솜에 들어가는 항생제와, 그것이 닮은 tRNA 부위와, 들어가는 리보솜 자리는? → 답: puromycin이 3′ 끝을 닮아 A 자리에 들어간다.\n2. puromycin이 있을 때 peptidyl transferase 반응으로 생기는 산물은? → 답: peptidyl-puromycin이다.\n3. peptidyl-puromycin이 하지 못하는 연장 단계와, 그 결과 일어나는 일은? → 답: 전위되지 못해 조기 종결이 일어난다.\n4. puromycin이 저해하는 리보솜의 범위와, 그래서 쓰이는 용도는? → 답: 원핵·진핵 리보솜을 모두 저해해 연구 도구로 쓴다.\n📌 예상 ★★★ (단백질 합성 저해제·독소)\n⚠️ 함정: puromycin은 tyrosyl-tRNA 끝을 닮았고, 결합이 ester가 아닌 amide라 다시 옮길 수 없다 ⓘ. Streptomyces에서 얻는다."
+    }
+  ],
+  "group": "생화학Ⅱ 기말 3 · 전사·번역·저해제"
+}

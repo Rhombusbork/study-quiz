@@ -1,0 +1,329 @@
+{
+  "deckId": "biochem2-64",
+  "subject": "생화학",
+  "title": "64. 진핵 RNA 중합효소와 Pol II 전사 개시 · 전사 저해제 — rifampicin·actinomycin D·α-amanitin · mRNA의 5′ cap과 3′ poly(A)",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[135. 진핵 RNA 중합효소와 Pol II 전사 개시 (26장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. TBP 다음에 붙는 기본 전사인자와, 기본 인자들과 Pol II가 모두 모인 복합체의 이름은?\n\nTBP 다음 （①）가 붙고 Pol II–TFIIF·TFIIE·TFIIH가 모여 （②）가 된다.",
+      "answer": [
+        "TFIIB, 전개시 복합체",
+        "TFIIB,전개시 복합체",
+        "TFIIB 전개시 복합체",
+        "TFIIB전개시 복합체",
+        "TFIIB,전개시복합체",
+        "TFIIB전개시복합체"
+      ],
+      "keywords": [
+        "TFIIB",
+        "전개시 복합체"
+      ],
+      "explanation": "정답: TFIIB, 전개시 복합체\n\n완성 문장: TBP 다음 「TFIIB」가 붙고 Pol II–TFIIF·TFIIE·TFIIH가 모여 「전개시 복합체」가 된다.\n\n— 개념 시트 —\n서술 문제 진핵 RNA 중합효소 세 종류의 산물을 쓰고, RNA Pol II 전사 개시에서 TATA box·TBP·TFIIH의 역할을 쓰시오.\n원리 진핵 Pol II는 혼자 프로모터를 찾지 못해, 기본 전사인자들이 TATA box에 차례로 모여 발판을 깔아 준다.\n답안\n1. 진핵의 Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA와 5S RNA를 만든다.\n2. Pol II 프로모터의 TATA box는 전사 시작점 약 −30에 있고, TFIID의 TBP가 여기에 붙어 DNA를 굽힌다.\n3. TBP 다음 TFIIB가 붙고 Pol II–TFIIF·TFIIE·TFIIH가 모여 전개시 복합체가 된다.\n4. TFIIH는 helicase 활성으로 프로모터 DNA를 풀고, kinase 활성으로 Pol II 꼬리인 CTD를 인산화해 연장을 시작시킨다.\n질문 사슬\n1. 진핵 RNA 중합효소 Pol I·Pol II·Pol III이 각각 만드는 주된 RNA는? → 답: Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA를 만든다.\n2. Pol II 프로모터의 TATA box 위치와, 거기 붙어 DNA를 굽히는 TFIID 소단위는? → 답: 약 −30에 있고 TBP가 붙는다.\n3. TBP 다음에 붙는 기본 전사인자와, 기본 인자들과 Pol II가 모두 모인 복합체의 이름은? → 답: TFIIB가 붙고 전개시 복합체가 된다.\n4. 프로모터 DNA를 풀고 Pol II를 인산화하는 기본 전사인자와, 그 두 효소 활성과, 인산화되는 Pol II 부위는? → 답: TFIIH가 helicase·kinase 활성으로 CTD를 인산화한다.\n📌 예상 ★★ (전사·RNA 가공·저해제)\n⚠️ 함정: CTD는 Ser5 인산화로 개시 → 연장 전환 ⓘ. TFIIH는 뉴클레오타이드 절제 복구(XP)에도 쓰인다. Pol III가 5S rRNA를 만든다(Pol I이 아님)."
+    },
+    {
+      "id": 2,
+      "question": "[135. 진핵 RNA 중합효소와 Pol II 전사 개시 (26장)] 빈칸 4개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 프로모터 DNA를 풀고 Pol II를 인산화하는 기본 전사인자와, 그 두 효소 활성과, 인산화되는 Pol II 부위는?\n\n（①）는 （②） 활성으로 프로모터 DNA를 풀고, （③） 활성으로 Pol II 꼬리인 （④）를 인산화해 연장을 시작시킨다.",
+      "answer": [
+        "TFIIH, helicase, kinase, CTD",
+        "TFIIH,helicase,kinase,CTD",
+        "TFIIH helicase kinase CTD",
+        "TFIIHhelicasekinaseCTD"
+      ],
+      "keywords": [
+        "TFIIH",
+        "helicase",
+        "kinase",
+        "CTD"
+      ],
+      "explanation": "정답: TFIIH, helicase, kinase, CTD\n\n완성 문장: 「TFIIH」는 「helicase」 활성으로 프로모터 DNA를 풀고, 「kinase」 활성으로 Pol II 꼬리인 「CTD」를 인산화해 연장을 시작시킨다.\n\n— 개념 시트 —\n서술 문제 진핵 RNA 중합효소 세 종류의 산물을 쓰고, RNA Pol II 전사 개시에서 TATA box·TBP·TFIIH의 역할을 쓰시오.\n원리 진핵 Pol II는 혼자 프로모터를 찾지 못해, 기본 전사인자들이 TATA box에 차례로 모여 발판을 깔아 준다.\n답안\n1. 진핵의 Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA와 5S RNA를 만든다.\n2. Pol II 프로모터의 TATA box는 전사 시작점 약 −30에 있고, TFIID의 TBP가 여기에 붙어 DNA를 굽힌다.\n3. TBP 다음 TFIIB가 붙고 Pol II–TFIIF·TFIIE·TFIIH가 모여 전개시 복합체가 된다.\n4. TFIIH는 helicase 활성으로 프로모터 DNA를 풀고, kinase 활성으로 Pol II 꼬리인 CTD를 인산화해 연장을 시작시킨다.\n질문 사슬\n1. 진핵 RNA 중합효소 Pol I·Pol II·Pol III이 각각 만드는 주된 RNA는? → 답: Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA를 만든다.\n2. Pol II 프로모터의 TATA box 위치와, 거기 붙어 DNA를 굽히는 TFIID 소단위는? → 답: 약 −30에 있고 TBP가 붙는다.\n3. TBP 다음에 붙는 기본 전사인자와, 기본 인자들과 Pol II가 모두 모인 복합체의 이름은? → 답: TFIIB가 붙고 전개시 복합체가 된다.\n4. 프로모터 DNA를 풀고 Pol II를 인산화하는 기본 전사인자와, 그 두 효소 활성과, 인산화되는 Pol II 부위는? → 답: TFIIH가 helicase·kinase 활성으로 CTD를 인산화한다.\n📌 예상 ★★ (전사·RNA 가공·저해제)\n⚠️ 함정: CTD는 Ser5 인산화로 개시 → 연장 전환 ⓘ. TFIIH는 뉴클레오타이드 절제 복구(XP)에도 쓰인다. Pol III가 5S rRNA를 만든다(Pol I이 아님)."
+    },
+    {
+      "id": 3,
+      "question": "[135. 진핵 RNA 중합효소와 Pol II 전사 개시 (26장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 진핵 RNA 중합효소 Pol I·Pol II·Pol III이 각각 만드는 주된 RNA는?",
+      "answer": [
+        "Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA를 만든다."
+      ],
+      "keywords": [
+        "대형 rRNA 전구체",
+        "mRNA",
+        "tRNA"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: 대형 rRNA 전구체, mRNA, tRNA\n\n모범 답: Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA를 만든다.\n\n— 개념 시트 —\n서술 문제 진핵 RNA 중합효소 세 종류의 산물을 쓰고, RNA Pol II 전사 개시에서 TATA box·TBP·TFIIH의 역할을 쓰시오.\n원리 진핵 Pol II는 혼자 프로모터를 찾지 못해, 기본 전사인자들이 TATA box에 차례로 모여 발판을 깔아 준다.\n답안\n1. 진핵의 Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA와 5S RNA를 만든다.\n2. Pol II 프로모터의 TATA box는 전사 시작점 약 −30에 있고, TFIID의 TBP가 여기에 붙어 DNA를 굽힌다.\n3. TBP 다음 TFIIB가 붙고 Pol II–TFIIF·TFIIE·TFIIH가 모여 전개시 복합체가 된다.\n4. TFIIH는 helicase 활성으로 프로모터 DNA를 풀고, kinase 활성으로 Pol II 꼬리인 CTD를 인산화해 연장을 시작시킨다.\n질문 사슬\n1. 진핵 RNA 중합효소 Pol I·Pol II·Pol III이 각각 만드는 주된 RNA는? → 답: Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA를 만든다.\n2. Pol II 프로모터의 TATA box 위치와, 거기 붙어 DNA를 굽히는 TFIID 소단위는? → 답: 약 −30에 있고 TBP가 붙는다.\n3. TBP 다음에 붙는 기본 전사인자와, 기본 인자들과 Pol II가 모두 모인 복합체의 이름은? → 답: TFIIB가 붙고 전개시 복합체가 된다.\n4. 프로모터 DNA를 풀고 Pol II를 인산화하는 기본 전사인자와, 그 두 효소 활성과, 인산화되는 Pol II 부위는? → 답: TFIIH가 helicase·kinase 활성으로 CTD를 인산화한다.\n📌 예상 ★★ (전사·RNA 가공·저해제)\n⚠️ 함정: CTD는 Ser5 인산화로 개시 → 연장 전환 ⓘ. TFIIH는 뉴클레오타이드 절제 복구(XP)에도 쓰인다. Pol III가 5S rRNA를 만든다(Pol I이 아님)."
+    },
+    {
+      "id": 4,
+      "question": "[135. 진핵 RNA 중합효소와 Pol II 전사 개시 (26장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. Pol II 프로모터의 TATA box 위치와, 거기 붙어 DNA를 굽히는 TFIID 소단위는?",
+      "answer": [
+        "약 −30에 있고 TBP가 붙는다."
+      ],
+      "keywords": [
+        "−30",
+        "TBP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: −30, TBP\n\n모범 답: 약 −30에 있고 TBP가 붙는다.\n\n— 개념 시트 —\n서술 문제 진핵 RNA 중합효소 세 종류의 산물을 쓰고, RNA Pol II 전사 개시에서 TATA box·TBP·TFIIH의 역할을 쓰시오.\n원리 진핵 Pol II는 혼자 프로모터를 찾지 못해, 기본 전사인자들이 TATA box에 차례로 모여 발판을 깔아 준다.\n답안\n1. 진핵의 Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA와 5S RNA를 만든다.\n2. Pol II 프로모터의 TATA box는 전사 시작점 약 −30에 있고, TFIID의 TBP가 여기에 붙어 DNA를 굽힌다.\n3. TBP 다음 TFIIB가 붙고 Pol II–TFIIF·TFIIE·TFIIH가 모여 전개시 복합체가 된다.\n4. TFIIH는 helicase 활성으로 프로모터 DNA를 풀고, kinase 활성으로 Pol II 꼬리인 CTD를 인산화해 연장을 시작시킨다.\n질문 사슬\n1. 진핵 RNA 중합효소 Pol I·Pol II·Pol III이 각각 만드는 주된 RNA는? → 답: Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA를 만든다.\n2. Pol II 프로모터의 TATA box 위치와, 거기 붙어 DNA를 굽히는 TFIID 소단위는? → 답: 약 −30에 있고 TBP가 붙는다.\n3. TBP 다음에 붙는 기본 전사인자와, 기본 인자들과 Pol II가 모두 모인 복합체의 이름은? → 답: TFIIB가 붙고 전개시 복합체가 된다.\n4. 프로모터 DNA를 풀고 Pol II를 인산화하는 기본 전사인자와, 그 두 효소 활성과, 인산화되는 Pol II 부위는? → 답: TFIIH가 helicase·kinase 활성으로 CTD를 인산화한다.\n📌 예상 ★★ (전사·RNA 가공·저해제)\n⚠️ 함정: CTD는 Ser5 인산화로 개시 → 연장 전환 ⓘ. TFIIH는 뉴클레오타이드 절제 복구(XP)에도 쓰인다. Pol III가 5S rRNA를 만든다(Pol I이 아님)."
+    },
+    {
+      "id": 5,
+      "question": "[135. 진핵 RNA 중합효소와 Pol II 전사 개시 (26장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. TBP 다음에 붙는 기본 전사인자와, 기본 인자들과 Pol II가 모두 모인 복합체의 이름은?",
+      "answer": [
+        "TFIIB가 붙고 전개시 복합체가 된다."
+      ],
+      "keywords": [
+        "TFIIB",
+        "전개시 복합체"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: TFIIB, 전개시 복합체\n\n모범 답: TFIIB가 붙고 전개시 복합체가 된다.\n\n— 개념 시트 —\n서술 문제 진핵 RNA 중합효소 세 종류의 산물을 쓰고, RNA Pol II 전사 개시에서 TATA box·TBP·TFIIH의 역할을 쓰시오.\n원리 진핵 Pol II는 혼자 프로모터를 찾지 못해, 기본 전사인자들이 TATA box에 차례로 모여 발판을 깔아 준다.\n답안\n1. 진핵의 Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA와 5S RNA를 만든다.\n2. Pol II 프로모터의 TATA box는 전사 시작점 약 −30에 있고, TFIID의 TBP가 여기에 붙어 DNA를 굽힌다.\n3. TBP 다음 TFIIB가 붙고 Pol II–TFIIF·TFIIE·TFIIH가 모여 전개시 복합체가 된다.\n4. TFIIH는 helicase 활성으로 프로모터 DNA를 풀고, kinase 활성으로 Pol II 꼬리인 CTD를 인산화해 연장을 시작시킨다.\n질문 사슬\n1. 진핵 RNA 중합효소 Pol I·Pol II·Pol III이 각각 만드는 주된 RNA는? → 답: Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA를 만든다.\n2. Pol II 프로모터의 TATA box 위치와, 거기 붙어 DNA를 굽히는 TFIID 소단위는? → 답: 약 −30에 있고 TBP가 붙는다.\n3. TBP 다음에 붙는 기본 전사인자와, 기본 인자들과 Pol II가 모두 모인 복합체의 이름은? → 답: TFIIB가 붙고 전개시 복합체가 된다.\n4. 프로모터 DNA를 풀고 Pol II를 인산화하는 기본 전사인자와, 그 두 효소 활성과, 인산화되는 Pol II 부위는? → 답: TFIIH가 helicase·kinase 활성으로 CTD를 인산화한다.\n📌 예상 ★★ (전사·RNA 가공·저해제)\n⚠️ 함정: CTD는 Ser5 인산화로 개시 → 연장 전환 ⓘ. TFIIH는 뉴클레오타이드 절제 복구(XP)에도 쓰인다. Pol III가 5S rRNA를 만든다(Pol I이 아님)."
+    },
+    {
+      "id": 6,
+      "question": "[135. 진핵 RNA 중합효소와 Pol II 전사 개시 (26장)] 질문에 답하시오 (핵심어 4개 중 3개 이상 들어가면 정답)\nQ. 프로모터 DNA를 풀고 Pol II를 인산화하는 기본 전사인자와, 그 두 효소 활성과, 인산화되는 Pol II 부위는?",
+      "answer": [
+        "TFIIH가 helicase·kinase 활성으로 CTD를 인산화한다."
+      ],
+      "keywords": [
+        "TFIIH",
+        "helicase",
+        "kinase",
+        "CTD"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: TFIIH, helicase, kinase, CTD\n\n모범 답: TFIIH가 helicase·kinase 활성으로 CTD를 인산화한다.\n\n— 개념 시트 —\n서술 문제 진핵 RNA 중합효소 세 종류의 산물을 쓰고, RNA Pol II 전사 개시에서 TATA box·TBP·TFIIH의 역할을 쓰시오.\n원리 진핵 Pol II는 혼자 프로모터를 찾지 못해, 기본 전사인자들이 TATA box에 차례로 모여 발판을 깔아 준다.\n답안\n1. 진핵의 Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA와 5S RNA를 만든다.\n2. Pol II 프로모터의 TATA box는 전사 시작점 약 −30에 있고, TFIID의 TBP가 여기에 붙어 DNA를 굽힌다.\n3. TBP 다음 TFIIB가 붙고 Pol II–TFIIF·TFIIE·TFIIH가 모여 전개시 복합체가 된다.\n4. TFIIH는 helicase 활성으로 프로모터 DNA를 풀고, kinase 활성으로 Pol II 꼬리인 CTD를 인산화해 연장을 시작시킨다.\n질문 사슬\n1. 진핵 RNA 중합효소 Pol I·Pol II·Pol III이 각각 만드는 주된 RNA는? → 답: Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA를 만든다.\n2. Pol II 프로모터의 TATA box 위치와, 거기 붙어 DNA를 굽히는 TFIID 소단위는? → 답: 약 −30에 있고 TBP가 붙는다.\n3. TBP 다음에 붙는 기본 전사인자와, 기본 인자들과 Pol II가 모두 모인 복합체의 이름은? → 답: TFIIB가 붙고 전개시 복합체가 된다.\n4. 프로모터 DNA를 풀고 Pol II를 인산화하는 기본 전사인자와, 그 두 효소 활성과, 인산화되는 Pol II 부위는? → 답: TFIIH가 helicase·kinase 활성으로 CTD를 인산화한다.\n📌 예상 ★★ (전사·RNA 가공·저해제)\n⚠️ 함정: CTD는 Ser5 인산화로 개시 → 연장 전환 ⓘ. TFIIH는 뉴클레오타이드 절제 복구(XP)에도 쓰인다. Pol III가 5S rRNA를 만든다(Pol I이 아님)."
+    },
+    {
+      "id": 7,
+      "question": "[135. 진핵 RNA 중합효소와 Pol II 전사 개시 (26장)] 전체 서술: 진핵 RNA 중합효소 세 종류의 산물을 쓰고, RNA Pol II 전사 개시에서 TATA box·TBP·TFIIH의 역할을 쓰시오. (핵심어 12개 모두 들어가야 정답)",
+      "answer": [
+        "1. 진핵의 Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA와 5S RNA를 만든다.\n2. Pol II 프로모터의 TATA box는 전사 시작점 약 −30에 있고, TFIID의 TBP가 여기에 붙어 DNA를 굽힌다.\n3. TBP 다음 TFIIB가 붙고 Pol II–TFIIF·TFIIE·TFIIH가 모여 전개시 복합체가 된다.\n4. TFIIH는 helicase 활성으로 프로모터 DNA를 풀고, kinase 활성으로 Pol II 꼬리인 CTD를 인산화해 연장을 시작시킨다."
+      ],
+      "keywords": [
+        "대형 rRNA 전구체",
+        "mRNA",
+        "tRNA",
+        "TATA box",
+        "−30",
+        "TBP",
+        "TFIIB",
+        "전개시 복합체",
+        "TFIIH",
+        "helicase",
+        "kinase",
+        "CTD"
+      ],
+      "explanation": "핵심어: 대형 rRNA 전구체, mRNA, tRNA, TATA box, −30, TBP, TFIIB, 전개시 복합체, TFIIH, helicase, kinase, CTD\n\n모범 답:\n1. 진핵의 Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA와 5S RNA를 만든다.\n2. Pol II 프로모터의 TATA box는 전사 시작점 약 −30에 있고, TFIID의 TBP가 여기에 붙어 DNA를 굽힌다.\n3. TBP 다음 TFIIB가 붙고 Pol II–TFIIF·TFIIE·TFIIH가 모여 전개시 복합체가 된다.\n4. TFIIH는 helicase 활성으로 프로모터 DNA를 풀고, kinase 활성으로 Pol II 꼬리인 CTD를 인산화해 연장을 시작시킨다.\n\n— 개념 시트 —\n서술 문제 진핵 RNA 중합효소 세 종류의 산물을 쓰고, RNA Pol II 전사 개시에서 TATA box·TBP·TFIIH의 역할을 쓰시오.\n원리 진핵 Pol II는 혼자 프로모터를 찾지 못해, 기본 전사인자들이 TATA box에 차례로 모여 발판을 깔아 준다.\n답안\n1. 진핵의 Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA와 5S RNA를 만든다.\n2. Pol II 프로모터의 TATA box는 전사 시작점 약 −30에 있고, TFIID의 TBP가 여기에 붙어 DNA를 굽힌다.\n3. TBP 다음 TFIIB가 붙고 Pol II–TFIIF·TFIIE·TFIIH가 모여 전개시 복합체가 된다.\n4. TFIIH는 helicase 활성으로 프로모터 DNA를 풀고, kinase 활성으로 Pol II 꼬리인 CTD를 인산화해 연장을 시작시킨다.\n질문 사슬\n1. 진핵 RNA 중합효소 Pol I·Pol II·Pol III이 각각 만드는 주된 RNA는? → 답: Pol I은 대형 rRNA 전구체, Pol II는 mRNA, Pol III는 tRNA를 만든다.\n2. Pol II 프로모터의 TATA box 위치와, 거기 붙어 DNA를 굽히는 TFIID 소단위는? → 답: 약 −30에 있고 TBP가 붙는다.\n3. TBP 다음에 붙는 기본 전사인자와, 기본 인자들과 Pol II가 모두 모인 복합체의 이름은? → 답: TFIIB가 붙고 전개시 복합체가 된다.\n4. 프로모터 DNA를 풀고 Pol II를 인산화하는 기본 전사인자와, 그 두 효소 활성과, 인산화되는 Pol II 부위는? → 답: TFIIH가 helicase·kinase 활성으로 CTD를 인산화한다.\n📌 예상 ★★ (전사·RNA 가공·저해제)\n⚠️ 함정: CTD는 Ser5 인산화로 개시 → 연장 전환 ⓘ. TFIIH는 뉴클레오타이드 절제 복구(XP)에도 쓰인다. Pol III가 5S rRNA를 만든다(Pol I이 아님)."
+    },
+    {
+      "id": 8,
+      "question": "[136. 전사 저해제 — rifampicin·actinomycin D·α-amanitin (26장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\n\n（①）은 세균 RNA 중합효소의 （②）에 붙으며 （③） 치료에 쓴다.",
+      "answer": [
+        "rifampicin, β 소단위, 결핵",
+        "rifampicin,β 소단위,결핵",
+        "rifampicin β 소단위 결핵",
+        "rifampicinβ 소단위결핵",
+        "rifampicin,β소단위,결핵",
+        "rifampicinβ소단위결핵"
+      ],
+      "keywords": [
+        "rifampicin",
+        "β 소단위",
+        "결핵"
+      ],
+      "explanation": "정답: rifampicin, β 소단위, 결핵\n\n완성 문장: 「rifampicin」은 세균 RNA 중합효소의 「β 소단위」에 붙으며 「결핵」 치료에 쓴다.\n\n— 개념 시트 —\n서술 문제 rifampicin, actinomycin D, α-amanitin의 표적과 작용을 쓰고, 각각이 치료·연구·중독에서 갖는 의미를 쓰시오.\n원리 세균 효소에만 붙는 약은 항생제가 되고, DNA 자체에 끼어드는 약은 원핵·진핵을 가리지 않는다.\n답안\n1. rifampicin은 세균 RNA 중합효소의 β 소단위에 붙으며 결핵 치료에 쓴다.\n2. rifampicin은 전사가 시작된 직후의 프로모터 비움을 막아, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. actinomycin D는 DNA 이중나선에 삽입되어 원핵·진핵 모두에서 전사 연장을 막는다.\n4. 알광대버섯 독소 α-amanitin은 진핵 RNA Pol II를 강하게 저해해 간 손상을 일으킨다.\n질문 사슬\n1. 세균 RNA 중합효소에 붙는 결핵 치료제와, 그것이 붙는 소단위는? → 답: rifampicin이 β 소단위에 붙는다.\n2. rifampicin이 막는 전사 단계와, rifampicin이 듣지 않는 중합효소 상태는? → 답: 프로모터 비움을 막고, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. DNA에 삽입되어 원핵·진핵의 전사 연장을 모두 막는 항생제는? → 답: actinomycin D다.\n4. 알광대버섯 독소와, 그것이 강하게 저해하는 진핵 RNA 중합효소와, 주로 손상되는 장기는? → 답: α-amanitin이 RNA Pol II를 저해해 간이 손상된다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 교재 표기는 rifampin. actinomycin D는 G≡C 쌍 사이에 끼며 항암제로도 쓴다 ⓘ. α-amanitin은 Pol III를 고농도에서만, Pol I은 거의 막지 않는다. 알광대버섯 자신의 Pol II는 저항성이다."
+    },
+    {
+      "id": 9,
+      "question": "[136. 전사 저해제 — rifampicin·actinomycin D·α-amanitin (26장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. rifampicin이 막는 전사 단계와, rifampicin이 듣지 않는 중합효소 상태는?\n\nrifampicin은 전사가 시작된 직후의 （①）을 막아, 이미 （②） 중인 중합효소에는 듣지 않는다.",
+      "answer": [
+        "프로모터 비움, 연장",
+        "프로모터 비움,연장",
+        "프로모터 비움 연장",
+        "프로모터 비움연장",
+        "프로모터비움,연장",
+        "프로모터비움연장"
+      ],
+      "keywords": [
+        "프로모터 비움",
+        "연장"
+      ],
+      "explanation": "정답: 프로모터 비움, 연장\n\n완성 문장: rifampicin은 전사가 시작된 직후의 「프로모터 비움」을 막아, 이미 「연장」 중인 중합효소에는 듣지 않는다.\n\n— 개념 시트 —\n서술 문제 rifampicin, actinomycin D, α-amanitin의 표적과 작용을 쓰고, 각각이 치료·연구·중독에서 갖는 의미를 쓰시오.\n원리 세균 효소에만 붙는 약은 항생제가 되고, DNA 자체에 끼어드는 약은 원핵·진핵을 가리지 않는다.\n답안\n1. rifampicin은 세균 RNA 중합효소의 β 소단위에 붙으며 결핵 치료에 쓴다.\n2. rifampicin은 전사가 시작된 직후의 프로모터 비움을 막아, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. actinomycin D는 DNA 이중나선에 삽입되어 원핵·진핵 모두에서 전사 연장을 막는다.\n4. 알광대버섯 독소 α-amanitin은 진핵 RNA Pol II를 강하게 저해해 간 손상을 일으킨다.\n질문 사슬\n1. 세균 RNA 중합효소에 붙는 결핵 치료제와, 그것이 붙는 소단위는? → 답: rifampicin이 β 소단위에 붙는다.\n2. rifampicin이 막는 전사 단계와, rifampicin이 듣지 않는 중합효소 상태는? → 답: 프로모터 비움을 막고, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. DNA에 삽입되어 원핵·진핵의 전사 연장을 모두 막는 항생제는? → 답: actinomycin D다.\n4. 알광대버섯 독소와, 그것이 강하게 저해하는 진핵 RNA 중합효소와, 주로 손상되는 장기는? → 답: α-amanitin이 RNA Pol II를 저해해 간이 손상된다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 교재 표기는 rifampin. actinomycin D는 G≡C 쌍 사이에 끼며 항암제로도 쓴다 ⓘ. α-amanitin은 Pol III를 고농도에서만, Pol I은 거의 막지 않는다. 알광대버섯 자신의 Pol II는 저항성이다."
+    },
+    {
+      "id": 10,
+      "question": "[136. 전사 저해제 — rifampicin·actinomycin D·α-amanitin (26장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\n\n（①）는 DNA 이중나선에 （②）되어 원핵·진핵 모두에서 전사 （③）을 막는다.",
+      "answer": [
+        "actinomycin D, 삽입, 연장",
+        "actinomycin D,삽입,연장",
+        "actinomycin D 삽입 연장",
+        "actinomycin D삽입연장",
+        "actinomycinD,삽입,연장",
+        "actinomycinD삽입연장"
+      ],
+      "keywords": [
+        "actinomycin D",
+        "삽입",
+        "연장"
+      ],
+      "explanation": "정답: actinomycin D, 삽입, 연장\n\n완성 문장: 「actinomycin D」는 DNA 이중나선에 「삽입」되어 원핵·진핵 모두에서 전사 「연장」을 막는다.\n\n— 개념 시트 —\n서술 문제 rifampicin, actinomycin D, α-amanitin의 표적과 작용을 쓰고, 각각이 치료·연구·중독에서 갖는 의미를 쓰시오.\n원리 세균 효소에만 붙는 약은 항생제가 되고, DNA 자체에 끼어드는 약은 원핵·진핵을 가리지 않는다.\n답안\n1. rifampicin은 세균 RNA 중합효소의 β 소단위에 붙으며 결핵 치료에 쓴다.\n2. rifampicin은 전사가 시작된 직후의 프로모터 비움을 막아, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. actinomycin D는 DNA 이중나선에 삽입되어 원핵·진핵 모두에서 전사 연장을 막는다.\n4. 알광대버섯 독소 α-amanitin은 진핵 RNA Pol II를 강하게 저해해 간 손상을 일으킨다.\n질문 사슬\n1. 세균 RNA 중합효소에 붙는 결핵 치료제와, 그것이 붙는 소단위는? → 답: rifampicin이 β 소단위에 붙는다.\n2. rifampicin이 막는 전사 단계와, rifampicin이 듣지 않는 중합효소 상태는? → 답: 프로모터 비움을 막고, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. DNA에 삽입되어 원핵·진핵의 전사 연장을 모두 막는 항생제는? → 답: actinomycin D다.\n4. 알광대버섯 독소와, 그것이 강하게 저해하는 진핵 RNA 중합효소와, 주로 손상되는 장기는? → 답: α-amanitin이 RNA Pol II를 저해해 간이 손상된다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 교재 표기는 rifampin. actinomycin D는 G≡C 쌍 사이에 끼며 항암제로도 쓴다 ⓘ. α-amanitin은 Pol III를 고농도에서만, Pol I은 거의 막지 않는다. 알광대버섯 자신의 Pol II는 저항성이다."
+    },
+    {
+      "id": 11,
+      "question": "[136. 전사 저해제 — rifampicin·actinomycin D·α-amanitin (26장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 알광대버섯 독소와, 그것이 강하게 저해하는 진핵 RNA 중합효소와, 주로 손상되는 장기는?\n\n알광대버섯 독소 （①）은 진핵 （②）를 강하게 저해해 （③） 손상을 일으킨다.",
+      "answer": [
+        "α-amanitin, RNA Pol II, 간",
+        "α-amanitin,RNA Pol II,간",
+        "α-amanitin RNA Pol II 간",
+        "α-amanitinRNA Pol II간",
+        "α-amanitin,RNAPolII,간",
+        "α-amanitinRNAPolII간"
+      ],
+      "keywords": [
+        "α-amanitin",
+        "RNA Pol II",
+        "간"
+      ],
+      "explanation": "정답: α-amanitin, RNA Pol II, 간\n\n완성 문장: 알광대버섯 독소 「α-amanitin」은 진핵 「RNA Pol II」를 강하게 저해해 「간」 손상을 일으킨다.\n\n— 개념 시트 —\n서술 문제 rifampicin, actinomycin D, α-amanitin의 표적과 작용을 쓰고, 각각이 치료·연구·중독에서 갖는 의미를 쓰시오.\n원리 세균 효소에만 붙는 약은 항생제가 되고, DNA 자체에 끼어드는 약은 원핵·진핵을 가리지 않는다.\n답안\n1. rifampicin은 세균 RNA 중합효소의 β 소단위에 붙으며 결핵 치료에 쓴다.\n2. rifampicin은 전사가 시작된 직후의 프로모터 비움을 막아, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. actinomycin D는 DNA 이중나선에 삽입되어 원핵·진핵 모두에서 전사 연장을 막는다.\n4. 알광대버섯 독소 α-amanitin은 진핵 RNA Pol II를 강하게 저해해 간 손상을 일으킨다.\n질문 사슬\n1. 세균 RNA 중합효소에 붙는 결핵 치료제와, 그것이 붙는 소단위는? → 답: rifampicin이 β 소단위에 붙는다.\n2. rifampicin이 막는 전사 단계와, rifampicin이 듣지 않는 중합효소 상태는? → 답: 프로모터 비움을 막고, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. DNA에 삽입되어 원핵·진핵의 전사 연장을 모두 막는 항생제는? → 답: actinomycin D다.\n4. 알광대버섯 독소와, 그것이 강하게 저해하는 진핵 RNA 중합효소와, 주로 손상되는 장기는? → 답: α-amanitin이 RNA Pol II를 저해해 간이 손상된다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 교재 표기는 rifampin. actinomycin D는 G≡C 쌍 사이에 끼며 항암제로도 쓴다 ⓘ. α-amanitin은 Pol III를 고농도에서만, Pol I은 거의 막지 않는다. 알광대버섯 자신의 Pol II는 저항성이다."
+    },
+    {
+      "id": 12,
+      "question": "[136. 전사 저해제 — rifampicin·actinomycin D·α-amanitin (26장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 세균 RNA 중합효소에 붙는 결핵 치료제와, 그것이 붙는 소단위는?",
+      "answer": [
+        "rifampicin이 β 소단위에 붙는다."
+      ],
+      "keywords": [
+        "rifampicin",
+        "β 소단위"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: rifampicin, β 소단위\n\n모범 답: rifampicin이 β 소단위에 붙는다.\n\n— 개념 시트 —\n서술 문제 rifampicin, actinomycin D, α-amanitin의 표적과 작용을 쓰고, 각각이 치료·연구·중독에서 갖는 의미를 쓰시오.\n원리 세균 효소에만 붙는 약은 항생제가 되고, DNA 자체에 끼어드는 약은 원핵·진핵을 가리지 않는다.\n답안\n1. rifampicin은 세균 RNA 중합효소의 β 소단위에 붙으며 결핵 치료에 쓴다.\n2. rifampicin은 전사가 시작된 직후의 프로모터 비움을 막아, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. actinomycin D는 DNA 이중나선에 삽입되어 원핵·진핵 모두에서 전사 연장을 막는다.\n4. 알광대버섯 독소 α-amanitin은 진핵 RNA Pol II를 강하게 저해해 간 손상을 일으킨다.\n질문 사슬\n1. 세균 RNA 중합효소에 붙는 결핵 치료제와, 그것이 붙는 소단위는? → 답: rifampicin이 β 소단위에 붙는다.\n2. rifampicin이 막는 전사 단계와, rifampicin이 듣지 않는 중합효소 상태는? → 답: 프로모터 비움을 막고, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. DNA에 삽입되어 원핵·진핵의 전사 연장을 모두 막는 항생제는? → 답: actinomycin D다.\n4. 알광대버섯 독소와, 그것이 강하게 저해하는 진핵 RNA 중합효소와, 주로 손상되는 장기는? → 답: α-amanitin이 RNA Pol II를 저해해 간이 손상된다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 교재 표기는 rifampin. actinomycin D는 G≡C 쌍 사이에 끼며 항암제로도 쓴다 ⓘ. α-amanitin은 Pol III를 고농도에서만, Pol I은 거의 막지 않는다. 알광대버섯 자신의 Pol II는 저항성이다."
+    },
+    {
+      "id": 13,
+      "question": "[136. 전사 저해제 — rifampicin·actinomycin D·α-amanitin (26장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. rifampicin이 막는 전사 단계와, rifampicin이 듣지 않는 중합효소 상태는?",
+      "answer": [
+        "프로모터 비움을 막고, 이미 연장 중인 중합효소에는 듣지 않는다."
+      ],
+      "keywords": [
+        "프로모터 비움",
+        "연장"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 프로모터 비움, 연장\n\n모범 답: 프로모터 비움을 막고, 이미 연장 중인 중합효소에는 듣지 않는다.\n\n— 개념 시트 —\n서술 문제 rifampicin, actinomycin D, α-amanitin의 표적과 작용을 쓰고, 각각이 치료·연구·중독에서 갖는 의미를 쓰시오.\n원리 세균 효소에만 붙는 약은 항생제가 되고, DNA 자체에 끼어드는 약은 원핵·진핵을 가리지 않는다.\n답안\n1. rifampicin은 세균 RNA 중합효소의 β 소단위에 붙으며 결핵 치료에 쓴다.\n2. rifampicin은 전사가 시작된 직후의 프로모터 비움을 막아, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. actinomycin D는 DNA 이중나선에 삽입되어 원핵·진핵 모두에서 전사 연장을 막는다.\n4. 알광대버섯 독소 α-amanitin은 진핵 RNA Pol II를 강하게 저해해 간 손상을 일으킨다.\n질문 사슬\n1. 세균 RNA 중합효소에 붙는 결핵 치료제와, 그것이 붙는 소단위는? → 답: rifampicin이 β 소단위에 붙는다.\n2. rifampicin이 막는 전사 단계와, rifampicin이 듣지 않는 중합효소 상태는? → 답: 프로모터 비움을 막고, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. DNA에 삽입되어 원핵·진핵의 전사 연장을 모두 막는 항생제는? → 답: actinomycin D다.\n4. 알광대버섯 독소와, 그것이 강하게 저해하는 진핵 RNA 중합효소와, 주로 손상되는 장기는? → 답: α-amanitin이 RNA Pol II를 저해해 간이 손상된다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 교재 표기는 rifampin. actinomycin D는 G≡C 쌍 사이에 끼며 항암제로도 쓴다 ⓘ. α-amanitin은 Pol III를 고농도에서만, Pol I은 거의 막지 않는다. 알광대버섯 자신의 Pol II는 저항성이다."
+    },
+    {
+      "id": 14,
+      "question": "[136. 전사 저해제 — rifampicin·actinomycin D·α-amanitin (26장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. DNA에 삽입되어 원핵·진핵의 전사 연장을 모두 막는 항생제는?",
+      "answer": [
+        "actinomycin D다."
+      ],
+      "keywords": [
+        "actinomycin D"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: actinomycin D\n\n모범 답: actinomycin D다.\n\n— 개념 시트 —\n서술 문제 rifampicin, actinomycin D, α-amanitin의 표적과 작용을 쓰고, 각각이 치료·연구·중독에서 갖는 의미를 쓰시오.\n원리 세균 효소에만 붙는 약은 항생제가 되고, DNA 자체에 끼어드는 약은 원핵·진핵을 가리지 않는다.\n답안\n1. rifampicin은 세균 RNA 중합효소의 β 소단위에 붙으며 결핵 치료에 쓴다.\n2. rifampicin은 전사가 시작된 직후의 프로모터 비움을 막아, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. actinomycin D는 DNA 이중나선에 삽입되어 원핵·진핵 모두에서 전사 연장을 막는다.\n4. 알광대버섯 독소 α-amanitin은 진핵 RNA Pol II를 강하게 저해해 간 손상을 일으킨다.\n질문 사슬\n1. 세균 RNA 중합효소에 붙는 결핵 치료제와, 그것이 붙는 소단위는? → 답: rifampicin이 β 소단위에 붙는다.\n2. rifampicin이 막는 전사 단계와, rifampicin이 듣지 않는 중합효소 상태는? → 답: 프로모터 비움을 막고, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. DNA에 삽입되어 원핵·진핵의 전사 연장을 모두 막는 항생제는? → 답: actinomycin D다.\n4. 알광대버섯 독소와, 그것이 강하게 저해하는 진핵 RNA 중합효소와, 주로 손상되는 장기는? → 답: α-amanitin이 RNA Pol II를 저해해 간이 손상된다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 교재 표기는 rifampin. actinomycin D는 G≡C 쌍 사이에 끼며 항암제로도 쓴다 ⓘ. α-amanitin은 Pol III를 고농도에서만, Pol I은 거의 막지 않는다. 알광대버섯 자신의 Pol II는 저항성이다."
+    },
+    {
+      "id": 15,
+      "question": "[136. 전사 저해제 — rifampicin·actinomycin D·α-amanitin (26장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 알광대버섯 독소와, 그것이 강하게 저해하는 진핵 RNA 중합효소와, 주로 손상되는 장기는?",
+      "answer": [
+        "α-amanitin이 RNA Pol II를 저해해 간이 손상된다."
+      ],
+      "keywords": [
+        "α-amanitin",
+        "RNA Pol II",
+        "간"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: α-amanitin, RNA Pol II, 간\n\n모범 답: α-amanitin이 RNA Pol II를 저해해 간이 손상된다.\n\n— 개념 시트 —\n서술 문제 rifampicin, actinomycin D, α-amanitin의 표적과 작용을 쓰고, 각각이 치료·연구·중독에서 갖는 의미를 쓰시오.\n원리 세균 효소에만 붙는 약은 항생제가 되고, DNA 자체에 끼어드는 약은 원핵·진핵을 가리지 않는다.\n답안\n1. rifampicin은 세균 RNA 중합효소의 β 소단위에 붙으며 결핵 치료에 쓴다.\n2. rifampicin은 전사가 시작된 직후의 프로모터 비움을 막아, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. actinomycin D는 DNA 이중나선에 삽입되어 원핵·진핵 모두에서 전사 연장을 막는다.\n4. 알광대버섯 독소 α-amanitin은 진핵 RNA Pol II를 강하게 저해해 간 손상을 일으킨다.\n질문 사슬\n1. 세균 RNA 중합효소에 붙는 결핵 치료제와, 그것이 붙는 소단위는? → 답: rifampicin이 β 소단위에 붙는다.\n2. rifampicin이 막는 전사 단계와, rifampicin이 듣지 않는 중합효소 상태는? → 답: 프로모터 비움을 막고, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. DNA에 삽입되어 원핵·진핵의 전사 연장을 모두 막는 항생제는? → 답: actinomycin D다.\n4. 알광대버섯 독소와, 그것이 강하게 저해하는 진핵 RNA 중합효소와, 주로 손상되는 장기는? → 답: α-amanitin이 RNA Pol II를 저해해 간이 손상된다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 교재 표기는 rifampin. actinomycin D는 G≡C 쌍 사이에 끼며 항암제로도 쓴다 ⓘ. α-amanitin은 Pol III를 고농도에서만, Pol I은 거의 막지 않는다. 알광대버섯 자신의 Pol II는 저항성이다."
+    },
+    {
+      "id": 16,
+      "question": "[136. 전사 저해제 — rifampicin·actinomycin D·α-amanitin (26장)] 전체 서술: rifampicin, actinomycin D, α-amanitin의 표적과 작용을 쓰고, 각각이 치료·연구·중독에서 갖는 의미를 쓰시오. (핵심어 10개 모두 들어가야 정답)",
+      "answer": [
+        "1. rifampicin은 세균 RNA 중합효소의 β 소단위에 붙으며 결핵 치료에 쓴다.\n2. rifampicin은 전사가 시작된 직후의 프로모터 비움을 막아, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. actinomycin D는 DNA 이중나선에 삽입되어 원핵·진핵 모두에서 전사 연장을 막는다.\n4. 알광대버섯 독소 α-amanitin은 진핵 RNA Pol II를 강하게 저해해 간 손상을 일으킨다."
+      ],
+      "keywords": [
+        "rifampicin",
+        "β 소단위",
+        "결핵",
+        "프로모터 비움",
+        "연장",
+        "actinomycin D",
+        "삽입",
+        "α-amanitin",
+        "RNA Pol II",
+        "간"
+      ],
+      "explanation": "핵심어: rifampicin, β 소단위, 결핵, 프로모터 비움, 연장, actinomycin D, 삽입, α-amanitin, RNA Pol II, 간\n\n모범 답:\n1. rifampicin은 세균 RNA 중합효소의 β 소단위에 붙으며 결핵 치료에 쓴다.\n2. rifampicin은 전사가 시작된 직후의 프로모터 비움을 막아, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. actinomycin D는 DNA 이중나선에 삽입되어 원핵·진핵 모두에서 전사 연장을 막는다.\n4. 알광대버섯 독소 α-amanitin은 진핵 RNA Pol II를 강하게 저해해 간 손상을 일으킨다.\n\n— 개념 시트 —\n서술 문제 rifampicin, actinomycin D, α-amanitin의 표적과 작용을 쓰고, 각각이 치료·연구·중독에서 갖는 의미를 쓰시오.\n원리 세균 효소에만 붙는 약은 항생제가 되고, DNA 자체에 끼어드는 약은 원핵·진핵을 가리지 않는다.\n답안\n1. rifampicin은 세균 RNA 중합효소의 β 소단위에 붙으며 결핵 치료에 쓴다.\n2. rifampicin은 전사가 시작된 직후의 프로모터 비움을 막아, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. actinomycin D는 DNA 이중나선에 삽입되어 원핵·진핵 모두에서 전사 연장을 막는다.\n4. 알광대버섯 독소 α-amanitin은 진핵 RNA Pol II를 강하게 저해해 간 손상을 일으킨다.\n질문 사슬\n1. 세균 RNA 중합효소에 붙는 결핵 치료제와, 그것이 붙는 소단위는? → 답: rifampicin이 β 소단위에 붙는다.\n2. rifampicin이 막는 전사 단계와, rifampicin이 듣지 않는 중합효소 상태는? → 답: 프로모터 비움을 막고, 이미 연장 중인 중합효소에는 듣지 않는다.\n3. DNA에 삽입되어 원핵·진핵의 전사 연장을 모두 막는 항생제는? → 답: actinomycin D다.\n4. 알광대버섯 독소와, 그것이 강하게 저해하는 진핵 RNA 중합효소와, 주로 손상되는 장기는? → 답: α-amanitin이 RNA Pol II를 저해해 간이 손상된다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 교재 표기는 rifampin. actinomycin D는 G≡C 쌍 사이에 끼며 항암제로도 쓴다 ⓘ. α-amanitin은 Pol III를 고농도에서만, Pol I은 거의 막지 않는다. 알광대버섯 자신의 Pol II는 저항성이다."
+    },
+    {
+      "id": 17,
+      "question": "[137. mRNA의 5′ cap과 3′ poly(A) (26장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. mRNA 5′ cap을 이루는 변형 뉴클레오사이드와, 그것이 첫 뉴클레오타이드와 이어지는 결합은?\n\n5′ cap은 （①）이 mRNA 첫 뉴클레오타이드와 （②） 결합으로 이어진 구조다.",
+      "answer": [
+        "7-methylguanosine, 5′,5′-삼인산",
+        "7-methylguanosine,5′,5′-삼인산",
+        "7-methylguanosine 5′,5′-삼인산",
+        "7-methylguanosine5′,5′-삼인산"
+      ],
+      "keywords": [
+        "7-methylguanosine",
+        "5′,5′-삼인산"
+      ],
+      "explanation": "정답: 7-methylguanosine, 5′,5′-삼인산\n\n완성 문장: 5′ cap은 「7-methylguanosine」이 mRNA 첫 뉴클레오타이드와 「5′,5′-삼인산」 결합으로 이어진 구조다.\n\n— 개념 시트 —\n서술 문제 진핵 mRNA의 5′ cap과 3′ poly(A) 꼬리의 구조·형성 과정·기능을 쓰시오.\n원리 막 만든 mRNA는 양 끝에 모자와 꼬리를 달아 분해 효소를 피하고 번역 장치에 알아보게 한다.\n답안\n1. 5′ cap은 7-methylguanosine이 mRNA 첫 뉴클레오타이드와 5′,5′-삼인산 결합으로 이어진 구조다.\n2. 5′ cap은 mRNA를 5′ exonuclease로부터 보호하고 번역 개시 때 리보솜 결합을 돕는다.\n3. 3′ 끝은 AAUAAA 서열 하류에서 잘린 뒤 poly(A) polymerase가 A를 80~250개 붙인다.\n4. 이 가공 효소들은 RNA Pol II의 CTD에 실려 전사와 동시에 일한다.\n질문 사슬\n1. mRNA 5′ cap을 이루는 변형 뉴클레오사이드와, 그것이 첫 뉴클레오타이드와 이어지는 결합은? → 답: 7-methylguanosine이 5′,5′-삼인산 결합으로 이어진다.\n2. 5′ cap이 mRNA를 보호하는 분해 효소와, 5′ cap이 돕는 번역 단계는? → 답: 5′ exonuclease로부터 보호하고 번역 개시를 돕는다.\n3. mRNA 3′ 절단 위치를 알리는 상류 보존 서열과, A를 붙이는 효소와, 붙는 A의 개수는? → 답: AAUAAA 서열이며 poly(A) polymerase가 80~250개를 붙인다.\n4. cap·poly(A) 가공 효소들을 실어 나르는 RNA Pol II 부위와, 이 가공이 일어나는 시점은? → 답: CTD에 실려 전사와 동시에 일어난다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 5′–5′ 결합이라 보통 3′–5′ 인산다이에스터와 방향이 반대. poly(A)는 주형 없이 붙는다. 세균 mRNA에는 cap이 없다."
+    },
+    {
+      "id": 18,
+      "question": "[137. mRNA의 5′ cap과 3′ poly(A) (26장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 5′ cap이 mRNA를 보호하는 분해 효소와, 5′ cap이 돕는 번역 단계는?\n\n5′ cap은 mRNA를 （①）로부터 보호하고 （②） 때 리보솜 결합을 돕는다.",
+      "answer": [
+        "5′ exonuclease, 번역 개시",
+        "5′ exonuclease,번역 개시",
+        "5′ exonuclease 번역 개시",
+        "5′ exonuclease번역 개시",
+        "5′exonuclease,번역개시",
+        "5′exonuclease번역개시"
+      ],
+      "keywords": [
+        "5′ exonuclease",
+        "번역 개시"
+      ],
+      "explanation": "정답: 5′ exonuclease, 번역 개시\n\n완성 문장: 5′ cap은 mRNA를 「5′ exonuclease」로부터 보호하고 「번역 개시」 때 리보솜 결합을 돕는다.\n\n— 개념 시트 —\n서술 문제 진핵 mRNA의 5′ cap과 3′ poly(A) 꼬리의 구조·형성 과정·기능을 쓰시오.\n원리 막 만든 mRNA는 양 끝에 모자와 꼬리를 달아 분해 효소를 피하고 번역 장치에 알아보게 한다.\n답안\n1. 5′ cap은 7-methylguanosine이 mRNA 첫 뉴클레오타이드와 5′,5′-삼인산 결합으로 이어진 구조다.\n2. 5′ cap은 mRNA를 5′ exonuclease로부터 보호하고 번역 개시 때 리보솜 결합을 돕는다.\n3. 3′ 끝은 AAUAAA 서열 하류에서 잘린 뒤 poly(A) polymerase가 A를 80~250개 붙인다.\n4. 이 가공 효소들은 RNA Pol II의 CTD에 실려 전사와 동시에 일한다.\n질문 사슬\n1. mRNA 5′ cap을 이루는 변형 뉴클레오사이드와, 그것이 첫 뉴클레오타이드와 이어지는 결합은? → 답: 7-methylguanosine이 5′,5′-삼인산 결합으로 이어진다.\n2. 5′ cap이 mRNA를 보호하는 분해 효소와, 5′ cap이 돕는 번역 단계는? → 답: 5′ exonuclease로부터 보호하고 번역 개시를 돕는다.\n3. mRNA 3′ 절단 위치를 알리는 상류 보존 서열과, A를 붙이는 효소와, 붙는 A의 개수는? → 답: AAUAAA 서열이며 poly(A) polymerase가 80~250개를 붙인다.\n4. cap·poly(A) 가공 효소들을 실어 나르는 RNA Pol II 부위와, 이 가공이 일어나는 시점은? → 답: CTD에 실려 전사와 동시에 일어난다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 5′–5′ 결합이라 보통 3′–5′ 인산다이에스터와 방향이 반대. poly(A)는 주형 없이 붙는다. 세균 mRNA에는 cap이 없다."
+    },
+    {
+      "id": 19,
+      "question": "[137. mRNA의 5′ cap과 3′ poly(A) (26장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. mRNA 3′ 절단 위치를 알리는 상류 보존 서열과, A를 붙이는 효소와, 붙는 A의 개수는?\n\n3′ 끝은 （①） 서열 하류에서 잘린 뒤 （②）가 A를 （③）개 붙인다.",
+      "answer": [
+        "AAUAAA, poly(A) polymerase, 80~250",
+        "AAUAAA,poly(A) polymerase,80~250",
+        "AAUAAA poly(A) polymerase 80~250",
+        "AAUAAApoly(A) polymerase80~250",
+        "AAUAAA,poly(A)polymerase,80~250",
+        "AAUAAApoly(A)polymerase80~250"
+      ],
+      "keywords": [
+        "AAUAAA",
+        "poly(A) polymerase",
+        "80~250"
+      ],
+      "explanation": "정답: AAUAAA, poly(A) polymerase, 80~250\n\n완성 문장: 3′ 끝은 「AAUAAA」 서열 하류에서 잘린 뒤 「poly(A) polymerase」가 A를 「80~250」개 붙인다.\n\n— 개념 시트 —\n서술 문제 진핵 mRNA의 5′ cap과 3′ poly(A) 꼬리의 구조·형성 과정·기능을 쓰시오.\n원리 막 만든 mRNA는 양 끝에 모자와 꼬리를 달아 분해 효소를 피하고 번역 장치에 알아보게 한다.\n답안\n1. 5′ cap은 7-methylguanosine이 mRNA 첫 뉴클레오타이드와 5′,5′-삼인산 결합으로 이어진 구조다.\n2. 5′ cap은 mRNA를 5′ exonuclease로부터 보호하고 번역 개시 때 리보솜 결합을 돕는다.\n3. 3′ 끝은 AAUAAA 서열 하류에서 잘린 뒤 poly(A) polymerase가 A를 80~250개 붙인다.\n4. 이 가공 효소들은 RNA Pol II의 CTD에 실려 전사와 동시에 일한다.\n질문 사슬\n1. mRNA 5′ cap을 이루는 변형 뉴클레오사이드와, 그것이 첫 뉴클레오타이드와 이어지는 결합은? → 답: 7-methylguanosine이 5′,5′-삼인산 결합으로 이어진다.\n2. 5′ cap이 mRNA를 보호하는 분해 효소와, 5′ cap이 돕는 번역 단계는? → 답: 5′ exonuclease로부터 보호하고 번역 개시를 돕는다.\n3. mRNA 3′ 절단 위치를 알리는 상류 보존 서열과, A를 붙이는 효소와, 붙는 A의 개수는? → 답: AAUAAA 서열이며 poly(A) polymerase가 80~250개를 붙인다.\n4. cap·poly(A) 가공 효소들을 실어 나르는 RNA Pol II 부위와, 이 가공이 일어나는 시점은? → 답: CTD에 실려 전사와 동시에 일어난다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 5′–5′ 결합이라 보통 3′–5′ 인산다이에스터와 방향이 반대. poly(A)는 주형 없이 붙는다. 세균 mRNA에는 cap이 없다."
+    },
+    {
+      "id": 20,
+      "question": "[137. mRNA의 5′ cap과 3′ poly(A) (26장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. cap·poly(A) 가공 효소들을 실어 나르는 RNA Pol II 부위와, 이 가공이 일어나는 시점은?\n\n이 가공 효소들은 RNA Pol II의 （①）에 실려 （②） 일한다.",
+      "answer": [
+        "CTD, 전사와 동시에",
+        "CTD,전사와 동시에",
+        "CTD 전사와 동시에",
+        "CTD전사와 동시에",
+        "CTD,전사와동시에",
+        "CTD전사와동시에"
+      ],
+      "keywords": [
+        "CTD",
+        "전사와 동시에"
+      ],
+      "explanation": "정답: CTD, 전사와 동시에\n\n완성 문장: 이 가공 효소들은 RNA Pol II의 「CTD」에 실려 「전사와 동시에」 일한다.\n\n— 개념 시트 —\n서술 문제 진핵 mRNA의 5′ cap과 3′ poly(A) 꼬리의 구조·형성 과정·기능을 쓰시오.\n원리 막 만든 mRNA는 양 끝에 모자와 꼬리를 달아 분해 효소를 피하고 번역 장치에 알아보게 한다.\n답안\n1. 5′ cap은 7-methylguanosine이 mRNA 첫 뉴클레오타이드와 5′,5′-삼인산 결합으로 이어진 구조다.\n2. 5′ cap은 mRNA를 5′ exonuclease로부터 보호하고 번역 개시 때 리보솜 결합을 돕는다.\n3. 3′ 끝은 AAUAAA 서열 하류에서 잘린 뒤 poly(A) polymerase가 A를 80~250개 붙인다.\n4. 이 가공 효소들은 RNA Pol II의 CTD에 실려 전사와 동시에 일한다.\n질문 사슬\n1. mRNA 5′ cap을 이루는 변형 뉴클레오사이드와, 그것이 첫 뉴클레오타이드와 이어지는 결합은? → 답: 7-methylguanosine이 5′,5′-삼인산 결합으로 이어진다.\n2. 5′ cap이 mRNA를 보호하는 분해 효소와, 5′ cap이 돕는 번역 단계는? → 답: 5′ exonuclease로부터 보호하고 번역 개시를 돕는다.\n3. mRNA 3′ 절단 위치를 알리는 상류 보존 서열과, A를 붙이는 효소와, 붙는 A의 개수는? → 답: AAUAAA 서열이며 poly(A) polymerase가 80~250개를 붙인다.\n4. cap·poly(A) 가공 효소들을 실어 나르는 RNA Pol II 부위와, 이 가공이 일어나는 시점은? → 답: CTD에 실려 전사와 동시에 일어난다.\n📌 예상 ★★★ (전사·RNA 가공·저해제)\n⚠️ 함정: 5′–5′ 결합이라 보통 3′–5′ 인산다이에스터와 방향이 반대. poly(A)는 주형 없이 붙는다. 세균 mRNA에는 cap이 없다."
+    }
+  ],
+  "group": "생화학Ⅱ 기말 3 · 전사·번역·저해제"
+}

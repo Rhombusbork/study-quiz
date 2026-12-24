@@ -1,0 +1,306 @@
+{
+  "deckId": "biochem2-70",
+  "subject": "생화학",
+  "title": "70. 단백질의 소포체 표적화 — SRP · 번역 후 수식 · 유비퀴틴–프로테아솜과 bortezomib",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[148. 단백질의 소포체 표적화 — SRP (27장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 소포체에서 신호 서열을 잘라 내는 효소와, 접힌 단백질이 다음에 가는 곳은?\n\n（①）가 신호 서열을 잘라 낸 뒤 단백질은 접히고 당화되어 （②）로 간다.",
+      "answer": [
+        "signal peptidase, Golgi",
+        "signal peptidase,Golgi",
+        "signal peptidase Golgi",
+        "signal peptidaseGolgi",
+        "signalpeptidase,Golgi",
+        "signalpeptidaseGolgi"
+      ],
+      "keywords": [
+        "signal peptidase",
+        "Golgi"
+      ],
+      "explanation": "정답: signal peptidase, Golgi\n\n완성 문장: 「signal peptidase」가 신호 서열을 잘라 낸 뒤 단백질은 접히고 당화되어 「Golgi」로 간다.\n\n— 개념 시트 —\n서술 문제 분비 단백질이 번역되며 소포체로 들어가는 과정(신호 서열 → SRP → 수용체 → translocon)을 단계별로 쓰시오.\n원리 분비될 단백질은 머리에 붙은 주소표(신호 서열)가 나오자마자 붙잡혀, 번역되는 채로 소포체 안으로 밀려 들어간다.\n답안\n1. 분비·막 단백질의 N말단 소수성 신호 서열이 리보솜에서 나오면 SRP가 붙어 번역을 멈춘다.\n2. 이 복합체는 소포체 막의 SRP 수용체로 가는데, 둘 다 GTP와 결합한 상태다.\n3. 리보솜이 막 통로인 translocon에 붙고 GTP 가수분해로 SRP가 떨어지면, 번역이 재개되어 사슬이 소포체 내강으로 들어간다.\n4. signal peptidase가 신호 서열을 잘라 낸 뒤 단백질은 접히고 당화되어 Golgi로 간다.\n질문 사슬\n1. 소포체 표적화를 알리는 서열과 그 위치, 거기에 붙어 번역을 멈추는 입자는? → 답: N말단의 신호 서열이며 SRP가 붙는다.\n2. SRP–리보솜 복합체가 찾아가는 소포체 막 단백질과, 그때 둘이 결합한 뉴클레오타이드는? → 답: SRP 수용체로 가며 둘 다 GTP와 결합해 있다.\n3. 리보솜이 붙는 소포체 막 통로와, 번역이 재개된 사슬이 들어가는 곳은? → 답: translocon에 붙고 사슬은 내강으로 들어간다.\n4. 소포체에서 신호 서열을 잘라 내는 효소와, 접힌 단백질이 다음에 가는 곳은? → 답: signal peptidase가 자르고 단백질은 Golgi로 간다.\n📌 예상 ★★ (단백질 합성 기전)\n⚠️ 함정: 번역과 동시에 들어가는 공동번역 수송(미토콘드리아·핵 단백질은 번역 뒤 수송). translocon = Sec61 ⓘ. 리소좀 효소는 Golgi에서 mannose-6-phosphate 표지를 받는다(I-cell병)."
+    },
+    {
+      "id": 2,
+      "question": "[148. 단백질의 소포체 표적화 — SRP (27장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 소포체 표적화를 알리는 서열과 그 위치, 거기에 붙어 번역을 멈추는 입자는?",
+      "answer": [
+        "N말단의 신호 서열이며 SRP가 붙는다."
+      ],
+      "keywords": [
+        "N말단",
+        "신호 서열",
+        "SRP"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: N말단, 신호 서열, SRP\n\n모범 답: N말단의 신호 서열이며 SRP가 붙는다.\n\n— 개념 시트 —\n서술 문제 분비 단백질이 번역되며 소포체로 들어가는 과정(신호 서열 → SRP → 수용체 → translocon)을 단계별로 쓰시오.\n원리 분비될 단백질은 머리에 붙은 주소표(신호 서열)가 나오자마자 붙잡혀, 번역되는 채로 소포체 안으로 밀려 들어간다.\n답안\n1. 분비·막 단백질의 N말단 소수성 신호 서열이 리보솜에서 나오면 SRP가 붙어 번역을 멈춘다.\n2. 이 복합체는 소포체 막의 SRP 수용체로 가는데, 둘 다 GTP와 결합한 상태다.\n3. 리보솜이 막 통로인 translocon에 붙고 GTP 가수분해로 SRP가 떨어지면, 번역이 재개되어 사슬이 소포체 내강으로 들어간다.\n4. signal peptidase가 신호 서열을 잘라 낸 뒤 단백질은 접히고 당화되어 Golgi로 간다.\n질문 사슬\n1. 소포체 표적화를 알리는 서열과 그 위치, 거기에 붙어 번역을 멈추는 입자는? → 답: N말단의 신호 서열이며 SRP가 붙는다.\n2. SRP–리보솜 복합체가 찾아가는 소포체 막 단백질과, 그때 둘이 결합한 뉴클레오타이드는? → 답: SRP 수용체로 가며 둘 다 GTP와 결합해 있다.\n3. 리보솜이 붙는 소포체 막 통로와, 번역이 재개된 사슬이 들어가는 곳은? → 답: translocon에 붙고 사슬은 내강으로 들어간다.\n4. 소포체에서 신호 서열을 잘라 내는 효소와, 접힌 단백질이 다음에 가는 곳은? → 답: signal peptidase가 자르고 단백질은 Golgi로 간다.\n📌 예상 ★★ (단백질 합성 기전)\n⚠️ 함정: 번역과 동시에 들어가는 공동번역 수송(미토콘드리아·핵 단백질은 번역 뒤 수송). translocon = Sec61 ⓘ. 리소좀 효소는 Golgi에서 mannose-6-phosphate 표지를 받는다(I-cell병)."
+    },
+    {
+      "id": 3,
+      "question": "[148. 단백질의 소포체 표적화 — SRP (27장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. SRP–리보솜 복합체가 찾아가는 소포체 막 단백질과, 그때 둘이 결합한 뉴클레오타이드는?",
+      "answer": [
+        "SRP 수용체로 가며 둘 다 GTP와 결합해 있다."
+      ],
+      "keywords": [
+        "SRP 수용체",
+        "GTP"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: SRP 수용체, GTP\n\n모범 답: SRP 수용체로 가며 둘 다 GTP와 결합해 있다.\n\n— 개념 시트 —\n서술 문제 분비 단백질이 번역되며 소포체로 들어가는 과정(신호 서열 → SRP → 수용체 → translocon)을 단계별로 쓰시오.\n원리 분비될 단백질은 머리에 붙은 주소표(신호 서열)가 나오자마자 붙잡혀, 번역되는 채로 소포체 안으로 밀려 들어간다.\n답안\n1. 분비·막 단백질의 N말단 소수성 신호 서열이 리보솜에서 나오면 SRP가 붙어 번역을 멈춘다.\n2. 이 복합체는 소포체 막의 SRP 수용체로 가는데, 둘 다 GTP와 결합한 상태다.\n3. 리보솜이 막 통로인 translocon에 붙고 GTP 가수분해로 SRP가 떨어지면, 번역이 재개되어 사슬이 소포체 내강으로 들어간다.\n4. signal peptidase가 신호 서열을 잘라 낸 뒤 단백질은 접히고 당화되어 Golgi로 간다.\n질문 사슬\n1. 소포체 표적화를 알리는 서열과 그 위치, 거기에 붙어 번역을 멈추는 입자는? → 답: N말단의 신호 서열이며 SRP가 붙는다.\n2. SRP–리보솜 복합체가 찾아가는 소포체 막 단백질과, 그때 둘이 결합한 뉴클레오타이드는? → 답: SRP 수용체로 가며 둘 다 GTP와 결합해 있다.\n3. 리보솜이 붙는 소포체 막 통로와, 번역이 재개된 사슬이 들어가는 곳은? → 답: translocon에 붙고 사슬은 내강으로 들어간다.\n4. 소포체에서 신호 서열을 잘라 내는 효소와, 접힌 단백질이 다음에 가는 곳은? → 답: signal peptidase가 자르고 단백질은 Golgi로 간다.\n📌 예상 ★★ (단백질 합성 기전)\n⚠️ 함정: 번역과 동시에 들어가는 공동번역 수송(미토콘드리아·핵 단백질은 번역 뒤 수송). translocon = Sec61 ⓘ. 리소좀 효소는 Golgi에서 mannose-6-phosphate 표지를 받는다(I-cell병)."
+    },
+    {
+      "id": 4,
+      "question": "[148. 단백질의 소포체 표적화 — SRP (27장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 리보솜이 붙는 소포체 막 통로와, 번역이 재개된 사슬이 들어가는 곳은?",
+      "answer": [
+        "translocon에 붙고 사슬은 내강으로 들어간다."
+      ],
+      "keywords": [
+        "translocon",
+        "내강"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: translocon, 내강\n\n모범 답: translocon에 붙고 사슬은 내강으로 들어간다.\n\n— 개념 시트 —\n서술 문제 분비 단백질이 번역되며 소포체로 들어가는 과정(신호 서열 → SRP → 수용체 → translocon)을 단계별로 쓰시오.\n원리 분비될 단백질은 머리에 붙은 주소표(신호 서열)가 나오자마자 붙잡혀, 번역되는 채로 소포체 안으로 밀려 들어간다.\n답안\n1. 분비·막 단백질의 N말단 소수성 신호 서열이 리보솜에서 나오면 SRP가 붙어 번역을 멈춘다.\n2. 이 복합체는 소포체 막의 SRP 수용체로 가는데, 둘 다 GTP와 결합한 상태다.\n3. 리보솜이 막 통로인 translocon에 붙고 GTP 가수분해로 SRP가 떨어지면, 번역이 재개되어 사슬이 소포체 내강으로 들어간다.\n4. signal peptidase가 신호 서열을 잘라 낸 뒤 단백질은 접히고 당화되어 Golgi로 간다.\n질문 사슬\n1. 소포체 표적화를 알리는 서열과 그 위치, 거기에 붙어 번역을 멈추는 입자는? → 답: N말단의 신호 서열이며 SRP가 붙는다.\n2. SRP–리보솜 복합체가 찾아가는 소포체 막 단백질과, 그때 둘이 결합한 뉴클레오타이드는? → 답: SRP 수용체로 가며 둘 다 GTP와 결합해 있다.\n3. 리보솜이 붙는 소포체 막 통로와, 번역이 재개된 사슬이 들어가는 곳은? → 답: translocon에 붙고 사슬은 내강으로 들어간다.\n4. 소포체에서 신호 서열을 잘라 내는 효소와, 접힌 단백질이 다음에 가는 곳은? → 답: signal peptidase가 자르고 단백질은 Golgi로 간다.\n📌 예상 ★★ (단백질 합성 기전)\n⚠️ 함정: 번역과 동시에 들어가는 공동번역 수송(미토콘드리아·핵 단백질은 번역 뒤 수송). translocon = Sec61 ⓘ. 리소좀 효소는 Golgi에서 mannose-6-phosphate 표지를 받는다(I-cell병)."
+    },
+    {
+      "id": 5,
+      "question": "[148. 단백질의 소포체 표적화 — SRP (27장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 소포체에서 신호 서열을 잘라 내는 효소와, 접힌 단백질이 다음에 가는 곳은?",
+      "answer": [
+        "signal peptidase가 자르고 단백질은 Golgi로 간다."
+      ],
+      "keywords": [
+        "signal peptidase",
+        "Golgi"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: signal peptidase, Golgi\n\n모범 답: signal peptidase가 자르고 단백질은 Golgi로 간다.\n\n— 개념 시트 —\n서술 문제 분비 단백질이 번역되며 소포체로 들어가는 과정(신호 서열 → SRP → 수용체 → translocon)을 단계별로 쓰시오.\n원리 분비될 단백질은 머리에 붙은 주소표(신호 서열)가 나오자마자 붙잡혀, 번역되는 채로 소포체 안으로 밀려 들어간다.\n답안\n1. 분비·막 단백질의 N말단 소수성 신호 서열이 리보솜에서 나오면 SRP가 붙어 번역을 멈춘다.\n2. 이 복합체는 소포체 막의 SRP 수용체로 가는데, 둘 다 GTP와 결합한 상태다.\n3. 리보솜이 막 통로인 translocon에 붙고 GTP 가수분해로 SRP가 떨어지면, 번역이 재개되어 사슬이 소포체 내강으로 들어간다.\n4. signal peptidase가 신호 서열을 잘라 낸 뒤 단백질은 접히고 당화되어 Golgi로 간다.\n질문 사슬\n1. 소포체 표적화를 알리는 서열과 그 위치, 거기에 붙어 번역을 멈추는 입자는? → 답: N말단의 신호 서열이며 SRP가 붙는다.\n2. SRP–리보솜 복합체가 찾아가는 소포체 막 단백질과, 그때 둘이 결합한 뉴클레오타이드는? → 답: SRP 수용체로 가며 둘 다 GTP와 결합해 있다.\n3. 리보솜이 붙는 소포체 막 통로와, 번역이 재개된 사슬이 들어가는 곳은? → 답: translocon에 붙고 사슬은 내강으로 들어간다.\n4. 소포체에서 신호 서열을 잘라 내는 효소와, 접힌 단백질이 다음에 가는 곳은? → 답: signal peptidase가 자르고 단백질은 Golgi로 간다.\n📌 예상 ★★ (단백질 합성 기전)\n⚠️ 함정: 번역과 동시에 들어가는 공동번역 수송(미토콘드리아·핵 단백질은 번역 뒤 수송). translocon = Sec61 ⓘ. 리소좀 효소는 Golgi에서 mannose-6-phosphate 표지를 받는다(I-cell병)."
+    },
+    {
+      "id": 6,
+      "question": "[148. 단백질의 소포체 표적화 — SRP (27장)] 전체 서술: 분비 단백질이 번역되며 소포체로 들어가는 과정(신호 서열 → SRP → 수용체 → translocon)을 단계별로 쓰시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. 분비·막 단백질의 N말단 소수성 신호 서열이 리보솜에서 나오면 SRP가 붙어 번역을 멈춘다.\n2. 이 복합체는 소포체 막의 SRP 수용체로 가는데, 둘 다 GTP와 결합한 상태다.\n3. 리보솜이 막 통로인 translocon에 붙고 GTP 가수분해로 SRP가 떨어지면, 번역이 재개되어 사슬이 소포체 내강으로 들어간다.\n4. signal peptidase가 신호 서열을 잘라 낸 뒤 단백질은 접히고 당화되어 Golgi로 간다."
+      ],
+      "keywords": [
+        "N말단",
+        "신호 서열",
+        "SRP",
+        "SRP 수용체",
+        "GTP",
+        "translocon",
+        "내강",
+        "signal peptidase",
+        "Golgi"
+      ],
+      "explanation": "핵심어: N말단, 신호 서열, SRP, SRP 수용체, GTP, translocon, 내강, signal peptidase, Golgi\n\n모범 답:\n1. 분비·막 단백질의 N말단 소수성 신호 서열이 리보솜에서 나오면 SRP가 붙어 번역을 멈춘다.\n2. 이 복합체는 소포체 막의 SRP 수용체로 가는데, 둘 다 GTP와 결합한 상태다.\n3. 리보솜이 막 통로인 translocon에 붙고 GTP 가수분해로 SRP가 떨어지면, 번역이 재개되어 사슬이 소포체 내강으로 들어간다.\n4. signal peptidase가 신호 서열을 잘라 낸 뒤 단백질은 접히고 당화되어 Golgi로 간다.\n\n— 개념 시트 —\n서술 문제 분비 단백질이 번역되며 소포체로 들어가는 과정(신호 서열 → SRP → 수용체 → translocon)을 단계별로 쓰시오.\n원리 분비될 단백질은 머리에 붙은 주소표(신호 서열)가 나오자마자 붙잡혀, 번역되는 채로 소포체 안으로 밀려 들어간다.\n답안\n1. 분비·막 단백질의 N말단 소수성 신호 서열이 리보솜에서 나오면 SRP가 붙어 번역을 멈춘다.\n2. 이 복합체는 소포체 막의 SRP 수용체로 가는데, 둘 다 GTP와 결합한 상태다.\n3. 리보솜이 막 통로인 translocon에 붙고 GTP 가수분해로 SRP가 떨어지면, 번역이 재개되어 사슬이 소포체 내강으로 들어간다.\n4. signal peptidase가 신호 서열을 잘라 낸 뒤 단백질은 접히고 당화되어 Golgi로 간다.\n질문 사슬\n1. 소포체 표적화를 알리는 서열과 그 위치, 거기에 붙어 번역을 멈추는 입자는? → 답: N말단의 신호 서열이며 SRP가 붙는다.\n2. SRP–리보솜 복합체가 찾아가는 소포체 막 단백질과, 그때 둘이 결합한 뉴클레오타이드는? → 답: SRP 수용체로 가며 둘 다 GTP와 결합해 있다.\n3. 리보솜이 붙는 소포체 막 통로와, 번역이 재개된 사슬이 들어가는 곳은? → 답: translocon에 붙고 사슬은 내강으로 들어간다.\n4. 소포체에서 신호 서열을 잘라 내는 효소와, 접힌 단백질이 다음에 가는 곳은? → 답: signal peptidase가 자르고 단백질은 Golgi로 간다.\n📌 예상 ★★ (단백질 합성 기전)\n⚠️ 함정: 번역과 동시에 들어가는 공동번역 수송(미토콘드리아·핵 단백질은 번역 뒤 수송). translocon = Sec61 ⓘ. 리소좀 효소는 Golgi에서 mannose-6-phosphate 표지를 받는다(I-cell병)."
+    },
+    {
+      "id": 7,
+      "question": "[149. 번역 후 수식 (27장)] 빈칸에 들어갈 말은?\nQ. 세균 단백질 N말단 fMet에서 떼어지는 작용기는?\n\n세균 단백질은 N말단 fMet의 （①）기나 Met 자체가 떼어지고, 신호 서열도 잘려 나간다.",
+      "answer": [
+        "formyl"
+      ],
+      "keywords": [
+        "formyl"
+      ],
+      "explanation": "정답: formyl\n\n완성 문장: 세균 단백질은 N말단 fMet의 「formyl」기나 Met 자체가 떼어지고, 신호 서열도 잘려 나간다.\n\n— 개념 시트 —\n서술 문제 번역 후 수식 다섯 가지를 쓰고 각각 예를 드시오.\n원리 리보솜에서 나온 사슬은 잘리고, 작은 기가 붙고, 묶이며 비로소 일하는 단백질이 된다.\n답안\n1. 세균 단백질은 N말단 fMet의 formyl기나 Met 자체가 떼어지고, 신호 서열도 잘려 나간다.\n2. Ser·Thr·Tyr에는 인산화가, Asn·Ser·Thr에는 당화가 일어난다.\n3. Ras 같은 단백질은 farnesyl기 같은 isoprenyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu는 비타민 K 의존 γ-carboxylation을 받아 Ca²⁺와 결합하며, warfarin이 이를 방해한다 ⓘ.\n5. proinsulin이 insulin이 되듯 단백질 분해 가공으로 활성형이 되고, 분비 단백질은 Cys 사이 이황결합으로 구조를 굳힌다.\n질문 사슬\n1. 세균 단백질 N말단 fMet에서 떼어지는 작용기는? → 답: formyl기다.\n2. Ser·Thr·Tyr에 일어나는 수식과, Asn·Ser·Thr에 일어나는 수식은? → 답: Ser·Thr·Tyr는 인산화, Asn·Ser·Thr는 당화다.\n3. Ras에 붙는 isoprenyl기의 예와, 그 결과 Ras가 고정되는 곳은? → 답: farnesyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu가 받는 수식과, 그 수식에 필요한 비타민과, 그것을 방해하는 약은? → 답: γ-carboxylation이며 비타민 K가 필요하고 warfarin이 방해한다.\n5. proinsulin이 insulin이 되는 수식과, 분비 단백질의 구조를 굳히는 Cys 사이 결합은? → 답: 단백질 분해 가공이며 이황결합으로 굳힌다.\n📌 예상 ★ (단백질 합성 기전)\n⚠️ 함정: N-연결 당화 = Asn, O-연결 = Ser·Thr. 이황결합은 산화적인 세포 밖 환경에서 구조를 지킨다(세포질 단백질엔 드묾). farnesyltransferase 저해제는 Ras 항암 표적 ⓘ."
+    },
+    {
+      "id": 8,
+      "question": "[149. 번역 후 수식 (27장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. Ser·Thr·Tyr에 일어나는 수식과, Asn·Ser·Thr에 일어나는 수식은?\n\nSer·Thr·Tyr에는 （①）가, Asn·Ser·Thr에는 （②）가 일어난다.",
+      "answer": [
+        "인산화, 당화",
+        "인산화,당화",
+        "인산화 당화",
+        "인산화당화"
+      ],
+      "keywords": [
+        "인산화",
+        "당화"
+      ],
+      "explanation": "정답: 인산화, 당화\n\n완성 문장: Ser·Thr·Tyr에는 「인산화」가, Asn·Ser·Thr에는 「당화」가 일어난다.\n\n— 개념 시트 —\n서술 문제 번역 후 수식 다섯 가지를 쓰고 각각 예를 드시오.\n원리 리보솜에서 나온 사슬은 잘리고, 작은 기가 붙고, 묶이며 비로소 일하는 단백질이 된다.\n답안\n1. 세균 단백질은 N말단 fMet의 formyl기나 Met 자체가 떼어지고, 신호 서열도 잘려 나간다.\n2. Ser·Thr·Tyr에는 인산화가, Asn·Ser·Thr에는 당화가 일어난다.\n3. Ras 같은 단백질은 farnesyl기 같은 isoprenyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu는 비타민 K 의존 γ-carboxylation을 받아 Ca²⁺와 결합하며, warfarin이 이를 방해한다 ⓘ.\n5. proinsulin이 insulin이 되듯 단백질 분해 가공으로 활성형이 되고, 분비 단백질은 Cys 사이 이황결합으로 구조를 굳힌다.\n질문 사슬\n1. 세균 단백질 N말단 fMet에서 떼어지는 작용기는? → 답: formyl기다.\n2. Ser·Thr·Tyr에 일어나는 수식과, Asn·Ser·Thr에 일어나는 수식은? → 답: Ser·Thr·Tyr는 인산화, Asn·Ser·Thr는 당화다.\n3. Ras에 붙는 isoprenyl기의 예와, 그 결과 Ras가 고정되는 곳은? → 답: farnesyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu가 받는 수식과, 그 수식에 필요한 비타민과, 그것을 방해하는 약은? → 답: γ-carboxylation이며 비타민 K가 필요하고 warfarin이 방해한다.\n5. proinsulin이 insulin이 되는 수식과, 분비 단백질의 구조를 굳히는 Cys 사이 결합은? → 답: 단백질 분해 가공이며 이황결합으로 굳힌다.\n📌 예상 ★ (단백질 합성 기전)\n⚠️ 함정: N-연결 당화 = Asn, O-연결 = Ser·Thr. 이황결합은 산화적인 세포 밖 환경에서 구조를 지킨다(세포질 단백질엔 드묾). farnesyltransferase 저해제는 Ras 항암 표적 ⓘ."
+    },
+    {
+      "id": 9,
+      "question": "[149. 번역 후 수식 (27장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. Ras에 붙는 isoprenyl기의 예와, 그 결과 Ras가 고정되는 곳은?\n\nRas 같은 단백질은 （①）기 같은 isoprenyl기가 붙어 （②）에 고정된다.",
+      "answer": [
+        "farnesyl, 막",
+        "farnesyl,막",
+        "farnesyl 막",
+        "farnesyl막"
+      ],
+      "keywords": [
+        "farnesyl",
+        "막"
+      ],
+      "explanation": "정답: farnesyl, 막\n\n완성 문장: Ras 같은 단백질은 「farnesyl」기 같은 isoprenyl기가 붙어 「막」에 고정된다.\n\n— 개념 시트 —\n서술 문제 번역 후 수식 다섯 가지를 쓰고 각각 예를 드시오.\n원리 리보솜에서 나온 사슬은 잘리고, 작은 기가 붙고, 묶이며 비로소 일하는 단백질이 된다.\n답안\n1. 세균 단백질은 N말단 fMet의 formyl기나 Met 자체가 떼어지고, 신호 서열도 잘려 나간다.\n2. Ser·Thr·Tyr에는 인산화가, Asn·Ser·Thr에는 당화가 일어난다.\n3. Ras 같은 단백질은 farnesyl기 같은 isoprenyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu는 비타민 K 의존 γ-carboxylation을 받아 Ca²⁺와 결합하며, warfarin이 이를 방해한다 ⓘ.\n5. proinsulin이 insulin이 되듯 단백질 분해 가공으로 활성형이 되고, 분비 단백질은 Cys 사이 이황결합으로 구조를 굳힌다.\n질문 사슬\n1. 세균 단백질 N말단 fMet에서 떼어지는 작용기는? → 답: formyl기다.\n2. Ser·Thr·Tyr에 일어나는 수식과, Asn·Ser·Thr에 일어나는 수식은? → 답: Ser·Thr·Tyr는 인산화, Asn·Ser·Thr는 당화다.\n3. Ras에 붙는 isoprenyl기의 예와, 그 결과 Ras가 고정되는 곳은? → 답: farnesyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu가 받는 수식과, 그 수식에 필요한 비타민과, 그것을 방해하는 약은? → 답: γ-carboxylation이며 비타민 K가 필요하고 warfarin이 방해한다.\n5. proinsulin이 insulin이 되는 수식과, 분비 단백질의 구조를 굳히는 Cys 사이 결합은? → 답: 단백질 분해 가공이며 이황결합으로 굳힌다.\n📌 예상 ★ (단백질 합성 기전)\n⚠️ 함정: N-연결 당화 = Asn, O-연결 = Ser·Thr. 이황결합은 산화적인 세포 밖 환경에서 구조를 지킨다(세포질 단백질엔 드묾). farnesyltransferase 저해제는 Ras 항암 표적 ⓘ."
+    },
+    {
+      "id": 10,
+      "question": "[149. 번역 후 수식 (27장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. prothrombin의 Glu가 받는 수식과, 그 수식에 필요한 비타민과, 그것을 방해하는 약은?\n\nprothrombin의 Glu는 （①） 의존 （②）을 받아 Ca²⁺와 결합하며, （③）이 이를 방해한다 ⓘ.",
+      "answer": [
+        "비타민 K, γ-carboxylation, warfarin",
+        "비타민 K,γ-carboxylation,warfarin",
+        "비타민 K γ-carboxylation warfarin",
+        "비타민 Kγ-carboxylationwarfarin",
+        "비타민K,γ-carboxylation,warfarin",
+        "비타민Kγ-carboxylationwarfarin"
+      ],
+      "keywords": [
+        "비타민 K",
+        "γ-carboxylation",
+        "warfarin"
+      ],
+      "explanation": "정답: 비타민 K, γ-carboxylation, warfarin\n\n완성 문장: prothrombin의 Glu는 「비타민 K」 의존 「γ-carboxylation」을 받아 Ca²⁺와 결합하며, 「warfarin」이 이를 방해한다 ⓘ.\n\n— 개념 시트 —\n서술 문제 번역 후 수식 다섯 가지를 쓰고 각각 예를 드시오.\n원리 리보솜에서 나온 사슬은 잘리고, 작은 기가 붙고, 묶이며 비로소 일하는 단백질이 된다.\n답안\n1. 세균 단백질은 N말단 fMet의 formyl기나 Met 자체가 떼어지고, 신호 서열도 잘려 나간다.\n2. Ser·Thr·Tyr에는 인산화가, Asn·Ser·Thr에는 당화가 일어난다.\n3. Ras 같은 단백질은 farnesyl기 같은 isoprenyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu는 비타민 K 의존 γ-carboxylation을 받아 Ca²⁺와 결합하며, warfarin이 이를 방해한다 ⓘ.\n5. proinsulin이 insulin이 되듯 단백질 분해 가공으로 활성형이 되고, 분비 단백질은 Cys 사이 이황결합으로 구조를 굳힌다.\n질문 사슬\n1. 세균 단백질 N말단 fMet에서 떼어지는 작용기는? → 답: formyl기다.\n2. Ser·Thr·Tyr에 일어나는 수식과, Asn·Ser·Thr에 일어나는 수식은? → 답: Ser·Thr·Tyr는 인산화, Asn·Ser·Thr는 당화다.\n3. Ras에 붙는 isoprenyl기의 예와, 그 결과 Ras가 고정되는 곳은? → 답: farnesyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu가 받는 수식과, 그 수식에 필요한 비타민과, 그것을 방해하는 약은? → 답: γ-carboxylation이며 비타민 K가 필요하고 warfarin이 방해한다.\n5. proinsulin이 insulin이 되는 수식과, 분비 단백질의 구조를 굳히는 Cys 사이 결합은? → 답: 단백질 분해 가공이며 이황결합으로 굳힌다.\n📌 예상 ★ (단백질 합성 기전)\n⚠️ 함정: N-연결 당화 = Asn, O-연결 = Ser·Thr. 이황결합은 산화적인 세포 밖 환경에서 구조를 지킨다(세포질 단백질엔 드묾). farnesyltransferase 저해제는 Ras 항암 표적 ⓘ."
+    },
+    {
+      "id": 11,
+      "question": "[149. 번역 후 수식 (27장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. proinsulin이 insulin이 되는 수식과, 분비 단백질의 구조를 굳히는 Cys 사이 결합은?\n\nproinsulin이 insulin이 되듯 （①）으로 활성형이 되고, 분비 단백질은 Cys 사이 （②）으로 구조를 굳힌다.",
+      "answer": [
+        "단백질 분해 가공, 이황결합",
+        "단백질 분해 가공,이황결합",
+        "단백질 분해 가공 이황결합",
+        "단백질 분해 가공이황결합",
+        "단백질분해가공,이황결합",
+        "단백질분해가공이황결합"
+      ],
+      "keywords": [
+        "단백질 분해 가공",
+        "이황결합"
+      ],
+      "explanation": "정답: 단백질 분해 가공, 이황결합\n\n완성 문장: proinsulin이 insulin이 되듯 「단백질 분해 가공」으로 활성형이 되고, 분비 단백질은 Cys 사이 「이황결합」으로 구조를 굳힌다.\n\n— 개념 시트 —\n서술 문제 번역 후 수식 다섯 가지를 쓰고 각각 예를 드시오.\n원리 리보솜에서 나온 사슬은 잘리고, 작은 기가 붙고, 묶이며 비로소 일하는 단백질이 된다.\n답안\n1. 세균 단백질은 N말단 fMet의 formyl기나 Met 자체가 떼어지고, 신호 서열도 잘려 나간다.\n2. Ser·Thr·Tyr에는 인산화가, Asn·Ser·Thr에는 당화가 일어난다.\n3. Ras 같은 단백질은 farnesyl기 같은 isoprenyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu는 비타민 K 의존 γ-carboxylation을 받아 Ca²⁺와 결합하며, warfarin이 이를 방해한다 ⓘ.\n5. proinsulin이 insulin이 되듯 단백질 분해 가공으로 활성형이 되고, 분비 단백질은 Cys 사이 이황결합으로 구조를 굳힌다.\n질문 사슬\n1. 세균 단백질 N말단 fMet에서 떼어지는 작용기는? → 답: formyl기다.\n2. Ser·Thr·Tyr에 일어나는 수식과, Asn·Ser·Thr에 일어나는 수식은? → 답: Ser·Thr·Tyr는 인산화, Asn·Ser·Thr는 당화다.\n3. Ras에 붙는 isoprenyl기의 예와, 그 결과 Ras가 고정되는 곳은? → 답: farnesyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu가 받는 수식과, 그 수식에 필요한 비타민과, 그것을 방해하는 약은? → 답: γ-carboxylation이며 비타민 K가 필요하고 warfarin이 방해한다.\n5. proinsulin이 insulin이 되는 수식과, 분비 단백질의 구조를 굳히는 Cys 사이 결합은? → 답: 단백질 분해 가공이며 이황결합으로 굳힌다.\n📌 예상 ★ (단백질 합성 기전)\n⚠️ 함정: N-연결 당화 = Asn, O-연결 = Ser·Thr. 이황결합은 산화적인 세포 밖 환경에서 구조를 지킨다(세포질 단백질엔 드묾). farnesyltransferase 저해제는 Ras 항암 표적 ⓘ."
+    },
+    {
+      "id": 12,
+      "question": "[149. 번역 후 수식 (27장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 세균 단백질 N말단 fMet에서 떼어지는 작용기는?",
+      "answer": [
+        "formyl기다."
+      ],
+      "keywords": [
+        "formyl"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: formyl\n\n모범 답: formyl기다.\n\n— 개념 시트 —\n서술 문제 번역 후 수식 다섯 가지를 쓰고 각각 예를 드시오.\n원리 리보솜에서 나온 사슬은 잘리고, 작은 기가 붙고, 묶이며 비로소 일하는 단백질이 된다.\n답안\n1. 세균 단백질은 N말단 fMet의 formyl기나 Met 자체가 떼어지고, 신호 서열도 잘려 나간다.\n2. Ser·Thr·Tyr에는 인산화가, Asn·Ser·Thr에는 당화가 일어난다.\n3. Ras 같은 단백질은 farnesyl기 같은 isoprenyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu는 비타민 K 의존 γ-carboxylation을 받아 Ca²⁺와 결합하며, warfarin이 이를 방해한다 ⓘ.\n5. proinsulin이 insulin이 되듯 단백질 분해 가공으로 활성형이 되고, 분비 단백질은 Cys 사이 이황결합으로 구조를 굳힌다.\n질문 사슬\n1. 세균 단백질 N말단 fMet에서 떼어지는 작용기는? → 답: formyl기다.\n2. Ser·Thr·Tyr에 일어나는 수식과, Asn·Ser·Thr에 일어나는 수식은? → 답: Ser·Thr·Tyr는 인산화, Asn·Ser·Thr는 당화다.\n3. Ras에 붙는 isoprenyl기의 예와, 그 결과 Ras가 고정되는 곳은? → 답: farnesyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu가 받는 수식과, 그 수식에 필요한 비타민과, 그것을 방해하는 약은? → 답: γ-carboxylation이며 비타민 K가 필요하고 warfarin이 방해한다.\n5. proinsulin이 insulin이 되는 수식과, 분비 단백질의 구조를 굳히는 Cys 사이 결합은? → 답: 단백질 분해 가공이며 이황결합으로 굳힌다.\n📌 예상 ★ (단백질 합성 기전)\n⚠️ 함정: N-연결 당화 = Asn, O-연결 = Ser·Thr. 이황결합은 산화적인 세포 밖 환경에서 구조를 지킨다(세포질 단백질엔 드묾). farnesyltransferase 저해제는 Ras 항암 표적 ⓘ."
+    },
+    {
+      "id": 13,
+      "question": "[149. 번역 후 수식 (27장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. Ser·Thr·Tyr에 일어나는 수식과, Asn·Ser·Thr에 일어나는 수식은?",
+      "answer": [
+        "Ser·Thr·Tyr는 인산화, Asn·Ser·Thr는 당화다."
+      ],
+      "keywords": [
+        "인산화",
+        "당화"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 인산화, 당화\n\n모범 답: Ser·Thr·Tyr는 인산화, Asn·Ser·Thr는 당화다.\n\n— 개념 시트 —\n서술 문제 번역 후 수식 다섯 가지를 쓰고 각각 예를 드시오.\n원리 리보솜에서 나온 사슬은 잘리고, 작은 기가 붙고, 묶이며 비로소 일하는 단백질이 된다.\n답안\n1. 세균 단백질은 N말단 fMet의 formyl기나 Met 자체가 떼어지고, 신호 서열도 잘려 나간다.\n2. Ser·Thr·Tyr에는 인산화가, Asn·Ser·Thr에는 당화가 일어난다.\n3. Ras 같은 단백질은 farnesyl기 같은 isoprenyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu는 비타민 K 의존 γ-carboxylation을 받아 Ca²⁺와 결합하며, warfarin이 이를 방해한다 ⓘ.\n5. proinsulin이 insulin이 되듯 단백질 분해 가공으로 활성형이 되고, 분비 단백질은 Cys 사이 이황결합으로 구조를 굳힌다.\n질문 사슬\n1. 세균 단백질 N말단 fMet에서 떼어지는 작용기는? → 답: formyl기다.\n2. Ser·Thr·Tyr에 일어나는 수식과, Asn·Ser·Thr에 일어나는 수식은? → 답: Ser·Thr·Tyr는 인산화, Asn·Ser·Thr는 당화다.\n3. Ras에 붙는 isoprenyl기의 예와, 그 결과 Ras가 고정되는 곳은? → 답: farnesyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu가 받는 수식과, 그 수식에 필요한 비타민과, 그것을 방해하는 약은? → 답: γ-carboxylation이며 비타민 K가 필요하고 warfarin이 방해한다.\n5. proinsulin이 insulin이 되는 수식과, 분비 단백질의 구조를 굳히는 Cys 사이 결합은? → 답: 단백질 분해 가공이며 이황결합으로 굳힌다.\n📌 예상 ★ (단백질 합성 기전)\n⚠️ 함정: N-연결 당화 = Asn, O-연결 = Ser·Thr. 이황결합은 산화적인 세포 밖 환경에서 구조를 지킨다(세포질 단백질엔 드묾). farnesyltransferase 저해제는 Ras 항암 표적 ⓘ."
+    },
+    {
+      "id": 14,
+      "question": "[149. 번역 후 수식 (27장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. Ras에 붙는 isoprenyl기의 예와, 그 결과 Ras가 고정되는 곳은?",
+      "answer": [
+        "farnesyl기가 붙어 막에 고정된다."
+      ],
+      "keywords": [
+        "farnesyl",
+        "막"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: farnesyl, 막\n\n모범 답: farnesyl기가 붙어 막에 고정된다.\n\n— 개념 시트 —\n서술 문제 번역 후 수식 다섯 가지를 쓰고 각각 예를 드시오.\n원리 리보솜에서 나온 사슬은 잘리고, 작은 기가 붙고, 묶이며 비로소 일하는 단백질이 된다.\n답안\n1. 세균 단백질은 N말단 fMet의 formyl기나 Met 자체가 떼어지고, 신호 서열도 잘려 나간다.\n2. Ser·Thr·Tyr에는 인산화가, Asn·Ser·Thr에는 당화가 일어난다.\n3. Ras 같은 단백질은 farnesyl기 같은 isoprenyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu는 비타민 K 의존 γ-carboxylation을 받아 Ca²⁺와 결합하며, warfarin이 이를 방해한다 ⓘ.\n5. proinsulin이 insulin이 되듯 단백질 분해 가공으로 활성형이 되고, 분비 단백질은 Cys 사이 이황결합으로 구조를 굳힌다.\n질문 사슬\n1. 세균 단백질 N말단 fMet에서 떼어지는 작용기는? → 답: formyl기다.\n2. Ser·Thr·Tyr에 일어나는 수식과, Asn·Ser·Thr에 일어나는 수식은? → 답: Ser·Thr·Tyr는 인산화, Asn·Ser·Thr는 당화다.\n3. Ras에 붙는 isoprenyl기의 예와, 그 결과 Ras가 고정되는 곳은? → 답: farnesyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu가 받는 수식과, 그 수식에 필요한 비타민과, 그것을 방해하는 약은? → 답: γ-carboxylation이며 비타민 K가 필요하고 warfarin이 방해한다.\n5. proinsulin이 insulin이 되는 수식과, 분비 단백질의 구조를 굳히는 Cys 사이 결합은? → 답: 단백질 분해 가공이며 이황결합으로 굳힌다.\n📌 예상 ★ (단백질 합성 기전)\n⚠️ 함정: N-연결 당화 = Asn, O-연결 = Ser·Thr. 이황결합은 산화적인 세포 밖 환경에서 구조를 지킨다(세포질 단백질엔 드묾). farnesyltransferase 저해제는 Ras 항암 표적 ⓘ."
+    },
+    {
+      "id": 15,
+      "question": "[149. 번역 후 수식 (27장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. prothrombin의 Glu가 받는 수식과, 그 수식에 필요한 비타민과, 그것을 방해하는 약은?",
+      "answer": [
+        "γ-carboxylation이며 비타민 K가 필요하고 warfarin이 방해한다."
+      ],
+      "keywords": [
+        "γ-carboxylation",
+        "비타민 K",
+        "warfarin"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: γ-carboxylation, 비타민 K, warfarin\n\n모범 답: γ-carboxylation이며 비타민 K가 필요하고 warfarin이 방해한다.\n\n— 개념 시트 —\n서술 문제 번역 후 수식 다섯 가지를 쓰고 각각 예를 드시오.\n원리 리보솜에서 나온 사슬은 잘리고, 작은 기가 붙고, 묶이며 비로소 일하는 단백질이 된다.\n답안\n1. 세균 단백질은 N말단 fMet의 formyl기나 Met 자체가 떼어지고, 신호 서열도 잘려 나간다.\n2. Ser·Thr·Tyr에는 인산화가, Asn·Ser·Thr에는 당화가 일어난다.\n3. Ras 같은 단백질은 farnesyl기 같은 isoprenyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu는 비타민 K 의존 γ-carboxylation을 받아 Ca²⁺와 결합하며, warfarin이 이를 방해한다 ⓘ.\n5. proinsulin이 insulin이 되듯 단백질 분해 가공으로 활성형이 되고, 분비 단백질은 Cys 사이 이황결합으로 구조를 굳힌다.\n질문 사슬\n1. 세균 단백질 N말단 fMet에서 떼어지는 작용기는? → 답: formyl기다.\n2. Ser·Thr·Tyr에 일어나는 수식과, Asn·Ser·Thr에 일어나는 수식은? → 답: Ser·Thr·Tyr는 인산화, Asn·Ser·Thr는 당화다.\n3. Ras에 붙는 isoprenyl기의 예와, 그 결과 Ras가 고정되는 곳은? → 답: farnesyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu가 받는 수식과, 그 수식에 필요한 비타민과, 그것을 방해하는 약은? → 답: γ-carboxylation이며 비타민 K가 필요하고 warfarin이 방해한다.\n5. proinsulin이 insulin이 되는 수식과, 분비 단백질의 구조를 굳히는 Cys 사이 결합은? → 답: 단백질 분해 가공이며 이황결합으로 굳힌다.\n📌 예상 ★ (단백질 합성 기전)\n⚠️ 함정: N-연결 당화 = Asn, O-연결 = Ser·Thr. 이황결합은 산화적인 세포 밖 환경에서 구조를 지킨다(세포질 단백질엔 드묾). farnesyltransferase 저해제는 Ras 항암 표적 ⓘ."
+    },
+    {
+      "id": 16,
+      "question": "[149. 번역 후 수식 (27장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. proinsulin이 insulin이 되는 수식과, 분비 단백질의 구조를 굳히는 Cys 사이 결합은?",
+      "answer": [
+        "단백질 분해 가공이며 이황결합으로 굳힌다."
+      ],
+      "keywords": [
+        "단백질 분해 가공",
+        "이황결합"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 단백질 분해 가공, 이황결합\n\n모범 답: 단백질 분해 가공이며 이황결합으로 굳힌다.\n\n— 개념 시트 —\n서술 문제 번역 후 수식 다섯 가지를 쓰고 각각 예를 드시오.\n원리 리보솜에서 나온 사슬은 잘리고, 작은 기가 붙고, 묶이며 비로소 일하는 단백질이 된다.\n답안\n1. 세균 단백질은 N말단 fMet의 formyl기나 Met 자체가 떼어지고, 신호 서열도 잘려 나간다.\n2. Ser·Thr·Tyr에는 인산화가, Asn·Ser·Thr에는 당화가 일어난다.\n3. Ras 같은 단백질은 farnesyl기 같은 isoprenyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu는 비타민 K 의존 γ-carboxylation을 받아 Ca²⁺와 결합하며, warfarin이 이를 방해한다 ⓘ.\n5. proinsulin이 insulin이 되듯 단백질 분해 가공으로 활성형이 되고, 분비 단백질은 Cys 사이 이황결합으로 구조를 굳힌다.\n질문 사슬\n1. 세균 단백질 N말단 fMet에서 떼어지는 작용기는? → 답: formyl기다.\n2. Ser·Thr·Tyr에 일어나는 수식과, Asn·Ser·Thr에 일어나는 수식은? → 답: Ser·Thr·Tyr는 인산화, Asn·Ser·Thr는 당화다.\n3. Ras에 붙는 isoprenyl기의 예와, 그 결과 Ras가 고정되는 곳은? → 답: farnesyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu가 받는 수식과, 그 수식에 필요한 비타민과, 그것을 방해하는 약은? → 답: γ-carboxylation이며 비타민 K가 필요하고 warfarin이 방해한다.\n5. proinsulin이 insulin이 되는 수식과, 분비 단백질의 구조를 굳히는 Cys 사이 결합은? → 답: 단백질 분해 가공이며 이황결합으로 굳힌다.\n📌 예상 ★ (단백질 합성 기전)\n⚠️ 함정: N-연결 당화 = Asn, O-연결 = Ser·Thr. 이황결합은 산화적인 세포 밖 환경에서 구조를 지킨다(세포질 단백질엔 드묾). farnesyltransferase 저해제는 Ras 항암 표적 ⓘ."
+    },
+    {
+      "id": 17,
+      "question": "[149. 번역 후 수식 (27장)] 전체 서술: 번역 후 수식 다섯 가지를 쓰고 각각 예를 드시오. (핵심어 10개 모두 들어가야 정답)",
+      "answer": [
+        "1. 세균 단백질은 N말단 fMet의 formyl기나 Met 자체가 떼어지고, 신호 서열도 잘려 나간다.\n2. Ser·Thr·Tyr에는 인산화가, Asn·Ser·Thr에는 당화가 일어난다.\n3. Ras 같은 단백질은 farnesyl기 같은 isoprenyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu는 비타민 K 의존 γ-carboxylation을 받아 Ca²⁺와 결합하며, warfarin이 이를 방해한다 ⓘ.\n5. proinsulin이 insulin이 되듯 단백질 분해 가공으로 활성형이 되고, 분비 단백질은 Cys 사이 이황결합으로 구조를 굳힌다."
+      ],
+      "keywords": [
+        "formyl",
+        "인산화",
+        "당화",
+        "farnesyl",
+        "막",
+        "비타민 K",
+        "γ-carboxylation",
+        "warfarin",
+        "단백질 분해 가공",
+        "이황결합"
+      ],
+      "explanation": "핵심어: formyl, 인산화, 당화, farnesyl, 막, 비타민 K, γ-carboxylation, warfarin, 단백질 분해 가공, 이황결합\n\n모범 답:\n1. 세균 단백질은 N말단 fMet의 formyl기나 Met 자체가 떼어지고, 신호 서열도 잘려 나간다.\n2. Ser·Thr·Tyr에는 인산화가, Asn·Ser·Thr에는 당화가 일어난다.\n3. Ras 같은 단백질은 farnesyl기 같은 isoprenyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu는 비타민 K 의존 γ-carboxylation을 받아 Ca²⁺와 결합하며, warfarin이 이를 방해한다 ⓘ.\n5. proinsulin이 insulin이 되듯 단백질 분해 가공으로 활성형이 되고, 분비 단백질은 Cys 사이 이황결합으로 구조를 굳힌다.\n\n— 개념 시트 —\n서술 문제 번역 후 수식 다섯 가지를 쓰고 각각 예를 드시오.\n원리 리보솜에서 나온 사슬은 잘리고, 작은 기가 붙고, 묶이며 비로소 일하는 단백질이 된다.\n답안\n1. 세균 단백질은 N말단 fMet의 formyl기나 Met 자체가 떼어지고, 신호 서열도 잘려 나간다.\n2. Ser·Thr·Tyr에는 인산화가, Asn·Ser·Thr에는 당화가 일어난다.\n3. Ras 같은 단백질은 farnesyl기 같은 isoprenyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu는 비타민 K 의존 γ-carboxylation을 받아 Ca²⁺와 결합하며, warfarin이 이를 방해한다 ⓘ.\n5. proinsulin이 insulin이 되듯 단백질 분해 가공으로 활성형이 되고, 분비 단백질은 Cys 사이 이황결합으로 구조를 굳힌다.\n질문 사슬\n1. 세균 단백질 N말단 fMet에서 떼어지는 작용기는? → 답: formyl기다.\n2. Ser·Thr·Tyr에 일어나는 수식과, Asn·Ser·Thr에 일어나는 수식은? → 답: Ser·Thr·Tyr는 인산화, Asn·Ser·Thr는 당화다.\n3. Ras에 붙는 isoprenyl기의 예와, 그 결과 Ras가 고정되는 곳은? → 답: farnesyl기가 붙어 막에 고정된다.\n4. prothrombin의 Glu가 받는 수식과, 그 수식에 필요한 비타민과, 그것을 방해하는 약은? → 답: γ-carboxylation이며 비타민 K가 필요하고 warfarin이 방해한다.\n5. proinsulin이 insulin이 되는 수식과, 분비 단백질의 구조를 굳히는 Cys 사이 결합은? → 답: 단백질 분해 가공이며 이황결합으로 굳힌다.\n📌 예상 ★ (단백질 합성 기전)\n⚠️ 함정: N-연결 당화 = Asn, O-연결 = Ser·Thr. 이황결합은 산화적인 세포 밖 환경에서 구조를 지킨다(세포질 단백질엔 드묾). farnesyltransferase 저해제는 Ras 항암 표적 ⓘ."
+    },
+    {
+      "id": 18,
+      "question": "[150. 유비퀴틴–프로테아솜과 bortezomib (27장)] 빈칸 4개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 76개 아미노산의 분해 표지 단백질과, 그것을 활성화하는 효소와 에너지원과, 활성화 때 생기는 결합은?\n\n76개 아미노산의 （①）은 （②）이 （③）로 활성화해 （④）로 붙든다.",
+      "answer": [
+        "유비퀴틴, E1, ATP, thioester",
+        "유비퀴틴,E1,ATP,thioester",
+        "유비퀴틴 E1 ATP thioester",
+        "유비퀴틴E1ATPthioester"
+      ],
+      "keywords": [
+        "유비퀴틴",
+        "E1",
+        "ATP",
+        "thioester"
+      ],
+      "explanation": "정답: 유비퀴틴, E1, ATP, thioester\n\n완성 문장: 76개 아미노산의 「유비퀴틴」은 「E1」이 「ATP」로 활성화해 「thioester」로 붙든다.\n\n— 개념 시트 —\n서술 문제 유비퀴틴–프로테아솜에 의한 단백질 분해 과정을 E1·E2·E3와 26S 프로테아솜으로 쓰고, bortezomib의 표적을 쓰시오.\n원리 버릴 단백질에 유비퀴틴 꼬리표를 사슬로 달면, 프로테아솜이 그 꼬리표를 보고 ATP를 써서 잘게 썬다.\n답안\n1. 76개 아미노산의 유비퀴틴은 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 유비퀴틴은 E2로 넘겨지고, E3가 기질을 골라 그 Lys에 유비퀴틴을 잇는다.\n3. 이를 반복해 Lys48로 이어진 다중유비퀴틴 사슬이 달린 단백질이 분해 표적이 된다.\n4. 26S 프로테아솜은 19S 조절 입자가 표적을 알아보고 펼치며, 20S 핵심 입자가 짧은 펩타이드로 자른다.\n5. 항암제 bortezomib은 20S의 β5 활성을 막아 다발성 골수종 치료에 쓴다 ⓘ.\n질문 사슬\n1. 76개 아미노산의 분해 표지 단백질과, 그것을 활성화하는 효소와 에너지원과, 활성화 때 생기는 결합은? → 답: 유비퀴틴을 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 활성화된 유비퀴틴을 넘겨받는 효소와, 기질을 골라 유비퀴틴을 잇는 효소와, 유비퀴틴이 붙는 기질 아미노산은? → 답: E2가 넘겨받고 E3가 기질의 Lys에 잇는다.\n3. 분해 표적이 되는 유비퀴틴 사슬의 종류와, 그 사슬의 연결 잔기는? → 답: 다중유비퀴틴 사슬이며 Lys48로 이어진다.\n4. 유비퀴틴 표지 단백질을 분해하는 복합체와, 실제로 자르는 핵심 입자는? → 답: 26S 프로테아솜이며 20S 핵심 입자가 자른다.\n5. 20S 프로테아솜을 막는 항암제와, 그 표적 활성과, 치료 질환은? → 답: bortezomib이 β5 활성을 막아 다발성 골수종을 치료한다.\n📌 예상 ★★★ (단백질 합성 기전)\n⚠️ 함정: 기질 특이성은 E3가 정한다(E3가 가장 많다). N말단 아미노산에 따라 반감기가 달라진다(N-end rule). 세균에는 유비퀴틴이 없다."
+    },
+    {
+      "id": 19,
+      "question": "[150. 유비퀴틴–프로테아솜과 bortezomib (27장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 활성화된 유비퀴틴을 넘겨받는 효소와, 기질을 골라 유비퀴틴을 잇는 효소와, 유비퀴틴이 붙는 기질 아미노산은?\n\n유비퀴틴은 （①）로 넘겨지고, （②）가 기질을 골라 그 （③）에 유비퀴틴을 잇는다.",
+      "answer": [
+        "E2, E3, Lys",
+        "E2,E3,Lys",
+        "E2 E3 Lys",
+        "E2E3Lys"
+      ],
+      "keywords": [
+        "E2",
+        "E3",
+        "Lys"
+      ],
+      "explanation": "정답: E2, E3, Lys\n\n완성 문장: 유비퀴틴은 「E2」로 넘겨지고, 「E3」가 기질을 골라 그 「Lys」에 유비퀴틴을 잇는다.\n\n— 개념 시트 —\n서술 문제 유비퀴틴–프로테아솜에 의한 단백질 분해 과정을 E1·E2·E3와 26S 프로테아솜으로 쓰고, bortezomib의 표적을 쓰시오.\n원리 버릴 단백질에 유비퀴틴 꼬리표를 사슬로 달면, 프로테아솜이 그 꼬리표를 보고 ATP를 써서 잘게 썬다.\n답안\n1. 76개 아미노산의 유비퀴틴은 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 유비퀴틴은 E2로 넘겨지고, E3가 기질을 골라 그 Lys에 유비퀴틴을 잇는다.\n3. 이를 반복해 Lys48로 이어진 다중유비퀴틴 사슬이 달린 단백질이 분해 표적이 된다.\n4. 26S 프로테아솜은 19S 조절 입자가 표적을 알아보고 펼치며, 20S 핵심 입자가 짧은 펩타이드로 자른다.\n5. 항암제 bortezomib은 20S의 β5 활성을 막아 다발성 골수종 치료에 쓴다 ⓘ.\n질문 사슬\n1. 76개 아미노산의 분해 표지 단백질과, 그것을 활성화하는 효소와 에너지원과, 활성화 때 생기는 결합은? → 답: 유비퀴틴을 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 활성화된 유비퀴틴을 넘겨받는 효소와, 기질을 골라 유비퀴틴을 잇는 효소와, 유비퀴틴이 붙는 기질 아미노산은? → 답: E2가 넘겨받고 E3가 기질의 Lys에 잇는다.\n3. 분해 표적이 되는 유비퀴틴 사슬의 종류와, 그 사슬의 연결 잔기는? → 답: 다중유비퀴틴 사슬이며 Lys48로 이어진다.\n4. 유비퀴틴 표지 단백질을 분해하는 복합체와, 실제로 자르는 핵심 입자는? → 답: 26S 프로테아솜이며 20S 핵심 입자가 자른다.\n5. 20S 프로테아솜을 막는 항암제와, 그 표적 활성과, 치료 질환은? → 답: bortezomib이 β5 활성을 막아 다발성 골수종을 치료한다.\n📌 예상 ★★★ (단백질 합성 기전)\n⚠️ 함정: 기질 특이성은 E3가 정한다(E3가 가장 많다). N말단 아미노산에 따라 반감기가 달라진다(N-end rule). 세균에는 유비퀴틴이 없다."
+    },
+    {
+      "id": 20,
+      "question": "[150. 유비퀴틴–프로테아솜과 bortezomib (27장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 분해 표적이 되는 유비퀴틴 사슬의 종류와, 그 사슬의 연결 잔기는?\n\n이를 반복해 （①）로 이어진 （②） 사슬이 달린 단백질이 분해 표적이 된다.",
+      "answer": [
+        "Lys48, 다중유비퀴틴",
+        "Lys48,다중유비퀴틴",
+        "Lys48 다중유비퀴틴",
+        "Lys48다중유비퀴틴"
+      ],
+      "keywords": [
+        "Lys48",
+        "다중유비퀴틴"
+      ],
+      "explanation": "정답: Lys48, 다중유비퀴틴\n\n완성 문장: 이를 반복해 「Lys48」로 이어진 「다중유비퀴틴」 사슬이 달린 단백질이 분해 표적이 된다.\n\n— 개념 시트 —\n서술 문제 유비퀴틴–프로테아솜에 의한 단백질 분해 과정을 E1·E2·E3와 26S 프로테아솜으로 쓰고, bortezomib의 표적을 쓰시오.\n원리 버릴 단백질에 유비퀴틴 꼬리표를 사슬로 달면, 프로테아솜이 그 꼬리표를 보고 ATP를 써서 잘게 썬다.\n답안\n1. 76개 아미노산의 유비퀴틴은 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 유비퀴틴은 E2로 넘겨지고, E3가 기질을 골라 그 Lys에 유비퀴틴을 잇는다.\n3. 이를 반복해 Lys48로 이어진 다중유비퀴틴 사슬이 달린 단백질이 분해 표적이 된다.\n4. 26S 프로테아솜은 19S 조절 입자가 표적을 알아보고 펼치며, 20S 핵심 입자가 짧은 펩타이드로 자른다.\n5. 항암제 bortezomib은 20S의 β5 활성을 막아 다발성 골수종 치료에 쓴다 ⓘ.\n질문 사슬\n1. 76개 아미노산의 분해 표지 단백질과, 그것을 활성화하는 효소와 에너지원과, 활성화 때 생기는 결합은? → 답: 유비퀴틴을 E1이 ATP로 활성화해 thioester로 붙든다.\n2. 활성화된 유비퀴틴을 넘겨받는 효소와, 기질을 골라 유비퀴틴을 잇는 효소와, 유비퀴틴이 붙는 기질 아미노산은? → 답: E2가 넘겨받고 E3가 기질의 Lys에 잇는다.\n3. 분해 표적이 되는 유비퀴틴 사슬의 종류와, 그 사슬의 연결 잔기는? → 답: 다중유비퀴틴 사슬이며 Lys48로 이어진다.\n4. 유비퀴틴 표지 단백질을 분해하는 복합체와, 실제로 자르는 핵심 입자는? → 답: 26S 프로테아솜이며 20S 핵심 입자가 자른다.\n5. 20S 프로테아솜을 막는 항암제와, 그 표적 활성과, 치료 질환은? → 답: bortezomib이 β5 활성을 막아 다발성 골수종을 치료한다.\n📌 예상 ★★★ (단백질 합성 기전)\n⚠️ 함정: 기질 특이성은 E3가 정한다(E3가 가장 많다). N말단 아미노산에 따라 반감기가 달라진다(N-end rule). 세균에는 유비퀴틴이 없다."
+    }
+  ],
+  "group": "생화학Ⅱ 기말 3 · 전사·번역·저해제"
+}
