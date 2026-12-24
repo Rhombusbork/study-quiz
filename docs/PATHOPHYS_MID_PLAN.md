@@ -11,7 +11,7 @@ Approved by the user 2026-12-25 ("기전은 생화학식, 분류는 생약학식
 | Part | Method | Source file | App |
 |---|---|---|---|
 | 기전 (mechanisms) | concept sheet → `sheet2deck.py`: per topic ① blanks → ② pure questions (own answers) → ③ whole essay | `~/study/system/읽기/pathophysiology/개념시트.md` | 과목 `병태생리학`, 📂 `병태 기전 1 · 세포손상·염증·혈류역학`, `병태 기전 2 · 유전·면역·신생물` |
-| 분류 (classification) | cards → `tools/pathophys/build.py`: per category, both directions (질환 → 특징, 특징 → 질환), wrong options from the same category | `tools/pathophys/cards.py` | 📂 `병태 분류 1 · 세포손상~혈류역학`, `병태 분류 2 · 유전·면역`, `병태 분류 3 · 신생물` |
+| 분류 (classification) | cards → `tools/pathophys/build.py`: per category, both directions (질환 → 특징, 특징 → 질환), wrong options from the same category | `tools/pathophys/cards.py` | 📂 `병태 분류 1 · 세포손상~혈류역학`, `병태 분류 2 · 유전·면역`, `병태 분류 3 · 신생물`, 기말 `병태 분류 4 · 감염·혈관`, `병태 분류 5 · 심장·폐`, `병태 분류 6 · 혈액·림프` |
 
 ## Rules
 - Decks 20 questions; groups ~150–200; subject name `병태생리학` (no 정련).
@@ -21,4 +21,5 @@ Approved by the user 2026-12-25 ("기전은 생화학식, 분류는 생약학식
 
 ## Progress
 - [x] plan · [x] sheet ch2–7 (38 topics) · [x] cards ch2–7 · [x] build + check · [x] commit
-- [ ] final range ch8, 11–15 · [ ] Korean terms vs slides
+- [x] final range ch8, 11–15: 기전 sheet 3–4 (40 topics, 440 q) · 분류 cards 4–6 (21 categories, 542 q; 12-25)
+- [ ] Korean terms vs slides
