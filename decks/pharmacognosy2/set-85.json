@@ -1,0 +1,47 @@
+{
+ "deckId": "pharmacognosy2-85",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 과실류",
+ "title": "85. ⑧ 특기·관련 · 과실류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "다음 설명에 해당하는 생약은?\n— 많이 먹으면 딸꾹질·현기증·구토가 날 수 있다",
+   "choices": [
+    "사군자",
+    "진피",
+    "오미자",
+    "마리아엉겅퀴",
+    "사상자"
+   ],
+   "answer": "사군자",
+   "explanation": "사군자: 많이 먹으면 딸꾹질·현기증·구토가 날 수 있다\n\n보기 풀이\n✔ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 마리아엉겅퀴(Silybi Mariani Fructus) = 국화과 Compositae, 열매, 주성분 flavonolignan\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan\n✗ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)"
+  },
+  {
+   "id": 2,
+   "question": "다음 설명에 해당하는 생약은?\n— 교재 과명은 미나리과. 중국·일본은 Cnidium monnieri의 열매만 쓴다",
+   "choices": [
+    "초두구",
+    "회향",
+    "산사",
+    "사상자",
+    "초과"
+   ],
+   "answer": "사상자",
+   "explanation": "사상자: 교재 과명은 미나리과. 중국·일본은 Cnidium monnieri의 열매만 쓴다\n\n보기 풀이\n✔ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid"
+  },
+  {
+   "id": 3,
+   "question": "다음 설명에 해당하는 생약은?\n— A. villosum은 광동성 양춘에서 주로 나서 양춘사라 한다",
+   "choices": [
+    "사인",
+    "백두구",
+    "초과",
+    "초두구",
+    "소두구"
+   ],
+   "answer": "사인",
+   "explanation": "사인: A. villosum은 광동성 양춘에서 주로 나서 양춘사라 한다\n\n보기 풀이\n✔ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid"
+  }
+ ]
+}

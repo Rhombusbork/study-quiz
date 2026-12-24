@@ -5,9 +5,9 @@
 C = {}
 
 
-def c(name, latin, grp, plants, part, fam, cls, comps, ph=(), use="", test="", note="", src="Y", kind="식물"):
+def c(name, latin, grp, plants, part, fam, cls, comps, ph=(), use="", test="", note="", src="Y", kind="식물", extra=False):
     C[name] = dict(latin=latin, grp=grp, plants=plants, part=part, fam=fam, cls=cls, comps=comps,
-                   ph=list(ph), use=use, test=test, note=note, src=src, kind=kind)
+                   ph=list(ph), use=use, test=test, note=note, src=src, kind=kind, extra=extra)
 
 
 # ── 과실류 ──
@@ -386,10 +386,63 @@ c("활석", "Talcum", "광물", [], "", None, "함수규산마그네슘(3MgO·4S
   [("상처 보호, 분비물 흡수로 딱지 생성 촉진", "")],
   "소염·이뇨·지갈약 — 구갈, 배뇨통, 급성방광염", "", "진주 같은 광택, 경도 1.0으로 매우 무름", src="T", kind="광물")
 
-# 기말: 약리·용도가 서로 겹쳐 오답으로 쓰면 복수 정답이 될 수 있는 묶음(⑥⑦에서 서로 오답으로 안 씀)
+# ── 중간 범위 교재 추가(요약집에 없고 교재 각론에만 있는 생약, extra=True) ──
+# 출처: 교재 OCR(ocr p = 책 − 384). 중간 요약집 덱과 따로 묶음을 만들고 그 뒤에 둔다.
+def t(*a, **k):
+    k.setdefault("src", "T")
+    c(*a, extra=True, **k)
+
+
+# 과실류 1 (교재 392–420쪽)
+t("구기자", "Lycii Fructus", "과실", [("구기자나무", "Lycium chinense"), ("영하구기", "Lycium barbarum")], "열매", ("가지과", "Solanaceae"), "betaine(trimethylglycine)",
+  {"betaine(지표, 0.5% 이상)": ["betaine"], "carotenoid": ["physalien(zeaxanthin dipalmitate)"], "기타": ["cerebroside", "N-methylcalystegine B2"]},
+  [("간세포 보호작용(간섬유화 억제)", "betaine·zeaxanthin dipalmitate"), ("혈압강하작용", "betaine"), ("신경세포 보호작용(JNK 인산화 감소)", "")],
+  "이명, 고지혈증, 고혈압, 유정, 발기부전", "",
+  "betaine은 choline이 산화된 대사물로 호모시스틴뇨증 치료제로 쓴다. 같은 식물의 뿌리껍질은 지골피(Lycii Radicis Cortex)")
+t("복분자", "Rubi Fructus", "과실", [("복분자딸기", "Rubus coreanus")], "덜 익은 열매", ("장미과", "Rosaceae"), "triterpenoid glycoside",
+  {"triterpenoid glycoside": ["coreanoside F1", "nigaichigoside F"], "triterpenoid": ["23-hydroxytormentic acid", "fupenzic acid"]},
+  [("진통·항염증 작용", "nigaichigoside F·23-hydroxytormentic acid"), ("정자형성 향상(CREM 발현 증가)", ""), ("조골세포 기능 증가, 파골세포 억제", "")],
+  "청량·수렴·강장약 — 소변이 잦고 시원치 않을 때, 유정, 민간에서 당뇨병", "", "", src="T+G")
+t("부소맥", "Tritici Immaturi Fructus", "과실", [("밀", "Triticum aestivum")], "불완전 성숙한 열매(물에 뜨는 것)", ("벼과", "Gramineae"), "flavone glycoside",
+  {"flavone glycoside": ["corymboside", "isoorientin 6\"-diglucoside", "isoorientin 6\"-rhamnoside", "tricin"]},
+  [("지한작용(땀을 멎게 함)·진정작용·항이뇨작용", "")],
+  "효천(천식), 기관지염", "", "덜 여문 밀알 가운데 물에 뜨는 것을 쓴다")
+t("사군자", "Quisqualis Fructus", "과실", [("사군자", "Quisqualis indica")], "열매", ("사군자과", "Combretaceae"), "아미노산(quisqualic acid 칼륨염)",
+  {"아미노산(구충 성분)": ["quisqualic acid(칼륨염)"], "alkaloid": ["trigonelline"], "polyphenol": ["pelargonidin-3-glucoside"]},
+  [("회충 머리 부분을 마비시켜 살충(구충)작용", "quisqualic acid 칼륨염"), ("닭 원충(Eimeria tenella) 성장 억제", "")],
+  "구충약 — 회충 구제(백부근과 함께 쓰면 효과가 더 좋음)", "", "많이 먹으면 딸꾹질·현기증·구토가 날 수 있다")
+t("사상자", "Cnidii Fructus", "과실", [("사상자", "Torilis japonica"), ("벌사상자", "Cnidium monnieri")], "열매", ("산형과", "Umbelliferae"), "sesquiterpenoid(torilin)·coumarin(osthol)",
+  {"sesquiterpenoid(사상자)": ["torilin", "torilolone"], "coumarin(벌사상자)": ["osthol", "imperatorin", "xanthotoxin", "isopimpinellin"], "biscoumarin": ["cnidimonal", "cnidimarin"]},
+  [("질 Trichomonas에 의한 음부가려움증에 효과(항원충)", ""), ("음경해면체 혈관 확장", "osthol·imperatorin·xanthotoxin"),
+   ("거세 동물에서 성호르몬 유사작용(난소·자궁 무게 증가)", ""), ("암세포 혈관신생·침윤 억제", "torilin"), ("testosterone 5α-reductase 억제", "torilin")],
+  "소염약 — 여성 음부가려움·대하, 남성 발기부전(외용하기도 함)", "", "교재 과명은 미나리과. 중국·일본은 Cnidium monnieri의 열매만 쓴다")
+t("사인", "Amomi Fructus", "과실", [("양춘사", "Amomum villosum"), ("녹각사", "Amomum villosum var. xanthioides")], "잘 익은 열매 또는 씨의 덩어리", ("생강과", "Zingiberaceae"), "정유(monoterpenoid)",
+  {"정유(monoterpenoid)": ["borneol", "bornyl acetate", "camphor", "linalool", "nerolidol"], "기타": ["lyoniside"]},
+  [("위궤양 치유작용", ""), ("중추·말초성 진통작용(naloxone으로 안 막힘 → opioid 수용체 비경유)", ""), ("적출 회장 이완, 항히스타민 작용", "")],
+  "구풍제, 방향성 건위, 정장약 — 복부팽만, 복통, 신경성 소화불량, 태동불안", "", "A. villosum은 광동성 양춘에서 주로 나서 양춘사라 한다")
+t("소두구", "Cardamomi Fructus", "과실", [("소두구", "Elettaria cardamomum")], "잘 익은 열매(쓸 때는 씨만)", ("생강과", "Zingiberaceae"), "정유(monoterpenoid)",
+  {"정유 2~8%": ["terpinyl acetate", "α-terpineol", "cineole(1,8-cineole)", "limonene"]},
+  [("histidine decarboxylase 억제 → histamine 생성 저해", "")],
+  "향신료, 건위·구풍약 — 특히 아토니성 소화불량(cardamom tincture)", "", "")
+t("백두구", "Amomi Fructus Rotundus", "과실", [("백두구", "Amomum kravanh"), ("자바백두구", "Amomum compactum")], "잘 익은 열매(쓰기 전까지 삭과 안에 든 채)", ("생강과", "Zingiberaceae"), "정유(monoterpenoid)",
+  {"정유 2~4%": ["borneol", "camphor", "bornyl acetate", "cineole(1,8-cineole)", "1,4-cineole", "linalool", "nerolidol", "terpinyl acetate", "α-terpineol", "limonene"]},
+  [("위액 분비·장 연동운동 촉진(건위)", ""), ("장내 이상발효 방지·진토작용", "")],
+  "방향성 건위 — 소화불량, 구토, 향신료", "", "")
+t("초과", "Amomi Tsao-ko Fructus", "과실", [("초과", "Amomum tsao-ko")], "잘 익은 열매", ("생강과", "Zingiberaceae"), "정유(monoterpenoid)",
+  {"monoterpenoid": ["tsaokoin", "isotsaokoin"]},
+  [("정유가 물추출물보다 위액 분비와 위 혈류량을 더 늘림(건위)", "정유")],
+  "방향성 건위약 — 복부팽만감, 구토, 이완성 설사, 말라리아", "", "")
+t("초두구", "Alpiniae Katsumadai Semen", "과실", [("초두구", "Alpinia katsumadai")], "씨의 덩어리", ("생강과", "Zingiberaceae"), "diarylheptanoid",
+  {"diarylheptanoid": ["katsumadain A", "katsumadain B"], "stilbene": ["pinosylvin"], "flavonoid": ["cardamonin", "alpinetin", "helichrysetin", "7,8-dihydroxyflavanone"]},
+  [("정유가 물추출물보다 위액 분비와 위 혈류량을 더 늘림(건위)", "정유"), ("진토작용(구토 억제)", "katsumadain A"),
+   ("Jun-Fos 이량체의 DNA 결합 억제(세포증식 억제)", "7,8-dihydroxyflavanone"), ("수렴지사 작용", "")],
+  "방향성 건위·구풍약 — 소화불량, 위장 통증, 구토", "", "")
+
+# 기말·교재 추가: 약리·용도가 서로 겹쳐 오답으로 쓰면 복수 정답이 될 수 있는 묶음(⑥⑦에서 서로 오답으로 안 씀)
 OVERLAP = [{"동록유", "박하유", "장뇌", "테레빈유", "유칼리유"}, {"유칼리유", "장뇌", "정향유"}, {"계피유", "오렌지유", "동록유", "박하유"},
            {"천연규산알루미늄", "카올린"}, {"오배자", "명반"}, {"주사", "영사"}, {"우황", "웅담"}, {"동충하초", "영지", "복령"},
-           {"밀전분", "옥수수전분"}]
+           {"밀전분", "옥수수전분"},
+           {"사인", "소두구", "백두구", "초과", "초두구"}]  # 중간 교재 추가: 생강과 방향성 건위약끼리
 
 GROUPS = ["과실", "전초", "엽", "피", "화", "목", "수지", "은화", "동물", "유지", "정유", "탄수", "광물"]
 GNAME = {"과실": "과실류", "전초": "전초류", "엽": "엽류", "피": "피류", "화": "화류", "목": "목류",

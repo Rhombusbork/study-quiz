@@ -59,7 +59,7 @@ def add(ax, d, question, answer, wrongs, expl):
     if len(opts) < 4:
         return
     rng.shuffle(opts)
-    Q.setdefault(ax, []).append((gk(d), dict(question=question, choices=opts, answer=answer, explanation=expl)))
+    Q.setdefault(ax, []).append((gk(d), dict(question=question, choices=opts, answer=answer, explanation=expl), d))
 
 
 def drug_opts(d, pool=None, val=None, skip=None):
@@ -105,7 +105,7 @@ def why(opts):
 
 
 def gen(NN, term):
-    """한 범위(중간/기말)의 축별 문항. 오답은 같은 범위 안에서만 고른다."""
+    """한 범위(중간/기말/교재)의 축별 문항. 오답은 같은 범위 안에서만 고른다. 교재 = 중간 범위 전체(요약집+교재 추가), 기말처럼 엄격히."""
     QQ = {}
     global Q, N
     N = NN
@@ -130,10 +130,10 @@ def gen(NN, term):
         add("② 기원·약용부위", d, f"{kq}에서 얻는 생약은?", d, drug_opts(d, pool=P2, val=lambda o: C[o]["plants"][0][1]),
             f"{k} {l} → {d} ({C[d]['part']})")
         last = lambda o: re.sub(r"\(.*", "", C[o]["part"]).split()[-1]
-        if term == "기말" and C[d]["grp"] == "정유":
+        if term != "중간" and C[d]["grp"] == "정유":
             continue  # 정유는 모두 '…을 수증기 증류한 정유'라 약용부위 보기가 서로 겹친다
         pw = [o for o in near(d, [o for o in P2 if C[o]["part"] != C[d]["part"]
-                                  and not (term == "기말" and last(o) == last(d) and last(d) != "것")], 8)]
+                                  and not (term != "중간" and last(o) == last(d) and last(d) != "것")], 8)]
         add("② 기원·약용부위", d, f"{d}({C[d]['latin']})의 약용부위는?", C[d]["part"], [C[o]["part"] for o in pw][:4],
             "\n".join(f"{o}: {C[o]['part']}" for o in [d] + pw[:4]))
 
@@ -143,7 +143,7 @@ def gen(NN, term):
     for d in N3:
         w = [fam(o) for o in near(d, [o for o in N3 if C[o]["fam"] != C[d]["fam"]], 8)]
         add("③ 과", d, f"{d}({C[d]['latin']})의 과명은?", fam(d), list(dict.fromkeys(w))[:4],
-            f"{d} → {fam(d)}\n같은 과({term} 범위): " + ", ".join(o for o in N3 if C[o]["fam"] == C[d]["fam"]))
+            f"{d} → {fam(d)}\n같은 과({'중간' if term == '교재' else term} 범위): " + ", ".join(o for o in N3 if C[o]["fam"] == C[d]["fam"]))
         others = [o for o in near(d, [o for o in N3 if C[o]["fam"] != C[d]["fam"]], 4)]
         add("③ 과", d, f"다음 중 {fam(d)} 생약은?", d, others, "보기 풀이\n" + "\n".join(f"{'✔' if o == d else '✗'} {o} = {fam(o)}" for o in [d] + others))
     for k, l in fams:
@@ -165,7 +165,7 @@ def gen(NN, term):
             w = drug_opts(d)
             cls = next(k for k, v in C[d]["comps"].items() if s in v)
             add("④ 성분", d, f"{s}을(를) 함유하는 생약은?", d, w,
-                f"{s} = {d}의 {cls}" + (mark(d) if term == "기말" else "") + "\n\n보기 풀이\n" + why([d] + w))
+                f"{s} = {d}의 {cls}" + (mark(d) if term != "중간" else "") + "\n\n보기 풀이\n" + why([d] + w))
         if uniq[d]:
             w = near(d, [o for o in N if uniq[o]], 4)
             add("④ 성분", d, f"{d}의 성분으로 옳은 것은?", uniq[d][0], [uniq[o][0] for o in w],
@@ -191,7 +191,7 @@ def gen(NN, term):
         for st, comp in C[d]["ph"]:
             if sum(1 for o in N for s, _ in C[o]["ph"] if s == st) > 1 or (not comp and len(st) < 15):
                 continue  # 뜻이 넓은 짧은 문장은 다른 생약도 해당될 수 있어 뺀다
-            w = drug_opts(d, skip=(lambda o: also_true(st, o)) if term == "기말" else None)
+            w = drug_opts(d, skip=(lambda o: also_true(st, o)) if term != "중간" else None)
             add("⑥ 약리", d, f"다음 작용이 있는 생약은?\n— {st}", d, w,
                 f"{d}: {st}" + (f" ({comp})" if comp else "") + "\n\n보기 풀이\n" + why([d] + w))
             if comp:
@@ -201,7 +201,7 @@ def gen(NN, term):
     # ⑦ 응용·확인시험
     for d in N:
         if C[d]["use"]:
-            w = drug_opts(d, skip=(lambda o: also_true(C[d]["use"], o)) if term == "기말" else None)
+            w = drug_opts(d, skip=(lambda o: also_true(C[d]["use"], o)) if term != "중간" else None)
             add("⑦ 응용·확인", d, f"다음 용도로 쓰는 생약은?\n— {C[d]['use']}", d, w, f"{d}: {C[d]['use']}\n\n보기 풀이\n" + why([d] + w))
         if C[d]["test"] and sum(1 for o in N if C[o]["test"] == C[d]["test"]) == 1:
             w = drug_opts(d)
@@ -228,8 +228,13 @@ def leak(q):
 GROUPS_OF = [("중간", "생약학Ⅱ 기본 암기 · 라틴명·기원·약용부위", "①②"), ("중간", "생약학Ⅱ 과 분류", "③"),
              ("중간", "생약학Ⅱ 성분·성분 계열", "④⑤"), ("중간", "생약학Ⅱ 약리·응용·특기", "⑥⑦⑧"),
              ("기말", "생약학Ⅱ 기말 · 라틴명·기원·약용부위", "①②"), ("기말", "생약학Ⅱ 기말 · 과·성분", "③④"),
-             ("기말", "생약학Ⅱ 기말 · 성분 계열·약리·응용·특기", "⑤⑥⑦⑧")]  # 150~220문항이 되게 축을 묶음
-QT = {t: gen([d for d in C if TERM[C[d]["grp"]] == t], t) for t in ("중간", "기말")}
+             ("기말", "생약학Ⅱ 기말 · 성분 계열·약리·응용·특기", "⑤⑥⑦⑧"),
+             # 교재에만 있는 중간 범위 생약: 기존 덱 번호를 지키려고 맨 뒤에 둔다(요약집 생약보다 아래)
+             ("교재", "생약학Ⅱ 중간 교재 추가 · 과실류", "①②③④⑤⑥⑦⑧", {"과실"})]  # 150~220문항이 되게 축을 묶음
+MAXG = 220  # 묶음이 이보다 크면 덱 경계에서 (1)(2)…로 나눈다
+EX = lambda d: C[d].get("extra")
+QT = {t: gen([d for d in C if TERM[C[d]["grp"]] == t and not EX(d)], t) for t in ("중간", "기말")}
+QT["교재"] = {ax: [it for it in v if EX(it[2])] for ax, v in gen([d for d in C if TERM[C[d]["grp"]] == "중간"], "교재").items()}
 
 
 def build():
@@ -238,20 +243,24 @@ def build():
     os.makedirs(OUT, exist_ok=True)
     files, total, dropped = [], 0, 0
     n = 0
-    for term, gname, axes in GROUPS_OF:
+    for term, gname, axes, *gr in GROUPS_OF:
         items = []
         for ax, its in QT[term].items():
             if ax[0] in axes:
-                keep = [it for it in its if not leak(it[1])]
+                keep = [it for it in its if not leak(it[1]) and (not gr or C[it[2]]["grp"] in gr[0])]
                 dropped += len(its) - len(keep)
-                items += [(ax, g, q) for g, q in sorted(keep, key=lambda t: t[0])]
+                items += [(ax, g, q) for g, q, _ in sorted(keep, key=lambda t: t[0])]
+        nd = -(-len(items) // MAXQ)
+        k = -(-len(items) // MAXG)
+        per = -(-nd // k) if k else 1
         for i in range(0, len(items), MAXQ):
             part = items[i:i + MAXQ]
+            gn = gname if k <= 1 else f"{gname} ({i // MAXQ // per + 1}/{k})"
             n += 1
             axs = list(dict.fromkeys(a for a, _, _ in part))
             gs = sorted({g for _, g, _ in part})
             rngtxt = GNAME[GROUPS[gs[0]]] + ("" if len(gs) == 1 else "~" + GNAME[GROUPS[gs[-1]]])
-            deck = dict(deckId=f"pharmacognosy2-{n:02d}", subject="생약학", group=gname,
+            deck = dict(deckId=f"pharmacognosy2-{n:02d}", subject="생약학", group=gn,
                         title=f"{n:02d}. {' / '.join(axs)} · {rngtxt}",
                         questions=[dict(id=j + 1, **q) for j, (_, _, q) in enumerate(part)])
             fn = f"set-{n:02d}.json"
@@ -267,6 +276,9 @@ def build():
     print(f"{len(C)} drugs, {len(files)} decks, {total} questions, 답 노출 제외 {dropped}")
     for t, q in QT.items():
         print(t, {ax: len(v) for ax, v in q.items()})
+    import collections
+    for g, m in collections.Counter(json.load(open(os.path.join(ROOT, "decks", f)))["group"] for f in files).items():
+        print(" 묶음", g, sum(len(json.load(open(os.path.join(ROOT, "decks", f)))["questions"]) for f in files if json.load(open(os.path.join(ROOT, "decks", f)))["group"] == g))
 
 
 build()
