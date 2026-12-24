@@ -1,0 +1,268 @@
+{
+ "deckId": "pathophys-mc-20",
+ "subject": "병태생리학",
+ "group": "병태 분류 3 · 신생물",
+ "title": "20. 종양유전자·종양억제유전자 · 발암 바이러스",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[7장 · 종양유전자·종양억제유전자] APC의 대표 종양은(는)?",
+   "choices": [
+    "Burkitt 림프종",
+    "신세포암·혈관모세포종",
+    "가족성 선종성 용종증",
+    "Li-Fraumeni 증후군(다양한 암)",
+    "만성 골수성 백혈병"
+   ],
+   "answer": "가족성 선종성 용종증",
+   "explanation": "APC → 대표 종양: 가족성 선종성 용종증\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✔ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 2,
+   "question": "[7장 · 종양유전자·종양억제유전자] 대표 종양이(가) '가족성 선종성 용종증'인 유전자은(는)?",
+   "choices": [
+    "BCL2",
+    "RAS",
+    "VHL",
+    "MYC",
+    "APC"
+   ],
+   "answer": "APC",
+   "explanation": "가족성 선종성 용종증 → APC\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✔ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 3,
+   "question": "[7장 · 종양유전자·종양억제유전자] BRCA1·2의 대표 종양은(는)?",
+   "choices": [
+    "만성 골수성 백혈병",
+    "유방암·난소암",
+    "췌장암·대장암·폐암",
+    "Burkitt 림프종",
+    "Li-Fraumeni 증후군(다양한 암)"
+   ],
+   "answer": "유방암·난소암",
+   "explanation": "BRCA1·2 → 대표 종양: 유방암·난소암\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✔ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 4,
+   "question": "[7장 · 종양유전자·종양억제유전자] 대표 종양이(가) '유방암·난소암'인 유전자은(는)?",
+   "choices": [
+    "BRCA1·2",
+    "MYC",
+    "N-MYC",
+    "NF1",
+    "BCL2"
+   ],
+   "answer": "BRCA1·2",
+   "explanation": "유방암·난소암 → BRCA1·2\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✔ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 5,
+   "question": "[7장 · 종양유전자·종양억제유전자] VHL의 대표 종양은(는)?",
+   "choices": [
+    "Burkitt 림프종",
+    "가족성 선종성 용종증",
+    "유방암",
+    "신경모세포종",
+    "신세포암·혈관모세포종"
+   ],
+   "answer": "신세포암·혈관모세포종",
+   "explanation": "VHL → 대표 종양: 신세포암·혈관모세포종\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✔ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 6,
+   "question": "[7장 · 종양유전자·종양억제유전자] 대표 종양이(가) '신세포암·혈관모세포종'인 유전자은(는)?",
+   "choices": [
+    "VHL",
+    "HER2(ERBB2)",
+    "BCR-ABL",
+    "TP53",
+    "MYC"
+   ],
+   "answer": "VHL",
+   "explanation": "신세포암·혈관모세포종 → VHL\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✔ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 7,
+   "question": "[7장 · 종양유전자·종양억제유전자] NF1의 대표 종양은(는)?",
+   "choices": [
+    "만성 골수성 백혈병",
+    "신경모세포종",
+    "Burkitt 림프종",
+    "신경섬유종증 1형",
+    "유방암"
+   ],
+   "answer": "신경섬유종증 1형",
+   "explanation": "NF1 → 대표 종양: 신경섬유종증 1형\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✔ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 8,
+   "question": "[7장 · 종양유전자·종양억제유전자] 대표 종양이(가) '신경섬유종증 1형'인 유전자은(는)?",
+   "choices": [
+    "RB",
+    "BCL2",
+    "BRCA1·2",
+    "NF1",
+    "APC"
+   ],
+   "answer": "NF1",
+   "explanation": "신경섬유종증 1형 → NF1\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✔ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 9,
+   "question": "[7장 · 발암 바이러스] HPV(16·18형)의 관련 암은(는)?",
+   "choices": [
+    "Burkitt 림프종·비인두암",
+    "간세포암",
+    "위암·위 MALT 림프종",
+    "Kaposi 육종",
+    "자궁경부암"
+   ],
+   "answer": "자궁경부암",
+   "explanation": "HPV(16·18형) → 관련 암: 자궁경부암\n\n같은 분류 정리\n✔ HPV(16·18형): 자궁경부암\n✗ EBV: Burkitt 림프종·비인두암\n✗ HBV·HCV: 간세포암\n✗ HTLV-1: 성인 T세포 백혈병\n✗ HHV-8(KSHV): Kaposi 육종\n✗ H. pylori(세균): 위암·위 MALT 림프종"
+  },
+  {
+   "id": 10,
+   "question": "[7장 · 발암 바이러스] 관련 암이(가) '자궁경부암'인 바이러스은(는)?",
+   "choices": [
+    "HHV-8(KSHV)",
+    "HBV·HCV",
+    "HPV(16·18형)",
+    "EBV",
+    "HTLV-1"
+   ],
+   "answer": "HPV(16·18형)",
+   "explanation": "자궁경부암 → HPV(16·18형)\n\n같은 분류 정리\n✔ HPV(16·18형): 자궁경부암\n✗ EBV: Burkitt 림프종·비인두암\n✗ HBV·HCV: 간세포암\n✗ HTLV-1: 성인 T세포 백혈병\n✗ HHV-8(KSHV): Kaposi 육종\n✗ H. pylori(세균): 위암·위 MALT 림프종"
+  },
+  {
+   "id": 11,
+   "question": "[7장 · 발암 바이러스] EBV의 관련 암은(는)?",
+   "choices": [
+    "Kaposi 육종",
+    "Burkitt 림프종·비인두암",
+    "자궁경부암",
+    "간세포암",
+    "위암·위 MALT 림프종"
+   ],
+   "answer": "Burkitt 림프종·비인두암",
+   "explanation": "EBV → 관련 암: Burkitt 림프종·비인두암\n\n같은 분류 정리\n✗ HPV(16·18형): 자궁경부암\n✔ EBV: Burkitt 림프종·비인두암\n✗ HBV·HCV: 간세포암\n✗ HTLV-1: 성인 T세포 백혈병\n✗ HHV-8(KSHV): Kaposi 육종\n✗ H. pylori(세균): 위암·위 MALT 림프종"
+  },
+  {
+   "id": 12,
+   "question": "[7장 · 발암 바이러스] 관련 암이(가) 'Burkitt 림프종·비인두암'인 바이러스은(는)?",
+   "choices": [
+    "HPV(16·18형)",
+    "H. pylori(세균)",
+    "EBV",
+    "HTLV-1",
+    "HBV·HCV"
+   ],
+   "answer": "EBV",
+   "explanation": "Burkitt 림프종·비인두암 → EBV\n\n같은 분류 정리\n✗ HPV(16·18형): 자궁경부암\n✔ EBV: Burkitt 림프종·비인두암\n✗ HBV·HCV: 간세포암\n✗ HTLV-1: 성인 T세포 백혈병\n✗ HHV-8(KSHV): Kaposi 육종\n✗ H. pylori(세균): 위암·위 MALT 림프종"
+  },
+  {
+   "id": 13,
+   "question": "[7장 · 발암 바이러스] HBV·HCV의 관련 암은(는)?",
+   "choices": [
+    "간세포암",
+    "Kaposi 육종",
+    "위암·위 MALT 림프종",
+    "성인 T세포 백혈병",
+    "자궁경부암"
+   ],
+   "answer": "간세포암",
+   "explanation": "HBV·HCV → 관련 암: 간세포암\n\n같은 분류 정리\n✗ HPV(16·18형): 자궁경부암\n✗ EBV: Burkitt 림프종·비인두암\n✔ HBV·HCV: 간세포암\n✗ HTLV-1: 성인 T세포 백혈병\n✗ HHV-8(KSHV): Kaposi 육종\n✗ H. pylori(세균): 위암·위 MALT 림프종"
+  },
+  {
+   "id": 14,
+   "question": "[7장 · 발암 바이러스] 관련 암이(가) '간세포암'인 바이러스은(는)?",
+   "choices": [
+    "HTLV-1",
+    "HBV·HCV",
+    "EBV",
+    "H. pylori(세균)",
+    "HHV-8(KSHV)"
+   ],
+   "answer": "HBV·HCV",
+   "explanation": "간세포암 → HBV·HCV\n\n같은 분류 정리\n✗ HPV(16·18형): 자궁경부암\n✗ EBV: Burkitt 림프종·비인두암\n✔ HBV·HCV: 간세포암\n✗ HTLV-1: 성인 T세포 백혈병\n✗ HHV-8(KSHV): Kaposi 육종\n✗ H. pylori(세균): 위암·위 MALT 림프종"
+  },
+  {
+   "id": 15,
+   "question": "[7장 · 발암 바이러스] HTLV-1의 관련 암은(는)?",
+   "choices": [
+    "위암·위 MALT 림프종",
+    "Kaposi 육종",
+    "자궁경부암",
+    "성인 T세포 백혈병",
+    "Burkitt 림프종·비인두암"
+   ],
+   "answer": "성인 T세포 백혈병",
+   "explanation": "HTLV-1 → 관련 암: 성인 T세포 백혈병\n\n같은 분류 정리\n✗ HPV(16·18형): 자궁경부암\n✗ EBV: Burkitt 림프종·비인두암\n✗ HBV·HCV: 간세포암\n✔ HTLV-1: 성인 T세포 백혈병\n✗ HHV-8(KSHV): Kaposi 육종\n✗ H. pylori(세균): 위암·위 MALT 림프종"
+  },
+  {
+   "id": 16,
+   "question": "[7장 · 발암 바이러스] 관련 암이(가) '성인 T세포 백혈병'인 바이러스은(는)?",
+   "choices": [
+    "HPV(16·18형)",
+    "HTLV-1",
+    "HHV-8(KSHV)",
+    "H. pylori(세균)",
+    "EBV"
+   ],
+   "answer": "HTLV-1",
+   "explanation": "성인 T세포 백혈병 → HTLV-1\n\n같은 분류 정리\n✗ HPV(16·18형): 자궁경부암\n✗ EBV: Burkitt 림프종·비인두암\n✗ HBV·HCV: 간세포암\n✔ HTLV-1: 성인 T세포 백혈병\n✗ HHV-8(KSHV): Kaposi 육종\n✗ H. pylori(세균): 위암·위 MALT 림프종"
+  },
+  {
+   "id": 17,
+   "question": "[7장 · 발암 바이러스] HHV-8(KSHV)의 관련 암은(는)?",
+   "choices": [
+    "Kaposi 육종",
+    "성인 T세포 백혈병",
+    "Burkitt 림프종·비인두암",
+    "위암·위 MALT 림프종",
+    "자궁경부암"
+   ],
+   "answer": "Kaposi 육종",
+   "explanation": "HHV-8(KSHV) → 관련 암: Kaposi 육종\n\n같은 분류 정리\n✗ HPV(16·18형): 자궁경부암\n✗ EBV: Burkitt 림프종·비인두암\n✗ HBV·HCV: 간세포암\n✗ HTLV-1: 성인 T세포 백혈병\n✔ HHV-8(KSHV): Kaposi 육종\n✗ H. pylori(세균): 위암·위 MALT 림프종"
+  },
+  {
+   "id": 18,
+   "question": "[7장 · 발암 바이러스] 관련 암이(가) 'Kaposi 육종'인 바이러스은(는)?",
+   "choices": [
+    "HHV-8(KSHV)",
+    "EBV",
+    "HPV(16·18형)",
+    "HBV·HCV",
+    "HTLV-1"
+   ],
+   "answer": "HHV-8(KSHV)",
+   "explanation": "Kaposi 육종 → HHV-8(KSHV)\n\n같은 분류 정리\n✗ HPV(16·18형): 자궁경부암\n✗ EBV: Burkitt 림프종·비인두암\n✗ HBV·HCV: 간세포암\n✗ HTLV-1: 성인 T세포 백혈병\n✔ HHV-8(KSHV): Kaposi 육종\n✗ H. pylori(세균): 위암·위 MALT 림프종"
+  },
+  {
+   "id": 19,
+   "question": "[7장 · 발암 바이러스] H. pylori(세균)의 관련 암은(는)?",
+   "choices": [
+    "위암·위 MALT 림프종",
+    "자궁경부암",
+    "Kaposi 육종",
+    "성인 T세포 백혈병",
+    "간세포암"
+   ],
+   "answer": "위암·위 MALT 림프종",
+   "explanation": "H. pylori(세균) → 관련 암: 위암·위 MALT 림프종\n\n같은 분류 정리\n✗ HPV(16·18형): 자궁경부암\n✗ EBV: Burkitt 림프종·비인두암\n✗ HBV·HCV: 간세포암\n✗ HTLV-1: 성인 T세포 백혈병\n✗ HHV-8(KSHV): Kaposi 육종\n✔ H. pylori(세균): 위암·위 MALT 림프종"
+  },
+  {
+   "id": 20,
+   "question": "[7장 · 발암 바이러스] 관련 암이(가) '위암·위 MALT 림프종'인 바이러스은(는)?",
+   "choices": [
+    "HPV(16·18형)",
+    "H. pylori(세균)",
+    "HBV·HCV",
+    "EBV",
+    "HTLV-1"
+   ],
+   "answer": "H. pylori(세균)",
+   "explanation": "위암·위 MALT 림프종 → H. pylori(세균)\n\n같은 분류 정리\n✗ HPV(16·18형): 자궁경부암\n✗ EBV: Burkitt 림프종·비인두암\n✗ HBV·HCV: 간세포암\n✗ HTLV-1: 성인 T세포 백혈병\n✗ HHV-8(KSHV): Kaposi 육종\n✔ H. pylori(세균): 위암·위 MALT 림프종"
+  }
+ ]
+}

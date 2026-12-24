@@ -1,0 +1,266 @@
+{
+ "deckId": "pathophys-mc-18",
+ "subject": "병태생리학",
+ "group": "병태 분류 3 · 신생물",
+ "title": "18. 종양유전자·종양억제유전자",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[7장 · 종양유전자·종양억제유전자] BCL2의 종류은(는)?",
+   "choices": [
+    "종양억제유전자",
+    "종양유전자(자멸사 억제)",
+    "종양억제유전자(DNA 복구)",
+    "종양유전자"
+   ],
+   "answer": "종양유전자(자멸사 억제)",
+   "explanation": "BCL2 → 종류: 종양유전자(자멸사 억제)\n\n같은 분류 정리\n✗ RAS: 종양유전자\n✗ BCR-ABL: 종양유전자\n✗ MYC: 종양유전자\n✗ HER2(ERBB2): 종양유전자\n✗ N-MYC: 종양유전자\n✔ BCL2: 종양유전자(자멸사 억제)\n✗ RB: 종양억제유전자\n✗ TP53: 종양억제유전자\n✗ APC: 종양억제유전자\n✗ BRCA1·2: 종양억제유전자(DNA 복구)\n✗ VHL: 종양억제유전자\n✗ NF1: 종양억제유전자"
+  },
+  {
+   "id": 2,
+   "question": "[7장 · 종양유전자·종양억제유전자] 종류이(가) '종양유전자(자멸사 억제)'인 유전자은(는)?",
+   "choices": [
+    "BCL2",
+    "BCR-ABL",
+    "MYC",
+    "RAS",
+    "APC"
+   ],
+   "answer": "BCL2",
+   "explanation": "종양유전자(자멸사 억제) → BCL2\n\n같은 분류 정리\n✗ RAS: 종양유전자\n✗ BCR-ABL: 종양유전자\n✗ MYC: 종양유전자\n✗ HER2(ERBB2): 종양유전자\n✗ N-MYC: 종양유전자\n✔ BCL2: 종양유전자(자멸사 억제)\n✗ RB: 종양억제유전자\n✗ TP53: 종양억제유전자\n✗ APC: 종양억제유전자\n✗ BRCA1·2: 종양억제유전자(DNA 복구)\n✗ VHL: 종양억제유전자\n✗ NF1: 종양억제유전자"
+  },
+  {
+   "id": 3,
+   "question": "[7장 · 종양유전자·종양억제유전자] BRCA1·2의 종류은(는)?",
+   "choices": [
+    "종양억제유전자(DNA 복구)",
+    "종양유전자",
+    "종양억제유전자",
+    "종양유전자(자멸사 억제)"
+   ],
+   "answer": "종양억제유전자(DNA 복구)",
+   "explanation": "BRCA1·2 → 종류: 종양억제유전자(DNA 복구)\n\n같은 분류 정리\n✗ RAS: 종양유전자\n✗ BCR-ABL: 종양유전자\n✗ MYC: 종양유전자\n✗ HER2(ERBB2): 종양유전자\n✗ N-MYC: 종양유전자\n✗ BCL2: 종양유전자(자멸사 억제)\n✗ RB: 종양억제유전자\n✗ TP53: 종양억제유전자\n✗ APC: 종양억제유전자\n✔ BRCA1·2: 종양억제유전자(DNA 복구)\n✗ VHL: 종양억제유전자\n✗ NF1: 종양억제유전자"
+  },
+  {
+   "id": 4,
+   "question": "[7장 · 종양유전자·종양억제유전자] 종류이(가) '종양억제유전자(DNA 복구)'인 유전자은(는)?",
+   "choices": [
+    "BRCA1·2",
+    "N-MYC",
+    "RAS",
+    "NF1",
+    "BCR-ABL"
+   ],
+   "answer": "BRCA1·2",
+   "explanation": "종양억제유전자(DNA 복구) → BRCA1·2\n\n같은 분류 정리\n✗ RAS: 종양유전자\n✗ BCR-ABL: 종양유전자\n✗ MYC: 종양유전자\n✗ HER2(ERBB2): 종양유전자\n✗ N-MYC: 종양유전자\n✗ BCL2: 종양유전자(자멸사 억제)\n✗ RB: 종양억제유전자\n✗ TP53: 종양억제유전자\n✗ APC: 종양억제유전자\n✔ BRCA1·2: 종양억제유전자(DNA 복구)\n✗ VHL: 종양억제유전자\n✗ NF1: 종양억제유전자"
+  },
+  {
+   "id": 5,
+   "question": "[7장 · 종양유전자·종양억제유전자] RAS의 변이 형태·기전은(는)?",
+   "choices": [
+    "상동 재조합 복구 실패",
+    "소실 → HIF 축적",
+    "두 대립유전자 소실 → E2F 해방",
+    "점돌연변이 → GTPase 활성 상실",
+    "t(14;18) 전좌 → 과발현"
+   ],
+   "answer": "점돌연변이 → GTPase 활성 상실",
+   "explanation": "RAS → 변이 형태·기전: 점돌연변이 → GTPase 활성 상실\n\n같은 분류 정리\n✔ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 6,
+   "question": "[7장 · 종양유전자·종양억제유전자] 변이 형태·기전이(가) '점돌연변이 → GTPase 활성 상실'인 유전자은(는)?",
+   "choices": [
+    "N-MYC",
+    "RAS",
+    "NF1",
+    "TP53",
+    "BRCA1·2"
+   ],
+   "answer": "RAS",
+   "explanation": "점돌연변이 → GTPase 활성 상실 → RAS\n\n같은 분류 정리\n✔ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 7,
+   "question": "[7장 · 종양유전자·종양억제유전자] BCR-ABL의 변이 형태·기전은(는)?",
+   "choices": [
+    "t(9;22) 전좌 → 융합 티로신키나아제",
+    "t(8;14) 전좌 → 과발현",
+    "두 대립유전자 소실 → E2F 해방",
+    "상동 재조합 복구 실패",
+    "소실 → HIF 축적"
+   ],
+   "answer": "t(9;22) 전좌 → 융합 티로신키나아제",
+   "explanation": "BCR-ABL → 변이 형태·기전: t(9;22) 전좌 → 융합 티로신키나아제\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✔ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 8,
+   "question": "[7장 · 종양유전자·종양억제유전자] 변이 형태·기전이(가) 't(9;22) 전좌 → 융합 티로신키나아제'인 유전자은(는)?",
+   "choices": [
+    "HER2(ERBB2)",
+    "BCL2",
+    "BCR-ABL",
+    "BRCA1·2",
+    "RAS"
+   ],
+   "answer": "BCR-ABL",
+   "explanation": "t(9;22) 전좌 → 융합 티로신키나아제 → BCR-ABL\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✔ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 9,
+   "question": "[7장 · 종양유전자·종양억제유전자] MYC의 변이 형태·기전은(는)?",
+   "choices": [
+    "t(14;18) 전좌 → 과발현",
+    "t(8;14) 전좌 → 과발현",
+    "소실 → RAS 억제 실패",
+    "두 대립유전자 소실 → E2F 해방",
+    "소실 → β-catenin 축적"
+   ],
+   "answer": "t(8;14) 전좌 → 과발현",
+   "explanation": "MYC → 변이 형태·기전: t(8;14) 전좌 → 과발현\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✔ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 10,
+   "question": "[7장 · 종양유전자·종양억제유전자] 변이 형태·기전이(가) 't(8;14) 전좌 → 과발현'인 유전자은(는)?",
+   "choices": [
+    "BCR-ABL",
+    "BRCA1·2",
+    "MYC",
+    "APC",
+    "RAS"
+   ],
+   "answer": "MYC",
+   "explanation": "t(8;14) 전좌 → 과발현 → MYC\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✔ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 11,
+   "question": "[7장 · 종양유전자·종양억제유전자] BCL2의 변이 형태·기전은(는)?",
+   "choices": [
+    "점돌연변이 → GTPase 활성 상실",
+    "유전자 증폭",
+    "t(14;18) 전좌 → 과발현",
+    "소실 → RAS 억제 실패",
+    "소실 → β-catenin 축적"
+   ],
+   "answer": "t(14;18) 전좌 → 과발현",
+   "explanation": "BCL2 → 변이 형태·기전: t(14;18) 전좌 → 과발현\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✔ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 12,
+   "question": "[7장 · 종양유전자·종양억제유전자] 변이 형태·기전이(가) 't(14;18) 전좌 → 과발현'인 유전자은(는)?",
+   "choices": [
+    "RAS",
+    "BRCA1·2",
+    "BCL2",
+    "BCR-ABL",
+    "VHL"
+   ],
+   "answer": "BCL2",
+   "explanation": "t(14;18) 전좌 → 과발현 → BCL2\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✔ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 13,
+   "question": "[7장 · 종양유전자·종양억제유전자] RB의 변이 형태·기전은(는)?",
+   "choices": [
+    "유전자 증폭",
+    "t(14;18) 전좌 → 과발현",
+    "소실 → β-catenin 축적",
+    "두 대립유전자 소실 → E2F 해방",
+    "소실 → RAS 억제 실패"
+   ],
+   "answer": "두 대립유전자 소실 → E2F 해방",
+   "explanation": "RB → 변이 형태·기전: 두 대립유전자 소실 → E2F 해방\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✔ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 14,
+   "question": "[7장 · 종양유전자·종양억제유전자] 변이 형태·기전이(가) '두 대립유전자 소실 → E2F 해방'인 유전자은(는)?",
+   "choices": [
+    "BCL2",
+    "BRCA1·2",
+    "N-MYC",
+    "RB",
+    "VHL"
+   ],
+   "answer": "RB",
+   "explanation": "두 대립유전자 소실 → E2F 해방 → RB\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✔ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 15,
+   "question": "[7장 · 종양유전자·종양억제유전자] TP53의 변이 형태·기전은(는)?",
+   "choices": [
+    "소실 → RAS 억제 실패",
+    "유전자 증폭",
+    "두 대립유전자 소실 → E2F 해방",
+    "소실 → G1 정지·자멸사 실패",
+    "소실 → HIF 축적"
+   ],
+   "answer": "소실 → G1 정지·자멸사 실패",
+   "explanation": "TP53 → 변이 형태·기전: 소실 → G1 정지·자멸사 실패\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✔ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 16,
+   "question": "[7장 · 종양유전자·종양억제유전자] 변이 형태·기전이(가) '소실 → G1 정지·자멸사 실패'인 유전자은(는)?",
+   "choices": [
+    "BCR-ABL",
+    "HER2(ERBB2)",
+    "TP53",
+    "RB",
+    "APC"
+   ],
+   "answer": "TP53",
+   "explanation": "소실 → G1 정지·자멸사 실패 → TP53\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✔ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 17,
+   "question": "[7장 · 종양유전자·종양억제유전자] APC의 변이 형태·기전은(는)?",
+   "choices": [
+    "소실 → RAS 억제 실패",
+    "유전자 증폭",
+    "소실 → β-catenin 축적",
+    "t(8;14) 전좌 → 과발현",
+    "소실 → G1 정지·자멸사 실패"
+   ],
+   "answer": "소실 → β-catenin 축적",
+   "explanation": "APC → 변이 형태·기전: 소실 → β-catenin 축적\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✔ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 18,
+   "question": "[7장 · 종양유전자·종양억제유전자] 변이 형태·기전이(가) '소실 → β-catenin 축적'인 유전자은(는)?",
+   "choices": [
+    "RAS",
+    "HER2(ERBB2)",
+    "N-MYC",
+    "BRCA1·2",
+    "APC"
+   ],
+   "answer": "APC",
+   "explanation": "소실 → β-catenin 축적 → APC\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✔ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 19,
+   "question": "[7장 · 종양유전자·종양억제유전자] BRCA1·2의 변이 형태·기전은(는)?",
+   "choices": [
+    "소실 → G1 정지·자멸사 실패",
+    "t(14;18) 전좌 → 과발현",
+    "점돌연변이 → GTPase 활성 상실",
+    "소실 → RAS 억제 실패",
+    "상동 재조합 복구 실패"
+   ],
+   "answer": "상동 재조합 복구 실패",
+   "explanation": "BRCA1·2 → 변이 형태·기전: 상동 재조합 복구 실패\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✔ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 20,
+   "question": "[7장 · 종양유전자·종양억제유전자] 변이 형태·기전이(가) '상동 재조합 복구 실패'인 유전자은(는)?",
+   "choices": [
+    "NF1",
+    "MYC",
+    "RAS",
+    "HER2(ERBB2)",
+    "BRCA1·2"
+   ],
+   "answer": "BRCA1·2",
+   "explanation": "상동 재조합 복구 실패 → BRCA1·2\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✔ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  }
+ ]
+}

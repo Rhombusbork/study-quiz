@@ -1,0 +1,268 @@
+{
+ "deckId": "pathophys-mc-22",
+ "subject": "병태생리학",
+ "group": "병태 분류 3 · 신생물",
+ "title": "22. 화학 발암물질 · 종양 표지자",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[7장 · 화학 발암물질] β-naphthylamine(방향족 아민)의 관련 암은(는)?",
+   "choices": [
+    "간세포암(p53 변이)",
+    "방광암",
+    "중피종·폐암",
+    "간 혈관육종",
+    "급성 골수성 백혈병"
+   ],
+   "answer": "방광암",
+   "explanation": "β-naphthylamine(방향족 아민) → 관련 암: 방광암\n\n같은 분류 정리\n✗ aflatoxin B1: 간세포암(p53 변이)\n✗ vinyl chloride: 간 혈관육종\n✗ 석면: 중피종·폐암\n✗ benzene: 급성 골수성 백혈병\n✔ β-naphthylamine(방향족 아민): 방광암\n✗ 다환 방향족 탄화수소(담배): 폐암\n✗ 알킬화 항암제: 이차성 백혈병"
+  },
+  {
+   "id": 2,
+   "question": "[7장 · 화학 발암물질] 관련 암이(가) '방광암'인 물질은(는)?",
+   "choices": [
+    "vinyl chloride",
+    "석면",
+    "다환 방향족 탄화수소(담배)",
+    "β-naphthylamine(방향족 아민)",
+    "benzene"
+   ],
+   "answer": "β-naphthylamine(방향족 아민)",
+   "explanation": "방광암 → β-naphthylamine(방향족 아민)\n\n같은 분류 정리\n✗ aflatoxin B1: 간세포암(p53 변이)\n✗ vinyl chloride: 간 혈관육종\n✗ 석면: 중피종·폐암\n✗ benzene: 급성 골수성 백혈병\n✔ β-naphthylamine(방향족 아민): 방광암\n✗ 다환 방향족 탄화수소(담배): 폐암\n✗ 알킬화 항암제: 이차성 백혈병"
+  },
+  {
+   "id": 3,
+   "question": "[7장 · 화학 발암물질] 다환 방향족 탄화수소(담배)의 관련 암은(는)?",
+   "choices": [
+    "간세포암(p53 변이)",
+    "폐암",
+    "중피종·폐암",
+    "방광암",
+    "이차성 백혈병"
+   ],
+   "answer": "폐암",
+   "explanation": "다환 방향족 탄화수소(담배) → 관련 암: 폐암\n\n같은 분류 정리\n✗ aflatoxin B1: 간세포암(p53 변이)\n✗ vinyl chloride: 간 혈관육종\n✗ 석면: 중피종·폐암\n✗ benzene: 급성 골수성 백혈병\n✗ β-naphthylamine(방향족 아민): 방광암\n✔ 다환 방향족 탄화수소(담배): 폐암\n✗ 알킬화 항암제: 이차성 백혈병"
+  },
+  {
+   "id": 4,
+   "question": "[7장 · 화학 발암물질] 관련 암이(가) '폐암'인 물질은(는)?",
+   "choices": [
+    "benzene",
+    "β-naphthylamine(방향족 아민)",
+    "aflatoxin B1",
+    "알킬화 항암제",
+    "다환 방향족 탄화수소(담배)"
+   ],
+   "answer": "다환 방향족 탄화수소(담배)",
+   "explanation": "폐암 → 다환 방향족 탄화수소(담배)\n\n같은 분류 정리\n✗ aflatoxin B1: 간세포암(p53 변이)\n✗ vinyl chloride: 간 혈관육종\n✗ 석면: 중피종·폐암\n✗ benzene: 급성 골수성 백혈병\n✗ β-naphthylamine(방향족 아민): 방광암\n✔ 다환 방향족 탄화수소(담배): 폐암\n✗ 알킬화 항암제: 이차성 백혈병"
+  },
+  {
+   "id": 5,
+   "question": "[7장 · 화학 발암물질] 알킬화 항암제의 관련 암은(는)?",
+   "choices": [
+    "폐암",
+    "간세포암(p53 변이)",
+    "이차성 백혈병",
+    "간 혈관육종",
+    "중피종·폐암"
+   ],
+   "answer": "이차성 백혈병",
+   "explanation": "알킬화 항암제 → 관련 암: 이차성 백혈병\n\n같은 분류 정리\n✗ aflatoxin B1: 간세포암(p53 변이)\n✗ vinyl chloride: 간 혈관육종\n✗ 석면: 중피종·폐암\n✗ benzene: 급성 골수성 백혈병\n✗ β-naphthylamine(방향족 아민): 방광암\n✗ 다환 방향족 탄화수소(담배): 폐암\n✔ 알킬화 항암제: 이차성 백혈병"
+  },
+  {
+   "id": 6,
+   "question": "[7장 · 화학 발암물질] 관련 암이(가) '이차성 백혈병'인 물질은(는)?",
+   "choices": [
+    "benzene",
+    "β-naphthylamine(방향족 아민)",
+    "다환 방향족 탄화수소(담배)",
+    "알킬화 항암제",
+    "석면"
+   ],
+   "answer": "알킬화 항암제",
+   "explanation": "이차성 백혈병 → 알킬화 항암제\n\n같은 분류 정리\n✗ aflatoxin B1: 간세포암(p53 변이)\n✗ vinyl chloride: 간 혈관육종\n✗ 석면: 중피종·폐암\n✗ benzene: 급성 골수성 백혈병\n✗ β-naphthylamine(방향족 아민): 방광암\n✗ 다환 방향족 탄화수소(담배): 폐암\n✔ 알킬화 항암제: 이차성 백혈병"
+  },
+  {
+   "id": 7,
+   "question": "[7장 · 종양 표지자] AFP의 관련 암은(는)?",
+   "choices": [
+    "전립선암",
+    "대장암",
+    "간세포암·고환 난황낭 종양",
+    "갑상선 수질암",
+    "췌장암"
+   ],
+   "answer": "간세포암·고환 난황낭 종양",
+   "explanation": "AFP → 관련 암: 간세포암·고환 난황낭 종양\n\n같은 분류 정리\n✔ AFP: 간세포암·고환 난황낭 종양\n✗ CEA: 대장암\n✗ PSA: 전립선암\n✗ CA-125: 난소암\n✗ hCG: 융모막암·고환 종양\n✗ CA 19-9: 췌장암\n✗ calcitonin: 갑상선 수질암"
+  },
+  {
+   "id": 8,
+   "question": "[7장 · 종양 표지자] 관련 암이(가) '간세포암·고환 난황낭 종양'인 표지자은(는)?",
+   "choices": [
+    "calcitonin",
+    "CA 19-9",
+    "CA-125",
+    "hCG",
+    "AFP"
+   ],
+   "answer": "AFP",
+   "explanation": "간세포암·고환 난황낭 종양 → AFP\n\n같은 분류 정리\n✔ AFP: 간세포암·고환 난황낭 종양\n✗ CEA: 대장암\n✗ PSA: 전립선암\n✗ CA-125: 난소암\n✗ hCG: 융모막암·고환 종양\n✗ CA 19-9: 췌장암\n✗ calcitonin: 갑상선 수질암"
+  },
+  {
+   "id": 9,
+   "question": "[7장 · 종양 표지자] CEA의 관련 암은(는)?",
+   "choices": [
+    "전립선암",
+    "췌장암",
+    "갑상선 수질암",
+    "융모막암·고환 종양",
+    "대장암"
+   ],
+   "answer": "대장암",
+   "explanation": "CEA → 관련 암: 대장암\n\n같은 분류 정리\n✗ AFP: 간세포암·고환 난황낭 종양\n✔ CEA: 대장암\n✗ PSA: 전립선암\n✗ CA-125: 난소암\n✗ hCG: 융모막암·고환 종양\n✗ CA 19-9: 췌장암\n✗ calcitonin: 갑상선 수질암"
+  },
+  {
+   "id": 10,
+   "question": "[7장 · 종양 표지자] 관련 암이(가) '대장암'인 표지자은(는)?",
+   "choices": [
+    "calcitonin",
+    "CA-125",
+    "hCG",
+    "CEA",
+    "PSA"
+   ],
+   "answer": "CEA",
+   "explanation": "대장암 → CEA\n\n같은 분류 정리\n✗ AFP: 간세포암·고환 난황낭 종양\n✔ CEA: 대장암\n✗ PSA: 전립선암\n✗ CA-125: 난소암\n✗ hCG: 융모막암·고환 종양\n✗ CA 19-9: 췌장암\n✗ calcitonin: 갑상선 수질암"
+  },
+  {
+   "id": 11,
+   "question": "[7장 · 종양 표지자] PSA의 관련 암은(는)?",
+   "choices": [
+    "전립선암",
+    "난소암",
+    "대장암",
+    "갑상선 수질암",
+    "췌장암"
+   ],
+   "answer": "전립선암",
+   "explanation": "PSA → 관련 암: 전립선암\n\n같은 분류 정리\n✗ AFP: 간세포암·고환 난황낭 종양\n✗ CEA: 대장암\n✔ PSA: 전립선암\n✗ CA-125: 난소암\n✗ hCG: 융모막암·고환 종양\n✗ CA 19-9: 췌장암\n✗ calcitonin: 갑상선 수질암"
+  },
+  {
+   "id": 12,
+   "question": "[7장 · 종양 표지자] 관련 암이(가) '전립선암'인 표지자은(는)?",
+   "choices": [
+    "AFP",
+    "CA 19-9",
+    "CEA",
+    "PSA",
+    "CA-125"
+   ],
+   "answer": "PSA",
+   "explanation": "전립선암 → PSA\n\n같은 분류 정리\n✗ AFP: 간세포암·고환 난황낭 종양\n✗ CEA: 대장암\n✔ PSA: 전립선암\n✗ CA-125: 난소암\n✗ hCG: 융모막암·고환 종양\n✗ CA 19-9: 췌장암\n✗ calcitonin: 갑상선 수질암"
+  },
+  {
+   "id": 13,
+   "question": "[7장 · 종양 표지자] CA-125의 관련 암은(는)?",
+   "choices": [
+    "췌장암",
+    "대장암",
+    "간세포암·고환 난황낭 종양",
+    "갑상선 수질암",
+    "난소암"
+   ],
+   "answer": "난소암",
+   "explanation": "CA-125 → 관련 암: 난소암\n\n같은 분류 정리\n✗ AFP: 간세포암·고환 난황낭 종양\n✗ CEA: 대장암\n✗ PSA: 전립선암\n✔ CA-125: 난소암\n✗ hCG: 융모막암·고환 종양\n✗ CA 19-9: 췌장암\n✗ calcitonin: 갑상선 수질암"
+  },
+  {
+   "id": 14,
+   "question": "[7장 · 종양 표지자] 관련 암이(가) '난소암'인 표지자은(는)?",
+   "choices": [
+    "PSA",
+    "CA 19-9",
+    "calcitonin",
+    "CA-125",
+    "AFP"
+   ],
+   "answer": "CA-125",
+   "explanation": "난소암 → CA-125\n\n같은 분류 정리\n✗ AFP: 간세포암·고환 난황낭 종양\n✗ CEA: 대장암\n✗ PSA: 전립선암\n✔ CA-125: 난소암\n✗ hCG: 융모막암·고환 종양\n✗ CA 19-9: 췌장암\n✗ calcitonin: 갑상선 수질암"
+  },
+  {
+   "id": 15,
+   "question": "[7장 · 종양 표지자] hCG의 관련 암은(는)?",
+   "choices": [
+    "췌장암",
+    "간세포암·고환 난황낭 종양",
+    "융모막암·고환 종양",
+    "전립선암",
+    "대장암"
+   ],
+   "answer": "융모막암·고환 종양",
+   "explanation": "hCG → 관련 암: 융모막암·고환 종양\n\n같은 분류 정리\n✗ AFP: 간세포암·고환 난황낭 종양\n✗ CEA: 대장암\n✗ PSA: 전립선암\n✗ CA-125: 난소암\n✔ hCG: 융모막암·고환 종양\n✗ CA 19-9: 췌장암\n✗ calcitonin: 갑상선 수질암"
+  },
+  {
+   "id": 16,
+   "question": "[7장 · 종양 표지자] 관련 암이(가) '융모막암·고환 종양'인 표지자은(는)?",
+   "choices": [
+    "CA-125",
+    "CA 19-9",
+    "AFP",
+    "PSA",
+    "hCG"
+   ],
+   "answer": "hCG",
+   "explanation": "융모막암·고환 종양 → hCG\n\n같은 분류 정리\n✗ AFP: 간세포암·고환 난황낭 종양\n✗ CEA: 대장암\n✗ PSA: 전립선암\n✗ CA-125: 난소암\n✔ hCG: 융모막암·고환 종양\n✗ CA 19-9: 췌장암\n✗ calcitonin: 갑상선 수질암"
+  },
+  {
+   "id": 17,
+   "question": "[7장 · 종양 표지자] CA 19-9의 관련 암은(는)?",
+   "choices": [
+    "췌장암",
+    "난소암",
+    "융모막암·고환 종양",
+    "대장암",
+    "간세포암·고환 난황낭 종양"
+   ],
+   "answer": "췌장암",
+   "explanation": "CA 19-9 → 관련 암: 췌장암\n\n같은 분류 정리\n✗ AFP: 간세포암·고환 난황낭 종양\n✗ CEA: 대장암\n✗ PSA: 전립선암\n✗ CA-125: 난소암\n✗ hCG: 융모막암·고환 종양\n✔ CA 19-9: 췌장암\n✗ calcitonin: 갑상선 수질암"
+  },
+  {
+   "id": 18,
+   "question": "[7장 · 종양 표지자] 관련 암이(가) '췌장암'인 표지자은(는)?",
+   "choices": [
+    "CA 19-9",
+    "PSA",
+    "hCG",
+    "AFP",
+    "calcitonin"
+   ],
+   "answer": "CA 19-9",
+   "explanation": "췌장암 → CA 19-9\n\n같은 분류 정리\n✗ AFP: 간세포암·고환 난황낭 종양\n✗ CEA: 대장암\n✗ PSA: 전립선암\n✗ CA-125: 난소암\n✗ hCG: 융모막암·고환 종양\n✔ CA 19-9: 췌장암\n✗ calcitonin: 갑상선 수질암"
+  },
+  {
+   "id": 19,
+   "question": "[7장 · 종양 표지자] calcitonin의 관련 암은(는)?",
+   "choices": [
+    "췌장암",
+    "대장암",
+    "갑상선 수질암",
+    "전립선암",
+    "난소암"
+   ],
+   "answer": "갑상선 수질암",
+   "explanation": "calcitonin → 관련 암: 갑상선 수질암\n\n같은 분류 정리\n✗ AFP: 간세포암·고환 난황낭 종양\n✗ CEA: 대장암\n✗ PSA: 전립선암\n✗ CA-125: 난소암\n✗ hCG: 융모막암·고환 종양\n✗ CA 19-9: 췌장암\n✔ calcitonin: 갑상선 수질암"
+  },
+  {
+   "id": 20,
+   "question": "[7장 · 종양 표지자] 관련 암이(가) '갑상선 수질암'인 표지자은(는)?",
+   "choices": [
+    "CA-125",
+    "CEA",
+    "PSA",
+    "hCG",
+    "calcitonin"
+   ],
+   "answer": "calcitonin",
+   "explanation": "갑상선 수질암 → calcitonin\n\n같은 분류 정리\n✗ AFP: 간세포암·고환 난황낭 종양\n✗ CEA: 대장암\n✗ PSA: 전립선암\n✗ CA-125: 난소암\n✗ hCG: 융모막암·고환 종양\n✗ CA 19-9: 췌장암\n✔ calcitonin: 갑상선 수질암"
+  }
+ ]
+}

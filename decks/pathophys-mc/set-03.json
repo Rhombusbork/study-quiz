@@ -1,0 +1,268 @@
+{
+ "deckId": "pathophys-mc-03",
+ "subject": "병태생리학",
+ "group": "병태 분류 1 · 세포손상~혈류역학",
+ "title": "03. 염증 매개물질",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[3장 · 염증 매개물질] histamine의 주된 출처은(는)?",
+   "choices": [
+    "키닌계(kallikrein)",
+    "대식세포·내피세포",
+    "비만세포",
+    "보체 막공격 복합체",
+    "COX 경로(대부분의 세포)"
+   ],
+   "answer": "비만세포",
+   "explanation": "histamine → 주된 출처: 비만세포\n\n같은 분류 정리\n✔ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 2,
+   "question": "[3장 · 염증 매개물질] 주된 출처이(가) '비만세포'인 매개물질은(는)?",
+   "choices": [
+    "IL-8(CXCL8)",
+    "IL-6",
+    "leukotriene B₄",
+    "bradykinin",
+    "histamine"
+   ],
+   "answer": "histamine",
+   "explanation": "비만세포 → histamine\n\n같은 분류 정리\n✔ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 3,
+   "question": "[3장 · 염증 매개물질] prostaglandin E₂의 주된 출처은(는)?",
+   "choices": [
+    "비만세포 lipoxygenase 경로",
+    "대식세포",
+    "보체 활성화(C3 분해)",
+    "COX 경로(대부분의 세포)",
+    "비만세포"
+   ],
+   "answer": "COX 경로(대부분의 세포)",
+   "explanation": "prostaglandin E₂ → 주된 출처: COX 경로(대부분의 세포)\n\n같은 분류 정리\n✗ histamine: 비만세포\n✔ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 4,
+   "question": "[3장 · 염증 매개물질] 주된 출처이(가) 'COX 경로(대부분의 세포)'인 매개물질은(는)?",
+   "choices": [
+    "IL-8(CXCL8)",
+    "leukotriene B₄",
+    "C5a",
+    "TNF·IL-1",
+    "prostaglandin E₂"
+   ],
+   "answer": "prostaglandin E₂",
+   "explanation": "COX 경로(대부분의 세포) → prostaglandin E₂\n\n같은 분류 정리\n✗ histamine: 비만세포\n✔ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 5,
+   "question": "[3장 · 염증 매개물질] leukotriene B₄의 주된 출처은(는)?",
+   "choices": [
+    "COX 경로(대부분의 세포)",
+    "보체 막공격 복합체",
+    "lipoxygenase 경로(호중구·대식세포)",
+    "보체 활성화",
+    "대식세포·내피세포"
+   ],
+   "answer": "lipoxygenase 경로(호중구·대식세포)",
+   "explanation": "leukotriene B₄ → 주된 출처: lipoxygenase 경로(호중구·대식세포)\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✔ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 6,
+   "question": "[3장 · 염증 매개물질] 주된 출처이(가) 'lipoxygenase 경로(호중구·대식세포)'인 매개물질은(는)?",
+   "choices": [
+    "TNF·IL-1",
+    "C3b",
+    "IL-6",
+    "bradykinin",
+    "leukotriene B₄"
+   ],
+   "answer": "leukotriene B₄",
+   "explanation": "lipoxygenase 경로(호중구·대식세포) → leukotriene B₄\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✔ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 7,
+   "question": "[3장 · 염증 매개물질] leukotriene C₄·D₄·E₄의 주된 출처은(는)?",
+   "choices": [
+    "비만세포 lipoxygenase 경로",
+    "키닌계(kallikrein)",
+    "대식세포·내피세포",
+    "COX 경로(대부분의 세포)",
+    "lipoxygenase 경로(호중구·대식세포)"
+   ],
+   "answer": "비만세포 lipoxygenase 경로",
+   "explanation": "leukotriene C₄·D₄·E₄ → 주된 출처: 비만세포 lipoxygenase 경로\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✔ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 8,
+   "question": "[3장 · 염증 매개물질] 주된 출처이(가) '비만세포 lipoxygenase 경로'인 매개물질은(는)?",
+   "choices": [
+    "leukotriene C₄·D₄·E₄",
+    "C5a",
+    "prostaglandin E₂",
+    "leukotriene B₄",
+    "C3b"
+   ],
+   "answer": "leukotriene C₄·D₄·E₄",
+   "explanation": "비만세포 lipoxygenase 경로 → leukotriene C₄·D₄·E₄\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✔ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 9,
+   "question": "[3장 · 염증 매개물질] TNF·IL-1의 주된 출처은(는)?",
+   "choices": [
+    "대식세포·내피세포",
+    "COX 경로(대부분의 세포)",
+    "대식세포 등",
+    "lipoxygenase 경로(호중구·대식세포)",
+    "대식세포"
+   ],
+   "answer": "대식세포",
+   "explanation": "TNF·IL-1 → 주된 출처: 대식세포\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✔ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 10,
+   "question": "[3장 · 염증 매개물질] 주된 출처이(가) '대식세포'인 매개물질은(는)?",
+   "choices": [
+    "IL-6",
+    "prostaglandin E₂",
+    "TNF·IL-1",
+    "leukotriene B₄",
+    "bradykinin"
+   ],
+   "answer": "TNF·IL-1",
+   "explanation": "대식세포 → TNF·IL-1\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✔ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 11,
+   "question": "[3장 · 염증 매개물질] IL-6의 주된 출처은(는)?",
+   "choices": [
+    "대식세포 등",
+    "보체 막공격 복합체",
+    "키닌계(kallikrein)",
+    "COX 경로(대부분의 세포)",
+    "비만세포"
+   ],
+   "answer": "대식세포 등",
+   "explanation": "IL-6 → 주된 출처: 대식세포 등\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✔ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 12,
+   "question": "[3장 · 염증 매개물질] 주된 출처이(가) '대식세포 등'인 매개물질은(는)?",
+   "choices": [
+    "bradykinin",
+    "IL-6",
+    "leukotriene C₄·D₄·E₄",
+    "TNF·IL-1",
+    "C5b-9"
+   ],
+   "answer": "IL-6",
+   "explanation": "대식세포 등 → IL-6\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✔ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 13,
+   "question": "[3장 · 염증 매개물질] C5a의 주된 출처은(는)?",
+   "choices": [
+    "대식세포·내피세포",
+    "보체 활성화",
+    "보체 막공격 복합체",
+    "대식세포",
+    "키닌계(kallikrein)"
+   ],
+   "answer": "보체 활성화",
+   "explanation": "C5a → 주된 출처: 보체 활성화\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✔ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 14,
+   "question": "[3장 · 염증 매개물질] 주된 출처이(가) '보체 활성화'인 매개물질은(는)?",
+   "choices": [
+    "C3b",
+    "histamine",
+    "C5a",
+    "bradykinin",
+    "TNF·IL-1"
+   ],
+   "answer": "C5a",
+   "explanation": "보체 활성화 → C5a\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✔ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 15,
+   "question": "[3장 · 염증 매개물질] C3b의 주된 출처은(는)?",
+   "choices": [
+    "보체 활성화(C3 분해)",
+    "키닌계(kallikrein)",
+    "COX 경로(대부분의 세포)",
+    "비만세포",
+    "대식세포·내피세포"
+   ],
+   "answer": "보체 활성화(C3 분해)",
+   "explanation": "C3b → 주된 출처: 보체 활성화(C3 분해)\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✔ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 16,
+   "question": "[3장 · 염증 매개물질] 주된 출처이(가) '보체 활성화(C3 분해)'인 매개물질은(는)?",
+   "choices": [
+    "C5b-9",
+    "bradykinin",
+    "leukotriene C₄·D₄·E₄",
+    "C3b",
+    "prostaglandin E₂"
+   ],
+   "answer": "C3b",
+   "explanation": "보체 활성화(C3 분해) → C3b\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✔ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 17,
+   "question": "[3장 · 염증 매개물질] C5b-9의 주된 출처은(는)?",
+   "choices": [
+    "보체 막공격 복합체",
+    "COX 경로(대부분의 세포)",
+    "보체 활성화",
+    "키닌계(kallikrein)",
+    "lipoxygenase 경로(호중구·대식세포)"
+   ],
+   "answer": "보체 막공격 복합체",
+   "explanation": "C5b-9 → 주된 출처: 보체 막공격 복합체\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✔ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 18,
+   "question": "[3장 · 염증 매개물질] 주된 출처이(가) '보체 막공격 복합체'인 매개물질은(는)?",
+   "choices": [
+    "C5b-9",
+    "IL-8(CXCL8)",
+    "leukotriene C₄·D₄·E₄",
+    "C3b",
+    "bradykinin"
+   ],
+   "answer": "C5b-9",
+   "explanation": "보체 막공격 복합체 → C5b-9\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✔ C5b-9: 보체 막공격 복합체\n✗ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 19,
+   "question": "[3장 · 염증 매개물질] bradykinin의 주된 출처은(는)?",
+   "choices": [
+    "대식세포 등",
+    "키닌계(kallikrein)",
+    "비만세포 lipoxygenase 경로",
+    "보체 막공격 복합체",
+    "보체 활성화(C3 분해)"
+   ],
+   "answer": "키닌계(kallikrein)",
+   "explanation": "bradykinin → 주된 출처: 키닌계(kallikrein)\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✔ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  },
+  {
+   "id": 20,
+   "question": "[3장 · 염증 매개물질] 주된 출처이(가) '키닌계(kallikrein)'인 매개물질은(는)?",
+   "choices": [
+    "leukotriene B₄",
+    "prostaglandin E₂",
+    "IL-8(CXCL8)",
+    "C5a",
+    "bradykinin"
+   ],
+   "answer": "bradykinin",
+   "explanation": "키닌계(kallikrein) → bradykinin\n\n같은 분류 정리\n✗ histamine: 비만세포\n✗ prostaglandin E₂: COX 경로(대부분의 세포)\n✗ leukotriene B₄: lipoxygenase 경로(호중구·대식세포)\n✗ leukotriene C₄·D₄·E₄: 비만세포 lipoxygenase 경로\n✗ TNF·IL-1: 대식세포\n✗ IL-6: 대식세포 등\n✗ C5a: 보체 활성화\n✗ C3b: 보체 활성화(C3 분해)\n✗ C5b-9: 보체 막공격 복합체\n✔ bradykinin: 키닌계(kallikrein)\n✗ IL-8(CXCL8): 대식세포·내피세포"
+  }
+ ]
+}

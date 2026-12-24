@@ -1,0 +1,267 @@
+{
+ "deckId": "pathophys-mc-23",
+ "subject": "병태생리학",
+ "group": "병태 분류 3 · 신생물",
+ "title": "23. 부종양증후군",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[7장 · 부종양증후군] 쿠싱 증후군의 원인 물질은(는)?",
+   "choices": [
+    "PTHrP",
+    "erythropoietin",
+    "ACTH(유사 물질)",
+    "과응고 인자(mucin 등)",
+    "ADH"
+   ],
+   "answer": "ACTH(유사 물질)",
+   "explanation": "쿠싱 증후군 → 원인 물질: ACTH(유사 물질)\n\n같은 분류 정리\n✔ 쿠싱 증후군: ACTH(유사 물질)\n✗ 고칼슘혈증: PTHrP\n✗ SIADH(저나트륨혈증): ADH\n✗ 적혈구 증가증: erythropoietin\n✗ Lambert-Eaton 증후군: Ca²⁺ 통로 자가항체\n✗ Trousseau 증후군(이동성 혈전정맥염): 과응고 인자(mucin 등)"
+  },
+  {
+   "id": 2,
+   "question": "[7장 · 부종양증후군] 원인 물질이(가) 'ACTH(유사 물질)'인 증후군은(는)?",
+   "choices": [
+    "SIADH(저나트륨혈증)",
+    "Trousseau 증후군(이동성 혈전정맥염)",
+    "Lambert-Eaton 증후군",
+    "쿠싱 증후군",
+    "고칼슘혈증"
+   ],
+   "answer": "쿠싱 증후군",
+   "explanation": "ACTH(유사 물질) → 쿠싱 증후군\n\n같은 분류 정리\n✔ 쿠싱 증후군: ACTH(유사 물질)\n✗ 고칼슘혈증: PTHrP\n✗ SIADH(저나트륨혈증): ADH\n✗ 적혈구 증가증: erythropoietin\n✗ Lambert-Eaton 증후군: Ca²⁺ 통로 자가항체\n✗ Trousseau 증후군(이동성 혈전정맥염): 과응고 인자(mucin 등)"
+  },
+  {
+   "id": 3,
+   "question": "[7장 · 부종양증후군] 고칼슘혈증의 원인 물질은(는)?",
+   "choices": [
+    "ADH",
+    "ACTH(유사 물질)",
+    "Ca²⁺ 통로 자가항체",
+    "PTHrP",
+    "erythropoietin"
+   ],
+   "answer": "PTHrP",
+   "explanation": "고칼슘혈증 → 원인 물질: PTHrP\n\n같은 분류 정리\n✗ 쿠싱 증후군: ACTH(유사 물질)\n✔ 고칼슘혈증: PTHrP\n✗ SIADH(저나트륨혈증): ADH\n✗ 적혈구 증가증: erythropoietin\n✗ Lambert-Eaton 증후군: Ca²⁺ 통로 자가항체\n✗ Trousseau 증후군(이동성 혈전정맥염): 과응고 인자(mucin 등)"
+  },
+  {
+   "id": 4,
+   "question": "[7장 · 부종양증후군] 원인 물질이(가) 'PTHrP'인 증후군은(는)?",
+   "choices": [
+    "적혈구 증가증",
+    "고칼슘혈증",
+    "Trousseau 증후군(이동성 혈전정맥염)",
+    "Lambert-Eaton 증후군",
+    "쿠싱 증후군"
+   ],
+   "answer": "고칼슘혈증",
+   "explanation": "PTHrP → 고칼슘혈증\n\n같은 분류 정리\n✗ 쿠싱 증후군: ACTH(유사 물질)\n✔ 고칼슘혈증: PTHrP\n✗ SIADH(저나트륨혈증): ADH\n✗ 적혈구 증가증: erythropoietin\n✗ Lambert-Eaton 증후군: Ca²⁺ 통로 자가항체\n✗ Trousseau 증후군(이동성 혈전정맥염): 과응고 인자(mucin 등)"
+  },
+  {
+   "id": 5,
+   "question": "[7장 · 부종양증후군] SIADH(저나트륨혈증)의 원인 물질은(는)?",
+   "choices": [
+    "ADH",
+    "erythropoietin",
+    "PTHrP",
+    "ACTH(유사 물질)",
+    "과응고 인자(mucin 등)"
+   ],
+   "answer": "ADH",
+   "explanation": "SIADH(저나트륨혈증) → 원인 물질: ADH\n\n같은 분류 정리\n✗ 쿠싱 증후군: ACTH(유사 물질)\n✗ 고칼슘혈증: PTHrP\n✔ SIADH(저나트륨혈증): ADH\n✗ 적혈구 증가증: erythropoietin\n✗ Lambert-Eaton 증후군: Ca²⁺ 통로 자가항체\n✗ Trousseau 증후군(이동성 혈전정맥염): 과응고 인자(mucin 등)"
+  },
+  {
+   "id": 6,
+   "question": "[7장 · 부종양증후군] 원인 물질이(가) 'ADH'인 증후군은(는)?",
+   "choices": [
+    "적혈구 증가증",
+    "Lambert-Eaton 증후군",
+    "SIADH(저나트륨혈증)",
+    "Trousseau 증후군(이동성 혈전정맥염)",
+    "쿠싱 증후군"
+   ],
+   "answer": "SIADH(저나트륨혈증)",
+   "explanation": "ADH → SIADH(저나트륨혈증)\n\n같은 분류 정리\n✗ 쿠싱 증후군: ACTH(유사 물질)\n✗ 고칼슘혈증: PTHrP\n✔ SIADH(저나트륨혈증): ADH\n✗ 적혈구 증가증: erythropoietin\n✗ Lambert-Eaton 증후군: Ca²⁺ 통로 자가항체\n✗ Trousseau 증후군(이동성 혈전정맥염): 과응고 인자(mucin 등)"
+  },
+  {
+   "id": 7,
+   "question": "[7장 · 부종양증후군] 적혈구 증가증의 원인 물질은(는)?",
+   "choices": [
+    "Ca²⁺ 통로 자가항체",
+    "erythropoietin",
+    "PTHrP",
+    "과응고 인자(mucin 등)",
+    "ACTH(유사 물질)"
+   ],
+   "answer": "erythropoietin",
+   "explanation": "적혈구 증가증 → 원인 물질: erythropoietin\n\n같은 분류 정리\n✗ 쿠싱 증후군: ACTH(유사 물질)\n✗ 고칼슘혈증: PTHrP\n✗ SIADH(저나트륨혈증): ADH\n✔ 적혈구 증가증: erythropoietin\n✗ Lambert-Eaton 증후군: Ca²⁺ 통로 자가항체\n✗ Trousseau 증후군(이동성 혈전정맥염): 과응고 인자(mucin 등)"
+  },
+  {
+   "id": 8,
+   "question": "[7장 · 부종양증후군] 원인 물질이(가) 'erythropoietin'인 증후군은(는)?",
+   "choices": [
+    "적혈구 증가증",
+    "SIADH(저나트륨혈증)",
+    "Lambert-Eaton 증후군",
+    "고칼슘혈증",
+    "쿠싱 증후군"
+   ],
+   "answer": "적혈구 증가증",
+   "explanation": "erythropoietin → 적혈구 증가증\n\n같은 분류 정리\n✗ 쿠싱 증후군: ACTH(유사 물질)\n✗ 고칼슘혈증: PTHrP\n✗ SIADH(저나트륨혈증): ADH\n✔ 적혈구 증가증: erythropoietin\n✗ Lambert-Eaton 증후군: Ca²⁺ 통로 자가항체\n✗ Trousseau 증후군(이동성 혈전정맥염): 과응고 인자(mucin 등)"
+  },
+  {
+   "id": 9,
+   "question": "[7장 · 부종양증후군] Lambert-Eaton 증후군의 원인 물질은(는)?",
+   "choices": [
+    "ADH",
+    "ACTH(유사 물질)",
+    "Ca²⁺ 통로 자가항체",
+    "PTHrP",
+    "과응고 인자(mucin 등)"
+   ],
+   "answer": "Ca²⁺ 통로 자가항체",
+   "explanation": "Lambert-Eaton 증후군 → 원인 물질: Ca²⁺ 통로 자가항체\n\n같은 분류 정리\n✗ 쿠싱 증후군: ACTH(유사 물질)\n✗ 고칼슘혈증: PTHrP\n✗ SIADH(저나트륨혈증): ADH\n✗ 적혈구 증가증: erythropoietin\n✔ Lambert-Eaton 증후군: Ca²⁺ 통로 자가항체\n✗ Trousseau 증후군(이동성 혈전정맥염): 과응고 인자(mucin 등)"
+  },
+  {
+   "id": 10,
+   "question": "[7장 · 부종양증후군] 원인 물질이(가) 'Ca²⁺ 통로 자가항체'인 증후군은(는)?",
+   "choices": [
+    "쿠싱 증후군",
+    "고칼슘혈증",
+    "SIADH(저나트륨혈증)",
+    "적혈구 증가증",
+    "Lambert-Eaton 증후군"
+   ],
+   "answer": "Lambert-Eaton 증후군",
+   "explanation": "Ca²⁺ 통로 자가항체 → Lambert-Eaton 증후군\n\n같은 분류 정리\n✗ 쿠싱 증후군: ACTH(유사 물질)\n✗ 고칼슘혈증: PTHrP\n✗ SIADH(저나트륨혈증): ADH\n✗ 적혈구 증가증: erythropoietin\n✔ Lambert-Eaton 증후군: Ca²⁺ 통로 자가항체\n✗ Trousseau 증후군(이동성 혈전정맥염): 과응고 인자(mucin 등)"
+  },
+  {
+   "id": 11,
+   "question": "[7장 · 부종양증후군] Trousseau 증후군(이동성 혈전정맥염)의 원인 물질은(는)?",
+   "choices": [
+    "ADH",
+    "PTHrP",
+    "Ca²⁺ 통로 자가항체",
+    "과응고 인자(mucin 등)",
+    "ACTH(유사 물질)"
+   ],
+   "answer": "과응고 인자(mucin 등)",
+   "explanation": "Trousseau 증후군(이동성 혈전정맥염) → 원인 물질: 과응고 인자(mucin 등)\n\n같은 분류 정리\n✗ 쿠싱 증후군: ACTH(유사 물질)\n✗ 고칼슘혈증: PTHrP\n✗ SIADH(저나트륨혈증): ADH\n✗ 적혈구 증가증: erythropoietin\n✗ Lambert-Eaton 증후군: Ca²⁺ 통로 자가항체\n✔ Trousseau 증후군(이동성 혈전정맥염): 과응고 인자(mucin 등)"
+  },
+  {
+   "id": 12,
+   "question": "[7장 · 부종양증후군] 원인 물질이(가) '과응고 인자(mucin 등)'인 증후군은(는)?",
+   "choices": [
+    "고칼슘혈증",
+    "쿠싱 증후군",
+    "Trousseau 증후군(이동성 혈전정맥염)",
+    "적혈구 증가증",
+    "Lambert-Eaton 증후군"
+   ],
+   "answer": "Trousseau 증후군(이동성 혈전정맥염)",
+   "explanation": "과응고 인자(mucin 등) → Trousseau 증후군(이동성 혈전정맥염)\n\n같은 분류 정리\n✗ 쿠싱 증후군: ACTH(유사 물질)\n✗ 고칼슘혈증: PTHrP\n✗ SIADH(저나트륨혈증): ADH\n✗ 적혈구 증가증: erythropoietin\n✗ Lambert-Eaton 증후군: Ca²⁺ 통로 자가항체\n✔ Trousseau 증후군(이동성 혈전정맥염): 과응고 인자(mucin 등)"
+  },
+  {
+   "id": 13,
+   "question": "[7장 · 부종양증후군] 고칼슘혈증의 대표 종양은(는)?",
+   "choices": [
+    "폐 편평세포암",
+    "소세포 폐암",
+    "췌장암",
+    "신세포암·간세포암",
+    "소세포 폐암·뇌종양"
+   ],
+   "answer": "폐 편평세포암",
+   "explanation": "고칼슘혈증 → 대표 종양: 폐 편평세포암\n\n같은 분류 정리\n✗ 쿠싱 증후군: 소세포 폐암\n✔ 고칼슘혈증: 폐 편평세포암\n✗ SIADH(저나트륨혈증): 소세포 폐암·뇌종양\n✗ 적혈구 증가증: 신세포암·간세포암\n✗ Lambert-Eaton 증후군: 소세포 폐암\n✗ Trousseau 증후군(이동성 혈전정맥염): 췌장암"
+  },
+  {
+   "id": 14,
+   "question": "[7장 · 부종양증후군] 대표 종양이(가) '폐 편평세포암'인 증후군은(는)?",
+   "choices": [
+    "적혈구 증가증",
+    "고칼슘혈증",
+    "쿠싱 증후군",
+    "Trousseau 증후군(이동성 혈전정맥염)",
+    "Lambert-Eaton 증후군"
+   ],
+   "answer": "고칼슘혈증",
+   "explanation": "폐 편평세포암 → 고칼슘혈증\n\n같은 분류 정리\n✗ 쿠싱 증후군: 소세포 폐암\n✔ 고칼슘혈증: 폐 편평세포암\n✗ SIADH(저나트륨혈증): 소세포 폐암·뇌종양\n✗ 적혈구 증가증: 신세포암·간세포암\n✗ Lambert-Eaton 증후군: 소세포 폐암\n✗ Trousseau 증후군(이동성 혈전정맥염): 췌장암"
+  },
+  {
+   "id": 15,
+   "question": "[7장 · 부종양증후군] SIADH(저나트륨혈증)의 대표 종양은(는)?",
+   "choices": [
+    "신세포암·간세포암",
+    "소세포 폐암·뇌종양",
+    "췌장암",
+    "폐 편평세포암",
+    "소세포 폐암"
+   ],
+   "answer": "소세포 폐암·뇌종양",
+   "explanation": "SIADH(저나트륨혈증) → 대표 종양: 소세포 폐암·뇌종양\n\n같은 분류 정리\n✗ 쿠싱 증후군: 소세포 폐암\n✗ 고칼슘혈증: 폐 편평세포암\n✔ SIADH(저나트륨혈증): 소세포 폐암·뇌종양\n✗ 적혈구 증가증: 신세포암·간세포암\n✗ Lambert-Eaton 증후군: 소세포 폐암\n✗ Trousseau 증후군(이동성 혈전정맥염): 췌장암"
+  },
+  {
+   "id": 16,
+   "question": "[7장 · 부종양증후군] 대표 종양이(가) '소세포 폐암·뇌종양'인 증후군은(는)?",
+   "choices": [
+    "SIADH(저나트륨혈증)",
+    "고칼슘혈증",
+    "Trousseau 증후군(이동성 혈전정맥염)",
+    "적혈구 증가증"
+   ],
+   "answer": "SIADH(저나트륨혈증)",
+   "explanation": "소세포 폐암·뇌종양 → SIADH(저나트륨혈증)\n\n같은 분류 정리\n✗ 쿠싱 증후군: 소세포 폐암\n✗ 고칼슘혈증: 폐 편평세포암\n✔ SIADH(저나트륨혈증): 소세포 폐암·뇌종양\n✗ 적혈구 증가증: 신세포암·간세포암\n✗ Lambert-Eaton 증후군: 소세포 폐암\n✗ Trousseau 증후군(이동성 혈전정맥염): 췌장암"
+  },
+  {
+   "id": 17,
+   "question": "[7장 · 부종양증후군] 적혈구 증가증의 대표 종양은(는)?",
+   "choices": [
+    "소세포 폐암·뇌종양",
+    "소세포 폐암",
+    "신세포암·간세포암",
+    "췌장암",
+    "폐 편평세포암"
+   ],
+   "answer": "신세포암·간세포암",
+   "explanation": "적혈구 증가증 → 대표 종양: 신세포암·간세포암\n\n같은 분류 정리\n✗ 쿠싱 증후군: 소세포 폐암\n✗ 고칼슘혈증: 폐 편평세포암\n✗ SIADH(저나트륨혈증): 소세포 폐암·뇌종양\n✔ 적혈구 증가증: 신세포암·간세포암\n✗ Lambert-Eaton 증후군: 소세포 폐암\n✗ Trousseau 증후군(이동성 혈전정맥염): 췌장암"
+  },
+  {
+   "id": 18,
+   "question": "[7장 · 부종양증후군] 대표 종양이(가) '신세포암·간세포암'인 증후군은(는)?",
+   "choices": [
+    "고칼슘혈증",
+    "적혈구 증가증",
+    "쿠싱 증후군",
+    "SIADH(저나트륨혈증)",
+    "Trousseau 증후군(이동성 혈전정맥염)"
+   ],
+   "answer": "적혈구 증가증",
+   "explanation": "신세포암·간세포암 → 적혈구 증가증\n\n같은 분류 정리\n✗ 쿠싱 증후군: 소세포 폐암\n✗ 고칼슘혈증: 폐 편평세포암\n✗ SIADH(저나트륨혈증): 소세포 폐암·뇌종양\n✔ 적혈구 증가증: 신세포암·간세포암\n✗ Lambert-Eaton 증후군: 소세포 폐암\n✗ Trousseau 증후군(이동성 혈전정맥염): 췌장암"
+  },
+  {
+   "id": 19,
+   "question": "[7장 · 부종양증후군] Trousseau 증후군(이동성 혈전정맥염)의 대표 종양은(는)?",
+   "choices": [
+    "췌장암",
+    "소세포 폐암·뇌종양",
+    "소세포 폐암",
+    "폐 편평세포암",
+    "신세포암·간세포암"
+   ],
+   "answer": "췌장암",
+   "explanation": "Trousseau 증후군(이동성 혈전정맥염) → 대표 종양: 췌장암\n\n같은 분류 정리\n✗ 쿠싱 증후군: 소세포 폐암\n✗ 고칼슘혈증: 폐 편평세포암\n✗ SIADH(저나트륨혈증): 소세포 폐암·뇌종양\n✗ 적혈구 증가증: 신세포암·간세포암\n✗ Lambert-Eaton 증후군: 소세포 폐암\n✔ Trousseau 증후군(이동성 혈전정맥염): 췌장암"
+  },
+  {
+   "id": 20,
+   "question": "[7장 · 부종양증후군] 대표 종양이(가) '췌장암'인 증후군은(는)?",
+   "choices": [
+    "Trousseau 증후군(이동성 혈전정맥염)",
+    "고칼슘혈증",
+    "적혈구 증가증",
+    "Lambert-Eaton 증후군",
+    "SIADH(저나트륨혈증)"
+   ],
+   "answer": "Trousseau 증후군(이동성 혈전정맥염)",
+   "explanation": "췌장암 → Trousseau 증후군(이동성 혈전정맥염)\n\n같은 분류 정리\n✗ 쿠싱 증후군: 소세포 폐암\n✗ 고칼슘혈증: 폐 편평세포암\n✗ SIADH(저나트륨혈증): 소세포 폐암·뇌종양\n✗ 적혈구 증가증: 신세포암·간세포암\n✗ Lambert-Eaton 증후군: 소세포 폐암\n✔ Trousseau 증후군(이동성 혈전정맥염): 췌장암"
+  }
+ ]
+}

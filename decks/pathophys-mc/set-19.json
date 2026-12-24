@@ -1,0 +1,268 @@
+{
+ "deckId": "pathophys-mc-19",
+ "subject": "병태생리학",
+ "group": "병태 분류 3 · 신생물",
+ "title": "19. 종양유전자·종양억제유전자",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[7장 · 종양유전자·종양억제유전자] VHL의 변이 형태·기전은(는)?",
+   "choices": [
+    "두 대립유전자 소실 → E2F 해방",
+    "소실 → HIF 축적",
+    "소실 → β-catenin 축적",
+    "t(14;18) 전좌 → 과발현",
+    "t(8;14) 전좌 → 과발현"
+   ],
+   "answer": "소실 → HIF 축적",
+   "explanation": "VHL → 변이 형태·기전: 소실 → HIF 축적\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✔ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 2,
+   "question": "[7장 · 종양유전자·종양억제유전자] 변이 형태·기전이(가) '소실 → HIF 축적'인 유전자은(는)?",
+   "choices": [
+    "HER2(ERBB2)",
+    "RAS",
+    "BCL2",
+    "VHL",
+    "BRCA1·2"
+   ],
+   "answer": "VHL",
+   "explanation": "소실 → HIF 축적 → VHL\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✔ VHL: 소실 → HIF 축적\n✗ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 3,
+   "question": "[7장 · 종양유전자·종양억제유전자] NF1의 변이 형태·기전은(는)?",
+   "choices": [
+    "두 대립유전자 소실 → E2F 해방",
+    "소실 → G1 정지·자멸사 실패",
+    "점돌연변이 → GTPase 활성 상실",
+    "소실 → β-catenin 축적",
+    "소실 → RAS 억제 실패"
+   ],
+   "answer": "소실 → RAS 억제 실패",
+   "explanation": "NF1 → 변이 형태·기전: 소실 → RAS 억제 실패\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✔ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 4,
+   "question": "[7장 · 종양유전자·종양억제유전자] 변이 형태·기전이(가) '소실 → RAS 억제 실패'인 유전자은(는)?",
+   "choices": [
+    "TP53",
+    "NF1",
+    "N-MYC",
+    "BCL2",
+    "MYC"
+   ],
+   "answer": "NF1",
+   "explanation": "소실 → RAS 억제 실패 → NF1\n\n같은 분류 정리\n✗ RAS: 점돌연변이 → GTPase 활성 상실\n✗ BCR-ABL: t(9;22) 전좌 → 융합 티로신키나아제\n✗ MYC: t(8;14) 전좌 → 과발현\n✗ HER2(ERBB2): 유전자 증폭\n✗ N-MYC: 유전자 증폭\n✗ BCL2: t(14;18) 전좌 → 과발현\n✗ RB: 두 대립유전자 소실 → E2F 해방\n✗ TP53: 소실 → G1 정지·자멸사 실패\n✗ APC: 소실 → β-catenin 축적\n✗ BRCA1·2: 상동 재조합 복구 실패\n✗ VHL: 소실 → HIF 축적\n✔ NF1: 소실 → RAS 억제 실패"
+  },
+  {
+   "id": 5,
+   "question": "[7장 · 종양유전자·종양억제유전자] RAS의 대표 종양은(는)?",
+   "choices": [
+    "췌장암·대장암·폐암",
+    "가족성 선종성 용종증",
+    "신경섬유종증 1형",
+    "유방암",
+    "신세포암·혈관모세포종"
+   ],
+   "answer": "췌장암·대장암·폐암",
+   "explanation": "RAS → 대표 종양: 췌장암·대장암·폐암\n\n같은 분류 정리\n✔ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 6,
+   "question": "[7장 · 종양유전자·종양억제유전자] 대표 종양이(가) '췌장암·대장암·폐암'인 유전자은(는)?",
+   "choices": [
+    "TP53",
+    "MYC",
+    "N-MYC",
+    "HER2(ERBB2)",
+    "RAS"
+   ],
+   "answer": "RAS",
+   "explanation": "췌장암·대장암·폐암 → RAS\n\n같은 분류 정리\n✔ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 7,
+   "question": "[7장 · 종양유전자·종양억제유전자] BCR-ABL의 대표 종양은(는)?",
+   "choices": [
+    "Burkitt 림프종",
+    "여포성 림프종",
+    "가족성 선종성 용종증",
+    "만성 골수성 백혈병",
+    "신경섬유종증 1형"
+   ],
+   "answer": "만성 골수성 백혈병",
+   "explanation": "BCR-ABL → 대표 종양: 만성 골수성 백혈병\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✔ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 8,
+   "question": "[7장 · 종양유전자·종양억제유전자] 대표 종양이(가) '만성 골수성 백혈병'인 유전자은(는)?",
+   "choices": [
+    "BCR-ABL",
+    "TP53",
+    "VHL",
+    "HER2(ERBB2)",
+    "MYC"
+   ],
+   "answer": "BCR-ABL",
+   "explanation": "만성 골수성 백혈병 → BCR-ABL\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✔ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 9,
+   "question": "[7장 · 종양유전자·종양억제유전자] MYC의 대표 종양은(는)?",
+   "choices": [
+    "만성 골수성 백혈병",
+    "Burkitt 림프종",
+    "망막모세포종·골육종",
+    "신세포암·혈관모세포종",
+    "여포성 림프종"
+   ],
+   "answer": "Burkitt 림프종",
+   "explanation": "MYC → 대표 종양: Burkitt 림프종\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✔ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 10,
+   "question": "[7장 · 종양유전자·종양억제유전자] 대표 종양이(가) 'Burkitt 림프종'인 유전자은(는)?",
+   "choices": [
+    "TP53",
+    "VHL",
+    "RB",
+    "BRCA1·2",
+    "MYC"
+   ],
+   "answer": "MYC",
+   "explanation": "Burkitt 림프종 → MYC\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✔ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 11,
+   "question": "[7장 · 종양유전자·종양억제유전자] HER2(ERBB2)의 대표 종양은(는)?",
+   "choices": [
+    "췌장암·대장암·폐암",
+    "만성 골수성 백혈병",
+    "유방암",
+    "유방암·난소암",
+    "신경섬유종증 1형"
+   ],
+   "answer": "유방암",
+   "explanation": "HER2(ERBB2) → 대표 종양: 유방암\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✔ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 12,
+   "question": "[7장 · 종양유전자·종양억제유전자] 대표 종양이(가) '유방암'인 유전자은(는)?",
+   "choices": [
+    "RAS",
+    "HER2(ERBB2)",
+    "TP53",
+    "BCL2",
+    "MYC"
+   ],
+   "answer": "HER2(ERBB2)",
+   "explanation": "유방암 → HER2(ERBB2)\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✔ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 13,
+   "question": "[7장 · 종양유전자·종양억제유전자] N-MYC의 대표 종양은(는)?",
+   "choices": [
+    "신경모세포종",
+    "망막모세포종·골육종",
+    "Burkitt 림프종",
+    "가족성 선종성 용종증",
+    "췌장암·대장암·폐암"
+   ],
+   "answer": "신경모세포종",
+   "explanation": "N-MYC → 대표 종양: 신경모세포종\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✔ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 14,
+   "question": "[7장 · 종양유전자·종양억제유전자] 대표 종양이(가) '신경모세포종'인 유전자은(는)?",
+   "choices": [
+    "MYC",
+    "APC",
+    "N-MYC",
+    "TP53",
+    "BCR-ABL"
+   ],
+   "answer": "N-MYC",
+   "explanation": "신경모세포종 → N-MYC\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✔ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 15,
+   "question": "[7장 · 종양유전자·종양억제유전자] BCL2의 대표 종양은(는)?",
+   "choices": [
+    "췌장암·대장암·폐암",
+    "여포성 림프종",
+    "망막모세포종·골육종",
+    "유방암·난소암",
+    "신세포암·혈관모세포종"
+   ],
+   "answer": "여포성 림프종",
+   "explanation": "BCL2 → 대표 종양: 여포성 림프종\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✔ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 16,
+   "question": "[7장 · 종양유전자·종양억제유전자] 대표 종양이(가) '여포성 림프종'인 유전자은(는)?",
+   "choices": [
+    "RB",
+    "BCL2",
+    "BCR-ABL",
+    "TP53",
+    "HER2(ERBB2)"
+   ],
+   "answer": "BCL2",
+   "explanation": "여포성 림프종 → BCL2\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✔ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 17,
+   "question": "[7장 · 종양유전자·종양억제유전자] RB의 대표 종양은(는)?",
+   "choices": [
+    "신세포암·혈관모세포종",
+    "망막모세포종·골육종",
+    "Burkitt 림프종",
+    "만성 골수성 백혈병",
+    "유방암·난소암"
+   ],
+   "answer": "망막모세포종·골육종",
+   "explanation": "RB → 대표 종양: 망막모세포종·골육종\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✔ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 18,
+   "question": "[7장 · 종양유전자·종양억제유전자] 대표 종양이(가) '망막모세포종·골육종'인 유전자은(는)?",
+   "choices": [
+    "RAS",
+    "RB",
+    "APC",
+    "VHL",
+    "NF1"
+   ],
+   "answer": "RB",
+   "explanation": "망막모세포종·골육종 → RB\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✔ RB: 망막모세포종·골육종\n✗ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 19,
+   "question": "[7장 · 종양유전자·종양억제유전자] TP53의 대표 종양은(는)?",
+   "choices": [
+    "Li-Fraumeni 증후군(다양한 암)",
+    "췌장암·대장암·폐암",
+    "신경섬유종증 1형",
+    "가족성 선종성 용종증",
+    "유방암"
+   ],
+   "answer": "Li-Fraumeni 증후군(다양한 암)",
+   "explanation": "TP53 → 대표 종양: Li-Fraumeni 증후군(다양한 암)\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✔ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  },
+  {
+   "id": 20,
+   "question": "[7장 · 종양유전자·종양억제유전자] 대표 종양이(가) 'Li-Fraumeni 증후군(다양한 암)'인 유전자은(는)?",
+   "choices": [
+    "TP53",
+    "VHL",
+    "N-MYC",
+    "RB",
+    "MYC"
+   ],
+   "answer": "TP53",
+   "explanation": "Li-Fraumeni 증후군(다양한 암) → TP53\n\n같은 분류 정리\n✗ RAS: 췌장암·대장암·폐암\n✗ BCR-ABL: 만성 골수성 백혈병\n✗ MYC: Burkitt 림프종\n✗ HER2(ERBB2): 유방암\n✗ N-MYC: 신경모세포종\n✗ BCL2: 여포성 림프종\n✗ RB: 망막모세포종·골육종\n✔ TP53: Li-Fraumeni 증후군(다양한 암)\n✗ APC: 가족성 선종성 용종증\n✗ BRCA1·2: 유방암·난소암\n✗ VHL: 신세포암·혈관모세포종\n✗ NF1: 신경섬유종증 1형"
+  }
+ ]
+}

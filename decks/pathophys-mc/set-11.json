@@ -1,0 +1,268 @@
+{
+ "deckId": "pathophys-mc-11",
+ "subject": "병태생리학",
+ "group": "병태 분류 2 · 유전·면역",
+ "title": "11. 염색체 질환",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[5장 · 염색체 질환] Turner 증후군의 핵형·이상은(는)?",
+   "choices": [
+    "45,X",
+    "22q11.2 결손",
+    "47,XXY",
+    "13번 삼염색체",
+    "18번 삼염색체"
+   ],
+   "answer": "45,X",
+   "explanation": "Turner 증후군 → 핵형·이상: 45,X\n\n같은 분류 정리\n✗ Down 증후군: 21번 삼염색체(47,+21)\n✗ Edwards 증후군: 18번 삼염색체\n✗ Patau 증후군: 13번 삼염색체\n✔ Turner 증후군: 45,X\n✗ Klinefelter 증후군: 47,XXY\n✗ DiGeorge 증후군: 22q11.2 결손\n✗ Prader-Willi 증후군: 15q11-13 부계 결손\n✗ Angelman 증후군: 15q11-13 모계 결손(UBE3A)"
+  },
+  {
+   "id": 2,
+   "question": "[5장 · 염색체 질환] 핵형·이상이(가) '45,X'인 질환은(는)?",
+   "choices": [
+    "Angelman 증후군",
+    "Edwards 증후군",
+    "Patau 증후군",
+    "Prader-Willi 증후군",
+    "Turner 증후군"
+   ],
+   "answer": "Turner 증후군",
+   "explanation": "45,X → Turner 증후군\n\n같은 분류 정리\n✗ Down 증후군: 21번 삼염색체(47,+21)\n✗ Edwards 증후군: 18번 삼염색체\n✗ Patau 증후군: 13번 삼염색체\n✔ Turner 증후군: 45,X\n✗ Klinefelter 증후군: 47,XXY\n✗ DiGeorge 증후군: 22q11.2 결손\n✗ Prader-Willi 증후군: 15q11-13 부계 결손\n✗ Angelman 증후군: 15q11-13 모계 결손(UBE3A)"
+  },
+  {
+   "id": 3,
+   "question": "[5장 · 염색체 질환] Klinefelter 증후군의 핵형·이상은(는)?",
+   "choices": [
+    "15q11-13 부계 결손",
+    "18번 삼염색체",
+    "22q11.2 결손",
+    "47,XXY",
+    "45,X"
+   ],
+   "answer": "47,XXY",
+   "explanation": "Klinefelter 증후군 → 핵형·이상: 47,XXY\n\n같은 분류 정리\n✗ Down 증후군: 21번 삼염색체(47,+21)\n✗ Edwards 증후군: 18번 삼염색체\n✗ Patau 증후군: 13번 삼염색체\n✗ Turner 증후군: 45,X\n✔ Klinefelter 증후군: 47,XXY\n✗ DiGeorge 증후군: 22q11.2 결손\n✗ Prader-Willi 증후군: 15q11-13 부계 결손\n✗ Angelman 증후군: 15q11-13 모계 결손(UBE3A)"
+  },
+  {
+   "id": 4,
+   "question": "[5장 · 염색체 질환] 핵형·이상이(가) '47,XXY'인 질환은(는)?",
+   "choices": [
+    "DiGeorge 증후군",
+    "Edwards 증후군",
+    "Prader-Willi 증후군",
+    "Turner 증후군",
+    "Klinefelter 증후군"
+   ],
+   "answer": "Klinefelter 증후군",
+   "explanation": "47,XXY → Klinefelter 증후군\n\n같은 분류 정리\n✗ Down 증후군: 21번 삼염색체(47,+21)\n✗ Edwards 증후군: 18번 삼염색체\n✗ Patau 증후군: 13번 삼염색체\n✗ Turner 증후군: 45,X\n✔ Klinefelter 증후군: 47,XXY\n✗ DiGeorge 증후군: 22q11.2 결손\n✗ Prader-Willi 증후군: 15q11-13 부계 결손\n✗ Angelman 증후군: 15q11-13 모계 결손(UBE3A)"
+  },
+  {
+   "id": 5,
+   "question": "[5장 · 염색체 질환] DiGeorge 증후군의 핵형·이상은(는)?",
+   "choices": [
+    "15q11-13 모계 결손(UBE3A)",
+    "13번 삼염색체",
+    "47,XXY",
+    "22q11.2 결손",
+    "18번 삼염색체"
+   ],
+   "answer": "22q11.2 결손",
+   "explanation": "DiGeorge 증후군 → 핵형·이상: 22q11.2 결손\n\n같은 분류 정리\n✗ Down 증후군: 21번 삼염색체(47,+21)\n✗ Edwards 증후군: 18번 삼염색체\n✗ Patau 증후군: 13번 삼염색체\n✗ Turner 증후군: 45,X\n✗ Klinefelter 증후군: 47,XXY\n✔ DiGeorge 증후군: 22q11.2 결손\n✗ Prader-Willi 증후군: 15q11-13 부계 결손\n✗ Angelman 증후군: 15q11-13 모계 결손(UBE3A)"
+  },
+  {
+   "id": 6,
+   "question": "[5장 · 염색체 질환] 핵형·이상이(가) '22q11.2 결손'인 질환은(는)?",
+   "choices": [
+    "Edwards 증후군",
+    "DiGeorge 증후군",
+    "Patau 증후군",
+    "Klinefelter 증후군",
+    "Prader-Willi 증후군"
+   ],
+   "answer": "DiGeorge 증후군",
+   "explanation": "22q11.2 결손 → DiGeorge 증후군\n\n같은 분류 정리\n✗ Down 증후군: 21번 삼염색체(47,+21)\n✗ Edwards 증후군: 18번 삼염색체\n✗ Patau 증후군: 13번 삼염색체\n✗ Turner 증후군: 45,X\n✗ Klinefelter 증후군: 47,XXY\n✔ DiGeorge 증후군: 22q11.2 결손\n✗ Prader-Willi 증후군: 15q11-13 부계 결손\n✗ Angelman 증후군: 15q11-13 모계 결손(UBE3A)"
+  },
+  {
+   "id": 7,
+   "question": "[5장 · 염색체 질환] Prader-Willi 증후군의 핵형·이상은(는)?",
+   "choices": [
+    "22q11.2 결손",
+    "15q11-13 부계 결손",
+    "13번 삼염색체",
+    "15q11-13 모계 결손(UBE3A)",
+    "45,X"
+   ],
+   "answer": "15q11-13 부계 결손",
+   "explanation": "Prader-Willi 증후군 → 핵형·이상: 15q11-13 부계 결손\n\n같은 분류 정리\n✗ Down 증후군: 21번 삼염색체(47,+21)\n✗ Edwards 증후군: 18번 삼염색체\n✗ Patau 증후군: 13번 삼염색체\n✗ Turner 증후군: 45,X\n✗ Klinefelter 증후군: 47,XXY\n✗ DiGeorge 증후군: 22q11.2 결손\n✔ Prader-Willi 증후군: 15q11-13 부계 결손\n✗ Angelman 증후군: 15q11-13 모계 결손(UBE3A)"
+  },
+  {
+   "id": 8,
+   "question": "[5장 · 염색체 질환] 핵형·이상이(가) '15q11-13 부계 결손'인 질환은(는)?",
+   "choices": [
+    "Prader-Willi 증후군",
+    "Patau 증후군",
+    "Klinefelter 증후군",
+    "Turner 증후군",
+    "Angelman 증후군"
+   ],
+   "answer": "Prader-Willi 증후군",
+   "explanation": "15q11-13 부계 결손 → Prader-Willi 증후군\n\n같은 분류 정리\n✗ Down 증후군: 21번 삼염색체(47,+21)\n✗ Edwards 증후군: 18번 삼염색체\n✗ Patau 증후군: 13번 삼염색체\n✗ Turner 증후군: 45,X\n✗ Klinefelter 증후군: 47,XXY\n✗ DiGeorge 증후군: 22q11.2 결손\n✔ Prader-Willi 증후군: 15q11-13 부계 결손\n✗ Angelman 증후군: 15q11-13 모계 결손(UBE3A)"
+  },
+  {
+   "id": 9,
+   "question": "[5장 · 염색체 질환] Angelman 증후군의 핵형·이상은(는)?",
+   "choices": [
+    "45,X",
+    "15q11-13 모계 결손(UBE3A)",
+    "13번 삼염색체",
+    "47,XXY",
+    "18번 삼염색체"
+   ],
+   "answer": "15q11-13 모계 결손(UBE3A)",
+   "explanation": "Angelman 증후군 → 핵형·이상: 15q11-13 모계 결손(UBE3A)\n\n같은 분류 정리\n✗ Down 증후군: 21번 삼염색체(47,+21)\n✗ Edwards 증후군: 18번 삼염색체\n✗ Patau 증후군: 13번 삼염색체\n✗ Turner 증후군: 45,X\n✗ Klinefelter 증후군: 47,XXY\n✗ DiGeorge 증후군: 22q11.2 결손\n✗ Prader-Willi 증후군: 15q11-13 부계 결손\n✔ Angelman 증후군: 15q11-13 모계 결손(UBE3A)"
+  },
+  {
+   "id": 10,
+   "question": "[5장 · 염색체 질환] 핵형·이상이(가) '15q11-13 모계 결손(UBE3A)'인 질환은(는)?",
+   "choices": [
+    "Angelman 증후군",
+    "Turner 증후군",
+    "Klinefelter 증후군",
+    "Prader-Willi 증후군",
+    "Patau 증후군"
+   ],
+   "answer": "Angelman 증후군",
+   "explanation": "15q11-13 모계 결손(UBE3A) → Angelman 증후군\n\n같은 분류 정리\n✗ Down 증후군: 21번 삼염색체(47,+21)\n✗ Edwards 증후군: 18번 삼염색체\n✗ Patau 증후군: 13번 삼염색체\n✗ Turner 증후군: 45,X\n✗ Klinefelter 증후군: 47,XXY\n✗ DiGeorge 증후군: 22q11.2 결손\n✗ Prader-Willi 증후군: 15q11-13 부계 결손\n✔ Angelman 증후군: 15q11-13 모계 결손(UBE3A)"
+  },
+  {
+   "id": 11,
+   "question": "[5장 · 염색체 질환] Down 증후군의 특징은(는)?",
+   "choices": [
+    "웃는 얼굴·경련·운동 실조",
+    "구순구개열·다지증",
+    "지적 장애·심장 기형·백혈병 위험",
+    "주먹 쥔 손·흔들의자 발",
+    "남성·작은 고환·여성형 유방·불임"
+   ],
+   "answer": "지적 장애·심장 기형·백혈병 위험",
+   "explanation": "Down 증후군 → 특징: 지적 장애·심장 기형·백혈병 위험\n\n같은 분류 정리\n✔ Down 증후군: 지적 장애·심장 기형·백혈병 위험\n✗ Edwards 증후군: 주먹 쥔 손·흔들의자 발 ⓘ\n✗ Patau 증후군: 구순구개열·다지증 ⓘ\n✗ Turner 증후군: 여성·작은 키·물갈퀴 목·무월경\n✗ Klinefelter 증후군: 남성·작은 고환·여성형 유방·불임\n✗ DiGeorge 증후군: 흉선·부갑상선 형성 부전(T세포 결핍·저칼슘)\n✗ Prader-Willi 증후군: 과식·비만·지적 장애\n✗ Angelman 증후군: 웃는 얼굴·경련·운동 실조"
+  },
+  {
+   "id": 12,
+   "question": "[5장 · 염색체 질환] 특징이(가) '지적 장애·심장 기형·백혈병 위험'인 질환은(는)?",
+   "choices": [
+    "Angelman 증후군",
+    "Patau 증후군",
+    "Edwards 증후군",
+    "Down 증후군",
+    "DiGeorge 증후군"
+   ],
+   "answer": "Down 증후군",
+   "explanation": "지적 장애·심장 기형·백혈병 위험 → Down 증후군\n\n같은 분류 정리\n✔ Down 증후군: 지적 장애·심장 기형·백혈병 위험\n✗ Edwards 증후군: 주먹 쥔 손·흔들의자 발 ⓘ\n✗ Patau 증후군: 구순구개열·다지증 ⓘ\n✗ Turner 증후군: 여성·작은 키·물갈퀴 목·무월경\n✗ Klinefelter 증후군: 남성·작은 고환·여성형 유방·불임\n✗ DiGeorge 증후군: 흉선·부갑상선 형성 부전(T세포 결핍·저칼슘)\n✗ Prader-Willi 증후군: 과식·비만·지적 장애\n✗ Angelman 증후군: 웃는 얼굴·경련·운동 실조"
+  },
+  {
+   "id": 13,
+   "question": "[5장 · 염색체 질환] Edwards 증후군의 특징은(는)?",
+   "choices": [
+    "남성·작은 고환·여성형 유방·불임",
+    "과식·비만·지적 장애",
+    "여성·작은 키·물갈퀴 목·무월경",
+    "지적 장애·심장 기형·백혈병 위험",
+    "주먹 쥔 손·흔들의자 발"
+   ],
+   "answer": "주먹 쥔 손·흔들의자 발",
+   "explanation": "Edwards 증후군 → 특징: 주먹 쥔 손·흔들의자 발 ⓘ ⓘ\n\n같은 분류 정리\n✗ Down 증후군: 지적 장애·심장 기형·백혈병 위험\n✔ Edwards 증후군: 주먹 쥔 손·흔들의자 발 ⓘ\n✗ Patau 증후군: 구순구개열·다지증 ⓘ\n✗ Turner 증후군: 여성·작은 키·물갈퀴 목·무월경\n✗ Klinefelter 증후군: 남성·작은 고환·여성형 유방·불임\n✗ DiGeorge 증후군: 흉선·부갑상선 형성 부전(T세포 결핍·저칼슘)\n✗ Prader-Willi 증후군: 과식·비만·지적 장애\n✗ Angelman 증후군: 웃는 얼굴·경련·운동 실조"
+  },
+  {
+   "id": 14,
+   "question": "[5장 · 염색체 질환] 특징이(가) '주먹 쥔 손·흔들의자 발'인 질환은(는)?",
+   "choices": [
+    "Patau 증후군",
+    "DiGeorge 증후군",
+    "Klinefelter 증후군",
+    "Down 증후군",
+    "Edwards 증후군"
+   ],
+   "answer": "Edwards 증후군",
+   "explanation": "주먹 쥔 손·흔들의자 발 ⓘ → Edwards 증후군\n\n같은 분류 정리\n✗ Down 증후군: 지적 장애·심장 기형·백혈병 위험\n✔ Edwards 증후군: 주먹 쥔 손·흔들의자 발 ⓘ\n✗ Patau 증후군: 구순구개열·다지증 ⓘ\n✗ Turner 증후군: 여성·작은 키·물갈퀴 목·무월경\n✗ Klinefelter 증후군: 남성·작은 고환·여성형 유방·불임\n✗ DiGeorge 증후군: 흉선·부갑상선 형성 부전(T세포 결핍·저칼슘)\n✗ Prader-Willi 증후군: 과식·비만·지적 장애\n✗ Angelman 증후군: 웃는 얼굴·경련·운동 실조"
+  },
+  {
+   "id": 15,
+   "question": "[5장 · 염색체 질환] Patau 증후군의 특징은(는)?",
+   "choices": [
+    "구순구개열·다지증",
+    "남성·작은 고환·여성형 유방·불임",
+    "웃는 얼굴·경련·운동 실조",
+    "여성·작은 키·물갈퀴 목·무월경",
+    "흉선·부갑상선 형성 부전(T세포 결핍·저칼슘)"
+   ],
+   "answer": "구순구개열·다지증",
+   "explanation": "Patau 증후군 → 특징: 구순구개열·다지증 ⓘ ⓘ\n\n같은 분류 정리\n✗ Down 증후군: 지적 장애·심장 기형·백혈병 위험\n✗ Edwards 증후군: 주먹 쥔 손·흔들의자 발 ⓘ\n✔ Patau 증후군: 구순구개열·다지증 ⓘ\n✗ Turner 증후군: 여성·작은 키·물갈퀴 목·무월경\n✗ Klinefelter 증후군: 남성·작은 고환·여성형 유방·불임\n✗ DiGeorge 증후군: 흉선·부갑상선 형성 부전(T세포 결핍·저칼슘)\n✗ Prader-Willi 증후군: 과식·비만·지적 장애\n✗ Angelman 증후군: 웃는 얼굴·경련·운동 실조"
+  },
+  {
+   "id": 16,
+   "question": "[5장 · 염색체 질환] 특징이(가) '구순구개열·다지증'인 질환은(는)?",
+   "choices": [
+    "DiGeorge 증후군",
+    "Klinefelter 증후군",
+    "Angelman 증후군",
+    "Patau 증후군",
+    "Turner 증후군"
+   ],
+   "answer": "Patau 증후군",
+   "explanation": "구순구개열·다지증 ⓘ → Patau 증후군\n\n같은 분류 정리\n✗ Down 증후군: 지적 장애·심장 기형·백혈병 위험\n✗ Edwards 증후군: 주먹 쥔 손·흔들의자 발 ⓘ\n✔ Patau 증후군: 구순구개열·다지증 ⓘ\n✗ Turner 증후군: 여성·작은 키·물갈퀴 목·무월경\n✗ Klinefelter 증후군: 남성·작은 고환·여성형 유방·불임\n✗ DiGeorge 증후군: 흉선·부갑상선 형성 부전(T세포 결핍·저칼슘)\n✗ Prader-Willi 증후군: 과식·비만·지적 장애\n✗ Angelman 증후군: 웃는 얼굴·경련·운동 실조"
+  },
+  {
+   "id": 17,
+   "question": "[5장 · 염색체 질환] Turner 증후군의 특징은(는)?",
+   "choices": [
+    "지적 장애·심장 기형·백혈병 위험",
+    "여성·작은 키·물갈퀴 목·무월경",
+    "웃는 얼굴·경련·운동 실조",
+    "주먹 쥔 손·흔들의자 발",
+    "과식·비만·지적 장애"
+   ],
+   "answer": "여성·작은 키·물갈퀴 목·무월경",
+   "explanation": "Turner 증후군 → 특징: 여성·작은 키·물갈퀴 목·무월경\n\n같은 분류 정리\n✗ Down 증후군: 지적 장애·심장 기형·백혈병 위험\n✗ Edwards 증후군: 주먹 쥔 손·흔들의자 발 ⓘ\n✗ Patau 증후군: 구순구개열·다지증 ⓘ\n✔ Turner 증후군: 여성·작은 키·물갈퀴 목·무월경\n✗ Klinefelter 증후군: 남성·작은 고환·여성형 유방·불임\n✗ DiGeorge 증후군: 흉선·부갑상선 형성 부전(T세포 결핍·저칼슘)\n✗ Prader-Willi 증후군: 과식·비만·지적 장애\n✗ Angelman 증후군: 웃는 얼굴·경련·운동 실조"
+  },
+  {
+   "id": 18,
+   "question": "[5장 · 염색체 질환] 특징이(가) '여성·작은 키·물갈퀴 목·무월경'인 질환은(는)?",
+   "choices": [
+    "Turner 증후군",
+    "Edwards 증후군",
+    "DiGeorge 증후군",
+    "Klinefelter 증후군",
+    "Patau 증후군"
+   ],
+   "answer": "Turner 증후군",
+   "explanation": "여성·작은 키·물갈퀴 목·무월경 → Turner 증후군\n\n같은 분류 정리\n✗ Down 증후군: 지적 장애·심장 기형·백혈병 위험\n✗ Edwards 증후군: 주먹 쥔 손·흔들의자 발 ⓘ\n✗ Patau 증후군: 구순구개열·다지증 ⓘ\n✔ Turner 증후군: 여성·작은 키·물갈퀴 목·무월경\n✗ Klinefelter 증후군: 남성·작은 고환·여성형 유방·불임\n✗ DiGeorge 증후군: 흉선·부갑상선 형성 부전(T세포 결핍·저칼슘)\n✗ Prader-Willi 증후군: 과식·비만·지적 장애\n✗ Angelman 증후군: 웃는 얼굴·경련·운동 실조"
+  },
+  {
+   "id": 19,
+   "question": "[5장 · 염색체 질환] Klinefelter 증후군의 특징은(는)?",
+   "choices": [
+    "여성·작은 키·물갈퀴 목·무월경",
+    "웃는 얼굴·경련·운동 실조",
+    "남성·작은 고환·여성형 유방·불임",
+    "지적 장애·심장 기형·백혈병 위험",
+    "과식·비만·지적 장애"
+   ],
+   "answer": "남성·작은 고환·여성형 유방·불임",
+   "explanation": "Klinefelter 증후군 → 특징: 남성·작은 고환·여성형 유방·불임\n\n같은 분류 정리\n✗ Down 증후군: 지적 장애·심장 기형·백혈병 위험\n✗ Edwards 증후군: 주먹 쥔 손·흔들의자 발 ⓘ\n✗ Patau 증후군: 구순구개열·다지증 ⓘ\n✗ Turner 증후군: 여성·작은 키·물갈퀴 목·무월경\n✔ Klinefelter 증후군: 남성·작은 고환·여성형 유방·불임\n✗ DiGeorge 증후군: 흉선·부갑상선 형성 부전(T세포 결핍·저칼슘)\n✗ Prader-Willi 증후군: 과식·비만·지적 장애\n✗ Angelman 증후군: 웃는 얼굴·경련·운동 실조"
+  },
+  {
+   "id": 20,
+   "question": "[5장 · 염색체 질환] 특징이(가) '남성·작은 고환·여성형 유방·불임'인 질환은(는)?",
+   "choices": [
+    "Klinefelter 증후군",
+    "Angelman 증후군",
+    "Prader-Willi 증후군",
+    "Down 증후군",
+    "DiGeorge 증후군"
+   ],
+   "answer": "Klinefelter 증후군",
+   "explanation": "남성·작은 고환·여성형 유방·불임 → Klinefelter 증후군\n\n같은 분류 정리\n✗ Down 증후군: 지적 장애·심장 기형·백혈병 위험\n✗ Edwards 증후군: 주먹 쥔 손·흔들의자 발 ⓘ\n✗ Patau 증후군: 구순구개열·다지증 ⓘ\n✗ Turner 증후군: 여성·작은 키·물갈퀴 목·무월경\n✔ Klinefelter 증후군: 남성·작은 고환·여성형 유방·불임\n✗ DiGeorge 증후군: 흉선·부갑상선 형성 부전(T세포 결핍·저칼슘)\n✗ Prader-Willi 증후군: 과식·비만·지적 장애\n✗ Angelman 증후군: 웃는 얼굴·경련·운동 실조"
+  }
+ ]
+}

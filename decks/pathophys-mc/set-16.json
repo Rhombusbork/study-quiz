@@ -1,0 +1,268 @@
+{
+ "deckId": "pathophys-mc-16",
+ "subject": "병태생리학",
+ "group": "병태 분류 2 · 유전·면역",
+ "title": "16. 면역결핍 · 아밀로이드 종류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[6장 · 면역결핍] 백혈구 부착 결핍증의 결과은(는)?",
+   "choices": [
+    "호중구 이동 실패·탯줄 탈락 지연",
+    "호흡 폭발 실패·카탈라아제 양성균 감염",
+    "기회감염·Kaposi 육종",
+    "T세포 결핍·바이러스·진균 감염",
+    "항체 결핍·세균 감염"
+   ],
+   "answer": "호중구 이동 실패·탯줄 탈락 지연",
+   "explanation": "백혈구 부착 결핍증 → 결과: 호중구 이동 실패·탯줄 탈락 지연\n\n같은 분류 정리\n✗ X 연관 무감마글로불린혈증(Bruton): 항체 결핍·세균 감염\n✗ DiGeorge 증후군(면역): T세포 결핍·바이러스·진균 감염\n✗ 중증 복합 면역결핍(SCID): T·B세포 모두 결핍\n✗ 만성 육아종병(CGD): 호흡 폭발 실패·카탈라아제 양성균 감염\n✔ 백혈구 부착 결핍증: 호중구 이동 실패·탯줄 탈락 지연\n✗ AIDS: 기회감염·Kaposi 육종"
+  },
+  {
+   "id": 2,
+   "question": "[6장 · 면역결핍] 결과이(가) '호중구 이동 실패·탯줄 탈락 지연'인 질환은(는)?",
+   "choices": [
+    "중증 복합 면역결핍(SCID)",
+    "만성 육아종병(CGD)",
+    "X 연관 무감마글로불린혈증(Bruton)",
+    "DiGeorge 증후군(면역)",
+    "백혈구 부착 결핍증"
+   ],
+   "answer": "백혈구 부착 결핍증",
+   "explanation": "호중구 이동 실패·탯줄 탈락 지연 → 백혈구 부착 결핍증\n\n같은 분류 정리\n✗ X 연관 무감마글로불린혈증(Bruton): 항체 결핍·세균 감염\n✗ DiGeorge 증후군(면역): T세포 결핍·바이러스·진균 감염\n✗ 중증 복합 면역결핍(SCID): T·B세포 모두 결핍\n✗ 만성 육아종병(CGD): 호흡 폭발 실패·카탈라아제 양성균 감염\n✔ 백혈구 부착 결핍증: 호중구 이동 실패·탯줄 탈락 지연\n✗ AIDS: 기회감염·Kaposi 육종"
+  },
+  {
+   "id": 3,
+   "question": "[6장 · 면역결핍] AIDS의 결과은(는)?",
+   "choices": [
+    "T세포 결핍·바이러스·진균 감염",
+    "호흡 폭발 실패·카탈라아제 양성균 감염",
+    "항체 결핍·세균 감염",
+    "T·B세포 모두 결핍",
+    "기회감염·Kaposi 육종"
+   ],
+   "answer": "기회감염·Kaposi 육종",
+   "explanation": "AIDS → 결과: 기회감염·Kaposi 육종\n\n같은 분류 정리\n✗ X 연관 무감마글로불린혈증(Bruton): 항체 결핍·세균 감염\n✗ DiGeorge 증후군(면역): T세포 결핍·바이러스·진균 감염\n✗ 중증 복합 면역결핍(SCID): T·B세포 모두 결핍\n✗ 만성 육아종병(CGD): 호흡 폭발 실패·카탈라아제 양성균 감염\n✗ 백혈구 부착 결핍증: 호중구 이동 실패·탯줄 탈락 지연\n✔ AIDS: 기회감염·Kaposi 육종"
+  },
+  {
+   "id": 4,
+   "question": "[6장 · 면역결핍] 결과이(가) '기회감염·Kaposi 육종'인 질환은(는)?",
+   "choices": [
+    "X 연관 무감마글로불린혈증(Bruton)",
+    "DiGeorge 증후군(면역)",
+    "AIDS",
+    "만성 육아종병(CGD)",
+    "중증 복합 면역결핍(SCID)"
+   ],
+   "answer": "AIDS",
+   "explanation": "기회감염·Kaposi 육종 → AIDS\n\n같은 분류 정리\n✗ X 연관 무감마글로불린혈증(Bruton): 항체 결핍·세균 감염\n✗ DiGeorge 증후군(면역): T세포 결핍·바이러스·진균 감염\n✗ 중증 복합 면역결핍(SCID): T·B세포 모두 결핍\n✗ 만성 육아종병(CGD): 호흡 폭발 실패·카탈라아제 양성균 감염\n✗ 백혈구 부착 결핍증: 호중구 이동 실패·탯줄 탈락 지연\n✔ AIDS: 기회감염·Kaposi 육종"
+  },
+  {
+   "id": 5,
+   "question": "[6장 · 아밀로이드 종류] AL의 전구 단백질은(는)?",
+   "choices": [
+    "β2-microglobulin",
+    "transthyretin",
+    "면역글로불린 경쇄",
+    "amyloid precursor protein(APP)",
+    "SAA(혈청 아밀로이드 A)"
+   ],
+   "answer": "면역글로불린 경쇄",
+   "explanation": "AL → 전구 단백질: 면역글로불린 경쇄\n\n같은 분류 정리\n✔ AL: 면역글로불린 경쇄\n✗ AA: SAA(혈청 아밀로이드 A)\n✗ Aβ2m: β2-microglobulin\n✗ ATTR: transthyretin\n✗ Aβ: amyloid precursor protein(APP)"
+  },
+  {
+   "id": 6,
+   "question": "[6장 · 아밀로이드 종류] 전구 단백질이(가) '면역글로불린 경쇄'인 아밀로이드은(는)?",
+   "choices": [
+    "ATTR",
+    "AA",
+    "AL",
+    "Aβ",
+    "Aβ2m"
+   ],
+   "answer": "AL",
+   "explanation": "면역글로불린 경쇄 → AL\n\n같은 분류 정리\n✔ AL: 면역글로불린 경쇄\n✗ AA: SAA(혈청 아밀로이드 A)\n✗ Aβ2m: β2-microglobulin\n✗ ATTR: transthyretin\n✗ Aβ: amyloid precursor protein(APP)"
+  },
+  {
+   "id": 7,
+   "question": "[6장 · 아밀로이드 종류] AA의 전구 단백질은(는)?",
+   "choices": [
+    "β2-microglobulin",
+    "transthyretin",
+    "면역글로불린 경쇄",
+    "SAA(혈청 아밀로이드 A)",
+    "amyloid precursor protein(APP)"
+   ],
+   "answer": "SAA(혈청 아밀로이드 A)",
+   "explanation": "AA → 전구 단백질: SAA(혈청 아밀로이드 A)\n\n같은 분류 정리\n✗ AL: 면역글로불린 경쇄\n✔ AA: SAA(혈청 아밀로이드 A)\n✗ Aβ2m: β2-microglobulin\n✗ ATTR: transthyretin\n✗ Aβ: amyloid precursor protein(APP)"
+  },
+  {
+   "id": 8,
+   "question": "[6장 · 아밀로이드 종류] 전구 단백질이(가) 'SAA(혈청 아밀로이드 A)'인 아밀로이드은(는)?",
+   "choices": [
+    "AA",
+    "Aβ",
+    "AL",
+    "Aβ2m",
+    "ATTR"
+   ],
+   "answer": "AA",
+   "explanation": "SAA(혈청 아밀로이드 A) → AA\n\n같은 분류 정리\n✗ AL: 면역글로불린 경쇄\n✔ AA: SAA(혈청 아밀로이드 A)\n✗ Aβ2m: β2-microglobulin\n✗ ATTR: transthyretin\n✗ Aβ: amyloid precursor protein(APP)"
+  },
+  {
+   "id": 9,
+   "question": "[6장 · 아밀로이드 종류] Aβ2m의 전구 단백질은(는)?",
+   "choices": [
+    "amyloid precursor protein(APP)",
+    "면역글로불린 경쇄",
+    "β2-microglobulin",
+    "SAA(혈청 아밀로이드 A)",
+    "transthyretin"
+   ],
+   "answer": "β2-microglobulin",
+   "explanation": "Aβ2m → 전구 단백질: β2-microglobulin\n\n같은 분류 정리\n✗ AL: 면역글로불린 경쇄\n✗ AA: SAA(혈청 아밀로이드 A)\n✔ Aβ2m: β2-microglobulin\n✗ ATTR: transthyretin\n✗ Aβ: amyloid precursor protein(APP)"
+  },
+  {
+   "id": 10,
+   "question": "[6장 · 아밀로이드 종류] 전구 단백질이(가) 'β2-microglobulin'인 아밀로이드은(는)?",
+   "choices": [
+    "AA",
+    "AL",
+    "Aβ2m",
+    "ATTR",
+    "Aβ"
+   ],
+   "answer": "Aβ2m",
+   "explanation": "β2-microglobulin → Aβ2m\n\n같은 분류 정리\n✗ AL: 면역글로불린 경쇄\n✗ AA: SAA(혈청 아밀로이드 A)\n✔ Aβ2m: β2-microglobulin\n✗ ATTR: transthyretin\n✗ Aβ: amyloid precursor protein(APP)"
+  },
+  {
+   "id": 11,
+   "question": "[6장 · 아밀로이드 종류] ATTR의 전구 단백질은(는)?",
+   "choices": [
+    "amyloid precursor protein(APP)",
+    "SAA(혈청 아밀로이드 A)",
+    "β2-microglobulin",
+    "면역글로불린 경쇄",
+    "transthyretin"
+   ],
+   "answer": "transthyretin",
+   "explanation": "ATTR → 전구 단백질: transthyretin\n\n같은 분류 정리\n✗ AL: 면역글로불린 경쇄\n✗ AA: SAA(혈청 아밀로이드 A)\n✗ Aβ2m: β2-microglobulin\n✔ ATTR: transthyretin\n✗ Aβ: amyloid precursor protein(APP)"
+  },
+  {
+   "id": 12,
+   "question": "[6장 · 아밀로이드 종류] 전구 단백질이(가) 'transthyretin'인 아밀로이드은(는)?",
+   "choices": [
+    "ATTR",
+    "AA",
+    "AL",
+    "Aβ2m",
+    "Aβ"
+   ],
+   "answer": "ATTR",
+   "explanation": "transthyretin → ATTR\n\n같은 분류 정리\n✗ AL: 면역글로불린 경쇄\n✗ AA: SAA(혈청 아밀로이드 A)\n✗ Aβ2m: β2-microglobulin\n✔ ATTR: transthyretin\n✗ Aβ: amyloid precursor protein(APP)"
+  },
+  {
+   "id": 13,
+   "question": "[6장 · 아밀로이드 종류] Aβ의 전구 단백질은(는)?",
+   "choices": [
+    "amyloid precursor protein(APP)",
+    "transthyretin",
+    "SAA(혈청 아밀로이드 A)",
+    "면역글로불린 경쇄",
+    "β2-microglobulin"
+   ],
+   "answer": "amyloid precursor protein(APP)",
+   "explanation": "Aβ → 전구 단백질: amyloid precursor protein(APP)\n\n같은 분류 정리\n✗ AL: 면역글로불린 경쇄\n✗ AA: SAA(혈청 아밀로이드 A)\n✗ Aβ2m: β2-microglobulin\n✗ ATTR: transthyretin\n✔ Aβ: amyloid precursor protein(APP)"
+  },
+  {
+   "id": 14,
+   "question": "[6장 · 아밀로이드 종류] 전구 단백질이(가) 'amyloid precursor protein(APP)'인 아밀로이드은(는)?",
+   "choices": [
+    "AA",
+    "Aβ",
+    "ATTR",
+    "Aβ2m",
+    "AL"
+   ],
+   "answer": "Aβ",
+   "explanation": "amyloid precursor protein(APP) → Aβ\n\n같은 분류 정리\n✗ AL: 면역글로불린 경쇄\n✗ AA: SAA(혈청 아밀로이드 A)\n✗ Aβ2m: β2-microglobulin\n✗ ATTR: transthyretin\n✔ Aβ: amyloid precursor protein(APP)"
+  },
+  {
+   "id": 15,
+   "question": "[6장 · 아밀로이드 종류] AL의 관련 상황은(는)?",
+   "choices": [
+    "다발성 골수종·형질세포 질환",
+    "장기간 혈액 투석",
+    "유전성 신경병·노인성 심장",
+    "만성 염증(류마티스 관절염·결핵)",
+    "알츠하이머병 뇌"
+   ],
+   "answer": "다발성 골수종·형질세포 질환",
+   "explanation": "AL → 관련 상황: 다발성 골수종·형질세포 질환\n\n같은 분류 정리\n✔ AL: 다발성 골수종·형질세포 질환\n✗ AA: 만성 염증(류마티스 관절염·결핵)\n✗ Aβ2m: 장기간 혈액 투석\n✗ ATTR: 유전성 신경병·노인성 심장\n✗ Aβ: 알츠하이머병 뇌"
+  },
+  {
+   "id": 16,
+   "question": "[6장 · 아밀로이드 종류] 관련 상황이(가) '다발성 골수종·형질세포 질환'인 아밀로이드은(는)?",
+   "choices": [
+    "AA",
+    "ATTR",
+    "Aβ2m",
+    "Aβ",
+    "AL"
+   ],
+   "answer": "AL",
+   "explanation": "다발성 골수종·형질세포 질환 → AL\n\n같은 분류 정리\n✔ AL: 다발성 골수종·형질세포 질환\n✗ AA: 만성 염증(류마티스 관절염·결핵)\n✗ Aβ2m: 장기간 혈액 투석\n✗ ATTR: 유전성 신경병·노인성 심장\n✗ Aβ: 알츠하이머병 뇌"
+  },
+  {
+   "id": 17,
+   "question": "[6장 · 아밀로이드 종류] AA의 관련 상황은(는)?",
+   "choices": [
+    "만성 염증(류마티스 관절염·결핵)",
+    "알츠하이머병 뇌",
+    "유전성 신경병·노인성 심장",
+    "다발성 골수종·형질세포 질환",
+    "장기간 혈액 투석"
+   ],
+   "answer": "만성 염증(류마티스 관절염·결핵)",
+   "explanation": "AA → 관련 상황: 만성 염증(류마티스 관절염·결핵)\n\n같은 분류 정리\n✗ AL: 다발성 골수종·형질세포 질환\n✔ AA: 만성 염증(류마티스 관절염·결핵)\n✗ Aβ2m: 장기간 혈액 투석\n✗ ATTR: 유전성 신경병·노인성 심장\n✗ Aβ: 알츠하이머병 뇌"
+  },
+  {
+   "id": 18,
+   "question": "[6장 · 아밀로이드 종류] 관련 상황이(가) '만성 염증(류마티스 관절염·결핵)'인 아밀로이드은(는)?",
+   "choices": [
+    "ATTR",
+    "Aβ2m",
+    "AA",
+    "AL",
+    "Aβ"
+   ],
+   "answer": "AA",
+   "explanation": "만성 염증(류마티스 관절염·결핵) → AA\n\n같은 분류 정리\n✗ AL: 다발성 골수종·형질세포 질환\n✔ AA: 만성 염증(류마티스 관절염·결핵)\n✗ Aβ2m: 장기간 혈액 투석\n✗ ATTR: 유전성 신경병·노인성 심장\n✗ Aβ: 알츠하이머병 뇌"
+  },
+  {
+   "id": 19,
+   "question": "[6장 · 아밀로이드 종류] Aβ2m의 관련 상황은(는)?",
+   "choices": [
+    "만성 염증(류마티스 관절염·결핵)",
+    "유전성 신경병·노인성 심장",
+    "장기간 혈액 투석",
+    "알츠하이머병 뇌",
+    "다발성 골수종·형질세포 질환"
+   ],
+   "answer": "장기간 혈액 투석",
+   "explanation": "Aβ2m → 관련 상황: 장기간 혈액 투석\n\n같은 분류 정리\n✗ AL: 다발성 골수종·형질세포 질환\n✗ AA: 만성 염증(류마티스 관절염·결핵)\n✔ Aβ2m: 장기간 혈액 투석\n✗ ATTR: 유전성 신경병·노인성 심장\n✗ Aβ: 알츠하이머병 뇌"
+  },
+  {
+   "id": 20,
+   "question": "[6장 · 아밀로이드 종류] 관련 상황이(가) '장기간 혈액 투석'인 아밀로이드은(는)?",
+   "choices": [
+    "AA",
+    "ATTR",
+    "AL",
+    "Aβ",
+    "Aβ2m"
+   ],
+   "answer": "Aβ2m",
+   "explanation": "장기간 혈액 투석 → Aβ2m\n\n같은 분류 정리\n✗ AL: 다발성 골수종·형질세포 질환\n✗ AA: 만성 염증(류마티스 관절염·결핵)\n✔ Aβ2m: 장기간 혈액 투석\n✗ ATTR: 유전성 신경병·노인성 심장\n✗ Aβ: 알츠하이머병 뇌"
+  }
+ ]
+}
