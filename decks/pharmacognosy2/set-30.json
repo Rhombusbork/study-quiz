@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-30",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 성분·성분 계열",
+ "title": "30. ④ 성분 · 화류~목류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "acetyleugenol을(를) 함유하는 생약은?",
+   "choices": [
+    "정향",
+    "시나화",
+    "홍화",
+    "사프란",
+    "신이"
+   ],
+   "answer": "정향",
+   "explanation": "acetyleugenol = 정향의 phenylpropanoid\n\n보기 풀이\n✔ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan"
+  },
+  {
+   "id": 2,
+   "question": "caryophyllene을(를) 함유하는 생약은?",
+   "choices": [
+    "홍화",
+    "시나화",
+    "제충국",
+    "카모밀라",
+    "정향"
+   ],
+   "answer": "정향",
+   "explanation": "caryophyllene = 정향의 sesquiterpenoid\n\n보기 풀이\n✔ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)"
+  },
+  {
+   "id": 3,
+   "question": "eugeniin을(를) 함유하는 생약은?",
+   "choices": [
+    "정향",
+    "카모밀라",
+    "시나화",
+    "하고초",
+    "제충국"
+   ],
+   "answer": "정향",
+   "explanation": "eugeniin = 정향의 tannin\n\n보기 풀이\n✔ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid"
+  },
+  {
+   "id": 4,
+   "question": "정향의 성분으로 옳은 것은?",
+   "choices": [
+    "acetyleugenol",
+    "chamazulene",
+    "rosmarinic acid",
+    "carthamin(홍색)",
+    "magnosalin"
+   ],
+   "answer": "acetyleugenol",
+   "explanation": "acetyleugenol → 정향\ncarthamin(홍색) → 홍화\nmagnosalin → 신이\nchamazulene → 카모밀라\nrosmarinic acid → 하고초"
+  },
+  {
+   "id": 5,
+   "question": "pyrethrin I·II을(를) 함유하는 생약은?",
+   "choices": [
+    "신이",
+    "제충국",
+    "홍화",
+    "카모밀라",
+    "시나화"
+   ],
+   "answer": "제충국",
+   "explanation": "pyrethrin I·II = 제충국의 pyrethrinoid(살충성분)\n\n보기 풀이\n✔ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan"
+  },
+  {
+   "id": 6,
+   "question": "cinerin I·II을(를) 함유하는 생약은?",
+   "choices": [
+    "홍화",
+    "시나화",
+    "제충국",
+    "카모밀라",
+    "정향"
+   ],
+   "answer": "제충국",
+   "explanation": "cinerin I·II = 제충국의 pyrethrinoid(살충성분)\n\n보기 풀이\n✔ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 7,
+   "question": "jasmolin I·II을(를) 함유하는 생약은?",
+   "choices": [
+    "제충국",
+    "카모밀라",
+    "홍화",
+    "신이",
+    "시나화"
+   ],
+   "answer": "제충국",
+   "explanation": "jasmolin I·II = 제충국의 pyrethrinoid(살충성분)\n\n보기 풀이\n✔ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan"
+  },
+  {
+   "id": 8,
+   "question": "제충국의 성분으로 옳은 것은?",
+   "choices": [
+    "carthamin(홍색)",
+    "pyrethrin I·II",
+    "chamazulene",
+    "acetyleugenol",
+    "santonin"
+   ],
+   "answer": "pyrethrin I·II",
+   "explanation": "pyrethrin I·II → 제충국\nsantonin → 시나화\nacetyleugenol → 정향\ncarthamin(홍색) → 홍화\nchamazulene → 카모밀라"
+  },
+  {
+   "id": 9,
+   "question": "chamazulene을(를) 함유하는 생약은?",
+   "choices": [
+    "사프란",
+    "카모밀라",
+    "홍화",
+    "제충국",
+    "시나화"
+   ],
+   "answer": "카모밀라",
+   "explanation": "chamazulene = 카모밀라의 정유\n\n보기 풀이\n✔ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid"
+  },
+  {
+   "id": 10,
+   "question": "matricarine을(를) 함유하는 생약은?",
+   "choices": [
+    "카모밀라",
+    "제충국",
+    "홍화",
+    "시나화",
+    "하고초"
+   ],
+   "answer": "카모밀라",
+   "explanation": "matricarine = 카모밀라의 정유\n\n보기 풀이\n✔ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid"
+  },
+  {
+   "id": 11,
+   "question": "herniarin을(를) 함유하는 생약은?",
+   "choices": [
+    "카모밀라",
+    "홍화",
+    "시나화",
+    "신이",
+    "제충국"
+   ],
+   "answer": "카모밀라",
+   "explanation": "herniarin = 카모밀라의 coumarin\n\n보기 풀이\n✔ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan"
+  },
+  {
+   "id": 12,
+   "question": "카모밀라의 성분으로 옳은 것은?",
+   "choices": [
+    "sophoricoside",
+    "pyrethrin I·II",
+    "carthamin(홍색)",
+    "santonin",
+    "chamazulene"
+   ],
+   "answer": "chamazulene",
+   "explanation": "chamazulene → 카모밀라\nsantonin → 시나화\ncarthamin(홍색) → 홍화\npyrethrin I·II → 제충국\nsophoricoside → 괴화"
+  },
+  {
+   "id": 13,
+   "question": "rosmarinic acid을(를) 함유하는 생약은?",
+   "choices": [
+    "제충국",
+    "괴화",
+    "하고초",
+    "카모밀라",
+    "사프란"
+   ],
+   "answer": "하고초",
+   "explanation": "rosmarinic acid = 하고초의 기타\n\n보기 풀이\n✔ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 14,
+   "question": "caffeic acid을(를) 함유하는 생약은?",
+   "choices": [
+    "하고초",
+    "홍화",
+    "사프란",
+    "시나화",
+    "카모밀라"
+   ],
+   "answer": "하고초",
+   "explanation": "caffeic acid = 하고초의 기타\n\n보기 풀이\n✔ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone"
+  },
+  {
+   "id": 15,
+   "question": "하고초의 성분으로 옳은 것은?",
+   "choices": [
+    "pyrethrin I·II",
+    "magnosalin",
+    "rosmarinic acid",
+    "sophoricoside",
+    "carthamin(홍색)"
+   ],
+   "answer": "rosmarinic acid",
+   "explanation": "rosmarinic acid → 하고초\npyrethrin I·II → 제충국\nmagnosalin → 신이\ncarthamin(홍색) → 홍화\nsophoricoside → 괴화"
+  },
+  {
+   "id": 16,
+   "question": "carthamin(홍색)을(를) 함유하는 생약은?",
+   "choices": [
+    "홍화",
+    "괴화",
+    "시나화",
+    "제충국",
+    "카모밀라"
+   ],
+   "answer": "홍화",
+   "explanation": "carthamin(홍색) = 홍화의 chalcone(색소)\n\n보기 풀이\n✔ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 17,
+   "question": "safflor yellow A·B(황색)을(를) 함유하는 생약은?",
+   "choices": [
+    "카모밀라",
+    "시나화",
+    "제충국",
+    "사프란",
+    "홍화"
+   ],
+   "answer": "홍화",
+   "explanation": "safflor yellow A·B(황색) = 홍화의 chalcone(색소)\n\n보기 풀이\n✔ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone"
+  },
+  {
+   "id": 18,
+   "question": "carthamidin을(를) 함유하는 생약은?",
+   "choices": [
+    "시나화",
+    "하고초",
+    "카모밀라",
+    "제충국",
+    "홍화"
+   ],
+   "answer": "홍화",
+   "explanation": "carthamidin = 홍화의 flavonoid\n\n보기 풀이\n✔ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid"
+  },
+  {
+   "id": 19,
+   "question": "홍화의 성분으로 옳은 것은?",
+   "choices": [
+    "carthamin(홍색)",
+    "chamazulene",
+    "santonin",
+    "rosmarinic acid",
+    "pyrethrin I·II"
+   ],
+   "answer": "carthamin(홍색)",
+   "explanation": "carthamin(홍색) → 홍화\nsantonin → 시나화\nrosmarinic acid → 하고초\npyrethrin I·II → 제충국\nchamazulene → 카모밀라"
+  },
+  {
+   "id": 20,
+   "question": "nigakilactone을(를) 함유하는 생약은?",
+   "choices": [
+    "고목",
+    "목통",
+    "홍화",
+    "시나화",
+    "대추"
+   ],
+   "answer": "고목",
+   "explanation": "nigakilactone = 고목의 quassinoid(고미)\n\n보기 풀이\n✔ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone"
+  }
+ ]
+}

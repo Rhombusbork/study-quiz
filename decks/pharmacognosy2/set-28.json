@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-28",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 성분·성분 계열",
+ "title": "28. ④ 성분 · 피류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "morusin을(를) 함유하는 생약은?",
+   "choices": [
+    "황백",
+    "계피",
+    "상백피",
+    "주목",
+    "키나피"
+   ],
+   "answer": "상백피",
+   "explanation": "morusin = 상백피의 prenylflavonoid\n\n보기 풀이\n✔ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid"
+  },
+  {
+   "id": 2,
+   "question": "상백피의 성분으로 옳은 것은?",
+   "choices": [
+    "syringaresinol",
+    "kuwanon G",
+    "yohimbine",
+    "cinnamaldehyde",
+    "berberine"
+   ],
+   "answer": "kuwanon G",
+   "explanation": "kuwanon G → 상백피\nyohimbine → 요힘베피\nberberine → 황백\ncinnamaldehyde → 계피\nsyringaresinol → 오가피"
+  },
+  {
+   "id": 3,
+   "question": "syringaresinol을(를) 함유하는 생약은?",
+   "choices": [
+    "오가피",
+    "계피",
+    "키나피",
+    "황백",
+    "주목"
+   ],
+   "answer": "오가피",
+   "explanation": "syringaresinol = 오가피의 lignan\n\n보기 풀이\n✔ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)"
+  },
+  {
+   "id": 4,
+   "question": "eleutheroside E을(를) 함유하는 생약은?",
+   "choices": [
+    "오가피",
+    "두충",
+    "요힘베피",
+    "후박",
+    "주목"
+   ],
+   "answer": "오가피",
+   "explanation": "eleutheroside E = 오가피의 lignan\n\n보기 풀이\n✔ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid"
+  },
+  {
+   "id": 5,
+   "question": "sesamin을(를) 함유하는 생약은?",
+   "choices": [
+    "상백피",
+    "주목",
+    "오가피",
+    "황백",
+    "두충"
+   ],
+   "answer": "오가피",
+   "explanation": "sesamin = 오가피의 lignan\n\n보기 풀이\n✔ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid"
+  },
+  {
+   "id": 6,
+   "question": "오가피의 성분으로 옳은 것은?",
+   "choices": [
+    "kuwanon G",
+    "syringaresinol",
+    "paclitaxel(taxol)",
+    "magnolol",
+    "cinnamaldehyde"
+   ],
+   "answer": "syringaresinol",
+   "explanation": "syringaresinol → 오가피\ncinnamaldehyde → 계피\nmagnolol → 후박\npaclitaxel(taxol) → 주목\nkuwanon G → 상백피"
+  },
+  {
+   "id": 7,
+   "question": "yohimbine을(를) 함유하는 생약은?",
+   "choices": [
+    "계피",
+    "두충",
+    "주목",
+    "키나피",
+    "요힘베피"
+   ],
+   "answer": "요힘베피",
+   "explanation": "yohimbine = 요힘베피의 indole alkaloid\n\n보기 풀이\n✔ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)"
+  },
+  {
+   "id": 8,
+   "question": "pseudoyohimbine을(를) 함유하는 생약은?",
+   "choices": [
+    "계피",
+    "오가피",
+    "키나피",
+    "주목",
+    "요힘베피"
+   ],
+   "answer": "요힘베피",
+   "explanation": "pseudoyohimbine = 요힘베피의 indole alkaloid\n\n보기 풀이\n✔ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 9,
+   "question": "요힘베피의 성분으로 옳은 것은?",
+   "choices": [
+    "pinoresinol diglucoside",
+    "yohimbine",
+    "quinine",
+    "magnolol",
+    "kuwanon G"
+   ],
+   "answer": "yohimbine",
+   "explanation": "yohimbine → 요힘베피\nquinine → 키나피\nkuwanon G → 상백피\npinoresinol diglucoside → 두충\nmagnolol → 후박"
+  },
+  {
+   "id": 10,
+   "question": "paclitaxel(taxol)을(를) 함유하는 생약은?",
+   "choices": [
+    "계피",
+    "주목",
+    "키나피",
+    "요힘베피",
+    "오가피"
+   ],
+   "answer": "주목",
+   "explanation": "paclitaxel(taxol) = 주목의 taxane\n\n보기 풀이\n✔ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid"
+  },
+  {
+   "id": 11,
+   "question": "cephalomannine을(를) 함유하는 생약은?",
+   "choices": [
+    "후박",
+    "상백피",
+    "주목",
+    "계피",
+    "황백"
+   ],
+   "answer": "주목",
+   "explanation": "cephalomannine = 주목의 taxane\n\n보기 풀이\n✔ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 12,
+   "question": "baccatin을(를) 함유하는 생약은?",
+   "choices": [
+    "후박",
+    "주목",
+    "요힘베피",
+    "상백피",
+    "키나피"
+   ],
+   "answer": "주목",
+   "explanation": "baccatin = 주목의 taxane\n\n보기 풀이\n✔ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran"
+  },
+  {
+   "id": 13,
+   "question": "주목의 성분으로 옳은 것은?",
+   "choices": [
+    "paclitaxel(taxol)",
+    "kuwanon G",
+    "syringaresinol",
+    "quinine",
+    "pinoresinol diglucoside"
+   ],
+   "answer": "paclitaxel(taxol)",
+   "explanation": "paclitaxel(taxol) → 주목\nkuwanon G → 상백피\nquinine → 키나피\nsyringaresinol → 오가피\npinoresinol diglucoside → 두충"
+  },
+  {
+   "id": 14,
+   "question": "quinine을(를) 함유하는 생약은?",
+   "choices": [
+    "주목",
+    "키나피",
+    "요힘베피",
+    "후박",
+    "황백"
+   ],
+   "answer": "키나피",
+   "explanation": "quinine = 키나피의 quinoline alkaloid\n\n보기 풀이\n✔ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)"
+  },
+  {
+   "id": 15,
+   "question": "quinidine을(를) 함유하는 생약은?",
+   "choices": [
+    "오가피",
+    "상백피",
+    "요힘베피",
+    "키나피",
+    "주목"
+   ],
+   "answer": "키나피",
+   "explanation": "quinidine = 키나피의 quinoline alkaloid\n\n보기 풀이\n✔ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran"
+  },
+  {
+   "id": 16,
+   "question": "cinchonine을(를) 함유하는 생약은?",
+   "choices": [
+    "주목",
+    "후박",
+    "계피",
+    "키나피",
+    "요힘베피"
+   ],
+   "answer": "키나피",
+   "explanation": "cinchonine = 키나피의 quinoline alkaloid\n\n보기 풀이\n✔ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan"
+  },
+  {
+   "id": 17,
+   "question": "키나피의 성분으로 옳은 것은?",
+   "choices": [
+    "cinnamaldehyde",
+    "yohimbine",
+    "paclitaxel(taxol)",
+    "quinine",
+    "magnolol"
+   ],
+   "answer": "quinine",
+   "explanation": "quinine → 키나피\nyohimbine → 요힘베피\nmagnolol → 후박\npaclitaxel(taxol) → 주목\ncinnamaldehyde → 계피"
+  },
+  {
+   "id": 18,
+   "question": "berberine을(를) 함유하는 생약은?",
+   "choices": [
+    "후박",
+    "요힘베피",
+    "두충",
+    "황백",
+    "계피"
+   ],
+   "answer": "황백",
+   "explanation": "berberine = 황백의 protoberberine alkaloid\n\n보기 풀이\n✔ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan"
+  },
+  {
+   "id": 19,
+   "question": "palmatine을(를) 함유하는 생약은?",
+   "choices": [
+    "주목",
+    "두충",
+    "황백",
+    "계피",
+    "오가피"
+   ],
+   "answer": "황백",
+   "explanation": "palmatine = 황백의 protoberberine alkaloid\n\n보기 풀이\n✔ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 20,
+   "question": "jatrorrhizine을(를) 함유하는 생약은?",
+   "choices": [
+    "요힘베피",
+    "황백",
+    "후박",
+    "키나피",
+    "오가피"
+   ],
+   "answer": "황백",
+   "explanation": "jatrorrhizine = 황백의 protoberberine alkaloid\n\n보기 풀이\n✔ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid"
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "deckId": "pharmacognosy2-06",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기본 암기 · 라틴명·기원·약용부위",
+ "title": "06. ① 라틴명 / ② 기원·약용부위 · 과실류~목류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "Carthami Flos 의 생약명은?",
+   "choices": [
+    "홍화",
+    "괴화",
+    "시나화",
+    "제충국",
+    "카모밀라"
+   ],
+   "answer": "홍화",
+   "explanation": "Carthami Flos = 홍화\n\n보기 풀이\n✔ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 2,
+   "question": "홍화의 라틴 생약명은?",
+   "choices": [
+    "Pyrethri Flos",
+    "Cinae Flos",
+    "Sophorae Flos",
+    "Chamomillae Flos",
+    "Carthami Flos"
+   ],
+   "answer": "Carthami Flos",
+   "explanation": "Carthami Flos = 홍화\nCinae Flos = 시나화\nChamomillae Flos = 카모밀라\nPyrethri Flos = 제충국\nSophorae Flos = 괴화"
+  },
+  {
+   "id": 3,
+   "question": "Picrasmae Lignum 의 생약명은?",
+   "choices": [
+    "야보란디엽",
+    "괴화",
+    "고목",
+    "목통",
+    "진피"
+   ],
+   "answer": "고목",
+   "explanation": "Picrasmae Lignum = 고목\n\n보기 풀이\n✔ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 4,
+   "question": "고목의 라틴 생약명은?",
+   "choices": [
+    "Akebiae Caulis",
+    "Jaborandi Folium",
+    "Citri Unshiu Pericarpium",
+    "Picrasmae Lignum",
+    "Sophorae Flos"
+   ],
+   "answer": "Picrasmae Lignum",
+   "explanation": "Picrasmae Lignum = 고목\nAkebiae Caulis = 목통\nCitri Unshiu Pericarpium = 진피\nJaborandi Folium = 야보란디엽\nSophorae Flos = 괴화"
+  },
+  {
+   "id": 5,
+   "question": "Akebiae Caulis 의 생약명은?",
+   "choices": [
+    "목통",
+    "고목",
+    "홉",
+    "진피",
+    "인진호"
+   ],
+   "answer": "목통",
+   "explanation": "Akebiae Caulis = 목통\n\n보기 풀이\n✔ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)"
+  },
+  {
+   "id": 6,
+   "question": "목통의 라틴 생약명은?",
+   "choices": [
+    "Citri Unshiu Pericarpium",
+    "Humuli Strobilus",
+    "Akebiae Caulis",
+    "Artemisiae Capillaris Herba",
+    "Picrasmae Lignum"
+   ],
+   "answer": "Akebiae Caulis",
+   "explanation": "Akebiae Caulis = 목통\nPicrasmae Lignum = 고목\nCitri Unshiu Pericarpium = 진피\nArtemisiae Capillaris Herba = 인진호\nHumuli Strobilus = 홉"
+  },
+  {
+   "id": 7,
+   "question": "고추의 기원식물(학명)은?",
+   "choices": [
+    "Humulus lupulus",
+    "Silybum marianum",
+    "Capsicum annuum",
+    "Cornus officinalis",
+    "Zizyphus jujuba var. inermis · Zizyphus jujuba var. hoonensis"
+   ],
+   "answer": "Capsicum annuum",
+   "explanation": "✔ 고추: 고추(Capsicum annuum)\n✗ 홉: 홉(Humulus lupulus)\n✗ 대추: 대추나무(Zizyphus jujuba var. inermis) · 보은대추나무(Zizyphus jujuba var. hoonensis)\n✗ 산수유: 산수유나무(Cornus officinalis)\n✗ 마리아엉겅퀴: 마리아엉겅퀴(Silybum marianum)"
+  },
+  {
+   "id": 8,
+   "question": "고추(Capsici Fructus)의 약용부위는?",
+   "choices": [
+    "열매",
+    "잘 익은 열매껍질",
+    "잘 익은 열매",
+    "잘 익은 구과(球果)"
+   ],
+   "answer": "열매",
+   "explanation": "고추: 열매\n대추: 잘 익은 열매\n산사: 잘 익은 열매\n홉: 잘 익은 구과(球果)\n진피: 잘 익은 열매껍질"
+  },
+  {
+   "id": 9,
+   "question": "대추의 기원식물(학명)은?",
+   "choices": [
+    "Poncirus trifoliata",
+    "Zanthoxylum piperitum · Zanthoxylum schinifolium",
+    "Zizyphus jujuba var. inermis · Zizyphus jujuba var. hoonensis",
+    "Silybum marianum",
+    "Capsicum annuum"
+   ],
+   "answer": "Zizyphus jujuba var. inermis · Zizyphus jujuba var. hoonensis",
+   "explanation": "✔ 대추: 대추나무(Zizyphus jujuba var. inermis) · 보은대추나무(Zizyphus jujuba var. hoonensis)\n✗ 마리아엉겅퀴: 마리아엉겅퀴(Silybum marianum)\n✗ 고추: 고추(Capsicum annuum)\n✗ 지실: 탱자나무(Poncirus trifoliata)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)"
+  },
+  {
+   "id": 10,
+   "question": "마리아엉겅퀴의 기원식물(학명)은?",
+   "choices": [
+    "Crataegus pinnatifida",
+    "Gardenia jasminoides",
+    "Forsythia viridissima · Forsythia suspensa",
+    "Illicium verum",
+    "Silybum marianum"
+   ],
+   "answer": "Silybum marianum",
+   "explanation": "✔ 마리아엉겅퀴: 마리아엉겅퀴(Silybum marianum)\n✗ 연교: 의성개나리(Forsythia viridissima) · 연교(중국개나리)(Forsythia suspensa)\n✗ 팔각회향: 팔각회향(Illicium verum)\n✗ 치자: 치자나무(Gardenia jasminoides)\n✗ 산사: 산사나무(Crataegus pinnatifida)"
+  },
+  {
+   "id": 11,
+   "question": "마리아엉겅퀴(Silybi Mariani Fructus)의 약용부위는?",
+   "choices": [
+    "채 익기 전의 열매",
+    "열매",
+    "잘 익은 열매",
+    "잘 익은 열매껍질(과피)"
+   ],
+   "answer": "열매",
+   "explanation": "마리아엉겅퀴: 열매\n산초: 잘 익은 열매껍질(과피)\n후추: 채 익기 전의 열매\n대추: 잘 익은 열매\n회향: 잘 익은 열매"
+  },
+  {
+   "id": 12,
+   "question": "산사의 기원식물(학명)은?",
+   "choices": [
+    "Zanthoxylum piperitum · Zanthoxylum schinifolium",
+    "Forsythia viridissima · Forsythia suspensa",
+    "Crataegus pinnatifida",
+    "Silybum marianum",
+    "Piper nigrum"
+   ],
+   "answer": "Crataegus pinnatifida",
+   "explanation": "✔ 산사: 산사나무(Crataegus pinnatifida)\n✗ 연교: 의성개나리(Forsythia viridissima) · 연교(중국개나리)(Forsythia suspensa)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)\n✗ 마리아엉겅퀴: 마리아엉겅퀴(Silybum marianum)\n✗ 후추: 후추(Piper nigrum)"
+  },
+  {
+   "id": 13,
+   "question": "산사(Crataegi Fructus)의 약용부위는?",
+   "choices": [
+    "익지 않은 열매",
+    "열매(그대로 또는 데쳐서 말린 것)",
+    "열매",
+    "잘 익은 열매",
+    "잘 익은 열매껍질(과피)"
+   ],
+   "answer": "잘 익은 열매",
+   "explanation": "산사: 잘 익은 열매\n마리아엉겅퀴: 열매\n산초: 잘 익은 열매껍질(과피)\n지실: 익지 않은 열매\n팔각회향: 열매(그대로 또는 데쳐서 말린 것)"
+  },
+  {
+   "id": 14,
+   "question": "산수유의 기원식물(학명)은?",
+   "choices": [
+    "Capsicum annuum",
+    "Piper nigrum",
+    "Humulus lupulus",
+    "Cornus officinalis",
+    "Gardenia jasminoides"
+   ],
+   "answer": "Cornus officinalis",
+   "explanation": "✔ 산수유: 산수유나무(Cornus officinalis)\n✗ 후추: 후추(Piper nigrum)\n✗ 홉: 홉(Humulus lupulus)\n✗ 고추: 고추(Capsicum annuum)\n✗ 치자: 치자나무(Gardenia jasminoides)"
+  },
+  {
+   "id": 15,
+   "question": "산수유(Corni Fructus)의 약용부위는?",
+   "choices": [
+    "잘 익은 열매(그대로 또는 데치거나 찐 것)",
+    "잘 익은 열매에서 씨를 제거한 것(과육)",
+    "잘 익은 열매",
+    "잘 익은 열매껍질(과피)"
+   ],
+   "answer": "잘 익은 열매에서 씨를 제거한 것(과육)",
+   "explanation": "산수유: 잘 익은 열매에서 씨를 제거한 것(과육)\n치자: 잘 익은 열매(그대로 또는 데치거나 찐 것)\n회향: 잘 익은 열매\n오미자: 잘 익은 열매\n산초: 잘 익은 열매껍질(과피)"
+  },
+  {
+   "id": 16,
+   "question": "산초의 기원식물(학명)은?",
+   "choices": [
+    "Citrus unshiu · Citrus reticulata",
+    "Zanthoxylum piperitum · Zanthoxylum schinifolium",
+    "Illicium verum",
+    "Poncirus trifoliata",
+    "Schisandra chinensis"
+   ],
+   "answer": "Zanthoxylum piperitum · Zanthoxylum schinifolium",
+   "explanation": "✔ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)\n✗ 지실: 탱자나무(Poncirus trifoliata)\n✗ 진피: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 오미자: 오미자(Schisandra chinensis)\n✗ 팔각회향: 팔각회향(Illicium verum)"
+  },
+  {
+   "id": 17,
+   "question": "Zanthoxylum piperitum(초피나무)에서 얻는 생약은?",
+   "choices": [
+    "산초",
+    "산수유",
+    "지실",
+    "진피",
+    "연교"
+   ],
+   "answer": "산초",
+   "explanation": "초피나무 Zanthoxylum piperitum → 산초 (잘 익은 열매껍질(과피))"
+  },
+  {
+   "id": 18,
+   "question": "산초(Zanthoxyli Pericarpium)의 약용부위는?",
+   "choices": [
+    "잘 익은 열매껍질",
+    "익지 않은 열매",
+    "채 익기 전의 열매",
+    "잘 익은 열매",
+    "잘 익은 열매껍질(과피)"
+   ],
+   "answer": "잘 익은 열매껍질(과피)",
+   "explanation": "산초: 잘 익은 열매껍질(과피)\n지실: 익지 않은 열매\n진피: 잘 익은 열매껍질\n산사: 잘 익은 열매\n후추: 채 익기 전의 열매"
+  },
+  {
+   "id": 19,
+   "question": "연교의 기원식물(학명)은?",
+   "choices": [
+    "Forsythia viridissima · Forsythia suspensa",
+    "Schisandra chinensis",
+    "Crataegus pinnatifida",
+    "Poncirus trifoliata",
+    "Cornus officinalis"
+   ],
+   "answer": "Forsythia viridissima · Forsythia suspensa",
+   "explanation": "✔ 연교: 의성개나리(Forsythia viridissima) · 연교(중국개나리)(Forsythia suspensa)\n✗ 오미자: 오미자(Schisandra chinensis)\n✗ 산수유: 산수유나무(Cornus officinalis)\n✗ 산사: 산사나무(Crataegus pinnatifida)\n✗ 지실: 탱자나무(Poncirus trifoliata)"
+  },
+  {
+   "id": 20,
+   "question": "Forsythia viridissima(의성개나리)에서 얻는 생약은?",
+   "choices": [
+    "연교",
+    "후추",
+    "오미자",
+    "진피",
+    "회향"
+   ],
+   "answer": "연교",
+   "explanation": "의성개나리 Forsythia viridissima → 연교 (열매)"
+  }
+ ]
+}

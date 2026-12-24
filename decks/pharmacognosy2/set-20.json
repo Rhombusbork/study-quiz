@@ -1,0 +1,229 @@
+{
+ "deckId": "pharmacognosy2-20",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 과 분류",
+ "title": "20. ③ 과 · 화류~목류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "정향(Syzygii Flos)의 과명은?",
+   "choices": [
+    "꿀풀과 Labiatae",
+    "목련과 Magnoliaceae",
+    "국화과 Compositae",
+    "정향나무과 Myrtaceae",
+    "콩과 Leguminosae"
+   ],
+   "answer": "정향나무과 Myrtaceae",
+   "explanation": "정향 → 정향나무과 Myrtaceae\n같은 과(중간 범위): 정향"
+  },
+  {
+   "id": 2,
+   "question": "제충국(Pyrethri Flos)의 과명은?",
+   "choices": [
+    "국화과 Compositae",
+    "붓꽃과 Iridaceae",
+    "목련과 Magnoliaceae",
+    "꿀풀과 Labiatae",
+    "정향나무과 Myrtaceae"
+   ],
+   "answer": "국화과 Compositae",
+   "explanation": "제충국 → 국화과 Compositae\n같은 과(중간 범위): 마리아엉겅퀴, 인진호, 시나화, 제충국, 카모밀라, 홍화"
+  },
+  {
+   "id": 3,
+   "question": "다음 중 국화과 Compositae 생약은?",
+   "choices": [
+    "정향",
+    "사프란",
+    "신이",
+    "제충국",
+    "하고초"
+   ],
+   "answer": "제충국",
+   "explanation": "보기 풀이\n✔ 제충국 = 국화과 Compositae\n✗ 신이 = 목련과 Magnoliaceae\n✗ 정향 = 정향나무과 Myrtaceae\n✗ 하고초 = 꿀풀과 Labiatae\n✗ 사프란 = 붓꽃과 Iridaceae"
+  },
+  {
+   "id": 4,
+   "question": "카모밀라(Chamomillae Flos)의 과명은?",
+   "choices": [
+    "붓꽃과 Iridaceae",
+    "국화과 Compositae",
+    "꿀풀과 Labiatae",
+    "정향나무과 Myrtaceae",
+    "콩과 Leguminosae"
+   ],
+   "answer": "국화과 Compositae",
+   "explanation": "카모밀라 → 국화과 Compositae\n같은 과(중간 범위): 마리아엉겅퀴, 인진호, 시나화, 제충국, 카모밀라, 홍화"
+  },
+  {
+   "id": 5,
+   "question": "다음 중 국화과 Compositae 생약은?",
+   "choices": [
+    "정향",
+    "괴화",
+    "사프란",
+    "카모밀라",
+    "하고초"
+   ],
+   "answer": "카모밀라",
+   "explanation": "보기 풀이\n✔ 카모밀라 = 국화과 Compositae\n✗ 정향 = 정향나무과 Myrtaceae\n✗ 하고초 = 꿀풀과 Labiatae\n✗ 사프란 = 붓꽃과 Iridaceae\n✗ 괴화 = 콩과 Leguminosae"
+  },
+  {
+   "id": 6,
+   "question": "하고초(Prunellae Spica)의 과명은?",
+   "choices": [
+    "목련과 Magnoliaceae",
+    "콩과 Leguminosae",
+    "정향나무과 Myrtaceae",
+    "꿀풀과 Labiatae",
+    "국화과 Compositae"
+   ],
+   "answer": "꿀풀과 Labiatae",
+   "explanation": "하고초 → 꿀풀과 Labiatae\n같은 과(중간 범위): 광곽향, 박하, 하고초"
+  },
+  {
+   "id": 7,
+   "question": "다음 중 꿀풀과 Labiatae 생약은?",
+   "choices": [
+    "사프란",
+    "하고초",
+    "제충국",
+    "괴화",
+    "정향"
+   ],
+   "answer": "하고초",
+   "explanation": "보기 풀이\n✔ 하고초 = 꿀풀과 Labiatae\n✗ 정향 = 정향나무과 Myrtaceae\n✗ 제충국 = 국화과 Compositae\n✗ 사프란 = 붓꽃과 Iridaceae\n✗ 괴화 = 콩과 Leguminosae"
+  },
+  {
+   "id": 8,
+   "question": "홍화(Carthami Flos)의 과명은?",
+   "choices": [
+    "국화과 Compositae",
+    "꿀풀과 Labiatae",
+    "콩과 Leguminosae",
+    "목련과 Magnoliaceae",
+    "정향나무과 Myrtaceae"
+   ],
+   "answer": "국화과 Compositae",
+   "explanation": "홍화 → 국화과 Compositae\n같은 과(중간 범위): 마리아엉겅퀴, 인진호, 시나화, 제충국, 카모밀라, 홍화"
+  },
+  {
+   "id": 9,
+   "question": "다음 중 국화과 Compositae 생약은?",
+   "choices": [
+    "홍화",
+    "괴화",
+    "사프란",
+    "하고초",
+    "신이"
+   ],
+   "answer": "홍화",
+   "explanation": "보기 풀이\n✔ 홍화 = 국화과 Compositae\n✗ 사프란 = 붓꽃과 Iridaceae\n✗ 하고초 = 꿀풀과 Labiatae\n✗ 괴화 = 콩과 Leguminosae\n✗ 신이 = 목련과 Magnoliaceae"
+  },
+  {
+   "id": 10,
+   "question": "붓꽃과의 라틴 과명은?",
+   "choices": [
+    "Geraniaceae",
+    "Berberidaceae",
+    "Hypericaceae",
+    "Iridaceae",
+    "Lauraceae"
+   ],
+   "answer": "Iridaceae",
+   "explanation": "붓꽃과 = Iridaceae"
+  },
+  {
+   "id": 11,
+   "question": "정향나무과의 라틴 과명은?",
+   "choices": [
+    "Illiciaceae",
+    "Erythroxylaceae",
+    "Myrtaceae",
+    "Gentianaceae",
+    "Leguminosae"
+   ],
+   "answer": "Myrtaceae",
+   "explanation": "정향나무과 = Myrtaceae"
+  },
+  {
+   "id": 12,
+   "question": "고목(Picrasmae Lignum)의 과명은?",
+   "choices": [
+    "소태나무과 Simaroubaceae",
+    "초롱꽃과 Campanulaceae",
+    "으름덩굴과 Lardizabalaceae",
+    "국화과 Compositae",
+    "매자나무과 Berberidaceae"
+   ],
+   "answer": "소태나무과 Simaroubaceae",
+   "explanation": "고목 → 소태나무과 Simaroubaceae\n같은 과(중간 범위): 고목"
+  },
+  {
+   "id": 13,
+   "question": "다음 중 소태나무과 Simaroubaceae 생약은?",
+   "choices": [
+    "목통",
+    "고목",
+    "오미자",
+    "회향",
+    "광곽향"
+   ],
+   "answer": "고목",
+   "explanation": "보기 풀이\n✔ 고목 = 소태나무과 Simaroubaceae\n✗ 목통 = 으름덩굴과 Lardizabalaceae\n✗ 오미자 = 오미자과 Schisandraceae\n✗ 회향 = 산형과 Umbelliferae\n✗ 광곽향 = 꿀풀과 Labiatae"
+  },
+  {
+   "id": 14,
+   "question": "목통(Akebiae Caulis)의 과명은?",
+   "choices": [
+    "가지과 Solanaceae",
+    "장미과 Rosaceae",
+    "으름덩굴과 Lardizabalaceae",
+    "소태나무과 Simaroubaceae",
+    "꼭두서니과 Rubiaceae"
+   ],
+   "answer": "으름덩굴과 Lardizabalaceae",
+   "explanation": "목통 → 으름덩굴과 Lardizabalaceae\n같은 과(중간 범위): 목통"
+  },
+  {
+   "id": 15,
+   "question": "다음 중 으름덩굴과 Lardizabalaceae 생약은?",
+   "choices": [
+    "고목",
+    "후박",
+    "대마",
+    "박하",
+    "목통"
+   ],
+   "answer": "목통",
+   "explanation": "보기 풀이\n✔ 목통 = 으름덩굴과 Lardizabalaceae\n✗ 고목 = 소태나무과 Simaroubaceae\n✗ 대마 = 삼과 Cannabaceae\n✗ 후박 = 목련과 Magnoliaceae\n✗ 박하 = 꿀풀과 Labiatae"
+  },
+  {
+   "id": 16,
+   "question": "소태나무과의 라틴 과명은?",
+   "choices": [
+    "Campanulaceae",
+    "Ginkgoaceae",
+    "Rutaceae",
+    "Cannabaceae",
+    "Simaroubaceae"
+   ],
+   "answer": "Simaroubaceae",
+   "explanation": "소태나무과 = Simaroubaceae"
+  },
+  {
+   "id": 17,
+   "question": "으름덩굴과의 라틴 과명은?",
+   "choices": [
+    "Theaceae",
+    "Ginkgoaceae",
+    "Erythroxylaceae",
+    "Solanaceae",
+    "Lardizabalaceae"
+   ],
+   "answer": "Lardizabalaceae",
+   "explanation": "으름덩굴과 = Lardizabalaceae"
+  }
+ ]
+}

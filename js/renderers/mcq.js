@@ -2,6 +2,7 @@
 
 import { registerRenderer } from "./registry.js";
 import { renderRichText } from "../ui/richtext.js";
+import { getSetting } from "../storage.js";
 
 function shuffleArray(arr) {
   const copy = [...arr];
@@ -22,7 +23,9 @@ export function render(question, container, onAnswer) {
   renderRichText(qText, question.question);
   container.appendChild(qText);
 
-  const choices = shuffleArray(question.choices);
+  // 풀이 화면이 넘긴 shuffleChoices(🔀 섞기 상태)를 따른다. 없으면 전체 설정 "랜덤 섞기". (2026-12-11, 12-20)
+  const doShuffle = question.shuffleChoices ?? (getSetting("shuffle") && !question.fixedOrder);
+  const choices = doShuffle ? shuffleArray(question.choices) : [...question.choices];
   const list = document.createElement("div");
   list.className = "choice-list";
   container.appendChild(list);

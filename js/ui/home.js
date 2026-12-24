@@ -3,17 +3,29 @@
 //   - 과목 페이지(subject 있음): 그 과목의 덱 목록. 덱을 클릭하면 퀴즈 시작
 // 어느 과목을 보여줄지는 main.js가 주소의 #과목명 을 읽어서 정해준다.
 
-import { getDeckSummary, exportAll, importAll } from "../storage.js";
+import { getDeckSummary, exportAll, importAll, getSetting, setSetting } from "../storage.js";
 
 // entries: main.js의 buildDeckEntries()가 만든 배열.
 //   - { path, fatal }                                  → 덱 전체 제외, 경고로만 표시
 //   - { path, deck, questionErrors, validQuestions }    → 정상 표시 대상 (문제별 오류는 있을 수 있음)
 // subject: 보여줄 과목명. 없거나 존재하지 않는 과목이면 과목 선택 화면을 그린다.
-// callbacks: { onSelectSubject(subject|null), onSelectDeck(entry), onImported() }
+// callbacks: { onSelectSubject(subject|null), onSelectDeck(entry), onImported(),
+//              getRecentWrong() → 최근 오답 목록, onRecentWrong(subject|null) → 최근 오답 풀기 시작 }
 export function renderHome(container, entries, subject, callbacks) {
   container.innerHTML = "";
   const bySubject = groupBySubject(entries);
 
+  // 주소가 "과목/묶음"이면 그 묶음의 덱만 보여준다 (덱 머리말의 선택 항목 group, 2026-12-24).
+  if (subject && !bySubject.has(subject) && subject.includes("/")) {
+    const cut = subject.indexOf("/");
+    const subj = subject.slice(0, cut);
+    const group = subject.slice(cut + 1);
+    const decks = (bySubject.get(subj) ?? []).filter((e) => e.deck.group === group);
+    if (decks.length > 0) {
+      renderSubjectPage(container, subj, decks, callbacks, group);
+      return;
+    }
+  }
   if (subject && bySubject.has(subject)) {
     renderSubjectPage(container, subject, bySubject.get(subject), callbacks);
     return;
@@ -24,6 +36,8 @@ export function renderHome(container, entries, subject, callbacks) {
   container.appendChild(title);
 
   renderBackupControls(container, callbacks);
+  renderSettings(container);
+  renderRecentWrongAll(container, bySubject, callbacks);
   renderErrorBox(container, entries);
   renderSubjectList(container, bySubject, callbacks);
 }
@@ -67,24 +81,146 @@ function renderSubjectList(container, bySubject, callbacks) {
 }
 
 // 과목 페이지: 위쪽에 "← 과목 목록" 버튼, 그 아래 과목 이름과 덱 목록.
-function renderSubjectPage(container, subject, decks, callbacks) {
+// group이 있으면 그 묶음 페이지(뒤로 = 과목 페이지). 과목 페이지에서는 group이 붙은 덱을 묶음 단추로 모아 보여준다.
+function renderSubjectPage(container, subject, decks, callbacks, group = null) {
   const backBtn = document.createElement("button");
   backBtn.type = "button";
   backBtn.className = "back-button";
-  backBtn.textContent = "← 과목 목록";
-  backBtn.addEventListener("click", () => callbacks.onSelectSubject(null));
+  backBtn.textContent = group ? `← ${subject}` : "← 과목 목록";
+  backBtn.addEventListener("click", () => callbacks.onSelectSubject(group ? subject : null));
   container.appendChild(backBtn);
 
   const heading = document.createElement("h1");
-  heading.textContent = subject;
+  heading.textContent = group ? `${subject} · ${group}` : subject;
   container.appendChild(heading);
+  renderSettings(container);
+  renderRecentWrongSubject(container, subject, callbacks);
 
   const list = document.createElement("ul");
   list.className = "deck-list";
+  const groups = new Map(); // 묶음 이름 → 덱들 (index.json 순서 유지)
   for (const e of decks) {
-    list.appendChild(renderDeckItem(e, callbacks));
+    const g = group ? null : e.deck.group;
+    if (g) {
+      if (!groups.has(g)) {
+        groups.set(g, []);
+        list.appendChild(renderGroupItem(subject, g, groups.get(g), callbacks));
+      }
+      groups.get(g).push(e);
+    } else {
+      list.appendChild(renderDeckItem(e, callbacks));
+    }
   }
   container.appendChild(list);
+}
+
+// 묶음 단추: 묶음 이름 + 덱 수·문제 수. 누르면 "과목/묶음" 페이지로.
+// decks 배열은 만든 뒤에도 채워지므로 글자는 그릴 때(다음 틱) 센다.
+function renderGroupItem(subject, group, decks, callbacks) {
+  const item = document.createElement("li");
+  item.className = "deck-item group-item";
+  const titleEl = document.createElement("div");
+  titleEl.className = "deck-title";
+  titleEl.textContent = `📂 ${group}`;
+  const countEl = document.createElement("div");
+  countEl.className = "deck-count";
+  queueMicrotask(() => {
+    const n = decks.reduce((k, e) => k + e.validQuestions.length, 0);
+    countEl.textContent = `덱 ${decks.length}개 · ${n}문제`;
+  });
+  item.appendChild(titleEl);
+  item.appendChild(countEl);
+  item.addEventListener("click", () => callbacks.onSelectSubject(`${subject}/${group}`));
+  return item;
+}
+
+// ── 최근 오답 (2026-12-19) ──
+// 문제마다 가장 최근 답이 틀린 것만, 가장 최근에 틀린 것부터 20문제씩 낸다. 다시 풀어 맞히면 빠진다.
+
+// 과목 목록 화면: "전체" + 과목별 선택 버튼(오답이 있는 과목만).
+function renderRecentWrongAll(container, bySubject, callbacks) {
+  if (!callbacks.getRecentWrong) return;
+  const list = callbacks.getRecentWrong();
+  const box = document.createElement("div");
+  box.className = "recent-wrong";
+
+  const head = document.createElement("div");
+  head.className = "recent-wrong-head";
+  head.textContent = list.length > 0 ? `📝 최근 오답 ${list.length}문제 · 20문제씩 · 과목 고르기` : "📝 최근 오답 없음";
+  box.appendChild(head);
+
+  if (list.length > 0) {
+    const counts = new Map();
+    for (const item of list) {
+      const subj = item.entry.deck.subject;
+      counts.set(subj, (counts.get(subj) ?? 0) + 1);
+    }
+    const row = document.createElement("div");
+    row.className = "recent-wrong-buttons";
+    const add = (label, subject) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.textContent = label;
+      b.addEventListener("click", () => callbacks.onRecentWrong(subject));
+      row.appendChild(b);
+    };
+    add(`전체 ${list.length}`, null);
+    // 과목 순서는 홈의 과목 목록 순서를 따른다.
+    for (const subj of bySubject.keys()) {
+      if (counts.has(subj)) add(`${subj} ${counts.get(subj)}`, subj);
+    }
+    box.appendChild(row);
+  } else {
+    const note = document.createElement("div");
+    note.className = "recent-wrong-note";
+    note.textContent = "틀린 문제가 생기면 여기서 과목별로 다시 풀 수 있어요.";
+    box.appendChild(note);
+  }
+  container.appendChild(box);
+}
+
+// 과목 페이지 맨 위: 이 과목의 최근 오답 버튼.
+function renderRecentWrongSubject(container, subject, callbacks) {
+  if (!callbacks.getRecentWrong) return;
+  const n = callbacks.getRecentWrong().filter((item) => item.entry.deck.subject === subject).length;
+  const box = document.createElement("div");
+  box.className = "recent-wrong";
+  if (n > 0) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "recent-wrong-main";
+    b.textContent = `📝 최근 오답 ${n}문제 풀기 (20문제씩, 최근 틀린 것부터)`;
+    b.addEventListener("click", () => callbacks.onRecentWrong(subject));
+    box.appendChild(b);
+  } else {
+    const note = document.createElement("div");
+    note.className = "recent-wrong-note";
+    note.textContent = "📝 이 과목은 최근 오답이 없어요.";
+    box.appendChild(note);
+  }
+  container.appendChild(box);
+}
+
+// 전체 설정: 🔀 랜덤 섞기 켬/끔. 모든 덱의 문제 순서와 객관식 선지 순서에 적용된다.
+// 끔(기본)이면 덱에 적힌 순서 = 배우는 순서 그대로 나온다.
+function renderSettings(container) {
+  const box = document.createElement("div");
+  box.className = "backup-controls settings-controls";
+  const btn = document.createElement("button");
+  btn.type = "button";
+  const label = () => {
+    const on = getSetting("shuffle");
+    btn.textContent = on ? "🔀 랜덤 섞기: 켬" : "🔀 랜덤 섞기: 끔 (순서대로)";
+    btn.title = "모든 퀴즈의 문제·선지 순서를 섞을지 정합니다";
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  };
+  label();
+  btn.addEventListener("click", () => {
+    setSetting("shuffle", !getSetting("shuffle"));
+    label();
+  });
+  box.appendChild(btn);
+  container.appendChild(box);
 }
 
 // "기록 내보내기(JSON 다운로드)" / "기록 불러오기" 버튼.

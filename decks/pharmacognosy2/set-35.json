@@ -1,0 +1,138 @@
+{
+ "deckId": "pharmacognosy2-35",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 성분·성분 계열",
+ "title": "35. ⑤ 성분 계열 · 화류~목류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "제충국의 주성분 계열은?",
+   "choices": [
+    "pyrethrinoid",
+    "sesquiterpene lactone",
+    "sesquiterpenoid(정유)",
+    "chalcone",
+    "lignan"
+   ],
+   "answer": "pyrethrinoid",
+   "explanation": "제충국 → pyrethrinoid: pyrethrin I·II, cinerin I·II, jasmolin I·II"
+  },
+  {
+   "id": 2,
+   "question": "주성분이 pyrethrinoid인 생약은?",
+   "choices": [
+    "제충국",
+    "홍화",
+    "카모밀라",
+    "시나화",
+    "하고초"
+   ],
+   "answer": "제충국",
+   "explanation": "보기 풀이\n✔ 제충국: pyrethrinoid\n✗ 시나화: sesquiterpene lactone\n✗ 카모밀라: sesquiterpenoid(정유)\n✗ 하고초: triterpenoid\n✗ 홍화: chalcone"
+  },
+  {
+   "id": 3,
+   "question": "카모밀라의 주성분 계열은?",
+   "choices": [
+    "lignan",
+    "chalcone",
+    "pyrethrinoid",
+    "sesquiterpene lactone",
+    "sesquiterpenoid(정유)"
+   ],
+   "answer": "sesquiterpenoid(정유)",
+   "explanation": "카모밀라 → sesquiterpenoid(정유): (-)-α-bisabolol, chamazulene, matricarine, herniarin"
+  },
+  {
+   "id": 4,
+   "question": "하고초의 주성분 계열은?",
+   "choices": [
+    "triterpenoid",
+    "phenylpropanoid(정유)",
+    "lignan",
+    "carotenoid",
+    "pyrethrinoid"
+   ],
+   "answer": "triterpenoid",
+   "explanation": "하고초 → triterpenoid: ursolic acid, oleanolic acid, rutin, rosmarinic acid"
+  },
+  {
+   "id": 5,
+   "question": "홍화의 주성분 계열은?",
+   "choices": [
+    "triterpenoid",
+    "sesquiterpenoid(정유)",
+    "sesquiterpene lactone",
+    "pyrethrinoid",
+    "chalcone"
+   ],
+   "answer": "chalcone",
+   "explanation": "홍화 → chalcone: carthamin(홍색), safflor yellow A·B(황색), carthamidin, N-(p-coumaroyl)serotonin"
+  },
+  {
+   "id": 6,
+   "question": "주성분이 chalcone인 생약은?",
+   "choices": [
+    "카모밀라",
+    "홍화",
+    "시나화",
+    "괴화",
+    "제충국"
+   ],
+   "answer": "홍화",
+   "explanation": "보기 풀이\n✔ 홍화: chalcone\n✗ 카모밀라: sesquiterpenoid(정유)\n✗ 시나화: sesquiterpene lactone\n✗ 제충국: pyrethrinoid\n✗ 괴화: flavonoid"
+  },
+  {
+   "id": 7,
+   "question": "고목의 주성분 계열은?",
+   "choices": [
+    "iridoid",
+    "cannabinoid",
+    "lignan·phenylpropanoid",
+    "triterpenoid saponin",
+    "quassinoid"
+   ],
+   "answer": "quassinoid",
+   "explanation": "고목 → quassinoid: nigakilactone, picrasin, kusulactone, picrasidine"
+  },
+  {
+   "id": 8,
+   "question": "주성분이 quassinoid인 생약은?",
+   "choices": [
+    "박하",
+    "목통",
+    "빈카",
+    "오미자",
+    "고목"
+   ],
+   "answer": "고목",
+   "explanation": "보기 풀이\n✔ 고목: quassinoid\n✗ 목통: triterpenoid saponin\n✗ 빈카: indole alkaloid\n✗ 박하: monoterpenoid(정유)\n✗ 오미자: lignan"
+  },
+  {
+   "id": 9,
+   "question": "목통의 주성분 계열은?",
+   "choices": [
+    "quassinoid",
+    "triterpenoid saponin",
+    "indole alkaloid",
+    "naphthodianthrone",
+    "flavonolignan"
+   ],
+   "answer": "triterpenoid saponin",
+   "explanation": "목통 → triterpenoid saponin: akeboside, quinatoside A~D, norarjunolic acid"
+  },
+  {
+   "id": 10,
+   "question": "주성분이 triterpenoid saponin인 생약은?",
+   "choices": [
+    "고목",
+    "목통",
+    "다엽",
+    "은행엽",
+    "연교"
+   ],
+   "answer": "목통",
+   "explanation": "보기 풀이\n✔ 목통: triterpenoid saponin\n✗ 고목: quassinoid\n✗ 은행엽: biflavonoid·diterpene lactone\n✗ 다엽: catechin·purine alkaloid\n✗ 연교: lignan"
+  }
+ ]
+}

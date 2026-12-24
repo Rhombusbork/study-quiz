@@ -1,138 +1,152 @@
-# 문제 제작 방법 (모든 과목 공통 지시서)
+# How to build question sets (instructions for every subject)
 
-> AI가 어떤 과목이든 시험 대비 문제 세트를 만들 때 **반드시 이 순서**를 따른다.
-> 2026-10-30 사용자 지시("어떤 과목이던 유형 분류 + 제작 순서, 제작 체계, 족보 선지 분석을 뽑아 계획한 뒤 진행")를 정형화한 문서.
-> 실제 적용 예: `ORGCHEM_FINAL_PLAN.md`(반응 과목), `BIOCHEM_FINAL_PLAN.md`(개념·서술 과목), `PHARMACOGNOSY_FINAL_PLAN.md`(암기 과목).
+> Whenever AI builds an exam-prep question set for any subject it **must follow this order**.
+> Formalizes the user's instruction of 2026-10-30 ("어떤 과목이던 유형 분류 + 제작 순서, 제작 체계, 족보 선지 분석을 뽑아 계획한 뒤 진행").
+> Real applications (2026-2 finals, deleted after the exams — `git show e09e6dd:docs/<파일>`): `ORGCHEM_FINAL_PLAN.md` (reaction subject), `BIOCHEM_FINAL_PLAN.md` (concept/essay subject),
+> `PHARMACOGNOSY_FINAL_PLAN.md` (memorization subject).
+> Decks, questions and explanations are written in Korean.
 
-## 00. 저장소를 처음 받은 사람이면: 내 환경에 맞추기 (설정 한 번)
+## 0. Before starting
+0. **Ask the question type before building, every time** (2026-12-14: a biochem "new questions" request was built as 4-choice MC when every existing
+   deck of that subject was 빈칸 → 부분서술 → 전체서술). Look at what the subject's existing decks are (`ls ~/study/quiz/decks/<과목>*`,
+   open one) and whether the subject is in `~/study/system/tools/decks.tsv`. Then ask the user in one line: question type · scope · roughly how many,
+   with the existing type as the recommended default. **No deck before that answer** — a wrong type wastes the whole build.
+   - In `decks.tsv` (refinery subject) → the default is the concept sheet → `sheet2deck.py` (`~/study/system/method/퀴즈_변환.md`), never hand-written JSON,
+     and the essay decks (`build_essay_decks*.py`) come last.
+   - Essay-only finals (biochem, ethics, analchem …) → MC is for drilling terms only, and only when the user asks for it.
+1. `ls -lt ~/study/materials/<과목>/` — materials live here since 2026-11-09; read `materials/...` paths in old docs as `~/study/materials/...`.
+   The user may have added new material (PPT, past exams, problem books) silently. Check this **first**.
+2. Check the work branch (per semester/exam, e.g. `2026-2-final`). main holds only app code.
+3. If a plan (`docs/<과목>_FINAL_PLAN.md` …) exists, read its "진행 상황" first and continue.
 
-> 이 저장소는 원작자 한 사람의 설정이 그대로 들어 있다. 다른 사람이 clone 해서 처음 쓸 때는 **문제를 만들기 전에 아래를 사용자에게 물어 한 번만 맞춘다.**
+**Deck layout (user, 2026-12-24):** every deck 20 questions; ~200 questions per 📂 group (`group` header); subject = plain name (`생약학`, `생화학`), no 정련 in names. Branch for 2027-1: `2027-1-midterm`.
 
-**먼저 처음인지 확인한다.** 아래 중 하나라도 해당하면 "처음 받은 상태"로 본다.
-- 퀴즈 재료 폴더(`materials/` 또는 `CLAUDE.md`에 적힌 경로)가 없다.
-- `decks/index.json`에 덱이 거의 없다(틀만 있는 `main` 브랜치).
-- `git remote -v`의 주소가 `Rhombusbork/Pharmacy`인데 사용자가 자기 저장소라고 하지 않았다.
+## 1. Write a plan before building
+Plan file: `docs/<과목>_<시험>_PLAN.md`. Fill every section below, then **show the user a summary and an example and get approval.** No decks before approval.
 
-**그러면 문제 제작에 들어가기 전에 이 네 가지를 묻고 고친다.** 한 번에 표로 물어 사용자 답을 받은 뒤 파일을 고친다.
+### 1-1. Scope and material
+- Fix the exam scope (syllabus, photos …) as a list of units, weeks, items.
+- Record **type and state** of each material: textbook (text/scan), summary book, lecture PPT, past exams (year, original/reconstructed, answers or not), problem books.
+- Set material priority. If the user gave criteria, follow them (e.g. 생약학 = summary book + past exams as base, textbook for fill-ins).
 
-| # | 물을 것 | 고칠 곳 | 기본 제안 |
-|---|---|---|---|
-| 1 | 퀴즈 재료(교재·족보·강의자료)를 어느 폴더에 둘지. 또는 대화에 직접 첨부할지 | `CLAUDE.md`, 이 문서 0장의 경로 | 저장소 안 `materials/<과목>/` (`.gitignore`에 추가해 올라가지 않게) |
-| 2 | 학습 기록(필기·정리)을 둘 폴더 | 같음 | `notes/<과목>/` |
-| 3 | 덱을 만들 브랜치 이름 | 이 문서 0장 2번, `.github/pages-branch` | 시험별 브랜치(예: `2027-1-midterm`). 혼자 쓰면 `main`도 괜찮다 |
-| 4 | 자기 GitHub 저장소로 push 할 수 있는지 | `git remote` | fork 또는 자기 저장소로 remote 변경. 권한이 없으면 **push 하지 말고 커밋만** 하고 사용자에게 알린다 |
+### 1-2. Past-exam analysis
+1. Per-year **format** (question count, MC/short/essay, grouped options) and how it changed.
+2. **Question-type table**: code · type name · past-exam example (year-number) · frequency. Complete, including special types in scope. Types not in past exams but likely are marked "제안".
+3. **Repeat list**: items that appeared in several years get top priority.
+4. For concept questions, break down **what each option asks (axis)** (section 2).
 
-- **원작자(약학 과목)의 문제 덱이 남아 있으면 사용자에게 지울지 묻고, 지운다.** 그 덱은 공유 대상이 아니다(README 1장·7장). `main`만 clone 하면 애초에 없다. 전체를 받았거나 fork 했다면: `main` 외 브랜치 삭제 → `decks/<과목>/` 폴더 삭제 → `decks/index.json`을 `{ "decks": [] }`로 비움 → remote를 사용자 저장소로 바꿈. 사용자가 참고용으로 남기겠다고 하면 남겨 두되 **재배포·push 하지 않는다.**
-- 4번이 정리되기 전에는 3장의 "묻지 않고 push" 규칙을 **적용하지 않는다**(원작자 저장소에 push 하려다 실패한다). 커밋만 하고 push 여부를 사용자에게 묻는다.
-- 재료가 없다고 **자료 없이 문제를 지어내지 않는다.** 필요한 PPT·족보·사진·녹음을 사용자에게 달라고 한다.
-- 설정을 맞춘 뒤에는 이 00장을 다시 보지 않아도 된다. 바꾼 내용을 `CLAUDE.md`에 반영했으면 그것이 기준이다.
-
-## 0. 시작 전 확인
-1. `ls -lt materials/<과목>/` — 사용자가 말없이 새 자료(PPT·족보·문제집)를 넣었을 수 있다. **가장 먼저** 확인한다.
-2. 작업 브랜치 확인(학기·시험별 브랜치, 예: `2026-2-final`). main에는 앱 코드만 둔다.
-3. 이미 계획서(`docs/<과목>_FINAL_PLAN.md` 등)가 있으면 "진행 상황"부터 읽고 이어서 한다.
-
-## 1. 바로 만들지 말고 계획서를 먼저 쓴다
-계획서 파일: `docs/<과목>_<시험>_PLAN.md`. 아래 장을 모두 채운 뒤 **사용자에게 요약과 예시를 보여 주고 승인받는다.** 승인 전에는 덱을 만들지 않는다.
-
-### 1-1. 범위와 자료
-- 시험 범위(수업 계획표·사진 등)를 단원·주차·항목 목록으로 확정한다.
-- 자료마다 **종류와 상태**를 적는다: 교재(텍스트/스캔), 요약집, 강의 PPT, 족보(연도·원본/복원·답 유무), 문제집.
-- 자료 우선순위를 정한다. 사용자가 정해 준 기준이 있으면 그대로 따른다(예: 생약학 = 요약집 + 족보 기본, 교재는 빈칸 채우기).
-
-### 1-2. 족보 분석
-1. 연도별 **형식**(문항 수, 객관식/주관식/서술형, 묶음 보기)과 그 변화.
-2. **문항 유형 분류표**: 코드 · 유형 이름 · 족보 실례(연도-번호) · 빈도. 빠짐없이, 범위의 특수 유형까지. 족보에 없지만 나올 만한 유형은 "제안"으로 따로 표시한다.
-3. **반복 출제 목록**: 여러 해에 나온 항목은 최우선으로 다룬다.
-4. 개념 문제는 **보기 하나하나가 무엇을 묻는지(축)** 분해한다(2장).
-
-### 1-3. 제작 순서
-- 단계표: 단계 · 내용 · 형식 · 대략 문항 수. **세트(덱) 하나는 30문항 이하.**
-- 기본 흐름: 기초 사실·용어 → 짝 맞추기·드릴 → 비교·묶음 → 개념 진술(함정 선지) → 응용·종합 → 족보 실전.
-  사용자가 순서를 정해 주면 그 순서를 따른다.
-- 과목 성격별 첫 단계
-  | 과목 성격 | 첫 단계 |
+### 1-3. Build order
+- Stage table: stage · content · format · approx. question count. **One set (deck) ≤ 30 questions.**
+- Default flow: basic facts/terms → matching/drills → comparison/grouping → concept statements (trap options) → application/synthesis → real past exams.
+  If the user sets an order, follow it.
+- First stage by subject type
+  | Subject type | First stage |
   |---|---|
-  | 반응·구조(유기화학) | 반응 목록 → 생성물 문제 |
-  | 개념·서술(생화학) | 용어·구조 → 개념 진술 → 서술 키워드 |
-  | 암기 항목이 많은(생약학 등) | **항목별 카드(데이터) → 카드 자체로 문제** → 유형별 드릴 |
+  | reactions/structures (organic chemistry) | reaction list → product questions |
+  | concepts/essays (biochemistry) | terms/structures → concept statements → essay keywords |
+  | many items to memorize (생약학 …) | **per-item cards (data) → questions from the cards themselves** → drills by type |
 
-### 1-3-1. 기본 출제 스타일: 좁은 개념 × 변형 반복 × 회전 (모든 과목 필수, 2026-12-01 사용자 지시)
-> 사용자: "앞으로도 매 단위마다 좁게 개념 몇 가지만 여러 문제로 다루게, 퀴즈 양이 좀 많아도 좋으니 이런 스타일로. 테마별로 블럭(단원) 처음부터 끝까지 사이클로 출제하고 더 출제하고, 변형에 따라서."
-> 적용 예: `ETHICS_FINAL_PLAN.md`. **양보다 '같은 개념을 조금씩 바꿔 여러 번'이 우선이다. 분량이 많아지는 것은 괜찮다.**
+### 1-3-1. Default style: narrow concepts × repeated variants × rotations (all subjects, user instruction 2026-12-01)
+> User: "앞으로도 매 단위마다 좁게 개념 몇 가지만 여러 문제로 다루게, 퀴즈 양이 좀 많아도 좋으니 이런 스타일로. 테마별로 블럭(단원) 처음부터 끝까지 사이클로 출제하고 더 출제하고, 변형에 따라서."
+> Example: `ETHICS_FINAL_PLAN.md` (`git show e09e6dd:docs/ETHICS_FINAL_PLAN.md`). **"The same concept asked several times with small changes" beats quantity. More questions are fine.**
 
-1. **개념 목록을 먼저 고정한다.** 단위(주차·챕터)마다 핵심 개념 **3~4개만** 골라 코드(C1, C2 …)와 **핵심 문장 1줄**을 붙여 계획서에 표로 적는다. 목록에 없는 곁가지는 묻지 않는다.
-2. **변형 사다리**로 개념 하나를 여러 번 묻는다. 정답 개념은 같고 **방향·문장·사례·형식 중 한 가지만** 바꾼다.
-   | 변형 | 묻는 방식 |
+1. **Fix the concept list first.** Per unit (week/chapter) pick **only 3–4** key concepts, with a code (C1, C2 …) and **a one-line key sentence**, as a table in the plan. Side topics not on the list aren't asked.
+2. Ask one concept several times with the **variant ladder**: same correct concept, change **only one of direction, wording, case or format**.
+   | Variant | How it asks |
    |---|---|
-   | V1 / V2 | 정의 → 용어 / 용어 → 정의·설명 |
-   | V3 | 단답 주관식(핵심어) |
-   | V4 | 목록에서 아닌 것·빠진 것 |
-   | V5 / V6 | 옳은 진술 / 틀린 진술(같은 축, 방향만 뒤집기) |
-   | V7 | 처음 보는 사례에 적용 |
-   | V8 | 헷갈리는 짝 개념과 구별 |
-   | V9 | 실전(족보·퀴즈) 형식 그대로 |
-3. **회전(사이클)으로 낸다.** 한 회전 = 범위 전체(블럭·단원 처음 → 끝)를 한 바퀴 도는 덱 묶음. 회전마다 변형 종류를 바꿔 **같은 개념을 다시** 묻는다.
-   | 회전 | 변형 | 개념당 문항 |
+   | V1 / V2 | definition → term / term → definition/explanation |
+   | V3 | short answer (keyword) |
+   | V4 | which isn't / what's missing from a list |
+   | V5 / V6 | true statement / false statement (same axis, direction flipped) |
+   | V7 | apply to an unseen case |
+   | V8 | distinguish from a confusable partner concept |
+   | V9 | real (past exam/quiz) format as is |
+3. **Ask in rotations (cycles).** One rotation = a deck bundle going once through the whole scope (block/unit start → end). Each rotation changes variant types and asks **the same concepts again**.
+   | Rotation | Variants | Per concept |
    |---|---|---|
-   | 1회전 각인 | V1·V2·V3·V4 | 3 |
-   | 2회전 구별 | V5·V6·V8 | 2~3 |
-   | 3회전 적용 | V7·V9(사례·실전형) | 2~3 |
-   | 4회전 섞기 | 모든 변형, 단위 경계 없이 | 1~2 |
-   - 덱은 "회전 × 블럭(단원)"으로 나눈다(30문항 이하). 덱 제목 앞에 `1회전`처럼 회전 번호를 붙인다.
-   - 다음 회전은 **앞 회전 문장을 재사용하지 않는다**(같은 개념, 새 문장·새 사례).
-4. **해설 끝에 그 개념의 핵심 문장을 매번 똑같이** 붙인다(`핵심: …`). 변형마다 같은 문장을 다시 보게 해서 외워지게 한다.
-5. 문항 앞에 `[단위 · 개념 이름]`을 붙여 지금 어떤 개념을 반복 중인지 보이게 한다.
-6. 개념 데이터(코드·핵심 문장·출처)는 생성 스크립트 한 곳에 두고, 회전마다 그 데이터를 다시 쓴다.
-7. **보기 길이 점검**(2026-12-01, 약학윤리 1~3회전에서 정답이 가장 긴 보기가 45~60%로 나와 고침): 덱을 만들 때마다 '정답만 확연히 긴(오답 최장의 1.4배·8자 이상) 보기'를 자동 경고하게 하고, 정답을 줄이거나 오답에 그럴듯한 이유를 붙여 0개로 맞춘다.
+   | 1 imprint | V1·V2·V3·V4 | 3 |
+   | 2 distinguish | V5·V6·V8 | 2–3 |
+   | 3 apply | V7·V9 (cases, real format) | 2–3 |
+   | 4 mix | all variants, across unit borders | 1–2 |
+   - Decks split as "rotation × block (unit)" (≤ 30 questions). Prefix deck titles with the rotation number like `1회전`.
+   - A later rotation **never reuses earlier sentences** (same concept, new sentence, new case).
+4. **End every explanation with the concept's key sentence, identical each time** (`핵심: …`), so seeing it in every variant memorizes it.
+5. Prefix questions with `[단위 · 개념 이름]` so it's visible which concept is being repeated.
+6. Concept data (code, key sentence, source) lives in one place in the generator script and is reused each rotation.
+7. **Option-length check** (2026-12-01, 약학윤리 rotations 1–3 had the answer as the longest option 45–60% of the time; fixed): every deck build auto-warns about
+   'answers clearly longer than the rest (1.4× the longest wrong option and ≥ 8 characters)'; shorten the answer or give wrong options plausible reasons until there are 0.
 
-### 1-4. 오답 제작 체계 (2장 요약을 과목에 맞게 적는다)
-### 1-5. 예시 1개
-족보 문항 하나(aa)를 축으로 분해하고, **같은 축으로 다른 주제(bb)** 문항을 만든 표를 보여 준다(옳은 문장 / 틀린 문장 / 쓴 왜곡 기법).
-### 1-6. 사용자에게 받을 것·물을 것
-빠진 자료(PPT·문제집·녹음), 범위 애매한 곳, 사용자가 골라야 할 선택지(추천 표시).
-### 1-7. 진행 상황 체크박스
+### 1-3-3. Past-exam conceptualization decks (족보 개념화, user instruction 2026-12-20; 생약학 = `tools/pharmacognosy_axes/build_ax9.py`)
+- Full procedure, generator map, checks, history and status: `docs/PASTEXAM_VARIANTS.md` (read it before continuing or reproducing this work).
+- Each past-exam question → one group of variants, in exam order, newest year first. Variants of one question stay together (no shuffling between groups); inside a "same choices, many targets" set (e.g. family names) the targets are shuffled, the choices stay fixed.
+- **Every option becomes the answer of its own question** (보기 역문제), using that option's line from the explanation as the stem. If the stem would name another option ("eugenol의 이성질체"), describe that option by what it does instead ("육두구의 구풍·건위·항염증 성분의 이성질체").
+- "~이 아닌 것은?" (4 options share a property): don't reverse it as "다음 중 ~인 것은?" over the same 5. Instead, for each of the 4, ask "다음 중 ~인 것은?" with that one + 4 options lacking the property (`not_rev`). E.g. 임부 금기: 부자·대황·홍화·우슬 each vs 감초·황기·당삼·길경….
+- Plus: Latin name → Korean drug name (plant) for every Latin option; family ↔ drug for every drug in the families shown; facts the question hinges on (region, marker %, order) asked in both directions.
+- **Same kit for every group, first to last** (2026-12-20: later groups had drifted to option-reverse only): ① option-reverse ② Latin names of option drugs ③ families of option drugs ④ the original question in the opposite direction (e.g. compound → drug). After building, count variant kinds per group and check the tail isn't thinner than the head.
+- A concept key already asked in an earlier group/year is skipped, so years don't overlap.
 
-## 2. 오답 제작 체계 (공통)
-> 2026-10-30 사용자 지적: "정답 선지는 잘 만들고 오답은 대충 만든다, 너무 AI스럽다." → 오답에 더 공을 들인다.
+### 1-3-2. Essay answer sentences (user instruction 2026-12-08)
+- Format: one-line principle / past-exam grading keywords / mechanism (one subject and one event per arrow, never skip intermediate steps) / result + one trap line. Blanks only on keywords.
+- Source rule: "답안 만들기" in `~/study/system/method/서술형_암기.md`.
 
-### 2-1. 개념 진술(옳은/틀린 것 고르기): 축 → 개념어 교체 → 왜곡 기법
-1. 족보 문항의 5개 보기를 **축**(보기마다 묻는 개념 차원)으로 분해한다.
-2. 새 주제로 옮길 때 축마다 들어갈 개념어를 표로 채운다. 맞지 않는 축은 그 주제 고유의 축으로 바꾼다.
-3. 축마다 **옳은 문장 / 틀린 문장 쌍**을 만든다. 틀린 문장은 아래 기법 중 하나로만 만든다.
+### 1-4. Wrong-option system (section 2 summary adapted to the subject)
+### 1-5. One example
+Break one past-exam question (aa) into axes and show a table of questions on **another topic (bb) along the same axes** (true sentence / false sentence / distortion technique used).
+### 1-6. What to get from / ask the user
+Missing material (PPT, problem books, recordings), unclear scope, choices the user must make (mark the recommendation).
+### 1-7. Progress checkboxes
 
-| 기법 | 내용 |
+## 2. Wrong-option system (shared)
+> User remark 2026-10-30: "정답 선지는 잘 만들고 오답은 대충 만든다, 너무 AI스럽다." → put more effort into wrong options.
+
+### 2-1. Concept statements (pick true/false): axis → swap the concept term → distortion technique
+1. Break the past-exam question's 5 options into **axes** (the concept dimension each option asks).
+2. When moving to a new topic, fill a table with the concept term for each axis. Axes that don't fit become axes specific to that topic.
+3. Make a **true / false sentence pair** per axis. False sentences use exactly one of these techniques.
+
+| Technique | Content |
 |---|---|
-| T1 반의어 뒤집기 | 증가↔감소, 짝산↔짝염기, 발한↔지한 |
-| T2 필요조건 부정 | "반드시 ~하지 않아도 된다" |
-| T3 전칭 과장 | "항상", "모두", "예외 없이" |
-| T4 그럴듯한 틀린 인과 | 맞는 사실 + 틀린 이유 |
-| T5 가능↔불가능 뒤집기 | "~할 수 없다" |
-| T6 수치·범위 바꾸기 | 함량·pKa·순서·개수 |
-| T7 사례 바꿔치기 | 맞는 원리 + 틀린 사례(비슷한 다른 항목과 맞바꾸기) |
+| T1 antonym flip | 증가↔감소, 짝산↔짝염기, 발한↔지한 |
+| T2 deny a necessary condition | "반드시 ~하지 않아도 된다" |
+| T3 universal exaggeration | "항상", "모두", "예외 없이" |
+| T4 plausible wrong causation | true fact + wrong reason |
+| T5 possible↔impossible flip | "~할 수 없다" |
+| T6 change numbers/ranges | content, pKa, order, count |
+| T7 swap the case | right principle + wrong case (swapped with a similar other item) |
 
-4. 조립 규칙: 5개 보기는 **서로 다른 축**. 길이·말투를 비슷하게(정답이 가장 길거나 자세하지 않게). 틀린 문장은 "앞은 맞고 뒤(이유·조건)만 틀린" 형태가 기본.
+4. Assembly: the 5 options use **different axes**. Similar length and tone (the answer must not be the longest or most detailed). Default false form: "first part true, only the latter (reason/condition) false".
 
-### 2-2. 짧은 답(이름·성분·구조) 보기: "헷갈리는 이웃"에서 고른다
-- 무작위 오답 금지. 오답은 **실제로 헷갈릴 이유가 있는 것**만: 같은 분류(같은 과·계열·반응 종류), 이름·철자가 비슷한 것, 짝을 이루는 것(동류·관련 항목), 한 단계 덜/더 간 것, 반대 방향.
-- 과목별로 **오답 코드표**를 계획서에 적는다(예: 유기화학 X1~X7, 생약학 "이웃 규칙표").
+### 2-2. Short-answer options (names, components, structures): pick from "confusable neighbors"
+- No random wrong options. Only ones **with a real reason to confuse**: same class (family, series, reaction type), similar name/spelling, paired items (same group, related), one step short/too far, opposite direction.
+- Write a **wrong-option code table** per subject in the plan (e.g. organic chemistry X1–X7, 생약학 "이웃 규칙표").
+- **Variants must not reuse one wrong set** (user, 2026-12-20: berberine·coptisine·canadine all had the same 4 wrong options → answer = the only new option). Within a deck, questions on one concept share at most half their wrong options with each other and never the identical set; rotate in other confusable neighbours. If the pool is too small, drop to 4 options and rotate which wrong is left out. Exception: 공통 보기 (the same full option list, answer included, for every question). Generators: `build_ax9.py` `vary()`; existing 생약학 ⑥·② decks: `tools/pharmacognosy_axes/vary_wrongs.py` (run after rebuilding, then `mark_otherfam.py`).
 
-### 2-3. 해설
-- 정답 근거 + **오답마다 어떤 오개념을 노렸는지** 적는다.
-- 개념 진술은 5개 보기를 모두 설명한다.
-- 여러 단계(1) 2) 시약 등)는 중간 과정을 단계별로 보여 준다.
+### 2-3. Explanations
+- Evidence for the answer + **which misconception each wrong option targets**.
+- Concept statements explain all 5 options.
+- Multi-step items (1) 2) reagents …) show intermediate steps one by one.
 
-## 3. 덱 작성 규칙
-- 형식은 `CLAUDE.md`의 "퀴즈 형식"을 따른다. 덱 글에 `**`(굵게) 쓰지 않는다(앱이 그대로 보여 줌). 줄바꿈 `\n`은 표시된다.
-- 족보·외부 답안 덱에는 **작성자 이름·학번을 넣지 않는다**("외부 답안"으로만). 족보 그림의 이름 워터마크는 지우고 쓴다.
-- 족보 복원이 불완전해서 고친 문항은 "재구성" 표시를 한다. 답이 불확실하면 ⚠ 표시와 근거를 적는다.
-- 사실 확인은 교재·요약집·PPT로 한다. 문제 사이트는 유형만 참고하고 문제를 베끼지 않는다.
-- 구조식 SMILES는 RDKit로 검사하고, 앱 스크린샷으로 한 번 확인한다.
-- 보조 스크립트는 저장소 밖 `../.tools/`에 둔다(scratchpad는 매일 지워짐).
-- 기존 덱을 고칠 때 문제 `id`는 유지한다.
-- 단계마다 `.github/scripts/check_decks.py`로 검사 → 커밋 → **묻지 않고 push**(Pages 반영).
+## 3. Deck rules
+- Format per `docs/덱_형식.md`. No `**` (bold) in deck text (the app shows it literally). Line breaks `\n` are displayed.
+- Past-exam/external-answer decks **never include authors' names or student numbers** (only "외부 답안"). Remove name watermarks from past-exam images.
+- Questions fixed because past-exam reconstruction was incomplete get a "재구성" mark. Uncertain answers get ⚠ and the evidence.
+- Fact-check with textbooks, summary books, PPT. Question sites only for question types; never copy questions.
+- Check structure SMILES with RDKit and once by app screenshot.
+- Helper scripts go outside the repo in `../.tools/` (scratchpad is wiped daily).
+- Keep question `id`s when editing existing decks.
+- Each stage: check with `.github/scripts/check_decks.py` → commit → **push without asking** (Pages update).
 
-## 4. 사용자에게 보고하는 방식
-- 한국어, 초보자도 이해하게. 표로 요약.
-- 계획 단계: 유형 분류표 · 제작 순서 · 오답 체계 · 예시 1개 · 받을 것/물을 것.
-- 제작 단계: 만든 덱·문항 수, 앱에서 확인하는 방법(어느 과목 → 어느 덱), 다음 단계.
+## 3-1. Past-exam memorization decks (족보 외우기) — user rule 2026-12-18
+Example: `decks/orgchem-final-refine/final-s8-memo25-*.json`, generator `~/study/.tools/orgchem_lastminute.py`.
+- **One question = one 족보 question, picture taken from the 족보 itself**, then "정답은 （　　）이다." with MC choices. Never redraw the question.
+- Crop with `~/study/.tools/exam_crop.py <pdf> <첫쪽> <끝쪽> <폴더>`, run on the **clean source PDF** (no handwriting, no red notes). It removes the light-gray watermark.
+  Look at every crop: no names or student numbers (public repo), no printed answers (cover them with a white box), and no lines lost (raise that question's threshold, e.g. `7:175`).
+- **Question order and option order = the 족보, never changed.** Deck gets `"fixedOrder": true` (app ignores shuffle). Question types follow the 족보 (user 2026-12-18): 족보 MC → MC; 족보 short answer (no option list, e.g. "모두 고르시오" over labelled items, a name) → typed answer (`strict: true`, comma/space variants, `hint` with the format); 족보 drawing → `"type": "selfcheck"` with the exam-style structure image + name as `answer`.
+- **Corrections first:** read the handwritten (red) version, list every figure/text fix the user made (e.g. 25-15 라 → pyrimidine, 25-19 reactant, 25-26 C=C), show the list, then apply each fix **onto the clean crop in the same thin black-line style** (erase the wrong part, copy a neighbouring ring or draw lines/text with PIL; example `~/study/.tools/fix_memo25.py`). Whole reconstructed questions → RDKit figure. 족보 복원실패 → the reconstructed text from the exam deck.
+- **Structures in questions/options (user-approved 2026-12-18, "방식 A"):** never `[[smi:]]`. Draw each with `~/study/.tools/exam_style_draw.py` (black-and-white, Kekulé double-bond lines, thin lines) as a PNG `[[img:]]`, with a per-question **template = the skeleton as drawn in the 족보 question** (same ring orientation and substituent positions), so every option keeps that skeleton in place and only the changed part differs. Example templates: `TPL` in `orgchem_lastminute.py`. Look at all of them; if a template makes atoms overlap, drop it for that question. Check stereo (cis/trans, R/S) with RDKit, never trust a label.
+- No handwriting images anywhere in the deck. Folder ends in `-refine` (default link).
+
+## 4. Reporting to the user
+- In the user's language, understandable for beginners. Summarize in tables.
+- Planning stage: type table · build order · wrong-option system · one example · what to get/ask.
+- Building stage: decks made and question counts, how to find them in the app (which subject → which deck), next step.

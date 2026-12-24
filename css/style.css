@@ -106,10 +106,27 @@ h2 {
 
 /* ── 풀이 화면 ── */
 
+/* 진행도 + (족보 덱) 섞기 버튼 한 줄 */
+.quiz-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
 .quiz-progress {
   color: #666;
   font-size: 0.9rem;
-  margin-bottom: 0.5rem;
+}
+
+.shuffle-btn {
+  padding: 0.3rem 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 0.4rem;
+  background: #fff;
+  font-size: 0.85rem;
+  cursor: pointer;
 }
 
 .quiz-question {
@@ -175,6 +192,7 @@ h2 {
   display: flex;
   gap: 0.5rem;
   flex-wrap: wrap;
+  align-items: flex-start;
 }
 
 .short-input {
@@ -184,6 +202,11 @@ h2 {
   border: 1px solid #ccc;
   border-radius: 0.4rem;
   font-size: 1rem;
+  font-family: inherit;
+  line-height: 1.5;
+  resize: none;
+  overflow: hidden;
+  box-sizing: border-box;
 }
 
 .short-input:disabled {
@@ -342,3 +365,70 @@ h2 {
   color: #a35b00;
   font-size: 0.85rem;
 }
+
+/* 스스로 채점(selfcheck): 종이에 그린 뒤 정답 보기 → 맞음/틀림 */
+.selfcheck-reveal { margin: 0.8rem 0; padding: 0.6rem 1.2rem; }
+.selfcheck-answer { margin: 0.8rem 0; padding-top: 0.6rem; border-top: 2px dashed #bbb; }
+.selfcheck-buttons { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.selfcheck-buttons button { padding: 0.6rem 1rem; }
+.selfcheck-ok.chosen { background: #d6f5d6; border-color: #2e8b57; }
+.selfcheck-ng.chosen { background: #f9d6d6; border-color: #c0392b; }
+
+.retry-btn,
+.prev-btn {
+  margin-right: 0.5rem;
+}
+
+.review-note {
+  margin: 0.5rem 0;
+  padding: 0.4rem 0.7rem;
+  border-radius: 0.4rem;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 0.9rem;
+}
+
+/* 결과 화면 버튼 줄 + 단축키 안내 (2026-12-13) */
+.result-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.kbd-help-btn { position: fixed; right: 16px; bottom: 16px; opacity: 0.7; z-index: 20; }
+.kbd-help-btn:hover { opacity: 1; }
+.kbd-help {
+  position: fixed; right: 16px; bottom: 60px; z-index: 20; max-width: calc(100vw - 32px);
+  background: #fff; color: #222; border: 1px solid #ccc; border-radius: 8px;
+  padding: 8px 14px; box-shadow: 0 4px 16px rgba(0,0,0,.15); font-size: 14px;
+}
+.kbd-help h3 { margin: 8px 0 4px; font-size: 14px; }
+.kbd-help td { padding: 2px 8px 2px 0; vertical-align: top; }
+.kbd-help kbd { border: 1px solid #bbb; border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; font-size: 12px; background: #f6f6f6; }
+
+/* 힌트 버튼(주관식 hint 필드) */
+.hint-btn { margin: 0 0 0.6rem; padding: 0.3rem 0.8rem; font-size: 0.9rem; }
+.hint-text { margin: 0 0 1rem; padding: 0.5rem 0.8rem; border-left: 3px solid #e0a800; white-space: pre-line; }
+
+/* 서술형 쓰기(write): 여러 줄 입력칸, 채점 없음 (2026-12-16) */
+.write-input { display: block; width: 100%; min-height: 140px; overflow: auto; margin: 0.8rem 0 0; }
+
+/* 최근 오답 (2026-12-19) */
+.recent-wrong {
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #f0c2c2;
+  border-left: 4px solid #d9534f;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+.recent-wrong-head { font-weight: 600; margin-bottom: 0.4rem; }
+.recent-wrong-note { color: #666; font-size: 0.9rem; }
+.recent-wrong-buttons { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.recent-wrong-buttons button,
+.recent-wrong-main {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 0.4rem;
+  background: #fff;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.recent-wrong-buttons button:hover,
+.recent-wrong-main:hover { border-color: #d9534f; }
+.source-note { color: #666; font-size: 0.85rem; margin: 0 0 0.4rem; }

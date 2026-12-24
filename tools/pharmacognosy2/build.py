@@ -167,23 +167,34 @@ def leak(q):
     return len(a) >= 2 and a in q["question"]
 
 
+# 앱: 과목 "생약학" → 📂 묶음(약 200문항) → 덱 20문항 (사용자 2026-12-24)
+GROUPS_OF = [("생약학Ⅱ 기본 암기 · 라틴명·기원·약용부위", "①②"), ("생약학Ⅱ 과 분류", "③"),
+             ("생약학Ⅱ 성분·성분 계열", "④⑤"), ("생약학Ⅱ 약리·응용·특기", "⑥⑦⑧")]
+
+
 def build():
     for f in glob.glob(os.path.join(OUT, "*.json")):
         os.remove(f)
     os.makedirs(OUT, exist_ok=True)
     files, total, dropped = [], 0, 0
-    for ax, items in Q.items():
-        items = [it for it in items if not leak(it[1]) or not (dropped := dropped + 1)]
-        items.sort(key=lambda t: t[0])
-        no = int(ax[0].translate(str.maketrans("①②③④⑤⑥⑦⑧", "12345678")))
+    n = 0
+    for gname, axes in GROUPS_OF:
+        items = []
+        for ax, its in Q.items():
+            if ax[0] in axes:
+                keep = [it for it in its if not leak(it[1])]
+                dropped += len(its) - len(keep)
+                items += [(ax, g, q) for g, q in sorted(keep, key=lambda t: t[0])]
         for i in range(0, len(items), MAXQ):
             part = items[i:i + MAXQ]
-            gs = sorted({p[0] for p in part})
+            n += 1
+            axs = list(dict.fromkeys(a for a, _, _ in part))
+            gs = sorted({g for _, g, _ in part})
             rngtxt = GNAME[GROUPS[gs[0]]] + ("" if len(gs) == 1 else "~" + GNAME[GROUPS[gs[-1]]])
-            n = i // MAXQ + 1
-            deck = dict(deckId=f"pharmacognosy2-ax{no}-{n:02d}", subject=f"생약학Ⅱ 중간 · {ax}", title=f"{ax} {n:02d} · {rngtxt}",
-                        questions=[dict(id=j + 1, **q) for j, (_, q) in enumerate(part)])
-            fn = f"ax{no}-{n:02d}.json"
+            deck = dict(deckId=f"pharmacognosy2-{n:02d}", subject="생약학", group=gname,
+                        title=f"{n:02d}. {' / '.join(axs)} · {rngtxt}",
+                        questions=[dict(id=j + 1, **q) for j, (_, _, q) in enumerate(part)])
+            fn = f"set-{n:02d}.json"
             json.dump(deck, open(os.path.join(OUT, fn), "w"), ensure_ascii=False, indent=1)
             files.append("pharmacognosy2/" + fn); total += len(part)
     idx_p = os.path.join(ROOT, "decks", "index.json")

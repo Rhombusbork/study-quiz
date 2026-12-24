@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-14",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 과 분류",
+ "title": "14. ③ 과 · 과실류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "고추(Capsici Fructus)의 과명은?",
+   "choices": [
+    "오미자과 Schisandraceae",
+    "물푸레나무과 Oleaceae",
+    "가지과 Solanaceae",
+    "운향과 Rutaceae",
+    "후추과 Piperaceae"
+   ],
+   "answer": "가지과 Solanaceae",
+   "explanation": "고추 → 가지과 Solanaceae\n같은 과(중간 범위): 고추"
+  },
+  {
+   "id": 2,
+   "question": "다음 중 가지과 Solanaceae 생약은?",
+   "choices": [
+    "회향",
+    "고추",
+    "지실",
+    "산초",
+    "팔각회향"
+   ],
+   "answer": "고추",
+   "explanation": "보기 풀이\n✔ 고추 = 가지과 Solanaceae\n✗ 산초 = 운향과 Rutaceae\n✗ 회향 = 산형과 Umbelliferae\n✗ 팔각회향 = 붓순나무과 Illiciaceae\n✗ 지실 = 운향과 Rutaceae"
+  },
+  {
+   "id": 3,
+   "question": "대추(Zizyphi Fructus)의 과명은?",
+   "choices": [
+    "삼과 Cannabaceae",
+    "꼭두서니과 Rubiaceae",
+    "가지과 Solanaceae",
+    "운향과 Rutaceae",
+    "갈매나무과 Rhamnaceae"
+   ],
+   "answer": "갈매나무과 Rhamnaceae",
+   "explanation": "대추 → 갈매나무과 Rhamnaceae\n같은 과(중간 범위): 대추"
+  },
+  {
+   "id": 4,
+   "question": "다음 중 갈매나무과 Rhamnaceae 생약은?",
+   "choices": [
+    "지실",
+    "홉",
+    "진피",
+    "대추",
+    "산초"
+   ],
+   "answer": "대추",
+   "explanation": "보기 풀이\n✔ 대추 = 갈매나무과 Rhamnaceae\n✗ 산초 = 운향과 Rutaceae\n✗ 홉 = 삼과 Cannabaceae\n✗ 지실 = 운향과 Rutaceae\n✗ 진피 = 운향과 Rutaceae"
+  },
+  {
+   "id": 5,
+   "question": "마리아엉겅퀴(Silybi Mariani Fructus)의 과명은?",
+   "choices": [
+    "장미과 Rosaceae",
+    "국화과 Compositae",
+    "꼭두서니과 Rubiaceae",
+    "후추과 Piperaceae",
+    "산형과 Umbelliferae"
+   ],
+   "answer": "국화과 Compositae",
+   "explanation": "마리아엉겅퀴 → 국화과 Compositae\n같은 과(중간 범위): 마리아엉겅퀴, 인진호, 시나화, 제충국, 카모밀라, 홍화"
+  },
+  {
+   "id": 6,
+   "question": "다음 중 국화과 Compositae 생약은?",
+   "choices": [
+    "고추",
+    "팔각회향",
+    "회향",
+    "지실",
+    "마리아엉겅퀴"
+   ],
+   "answer": "마리아엉겅퀴",
+   "explanation": "보기 풀이\n✔ 마리아엉겅퀴 = 국화과 Compositae\n✗ 회향 = 산형과 Umbelliferae\n✗ 지실 = 운향과 Rutaceae\n✗ 고추 = 가지과 Solanaceae\n✗ 팔각회향 = 붓순나무과 Illiciaceae"
+  },
+  {
+   "id": 7,
+   "question": "산사(Crataegi Fructus)의 과명은?",
+   "choices": [
+    "가지과 Solanaceae",
+    "후추과 Piperaceae",
+    "물푸레나무과 Oleaceae",
+    "붓순나무과 Illiciaceae",
+    "장미과 Rosaceae"
+   ],
+   "answer": "장미과 Rosaceae",
+   "explanation": "산사 → 장미과 Rosaceae\n같은 과(중간 범위): 산사"
+  },
+  {
+   "id": 8,
+   "question": "다음 중 장미과 Rosaceae 생약은?",
+   "choices": [
+    "홉",
+    "후추",
+    "지실",
+    "연교",
+    "산사"
+   ],
+   "answer": "산사",
+   "explanation": "보기 풀이\n✔ 산사 = 장미과 Rosaceae\n✗ 후추 = 후추과 Piperaceae\n✗ 연교 = 물푸레나무과 Oleaceae\n✗ 지실 = 운향과 Rutaceae\n✗ 홉 = 삼과 Cannabaceae"
+  },
+  {
+   "id": 9,
+   "question": "산수유(Corni Fructus)의 과명은?",
+   "choices": [
+    "층층나무과 Cornaceae",
+    "꼭두서니과 Rubiaceae",
+    "오미자과 Schisandraceae",
+    "붓순나무과 Illiciaceae",
+    "운향과 Rutaceae"
+   ],
+   "answer": "층층나무과 Cornaceae",
+   "explanation": "산수유 → 층층나무과 Cornaceae\n같은 과(중간 범위): 산수유"
+  },
+  {
+   "id": 10,
+   "question": "다음 중 층층나무과 Cornaceae 생약은?",
+   "choices": [
+    "고추",
+    "홉",
+    "지실",
+    "산초",
+    "산수유"
+   ],
+   "answer": "산수유",
+   "explanation": "보기 풀이\n✔ 산수유 = 층층나무과 Cornaceae\n✗ 지실 = 운향과 Rutaceae\n✗ 홉 = 삼과 Cannabaceae\n✗ 산초 = 운향과 Rutaceae\n✗ 고추 = 가지과 Solanaceae"
+  },
+  {
+   "id": 11,
+   "question": "산초(Zanthoxyli Pericarpium)의 과명은?",
+   "choices": [
+    "산형과 Umbelliferae",
+    "꼭두서니과 Rubiaceae",
+    "운향과 Rutaceae",
+    "장미과 Rosaceae",
+    "오미자과 Schisandraceae"
+   ],
+   "answer": "운향과 Rutaceae",
+   "explanation": "산초 → 운향과 Rutaceae\n같은 과(중간 범위): 산초, 지실, 진피, 야보란디엽, 황백"
+  },
+  {
+   "id": 12,
+   "question": "다음 중 운향과 Rutaceae 생약은?",
+   "choices": [
+    "팔각회향",
+    "산초",
+    "대추",
+    "후추",
+    "치자"
+   ],
+   "answer": "산초",
+   "explanation": "보기 풀이\n✔ 산초 = 운향과 Rutaceae\n✗ 후추 = 후추과 Piperaceae\n✗ 팔각회향 = 붓순나무과 Illiciaceae\n✗ 치자 = 꼭두서니과 Rubiaceae\n✗ 대추 = 갈매나무과 Rhamnaceae"
+  },
+  {
+   "id": 13,
+   "question": "연교(Forsythiae Fructus)의 과명은?",
+   "choices": [
+    "후추과 Piperaceae",
+    "운향과 Rutaceae",
+    "오미자과 Schisandraceae",
+    "가지과 Solanaceae",
+    "물푸레나무과 Oleaceae"
+   ],
+   "answer": "물푸레나무과 Oleaceae",
+   "explanation": "연교 → 물푸레나무과 Oleaceae\n같은 과(중간 범위): 연교"
+  },
+  {
+   "id": 14,
+   "question": "다음 중 물푸레나무과 Oleaceae 생약은?",
+   "choices": [
+    "지실",
+    "오미자",
+    "고추",
+    "연교",
+    "마리아엉겅퀴"
+   ],
+   "answer": "연교",
+   "explanation": "보기 풀이\n✔ 연교 = 물푸레나무과 Oleaceae\n✗ 오미자 = 오미자과 Schisandraceae\n✗ 마리아엉겅퀴 = 국화과 Compositae\n✗ 고추 = 가지과 Solanaceae\n✗ 지실 = 운향과 Rutaceae"
+  },
+  {
+   "id": 15,
+   "question": "오미자(Schisandrae Fructus)의 과명은?",
+   "choices": [
+    "가지과 Solanaceae",
+    "운향과 Rutaceae",
+    "오미자과 Schisandraceae",
+    "후추과 Piperaceae",
+    "물푸레나무과 Oleaceae"
+   ],
+   "answer": "오미자과 Schisandraceae",
+   "explanation": "오미자 → 오미자과 Schisandraceae\n같은 과(중간 범위): 오미자"
+  },
+  {
+   "id": 16,
+   "question": "지실(Ponciri Fructus Immaturus)의 과명은?",
+   "choices": [
+    "갈매나무과 Rhamnaceae",
+    "붓순나무과 Illiciaceae",
+    "층층나무과 Cornaceae",
+    "운향과 Rutaceae",
+    "국화과 Compositae"
+   ],
+   "answer": "운향과 Rutaceae",
+   "explanation": "지실 → 운향과 Rutaceae\n같은 과(중간 범위): 산초, 지실, 진피, 야보란디엽, 황백"
+  },
+  {
+   "id": 17,
+   "question": "다음 중 운향과 Rutaceae 생약은?",
+   "choices": [
+    "마리아엉겅퀴",
+    "지실",
+    "홉",
+    "고추",
+    "연교"
+   ],
+   "answer": "지실",
+   "explanation": "보기 풀이\n✔ 지실 = 운향과 Rutaceae\n✗ 홉 = 삼과 Cannabaceae\n✗ 마리아엉겅퀴 = 국화과 Compositae\n✗ 연교 = 물푸레나무과 Oleaceae\n✗ 고추 = 가지과 Solanaceae"
+  },
+  {
+   "id": 18,
+   "question": "진피(Citri Unshiu Pericarpium)의 과명은?",
+   "choices": [
+    "국화과 Compositae",
+    "삼과 Cannabaceae",
+    "붓순나무과 Illiciaceae",
+    "꼭두서니과 Rubiaceae",
+    "운향과 Rutaceae"
+   ],
+   "answer": "운향과 Rutaceae",
+   "explanation": "진피 → 운향과 Rutaceae\n같은 과(중간 범위): 산초, 지실, 진피, 야보란디엽, 황백"
+  },
+  {
+   "id": 19,
+   "question": "다음 중 운향과 Rutaceae 생약은?",
+   "choices": [
+    "대추",
+    "마리아엉겅퀴",
+    "진피",
+    "산사",
+    "홉"
+   ],
+   "answer": "진피",
+   "explanation": "보기 풀이\n✔ 진피 = 운향과 Rutaceae\n✗ 홉 = 삼과 Cannabaceae\n✗ 마리아엉겅퀴 = 국화과 Compositae\n✗ 산사 = 장미과 Rosaceae\n✗ 대추 = 갈매나무과 Rhamnaceae"
+  },
+  {
+   "id": 20,
+   "question": "치자(Gardeniae Fructus)의 과명은?",
+   "choices": [
+    "운향과 Rutaceae",
+    "가지과 Solanaceae",
+    "붓순나무과 Illiciaceae",
+    "층층나무과 Cornaceae",
+    "꼭두서니과 Rubiaceae"
+   ],
+   "answer": "꼭두서니과 Rubiaceae",
+   "explanation": "치자 → 꼭두서니과 Rubiaceae\n같은 과(중간 범위): 치자, 요힘베피, 키나피"
+  }
+ ]
+}

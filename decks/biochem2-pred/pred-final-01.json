@@ -1,0 +1,168 @@
+{
+ "deckId": "biochem2-pred-final-01",
+ "subject": "생화학",
+ "group": "생화학Ⅱ 예상 서술 모음",
+ "title": "기말 예상 01 · 단백질 합성 저해제·독소 / 단백질 합성 기전 / DNA 복제·토포아이소머레이스 / DNA 손상·복구·질병",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기말 예상 ★★★ · 단백질 합성 저해제·독소] tetracycline, streptomycin, chloramphenicol, erythromycin의 표적(리보솜 소단위)과 저해 단계를 각각 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "tetracycline = 30S A자리 aminoacyl-tRNA 결합 차단 · streptomycin = 30S 오독·개시 방해 · chloramphenicol = 50S peptidyl transferase · erythromycin = 50S 출구 터널(전위)"
+   ],
+   "explanation": "모범답안:\n• tetracycline: 30S의 A자리에 결합 → aminoacyl-tRNA가 들어오지 못함\n• streptomycin(aminoglycoside): 30S에 결합 → 낮은 농도에서 암호 오독, 높으면 개시 억제\n• chloramphenicol: 50S peptidyl transferase 저해(세균·미토콘드리아·엽록체), 세포질 80S는 영향 없음\n• erythromycin(macrolide): 50S 출구 터널에 결합 → 전위·사슬 연장 차단\n\n✅ 채점 키워드: tetracycline = 30S A자리 aminoacyl-tRNA 결합 차단 · streptomycin = 30S 오독·개시 방해 · chloramphenicol = 50S peptidyl transferase · erythromycin = 50S 출구 터널(전위)"
+  },
+  {
+   "id": 2,
+   "question": "[기말 예상 ★★★ · 단백질 합성 저해제·독소] puromycin이 단백질 합성을 조기 종결시키는 기전을 구조(aminoacyl-tRNA 유사체)와 함께 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "tyrosyl-tRNA 3′ 끝 유사 · A자리 진입 · 펩타이드 결합 형성 · 아마이드 결합(가수분해 안 됨) · peptidyl-puromycin 방출 · 원핵·진핵 모두"
+   ],
+   "explanation": "모범답안:\n• puromycin은 aminoacyl-tRNA(Tyr-tRNA)의 3′ 말단 aminoacyl-adenosine과 닮았다\n• A자리에 들어가 peptidyl transferase가 자라던 사슬을 puromycin의 아미노기에 옮긴다\n• ester가 아닌 amide 결합이라 다음 전위가 안 되고 peptidyl-puromycin이 떨어져 나감 → 조기 종결\n• 원핵·진핵 리보솜 모두 저해(치료제로는 못 씀)\n\n✅ 채점 키워드: tyrosyl-tRNA 3′ 끝 유사 · A자리 진입 · 펩타이드 결합 형성 · 아마이드 결합(가수분해 안 됨) · peptidyl-puromycin 방출 · 원핵·진핵 모두"
+  },
+  {
+   "id": 3,
+   "question": "[기말 예상 ★★★ · 단백질 합성 저해제·독소] 디프테리아 독소가 진핵세포 단백질 합성을 멈추는 기전을 쓰고, 콜레라 독소와 공통점·차이점을 비교하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "NAD⁺의 ADP-ribose → eEF2 diphthamide · 전위 정지 · 촉매적(한 분자로 세포 사멸) · 콜레라 독소 = Gsα ADP-ribosylation · GTPase 억제 · cAMP↑"
+   ],
+   "explanation": "모범답안:\n• 디프테리아 독소(A 단편)는 NAD⁺의 ADP-ribose를 eEF2의 변형 His(diphthamide)에 옮긴다\n• ADP-ribosyl-eEF2는 전위를 못 해 단백질 합성 정지 → 세포 사멸, 효소라 한 분자로도 세포를 죽임\n• 공통점: 둘 다 NAD⁺ 의존 ADP-ribosyltransferase(A–B 독소)\n• 차이점: 콜레라 독소는 Gsα의 Arg을 ADP-ribosylation해 GTPase 활성을 없앰 → adenylyl cyclase 계속 활성 → cAMP↑ → CFTR Cl⁻ 유출·설사\n\n✅ 채점 키워드: NAD⁺의 ADP-ribose → eEF2 diphthamide · 전위 정지 · 촉매적(한 분자로 세포 사멸) · 콜레라 독소 = Gsα ADP-ribosylation · GTPase 억제 · cAMP↑"
+  },
+  {
+   "id": 4,
+   "question": "[기말 예상 ★★★ · 단백질 합성 저해제·독소] ricin(또는 shiga toxin)이 리보솜을 불활성화하는 기전을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "A–B 독소 · B 사슬 = 당 결합·세포 진입 · A 사슬 = N-glycosidase · 28S rRNA 특정 A 탈퓨린 · EF 결합 불가 · 단백질 합성 정지"
+   ],
+   "explanation": "모범답안:\n• ricin(피마자)은 A·B 두 사슬: B 사슬이 세포 표면 galactose에 결합해 세포 안으로 들어옴\n• A 사슬은 N-glycosidase로 진핵 60S의 28S rRNA(sarcin-ricin loop)의 특정 adenine을 떼어냄\n• 신장인자(EF)가 결합하지 못해 단백질 합성이 멈춤\n• shiga toxin(이질균)·verotoxin도 같은 기전\n\n✅ 채점 키워드: A–B 독소 · B 사슬 = 당 결합·세포 진입 · A 사슬 = N-glycosidase · 28S rRNA 특정 A 탈퓨린 · EF 결합 불가 · 단백질 합성 정지"
+  },
+  {
+   "id": 5,
+   "question": "[기말 예상 ★★ · 단백질 합성 저해제·독소] cycloheximide, fusidic acid, kirromycin의 표적과 쓰임을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "cycloheximide = 진핵 80S 60S peptidyl transferase/전위 · fusidic acid = EF-G 리보솜에 고정 · kirromycin = EF-Tu–GDP 고정"
+   ],
+   "explanation": "모범답안:\n• cycloheximide: 진핵 80S(60S)의 전위를 저해 → 진핵 단백질 합성 연구에 사용\n• fusidic acid: EF-G·GDP가 리보솜에서 떨어지지 못하게 해 다음 단계 정지\n• kirromycin: EF-Tu가 GTP 가수분해 후에도 리보솜에 붙어 있게 함(일반 지식 ⓘ)\n\n✅ 채점 키워드: cycloheximide = 진핵 80S 60S peptidyl transferase/전위 · fusidic acid = EF-G 리보솜에 고정 · kirromycin = EF-Tu–GDP 고정\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  },
+  {
+   "id": 6,
+   "question": "[기말 예상 ★★ · 단백질 합성 저해제·독소] aminoglycoside(streptomycin)에 대한 세균의 내성 기전 3가지를 쓰시오. (penicillin 내성 문항 연장) (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "약물 수식 효소(acetyl·phosphoryl·adenylyl transferase) · 표적(16S rRNA·S12) 돌연변이·메틸화 · 투과성 감소·유출 펌프"
+   ],
+   "explanation": "모범답안:\n• ① 약물을 acetylation·phosphorylation·adenylylation하는 효소(플라스미드)\n• ② 표적 변화: ribosomal protein S12나 16S rRNA 돌연변이·메틸화\n• ③ 세포 안 축적 감소: 막 투과성 저하, 유출 펌프(일반 지식 ⓘ)\n\n✅ 채점 키워드: 약물 수식 효소(acetyl·phosphoryl·adenylyl transferase) · 표적(16S rRNA·S12) 돌연변이·메틸화 · 투과성 감소·유출 펌프\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  },
+  {
+   "id": 7,
+   "question": "[기말 예상 ★★★ · 단백질 합성 기전] aminoacyl-tRNA synthetase의 2단계 반응과 교정(proofreading) 기전을 Ile-tRNA synthetase의 Val 배제로 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "aminoacyl-AMP(ATP → PPi) · tRNA 3′ A에 ester · 2단계 체(double sieve) · 가수분해 자리에서 Val-AMP·Val-tRNA 제거 · 오류 1/40,000"
+   ],
+   "explanation": "모범답안:\n• 1단계: 아미노산 + ATP → aminoacyl-adenylate(aminoacyl-AMP) + PPi\n• 2단계: aminoacyl기를 tRNA 3′ 끝 A의 2′ 또는 3′-OH로 → aminoacyl-tRNA + AMP\n• Ile-tRNA synthetase는 활성자리에서 큰 아미노산을 배제하고, 따로 있는 편집 자리에서 잘못 붙은 Val-AMP·Val-tRNA^Ile를 가수분해\n• 이 두 번 거르기로 오류율이 약 1/40,000로 낮아짐\n\n✅ 채점 키워드: aminoacyl-AMP(ATP → PPi) · tRNA 3′ A에 ester · 2단계 체(double sieve) · 가수분해 자리에서 Val-AMP·Val-tRNA 제거 · 오류 1/40,000"
+  },
+  {
+   "id": 8,
+   "question": "[기말 예상 ★★★ · 단백질 합성 기전] 세균 번역 개시 과정을 30S, IF-1·2·3, Shine-Dalgarno 서열, fMet-tRNA^fMet을 넣어 단계별로 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "IF-3 = 30S·50S 해리 · IF-1 = A자리 차단 · Shine-Dalgarno ↔ 16S rRNA 3′ 끝 · IF-2(GTP)가 fMet-tRNA를 P자리로 · 50S 결합·GTP 가수분해 → 70S 개시 복합체"
+   ],
+   "explanation": "모범답안:\n• IF-3가 30S를 50S에서 떼어 놓고, IF-1이 A자리를 막는다\n• mRNA의 Shine-Dalgarno 서열이 16S rRNA 3′ 끝과 염기쌍 → 개시 AUG가 P자리에 놓임\n• IF-2·GTP가 fMet-tRNA^fMet을 P자리 AUG로 데려옴(fMet = formyl-Met)\n• 50S가 붙으며 IF-2의 GTP 가수분해, 개시인자들 방출 → 70S 개시 복합체\n\n✅ 채점 키워드: IF-3 = 30S·50S 해리 · IF-1 = A자리 차단 · Shine-Dalgarno ↔ 16S rRNA 3′ 끝 · IF-2(GTP)가 fMet-tRNA를 P자리로 · 50S 결합·GTP 가수분해 → 70S 개시 복합체"
+  },
+  {
+   "id": 9,
+   "question": "[기말 예상 ★★★ · 단백질 합성 기전] 번역 연장의 3단계(EF-Tu, peptidyl transferase, EF-G)를 GTP 사용과 함께 설명하고, peptidyl transferase가 ribozyme인 근거를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "EF-Tu·GTP가 aminoacyl-tRNA → A자리 · 코돈 맞으면 GTP 가수분해·EF-Ts 재생 · 23S rRNA가 펩타이드 결합 촉매 · EF-G·GTP 전위 · 연장 1회 GTP 2개"
+   ],
+   "explanation": "모범답안:\n• ① EF-Tu·GTP·aminoacyl-tRNA가 A자리로, 코돈–안티코돈이 맞으면 GTP 가수분해 후 EF-Tu·GDP 방출(EF-Ts가 재생)\n• ② peptidyl transferase: P자리 사슬을 A자리 아미노산의 아미노기로 옮겨 펩타이드 결합\n• ③ EF-G·GTP가 리보솜을 한 코돈 이동(전위): A → P, P → E\n• 펩타이드 결합 형성 자리에는 단백질이 없고 23S rRNA만 있다 → ribozyme\n• 연장 1회 GTP 2개 + 아미노산 활성화 ATP 2당량 = 고에너지 결합 4개\n\n✅ 채점 키워드: EF-Tu·GTP가 aminoacyl-tRNA → A자리 · 코돈 맞으면 GTP 가수분해·EF-Ts 재생 · 23S rRNA가 펩타이드 결합 촉매 · EF-G·GTP 전위 · 연장 1회 GTP 2개"
+  },
+  {
+   "id": 10,
+   "question": "[기말 예상 ★★ · 단백질 합성 기전] 유전암호의 특징(축퇴성·겹치지 않음·보편성·wobble)을 쓰고, wobble 가설로 61개 코돈을 32개보다 적은 tRNA로 읽는 이유를 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "삼중 코돈 · 64개 중 61 아미노산·3 종결 · 축퇴 · 코돈 3번째·안티코돈 1번째 느슨 · inosine(I) = U·C·A 짝 · 최소 32 tRNA"
+   ],
+   "explanation": "모범답안:\n• 삼중 코돈, 겹치지 않고 띄어 읽지 않음, 64개 중 61개가 아미노산, 3개(UAA·UAG·UGA)는 종결, 거의 보편적\n• 축퇴: 아미노산 하나에 코돈 여러 개(대개 3번째 염기만 다름)\n• wobble: 코돈 3번째와 안티코돈 1번째(5′) 염기의 짝은 느슨 — G는 U·C, inosine은 U·C·A와 짝\n• 그래서 tRNA 하나가 여러 코돈을 읽어 61개 코돈에 최소 32개 tRNA면 충분\n\n✅ 채점 키워드: 삼중 코돈 · 64개 중 61 아미노산·3 종결 · 축퇴 · 코돈 3번째·안티코돈 1번째 느슨 · inosine(I) = U·C·A 짝 · 최소 32 tRNA"
+  },
+  {
+   "id": 11,
+   "question": "[기말 예상 ★★ · 단백질 합성 기전] 번역 후 단백질이 소포체로 가는 과정(신호 서열 → SRP → 수용체 → translocon)을 단계별로 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "N말단 신호 서열 · SRP(GTP) 결합·번역 일시 정지 · SRP 수용체(ER) · translocon(Sec61) · 신호 펩티다아제 · 공동번역 수송"
+   ],
+   "explanation": "모범답안:\n• N말단 소수성 신호 서열이 리보솜에서 나오면 SRP(signal recognition particle)가 결합 → 번역 일시 정지\n• SRP–리보솜이 ER 막의 SRP 수용체로(둘 다 GTP 결합)\n• 리보솜이 translocon(Sec61)에 붙고 GTP 가수분해로 SRP 방출 → 번역 재개, 사슬이 ER 내강으로\n• signal peptidase가 신호 서열 제거 → 당화·접힘 → Golgi\n\n✅ 채점 키워드: N말단 신호 서열 · SRP(GTP) 결합·번역 일시 정지 · SRP 수용체(ER) · translocon(Sec61) · 신호 펩티다아제 · 공동번역 수송"
+  },
+  {
+   "id": 12,
+   "question": "[기말 예상 ★★★ · 단백질 합성 기전] 유비퀴틴–프로테아솜에 의한 단백질 분해 과정을 E1·E2·E3와 26S 프로테아솜으로 쓰고, bortezomib의 표적을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "E1(ATP 활성화, thioester) · E2(conjugating) · E3(ligase, 기질 인식) · Lys48 다중유비퀴틴 · 26S(19S 조절 + 20S 핵심) · N-말단 규칙 · bortezomib = 20S β5 저해 · 다발성 골수종"
+   ],
+   "explanation": "모범답안:\n• E1: ubiquitin C말단을 ATP로 활성화해 자기 Cys와 thioester\n• E2: ubiquitin을 넘겨받음\n• E3: 기질 단백질을 골라 Lys에 ubiquitin 연결 → 반복해 Lys48 다중유비퀴틴 사슬\n• 26S 프로테아솜: 19S 조절 입자가 인식·펼침(ATP), 20S 핵심이 짧은 펩타이드로 분해\n• N말단 아미노산이 반감기를 정함(N-end rule)\n• bortezomib: 20S의 β5(chymotrypsin 유사) 활성을 저해 → 다발성 골수종 치료(일반 지식 ⓘ)\n\n✅ 채점 키워드: E1(ATP 활성화, thioester) · E2(conjugating) · E3(ligase, 기질 인식) · Lys48 다중유비퀴틴 · 26S(19S 조절 + 20S 핵심) · N-말단 규칙 · bortezomib = 20S β5 저해 · 다발성 골수종\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  },
+  {
+   "id": 13,
+   "question": "[기말 예상 ★ · 단백질 합성 기전] 번역 후 수식 5가지를 쓰고 각각 예를 드시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "N-formylMet 제거 · 인산화(Ser·Thr·Tyr) · 당화 · 지질 부착(prenylation·palmitoylation, Ras) · 이황화 결합 · 단백질 분해 가공(zymogen, insulin) · γ-carboxylation(비타민 K)"
+   ],
+   "explanation": "모범답안:\n• N말단 fMet·Met 제거, 신호 서열 절단\n• 인산화(Ser·Thr·Tyr), 메틸화·아세틸화\n• 당화(N-연결 Asn, O-연결 Ser/Thr)\n• 지질 부착: farnesylation(Ras), palmitoylation, GPI anchor\n• γ-carboxylation(혈액응고인자, 비타민 K, warfarin이 방해)\n• 단백질 분해 가공(proinsulin → insulin, zymogen 활성화), 이황화 결합\n\n✅ 채점 키워드: N-formylMet 제거 · 인산화(Ser·Thr·Tyr) · 당화 · 지질 부착(prenylation·palmitoylation, Ras) · 이황화 결합 · 단백질 분해 가공(zymogen, insulin) · γ-carboxylation(비타민 K)"
+  },
+  {
+   "id": 14,
+   "question": "[기말 예상 ★★★ · DNA 복제·토포아이소머레이스] 대장균 DNA 복제 분기점에서 작용하는 효소·단백질을 순서대로 쓰고 선도가닥·지연가닥 합성을 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "DnaA(oriC) · DnaB helicase · SSB · DNA gyrase · primase(DnaG) · Pol III(β-sliding clamp) · Okazaki 절편 · Pol I(primer 제거, 5′→3′ exonuclease) · DNA ligase(NAD⁺)"
+   ],
+   "explanation": "모범답안:\n• 개시: DnaA가 oriC에 결합해 DNA를 풀고 DnaB helicase를 적재\n• helicase가 이중나선을 풀고 SSB가 단일가닥 보호, DNA gyrase가 앞쪽 양성 초나선 해소\n• primase(DnaG)가 RNA primer 합성\n• Pol III(β clamp로 연속성↑)가 5′→3′ 방향으로: 선도가닥은 연속, 지연가닥은 Okazaki 절편(1–2 kb)\n• Pol I이 5′→3′ exonuclease로 primer를 제거하고 DNA로 채움 → DNA ligase(대장균은 NAD⁺)가 틈 연결\n\n✅ 채점 키워드: DnaA(oriC) · DnaB helicase · SSB · DNA gyrase · primase(DnaG) · Pol III(β-sliding clamp) · Okazaki 절편 · Pol I(primer 제거, 5′→3′ exonuclease) · DNA ligase(NAD⁺)"
+  },
+  {
+   "id": 15,
+   "question": "[기말 예상 ★★★ · DNA 복제·토포아이소머레이스] DNA polymerase의 3′→5′ exonuclease 교정 기능과 복제의 높은 정확도가 만들어지는 단계들을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "염기쌍 기하 선택(10⁻⁴~10⁻⁵) · 3′→5′ exonuclease 교정(×10²~10³) · 불일치 복구(×10²~10³) · 최종 10⁻⁹~10⁻¹⁰"
+   ],
+   "explanation": "모범답안:\n• ① 활성자리에서 올바른 염기쌍 모양만 맞음 → 오류 10⁻⁴~10⁻⁵\n• ② 잘못 넣으면 3′→5′ exonuclease 자리로 옮겨 제거(교정) → 100–1000배\n• ③ 복제 후 불일치 복구(methyl-directed mismatch repair) → 다시 100–1000배\n• 최종 오류 약 10⁻⁹~10⁻¹⁰ / 염기\n\n✅ 채점 키워드: 염기쌍 기하 선택(10⁻⁴~10⁻⁵) · 3′→5′ exonuclease 교정(×10²~10³) · 불일치 복구(×10²~10³) · 최종 10⁻⁹~10⁻¹⁰"
+  },
+  {
+   "id": 16,
+   "question": "[기말 예상 ★★★ · DNA 복제·토포아이소머레이스] 텔로머레이스의 구조·작용 기전을 쓰고, 암과 노화에서의 의미를 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "역전사효소(TERT) + 내장 RNA 주형 · 3′ 돌출 연장(TTAGGG) · 끝 복제 문제 해결 · 체세포 활성 낮음 → 단축 · 암세포 재활성"
+   ],
+   "explanation": "모범답안:\n• 선형 염색체는 지연가닥 끝 primer 자리를 채우지 못해 복제마다 짧아진다(끝 복제 문제)\n• 텔로머레이스 = 단백질 역전사효소(TERT) + 주형 RNA\n• 자기 RNA를 주형으로 3′ 돌출 끝에 TTAGGG 반복을 덧붙인다 → 지연가닥은 primase·Pol로 채움\n• 체세포는 활성이 낮아 텔로미어가 짧아지며 노화\n• 대부분의 암세포는 텔로머레이스를 재활성화해 무한 분열\n\n✅ 채점 키워드: 역전사효소(TERT) + 내장 RNA 주형 · 3′ 돌출 연장(TTAGGG) · 끝 복제 문제 해결 · 체세포 활성 낮음 → 단축 · 암세포 재활성"
+  },
+  {
+   "id": 17,
+   "question": "[기말 예상 ★★★ · DNA 복제·토포아이소머레이스] topoisomerase I과 II의 작용 차이(절단 가닥·ATP·연결수 변화)를 쓰고, 각각을 표적으로 하는 약물을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "topo I = 한 가닥 절단·ATP 불필요·Lk ±1 · topo II = 두 가닥 절단·ATP·Lk ±2 · gyrase = 음성 초나선 도입 · quinolone(ciprofloxacin)·novobiocin = gyrase · camptothecin·topotecan·irinotecan = topo I · etoposide·doxorubicin = topo II"
+   ],
+   "explanation": "모범답안:\n• topo I: 한 가닥을 잘라 회전시킨 뒤 다시 붙임, ATP 불필요, 연결수(Lk) 1씩 변화\n• topo II: 두 가닥을 잘라 다른 이중나선을 통과시킴, ATP 필요, Lk 2씩 변화\n• 세균 DNA gyrase(topo II)는 ATP로 음성 초나선을 넣는다\n• 약물: ciprofloxacin·nalidixic acid(gyrase 절단 복합체 안정화), novobiocin(gyrase ATP 자리)\n• 항암제: camptothecin·topotecan·irinotecan(인간 topo I), etoposide·doxorubicin(인간 topo II) → 절단 복합체를 붙잡아 DNA 끊김 유발\n\n✅ 채점 키워드: topo I = 한 가닥 절단·ATP 불필요·Lk ±1 · topo II = 두 가닥 절단·ATP·Lk ±2 · gyrase = 음성 초나선 도입 · quinolone(ciprofloxacin)·novobiocin = gyrase · camptothecin·topotecan·irinotecan = topo I · etoposide·doxorubicin = topo II"
+  },
+  {
+   "id": 18,
+   "question": "[기말 예상 ★★ · DNA 복제·토포아이소머레이스] 연결수(Lk), 꼬임(Tw), 감김(Wr)의 관계를 쓰고, 세포 DNA가 음성 초나선 상태인 의미를 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "Lk = Tw + Wr · 음성 초나선 = 덜 감김(σ ≈ −0.06) · 가닥 분리 쉬움(복제·전사) · 뉴클레오솜(진핵)"
+   ],
+   "explanation": "모범답안:\n• Lk = Tw + Wr, 위상 변화 없이 가닥을 끊지 않으면 Lk는 일정\n• 음성 초나선: Lk가 이완 상태보다 작음(세포 DNA σ ≈ −0.05~−0.07)\n• 덜 감긴 DNA는 가닥 분리가 쉬워 복제·전사 개시에 유리\n• 진핵은 뉴클레오솜에 감기며 음성 초나선을 저장\n\n✅ 채점 키워드: Lk = Tw + Wr · 음성 초나선 = 덜 감김(σ ≈ −0.06) · 가닥 분리 쉬움(복제·전사) · 뉴클레오솜(진핵)"
+  },
+  {
+   "id": 19,
+   "question": "[기말 예상 ★ · DNA 복제·토포아이소머레이스] 염색체 구조를 DNA → 뉴클레오솜 → 30 nm 섬유 → 고리 영역 순으로 쓰고, 히스톤 8량체의 구성을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "히스톤 8량체 H2A·H2B·H3·H4 각 2 · 약 147 bp 감김 · H1 연결 · 30 nm · SMC(cohesin·condensin) 고리"
+   ],
+   "explanation": "모범답안:\n• 뉴클레오솜: H2A·H2B·H3·H4 각 2분자(8량체)에 DNA 약 147 bp가 1.7바퀴 감김\n• 연결 DNA + H1 → 30 nm 섬유\n• SMC 단백질(cohesin·condensin)이 고리 영역을 만들어 염색체로 응축\n\n✅ 채점 키워드: 히스톤 8량체 H2A·H2B·H3·H4 각 2 · 약 147 bp 감김 · H1 연결 · 30 nm · SMC(cohesin·condensin) 고리"
+  },
+  {
+   "id": 20,
+   "question": "[기말 예상 ★★★ · DNA 손상·복구·질병] 자외선이 만드는 DNA 손상 2가지를 쓰고, 이를 고치는 세 가지 방식(광회복·NER·translesion)을 쓰시오. 색소성 건피증(XP)과도 연결하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "cyclobutane pyrimidine dimer · (6-4) photoproduct · photolyase(FADH⁻, 빛) · 뉴클레오타이드 절제 복구(excinuclease, 12–13/27–29 nt) · Pol V·SOS · XP = NER 결손 · 피부암"
+   ],
+   "explanation": "모범답안:\n• 손상: 인접 피리미딘의 cyclobutane dimer(주로 T=T), (6-4) photoproduct\n• 직접 복구: DNA photolyase(FADH⁻·발색단)가 빛 에너지로 dimer 고리를 끊음(사람에는 없음)\n• NER: excinuclease가 손상 양쪽을 잘라 올리고(세균 12–13, 사람 27–29 nt) 제거 → Pol·ligase\n• 복구 전 복제되면 SOS 반응의 오류 유발 Pol V(translesion)\n• 색소성 건피증(XP): NER 유전자(XPA~XPG) 결손 → 햇빛에 극도로 민감, 피부암\n\n✅ 채점 키워드: cyclobutane pyrimidine dimer · (6-4) photoproduct · photolyase(FADH⁻, 빛) · 뉴클레오타이드 절제 복구(excinuclease, 12–13/27–29 nt) · Pol V·SOS · XP = NER 결손 · 피부암"
+  }
+ ]
+}

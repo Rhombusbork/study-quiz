@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-33",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 성분·성분 계열",
+ "title": "33. ⑤ 성분 계열 · 전초류~피류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "주성분이 chromone·coumarin인 생약은?",
+   "choices": [
+    "음양곽",
+    "빈카",
+    "대마",
+    "박하",
+    "인진호"
+   ],
+   "answer": "인진호",
+   "explanation": "보기 풀이\n✔ 인진호: chromone·coumarin\n✗ 박하: monoterpenoid(정유)\n✗ 대마: cannabinoid\n✗ 음양곽: flavonoid glycoside\n✗ 빈카: indole alkaloid"
+  },
+  {
+   "id": 2,
+   "question": "현초의 주성분 계열은?",
+   "choices": [
+    "piperidine alkaloid",
+    "sesquiterpenoid",
+    "tannin",
+    "indole alkaloid",
+    "chromone·coumarin"
+   ],
+   "answer": "tannin",
+   "explanation": "현초 → tannin: geraniin, corilagin, ellagitannin, quercetin"
+  },
+  {
+   "id": 3,
+   "question": "주성분이 tannin인 생약은?",
+   "choices": [
+    "인진호",
+    "현초",
+    "박하",
+    "마황",
+    "음양곽"
+   ],
+   "answer": "현초",
+   "explanation": "보기 풀이\n✔ 현초: tannin\n✗ 마황: phenylethylamine alkaloid\n✗ 인진호: chromone·coumarin\n✗ 음양곽: flavonoid glycoside\n✗ 박하: monoterpenoid(정유)"
+  },
+  {
+   "id": 4,
+   "question": "히페리시초의 주성분 계열은?",
+   "choices": [
+    "cannabinoid",
+    "piperidine alkaloid",
+    "tannin",
+    "indole alkaloid",
+    "naphthodianthrone"
+   ],
+   "answer": "naphthodianthrone",
+   "explanation": "히페리시초 → naphthodianthrone: hypericin, pseudohypericin, hyperforin, hyperoside"
+  },
+  {
+   "id": 5,
+   "question": "주성분이 naphthodianthrone인 생약은?",
+   "choices": [
+    "로벨리아초",
+    "히페리시초",
+    "음양곽",
+    "인진호",
+    "박하"
+   ],
+   "answer": "히페리시초",
+   "explanation": "보기 풀이\n✔ 히페리시초: naphthodianthrone\n✗ 음양곽: flavonoid glycoside\n✗ 로벨리아초: piperidine alkaloid\n✗ 박하: monoterpenoid(정유)\n✗ 인진호: chromone·coumarin"
+  },
+  {
+   "id": 6,
+   "question": "다엽의 주성분 계열은?",
+   "choices": [
+    "강심배당체(cardenolide)",
+    "biflavonoid·diterpene lactone",
+    "catechin·purine alkaloid",
+    "imidazole alkaloid",
+    "phenolic glycoside"
+   ],
+   "answer": "catechin·purine alkaloid",
+   "explanation": "다엽 → catechin·purine alkaloid: (+)-catechin, (-)-epicatechin, (-)-epigallocatechin gallate(EGCG), theaflavin"
+  },
+  {
+   "id": 7,
+   "question": "주성분이 catechin·purine alkaloid인 생약은?",
+   "choices": [
+    "센나엽",
+    "다엽",
+    "코카엽",
+    "야보란디엽",
+    "은행엽"
+   ],
+   "answer": "다엽",
+   "explanation": "보기 풀이\n✔ 다엽: catechin·purine alkaloid\n✗ 은행엽: biflavonoid·diterpene lactone\n✗ 코카엽: tropane alkaloid\n✗ 센나엽: dianthrone glycoside\n✗ 야보란디엽: imidazole alkaloid"
+  },
+  {
+   "id": 8,
+   "question": "디기탈리스엽의 주성분 계열은?",
+   "choices": [
+    "catechin·purine alkaloid",
+    "dianthrone glycoside",
+    "강심배당체(cardenolide)",
+    "tropane alkaloid",
+    "phenolic glycoside"
+   ],
+   "answer": "강심배당체(cardenolide)",
+   "explanation": "디기탈리스엽 → 강심배당체(cardenolide): digitoxin, gitoxin, lanatoside A~C, digoxin"
+  },
+  {
+   "id": 9,
+   "question": "주성분이 강심배당체(cardenolide)인 생약은?",
+   "choices": [
+    "코카엽",
+    "우바우르시",
+    "디기탈리스엽",
+    "센나엽",
+    "다엽"
+   ],
+   "answer": "디기탈리스엽",
+   "explanation": "보기 풀이\n✔ 디기탈리스엽: 강심배당체(cardenolide)\n✗ 센나엽: dianthrone glycoside\n✗ 다엽: catechin·purine alkaloid\n✗ 우바우르시: phenolic glycoside\n✗ 코카엽: tropane alkaloid"
+  },
+  {
+   "id": 10,
+   "question": "센나엽의 주성분 계열은?",
+   "choices": [
+    "imidazole alkaloid",
+    "dianthrone glycoside",
+    "catechin·purine alkaloid",
+    "phenolic glycoside",
+    "강심배당체(cardenolide)"
+   ],
+   "answer": "dianthrone glycoside",
+   "explanation": "센나엽 → dianthrone glycoside: sennoside A~B, sennoside C~G, rhein, aloe-emodin"
+  },
+  {
+   "id": 11,
+   "question": "주성분이 dianthrone glycoside인 생약은?",
+   "choices": [
+    "다엽",
+    "우바우르시",
+    "디기탈리스엽",
+    "센나엽",
+    "은행엽"
+   ],
+   "answer": "센나엽",
+   "explanation": "보기 풀이\n✔ 센나엽: dianthrone glycoside\n✗ 디기탈리스엽: 강심배당체(cardenolide)\n✗ 은행엽: biflavonoid·diterpene lactone\n✗ 우바우르시: phenolic glycoside\n✗ 다엽: catechin·purine alkaloid"
+  },
+  {
+   "id": 12,
+   "question": "야보란디엽의 주성분 계열은?",
+   "choices": [
+    "biflavonoid·diterpene lactone",
+    "phenolic glycoside",
+    "강심배당체(cardenolide)",
+    "dianthrone glycoside",
+    "imidazole alkaloid"
+   ],
+   "answer": "imidazole alkaloid",
+   "explanation": "야보란디엽 → imidazole alkaloid: pilocarpine, isopilocarpine, pilocarpidine"
+  },
+  {
+   "id": 13,
+   "question": "주성분이 imidazole alkaloid인 생약은?",
+   "choices": [
+    "센나엽",
+    "우바우르시",
+    "디기탈리스엽",
+    "다엽",
+    "야보란디엽"
+   ],
+   "answer": "야보란디엽",
+   "explanation": "보기 풀이\n✔ 야보란디엽: imidazole alkaloid\n✗ 다엽: catechin·purine alkaloid\n✗ 우바우르시: phenolic glycoside\n✗ 센나엽: dianthrone glycoside\n✗ 디기탈리스엽: 강심배당체(cardenolide)"
+  },
+  {
+   "id": 14,
+   "question": "우바우르시의 주성분 계열은?",
+   "choices": [
+    "tropane alkaloid",
+    "dianthrone glycoside",
+    "imidazole alkaloid",
+    "phenolic glycoside",
+    "catechin·purine alkaloid"
+   ],
+   "answer": "phenolic glycoside",
+   "explanation": "우바우르시 → phenolic glycoside: arbutin, methylarbutin, hydroquinone, gallic acid"
+  },
+  {
+   "id": 15,
+   "question": "주성분이 phenolic glycoside인 생약은?",
+   "choices": [
+    "센나엽",
+    "다엽",
+    "야보란디엽",
+    "은행엽",
+    "우바우르시"
+   ],
+   "answer": "우바우르시",
+   "explanation": "보기 풀이\n✔ 우바우르시: phenolic glycoside\n✗ 야보란디엽: imidazole alkaloid\n✗ 센나엽: dianthrone glycoside\n✗ 다엽: catechin·purine alkaloid\n✗ 은행엽: biflavonoid·diterpene lactone"
+  },
+  {
+   "id": 16,
+   "question": "은행엽의 주성분 계열은?",
+   "choices": [
+    "tropane alkaloid",
+    "phenolic glycoside",
+    "dianthrone glycoside",
+    "catechin·purine alkaloid",
+    "biflavonoid·diterpene lactone"
+   ],
+   "answer": "biflavonoid·diterpene lactone",
+   "explanation": "은행엽 → biflavonoid·diterpene lactone: amentoflavone, ginkgetin, bilobetin, quercetin"
+  },
+  {
+   "id": 17,
+   "question": "주성분이 biflavonoid·diterpene lactone인 생약은?",
+   "choices": [
+    "은행엽",
+    "센나엽",
+    "우바우르시",
+    "야보란디엽",
+    "다엽"
+   ],
+   "answer": "은행엽",
+   "explanation": "보기 풀이\n✔ 은행엽: biflavonoid·diterpene lactone\n✗ 우바우르시: phenolic glycoside\n✗ 다엽: catechin·purine alkaloid\n✗ 야보란디엽: imidazole alkaloid\n✗ 센나엽: dianthrone glycoside"
+  },
+  {
+   "id": 18,
+   "question": "코카엽의 주성분 계열은?",
+   "choices": [
+    "phenolic glycoside",
+    "tropane alkaloid",
+    "강심배당체(cardenolide)",
+    "biflavonoid·diterpene lactone",
+    "imidazole alkaloid"
+   ],
+   "answer": "tropane alkaloid",
+   "explanation": "코카엽 → tropane alkaloid: (-)-cocaine, cinnamoylcocaine, truxilline, tropacocaine"
+  },
+  {
+   "id": 19,
+   "question": "주성분이 tropane alkaloid인 생약은?",
+   "choices": [
+    "센나엽",
+    "야보란디엽",
+    "코카엽",
+    "다엽",
+    "우바우르시"
+   ],
+   "answer": "코카엽",
+   "explanation": "보기 풀이\n✔ 코카엽: tropane alkaloid\n✗ 다엽: catechin·purine alkaloid\n✗ 센나엽: dianthrone glycoside\n✗ 야보란디엽: imidazole alkaloid\n✗ 우바우르시: phenolic glycoside"
+  },
+  {
+   "id": 20,
+   "question": "계피의 주성분 계열은?",
+   "choices": [
+    "quinoline alkaloid",
+    "prenylflavonoid·benzofuran",
+    "neolignan",
+    "phenylpropanoid(정유)",
+    "diterpene alkaloid(taxane)"
+   ],
+   "answer": "phenylpropanoid(정유)",
+   "explanation": "계피 → phenylpropanoid(정유): cinnamaldehyde, cinnamyl acetate, cinnamic acid, cinnzeylanine"
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+  "deckId": "biochem2-07",
+  "subject": "생화학",
+  "title": "07. 활성산소와 미토콘드리아 질환 · P/O 비",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[14. 활성산소와 미토콘드리아 질환 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. superoxide를 H₂O₂로, H₂O₂를 물로 바꾸는 효소는?",
+      "answer": [
+        "superoxide dismutase, glutathione peroxidase다."
+      ],
+      "keywords": [
+        "superoxide dismutase",
+        "glutathione peroxidase"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: superoxide dismutase, glutathione peroxidase\n\n모범 답: superoxide dismutase, glutathione peroxidase다.\n\n— 개념 시트 —\n서술 문제 미토콘드리아에서 활성산소(ROS)가 생기는 자리와 이를 없애는 효소, 미토콘드리아 DNA 돌연변이 질환을 쓰시오.\n원리 전자 하나가 새면 O₂가 superoxide가 된다.\n답안\n1. Complex I·III의 semiquinone이 O₂에 전자 하나를 주어 superoxide(O₂·⁻)가 생긴다.\n2. superoxide dismutase가 H₂O₂로 바꾸고, glutathione peroxidase가 물로 없앤다(GSSG는 NADPH로 재환원).\n3. 미토콘드리아 DNA는 모계로만 유전되고 13개 단백질을 암호화한다.\n4. LHON(레버 시신경병증)은 Complex I 유전자의 점돌연변이로 시신경이 손상된다. ⓘ\n질문 사슬\n1. ROS가 생기는 두 복합체와, 전자를 새게 하는 중간체는? → 답: Complex I·III의 semiquinone이다.\n2. superoxide를 H₂O₂로, H₂O₂를 물로 바꾸는 효소는? → 답: superoxide dismutase, glutathione peroxidase다.\n3. 미토콘드리아 DNA의 유전 방식은? → 답: 모계 유전이다.\n4. 시신경이 손상되는 미토콘드리아 질환과 돌연변이 복합체는? → 답: LHON, Complex I 유전자다.\n📌 예상 ★★"
+    },
+    {
+      "id": 2,
+      "question": "[14. 활성산소와 미토콘드리아 질환 (19장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. 미토콘드리아 DNA의 유전 방식은?",
+      "answer": [
+        "모계 유전이다."
+      ],
+      "keywords": [
+        "모계"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 모계\n\n모범 답: 모계 유전이다.\n\n— 개념 시트 —\n서술 문제 미토콘드리아에서 활성산소(ROS)가 생기는 자리와 이를 없애는 효소, 미토콘드리아 DNA 돌연변이 질환을 쓰시오.\n원리 전자 하나가 새면 O₂가 superoxide가 된다.\n답안\n1. Complex I·III의 semiquinone이 O₂에 전자 하나를 주어 superoxide(O₂·⁻)가 생긴다.\n2. superoxide dismutase가 H₂O₂로 바꾸고, glutathione peroxidase가 물로 없앤다(GSSG는 NADPH로 재환원).\n3. 미토콘드리아 DNA는 모계로만 유전되고 13개 단백질을 암호화한다.\n4. LHON(레버 시신경병증)은 Complex I 유전자의 점돌연변이로 시신경이 손상된다. ⓘ\n질문 사슬\n1. ROS가 생기는 두 복합체와, 전자를 새게 하는 중간체는? → 답: Complex I·III의 semiquinone이다.\n2. superoxide를 H₂O₂로, H₂O₂를 물로 바꾸는 효소는? → 답: superoxide dismutase, glutathione peroxidase다.\n3. 미토콘드리아 DNA의 유전 방식은? → 답: 모계 유전이다.\n4. 시신경이 손상되는 미토콘드리아 질환과 돌연변이 복합체는? → 답: LHON, Complex I 유전자다.\n📌 예상 ★★"
+    },
+    {
+      "id": 3,
+      "question": "[14. 활성산소와 미토콘드리아 질환 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 시신경이 손상되는 미토콘드리아 질환과 돌연변이 복합체는?",
+      "answer": [
+        "LHON, Complex I 유전자다."
+      ],
+      "keywords": [
+        "LHON",
+        "Complex I"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: LHON, Complex I\n\n모범 답: LHON, Complex I 유전자다.\n\n— 개념 시트 —\n서술 문제 미토콘드리아에서 활성산소(ROS)가 생기는 자리와 이를 없애는 효소, 미토콘드리아 DNA 돌연변이 질환을 쓰시오.\n원리 전자 하나가 새면 O₂가 superoxide가 된다.\n답안\n1. Complex I·III의 semiquinone이 O₂에 전자 하나를 주어 superoxide(O₂·⁻)가 생긴다.\n2. superoxide dismutase가 H₂O₂로 바꾸고, glutathione peroxidase가 물로 없앤다(GSSG는 NADPH로 재환원).\n3. 미토콘드리아 DNA는 모계로만 유전되고 13개 단백질을 암호화한다.\n4. LHON(레버 시신경병증)은 Complex I 유전자의 점돌연변이로 시신경이 손상된다. ⓘ\n질문 사슬\n1. ROS가 생기는 두 복합체와, 전자를 새게 하는 중간체는? → 답: Complex I·III의 semiquinone이다.\n2. superoxide를 H₂O₂로, H₂O₂를 물로 바꾸는 효소는? → 답: superoxide dismutase, glutathione peroxidase다.\n3. 미토콘드리아 DNA의 유전 방식은? → 답: 모계 유전이다.\n4. 시신경이 손상되는 미토콘드리아 질환과 돌연변이 복합체는? → 답: LHON, Complex I 유전자다.\n📌 예상 ★★"
+    },
+    {
+      "id": 4,
+      "question": "[14. 활성산소와 미토콘드리아 질환 (19장)] 전체 서술: 미토콘드리아에서 활성산소(ROS)가 생기는 자리와 이를 없애는 효소, 미토콘드리아 DNA 돌연변이 질환을 쓰시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. Complex I·III의 semiquinone이 O₂에 전자 하나를 주어 superoxide(O₂·⁻)가 생긴다.\n2. superoxide dismutase가 H₂O₂로 바꾸고, glutathione peroxidase가 물로 없앤다(GSSG는 NADPH로 재환원).\n3. 미토콘드리아 DNA는 모계로만 유전되고 13개 단백질을 암호화한다.\n4. LHON(레버 시신경병증)은 Complex I 유전자의 점돌연변이로 시신경이 손상된다. ⓘ"
+      ],
+      "keywords": [
+        "I·III",
+        "semiquinone",
+        "superoxide(O₂·⁻)",
+        "superoxide dismutase",
+        "glutathione peroxidase",
+        "NADPH",
+        "모계",
+        "LHON",
+        "Complex I"
+      ],
+      "explanation": "핵심어: I·III, semiquinone, superoxide(O₂·⁻), superoxide dismutase, glutathione peroxidase, NADPH, 모계, LHON, Complex I\n\n모범 답:\n1. Complex I·III의 semiquinone이 O₂에 전자 하나를 주어 superoxide(O₂·⁻)가 생긴다.\n2. superoxide dismutase가 H₂O₂로 바꾸고, glutathione peroxidase가 물로 없앤다(GSSG는 NADPH로 재환원).\n3. 미토콘드리아 DNA는 모계로만 유전되고 13개 단백질을 암호화한다.\n4. LHON(레버 시신경병증)은 Complex I 유전자의 점돌연변이로 시신경이 손상된다. ⓘ\n\n— 개념 시트 —\n서술 문제 미토콘드리아에서 활성산소(ROS)가 생기는 자리와 이를 없애는 효소, 미토콘드리아 DNA 돌연변이 질환을 쓰시오.\n원리 전자 하나가 새면 O₂가 superoxide가 된다.\n답안\n1. Complex I·III의 semiquinone이 O₂에 전자 하나를 주어 superoxide(O₂·⁻)가 생긴다.\n2. superoxide dismutase가 H₂O₂로 바꾸고, glutathione peroxidase가 물로 없앤다(GSSG는 NADPH로 재환원).\n3. 미토콘드리아 DNA는 모계로만 유전되고 13개 단백질을 암호화한다.\n4. LHON(레버 시신경병증)은 Complex I 유전자의 점돌연변이로 시신경이 손상된다. ⓘ\n질문 사슬\n1. ROS가 생기는 두 복합체와, 전자를 새게 하는 중간체는? → 답: Complex I·III의 semiquinone이다.\n2. superoxide를 H₂O₂로, H₂O₂를 물로 바꾸는 효소는? → 답: superoxide dismutase, glutathione peroxidase다.\n3. 미토콘드리아 DNA의 유전 방식은? → 답: 모계 유전이다.\n4. 시신경이 손상되는 미토콘드리아 질환과 돌연변이 복합체는? → 답: LHON, Complex I 유전자다.\n📌 예상 ★★"
+    },
+    {
+      "id": 5,
+      "question": "[15. P/O 비 (19장)] 빈칸 4개를 순서대로 쓰시오 (쉼표로 구분)\nQ. NADH 전자쌍이 퍼내는 총 H⁺ 수는?\n\nNADH 전자쌍은 Complex I （①）, III （②）, IV （③）로 모두 （④）를 퍼낸다.",
+      "answer": [
+        "4, 4, 2, 10 H⁺",
+        "4,4,2,10 H⁺",
+        "4 4 2 10 H⁺",
+        "44210 H⁺",
+        "4,4,2,10H⁺",
+        "44210H⁺"
+      ],
+      "keywords": [
+        "4",
+        "4",
+        "2",
+        "10 H⁺"
+      ],
+      "explanation": "정답: 4, 4, 2, 10 H⁺\n\n완성 문장: NADH 전자쌍은 Complex I 「4」, III 「4」, IV 「2」로 모두 「10 H⁺」를 퍼낸다.\n\n— 개념 시트 —\n서술 문제 P/O 비가 NADH 2.5, succinate 1.5인 이유를 펌핑되는 양성자 수로 설명하시오.\n원리 ATP 1개를 만들고 운반하는 데 H⁺ 4개가 든다.\n답안\n1. NADH 전자쌍은 Complex I 4, III 4, IV 2로 모두 10 H⁺를 퍼낸다.\n2. succinate는 Complex I을 건너뛰어 6 H⁺를 퍼낸다.\n3. ATP 1개에는 ATP synthase 3 H⁺ + 운반 1 H⁺ = 4 H⁺가 필요하다.\n4. 그래서 P/O 비는 NADH가 10/4 = 2.5, succinate가 6/4 = 1.5다.\n질문 사슬\n1. NADH 전자쌍이 퍼내는 총 H⁺ 수는? → 답: 10 H⁺다.\n2. succinate 전자쌍이 퍼내는 H⁺ 수는? → 답: 6 H⁺다.\n3. ATP 1개를 만들고 운반하는 데 드는 H⁺ 수는? → 답: 4 H⁺다.\n4. NADH와 succinate의 P/O 비는? → 답: NADH 2.5, succinate 1.5다.\n📌 예상 ★"
+    },
+    {
+      "id": 6,
+      "question": "[15. P/O 비 (19장)] 빈칸에 들어갈 말은?\nQ. succinate 전자쌍이 퍼내는 H⁺ 수는?\n\nsuccinate는 Complex I을 건너뛰어 （①）를 퍼낸다.",
+      "answer": [
+        "6 H⁺",
+        "6H⁺"
+      ],
+      "keywords": [
+        "6 H⁺"
+      ],
+      "explanation": "정답: 6 H⁺\n\n완성 문장: succinate는 Complex I을 건너뛰어 「6 H⁺」를 퍼낸다.\n\n— 개념 시트 —\n서술 문제 P/O 비가 NADH 2.5, succinate 1.5인 이유를 펌핑되는 양성자 수로 설명하시오.\n원리 ATP 1개를 만들고 운반하는 데 H⁺ 4개가 든다.\n답안\n1. NADH 전자쌍은 Complex I 4, III 4, IV 2로 모두 10 H⁺를 퍼낸다.\n2. succinate는 Complex I을 건너뛰어 6 H⁺를 퍼낸다.\n3. ATP 1개에는 ATP synthase 3 H⁺ + 운반 1 H⁺ = 4 H⁺가 필요하다.\n4. 그래서 P/O 비는 NADH가 10/4 = 2.5, succinate가 6/4 = 1.5다.\n질문 사슬\n1. NADH 전자쌍이 퍼내는 총 H⁺ 수는? → 답: 10 H⁺다.\n2. succinate 전자쌍이 퍼내는 H⁺ 수는? → 답: 6 H⁺다.\n3. ATP 1개를 만들고 운반하는 데 드는 H⁺ 수는? → 답: 4 H⁺다.\n4. NADH와 succinate의 P/O 비는? → 답: NADH 2.5, succinate 1.5다.\n📌 예상 ★"
+    },
+    {
+      "id": 7,
+      "question": "[15. P/O 비 (19장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. ATP 1개를 만들고 운반하는 데 드는 H⁺ 수는?\n\nATP 1개에는 ATP synthase （①） + 운반 （②） = （③）가 필요하다.",
+      "answer": [
+        "3 H⁺, 1 H⁺, 4 H⁺",
+        "3 H⁺,1 H⁺,4 H⁺",
+        "3 H⁺ 1 H⁺ 4 H⁺",
+        "3 H⁺1 H⁺4 H⁺",
+        "3H⁺,1H⁺,4H⁺",
+        "3H⁺1H⁺4H⁺"
+      ],
+      "keywords": [
+        "3 H⁺",
+        "1 H⁺",
+        "4 H⁺"
+      ],
+      "explanation": "정답: 3 H⁺, 1 H⁺, 4 H⁺\n\n완성 문장: ATP 1개에는 ATP synthase 「3 H⁺」 + 운반 「1 H⁺」 = 「4 H⁺」가 필요하다.\n\n— 개념 시트 —\n서술 문제 P/O 비가 NADH 2.5, succinate 1.5인 이유를 펌핑되는 양성자 수로 설명하시오.\n원리 ATP 1개를 만들고 운반하는 데 H⁺ 4개가 든다.\n답안\n1. NADH 전자쌍은 Complex I 4, III 4, IV 2로 모두 10 H⁺를 퍼낸다.\n2. succinate는 Complex I을 건너뛰어 6 H⁺를 퍼낸다.\n3. ATP 1개에는 ATP synthase 3 H⁺ + 운반 1 H⁺ = 4 H⁺가 필요하다.\n4. 그래서 P/O 비는 NADH가 10/4 = 2.5, succinate가 6/4 = 1.5다.\n질문 사슬\n1. NADH 전자쌍이 퍼내는 총 H⁺ 수는? → 답: 10 H⁺다.\n2. succinate 전자쌍이 퍼내는 H⁺ 수는? → 답: 6 H⁺다.\n3. ATP 1개를 만들고 운반하는 데 드는 H⁺ 수는? → 답: 4 H⁺다.\n4. NADH와 succinate의 P/O 비는? → 답: NADH 2.5, succinate 1.5다.\n📌 예상 ★"
+    },
+    {
+      "id": 8,
+      "question": "[15. P/O 비 (19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. NADH와 succinate의 P/O 비는?\n\n그래서 P/O 비는 NADH가 10/4 = （①）, succinate가 6/4 = （②）다.",
+      "answer": [
+        "2.5, 1.5",
+        "2.5,1.5",
+        "2.5 1.5",
+        "2.51.5"
+      ],
+      "keywords": [
+        "2.5",
+        "1.5"
+      ],
+      "explanation": "정답: 2.5, 1.5\n\n완성 문장: 그래서 P/O 비는 NADH가 10/4 = 「2.5」, succinate가 6/4 = 「1.5」다.\n\n— 개념 시트 —\n서술 문제 P/O 비가 NADH 2.5, succinate 1.5인 이유를 펌핑되는 양성자 수로 설명하시오.\n원리 ATP 1개를 만들고 운반하는 데 H⁺ 4개가 든다.\n답안\n1. NADH 전자쌍은 Complex I 4, III 4, IV 2로 모두 10 H⁺를 퍼낸다.\n2. succinate는 Complex I을 건너뛰어 6 H⁺를 퍼낸다.\n3. ATP 1개에는 ATP synthase 3 H⁺ + 운반 1 H⁺ = 4 H⁺가 필요하다.\n4. 그래서 P/O 비는 NADH가 10/4 = 2.5, succinate가 6/4 = 1.5다.\n질문 사슬\n1. NADH 전자쌍이 퍼내는 총 H⁺ 수는? → 답: 10 H⁺다.\n2. succinate 전자쌍이 퍼내는 H⁺ 수는? → 답: 6 H⁺다.\n3. ATP 1개를 만들고 운반하는 데 드는 H⁺ 수는? → 답: 4 H⁺다.\n4. NADH와 succinate의 P/O 비는? → 답: NADH 2.5, succinate 1.5다.\n📌 예상 ★"
+    },
+    {
+      "id": 9,
+      "question": "[15. P/O 비 (19장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. NADH 전자쌍이 퍼내는 총 H⁺ 수는?",
+      "answer": [
+        "10 H⁺다."
+      ],
+      "keywords": [
+        "10 H⁺"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 10 H⁺\n\n모범 답: 10 H⁺다.\n\n— 개념 시트 —\n서술 문제 P/O 비가 NADH 2.5, succinate 1.5인 이유를 펌핑되는 양성자 수로 설명하시오.\n원리 ATP 1개를 만들고 운반하는 데 H⁺ 4개가 든다.\n답안\n1. NADH 전자쌍은 Complex I 4, III 4, IV 2로 모두 10 H⁺를 퍼낸다.\n2. succinate는 Complex I을 건너뛰어 6 H⁺를 퍼낸다.\n3. ATP 1개에는 ATP synthase 3 H⁺ + 운반 1 H⁺ = 4 H⁺가 필요하다.\n4. 그래서 P/O 비는 NADH가 10/4 = 2.5, succinate가 6/4 = 1.5다.\n질문 사슬\n1. NADH 전자쌍이 퍼내는 총 H⁺ 수는? → 답: 10 H⁺다.\n2. succinate 전자쌍이 퍼내는 H⁺ 수는? → 답: 6 H⁺다.\n3. ATP 1개를 만들고 운반하는 데 드는 H⁺ 수는? → 답: 4 H⁺다.\n4. NADH와 succinate의 P/O 비는? → 답: NADH 2.5, succinate 1.5다.\n📌 예상 ★"
+    },
+    {
+      "id": 10,
+      "question": "[15. P/O 비 (19장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. succinate 전자쌍이 퍼내는 H⁺ 수는?",
+      "answer": [
+        "6 H⁺다."
+      ],
+      "keywords": [
+        "6 H⁺"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 6 H⁺\n\n모범 답: 6 H⁺다.\n\n— 개념 시트 —\n서술 문제 P/O 비가 NADH 2.5, succinate 1.5인 이유를 펌핑되는 양성자 수로 설명하시오.\n원리 ATP 1개를 만들고 운반하는 데 H⁺ 4개가 든다.\n답안\n1. NADH 전자쌍은 Complex I 4, III 4, IV 2로 모두 10 H⁺를 퍼낸다.\n2. succinate는 Complex I을 건너뛰어 6 H⁺를 퍼낸다.\n3. ATP 1개에는 ATP synthase 3 H⁺ + 운반 1 H⁺ = 4 H⁺가 필요하다.\n4. 그래서 P/O 비는 NADH가 10/4 = 2.5, succinate가 6/4 = 1.5다.\n질문 사슬\n1. NADH 전자쌍이 퍼내는 총 H⁺ 수는? → 답: 10 H⁺다.\n2. succinate 전자쌍이 퍼내는 H⁺ 수는? → 답: 6 H⁺다.\n3. ATP 1개를 만들고 운반하는 데 드는 H⁺ 수는? → 답: 4 H⁺다.\n4. NADH와 succinate의 P/O 비는? → 답: NADH 2.5, succinate 1.5다.\n📌 예상 ★"
+    },
+    {
+      "id": 11,
+      "question": "[15. P/O 비 (19장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. ATP 1개를 만들고 운반하는 데 드는 H⁺ 수는?",
+      "answer": [
+        "4 H⁺다."
+      ],
+      "keywords": [
+        "4 H⁺"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 4 H⁺\n\n모범 답: 4 H⁺다.\n\n— 개념 시트 —\n서술 문제 P/O 비가 NADH 2.5, succinate 1.5인 이유를 펌핑되는 양성자 수로 설명하시오.\n원리 ATP 1개를 만들고 운반하는 데 H⁺ 4개가 든다.\n답안\n1. NADH 전자쌍은 Complex I 4, III 4, IV 2로 모두 10 H⁺를 퍼낸다.\n2. succinate는 Complex I을 건너뛰어 6 H⁺를 퍼낸다.\n3. ATP 1개에는 ATP synthase 3 H⁺ + 운반 1 H⁺ = 4 H⁺가 필요하다.\n4. 그래서 P/O 비는 NADH가 10/4 = 2.5, succinate가 6/4 = 1.5다.\n질문 사슬\n1. NADH 전자쌍이 퍼내는 총 H⁺ 수는? → 답: 10 H⁺다.\n2. succinate 전자쌍이 퍼내는 H⁺ 수는? → 답: 6 H⁺다.\n3. ATP 1개를 만들고 운반하는 데 드는 H⁺ 수는? → 답: 4 H⁺다.\n4. NADH와 succinate의 P/O 비는? → 답: NADH 2.5, succinate 1.5다.\n📌 예상 ★"
+    },
+    {
+      "id": 12,
+      "question": "[15. P/O 비 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. NADH와 succinate의 P/O 비는?",
+      "answer": [
+        "NADH 2.5, succinate 1.5다."
+      ],
+      "keywords": [
+        "2.5",
+        "1.5"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 2.5, 1.5\n\n모범 답: NADH 2.5, succinate 1.5다.\n\n— 개념 시트 —\n서술 문제 P/O 비가 NADH 2.5, succinate 1.5인 이유를 펌핑되는 양성자 수로 설명하시오.\n원리 ATP 1개를 만들고 운반하는 데 H⁺ 4개가 든다.\n답안\n1. NADH 전자쌍은 Complex I 4, III 4, IV 2로 모두 10 H⁺를 퍼낸다.\n2. succinate는 Complex I을 건너뛰어 6 H⁺를 퍼낸다.\n3. ATP 1개에는 ATP synthase 3 H⁺ + 운반 1 H⁺ = 4 H⁺가 필요하다.\n4. 그래서 P/O 비는 NADH가 10/4 = 2.5, succinate가 6/4 = 1.5다.\n질문 사슬\n1. NADH 전자쌍이 퍼내는 총 H⁺ 수는? → 답: 10 H⁺다.\n2. succinate 전자쌍이 퍼내는 H⁺ 수는? → 답: 6 H⁺다.\n3. ATP 1개를 만들고 운반하는 데 드는 H⁺ 수는? → 답: 4 H⁺다.\n4. NADH와 succinate의 P/O 비는? → 답: NADH 2.5, succinate 1.5다.\n📌 예상 ★"
+    },
+    {
+      "id": 13,
+      "question": "[15. P/O 비 (19장)] 전체 서술: P/O 비가 NADH 2.5, succinate 1.5인 이유를 펌핑되는 양성자 수로 설명하시오. (핵심어 9개 모두 들어가야 정답)",
+      "answer": [
+        "1. NADH 전자쌍은 Complex I 4, III 4, IV 2로 모두 10 H⁺를 퍼낸다.\n2. succinate는 Complex I을 건너뛰어 6 H⁺를 퍼낸다.\n3. ATP 1개에는 ATP synthase 3 H⁺ + 운반 1 H⁺ = 4 H⁺가 필요하다.\n4. 그래서 P/O 비는 NADH가 10/4 = 2.5, succinate가 6/4 = 1.5다."
+      ],
+      "keywords": [
+        "4",
+        "2",
+        "10 H⁺",
+        "6 H⁺",
+        "3 H⁺",
+        "1 H⁺",
+        "4 H⁺",
+        "2.5",
+        "1.5"
+      ],
+      "explanation": "핵심어: 4, 2, 10 H⁺, 6 H⁺, 3 H⁺, 1 H⁺, 4 H⁺, 2.5, 1.5\n\n모범 답:\n1. NADH 전자쌍은 Complex I 4, III 4, IV 2로 모두 10 H⁺를 퍼낸다.\n2. succinate는 Complex I을 건너뛰어 6 H⁺를 퍼낸다.\n3. ATP 1개에는 ATP synthase 3 H⁺ + 운반 1 H⁺ = 4 H⁺가 필요하다.\n4. 그래서 P/O 비는 NADH가 10/4 = 2.5, succinate가 6/4 = 1.5다.\n\n— 개념 시트 —\n서술 문제 P/O 비가 NADH 2.5, succinate 1.5인 이유를 펌핑되는 양성자 수로 설명하시오.\n원리 ATP 1개를 만들고 운반하는 데 H⁺ 4개가 든다.\n답안\n1. NADH 전자쌍은 Complex I 4, III 4, IV 2로 모두 10 H⁺를 퍼낸다.\n2. succinate는 Complex I을 건너뛰어 6 H⁺를 퍼낸다.\n3. ATP 1개에는 ATP synthase 3 H⁺ + 운반 1 H⁺ = 4 H⁺가 필요하다.\n4. 그래서 P/O 비는 NADH가 10/4 = 2.5, succinate가 6/4 = 1.5다.\n질문 사슬\n1. NADH 전자쌍이 퍼내는 총 H⁺ 수는? → 답: 10 H⁺다.\n2. succinate 전자쌍이 퍼내는 H⁺ 수는? → 답: 6 H⁺다.\n3. ATP 1개를 만들고 운반하는 데 드는 H⁺ 수는? → 답: 4 H⁺다.\n4. NADH와 succinate의 P/O 비는? → 답: NADH 2.5, succinate 1.5다.\n📌 예상 ★"
+    }
+  ],
+  "group": "생화학Ⅱ 중간 1 · 산화적 인산화"
+}

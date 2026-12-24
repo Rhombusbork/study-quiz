@@ -1,49 +1,49 @@
-# 구조식 · 반응식 · 메커니즘 쓰는 법
+# Writing structures, reactions and mechanisms
 
-`question`, `choices`, `explanation` 문자열 안 아무 데나 넣으면 그 자리에 그림이 나온다.
+Put these anywhere inside `question`, `choices`, `explanation` strings and a picture appears there.
 
-## 1. 구조식 `[[smi:SMILES]]`
+## 1. Structures `[[smi:SMILES]]`
 
 ```json
 "question": "다음 화합물의 이름은? [[smi:c1ccccc1O]]"
 ```
 
-- SMILES 예: 에탄올 `CCO` · 아세트산 `CC(=O)O` · 벤젠 `c1ccccc1` · L-알라닌 `N[C@@H](C)C(=O)O`
-- 선지를 구조식으로 쓰면 `answer`도 똑같이 쓴다: `"answer": "[[smi:CC(=O)O]]"`
-- 주관식 `answer`에는 쓰지 않는다(이름으로).
+- SMILES examples: ethanol `CCO` · acetic acid `CC(=O)O` · benzene `c1ccccc1` · L-alanine `N[C@@H](C)C(=O)O`
+- If options are structures, write `answer` the same way: `"answer": "[[smi:CC(=O)O]]"`
+- Not in short-answer `answer` (use names).
 
-## 2. 반응식 `[[rxn:반응물>>생성물|위|아래]]`
+## 2. Reactions `[[rxn:반응물>>생성물|위|아래]]`
 
 ```
 [[rxn:C=CC>>CC(Br)C|HBr|CH₂Cl₂, 0 °C]]
 ```
 
-- `>>` 왼쪽 반응물, 오른쪽 생성물. 여러 개면 `.`로 잇는다: `CCO.CC(=O)O>>CCOC(C)=O`
-- `|위|아래`: 화살표 위·아래 글자(시약, 조건). 생략 가능. `?`를 쓰면 시약을 묻는 문제.
-- 생성물 자리에 `?`를 쓰면 생성물을 묻는 문제: `[[rxn:CC(=O)c1ccccc1>>?|NaBH₄|CH₃OH]]` → 반응물 → 화살표(시약) → **?**
-  (시약은 구조식 대신 화살표 위 글자로 쓴다. Na⁺·CH₃MgBr 같은 작은 시약을 반응물에 넣으면 구조식이 너무 크게 그려진다.)
-- 아래 첨자는 `₂ ₃` 문자로 직접 쓴다.
+- Reactants left of `>>`, products right. Several joined with `.`: `CCO.CC(=O)O>>CCOC(C)=O`
+- `|위|아래`: text above/below the arrow (reagents, conditions). Optional. `?` asks for the reagent.
+- `?` as product asks for the product: `[[rxn:CC(=O)c1ccccc1>>?|NaBH₄|CH₃OH]]` → reactant → arrow (reagent) → **?**
+  (Write reagents as text above the arrow, not structures. Small reagents like Na⁺ or CH₃MgBr in the reactants draw far too large.)
+- Write subscripts directly with `₂ ₃`.
 
-## 3. 전자 이동(굽은) 화살표 = 그림 파일 `[[img:경로|설명]]`
+## 3. Curved (electron-pushing) arrows = image file `[[img:경로|설명]]`
 
-SMILES로는 굽은 화살표를 표현할 수 없으므로 그림으로 넣는다.
+SMILES can't express curved arrows, so use an image.
 
-1. ChemDraw, Ketcher(무료) 등으로 메커니즘을 그려 **SVG 또는 PNG**로 저장
-2. `decks/<과목>/images/`에 넣기 (예: `decks/orgchem/images/sn2-mechanism.svg`)
-3. 문제에 경로 쓰기 (`decks/` 기준):
+1. Draw the mechanism with ChemDraw, Ketcher (free) etc. and save as **SVG or PNG**
+2. Put it in `decks/<과목>/images/` (e.g. `decks/orgchem/images/sn2-mechanism.svg`)
+3. Write the path in the question (relative to `decks/`):
    ```
    [[img:orgchem/images/sn2-mechanism.svg|SN2 메커니즘]]
    ```
 
-## 틀리면?
+## If it's wrong
 
-앱은 멈추지 않고, 홈 위쪽에 `파일명 (id N): 이유`가 뜨며 그 문제만 빠진다.
-문법은 맞지만 **다른 분자**를 쓴 실수는 못 잡으니 그림을 눈으로 확인할 것.
+The app doesn't stop; `파일명 (id N): 이유` appears at the top of the home screen and only that question is skipped.
+A syntactically valid but **wrong molecule** isn't caught — check the picture by eye.
 
-## 4. 빈칸 단계 세트 (생화학 기출 `blank-*.json`)
+## 4. Blank-stage sets (biochemistry past exams `blank-*.json`)
 
-각 빈칸 문제는 원래 기출 문제를 먼저 보여 주고, 그 아래 빈칸 있는 답안 문장을 준다. 해설 끝에는 빈칸을 모두 채운 전체 답안이 붙는다. 마지막 문제는 전체 서술.
+Each blank question first shows the original past-exam question, then the answer sentence with blanks. The explanation ends with the full answer, all blanks filled. The last question is the whole essay.
 
-- 지금 채울 빈칸: `[ ① ]`  · 다른 빈칸은 모두 `[ ? ]` (앱이 문제 순서를 섞으므로 앞 빈칸도 채우지 않음)
-- 빈칸 문제는 객관식(선지 = 빈칸에 들어갈 단어) 또는 주관식(`answer` 배열에 한국어·영어 표기를 함께)
-- 해설 끝 출처 표기: `(출처: 녹음 N강)` / `(출처: PPT … — 해당 녹음 없음)` / `(출처: 녹음·PPT 모두 없음 — 일반 교재 지식 기준)`
+- Current blank: `[ ① ]` · all other blanks `[ ? ]` (the app shuffles question order, so earlier blanks aren't filled in either)
+- Blank questions are MC (options = words for the blank) or short answer (`answer` array with Korean and English spellings)
+- Source note at the end of explanations: `(출처: 녹음 N강)` / `(출처: PPT … — 해당 녹음 없음)` / `(출처: 녹음·PPT 모두 없음 — 일반 교재 지식 기준)`

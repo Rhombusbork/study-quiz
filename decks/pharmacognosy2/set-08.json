@@ -1,0 +1,261 @@
+{
+ "deckId": "pharmacognosy2-08",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기본 암기 · 라틴명·기원·약용부위",
+ "title": "08. ② 기원·약용부위 · 전초류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "광곽향의 기원식물(학명)은?",
+   "choices": [
+    "Pogostemon cablin",
+    "Mentha arvensis var. piperascens",
+    "Catharanthus roseus",
+    "Ephedra sinica · Ephedra intermedia",
+    "Geranium thunbergii"
+   ],
+   "answer": "Pogostemon cablin",
+   "explanation": "✔ 광곽향: 광곽향(Pogostemon cablin)\n✗ 현초: 이질풀(Geranium thunbergii)\n✗ 마황: 초마황(Ephedra sinica) · 중마황(Ephedra intermedia)\n✗ 빈카: 일일초(Catharanthus roseus)\n✗ 박하: 박하(Mentha arvensis var. piperascens)"
+  },
+  {
+   "id": 2,
+   "question": "광곽향(Pogostemonis Herba)의 약용부위는?",
+   "choices": [
+    "미숙 과수(암꽃이삭) 및 잎",
+    "꽃이 필 때의 전초",
+    "전초",
+    "지상부"
+   ],
+   "answer": "지상부",
+   "explanation": "광곽향: 지상부\n히페리시초: 전초\n빈카: 전초\n당약: 꽃이 필 때의 전초\n대마: 미숙 과수(암꽃이삭) 및 잎"
+  },
+  {
+   "id": 3,
+   "question": "당약의 기원식물(학명)은?",
+   "choices": [
+    "Cannabis sativa",
+    "Ephedra sinica · Ephedra intermedia",
+    "Mentha arvensis var. piperascens",
+    "Swertia japonica",
+    "Pogostemon cablin"
+   ],
+   "answer": "Swertia japonica",
+   "explanation": "✔ 당약: 쓴풀(Swertia japonica)\n✗ 광곽향: 광곽향(Pogostemon cablin)\n✗ 박하: 박하(Mentha arvensis var. piperascens)\n✗ 대마: 대마(Cannabis sativa)\n✗ 마황: 초마황(Ephedra sinica) · 중마황(Ephedra intermedia)"
+  },
+  {
+   "id": 4,
+   "question": "Swertia japonica(쓴풀)에서 얻는 생약은?",
+   "choices": [
+    "음양곽",
+    "인진호",
+    "당약",
+    "빈카",
+    "박하"
+   ],
+   "answer": "당약",
+   "explanation": "쓴풀 Swertia japonica → 당약 (꽃이 필 때의 전초)"
+  },
+  {
+   "id": 5,
+   "question": "당약(Swertiae Herba)의 약용부위는?",
+   "choices": [
+    "초질경(草質莖)",
+    "꽃이 필 때의 전초",
+    "전초",
+    "꽃 피기 전·필 때의 지상부"
+   ],
+   "answer": "꽃이 필 때의 전초",
+   "explanation": "당약: 꽃이 필 때의 전초\n현초: 꽃 피기 전·필 때의 지상부\n마황: 초질경(草質莖)\n빈카: 전초\n로벨리아초: 전초"
+  },
+  {
+   "id": 6,
+   "question": "대마의 기원식물(학명)은?",
+   "choices": [
+    "Pogostemon cablin",
+    "Catharanthus roseus",
+    "Artemisia capillaris",
+    "Hypericum perforatum",
+    "Cannabis sativa"
+   ],
+   "answer": "Cannabis sativa",
+   "explanation": "✔ 대마: 대마(Cannabis sativa)\n✗ 광곽향: 광곽향(Pogostemon cablin)\n✗ 빈카: 일일초(Catharanthus roseus)\n✗ 인진호: 사철쑥(Artemisia capillaris)\n✗ 히페리시초: 서양고추나물(Hypericum perforatum)"
+  },
+  {
+   "id": 7,
+   "question": "대마(Cannabis Herba)의 약용부위는?",
+   "choices": [
+    "꽃 피기 전·필 때의 지상부",
+    "지상부",
+    "초질경(草質莖)",
+    "꽃이 필 때의 전초",
+    "미숙 과수(암꽃이삭) 및 잎"
+   ],
+   "answer": "미숙 과수(암꽃이삭) 및 잎",
+   "explanation": "대마: 미숙 과수(암꽃이삭) 및 잎\n마황: 초질경(草質莖)\n현초: 꽃 피기 전·필 때의 지상부\n광곽향: 지상부\n당약: 꽃이 필 때의 전초"
+  },
+  {
+   "id": 8,
+   "question": "로벨리아초의 기원식물(학명)은?",
+   "choices": [
+    "Hypericum perforatum",
+    "Lobelia inflata",
+    "Catharanthus roseus",
+    "Epimedium koreanum · Epimedium brevicornum",
+    "Swertia japonica"
+   ],
+   "answer": "Lobelia inflata",
+   "explanation": "✔ 로벨리아초: 로벨리아(Lobelia inflata)\n✗ 당약: 쓴풀(Swertia japonica)\n✗ 히페리시초: 서양고추나물(Hypericum perforatum)\n✗ 빈카: 일일초(Catharanthus roseus)\n✗ 음양곽: 삼지구엽초(Epimedium koreanum) · 음양곽(Epimedium brevicornum)"
+  },
+  {
+   "id": 9,
+   "question": "Lobelia inflata(로벨리아)에서 얻는 생약은?",
+   "choices": [
+    "현초",
+    "광곽향",
+    "로벨리아초",
+    "박하",
+    "음양곽"
+   ],
+   "answer": "로벨리아초",
+   "explanation": "로벨리아 Lobelia inflata → 로벨리아초 (전초)"
+  },
+  {
+   "id": 10,
+   "question": "로벨리아초(Lobeliae Herba)의 약용부위는?",
+   "choices": [
+    "미숙 과수(암꽃이삭) 및 잎",
+    "지상부",
+    "초질경(草質莖)",
+    "전초"
+   ],
+   "answer": "전초",
+   "explanation": "로벨리아초: 전초\n대마: 미숙 과수(암꽃이삭) 및 잎\n마황: 초질경(草質莖)\n음양곽: 지상부\n인진호: 지상부"
+  },
+  {
+   "id": 11,
+   "question": "마황의 기원식물(학명)은?",
+   "choices": [
+    "Lobelia inflata",
+    "Hypericum perforatum",
+    "Catharanthus roseus",
+    "Ephedra sinica · Ephedra intermedia",
+    "Mentha arvensis var. piperascens"
+   ],
+   "answer": "Ephedra sinica · Ephedra intermedia",
+   "explanation": "✔ 마황: 초마황(Ephedra sinica) · 중마황(Ephedra intermedia)\n✗ 히페리시초: 서양고추나물(Hypericum perforatum)\n✗ 박하: 박하(Mentha arvensis var. piperascens)\n✗ 로벨리아초: 로벨리아(Lobelia inflata)\n✗ 빈카: 일일초(Catharanthus roseus)"
+  },
+  {
+   "id": 12,
+   "question": "마황(Ephedrae Herba)의 약용부위는?",
+   "choices": [
+    "전초",
+    "꽃 피기 전·필 때의 지상부",
+    "초질경(草質莖)",
+    "지상부"
+   ],
+   "answer": "초질경(草質莖)",
+   "explanation": "마황: 초질경(草質莖)\n현초: 꽃 피기 전·필 때의 지상부\n빈카: 전초\n히페리시초: 전초\n음양곽: 지상부"
+  },
+  {
+   "id": 13,
+   "question": "박하의 기원식물(학명)은?",
+   "choices": [
+    "Pogostemon cablin",
+    "Mentha arvensis var. piperascens",
+    "Catharanthus roseus",
+    "Artemisia capillaris",
+    "Swertia japonica"
+   ],
+   "answer": "Mentha arvensis var. piperascens",
+   "explanation": "✔ 박하: 박하(Mentha arvensis var. piperascens)\n✗ 광곽향: 광곽향(Pogostemon cablin)\n✗ 빈카: 일일초(Catharanthus roseus)\n✗ 당약: 쓴풀(Swertia japonica)\n✗ 인진호: 사철쑥(Artemisia capillaris)"
+  },
+  {
+   "id": 14,
+   "question": "박하(Menthae Herba)의 약용부위는?",
+   "choices": [
+    "꽃 피기 전·필 때의 지상부",
+    "전초",
+    "지상부",
+    "꽃이 필 때의 전초"
+   ],
+   "answer": "지상부",
+   "explanation": "박하: 지상부\n히페리시초: 전초\n로벨리아초: 전초\n현초: 꽃 피기 전·필 때의 지상부\n당약: 꽃이 필 때의 전초"
+  },
+  {
+   "id": 15,
+   "question": "빈카의 기원식물(학명)은?",
+   "choices": [
+    "Cannabis sativa",
+    "Artemisia capillaris",
+    "Swertia japonica",
+    "Epimedium koreanum · Epimedium brevicornum",
+    "Catharanthus roseus"
+   ],
+   "answer": "Catharanthus roseus",
+   "explanation": "✔ 빈카: 일일초(Catharanthus roseus)\n✗ 당약: 쓴풀(Swertia japonica)\n✗ 음양곽: 삼지구엽초(Epimedium koreanum) · 음양곽(Epimedium brevicornum)\n✗ 인진호: 사철쑥(Artemisia capillaris)\n✗ 대마: 대마(Cannabis sativa)"
+  },
+  {
+   "id": 16,
+   "question": "Catharanthus roseus(일일초)에서 얻는 생약은?",
+   "choices": [
+    "로벨리아초",
+    "인진호",
+    "빈카",
+    "음양곽",
+    "히페리시초"
+   ],
+   "answer": "빈카",
+   "explanation": "일일초 Catharanthus roseus → 빈카 (전초)"
+  },
+  {
+   "id": 17,
+   "question": "빈카(Catharanthi Herba)의 약용부위는?",
+   "choices": [
+    "지상부",
+    "꽃이 필 때의 전초",
+    "미숙 과수(암꽃이삭) 및 잎",
+    "전초"
+   ],
+   "answer": "전초",
+   "explanation": "빈카: 전초\n인진호: 지상부\n박하: 지상부\n대마: 미숙 과수(암꽃이삭) 및 잎\n당약: 꽃이 필 때의 전초"
+  },
+  {
+   "id": 18,
+   "question": "음양곽의 기원식물(학명)은?",
+   "choices": [
+    "Catharanthus roseus",
+    "Hypericum perforatum",
+    "Cannabis sativa",
+    "Artemisia capillaris",
+    "Epimedium koreanum · Epimedium brevicornum"
+   ],
+   "answer": "Epimedium koreanum · Epimedium brevicornum",
+   "explanation": "✔ 음양곽: 삼지구엽초(Epimedium koreanum) · 음양곽(Epimedium brevicornum)\n✗ 인진호: 사철쑥(Artemisia capillaris)\n✗ 대마: 대마(Cannabis sativa)\n✗ 빈카: 일일초(Catharanthus roseus)\n✗ 히페리시초: 서양고추나물(Hypericum perforatum)"
+  },
+  {
+   "id": 19,
+   "question": "Epimedium koreanum(삼지구엽초)에서 얻는 생약은?",
+   "choices": [
+    "인진호",
+    "음양곽",
+    "로벨리아초",
+    "광곽향",
+    "마황"
+   ],
+   "answer": "음양곽",
+   "explanation": "삼지구엽초 Epimedium koreanum → 음양곽 (지상부)"
+  },
+  {
+   "id": 20,
+   "question": "음양곽(Epimedii Herba)의 약용부위는?",
+   "choices": [
+    "전초",
+    "초질경(草質莖)",
+    "꽃이 필 때의 전초",
+    "지상부"
+   ],
+   "answer": "지상부",
+   "explanation": "음양곽: 지상부\n당약: 꽃이 필 때의 전초\n로벨리아초: 전초\n마황: 초질경(草質莖)\n히페리시초: 전초"
+  }
+ ]
+}

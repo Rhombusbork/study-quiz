@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-34",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 성분·성분 계열",
+ "title": "34. ⑤ 성분 계열 · 피류~화류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "두충의 주성분 계열은?",
+   "choices": [
+    "lignan",
+    "neolignan",
+    "protoberberine alkaloid",
+    "diterpene alkaloid(taxane)",
+    "indole alkaloid"
+   ],
+   "answer": "lignan",
+   "explanation": "두충 → lignan: pinoresinol diglucoside, pinoresinol, olivil, aucubin"
+  },
+  {
+   "id": 2,
+   "question": "상백피의 주성분 계열은?",
+   "choices": [
+    "indole alkaloid",
+    "prenylflavonoid·benzofuran",
+    "lignan",
+    "quinoline alkaloid",
+    "protoberberine alkaloid"
+   ],
+   "answer": "prenylflavonoid·benzofuran",
+   "explanation": "상백피 → prenylflavonoid·benzofuran: kuwanon G, kuwanon H, morusin, mulberrin"
+  },
+  {
+   "id": 3,
+   "question": "주성분이 prenylflavonoid·benzofuran인 생약은?",
+   "choices": [
+    "요힘베피",
+    "황백",
+    "키나피",
+    "후박",
+    "상백피"
+   ],
+   "answer": "상백피",
+   "explanation": "보기 풀이\n✔ 상백피: prenylflavonoid·benzofuran\n✗ 후박: neolignan\n✗ 요힘베피: indole alkaloid\n✗ 황백: protoberberine alkaloid\n✗ 키나피: quinoline alkaloid"
+  },
+  {
+   "id": 4,
+   "question": "오가피의 주성분 계열은?",
+   "choices": [
+    "protoberberine alkaloid",
+    "quinoline alkaloid",
+    "lignan·phenylpropanoid",
+    "prenylflavonoid·benzofuran",
+    "diterpene alkaloid(taxane)"
+   ],
+   "answer": "lignan·phenylpropanoid",
+   "explanation": "오가피 → lignan·phenylpropanoid: syringaresinol, eleutheroside E, sesamin, eleutheroside I·K·L·M"
+  },
+  {
+   "id": 5,
+   "question": "요힘베피의 주성분 계열은?",
+   "choices": [
+    "quinoline alkaloid",
+    "prenylflavonoid·benzofuran",
+    "protoberberine alkaloid",
+    "lignan·phenylpropanoid",
+    "indole alkaloid"
+   ],
+   "answer": "indole alkaloid",
+   "explanation": "요힘베피 → indole alkaloid: yohimbine, pseudoyohimbine, ajmalicine"
+  },
+  {
+   "id": 6,
+   "question": "주목의 주성분 계열은?",
+   "choices": [
+    "neolignan",
+    "diterpene alkaloid(taxane)",
+    "protoberberine alkaloid",
+    "prenylflavonoid·benzofuran",
+    "lignan"
+   ],
+   "answer": "diterpene alkaloid(taxane)",
+   "explanation": "주목 → diterpene alkaloid(taxane): paclitaxel(taxol), cephalomannine, baccatin, docetaxel(taxotere)"
+  },
+  {
+   "id": 7,
+   "question": "주성분이 diterpene alkaloid(taxane)인 생약은?",
+   "choices": [
+    "두충",
+    "주목",
+    "요힘베피",
+    "계피",
+    "상백피"
+   ],
+   "answer": "주목",
+   "explanation": "보기 풀이\n✔ 주목: diterpene alkaloid(taxane)\n✗ 요힘베피: indole alkaloid\n✗ 계피: phenylpropanoid(정유)\n✗ 상백피: prenylflavonoid·benzofuran\n✗ 두충: lignan"
+  },
+  {
+   "id": 8,
+   "question": "키나피의 주성분 계열은?",
+   "choices": [
+    "quinoline alkaloid",
+    "neolignan",
+    "indole alkaloid",
+    "lignan",
+    "phenylpropanoid(정유)"
+   ],
+   "answer": "quinoline alkaloid",
+   "explanation": "키나피 → quinoline alkaloid: quinine, quinidine, cinchonine, cinchonidine"
+  },
+  {
+   "id": 9,
+   "question": "주성분이 quinoline alkaloid인 생약은?",
+   "choices": [
+    "요힘베피",
+    "두충",
+    "상백피",
+    "후박",
+    "키나피"
+   ],
+   "answer": "키나피",
+   "explanation": "보기 풀이\n✔ 키나피: quinoline alkaloid\n✗ 상백피: prenylflavonoid·benzofuran\n✗ 요힘베피: indole alkaloid\n✗ 두충: lignan\n✗ 후박: neolignan"
+  },
+  {
+   "id": 10,
+   "question": "황백의 주성분 계열은?",
+   "choices": [
+    "quinoline alkaloid",
+    "indole alkaloid",
+    "prenylflavonoid·benzofuran",
+    "protoberberine alkaloid",
+    "lignan"
+   ],
+   "answer": "protoberberine alkaloid",
+   "explanation": "황백 → protoberberine alkaloid: berberine, palmatine, jatrorrhizine, magnoflorine"
+  },
+  {
+   "id": 11,
+   "question": "주성분이 protoberberine alkaloid인 생약은?",
+   "choices": [
+    "오가피",
+    "후박",
+    "계피",
+    "요힘베피",
+    "황백"
+   ],
+   "answer": "황백",
+   "explanation": "보기 풀이\n✔ 황백: protoberberine alkaloid\n✗ 후박: neolignan\n✗ 오가피: lignan·phenylpropanoid\n✗ 요힘베피: indole alkaloid\n✗ 계피: phenylpropanoid(정유)"
+  },
+  {
+   "id": 12,
+   "question": "후박의 주성분 계열은?",
+   "choices": [
+    "diterpene alkaloid(taxane)",
+    "neolignan",
+    "lignan·phenylpropanoid",
+    "indole alkaloid",
+    "prenylflavonoid·benzofuran"
+   ],
+   "answer": "neolignan",
+   "explanation": "후박 → neolignan: magnolol, honokiol, obovatol, β-eudesmol"
+  },
+  {
+   "id": 13,
+   "question": "주성분이 neolignan인 생약은?",
+   "choices": [
+    "후박",
+    "요힘베피",
+    "황백",
+    "오가피",
+    "주목"
+   ],
+   "answer": "후박",
+   "explanation": "보기 풀이\n✔ 후박: neolignan\n✗ 황백: protoberberine alkaloid\n✗ 주목: diterpene alkaloid(taxane)\n✗ 요힘베피: indole alkaloid\n✗ 오가피: lignan·phenylpropanoid"
+  },
+  {
+   "id": 14,
+   "question": "괴화의 주성분 계열은?",
+   "choices": [
+    "chalcone",
+    "carotenoid",
+    "phenylpropanoid(정유)",
+    "sesquiterpenoid(정유)",
+    "flavonoid"
+   ],
+   "answer": "flavonoid",
+   "explanation": "괴화 → flavonoid: rutin, quercetin, isorhamnetin, sophoricoside"
+  },
+  {
+   "id": 15,
+   "question": "사프란의 주성분 계열은?",
+   "choices": [
+    "chalcone",
+    "phenylpropanoid(정유)",
+    "sesquiterpene lactone",
+    "sesquiterpenoid(정유)",
+    "carotenoid"
+   ],
+   "answer": "carotenoid",
+   "explanation": "사프란 → carotenoid: crocin, crocetin, picrocrocin, safranal"
+  },
+  {
+   "id": 16,
+   "question": "주성분이 carotenoid인 생약은?",
+   "choices": [
+    "신이",
+    "하고초",
+    "시나화",
+    "사프란",
+    "괴화"
+   ],
+   "answer": "사프란",
+   "explanation": "보기 풀이\n✔ 사프란: carotenoid\n✗ 신이: lignan\n✗ 시나화: sesquiterpene lactone\n✗ 하고초: triterpenoid\n✗ 괴화: flavonoid"
+  },
+  {
+   "id": 17,
+   "question": "시나화의 주성분 계열은?",
+   "choices": [
+    "pyrethrinoid",
+    "sesquiterpene lactone",
+    "sesquiterpenoid(정유)",
+    "triterpenoid",
+    "chalcone"
+   ],
+   "answer": "sesquiterpene lactone",
+   "explanation": "시나화 → sesquiterpene lactone: santonin, artemisin, cineol, limonene"
+  },
+  {
+   "id": 18,
+   "question": "주성분이 sesquiterpene lactone인 생약은?",
+   "choices": [
+    "신이",
+    "시나화",
+    "홍화",
+    "제충국",
+    "카모밀라"
+   ],
+   "answer": "시나화",
+   "explanation": "보기 풀이\n✔ 시나화: sesquiterpene lactone\n✗ 카모밀라: sesquiterpenoid(정유)\n✗ 제충국: pyrethrinoid\n✗ 홍화: chalcone\n✗ 신이: lignan"
+  },
+  {
+   "id": 19,
+   "question": "신이의 주성분 계열은?",
+   "choices": [
+    "sesquiterpenoid(정유)",
+    "sesquiterpene lactone",
+    "triterpenoid",
+    "lignan",
+    "pyrethrinoid"
+   ],
+   "answer": "lignan",
+   "explanation": "신이 → lignan: magnosalin, magnolin, magnone A·B, pinene"
+  },
+  {
+   "id": 20,
+   "question": "정향의 주성분 계열은?",
+   "choices": [
+    "sesquiterpenoid(정유)",
+    "phenylpropanoid(정유)",
+    "chalcone",
+    "pyrethrinoid",
+    "lignan"
+   ],
+   "answer": "phenylpropanoid(정유)",
+   "explanation": "정향 → phenylpropanoid(정유): eugenol, acetyleugenol, chavicol, caryophyllene"
+  }
+ ]
+}

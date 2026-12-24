@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-27",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 성분·성분 계열",
+ "title": "27. ④ 성분 · 엽류~피류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "hydroquinone을(를) 함유하는 생약은?",
+   "choices": [
+    "디기탈리스엽",
+    "다엽",
+    "우바우르시",
+    "센나엽",
+    "은행엽"
+   ],
+   "answer": "우바우르시",
+   "explanation": "hydroquinone = 우바우르시의 phenolic\n\n보기 풀이\n✔ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)"
+  },
+  {
+   "id": 2,
+   "question": "우바우르시의 성분으로 옳은 것은?",
+   "choices": [
+    "sennoside A~B",
+    "arbutin",
+    "cinnamoylcocaine",
+    "theaflavin",
+    "digitoxin"
+   ],
+   "answer": "arbutin",
+   "explanation": "arbutin → 우바우르시\nsennoside A~B → 센나엽\ndigitoxin → 디기탈리스엽\ntheaflavin → 다엽\ncinnamoylcocaine → 코카엽"
+  },
+  {
+   "id": 3,
+   "question": "amentoflavone을(를) 함유하는 생약은?",
+   "choices": [
+    "코카엽",
+    "우바우르시",
+    "다엽",
+    "은행엽",
+    "센나엽"
+   ],
+   "answer": "은행엽",
+   "explanation": "amentoflavone = 은행엽의 biflavonoid\n\n보기 풀이\n✔ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside"
+  },
+  {
+   "id": 4,
+   "question": "ginkgetin을(를) 함유하는 생약은?",
+   "choices": [
+    "센나엽",
+    "코카엽",
+    "우바우르시",
+    "은행엽",
+    "디기탈리스엽"
+   ],
+   "answer": "은행엽",
+   "explanation": "ginkgetin = 은행엽의 biflavonoid\n\n보기 풀이\n✔ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)"
+  },
+  {
+   "id": 5,
+   "question": "bilobetin을(를) 함유하는 생약은?",
+   "choices": [
+    "은행엽",
+    "디기탈리스엽",
+    "야보란디엽",
+    "우바우르시",
+    "센나엽"
+   ],
+   "answer": "은행엽",
+   "explanation": "bilobetin = 은행엽의 biflavonoid\n\n보기 풀이\n✔ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside"
+  },
+  {
+   "id": 6,
+   "question": "은행엽의 성분으로 옳은 것은?",
+   "choices": [
+    "amentoflavone",
+    "cinnamoylcocaine",
+    "digitoxin",
+    "pilocarpine",
+    "theaflavin"
+   ],
+   "answer": "amentoflavone",
+   "explanation": "amentoflavone → 은행엽\ndigitoxin → 디기탈리스엽\ncinnamoylcocaine → 코카엽\ntheaflavin → 다엽\npilocarpine → 야보란디엽"
+  },
+  {
+   "id": 7,
+   "question": "cinnamoylcocaine을(를) 함유하는 생약은?",
+   "choices": [
+    "디기탈리스엽",
+    "은행엽",
+    "다엽",
+    "코카엽",
+    "센나엽"
+   ],
+   "answer": "코카엽",
+   "explanation": "cinnamoylcocaine = 코카엽의 tropane alkaloid\n\n보기 풀이\n✔ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone"
+  },
+  {
+   "id": 8,
+   "question": "truxilline을(를) 함유하는 생약은?",
+   "choices": [
+    "다엽",
+    "은행엽",
+    "야보란디엽",
+    "코카엽",
+    "센나엽"
+   ],
+   "answer": "코카엽",
+   "explanation": "truxilline = 코카엽의 tropane alkaloid\n\n보기 풀이\n✔ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone"
+  },
+  {
+   "id": 9,
+   "question": "tropacocaine을(를) 함유하는 생약은?",
+   "choices": [
+    "다엽",
+    "디기탈리스엽",
+    "우바우르시",
+    "야보란디엽",
+    "코카엽"
+   ],
+   "answer": "코카엽",
+   "explanation": "tropacocaine = 코카엽의 tropane alkaloid\n\n보기 풀이\n✔ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside"
+  },
+  {
+   "id": 10,
+   "question": "코카엽의 성분으로 옳은 것은?",
+   "choices": [
+    "cinnamoylcocaine",
+    "arbutin",
+    "sennoside A~B",
+    "theaflavin",
+    "pilocarpine"
+   ],
+   "answer": "cinnamoylcocaine",
+   "explanation": "cinnamoylcocaine → 코카엽\npilocarpine → 야보란디엽\narbutin → 우바우르시\ntheaflavin → 다엽\nsennoside A~B → 센나엽"
+  },
+  {
+   "id": 11,
+   "question": "cinnamaldehyde을(를) 함유하는 생약은?",
+   "choices": [
+    "오가피",
+    "황백",
+    "후박",
+    "계피",
+    "키나피"
+   ],
+   "answer": "계피",
+   "explanation": "cinnamaldehyde = 계피의 정유\n\n보기 풀이\n✔ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid"
+  },
+  {
+   "id": 12,
+   "question": "cinnamyl acetate을(를) 함유하는 생약은?",
+   "choices": [
+    "계피",
+    "두충",
+    "황백",
+    "후박",
+    "상백피"
+   ],
+   "answer": "계피",
+   "explanation": "cinnamyl acetate = 계피의 정유\n\n보기 풀이\n✔ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran"
+  },
+  {
+   "id": 13,
+   "question": "cinnamic acid을(를) 함유하는 생약은?",
+   "choices": [
+    "두충",
+    "상백피",
+    "키나피",
+    "계피",
+    "요힘베피"
+   ],
+   "answer": "계피",
+   "explanation": "cinnamic acid = 계피의 정유\n\n보기 풀이\n✔ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan"
+  },
+  {
+   "id": 14,
+   "question": "계피의 성분으로 옳은 것은?",
+   "choices": [
+    "kuwanon G",
+    "yohimbine",
+    "cinnamaldehyde",
+    "magnolol",
+    "quinine"
+   ],
+   "answer": "cinnamaldehyde",
+   "explanation": "cinnamaldehyde → 계피\nyohimbine → 요힘베피\nquinine → 키나피\nmagnolol → 후박\nkuwanon G → 상백피"
+  },
+  {
+   "id": 15,
+   "question": "pinoresinol diglucoside을(를) 함유하는 생약은?",
+   "choices": [
+    "후박",
+    "오가피",
+    "상백피",
+    "키나피",
+    "두충"
+   ],
+   "answer": "두충",
+   "explanation": "pinoresinol diglucoside = 두충의 lignan\n\n보기 풀이\n✔ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid"
+  },
+  {
+   "id": 16,
+   "question": "pinoresinol을(를) 함유하는 생약은?",
+   "choices": [
+    "황백",
+    "요힘베피",
+    "키나피",
+    "상백피",
+    "두충"
+   ],
+   "answer": "두충",
+   "explanation": "pinoresinol = 두충의 lignan\n\n보기 풀이\n✔ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid"
+  },
+  {
+   "id": 17,
+   "question": "olivil을(를) 함유하는 생약은?",
+   "choices": [
+    "계피",
+    "두충",
+    "키나피",
+    "상백피",
+    "주목"
+   ],
+   "answer": "두충",
+   "explanation": "olivil = 두충의 lignan\n\n보기 풀이\n✔ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 18,
+   "question": "두충의 성분으로 옳은 것은?",
+   "choices": [
+    "pinoresinol diglucoside",
+    "quinine",
+    "yohimbine",
+    "kuwanon G",
+    "syringaresinol"
+   ],
+   "answer": "pinoresinol diglucoside",
+   "explanation": "pinoresinol diglucoside → 두충\nkuwanon G → 상백피\nsyringaresinol → 오가피\nyohimbine → 요힘베피\nquinine → 키나피"
+  },
+  {
+   "id": 19,
+   "question": "kuwanon G을(를) 함유하는 생약은?",
+   "choices": [
+    "두충",
+    "상백피",
+    "후박",
+    "오가피",
+    "계피"
+   ],
+   "answer": "상백피",
+   "explanation": "kuwanon G = 상백피의 prenylflavonoid\n\n보기 풀이\n✔ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 20,
+   "question": "kuwanon H을(를) 함유하는 생약은?",
+   "choices": [
+    "두충",
+    "오가피",
+    "상백피",
+    "황백",
+    "키나피"
+   ],
+   "answer": "상백피",
+   "explanation": "kuwanon H = 상백피의 prenylflavonoid\n\n보기 풀이\n✔ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid"
+  }
+ ]
+}

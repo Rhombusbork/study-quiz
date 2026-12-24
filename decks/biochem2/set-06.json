@@ -1,0 +1,298 @@
+{
+  "deckId": "biochem2-06",
+  "subject": "생화학",
+  "title": "06. Q 회로 · NADH 셔틀 · 활성산소와 미토콘드리아 질환",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[12. Q 회로 (19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. Q 회로 한 바퀴에서 환원되는 cyt c 수와 막사이로 나가는 H⁺ 수는?\n\n결과적으로 QH₂ 1개가 순산화되고 cyt c （①）가 환원되며 막사이로 （②）가 나간다.",
+      "answer": [
+        "2개, 4 H⁺",
+        "2개,4 H⁺",
+        "2개 4 H⁺",
+        "2개4 H⁺",
+        "2개,4H⁺",
+        "2개4H⁺"
+      ],
+      "keywords": [
+        "2개",
+        "4 H⁺"
+      ],
+      "explanation": "정답: 2개, 4 H⁺\n\n완성 문장: 결과적으로 QH₂ 1개가 순산화되고 cyt c 「2개」가 환원되며 막사이로 「4 H⁺」가 나간다.\n\n— 개념 시트 —\n서술 문제 Complex III의 Q 회로를 설명하고 QH₂ 2개가 산화될 때 막사이로 나가는 H⁺ 수를 쓰시오.\n원리 QH₂는 전자 2개를 주지만 cytochrome c는 1개씩만 받으므로 전자가 두 갈래로 나뉜다.\n답안\n1. QH₂가 Qo 자리에서 산화되면 한 전자는 Rieske Fe-S → cyt c₁ → cytochrome c로 간다.\n2. 다른 전자는 cyt bL → bH를 거쳐 Qi 자리의 Q를 semiquinone으로 만든다.\n3. 두 번째 QH₂의 전자가 semiquinone을 다시 QH₂로 환원한다.\n4. 결과적으로 QH₂ 1개가 순산화되고 cyt c 2개가 환원되며 막사이로 4 H⁺가 나간다.\n질문 사슬\n1. Qo에서 QH₂의 첫 전자가 거쳐 가는 Fe-S 단백질과 최종 수용체는? → 답: Rieske Fe-S를 거쳐 cytochrome c로 간다.\n2. 두 번째 전자가 지나는 cytochrome들과, Qi의 Q는 무엇이 되나? → 답: cyt bL → bH를 지나 Q를 semiquinone으로 만든다.\n3. Qi의 semiquinone은 두 번째 QH₂의 전자를 받아 다시 무엇이 되나? → 답: QH₂가 된다.\n4. Q 회로 한 바퀴에서 환원되는 cyt c 수와 막사이로 나가는 H⁺ 수는? → 답: cyt c 2개, 4 H⁺다.\n📌 예상 ★★"
+    },
+    {
+      "id": 2,
+      "question": "[12. Q 회로 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. Qo에서 QH₂의 첫 전자가 거쳐 가는 Fe-S 단백질과 최종 수용체는?",
+      "answer": [
+        "Rieske Fe-S를 거쳐 cytochrome c로 간다."
+      ],
+      "keywords": [
+        "Rieske Fe-S",
+        "cytochrome c"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: Rieske Fe-S, cytochrome c\n\n모범 답: Rieske Fe-S를 거쳐 cytochrome c로 간다.\n\n— 개념 시트 —\n서술 문제 Complex III의 Q 회로를 설명하고 QH₂ 2개가 산화될 때 막사이로 나가는 H⁺ 수를 쓰시오.\n원리 QH₂는 전자 2개를 주지만 cytochrome c는 1개씩만 받으므로 전자가 두 갈래로 나뉜다.\n답안\n1. QH₂가 Qo 자리에서 산화되면 한 전자는 Rieske Fe-S → cyt c₁ → cytochrome c로 간다.\n2. 다른 전자는 cyt bL → bH를 거쳐 Qi 자리의 Q를 semiquinone으로 만든다.\n3. 두 번째 QH₂의 전자가 semiquinone을 다시 QH₂로 환원한다.\n4. 결과적으로 QH₂ 1개가 순산화되고 cyt c 2개가 환원되며 막사이로 4 H⁺가 나간다.\n질문 사슬\n1. Qo에서 QH₂의 첫 전자가 거쳐 가는 Fe-S 단백질과 최종 수용체는? → 답: Rieske Fe-S를 거쳐 cytochrome c로 간다.\n2. 두 번째 전자가 지나는 cytochrome들과, Qi의 Q는 무엇이 되나? → 답: cyt bL → bH를 지나 Q를 semiquinone으로 만든다.\n3. Qi의 semiquinone은 두 번째 QH₂의 전자를 받아 다시 무엇이 되나? → 답: QH₂가 된다.\n4. Q 회로 한 바퀴에서 환원되는 cyt c 수와 막사이로 나가는 H⁺ 수는? → 답: cyt c 2개, 4 H⁺다.\n📌 예상 ★★"
+    },
+    {
+      "id": 3,
+      "question": "[12. Q 회로 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 두 번째 전자가 지나는 cytochrome들과, Qi의 Q는 무엇이 되나?",
+      "answer": [
+        "cyt bL → bH를 지나 Q를 semiquinone으로 만든다."
+      ],
+      "keywords": [
+        "cyt bL → bH",
+        "semiquinone"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: cyt bL → bH, semiquinone\n\n모범 답: cyt bL → bH를 지나 Q를 semiquinone으로 만든다.\n\n— 개념 시트 —\n서술 문제 Complex III의 Q 회로를 설명하고 QH₂ 2개가 산화될 때 막사이로 나가는 H⁺ 수를 쓰시오.\n원리 QH₂는 전자 2개를 주지만 cytochrome c는 1개씩만 받으므로 전자가 두 갈래로 나뉜다.\n답안\n1. QH₂가 Qo 자리에서 산화되면 한 전자는 Rieske Fe-S → cyt c₁ → cytochrome c로 간다.\n2. 다른 전자는 cyt bL → bH를 거쳐 Qi 자리의 Q를 semiquinone으로 만든다.\n3. 두 번째 QH₂의 전자가 semiquinone을 다시 QH₂로 환원한다.\n4. 결과적으로 QH₂ 1개가 순산화되고 cyt c 2개가 환원되며 막사이로 4 H⁺가 나간다.\n질문 사슬\n1. Qo에서 QH₂의 첫 전자가 거쳐 가는 Fe-S 단백질과 최종 수용체는? → 답: Rieske Fe-S를 거쳐 cytochrome c로 간다.\n2. 두 번째 전자가 지나는 cytochrome들과, Qi의 Q는 무엇이 되나? → 답: cyt bL → bH를 지나 Q를 semiquinone으로 만든다.\n3. Qi의 semiquinone은 두 번째 QH₂의 전자를 받아 다시 무엇이 되나? → 답: QH₂가 된다.\n4. Q 회로 한 바퀴에서 환원되는 cyt c 수와 막사이로 나가는 H⁺ 수는? → 답: cyt c 2개, 4 H⁺다.\n📌 예상 ★★"
+    },
+    {
+      "id": 4,
+      "question": "[12. Q 회로 (19장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. Qi의 semiquinone은 두 번째 QH₂의 전자를 받아 다시 무엇이 되나?",
+      "answer": [
+        "QH₂가 된다."
+      ],
+      "keywords": [
+        "QH₂"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: QH₂\n\n모범 답: QH₂가 된다.\n\n— 개념 시트 —\n서술 문제 Complex III의 Q 회로를 설명하고 QH₂ 2개가 산화될 때 막사이로 나가는 H⁺ 수를 쓰시오.\n원리 QH₂는 전자 2개를 주지만 cytochrome c는 1개씩만 받으므로 전자가 두 갈래로 나뉜다.\n답안\n1. QH₂가 Qo 자리에서 산화되면 한 전자는 Rieske Fe-S → cyt c₁ → cytochrome c로 간다.\n2. 다른 전자는 cyt bL → bH를 거쳐 Qi 자리의 Q를 semiquinone으로 만든다.\n3. 두 번째 QH₂의 전자가 semiquinone을 다시 QH₂로 환원한다.\n4. 결과적으로 QH₂ 1개가 순산화되고 cyt c 2개가 환원되며 막사이로 4 H⁺가 나간다.\n질문 사슬\n1. Qo에서 QH₂의 첫 전자가 거쳐 가는 Fe-S 단백질과 최종 수용체는? → 답: Rieske Fe-S를 거쳐 cytochrome c로 간다.\n2. 두 번째 전자가 지나는 cytochrome들과, Qi의 Q는 무엇이 되나? → 답: cyt bL → bH를 지나 Q를 semiquinone으로 만든다.\n3. Qi의 semiquinone은 두 번째 QH₂의 전자를 받아 다시 무엇이 되나? → 답: QH₂가 된다.\n4. Q 회로 한 바퀴에서 환원되는 cyt c 수와 막사이로 나가는 H⁺ 수는? → 답: cyt c 2개, 4 H⁺다.\n📌 예상 ★★"
+    },
+    {
+      "id": 5,
+      "question": "[12. Q 회로 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. Q 회로 한 바퀴에서 환원되는 cyt c 수와 막사이로 나가는 H⁺ 수는?",
+      "answer": [
+        "cyt c 2개, 4 H⁺다."
+      ],
+      "keywords": [
+        "2개",
+        "4 H⁺"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 2개, 4 H⁺\n\n모범 답: cyt c 2개, 4 H⁺다.\n\n— 개념 시트 —\n서술 문제 Complex III의 Q 회로를 설명하고 QH₂ 2개가 산화될 때 막사이로 나가는 H⁺ 수를 쓰시오.\n원리 QH₂는 전자 2개를 주지만 cytochrome c는 1개씩만 받으므로 전자가 두 갈래로 나뉜다.\n답안\n1. QH₂가 Qo 자리에서 산화되면 한 전자는 Rieske Fe-S → cyt c₁ → cytochrome c로 간다.\n2. 다른 전자는 cyt bL → bH를 거쳐 Qi 자리의 Q를 semiquinone으로 만든다.\n3. 두 번째 QH₂의 전자가 semiquinone을 다시 QH₂로 환원한다.\n4. 결과적으로 QH₂ 1개가 순산화되고 cyt c 2개가 환원되며 막사이로 4 H⁺가 나간다.\n질문 사슬\n1. Qo에서 QH₂의 첫 전자가 거쳐 가는 Fe-S 단백질과 최종 수용체는? → 답: Rieske Fe-S를 거쳐 cytochrome c로 간다.\n2. 두 번째 전자가 지나는 cytochrome들과, Qi의 Q는 무엇이 되나? → 답: cyt bL → bH를 지나 Q를 semiquinone으로 만든다.\n3. Qi의 semiquinone은 두 번째 QH₂의 전자를 받아 다시 무엇이 되나? → 답: QH₂가 된다.\n4. Q 회로 한 바퀴에서 환원되는 cyt c 수와 막사이로 나가는 H⁺ 수는? → 답: cyt c 2개, 4 H⁺다.\n📌 예상 ★★"
+    },
+    {
+      "id": 6,
+      "question": "[12. Q 회로 (19장)] 전체 서술: Complex III의 Q 회로를 설명하고 QH₂ 2개가 산화될 때 막사이로 나가는 H⁺ 수를 쓰시오. (핵심어 7개 모두 들어가야 정답)",
+      "answer": [
+        "1. QH₂가 Qo 자리에서 산화되면 한 전자는 Rieske Fe-S → cyt c₁ → cytochrome c로 간다.\n2. 다른 전자는 cyt bL → bH를 거쳐 Qi 자리의 Q를 semiquinone으로 만든다.\n3. 두 번째 QH₂의 전자가 semiquinone을 다시 QH₂로 환원한다.\n4. 결과적으로 QH₂ 1개가 순산화되고 cyt c 2개가 환원되며 막사이로 4 H⁺가 나간다."
+      ],
+      "keywords": [
+        "Rieske Fe-S",
+        "cytochrome c",
+        "cyt bL → bH",
+        "semiquinone",
+        "QH₂",
+        "2개",
+        "4 H⁺"
+      ],
+      "explanation": "핵심어: Rieske Fe-S, cytochrome c, cyt bL → bH, semiquinone, QH₂, 2개, 4 H⁺\n\n모범 답:\n1. QH₂가 Qo 자리에서 산화되면 한 전자는 Rieske Fe-S → cyt c₁ → cytochrome c로 간다.\n2. 다른 전자는 cyt bL → bH를 거쳐 Qi 자리의 Q를 semiquinone으로 만든다.\n3. 두 번째 QH₂의 전자가 semiquinone을 다시 QH₂로 환원한다.\n4. 결과적으로 QH₂ 1개가 순산화되고 cyt c 2개가 환원되며 막사이로 4 H⁺가 나간다.\n\n— 개념 시트 —\n서술 문제 Complex III의 Q 회로를 설명하고 QH₂ 2개가 산화될 때 막사이로 나가는 H⁺ 수를 쓰시오.\n원리 QH₂는 전자 2개를 주지만 cytochrome c는 1개씩만 받으므로 전자가 두 갈래로 나뉜다.\n답안\n1. QH₂가 Qo 자리에서 산화되면 한 전자는 Rieske Fe-S → cyt c₁ → cytochrome c로 간다.\n2. 다른 전자는 cyt bL → bH를 거쳐 Qi 자리의 Q를 semiquinone으로 만든다.\n3. 두 번째 QH₂의 전자가 semiquinone을 다시 QH₂로 환원한다.\n4. 결과적으로 QH₂ 1개가 순산화되고 cyt c 2개가 환원되며 막사이로 4 H⁺가 나간다.\n질문 사슬\n1. Qo에서 QH₂의 첫 전자가 거쳐 가는 Fe-S 단백질과 최종 수용체는? → 답: Rieske Fe-S를 거쳐 cytochrome c로 간다.\n2. 두 번째 전자가 지나는 cytochrome들과, Qi의 Q는 무엇이 되나? → 답: cyt bL → bH를 지나 Q를 semiquinone으로 만든다.\n3. Qi의 semiquinone은 두 번째 QH₂의 전자를 받아 다시 무엇이 되나? → 답: QH₂가 된다.\n4. Q 회로 한 바퀴에서 환원되는 cyt c 수와 막사이로 나가는 H⁺ 수는? → 답: cyt c 2개, 4 H⁺다.\n📌 예상 ★★"
+    },
+    {
+      "id": 7,
+      "question": "[13. NADH 셔틀 (19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\n\n（②）-aspartate 셔틀은 （①）에서 쓰이고, OAA를 （②）로 바꿔 들여보낸 뒤 기질에서 NADH를 다시 만든다.",
+      "answer": [
+        "간·심장·신장, malate",
+        "간·심장·신장,malate",
+        "간·심장·신장 malate",
+        "간·심장·신장malate"
+      ],
+      "keywords": [
+        "간·심장·신장",
+        "malate"
+      ],
+      "explanation": "정답: 간·심장·신장, malate\n\n완성 문장: malate-aspartate 셔틀은 「간·심장·신장」에서 쓰이고, OAA를 「malate」로 바꿔 들여보낸 뒤 기질에서 NADH를 다시 만든다.\n\n— 개념 시트 —\n서술 문제 세포질 NADH가 미토콘드리아로 전자를 넘기는 malate-aspartate 셔틀과 glycerol 3-phosphate 셔틀을 조직·ATP 수율로 비교하시오.\n원리 NADH는 내막을 직접 통과하지 못해 환원력만 운반체로 넘긴다.\n답안\n1. malate-aspartate 셔틀은 간·심장·신장에서 쓰이고, OAA를 malate로 바꿔 들여보낸 뒤 기질에서 NADH를 다시 만든다.\n2. 그래서 NADH 1개당 2.5 ATP를 얻는다.\n3. glycerol 3-phosphate 셔틀은 골격근·뇌에서 쓰이고, 전자를 FAD를 거쳐 Q로 바로 넘긴다.\n4. 그래서 NADH 1개당 1.5 ATP만 얻어 포도당 수율이 32 대신 30이 된다.\n질문 사슬\n1. malate-aspartate 셔틀을 쓰는 조직과, 내막을 지나는 운반 형태는? → 답: 간·심장·신장에서 malate 형태로 들어간다.\n2. malate-aspartate 셔틀로 세포질 NADH 1개가 내는 ATP는? → 답: 2.5 ATP다.\n3. glycerol 3-phosphate 셔틀을 쓰는 조직과, 전자가 넘어가는 경로는? → 답: 골격근·뇌에서 FAD를 거쳐 Q로 넘어간다.\n4. glycerol 3-phosphate 셔틀일 때 NADH 1개당 ATP와 포도당 1개의 총수율은? → 답: 1.5 ATP, 포도당 30 ATP다.\n📌 예상 ★★"
+    },
+    {
+      "id": 8,
+      "question": "[13. NADH 셔틀 (19장)] 빈칸에 들어갈 말은?\nQ. malate-aspartate 셔틀로 세포질 NADH 1개가 내는 ATP는?\n\n그래서 NADH 1개당 （①）를 얻는다.",
+      "answer": [
+        "2.5 ATP",
+        "2.5ATP"
+      ],
+      "keywords": [
+        "2.5 ATP"
+      ],
+      "explanation": "정답: 2.5 ATP\n\n완성 문장: 그래서 NADH 1개당 「2.5 ATP」를 얻는다.\n\n— 개념 시트 —\n서술 문제 세포질 NADH가 미토콘드리아로 전자를 넘기는 malate-aspartate 셔틀과 glycerol 3-phosphate 셔틀을 조직·ATP 수율로 비교하시오.\n원리 NADH는 내막을 직접 통과하지 못해 환원력만 운반체로 넘긴다.\n답안\n1. malate-aspartate 셔틀은 간·심장·신장에서 쓰이고, OAA를 malate로 바꿔 들여보낸 뒤 기질에서 NADH를 다시 만든다.\n2. 그래서 NADH 1개당 2.5 ATP를 얻는다.\n3. glycerol 3-phosphate 셔틀은 골격근·뇌에서 쓰이고, 전자를 FAD를 거쳐 Q로 바로 넘긴다.\n4. 그래서 NADH 1개당 1.5 ATP만 얻어 포도당 수율이 32 대신 30이 된다.\n질문 사슬\n1. malate-aspartate 셔틀을 쓰는 조직과, 내막을 지나는 운반 형태는? → 답: 간·심장·신장에서 malate 형태로 들어간다.\n2. malate-aspartate 셔틀로 세포질 NADH 1개가 내는 ATP는? → 답: 2.5 ATP다.\n3. glycerol 3-phosphate 셔틀을 쓰는 조직과, 전자가 넘어가는 경로는? → 답: 골격근·뇌에서 FAD를 거쳐 Q로 넘어간다.\n4. glycerol 3-phosphate 셔틀일 때 NADH 1개당 ATP와 포도당 1개의 총수율은? → 답: 1.5 ATP, 포도당 30 ATP다.\n📌 예상 ★★"
+    },
+    {
+      "id": 9,
+      "question": "[13. NADH 셔틀 (19장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. glycerol 3-phosphate 셔틀을 쓰는 조직과, 전자가 넘어가는 경로는?\n\nglycerol 3-phosphate 셔틀은 （①）에서 쓰이고, 전자를 （②）를 거쳐 （③）로 바로 넘긴다.",
+      "answer": [
+        "골격근·뇌, FAD, Q",
+        "골격근·뇌,FAD,Q",
+        "골격근·뇌 FAD Q",
+        "골격근·뇌FADQ"
+      ],
+      "keywords": [
+        "골격근·뇌",
+        "FAD",
+        "Q"
+      ],
+      "explanation": "정답: 골격근·뇌, FAD, Q\n\n완성 문장: glycerol 3-phosphate 셔틀은 「골격근·뇌」에서 쓰이고, 전자를 「FAD」를 거쳐 「Q」로 바로 넘긴다.\n\n— 개념 시트 —\n서술 문제 세포질 NADH가 미토콘드리아로 전자를 넘기는 malate-aspartate 셔틀과 glycerol 3-phosphate 셔틀을 조직·ATP 수율로 비교하시오.\n원리 NADH는 내막을 직접 통과하지 못해 환원력만 운반체로 넘긴다.\n답안\n1. malate-aspartate 셔틀은 간·심장·신장에서 쓰이고, OAA를 malate로 바꿔 들여보낸 뒤 기질에서 NADH를 다시 만든다.\n2. 그래서 NADH 1개당 2.5 ATP를 얻는다.\n3. glycerol 3-phosphate 셔틀은 골격근·뇌에서 쓰이고, 전자를 FAD를 거쳐 Q로 바로 넘긴다.\n4. 그래서 NADH 1개당 1.5 ATP만 얻어 포도당 수율이 32 대신 30이 된다.\n질문 사슬\n1. malate-aspartate 셔틀을 쓰는 조직과, 내막을 지나는 운반 형태는? → 답: 간·심장·신장에서 malate 형태로 들어간다.\n2. malate-aspartate 셔틀로 세포질 NADH 1개가 내는 ATP는? → 답: 2.5 ATP다.\n3. glycerol 3-phosphate 셔틀을 쓰는 조직과, 전자가 넘어가는 경로는? → 답: 골격근·뇌에서 FAD를 거쳐 Q로 넘어간다.\n4. glycerol 3-phosphate 셔틀일 때 NADH 1개당 ATP와 포도당 1개의 총수율은? → 답: 1.5 ATP, 포도당 30 ATP다.\n📌 예상 ★★"
+    },
+    {
+      "id": 10,
+      "question": "[13. NADH 셔틀 (19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. glycerol 3-phosphate 셔틀일 때 NADH 1개당 ATP와 포도당 1개의 총수율은?\n\n그래서 NADH 1개당 （①）만 얻어 포도당 수율이 32 대신 （②）이 된다.",
+      "answer": [
+        "1.5 ATP, 30",
+        "1.5 ATP,30",
+        "1.5 ATP 30",
+        "1.5 ATP30",
+        "1.5ATP,30",
+        "1.5ATP30"
+      ],
+      "keywords": [
+        "1.5 ATP",
+        "30"
+      ],
+      "explanation": "정답: 1.5 ATP, 30\n\n완성 문장: 그래서 NADH 1개당 「1.5 ATP」만 얻어 포도당 수율이 32 대신 「30」이 된다.\n\n— 개념 시트 —\n서술 문제 세포질 NADH가 미토콘드리아로 전자를 넘기는 malate-aspartate 셔틀과 glycerol 3-phosphate 셔틀을 조직·ATP 수율로 비교하시오.\n원리 NADH는 내막을 직접 통과하지 못해 환원력만 운반체로 넘긴다.\n답안\n1. malate-aspartate 셔틀은 간·심장·신장에서 쓰이고, OAA를 malate로 바꿔 들여보낸 뒤 기질에서 NADH를 다시 만든다.\n2. 그래서 NADH 1개당 2.5 ATP를 얻는다.\n3. glycerol 3-phosphate 셔틀은 골격근·뇌에서 쓰이고, 전자를 FAD를 거쳐 Q로 바로 넘긴다.\n4. 그래서 NADH 1개당 1.5 ATP만 얻어 포도당 수율이 32 대신 30이 된다.\n질문 사슬\n1. malate-aspartate 셔틀을 쓰는 조직과, 내막을 지나는 운반 형태는? → 답: 간·심장·신장에서 malate 형태로 들어간다.\n2. malate-aspartate 셔틀로 세포질 NADH 1개가 내는 ATP는? → 답: 2.5 ATP다.\n3. glycerol 3-phosphate 셔틀을 쓰는 조직과, 전자가 넘어가는 경로는? → 답: 골격근·뇌에서 FAD를 거쳐 Q로 넘어간다.\n4. glycerol 3-phosphate 셔틀일 때 NADH 1개당 ATP와 포도당 1개의 총수율은? → 답: 1.5 ATP, 포도당 30 ATP다.\n📌 예상 ★★"
+    },
+    {
+      "id": 11,
+      "question": "[13. NADH 셔틀 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. malate-aspartate 셔틀을 쓰는 조직과, 내막을 지나는 운반 형태는?",
+      "answer": [
+        "간·심장·신장에서 malate 형태로 들어간다."
+      ],
+      "keywords": [
+        "간·심장·신장",
+        "malate"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 간·심장·신장, malate\n\n모범 답: 간·심장·신장에서 malate 형태로 들어간다.\n\n— 개념 시트 —\n서술 문제 세포질 NADH가 미토콘드리아로 전자를 넘기는 malate-aspartate 셔틀과 glycerol 3-phosphate 셔틀을 조직·ATP 수율로 비교하시오.\n원리 NADH는 내막을 직접 통과하지 못해 환원력만 운반체로 넘긴다.\n답안\n1. malate-aspartate 셔틀은 간·심장·신장에서 쓰이고, OAA를 malate로 바꿔 들여보낸 뒤 기질에서 NADH를 다시 만든다.\n2. 그래서 NADH 1개당 2.5 ATP를 얻는다.\n3. glycerol 3-phosphate 셔틀은 골격근·뇌에서 쓰이고, 전자를 FAD를 거쳐 Q로 바로 넘긴다.\n4. 그래서 NADH 1개당 1.5 ATP만 얻어 포도당 수율이 32 대신 30이 된다.\n질문 사슬\n1. malate-aspartate 셔틀을 쓰는 조직과, 내막을 지나는 운반 형태는? → 답: 간·심장·신장에서 malate 형태로 들어간다.\n2. malate-aspartate 셔틀로 세포질 NADH 1개가 내는 ATP는? → 답: 2.5 ATP다.\n3. glycerol 3-phosphate 셔틀을 쓰는 조직과, 전자가 넘어가는 경로는? → 답: 골격근·뇌에서 FAD를 거쳐 Q로 넘어간다.\n4. glycerol 3-phosphate 셔틀일 때 NADH 1개당 ATP와 포도당 1개의 총수율은? → 답: 1.5 ATP, 포도당 30 ATP다.\n📌 예상 ★★"
+    },
+    {
+      "id": 12,
+      "question": "[13. NADH 셔틀 (19장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. malate-aspartate 셔틀로 세포질 NADH 1개가 내는 ATP는?",
+      "answer": [
+        "2.5 ATP다."
+      ],
+      "keywords": [
+        "2.5 ATP"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 2.5 ATP\n\n모범 답: 2.5 ATP다.\n\n— 개념 시트 —\n서술 문제 세포질 NADH가 미토콘드리아로 전자를 넘기는 malate-aspartate 셔틀과 glycerol 3-phosphate 셔틀을 조직·ATP 수율로 비교하시오.\n원리 NADH는 내막을 직접 통과하지 못해 환원력만 운반체로 넘긴다.\n답안\n1. malate-aspartate 셔틀은 간·심장·신장에서 쓰이고, OAA를 malate로 바꿔 들여보낸 뒤 기질에서 NADH를 다시 만든다.\n2. 그래서 NADH 1개당 2.5 ATP를 얻는다.\n3. glycerol 3-phosphate 셔틀은 골격근·뇌에서 쓰이고, 전자를 FAD를 거쳐 Q로 바로 넘긴다.\n4. 그래서 NADH 1개당 1.5 ATP만 얻어 포도당 수율이 32 대신 30이 된다.\n질문 사슬\n1. malate-aspartate 셔틀을 쓰는 조직과, 내막을 지나는 운반 형태는? → 답: 간·심장·신장에서 malate 형태로 들어간다.\n2. malate-aspartate 셔틀로 세포질 NADH 1개가 내는 ATP는? → 답: 2.5 ATP다.\n3. glycerol 3-phosphate 셔틀을 쓰는 조직과, 전자가 넘어가는 경로는? → 답: 골격근·뇌에서 FAD를 거쳐 Q로 넘어간다.\n4. glycerol 3-phosphate 셔틀일 때 NADH 1개당 ATP와 포도당 1개의 총수율은? → 답: 1.5 ATP, 포도당 30 ATP다.\n📌 예상 ★★"
+    },
+    {
+      "id": 13,
+      "question": "[13. NADH 셔틀 (19장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. glycerol 3-phosphate 셔틀을 쓰는 조직과, 전자가 넘어가는 경로는?",
+      "answer": [
+        "골격근·뇌에서 FAD를 거쳐 Q로 넘어간다."
+      ],
+      "keywords": [
+        "골격근·뇌",
+        "FAD",
+        "Q"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: 골격근·뇌, FAD, Q\n\n모범 답: 골격근·뇌에서 FAD를 거쳐 Q로 넘어간다.\n\n— 개념 시트 —\n서술 문제 세포질 NADH가 미토콘드리아로 전자를 넘기는 malate-aspartate 셔틀과 glycerol 3-phosphate 셔틀을 조직·ATP 수율로 비교하시오.\n원리 NADH는 내막을 직접 통과하지 못해 환원력만 운반체로 넘긴다.\n답안\n1. malate-aspartate 셔틀은 간·심장·신장에서 쓰이고, OAA를 malate로 바꿔 들여보낸 뒤 기질에서 NADH를 다시 만든다.\n2. 그래서 NADH 1개당 2.5 ATP를 얻는다.\n3. glycerol 3-phosphate 셔틀은 골격근·뇌에서 쓰이고, 전자를 FAD를 거쳐 Q로 바로 넘긴다.\n4. 그래서 NADH 1개당 1.5 ATP만 얻어 포도당 수율이 32 대신 30이 된다.\n질문 사슬\n1. malate-aspartate 셔틀을 쓰는 조직과, 내막을 지나는 운반 형태는? → 답: 간·심장·신장에서 malate 형태로 들어간다.\n2. malate-aspartate 셔틀로 세포질 NADH 1개가 내는 ATP는? → 답: 2.5 ATP다.\n3. glycerol 3-phosphate 셔틀을 쓰는 조직과, 전자가 넘어가는 경로는? → 답: 골격근·뇌에서 FAD를 거쳐 Q로 넘어간다.\n4. glycerol 3-phosphate 셔틀일 때 NADH 1개당 ATP와 포도당 1개의 총수율은? → 답: 1.5 ATP, 포도당 30 ATP다.\n📌 예상 ★★"
+    },
+    {
+      "id": 14,
+      "question": "[13. NADH 셔틀 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. glycerol 3-phosphate 셔틀일 때 NADH 1개당 ATP와 포도당 1개의 총수율은?",
+      "answer": [
+        "1.5 ATP, 포도당 30 ATP다."
+      ],
+      "keywords": [
+        "1.5 ATP",
+        "30"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 1.5 ATP, 30\n\n모범 답: 1.5 ATP, 포도당 30 ATP다.\n\n— 개념 시트 —\n서술 문제 세포질 NADH가 미토콘드리아로 전자를 넘기는 malate-aspartate 셔틀과 glycerol 3-phosphate 셔틀을 조직·ATP 수율로 비교하시오.\n원리 NADH는 내막을 직접 통과하지 못해 환원력만 운반체로 넘긴다.\n답안\n1. malate-aspartate 셔틀은 간·심장·신장에서 쓰이고, OAA를 malate로 바꿔 들여보낸 뒤 기질에서 NADH를 다시 만든다.\n2. 그래서 NADH 1개당 2.5 ATP를 얻는다.\n3. glycerol 3-phosphate 셔틀은 골격근·뇌에서 쓰이고, 전자를 FAD를 거쳐 Q로 바로 넘긴다.\n4. 그래서 NADH 1개당 1.5 ATP만 얻어 포도당 수율이 32 대신 30이 된다.\n질문 사슬\n1. malate-aspartate 셔틀을 쓰는 조직과, 내막을 지나는 운반 형태는? → 답: 간·심장·신장에서 malate 형태로 들어간다.\n2. malate-aspartate 셔틀로 세포질 NADH 1개가 내는 ATP는? → 답: 2.5 ATP다.\n3. glycerol 3-phosphate 셔틀을 쓰는 조직과, 전자가 넘어가는 경로는? → 답: 골격근·뇌에서 FAD를 거쳐 Q로 넘어간다.\n4. glycerol 3-phosphate 셔틀일 때 NADH 1개당 ATP와 포도당 1개의 총수율은? → 답: 1.5 ATP, 포도당 30 ATP다.\n📌 예상 ★★"
+    },
+    {
+      "id": 15,
+      "question": "[13. NADH 셔틀 (19장)] 전체 서술: 세포질 NADH가 미토콘드리아로 전자를 넘기는 malate-aspartate 셔틀과 glycerol 3-phosphate 셔틀을 조직·ATP 수율로 비교하시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. malate-aspartate 셔틀은 간·심장·신장에서 쓰이고, OAA를 malate로 바꿔 들여보낸 뒤 기질에서 NADH를 다시 만든다.\n2. 그래서 NADH 1개당 2.5 ATP를 얻는다.\n3. glycerol 3-phosphate 셔틀은 골격근·뇌에서 쓰이고, 전자를 FAD를 거쳐 Q로 바로 넘긴다.\n4. 그래서 NADH 1개당 1.5 ATP만 얻어 포도당 수율이 32 대신 30이 된다."
+      ],
+      "keywords": [
+        "간·심장·신장",
+        "malate",
+        "2.5 ATP",
+        "골격근·뇌",
+        "FAD",
+        "Q",
+        "1.5 ATP",
+        "30"
+      ],
+      "explanation": "핵심어: 간·심장·신장, malate, 2.5 ATP, 골격근·뇌, FAD, Q, 1.5 ATP, 30\n\n모범 답:\n1. malate-aspartate 셔틀은 간·심장·신장에서 쓰이고, OAA를 malate로 바꿔 들여보낸 뒤 기질에서 NADH를 다시 만든다.\n2. 그래서 NADH 1개당 2.5 ATP를 얻는다.\n3. glycerol 3-phosphate 셔틀은 골격근·뇌에서 쓰이고, 전자를 FAD를 거쳐 Q로 바로 넘긴다.\n4. 그래서 NADH 1개당 1.5 ATP만 얻어 포도당 수율이 32 대신 30이 된다.\n\n— 개념 시트 —\n서술 문제 세포질 NADH가 미토콘드리아로 전자를 넘기는 malate-aspartate 셔틀과 glycerol 3-phosphate 셔틀을 조직·ATP 수율로 비교하시오.\n원리 NADH는 내막을 직접 통과하지 못해 환원력만 운반체로 넘긴다.\n답안\n1. malate-aspartate 셔틀은 간·심장·신장에서 쓰이고, OAA를 malate로 바꿔 들여보낸 뒤 기질에서 NADH를 다시 만든다.\n2. 그래서 NADH 1개당 2.5 ATP를 얻는다.\n3. glycerol 3-phosphate 셔틀은 골격근·뇌에서 쓰이고, 전자를 FAD를 거쳐 Q로 바로 넘긴다.\n4. 그래서 NADH 1개당 1.5 ATP만 얻어 포도당 수율이 32 대신 30이 된다.\n질문 사슬\n1. malate-aspartate 셔틀을 쓰는 조직과, 내막을 지나는 운반 형태는? → 답: 간·심장·신장에서 malate 형태로 들어간다.\n2. malate-aspartate 셔틀로 세포질 NADH 1개가 내는 ATP는? → 답: 2.5 ATP다.\n3. glycerol 3-phosphate 셔틀을 쓰는 조직과, 전자가 넘어가는 경로는? → 답: 골격근·뇌에서 FAD를 거쳐 Q로 넘어간다.\n4. glycerol 3-phosphate 셔틀일 때 NADH 1개당 ATP와 포도당 1개의 총수율은? → 답: 1.5 ATP, 포도당 30 ATP다.\n📌 예상 ★★"
+    },
+    {
+      "id": 16,
+      "question": "[14. 활성산소와 미토콘드리아 질환 (19장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. ROS가 생기는 두 복합체와, 전자를 새게 하는 중간체는?\n\nComplex （①）의 （②）이 O₂에 전자 하나를 주어 （③）가 생긴다.",
+      "answer": [
+        "I·III, semiquinone, superoxide(O₂·⁻)",
+        "I·III,semiquinone,superoxide(O₂·⁻)",
+        "I·III semiquinone superoxide(O₂·⁻)",
+        "I·IIIsemiquinonesuperoxide(O₂·⁻)"
+      ],
+      "keywords": [
+        "I·III",
+        "semiquinone",
+        "superoxide(O₂·⁻)"
+      ],
+      "explanation": "정답: I·III, semiquinone, superoxide(O₂·⁻)\n\n완성 문장: Complex 「I·III」의 「semiquinone」이 O₂에 전자 하나를 주어 「superoxide(O₂·⁻)」가 생긴다.\n\n— 개념 시트 —\n서술 문제 미토콘드리아에서 활성산소(ROS)가 생기는 자리와 이를 없애는 효소, 미토콘드리아 DNA 돌연변이 질환을 쓰시오.\n원리 전자 하나가 새면 O₂가 superoxide가 된다.\n답안\n1. Complex I·III의 semiquinone이 O₂에 전자 하나를 주어 superoxide(O₂·⁻)가 생긴다.\n2. superoxide dismutase가 H₂O₂로 바꾸고, glutathione peroxidase가 물로 없앤다(GSSG는 NADPH로 재환원).\n3. 미토콘드리아 DNA는 모계로만 유전되고 13개 단백질을 암호화한다.\n4. LHON(레버 시신경병증)은 Complex I 유전자의 점돌연변이로 시신경이 손상된다. ⓘ\n질문 사슬\n1. ROS가 생기는 두 복합체와, 전자를 새게 하는 중간체는? → 답: Complex I·III의 semiquinone이다.\n2. superoxide를 H₂O₂로, H₂O₂를 물로 바꾸는 효소는? → 답: superoxide dismutase, glutathione peroxidase다.\n3. 미토콘드리아 DNA의 유전 방식은? → 답: 모계 유전이다.\n4. 시신경이 손상되는 미토콘드리아 질환과 돌연변이 복합체는? → 답: LHON, Complex I 유전자다.\n📌 예상 ★★"
+    },
+    {
+      "id": 17,
+      "question": "[14. 활성산소와 미토콘드리아 질환 (19장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. superoxide를 H₂O₂로, H₂O₂를 물로 바꾸는 효소는?\n\n（①）가 H₂O₂로 바꾸고, （②）가 물로 없앤다(GSSG는 （③）로 재환원).",
+      "answer": [
+        "superoxide dismutase, glutathione peroxidase, NADPH",
+        "superoxide dismutase,glutathione peroxidase,NADPH",
+        "superoxide dismutase glutathione peroxidase NADPH",
+        "superoxide dismutaseglutathione peroxidaseNADPH",
+        "superoxidedismutase,glutathioneperoxidase,NADPH",
+        "superoxidedismutaseglutathioneperoxidaseNADPH"
+      ],
+      "keywords": [
+        "superoxide dismutase",
+        "glutathione peroxidase",
+        "NADPH"
+      ],
+      "explanation": "정답: superoxide dismutase, glutathione peroxidase, NADPH\n\n완성 문장: 「superoxide dismutase」가 H₂O₂로 바꾸고, 「glutathione peroxidase」가 물로 없앤다(GSSG는 「NADPH」로 재환원).\n\n— 개념 시트 —\n서술 문제 미토콘드리아에서 활성산소(ROS)가 생기는 자리와 이를 없애는 효소, 미토콘드리아 DNA 돌연변이 질환을 쓰시오.\n원리 전자 하나가 새면 O₂가 superoxide가 된다.\n답안\n1. Complex I·III의 semiquinone이 O₂에 전자 하나를 주어 superoxide(O₂·⁻)가 생긴다.\n2. superoxide dismutase가 H₂O₂로 바꾸고, glutathione peroxidase가 물로 없앤다(GSSG는 NADPH로 재환원).\n3. 미토콘드리아 DNA는 모계로만 유전되고 13개 단백질을 암호화한다.\n4. LHON(레버 시신경병증)은 Complex I 유전자의 점돌연변이로 시신경이 손상된다. ⓘ\n질문 사슬\n1. ROS가 생기는 두 복합체와, 전자를 새게 하는 중간체는? → 답: Complex I·III의 semiquinone이다.\n2. superoxide를 H₂O₂로, H₂O₂를 물로 바꾸는 효소는? → 답: superoxide dismutase, glutathione peroxidase다.\n3. 미토콘드리아 DNA의 유전 방식은? → 답: 모계 유전이다.\n4. 시신경이 손상되는 미토콘드리아 질환과 돌연변이 복합체는? → 답: LHON, Complex I 유전자다.\n📌 예상 ★★"
+    },
+    {
+      "id": 18,
+      "question": "[14. 활성산소와 미토콘드리아 질환 (19장)] 빈칸에 들어갈 말은?\nQ. 미토콘드리아 DNA의 유전 방식은?\n\n미토콘드리아 DNA는 （①）로만 유전되고 13개 단백질을 암호화한다.",
+      "answer": [
+        "모계"
+      ],
+      "keywords": [
+        "모계"
+      ],
+      "explanation": "정답: 모계\n\n완성 문장: 미토콘드리아 DNA는 「모계」로만 유전되고 13개 단백질을 암호화한다.\n\n— 개념 시트 —\n서술 문제 미토콘드리아에서 활성산소(ROS)가 생기는 자리와 이를 없애는 효소, 미토콘드리아 DNA 돌연변이 질환을 쓰시오.\n원리 전자 하나가 새면 O₂가 superoxide가 된다.\n답안\n1. Complex I·III의 semiquinone이 O₂에 전자 하나를 주어 superoxide(O₂·⁻)가 생긴다.\n2. superoxide dismutase가 H₂O₂로 바꾸고, glutathione peroxidase가 물로 없앤다(GSSG는 NADPH로 재환원).\n3. 미토콘드리아 DNA는 모계로만 유전되고 13개 단백질을 암호화한다.\n4. LHON(레버 시신경병증)은 Complex I 유전자의 점돌연변이로 시신경이 손상된다. ⓘ\n질문 사슬\n1. ROS가 생기는 두 복합체와, 전자를 새게 하는 중간체는? → 답: Complex I·III의 semiquinone이다.\n2. superoxide를 H₂O₂로, H₂O₂를 물로 바꾸는 효소는? → 답: superoxide dismutase, glutathione peroxidase다.\n3. 미토콘드리아 DNA의 유전 방식은? → 답: 모계 유전이다.\n4. 시신경이 손상되는 미토콘드리아 질환과 돌연변이 복합체는? → 답: LHON, Complex I 유전자다.\n📌 예상 ★★"
+    },
+    {
+      "id": 19,
+      "question": "[14. 활성산소와 미토콘드리아 질환 (19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 시신경이 손상되는 미토콘드리아 질환과 돌연변이 복합체는?\n\n（①）은 （②） 유전자의 점돌연변이로 시신경이 손상된다. ⓘ",
+      "answer": [
+        "LHON, Complex I",
+        "LHON,Complex I",
+        "LHON Complex I",
+        "LHONComplex I",
+        "LHON,ComplexI",
+        "LHONComplexI"
+      ],
+      "keywords": [
+        "LHON",
+        "Complex I"
+      ],
+      "explanation": "정답: LHON, Complex I\n\n완성 문장: 「LHON」(레버 시신경병증)은 「Complex I」 유전자의 점돌연변이로 시신경이 손상된다. ⓘ\n\n— 개념 시트 —\n서술 문제 미토콘드리아에서 활성산소(ROS)가 생기는 자리와 이를 없애는 효소, 미토콘드리아 DNA 돌연변이 질환을 쓰시오.\n원리 전자 하나가 새면 O₂가 superoxide가 된다.\n답안\n1. Complex I·III의 semiquinone이 O₂에 전자 하나를 주어 superoxide(O₂·⁻)가 생긴다.\n2. superoxide dismutase가 H₂O₂로 바꾸고, glutathione peroxidase가 물로 없앤다(GSSG는 NADPH로 재환원).\n3. 미토콘드리아 DNA는 모계로만 유전되고 13개 단백질을 암호화한다.\n4. LHON(레버 시신경병증)은 Complex I 유전자의 점돌연변이로 시신경이 손상된다. ⓘ\n질문 사슬\n1. ROS가 생기는 두 복합체와, 전자를 새게 하는 중간체는? → 답: Complex I·III의 semiquinone이다.\n2. superoxide를 H₂O₂로, H₂O₂를 물로 바꾸는 효소는? → 답: superoxide dismutase, glutathione peroxidase다.\n3. 미토콘드리아 DNA의 유전 방식은? → 답: 모계 유전이다.\n4. 시신경이 손상되는 미토콘드리아 질환과 돌연변이 복합체는? → 답: LHON, Complex I 유전자다.\n📌 예상 ★★"
+    },
+    {
+      "id": 20,
+      "question": "[14. 활성산소와 미토콘드리아 질환 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. ROS가 생기는 두 복합체와, 전자를 새게 하는 중간체는?",
+      "answer": [
+        "Complex I·III의 semiquinone이다."
+      ],
+      "keywords": [
+        "I·III",
+        "semiquinone"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: I·III, semiquinone\n\n모범 답: Complex I·III의 semiquinone이다.\n\n— 개념 시트 —\n서술 문제 미토콘드리아에서 활성산소(ROS)가 생기는 자리와 이를 없애는 효소, 미토콘드리아 DNA 돌연변이 질환을 쓰시오.\n원리 전자 하나가 새면 O₂가 superoxide가 된다.\n답안\n1. Complex I·III의 semiquinone이 O₂에 전자 하나를 주어 superoxide(O₂·⁻)가 생긴다.\n2. superoxide dismutase가 H₂O₂로 바꾸고, glutathione peroxidase가 물로 없앤다(GSSG는 NADPH로 재환원).\n3. 미토콘드리아 DNA는 모계로만 유전되고 13개 단백질을 암호화한다.\n4. LHON(레버 시신경병증)은 Complex I 유전자의 점돌연변이로 시신경이 손상된다. ⓘ\n질문 사슬\n1. ROS가 생기는 두 복합체와, 전자를 새게 하는 중간체는? → 답: Complex I·III의 semiquinone이다.\n2. superoxide를 H₂O₂로, H₂O₂를 물로 바꾸는 효소는? → 답: superoxide dismutase, glutathione peroxidase다.\n3. 미토콘드리아 DNA의 유전 방식은? → 답: 모계 유전이다.\n4. 시신경이 손상되는 미토콘드리아 질환과 돌연변이 복합체는? → 답: LHON, Complex I 유전자다.\n📌 예상 ★★"
+    }
+  ],
+  "group": "생화학Ⅱ 중간 1 · 산화적 인산화"
+}

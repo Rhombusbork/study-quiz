@@ -1,0 +1,265 @@
+{
+ "deckId": "pharmacognosy2-39",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 약리·응용·특기",
+ "title": "39. ⑥ 약리 · 전초류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "다음 작용이 있는 생약은?\n— 비점막 혈관 수축 → 콧물감기약",
+   "choices": [
+    "마황",
+    "당약",
+    "박하",
+    "음양곽",
+    "광곽향"
+   ],
+   "answer": "마황",
+   "explanation": "마황: 비점막 혈관 수축 → 콧물감기약 (pseudoephedrine)\n\n보기 풀이\n✔ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
+  },
+  {
+   "id": 2,
+   "question": "마황에서 다음 작용을 내는 성분은?\n— 비점막 혈관 수축 → 콧물감기약",
+   "choices": [
+    "pseudoephedrine",
+    "vinblastine·vincristine",
+    "scoparone·capillarisin",
+    "capillarisin",
+    "vincamine"
+   ],
+   "answer": "pseudoephedrine",
+   "explanation": "마황 — 비점막 혈관 수축 → 콧물감기약: pseudoephedrine"
+  },
+  {
+   "id": 3,
+   "question": "마황에서 다음 작용을 내는 성분은?\n— 혈압 강하 — 마황근 성분",
+   "choices": [
+    "capillarisin",
+    "scoparone·capillarisin",
+    "ephedradine",
+    "swertiamarin",
+    "menthol"
+   ],
+   "answer": "ephedradine",
+   "explanation": "마황 — 혈압 강하 — 마황근 성분: ephedradine"
+  },
+  {
+   "id": 4,
+   "question": "다음 작용이 있는 생약은?\n— 건위·구풍",
+   "choices": [
+    "로벨리아초",
+    "빈카",
+    "박하",
+    "광곽향",
+    "현초"
+   ],
+   "answer": "박하",
+   "explanation": "박하: 건위·구풍 (menthol)\n\n보기 풀이\n✔ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid"
+  },
+  {
+   "id": 5,
+   "question": "박하에서 다음 작용을 내는 성분은?\n— 건위·구풍",
+   "choices": [
+    "menthol",
+    "swertiamarin",
+    "amarogentin·bellidifolin",
+    "hyperforin",
+    "hypericin"
+   ],
+   "answer": "menthol",
+   "explanation": "박하 — 건위·구풍: menthol"
+  },
+  {
+   "id": 6,
+   "question": "다음 작용이 있는 생약은?\n— 국소마취·지양(가려움 억제)",
+   "choices": [
+    "박하",
+    "히페리시초",
+    "대마",
+    "로벨리아초",
+    "광곽향"
+   ],
+   "answer": "박하",
+   "explanation": "박하: 국소마취·지양(가려움 억제)\n\n보기 풀이\n✔ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid"
+  },
+  {
+   "id": 7,
+   "question": "다음 작용이 있는 생약은?\n— 항암 — tubulin 결합으로 microtubule 형성 억제",
+   "choices": [
+    "음양곽",
+    "인진호",
+    "현초",
+    "당약",
+    "빈카"
+   ],
+   "answer": "빈카",
+   "explanation": "빈카: 항암 — tubulin 결합으로 microtubule 형성 억제 (vinblastine·vincristine)\n\n보기 풀이\n✔ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
+  },
+  {
+   "id": 8,
+   "question": "빈카에서 다음 작용을 내는 성분은?\n— 항암 — tubulin 결합으로 microtubule 형성 억제",
+   "choices": [
+    "hyperforin",
+    "swertiamarin",
+    "amarogentin·bellidifolin",
+    "vinblastine·vincristine",
+    "geraniin"
+   ],
+   "answer": "vinblastine·vincristine",
+   "explanation": "빈카 — 항암 — tubulin 결합으로 microtubule 형성 억제: vinblastine·vincristine"
+  },
+  {
+   "id": 9,
+   "question": "다음 작용이 있는 생약은?\n— 뇌혈류 증대(Vinca minor 성분)",
+   "choices": [
+    "대마",
+    "음양곽",
+    "마황",
+    "빈카",
+    "인진호"
+   ],
+   "answer": "빈카",
+   "explanation": "빈카: 뇌혈류 증대(Vinca minor 성분) (vincamine)\n\n보기 풀이\n✔ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid"
+  },
+  {
+   "id": 10,
+   "question": "빈카에서 다음 작용을 내는 성분은?\n— 뇌혈류 증대(Vinca minor 성분)",
+   "choices": [
+    "vincamine",
+    "icariin",
+    "epimedin",
+    "lobeline"
+   ],
+   "answer": "vincamine",
+   "explanation": "빈카 — 뇌혈류 증대(Vinca minor 성분): vincamine"
+  },
+  {
+   "id": 11,
+   "question": "다음 작용이 있는 생약은?\n— 성기능 흥분 — 정액 분비 촉진",
+   "choices": [
+    "음양곽",
+    "히페리시초",
+    "현초",
+    "박하",
+    "빈카"
+   ],
+   "answer": "음양곽",
+   "explanation": "음양곽: 성기능 흥분 — 정액 분비 촉진 (epimedin)\n\n보기 풀이\n✔ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin"
+  },
+  {
+   "id": 12,
+   "question": "음양곽에서 다음 작용을 내는 성분은?\n— 성기능 흥분 — 정액 분비 촉진",
+   "choices": [
+    "menthol",
+    "amarogentin·bellidifolin",
+    "geraniin",
+    "epimedin",
+    "swertiamarin"
+   ],
+   "answer": "epimedin",
+   "explanation": "음양곽 — 성기능 흥분 — 정액 분비 촉진: epimedin"
+  },
+  {
+   "id": 13,
+   "question": "다음 작용이 있는 생약은?\n— 이담작용",
+   "choices": [
+    "마황",
+    "인진호",
+    "히페리시초",
+    "광곽향",
+    "음양곽"
+   ],
+   "answer": "인진호",
+   "explanation": "인진호: 이담작용 (scoparone·capillarisin)\n\n보기 풀이\n✔ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid"
+  },
+  {
+   "id": 14,
+   "question": "인진호에서 다음 작용을 내는 성분은?\n— 이담작용",
+   "choices": [
+    "ephedrine",
+    "epimedin",
+    "pseudoephedrine",
+    "ephedradine",
+    "scoparone·capillarisin"
+   ],
+   "answer": "scoparone·capillarisin",
+   "explanation": "인진호 — 이담작용: scoparone·capillarisin"
+  },
+  {
+   "id": 15,
+   "question": "다음 작용이 있는 생약은?\n— 정장·지사",
+   "choices": [
+    "광곽향",
+    "인진호",
+    "현초",
+    "빈카",
+    "히페리시초"
+   ],
+   "answer": "현초",
+   "explanation": "현초: 정장·지사 (geraniin)\n\n보기 풀이\n✔ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid"
+  },
+  {
+   "id": 16,
+   "question": "현초에서 다음 작용을 내는 성분은?\n— 정장·지사",
+   "choices": [
+    "ephedrine",
+    "geraniin",
+    "pseudoephedrine",
+    "lobeline"
+   ],
+   "answer": "geraniin",
+   "explanation": "현초 — 정장·지사: geraniin"
+  },
+  {
+   "id": 17,
+   "question": "다음 작용이 있는 생약은?\n— 항우울 작용",
+   "choices": [
+    "히페리시초",
+    "광곽향",
+    "대마",
+    "빈카",
+    "인진호"
+   ],
+   "answer": "히페리시초",
+   "explanation": "히페리시초: 항우울 작용 (hyperforin)\n\n보기 풀이\n✔ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid"
+  },
+  {
+   "id": 18,
+   "question": "히페리시초에서 다음 작용을 내는 성분은?\n— 항우울 작용",
+   "choices": [
+    "hyperforin",
+    "menthol",
+    "swertiamarin",
+    "vinblastine·vincristine",
+    "vincamine"
+   ],
+   "answer": "hyperforin",
+   "explanation": "히페리시초 — 항우울 작용: hyperforin"
+  },
+  {
+   "id": 19,
+   "question": "다음 작용이 있는 생약은?\n— 광감작 작용",
+   "choices": [
+    "히페리시초",
+    "당약",
+    "마황",
+    "로벨리아초",
+    "현초"
+   ],
+   "answer": "히페리시초",
+   "explanation": "히페리시초: 광감작 작용 (hypericin)\n\n보기 풀이\n✔ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid"
+  },
+  {
+   "id": 20,
+   "question": "히페리시초에서 다음 작용을 내는 성분은?\n— 광감작 작용",
+   "choices": [
+    "lobeline",
+    "epimedin",
+    "hypericin",
+    "icariin"
+   ],
+   "answer": "hypericin",
+   "explanation": "히페리시초 — 광감작 작용: hypericin"
+  }
+ ]
+}

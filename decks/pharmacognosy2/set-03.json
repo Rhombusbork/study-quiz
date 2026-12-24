@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-03",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기본 암기 · 라틴명·기원·약용부위",
+ "title": "03. ① 라틴명 · 전초류~엽류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "Menthae Herba 의 생약명은?",
+   "choices": [
+    "현초",
+    "마황",
+    "박하",
+    "빈카",
+    "광곽향"
+   ],
+   "answer": "박하",
+   "explanation": "Menthae Herba = 박하\n\n보기 풀이\n✔ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin"
+  },
+  {
+   "id": 2,
+   "question": "박하의 라틴 생약명은?",
+   "choices": [
+    "Catharanthi Herba",
+    "Geranii Herba",
+    "Pogostemonis Herba",
+    "Ephedrae Herba",
+    "Menthae Herba"
+   ],
+   "answer": "Menthae Herba",
+   "explanation": "Menthae Herba = 박하\nPogostemonis Herba = 광곽향\nCatharanthi Herba = 빈카\nEphedrae Herba = 마황\nGeranii Herba = 현초"
+  },
+  {
+   "id": 3,
+   "question": "Catharanthi Herba 의 생약명은?",
+   "choices": [
+    "마황",
+    "박하",
+    "로벨리아초",
+    "빈카",
+    "현초"
+   ],
+   "answer": "빈카",
+   "explanation": "Catharanthi Herba = 빈카\n\n보기 풀이\n✔ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)"
+  },
+  {
+   "id": 4,
+   "question": "빈카의 라틴 생약명은?",
+   "choices": [
+    "Menthae Herba",
+    "Ephedrae Herba",
+    "Catharanthi Herba",
+    "Lobeliae Herba",
+    "Geranii Herba"
+   ],
+   "answer": "Catharanthi Herba",
+   "explanation": "Catharanthi Herba = 빈카\nLobeliae Herba = 로벨리아초\nGeranii Herba = 현초\nEphedrae Herba = 마황\nMenthae Herba = 박하"
+  },
+  {
+   "id": 5,
+   "question": "Epimedii Herba 의 생약명은?",
+   "choices": [
+    "박하",
+    "광곽향",
+    "히페리시초",
+    "현초",
+    "음양곽"
+   ],
+   "answer": "음양곽",
+   "explanation": "Epimedii Herba = 음양곽\n\n보기 풀이\n✔ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone"
+  },
+  {
+   "id": 6,
+   "question": "음양곽의 라틴 생약명은?",
+   "choices": [
+    "Epimedii Herba",
+    "Menthae Herba",
+    "Pogostemonis Herba",
+    "Geranii Herba",
+    "Hyperici Herba"
+   ],
+   "answer": "Epimedii Herba",
+   "explanation": "Epimedii Herba = 음양곽\nMenthae Herba = 박하\nPogostemonis Herba = 광곽향\nGeranii Herba = 현초\nHyperici Herba = 히페리시초"
+  },
+  {
+   "id": 7,
+   "question": "Artemisiae Capillaris Herba 의 생약명은?",
+   "choices": [
+    "히페리시초",
+    "현초",
+    "빈카",
+    "마황",
+    "인진호"
+   ],
+   "answer": "인진호",
+   "explanation": "Artemisiae Capillaris Herba = 인진호\n\n보기 풀이\n✔ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin"
+  },
+  {
+   "id": 8,
+   "question": "인진호의 라틴 생약명은?",
+   "choices": [
+    "Ephedrae Herba",
+    "Artemisiae Capillaris Herba",
+    "Hyperici Herba",
+    "Geranii Herba",
+    "Catharanthi Herba"
+   ],
+   "answer": "Artemisiae Capillaris Herba",
+   "explanation": "Artemisiae Capillaris Herba = 인진호\nEphedrae Herba = 마황\nHyperici Herba = 히페리시초\nCatharanthi Herba = 빈카\nGeranii Herba = 현초"
+  },
+  {
+   "id": 9,
+   "question": "Geranii Herba 의 생약명은?",
+   "choices": [
+    "인진호",
+    "광곽향",
+    "박하",
+    "대마",
+    "현초"
+   ],
+   "answer": "현초",
+   "explanation": "Geranii Herba = 현초\n\n보기 풀이\n✔ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)"
+  },
+  {
+   "id": 10,
+   "question": "현초의 라틴 생약명은?",
+   "choices": [
+    "Artemisiae Capillaris Herba",
+    "Pogostemonis Herba",
+    "Geranii Herba",
+    "Menthae Herba",
+    "Cannabis Herba"
+   ],
+   "answer": "Geranii Herba",
+   "explanation": "Geranii Herba = 현초\nCannabis Herba = 대마\nArtemisiae Capillaris Herba = 인진호\nPogostemonis Herba = 광곽향\nMenthae Herba = 박하"
+  },
+  {
+   "id": 11,
+   "question": "Hyperici Herba 의 생약명은?",
+   "choices": [
+    "광곽향",
+    "당약",
+    "빈카",
+    "인진호",
+    "히페리시초"
+   ],
+   "answer": "히페리시초",
+   "explanation": "Hyperici Herba = 히페리시초\n\n보기 풀이\n✔ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
+  },
+  {
+   "id": 12,
+   "question": "히페리시초의 라틴 생약명은?",
+   "choices": [
+    "Pogostemonis Herba",
+    "Artemisiae Capillaris Herba",
+    "Hyperici Herba",
+    "Catharanthi Herba",
+    "Swertiae Herba"
+   ],
+   "answer": "Hyperici Herba",
+   "explanation": "Hyperici Herba = 히페리시초\nPogostemonis Herba = 광곽향\nArtemisiae Capillaris Herba = 인진호\nCatharanthi Herba = 빈카\nSwertiae Herba = 당약"
+  },
+  {
+   "id": 13,
+   "question": "Theae Folium 의 생약명은?",
+   "choices": [
+    "센나엽",
+    "야보란디엽",
+    "다엽",
+    "디기탈리스엽",
+    "은행엽"
+   ],
+   "answer": "다엽",
+   "explanation": "Theae Folium = 다엽\n\n보기 풀이\n✔ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside"
+  },
+  {
+   "id": 14,
+   "question": "다엽의 라틴 생약명은?",
+   "choices": [
+    "Theae Folium",
+    "Sennae Folium",
+    "Digitalis Folium",
+    "Jaborandi Folium",
+    "Ginkgo Folium"
+   ],
+   "answer": "Theae Folium",
+   "explanation": "Theae Folium = 다엽\nDigitalis Folium = 디기탈리스엽\nJaborandi Folium = 야보란디엽\nGinkgo Folium = 은행엽\nSennae Folium = 센나엽"
+  },
+  {
+   "id": 15,
+   "question": "Digitalis Folium 의 생약명은?",
+   "choices": [
+    "야보란디엽",
+    "우바우르시",
+    "은행엽",
+    "디기탈리스엽",
+    "센나엽"
+   ],
+   "answer": "디기탈리스엽",
+   "explanation": "Digitalis Folium = 디기탈리스엽\n\n보기 풀이\n✔ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone"
+  },
+  {
+   "id": 16,
+   "question": "디기탈리스엽의 라틴 생약명은?",
+   "choices": [
+    "Sennae Folium",
+    "Ginkgo Folium",
+    "Jaborandi Folium",
+    "Digitalis Folium",
+    "Uvae Ursi Folium"
+   ],
+   "answer": "Digitalis Folium",
+   "explanation": "Digitalis Folium = 디기탈리스엽\nUvae Ursi Folium = 우바우르시\nJaborandi Folium = 야보란디엽\nSennae Folium = 센나엽\nGinkgo Folium = 은행엽"
+  },
+  {
+   "id": 17,
+   "question": "Sennae Folium 의 생약명은?",
+   "choices": [
+    "우바우르시",
+    "다엽",
+    "센나엽",
+    "야보란디엽",
+    "디기탈리스엽"
+   ],
+   "answer": "센나엽",
+   "explanation": "Sennae Folium = 센나엽\n\n보기 풀이\n✔ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)"
+  },
+  {
+   "id": 18,
+   "question": "센나엽의 라틴 생약명은?",
+   "choices": [
+    "Digitalis Folium",
+    "Jaborandi Folium",
+    "Uvae Ursi Folium",
+    "Theae Folium",
+    "Sennae Folium"
+   ],
+   "answer": "Sennae Folium",
+   "explanation": "Sennae Folium = 센나엽\nJaborandi Folium = 야보란디엽\nTheae Folium = 다엽\nUvae Ursi Folium = 우바우르시\nDigitalis Folium = 디기탈리스엽"
+  },
+  {
+   "id": 19,
+   "question": "Jaborandi Folium 의 생약명은?",
+   "choices": [
+    "센나엽",
+    "디기탈리스엽",
+    "야보란디엽",
+    "코카엽",
+    "은행엽"
+   ],
+   "answer": "야보란디엽",
+   "explanation": "Jaborandi Folium = 야보란디엽\n\n보기 풀이\n✔ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone"
+  },
+  {
+   "id": 20,
+   "question": "야보란디엽의 라틴 생약명은?",
+   "choices": [
+    "Jaborandi Folium",
+    "Ginkgo Folium",
+    "Sennae Folium",
+    "Cocae Folium",
+    "Digitalis Folium"
+   ],
+   "answer": "Jaborandi Folium",
+   "explanation": "Jaborandi Folium = 야보란디엽\nDigitalis Folium = 디기탈리스엽\nSennae Folium = 센나엽\nCocae Folium = 코카엽\nGinkgo Folium = 은행엽"
+  }
+ ]
+}

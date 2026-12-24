@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-05",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기본 암기 · 라틴명·기원·약용부위",
+ "title": "05. ① 라틴명 · 피류~화류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "Phellodendri Cortex 의 생약명은?",
+   "choices": [
+    "주목",
+    "키나피",
+    "오가피",
+    "황백",
+    "후박"
+   ],
+   "answer": "황백",
+   "explanation": "Phellodendri Cortex = 황백\n\n보기 풀이\n✔ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)"
+  },
+  {
+   "id": 2,
+   "question": "황백의 라틴 생약명은?",
+   "choices": [
+    "Acanthopanacis Cortex",
+    "Cinchonae Cortex",
+    "Magnoliae Cortex",
+    "Phellodendri Cortex",
+    "Taxi Cortex"
+   ],
+   "answer": "Phellodendri Cortex",
+   "explanation": "Phellodendri Cortex = 황백\nCinchonae Cortex = 키나피\nAcanthopanacis Cortex = 오가피\nMagnoliae Cortex = 후박\nTaxi Cortex = 주목"
+  },
+  {
+   "id": 3,
+   "question": "Magnoliae Cortex 의 생약명은?",
+   "choices": [
+    "후박",
+    "오가피",
+    "두충",
+    "상백피",
+    "황백"
+   ],
+   "answer": "후박",
+   "explanation": "Magnoliae Cortex = 후박\n\n보기 풀이\n✔ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan"
+  },
+  {
+   "id": 4,
+   "question": "후박의 라틴 생약명은?",
+   "choices": [
+    "Mori Radicis Cortex",
+    "Magnoliae Cortex",
+    "Acanthopanacis Cortex",
+    "Eucommiae Cortex",
+    "Phellodendri Cortex"
+   ],
+   "answer": "Magnoliae Cortex",
+   "explanation": "Magnoliae Cortex = 후박\nAcanthopanacis Cortex = 오가피\nPhellodendri Cortex = 황백\nMori Radicis Cortex = 상백피\nEucommiae Cortex = 두충"
+  },
+  {
+   "id": 5,
+   "question": "Sophorae Flos 의 생약명은?",
+   "choices": [
+    "괴화",
+    "제충국",
+    "정향",
+    "시나화",
+    "하고초"
+   ],
+   "answer": "괴화",
+   "explanation": "Sophorae Flos = 괴화\n\n보기 풀이\n✔ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 6,
+   "question": "괴화의 라틴 생약명은?",
+   "choices": [
+    "Syzygii Flos",
+    "Sophorae Flos",
+    "Prunellae Spica",
+    "Pyrethri Flos",
+    "Cinae Flos"
+   ],
+   "answer": "Sophorae Flos",
+   "explanation": "Sophorae Flos = 괴화\nCinae Flos = 시나화\nPrunellae Spica = 하고초\nPyrethri Flos = 제충국\nSyzygii Flos = 정향"
+  },
+  {
+   "id": 7,
+   "question": "Croci Stigma 의 생약명은?",
+   "choices": [
+    "카모밀라",
+    "정향",
+    "신이",
+    "사프란",
+    "괴화"
+   ],
+   "answer": "사프란",
+   "explanation": "Croci Stigma = 사프란\n\n보기 풀이\n✔ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 8,
+   "question": "사프란의 라틴 생약명은?",
+   "choices": [
+    "Magnoliae Flos",
+    "Sophorae Flos",
+    "Chamomillae Flos",
+    "Syzygii Flos",
+    "Croci Stigma"
+   ],
+   "answer": "Croci Stigma",
+   "explanation": "Croci Stigma = 사프란\nSophorae Flos = 괴화\nMagnoliae Flos = 신이\nChamomillae Flos = 카모밀라\nSyzygii Flos = 정향"
+  },
+  {
+   "id": 9,
+   "question": "Cinae Flos 의 생약명은?",
+   "choices": [
+    "홍화",
+    "괴화",
+    "시나화",
+    "제충국",
+    "카모밀라"
+   ],
+   "answer": "시나화",
+   "explanation": "Cinae Flos = 시나화\n\n보기 풀이\n✔ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 10,
+   "question": "시나화의 라틴 생약명은?",
+   "choices": [
+    "Cinae Flos",
+    "Pyrethri Flos",
+    "Chamomillae Flos",
+    "Sophorae Flos",
+    "Carthami Flos"
+   ],
+   "answer": "Cinae Flos",
+   "explanation": "Cinae Flos = 시나화\nCarthami Flos = 홍화\nChamomillae Flos = 카모밀라\nPyrethri Flos = 제충국\nSophorae Flos = 괴화"
+  },
+  {
+   "id": 11,
+   "question": "Magnoliae Flos 의 생약명은?",
+   "choices": [
+    "정향",
+    "하고초",
+    "카모밀라",
+    "신이",
+    "홍화"
+   ],
+   "answer": "신이",
+   "explanation": "Magnoliae Flos = 신이\n\n보기 풀이\n✔ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 12,
+   "question": "신이의 라틴 생약명은?",
+   "choices": [
+    "Magnoliae Flos",
+    "Carthami Flos",
+    "Prunellae Spica",
+    "Syzygii Flos",
+    "Chamomillae Flos"
+   ],
+   "answer": "Magnoliae Flos",
+   "explanation": "Magnoliae Flos = 신이\nPrunellae Spica = 하고초\nChamomillae Flos = 카모밀라\nCarthami Flos = 홍화\nSyzygii Flos = 정향"
+  },
+  {
+   "id": 13,
+   "question": "Syzygii Flos 의 생약명은?",
+   "choices": [
+    "사프란",
+    "카모밀라",
+    "신이",
+    "정향",
+    "괴화"
+   ],
+   "answer": "정향",
+   "explanation": "Syzygii Flos = 정향\n\n보기 풀이\n✔ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 14,
+   "question": "정향의 라틴 생약명은?",
+   "choices": [
+    "Syzygii Flos",
+    "Chamomillae Flos",
+    "Sophorae Flos",
+    "Croci Stigma",
+    "Magnoliae Flos"
+   ],
+   "answer": "Syzygii Flos",
+   "explanation": "Syzygii Flos = 정향\nCroci Stigma = 사프란\nChamomillae Flos = 카모밀라\nMagnoliae Flos = 신이\nSophorae Flos = 괴화"
+  },
+  {
+   "id": 15,
+   "question": "Pyrethri Flos 의 생약명은?",
+   "choices": [
+    "카모밀라",
+    "제충국",
+    "홍화",
+    "정향",
+    "시나화"
+   ],
+   "answer": "제충국",
+   "explanation": "Pyrethri Flos = 제충국\n\n보기 풀이\n✔ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 16,
+   "question": "제충국의 라틴 생약명은?",
+   "choices": [
+    "Carthami Flos",
+    "Syzygii Flos",
+    "Chamomillae Flos",
+    "Pyrethri Flos",
+    "Cinae Flos"
+   ],
+   "answer": "Pyrethri Flos",
+   "explanation": "Pyrethri Flos = 제충국\nCinae Flos = 시나화\nCarthami Flos = 홍화\nChamomillae Flos = 카모밀라\nSyzygii Flos = 정향"
+  },
+  {
+   "id": 17,
+   "question": "Chamomillae Flos 의 생약명은?",
+   "choices": [
+    "제충국",
+    "사프란",
+    "시나화",
+    "홍화",
+    "카모밀라"
+   ],
+   "answer": "카모밀라",
+   "explanation": "Chamomillae Flos = 카모밀라\n\n보기 풀이\n✔ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid"
+  },
+  {
+   "id": 18,
+   "question": "카모밀라의 라틴 생약명은?",
+   "choices": [
+    "Cinae Flos",
+    "Croci Stigma",
+    "Pyrethri Flos",
+    "Chamomillae Flos",
+    "Carthami Flos"
+   ],
+   "answer": "Chamomillae Flos",
+   "explanation": "Chamomillae Flos = 카모밀라\nCinae Flos = 시나화\nCarthami Flos = 홍화\nPyrethri Flos = 제충국\nCroci Stigma = 사프란"
+  },
+  {
+   "id": 19,
+   "question": "Prunellae Spica 의 생약명은?",
+   "choices": [
+    "하고초",
+    "시나화",
+    "사프란",
+    "홍화",
+    "제충국"
+   ],
+   "answer": "하고초",
+   "explanation": "Prunellae Spica = 하고초\n\n보기 풀이\n✔ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone"
+  },
+  {
+   "id": 20,
+   "question": "하고초의 라틴 생약명은?",
+   "choices": [
+    "Carthami Flos",
+    "Pyrethri Flos",
+    "Croci Stigma",
+    "Cinae Flos",
+    "Prunellae Spica"
+   ],
+   "answer": "Prunellae Spica",
+   "explanation": "Prunellae Spica = 하고초\nCinae Flos = 시나화\nPyrethri Flos = 제충국\nCroci Stigma = 사프란\nCarthami Flos = 홍화"
+  }
+ ]
+}

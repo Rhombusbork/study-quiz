@@ -67,7 +67,8 @@ function save(data) {
 }
 
 // 문제 하나를 풀 때마다(답이 확정될 때마다) 호출한다. 누적 통계와 풀이 로그를 갱신한다.
-export function recordAnswer(qid, correct) {
+// fp(선택): 문제 내용으로 만든 지문. 덱 이름·문제 번호가 바뀌어도 최근 오답을 다시 찾기 위해 로그에 함께 남긴다 (2026-12-19).
+export function recordAnswer(qid, correct, fp) {
   const data = load();
   const now = new Date().toISOString();
 
@@ -77,7 +78,9 @@ export function recordAnswer(qid, correct) {
   stat.lastAt = now;
   data.questionStats[qid] = stat;
 
-  data.answerLog.push({ qid, correct, at: now });
+  const entry = { qid, correct, at: now };
+  if (typeof fp === "string" && fp) entry.fp = fp;
+  data.answerLog.push(entry);
   if (data.answerLog.length > MAX_ANSWER_LOG) {
     data.answerLog = data.answerLog.slice(data.answerLog.length - MAX_ANSWER_LOG);
   }
@@ -94,6 +97,21 @@ export function saveSession(session) {
     data.sessions = data.sessions.slice(data.sessions.length - MAX_SESSIONS);
   }
   save(data);
+}
+
+// 풀이 로그에서 문제(qid)마다 가장 최근 답 하나씩을 최신순으로 돌려준다: [{ qid, correct, at, fp? }]
+// 최근 오답 모으기(js/recentWrong.js)가 쓴다. (2026-12-19)
+export function getLatestAnswers() {
+  const data = load();
+  const seen = new Set();
+  const out = [];
+  for (let i = data.answerLog.length - 1; i >= 0; i--) {
+    const a = data.answerLog[i];
+    if (seen.has(a.qid)) continue;
+    seen.add(a.qid);
+    out.push({ qid: a.qid, correct: a.correct === true, at: a.at, fp: typeof a.fp === "string" ? a.fp : undefined });
+  }
+  return out;
 }
 
 // 문제 하나의 누적 통계를 돌려준다. 기록이 없으면 0으로 채운 기본값을 돌려준다.
@@ -131,4 +149,34 @@ export function importAll(data) {
   if (!isValidData(data)) return false;
   save(cleanData(data));
   return true;
+}
+
+// ── 전체 설정 (2026-12-11) ──
+// 풀이 기록과 다른 키에 저장한다. 그래서 기록을 불러오기(importAll)해도 설정은 덮어써지지 않는다.
+// shuffle: false(기본) = 문제·선지를 덱에 적힌 순서대로, true = 섞어서 낸다.
+const SETTINGS_KEY = "quizapp:settings";
+const DEFAULT_SETTINGS = { shuffle: false };
+
+function loadSettings() {
+  try {
+    const raw = localStorage.getItem(SETTINGS_KEY);
+    const parsed = raw ? JSON.parse(raw) : {};
+    return { ...DEFAULT_SETTINGS, ...(parsed && typeof parsed === "object" ? parsed : {}) };
+  } catch (err) {
+    return { ...DEFAULT_SETTINGS };
+  }
+}
+
+export function getSetting(name) {
+  return loadSettings()[name];
+}
+
+export function setSetting(name, value) {
+  const s = loadSettings();
+  s[name] = value;
+  try {
+    localStorage.setItem(SETTINGS_KEY, JSON.stringify(s));
+  } catch (err) {
+    console.error("[storage] 설정 저장 실패:", err);
+  }
 }

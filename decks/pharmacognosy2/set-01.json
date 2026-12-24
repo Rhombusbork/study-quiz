@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-01",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기본 암기 · 라틴명·기원·약용부위",
+ "title": "01. ① 라틴명 · 과실류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "Capsici Fructus 의 생약명은?",
+   "choices": [
+    "대추",
+    "홉",
+    "고추",
+    "연교",
+    "회향"
+   ],
+   "answer": "고추",
+   "explanation": "Capsici Fructus = 고추\n\n보기 풀이\n✔ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid"
+  },
+  {
+   "id": 2,
+   "question": "고추의 라틴 생약명은?",
+   "choices": [
+    "Capsici Fructus",
+    "Forsythiae Fructus",
+    "Humuli Strobilus",
+    "Zizyphi Fructus",
+    "Foeniculi Fructus"
+   ],
+   "answer": "Capsici Fructus",
+   "explanation": "Capsici Fructus = 고추\nHumuli Strobilus = 홉\nForsythiae Fructus = 연교\nFoeniculi Fructus = 회향\nZizyphi Fructus = 대추"
+  },
+  {
+   "id": 3,
+   "question": "Zizyphi Fructus 의 생약명은?",
+   "choices": [
+    "산수유",
+    "후추",
+    "대추",
+    "홉",
+    "팔각회향"
+   ],
+   "answer": "대추",
+   "explanation": "Zizyphi Fructus = 대추\n\n보기 풀이\n✔ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 산수유(Corni Fructus) = 층층나무과 Cornaceae, 잘 익은 열매에서 씨를 제거한 것(과육), 주성분 iridoid\n✗ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)"
+  },
+  {
+   "id": 4,
+   "question": "대추의 라틴 생약명은?",
+   "choices": [
+    "Humuli Strobilus",
+    "Corni Fructus",
+    "Zizyphi Fructus",
+    "Piperis Nigri Fructus",
+    "Illicii Veri Fructus"
+   ],
+   "answer": "Zizyphi Fructus",
+   "explanation": "Zizyphi Fructus = 대추\nIllicii Veri Fructus = 팔각회향\nCorni Fructus = 산수유\nPiperis Nigri Fructus = 후추\nHumuli Strobilus = 홉"
+  },
+  {
+   "id": 5,
+   "question": "Silybi Mariani Fructus 의 생약명은?",
+   "choices": [
+    "마리아엉겅퀴",
+    "후추",
+    "대추",
+    "연교",
+    "팔각회향"
+   ],
+   "answer": "마리아엉겅퀴",
+   "explanation": "Silybi Mariani Fructus = 마리아엉겅퀴\n\n보기 풀이\n✔ 마리아엉겅퀴(Silybi Mariani Fructus) = 국화과 Compositae, 열매, 주성분 flavonolignan\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid"
+  },
+  {
+   "id": 6,
+   "question": "마리아엉겅퀴의 라틴 생약명은?",
+   "choices": [
+    "Zizyphi Fructus",
+    "Illicii Veri Fructus",
+    "Forsythiae Fructus",
+    "Piperis Nigri Fructus",
+    "Silybi Mariani Fructus"
+   ],
+   "answer": "Silybi Mariani Fructus",
+   "explanation": "Silybi Mariani Fructus = 마리아엉겅퀴\nIllicii Veri Fructus = 팔각회향\nPiperis Nigri Fructus = 후추\nForsythiae Fructus = 연교\nZizyphi Fructus = 대추"
+  },
+  {
+   "id": 7,
+   "question": "Crataegi Fructus 의 생약명은?",
+   "choices": [
+    "회향",
+    "산사",
+    "대추",
+    "팔각회향",
+    "치자"
+   ],
+   "answer": "산사",
+   "explanation": "Crataegi Fructus = 산사\n\n보기 풀이\n✔ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 치자(Gardeniae Fructus) = 꼭두서니과 Rubiaceae, 잘 익은 열매(그대로 또는 데치거나 찐 것), 주성분 iridoid\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid"
+  },
+  {
+   "id": 8,
+   "question": "산사의 라틴 생약명은?",
+   "choices": [
+    "Illicii Veri Fructus",
+    "Crataegi Fructus",
+    "Gardeniae Fructus",
+    "Zizyphi Fructus",
+    "Foeniculi Fructus"
+   ],
+   "answer": "Crataegi Fructus",
+   "explanation": "Crataegi Fructus = 산사\nFoeniculi Fructus = 회향\nGardeniae Fructus = 치자\nIllicii Veri Fructus = 팔각회향\nZizyphi Fructus = 대추"
+  },
+  {
+   "id": 9,
+   "question": "Corni Fructus 의 생약명은?",
+   "choices": [
+    "산사",
+    "지실",
+    "산수유",
+    "회향",
+    "후추"
+   ],
+   "answer": "산수유",
+   "explanation": "Corni Fructus = 산수유\n\n보기 풀이\n✔ 산수유(Corni Fructus) = 층층나무과 Cornaceae, 잘 익은 열매에서 씨를 제거한 것(과육), 주성분 iridoid\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide"
+  },
+  {
+   "id": 10,
+   "question": "산수유의 라틴 생약명은?",
+   "choices": [
+    "Piperis Nigri Fructus",
+    "Ponciri Fructus Immaturus",
+    "Foeniculi Fructus",
+    "Corni Fructus",
+    "Crataegi Fructus"
+   ],
+   "answer": "Corni Fructus",
+   "explanation": "Corni Fructus = 산수유\nPonciri Fructus Immaturus = 지실\nFoeniculi Fructus = 회향\nCrataegi Fructus = 산사\nPiperis Nigri Fructus = 후추"
+  },
+  {
+   "id": 11,
+   "question": "Zanthoxyli Pericarpium 의 생약명은?",
+   "choices": [
+    "산사",
+    "진피",
+    "회향",
+    "지실",
+    "산초"
+   ],
+   "answer": "산초",
+   "explanation": "Zanthoxyli Pericarpium = 산초\n\n보기 풀이\n✔ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid"
+  },
+  {
+   "id": 12,
+   "question": "산초의 라틴 생약명은?",
+   "choices": [
+    "Crataegi Fructus",
+    "Citri Unshiu Pericarpium",
+    "Zanthoxyli Pericarpium",
+    "Ponciri Fructus Immaturus",
+    "Foeniculi Fructus"
+   ],
+   "answer": "Zanthoxyli Pericarpium",
+   "explanation": "Zanthoxyli Pericarpium = 산초\nCitri Unshiu Pericarpium = 진피\nPonciri Fructus Immaturus = 지실\nCrataegi Fructus = 산사\nFoeniculi Fructus = 회향"
+  },
+  {
+   "id": 13,
+   "question": "Forsythiae Fructus 의 생약명은?",
+   "choices": [
+    "팔각회향",
+    "고추",
+    "오미자",
+    "지실",
+    "연교"
+   ],
+   "answer": "연교",
+   "explanation": "Forsythiae Fructus = 연교\n\n보기 풀이\n✔ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid"
+  },
+  {
+   "id": 14,
+   "question": "연교의 라틴 생약명은?",
+   "choices": [
+    "Illicii Veri Fructus",
+    "Forsythiae Fructus",
+    "Ponciri Fructus Immaturus",
+    "Capsici Fructus",
+    "Schisandrae Fructus"
+   ],
+   "answer": "Forsythiae Fructus",
+   "explanation": "Forsythiae Fructus = 연교\nSchisandrae Fructus = 오미자\nCapsici Fructus = 고추\nPonciri Fructus Immaturus = 지실\nIllicii Veri Fructus = 팔각회향"
+  },
+  {
+   "id": 15,
+   "question": "Schisandrae Fructus 의 생약명은?",
+   "choices": [
+    "오미자",
+    "산사",
+    "치자",
+    "팔각회향",
+    "고추"
+   ],
+   "answer": "오미자",
+   "explanation": "Schisandrae Fructus = 오미자\n\n보기 풀이\n✔ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan\n✗ 치자(Gardeniae Fructus) = 꼭두서니과 Rubiaceae, 잘 익은 열매(그대로 또는 데치거나 찐 것), 주성분 iridoid\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid"
+  },
+  {
+   "id": 16,
+   "question": "오미자의 라틴 생약명은?",
+   "choices": [
+    "Capsici Fructus",
+    "Schisandrae Fructus",
+    "Crataegi Fructus",
+    "Gardeniae Fructus",
+    "Illicii Veri Fructus"
+   ],
+   "answer": "Schisandrae Fructus",
+   "explanation": "Schisandrae Fructus = 오미자\nGardeniae Fructus = 치자\nIllicii Veri Fructus = 팔각회향\nCapsici Fructus = 고추\nCrataegi Fructus = 산사"
+  },
+  {
+   "id": 17,
+   "question": "Ponciri Fructus Immaturus 의 생약명은?",
+   "choices": [
+    "진피",
+    "산수유",
+    "산초",
+    "지실",
+    "연교"
+   ],
+   "answer": "지실",
+   "explanation": "Ponciri Fructus Immaturus = 지실\n\n보기 풀이\n✔ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 산수유(Corni Fructus) = 층층나무과 Cornaceae, 잘 익은 열매에서 씨를 제거한 것(과육), 주성분 iridoid\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan"
+  },
+  {
+   "id": 18,
+   "question": "지실의 라틴 생약명은?",
+   "choices": [
+    "Corni Fructus",
+    "Citri Unshiu Pericarpium",
+    "Ponciri Fructus Immaturus",
+    "Forsythiae Fructus",
+    "Zanthoxyli Pericarpium"
+   ],
+   "answer": "Ponciri Fructus Immaturus",
+   "explanation": "Ponciri Fructus Immaturus = 지실\nCitri Unshiu Pericarpium = 진피\nZanthoxyli Pericarpium = 산초\nCorni Fructus = 산수유\nForsythiae Fructus = 연교"
+  },
+  {
+   "id": 19,
+   "question": "Citri Unshiu Pericarpium 의 생약명은?",
+   "choices": [
+    "후추",
+    "연교",
+    "산초",
+    "진피",
+    "지실"
+   ],
+   "answer": "진피",
+   "explanation": "Citri Unshiu Pericarpium = 진피\n\n보기 풀이\n✔ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide"
+  },
+  {
+   "id": 20,
+   "question": "진피의 라틴 생약명은?",
+   "choices": [
+    "Ponciri Fructus Immaturus",
+    "Citri Unshiu Pericarpium",
+    "Piperis Nigri Fructus",
+    "Zanthoxyli Pericarpium",
+    "Forsythiae Fructus"
+   ],
+   "answer": "Citri Unshiu Pericarpium",
+   "explanation": "Citri Unshiu Pericarpium = 진피\nPonciri Fructus Immaturus = 지실\nZanthoxyli Pericarpium = 산초\nForsythiae Fructus = 연교\nPiperis Nigri Fructus = 후추"
+  }
+ ]
+}

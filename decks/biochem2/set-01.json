@@ -1,0 +1,302 @@
+{
+  "deckId": "biochem2-01",
+  "subject": "생화학",
+  "title": "01. Complex I 저해제 · Complex III 저해제 · Complex IV 저해제와 시안화물 해독",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[1. Complex I 저해제 (19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. rotenone·amytal이 막는 복합체와, 막히는 전자 이동의 도착지는?\n\nrotenone과 amytal은 （①）에서 Fe-S 중심 → （②）으로 가는 전자 이동을 막는다.",
+      "answer": [
+        "Complex I, ubiquinone(Q)",
+        "Complex I,ubiquinone(Q)",
+        "Complex I ubiquinone(Q)",
+        "Complex Iubiquinone(Q)",
+        "ComplexI,ubiquinone(Q)",
+        "ComplexIubiquinone(Q)"
+      ],
+      "keywords": [
+        "Complex I",
+        "ubiquinone(Q)"
+      ],
+      "explanation": "정답: Complex I, ubiquinone(Q)\n\n완성 문장: rotenone과 amytal은 「Complex I」에서 Fe-S 중심 → 「ubiquinone(Q)」으로 가는 전자 이동을 막는다.\n\n— 개념 시트 전체 —\n# 약품생화학Ⅱ 개념시트 (2027-1)\n\n생화학Ⅰ 족보의 출제 방식으로 예상한 문항(`exams/2027-1_생화학2_예상문제.md`)을 주제별로 정리한 시트다. 레닌저 8판을 기준으로 썼고, 강의 슬라이드가 나오면 대조한다. ⓘ 표시는 레닌저 밖의 일반 지식이다.\n덱은 `python3 tools/sheet2deck.py`로 만든다. 순서는 주제마다 ① 빈칸 → ② 질문 → ③ 전체 서술이다. 질문 사슬은 \"질문 → 답: 그 질문에 맞춘 답\"으로 쓴다.\n\n# 묶음: 생화학Ⅱ 중간 1 · 산화적 인산화\n\n## 1. Complex I 저해제 (19장)\n서술 문제 rotenone과 amytal이 전자전달계에 작용하는 부위와 그 결과(O₂ 소비·ATP 합성)를 쓰시오.\n원리 Complex I이 막히면 NADH의 전자만 못 들어가고, Complex II(succinate)로 들어오는 전자는 Q로 우회한다.\n답안\n1. rotenone과 amytal은 Complex I에서 Fe-S 중심 → ubiquinone(Q)으로 가는 전자 이동을 막는다.\n2. NADH 산화가 멈춰 O₂ 소비와 ATP 합성이 함께 줄어든다.\n3. succinate의 전자는 Complex II를 거쳐 Q로 바로 가므로 계속 전달된다.\n4. rotenone은 식물 유래 살충제·어독, amytal은 barbiturate 계열 약물이다.\n질문 사슬\n1. rotenone·amytal이 막는 복합체와, 막히는 전자 이동의 도착지는? → 답: Complex I에서 ubiquinone(Q)으로 가는 전자 이동이 막힌다.\n2. NADH 산화가 멈추면 줄어드는 두 가지는? → 답: O₂ 소비와 ATP 합성이 줄어든다.\n3. rotenone이 있어도 전자가 계속 전달되는 기질과 그 경로(복합체)는? → 답: succinate의 전자는 Complex II를 거쳐 Q로 간다.\n4. rotenone과 amytal은 각각 어떤 종류의 물질인가? → 답: rotenone은 살충제·어독, amytal은 barbiturate다.\n📌 예상 ★★★\n\n## 2. Complex III 저해제 (19장)\n서술 문제 antimycin A와 myxothiazol의 작용 부위를 쓰고, Q 회로에서 각각 어느 자리를 막는지 설명하시오.\n원리 Complex III에는 QH₂가 산화되는 Qo(막사이 쪽)와 Q가 다시 환원되는 Qi(기질 쪽) 두 자리가 있다.\n답안\n1. antimycin A와 myxothiazol은 Complex III(cytochrome bc₁)를 막아 QH₂ → cytochrome c 전자 이동을 차단한다.\n2. antimycin A는 기질 쪽 Qi 자리에서 cyt bH → Q 재환원을 막는다.\n3. myxothiazol은 막사이 쪽 Qo 자리에서 QH₂ 산화를 막는다.\n4. NADH와 succinate의 산화가 모두 멈추고 O₂ 소비·ATP 합성이 정지한다.\n질문 사슬\n1. antimycin A·myxothiazol이 막는 복합체와, 전자가 가지 못하는 다음 운반체는? → 답: Complex III(cytochrome bc₁)가 막혀 cytochrome c로 전자가 가지 못한다.\n2. antimycin A가 결합하는 Complex III의 자리는? → 답: 기질 쪽 Qi 자리다.\n3. myxothiazol이 결합하는 자리와, 그 자리에서 막히는 반응은? → 답: 막사이 쪽 Qo 자리에서 QH₂ 산화가 막힌다.\n4. Complex III가 막히면 NADH와 succinate 중 어느 쪽 산화가 멈추나? → 답: 모두 멈춘다.\n📌 예상 ★★★\n\n## 3. Complex IV 저해제와 시안화물 해독 (19장)\n서술 문제 cyanide(CN⁻), azide(N₃⁻), 일산화탄소(CO)의 공통 표적과 작용 차이, 시안화물 중독의 해독 원리를 쓰시오.\n원리 Complex IV(cytochrome oxidase)의 heme a₃–CuB 중심이 O₂를 물로 환원하는 마지막 자리다.\n답안\n1. CN⁻·N₃⁻·CO는 모두 Complex IV의 heme a₃–CuB 중심에 결합해 O₂로의 전자 전달을 막는다.\n2. CN⁻·N₃⁻는 산화형 Fe³⁺에, CO는 환원형 Fe²⁺에 결합하며 CO는 O₂와 경쟁한다.\n3. 해독: 아질산염으로 Hb 일부를 methemoglobin(Fe³⁺)으로 만들어 CN⁻을 끌어온다. ⓘ\n4. thiosulfate를 주면 rhodanese가 CN⁻을 thiocyanate로 바꿔 소변으로 배설한다. ⓘ\n질문 사슬\n1. CN⁻·N₃⁻·CO가 결합하는 복합체와 그 금속 중심은? → 답: Complex IV의 heme a₃–CuB 중심에 결합한다.\n2. CN⁻과 CO는 heme 철의 어떤 산화 상태에 결합하나? → 답: CN⁻은 Fe³⁺, CO는 Fe²⁺에 결합한다.\n3. 시안화물 해독에서 아질산염은 무엇을 만들어 CN⁻을 끌어오나? → 답: methemoglobin을 만들어 CN⁻을 끌어온다.\n4. thiosulfate는 CN⁻을 무엇으로 바꾸나? → 답: thiocyanate로 바꿔 배설한다.\n📌 예상 ★★★\n\n## 4. ATP synthase 저해제와 짝지음 (19장)\n서술 문제 oligomycin·venturicidin·DCCD의 표적과, 이들을 넣었을 때 전자전달(O₂ 소비)이 함께 멈추는 이유를 쓰시오.\n원리 전자전달과 ATP 합성은 양성자 구배로 짝지어져 있어, 한쪽이 멈추면 다른 쪽도 멈춘다.\n답안\n1. oligomycin·venturicidin·DCCD는 ATP synthase의 F₀(양성자 통로)에 결합해 H⁺ 유입을 막는다.\n2. H⁺가 돌아오지 못하면 양성자 구배가 너무 커져 펌핑이 멈추고 O₂ 소비도 줄어든다.\n3. 이때 짝풀림제를 넣으면 O₂ 소비는 회복되지만 ATP는 만들어지지 않는다.\n4. 이 결과가 전자전달과 ATP 합성의 짝지음(coupling)을 보여 주는 증거다.\n질문 사슬\n1. oligomycin이 결합하는 ATP synthase의 부분과 막는 것은? → 답: F₀에 결합해 H⁺ 유입을 막는다.\n2. oligomycin을 넣으면 왜 O₂ 소비까지 줄어드나? → 답: 양성자 구배가 너무 커져 펌핑이 멈추기 때문에 O₂ 소비가 준다.\n3. oligomycin 처리 후 짝풀림제를 넣으면 O₂ 소비는 어떻게 되나? → 답: 회복된다(ATP는 안 생긴다).\n4. 이 실험이 보여 주는 개념은? → 답: 전자전달과 ATP 합성의 짝지음(coupling)이다.\n📌 예상 ★★★\n\n## 5. 짝풀림제 DNP·FCCP (19장)\n서술 문제 짝풀림제 2,4-dinitrophenol(DNP)과 FCCP의 작용 기전과, 이를 체중 감량제로 쓰다 사망한 이유를 쓰시오.\n원리 약산성이면서 지용성인 분자는 H⁺를 싣고 내막을 그대로 통과할 수 있다.\n답안\n1. DNP·FCCP는 약산이면서 지용성이라 막사이 공간에서 H⁺를 받아 내막을 통과해 기질에 내놓는다.\n2. 양성자 구배가 ATP synthase를 거치지 않고 사라져 ATP 합성은 감소하고 O₂ 소비는 증가한다.\n3. 산화 에너지가 열로 버려져 고체온으로 사망할 수 있다(1930년대 다이어트약).\n질문 사슬\n1. DNP가 H⁺를 싣고 내막을 통과할 수 있는 두 가지 성질은? → 답: 약산이면서 지용성이다.\n2. DNP를 먹으면 ATP 합성과 O₂ 소비는 각각 어떻게 되나? → 답: ATP 합성은 감소, O₂ 소비는 증가한다.\n3. DNP 다이어트약 복용자가 사망한 직접 원인은? → 답: 에너지가 열로 버려져 생긴 고체온이다.\n📌 예상 ★★★\n\n## 6. Valinomycin과 양성자 구동력 (19장)\n서술 문제 valinomycin이 미토콘드리아에서 일으키는 변화를 양성자 구동력의 두 성분(ΔpH, Δψ)으로 설명하시오.\n원리 양성자 구동력 = 화학적 성분(ΔpH) + 전기적 성분(Δψ).\n답안\n1. valinomycin은 K⁺를 막 너머로 운반하는 이온운반체(ionophore)다.\n2. K⁺가 기질로 들어와 막전위(Δψ)를 없앤다.\n3. 그래서 양성자 구동력이 줄어 ATP 합성이 감소한다.\n4. 반면 nigericin(K⁺/H⁺ 교환)은 ΔpH를 없앤다. ⓘ\n질문 사슬\n1. valinomycin이 운반하는 이온과 그 분류는? → 답: K⁺를 운반하는 이온운반체(ionophore)다.\n2. valinomycin이 없애는 양성자 구동력의 성분은? → 답: 막전위(Δψ)다.\n3. Δψ가 사라지면 ATP 합성이 줄어드는 이유는? → 답: 양성자 구동력이 줄기 때문이다.\n4. ΔpH 쪽을 없애는 이온운반체의 예는? → 답: nigericin은 ΔpH를 없앤다.\n📌 예상 ★★\n\n## 7. 갈색지방 thermogenin(UCP1) (19장)\n서술 문제 갈색지방의 thermogenin(UCP1)이 열을 내는 기전과, 신생아·동면 동물에서의 의미를 쓰시오.\n원리 생리적 짝풀림: 몸이 일부러 양성자 구배를 열로 바꾸는 장치다.\n답안\n1. thermogenin(UCP1)은 갈색지방 미토콘드리아 내막의 양성자 통로다.\n2. H⁺를 ATP synthase 없이 기질로 돌려보내 산화 에너지가 ATP 대신 열이 된다.\n3. 추위 → 노르에피네프린 → 지방분해 → 유리지방산이 UCP1을 활성화한다.\n4. 이 비떨림 열생산으로 신생아와 동면 동물이 체온을 유지한다.\n질문 사슬\n1. 갈색지방에서 열을 내는 단백질의 이름과 그 정체는? → 답: UCP1(thermogenin)이라는 양성자 통로다.\n2. UCP1을 통한 H⁺는 무엇을 거치지 않고, 에너지는 무엇이 되나? → 답: ATP synthase 없이 돌아와 에너지가 열이 된다.\n3. 추위에 UCP1을 켜는 호르몬과 직접 활성화하는 분자는? → 답: 노르에피네프린이 지방분해를 일으키고 유리지방산이 UCP1을 활성화한다.\n4. 이런 열생산의 이름과, 이것이 중요한 사람은? → 답: 비떨림 열생산으로 신생아에게 중요하다.\n📌 예상 ★★★\n\n## 8. ANT 저해제 (19장)\n서술 문제 atractyloside와 bongkrekic acid의 표적과, 이들이 ATP 합성을 멈추게 하는 이유를 쓰시오.\n원리 ATP synthase는 기질 안에서 ADP를 써야 하는데, ADP는 운반체로만 들어온다.\n답안\n1. atractyloside와 bongkrekic acid는 내막의 adenine nucleotide translocase(ANT)를 막는다.\n2. ANT는 ATP를 내보내고 ADP를 들이는 역수송체다.\n3. 기질로 ADP가 들어오지 못해 ATP synthase의 기질 ADP가 고갈되고 ATP 합성이 멈춘다.\n4. 짝지음 때문에 O₂ 소비도 함께 줄어든다.\n질문 사슬\n1. atractyloside의 표적 단백질은? → 답: adenine nucleotide translocase(ANT)다.\n2. ANT가 기질 안으로 들이는 물질과 그 수송 방식은? → 답: ADP를 들이는 역수송체다.\n3. ANT가 막히면 ATP 합성이 멈추는 이유는? → 답: 기질에 ADP가 고갈되기 때문이다.\n4. ANT 저해 때 ATP 말고 함께 줄어드는 것은? → 답: O₂ 소비다.\n📌 예상 ★★\n\n## 9. 전자전달계 저해제 분류 (19장)\n서술 문제 전자전달계 저해제를 (1) 전자 전달 저해 (2) ATP synthase 저해 (3) 짝풀림제 (4) 운반체 저해로 나누어 각각 2개 이상 쓰시오.\n원리 막는 지점에 따라 넷으로 나뉜다.\n답안\n1. 전자 전달 차단: Complex I은 rotenone·amytal, Complex III는 antimycin A·myxothiazol, Complex IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase 저해: oligomycin, venturicidin이다.\n3. 짝풀림제: DNP, FCCP, 생리적으로는 thermogenin이다.\n4. ANT 저해: atractyloside, bongkrekic acid이다.\n질문 사슬\n1. Complex I·III·IV를 각각 막는 저해제를 하나씩 쓰면? → 답: I은 rotenone·amytal, III는 antimycin A·myxothiazol, IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase를 막는 저해제 두 가지는? → 답: oligomycin, venturicidin이다.\n3. 짝풀림제 세 가지(생리적인 것 포함)는? → 답: DNP, FCCP, thermogenin이다.\n4. ATP–ADP 교환 운반체를 막는 두 가지는? → 답: atractyloside, bongkrekic acid다.\n📌 예상 ★★\n\n## 10. 화학삼투설 (19장)\n서술 문제 Mitchell의 화학삼투설을 설명하고, 이를 뒷받침하는 실험적 증거를 쓰시오.\n원리 전자전달이 만든 양성자 구배가 ATP 합성의 에너지원이다.\n답안\n1. 전자가 Complex I·III·IV를 지나며 H⁺를 기질에서 막사이 공간으로 퍼낸다(NADH 1개당 10 H⁺).\n2. 농도차(ΔpH)와 전위차(Δψ)를 합한 양성자 구동력이 생긴다.\n3. H⁺가 ATP synthase의 F₀를 통해 돌아오며 ADP + Pi → ATP가 된다.\n4. 증거: 내막이 손상되면 ATP를 못 만들고, 짝풀림제가 구배를 없애면 합성이 멈추며, 인공 pH 구배만으로도 ATP가 합성된다.\n질문 사슬\n1. H⁺를 펌핑하는 복합체들과, NADH 1개당 퍼내는 H⁺ 수는? → 답: Complex I·III·IV가 퍼내며 NADH 1개당 10 H⁺다.\n2. 양성자 구동력을 이루는 두 성분은? → 답: ΔpH와 Δψ다.\n3. H⁺가 돌아오는 ATP synthase의 부분은? → 답: F₀다.\n4. 화학삼투설의 실험 증거 세 가지는? → 답: 내막 손상 시 합성 불가, 짝풀림제로 합성 정지, 인공 pH 구배로 ATP 합성.\n📌 예상 ★★★\n\n## 11. ATP synthase 결합 변화 기전 (19장)\n서술 문제 ATP synthase의 결합 변화 기전(Boyer)을 β 소단위의 세 가지 상태와 γ 소단위 회전으로 설명하시오.\n원리 효소 표면에서 ATP를 만드는 데는 에너지가 거의 안 들고, 단단히 붙은 ATP를 떼는 데 에너지가 든다.\n답안\n1. F₁은 α₃β₃ 육량체와 가운데 γ 축으로, F₀는 a 소단위와 c-고리로 이루어진다.\n2. 세 β는 동시에 β-ADP(느슨), β-ATP(단단), β-empty(열림) 상태에 있다.\n3. H⁺ 흐름이 c-고리와 γ를 회전시키고, γ가 120° 돌 때마다 각 β의 상태가 바뀐다.\n4. 양성자 에너지는 ATP 형성이 아니라 단단히 결합한 ATP의 방출에 쓰인다.\n질문 사슬\n1. F₁을 이루는 소단위 구성과 F₀의 회전 부분은? → 답: F₁은 α₃β₃와 γ, F₀의 회전 부분은 c-고리다.\n2. β 소단위의 세 상태는? → 답: β-ADP, β-ATP, β-empty다.\n3. β의 상태가 한 번 바뀌려면 γ가 몇 도 돌아야 하나? → 답: 120°다.\n4. 양성자 구동력의 에너지가 실제로 쓰이는 단계는? → 답: 결합한 ATP의 방출이다.\n📌 예상 ★★★\n\n## 12. Q 회로 (19장)\n서술 문제 Complex III의 Q 회로를 설명하고 QH₂ 2개가 산화될 때 막사이로 나가는 H⁺ 수를 쓰시오.\n원리 QH₂는 전자 2개를 주지만 cytochrome c는 1개씩만 받으므로 전자가 두 갈래로 나뉜다.\n답안\n1. QH₂가 Qo 자리에서 산화되면 한 전자는 Rieske Fe-S → cyt c₁ → cytochrome c로 간다.\n2. 다른 전자는 cyt bL → bH를 거쳐 Qi 자리의 Q를 semiquinone으로 만든다.\n3. 두 번째 QH₂의 전자가 semiquinone을 다시 QH₂로 환원한다.\n4. 결과적으로 QH₂ 1개가 순산화되고 cyt c 2개가 환원되며 막사이로 4 H⁺가 나간다.\n질문 사슬\n1. Qo에서 QH₂의 첫 전자가 거쳐 가는 Fe-S 단백질과 최종 수용체는? → 답: Rieske Fe-S를 거쳐 cytochrome c로 간다.\n2. 두 번째 전자가 지나는 cytochrome들과, Qi의 Q는 무엇이 되나? → 답: cyt bL → bH를 지나 Q를 semiquinone으로 만든다.\n3. Qi의 semiquinone은 두 번째 QH₂의 전자를 받아 다시 무엇이 되나? → 답: QH₂가 된다.\n4. Q 회로 한 바퀴에서 환원되는 cyt c 수와 막사이로 나가는 H⁺ 수는? → 답: cyt c 2개, 4 H⁺다.\n📌 예상 ★★\n\n## 13. NADH 셔틀 (19장)\n서술 문제 세포질 NADH가 미토콘드리아로 전자를 넘기는 malate-aspartate 셔틀과 glycerol 3-phosphate 셔틀을 조직·ATP 수율로 비교하시오.\n원리 NADH는 내막을 직접 통과하지 못해 환원력만 운반체로 넘긴다.\n답안\n1. malate-aspartate 셔틀은 간·심장·신장에서 쓰이고, OAA를 malate로 바꿔 들여보낸 뒤 기질에서 NADH를 다시 만든다.\n2. 그래서 NADH 1개당 2.5 ATP를 얻는다.\n3. glycerol 3-phosphate 셔틀은 골격근·뇌에서 쓰이고, 전자를 FAD를 거쳐 Q로 바로 넘긴다.\n4. 그래서 NADH 1개당 1.5 ATP만 얻어 포도당 수율이 32 대신 30이 된다.\n질문 사슬\n1. malate-aspartate 셔틀을 쓰는 조직과, 내막을 지나는 운반 형태는? → 답: 간·심장·신장에서 malate 형태로 들어간다.\n2. malate-aspartate 셔틀로 세포질 NADH 1개가 내는 ATP는? → 답: 2.5 ATP다.\n3. glycerol 3-phosphate 셔틀을 쓰는 조직과, 전자가 넘어가는 경로는? → 답: 골격근·뇌에서 FAD를 거쳐 Q로 넘어간다.\n4. glycerol 3-phosphate 셔틀일 때 NADH 1개당 ATP와 포도당 1개의 총수율은? → 답: 1.5 ATP, 포도당 30 ATP다.\n📌 예상 ★★\n\n## 14. 활성산소와 미토콘드리아 질환 (19장)\n서술 문제 미토콘드리아에서 활성산소(ROS)가 생기는 자리와 이를 없애는 효소, 미토콘드리아 DNA 돌연변이 질환을 쓰시오.\n원리 전자 하나가 새면 O₂가 superoxide가 된다.\n답안\n1. Complex I·III의 semiquinone이 O₂에 전자 하나를 주어 superoxide(O₂·⁻)가 생긴다.\n2. superoxide dismutase가 H₂O₂로 바꾸고, glutathione peroxidase가 물로 없앤다(GSSG는 NADPH로 재환원).\n3. 미토콘드리아 DNA는 모계로만 유전되고 13개 단백질을 암호화한다.\n4. LHON(레버 시신경병증)은 Complex I 유전자의 점돌연변이로 시신경이 손상된다. ⓘ\n질문 사슬\n1. ROS가 생기는 두 복합체와, 전자를 새게 하는 중간체는? → 답: Complex I·III의 semiquinone이다.\n2. superoxide를 H₂O₂로, H₂O₂를 물로 바꾸는 효소는? → 답: superoxide dismutase, glutathione peroxidase다.\n3. 미토콘드리아 DNA의 유전 방식은? → 답: 모계 유전이다.\n4. 시신경이 손상되는 미토콘드리아 질환과 돌연변이 복합체는? → 답: LHON, Complex I 유전자다.\n📌 예상 ★★\n\n## 15. P/O 비 (19장)\n서술 문제 P/O 비가 NADH 2.5, succinate 1.5인 이유를 펌핑되는 양성자 수로 설명하시오.\n원리 ATP 1개를 만들고 운반하는 데 H⁺ 4개가 든다.\n답안\n1. NADH 전자쌍은 Complex I 4, III 4, IV 2로 모두 10 H⁺를 퍼낸다.\n2. succinate는 Complex I을 건너뛰어 6 H⁺를 퍼낸다.\n3. ATP 1개에는 ATP synthase 3 H⁺ + 운반 1 H⁺ = 4 H⁺가 필요하다.\n4. 그래서 P/O 비는 NADH가 10/4 = 2.5, succinate가 6/4 = 1.5다.\n질문 사슬\n1. NADH 전자쌍이 퍼내는 총 H⁺ 수는? → 답: 10 H⁺다.\n2. succinate 전자쌍이 퍼내는 H⁺ 수는? → 답: 6 H⁺다.\n3. ATP 1개를 만들고 운반하는 데 드는 H⁺ 수는? → 답: 4 H⁺다.\n4. NADH와 succinate의 P/O 비는? → 답: NADH 2.5, succinate 1.5다.\n📌 예상 ★\n"
+    },
+    {
+      "id": 2,
+      "question": "[1. Complex I 저해제 (19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. NADH 산화가 멈추면 줄어드는 두 가지는?\n\nNADH 산화가 멈춰 （①）와 （②）이 함께 줄어든다.",
+      "answer": [
+        "O₂ 소비, ATP 합성",
+        "O₂ 소비,ATP 합성",
+        "O₂ 소비 ATP 합성",
+        "O₂ 소비ATP 합성",
+        "O₂소비,ATP합성",
+        "O₂소비ATP합성"
+      ],
+      "keywords": [
+        "O₂ 소비",
+        "ATP 합성"
+      ],
+      "explanation": "정답: O₂ 소비, ATP 합성\n\n완성 문장: NADH 산화가 멈춰 「O₂ 소비」와 「ATP 합성」이 함께 줄어든다.\n\n— 개념 시트 —\n서술 문제 rotenone과 amytal이 전자전달계에 작용하는 부위와 그 결과(O₂ 소비·ATP 합성)를 쓰시오.\n원리 Complex I이 막히면 NADH의 전자만 못 들어가고, Complex II(succinate)로 들어오는 전자는 Q로 우회한다.\n답안\n1. rotenone과 amytal은 Complex I에서 Fe-S 중심 → ubiquinone(Q)으로 가는 전자 이동을 막는다.\n2. NADH 산화가 멈춰 O₂ 소비와 ATP 합성이 함께 줄어든다.\n3. succinate의 전자는 Complex II를 거쳐 Q로 바로 가므로 계속 전달된다.\n4. rotenone은 식물 유래 살충제·어독, amytal은 barbiturate 계열 약물이다.\n질문 사슬\n1. rotenone·amytal이 막는 복합체와, 막히는 전자 이동의 도착지는? → 답: Complex I에서 ubiquinone(Q)으로 가는 전자 이동이 막힌다.\n2. NADH 산화가 멈추면 줄어드는 두 가지는? → 답: O₂ 소비와 ATP 합성이 줄어든다.\n3. rotenone이 있어도 전자가 계속 전달되는 기질과 그 경로(복합체)는? → 답: succinate의 전자는 Complex II를 거쳐 Q로 간다.\n4. rotenone과 amytal은 각각 어떤 종류의 물질인가? → 답: rotenone은 살충제·어독, amytal은 barbiturate다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 3,
+      "question": "[1. Complex I 저해제 (19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. rotenone이 있어도 전자가 계속 전달되는 기질과 그 경로(복합체)는?\n\n（①）의 전자는 （②）를 거쳐 Q로 바로 가므로 계속 전달된다.",
+      "answer": [
+        "succinate, Complex II",
+        "succinate,Complex II",
+        "succinate Complex II",
+        "succinateComplex II",
+        "succinate,ComplexII",
+        "succinateComplexII"
+      ],
+      "keywords": [
+        "succinate",
+        "Complex II"
+      ],
+      "explanation": "정답: succinate, Complex II\n\n완성 문장: 「succinate」의 전자는 「Complex II」를 거쳐 Q로 바로 가므로 계속 전달된다.\n\n— 개념 시트 —\n서술 문제 rotenone과 amytal이 전자전달계에 작용하는 부위와 그 결과(O₂ 소비·ATP 합성)를 쓰시오.\n원리 Complex I이 막히면 NADH의 전자만 못 들어가고, Complex II(succinate)로 들어오는 전자는 Q로 우회한다.\n답안\n1. rotenone과 amytal은 Complex I에서 Fe-S 중심 → ubiquinone(Q)으로 가는 전자 이동을 막는다.\n2. NADH 산화가 멈춰 O₂ 소비와 ATP 합성이 함께 줄어든다.\n3. succinate의 전자는 Complex II를 거쳐 Q로 바로 가므로 계속 전달된다.\n4. rotenone은 식물 유래 살충제·어독, amytal은 barbiturate 계열 약물이다.\n질문 사슬\n1. rotenone·amytal이 막는 복합체와, 막히는 전자 이동의 도착지는? → 답: Complex I에서 ubiquinone(Q)으로 가는 전자 이동이 막힌다.\n2. NADH 산화가 멈추면 줄어드는 두 가지는? → 답: O₂ 소비와 ATP 합성이 줄어든다.\n3. rotenone이 있어도 전자가 계속 전달되는 기질과 그 경로(복합체)는? → 답: succinate의 전자는 Complex II를 거쳐 Q로 간다.\n4. rotenone과 amytal은 각각 어떤 종류의 물질인가? → 답: rotenone은 살충제·어독, amytal은 barbiturate다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 4,
+      "question": "[1. Complex I 저해제 (19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. rotenone과 amytal은 각각 어떤 종류의 물질인가?\n\nrotenone은 식물 유래 （①）, amytal은 （②） 계열 약물이다.",
+      "answer": [
+        "살충제·어독, barbiturate",
+        "살충제·어독,barbiturate",
+        "살충제·어독 barbiturate",
+        "살충제·어독barbiturate"
+      ],
+      "keywords": [
+        "살충제·어독",
+        "barbiturate"
+      ],
+      "explanation": "정답: 살충제·어독, barbiturate\n\n완성 문장: rotenone은 식물 유래 「살충제·어독」, amytal은 「barbiturate」 계열 약물이다.\n\n— 개념 시트 —\n서술 문제 rotenone과 amytal이 전자전달계에 작용하는 부위와 그 결과(O₂ 소비·ATP 합성)를 쓰시오.\n원리 Complex I이 막히면 NADH의 전자만 못 들어가고, Complex II(succinate)로 들어오는 전자는 Q로 우회한다.\n답안\n1. rotenone과 amytal은 Complex I에서 Fe-S 중심 → ubiquinone(Q)으로 가는 전자 이동을 막는다.\n2. NADH 산화가 멈춰 O₂ 소비와 ATP 합성이 함께 줄어든다.\n3. succinate의 전자는 Complex II를 거쳐 Q로 바로 가므로 계속 전달된다.\n4. rotenone은 식물 유래 살충제·어독, amytal은 barbiturate 계열 약물이다.\n질문 사슬\n1. rotenone·amytal이 막는 복합체와, 막히는 전자 이동의 도착지는? → 답: Complex I에서 ubiquinone(Q)으로 가는 전자 이동이 막힌다.\n2. NADH 산화가 멈추면 줄어드는 두 가지는? → 답: O₂ 소비와 ATP 합성이 줄어든다.\n3. rotenone이 있어도 전자가 계속 전달되는 기질과 그 경로(복합체)는? → 답: succinate의 전자는 Complex II를 거쳐 Q로 간다.\n4. rotenone과 amytal은 각각 어떤 종류의 물질인가? → 답: rotenone은 살충제·어독, amytal은 barbiturate다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 5,
+      "question": "[1. Complex I 저해제 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. rotenone·amytal이 막는 복합체와, 막히는 전자 이동의 도착지는?",
+      "answer": [
+        "Complex I에서 ubiquinone(Q)으로 가는 전자 이동이 막힌다."
+      ],
+      "keywords": [
+        "Complex I",
+        "ubiquinone(Q)"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: Complex I, ubiquinone(Q)\n\n모범 답: Complex I에서 ubiquinone(Q)으로 가는 전자 이동이 막힌다.\n\n— 개념 시트 —\n서술 문제 rotenone과 amytal이 전자전달계에 작용하는 부위와 그 결과(O₂ 소비·ATP 합성)를 쓰시오.\n원리 Complex I이 막히면 NADH의 전자만 못 들어가고, Complex II(succinate)로 들어오는 전자는 Q로 우회한다.\n답안\n1. rotenone과 amytal은 Complex I에서 Fe-S 중심 → ubiquinone(Q)으로 가는 전자 이동을 막는다.\n2. NADH 산화가 멈춰 O₂ 소비와 ATP 합성이 함께 줄어든다.\n3. succinate의 전자는 Complex II를 거쳐 Q로 바로 가므로 계속 전달된다.\n4. rotenone은 식물 유래 살충제·어독, amytal은 barbiturate 계열 약물이다.\n질문 사슬\n1. rotenone·amytal이 막는 복합체와, 막히는 전자 이동의 도착지는? → 답: Complex I에서 ubiquinone(Q)으로 가는 전자 이동이 막힌다.\n2. NADH 산화가 멈추면 줄어드는 두 가지는? → 답: O₂ 소비와 ATP 합성이 줄어든다.\n3. rotenone이 있어도 전자가 계속 전달되는 기질과 그 경로(복합체)는? → 답: succinate의 전자는 Complex II를 거쳐 Q로 간다.\n4. rotenone과 amytal은 각각 어떤 종류의 물질인가? → 답: rotenone은 살충제·어독, amytal은 barbiturate다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 6,
+      "question": "[1. Complex I 저해제 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. NADH 산화가 멈추면 줄어드는 두 가지는?",
+      "answer": [
+        "O₂ 소비와 ATP 합성이 줄어든다."
+      ],
+      "keywords": [
+        "O₂ 소비",
+        "ATP 합성"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: O₂ 소비, ATP 합성\n\n모범 답: O₂ 소비와 ATP 합성이 줄어든다.\n\n— 개념 시트 —\n서술 문제 rotenone과 amytal이 전자전달계에 작용하는 부위와 그 결과(O₂ 소비·ATP 합성)를 쓰시오.\n원리 Complex I이 막히면 NADH의 전자만 못 들어가고, Complex II(succinate)로 들어오는 전자는 Q로 우회한다.\n답안\n1. rotenone과 amytal은 Complex I에서 Fe-S 중심 → ubiquinone(Q)으로 가는 전자 이동을 막는다.\n2. NADH 산화가 멈춰 O₂ 소비와 ATP 합성이 함께 줄어든다.\n3. succinate의 전자는 Complex II를 거쳐 Q로 바로 가므로 계속 전달된다.\n4. rotenone은 식물 유래 살충제·어독, amytal은 barbiturate 계열 약물이다.\n질문 사슬\n1. rotenone·amytal이 막는 복합체와, 막히는 전자 이동의 도착지는? → 답: Complex I에서 ubiquinone(Q)으로 가는 전자 이동이 막힌다.\n2. NADH 산화가 멈추면 줄어드는 두 가지는? → 답: O₂ 소비와 ATP 합성이 줄어든다.\n3. rotenone이 있어도 전자가 계속 전달되는 기질과 그 경로(복합체)는? → 답: succinate의 전자는 Complex II를 거쳐 Q로 간다.\n4. rotenone과 amytal은 각각 어떤 종류의 물질인가? → 답: rotenone은 살충제·어독, amytal은 barbiturate다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 7,
+      "question": "[1. Complex I 저해제 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. rotenone이 있어도 전자가 계속 전달되는 기질과 그 경로(복합체)는?",
+      "answer": [
+        "succinate의 전자는 Complex II를 거쳐 Q로 간다."
+      ],
+      "keywords": [
+        "succinate",
+        "Complex II"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: succinate, Complex II\n\n모범 답: succinate의 전자는 Complex II를 거쳐 Q로 간다.\n\n— 개념 시트 —\n서술 문제 rotenone과 amytal이 전자전달계에 작용하는 부위와 그 결과(O₂ 소비·ATP 합성)를 쓰시오.\n원리 Complex I이 막히면 NADH의 전자만 못 들어가고, Complex II(succinate)로 들어오는 전자는 Q로 우회한다.\n답안\n1. rotenone과 amytal은 Complex I에서 Fe-S 중심 → ubiquinone(Q)으로 가는 전자 이동을 막는다.\n2. NADH 산화가 멈춰 O₂ 소비와 ATP 합성이 함께 줄어든다.\n3. succinate의 전자는 Complex II를 거쳐 Q로 바로 가므로 계속 전달된다.\n4. rotenone은 식물 유래 살충제·어독, amytal은 barbiturate 계열 약물이다.\n질문 사슬\n1. rotenone·amytal이 막는 복합체와, 막히는 전자 이동의 도착지는? → 답: Complex I에서 ubiquinone(Q)으로 가는 전자 이동이 막힌다.\n2. NADH 산화가 멈추면 줄어드는 두 가지는? → 답: O₂ 소비와 ATP 합성이 줄어든다.\n3. rotenone이 있어도 전자가 계속 전달되는 기질과 그 경로(복합체)는? → 답: succinate의 전자는 Complex II를 거쳐 Q로 간다.\n4. rotenone과 amytal은 각각 어떤 종류의 물질인가? → 답: rotenone은 살충제·어독, amytal은 barbiturate다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 8,
+      "question": "[1. Complex I 저해제 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. rotenone과 amytal은 각각 어떤 종류의 물질인가?",
+      "answer": [
+        "rotenone은 살충제·어독, amytal은 barbiturate다."
+      ],
+      "keywords": [
+        "살충제·어독",
+        "barbiturate"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: 살충제·어독, barbiturate\n\n모범 답: rotenone은 살충제·어독, amytal은 barbiturate다.\n\n— 개념 시트 —\n서술 문제 rotenone과 amytal이 전자전달계에 작용하는 부위와 그 결과(O₂ 소비·ATP 합성)를 쓰시오.\n원리 Complex I이 막히면 NADH의 전자만 못 들어가고, Complex II(succinate)로 들어오는 전자는 Q로 우회한다.\n답안\n1. rotenone과 amytal은 Complex I에서 Fe-S 중심 → ubiquinone(Q)으로 가는 전자 이동을 막는다.\n2. NADH 산화가 멈춰 O₂ 소비와 ATP 합성이 함께 줄어든다.\n3. succinate의 전자는 Complex II를 거쳐 Q로 바로 가므로 계속 전달된다.\n4. rotenone은 식물 유래 살충제·어독, amytal은 barbiturate 계열 약물이다.\n질문 사슬\n1. rotenone·amytal이 막는 복합체와, 막히는 전자 이동의 도착지는? → 답: Complex I에서 ubiquinone(Q)으로 가는 전자 이동이 막힌다.\n2. NADH 산화가 멈추면 줄어드는 두 가지는? → 답: O₂ 소비와 ATP 합성이 줄어든다.\n3. rotenone이 있어도 전자가 계속 전달되는 기질과 그 경로(복합체)는? → 답: succinate의 전자는 Complex II를 거쳐 Q로 간다.\n4. rotenone과 amytal은 각각 어떤 종류의 물질인가? → 답: rotenone은 살충제·어독, amytal은 barbiturate다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 9,
+      "question": "[1. Complex I 저해제 (19장)] 전체 서술: rotenone과 amytal이 전자전달계에 작용하는 부위와 그 결과(O₂ 소비·ATP 합성)를 쓰시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. rotenone과 amytal은 Complex I에서 Fe-S 중심 → ubiquinone(Q)으로 가는 전자 이동을 막는다.\n2. NADH 산화가 멈춰 O₂ 소비와 ATP 합성이 함께 줄어든다.\n3. succinate의 전자는 Complex II를 거쳐 Q로 바로 가므로 계속 전달된다.\n4. rotenone은 식물 유래 살충제·어독, amytal은 barbiturate 계열 약물이다."
+      ],
+      "keywords": [
+        "Complex I",
+        "ubiquinone(Q)",
+        "O₂ 소비",
+        "ATP 합성",
+        "succinate",
+        "Complex II",
+        "살충제·어독",
+        "barbiturate"
+      ],
+      "explanation": "핵심어: Complex I, ubiquinone(Q), O₂ 소비, ATP 합성, succinate, Complex II, 살충제·어독, barbiturate\n\n모범 답:\n1. rotenone과 amytal은 Complex I에서 Fe-S 중심 → ubiquinone(Q)으로 가는 전자 이동을 막는다.\n2. NADH 산화가 멈춰 O₂ 소비와 ATP 합성이 함께 줄어든다.\n3. succinate의 전자는 Complex II를 거쳐 Q로 바로 가므로 계속 전달된다.\n4. rotenone은 식물 유래 살충제·어독, amytal은 barbiturate 계열 약물이다.\n\n— 개념 시트 —\n서술 문제 rotenone과 amytal이 전자전달계에 작용하는 부위와 그 결과(O₂ 소비·ATP 합성)를 쓰시오.\n원리 Complex I이 막히면 NADH의 전자만 못 들어가고, Complex II(succinate)로 들어오는 전자는 Q로 우회한다.\n답안\n1. rotenone과 amytal은 Complex I에서 Fe-S 중심 → ubiquinone(Q)으로 가는 전자 이동을 막는다.\n2. NADH 산화가 멈춰 O₂ 소비와 ATP 합성이 함께 줄어든다.\n3. succinate의 전자는 Complex II를 거쳐 Q로 바로 가므로 계속 전달된다.\n4. rotenone은 식물 유래 살충제·어독, amytal은 barbiturate 계열 약물이다.\n질문 사슬\n1. rotenone·amytal이 막는 복합체와, 막히는 전자 이동의 도착지는? → 답: Complex I에서 ubiquinone(Q)으로 가는 전자 이동이 막힌다.\n2. NADH 산화가 멈추면 줄어드는 두 가지는? → 답: O₂ 소비와 ATP 합성이 줄어든다.\n3. rotenone이 있어도 전자가 계속 전달되는 기질과 그 경로(복합체)는? → 답: succinate의 전자는 Complex II를 거쳐 Q로 간다.\n4. rotenone과 amytal은 각각 어떤 종류의 물질인가? → 답: rotenone은 살충제·어독, amytal은 barbiturate다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 10,
+      "question": "[2. Complex III 저해제 (19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. antimycin A·myxothiazol이 막는 복합체와, 전자가 가지 못하는 다음 운반체는?\n\nantimycin A와 myxothiazol은 （①）를 막아 QH₂ → （②） 전자 이동을 차단한다.",
+      "answer": [
+        "Complex III(cytochrome bc₁), cytochrome c",
+        "Complex III(cytochrome bc₁),cytochrome c",
+        "Complex III(cytochrome bc₁) cytochrome c",
+        "Complex III(cytochrome bc₁)cytochrome c",
+        "ComplexIII(cytochromebc₁),cytochromec",
+        "ComplexIII(cytochromebc₁)cytochromec"
+      ],
+      "keywords": [
+        "Complex III(cytochrome bc₁)",
+        "cytochrome c"
+      ],
+      "explanation": "정답: Complex III(cytochrome bc₁), cytochrome c\n\n완성 문장: antimycin A와 myxothiazol은 「Complex III(cytochrome bc₁)」를 막아 QH₂ → 「cytochrome c」 전자 이동을 차단한다.\n\n— 개념 시트 —\n서술 문제 antimycin A와 myxothiazol의 작용 부위를 쓰고, Q 회로에서 각각 어느 자리를 막는지 설명하시오.\n원리 Complex III에는 QH₂가 산화되는 Qo(막사이 쪽)와 Q가 다시 환원되는 Qi(기질 쪽) 두 자리가 있다.\n답안\n1. antimycin A와 myxothiazol은 Complex III(cytochrome bc₁)를 막아 QH₂ → cytochrome c 전자 이동을 차단한다.\n2. antimycin A는 기질 쪽 Qi 자리에서 cyt bH → Q 재환원을 막는다.\n3. myxothiazol은 막사이 쪽 Qo 자리에서 QH₂ 산화를 막는다.\n4. NADH와 succinate의 산화가 모두 멈추고 O₂ 소비·ATP 합성이 정지한다.\n질문 사슬\n1. antimycin A·myxothiazol이 막는 복합체와, 전자가 가지 못하는 다음 운반체는? → 답: Complex III(cytochrome bc₁)가 막혀 cytochrome c로 전자가 가지 못한다.\n2. antimycin A가 결합하는 Complex III의 자리는? → 답: 기질 쪽 Qi 자리다.\n3. myxothiazol이 결합하는 자리와, 그 자리에서 막히는 반응은? → 답: 막사이 쪽 Qo 자리에서 QH₂ 산화가 막힌다.\n4. Complex III가 막히면 NADH와 succinate 중 어느 쪽 산화가 멈추나? → 답: 모두 멈춘다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 11,
+      "question": "[2. Complex III 저해제 (19장)] 빈칸에 들어갈 말은?\nQ. antimycin A가 결합하는 Complex III의 자리는?\n\nantimycin A는 기질 쪽 （①）에서 cyt bH → Q 재환원을 막는다.",
+      "answer": [
+        "Qi 자리",
+        "Qi자리"
+      ],
+      "keywords": [
+        "Qi 자리"
+      ],
+      "explanation": "정답: Qi 자리\n\n완성 문장: antimycin A는 기질 쪽 「Qi 자리」에서 cyt bH → Q 재환원을 막는다.\n\n— 개념 시트 —\n서술 문제 antimycin A와 myxothiazol의 작용 부위를 쓰고, Q 회로에서 각각 어느 자리를 막는지 설명하시오.\n원리 Complex III에는 QH₂가 산화되는 Qo(막사이 쪽)와 Q가 다시 환원되는 Qi(기질 쪽) 두 자리가 있다.\n답안\n1. antimycin A와 myxothiazol은 Complex III(cytochrome bc₁)를 막아 QH₂ → cytochrome c 전자 이동을 차단한다.\n2. antimycin A는 기질 쪽 Qi 자리에서 cyt bH → Q 재환원을 막는다.\n3. myxothiazol은 막사이 쪽 Qo 자리에서 QH₂ 산화를 막는다.\n4. NADH와 succinate의 산화가 모두 멈추고 O₂ 소비·ATP 합성이 정지한다.\n질문 사슬\n1. antimycin A·myxothiazol이 막는 복합체와, 전자가 가지 못하는 다음 운반체는? → 답: Complex III(cytochrome bc₁)가 막혀 cytochrome c로 전자가 가지 못한다.\n2. antimycin A가 결합하는 Complex III의 자리는? → 답: 기질 쪽 Qi 자리다.\n3. myxothiazol이 결합하는 자리와, 그 자리에서 막히는 반응은? → 답: 막사이 쪽 Qo 자리에서 QH₂ 산화가 막힌다.\n4. Complex III가 막히면 NADH와 succinate 중 어느 쪽 산화가 멈추나? → 답: 모두 멈춘다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 12,
+      "question": "[2. Complex III 저해제 (19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. myxothiazol이 결합하는 자리와, 그 자리에서 막히는 반응은?\n\nmyxothiazol은 막사이 쪽 （①）에서 （②）를 막는다.",
+      "answer": [
+        "Qo 자리, QH₂ 산화",
+        "Qo 자리,QH₂ 산화",
+        "Qo 자리 QH₂ 산화",
+        "Qo 자리QH₂ 산화",
+        "Qo자리,QH₂산화",
+        "Qo자리QH₂산화"
+      ],
+      "keywords": [
+        "Qo 자리",
+        "QH₂ 산화"
+      ],
+      "explanation": "정답: Qo 자리, QH₂ 산화\n\n완성 문장: myxothiazol은 막사이 쪽 「Qo 자리」에서 「QH₂ 산화」를 막는다.\n\n— 개념 시트 —\n서술 문제 antimycin A와 myxothiazol의 작용 부위를 쓰고, Q 회로에서 각각 어느 자리를 막는지 설명하시오.\n원리 Complex III에는 QH₂가 산화되는 Qo(막사이 쪽)와 Q가 다시 환원되는 Qi(기질 쪽) 두 자리가 있다.\n답안\n1. antimycin A와 myxothiazol은 Complex III(cytochrome bc₁)를 막아 QH₂ → cytochrome c 전자 이동을 차단한다.\n2. antimycin A는 기질 쪽 Qi 자리에서 cyt bH → Q 재환원을 막는다.\n3. myxothiazol은 막사이 쪽 Qo 자리에서 QH₂ 산화를 막는다.\n4. NADH와 succinate의 산화가 모두 멈추고 O₂ 소비·ATP 합성이 정지한다.\n질문 사슬\n1. antimycin A·myxothiazol이 막는 복합체와, 전자가 가지 못하는 다음 운반체는? → 답: Complex III(cytochrome bc₁)가 막혀 cytochrome c로 전자가 가지 못한다.\n2. antimycin A가 결합하는 Complex III의 자리는? → 답: 기질 쪽 Qi 자리다.\n3. myxothiazol이 결합하는 자리와, 그 자리에서 막히는 반응은? → 답: 막사이 쪽 Qo 자리에서 QH₂ 산화가 막힌다.\n4. Complex III가 막히면 NADH와 succinate 중 어느 쪽 산화가 멈추나? → 답: 모두 멈춘다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 13,
+      "question": "[2. Complex III 저해제 (19장)] 빈칸에 들어갈 말은?\nQ. Complex III가 막히면 NADH와 succinate 중 어느 쪽 산화가 멈추나?\n\nNADH와 succinate의 산화가 （①） 멈추고 O₂ 소비·ATP 합성이 정지한다.",
+      "answer": [
+        "모두"
+      ],
+      "keywords": [
+        "모두"
+      ],
+      "explanation": "정답: 모두\n\n완성 문장: NADH와 succinate의 산화가 「모두」 멈추고 O₂ 소비·ATP 합성이 정지한다.\n\n— 개념 시트 —\n서술 문제 antimycin A와 myxothiazol의 작용 부위를 쓰고, Q 회로에서 각각 어느 자리를 막는지 설명하시오.\n원리 Complex III에는 QH₂가 산화되는 Qo(막사이 쪽)와 Q가 다시 환원되는 Qi(기질 쪽) 두 자리가 있다.\n답안\n1. antimycin A와 myxothiazol은 Complex III(cytochrome bc₁)를 막아 QH₂ → cytochrome c 전자 이동을 차단한다.\n2. antimycin A는 기질 쪽 Qi 자리에서 cyt bH → Q 재환원을 막는다.\n3. myxothiazol은 막사이 쪽 Qo 자리에서 QH₂ 산화를 막는다.\n4. NADH와 succinate의 산화가 모두 멈추고 O₂ 소비·ATP 합성이 정지한다.\n질문 사슬\n1. antimycin A·myxothiazol이 막는 복합체와, 전자가 가지 못하는 다음 운반체는? → 답: Complex III(cytochrome bc₁)가 막혀 cytochrome c로 전자가 가지 못한다.\n2. antimycin A가 결합하는 Complex III의 자리는? → 답: 기질 쪽 Qi 자리다.\n3. myxothiazol이 결합하는 자리와, 그 자리에서 막히는 반응은? → 답: 막사이 쪽 Qo 자리에서 QH₂ 산화가 막힌다.\n4. Complex III가 막히면 NADH와 succinate 중 어느 쪽 산화가 멈추나? → 답: 모두 멈춘다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 14,
+      "question": "[2. Complex III 저해제 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. antimycin A·myxothiazol이 막는 복합체와, 전자가 가지 못하는 다음 운반체는?",
+      "answer": [
+        "Complex III(cytochrome bc₁)가 막혀 cytochrome c로 전자가 가지 못한다."
+      ],
+      "keywords": [
+        "Complex III(cytochrome bc₁)",
+        "cytochrome c"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: Complex III(cytochrome bc₁), cytochrome c\n\n모범 답: Complex III(cytochrome bc₁)가 막혀 cytochrome c로 전자가 가지 못한다.\n\n— 개념 시트 —\n서술 문제 antimycin A와 myxothiazol의 작용 부위를 쓰고, Q 회로에서 각각 어느 자리를 막는지 설명하시오.\n원리 Complex III에는 QH₂가 산화되는 Qo(막사이 쪽)와 Q가 다시 환원되는 Qi(기질 쪽) 두 자리가 있다.\n답안\n1. antimycin A와 myxothiazol은 Complex III(cytochrome bc₁)를 막아 QH₂ → cytochrome c 전자 이동을 차단한다.\n2. antimycin A는 기질 쪽 Qi 자리에서 cyt bH → Q 재환원을 막는다.\n3. myxothiazol은 막사이 쪽 Qo 자리에서 QH₂ 산화를 막는다.\n4. NADH와 succinate의 산화가 모두 멈추고 O₂ 소비·ATP 합성이 정지한다.\n질문 사슬\n1. antimycin A·myxothiazol이 막는 복합체와, 전자가 가지 못하는 다음 운반체는? → 답: Complex III(cytochrome bc₁)가 막혀 cytochrome c로 전자가 가지 못한다.\n2. antimycin A가 결합하는 Complex III의 자리는? → 답: 기질 쪽 Qi 자리다.\n3. myxothiazol이 결합하는 자리와, 그 자리에서 막히는 반응은? → 답: 막사이 쪽 Qo 자리에서 QH₂ 산화가 막힌다.\n4. Complex III가 막히면 NADH와 succinate 중 어느 쪽 산화가 멈추나? → 답: 모두 멈춘다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 15,
+      "question": "[2. Complex III 저해제 (19장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. antimycin A가 결합하는 Complex III의 자리는?",
+      "answer": [
+        "기질 쪽 Qi 자리다."
+      ],
+      "keywords": [
+        "Qi 자리"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: Qi 자리\n\n모범 답: 기질 쪽 Qi 자리다.\n\n— 개념 시트 —\n서술 문제 antimycin A와 myxothiazol의 작용 부위를 쓰고, Q 회로에서 각각 어느 자리를 막는지 설명하시오.\n원리 Complex III에는 QH₂가 산화되는 Qo(막사이 쪽)와 Q가 다시 환원되는 Qi(기질 쪽) 두 자리가 있다.\n답안\n1. antimycin A와 myxothiazol은 Complex III(cytochrome bc₁)를 막아 QH₂ → cytochrome c 전자 이동을 차단한다.\n2. antimycin A는 기질 쪽 Qi 자리에서 cyt bH → Q 재환원을 막는다.\n3. myxothiazol은 막사이 쪽 Qo 자리에서 QH₂ 산화를 막는다.\n4. NADH와 succinate의 산화가 모두 멈추고 O₂ 소비·ATP 합성이 정지한다.\n질문 사슬\n1. antimycin A·myxothiazol이 막는 복합체와, 전자가 가지 못하는 다음 운반체는? → 답: Complex III(cytochrome bc₁)가 막혀 cytochrome c로 전자가 가지 못한다.\n2. antimycin A가 결합하는 Complex III의 자리는? → 답: 기질 쪽 Qi 자리다.\n3. myxothiazol이 결합하는 자리와, 그 자리에서 막히는 반응은? → 답: 막사이 쪽 Qo 자리에서 QH₂ 산화가 막힌다.\n4. Complex III가 막히면 NADH와 succinate 중 어느 쪽 산화가 멈추나? → 답: 모두 멈춘다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 16,
+      "question": "[2. Complex III 저해제 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. myxothiazol이 결합하는 자리와, 그 자리에서 막히는 반응은?",
+      "answer": [
+        "막사이 쪽 Qo 자리에서 QH₂ 산화가 막힌다."
+      ],
+      "keywords": [
+        "Qo 자리",
+        "QH₂ 산화"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: Qo 자리, QH₂ 산화\n\n모범 답: 막사이 쪽 Qo 자리에서 QH₂ 산화가 막힌다.\n\n— 개념 시트 —\n서술 문제 antimycin A와 myxothiazol의 작용 부위를 쓰고, Q 회로에서 각각 어느 자리를 막는지 설명하시오.\n원리 Complex III에는 QH₂가 산화되는 Qo(막사이 쪽)와 Q가 다시 환원되는 Qi(기질 쪽) 두 자리가 있다.\n답안\n1. antimycin A와 myxothiazol은 Complex III(cytochrome bc₁)를 막아 QH₂ → cytochrome c 전자 이동을 차단한다.\n2. antimycin A는 기질 쪽 Qi 자리에서 cyt bH → Q 재환원을 막는다.\n3. myxothiazol은 막사이 쪽 Qo 자리에서 QH₂ 산화를 막는다.\n4. NADH와 succinate의 산화가 모두 멈추고 O₂ 소비·ATP 합성이 정지한다.\n질문 사슬\n1. antimycin A·myxothiazol이 막는 복합체와, 전자가 가지 못하는 다음 운반체는? → 답: Complex III(cytochrome bc₁)가 막혀 cytochrome c로 전자가 가지 못한다.\n2. antimycin A가 결합하는 Complex III의 자리는? → 답: 기질 쪽 Qi 자리다.\n3. myxothiazol이 결합하는 자리와, 그 자리에서 막히는 반응은? → 답: 막사이 쪽 Qo 자리에서 QH₂ 산화가 막힌다.\n4. Complex III가 막히면 NADH와 succinate 중 어느 쪽 산화가 멈추나? → 답: 모두 멈춘다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 17,
+      "question": "[2. Complex III 저해제 (19장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. Complex III가 막히면 NADH와 succinate 중 어느 쪽 산화가 멈추나?",
+      "answer": [
+        "모두 멈춘다."
+      ],
+      "keywords": [
+        "모두"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: 모두\n\n모범 답: 모두 멈춘다.\n\n— 개념 시트 —\n서술 문제 antimycin A와 myxothiazol의 작용 부위를 쓰고, Q 회로에서 각각 어느 자리를 막는지 설명하시오.\n원리 Complex III에는 QH₂가 산화되는 Qo(막사이 쪽)와 Q가 다시 환원되는 Qi(기질 쪽) 두 자리가 있다.\n답안\n1. antimycin A와 myxothiazol은 Complex III(cytochrome bc₁)를 막아 QH₂ → cytochrome c 전자 이동을 차단한다.\n2. antimycin A는 기질 쪽 Qi 자리에서 cyt bH → Q 재환원을 막는다.\n3. myxothiazol은 막사이 쪽 Qo 자리에서 QH₂ 산화를 막는다.\n4. NADH와 succinate의 산화가 모두 멈추고 O₂ 소비·ATP 합성이 정지한다.\n질문 사슬\n1. antimycin A·myxothiazol이 막는 복합체와, 전자가 가지 못하는 다음 운반체는? → 답: Complex III(cytochrome bc₁)가 막혀 cytochrome c로 전자가 가지 못한다.\n2. antimycin A가 결합하는 Complex III의 자리는? → 답: 기질 쪽 Qi 자리다.\n3. myxothiazol이 결합하는 자리와, 그 자리에서 막히는 반응은? → 답: 막사이 쪽 Qo 자리에서 QH₂ 산화가 막힌다.\n4. Complex III가 막히면 NADH와 succinate 중 어느 쪽 산화가 멈추나? → 답: 모두 멈춘다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 18,
+      "question": "[2. Complex III 저해제 (19장)] 전체 서술: antimycin A와 myxothiazol의 작용 부위를 쓰고, Q 회로에서 각각 어느 자리를 막는지 설명하시오. (핵심어 6개 모두 들어가야 정답)",
+      "answer": [
+        "1. antimycin A와 myxothiazol은 Complex III(cytochrome bc₁)를 막아 QH₂ → cytochrome c 전자 이동을 차단한다.\n2. antimycin A는 기질 쪽 Qi 자리에서 cyt bH → Q 재환원을 막는다.\n3. myxothiazol은 막사이 쪽 Qo 자리에서 QH₂ 산화를 막는다.\n4. NADH와 succinate의 산화가 모두 멈추고 O₂ 소비·ATP 합성이 정지한다."
+      ],
+      "keywords": [
+        "Complex III(cytochrome bc₁)",
+        "cytochrome c",
+        "Qi 자리",
+        "Qo 자리",
+        "QH₂ 산화",
+        "모두"
+      ],
+      "explanation": "핵심어: Complex III(cytochrome bc₁), cytochrome c, Qi 자리, Qo 자리, QH₂ 산화, 모두\n\n모범 답:\n1. antimycin A와 myxothiazol은 Complex III(cytochrome bc₁)를 막아 QH₂ → cytochrome c 전자 이동을 차단한다.\n2. antimycin A는 기질 쪽 Qi 자리에서 cyt bH → Q 재환원을 막는다.\n3. myxothiazol은 막사이 쪽 Qo 자리에서 QH₂ 산화를 막는다.\n4. NADH와 succinate의 산화가 모두 멈추고 O₂ 소비·ATP 합성이 정지한다.\n\n— 개념 시트 —\n서술 문제 antimycin A와 myxothiazol의 작용 부위를 쓰고, Q 회로에서 각각 어느 자리를 막는지 설명하시오.\n원리 Complex III에는 QH₂가 산화되는 Qo(막사이 쪽)와 Q가 다시 환원되는 Qi(기질 쪽) 두 자리가 있다.\n답안\n1. antimycin A와 myxothiazol은 Complex III(cytochrome bc₁)를 막아 QH₂ → cytochrome c 전자 이동을 차단한다.\n2. antimycin A는 기질 쪽 Qi 자리에서 cyt bH → Q 재환원을 막는다.\n3. myxothiazol은 막사이 쪽 Qo 자리에서 QH₂ 산화를 막는다.\n4. NADH와 succinate의 산화가 모두 멈추고 O₂ 소비·ATP 합성이 정지한다.\n질문 사슬\n1. antimycin A·myxothiazol이 막는 복합체와, 전자가 가지 못하는 다음 운반체는? → 답: Complex III(cytochrome bc₁)가 막혀 cytochrome c로 전자가 가지 못한다.\n2. antimycin A가 결합하는 Complex III의 자리는? → 답: 기질 쪽 Qi 자리다.\n3. myxothiazol이 결합하는 자리와, 그 자리에서 막히는 반응은? → 답: 막사이 쪽 Qo 자리에서 QH₂ 산화가 막힌다.\n4. Complex III가 막히면 NADH와 succinate 중 어느 쪽 산화가 멈추나? → 답: 모두 멈춘다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 19,
+      "question": "[3. Complex IV 저해제와 시안화물 해독 (19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. CN⁻·N₃⁻·CO가 결합하는 복합체와 그 금속 중심은?\n\nCN⁻·N₃⁻·CO는 모두 （①）의 （②） 중심에 결합해 O₂로의 전자 전달을 막는다.",
+      "answer": [
+        "Complex IV, heme a₃–CuB",
+        "Complex IV,heme a₃–CuB",
+        "Complex IV heme a₃–CuB",
+        "Complex IVheme a₃–CuB",
+        "ComplexIV,hemea₃–CuB",
+        "ComplexIVhemea₃–CuB"
+      ],
+      "keywords": [
+        "Complex IV",
+        "heme a₃–CuB"
+      ],
+      "explanation": "정답: Complex IV, heme a₃–CuB\n\n완성 문장: CN⁻·N₃⁻·CO는 모두 「Complex IV」의 「heme a₃–CuB」 중심에 결합해 O₂로의 전자 전달을 막는다.\n\n— 개념 시트 —\n서술 문제 cyanide(CN⁻), azide(N₃⁻), 일산화탄소(CO)의 공통 표적과 작용 차이, 시안화물 중독의 해독 원리를 쓰시오.\n원리 Complex IV(cytochrome oxidase)의 heme a₃–CuB 중심이 O₂를 물로 환원하는 마지막 자리다.\n답안\n1. CN⁻·N₃⁻·CO는 모두 Complex IV의 heme a₃–CuB 중심에 결합해 O₂로의 전자 전달을 막는다.\n2. CN⁻·N₃⁻는 산화형 Fe³⁺에, CO는 환원형 Fe²⁺에 결합하며 CO는 O₂와 경쟁한다.\n3. 해독: 아질산염으로 Hb 일부를 methemoglobin(Fe³⁺)으로 만들어 CN⁻을 끌어온다. ⓘ\n4. thiosulfate를 주면 rhodanese가 CN⁻을 thiocyanate로 바꿔 소변으로 배설한다. ⓘ\n질문 사슬\n1. CN⁻·N₃⁻·CO가 결합하는 복합체와 그 금속 중심은? → 답: Complex IV의 heme a₃–CuB 중심에 결합한다.\n2. CN⁻과 CO는 heme 철의 어떤 산화 상태에 결합하나? → 답: CN⁻은 Fe³⁺, CO는 Fe²⁺에 결합한다.\n3. 시안화물 해독에서 아질산염은 무엇을 만들어 CN⁻을 끌어오나? → 답: methemoglobin을 만들어 CN⁻을 끌어온다.\n4. thiosulfate는 CN⁻을 무엇으로 바꾸나? → 답: thiocyanate로 바꿔 배설한다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 20,
+      "question": "[3. Complex IV 저해제와 시안화물 해독 (19장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. CN⁻과 CO는 heme 철의 어떤 산화 상태에 결합하나?\n\nCN⁻·N₃⁻는 산화형 （①）에, CO는 환원형 （②）에 결합하며 CO는 （③）한다.",
+      "answer": [
+        "Fe³⁺, Fe²⁺, O₂와 경쟁",
+        "Fe³⁺,Fe²⁺,O₂와 경쟁",
+        "Fe³⁺ Fe²⁺ O₂와 경쟁",
+        "Fe³⁺Fe²⁺O₂와 경쟁",
+        "Fe³⁺,Fe²⁺,O₂와경쟁",
+        "Fe³⁺Fe²⁺O₂와경쟁"
+      ],
+      "keywords": [
+        "Fe³⁺",
+        "Fe²⁺",
+        "O₂와 경쟁"
+      ],
+      "explanation": "정답: Fe³⁺, Fe²⁺, O₂와 경쟁\n\n완성 문장: CN⁻·N₃⁻는 산화형 「Fe³⁺」에, CO는 환원형 「Fe²⁺」에 결합하며 CO는 「O₂와 경쟁」한다.\n\n— 개념 시트 —\n서술 문제 cyanide(CN⁻), azide(N₃⁻), 일산화탄소(CO)의 공통 표적과 작용 차이, 시안화물 중독의 해독 원리를 쓰시오.\n원리 Complex IV(cytochrome oxidase)의 heme a₃–CuB 중심이 O₂를 물로 환원하는 마지막 자리다.\n답안\n1. CN⁻·N₃⁻·CO는 모두 Complex IV의 heme a₃–CuB 중심에 결합해 O₂로의 전자 전달을 막는다.\n2. CN⁻·N₃⁻는 산화형 Fe³⁺에, CO는 환원형 Fe²⁺에 결합하며 CO는 O₂와 경쟁한다.\n3. 해독: 아질산염으로 Hb 일부를 methemoglobin(Fe³⁺)으로 만들어 CN⁻을 끌어온다. ⓘ\n4. thiosulfate를 주면 rhodanese가 CN⁻을 thiocyanate로 바꿔 소변으로 배설한다. ⓘ\n질문 사슬\n1. CN⁻·N₃⁻·CO가 결합하는 복합체와 그 금속 중심은? → 답: Complex IV의 heme a₃–CuB 중심에 결합한다.\n2. CN⁻과 CO는 heme 철의 어떤 산화 상태에 결합하나? → 답: CN⁻은 Fe³⁺, CO는 Fe²⁺에 결합한다.\n3. 시안화물 해독에서 아질산염은 무엇을 만들어 CN⁻을 끌어오나? → 답: methemoglobin을 만들어 CN⁻을 끌어온다.\n4. thiosulfate는 CN⁻을 무엇으로 바꾸나? → 답: thiocyanate로 바꿔 배설한다.\n📌 예상 ★★★"
+    }
+  ],
+  "group": "생화학Ⅱ 중간 1 · 산화적 인산화"
+}

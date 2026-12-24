@@ -1,0 +1,262 @@
+{
+ "deckId": "pharmacognosy2-09",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기본 암기 · 라틴명·기원·약용부위",
+ "title": "09. ② 기원·약용부위 · 전초류~엽류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "인진호의 기원식물(학명)은?",
+   "choices": [
+    "Mentha arvensis var. piperascens",
+    "Cannabis sativa",
+    "Hypericum perforatum",
+    "Artemisia capillaris",
+    "Geranium thunbergii"
+   ],
+   "answer": "Artemisia capillaris",
+   "explanation": "✔ 인진호: 사철쑥(Artemisia capillaris)\n✗ 박하: 박하(Mentha arvensis var. piperascens)\n✗ 현초: 이질풀(Geranium thunbergii)\n✗ 히페리시초: 서양고추나물(Hypericum perforatum)\n✗ 대마: 대마(Cannabis sativa)"
+  },
+  {
+   "id": 2,
+   "question": "Artemisia capillaris(사철쑥)에서 얻는 생약은?",
+   "choices": [
+    "인진호",
+    "빈카",
+    "당약",
+    "히페리시초",
+    "광곽향"
+   ],
+   "answer": "인진호",
+   "explanation": "사철쑥 Artemisia capillaris → 인진호 (지상부)"
+  },
+  {
+   "id": 3,
+   "question": "인진호(Artemisiae Capillaris Herba)의 약용부위는?",
+   "choices": [
+    "미숙 과수(암꽃이삭) 및 잎",
+    "꽃이 필 때의 전초",
+    "전초",
+    "지상부"
+   ],
+   "answer": "지상부",
+   "explanation": "인진호: 지상부\n대마: 미숙 과수(암꽃이삭) 및 잎\n빈카: 전초\n당약: 꽃이 필 때의 전초\n히페리시초: 전초"
+  },
+  {
+   "id": 4,
+   "question": "현초의 기원식물(학명)은?",
+   "choices": [
+    "Catharanthus roseus",
+    "Geranium thunbergii",
+    "Ephedra sinica · Ephedra intermedia",
+    "Epimedium koreanum · Epimedium brevicornum",
+    "Hypericum perforatum"
+   ],
+   "answer": "Geranium thunbergii",
+   "explanation": "✔ 현초: 이질풀(Geranium thunbergii)\n✗ 마황: 초마황(Ephedra sinica) · 중마황(Ephedra intermedia)\n✗ 음양곽: 삼지구엽초(Epimedium koreanum) · 음양곽(Epimedium brevicornum)\n✗ 히페리시초: 서양고추나물(Hypericum perforatum)\n✗ 빈카: 일일초(Catharanthus roseus)"
+  },
+  {
+   "id": 5,
+   "question": "Geranium thunbergii(이질풀)에서 얻는 생약은?",
+   "choices": [
+    "인진호",
+    "광곽향",
+    "로벨리아초",
+    "빈카",
+    "현초"
+   ],
+   "answer": "현초",
+   "explanation": "이질풀 Geranium thunbergii → 현초 (꽃 피기 전·필 때의 지상부)"
+  },
+  {
+   "id": 6,
+   "question": "히페리시초의 기원식물(학명)은?",
+   "choices": [
+    "Ephedra sinica · Ephedra intermedia",
+    "Artemisia capillaris",
+    "Hypericum perforatum",
+    "Mentha arvensis var. piperascens",
+    "Swertia japonica"
+   ],
+   "answer": "Hypericum perforatum",
+   "explanation": "✔ 히페리시초: 서양고추나물(Hypericum perforatum)\n✗ 인진호: 사철쑥(Artemisia capillaris)\n✗ 마황: 초마황(Ephedra sinica) · 중마황(Ephedra intermedia)\n✗ 당약: 쓴풀(Swertia japonica)\n✗ 박하: 박하(Mentha arvensis var. piperascens)"
+  },
+  {
+   "id": 7,
+   "question": "Hypericum perforatum(서양고추나물)에서 얻는 생약은?",
+   "choices": [
+    "로벨리아초",
+    "광곽향",
+    "음양곽",
+    "히페리시초",
+    "대마"
+   ],
+   "answer": "히페리시초",
+   "explanation": "서양고추나물 Hypericum perforatum → 히페리시초 (전초)"
+  },
+  {
+   "id": 8,
+   "question": "히페리시초(Hyperici Herba)의 약용부위는?",
+   "choices": [
+    "꽃 피기 전·필 때의 지상부",
+    "전초",
+    "지상부",
+    "미숙 과수(암꽃이삭) 및 잎"
+   ],
+   "answer": "전초",
+   "explanation": "히페리시초: 전초\n음양곽: 지상부\n박하: 지상부\n대마: 미숙 과수(암꽃이삭) 및 잎\n현초: 꽃 피기 전·필 때의 지상부"
+  },
+  {
+   "id": 9,
+   "question": "다엽의 기원식물(학명)은?",
+   "choices": [
+    "Arctostaphylos uva-ursi",
+    "Camellia sinensis",
+    "Ginkgo biloba",
+    "Pilocarpus jaborandi · Pilocarpus pennatifolius",
+    "Erythroxylon coca"
+   ],
+   "answer": "Camellia sinensis",
+   "explanation": "✔ 다엽: 차나무(Camellia sinensis)\n✗ 은행엽: 은행나무(Ginkgo biloba)\n✗ 우바우르시: 우바우르시(Arctostaphylos uva-ursi)\n✗ 코카엽: 코카(Erythroxylon coca)\n✗ 야보란디엽: 야보란디(Pilocarpus jaborandi) · 야보란디(Pilocarpus pennatifolius)"
+  },
+  {
+   "id": 10,
+   "question": "Camellia sinensis(차나무)에서 얻는 생약은?",
+   "choices": [
+    "센나엽",
+    "은행엽",
+    "코카엽",
+    "우바우르시",
+    "다엽"
+   ],
+   "answer": "다엽",
+   "explanation": "차나무 Camellia sinensis → 다엽 (잎)"
+  },
+  {
+   "id": 11,
+   "question": "다엽(Theae Folium)의 약용부위는?",
+   "choices": [
+    "잎",
+    "잎(개화기 4–6월 수집)",
+    "작은 잎",
+    "잎(60℃ 이하에서 말리고 잎자루·주맥 제거)"
+   ],
+   "answer": "잎",
+   "explanation": "다엽: 잎\n디기탈리스엽: 잎(60℃ 이하에서 말리고 잎자루·주맥 제거)\n센나엽: 작은 잎\n야보란디엽: 작은 잎\n우바우르시: 잎(개화기 4–6월 수집)"
+  },
+  {
+   "id": 12,
+   "question": "디기탈리스엽의 기원식물(학명)은?",
+   "choices": [
+    "Camellia sinensis",
+    "Digitalis purpurea · Digitalis lanata",
+    "Arctostaphylos uva-ursi",
+    "Ginkgo biloba",
+    "Erythroxylon coca"
+   ],
+   "answer": "Digitalis purpurea · Digitalis lanata",
+   "explanation": "✔ 디기탈리스엽: 디기탈리스(Digitalis purpurea) · 털디기탈리스(Digitalis lanata)\n✗ 코카엽: 코카(Erythroxylon coca)\n✗ 다엽: 차나무(Camellia sinensis)\n✗ 우바우르시: 우바우르시(Arctostaphylos uva-ursi)\n✗ 은행엽: 은행나무(Ginkgo biloba) ⓘ"
+  },
+  {
+   "id": 13,
+   "question": "Digitalis purpurea(디기탈리스)에서 얻는 생약은?",
+   "choices": [
+    "다엽",
+    "센나엽",
+    "야보란디엽",
+    "디기탈리스엽",
+    "코카엽"
+   ],
+   "answer": "디기탈리스엽",
+   "explanation": "디기탈리스 Digitalis purpurea → 디기탈리스엽 (잎(60℃ 이하에서 말리고 잎자루·주맥 제거))"
+  },
+  {
+   "id": 14,
+   "question": "디기탈리스엽(Digitalis Folium)의 약용부위는?",
+   "choices": [
+    "작은 잎",
+    "잎(60℃ 이하에서 말리고 잎자루·주맥 제거)",
+    "잎(개화기 4–6월 수집)",
+    "잎"
+   ],
+   "answer": "잎(60℃ 이하에서 말리고 잎자루·주맥 제거)",
+   "explanation": "디기탈리스엽: 잎(60℃ 이하에서 말리고 잎자루·주맥 제거)\n은행엽: 잎\n우바우르시: 잎(개화기 4–6월 수집)\n야보란디엽: 작은 잎\n센나엽: 작은 잎"
+  },
+  {
+   "id": 15,
+   "question": "센나엽의 기원식물(학명)은?",
+   "choices": [
+    "Pilocarpus jaborandi · Pilocarpus pennatifolius",
+    "Ginkgo biloba",
+    "Camellia sinensis",
+    "Cassia angustifolia · Cassia acutifolia",
+    "Erythroxylon coca"
+   ],
+   "answer": "Cassia angustifolia · Cassia acutifolia",
+   "explanation": "✔ 센나엽: 협엽번사(Cassia angustifolia) · 첨엽번사(Cassia acutifolia)\n✗ 야보란디엽: 야보란디(Pilocarpus jaborandi) · 야보란디(Pilocarpus pennatifolius)\n✗ 다엽: 차나무(Camellia sinensis)\n✗ 은행엽: 은행나무(Ginkgo biloba)\n✗ 코카엽: 코카(Erythroxylon coca)"
+  },
+  {
+   "id": 16,
+   "question": "Cassia angustifolia(협엽번사)에서 얻는 생약은?",
+   "choices": [
+    "다엽",
+    "은행엽",
+    "야보란디엽",
+    "센나엽",
+    "코카엽"
+   ],
+   "answer": "센나엽",
+   "explanation": "협엽번사 Cassia angustifolia → 센나엽 (작은 잎)"
+  },
+  {
+   "id": 17,
+   "question": "센나엽(Sennae Folium)의 약용부위는?",
+   "choices": [
+    "잎(60℃ 이하에서 말리고 잎자루·주맥 제거)",
+    "작은 잎",
+    "잎",
+    "잎(개화기 4–6월 수집)"
+   ],
+   "answer": "작은 잎",
+   "explanation": "센나엽: 작은 잎\n코카엽: 잎\n우바우르시: 잎(개화기 4–6월 수집)\n은행엽: 잎\n디기탈리스엽: 잎(60℃ 이하에서 말리고 잎자루·주맥 제거)"
+  },
+  {
+   "id": 18,
+   "question": "야보란디엽의 기원식물(학명)은?",
+   "choices": [
+    "Erythroxylon coca",
+    "Pilocarpus jaborandi · Pilocarpus pennatifolius",
+    "Cassia angustifolia · Cassia acutifolia",
+    "Digitalis purpurea · Digitalis lanata",
+    "Camellia sinensis"
+   ],
+   "answer": "Pilocarpus jaborandi · Pilocarpus pennatifolius",
+   "explanation": "✔ 야보란디엽: 야보란디(Pilocarpus jaborandi) · 야보란디(Pilocarpus pennatifolius)\n✗ 다엽: 차나무(Camellia sinensis)\n✗ 디기탈리스엽: 디기탈리스(Digitalis purpurea) · 털디기탈리스(Digitalis lanata)\n✗ 센나엽: 협엽번사(Cassia angustifolia) · 첨엽번사(Cassia acutifolia)\n✗ 코카엽: 코카(Erythroxylon coca)"
+  },
+  {
+   "id": 19,
+   "question": "Pilocarpus jaborandi(야보란디)에서 얻는 생약은?",
+   "choices": [
+    "코카엽",
+    "야보란디엽",
+    "우바우르시",
+    "다엽",
+    "디기탈리스엽"
+   ],
+   "answer": "야보란디엽",
+   "explanation": "야보란디 Pilocarpus jaborandi → 야보란디엽 (작은 잎)"
+  },
+  {
+   "id": 20,
+   "question": "야보란디엽(Jaborandi Folium)의 약용부위는?",
+   "choices": [
+    "작은 잎",
+    "잎(60℃ 이하에서 말리고 잎자루·주맥 제거)",
+    "잎(개화기 4–6월 수집)",
+    "잎"
+   ],
+   "answer": "작은 잎",
+   "explanation": "야보란디엽: 작은 잎\n우바우르시: 잎(개화기 4–6월 수집)\n코카엽: 잎\n디기탈리스엽: 잎(60℃ 이하에서 말리고 잎자루·주맥 제거)\n다엽: 잎"
+  }
+ ]
+}

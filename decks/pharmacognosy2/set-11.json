@@ -1,0 +1,266 @@
+{
+ "deckId": "pharmacognosy2-11",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 기본 암기 · 라틴명·기원·약용부위",
+ "title": "11. ② 기원·약용부위 · 피류~화류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "요힘베피(Yohimbae Cortex)의 약용부위는?",
+   "choices": [
+    "줄기껍질",
+    "뿌리껍질(주피 제거)",
+    "주피(서양: 줄기껍질)",
+    "줄기껍질(주피 제거)"
+   ],
+   "answer": "줄기껍질",
+   "explanation": "요힘베피: 줄기껍질\n황백: 줄기껍질(주피 제거)\n두충: 줄기껍질(주피 제거)\n상백피: 뿌리껍질(주피 제거)\n주목: 주피(서양: 줄기껍질)"
+  },
+  {
+   "id": 2,
+   "question": "주목의 기원식물(학명)은?",
+   "choices": [
+    "Taxus cuspidata · Taxus brevifolia",
+    "Phellodendron amurense · Phellodendron chinense",
+    "Cinnamomum cassia",
+    "Eucommia ulmoides",
+    "Acanthopanax sessiliflorum"
+   ],
+   "answer": "Taxus cuspidata · Taxus brevifolia",
+   "explanation": "✔ 주목: 주목(Taxus cuspidata) · 태평양주목(Taxus brevifolia)\n✗ 계피: 육계(Cinnamomum cassia)\n✗ 두충: 두충(Eucommia ulmoides)\n✗ 오가피: 오갈피나무(Acanthopanax sessiliflorum)\n✗ 황백: 황벽나무(Phellodendron amurense) · 황피수(Phellodendron chinense)"
+  },
+  {
+   "id": 3,
+   "question": "키나피의 기원식물(학명)은?",
+   "choices": [
+    "Magnolia obovata · Magnolia officinalis",
+    "Acanthopanax sessiliflorum",
+    "Cinchona succirubra · Cinchona ledgeriana",
+    "Pausinystalia yohimbe",
+    "Cinnamomum cassia"
+   ],
+   "answer": "Cinchona succirubra · Cinchona ledgeriana",
+   "explanation": "✔ 키나피: 키나나무(Cinchona succirubra) · 키나나무(Cinchona ledgeriana)\n✗ 요힘베피: 요힘바나무(Pausinystalia yohimbe)\n✗ 계피: 육계(Cinnamomum cassia)\n✗ 후박: 일본목련(Magnolia obovata) · 후박(Magnolia officinalis)\n✗ 오가피: 오갈피나무(Acanthopanax sessiliflorum)"
+  },
+  {
+   "id": 4,
+   "question": "Cinchona succirubra(키나나무)에서 얻는 생약은?",
+   "choices": [
+    "주목",
+    "키나피",
+    "계피",
+    "상백피",
+    "요힘베피"
+   ],
+   "answer": "키나피",
+   "explanation": "키나나무 Cinchona succirubra → 키나피 (줄기껍질)"
+  },
+  {
+   "id": 5,
+   "question": "키나피(Cinchonae Cortex)의 약용부위는?",
+   "choices": [
+    "줄기껍질(그대로 또는 주피를 약간 제거)",
+    "줄기껍질(주피 제거)",
+    "줄기껍질",
+    "뿌리껍질 및 줄기껍질",
+    "주피(서양: 줄기껍질)"
+   ],
+   "answer": "줄기껍질",
+   "explanation": "키나피: 줄기껍질\n계피: 줄기껍질(그대로 또는 주피를 약간 제거)\n두충: 줄기껍질(주피 제거)\n오가피: 뿌리껍질 및 줄기껍질\n주목: 주피(서양: 줄기껍질)"
+  },
+  {
+   "id": 6,
+   "question": "황백의 기원식물(학명)은?",
+   "choices": [
+    "Morus alba",
+    "Acanthopanax sessiliflorum",
+    "Phellodendron amurense · Phellodendron chinense",
+    "Pausinystalia yohimbe",
+    "Taxus cuspidata · Taxus brevifolia"
+   ],
+   "answer": "Phellodendron amurense · Phellodendron chinense",
+   "explanation": "✔ 황백: 황벽나무(Phellodendron amurense) · 황피수(Phellodendron chinense)\n✗ 상백피: 뽕나무(Morus alba)\n✗ 오가피: 오갈피나무(Acanthopanax sessiliflorum)\n✗ 요힘베피: 요힘바나무(Pausinystalia yohimbe)\n✗ 주목: 주목(Taxus cuspidata) · 태평양주목(Taxus brevifolia) ⓘ"
+  },
+  {
+   "id": 7,
+   "question": "Phellodendron amurense(황벽나무)에서 얻는 생약은?",
+   "choices": [
+    "두충",
+    "황백",
+    "계피",
+    "후박",
+    "요힘베피"
+   ],
+   "answer": "황백",
+   "explanation": "황벽나무 Phellodendron amurense → 황백 (줄기껍질(주피 제거))"
+  },
+  {
+   "id": 8,
+   "question": "황백(Phellodendri Cortex)의 약용부위는?",
+   "choices": [
+    "뿌리껍질 및 줄기껍질",
+    "뿌리껍질(주피 제거)",
+    "줄기껍질(주피 제거)",
+    "줄기껍질(그대로 또는 주피를 약간 제거)",
+    "주피(서양: 줄기껍질)"
+   ],
+   "answer": "줄기껍질(주피 제거)",
+   "explanation": "황백: 줄기껍질(주피 제거)\n계피: 줄기껍질(그대로 또는 주피를 약간 제거)\n상백피: 뿌리껍질(주피 제거)\n주목: 주피(서양: 줄기껍질)\n오가피: 뿌리껍질 및 줄기껍질"
+  },
+  {
+   "id": 9,
+   "question": "후박의 기원식물(학명)은?",
+   "choices": [
+    "Cinchona succirubra · Cinchona ledgeriana",
+    "Magnolia obovata · Magnolia officinalis",
+    "Taxus cuspidata · Taxus brevifolia",
+    "Eucommia ulmoides",
+    "Cinnamomum cassia"
+   ],
+   "answer": "Magnolia obovata · Magnolia officinalis",
+   "explanation": "✔ 후박: 일본목련(Magnolia obovata) · 후박(Magnolia officinalis)\n✗ 키나피: 키나나무(Cinchona succirubra) · 키나나무(Cinchona ledgeriana)\n✗ 계피: 육계(Cinnamomum cassia)\n✗ 두충: 두충(Eucommia ulmoides)\n✗ 주목: 주목(Taxus cuspidata) · 태평양주목(Taxus brevifolia)"
+  },
+  {
+   "id": 10,
+   "question": "Magnolia obovata(일본목련)에서 얻는 생약은?",
+   "choices": [
+    "주목",
+    "계피",
+    "황백",
+    "두충",
+    "후박"
+   ],
+   "answer": "후박",
+   "explanation": "일본목련 Magnolia obovata → 후박 (줄기껍질)"
+  },
+  {
+   "id": 11,
+   "question": "후박(Magnoliae Cortex)의 약용부위는?",
+   "choices": [
+    "줄기껍질",
+    "뿌리껍질 및 줄기껍질",
+    "줄기껍질(주피 제거)",
+    "뿌리껍질(주피 제거)"
+   ],
+   "answer": "줄기껍질",
+   "explanation": "후박: 줄기껍질\n황백: 줄기껍질(주피 제거)\n상백피: 뿌리껍질(주피 제거)\n오가피: 뿌리껍질 및 줄기껍질\n두충: 줄기껍질(주피 제거)"
+  },
+  {
+   "id": 12,
+   "question": "괴화의 기원식물(학명)은?",
+   "choices": [
+    "Syzygium aromaticum",
+    "Artemisia cina",
+    "Chrysanthemum cinerariaefolium",
+    "Sophora japonica",
+    "Carthamus tinctorius"
+   ],
+   "answer": "Sophora japonica",
+   "explanation": "✔ 괴화: 회화나무(Sophora japonica)\n✗ 정향: 정향나무(Syzygium aromaticum)\n✗ 제충국: 제충국(Chrysanthemum cinerariaefolium)\n✗ 홍화: 잇꽃(Carthamus tinctorius)\n✗ 시나화: 시나(Artemisia cina)"
+  },
+  {
+   "id": 13,
+   "question": "Sophora japonica(회화나무)에서 얻는 생약은?",
+   "choices": [
+    "홍화",
+    "괴화",
+    "신이",
+    "하고초",
+    "사프란"
+   ],
+   "answer": "괴화",
+   "explanation": "회화나무 Sophora japonica → 괴화 (꽃봉오리와 꽃)"
+  },
+  {
+   "id": 14,
+   "question": "괴화(Sophorae Flos)의 약용부위는?",
+   "choices": [
+    "꽃봉오리와 꽃",
+    "완전히 피기 전의 소화두",
+    "꽃봉오리",
+    "관상화",
+    "활짝 핀 두상화"
+   ],
+   "answer": "꽃봉오리와 꽃",
+   "explanation": "괴화: 꽃봉오리와 꽃\n홍화: 관상화\n정향: 꽃봉오리\n카모밀라: 활짝 핀 두상화\n시나화: 완전히 피기 전의 소화두"
+  },
+  {
+   "id": 15,
+   "question": "사프란의 기원식물(학명)은?",
+   "choices": [
+    "Chrysanthemum cinerariaefolium",
+    "Crocus sativus",
+    "Artemisia cina",
+    "Sophora japonica",
+    "Carthamus tinctorius"
+   ],
+   "answer": "Crocus sativus",
+   "explanation": "✔ 사프란: 사프란(Crocus sativus)\n✗ 괴화: 회화나무(Sophora japonica)\n✗ 제충국: 제충국(Chrysanthemum cinerariaefolium)\n✗ 시나화: 시나(Artemisia cina)\n✗ 홍화: 잇꽃(Carthamus tinctorius)"
+  },
+  {
+   "id": 16,
+   "question": "사프란(Croci Stigma)의 약용부위는?",
+   "choices": [
+    "완전히 피기 전의 소화두",
+    "꽃대(꽃이삭, 화수)",
+    "암술머리(주두)",
+    "개화기의 두상화",
+    "활짝 핀 두상화"
+   ],
+   "answer": "암술머리(주두)",
+   "explanation": "사프란: 암술머리(주두)\n제충국: 개화기의 두상화\n시나화: 완전히 피기 전의 소화두\n하고초: 꽃대(꽃이삭, 화수)\n카모밀라: 활짝 핀 두상화"
+  },
+  {
+   "id": 17,
+   "question": "시나화의 기원식물(학명)은?",
+   "choices": [
+    "Chrysanthemum cinerariaefolium",
+    "Syzygium aromaticum",
+    "Carthamus tinctorius",
+    "Matricaria chamomilla",
+    "Artemisia cina"
+   ],
+   "answer": "Artemisia cina",
+   "explanation": "✔ 시나화: 시나(Artemisia cina)\n✗ 카모밀라: 카밀레(Matricaria chamomilla)\n✗ 홍화: 잇꽃(Carthamus tinctorius)\n✗ 정향: 정향나무(Syzygium aromaticum)\n✗ 제충국: 제충국(Chrysanthemum cinerariaefolium)"
+  },
+  {
+   "id": 18,
+   "question": "Artemisia cina(시나)에서 얻는 생약은?",
+   "choices": [
+    "제충국",
+    "사프란",
+    "카모밀라",
+    "홍화",
+    "시나화"
+   ],
+   "answer": "시나화",
+   "explanation": "시나 Artemisia cina → 시나화 (완전히 피기 전의 소화두)"
+  },
+  {
+   "id": 19,
+   "question": "시나화(Cinae Flos)의 약용부위는?",
+   "choices": [
+    "개화기의 두상화",
+    "관상화",
+    "완전히 피기 전의 소화두",
+    "활짝 핀 두상화",
+    "꽃봉오리와 꽃"
+   ],
+   "answer": "완전히 피기 전의 소화두",
+   "explanation": "시나화: 완전히 피기 전의 소화두\n카모밀라: 활짝 핀 두상화\n제충국: 개화기의 두상화\n홍화: 관상화\n괴화: 꽃봉오리와 꽃"
+  },
+  {
+   "id": 20,
+   "question": "신이의 기원식물(학명)은?",
+   "choices": [
+    "Magnolia biondii · Magnolia denudata",
+    "Carthamus tinctorius",
+    "Chrysanthemum cinerariaefolium",
+    "Sophora japonica",
+    "Crocus sativus"
+   ],
+   "answer": "Magnolia biondii · Magnolia denudata",
+   "explanation": "✔ 신이: 망춘화(Magnolia biondii) · 백목련(Magnolia denudata)\n✗ 사프란: 사프란(Crocus sativus)\n✗ 홍화: 잇꽃(Carthamus tinctorius)\n✗ 제충국: 제충국(Chrysanthemum cinerariaefolium)\n✗ 괴화: 회화나무(Sophora japonica)"
+  }
+ ]
+}

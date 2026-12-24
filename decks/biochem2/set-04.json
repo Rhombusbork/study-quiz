@@ -1,0 +1,299 @@
+{
+  "deckId": "biochem2-04",
+  "subject": "생화학",
+  "title": "04. 갈색지방 thermogenin(UCP1) · ANT 저해제 · 전자전달계 저해제 분류 · 화학삼투설",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[7. 갈색지방 thermogenin(UCP1) (19장)] 전체 서술: 갈색지방의 thermogenin(UCP1)이 열을 내는 기전과, 신생아·동면 동물에서의 의미를 쓰시오. (핵심어 8개 모두 들어가야 정답)",
+      "answer": [
+        "1. thermogenin(UCP1)은 갈색지방 미토콘드리아 내막의 양성자 통로다.\n2. H⁺를 ATP synthase 없이 기질로 돌려보내 산화 에너지가 ATP 대신 열이 된다.\n3. 추위 → 노르에피네프린 → 지방분해 → 유리지방산이 UCP1을 활성화한다.\n4. 이 비떨림 열생산으로 신생아와 동면 동물이 체온을 유지한다."
+      ],
+      "keywords": [
+        "UCP1",
+        "양성자 통로",
+        "ATP synthase 없이",
+        "열",
+        "노르에피네프린",
+        "유리지방산",
+        "비떨림 열생산",
+        "신생아"
+      ],
+      "explanation": "핵심어: UCP1, 양성자 통로, ATP synthase 없이, 열, 노르에피네프린, 유리지방산, 비떨림 열생산, 신생아\n\n모범 답:\n1. thermogenin(UCP1)은 갈색지방 미토콘드리아 내막의 양성자 통로다.\n2. H⁺를 ATP synthase 없이 기질로 돌려보내 산화 에너지가 ATP 대신 열이 된다.\n3. 추위 → 노르에피네프린 → 지방분해 → 유리지방산이 UCP1을 활성화한다.\n4. 이 비떨림 열생산으로 신생아와 동면 동물이 체온을 유지한다.\n\n— 개념 시트 —\n서술 문제 갈색지방의 thermogenin(UCP1)이 열을 내는 기전과, 신생아·동면 동물에서의 의미를 쓰시오.\n원리 생리적 짝풀림: 몸이 일부러 양성자 구배를 열로 바꾸는 장치다.\n답안\n1. thermogenin(UCP1)은 갈색지방 미토콘드리아 내막의 양성자 통로다.\n2. H⁺를 ATP synthase 없이 기질로 돌려보내 산화 에너지가 ATP 대신 열이 된다.\n3. 추위 → 노르에피네프린 → 지방분해 → 유리지방산이 UCP1을 활성화한다.\n4. 이 비떨림 열생산으로 신생아와 동면 동물이 체온을 유지한다.\n질문 사슬\n1. 갈색지방에서 열을 내는 단백질의 이름과 그 정체는? → 답: UCP1(thermogenin)이라는 양성자 통로다.\n2. UCP1을 통한 H⁺는 무엇을 거치지 않고, 에너지는 무엇이 되나? → 답: ATP synthase 없이 돌아와 에너지가 열이 된다.\n3. 추위에 UCP1을 켜는 호르몬과 직접 활성화하는 분자는? → 답: 노르에피네프린이 지방분해를 일으키고 유리지방산이 UCP1을 활성화한다.\n4. 이런 열생산의 이름과, 이것이 중요한 사람은? → 답: 비떨림 열생산으로 신생아에게 중요하다.\n📌 예상 ★★★"
+    },
+    {
+      "id": 2,
+      "question": "[8. ANT 저해제 (19장)] 빈칸에 들어갈 말은?\nQ. atractyloside의 표적 단백질은?\n\natractyloside와 bongkrekic acid는 내막의 （①）를 막는다.",
+      "answer": [
+        "adenine nucleotide translocase(ANT)",
+        "adeninenucleotidetranslocase(ANT)"
+      ],
+      "keywords": [
+        "adenine nucleotide translocase(ANT)"
+      ],
+      "explanation": "정답: adenine nucleotide translocase(ANT)\n\n완성 문장: atractyloside와 bongkrekic acid는 내막의 「adenine nucleotide translocase(ANT)」를 막는다.\n\n— 개념 시트 —\n서술 문제 atractyloside와 bongkrekic acid의 표적과, 이들이 ATP 합성을 멈추게 하는 이유를 쓰시오.\n원리 ATP synthase는 기질 안에서 ADP를 써야 하는데, ADP는 운반체로만 들어온다.\n답안\n1. atractyloside와 bongkrekic acid는 내막의 adenine nucleotide translocase(ANT)를 막는다.\n2. ANT는 ATP를 내보내고 ADP를 들이는 역수송체다.\n3. 기질로 ADP가 들어오지 못해 ATP synthase의 기질 ADP가 고갈되고 ATP 합성이 멈춘다.\n4. 짝지음 때문에 O₂ 소비도 함께 줄어든다.\n질문 사슬\n1. atractyloside의 표적 단백질은? → 답: adenine nucleotide translocase(ANT)다.\n2. ANT가 기질 안으로 들이는 물질과 그 수송 방식은? → 답: ADP를 들이는 역수송체다.\n3. ANT가 막히면 ATP 합성이 멈추는 이유는? → 답: 기질에 ADP가 고갈되기 때문이다.\n4. ANT 저해 때 ATP 말고 함께 줄어드는 것은? → 답: O₂ 소비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 3,
+      "question": "[8. ANT 저해제 (19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. ANT가 기질 안으로 들이는 물질과 그 수송 방식은?\n\nANT는 ATP를 내보내고 （①）를 들이는 （②）다.",
+      "answer": [
+        "ADP, 역수송체",
+        "ADP,역수송체",
+        "ADP 역수송체",
+        "ADP역수송체"
+      ],
+      "keywords": [
+        "ADP",
+        "역수송체"
+      ],
+      "explanation": "정답: ADP, 역수송체\n\n완성 문장: ANT는 ATP를 내보내고 「ADP」를 들이는 「역수송체」다.\n\n— 개념 시트 —\n서술 문제 atractyloside와 bongkrekic acid의 표적과, 이들이 ATP 합성을 멈추게 하는 이유를 쓰시오.\n원리 ATP synthase는 기질 안에서 ADP를 써야 하는데, ADP는 운반체로만 들어온다.\n답안\n1. atractyloside와 bongkrekic acid는 내막의 adenine nucleotide translocase(ANT)를 막는다.\n2. ANT는 ATP를 내보내고 ADP를 들이는 역수송체다.\n3. 기질로 ADP가 들어오지 못해 ATP synthase의 기질 ADP가 고갈되고 ATP 합성이 멈춘다.\n4. 짝지음 때문에 O₂ 소비도 함께 줄어든다.\n질문 사슬\n1. atractyloside의 표적 단백질은? → 답: adenine nucleotide translocase(ANT)다.\n2. ANT가 기질 안으로 들이는 물질과 그 수송 방식은? → 답: ADP를 들이는 역수송체다.\n3. ANT가 막히면 ATP 합성이 멈추는 이유는? → 답: 기질에 ADP가 고갈되기 때문이다.\n4. ANT 저해 때 ATP 말고 함께 줄어드는 것은? → 답: O₂ 소비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 4,
+      "question": "[8. ANT 저해제 (19장)] 빈칸에 들어갈 말은?\nQ. ANT가 막히면 ATP 합성이 멈추는 이유는?\n\n기질로 （①）가 들어오지 못해 ATP synthase의 （①）되고 ATP 합성이 멈춘다.",
+      "answer": [
+        "기질 ADP가 고갈",
+        "기질ADP가고갈"
+      ],
+      "keywords": [
+        "기질 ADP가 고갈"
+      ],
+      "explanation": "정답: 기질 ADP가 고갈\n\n완성 문장: 기질로 ADP가 들어오지 못해 ATP synthase의 「기질 ADP가 고갈」되고 ATP 합성이 멈춘다.\n\n— 개념 시트 —\n서술 문제 atractyloside와 bongkrekic acid의 표적과, 이들이 ATP 합성을 멈추게 하는 이유를 쓰시오.\n원리 ATP synthase는 기질 안에서 ADP를 써야 하는데, ADP는 운반체로만 들어온다.\n답안\n1. atractyloside와 bongkrekic acid는 내막의 adenine nucleotide translocase(ANT)를 막는다.\n2. ANT는 ATP를 내보내고 ADP를 들이는 역수송체다.\n3. 기질로 ADP가 들어오지 못해 ATP synthase의 기질 ADP가 고갈되고 ATP 합성이 멈춘다.\n4. 짝지음 때문에 O₂ 소비도 함께 줄어든다.\n질문 사슬\n1. atractyloside의 표적 단백질은? → 답: adenine nucleotide translocase(ANT)다.\n2. ANT가 기질 안으로 들이는 물질과 그 수송 방식은? → 답: ADP를 들이는 역수송체다.\n3. ANT가 막히면 ATP 합성이 멈추는 이유는? → 답: 기질에 ADP가 고갈되기 때문이다.\n4. ANT 저해 때 ATP 말고 함께 줄어드는 것은? → 답: O₂ 소비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 5,
+      "question": "[8. ANT 저해제 (19장)] 빈칸에 들어갈 말은?\nQ. ANT 저해 때 ATP 말고 함께 줄어드는 것은?\n\n짝지음 때문에 （①）도 함께 줄어든다.",
+      "answer": [
+        "O₂ 소비",
+        "O₂소비"
+      ],
+      "keywords": [
+        "O₂ 소비"
+      ],
+      "explanation": "정답: O₂ 소비\n\n완성 문장: 짝지음 때문에 「O₂ 소비」도 함께 줄어든다.\n\n— 개념 시트 —\n서술 문제 atractyloside와 bongkrekic acid의 표적과, 이들이 ATP 합성을 멈추게 하는 이유를 쓰시오.\n원리 ATP synthase는 기질 안에서 ADP를 써야 하는데, ADP는 운반체로만 들어온다.\n답안\n1. atractyloside와 bongkrekic acid는 내막의 adenine nucleotide translocase(ANT)를 막는다.\n2. ANT는 ATP를 내보내고 ADP를 들이는 역수송체다.\n3. 기질로 ADP가 들어오지 못해 ATP synthase의 기질 ADP가 고갈되고 ATP 합성이 멈춘다.\n4. 짝지음 때문에 O₂ 소비도 함께 줄어든다.\n질문 사슬\n1. atractyloside의 표적 단백질은? → 답: adenine nucleotide translocase(ANT)다.\n2. ANT가 기질 안으로 들이는 물질과 그 수송 방식은? → 답: ADP를 들이는 역수송체다.\n3. ANT가 막히면 ATP 합성이 멈추는 이유는? → 답: 기질에 ADP가 고갈되기 때문이다.\n4. ANT 저해 때 ATP 말고 함께 줄어드는 것은? → 답: O₂ 소비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 6,
+      "question": "[8. ANT 저해제 (19장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. atractyloside의 표적 단백질은?",
+      "answer": [
+        "adenine nucleotide translocase(ANT)다."
+      ],
+      "keywords": [
+        "adenine nucleotide translocase(ANT)"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: adenine nucleotide translocase(ANT)\n\n모범 답: adenine nucleotide translocase(ANT)다.\n\n— 개념 시트 —\n서술 문제 atractyloside와 bongkrekic acid의 표적과, 이들이 ATP 합성을 멈추게 하는 이유를 쓰시오.\n원리 ATP synthase는 기질 안에서 ADP를 써야 하는데, ADP는 운반체로만 들어온다.\n답안\n1. atractyloside와 bongkrekic acid는 내막의 adenine nucleotide translocase(ANT)를 막는다.\n2. ANT는 ATP를 내보내고 ADP를 들이는 역수송체다.\n3. 기질로 ADP가 들어오지 못해 ATP synthase의 기질 ADP가 고갈되고 ATP 합성이 멈춘다.\n4. 짝지음 때문에 O₂ 소비도 함께 줄어든다.\n질문 사슬\n1. atractyloside의 표적 단백질은? → 답: adenine nucleotide translocase(ANT)다.\n2. ANT가 기질 안으로 들이는 물질과 그 수송 방식은? → 답: ADP를 들이는 역수송체다.\n3. ANT가 막히면 ATP 합성이 멈추는 이유는? → 답: 기질에 ADP가 고갈되기 때문이다.\n4. ANT 저해 때 ATP 말고 함께 줄어드는 것은? → 답: O₂ 소비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 7,
+      "question": "[8. ANT 저해제 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. ANT가 기질 안으로 들이는 물질과 그 수송 방식은?",
+      "answer": [
+        "ADP를 들이는 역수송체다."
+      ],
+      "keywords": [
+        "ADP",
+        "역수송체"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: ADP, 역수송체\n\n모범 답: ADP를 들이는 역수송체다.\n\n— 개념 시트 —\n서술 문제 atractyloside와 bongkrekic acid의 표적과, 이들이 ATP 합성을 멈추게 하는 이유를 쓰시오.\n원리 ATP synthase는 기질 안에서 ADP를 써야 하는데, ADP는 운반체로만 들어온다.\n답안\n1. atractyloside와 bongkrekic acid는 내막의 adenine nucleotide translocase(ANT)를 막는다.\n2. ANT는 ATP를 내보내고 ADP를 들이는 역수송체다.\n3. 기질로 ADP가 들어오지 못해 ATP synthase의 기질 ADP가 고갈되고 ATP 합성이 멈춘다.\n4. 짝지음 때문에 O₂ 소비도 함께 줄어든다.\n질문 사슬\n1. atractyloside의 표적 단백질은? → 답: adenine nucleotide translocase(ANT)다.\n2. ANT가 기질 안으로 들이는 물질과 그 수송 방식은? → 답: ADP를 들이는 역수송체다.\n3. ANT가 막히면 ATP 합성이 멈추는 이유는? → 답: 기질에 ADP가 고갈되기 때문이다.\n4. ANT 저해 때 ATP 말고 함께 줄어드는 것은? → 답: O₂ 소비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 8,
+      "question": "[8. ANT 저해제 (19장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. ANT가 막히면 ATP 합성이 멈추는 이유는?",
+      "answer": [
+        "기질에 ADP가 고갈되기 때문이다."
+      ],
+      "keywords": [
+        "ADP가 고갈"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: ADP가 고갈\n\n모범 답: 기질에 ADP가 고갈되기 때문이다.\n\n— 개념 시트 —\n서술 문제 atractyloside와 bongkrekic acid의 표적과, 이들이 ATP 합성을 멈추게 하는 이유를 쓰시오.\n원리 ATP synthase는 기질 안에서 ADP를 써야 하는데, ADP는 운반체로만 들어온다.\n답안\n1. atractyloside와 bongkrekic acid는 내막의 adenine nucleotide translocase(ANT)를 막는다.\n2. ANT는 ATP를 내보내고 ADP를 들이는 역수송체다.\n3. 기질로 ADP가 들어오지 못해 ATP synthase의 기질 ADP가 고갈되고 ATP 합성이 멈춘다.\n4. 짝지음 때문에 O₂ 소비도 함께 줄어든다.\n질문 사슬\n1. atractyloside의 표적 단백질은? → 답: adenine nucleotide translocase(ANT)다.\n2. ANT가 기질 안으로 들이는 물질과 그 수송 방식은? → 답: ADP를 들이는 역수송체다.\n3. ANT가 막히면 ATP 합성이 멈추는 이유는? → 답: 기질에 ADP가 고갈되기 때문이다.\n4. ANT 저해 때 ATP 말고 함께 줄어드는 것은? → 답: O₂ 소비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 9,
+      "question": "[8. ANT 저해제 (19장)] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. ANT 저해 때 ATP 말고 함께 줄어드는 것은?",
+      "answer": [
+        "O₂ 소비다."
+      ],
+      "keywords": [
+        "O₂ 소비"
+      ],
+      "minKeywords": 1,
+      "explanation": "핵심어: O₂ 소비\n\n모범 답: O₂ 소비다.\n\n— 개념 시트 —\n서술 문제 atractyloside와 bongkrekic acid의 표적과, 이들이 ATP 합성을 멈추게 하는 이유를 쓰시오.\n원리 ATP synthase는 기질 안에서 ADP를 써야 하는데, ADP는 운반체로만 들어온다.\n답안\n1. atractyloside와 bongkrekic acid는 내막의 adenine nucleotide translocase(ANT)를 막는다.\n2. ANT는 ATP를 내보내고 ADP를 들이는 역수송체다.\n3. 기질로 ADP가 들어오지 못해 ATP synthase의 기질 ADP가 고갈되고 ATP 합성이 멈춘다.\n4. 짝지음 때문에 O₂ 소비도 함께 줄어든다.\n질문 사슬\n1. atractyloside의 표적 단백질은? → 답: adenine nucleotide translocase(ANT)다.\n2. ANT가 기질 안으로 들이는 물질과 그 수송 방식은? → 답: ADP를 들이는 역수송체다.\n3. ANT가 막히면 ATP 합성이 멈추는 이유는? → 답: 기질에 ADP가 고갈되기 때문이다.\n4. ANT 저해 때 ATP 말고 함께 줄어드는 것은? → 답: O₂ 소비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 10,
+      "question": "[8. ANT 저해제 (19장)] 전체 서술: atractyloside와 bongkrekic acid의 표적과, 이들이 ATP 합성을 멈추게 하는 이유를 쓰시오. (핵심어 5개 모두 들어가야 정답)",
+      "answer": [
+        "1. atractyloside와 bongkrekic acid는 내막의 adenine nucleotide translocase(ANT)를 막는다.\n2. ANT는 ATP를 내보내고 ADP를 들이는 역수송체다.\n3. 기질로 ADP가 들어오지 못해 ATP synthase의 기질 ADP가 고갈되고 ATP 합성이 멈춘다.\n4. 짝지음 때문에 O₂ 소비도 함께 줄어든다."
+      ],
+      "keywords": [
+        "adenine nucleotide translocase(ANT)",
+        "ADP",
+        "역수송체",
+        "기질 ADP가 고갈",
+        "O₂ 소비"
+      ],
+      "explanation": "핵심어: adenine nucleotide translocase(ANT), ADP, 역수송체, 기질 ADP가 고갈, O₂ 소비\n\n모범 답:\n1. atractyloside와 bongkrekic acid는 내막의 adenine nucleotide translocase(ANT)를 막는다.\n2. ANT는 ATP를 내보내고 ADP를 들이는 역수송체다.\n3. 기질로 ADP가 들어오지 못해 ATP synthase의 기질 ADP가 고갈되고 ATP 합성이 멈춘다.\n4. 짝지음 때문에 O₂ 소비도 함께 줄어든다.\n\n— 개념 시트 —\n서술 문제 atractyloside와 bongkrekic acid의 표적과, 이들이 ATP 합성을 멈추게 하는 이유를 쓰시오.\n원리 ATP synthase는 기질 안에서 ADP를 써야 하는데, ADP는 운반체로만 들어온다.\n답안\n1. atractyloside와 bongkrekic acid는 내막의 adenine nucleotide translocase(ANT)를 막는다.\n2. ANT는 ATP를 내보내고 ADP를 들이는 역수송체다.\n3. 기질로 ADP가 들어오지 못해 ATP synthase의 기질 ADP가 고갈되고 ATP 합성이 멈춘다.\n4. 짝지음 때문에 O₂ 소비도 함께 줄어든다.\n질문 사슬\n1. atractyloside의 표적 단백질은? → 답: adenine nucleotide translocase(ANT)다.\n2. ANT가 기질 안으로 들이는 물질과 그 수송 방식은? → 답: ADP를 들이는 역수송체다.\n3. ANT가 막히면 ATP 합성이 멈추는 이유는? → 답: 기질에 ADP가 고갈되기 때문이다.\n4. ANT 저해 때 ATP 말고 함께 줄어드는 것은? → 답: O₂ 소비다.\n📌 예상 ★★"
+    },
+    {
+      "id": 11,
+      "question": "[9. 전자전달계 저해제 분류 (19장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. Complex I·III·IV를 각각 막는 저해제를 하나씩 쓰면?\n\n전자 전달 차단: Complex I은 （①）, Complex III는 （②）, Complex IV는 （③）이다.",
+      "answer": [
+        "rotenone·amytal, antimycin A·myxothiazol, CN⁻·CO·N₃⁻",
+        "rotenone·amytal,antimycin A·myxothiazol,CN⁻·CO·N₃⁻",
+        "rotenone·amytal antimycin A·myxothiazol CN⁻·CO·N₃⁻",
+        "rotenone·amytalantimycin A·myxothiazolCN⁻·CO·N₃⁻",
+        "rotenone·amytal,antimycinA·myxothiazol,CN⁻·CO·N₃⁻",
+        "rotenone·amytalantimycinA·myxothiazolCN⁻·CO·N₃⁻"
+      ],
+      "keywords": [
+        "rotenone·amytal",
+        "antimycin A·myxothiazol",
+        "CN⁻·CO·N₃⁻"
+      ],
+      "explanation": "정답: rotenone·amytal, antimycin A·myxothiazol, CN⁻·CO·N₃⁻\n\n완성 문장: 전자 전달 차단: Complex I은 「rotenone·amytal」, Complex III는 「antimycin A·myxothiazol」, Complex IV는 「CN⁻·CO·N₃⁻」이다.\n\n— 개념 시트 —\n서술 문제 전자전달계 저해제를 (1) 전자 전달 저해 (2) ATP synthase 저해 (3) 짝풀림제 (4) 운반체 저해로 나누어 각각 2개 이상 쓰시오.\n원리 막는 지점에 따라 넷으로 나뉜다.\n답안\n1. 전자 전달 차단: Complex I은 rotenone·amytal, Complex III는 antimycin A·myxothiazol, Complex IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase 저해: oligomycin, venturicidin이다.\n3. 짝풀림제: DNP, FCCP, 생리적으로는 thermogenin이다.\n4. ANT 저해: atractyloside, bongkrekic acid이다.\n질문 사슬\n1. Complex I·III·IV를 각각 막는 저해제를 하나씩 쓰면? → 답: I은 rotenone·amytal, III는 antimycin A·myxothiazol, IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase를 막는 저해제 두 가지는? → 답: oligomycin, venturicidin이다.\n3. 짝풀림제 세 가지(생리적인 것 포함)는? → 답: DNP, FCCP, thermogenin이다.\n4. ATP–ADP 교환 운반체를 막는 두 가지는? → 답: atractyloside, bongkrekic acid다.\n📌 예상 ★★"
+    },
+    {
+      "id": 12,
+      "question": "[9. 전자전달계 저해제 분류 (19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. ATP synthase를 막는 저해제 두 가지는?\n\nATP synthase 저해: （①）, （②）이다.",
+      "answer": [
+        "oligomycin, venturicidin",
+        "oligomycin,venturicidin",
+        "oligomycin venturicidin",
+        "oligomycinventuricidin"
+      ],
+      "keywords": [
+        "oligomycin",
+        "venturicidin"
+      ],
+      "explanation": "정답: oligomycin, venturicidin\n\n완성 문장: ATP synthase 저해: 「oligomycin」, 「venturicidin」이다.\n\n— 개념 시트 —\n서술 문제 전자전달계 저해제를 (1) 전자 전달 저해 (2) ATP synthase 저해 (3) 짝풀림제 (4) 운반체 저해로 나누어 각각 2개 이상 쓰시오.\n원리 막는 지점에 따라 넷으로 나뉜다.\n답안\n1. 전자 전달 차단: Complex I은 rotenone·amytal, Complex III는 antimycin A·myxothiazol, Complex IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase 저해: oligomycin, venturicidin이다.\n3. 짝풀림제: DNP, FCCP, 생리적으로는 thermogenin이다.\n4. ANT 저해: atractyloside, bongkrekic acid이다.\n질문 사슬\n1. Complex I·III·IV를 각각 막는 저해제를 하나씩 쓰면? → 답: I은 rotenone·amytal, III는 antimycin A·myxothiazol, IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase를 막는 저해제 두 가지는? → 답: oligomycin, venturicidin이다.\n3. 짝풀림제 세 가지(생리적인 것 포함)는? → 답: DNP, FCCP, thermogenin이다.\n4. ATP–ADP 교환 운반체를 막는 두 가지는? → 답: atractyloside, bongkrekic acid다.\n📌 예상 ★★"
+    },
+    {
+      "id": 13,
+      "question": "[9. 전자전달계 저해제 분류 (19장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 짝풀림제 세 가지(생리적인 것 포함)는?\n\n짝풀림제: （①）, （②）, 생리적으로는 （③）이다.",
+      "answer": [
+        "DNP, FCCP, thermogenin",
+        "DNP,FCCP,thermogenin",
+        "DNP FCCP thermogenin",
+        "DNPFCCPthermogenin"
+      ],
+      "keywords": [
+        "DNP",
+        "FCCP",
+        "thermogenin"
+      ],
+      "explanation": "정답: DNP, FCCP, thermogenin\n\n완성 문장: 짝풀림제: 「DNP」, 「FCCP」, 생리적으로는 「thermogenin」이다.\n\n— 개념 시트 —\n서술 문제 전자전달계 저해제를 (1) 전자 전달 저해 (2) ATP synthase 저해 (3) 짝풀림제 (4) 운반체 저해로 나누어 각각 2개 이상 쓰시오.\n원리 막는 지점에 따라 넷으로 나뉜다.\n답안\n1. 전자 전달 차단: Complex I은 rotenone·amytal, Complex III는 antimycin A·myxothiazol, Complex IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase 저해: oligomycin, venturicidin이다.\n3. 짝풀림제: DNP, FCCP, 생리적으로는 thermogenin이다.\n4. ANT 저해: atractyloside, bongkrekic acid이다.\n질문 사슬\n1. Complex I·III·IV를 각각 막는 저해제를 하나씩 쓰면? → 답: I은 rotenone·amytal, III는 antimycin A·myxothiazol, IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase를 막는 저해제 두 가지는? → 답: oligomycin, venturicidin이다.\n3. 짝풀림제 세 가지(생리적인 것 포함)는? → 답: DNP, FCCP, thermogenin이다.\n4. ATP–ADP 교환 운반체를 막는 두 가지는? → 답: atractyloside, bongkrekic acid다.\n📌 예상 ★★"
+    },
+    {
+      "id": 14,
+      "question": "[9. 전자전달계 저해제 분류 (19장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. ATP–ADP 교환 운반체를 막는 두 가지는?\n\nANT 저해: （①）, （②）이다.",
+      "answer": [
+        "atractyloside, bongkrekic acid",
+        "atractyloside,bongkrekic acid",
+        "atractyloside bongkrekic acid",
+        "atractylosidebongkrekic acid",
+        "atractyloside,bongkrekicacid",
+        "atractylosidebongkrekicacid"
+      ],
+      "keywords": [
+        "atractyloside",
+        "bongkrekic acid"
+      ],
+      "explanation": "정답: atractyloside, bongkrekic acid\n\n완성 문장: ANT 저해: 「atractyloside」, 「bongkrekic acid」이다.\n\n— 개념 시트 —\n서술 문제 전자전달계 저해제를 (1) 전자 전달 저해 (2) ATP synthase 저해 (3) 짝풀림제 (4) 운반체 저해로 나누어 각각 2개 이상 쓰시오.\n원리 막는 지점에 따라 넷으로 나뉜다.\n답안\n1. 전자 전달 차단: Complex I은 rotenone·amytal, Complex III는 antimycin A·myxothiazol, Complex IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase 저해: oligomycin, venturicidin이다.\n3. 짝풀림제: DNP, FCCP, 생리적으로는 thermogenin이다.\n4. ANT 저해: atractyloside, bongkrekic acid이다.\n질문 사슬\n1. Complex I·III·IV를 각각 막는 저해제를 하나씩 쓰면? → 답: I은 rotenone·amytal, III는 antimycin A·myxothiazol, IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase를 막는 저해제 두 가지는? → 답: oligomycin, venturicidin이다.\n3. 짝풀림제 세 가지(생리적인 것 포함)는? → 답: DNP, FCCP, thermogenin이다.\n4. ATP–ADP 교환 운반체를 막는 두 가지는? → 답: atractyloside, bongkrekic acid다.\n📌 예상 ★★"
+    },
+    {
+      "id": 15,
+      "question": "[9. 전자전달계 저해제 분류 (19장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. Complex I·III·IV를 각각 막는 저해제를 하나씩 쓰면?",
+      "answer": [
+        "I은 rotenone·amytal, III는 antimycin A·myxothiazol, IV는 CN⁻·CO·N₃⁻이다."
+      ],
+      "keywords": [
+        "rotenone·amytal",
+        "antimycin A·myxothiazol",
+        "CN⁻·CO·N₃⁻"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: rotenone·amytal, antimycin A·myxothiazol, CN⁻·CO·N₃⁻\n\n모범 답: I은 rotenone·amytal, III는 antimycin A·myxothiazol, IV는 CN⁻·CO·N₃⁻이다.\n\n— 개념 시트 —\n서술 문제 전자전달계 저해제를 (1) 전자 전달 저해 (2) ATP synthase 저해 (3) 짝풀림제 (4) 운반체 저해로 나누어 각각 2개 이상 쓰시오.\n원리 막는 지점에 따라 넷으로 나뉜다.\n답안\n1. 전자 전달 차단: Complex I은 rotenone·amytal, Complex III는 antimycin A·myxothiazol, Complex IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase 저해: oligomycin, venturicidin이다.\n3. 짝풀림제: DNP, FCCP, 생리적으로는 thermogenin이다.\n4. ANT 저해: atractyloside, bongkrekic acid이다.\n질문 사슬\n1. Complex I·III·IV를 각각 막는 저해제를 하나씩 쓰면? → 답: I은 rotenone·amytal, III는 antimycin A·myxothiazol, IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase를 막는 저해제 두 가지는? → 답: oligomycin, venturicidin이다.\n3. 짝풀림제 세 가지(생리적인 것 포함)는? → 답: DNP, FCCP, thermogenin이다.\n4. ATP–ADP 교환 운반체를 막는 두 가지는? → 답: atractyloside, bongkrekic acid다.\n📌 예상 ★★"
+    },
+    {
+      "id": 16,
+      "question": "[9. 전자전달계 저해제 분류 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. ATP synthase를 막는 저해제 두 가지는?",
+      "answer": [
+        "oligomycin, venturicidin이다."
+      ],
+      "keywords": [
+        "oligomycin",
+        "venturicidin"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: oligomycin, venturicidin\n\n모범 답: oligomycin, venturicidin이다.\n\n— 개념 시트 —\n서술 문제 전자전달계 저해제를 (1) 전자 전달 저해 (2) ATP synthase 저해 (3) 짝풀림제 (4) 운반체 저해로 나누어 각각 2개 이상 쓰시오.\n원리 막는 지점에 따라 넷으로 나뉜다.\n답안\n1. 전자 전달 차단: Complex I은 rotenone·amytal, Complex III는 antimycin A·myxothiazol, Complex IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase 저해: oligomycin, venturicidin이다.\n3. 짝풀림제: DNP, FCCP, 생리적으로는 thermogenin이다.\n4. ANT 저해: atractyloside, bongkrekic acid이다.\n질문 사슬\n1. Complex I·III·IV를 각각 막는 저해제를 하나씩 쓰면? → 답: I은 rotenone·amytal, III는 antimycin A·myxothiazol, IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase를 막는 저해제 두 가지는? → 답: oligomycin, venturicidin이다.\n3. 짝풀림제 세 가지(생리적인 것 포함)는? → 답: DNP, FCCP, thermogenin이다.\n4. ATP–ADP 교환 운반체를 막는 두 가지는? → 답: atractyloside, bongkrekic acid다.\n📌 예상 ★★"
+    },
+    {
+      "id": 17,
+      "question": "[9. 전자전달계 저해제 분류 (19장)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. 짝풀림제 세 가지(생리적인 것 포함)는?",
+      "answer": [
+        "DNP, FCCP, thermogenin이다."
+      ],
+      "keywords": [
+        "DNP",
+        "FCCP",
+        "thermogenin"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: DNP, FCCP, thermogenin\n\n모범 답: DNP, FCCP, thermogenin이다.\n\n— 개념 시트 —\n서술 문제 전자전달계 저해제를 (1) 전자 전달 저해 (2) ATP synthase 저해 (3) 짝풀림제 (4) 운반체 저해로 나누어 각각 2개 이상 쓰시오.\n원리 막는 지점에 따라 넷으로 나뉜다.\n답안\n1. 전자 전달 차단: Complex I은 rotenone·amytal, Complex III는 antimycin A·myxothiazol, Complex IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase 저해: oligomycin, venturicidin이다.\n3. 짝풀림제: DNP, FCCP, 생리적으로는 thermogenin이다.\n4. ANT 저해: atractyloside, bongkrekic acid이다.\n질문 사슬\n1. Complex I·III·IV를 각각 막는 저해제를 하나씩 쓰면? → 답: I은 rotenone·amytal, III는 antimycin A·myxothiazol, IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase를 막는 저해제 두 가지는? → 답: oligomycin, venturicidin이다.\n3. 짝풀림제 세 가지(생리적인 것 포함)는? → 답: DNP, FCCP, thermogenin이다.\n4. ATP–ADP 교환 운반체를 막는 두 가지는? → 답: atractyloside, bongkrekic acid다.\n📌 예상 ★★"
+    },
+    {
+      "id": 18,
+      "question": "[9. 전자전달계 저해제 분류 (19장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. ATP–ADP 교환 운반체를 막는 두 가지는?",
+      "answer": [
+        "atractyloside, bongkrekic acid다."
+      ],
+      "keywords": [
+        "atractyloside",
+        "bongkrekic acid"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: atractyloside, bongkrekic acid\n\n모범 답: atractyloside, bongkrekic acid다.\n\n— 개념 시트 —\n서술 문제 전자전달계 저해제를 (1) 전자 전달 저해 (2) ATP synthase 저해 (3) 짝풀림제 (4) 운반체 저해로 나누어 각각 2개 이상 쓰시오.\n원리 막는 지점에 따라 넷으로 나뉜다.\n답안\n1. 전자 전달 차단: Complex I은 rotenone·amytal, Complex III는 antimycin A·myxothiazol, Complex IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase 저해: oligomycin, venturicidin이다.\n3. 짝풀림제: DNP, FCCP, 생리적으로는 thermogenin이다.\n4. ANT 저해: atractyloside, bongkrekic acid이다.\n질문 사슬\n1. Complex I·III·IV를 각각 막는 저해제를 하나씩 쓰면? → 답: I은 rotenone·amytal, III는 antimycin A·myxothiazol, IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase를 막는 저해제 두 가지는? → 답: oligomycin, venturicidin이다.\n3. 짝풀림제 세 가지(생리적인 것 포함)는? → 답: DNP, FCCP, thermogenin이다.\n4. ATP–ADP 교환 운반체를 막는 두 가지는? → 답: atractyloside, bongkrekic acid다.\n📌 예상 ★★"
+    },
+    {
+      "id": 19,
+      "question": "[9. 전자전달계 저해제 분류 (19장)] 전체 서술: 전자전달계 저해제를 (1) 전자 전달 저해 (2) ATP synthase 저해 (3) 짝풀림제 (4) 운반체 저해로 나누어 각각 2개 이상 쓰시오. (핵심어 10개 모두 들어가야 정답)",
+      "answer": [
+        "1. 전자 전달 차단: Complex I은 rotenone·amytal, Complex III는 antimycin A·myxothiazol, Complex IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase 저해: oligomycin, venturicidin이다.\n3. 짝풀림제: DNP, FCCP, 생리적으로는 thermogenin이다.\n4. ANT 저해: atractyloside, bongkrekic acid이다."
+      ],
+      "keywords": [
+        "rotenone·amytal",
+        "antimycin A·myxothiazol",
+        "CN⁻·CO·N₃⁻",
+        "oligomycin",
+        "venturicidin",
+        "DNP",
+        "FCCP",
+        "thermogenin",
+        "atractyloside",
+        "bongkrekic acid"
+      ],
+      "explanation": "핵심어: rotenone·amytal, antimycin A·myxothiazol, CN⁻·CO·N₃⁻, oligomycin, venturicidin, DNP, FCCP, thermogenin, atractyloside, bongkrekic acid\n\n모범 답:\n1. 전자 전달 차단: Complex I은 rotenone·amytal, Complex III는 antimycin A·myxothiazol, Complex IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase 저해: oligomycin, venturicidin이다.\n3. 짝풀림제: DNP, FCCP, 생리적으로는 thermogenin이다.\n4. ANT 저해: atractyloside, bongkrekic acid이다.\n\n— 개념 시트 —\n서술 문제 전자전달계 저해제를 (1) 전자 전달 저해 (2) ATP synthase 저해 (3) 짝풀림제 (4) 운반체 저해로 나누어 각각 2개 이상 쓰시오.\n원리 막는 지점에 따라 넷으로 나뉜다.\n답안\n1. 전자 전달 차단: Complex I은 rotenone·amytal, Complex III는 antimycin A·myxothiazol, Complex IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase 저해: oligomycin, venturicidin이다.\n3. 짝풀림제: DNP, FCCP, 생리적으로는 thermogenin이다.\n4. ANT 저해: atractyloside, bongkrekic acid이다.\n질문 사슬\n1. Complex I·III·IV를 각각 막는 저해제를 하나씩 쓰면? → 답: I은 rotenone·amytal, III는 antimycin A·myxothiazol, IV는 CN⁻·CO·N₃⁻이다.\n2. ATP synthase를 막는 저해제 두 가지는? → 답: oligomycin, venturicidin이다.\n3. 짝풀림제 세 가지(생리적인 것 포함)는? → 답: DNP, FCCP, thermogenin이다.\n4. ATP–ADP 교환 운반체를 막는 두 가지는? → 답: atractyloside, bongkrekic acid다.\n📌 예상 ★★"
+    },
+    {
+      "id": 20,
+      "question": "[10. 화학삼투설 (19장)] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. H⁺를 펌핑하는 복합체들과, NADH 1개당 퍼내는 H⁺ 수는?\n\n전자가 Complex （①）를 지나며 （③）를 기질에서 （②）으로 퍼낸다(NADH 1개당 （③）).",
+      "answer": [
+        "I·III·IV, 막사이 공간, 10 H⁺",
+        "I·III·IV,막사이 공간,10 H⁺",
+        "I·III·IV 막사이 공간 10 H⁺",
+        "I·III·IV막사이 공간10 H⁺",
+        "I·III·IV,막사이공간,10H⁺",
+        "I·III·IV막사이공간10H⁺"
+      ],
+      "keywords": [
+        "I·III·IV",
+        "막사이 공간",
+        "10 H⁺"
+      ],
+      "explanation": "정답: I·III·IV, 막사이 공간, 10 H⁺\n\n완성 문장: 전자가 Complex 「I·III·IV」를 지나며 H⁺를 기질에서 「막사이 공간」으로 퍼낸다(NADH 1개당 「10 H⁺」).\n\n— 개념 시트 —\n서술 문제 Mitchell의 화학삼투설을 설명하고, 이를 뒷받침하는 실험적 증거를 쓰시오.\n원리 전자전달이 만든 양성자 구배가 ATP 합성의 에너지원이다.\n답안\n1. 전자가 Complex I·III·IV를 지나며 H⁺를 기질에서 막사이 공간으로 퍼낸다(NADH 1개당 10 H⁺).\n2. 농도차(ΔpH)와 전위차(Δψ)를 합한 양성자 구동력이 생긴다.\n3. H⁺가 ATP synthase의 F₀를 통해 돌아오며 ADP + Pi → ATP가 된다.\n4. 증거: 내막이 손상되면 ATP를 못 만들고, 짝풀림제가 구배를 없애면 합성이 멈추며, 인공 pH 구배만으로도 ATP가 합성된다.\n질문 사슬\n1. H⁺를 펌핑하는 복합체들과, NADH 1개당 퍼내는 H⁺ 수는? → 답: Complex I·III·IV가 퍼내며 NADH 1개당 10 H⁺다.\n2. 양성자 구동력을 이루는 두 성분은? → 답: ΔpH와 Δψ다.\n3. H⁺가 돌아오는 ATP synthase의 부분은? → 답: F₀다.\n4. 화학삼투설의 실험 증거 세 가지는? → 답: 내막 손상 시 합성 불가, 짝풀림제로 합성 정지, 인공 pH 구배로 ATP 합성.\n📌 예상 ★★★"
+    }
+  ],
+  "group": "생화학Ⅱ 중간 1 · 산화적 인산화"
+}

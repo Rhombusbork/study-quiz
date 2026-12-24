@@ -1,0 +1,168 @@
+{
+ "deckId": "biochem2-pred-mid-03",
+ "subject": "생화학",
+ "group": "생화학Ⅱ 예상 서술 모음",
+ "title": "중간 예상 03 · 지방산 산화 / 아미노산 분해·요소 회로 / 산화적 인산화 기전 / 지질 생합성·약물",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[중간 예상 ★★ · 지방산 산화] 홀수 탄소 지방산의 마지막 산물 propionyl-CoA가 succinyl-CoA로 바뀌는 3단계와 필요한 비타민, 결손 질환을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "propionyl-CoA carboxylase(biotin) · methylmalonyl-CoA epimerase · methylmalonyl-CoA mutase(B12, coenzyme B12) · 메틸말론산혈증"
+   ],
+   "explanation": "모범답안:\n• propionyl-CoA carboxylase(biotin, ATP): D-methylmalonyl-CoA\n• methylmalonyl-CoA epimerase: L-methylmalonyl-CoA\n• methylmalonyl-CoA mutase(5′-deoxyadenosylcobalamin, B12): succinyl-CoA → TCA\n• B12 결핍(악성빈혈)이나 mutase 결손 → methylmalonic acidemia\n\n✅ 채점 키워드: propionyl-CoA carboxylase(biotin) · methylmalonyl-CoA epimerase · methylmalonyl-CoA mutase(B12, coenzyme B12) · 메틸말론산혈증"
+  },
+  {
+   "id": 2,
+   "question": "[중간 예상 ★★ · 지방산 산화] 페록시솜 β-산화가 미토콘드리아 β-산화와 다른 점(첫 단계·기질·에너지)을 쓰고 Zellweger 증후군·X-ALD를 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "acyl-CoA oxidase · FAD → O₂ → H₂O₂(catalase) · 열로 손실 · 극장쇄(VLCFA) · Zellweger = 페록시솜 형성 결함 · X-ALD = VLCFA 운반체(ABCD1)"
+   ],
+   "explanation": "모범답안:\n• 첫 단계 acyl-CoA oxidase가 전자를 O₂로 바로 넘겨 H₂O₂ 생성(catalase가 분해) → 그 에너지는 열로 손실\n• 탄소 26개 이상 극장쇄 지방산, 가지 지방산을 짧게 만들어 미토콘드리아로 넘김\n• Zellweger 증후군: 페록시솜이 만들어지지 않음(PEX) → VLCFA 축적, 신경 손상\n• X-linked adrenoleukodystrophy: VLCFA를 페록시솜으로 들이는 운반체 결손 → 부신·뇌 백질 손상\n\n✅ 채점 키워드: acyl-CoA oxidase · FAD → O₂ → H₂O₂(catalase) · 열로 손실 · 극장쇄(VLCFA) · Zellweger = 페록시솜 형성 결함 · X-ALD = VLCFA 운반체(ABCD1)"
+  },
+  {
+   "id": 3,
+   "question": "[중간 예상 ★★ · 지방산 산화] phytanic acid의 α-산화가 필요한 이유와 Refsum병을 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "β 탄소에 methyl 가지 · β-산화 불가 · α-산화로 1탄소 제거 → pristanic acid · Refsum병 = phytanoyl-CoA hydroxylase 결손 · 신경 증상"
+   ],
+   "explanation": "모범답안:\n• 엽록소 유래 phytanic acid는 β 탄소(C-3)에 methyl기가 있어 β-산화가 막힌다\n• 페록시솜 α-산화: phytanoyl-CoA hydroxylase가 α 탄소를 수산화 → 1탄소 제거 → pristanic acid → β-산화\n• Refsum병: 이 효소 결손 → phytanic acid 축적 → 신경병증, 망막색소변성\n\n✅ 채점 키워드: β 탄소에 methyl 가지 · β-산화 불가 · α-산화로 1탄소 제거 → pristanic acid · Refsum병 = phytanoyl-CoA hydroxylase 결손 · 신경 증상"
+  },
+  {
+   "id": 4,
+   "question": "[중간 예상 ★★★ · 지방산 산화] MCAD 결핍증과 자메이카 구토병(hypoglycin)을 β-산화 효소와 증상(저케톤성 저혈당)으로 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "medium-chain acyl-CoA DH · 공복 시 저케톤성 저혈당 · 영아 돌연사 · hypoglycin(ackee 열매) → acyl-CoA DH 비가역 저해"
+   ],
+   "explanation": "모범답안:\n• MCAD(중쇄 acyl-CoA dehydrogenase) 결손: 6–12탄소 지방산을 산화하지 못함\n• 공복 시 지방산 → 케톤체·ATP를 못 만들어 저케톤성 저혈당, 포도당신생도 저하(ATP·acetyl-CoA 부족), 영아 돌연사의 원인\n• 자메이카 구토병: 덜 익은 ackee 열매의 hypoglycin이 acyl-CoA dehydrogenase를 비가역 저해 → 같은 증상\n\n✅ 채점 키워드: medium-chain acyl-CoA DH · 공복 시 저케톤성 저혈당 · 영아 돌연사 · hypoglycin(ackee 열매) → acyl-CoA DH 비가역 저해"
+  },
+  {
+   "id": 5,
+   "question": "[중간 예상 ★★★ · 지방산 산화] 케톤체 합성(간)과 이용(간외 조직)의 효소를 쓰고, 간이 케톤체를 쓰지 못하는 이유와 당뇨병성 케톤산증의 기전을 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "thiolase · HMG-CoA synthase · HMG-CoA lyase · β-hydroxybutyrate DH · 간에 β-ketoacyl-CoA transferase(thiophorase) 없음 · oxaloacetate 고갈 · 인슐린 결핍"
+   ],
+   "explanation": "모범답안:\n• 간 미토콘드리아: 2 acetyl-CoA → acetoacetyl-CoA(thiolase) → HMG-CoA(HMG-CoA synthase) → acetoacetate(HMG-CoA lyase) → β-hydroxybutyrate(NADH), 일부 acetone\n• 간외(뇌·심장·근육): β-hydroxybutyrate → acetoacetate → succinyl-CoA에서 CoA를 받아 acetoacetyl-CoA(β-ketoacyl-CoA transferase) → acetyl-CoA\n• 간에는 transferase가 없어 자신이 만든 케톤체를 쓰지 않는다\n• 인슐린 결핍: 지방분해↑, oxaloacetate는 포도당신생으로 빠짐 → acetyl-CoA가 TCA로 못 가 케톤체 과다 → 산증\n\n✅ 채점 키워드: thiolase · HMG-CoA synthase · HMG-CoA lyase · β-hydroxybutyrate DH · 간에 β-ketoacyl-CoA transferase(thiophorase) 없음 · oxaloacetate 고갈 · 인슐린 결핍"
+  },
+  {
+   "id": 6,
+   "question": "[중간 예상 ★★★ · 아미노산 분해·요소 회로] 아미노기 전이반응에서 PLP(pyridoxal phosphate)가 작용하는 기전을 ping-pong 방식으로 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "aminotransferase · PLP–Lys(internal aldimine) · Schiff base(external aldimine) · PMP · α-ketoglutarate → glutamate · ping-pong"
+   ],
+   "explanation": "모범답안:\n• PLP는 효소 Lys와 Schiff base(internal aldimine)로 붙어 있다\n• 아미노산이 들어와 PLP와 새 Schiff base(external aldimine) → 이성질화·가수분해 → α-케토산이 나가고 PMP(pyridoxamine phosphate)가 남음\n• 두 번째 기질 α-ketoglutarate가 PMP의 아미노기를 받아 glutamate가 되고 PLP가 재생\n• 기질 둘이 번갈아 붙는 ping-pong 기전, PLP는 전자를 끌어당기는 '전자 싱크'\n\n✅ 채점 키워드: aminotransferase · PLP–Lys(internal aldimine) · Schiff base(external aldimine) · PMP · α-ketoglutarate → glutamate · ping-pong"
+  },
+  {
+   "id": 7,
+   "question": "[중간 예상 ★★★ · 아미노산 분해·요소 회로] 요소 회로의 단계를 효소·장소(미토콘드리아/세포질)와 함께 쓰고, N-acetylglutamate의 역할을 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "carbamoyl phosphate synthetase I(미토콘드리아, 2 ATP) · ornithine transcarbamoylase → citrulline · argininosuccinate synthetase(세포질, ATP→AMP) · argininosuccinase → fumarate · arginase → urea · NAG = CPS I 필수 활성제"
+   ],
+   "explanation": "모범답안:\n• 미토콘드리아: NH₄⁺ + HCO₃⁻ + 2 ATP → carbamoyl phosphate (CPS I) → ornithine과 축합 → citrulline (OTC)\n• 세포질: citrulline + aspartate + ATP → argininosuccinate (argininosuccinate synthetase) → arginine + fumarate (argininosuccinase)\n• arginase: arginine → urea + ornithine(미토콘드리아로 돌아감)\n• N-acetylglutamate(acetyl-CoA + glutamate, NAG synthase, arginine이 촉진)는 CPS I의 필수 다른자리 활성제\n• fumarate는 aspartate-argininosuccinate 셔틀로 TCA와 연결(Krebs bicycle)\n\n✅ 채점 키워드: carbamoyl phosphate synthetase I(미토콘드리아, 2 ATP) · ornithine transcarbamoylase → citrulline · argininosuccinate synthetase(세포질, ATP→AMP) · argininosuccinase → fumarate · arginase → urea · NAG = CPS I 필수 활성제"
+  },
+  {
+   "id": 8,
+   "question": "[중간 예상 ★★★ · 아미노산 분해·요소 회로] 고암모니아혈증이 뇌에 독성을 나타내는 기전과, 요소 회로 결손 환자에게 쓰는 benzoate·phenylbutyrate 치료 원리를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "α-ketoglutarate 고갈(glutamate DH 역반응) · glutamine 축적·뇌부종 · TCA·ATP↓ · GABA·glutamate 불균형 · benzoate → hippurate(glycine) · phenylbutyrate → phenylacetylglutamine"
+   ],
+   "explanation": "모범답안:\n• 뇌에서 NH₄⁺가 α-ketoglutarate → glutamate → glutamine으로 고정되며 α-KG가 고갈 → TCA·ATP 감소\n• glutamine이 쌓여 삼투성 뇌부종, glutamate·GABA 부족으로 신경 전달 이상\n• 치료: benzoate는 glycine과 결합해 hippurate, phenylbutyrate는 phenylacetate가 되어 glutamine과 결합해 소변으로 배설 → 질소를 요소 없이 버림\n• 저단백 식이, arginine 보충(일반 지식 ⓘ)\n\n✅ 채점 키워드: α-ketoglutarate 고갈(glutamate DH 역반응) · glutamine 축적·뇌부종 · TCA·ATP↓ · GABA·glutamate 불균형 · benzoate → hippurate(glycine) · phenylbutyrate → phenylacetylglutamine\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  },
+  {
+   "id": 9,
+   "question": "[중간 예상 ★★★ · 아미노산 분해·요소 회로] 페닐케톤뇨증(PKU)의 결손 효소·보조인자, 축적 물질, 진단과 치료를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "phenylalanine hydroxylase · tetrahydrobiopterin(BH₄) · phenylpyruvate·phenyllactate · 지적 장애 · 신생아 선별 · 저 Phe 식이 · Tyr 필수화 · aspartame 주의"
+   ],
+   "explanation": "모범답안:\n• phenylalanine hydroxylase(혼합기능 산화효소, BH₄·O₂ 필요) 결손 → Phe → Tyr 전환 불가\n• Phe가 쌓이고 transamination으로 phenylpyruvate → phenylacetate·phenyllactate(소변, 쥐 냄새)\n• 치료하지 않으면 지적 장애, 색소 저하\n• 신생아 선별검사, Phe 제한 식이(Tyr는 필수 아미노산이 됨), aspartame 함유 식품 주의\n• BH₄ 합성 결손형도 있음\n\n✅ 채점 키워드: phenylalanine hydroxylase · tetrahydrobiopterin(BH₄) · phenylpyruvate·phenyllactate · 지적 장애 · 신생아 선별 · 저 Phe 식이 · Tyr 필수화 · aspartame 주의"
+  },
+  {
+   "id": 10,
+   "question": "[중간 예상 ★★ · 아미노산 분해·요소 회로] 단풍당뇨병(MSUD), 알캅톤뇨증, 호모시스틴뇨증의 결손 효소와 특징을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "MSUD = branched-chain α-keto acid DH(Val·Leu·Ile) · 알캅톤뇨증 = homogentisate dioxygenase(검은 소변) · 호모시스틴뇨증 = cystathionine β-synthase(B6)"
+   ],
+   "explanation": "모범답안:\n• 단풍당뇨병: branched-chain α-keto acid dehydrogenase 복합체 결손 → Val·Ile·Leu 유래 α-케토산 축적, 단풍당 냄새 소변, 신경 손상\n• 알캅톤뇨증: homogentisate 1,2-dioxygenase(Phe·Tyr 분해) 결손 → homogentisate가 산화되어 소변이 검게, 관절염\n• 호모시스틴뇨증: cystathionine β-synthase(PLP) 결손 → homocysteine 축적, 수정체 탈구·혈전(일반 지식 ⓘ)\n\n✅ 채점 키워드: MSUD = branched-chain α-keto acid DH(Val·Leu·Ile) · 알캅톤뇨증 = homogentisate dioxygenase(검은 소변) · 호모시스틴뇨증 = cystathionine β-synthase(B6)\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  },
+  {
+   "id": 11,
+   "question": "[중간 예상 ★★ · 아미노산 분해·요소 회로] 아미노산 탄소 골격의 운명에 따라 포도당 생성·케톤 생성 아미노산으로 나누고, 순수 케톤 생성 아미노산 두 가지를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "Leu·Lys = 순수 케톤 생성 · 포도당+케톤: Phe·Tyr·Trp·Ile·Thr · 진입점: pyruvate·α-KG·succinyl-CoA·fumarate·OAA vs acetyl-CoA·acetoacetyl-CoA"
+   ],
+   "explanation": "모범답안:\n• 포도당 생성: pyruvate, α-ketoglutarate, succinyl-CoA, fumarate, oxaloacetate로 들어가는 아미노산\n• 케톤 생성: acetyl-CoA·acetoacetyl-CoA로 들어가는 것\n• 순수 케톤 생성: leucine, lysine\n• 둘 다: phenylalanine, tyrosine, tryptophan, isoleucine, threonine\n\n✅ 채점 키워드: Leu·Lys = 순수 케톤 생성 · 포도당+케톤: Phe·Tyr·Trp·Ile·Thr · 진입점: pyruvate·α-KG·succinyl-CoA·fumarate·OAA vs acetyl-CoA·acetoacetyl-CoA"
+  },
+  {
+   "id": 12,
+   "question": "[중간 예상 ★ · 아미노산 분해·요소 회로] glutamate dehydrogenase와 glutamine synthetase가 질소 대사에서 하는 역할을 비교하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "glutamate DH = 산화적 탈아미노화(NAD⁺/NADP⁺, 간 미토콘드리아) · GTP 억제·ADP 활성 · glutamine synthetase = NH₄⁺ 고정(ATP) · glutamine = 혈중 NH₃ 운반체"
+   ],
+   "explanation": "모범답안:\n• glutamate dehydrogenase: glutamate → α-ketoglutarate + NH₄⁺(NAD⁺ 또는 NADP⁺를 모두 씀), 간 미토콘드리아에서 요소 회로로 NH₄⁺ 공급, GTP 억제·ADP 활성\n• glutamine synthetase: glutamate + NH₄⁺ + ATP → glutamine, 조직의 독성 NH₃를 무독한 glutamine으로 묶어 간·신장으로 운반\n• 신장 glutaminase가 NH₄⁺를 내보내 산 배설\n\n✅ 채점 키워드: glutamate DH = 산화적 탈아미노화(NAD⁺/NADP⁺, 간 미토콘드리아) · GTP 억제·ADP 활성 · glutamine synthetase = NH₄⁺ 고정(ATP) · glutamine = 혈중 NH₃ 운반체"
+  },
+  {
+   "id": 13,
+   "question": "[중간 예상 ★★★ · 산화적 인산화 기전] Mitchell의 화학삼투설을 설명하고, 이를 뒷받침하는 실험적 증거 2가지를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "전자전달 → H⁺ 펌핑 → 양성자 구동력(ΔpH+Δψ) → ATP synthase · 막이 닫혀야 함 · 짝풀림제 · 인공 pH 구배로 ATP 합성"
+   ],
+   "explanation": "모범답안:\n• 전자가 Complex I·III·IV를 지나며 H⁺를 기질 → 막사이로 퍼냄(NADH 1개당 10 H⁺)\n• 화학적 농도차(ΔpH)와 전위차(Δψ)를 합한 양성자 구동력이 생김\n• H⁺가 ATP synthase F₀를 통해 돌아오며 ADP + Pi → ATP\n• 증거: ① 내막이 손상되면 ATP 합성 불가 ② 짝풀림제가 구배를 없애면 합성 정지 ③ 인공적으로 pH 구배를 준 소포·미토콘드리아에서 전자전달 없이 ATP 합성\n\n✅ 채점 키워드: 전자전달 → H⁺ 펌핑 → 양성자 구동력(ΔpH+Δψ) → ATP synthase · 막이 닫혀야 함 · 짝풀림제 · 인공 pH 구배로 ATP 합성"
+  },
+  {
+   "id": 14,
+   "question": "[중간 예상 ★★★ · 산화적 인산화 기전] ATP synthase의 결합 변화 기전(Boyer)을 β 소단위의 세 가지 상태와 γ 소단위 회전으로 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "F₁ α₃β₃γ · β-ADP(loose)·β-ATP(tight)·β-empty(open) · H⁺ 흐름 → c-고리·γ 회전 · 120° 회전마다 상태 변화 · ATP 방출에 에너지"
+   ],
+   "explanation": "모범답안:\n• F₁은 α₃β₃ 육량체와 가운데 γ축, F₀는 a 소단위와 c-고리\n• 세 β 소단위는 동시에 다른 상태: β-ADP(느슨, ADP+Pi 결합), β-ATP(단단, ATP 형성), β-empty(열림, ATP 방출)\n• H⁺가 a–c 사이로 흐르면 c-고리와 γ가 회전, γ가 120° 돌 때마다 각 β의 상태가 바뀜\n• 효소 표면에서 ATP 형성의 ΔG°는 거의 0, 에너지는 단단히 붙은 ATP를 떼어내는 데 쓰인다\n• 회전 증거: 형광 액틴 필라멘트 회전 관찰\n\n✅ 채점 키워드: F₁ α₃β₃γ · β-ADP(loose)·β-ATP(tight)·β-empty(open) · H⁺ 흐름 → c-고리·γ 회전 · 120° 회전마다 상태 변화 · ATP 방출에 에너지"
+  },
+  {
+   "id": 15,
+   "question": "[중간 예상 ★★ · 산화적 인산화 기전] Complex III의 Q 회로를 설명하고 QH₂ 2개당 막사이로 나가는 H⁺ 수를 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "QH₂ → Qo 자리 · 전자 1개 → Fe-S → cyt c₁ → cyt c · 다른 1개 → cyt bL → bH → Qi · Q·⁻(semiquinone) · 4 H⁺ 방출·2 H⁺ 흡수"
+   ],
+   "explanation": "모범답안:\n• 1단계: QH₂가 P쪽에서 산화, 한 전자는 Rieske Fe-S → cyt c₁ → cyt c, 다른 전자는 cyt bL → bH → N쪽 Q를 semiquinone으로, H⁺ 2개 방출\n• 2단계: 두 번째 QH₂가 같은 일, N쪽 semiquinone이 전자·기질 H⁺ 2개를 받아 QH₂로\n• 순: QH₂ 1개 산화, cyt c 2개 환원, 막사이로 4 H⁺, 기질에서 2 H⁺ 흡수\n\n✅ 채점 키워드: QH₂ → Qo 자리 · 전자 1개 → Fe-S → cyt c₁ → cyt c · 다른 1개 → cyt bL → bH → Qi · Q·⁻(semiquinone) · 4 H⁺ 방출·2 H⁺ 흡수"
+  },
+  {
+   "id": 16,
+   "question": "[중간 예상 ★★ · 산화적 인산화 기전] 세포질 NADH가 미토콘드리아로 전자를 넘기는 malate-aspartate 셔틀과 glycerol 3-phosphate 셔틀을 조직·ATP 수율로 비교하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "malate-aspartate = 간·심장·신장 · malate DH·aminotransferase · NADH 그대로(2.5 ATP) · glycerol 3-P = 근육·뇌 · FAD·Q로(1.5 ATP)"
+   ],
+   "explanation": "모범답안:\n• NADH는 내막을 직접 통과하지 못한다\n• malate-aspartate 셔틀(간·신장·심장): OAA + NADH → malate → 기질에서 다시 OAA + NADH → aspartate로 나감 → 2.5 ATP\n• glycerol 3-phosphate 셔틀(골격근·뇌): DHAP + NADH → glycerol 3-P → 내막 바깥면 FAD-효소가 Q로 전자 전달 → 1.5 ATP\n• 그래서 포도당 수율이 32 또는 30\n\n✅ 채점 키워드: malate-aspartate = 간·심장·신장 · malate DH·aminotransferase · NADH 그대로(2.5 ATP) · glycerol 3-P = 근육·뇌 · FAD·Q로(1.5 ATP)"
+  },
+  {
+   "id": 17,
+   "question": "[중간 예상 ★★ · 산화적 인산화 기전] 미토콘드리아에서 활성산소(ROS)가 생기는 자리와 이를 없애는 효소, 미토콘드리아 DNA 돌연변이 질환(LHON 등)을 쓰시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "Complex I·III semiquinone · 초과산화물(O₂·⁻) · superoxide dismutase · glutathione peroxidase · NADPH · LHON = Complex I 유전자 · 모계 유전"
+   ],
+   "explanation": "모범답안:\n• Complex I·III의 semiquinone(Q·⁻)이 O₂에 전자 하나를 주어 superoxide(O₂·⁻) 생성\n• superoxide dismutase → H₂O₂ → glutathione peroxidase(GSH, 셀레늄)·catalase → H₂O, GSSG는 NADPH로 재환원\n• 미토콘드리아 DNA는 모계로만 유전, 13개 단백질 암호\n• LHON(레버 시신경병증): Complex I(ND) 유전자 점돌연변이 → 시신경 손상, MERRF: tRNA^Lys 돌연변이(일반 지식 ⓘ)\n\n✅ 채점 키워드: Complex I·III semiquinone · 초과산화물(O₂·⁻) · superoxide dismutase · glutathione peroxidase · NADPH · LHON = Complex I 유전자 · 모계 유전\n(ⓘ = 레닌저 밖 일반 지식 포함)"
+  },
+  {
+   "id": 18,
+   "question": "[중간 예상 ★ · 산화적 인산화 기전] P/O 비가 NADH 2.5, succinate 1.5인 이유를 펌핑되는 양성자 수로 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "NADH: I 4 + III 4 + IV 2 = 10 H⁺ · succinate: 6 H⁺ · ATP 1개 = 4 H⁺(3 + 운반 1) · 10/4 = 2.5 · 6/4 = 1.5"
+   ],
+   "explanation": "모범답안:\n• NADH 1개의 전자쌍: Complex I 4 H⁺, III 4 H⁺, IV 2 H⁺ → 10 H⁺\n• succinate(Complex II)는 I을 건너뛰어 6 H⁺\n• ATP 1개: ATP synthase에 약 3 H⁺ + Pi·ADP 운반에 1 H⁺ = 4 H⁺\n• 10/4 = 2.5, 6/4 = 1.5\n\n✅ 채점 키워드: NADH: I 4 + III 4 + IV 2 = 10 H⁺ · succinate: 6 H⁺ · ATP 1개 = 4 H⁺(3 + 운반 1) · 10/4 = 2.5 · 6/4 = 1.5"
+  },
+  {
+   "id": 19,
+   "question": "[중간 예상 ★★★ · 지질 생합성·약물] statin의 1) 표적 효소 2) 억제 방식 3) apparent Km·Vmax 변화를 이중역수 그래프와 함께 쓰고, 4) 혈중 LDL이 떨어지는 이유를 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "HMG-CoA reductase · 경쟁적 저해(mevalonate 전구 구조 유사) · Km↑·Vmax 불변 · y절편 같음 · 세포 콜레스테롤↓ → SREBP → LDL 수용체↑"
+   ],
+   "explanation": "모범답안:\n• 1) HMG-CoA reductase(HMG-CoA → mevalonate, 콜레스테롤 합성 속도조절 단계)\n• 2) statin(lovastatin 등)은 mevalonate(전이 상태)와 닮아 기질과 경쟁하는 경쟁적 저해제\n• 3) apparent Km 증가, Vmax 불변 → 이중역수 그래프에서 y절편은 같고 기울기·x절편이 변함\n• 4) 간세포 콜레스테롤 감소 → SREBP 활성 → LDL 수용체 합성↑ → 혈중 LDL 흡수 증가\n\n✅ 채점 키워드: HMG-CoA reductase · 경쟁적 저해(mevalonate 전구 구조 유사) · Km↑·Vmax 불변 · y절편 같음 · 세포 콜레스테롤↓ → SREBP → LDL 수용체↑"
+  },
+  {
+   "id": 20,
+   "question": "[중간 예상 ★★★ · 지질 생합성·약물] 콜레스테롤 합성이 SREBP–SCAP–Insig에 의해 조절되는 과정을 콜레스테롤이 많을 때·적을 때로 나누어 설명하시오. (서술형 — 답을 쓴 뒤 모범답안·채점 키워드와 비교하고, 맞았으면 '맞은 걸로 처리')",
+   "answer": [
+    "SREBP–SCAP(ER) · Insig 결합(콜레스테롤 많음) · 적을 때 Golgi 이동 · S1P·S2P 절단 · 핵 → SRE · HMG-CoA reductase·LDL 수용체 유전자"
+   ],
+   "explanation": "모범답안:\n• SREBP는 ER 막에 SCAP과 함께 박혀 있다\n• 콜레스테롤이 많으면 SCAP이 Insig와 결합해 ER에 붙잡힘 → 전사 꺼짐\n• 적으면 SREBP–SCAP이 Golgi로 이동 → protease S1P·S2P가 잘라 N말단 전사인자를 떼어냄\n• 핵으로 들어가 SRE에 결합 → HMG-CoA reductase·LDL 수용체 등 전사↑\n• HMG-CoA reductase 자체도 콜레스테롤 많으면 Insig–ubiquitin으로 분해, AMPK 인산화로 불활성\n\n✅ 채점 키워드: SREBP–SCAP(ER) · Insig 결합(콜레스테롤 많음) · 적을 때 Golgi 이동 · S1P·S2P 절단 · 핵 → SRE · HMG-CoA reductase·LDL 수용체 유전자"
+  }
+ ]
+}
