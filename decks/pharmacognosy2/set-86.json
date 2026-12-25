@@ -8,37 +8,37 @@
    "id": 1,
    "question": "여정실(Ligustri Fructus)의 약용부위는?",
    "choices": [
-    "씨",
-    "씨의 덩어리",
-    "잘 익은 구과(球果)",
-    "헛씨껍질(가종피)",
-    "열매"
+    "잘 익은 열매껍질",
+    "잘 익은 열매에서 씨를 제거한 것(과육)",
+    "열매자루가 달린 열매 또는 씨",
+    "열매",
+    "씨"
    ],
    "answer": "열매",
-   "explanation": "여정실: 열매\n초두구: 씨의 덩어리\n용안육: 헛씨껍질(가종피)\n여지핵: 씨\n홉: 잘 익은 구과(球果)"
+   "explanation": "여정실: 열매\n지구자: 열매자루가 달린 열매 또는 씨\n여지핵: 씨\n산수유: 잘 익은 열매에서 씨를 제거한 것(과육)\n등피: 잘 익은 열매껍질"
   },
   {
    "id": 2,
    "question": "영실의 기원식물(학명)은?",
    "choices": [
-    "Ligustrum lucidum · Ligustrum japonicum",
     "Rosa multiflora",
     "Rubus coreanus",
+    "Poncirus trifoliata",
     "Prunus mume",
     "Crataegus pinnatifida"
    ],
    "answer": "Rosa multiflora",
-   "explanation": "✔ 영실: 찔레꽃(Rosa multiflora)\n✗ 복분자: 복분자딸기(Rubus coreanus)\n✗ 산사: 산사나무(Crataegus pinnatifida)\n✗ 오매: 매실나무(Prunus mume)\n✗ 여정실: 당광나무(Ligustrum lucidum) · 광나무(Ligustrum japonicum)"
+   "explanation": "✔ 영실: 찔레꽃(Rosa multiflora)\n✗ 복분자: 복분자딸기(Rubus coreanus)\n✗ 산사: 산사나무(Crataegus pinnatifida)\n✗ 오매: 매실나무(Prunus mume)\n✗ 지실: 탱자나무(Poncirus trifoliata)"
   },
   {
    "id": 3,
    "question": "Rosa multiflora(찔레꽃)에서 얻는 생약은?",
    "choices": [
-    "산사",
-    "영실",
+    "백질려",
     "복분자",
+    "영실",
     "오매",
-    "오수유"
+    "산사"
    ],
    "answer": "영실",
    "explanation": "찔레꽃 Rosa multiflora → 영실 (열매(헛열매, 위과))"
@@ -47,37 +47,37 @@
    "id": 4,
    "question": "영실(Rosae Multiflorae Fructus)의 약용부위는?",
    "choices": [
-    "열매(헛열매, 위과)",
+    "씨의 덩어리",
     "덜 익은 열매를 연기에 쬔 것",
-    "잘 익은 열매껍질(과피)",
-    "잘 익은 구과(球果)",
-    "잘 익은 열매껍질"
+    "헛씨껍질(가종피)",
+    "열매(헛열매, 위과)",
+    "씨"
    ],
    "answer": "열매(헛열매, 위과)",
-   "explanation": "영실: 열매(헛열매, 위과)\n오매: 덜 익은 열매를 연기에 쬔 것\n진피: 잘 익은 열매껍질\n등피: 잘 익은 열매껍질\n산초: 잘 익은 열매껍질(과피)"
+   "explanation": "영실: 열매(헛열매, 위과)\n오매: 덜 익은 열매를 연기에 쬔 것\n초두구: 씨의 덩어리\n여지핵: 씨\n용안육: 헛씨껍질(가종피)"
   },
   {
    "id": 5,
    "question": "예지자의 기원식물(학명)은?",
    "choices": [
-    "Citrus aurantium · Citrus natsudaidai",
+    "Zizyphus jujuba var. inermis · Zizyphus jujuba var. hoonensis",
+    "Amomum kravanh · Amomum compactum",
+    "Forsythia viridissima · Forsythia suspensa",
     "Akebia quinata",
-    "Capsicum annuum",
-    "Quisqualis indica",
-    "Citrus unshiu · Citrus reticulata"
+    "Lycium chinense · Lycium barbarum"
    ],
    "answer": "Akebia quinata",
-   "explanation": "✔ 예지자: 으름덩굴(Akebia quinata)\n✗ 고추: 고추(Capsicum annuum)\n✗ 지각: 광귤나무(Citrus aurantium) · 하귤(Citrus natsudaidai)\n✗ 귤핵: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 사군자: 사군자(Quisqualis indica) ⓘ"
+   "explanation": "✔ 예지자: 으름덩굴(Akebia quinata)\n✗ 연교: 의성개나리(Forsythia viridissima) · 연교(중국개나리)(Forsythia suspensa)\n✗ 대추: 대추나무(Zizyphus jujuba var. inermis) · 보은대추나무(Zizyphus jujuba var. hoonensis)\n✗ 백두구: 백두구(Amomum kravanh) · 자바백두구(Amomum compactum)\n✗ 구기자: 구기자나무(Lycium chinense) · 영하구기(Lycium barbarum) ⓘ"
   },
   {
    "id": 6,
    "question": "Akebia quinata(으름덩굴)에서 얻는 생약은?",
    "choices": [
+    "후추",
+    "오미자",
+    "구기자",
     "예지자",
-    "지실",
-    "사상자",
-    "초두구",
-    "마리아엉겅퀴"
+    "천련자"
    ],
    "answer": "예지자",
    "explanation": "으름덩굴 Akebia quinata → 예지자 (잘 익은 열매)"
@@ -86,37 +86,37 @@
    "id": 7,
    "question": "예지자(Akebiae Fructus)의 약용부위는?",
    "choices": [
-    "잘 익은 열매껍질",
-    "잘 익은 열매 또는 씨의 덩어리",
-    "잘 익은 열매껍질(과피)",
-    "열매자루가 달린 열매 또는 씨",
-    "잘 익은 열매"
+    "씨",
+    "잘 익은 열매",
+    "잘 익은 씨",
+    "잘 익은 열매에서 씨를 제거한 것(과육)",
+    "덜 익은 열매를 연기에 쬔 것"
    ],
    "answer": "잘 익은 열매",
-   "explanation": "예지자: 잘 익은 열매\n산초: 잘 익은 열매껍질(과피)\n지구자: 열매자루가 달린 열매 또는 씨\n등피: 잘 익은 열매껍질\n진피: 잘 익은 열매껍질"
+   "explanation": "예지자: 잘 익은 열매\n산수유: 잘 익은 열매에서 씨를 제거한 것(과육)\n오매: 덜 익은 열매를 연기에 쬔 것\n귤핵: 잘 익은 씨\n여지핵: 씨"
   },
   {
    "id": 8,
    "question": "오매의 기원식물(학명)은?",
    "choices": [
     "Prunus mume",
+    "Illicium verum",
     "Rosa multiflora",
-    "Citrus aurantium subsp. amara",
-    "Rubus coreanus",
-    "Amomum villosum · Amomum villosum var. xanthioides"
+    "Crataegus pinnatifida",
+    "Rubus coreanus"
    ],
    "answer": "Prunus mume",
-   "explanation": "✔ 오매: 매실나무(Prunus mume)\n✗ 영실: 찔레꽃(Rosa multiflora)\n✗ 복분자: 복분자딸기(Rubus coreanus)\n✗ 사인: 양춘사(Amomum villosum) · 녹각사(Amomum villosum var. xanthioides)\n✗ 등피: 광귤나무(Citrus aurantium subsp. amara)"
+   "explanation": "✔ 오매: 매실나무(Prunus mume)\n✗ 영실: 찔레꽃(Rosa multiflora)\n✗ 복분자: 복분자딸기(Rubus coreanus)\n✗ 산사: 산사나무(Crataegus pinnatifida)\n✗ 팔각회향: 팔각회향(Illicium verum)"
   },
   {
    "id": 9,
    "question": "Prunus mume(매실나무)에서 얻는 생약은?",
    "choices": [
-    "대추",
-    "산사",
     "오매",
+    "복분자",
     "영실",
-    "복분자"
+    "산사",
+    "천련자"
    ],
    "answer": "오매",
    "explanation": "매실나무 Prunus mume → 오매 (덜 익은 열매를 연기에 쬔 것)"
@@ -125,37 +125,37 @@
    "id": 10,
    "question": "오매(Mume Fructus)의 약용부위는?",
    "choices": [
-    "덜 익은 열매",
-    "열매(헛열매, 위과)",
     "잘 익은 열매",
     "잘 익은 열매(쓰기 전까지 삭과 안에 든 채)",
+    "열매(헛열매, 위과)",
+    "열매",
     "덜 익은 열매를 연기에 쬔 것"
    ],
    "answer": "덜 익은 열매를 연기에 쬔 것",
-   "explanation": "오매: 덜 익은 열매를 연기에 쬔 것\n복분자: 덜 익은 열매\n산사: 잘 익은 열매\n영실: 열매(헛열매, 위과)\n백두구: 잘 익은 열매(쓰기 전까지 삭과 안에 든 채)"
+   "explanation": "오매: 덜 익은 열매를 연기에 쬔 것\n산사: 잘 익은 열매\n영실: 열매(헛열매, 위과)\n오미자: 잘 익은 열매\n예지자: 잘 익은 열매"
   },
   {
    "id": 11,
    "question": "오수유의 기원식물(학명)은?",
    "choices": [
-    "Poncirus trifoliata",
-    "Citrus aurantium · Citrus natsudaidai",
-    "Citrus unshiu · Citrus reticulata",
     "Evodia rutaecarpa · Evodia rutaecarpa var. officinalis",
-    "Zanthoxylum piperitum · Zanthoxylum schinifolium"
+    "Zanthoxylum piperitum · Zanthoxylum schinifolium",
+    "Citrus aurantium · Citrus natsudaidai",
+    "Citrus aurantium subsp. amara",
+    "Citrus unshiu · Citrus reticulata"
    ],
    "answer": "Evodia rutaecarpa · Evodia rutaecarpa var. officinalis",
-   "explanation": "✔ 오수유: 오수유(Evodia rutaecarpa) · 석호(Evodia rutaecarpa var. officinalis)\n✗ 진피: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 지각: 광귤나무(Citrus aurantium) · 하귤(Citrus natsudaidai)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)\n✗ 지실: 탱자나무(Poncirus trifoliata)"
+   "explanation": "✔ 오수유: 오수유(Evodia rutaecarpa) · 석호(Evodia rutaecarpa var. officinalis)\n✗ 등피: 광귤나무(Citrus aurantium subsp. amara)\n✗ 청피: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 지각: 광귤나무(Citrus aurantium) · 하귤(Citrus natsudaidai)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)"
   },
   {
    "id": 12,
    "question": "Evodia rutaecarpa에서 얻는 생약은?",
    "choices": [
-    "청피",
-    "지실",
     "오수유",
-    "등피",
-    "지각"
+    "진피",
+    "지각",
+    "청피",
+    "지실"
    ],
    "answer": "오수유",
    "explanation": "오수유 Evodia rutaecarpa → 오수유 (거의 익어 벌어지기 전의 열매)"
@@ -164,37 +164,37 @@
    "id": 13,
    "question": "오수유(Evodiae Fructus)의 약용부위는?",
    "choices": [
-    "잘 익은 열매껍질",
-    "덜 익은 열매껍질",
+    "잘 익은 씨",
     "잘 익은 열매껍질(과피)",
+    "씨",
     "거의 익어 벌어지기 전의 열매",
-    "잘 익은 씨"
+    "잘 익은 열매껍질"
    ],
    "answer": "거의 익어 벌어지기 전의 열매",
-   "explanation": "오수유: 거의 익어 벌어지기 전의 열매\n귤핵: 잘 익은 씨\n진피: 잘 익은 열매껍질\n등피: 잘 익은 열매껍질\n청피: 덜 익은 열매껍질"
+   "explanation": "오수유: 거의 익어 벌어지기 전의 열매\n귤핵: 잘 익은 씨\n진피: 잘 익은 열매껍질\n등피: 잘 익은 열매껍질\n산초: 잘 익은 열매껍질(과피)"
   },
   {
    "id": 14,
    "question": "용안육의 기원식물(학명)은?",
    "choices": [
-    "Arctium lappa",
+    "Illicium verum",
     "Dimocarpus longan",
+    "Triticum aestivum",
     "Litchi chinensis",
-    "Citrus unshiu · Citrus reticulata",
     "Schisandra chinensis"
    ],
    "answer": "Dimocarpus longan",
-   "explanation": "✔ 용안육: 용안(Dimocarpus longan)\n✗ 여지핵: 여지(Litchi chinensis)\n✗ 오미자: 오미자(Schisandra chinensis)\n✗ 귤핵: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 우방자: 우엉(Arctium lappa) ⓘ"
+   "explanation": "✔ 용안육: 용안(Dimocarpus longan)\n✗ 여지핵: 여지(Litchi chinensis)\n✗ 부소맥: 밀(Triticum aestivum)\n✗ 팔각회향: 팔각회향(Illicium verum)\n✗ 오미자: 오미자(Schisandra chinensis) ⓘ"
   },
   {
    "id": 15,
    "question": "Dimocarpus longan(용안)에서 얻는 생약은?",
    "choices": [
-    "자실",
     "여지핵",
     "용안육",
-    "구기자",
-    "지실"
+    "시라자",
+    "백두구",
+    "사인"
    ],
    "answer": "용안육",
    "explanation": "용안 Dimocarpus longan → 용안육 (헛씨껍질(가종피))"
@@ -203,37 +203,37 @@
    "id": 16,
    "question": "용안육(Longan Arillus)의 약용부위는?",
    "choices": [
-    "잘 익은 열매",
-    "씨",
+    "잘 익은 열매(쓸 때는 씨만)",
+    "열매",
+    "채 익기 전의 열매",
     "헛씨껍질(가종피)",
-    "열매(그대로 또는 데쳐서 말린 것)",
-    "잘 익은 열매 또는 씨의 덩어리"
+    "씨"
    ],
    "answer": "헛씨껍질(가종피)",
-   "explanation": "용안육: 헛씨껍질(가종피)\n여지핵: 씨\n사인: 잘 익은 열매 또는 씨의 덩어리\n예지자: 잘 익은 열매\n팔각회향: 열매(그대로 또는 데쳐서 말린 것)"
+   "explanation": "용안육: 헛씨껍질(가종피)\n여지핵: 씨\n고추: 열매\n구기자: 열매\n후추: 채 익기 전의 열매"
   },
   {
    "id": 17,
    "question": "여지핵의 기원식물(학명)은?",
    "choices": [
+    "Dimocarpus longan",
     "Litchi chinensis",
-    "Schisandra chinensis",
-    "Torilis japonica · Cnidium monnieri",
-    "Triticum aestivum",
-    "Dimocarpus longan"
+    "Zanthoxylum piperitum · Zanthoxylum schinifolium",
+    "Forsythia viridissima · Forsythia suspensa",
+    "Silybum marianum"
    ],
    "answer": "Litchi chinensis",
-   "explanation": "✔ 여지핵: 여지(Litchi chinensis)\n✗ 용안육: 용안(Dimocarpus longan)\n✗ 부소맥: 밀(Triticum aestivum)\n✗ 사상자: 사상자(Torilis japonica) · 벌사상자(Cnidium monnieri)\n✗ 오미자: 오미자(Schisandra chinensis)"
+   "explanation": "✔ 여지핵: 여지(Litchi chinensis)\n✗ 용안육: 용안(Dimocarpus longan)\n✗ 마리아엉겅퀴: 마리아엉겅퀴(Silybum marianum)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)\n✗ 연교: 의성개나리(Forsythia viridissima) · 연교(중국개나리)(Forsythia suspensa)"
   },
   {
    "id": 18,
    "question": "Litchi chinensis(여지)에서 얻는 생약은?",
    "choices": [
-    "용안육",
-    "영실",
+    "사군자",
+    "산초",
     "여지핵",
-    "자실",
-    "구기자"
+    "후추",
+    "용안육"
    ],
    "answer": "여지핵",
    "explanation": "여지 Litchi chinensis → 여지핵 (씨)"
@@ -243,25 +243,26 @@
    "question": "여지핵(Litchi Semen)의 약용부위는?",
    "choices": [
     "씨",
-    "헛씨껍질(가종피)",
-    "잘 익은 열매",
-    "열매"
+    "열매",
+    "덜 익은 열매를 연기에 쬔 것",
+    "잘 익은 열매 또는 씨의 덩어리",
+    "헛씨껍질(가종피)"
    ],
    "answer": "씨",
-   "explanation": "여지핵: 씨\n용안육: 헛씨껍질(가종피)\n초과: 잘 익은 열매\n고추: 열매\n우방자: 잘 익은 열매"
+   "explanation": "여지핵: 씨\n용안육: 헛씨껍질(가종피)\n사인: 잘 익은 열매 또는 씨의 덩어리\n오매: 덜 익은 열매를 연기에 쬔 것\n사상자: 열매"
   },
   {
    "id": 20,
    "question": "우방자의 기원식물(학명)은?",
    "choices": [
-    "Prunus mume",
-    "Forsythia viridissima · Forsythia suspensa",
+    "Schisandra chinensis",
     "Xanthium strumarium",
+    "Arctium lappa",
     "Silybum marianum",
-    "Arctium lappa"
+    "Torilis japonica · Cnidium monnieri"
    ],
    "answer": "Arctium lappa",
-   "explanation": "✔ 우방자: 우엉(Arctium lappa)\n✗ 마리아엉겅퀴: 마리아엉겅퀴(Silybum marianum)\n✗ 연교: 의성개나리(Forsythia viridissima) · 연교(중국개나리)(Forsythia suspensa)\n✗ 창이자: 도꼬마리(Xanthium strumarium)\n✗ 오매: 매실나무(Prunus mume)"
+   "explanation": "✔ 우방자: 우엉(Arctium lappa)\n✗ 창이자: 도꼬마리(Xanthium strumarium)\n✗ 오미자: 오미자(Schisandra chinensis)\n✗ 사상자: 사상자(Torilis japonica) · 벌사상자(Cnidium monnieri)\n✗ 마리아엉겅퀴: 마리아엉겅퀴(Silybum marianum)"
   }
  ]
 }

@@ -6,263 +6,263 @@
  "questions": [
   {
    "id": 1,
-   "question": "애엽의 주성분 계열은?",
-   "choices": [
-    "flavonoid(methoxyflavone)",
-    "coumarin·sesquiterpene lactone",
-    "phenylethanoid glycoside",
-    "phenylethylamine alkaloid",
-    "chromone·coumarin"
-   ],
-   "answer": "flavonoid(methoxyflavone)",
-   "explanation": "애엽 → flavonoid(methoxyflavone): eupatilin, jaceosidin, 1,8-cineole, camphor"
-  },
-  {
-   "id": 2,
    "question": "청호의 주성분 계열은?",
    "choices": [
-    "alkaloid(guanidine계)",
-    "coumarin·sesquiterpene lactone",
     "lignan",
-    "tannin",
-    "cannabinoid"
+    "isoquinoline alkaloid(benzophenanthridine)",
+    "coumarin·sesquiterpene lactone",
+    "secoiridoid",
+    "steroidal alkaloid"
    ],
    "answer": "coumarin·sesquiterpene lactone",
    "explanation": "청호 → coumarin·sesquiterpene lactone: 6,7-dimethoxycoumarin, herniarin, artemisinin, apigenin"
   },
   {
-   "id": 3,
+   "id": 2,
    "question": "주성분이 coumarin·sesquiterpene lactone인 생약은?",
    "choices": [
     "대계",
-    "청호",
-    "구절초",
     "소계",
-    "향유"
+    "박하",
+    "애엽",
+    "청호"
    ],
    "answer": "청호",
-   "explanation": "보기 풀이\n✔ 청호: coumarin·sesquiterpene lactone\n✗ 대계: flavonoid·polyacetylene\n✗ 소계: flavonoid\n✗ 구절초: flavonoid\n✗ 향유: 정유(elsholtziaketone)"
+   "explanation": "보기 풀이\n✔ 청호: coumarin·sesquiterpene lactone\n✗ 대계: flavonoid·polyacetylene\n✗ 애엽: flavonoid(methoxyflavone)\n✗ 소계: flavonoid\n✗ 박하: monoterpenoid(정유)"
   },
   {
-   "id": 4,
+   "id": 3,
    "question": "자소엽의 주성분 계열은?",
    "choices": [
+    "chromone·coumarin",
     "alkaloid(guanidine계)",
-    "flavonoid glycoside",
-    "정유(perillaldehyde)",
-    "lignan",
-    "sesquiterpenoid"
+    "sesquiterpenoid",
+    "sesquiterpene alkaloid",
+    "정유(perillaldehyde)"
    ],
    "answer": "정유(perillaldehyde)",
    "explanation": "자소엽 → 정유(perillaldehyde): perillaldehyde, (−)-limonene, perillaketone, elsholtziaketone"
   },
   {
-   "id": 5,
+   "id": 4,
    "question": "어성초의 주성분 계열은?",
    "choices": [
-    "secoiridoid",
     "chromone·coumarin",
-    "lignan",
+    "tannin",
     "flavonoid·정유(aldehyde)",
-    "tannin"
+    "sesquiterpenoid",
+    "lignan"
    ],
    "answer": "flavonoid·정유(aldehyde)",
    "explanation": "어성초 → flavonoid·정유(aldehyde): quercitrin, isoquercitrin, afzelin, rutin"
   },
   {
-   "id": 6,
+   "id": 5,
    "question": "포공영의 주성분 계열은?",
    "choices": [
-    "alkaloid(guanidine계)",
     "sesquiterpenoid(guaianolide)·flavonoid",
-    "정유(phenol성 monoterpene)",
-    "cannabinoid",
-    "tannin"
+    "naphthodianthrone",
+    "steroidal alkaloid",
+    "alkaloid(guanidine계)",
+    "phenylethanoid glycoside"
    ],
    "answer": "sesquiterpenoid(guaianolide)·flavonoid",
    "explanation": "포공영 → sesquiterpenoid(guaianolide)·flavonoid: desacetylmatricarin(austricin), luteolin, chrysoeriol, quercetin"
   },
   {
-   "id": 7,
+   "id": 6,
    "question": "향유의 주성분 계열은?",
    "choices": [
-    "flavonoid·polyacetylene",
+    "secoiridoid",
     "sesquiterpenoid",
     "alkaloid(guanidine계)",
-    "정유(elsholtziaketone)",
-    "flavonoid"
+    "piperidine alkaloid",
+    "정유(elsholtziaketone)"
    ],
    "answer": "정유(elsholtziaketone)",
    "explanation": "향유 → 정유(elsholtziaketone): elsholtziaketone, p-cymene, carvacrol"
   },
   {
-   "id": 8,
+   "id": 7,
    "question": "용아초의 주성분 계열은?",
    "choices": [
+    "phenylethanoid glycoside",
     "tannin",
-    "flavonoid·polyacetylene",
-    "flavonoid",
-    "steroidal alkaloid",
-    "phenylethanoid glycoside"
+    "monoterpenoid(정유)",
+    "naphthodianthrone",
+    "정유(elsholtziaketone)"
    ],
    "answer": "tannin",
    "explanation": "용아초 → tannin: agrimoniin, agrimonic acid A, ellagic acid, agrimonolide"
   },
   {
-   "id": 9,
+   "id": 8,
    "question": "다음 작용이 있는 생약은?\n— 체중 증가·수영시간 연장·무산소 내성 증가(강장)",
    "choices": [
-    "마황",
-    "백굴채",
-    "빈카",
+    "대마",
     "육종용",
-    "소계"
+    "상기생",
+    "로벨리아초",
+    "빈카"
    ],
    "answer": "육종용",
-   "explanation": "육종용: 체중 증가·수영시간 연장·무산소 내성 증가(강장)\n\n보기 풀이\n✔ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid"
+   "explanation": "육종용: 체중 증가·수영시간 연장·무산소 내성 증가(강장)\n\n보기 풀이\n✔ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid"
+  },
+  {
+   "id": 9,
+   "question": "다음 작용이 있는 생약은?\n— CCl₄ 유도 지질과산화 억제·간세포 보호",
+   "choices": [
+    "육종용",
+    "석곡",
+    "대마",
+    "마황",
+    "백굴채"
+   ],
+   "answer": "육종용",
+   "explanation": "육종용: CCl₄ 유도 지질과산화 억제·간세포 보호 (acteoside)\n\n보기 풀이\n✔ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid"
   },
   {
    "id": 10,
-   "question": "다음 작용이 있는 생약은?\n— CCl₄ 유도 지질과산화 억제·간세포 보호",
-   "choices": [
-    "박하",
-    "소계",
-    "용아초",
-    "백굴채",
-    "육종용"
-   ],
-   "answer": "육종용",
-   "explanation": "육종용: CCl₄ 유도 지질과산화 억제·간세포 보호 (acteoside)\n\n보기 풀이\n✔ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid"
-  },
-  {
-   "id": 11,
    "question": "육종용에서 다음 작용을 내는 성분은?\n— CCl₄ 유도 지질과산화 억제·간세포 보호",
    "choices": [
-    "methyl n-nonyl ketone",
-    "decanoylacetaldehyde",
     "acteoside",
-    "sodium houttuyfonate",
-    "quercitrin"
+    "vincamine",
+    "prehispanolone",
+    "vinblastine·vincristine",
+    "leonurine"
    ],
    "answer": "acteoside",
    "explanation": "육종용 — CCl₄ 유도 지질과산화 억제·간세포 보호: acteoside"
   },
   {
-   "id": 12,
+   "id": 11,
    "question": "다음 작용이 있는 생약은?\n— hexobarbital 수면시간 연장(진정)",
    "choices": [
-    "청호",
-    "백굴채",
-    "육종용",
     "용아초",
-    "음양곽"
+    "석곡",
+    "음양곽",
+    "육종용",
+    "삼백초"
    ],
    "answer": "육종용",
-   "explanation": "육종용: hexobarbital 수면시간 연장(진정)\n\n보기 풀이\n✔ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone"
+   "explanation": "육종용: hexobarbital 수면시간 연장(진정)\n\n보기 풀이\n✔ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin"
+  },
+  {
+   "id": 12,
+   "question": "다음 작용이 있는 생약은?\n— 항피로 효과",
+   "choices": [
+    "육종용",
+    "인진호",
+    "빈카",
+    "음양곽",
+    "박하"
+   ],
+   "answer": "육종용",
+   "explanation": "육종용: 항피로 효과 (phenylethanoid glycoside)\n\n보기 풀이\n✔ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin"
   },
   {
    "id": 13,
-   "question": "다음 작용이 있는 생약은?\n— 항피로 효과",
-   "choices": [
-    "사향초",
-    "대계",
-    "용규",
-    "음양곽",
-    "육종용"
-   ],
-   "answer": "육종용",
-   "explanation": "육종용: 항피로 효과 (phenylethanoid glycoside)\n\n보기 풀이\n✔ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid"
-  },
-  {
-   "id": 14,
    "question": "육종용에서 다음 작용을 내는 성분은?\n— 항피로 효과",
    "choices": [
-    "vincamine",
+    "hyperforin",
+    "hispidulin 7-O-neohesperidoside",
+    "lobeline",
     "phenylethanoid glycoside",
-    "vinblastine·vincristine",
-    "eupatilin·jaceosidin",
-    "eupatilin"
+    "hypericin"
    ],
    "answer": "phenylethanoid glycoside",
    "explanation": "육종용 — 항피로 효과: phenylethanoid glycoside"
   },
   {
-   "id": 15,
+   "id": 14,
    "question": "다음 작용이 있는 생약은?\n— 실험동물의 자궁을 수축시킴(자궁강화)",
    "choices": [
-    "향유",
+    "사향초",
+    "백굴채",
+    "광곽향",
     "박하",
-    "자소엽",
-    "익모초",
-    "광곽향"
+    "익모초"
    ],
    "answer": "익모초",
-   "explanation": "익모초: 실험동물의 자궁을 수축시킴(자궁강화) (leonurine)\n\n보기 풀이\n✔ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)"
+   "explanation": "익모초: 실험동물의 자궁을 수축시킴(자궁강화) (leonurine)\n\n보기 풀이\n✔ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)"
   },
   {
-   "id": 16,
+   "id": 15,
    "question": "익모초에서 다음 작용을 내는 성분은?\n— 실험동물의 자궁을 수축시킴(자궁강화)",
    "choices": [
-    "rosmarinic acid",
-    "perillaldehyde",
+    "menthol",
+    "epimedin",
     "leonurine",
-    "Pf-gp6",
-    "perillaketone"
+    "thymol",
+    "thymol·carvacrol"
    ],
    "answer": "leonurine",
    "explanation": "익모초 — 실험동물의 자궁을 수축시킴(자궁강화): leonurine"
   },
   {
-   "id": 17,
+   "id": 16,
    "question": "다음 작용이 있는 생약은?\n— 정맥주사하면 요량이 크게 늘어남(이뇨)",
    "choices": [
-    "청호",
-    "박하",
-    "광곽향",
     "익모초",
-    "대계"
+    "대마",
+    "로벨리아초",
+    "박하",
+    "광곽향"
    ],
    "answer": "익모초",
-   "explanation": "익모초: 정맥주사하면 요량이 크게 늘어남(이뇨) (leonurine)\n\n보기 풀이\n✔ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene"
+   "explanation": "익모초: 정맥주사하면 요량이 크게 늘어남(이뇨) (leonurine)\n\n보기 풀이\n✔ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid"
   },
   {
-   "id": 18,
+   "id": 17,
    "question": "익모초에서 다음 작용을 내는 성분은?\n— 정맥주사하면 요량이 크게 늘어남(이뇨)",
    "choices": [
-    "perillaldehyde",
-    "Pf-gp6",
     "perillaketone",
+    "leonurine",
     "rosmarinic acid",
-    "leonurine"
+    "Pf-gp6",
+    "perillaldehyde"
    ],
    "answer": "leonurine",
    "explanation": "익모초 — 정맥주사하면 요량이 크게 늘어남(이뇨): leonurine"
   },
   {
-   "id": 19,
+   "id": 18,
    "question": "다음 작용이 있는 생약은?\n— Ca²⁺ 세포 내 유입·유리를 막아 대동맥 평활근 이완",
    "choices": [
-    "청호",
-    "사향초",
-    "박하",
+    "익모초",
+    "광곽향",
     "향유",
-    "익모초"
+    "사향초",
+    "박하"
    ],
    "answer": "익모초",
-   "explanation": "익모초: Ca²⁺ 세포 내 유입·유리를 막아 대동맥 평활근 이완 (leonurine)\n\n보기 풀이\n✔ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)"
+   "explanation": "익모초: Ca²⁺ 세포 내 유입·유리를 막아 대동맥 평활근 이완 (leonurine)\n\n보기 풀이\n✔ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)"
   },
   {
-   "id": 20,
+   "id": 19,
    "question": "익모초에서 다음 작용을 내는 성분은?\n— Ca²⁺ 세포 내 유입·유리를 막아 대동맥 평활근 이완",
    "choices": [
+    "rosmarinic acid",
+    "Pf-gp6",
     "perillaketone",
-    "menthol",
-    "thymol·carvacrol",
     "leonurine",
-    "thymol"
+    "perillaldehyde"
    ],
    "answer": "leonurine",
    "explanation": "익모초 — Ca²⁺ 세포 내 유입·유리를 막아 대동맥 평활근 이완: leonurine"
+  },
+  {
+   "id": 20,
+   "question": "다음 작용이 있는 생약은?\n— PAF 수용체 길항",
+   "choices": [
+    "광곽향",
+    "자소엽",
+    "향유",
+    "박하",
+    "익모초"
+   ],
+   "answer": "익모초",
+   "explanation": "익모초: PAF 수용체 길항 (prehispanolone)\n\n보기 풀이\n✔ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)"
   }
  ]
 }

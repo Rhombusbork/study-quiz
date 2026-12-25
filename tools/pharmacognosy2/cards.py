@@ -718,6 +718,78 @@ t("측백엽", "Thujae Orientalis Folium", "엽", [("측백나무", "Thuja orien
   "수렴·진통·지혈약 — 각종 출혈(혈변·혈뇨 등). 처방: 백엽탕", "",
   "작은 가지가 납작하고 잎은 비늘 모양으로 엇갈려 마주난다. 특유한 냄새, 맛은 쓰고 약간 떫고 맵다. 우리나라 각지 산")
 
+# 피류 (교재 569–601쪽, ocr p185–217). 지골피는 교재 피류에 없어 뺌. 상엽은 교재에서 상백피 항목 아래(ocr p198–200)에 있어 여기 넣음
+SL = "피"
+t("고련피", "Meliae Cortex", "피", [("천련", "Melia toosendan"), ("멀구슬나무", "Melia azedarach var. japonica")], "줄기껍질 및 뿌리껍질", ("멀구슬나무과", "Meliaceae"), "limonoid(toosendanin)",
+  {"limonoid": ["toosendanin", "azedarachin A~C", "salannin", "nimbolinin B", "meliatoxin A₂", "fraxinellone"], "β-carboline alkaloid": ["4,8-dimethoxy-1-vinyl-β-carboline", "4-methoxy-1-vinyl-β-carboline"],
+   "기타": ["vanillic acid", "catechin"]},
+  [("피부기생충에 대한 살충작용", "toosendanin"), ("알코올추출물과 중성수지 성분이 가축의 기생충을 구제", ""), ("뿌리 EtOH 추출물의 CHCl₃ 분획에 피임작용", ""),
+   ("iNOS 발현을 억제하는 항염증(RAW 264.7 세포)", "4,8-dimethoxy-1-vinyl-β-carboline"), ("잎 성분이 HSV-1 각막염을 치료하는 항바이러스", "meliacine")],
+  "정장약, 조충구제약, 말라리아열 — 처방: 담도회충탕", "",
+  "열매는 천련자(Meliae Fructus)라 하여 정장·진통약(복통·산통)으로, 중국에서는 구충약으로 쓴다. 절단면은 섬유성이고 층으로 된 조각처럼 떼어지며 맛은 쓰다",
+  src="T+G")
+t("목단피", "Moutan Radicis Cortex", "피", [("목단", "Paeonia suffruticosa")], "뿌리껍질", ("작약과", "Paeoniaceae"), "phenol(paeonol)",
+  {"phenol 및 배당체": ["paeonol", "paeonoside", "apiopaeonoside", "paeonolide", "suffruticoside A~D"], "monoterpene glycoside": ["paeoniflorin", "oxypaeoniflorin", "albiflorin", "benzoylpaeoniflorin"],
+   "tannin": ["pentagalloylglucose", "hexagalloylglucose"], "stilbene": ["cis-resveratrol", "suffruticosol A~C"]},
+  [("충수돌기염에 대한 항세균작용", "paeonol"), ("모세혈관 투과성을 억제해 항염증", "benzoylpaeoniflorin·paeonol"),
+   ("혈소판 응집을 억제하는 항혈전작용", "paeoniflorin·benzoylpaeoniflorin"), ("HSV의 부착·침투를 막는 항바이러스", "tannin"),
+   ("말초혈관·관상동맥을 확장시켜 혈압강하", "paeoniflorin"), ("초파리에서 ecdysteroid 길항 활성", "suffruticosol A~C")],
+  "진정·진통·구어혈약 — 두통, 복통, 배농, 월경불순·월경곤란, 특히 혈행장해가 있는 부인과 질환", "",
+  "정량할 때 paeonol 1.0% 이상. 잘린 면은 연한 분홍색이고 가루성이며 안쪽에 반짝이는 결정이 보인다. 청열양혈엔 그대로, 활혈산어엔 술에 볶아(주초) 쓴다. 월경과다·임산부에게 쓰지 않는다")
+t("백선피", "Dictamni Radicis Cortex", "피", [("백선", "Dictamnus dasycarpus")], "뿌리껍질", ("운향과", "Rutaceae"), "alkaloid(dictamnine)·limonoid",
+  {"alkaloid": ["dictamnine", "skimmianine", "γ-fagarine", "haplopine", "8-methoxy-N-methylflindersine"], "limonoid 유도체": ["fraxinellone", "limonin", "obacunone", "dasycarpuside A·B"],
+   "sesquiterpenoid": ["dictamnol", "β-elemol", "dictamnoside A~E"]},
+  [("vincristine·vinblastine·taxol처럼 미세소관에 작용하는 항암제의 효력을 높임", "obacunone"), ("LPS가 유도한 염증에서 NO 생성을 억제", "8-methoxy-N-methylflindersine·skimmianine"),
+   ("melanocyte 증식을 촉진하는 백반증 치유작용(물추출물)", ""), ("소량에서 개구리 적출심장을 흥분시킴", "dictamnine"),
+   ("식물 병원성 곰팡이 Cladosporium cucumerinum의 성장 억제", "alkaloid·limonoid 유도체"), ("70% EtOH 추출물이 아토피성 피부염에 항알러지", "")],
+  "해열·해독·진통·이담약 — 류머티즘, 신경통, 황달, 개선(옴) 등 피부질환. 처방: 백선피산·백선피탕", "",
+  "신농본초경 중품. 시중에서 백선의 뿌리를 '봉황삼'이라 하여 비싸게 거래하나 위품이다. 유세포에 기름방울이 있어 빛에 비추면 반짝이는 작은 점이 보인다")
+t("석류피", "Granati Cortex", "피", [("석류나무", "Punica granatum")], "줄기·가지·뿌리의 껍질(되도록 신선한 것)", ("석류나무과", "Punicaceae"), "piperidine alkaloid(pelletierine)·tannin",
+  {"piperidine alkaloid": ["pelletierine", "isopelletierine", "pseudopelletierine", "methyl isopelletierine"], "tannin": ["punicalin", "granatin B", "punicacortein A", "casuarinin"],
+   "flavonoid": ["daidzein", "genistein"]},
+  [("0.01% 용액이 조충을 마비시켜 죽이나 다른 장내 기생충에는 훨씬 약함", "pelletierine"), ("그람음성균·피부진균 성장 억제, 구내 칸디다증에 항진균", ""),
+   ("수렴작용으로 지사, carbonic anhydrase 억제", ""), ("EtOH 추출물에 살(殺)연체동물작용", "")],
+  "수렴·지사·조충구제약 — alkaloid tannate로 제제화, 전제가 더 유효. 처방: 황련탕",
+  "여액에 FeCl₃ → 검은색(tannin), KOH → 황적색·혼탁 후 등황색 솜 같은 침전, Dragendorff 시액 → 황적색(alkaloid)",
+  "총 alkaloid(pelletierine·methyl isopelletierine) 0.4% 이상. 냄새가 없고 맛은 수렴성이며 쓰고 불쾌하다. 부작용: 오심·구토·망막장애·허탈. 중국에서는 석류의 과피(Punicae Pericarpium)를 석류피라 하여 수렴·지사약으로 쓴다",
+  src="T+G")
+t("저근백피", "Ailanthi Radicis Cortex", "피", [("가죽나무", "Ailanthus altissima")], "주피를 제거한 수피 또는 근피", ("소태나무과", "Simaroubaceae"), "quassinoid(고미성분)",
+  {"quassinoid(고미성분)": ["ailanthone", "chaparrinone", "amarolide", "shinjulactone A~N", "ailantinol A~G"], "indole alkaloid": ["canthin-6-one", "1-methoxycanthin-6-one", "5-methoxycanthin-6-one"]},
+  [("아메바에 대한 항아메바작용", "ailanthone"), ("chloroquine 내성 열대열 말라리아 원충의 생장 억제(숙주세포 독성은 낮음)", "ailanthone·6α-tigloyloxychaparrinone"),
+   ("HIV-1 gp120과 T 임파구 CD4의 결합을 막아 세포 융합 억제", ""), ("항결핵작용", "shinjulactone·ailanthone")],
+  "지사·지혈약. 처방: 저백피산", "",
+  "자를 때 강렬한 냄새가 있고 맛은 매우 쓰다. 안쪽은 황색~황갈색으로 매끄럽고 점 모양의 혹이 많이 배열되어 있다. 근피에는 tannin이 들어 있다")
+t("카스카라사그라다피", "Rhamni Purshianae Cortex", "피", [("카스카라사그라다나무", "Rhamnus purshiana")], "줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품)", ("갈매나무과", "Rhamnaceae"), "anthraquinone 배당체(C-glycoside)",
+  {"anthrone C-glycoside": ["cascaroside A~D", "barbaloin", "chrysaloin"], "anthraquinone": ["emodin", "chrysophanol", "physcion", "rhein"], "기타": ["rhamnol"]},
+  [("내복하면 장운동을 항진시키나 병적으로 항진된 장운동은 정상으로 되돌림(사하)", "anthraquinone 배당체"), ("신선품의 환원체가 점막을 자극해 구토 등을 일으킴", "anthranol·anthrone")],
+  "완하제(1~4 g), 이보다 적은 양은 건위약", "",
+  "emodin을 aglycone으로 하는 O-glycoside(10~20%)와 C-glycoside(80~90%)를 함유. 신선품의 환원체는 1년이 지나면 anthraquinone으로 산화되므로 1년 경과품이나 가열품을 쓴다. 북미 서부 산, 바깥면에 지의가 붙어 회색")
+t("프랑굴라피", "Frangulae Cortex", "피", [("유럽갈매나무", "Rhamnus frangula")], "줄기·가지의 껍질(1년 이상 경과품)", ("갈매나무과", "Rhamnaceae"), "anthraquinone(frangulin)",
+  {"anthraquinone": ["frangulin", "emodin", "physcion", "chrysophanol", "iso-emodin", "anthranol"]},
+  [], "완하제", "",
+  "라틴명 Rhamni Frangulae Cortex라고도 함. 아프리카 북부·중앙아시아·러시아 산. 카스카라사그라다피와 같은 Rhamnus 속이며 적어도 1년 이상 지난 것을 쓴다. 한글 식물명 유럽갈매나무는 일반 명칭(G)", src="T+G")
+t("콘두란고피", "Condurango Cortex", "피", [("콘두란고나무", "Marsdenia condurango")], "줄기껍질", ("박주가리과", "Asclepiadaceae"), "pregnane glycoside(고미성분)",
+  {"pregnane glycoside(고미성분)": ["condurangoglycoside A·C·D₀", "condurangoside A·B", "sarcostin", "drevogenin-D", "marsdenin"], "기타": ["conduritol"]},
+  [("타액·위액 분비를 촉진하고 lipase 기능을 높임(고미건위)", ""), ("Ehrlich 복수종양·Sarcoma 180에 항종양", "condurangoglycoside A₀·B₀·C₀·D₀"),
+   ("골수성백혈병세포(M1)의 분화를 강력하게 유도", "cinnamoyl기를 가진 condurangoglycoside A")],
+  "고미건위약 — 소화불량, 식욕부진(유동엑스로 만들어 염산레모네이드제에 배합)",
+  "가루를 물로 냉침한 맑은 여액을 가열하면 혼탁해지고 식히면 다시 맑아짐(condurangoglycoside)",
+  "덩굴성 목본, 남미 안데스 산맥 북부 원산(주산지 페루 등). 회갈색으로 질이 단단하고 특이한 방향이 있는 것이 좋다")
+t("해동피", "Kalopanacis Cortex", "피", [("음나무", "Kalopanax pictus")], "줄기껍질", ("두릅나무과", "Araliaceae"), "triterpene saponin(kalopanaxsaponin)",
+  {"triterpene saponin": ["kalopanaxsaponin A·B·I·K", "hederasaponin B", "pictoside A"], "lignan": ["liriodendrin"], "phenolic": ["syringin", "coniferin", "kalopanaxin A~C"]},
+  [("Candida albicans·Cryptococcus neoformans의 성장 억제", "kalopanaxsaponin A·I"), ("물추출물이 열대열 말라리아 원충을 억제(in vitro)", ""),
+   ("알칼리 가수분해로 얻은 α-hederin methyl ester가 염증반응을 억제하고 항관절염", "α-hederin methyl ester"),
+   ("장내세균 대사로 생긴 kalopanaxsaponin A가 류머티스 관절염에 효과", "kalopanaxsaponin A"), ("혈중 콜레스테롤과 지질 수치를 낮춤(지질저하)", "kalopanaxsaponin A·hederagenin")],
+  "수렴·진통약 — 살충·활혈, 류머티즘에 의한 근육마비·근육통·관절염, 옴, 타박상(붙임). 처방: 해동피산", "",
+  "줄기에 못처럼 생긴 가시(길이 1~3 cm)가 있고 가시가 떨어진 자국은 노란색. MeOH 추출물 LD₅₀ 4,033 mg/kg로 독성이 비교적 낮다")
+t("상엽", "Mori Folium", "엽", [("뽕나무", "Morus alba"), ("산뽕나무", "Morus bombycis")], "잎", ("뽕나무과", "Moraceae"), "flavonoid",
+  {"flavonoid": ["isoquercitrin", "astragalin", "rutin", "quercetin"], "coumarin": ["scopolin", "skimmin"], "alkaloid(amino sugar)": ["1-deoxynojirimycin", "fagomine", "1,4-dideoxy-1,4-imino-D-arabinitol"],
+   "기타": ["mulberroside F", "roseoside II"]},
+  [("glucose uptake와 GLUT4 translocation을 늘려 혈당강하", ""), ("소장 α-glucosidase를 강하게 억제", "1-deoxynojirimycin·fagomine"),
+   ("tyrosinase를 억제해 멜라닌 생성을 막는 미백작용", "mulberroside F"), ("새로 난 잎 추출물이 티푸스균·포도상구균 증식을 억제", "")],
+  "해열·진해·명목약 — 감기, 기침, 두통, 안과질환, 각기, 수종", "MeOH 추출액 TLC, UV 254 nm에서 rutin 표준액과 같은 반점",
+  "상백피(뽕나무 뿌리껍질)와 같은 식물의 잎. 질소함유당류가 glycosidase를 억제한다")
+
 # 기말·교재 추가: 약리·용도가 서로 겹쳐 오답으로 쓰면 복수 정답이 될 수 있는 묶음(⑥⑦에서 서로 오답으로 안 씀)
 OVERLAP = [{"동록유", "박하유", "장뇌", "테레빈유", "유칼리유"}, {"유칼리유", "장뇌", "정향유"}, {"계피유", "오렌지유", "동록유", "박하유"},
            {"천연규산알루미늄", "카올린"}, {"오배자", "명반"}, {"주사", "영사"}, {"우황", "웅담"}, {"동충하초", "영지", "복령"},
@@ -728,7 +800,9 @@ OVERLAP = [{"동록유", "박하유", "장뇌", "테레빈유", "유칼리유"},
            {"구절초", "대계", "소계"}, {"대계", "소계"}, {"상기생", "삼백초"},
            {"자소엽", "향유"}, {"애엽", "청호", "인진호"}, {"어성초", "삼백초"}, {"용아초", "대계", "소계"}, {"포공영", "인진호"}, {"익모초", "육종용"}, {"자소엽", "향유", "사향초", "박하", "광곽향"},
            {"애엽", "포공영"}, {"육종용", "자소엽", "구절초"},
-           {"영란", "해총", "디기탈리스엽"}, {"월귤엽", "우바우르시"}, {"측백엽", "용아초", "대계", "소계"}, {"측백엽", "해총"}]  # 엽: 강심이뇨, arbutin 요로방부, 지혈, 거담  # 전초 2: 같은 균 항균, hexobarbital 수면 연장  # 중간 교재 추가: 생강과 방향성 건위약끼리
+           {"영란", "해총", "디기탈리스엽"}, {"월귤엽", "우바우르시"}, {"측백엽", "용아초", "대계", "소계"}, {"측백엽", "해총"},
+           {"카스카라사그라다피", "프랑굴라피", "센나엽"}, {"고련피", "천련자", "석류피", "사군자", "용아초"}, {"석류피", "저근백피", "용아초", "측백엽"},
+           {"해동피", "오가피", "백선피"}, {"상엽", "상백피"}, {"콘두란고피", "당약", "키나피", "황백"}, {"목단피", "익모초"}, {"고련피", "저근백피", "해동피", "키나피", "감다"}]  # 피: 사하, 구충, 수렴지사, 류머티즘, 같은 식물, 고미건위, 구어혈, 항말라리아  # 엽: 강심이뇨, arbutin 요로방부, 지혈, 거담  # 전초 2: 같은 균 항균, hexobarbital 수면 연장  # 중간 교재 추가: 생강과 방향성 건위약끼리
 
 GROUPS = ["과실", "전초", "엽", "피", "화", "목", "수지", "은화", "동물", "유지", "정유", "탄수", "광물"]
 GNAME = {"과실": "과실류", "전초": "전초류", "엽": "엽류", "피": "피류", "화": "화류", "목": "목류",

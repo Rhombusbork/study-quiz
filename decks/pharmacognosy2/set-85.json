@@ -8,258 +8,258 @@
    "id": 1,
    "question": "Ligustri Fructus 의 생약명은?",
    "choices": [
+    "지각",
     "여정실",
-    "구기자",
-    "홉",
     "연교",
-    "지구자"
+    "사인",
+    "용안육"
    ],
    "answer": "여정실",
-   "explanation": "Ligustri Fructus = 여정실\n\n보기 풀이\n✔ 여정실(Ligustri Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 iridoid(secoiridoid 배당체)\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)\n✗ 지구자(Hoveniae Semen seu Fructus) = 갈매나무과 Rhamnaceae, 열매자루가 달린 열매 또는 씨, 주성분 flavonoid·triterpenoid saponin\n✗ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)"
+   "explanation": "Ligustri Fructus = 여정실\n\n보기 풀이\n✔ 여정실(Ligustri Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 iridoid(secoiridoid 배당체)\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)"
   },
   {
    "id": 2,
    "question": "여정실의 라틴 생약명은?",
    "choices": [
+    "Amomi Fructus",
+    "Longan Arillus",
+    "Aurantii Fructus Immaturus",
     "Ligustri Fructus",
-    "Lycii Fructus",
-    "Humuli Strobilus",
-    "Hoveniae Semen seu Fructus",
     "Forsythiae Fructus"
    ],
    "answer": "Ligustri Fructus",
-   "explanation": "Ligustri Fructus = 여정실\nForsythiae Fructus = 연교\nHumuli Strobilus = 홉\nHoveniae Semen seu Fructus = 지구자\nLycii Fructus = 구기자"
+   "explanation": "Ligustri Fructus = 여정실\nForsythiae Fructus = 연교\nAurantii Fructus Immaturus = 지각\nAmomi Fructus = 사인\nLongan Arillus = 용안육"
   },
   {
    "id": 3,
    "question": "Rosae Multiflorae Fructus 의 생약명은?",
    "choices": [
-    "복분자",
+    "창이자",
     "산사",
-    "홉",
-    "사상자",
-    "영실"
+    "사인",
+    "영실",
+    "오매"
    ],
    "answer": "영실",
-   "explanation": "Rosae Multiflorae Fructus = 영실\n\n보기 풀이\n✔ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)"
+   "explanation": "Rosae Multiflorae Fructus = 영실\n\n보기 풀이\n✔ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 창이자(Xanthii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 sesquiterpenoid(xanthanolide)"
   },
   {
    "id": 4,
    "question": "영실의 라틴 생약명은?",
    "choices": [
-    "Crataegi Fructus",
-    "Cnidii Fructus",
-    "Rubi Fructus",
+    "Xanthii Fructus",
     "Rosae Multiflorae Fructus",
-    "Humuli Strobilus"
+    "Amomi Fructus",
+    "Crataegi Fructus",
+    "Mume Fructus"
    ],
    "answer": "Rosae Multiflorae Fructus",
-   "explanation": "Rosae Multiflorae Fructus = 영실\nCrataegi Fructus = 산사\nRubi Fructus = 복분자\nCnidii Fructus = 사상자\nHumuli Strobilus = 홉"
+   "explanation": "Rosae Multiflorae Fructus = 영실\nMume Fructus = 오매\nCrataegi Fructus = 산사\nAmomi Fructus = 사인\nXanthii Fructus = 창이자"
   },
   {
    "id": 5,
    "question": "Akebiae Fructus 의 생약명은?",
    "choices": [
-    "영실",
-    "백두구",
-    "홉",
-    "자실",
+    "초과",
+    "용안육",
+    "청피",
+    "오매",
     "예지자"
    ],
    "answer": "예지자",
-   "explanation": "Akebiae Fructus = 예지자\n\n보기 풀이\n✔ 예지자(Akebiae Fructus) = 으름덩굴과 Lardizabalaceae, 잘 익은 열매, 주성분 triterpenoid saponin\n✗ 자실(Catalpae Fructus) = 능소화과 Bignoniaceae, 열매, 주성분 iridoid(배당체)\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)"
+   "explanation": "Akebiae Fructus = 예지자\n\n보기 풀이\n✔ 예지자(Akebiae Fructus) = 으름덩굴과 Lardizabalaceae, 잘 익은 열매, 주성분 triterpenoid saponin\n✗ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산"
   },
   {
    "id": 6,
    "question": "예지자의 라틴 생약명은?",
    "choices": [
     "Akebiae Fructus",
-    "Catalpae Fructus",
-    "Humuli Strobilus",
-    "Amomi Fructus Rotundus",
-    "Rosae Multiflorae Fructus"
+    "Citri Unshiu Pericarpium Immaturus",
+    "Amomi Tsao-ko Fructus",
+    "Longan Arillus",
+    "Mume Fructus"
    ],
    "answer": "Akebiae Fructus",
-   "explanation": "Akebiae Fructus = 예지자\nCatalpae Fructus = 자실\nRosae Multiflorae Fructus = 영실\nHumuli Strobilus = 홉\nAmomi Fructus Rotundus = 백두구"
+   "explanation": "Akebiae Fructus = 예지자\nLongan Arillus = 용안육\nAmomi Tsao-ko Fructus = 초과\nCitri Unshiu Pericarpium Immaturus = 청피\nMume Fructus = 오매"
   },
   {
    "id": 7,
    "question": "Mume Fructus 의 생약명은?",
    "choices": [
-    "영실",
-    "사상자",
     "오매",
+    "영실",
     "복분자",
-    "지실"
+    "산사",
+    "초과"
    ],
    "answer": "오매",
-   "explanation": "Mume Fructus = 오매\n\n보기 풀이\n✔ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone"
+   "explanation": "Mume Fructus = 오매\n\n보기 풀이\n✔ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)"
   },
   {
    "id": 8,
    "question": "오매의 라틴 생약명은?",
    "choices": [
     "Rubi Fructus",
-    "Cnidii Fructus",
-    "Rosae Multiflorae Fructus",
-    "Ponciri Fructus Immaturus",
-    "Mume Fructus"
+    "Crataegi Fructus",
+    "Mume Fructus",
+    "Amomi Tsao-ko Fructus",
+    "Rosae Multiflorae Fructus"
    ],
    "answer": "Mume Fructus",
-   "explanation": "Mume Fructus = 오매\nRosae Multiflorae Fructus = 영실\nRubi Fructus = 복분자\nCnidii Fructus = 사상자\nPonciri Fructus Immaturus = 지실"
+   "explanation": "Mume Fructus = 오매\nCrataegi Fructus = 산사\nRubi Fructus = 복분자\nRosae Multiflorae Fructus = 영실\nAmomi Tsao-ko Fructus = 초과"
   },
   {
    "id": 9,
    "question": "Evodiae Fructus 의 생약명은?",
    "choices": [
     "지각",
-    "오수유",
-    "등피",
+    "청피",
     "산초",
-    "진피"
+    "귤핵",
+    "오수유"
    ],
    "answer": "오수유",
-   "explanation": "Evodiae Fructus = 오수유\n\n보기 풀이\n✔ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 등피(Aurantii Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone(배당체)·정유"
+   "explanation": "Evodiae Fructus = 오수유\n\n보기 풀이\n✔ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 귤핵(Citri Unshiu Semen) = 운향과 Rutaceae, 잘 익은 씨, 주성분 limonoid(고미 성분)·지방유\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유"
   },
   {
    "id": 10,
    "question": "오수유의 라틴 생약명은?",
    "choices": [
-    "Zanthoxyli Pericarpium",
-    "Aurantii Pericarpium",
-    "Aurantii Fructus Immaturus",
     "Evodiae Fructus",
-    "Citri Unshiu Pericarpium"
+    "Aurantii Fructus Immaturus",
+    "Zanthoxyli Pericarpium",
+    "Citri Unshiu Semen",
+    "Citri Unshiu Pericarpium Immaturus"
    ],
    "answer": "Evodiae Fructus",
-   "explanation": "Evodiae Fructus = 오수유\nAurantii Fructus Immaturus = 지각\nCitri Unshiu Pericarpium = 진피\nZanthoxyli Pericarpium = 산초\nAurantii Pericarpium = 등피"
+   "explanation": "Evodiae Fructus = 오수유\nAurantii Fructus Immaturus = 지각\nZanthoxyli Pericarpium = 산초\nCitri Unshiu Semen = 귤핵\nCitri Unshiu Pericarpium Immaturus = 청피"
   },
   {
    "id": 11,
    "question": "Longan Arillus 의 생약명은?",
    "choices": [
-    "지실",
-    "팔각회향",
+    "연교",
+    "예지자",
+    "여지핵",
     "용안육",
-    "부소맥",
-    "여지핵"
+    "오매"
    ],
    "answer": "용안육",
-   "explanation": "Longan Arillus = 용안육\n\n보기 풀이\n✔ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)\n✗ 여지핵(Litchi Semen) = 무환자나무과 Sapindaceae, 씨, 주성분 아미노산(비단백 아미노산)\n✗ 부소맥(Tritici Immaturi Fructus) = 벼과 Gramineae, 불완전 성숙한 열매(물에 뜨는 것), 주성분 flavonoid(flavone 배당체)\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone"
+   "explanation": "Longan Arillus = 용안육\n\n보기 풀이\n✔ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)\n✗ 여지핵(Litchi Semen) = 무환자나무과 Sapindaceae, 씨, 주성분 아미노산(비단백 아미노산)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 예지자(Akebiae Fructus) = 으름덩굴과 Lardizabalaceae, 잘 익은 열매, 주성분 triterpenoid saponin\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan"
   },
   {
    "id": 12,
    "question": "용안육의 라틴 생약명은?",
    "choices": [
-    "Illicii Veri Fructus",
-    "Ponciri Fructus Immaturus",
-    "Tritici Immaturi Fructus",
     "Litchi Semen",
-    "Longan Arillus"
+    "Mume Fructus",
+    "Forsythiae Fructus",
+    "Longan Arillus",
+    "Akebiae Fructus"
    ],
    "answer": "Longan Arillus",
-   "explanation": "Longan Arillus = 용안육\nLitchi Semen = 여지핵\nTritici Immaturi Fructus = 부소맥\nIllicii Veri Fructus = 팔각회향\nPonciri Fructus Immaturus = 지실"
+   "explanation": "Longan Arillus = 용안육\nLitchi Semen = 여지핵\nMume Fructus = 오매\nAkebiae Fructus = 예지자\nForsythiae Fructus = 연교"
   },
   {
    "id": 13,
    "question": "Litchi Semen 의 생약명은?",
    "choices": [
-    "예지자",
-    "지각",
-    "여지핵",
+    "고추",
     "용안육",
-    "우방자"
+    "여정실",
+    "여지핵",
+    "오매"
    ],
    "answer": "여지핵",
-   "explanation": "Litchi Semen = 여지핵\n\n보기 풀이\n✔ 여지핵(Litchi Semen) = 무환자나무과 Sapindaceae, 씨, 주성분 아미노산(비단백 아미노산)\n✗ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)\n✗ 우방자(Arctii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 lignan\n✗ 예지자(Akebiae Fructus) = 으름덩굴과 Lardizabalaceae, 잘 익은 열매, 주성분 triterpenoid saponin\n✗ 지각(Aurantii Fructus Immaturus) = 운향과 Rutaceae, 덜 익은 열매, 주성분 flavanone·정유"
+   "explanation": "Litchi Semen = 여지핵\n\n보기 풀이\n✔ 여지핵(Litchi Semen) = 무환자나무과 Sapindaceae, 씨, 주성분 아미노산(비단백 아미노산)\n✗ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 여정실(Ligustri Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 iridoid(secoiridoid 배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산"
   },
   {
    "id": 14,
    "question": "여지핵의 라틴 생약명은?",
    "choices": [
-    "Akebiae Fructus",
+    "Mume Fructus",
     "Longan Arillus",
-    "Arctii Fructus",
-    "Aurantii Fructus Immaturus",
-    "Litchi Semen"
+    "Ligustri Fructus",
+    "Litchi Semen",
+    "Capsici Fructus"
    ],
    "answer": "Litchi Semen",
-   "explanation": "Litchi Semen = 여지핵\nLongan Arillus = 용안육\nArctii Fructus = 우방자\nAkebiae Fructus = 예지자\nAurantii Fructus Immaturus = 지각"
+   "explanation": "Litchi Semen = 여지핵\nLongan Arillus = 용안육\nCapsici Fructus = 고추\nLigustri Fructus = 여정실\nMume Fructus = 오매"
   },
   {
    "id": 15,
    "question": "Arctii Fructus 의 생약명은?",
    "choices": [
-    "오미자",
-    "익지",
-    "지실",
+    "천련자",
     "우방자",
-    "창이자"
+    "마리아엉겅퀴",
+    "창이자",
+    "오미자"
    ],
    "answer": "우방자",
-   "explanation": "Arctii Fructus = 우방자\n\n보기 풀이\n✔ 우방자(Arctii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 lignan\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan\n✗ 창이자(Xanthii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 sesquiterpenoid(xanthanolide)\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 익지(Alpiniae Oxyphyllae Fructus) = 생강과 Zingiberaceae, 열매, 주성분 정유(sesquiterpenoid)·diarylheptanoid"
+   "explanation": "Arctii Fructus = 우방자\n\n보기 풀이\n✔ 우방자(Arctii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 lignan\n✗ 마리아엉겅퀴(Silybi Mariani Fructus) = 국화과 Compositae, 열매, 주성분 flavonolignan\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan\n✗ 창이자(Xanthii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 sesquiterpenoid(xanthanolide)\n✗ 천련자(Meliae Fructus) = 멀구슬나무과 Meliaceae, 열매, 주성분 limonoid"
   },
   {
    "id": 16,
    "question": "우방자의 라틴 생약명은?",
    "choices": [
     "Schisandrae Fructus",
-    "Ponciri Fructus Immaturus",
+    "Meliae Fructus",
     "Arctii Fructus",
-    "Alpiniae Oxyphyllae Fructus",
-    "Xanthii Fructus"
+    "Xanthii Fructus",
+    "Silybi Mariani Fructus"
    ],
    "answer": "Arctii Fructus",
-   "explanation": "Arctii Fructus = 우방자\nSchisandrae Fructus = 오미자\nXanthii Fructus = 창이자\nPonciri Fructus Immaturus = 지실\nAlpiniae Oxyphyllae Fructus = 익지"
+   "explanation": "Arctii Fructus = 우방자\nSilybi Mariani Fructus = 마리아엉겅퀴\nSchisandrae Fructus = 오미자\nXanthii Fructus = 창이자\nMeliae Fructus = 천련자"
   },
   {
    "id": 17,
    "question": "Alpiniae Oxyphyllae Fructus 의 생약명은?",
    "choices": [
-    "백두구",
-    "사인",
-    "초두구",
+    "소두구",
     "익지",
-    "초과"
+    "사인",
+    "초과",
+    "초두구"
    ],
    "answer": "익지",
-   "explanation": "Alpiniae Oxyphyllae Fructus = 익지\n\n보기 풀이\n✔ 익지(Alpiniae Oxyphyllae Fructus) = 생강과 Zingiberaceae, 열매, 주성분 정유(sesquiterpenoid)·diarylheptanoid\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)"
+   "explanation": "Alpiniae Oxyphyllae Fructus = 익지\n\n보기 풀이\n✔ 익지(Alpiniae Oxyphyllae Fructus) = 생강과 Zingiberaceae, 열매, 주성분 정유(sesquiterpenoid)·diarylheptanoid\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid"
   },
   {
    "id": 18,
    "question": "익지의 라틴 생약명은?",
    "choices": [
-    "Amomi Fructus Rotundus",
-    "Alpiniae Katsumadai Semen",
-    "Alpiniae Oxyphyllae Fructus",
     "Amomi Tsao-ko Fructus",
-    "Amomi Fructus"
+    "Amomi Fructus",
+    "Alpiniae Oxyphyllae Fructus",
+    "Alpiniae Katsumadai Semen",
+    "Cardamomi Fructus"
    ],
    "answer": "Alpiniae Oxyphyllae Fructus",
-   "explanation": "Alpiniae Oxyphyllae Fructus = 익지\nAmomi Tsao-ko Fructus = 초과\nAlpiniae Katsumadai Semen = 초두구\nAmomi Fructus Rotundus = 백두구\nAmomi Fructus = 사인"
+   "explanation": "Alpiniae Oxyphyllae Fructus = 익지\nAmomi Tsao-ko Fructus = 초과\nCardamomi Fructus = 소두구\nAmomi Fructus = 사인\nAlpiniae Katsumadai Semen = 초두구"
   },
   {
    "id": 19,
    "question": "여정실의 기원식물(학명)은?",
    "choices": [
-    "Litchi chinensis",
-    "Tribulus terrestris",
+    "Alpinia oxyphylla",
     "Ligustrum lucidum · Ligustrum japonicum",
-    "Forsythia viridissima · Forsythia suspensa",
-    "Poncirus trifoliata"
+    "Capsicum annuum",
+    "Dimocarpus longan",
+    "Forsythia viridissima · Forsythia suspensa"
    ],
    "answer": "Ligustrum lucidum · Ligustrum japonicum",
-   "explanation": "✔ 여정실: 당광나무(Ligustrum lucidum) · 광나무(Ligustrum japonicum)\n✗ 연교: 의성개나리(Forsythia viridissima) · 연교(중국개나리)(Forsythia suspensa)\n✗ 여지핵: 여지(Litchi chinensis)\n✗ 지실: 탱자나무(Poncirus trifoliata)\n✗ 백질려: 남가새(Tribulus terrestris)"
+   "explanation": "✔ 여정실: 당광나무(Ligustrum lucidum) · 광나무(Ligustrum japonicum)\n✗ 연교: 의성개나리(Forsythia viridissima) · 연교(중국개나리)(Forsythia suspensa)\n✗ 고추: 고추(Capsicum annuum)\n✗ 용안육: 용안(Dimocarpus longan)\n✗ 익지: 익지(Alpinia oxyphylla)"
   },
   {
    "id": 20,
    "question": "Ligustrum lucidum(당광나무)에서 얻는 생약은?",
    "choices": [
+    "진피",
+    "천련자",
+    "후추",
     "연교",
-    "여정실",
-    "창이자",
-    "고추",
-    "구기자"
+    "여정실"
    ],
    "answer": "여정실",
    "explanation": "당광나무 Ligustrum lucidum → 여정실 (열매)"

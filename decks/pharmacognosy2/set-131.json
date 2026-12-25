@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-131",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 피류",
+ "title": "131. ① 라틴명 · 엽류~피류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "Mori Folium 의 생약명은?",
+   "choices": [
+    "다엽",
+    "연초",
+    "상엽",
+    "영란",
+    "야보란디엽"
+   ],
+   "answer": "상엽",
+   "explanation": "Mori Folium = 상엽\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 연초(Nicotianae Folium) = 가지과 Solanaceae, 잎, 주성분 pyridine alkaloid(nicotine)"
+  },
+  {
+   "id": 2,
+   "question": "상엽의 라틴 생약명은?",
+   "choices": [
+    "Convallariae Herba",
+    "Theae Folium",
+    "Nicotianae Folium",
+    "Jaborandi Folium",
+    "Mori Folium"
+   ],
+   "answer": "Mori Folium",
+   "explanation": "Mori Folium = 상엽\nTheae Folium = 다엽\nConvallariae Herba = 영란\nJaborandi Folium = 야보란디엽\nNicotianae Folium = 연초"
+  },
+  {
+   "id": 3,
+   "question": "Meliae Cortex 의 생약명은?",
+   "choices": [
+    "고련피",
+    "오가피",
+    "저근백피",
+    "키나피",
+    "주목"
+   ],
+   "answer": "고련피",
+   "explanation": "Meliae Cortex = 고련피\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid"
+  },
+  {
+   "id": 4,
+   "question": "고련피의 라틴 생약명은?",
+   "choices": [
+    "Cinchonae Cortex",
+    "Meliae Cortex",
+    "Taxi Cortex",
+    "Acanthopanacis Cortex",
+    "Ailanthi Radicis Cortex"
+   ],
+   "answer": "Meliae Cortex",
+   "explanation": "Meliae Cortex = 고련피\nAilanthi Radicis Cortex = 저근백피\nTaxi Cortex = 주목\nCinchonae Cortex = 키나피\nAcanthopanacis Cortex = 오가피"
+  },
+  {
+   "id": 5,
+   "question": "Moutan Radicis Cortex 의 생약명은?",
+   "choices": [
+    "계피",
+    "목단피",
+    "저근백피",
+    "콘두란고피",
+    "요힘베피"
+   ],
+   "answer": "목단피",
+   "explanation": "Moutan Radicis Cortex = 목단피\n\n보기 풀이\n✔ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 6,
+   "question": "목단피의 라틴 생약명은?",
+   "choices": [
+    "Condurango Cortex",
+    "Ailanthi Radicis Cortex",
+    "Yohimbae Cortex",
+    "Cinnamomi Cortex",
+    "Moutan Radicis Cortex"
+   ],
+   "answer": "Moutan Radicis Cortex",
+   "explanation": "Moutan Radicis Cortex = 목단피\nCondurango Cortex = 콘두란고피\nAilanthi Radicis Cortex = 저근백피\nYohimbae Cortex = 요힘베피\nCinnamomi Cortex = 계피"
+  },
+  {
+   "id": 7,
+   "question": "Dictamni Radicis Cortex 의 생약명은?",
+   "choices": [
+    "황백",
+    "석류피",
+    "키나피",
+    "백선피",
+    "주목"
+   ],
+   "answer": "백선피",
+   "explanation": "Dictamni Radicis Cortex = 백선피\n\n보기 풀이\n✔ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin"
+  },
+  {
+   "id": 8,
+   "question": "백선피의 라틴 생약명은?",
+   "choices": [
+    "Cinchonae Cortex",
+    "Granati Cortex",
+    "Dictamni Radicis Cortex",
+    "Phellodendri Cortex",
+    "Taxi Cortex"
+   ],
+   "answer": "Dictamni Radicis Cortex",
+   "explanation": "Dictamni Radicis Cortex = 백선피\nPhellodendri Cortex = 황백\nCinchonae Cortex = 키나피\nTaxi Cortex = 주목\nGranati Cortex = 석류피"
+  },
+  {
+   "id": 9,
+   "question": "Granati Cortex 의 생약명은?",
+   "choices": [
+    "상백피",
+    "석류피",
+    "후박",
+    "고련피",
+    "황백"
+   ],
+   "answer": "석류피",
+   "explanation": "Granati Cortex = 석류피\n\n보기 풀이\n✔ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid"
+  },
+  {
+   "id": 10,
+   "question": "석류피의 라틴 생약명은?",
+   "choices": [
+    "Mori Radicis Cortex",
+    "Granati Cortex",
+    "Meliae Cortex",
+    "Magnoliae Cortex",
+    "Phellodendri Cortex"
+   ],
+   "answer": "Granati Cortex",
+   "explanation": "Granati Cortex = 석류피\nMori Radicis Cortex = 상백피\nMagnoliae Cortex = 후박\nMeliae Cortex = 고련피\nPhellodendri Cortex = 황백"
+  },
+  {
+   "id": 11,
+   "question": "Ailanthi Radicis Cortex 의 생약명은?",
+   "choices": [
+    "목단피",
+    "석류피",
+    "저근백피",
+    "요힘베피",
+    "해동피"
+   ],
+   "answer": "저근백피",
+   "explanation": "Ailanthi Radicis Cortex = 저근백피\n\n보기 풀이\n✔ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid"
+  },
+  {
+   "id": 12,
+   "question": "저근백피의 라틴 생약명은?",
+   "choices": [
+    "Yohimbae Cortex",
+    "Granati Cortex",
+    "Ailanthi Radicis Cortex",
+    "Kalopanacis Cortex",
+    "Moutan Radicis Cortex"
+   ],
+   "answer": "Ailanthi Radicis Cortex",
+   "explanation": "Ailanthi Radicis Cortex = 저근백피\nKalopanacis Cortex = 해동피\nGranati Cortex = 석류피\nMoutan Radicis Cortex = 목단피\nYohimbae Cortex = 요힘베피"
+  },
+  {
+   "id": 13,
+   "question": "Rhamni Purshianae Cortex 의 생약명은?",
+   "choices": [
+    "후박",
+    "계피",
+    "프랑굴라피",
+    "카스카라사그라다피",
+    "고련피"
+   ],
+   "answer": "카스카라사그라다피",
+   "explanation": "Rhamni Purshianae Cortex = 카스카라사그라다피\n\n보기 풀이\n✔ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 14,
+   "question": "카스카라사그라다피의 라틴 생약명은?",
+   "choices": [
+    "Cinnamomi Cortex",
+    "Magnoliae Cortex",
+    "Meliae Cortex",
+    "Rhamni Purshianae Cortex",
+    "Frangulae Cortex"
+   ],
+   "answer": "Rhamni Purshianae Cortex",
+   "explanation": "Rhamni Purshianae Cortex = 카스카라사그라다피\nFrangulae Cortex = 프랑굴라피\nMagnoliae Cortex = 후박\nMeliae Cortex = 고련피\nCinnamomi Cortex = 계피"
+  },
+  {
+   "id": 15,
+   "question": "Frangulae Cortex 의 생약명은?",
+   "choices": [
+    "백선피",
+    "해동피",
+    "프랑굴라피",
+    "키나피",
+    "카스카라사그라다피"
+   ],
+   "answer": "프랑굴라피",
+   "explanation": "Frangulae Cortex = 프랑굴라피\n\n보기 풀이\n✔ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid"
+  },
+  {
+   "id": 16,
+   "question": "프랑굴라피의 라틴 생약명은?",
+   "choices": [
+    "Cinchonae Cortex",
+    "Dictamni Radicis Cortex",
+    "Rhamni Purshianae Cortex",
+    "Kalopanacis Cortex",
+    "Frangulae Cortex"
+   ],
+   "answer": "Frangulae Cortex",
+   "explanation": "Frangulae Cortex = 프랑굴라피\nRhamni Purshianae Cortex = 카스카라사그라다피\nKalopanacis Cortex = 해동피\nDictamni Radicis Cortex = 백선피\nCinchonae Cortex = 키나피"
+  },
+  {
+   "id": 17,
+   "question": "Condurango Cortex 의 생약명은?",
+   "choices": [
+    "콘두란고피",
+    "석류피",
+    "두충",
+    "해동피",
+    "고련피"
+   ],
+   "answer": "콘두란고피",
+   "explanation": "Condurango Cortex = 콘두란고피\n\n보기 풀이\n✔ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)"
+  },
+  {
+   "id": 18,
+   "question": "콘두란고피의 라틴 생약명은?",
+   "choices": [
+    "Granati Cortex",
+    "Eucommiae Cortex",
+    "Meliae Cortex",
+    "Condurango Cortex",
+    "Kalopanacis Cortex"
+   ],
+   "answer": "Condurango Cortex",
+   "explanation": "Condurango Cortex = 콘두란고피\nMeliae Cortex = 고련피\nGranati Cortex = 석류피\nEucommiae Cortex = 두충\nKalopanacis Cortex = 해동피"
+  },
+  {
+   "id": 19,
+   "question": "Kalopanacis Cortex 의 생약명은?",
+   "choices": [
+    "콘두란고피",
+    "황백",
+    "해동피",
+    "석류피",
+    "오가피"
+   ],
+   "answer": "해동피",
+   "explanation": "Kalopanacis Cortex = 해동피\n\n보기 풀이\n✔ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid"
+  },
+  {
+   "id": 20,
+   "question": "해동피의 라틴 생약명은?",
+   "choices": [
+    "Acanthopanacis Cortex",
+    "Kalopanacis Cortex",
+    "Phellodendri Cortex",
+    "Granati Cortex",
+    "Condurango Cortex"
+   ],
+   "answer": "Kalopanacis Cortex",
+   "explanation": "Kalopanacis Cortex = 해동피\nAcanthopanacis Cortex = 오가피\nCondurango Cortex = 콘두란고피\nGranati Cortex = 석류피\nPhellodendri Cortex = 황백"
+  }
+ ]
+}

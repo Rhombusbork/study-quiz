@@ -125,18 +125,22 @@ def gen(NN, term):
     KW = {"식물": "기원식물", "균": "기원 균", "동물": "기원동물"}
     P2 = [o for o in N if not ismin(o)]
     for d in P2:
-        w = drug_opts(d, pool=P2)
+        sp = lambda o: {" ".join(l.split()[:2]) for _, l in C[o]["plants"]}
+        same_sp = (lambda o: bool(sp(o) & sp(d))) if term == "교재" else None  # 교재: 같은 기원종(천련·뽕나무 등)을 가진 생약은 오답에서 뺌
+        w = drug_opts(d, pool=P2, skip=same_sp)
         sci = lambda o: " · ".join(l for _, l in C[o]["plants"][:2])  # 한글 식물명은 생약명과 비슷해 답이 보이므로 학명만
         add("② 기원·약용부위", d, f"{d}의 {KW[C[d]['kind']]}(학명)은?", sci(d), [sci(o) for o in w],
             "\n".join(f"{'✔' if o == d else '✗'} {o}: {plant(o)}" for o in [d] + w) + mark(d))
         k, l = C[d]["plants"][0]
         kq = f"{l}({k})" if term == "중간" or d not in k else l  # 기말: 한글명에 답이 보이면 학명만
-        add("② 기원·약용부위", d, f"{kq}에서 얻는 생약은?", d, drug_opts(d, pool=P2, val=lambda o: C[o]["plants"][0][1]),
+        add("② 기원·약용부위", d, f"{kq}에서 얻는 생약은?", d, drug_opts(d, pool=P2, val=lambda o: C[o]["plants"][0][1], skip=same_sp),
             f"{k} {l} → {d} ({C[d]['part']})")
         last = lambda o: re.sub(r"\(.*", "", C[o]["part"]).split()[-1]
         if term != "중간" and C[d]["grp"] == "정유":
             continue  # 정유는 모두 '…을 수증기 증류한 정유'라 약용부위 보기가 서로 겹친다
-        pw = [o for o in near(d, [o for o in P2 if C[o]["part"] != C[d]["part"]
+        pt = lambda o: {{"수피": "줄기", "근피": "뿌리"}.get(x, x) for x in re.findall(r"줄기|수피|뿌리|근피|가지|잎|열매|씨|꽃", C[o]["part"])}
+        sub = lambda o: C[d]["grp"] in ("피", "화", "목") and term == "교재" and pt(o) <= pt(d)  # 교재 피·화·목: 정답 부위의 일부만 말한 보기(줄기껍질 ⊂ 줄기·뿌리껍질)는 반쯤 맞아 뺌
+        pw = [o for o in near(d, [o for o in P2 if C[o]["part"] != C[d]["part"] and not sub(o)
                                   and not (term != "중간" and last(o) == last(d) and last(d) != "것")], 8)]
         add("② 기원·약용부위", d, f"{d}({C[d]['latin']})의 약용부위는?", C[d]["part"], (list(dict.fromkeys(C[o]["part"] for o in pw)) if term == "교재" else [C[o]["part"] for o in pw])[:4],  # 교재: 같은 부위 보기 중복으로 문항이 빠지지 않게
             "\n".join(f"{o}: {C[o]['part']}" for o in [d] + pw[:4]))
@@ -253,7 +257,8 @@ GROUPS_OF = [("중간", "생약학Ⅱ 기본 암기 · 라틴명·기원·약용
              ("교재", "생약학Ⅱ 중간 교재 추가 · 과실류 3", "①②③④⑤⑥⑦⑧", {"과실 3"}),
              ("교재", "생약학Ⅱ 중간 교재 추가 · 전초류 1", "①②③④⑤⑥⑦⑧", {"전초 1"}),
              ("교재", "생약학Ⅱ 중간 교재 추가 · 전초류 2", "①②③④⑤⑥⑦⑧", {"전초 2"}),
-             ("교재", "생약학Ⅱ 중간 교재 추가 · 엽류", "①②③④⑤⑥⑦⑧", {"엽"})]  # 150~220문항이 되게 축을 묶음
+             ("교재", "생약학Ⅱ 중간 교재 추가 · 엽류", "①②③④⑤⑥⑦⑧", {"엽"}),
+             ("교재", "생약학Ⅱ 중간 교재 추가 · 피류", "①②③④⑤⑥⑦⑧", {"피"})]  # 150~220문항이 되게 축을 묶음
 MAXG = 220  # 묶음이 이보다 크면 덱 경계에서 (1)(2)…로 나눈다
 EX = lambda d: C[d].get("extra")
 QT = {t: gen([d for d in C if TERM[C[d]["grp"]] == t and not EX(d)], t) for t in ("중간", "기말")}

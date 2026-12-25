@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-132",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 피류",
+ "title": "132. ② 기원·약용부위 · 엽류~피류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "상엽의 기원식물(학명)은?",
+   "choices": [
+    "Morus alba · Morus bombycis",
+    "Camellia sinensis",
+    "Vaccinium vitis-idaea",
+    "Urginea scilla",
+    "Ginkgo biloba"
+   ],
+   "answer": "Morus alba · Morus bombycis",
+   "explanation": "✔ 상엽: 뽕나무(Morus alba) · 산뽕나무(Morus bombycis)\n✗ 월귤엽: 월귤(Vaccinium vitis-idaea)\n✗ 은행엽: 은행나무(Ginkgo biloba)\n✗ 다엽: 차나무(Camellia sinensis)\n✗ 해총: 해총(Urginea scilla)"
+  },
+  {
+   "id": 2,
+   "question": "Morus alba(뽕나무)에서 얻는 생약은?",
+   "choices": [
+    "센나엽",
+    "청대",
+    "코카엽",
+    "상엽",
+    "감다"
+   ],
+   "answer": "상엽",
+   "explanation": "뽕나무 Morus alba → 상엽 (잎)"
+  },
+  {
+   "id": 3,
+   "question": "상엽(Mori Folium)의 약용부위는?",
+   "choices": [
+    "전초",
+    "잎 및 가지끝",
+    "잎을 발효시켜 얻은 가루",
+    "육질의 비늘잎(인편)",
+    "잎"
+   ],
+   "answer": "잎",
+   "explanation": "상엽: 잎\n영란: 전초\n해총: 육질의 비늘잎(인편)\n청대: 잎을 발효시켜 얻은 가루\n감다: 잎 및 가지끝"
+  },
+  {
+   "id": 4,
+   "question": "고련피의 기원식물(학명)은?",
+   "choices": [
+    "Ailanthus altissima",
+    "Melia toosendan · Melia azedarach var. japonica",
+    "Marsdenia condurango",
+    "Punica granatum",
+    "Taxus cuspidata · Taxus brevifolia"
+   ],
+   "answer": "Melia toosendan · Melia azedarach var. japonica",
+   "explanation": "✔ 고련피: 천련(Melia toosendan) · 멀구슬나무(Melia azedarach var. japonica)\n✗ 저근백피: 가죽나무(Ailanthus altissima)\n✗ 콘두란고피: 콘두란고나무(Marsdenia condurango)\n✗ 주목: 주목(Taxus cuspidata) · 태평양주목(Taxus brevifolia)\n✗ 석류피: 석류나무(Punica granatum) ⓘ"
+  },
+  {
+   "id": 5,
+   "question": "Melia toosendan(천련)에서 얻는 생약은?",
+   "choices": [
+    "주목",
+    "키나피",
+    "고련피",
+    "카스카라사그라다피",
+    "석류피"
+   ],
+   "answer": "고련피",
+   "explanation": "천련 Melia toosendan → 고련피 (줄기껍질 및 뿌리껍질)"
+  },
+  {
+   "id": 6,
+   "question": "고련피(Meliae Cortex)의 약용부위는?",
+   "choices": [
+    "줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품)",
+    "줄기껍질 및 뿌리껍질",
+    "열매",
+    "줄기·가지·뿌리의 껍질(되도록 신선한 것)",
+    "줄기·가지의 껍질(1년 이상 경과품)"
+   ],
+   "answer": "줄기껍질 및 뿌리껍질",
+   "explanation": "고련피: 줄기껍질 및 뿌리껍질\n석류피: 줄기·가지·뿌리의 껍질(되도록 신선한 것)\n프랑굴라피: 줄기·가지의 껍질(1년 이상 경과품)\n카스카라사그라다피: 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품)\n천련자: 열매"
+  },
+  {
+   "id": 7,
+   "question": "목단피의 기원식물(학명)은?",
+   "choices": [
+    "Rhamnus frangula",
+    "Taxus cuspidata · Taxus brevifolia",
+    "Paeonia suffruticosa",
+    "Melia toosendan · Melia azedarach var. japonica",
+    "Morus alba"
+   ],
+   "answer": "Paeonia suffruticosa",
+   "explanation": "✔ 목단피: 목단(Paeonia suffruticosa)\n✗ 프랑굴라피: 유럽갈매나무(Rhamnus frangula)\n✗ 상백피: 뽕나무(Morus alba)\n✗ 고련피: 천련(Melia toosendan) · 멀구슬나무(Melia azedarach var. japonica)\n✗ 주목: 주목(Taxus cuspidata) · 태평양주목(Taxus brevifolia)"
+  },
+  {
+   "id": 8,
+   "question": "Paeonia suffruticosa(목단)에서 얻는 생약은?",
+   "choices": [
+    "후박",
+    "오가피",
+    "목단피",
+    "주목",
+    "황백"
+   ],
+   "answer": "목단피",
+   "explanation": "목단 Paeonia suffruticosa → 목단피 (뿌리껍질)"
+  },
+  {
+   "id": 9,
+   "question": "목단피(Moutan Radicis Cortex)의 약용부위는?",
+   "choices": [
+    "줄기껍질",
+    "뿌리껍질 및 줄기껍질",
+    "줄기껍질(주피 제거)",
+    "뿌리껍질",
+    "줄기·가지의 껍질(1년 이상 경과품)"
+   ],
+   "answer": "뿌리껍질",
+   "explanation": "목단피: 뿌리껍질\n두충: 줄기껍질(주피 제거)\n황백: 줄기껍질(주피 제거)\n오가피: 뿌리껍질 및 줄기껍질\n프랑굴라피: 줄기·가지의 껍질(1년 이상 경과품)"
+  },
+  {
+   "id": 10,
+   "question": "백선피의 기원식물(학명)은?",
+   "choices": [
+    "Phellodendron amurense · Phellodendron chinense",
+    "Dictamnus dasycarpus",
+    "Paeonia suffruticosa",
+    "Pausinystalia yohimbe",
+    "Melia toosendan · Melia azedarach var. japonica"
+   ],
+   "answer": "Dictamnus dasycarpus",
+   "explanation": "✔ 백선피: 백선(Dictamnus dasycarpus)\n✗ 황백: 황벽나무(Phellodendron amurense) · 황피수(Phellodendron chinense)\n✗ 목단피: 목단(Paeonia suffruticosa)\n✗ 요힘베피: 요힘바나무(Pausinystalia yohimbe)\n✗ 고련피: 천련(Melia toosendan) · 멀구슬나무(Melia azedarach var. japonica)"
+  },
+  {
+   "id": 11,
+   "question": "Dictamnus dasycarpus(백선)에서 얻는 생약은?",
+   "choices": [
+    "백선피",
+    "프랑굴라피",
+    "황백",
+    "키나피",
+    "요힘베피"
+   ],
+   "answer": "백선피",
+   "explanation": "백선 Dictamnus dasycarpus → 백선피 (뿌리껍질)"
+  },
+  {
+   "id": 12,
+   "question": "백선피(Dictamni Radicis Cortex)의 약용부위는?",
+   "choices": [
+    "줄기껍질",
+    "주피(서양: 줄기껍질)",
+    "뿌리껍질",
+    "줄기껍질(주피 제거)",
+    "줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품)"
+   ],
+   "answer": "뿌리껍질",
+   "explanation": "백선피: 뿌리껍질\n주목: 주피(서양: 줄기껍질)\n키나피: 줄기껍질\n황백: 줄기껍질(주피 제거)\n두충: 줄기껍질(주피 제거)"
+  },
+  {
+   "id": 13,
+   "question": "석류피의 기원식물(학명)은?",
+   "choices": [
+    "Rhamnus purshiana",
+    "Taxus cuspidata · Taxus brevifolia",
+    "Magnolia obovata · Magnolia officinalis",
+    "Acanthopanax sessiliflorum",
+    "Punica granatum"
+   ],
+   "answer": "Punica granatum",
+   "explanation": "✔ 석류피: 석류나무(Punica granatum)\n✗ 후박: 일본목련(Magnolia obovata) · 후박(Magnolia officinalis)\n✗ 카스카라사그라다피: 카스카라사그라다나무(Rhamnus purshiana)\n✗ 오가피: 오갈피나무(Acanthopanax sessiliflorum)\n✗ 주목: 주목(Taxus cuspidata) · 태평양주목(Taxus brevifolia) ⓘ"
+  },
+  {
+   "id": 14,
+   "question": "Punica granatum(석류나무)에서 얻는 생약은?",
+   "choices": [
+    "황백",
+    "석류피",
+    "키나피",
+    "콘두란고피",
+    "두충"
+   ],
+   "answer": "석류피",
+   "explanation": "석류나무 Punica granatum → 석류피 (줄기·가지·뿌리의 껍질(되도록 신선한 것))"
+  },
+  {
+   "id": 15,
+   "question": "석류피(Granati Cortex)의 약용부위는?",
+   "choices": [
+    "익지 않은 열매",
+    "거의 익어 벌어지기 전의 열매",
+    "줄기·가지·뿌리의 껍질(되도록 신선한 것)",
+    "열매",
+    "꽃이 필 때의 전초"
+   ],
+   "answer": "줄기·가지·뿌리의 껍질(되도록 신선한 것)",
+   "explanation": "석류피: 줄기·가지·뿌리의 껍질(되도록 신선한 것)\n당약: 꽃이 필 때의 전초\n지실: 익지 않은 열매\n백질려: 열매\n오수유: 거의 익어 벌어지기 전의 열매"
+  },
+  {
+   "id": 16,
+   "question": "저근백피의 기원식물(학명)은?",
+   "choices": [
+    "Rhamnus purshiana",
+    "Punica granatum",
+    "Ailanthus altissima",
+    "Marsdenia condurango",
+    "Cinnamomum cassia"
+   ],
+   "answer": "Ailanthus altissima",
+   "explanation": "✔ 저근백피: 가죽나무(Ailanthus altissima)\n✗ 석류피: 석류나무(Punica granatum)\n✗ 계피: 육계(Cinnamomum cassia)\n✗ 카스카라사그라다피: 카스카라사그라다나무(Rhamnus purshiana)\n✗ 콘두란고피: 콘두란고나무(Marsdenia condurango)"
+  },
+  {
+   "id": 17,
+   "question": "Ailanthus altissima(가죽나무)에서 얻는 생약은?",
+   "choices": [
+    "카스카라사그라다피",
+    "저근백피",
+    "두충",
+    "요힘베피",
+    "키나피"
+   ],
+   "answer": "저근백피",
+   "explanation": "가죽나무 Ailanthus altissima → 저근백피 (주피를 제거한 수피 또는 근피)"
+  },
+  {
+   "id": 18,
+   "question": "저근백피(Ailanthi Radicis Cortex)의 약용부위는?",
+   "choices": [
+    "줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품)",
+    "잘 익은 열매 또는 씨의 덩어리",
+    "줄기·가지·뿌리의 껍질(되도록 신선한 것)",
+    "주피를 제거한 수피 또는 근피",
+    "줄기·가지의 껍질(1년 이상 경과품)"
+   ],
+   "answer": "주피를 제거한 수피 또는 근피",
+   "explanation": "저근백피: 주피를 제거한 수피 또는 근피\n카스카라사그라다피: 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품)\n석류피: 줄기·가지·뿌리의 껍질(되도록 신선한 것)\n프랑굴라피: 줄기·가지의 껍질(1년 이상 경과품)\n사인: 잘 익은 열매 또는 씨의 덩어리"
+  },
+  {
+   "id": 19,
+   "question": "카스카라사그라다피의 기원식물(학명)은?",
+   "choices": [
+    "Rhamnus frangula",
+    "Rhamnus purshiana",
+    "Morus alba",
+    "Cinchona succirubra · Cinchona ledgeriana",
+    "Acanthopanax sessiliflorum"
+   ],
+   "answer": "Rhamnus purshiana",
+   "explanation": "✔ 카스카라사그라다피: 카스카라사그라다나무(Rhamnus purshiana)\n✗ 프랑굴라피: 유럽갈매나무(Rhamnus frangula)\n✗ 상백피: 뽕나무(Morus alba)\n✗ 키나피: 키나나무(Cinchona succirubra) · 키나나무(Cinchona ledgeriana)\n✗ 오가피: 오갈피나무(Acanthopanax sessiliflorum)"
+  },
+  {
+   "id": 20,
+   "question": "Rhamnus purshiana(카스카라사그라다나무)에서 얻는 생약은?",
+   "choices": [
+    "프랑굴라피",
+    "카스카라사그라다피",
+    "키나피",
+    "두충",
+    "콘두란고피"
+   ],
+   "answer": "카스카라사그라다피",
+   "explanation": "카스카라사그라다나무 Rhamnus purshiana → 카스카라사그라다피 (줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품))"
+  }
+ ]
+}

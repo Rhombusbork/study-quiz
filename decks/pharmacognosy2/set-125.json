@@ -8,23 +8,23 @@
    "id": 1,
    "question": "다음 중 백합과 Liliaceae 생약은?",
    "choices": [
-    "우바우르시",
+    "해총",
+    "상엽",
+    "디기탈리스엽",
     "센나엽",
-    "측백엽",
-    "월귤엽",
-    "해총"
+    "감다"
    ],
    "answer": "해총",
-   "explanation": "보기 풀이\n✔ 해총 = 백합과 Liliaceae\n✗ 센나엽 = 콩과 Leguminosae\n✗ 우바우르시 = 진달래과 Ericaceae\n✗ 월귤엽 = 진달래과 Ericaceae\n✗ 측백엽 = 측백나무과 Cupressaceae"
+   "explanation": "보기 풀이\n✔ 해총 = 백합과 Liliaceae\n✗ 센나엽 = 콩과 Leguminosae\n✗ 상엽 = 뽕나무과 Moraceae\n✗ 감다 = 범의귀과 Saxifragaceae\n✗ 디기탈리스엽 = 현삼과 Scrophulariaceae"
   },
   {
    "id": 2,
    "question": "연초(Nicotianae Folium)의 과명은?",
    "choices": [
     "가지과 Solanaceae",
+    "코카과 Erythroxylaceae",
     "차나무과 Theaceae",
-    "백합과 Liliaceae",
-    "콩과 Leguminosae",
+    "진달래과 Ericaceae",
     "측백나무과 Cupressaceae"
    ],
    "answer": "가지과 Solanaceae",
@@ -34,24 +34,24 @@
    "id": 3,
    "question": "다음 중 가지과 Solanaceae 생약은?",
    "choices": [
-    "은행엽",
     "디기탈리스엽",
-    "야보란디엽",
-    "연초",
-    "영란"
+    "월귤엽",
+    "센나엽",
+    "다엽",
+    "연초"
    ],
    "answer": "연초",
-   "explanation": "보기 풀이\n✔ 연초 = 가지과 Solanaceae\n✗ 디기탈리스엽 = 현삼과 Scrophulariaceae\n✗ 은행엽 = 은행나무과 Ginkgoaceae\n✗ 영란 = 백합과 Liliaceae\n✗ 야보란디엽 = 운향과 Rutaceae"
+   "explanation": "보기 풀이\n✔ 연초 = 가지과 Solanaceae\n✗ 월귤엽 = 진달래과 Ericaceae\n✗ 디기탈리스엽 = 현삼과 Scrophulariaceae\n✗ 센나엽 = 콩과 Leguminosae\n✗ 다엽 = 차나무과 Theaceae"
   },
   {
    "id": 4,
    "question": "월귤엽(Vitis Idaeae Folium)의 과명은?",
    "choices": [
-    "진달래과 Ericaceae",
-    "측백나무과 Cupressaceae",
-    "백합과 Liliaceae",
+    "콩과 Leguminosae",
     "은행나무과 Ginkgoaceae",
-    "콩과 Leguminosae"
+    "마디풀과 Polygonaceae",
+    "진달래과 Ericaceae",
+    "범의귀과 Saxifragaceae"
    ],
    "answer": "진달래과 Ericaceae",
    "explanation": "월귤엽 → 진달래과 Ericaceae\n같은 과(중간 범위): 우바우르시, 월귤엽"
@@ -60,24 +60,24 @@
    "id": 5,
    "question": "다음 중 진달래과 Ericaceae 생약은?",
    "choices": [
-    "디기탈리스엽",
-    "은행엽",
-    "센나엽",
-    "다엽",
-    "월귤엽"
+    "월귤엽",
+    "감다",
+    "상엽",
+    "해총",
+    "측백엽"
    ],
    "answer": "월귤엽",
-   "explanation": "보기 풀이\n✔ 월귤엽 = 진달래과 Ericaceae\n✗ 은행엽 = 은행나무과 Ginkgoaceae\n✗ 다엽 = 차나무과 Theaceae\n✗ 센나엽 = 콩과 Leguminosae\n✗ 디기탈리스엽 = 현삼과 Scrophulariaceae"
+   "explanation": "보기 풀이\n✔ 월귤엽 = 진달래과 Ericaceae\n✗ 감다 = 범의귀과 Saxifragaceae\n✗ 상엽 = 뽕나무과 Moraceae\n✗ 해총 = 백합과 Liliaceae\n✗ 측백엽 = 측백나무과 Cupressaceae"
   },
   {
    "id": 6,
    "question": "청대(Indigo Pulverata Levis)의 과명은?",
    "choices": [
-    "가지과 Solanaceae",
-    "측백나무과 Cupressaceae",
-    "현삼과 Scrophulariaceae",
-    "마디풀과 Polygonaceae",
-    "진달래과 Ericaceae"
+    "백합과 Liliaceae",
+    "진달래과 Ericaceae",
+    "범의귀과 Saxifragaceae",
+    "차나무과 Theaceae",
+    "마디풀과 Polygonaceae"
    ],
    "answer": "마디풀과 Polygonaceae",
    "explanation": "청대 → 마디풀과 Polygonaceae\n같은 과(중간 범위): 청대"
@@ -86,24 +86,24 @@
    "id": 7,
    "question": "다음 중 마디풀과 Polygonaceae 생약은?",
    "choices": [
-    "해총",
-    "측백엽",
-    "다엽",
     "청대",
-    "은행엽"
+    "감다",
+    "우바우르시",
+    "월귤엽",
+    "측백엽"
    ],
    "answer": "청대",
-   "explanation": "보기 풀이\n✔ 청대 = 마디풀과 Polygonaceae\n✗ 해총 = 백합과 Liliaceae\n✗ 다엽 = 차나무과 Theaceae\n✗ 은행엽 = 은행나무과 Ginkgoaceae\n✗ 측백엽 = 측백나무과 Cupressaceae"
+   "explanation": "보기 풀이\n✔ 청대 = 마디풀과 Polygonaceae\n✗ 감다 = 범의귀과 Saxifragaceae\n✗ 우바우르시 = 진달래과 Ericaceae\n✗ 측백엽 = 측백나무과 Cupressaceae\n✗ 월귤엽 = 진달래과 Ericaceae"
   },
   {
    "id": 8,
    "question": "측백엽(Thujae Orientalis Folium)의 과명은?",
    "choices": [
+    "진달래과 Ericaceae",
     "측백나무과 Cupressaceae",
-    "현삼과 Scrophulariaceae",
-    "백합과 Liliaceae",
-    "운향과 Rutaceae",
-    "범의귀과 Saxifragaceae"
+    "뽕나무과 Moraceae",
+    "가지과 Solanaceae",
+    "콩과 Leguminosae"
    ],
    "answer": "측백나무과 Cupressaceae",
    "explanation": "측백엽 → 측백나무과 Cupressaceae\n같은 과(중간 범위): 측백엽"
@@ -112,24 +112,24 @@
    "id": 9,
    "question": "다음 중 측백나무과 Cupressaceae 생약은?",
    "choices": [
-    "측백엽",
     "청대",
     "연초",
-    "코카엽",
-    "영란"
+    "측백엽",
+    "디기탈리스엽",
+    "월귤엽"
    ],
    "answer": "측백엽",
-   "explanation": "보기 풀이\n✔ 측백엽 = 측백나무과 Cupressaceae\n✗ 청대 = 마디풀과 Polygonaceae\n✗ 코카엽 = 코카과 Erythroxylaceae\n✗ 연초 = 가지과 Solanaceae\n✗ 영란 = 백합과 Liliaceae"
+   "explanation": "보기 풀이\n✔ 측백엽 = 측백나무과 Cupressaceae\n✗ 청대 = 마디풀과 Polygonaceae\n✗ 연초 = 가지과 Solanaceae\n✗ 디기탈리스엽 = 현삼과 Scrophulariaceae\n✗ 월귤엽 = 진달래과 Ericaceae"
   },
   {
    "id": 10,
    "question": "마디풀과의 라틴 과명은?",
    "choices": [
-    "Rhamnaceae",
+    "Simaroubaceae",
     "Polygonaceae",
-    "Saururaceae",
-    "Illiciaceae",
-    "Compositae"
+    "Cornaceae",
+    "Zygophyllaceae",
+    "Solanaceae"
    ],
    "answer": "Polygonaceae",
    "explanation": "마디풀과 = Polygonaceae"
@@ -138,11 +138,11 @@
    "id": 11,
    "question": "백합과의 라틴 과명은?",
    "choices": [
-    "Meliaceae",
-    "Gentianaceae",
+    "Lardizabalaceae",
+    "Rutaceae",
     "Liliaceae",
-    "Leguminosae",
-    "Lauraceae"
+    "Simaroubaceae",
+    "Meliaceae"
    ],
    "answer": "Liliaceae",
    "explanation": "백합과 = Liliaceae"
@@ -151,11 +151,11 @@
    "id": 12,
    "question": "범의귀과의 라틴 과명은?",
    "choices": [
-    "Gentianaceae",
-    "Theaceae",
-    "Saxifragaceae",
-    "Berberidaceae",
-    "Rubiaceae"
+    "Asclepiadaceae",
+    "Combretaceae",
+    "Taxaceae",
+    "Umbelliferae",
+    "Saxifragaceae"
    ],
    "answer": "Saxifragaceae",
    "explanation": "범의귀과 = Saxifragaceae"
@@ -164,11 +164,11 @@
    "id": 13,
    "question": "측백나무과의 라틴 과명은?",
    "choices": [
-    "Araliaceae",
-    "Hypericaceae",
-    "Magnoliaceae",
     "Geraniaceae",
-    "Cupressaceae"
+    "Berberidaceae",
+    "Cupressaceae",
+    "Lardizabalaceae",
+    "Labiatae"
    ],
    "answer": "Cupressaceae",
    "explanation": "측백나무과 = Cupressaceae"
@@ -177,92 +177,92 @@
    "id": 14,
    "question": "phyllodulcin을(를) 함유하는 생약은?",
    "choices": [
-    "코카엽",
+    "디기탈리스엽",
     "감다",
     "센나엽",
-    "월귤엽",
-    "야보란디엽"
+    "우바우르시",
+    "월귤엽"
    ],
    "answer": "감다",
-   "explanation": "phyllodulcin = 감다의 dihydroisocoumarin ⓘ\n\n보기 풀이\n✔ 감다(Hydrangeae Folium Dulcis) = 범의귀과 Saxifragaceae, 잎 및 가지끝, 주성분 dihydroisocoumarin(감미 성분)\n✗ 월귤엽(Vitis Idaeae Folium) = 진달래과 Ericaceae, 잎(가열 건조), 주성분 phenolic glycoside(arbutin)\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside"
+   "explanation": "phyllodulcin = 감다의 dihydroisocoumarin ⓘ\n\n보기 풀이\n✔ 감다(Hydrangeae Folium Dulcis) = 범의귀과 Saxifragaceae, 잎 및 가지끝, 주성분 dihydroisocoumarin(감미 성분)\n✗ 월귤엽(Vitis Idaeae Folium) = 진달래과 Ericaceae, 잎(가열 건조), 주성분 phenolic glycoside(arbutin)\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)"
   },
   {
    "id": 15,
    "question": "hydrangenol을(를) 함유하는 생약은?",
    "choices": [
-    "청대",
-    "우바우르시",
-    "센나엽",
+    "측백엽",
+    "해총",
     "감다",
-    "코카엽"
+    "상엽",
+    "센나엽"
    ],
    "answer": "감다",
-   "explanation": "hydrangenol = 감다의 dihydroisocoumarin ⓘ\n\n보기 풀이\n✔ 감다(Hydrangeae Folium Dulcis) = 범의귀과 Saxifragaceae, 잎 및 가지끝, 주성분 dihydroisocoumarin(감미 성분)\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside\n✗ 청대(Indigo Pulverata Levis) = 마디풀과 Polygonaceae, 잎을 발효시켜 얻은 가루, 주성분 indigo계 색소"
+   "explanation": "hydrangenol = 감다의 dihydroisocoumarin ⓘ\n\n보기 풀이\n✔ 감다(Hydrangeae Folium Dulcis) = 범의귀과 Saxifragaceae, 잎 및 가지끝, 주성분 dihydroisocoumarin(감미 성분)\n✗ 측백엽(Thujae Orientalis Folium) = 측백나무과 Cupressaceae, 어린 가지와 잎, 주성분 diterpene(pinusolide)·flavone\n✗ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)\n✗ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside"
   },
   {
    "id": 16,
    "question": "thunberginol A~G을(를) 함유하는 생약은?",
    "choices": [
-    "우바우르시",
+    "청대",
+    "야보란디엽",
+    "디기탈리스엽",
     "감다",
-    "은행엽",
-    "센나엽",
     "해총"
    ],
    "answer": "감다",
-   "explanation": "thunberginol A~G = 감다의 dihydroisocoumarin ⓘ\n\n보기 풀이\n✔ 감다(Hydrangeae Folium Dulcis) = 범의귀과 Saxifragaceae, 잎 및 가지끝, 주성분 dihydroisocoumarin(감미 성분)\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside\n✗ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone"
+   "explanation": "thunberginol A~G = 감다의 dihydroisocoumarin ⓘ\n\n보기 풀이\n✔ 감다(Hydrangeae Folium Dulcis) = 범의귀과 Saxifragaceae, 잎 및 가지끝, 주성분 dihydroisocoumarin(감미 성분)\n✗ 청대(Indigo Pulverata Levis) = 마디풀과 Polygonaceae, 잎을 발효시켜 얻은 가루, 주성분 indigo계 색소\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)"
   },
   {
    "id": 17,
    "question": "감다의 성분으로 옳은 것은?",
    "choices": [
-    "indigo",
-    "6-O-acetylarbutin",
     "methylarbutin",
-    "ginkgetin",
+    "pinusolide",
+    "convallatoxin",
+    "nicotine",
     "phyllodulcin"
    ],
    "answer": "phyllodulcin",
-   "explanation": "phyllodulcin → 감다\nmethylarbutin → 우바우르시\nindigo → 청대\n6-O-acetylarbutin → 월귤엽\nginkgetin → 은행엽"
+   "explanation": "phyllodulcin → 감다\nconvallatoxin → 영란\nnicotine → 연초\nmethylarbutin → 우바우르시\npinusolide → 측백엽"
   },
   {
    "id": 18,
    "question": "convallatoxin을(를) 함유하는 생약은?",
    "choices": [
     "은행엽",
+    "디기탈리스엽",
+    "월귤엽",
     "해총",
-    "다엽",
-    "영란",
-    "야보란디엽"
+    "영란"
    ],
    "answer": "영란",
-   "explanation": "convallatoxin = 영란의 강심배당체\n\n보기 풀이\n✔ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)\n✗ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone"
+   "explanation": "convallatoxin = 영란의 강심배당체\n\n보기 풀이\n✔ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)\n✗ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 월귤엽(Vitis Idaeae Folium) = 진달래과 Ericaceae, 잎(가열 건조), 주성분 phenolic glycoside(arbutin)\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone"
   },
   {
    "id": 19,
    "question": "convallatoxol을(를) 함유하는 생약은?",
    "choices": [
     "디기탈리스엽",
+    "월귤엽",
     "영란",
-    "우바우르시",
-    "측백엽",
-    "해총"
+    "해총",
+    "상엽"
    ],
    "answer": "영란",
-   "explanation": "convallatoxol = 영란의 강심배당체\n\n보기 풀이\n✔ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)\n✗ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)\n✗ 측백엽(Thujae Orientalis Folium) = 측백나무과 Cupressaceae, 어린 가지와 잎, 주성분 diterpene(pinusolide)·flavone\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside"
+   "explanation": "convallatoxol = 영란의 강심배당체\n\n보기 풀이\n✔ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)\n✗ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)\n✗ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 월귤엽(Vitis Idaeae Folium) = 진달래과 Ericaceae, 잎(가열 건조), 주성분 phenolic glycoside(arbutin)\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)"
   },
   {
    "id": 20,
    "question": "convalloside을(를) 함유하는 생약은?",
    "choices": [
-    "해총",
+    "코카엽",
+    "야보란디엽",
     "영란",
-    "연초",
     "디기탈리스엽",
-    "측백엽"
+    "해총"
    ],
    "answer": "영란",
-   "explanation": "convalloside = 영란의 강심배당체\n\n보기 풀이\n✔ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)\n✗ 연초(Nicotianae Folium) = 가지과 Solanaceae, 잎, 주성분 pyridine alkaloid(nicotine)\n✗ 측백엽(Thujae Orientalis Folium) = 측백나무과 Cupressaceae, 어린 가지와 잎, 주성분 diterpene(pinusolide)·flavone"
+   "explanation": "convalloside = 영란의 강심배당체\n\n보기 풀이\n✔ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)\n✗ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid"
   }
  ]
 }

@@ -6,263 +6,263 @@
  "questions": [
   {
    "id": 1,
+   "question": "사향초의 주성분 계열은?",
+   "choices": [
+    "정유(phenol성 monoterpene)",
+    "flavonoid",
+    "secoiridoid",
+    "alkaloid(guanidine계)",
+    "sesquiterpenoid"
+   ],
+   "answer": "정유(phenol성 monoterpene)",
+   "explanation": "사향초 → 정유(phenol성 monoterpene): thymol, carvacrol, p-cymene, (+)-borneol"
+  },
+  {
+   "id": 2,
    "question": "삼백초의 주성분 계열은?",
    "choices": [
-    "tannin",
-    "정유(phenol성 monoterpene)",
     "lignan",
-    "cannabinoid",
-    "chromone·coumarin"
+    "정유(phenol성 monoterpene)",
+    "tannin",
+    "coumarin·sesquiterpene lactone",
+    "monoterpenoid(정유)"
    ],
    "answer": "lignan",
    "explanation": "삼백초 → lignan: sauchinone, manassantin A, manassantin B, saucernetin"
   },
   {
-   "id": 2,
+   "id": 3,
    "question": "상기생의 주성분 계열은?",
    "choices": [
+    "phenylethanoid glycoside",
+    "정유(elsholtziaketone)",
+    "정유(phenol성 monoterpene)",
     "coumarin·sesquiterpene lactone",
-    "flavonoid",
-    "sesquiterpenoid",
-    "tannin",
-    "piperidine alkaloid"
+    "flavonoid"
    ],
    "answer": "flavonoid",
    "explanation": "상기생 → flavonoid: avicularin, quercitrin, oleanolic acid, β-amyrin"
   },
   {
-   "id": 3,
+   "id": 4,
    "question": "석곡의 주성분 계열은?",
    "choices": [
-    "flavonoid",
-    "chromone·coumarin",
-    "flavonoid·정유(aldehyde)",
+    "tannin",
+    "naphthodianthrone",
     "sesquiterpene alkaloid",
-    "tannin"
+    "정유(phenol성 monoterpene)",
+    "정유(elsholtziaketone)"
    ],
    "answer": "sesquiterpene alkaloid",
    "explanation": "석곡 → sesquiterpene alkaloid: dendrobine, dendrine, dendramine, dendroside A~G"
   },
   {
-   "id": 4,
+   "id": 5,
    "question": "주성분이 sesquiterpene alkaloid인 생약은?",
    "choices": [
-    "향유",
+    "사향초",
+    "대계",
     "석곡",
     "애엽",
-    "당약",
-    "구절초"
+    "현초"
    ],
    "answer": "석곡",
-   "explanation": "보기 풀이\n✔ 석곡: sesquiterpene alkaloid\n✗ 구절초: flavonoid\n✗ 애엽: flavonoid(methoxyflavone)\n✗ 향유: 정유(elsholtziaketone)\n✗ 당약: secoiridoid"
+   "explanation": "보기 풀이\n✔ 석곡: sesquiterpene alkaloid\n✗ 애엽: flavonoid(methoxyflavone)\n✗ 대계: flavonoid·polyacetylene\n✗ 사향초: 정유(phenol성 monoterpene)\n✗ 현초: tannin"
   },
   {
-   "id": 5,
+   "id": 6,
    "question": "용규의 주성분 계열은?",
    "choices": [
-    "lignan",
-    "steroidal alkaloid",
     "naphthodianthrone",
     "정유(elsholtziaketone)",
-    "정유(perillaldehyde)"
+    "flavonoid(methoxyflavone)",
+    "chromone·coumarin",
+    "steroidal alkaloid"
    ],
    "answer": "steroidal alkaloid",
    "explanation": "용규 → steroidal alkaloid: solasodine, solamargine, solanine"
   },
   {
-   "id": 6,
+   "id": 7,
    "question": "주성분이 steroidal alkaloid인 생약은?",
    "choices": [
-    "박하",
-    "광곽향",
-    "대마",
-    "히페리시초",
-    "용규"
+    "사향초",
+    "용규",
+    "포공영",
+    "인진호",
+    "육종용"
    ],
    "answer": "용규",
-   "explanation": "보기 풀이\n✔ 용규: steroidal alkaloid\n✗ 박하: monoterpenoid(정유)\n✗ 히페리시초: naphthodianthrone\n✗ 대마: cannabinoid\n✗ 광곽향: sesquiterpenoid"
-  },
-  {
-   "id": 7,
-   "question": "다음 작용이 있는 생약은?\n— 진정작용·수면연장작용",
-   "choices": [
-    "포공영",
-    "구절초",
-    "애엽",
-    "청호",
-    "인진호"
-   ],
-   "answer": "구절초",
-   "explanation": "구절초: 진정작용·수면연장작용 (linarin)\n\n보기 풀이\n✔ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone"
+   "explanation": "보기 풀이\n✔ 용규: steroidal alkaloid\n✗ 사향초: 정유(phenol성 monoterpene)\n✗ 육종용: phenylethanoid glycoside\n✗ 인진호: chromone·coumarin\n✗ 포공영: sesquiterpenoid(guaianolide)·flavonoid"
   },
   {
    "id": 8,
+   "question": "다음 작용이 있는 생약은?\n— 진정작용·수면연장작용",
+   "choices": [
+    "구절초",
+    "청호",
+    "인진호",
+    "포공영",
+    "애엽"
+   ],
+   "answer": "구절초",
+   "explanation": "구절초: 진정작용·수면연장작용 (linarin)\n\n보기 풀이\n✔ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid"
+  },
+  {
+   "id": 9,
    "question": "구절초에서 다음 작용을 내는 성분은?\n— 진정작용·수면연장작용",
    "choices": [
-    "linarin",
+    "eupatilin·jaceosidin",
     "hispidulin 7-O-neohesperidoside",
     "desacetylmatricarin",
     "eupatilin",
-    "eupatilin·jaceosidin"
+    "linarin"
    ],
    "answer": "linarin",
    "explanation": "구절초 — 진정작용·수면연장작용: linarin"
   },
   {
-   "id": 9,
+   "id": 10,
    "question": "다음 작용이 있는 생약은?\n— 대식세포 활성화와 NO 생산 억제로 항염증",
    "choices": [
-    "포공영",
     "구절초",
-    "음양곽",
+    "애엽",
     "청호",
-    "애엽"
+    "인진호",
+    "포공영"
    ],
    "answer": "구절초",
-   "explanation": "구절초: 대식세포 활성화와 NO 생산 억제로 항염증 (linarin)\n\n보기 풀이\n✔ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
+   "explanation": "구절초: 대식세포 활성화와 NO 생산 억제로 항염증 (linarin)\n\n보기 풀이\n✔ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone"
   },
   {
-   "id": 10,
+   "id": 11,
    "question": "구절초에서 다음 작용을 내는 성분은?\n— 대식세포 활성화와 NO 생산 억제로 항염증",
    "choices": [
+    "capillarisin",
+    "scoparone·capillarisin",
     "pectolinarin",
-    "eupatilin·jaceosidin",
-    "linarin",
-    "eupatilin",
-    "hispidulin 7-O-neohesperidoside"
+    "hispidulin 7-O-neohesperidoside",
+    "linarin"
    ],
    "answer": "linarin",
    "explanation": "구절초 — 대식세포 활성화와 NO 생산 억제로 항염증: linarin"
   },
   {
-   "id": 11,
+   "id": 12,
    "question": "다음 작용이 있는 생약은?\n— CCl₄ 유도 간염에서 간보호",
    "choices": [
-    "구절초",
+    "인진호",
     "익모초",
-    "박하",
-    "마황",
-    "인진호"
+    "석곡",
+    "대마",
+    "구절초"
    ],
    "answer": "구절초",
-   "explanation": "구절초: CCl₄ 유도 간염에서 간보호\n\n보기 풀이\n✔ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)"
-  },
-  {
-   "id": 12,
-   "question": "다음 작용이 있는 생약은?\n— 열혈에 의한 출혈·토혈을 멎게 함(지혈)",
-   "choices": [
-    "대계",
-    "삼백초",
-    "당약",
-    "빈카",
-    "인진호"
-   ],
-   "answer": "대계",
-   "explanation": "대계: 열혈에 의한 출혈·토혈을 멎게 함(지혈)\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan"
+   "explanation": "구절초: CCl₄ 유도 간염에서 간보호\n\n보기 풀이\n✔ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid"
   },
   {
    "id": 13,
+   "question": "다음 작용이 있는 생약은?\n— 열혈에 의한 출혈·토혈을 멎게 함(지혈)",
+   "choices": [
+    "광곽향",
+    "인진호",
+    "로벨리아초",
+    "대계",
+    "백굴채"
+   ],
+   "answer": "대계",
+   "explanation": "대계: 열혈에 의한 출혈·토혈을 멎게 함(지혈)\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid"
+  },
+  {
+   "id": 14,
    "question": "다음 작용이 있는 생약은?\n— 개·고양이·토끼의 혈압을 내림",
    "choices": [
     "애엽",
     "대계",
-    "인진호",
     "청호",
-    "포공영"
-   ],
-   "answer": "대계",
-   "explanation": "대계: 개·고양이·토끼의 혈압을 내림\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)"
-  },
-  {
-   "id": 14,
-   "question": "다음 작용이 있는 생약은?\n— 알코올 간독성으로부터 간세포 보호",
-   "choices": [
-    "청호",
-    "대계",
     "포공영",
-    "광곽향",
-    "석곡"
+    "인진호"
    ],
    "answer": "대계",
-   "explanation": "대계: 알코올 간독성으로부터 간세포 보호 (hispidulin 7-O-neohesperidoside)\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid"
+   "explanation": "대계: 개·고양이·토끼의 혈압을 내림\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin"
   },
   {
    "id": 15,
+   "question": "다음 작용이 있는 생약은?\n— 알코올 간독성으로부터 간세포 보호",
+   "choices": [
+    "자소엽",
+    "대계",
+    "청호",
+    "포공영",
+    "히페리시초"
+   ],
+   "answer": "대계",
+   "explanation": "대계: 알코올 간독성으로부터 간세포 보호 (hispidulin 7-O-neohesperidoside)\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)"
+  },
+  {
+   "id": 16,
    "question": "대계에서 다음 작용을 내는 성분은?\n— 알코올 간독성으로부터 간세포 보호",
    "choices": [
-    "desacetylmatricarin",
+    "eupatilin·jaceosidin",
+    "scoparone·capillarisin",
     "hispidulin 7-O-neohesperidoside",
     "eupatilin",
-    "capillarisin",
-    "scoparone·capillarisin"
+    "capillarisin"
    ],
    "answer": "hispidulin 7-O-neohesperidoside",
    "explanation": "대계 — 알코올 간독성으로부터 간세포 보호: hispidulin 7-O-neohesperidoside"
   },
   {
-   "id": 16,
+   "id": 17,
    "question": "다음 작용이 있는 생약은?\n— polyacetylene류가 신경돌기 생성(neuritogenesis) 촉진",
    "choices": [
-    "포공영",
-    "청호",
-    "대계",
-    "인진호",
-    "대마"
-   ],
-   "answer": "대계",
-   "explanation": "대계: polyacetylene류가 신경돌기 생성(neuritogenesis) 촉진\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid"
-  },
-  {
-   "id": 17,
-   "question": "다음 작용이 있는 생약은?\n— streptozotocin 당뇨모델에서 항당뇨",
-   "choices": [
-    "청호",
-    "애엽",
     "석곡",
-    "인진호",
-    "대계"
+    "청호",
+    "백굴채",
+    "대계",
+    "인진호"
    ],
    "answer": "대계",
-   "explanation": "대계: streptozotocin 당뇨모델에서 항당뇨 (pectolinarin)\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid"
+   "explanation": "대계: polyacetylene류가 신경돌기 생성(neuritogenesis) 촉진\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid"
   },
   {
    "id": 18,
+   "question": "다음 작용이 있는 생약은?\n— streptozotocin 당뇨모델에서 항당뇨",
+   "choices": [
+    "인진호",
+    "포공영",
+    "청호",
+    "애엽",
+    "대계"
+   ],
+   "answer": "대계",
+   "explanation": "대계: streptozotocin 당뇨모델에서 항당뇨 (pectolinarin)\n\n보기 풀이\n✔ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone"
+  },
+  {
+   "id": 19,
    "question": "대계에서 다음 작용을 내는 성분은?\n— streptozotocin 당뇨모델에서 항당뇨",
    "choices": [
-    "pectolinarin",
-    "eupatilin·jaceosidin",
-    "capillarisin",
     "eupatilin",
-    "desacetylmatricarin"
+    "pectolinarin",
+    "capillarisin",
+    "desacetylmatricarin",
+    "scoparone·capillarisin"
    ],
    "answer": "pectolinarin",
    "explanation": "대계 — streptozotocin 당뇨모델에서 항당뇨: pectolinarin"
   },
   {
-   "id": 19,
+   "id": 20,
    "question": "다음 작용이 있는 생약은?\n— 진경작용(protopine > coptisine > chelidonine)",
    "choices": [
-    "히페리시초",
-    "박하",
+    "당약",
     "어성초",
-    "백굴채",
-    "상기생"
+    "광곽향",
+    "빈카",
+    "백굴채"
    ],
    "answer": "백굴채",
-   "explanation": "백굴채: 진경작용(protopine > coptisine > chelidonine) (protopine)\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid"
-  },
-  {
-   "id": 20,
-   "question": "다음 작용이 있는 생약은?\n— papaverine처럼 각종 평활근 억제, 중추 억제·약간의 진통·최면",
-   "choices": [
-    "용규",
-    "용아초",
-    "소계",
-    "백굴채",
-    "포공영"
-   ],
-   "answer": "백굴채",
-   "explanation": "백굴채: papaverine처럼 각종 평활근 억제, 중추 억제·약간의 진통·최면 (chelidonine)\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid"
+   "explanation": "백굴채: 진경작용(protopine > coptisine > chelidonine) (protopine)\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)"
   }
  ]
 }
