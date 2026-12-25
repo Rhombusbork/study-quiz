@@ -8,24 +8,24 @@
    "id": 1,
    "question": "자실의 기원식물(학명)은?",
    "choices": [
-    "Piper nigrum",
-    "Melia toosendan · Melia azedarach",
-    "Arctium lappa",
-    "Catalpa ovata",
-    "Zanthoxylum piperitum · Zanthoxylum schinifolium"
+    "Cornus officinalis",
+    "Dimocarpus longan",
+    "Amomum tsao-ko",
+    "Poncirus trifoliata",
+    "Catalpa ovata"
    ],
    "answer": "Catalpa ovata",
-   "explanation": "✔ 자실: 개오동나무(Catalpa ovata)\n✗ 천련자: 천련(Melia toosendan) · 멀구슬나무(Melia azedarach)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)\n✗ 후추: 후추(Piper nigrum)\n✗ 우방자: 우엉(Arctium lappa)"
+   "explanation": "✔ 자실: 개오동나무(Catalpa ovata)\n✗ 지실: 탱자나무(Poncirus trifoliata)\n✗ 산수유: 산수유나무(Cornus officinalis)\n✗ 용안육: 용안(Dimocarpus longan)\n✗ 초과: 초과(Amomum tsao-ko)"
   },
   {
    "id": 2,
    "question": "Catalpa ovata(개오동나무)에서 얻는 생약은?",
    "choices": [
-    "천련자",
-    "우방자",
-    "오미자",
     "자실",
-    "오수유"
+    "홉",
+    "귤핵",
+    "진피",
+    "팔각회향"
    ],
    "answer": "자실",
    "explanation": "개오동나무 Catalpa ovata → 자실 (열매)"
@@ -34,37 +34,37 @@
    "id": 3,
    "question": "자실(Catalpae Fructus)의 약용부위는?",
    "choices": [
-    "헛씨껍질(가종피)",
+    "잘 익은 구과(球果)",
+    "잘 익은 씨",
+    "덜 익은 열매를 연기에 쬔 것",
     "열매",
-    "잘 익은 열매 또는 씨의 덩어리",
-    "씨",
-    "잘 익은 열매껍질"
+    "잘 익은 열매껍질(과피)"
    ],
    "answer": "열매",
-   "explanation": "자실: 열매\n사인: 잘 익은 열매 또는 씨의 덩어리\n등피: 잘 익은 열매껍질\n용안육: 헛씨껍질(가종피)\n진피: 잘 익은 열매껍질"
+   "explanation": "자실: 열매\n홉: 잘 익은 구과(球果)\n산초: 잘 익은 열매껍질(과피)\n귤핵: 잘 익은 씨\n오매: 덜 익은 열매를 연기에 쬔 것"
   },
   {
    "id": 4,
    "question": "지구자의 기원식물(학명)은?",
    "choices": [
-    "Xanthium strumarium",
+    "Arctium lappa",
     "Hovenia dulcis",
-    "Humulus lupulus",
     "Zizyphus jujuba var. inermis · Zizyphus jujuba var. hoonensis",
-    "Silybum marianum"
+    "Rosa multiflora",
+    "Tribulus terrestris"
    ],
    "answer": "Hovenia dulcis",
-   "explanation": "✔ 지구자: 헛개나무(Hovenia dulcis)\n✗ 대추: 대추나무(Zizyphus jujuba var. inermis) · 보은대추나무(Zizyphus jujuba var. hoonensis)\n✗ 홉: 홉(Humulus lupulus)\n✗ 창이자: 도꼬마리(Xanthium strumarium)\n✗ 마리아엉겅퀴: 마리아엉겅퀴(Silybum marianum)"
+   "explanation": "✔ 지구자: 헛개나무(Hovenia dulcis)\n✗ 대추: 대추나무(Zizyphus jujuba var. inermis) · 보은대추나무(Zizyphus jujuba var. hoonensis)\n✗ 우방자: 우엉(Arctium lappa)\n✗ 영실: 찔레꽃(Rosa multiflora)\n✗ 백질려: 남가새(Tribulus terrestris)"
   },
   {
    "id": 5,
    "question": "Hovenia dulcis(헛개나무)에서 얻는 생약은?",
    "choices": [
-    "대추",
+    "초과",
     "우방자",
-    "익지",
-    "치자",
-    "지구자"
+    "소두구",
+    "지구자",
+    "연교"
    ],
    "answer": "지구자",
    "explanation": "헛개나무 Hovenia dulcis → 지구자 (열매자루가 달린 열매 또는 씨)"
@@ -73,36 +73,36 @@
    "id": 6,
    "question": "지구자(Hoveniae Semen seu Fructus)의 약용부위는?",
    "choices": [
-    "덜 익은 열매를 연기에 쬔 것",
-    "열매(헛열매, 위과)",
+    "잘 익은 열매에서 씨를 제거한 것(과육)",
     "잘 익은 열매",
-    "씨의 덩어리",
-    "열매자루가 달린 열매 또는 씨"
+    "잘 익은 열매껍질",
+    "열매자루가 달린 열매 또는 씨",
+    "덜 익은 열매"
    ],
    "answer": "열매자루가 달린 열매 또는 씨",
-   "explanation": "지구자: 열매자루가 달린 열매 또는 씨\n대추: 잘 익은 열매\n초두구: 씨의 덩어리\n오매: 덜 익은 열매를 연기에 쬔 것\n영실: 열매(헛열매, 위과)"
+   "explanation": "지구자: 열매자루가 달린 열매 또는 씨\n대추: 잘 익은 열매\n산수유: 잘 익은 열매에서 씨를 제거한 것(과육)\n지각: 덜 익은 열매\n우방자: 잘 익은 열매"
   },
   {
    "id": 7,
    "question": "청피의 기원식물(학명)은?",
    "choices": [
-    "Citrus aurantium · Citrus natsudaidai",
-    "Zanthoxylum piperitum · Zanthoxylum schinifolium",
     "Citrus aurantium subsp. amara",
+    "Citrus aurantium · Citrus natsudaidai",
     "Evodia rutaecarpa · Evodia rutaecarpa var. officinalis",
+    "Zanthoxylum piperitum · Zanthoxylum schinifolium",
     "Citrus unshiu · Citrus reticulata"
    ],
    "answer": "Citrus unshiu · Citrus reticulata",
-   "explanation": "✔ 청피: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 오수유: 오수유(Evodia rutaecarpa) · 석호(Evodia rutaecarpa var. officinalis)\n✗ 지각: 광귤나무(Citrus aurantium) · 하귤(Citrus natsudaidai)\n✗ 등피: 광귤나무(Citrus aurantium subsp. amara)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)"
+   "explanation": "✔ 청피: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 지각: 광귤나무(Citrus aurantium) · 하귤(Citrus natsudaidai)\n✗ 오수유: 오수유(Evodia rutaecarpa) · 석호(Evodia rutaecarpa var. officinalis)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)\n✗ 등피: 광귤나무(Citrus aurantium subsp. amara)"
   },
   {
    "id": 8,
    "question": "Citrus unshiu(귤나무)에서 얻는 생약은?",
    "choices": [
-    "지각",
     "청피",
+    "지각",
+    "오수유",
     "지실",
-    "산초",
     "등피"
    ],
    "answer": "청피",
@@ -112,37 +112,37 @@
    "id": 9,
    "question": "청피(Citri Unshiu Pericarpium Immaturus)의 약용부위는?",
    "choices": [
-    "덜 익은 열매",
-    "덜 익은 열매껍질",
-    "잘 익은 씨",
     "거의 익어 벌어지기 전의 열매",
-    "익지 않은 열매"
+    "잘 익은 열매",
+    "덜 익은 열매",
+    "익지 않은 열매",
+    "덜 익은 열매껍질"
    ],
    "answer": "덜 익은 열매껍질",
-   "explanation": "청피: 덜 익은 열매껍질\n지각: 덜 익은 열매\n귤핵: 잘 익은 씨\n오수유: 거의 익어 벌어지기 전의 열매\n지실: 익지 않은 열매"
+   "explanation": "청피: 덜 익은 열매껍질\n지각: 덜 익은 열매\n지실: 익지 않은 열매\n오수유: 거의 익어 벌어지기 전의 열매\n우방자: 잘 익은 열매"
   },
   {
    "id": 10,
    "question": "귤핵의 기원식물(학명)은?",
    "choices": [
-    "Zanthoxylum piperitum · Zanthoxylum schinifolium",
-    "Citrus aurantium · Citrus natsudaidai",
-    "Citrus unshiu · Citrus reticulata",
     "Poncirus trifoliata",
-    "Evodia rutaecarpa · Evodia rutaecarpa var. officinalis"
+    "Evodia rutaecarpa · Evodia rutaecarpa var. officinalis",
+    "Citrus unshiu · Citrus reticulata",
+    "Citrus aurantium · Citrus natsudaidai",
+    "Zanthoxylum piperitum · Zanthoxylum schinifolium"
    ],
    "answer": "Citrus unshiu · Citrus reticulata",
-   "explanation": "✔ 귤핵: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 지각: 광귤나무(Citrus aurantium) · 하귤(Citrus natsudaidai)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)\n✗ 지실: 탱자나무(Poncirus trifoliata)\n✗ 오수유: 오수유(Evodia rutaecarpa) · 석호(Evodia rutaecarpa var. officinalis)"
+   "explanation": "✔ 귤핵: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 지각: 광귤나무(Citrus aurantium) · 하귤(Citrus natsudaidai)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)\n✗ 오수유: 오수유(Evodia rutaecarpa) · 석호(Evodia rutaecarpa var. officinalis)\n✗ 지실: 탱자나무(Poncirus trifoliata)"
   },
   {
    "id": 11,
    "question": "Citrus unshiu(귤나무)에서 얻는 생약은?",
    "choices": [
-    "오수유",
     "지각",
+    "오수유",
+    "산초",
     "등피",
-    "귤핵",
-    "지실"
+    "귤핵"
    ],
    "answer": "귤핵",
    "explanation": "귤나무 Citrus unshiu → 귤핵 (잘 익은 씨)"
@@ -151,37 +151,36 @@
    "id": 12,
    "question": "귤핵(Citri Unshiu Semen)의 약용부위는?",
    "choices": [
-    "덜 익은 열매껍질",
     "거의 익어 벌어지기 전의 열매",
-    "잘 익은 열매껍질(과피)",
+    "익지 않은 열매",
     "잘 익은 씨",
+    "덜 익은 열매",
     "잘 익은 열매껍질"
    ],
    "answer": "잘 익은 씨",
-   "explanation": "귤핵: 잘 익은 씨\n진피: 잘 익은 열매껍질\n등피: 잘 익은 열매껍질\n오수유: 거의 익어 벌어지기 전의 열매\n청피: 덜 익은 열매껍질"
+   "explanation": "귤핵: 잘 익은 씨\n등피: 잘 익은 열매껍질\n진피: 잘 익은 열매껍질\n지실: 익지 않은 열매\n지각: 덜 익은 열매"
   },
   {
    "id": 13,
    "question": "등피의 기원식물(학명)은?",
    "choices": [
-    "Xanthium strumarium",
+    "Citrus aurantium subsp. amara",
     "Zanthoxylum piperitum · Zanthoxylum schinifolium",
     "Citrus unshiu · Citrus reticulata",
-    "Evodia rutaecarpa · Evodia rutaecarpa var. officinalis",
-    "Citrus aurantium subsp. amara"
+    "Poncirus trifoliata"
    ],
    "answer": "Citrus aurantium subsp. amara",
-   "explanation": "✔ 등피: 광귤나무(Citrus aurantium subsp. amara)\n✗ 오수유: 오수유(Evodia rutaecarpa) · 석호(Evodia rutaecarpa var. officinalis)\n✗ 청피: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)\n✗ 창이자: 도꼬마리(Xanthium strumarium)"
+   "explanation": "✔ 등피: 광귤나무(Citrus aurantium subsp. amara)\n✗ 지실: 탱자나무(Poncirus trifoliata)\n✗ 청피: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 진피: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 산초: 초피나무(Zanthoxylum piperitum) · 산초나무(Zanthoxylum schinifolium)"
   },
   {
    "id": 14,
    "question": "Citrus aurantium subsp. amara(광귤나무)에서 얻는 생약은?",
    "choices": [
-    "청피",
+    "산초",
+    "오수유",
     "등피",
     "진피",
-    "귤핵",
-    "지실"
+    "청피"
    ],
    "answer": "등피",
    "explanation": "광귤나무 Citrus aurantium subsp. amara → 등피 (잘 익은 열매껍질)"
@@ -190,24 +189,24 @@
    "id": 15,
    "question": "등피(Aurantii Pericarpium)의 약용부위는?",
    "choices": [
-    "익지 않은 열매",
-    "잘 익은 씨",
-    "잘 익은 열매껍질",
     "열매",
-    "덜 익은 열매"
+    "거의 익어 벌어지기 전의 열매",
+    "덜 익은 열매",
+    "익지 않은 열매",
+    "잘 익은 열매껍질"
    ],
    "answer": "잘 익은 열매껍질",
-   "explanation": "등피: 잘 익은 열매껍질\n지실: 익지 않은 열매\n지각: 덜 익은 열매\n귤핵: 잘 익은 씨\n백질려: 열매"
+   "explanation": "등피: 잘 익은 열매껍질\n지각: 덜 익은 열매\n지실: 익지 않은 열매\n오수유: 거의 익어 벌어지기 전의 열매\n사군자: 열매"
   },
   {
    "id": 16,
    "question": "Citrus aurantium(광귤나무)에서 얻는 생약은?",
    "choices": [
+    "귤핵",
+    "산초",
     "청피",
-    "진피",
-    "지실",
-    "지각",
-    "산초"
+    "오수유",
+    "지각"
    ],
    "answer": "지각",
    "explanation": "광귤나무 Citrus aurantium → 지각 (덜 익은 열매)"
@@ -216,37 +215,37 @@
    "id": 17,
    "question": "지각(Aurantii Fructus Immaturus)의 약용부위는?",
    "choices": [
-    "잘 익은 열매껍질",
-    "잘 익은 씨",
     "덜 익은 열매",
-    "헛씨껍질(가종피)",
-    "덜 익은 열매껍질"
+    "덜 익은 열매껍질",
+    "잘 익은 씨",
+    "잘 익은 열매껍질",
+    "잘 익은 열매껍질(과피)"
    ],
    "answer": "덜 익은 열매",
-   "explanation": "지각: 덜 익은 열매\n청피: 덜 익은 열매껍질\n등피: 잘 익은 열매껍질\n귤핵: 잘 익은 씨\n진피: 잘 익은 열매껍질"
+   "explanation": "지각: 덜 익은 열매\n청피: 덜 익은 열매껍질\n진피: 잘 익은 열매껍질\n산초: 잘 익은 열매껍질(과피)\n등피: 잘 익은 열매껍질"
   },
   {
    "id": 18,
    "question": "백질려의 기원식물(학명)은?",
    "choices": [
-    "Capsicum annuum",
-    "Citrus unshiu · Citrus reticulata",
-    "Prunus mume",
-    "Tribulus terrestris",
-    "Triticum aestivum"
+    "Forsythia viridissima · Forsythia suspensa",
+    "Melia toosendan · Melia azedarach",
+    "Xanthium strumarium",
+    "Foeniculum vulgare",
+    "Tribulus terrestris"
    ],
    "answer": "Tribulus terrestris",
-   "explanation": "✔ 백질려: 남가새(Tribulus terrestris)\n✗ 오매: 매실나무(Prunus mume)\n✗ 진피: 귤나무(Citrus unshiu) · 귤나무(Citrus reticulata)\n✗ 고추: 고추(Capsicum annuum)\n✗ 부소맥: 밀(Triticum aestivum)"
+   "explanation": "✔ 백질려: 남가새(Tribulus terrestris)\n✗ 천련자: 천련(Melia toosendan) · 멀구슬나무(Melia azedarach)\n✗ 회향: 회향(Foeniculum vulgare)\n✗ 창이자: 도꼬마리(Xanthium strumarium)\n✗ 연교: 의성개나리(Forsythia viridissima) · 연교(중국개나리)(Forsythia suspensa)"
   },
   {
    "id": 19,
    "question": "Tribulus terrestris(남가새)에서 얻는 생약은?",
    "choices": [
-    "백질려",
-    "자실",
-    "사상자",
-    "회향",
-    "홉"
+    "대추",
+    "홉",
+    "초과",
+    "예지자",
+    "백질려"
    ],
    "answer": "백질려",
    "explanation": "남가새 Tribulus terrestris → 백질려 (열매)"
@@ -255,14 +254,14 @@
    "id": 20,
    "question": "백질려(Tribuli Fructus)의 약용부위는?",
    "choices": [
-    "잘 익은 구과(球果)",
-    "열매자루가 달린 열매 또는 씨",
+    "씨의 덩어리",
+    "덜 익은 열매껍질",
     "잘 익은 열매껍질",
     "열매",
-    "덜 익은 열매를 연기에 쬔 것"
+    "열매자루가 달린 열매 또는 씨"
    ],
    "answer": "열매",
-   "explanation": "백질려: 열매\n진피: 잘 익은 열매껍질\n지구자: 열매자루가 달린 열매 또는 씨\n오매: 덜 익은 열매를 연기에 쬔 것\n홉: 잘 익은 구과(球果)"
+   "explanation": "백질려: 열매\n청피: 덜 익은 열매껍질\n초두구: 씨의 덩어리\n등피: 잘 익은 열매껍질\n지구자: 열매자루가 달린 열매 또는 씨"
   }
  ]
 }

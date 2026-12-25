@@ -8,11 +8,11 @@
    "id": 1,
    "question": "저근백피(Ailanthi Radicis Cortex)의 과명은?",
    "choices": [
-    "박주가리과 Asclepiadaceae",
-    "운향과 Rutaceae",
-    "뽕나무과 Moraceae",
     "소태나무과 Simaroubaceae",
-    "석류나무과 Punicaceae"
+    "두충과 Eucommiaceae",
+    "꼭두서니과 Rubiaceae",
+    "운향과 Rutaceae",
+    "두릅나무과 Araliaceae"
    ],
    "answer": "소태나무과 Simaroubaceae",
    "explanation": "저근백피 → 소태나무과 Simaroubaceae\n같은 과(중간 범위): 고목, 저근백피"
@@ -21,23 +21,23 @@
    "id": 2,
    "question": "다음 중 소태나무과 Simaroubaceae 생약은?",
    "choices": [
-    "해동피",
+    "키나피",
     "저근백피",
-    "고련피",
+    "카스카라사그라다피",
     "상백피",
-    "프랑굴라피"
+    "백선피"
    ],
    "answer": "저근백피",
-   "explanation": "보기 풀이\n✔ 저근백피 = 소태나무과 Simaroubaceae\n✗ 해동피 = 두릅나무과 Araliaceae\n✗ 프랑굴라피 = 갈매나무과 Rhamnaceae\n✗ 고련피 = 멀구슬나무과 Meliaceae\n✗ 상백피 = 뽕나무과 Moraceae"
+   "explanation": "보기 풀이\n✔ 저근백피 = 소태나무과 Simaroubaceae\n✗ 카스카라사그라다피 = 갈매나무과 Rhamnaceae\n✗ 상백피 = 뽕나무과 Moraceae\n✗ 백선피 = 운향과 Rutaceae\n✗ 키나피 = 꼭두서니과 Rubiaceae"
   },
   {
    "id": 3,
    "question": "카스카라사그라다피(Rhamni Purshianae Cortex)의 과명은?",
    "choices": [
+    "녹나무과 Lauraceae",
     "갈매나무과 Rhamnaceae",
-    "두충과 Eucommiaceae",
-    "꼭두서니과 Rubiaceae",
     "두릅나무과 Araliaceae",
+    "주목과 Taxaceae",
     "운향과 Rutaceae"
    ],
    "answer": "갈매나무과 Rhamnaceae",
@@ -47,24 +47,24 @@
    "id": 4,
    "question": "다음 중 갈매나무과 Rhamnaceae 생약은?",
    "choices": [
+    "두충",
+    "요힘베피",
+    "고련피",
     "석류피",
-    "저근백피",
-    "계피",
-    "키나피",
     "카스카라사그라다피"
    ],
    "answer": "카스카라사그라다피",
-   "explanation": "보기 풀이\n✔ 카스카라사그라다피 = 갈매나무과 Rhamnaceae\n✗ 석류피 = 석류나무과 Punicaceae\n✗ 저근백피 = 소태나무과 Simaroubaceae\n✗ 계피 = 녹나무과 Lauraceae\n✗ 키나피 = 꼭두서니과 Rubiaceae"
+   "explanation": "보기 풀이\n✔ 카스카라사그라다피 = 갈매나무과 Rhamnaceae\n✗ 고련피 = 멀구슬나무과 Meliaceae\n✗ 석류피 = 석류나무과 Punicaceae\n✗ 요힘베피 = 꼭두서니과 Rubiaceae\n✗ 두충 = 두충과 Eucommiaceae"
   },
   {
    "id": 5,
    "question": "프랑굴라피(Frangulae Cortex)의 과명은?",
    "choices": [
-    "두충과 Eucommiaceae",
-    "운향과 Rutaceae",
-    "작약과 Paeoniaceae",
+    "멀구슬나무과 Meliaceae",
+    "목련과 Magnoliaceae",
     "꼭두서니과 Rubiaceae",
-    "갈매나무과 Rhamnaceae"
+    "갈매나무과 Rhamnaceae",
+    "운향과 Rutaceae"
    ],
    "answer": "갈매나무과 Rhamnaceae",
    "explanation": "프랑굴라피 → 갈매나무과 Rhamnaceae\n같은 과(중간 범위): 대추, 지구자, 카스카라사그라다피, 프랑굴라피"
@@ -73,24 +73,24 @@
    "id": 6,
    "question": "다음 중 갈매나무과 Rhamnaceae 생약은?",
    "choices": [
-    "해동피",
+    "목단피",
     "프랑굴라피",
-    "석류피",
-    "오가피",
-    "백선피"
+    "저근백피",
+    "해동피",
+    "상백피"
    ],
    "answer": "프랑굴라피",
-   "explanation": "보기 풀이\n✔ 프랑굴라피 = 갈매나무과 Rhamnaceae\n✗ 해동피 = 두릅나무과 Araliaceae\n✗ 오가피 = 두릅나무과 Araliaceae\n✗ 석류피 = 석류나무과 Punicaceae\n✗ 백선피 = 운향과 Rutaceae"
+   "explanation": "보기 풀이\n✔ 프랑굴라피 = 갈매나무과 Rhamnaceae\n✗ 목단피 = 작약과 Paeoniaceae\n✗ 저근백피 = 소태나무과 Simaroubaceae\n✗ 상백피 = 뽕나무과 Moraceae\n✗ 해동피 = 두릅나무과 Araliaceae"
   },
   {
    "id": 7,
    "question": "콘두란고피(Condurango Cortex)의 과명은?",
    "choices": [
-    "박주가리과 Asclepiadaceae",
-    "소태나무과 Simaroubaceae",
-    "두충과 Eucommiaceae",
-    "녹나무과 Lauraceae",
-    "두릅나무과 Araliaceae"
+    "갈매나무과 Rhamnaceae",
+    "뽕나무과 Moraceae",
+    "주목과 Taxaceae",
+    "두릅나무과 Araliaceae",
+    "박주가리과 Asclepiadaceae"
    ],
    "answer": "박주가리과 Asclepiadaceae",
    "explanation": "콘두란고피 → 박주가리과 Asclepiadaceae\n같은 과(중간 범위): 콘두란고피"
@@ -99,24 +99,24 @@
    "id": 8,
    "question": "다음 중 박주가리과 Asclepiadaceae 생약은?",
    "choices": [
-    "오가피",
+    "주목",
     "두충",
-    "콘두란고피",
-    "후박",
-    "상백피"
+    "카스카라사그라다피",
+    "목단피",
+    "콘두란고피"
    ],
    "answer": "콘두란고피",
-   "explanation": "보기 풀이\n✔ 콘두란고피 = 박주가리과 Asclepiadaceae\n✗ 두충 = 두충과 Eucommiaceae\n✗ 후박 = 목련과 Magnoliaceae\n✗ 상백피 = 뽕나무과 Moraceae\n✗ 오가피 = 두릅나무과 Araliaceae"
+   "explanation": "보기 풀이\n✔ 콘두란고피 = 박주가리과 Asclepiadaceae\n✗ 카스카라사그라다피 = 갈매나무과 Rhamnaceae\n✗ 주목 = 주목과 Taxaceae\n✗ 두충 = 두충과 Eucommiaceae\n✗ 목단피 = 작약과 Paeoniaceae"
   },
   {
    "id": 9,
    "question": "해동피(Kalopanacis Cortex)의 과명은?",
    "choices": [
-    "소태나무과 Simaroubaceae",
-    "작약과 Paeoniaceae",
-    "갈매나무과 Rhamnaceae",
+    "석류나무과 Punicaceae",
     "뽕나무과 Moraceae",
-    "두릅나무과 Araliaceae"
+    "두릅나무과 Araliaceae",
+    "작약과 Paeoniaceae",
+    "꼭두서니과 Rubiaceae"
    ],
    "answer": "두릅나무과 Araliaceae",
    "explanation": "해동피 → 두릅나무과 Araliaceae\n같은 과(중간 범위): 오가피, 해동피"
@@ -125,24 +125,24 @@
    "id": 10,
    "question": "다음 중 두릅나무과 Araliaceae 생약은?",
    "choices": [
-    "주목",
-    "저근백피",
+    "해동피",
+    "두충",
     "상백피",
-    "백선피",
-    "해동피"
+    "요힘베피",
+    "고련피"
    ],
    "answer": "해동피",
-   "explanation": "보기 풀이\n✔ 해동피 = 두릅나무과 Araliaceae\n✗ 주목 = 주목과 Taxaceae\n✗ 백선피 = 운향과 Rutaceae\n✗ 저근백피 = 소태나무과 Simaroubaceae\n✗ 상백피 = 뽕나무과 Moraceae"
+   "explanation": "보기 풀이\n✔ 해동피 = 두릅나무과 Araliaceae\n✗ 요힘베피 = 꼭두서니과 Rubiaceae\n✗ 고련피 = 멀구슬나무과 Meliaceae\n✗ 두충 = 두충과 Eucommiaceae\n✗ 상백피 = 뽕나무과 Moraceae"
   },
   {
    "id": 11,
    "question": "박주가리과의 라틴 과명은?",
    "choices": [
-    "Piperaceae",
-    "Cannabaceae",
-    "Eucommiaceae",
+    "Sapindaceae",
+    "Paeoniaceae",
+    "Orobanchaceae",
     "Asclepiadaceae",
-    "Liliaceae"
+    "Oleaceae"
    ],
    "answer": "Asclepiadaceae",
    "explanation": "박주가리과 = Asclepiadaceae"
@@ -151,11 +151,11 @@
    "id": 12,
    "question": "석류나무과의 라틴 과명은?",
    "choices": [
+    "Liliaceae",
+    "Lardizabalaceae",
     "Punicaceae",
-    "Moraceae",
-    "Compositae",
-    "Meliaceae",
-    "Orchidaceae"
+    "Berberidaceae",
+    "Piperaceae"
    ],
    "answer": "Punicaceae",
    "explanation": "석류나무과 = Punicaceae"
@@ -164,11 +164,11 @@
    "id": 13,
    "question": "작약과의 라틴 과명은?",
    "choices": [
-    "Rhamnaceae",
-    "Ephedraceae",
-    "Myrtaceae",
     "Paeoniaceae",
-    "Liliaceae"
+    "Punicaceae",
+    "Orobanchaceae",
+    "Geraniaceae",
+    "Saururaceae"
    ],
    "answer": "Paeoniaceae",
    "explanation": "작약과 = Paeoniaceae"
@@ -177,92 +177,92 @@
    "id": 14,
    "question": "astragalin을(를) 함유하는 생약은?",
    "choices": [
-    "코카엽",
-    "측백엽",
+    "영란",
+    "디기탈리스엽",
+    "다엽",
     "상엽",
-    "해총",
-    "다엽"
+    "은행엽"
    ],
    "answer": "상엽",
-   "explanation": "astragalin = 상엽의 flavonoid\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 측백엽(Thujae Orientalis Folium) = 측백나무과 Cupressaceae, 어린 가지와 잎, 주성분 diterpene(pinusolide)·flavone"
+   "explanation": "astragalin = 상엽의 flavonoid\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone\n✗ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)"
   },
   {
    "id": 15,
    "question": "scopolin을(를) 함유하는 생약은?",
    "choices": [
-    "코카엽",
-    "측백엽",
+    "우바우르시",
     "연초",
     "상엽",
-    "월귤엽"
+    "감다",
+    "측백엽"
    ],
    "answer": "상엽",
-   "explanation": "scopolin = 상엽의 coumarin\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 측백엽(Thujae Orientalis Folium) = 측백나무과 Cupressaceae, 어린 가지와 잎, 주성분 diterpene(pinusolide)·flavone\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 월귤엽(Vitis Idaeae Folium) = 진달래과 Ericaceae, 잎(가열 건조), 주성분 phenolic glycoside(arbutin)\n✗ 연초(Nicotianae Folium) = 가지과 Solanaceae, 잎, 주성분 pyridine alkaloid(nicotine)"
+   "explanation": "scopolin = 상엽의 coumarin\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 감다(Hydrangeae Folium Dulcis) = 범의귀과 Saxifragaceae, 잎 및 가지끝, 주성분 dihydroisocoumarin(감미 성분)\n✗ 연초(Nicotianae Folium) = 가지과 Solanaceae, 잎, 주성분 pyridine alkaloid(nicotine)\n✗ 측백엽(Thujae Orientalis Folium) = 측백나무과 Cupressaceae, 어린 가지와 잎, 주성분 diterpene(pinusolide)·flavone\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside"
   },
   {
    "id": 16,
    "question": "skimmin을(를) 함유하는 생약은?",
    "choices": [
-    "우바우르시",
     "은행엽",
-    "청대",
+    "우바우르시",
     "측백엽",
+    "야보란디엽",
     "상엽"
    ],
    "answer": "상엽",
-   "explanation": "skimmin = 상엽의 coumarin\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 청대(Indigo Pulverata Levis) = 마디풀과 Polygonaceae, 잎을 발효시켜 얻은 가루, 주성분 indigo계 색소\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone\n✗ 측백엽(Thujae Orientalis Folium) = 측백나무과 Cupressaceae, 어린 가지와 잎, 주성분 diterpene(pinusolide)·flavone"
+   "explanation": "skimmin = 상엽의 coumarin\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 측백엽(Thujae Orientalis Folium) = 측백나무과 Cupressaceae, 어린 가지와 잎, 주성분 diterpene(pinusolide)·flavone\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone"
   },
   {
    "id": 17,
    "question": "상엽의 성분으로 옳은 것은?",
    "choices": [
+    "theaflavin",
     "pinusolide",
-    "convallatoxin",
-    "astragalin",
-    "sennoside A~B",
-    "theaflavin"
+    "cinnamoylcocaine",
+    "phyllodulcin",
+    "astragalin"
    ],
    "answer": "astragalin",
-   "explanation": "astragalin → 상엽\nsennoside A~B → 센나엽\nconvallatoxin → 영란\npinusolide → 측백엽\ntheaflavin → 다엽"
+   "explanation": "astragalin → 상엽\ntheaflavin → 다엽\ncinnamoylcocaine → 코카엽\nphyllodulcin → 감다\npinusolide → 측백엽"
   },
   {
    "id": 18,
    "question": "azedarachin A~C을(를) 함유하는 생약은?",
    "choices": [
-    "저근백피",
-    "목단피",
-    "석류피",
+    "콘두란고피",
     "고련피",
-    "오가피"
+    "키나피",
+    "두충",
+    "상백피"
    ],
    "answer": "고련피",
-   "explanation": "azedarachin A~C = 고련피의 limonoid ⓘ\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)"
+   "explanation": "azedarachin A~C = 고련피의 limonoid ⓘ\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)"
   },
   {
    "id": 19,
    "question": "salannin을(를) 함유하는 생약은?",
    "choices": [
-    "계피",
-    "카스카라사그라다피",
-    "저근백피",
+    "석류피",
+    "해동피",
+    "오가피",
     "고련피",
-    "오가피"
+    "키나피"
    ],
    "answer": "고련피",
-   "explanation": "salannin = 고련피의 limonoid ⓘ\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)"
+   "explanation": "salannin = 고련피의 limonoid ⓘ\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid"
   },
   {
    "id": 20,
    "question": "nimbolinin B을(를) 함유하는 생약은?",
    "choices": [
-    "콘두란고피",
-    "석류피",
     "고련피",
-    "주목",
-    "황백"
+    "두충",
+    "석류피",
+    "프랑굴라피",
+    "콘두란고피"
    ],
    "answer": "고련피",
-   "explanation": "nimbolinin B = 고련피의 limonoid ⓘ\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin"
+   "explanation": "nimbolinin B = 고련피의 limonoid ⓘ\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan"
   }
  ]
 }

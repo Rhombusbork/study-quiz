@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-143",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 화·목류",
+ "title": "143. ② 기원·약용부위 · 화류~목류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "감국의 기원식물(학명)은?",
+   "choices": [
+    "Matricaria chamomilla",
+    "Inula japonica · Inula britannica",
+    "Artemisia cina",
+    "Chrysanthemum indicum",
+    "Carthamus tinctorius"
+   ],
+   "answer": "Chrysanthemum indicum",
+   "explanation": "✔ 감국: 감국(Chrysanthemum indicum)\n✗ 카모밀라: 카밀레(Matricaria chamomilla)\n✗ 선복화: 금불초(Inula japonica) · 구아선복화(Inula britannica)\n✗ 홍화: 잇꽃(Carthamus tinctorius)\n✗ 시나화: 시나(Artemisia cina)"
+  },
+  {
+   "id": 2,
+   "question": "Chrysanthemum indicum에서 얻는 생약은?",
+   "choices": [
+    "카모밀라",
+    "감국",
+    "시나화",
+    "제충국",
+    "선복화"
+   ],
+   "answer": "감국",
+   "explanation": "감국 Chrysanthemum indicum → 감국 (꽃(두상화))"
+  },
+  {
+   "id": 3,
+   "question": "감국(Chrysanthemi Indici Flos)의 약용부위는?",
+   "choices": [
+    "잎 및 어린줄기",
+    "열매",
+    "잘 익은 열매(쓰기 전까지 삭과 안에 든 채)",
+    "꽃(두상화)",
+    "잘 익은 열매"
+   ],
+   "answer": "꽃(두상화)",
+   "explanation": "감국: 꽃(두상화)\n마리아엉겅퀴: 열매\n우방자: 잘 익은 열매\n창이자: 잘 익은 열매\n애엽: 잎 및 어린줄기"
+  },
+  {
+   "id": 4,
+   "question": "금은화의 기원식물(학명)은?",
+   "choices": [
+    "Carthamus tinctorius",
+    "Chrysanthemum indicum",
+    "Syzygium aromaticum",
+    "Matricaria chamomilla",
+    "Lonicera japonica"
+   ],
+   "answer": "Lonicera japonica",
+   "explanation": "✔ 금은화: 인동덩굴(Lonicera japonica)\n✗ 홍화: 잇꽃(Carthamus tinctorius)\n✗ 카모밀라: 카밀레(Matricaria chamomilla)\n✗ 감국: 감국(Chrysanthemum indicum)\n✗ 정향: 정향나무(Syzygium aromaticum)"
+  },
+  {
+   "id": 5,
+   "question": "Lonicera japonica(인동덩굴)에서 얻는 생약은?",
+   "choices": [
+    "금은화",
+    "시나화",
+    "원화",
+    "형개",
+    "신이"
+   ],
+   "answer": "금은화",
+   "explanation": "인동덩굴 Lonicera japonica → 금은화 (꽃봉오리 또는 막 피기 시작한 꽃)"
+  },
+  {
+   "id": 6,
+   "question": "금은화(Lonicerae Flos)의 약용부위는?",
+   "choices": [
+    "줄기껍질(그대로 또는 주피를 약간 제거)",
+    "잎",
+    "나무줄기의 심재",
+    "꽃봉오리 또는 막 피기 시작한 꽃",
+    "잘 익은 열매(쓰기 전까지 삭과 안에 든 채)"
+   ],
+   "answer": "꽃봉오리 또는 막 피기 시작한 꽃",
+   "explanation": "금은화: 꽃봉오리 또는 막 피기 시작한 꽃\n자단향: 나무줄기의 심재\n은행엽: 잎\n계피: 줄기껍질(그대로 또는 주피를 약간 제거)\n연초: 잎"
+  },
+  {
+   "id": 7,
+   "question": "선복화의 기원식물(학명)은?",
+   "choices": [
+    "Carthamus tinctorius",
+    "Matricaria chamomilla",
+    "Artemisia cina",
+    "Chrysanthemum cinerariaefolium",
+    "Inula japonica · Inula britannica"
+   ],
+   "answer": "Inula japonica · Inula britannica",
+   "explanation": "✔ 선복화: 금불초(Inula japonica) · 구아선복화(Inula britannica)\n✗ 카모밀라: 카밀레(Matricaria chamomilla)\n✗ 시나화: 시나(Artemisia cina)\n✗ 제충국: 제충국(Chrysanthemum cinerariaefolium)\n✗ 홍화: 잇꽃(Carthamus tinctorius) ⓘ"
+  },
+  {
+   "id": 8,
+   "question": "Inula japonica(금불초)에서 얻는 생약은?",
+   "choices": [
+    "감국",
+    "선복화",
+    "시나화",
+    "카모밀라",
+    "제충국"
+   ],
+   "answer": "선복화",
+   "explanation": "금불초 Inula japonica → 선복화 (꽃)"
+  },
+  {
+   "id": 9,
+   "question": "선복화(Inulae Flos)의 약용부위는?",
+   "choices": [
+    "잘 익은 열매",
+    "잎 및 어린줄기",
+    "열매",
+    "꽃",
+    "잎(60℃ 이하에서 말리고 잎자루·주맥 제거)"
+   ],
+   "answer": "꽃",
+   "explanation": "선복화: 꽃\n창이자: 잘 익은 열매\n애엽: 잎 및 어린줄기\n연교: 열매\n디기탈리스엽: 잎(60℃ 이하에서 말리고 잎자루·주맥 제거)"
+  },
+  {
+   "id": 10,
+   "question": "원화의 기원식물(학명)은?",
+   "choices": [
+    "Syzygium aromaticum",
+    "Carthamus tinctorius",
+    "Matricaria chamomilla",
+    "Artemisia cina",
+    "Daphne genkwa"
+   ],
+   "answer": "Daphne genkwa",
+   "explanation": "✔ 원화: 팥꽃나무(Daphne genkwa)\n✗ 홍화: 잇꽃(Carthamus tinctorius)\n✗ 시나화: 시나(Artemisia cina)\n✗ 카모밀라: 카밀레(Matricaria chamomilla)\n✗ 정향: 정향나무(Syzygium aromaticum)"
+  },
+  {
+   "id": 11,
+   "question": "Daphne genkwa(팥꽃나무)에서 얻는 생약은?",
+   "choices": [
+    "정향",
+    "카모밀라",
+    "원화",
+    "선복화",
+    "신이"
+   ],
+   "answer": "원화",
+   "explanation": "팥꽃나무 Daphne genkwa → 원화 (꽃봉오리)"
+  },
+  {
+   "id": 12,
+   "question": "원화(Genkwa Flos)의 약용부위는?",
+   "choices": [
+    "나무줄기의 심재",
+    "열매",
+    "작은 잎",
+    "꽃봉오리",
+    "덜 익은 열매껍질"
+   ],
+   "answer": "꽃봉오리",
+   "explanation": "원화: 꽃봉오리\n청피: 덜 익은 열매껍질\n천련자: 열매\n야보란디엽: 작은 잎\n자단향: 나무줄기의 심재"
+  },
+  {
+   "id": 13,
+   "question": "형개의 기원식물(학명)은?",
+   "choices": [
+    "Schizonepeta tenuifolia",
+    "Carthamus tinctorius",
+    "Prunella vulgaris var. lilacina",
+    "Crocus sativus",
+    "Daphne genkwa"
+   ],
+   "answer": "Schizonepeta tenuifolia",
+   "explanation": "✔ 형개: 형개(Schizonepeta tenuifolia)\n✗ 하고초: 꿀풀(Prunella vulgaris var. lilacina)\n✗ 홍화: 잇꽃(Carthamus tinctorius)\n✗ 사프란: 사프란(Crocus sativus)\n✗ 원화: 팥꽃나무(Daphne genkwa)"
+  },
+  {
+   "id": 14,
+   "question": "Schizonepeta tenuifolia에서 얻는 생약은?",
+   "choices": [
+    "하고초",
+    "신이",
+    "형개",
+    "감국",
+    "선복화"
+   ],
+   "answer": "형개",
+   "explanation": "형개 Schizonepeta tenuifolia → 형개 (이삭(꽃이삭))"
+  },
+  {
+   "id": 15,
+   "question": "형개(Schizonepetae Spica)의 약용부위는?",
+   "choices": [
+    "잎",
+    "씨의 덩어리",
+    "열매",
+    "이삭(꽃이삭)",
+    "줄기껍질"
+   ],
+   "answer": "이삭(꽃이삭)",
+   "explanation": "형개: 이삭(꽃이삭)\n해동피: 줄기껍질\n연초: 잎\n익지: 열매\n초두구: 씨의 덩어리"
+  },
+  {
+   "id": 16,
+   "question": "백단향의 기원식물(학명)은?",
+   "choices": [
+    "Caesalpinia sappan",
+    "Pterocarpus santalinus",
+    "Uncaria sinensis · Uncaria rhynchophylla",
+    "Santalum album",
+    "Aquilaria agallocha"
+   ],
+   "answer": "Santalum album",
+   "explanation": "✔ 백단향: 백단(Santalum album)\n✗ 소목: 소목(Caesalpinia sappan)\n✗ 침향: 침향나무(Aquilaria agallocha)\n✗ 조구등: 화구등(Uncaria sinensis) · 조구등(Uncaria rhynchophylla)\n✗ 자단향: 자단(Pterocarpus santalinus)"
+  },
+  {
+   "id": 17,
+   "question": "Santalum album(백단)에서 얻는 생약은?",
+   "choices": [
+    "목통",
+    "침향",
+    "고목",
+    "백단향",
+    "조구등"
+   ],
+   "answer": "백단향",
+   "explanation": "백단 Santalum album → 백단향 (나무줄기의 심재)"
+  },
+  {
+   "id": 18,
+   "question": "백단향(Santali Albi Lignum)의 약용부위는?",
+   "choices": [
+    "잎",
+    "꽃대(꽃이삭, 화수)",
+    "나무줄기의 심재",
+    "덜 익은 열매",
+    "가시가 달린 어린 가지"
+   ],
+   "answer": "나무줄기의 심재",
+   "explanation": "백단향: 나무줄기의 심재\n조구등: 가시가 달린 어린 가지\n다엽: 잎\n하고초: 꽃대(꽃이삭, 화수)\n복분자: 덜 익은 열매"
+  },
+  {
+   "id": 19,
+   "question": "자단향의 기원식물(학명)은?",
+   "choices": [
+    "Santalum album",
+    "Picrasma quassioides",
+    "Akebia quinata",
+    "Pterocarpus santalinus",
+    "Caesalpinia sappan"
+   ],
+   "answer": "Pterocarpus santalinus",
+   "explanation": "✔ 자단향: 자단(Pterocarpus santalinus)\n✗ 소목: 소목(Caesalpinia sappan)\n✗ 백단향: 백단(Santalum album)\n✗ 고목: 소태나무(Picrasma quassioides)\n✗ 목통: 으름덩굴(Akebia quinata)"
+  },
+  {
+   "id": 20,
+   "question": "Pterocarpus santalinus(자단)에서 얻는 생약은?",
+   "choices": [
+    "고목",
+    "소목",
+    "조구등",
+    "침향",
+    "자단향"
+   ],
+   "answer": "자단향",
+   "explanation": "자단 Pterocarpus santalinus → 자단향 (나무줄기의 심재)"
+  }
+ ]
+}

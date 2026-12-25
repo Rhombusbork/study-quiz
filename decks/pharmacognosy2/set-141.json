@@ -8,170 +8,170 @@
    "id": 1,
    "question": "다음 용도로 쓰는 생약은?\n— 완하제",
    "choices": [
-    "주목",
-    "요힘베피",
-    "저근백피",
     "석류피",
-    "프랑굴라피"
+    "프랑굴라피",
+    "해동피",
+    "황백",
+    "저근백피"
    ],
    "answer": "프랑굴라피",
-   "explanation": "프랑굴라피: 완하제\n\n보기 풀이\n✔ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid"
+   "explanation": "프랑굴라피: 완하제\n\n보기 풀이\n✔ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)\n✗ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid"
   },
   {
    "id": 2,
    "question": "다음 용도로 쓰는 생약은?\n— 고미건위약 — 소화불량, 식욕부진(유동엑스로 만들어 염산레모네이드제에 배합)",
    "choices": [
-    "해동피",
+    "백선피",
     "콘두란고피",
-    "목단피",
-    "석류피",
-    "백선피"
+    "계피",
+    "상백피",
+    "요힘베피"
    ],
    "answer": "콘두란고피",
-   "explanation": "콘두란고피: 고미건위약 — 소화불량, 식욕부진(유동엑스로 만들어 염산레모네이드제에 배합)\n\n보기 풀이\n✔ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)"
+   "explanation": "콘두란고피: 고미건위약 — 소화불량, 식욕부진(유동엑스로 만들어 염산레모네이드제에 배합)\n\n보기 풀이\n✔ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid"
   },
   {
    "id": 3,
    "question": "다음 확인시험을 하는 생약은?\n— 가루를 물로 냉침한 맑은 여액을 가열하면 혼탁해지고 식히면 다시 맑아짐(condurangoglycoside)",
    "choices": [
     "콘두란고피",
+    "오가피",
     "두충",
-    "백선피",
-    "고련피",
-    "후박"
+    "저근백피",
+    "프랑굴라피"
    ],
    "answer": "콘두란고피",
-   "explanation": "콘두란고피: 가루를 물로 냉침한 맑은 여액을 가열하면 혼탁해지고 식히면 다시 맑아짐(condurangoglycoside)\n\n보기 풀이\n✔ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid"
+   "explanation": "콘두란고피: 가루를 물로 냉침한 맑은 여액을 가열하면 혼탁해지고 식히면 다시 맑아짐(condurangoglycoside)\n\n보기 풀이\n✔ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid"
   },
   {
    "id": 4,
    "question": "다음 설명에 해당하는 생약은?\n— 상백피(뽕나무 뿌리껍질)와 같은 식물의 잎. 질소함유당류가 glycosidase를 억제한다",
    "choices": [
-    "월귤엽",
-    "다엽",
     "상엽",
-    "해총",
-    "은행엽"
+    "코카엽",
+    "감다",
+    "은행엽",
+    "영란"
    ],
    "answer": "상엽",
-   "explanation": "상엽: 상백피(뽕나무 뿌리껍질)와 같은 식물의 잎. 질소함유당류가 glycosidase를 억제한다\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 월귤엽(Vitis Idaeae Folium) = 진달래과 Ericaceae, 잎(가열 건조), 주성분 phenolic glycoside(arbutin)\n✗ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone"
+   "explanation": "상엽: 상백피(뽕나무 뿌리껍질)와 같은 식물의 잎. 질소함유당류가 glycosidase를 억제한다\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone\n✗ 감다(Hydrangeae Folium Dulcis) = 범의귀과 Saxifragaceae, 잎 및 가지끝, 주성분 dihydroisocoumarin(감미 성분)\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid"
   },
   {
    "id": 5,
    "question": "다음 설명에 해당하는 생약은?\n— 열매는 천련자(Meliae Fructus)라 하여 정장·진통약(복통·산통)으로, 중국에서는 구충약으로 쓴다. 절단면은 섬유성이고 층으로 된 조각처럼 떼어지며 맛은 쓰다",
    "choices": [
-    "백선피",
-    "주목",
-    "카스카라사그라다피",
+    "황백",
+    "요힘베피",
     "고련피",
-    "오가피"
+    "백선피",
+    "프랑굴라피"
    ],
    "answer": "고련피",
-   "explanation": "고련피: 열매는 천련자(Meliae Fructus)라 하여 정장·진통약(복통·산통)으로, 중국에서는 구충약으로 쓴다. 절단면은 섬유성이고 층으로 된 조각처럼 떼어지며 맛은 쓰다\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid"
+   "explanation": "고련피: 열매는 천련자(Meliae Fructus)라 하여 정장·진통약(복통·산통)으로, 중국에서는 구충약으로 쓴다. 절단면은 섬유성이고 층으로 된 조각처럼 떼어지며 맛은 쓰다\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid"
   },
   {
    "id": 6,
    "question": "다음 설명에 해당하는 생약은?\n— 정량할 때 paeonol 1.0% 이상. 잘린 면은 연한 분홍색이고 가루성이며 안쪽에 반짝이는 결정이 보인다. 청열양혈엔 그대로, 활혈산어엔 술에 볶아(주초) 쓴다. 월경과다·임산부에게 쓰지 않는다",
    "choices": [
     "석류피",
+    "두충",
+    "콘두란고피",
     "황백",
-    "목단피",
-    "프랑굴라피",
-    "고련피"
+    "목단피"
    ],
    "answer": "목단피",
-   "explanation": "목단피: 정량할 때 paeonol 1.0% 이상. 잘린 면은 연한 분홍색이고 가루성이며 안쪽에 반짝이는 결정이 보인다. 청열양혈엔 그대로, 활혈산어엔 술에 볶아(주초) 쓴다. 월경과다·임산부에게 쓰지 않는다\n\n보기 풀이\n✔ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)"
+   "explanation": "목단피: 정량할 때 paeonol 1.0% 이상. 잘린 면은 연한 분홍색이고 가루성이며 안쪽에 반짝이는 결정이 보인다. 청열양혈엔 그대로, 활혈산어엔 술에 볶아(주초) 쓴다. 월경과다·임산부에게 쓰지 않는다\n\n보기 풀이\n✔ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid"
   },
   {
    "id": 7,
    "question": "다음 설명에 해당하는 생약은?\n— 신농본초경 중품. 시중에서 백선의 뿌리를 '봉황삼'이라 하여 비싸게 거래하나 위품이다. 유세포에 기름방울이 있어 빛에 비추면 반짝이는 작은 점이 보인다",
    "choices": [
     "황백",
-    "고련피",
-    "카스카라사그라다피",
-    "백선피",
-    "두충"
+    "두충",
+    "콘두란고피",
+    "저근백피",
+    "백선피"
    ],
    "answer": "백선피",
-   "explanation": "백선피: 신농본초경 중품. 시중에서 백선의 뿌리를 '봉황삼'이라 하여 비싸게 거래하나 위품이다. 유세포에 기름방울이 있어 빛에 비추면 반짝이는 작은 점이 보인다\n\n보기 풀이\n✔ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)"
+   "explanation": "백선피: 신농본초경 중품. 시중에서 백선의 뿌리를 '봉황삼'이라 하여 비싸게 거래하나 위품이다. 유세포에 기름방울이 있어 빛에 비추면 반짝이는 작은 점이 보인다\n\n보기 풀이\n✔ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)"
   },
   {
    "id": 8,
    "question": "다음 설명에 해당하는 생약은?\n— 총 alkaloid(pelletierine·methyl isopelletierine) 0.4% 이상. 냄새가 없고 맛은 수렴성이며 쓰고 불쾌하다. 부작용: 오심·구토·망막장애·허탈. 중국에서는 석류의 과피(Punicae Pericarpium)를 이 생약라 하여 수렴·지사약으로 쓴다",
    "choices": [
-    "두충",
+    "황백",
     "석류피",
+    "두충",
     "카스카라사그라다피",
-    "오가피",
-    "주목"
+    "키나피"
    ],
    "answer": "석류피",
-   "explanation": "석류피: 총 alkaloid(pelletierine·methyl isopelletierine) 0.4% 이상. 냄새가 없고 맛은 수렴성이며 쓰고 불쾌하다. 부작용: 오심·구토·망막장애·허탈. 중국에서는 석류의 과피(Punicae Pericarpium)를 석류피라 하여 수렴·지사약으로 쓴다\n\n보기 풀이\n✔ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)"
+   "explanation": "석류피: 총 alkaloid(pelletierine·methyl isopelletierine) 0.4% 이상. 냄새가 없고 맛은 수렴성이며 쓰고 불쾌하다. 부작용: 오심·구토·망막장애·허탈. 중국에서는 석류의 과피(Punicae Pericarpium)를 석류피라 하여 수렴·지사약으로 쓴다\n\n보기 풀이\n✔ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid"
   },
   {
    "id": 9,
    "question": "다음 설명에 해당하는 생약은?\n— 자를 때 강렬한 냄새가 있고 맛은 매우 쓰다. 안쪽은 황색~황갈색으로 매끄럽고 점 모양의 혹이 많이 배열되어 있다. 근피에는 tannin이 들어 있다",
    "choices": [
-    "목단피",
     "주목",
-    "카스카라사그라다피",
-    "상백피",
-    "저근백피"
+    "계피",
+    "저근백피",
+    "두충",
+    "백선피"
    ],
    "answer": "저근백피",
-   "explanation": "저근백피: 자를 때 강렬한 냄새가 있고 맛은 매우 쓰다. 안쪽은 황색~황갈색으로 매끄럽고 점 모양의 혹이 많이 배열되어 있다. 근피에는 tannin이 들어 있다\n\n보기 풀이\n✔ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)"
+   "explanation": "저근백피: 자를 때 강렬한 냄새가 있고 맛은 매우 쓰다. 안쪽은 황색~황갈색으로 매끄럽고 점 모양의 혹이 많이 배열되어 있다. 근피에는 tannin이 들어 있다\n\n보기 풀이\n✔ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)"
   },
   {
    "id": 10,
    "question": "다음 설명에 해당하는 생약은?\n— emodin을 aglycone으로 하는 O-glycoside(10~20%)와 C-glycoside(80~90%)를 함유. 신선품의 환원체는 1년이 지나면 anthraquinone으로 산화되므로 1년 경과품이나 가열품을 쓴다. 북미 서부 산, 바깥면에 지의가 붙어 회색",
    "choices": [
-    "상백피",
-    "석류피",
     "후박",
-    "카스카라사그라다피",
-    "두충"
+    "키나피",
+    "해동피",
+    "두충",
+    "카스카라사그라다피"
    ],
    "answer": "카스카라사그라다피",
-   "explanation": "카스카라사그라다피: emodin을 aglycone으로 하는 O-glycoside(10~20%)와 C-glycoside(80~90%)를 함유. 신선품의 환원체는 1년이 지나면 anthraquinone으로 산화되므로 1년 경과품이나 가열품을 쓴다. 북미 서부 산, 바깥면에 지의가 붙어 회색\n\n보기 풀이\n✔ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran"
+   "explanation": "카스카라사그라다피: emodin을 aglycone으로 하는 O-glycoside(10~20%)와 C-glycoside(80~90%)를 함유. 신선품의 환원체는 1년이 지나면 anthraquinone으로 산화되므로 1년 경과품이나 가열품을 쓴다. 북미 서부 산, 바깥면에 지의가 붙어 회색\n\n보기 풀이\n✔ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid"
   },
   {
    "id": 11,
    "question": "다음 설명에 해당하는 생약은?\n— 라틴명 Rhamni Frangulae Cortex라고도 함. 아프리카 북부·중앙아시아·러시아 산. 카스카라사그라다피와 같은 Rhamnus 속이며 적어도 1년 이상 지난 것을 쓴다. 한글 식물명 유럽갈매나무는 일반 명칭",
    "choices": [
-    "계피",
-    "목단피",
     "프랑굴라피",
-    "상백피",
-    "고련피"
+    "백선피",
+    "주목",
+    "오가피",
+    "계피"
    ],
    "answer": "프랑굴라피",
-   "explanation": "프랑굴라피: 라틴명 Rhamni Frangulae Cortex라고도 함. 아프리카 북부·중앙아시아·러시아 산. 카스카라사그라다피와 같은 Rhamnus 속이며 적어도 1년 이상 지난 것을 쓴다. 한글 식물명 유럽갈매나무는 일반 명칭(G)\n\n보기 풀이\n✔ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)"
+   "explanation": "프랑굴라피: 라틴명 Rhamni Frangulae Cortex라고도 함. 아프리카 북부·중앙아시아·러시아 산. 카스카라사그라다피와 같은 Rhamnus 속이며 적어도 1년 이상 지난 것을 쓴다. 한글 식물명 유럽갈매나무는 일반 명칭(G)\n\n보기 풀이\n✔ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid"
   },
   {
    "id": 12,
    "question": "다음 설명에 해당하는 생약은?\n— 덩굴성 목본, 남미 안데스 산맥 북부 원산(주산지 페루 등). 회갈색으로 질이 단단하고 특이한 방향이 있는 것이 좋다",
    "choices": [
     "백선피",
-    "요힘베피",
-    "계피",
-    "콘두란고피",
-    "석류피"
+    "후박",
+    "해동피",
+    "고련피",
+    "콘두란고피"
    ],
    "answer": "콘두란고피",
-   "explanation": "콘두란고피: 덩굴성 목본, 남미 안데스 산맥 북부 원산(주산지 페루 등). 회갈색으로 질이 단단하고 특이한 방향이 있는 것이 좋다\n\n보기 풀이\n✔ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid"
+   "explanation": "콘두란고피: 덩굴성 목본, 남미 안데스 산맥 북부 원산(주산지 페루 등). 회갈색으로 질이 단단하고 특이한 방향이 있는 것이 좋다\n\n보기 풀이\n✔ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)"
   },
   {
    "id": 13,
    "question": "다음 설명에 해당하는 생약은?\n— 줄기에 못처럼 생긴 가시(길이 1~3 cm)가 있고 가시가 떨어진 자국은 노란색. MeOH 추출물 LD₅₀ 4,033 mg/kg로 독성이 비교적 낮다",
    "choices": [
-    "두충",
     "해동피",
-    "상백피",
-    "주목",
-    "목단피"
+    "황백",
+    "후박",
+    "요힘베피",
+    "콘두란고피"
    ],
    "answer": "해동피",
-   "explanation": "해동피: 줄기에 못처럼 생긴 가시(길이 1~3 cm)가 있고 가시가 떨어진 자국은 노란색. MeOH 추출물 LD₅₀ 4,033 mg/kg로 독성이 비교적 낮다\n\n보기 풀이\n✔ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)\n✗ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan"
+   "explanation": "해동피: 줄기에 못처럼 생긴 가시(길이 1~3 cm)가 있고 가시가 떨어진 자국은 노란색. MeOH 추출물 LD₅₀ 4,033 mg/kg로 독성이 비교적 낮다\n\n보기 풀이\n✔ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid"
   }
  ]
 }

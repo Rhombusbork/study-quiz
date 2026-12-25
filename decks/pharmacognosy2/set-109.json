@@ -8,24 +8,24 @@
    "id": 1,
    "question": "다음 작용이 있는 생약은?\n— papaverine처럼 각종 평활근 억제, 중추 억제·약간의 진통·최면",
    "choices": [
-    "로벨리아초",
     "백굴채",
-    "당약",
-    "박하",
-    "음양곽"
+    "육종용",
+    "소계",
+    "빈카",
+    "인진호"
    ],
    "answer": "백굴채",
-   "explanation": "백굴채: papaverine처럼 각종 평활근 억제, 중추 억제·약간의 진통·최면 (chelidonine)\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
+   "explanation": "백굴채: papaverine처럼 각종 평활근 억제, 중추 억제·약간의 진통·최면 (chelidonine)\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid"
   },
   {
    "id": 2,
    "question": "백굴채에서 다음 작용을 내는 성분은?\n— papaverine처럼 각종 평활근 억제, 중추 억제·약간의 진통·최면",
    "choices": [
-    "prehispanolone",
-    "thymol·carvacrol",
+    "hypericin",
+    "capillarisin",
     "chelidonine",
-    "leonurine",
-    "thymol"
+    "hyperforin",
+    "scoparone·capillarisin"
    ],
    "answer": "chelidonine",
    "explanation": "백굴채 — papaverine처럼 각종 평활근 억제, 중추 억제·약간의 진통·최면: chelidonine"
@@ -34,24 +34,24 @@
    "id": 3,
    "question": "다음 작용이 있는 생약은?\n— 섬유아세포 유사분열 억제로 종양 성장 억제",
    "choices": [
-    "용아초",
-    "애엽",
-    "마황",
+    "향유",
+    "상기생",
     "백굴채",
-    "당약"
+    "대마",
+    "히페리시초"
    ],
    "answer": "백굴채",
-   "explanation": "백굴채: 섬유아세포 유사분열 억제로 종양 성장 억제 (chelidonine)\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin"
+   "explanation": "백굴채: 섬유아세포 유사분열 억제로 종양 성장 억제 (chelidonine)\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone"
   },
   {
    "id": 4,
    "question": "백굴채에서 다음 작용을 내는 성분은?\n— 섬유아세포 유사분열 억제로 종양 성장 억제",
    "choices": [
     "chelidonine",
-    "methyl n-nonyl ketone",
-    "decanoylacetaldehyde",
-    "quercitrin",
-    "sodium houttuyfonate"
+    "pseudoephedrine",
+    "ephedrine",
+    "sauchinone",
+    "ephedradine"
    ],
    "answer": "chelidonine",
    "explanation": "백굴채 — 섬유아세포 유사분열 억제로 종양 성장 억제: chelidonine"
@@ -60,24 +60,24 @@
    "id": 5,
    "question": "다음 작용이 있는 생약은?\n— tubulin 중합을 방해해 암세포 유사분열 억제(반합성 의약품)",
    "choices": [
-    "청호",
-    "인진호",
-    "구절초",
-    "용규",
-    "백굴채"
+    "로벨리아초",
+    "애엽",
+    "익모초",
+    "백굴채",
+    "청호"
    ],
    "answer": "백굴채",
-   "explanation": "백굴채: tubulin 중합을 방해해 암세포 유사분열 억제(반합성 의약품) (Ukrain)\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid"
+   "explanation": "백굴채: tubulin 중합을 방해해 암세포 유사분열 억제(반합성 의약품) (Ukrain)\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid"
   },
   {
    "id": 6,
    "question": "백굴채에서 다음 작용을 내는 성분은?\n— tubulin 중합을 방해해 암세포 유사분열 억제(반합성 의약품)",
    "choices": [
+    "THC",
+    "agrimoniin",
     "Ukrain",
-    "solasodine",
-    "epimedin",
-    "desacetylmatricarin",
-    "icariin"
+    "agrimophol",
+    "avicularin"
    ],
    "answer": "Ukrain",
    "explanation": "백굴채 — tubulin 중합을 방해해 암세포 유사분열 억제(반합성 의약품): Ukrain"
@@ -86,24 +86,24 @@
    "id": 7,
    "question": "다음 작용이 있는 생약은?\n— 강한 항염증·항균 작용, 피부각질세포 성장 억제",
    "choices": [
+    "마황",
+    "당약",
     "백굴채",
-    "빈카",
-    "히페리시초",
-    "로벨리아초",
-    "당약"
+    "육종용",
+    "소계"
    ],
    "answer": "백굴채",
-   "explanation": "백굴채: 강한 항염증·항균 작용, 피부각질세포 성장 억제 (sanguinarine·chelerythrine)\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid"
+   "explanation": "백굴채: 강한 항염증·항균 작용, 피부각질세포 성장 억제 (sanguinarine·chelerythrine)\n\n보기 풀이\n✔ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid"
   },
   {
    "id": 8,
    "question": "백굴채에서 다음 작용을 내는 성분은?\n— 강한 항염증·항균 작용, 피부각질세포 성장 억제",
    "choices": [
-    "hispidulin 7-O-neohesperidoside",
-    "dendrobine",
+    "sauchinone",
     "sanguinarine·chelerythrine",
-    "pectolinarin",
-    "denbinobin"
+    "saucernetin-7",
+    "menthol",
+    "THC"
    ],
    "answer": "sanguinarine·chelerythrine",
    "explanation": "백굴채 — 강한 항염증·항균 작용, 피부각질세포 성장 억제: sanguinarine·chelerythrine"
@@ -113,22 +113,22 @@
    "question": "다음 작용이 있는 생약은?\n— Helicobacter pylori·장티푸스균 성장 억제(항세균)",
    "choices": [
     "사향초",
-    "용아초",
-    "당약",
-    "현초",
-    "익모초"
+    "상기생",
+    "구절초",
+    "익모초",
+    "인진호"
    ],
    "answer": "사향초",
-   "explanation": "사향초: Helicobacter pylori·장티푸스균 성장 억제(항세균) (thymol)\n\n보기 풀이\n✔ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
+   "explanation": "사향초: Helicobacter pylori·장티푸스균 성장 억제(항세균) (thymol)\n\n보기 풀이\n✔ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid"
   },
   {
    "id": 10,
    "question": "사향초에서 다음 작용을 내는 성분은?\n— Helicobacter pylori·장티푸스균 성장 억제(항세균)",
    "choices": [
-    "menthol",
-    "perillaldehyde",
-    "Pf-gp6",
+    "leonurine",
     "thymol",
+    "menthol",
+    "prehispanolone",
     "perillaketone"
    ],
    "answer": "thymol",
@@ -138,37 +138,37 @@
    "id": 11,
    "question": "다음 작용이 있는 생약은?\n— 식물병원성 진균의 포자형성·성장 억제(항진균)",
    "choices": [
-    "사향초",
-    "인진호",
-    "삼백초",
     "익모초",
-    "대마"
+    "석곡",
+    "구절초",
+    "사향초",
+    "로벨리아초"
    ],
    "answer": "사향초",
-   "explanation": "사향초: 식물병원성 진균의 포자형성·성장 억제(항진균)\n\n보기 풀이\n✔ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan"
+   "explanation": "사향초: 식물병원성 진균의 포자형성·성장 억제(항진균)\n\n보기 풀이\n✔ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid"
   },
   {
    "id": 12,
    "question": "다음 작용이 있는 생약은?\n— 기관지 진경작용",
    "choices": [
-    "구절초",
-    "익모초",
+    "어성초",
+    "석곡",
     "사향초",
     "대계",
-    "용규"
+    "익모초"
    ],
    "answer": "사향초",
-   "explanation": "사향초: 기관지 진경작용 (thymol·carvacrol)\n\n보기 풀이\n✔ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid"
+   "explanation": "사향초: 기관지 진경작용 (thymol·carvacrol)\n\n보기 풀이\n✔ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)"
   },
   {
    "id": 13,
    "question": "사향초에서 다음 작용을 내는 성분은?\n— 기관지 진경작용",
    "choices": [
+    "prehispanolone",
+    "sauchinone",
+    "leonurine",
     "thymol·carvacrol",
-    "perillaldehyde",
-    "menthol",
-    "perillaketone",
-    "Pf-gp6"
+    "menthol"
    ],
    "answer": "thymol·carvacrol",
    "explanation": "사향초 — 기관지 진경작용: thymol·carvacrol"
@@ -177,24 +177,24 @@
    "id": 14,
    "question": "다음 작용이 있는 생약은?\n— IκBα 인산화 억제 → iNOS·TNF-α·COX-2 발현 억제(항염증)",
    "choices": [
-    "삼백초",
-    "대계",
+    "로벨리아초",
+    "자소엽",
+    "대마",
     "빈카",
-    "소계",
-    "박하"
+    "삼백초"
    ],
    "answer": "삼백초",
-   "explanation": "삼백초: IκBα 인산화 억제 → iNOS·TNF-α·COX-2 발현 억제(항염증) (sauchinone)\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)"
+   "explanation": "삼백초: IκBα 인산화 억제 → iNOS·TNF-α·COX-2 발현 억제(항염증) (sauchinone)\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid"
   },
   {
    "id": 15,
    "question": "삼백초에서 다음 작용을 내는 성분은?\n— IκBα 인산화 억제 → iNOS·TNF-α·COX-2 발현 억제(항염증)",
    "choices": [
+    "sodium houttuyfonate",
+    "methyl n-nonyl ketone",
     "aristolactam A",
     "decanoylacetaldehyde",
-    "sauchinone",
-    "methyl n-nonyl ketone",
-    "sodium houttuyfonate"
+    "sauchinone"
    ],
    "answer": "sauchinone",
    "explanation": "삼백초 — IκBα 인산화 억제 → iNOS·TNF-α·COX-2 발현 억제(항염증): sauchinone"
@@ -203,37 +203,37 @@
    "id": 16,
    "question": "다음 작용이 있는 생약은?\n— glutamate 신경독성으로부터 대뇌피질세포 보호",
    "choices": [
-    "익모초",
-    "사향초",
-    "현초",
-    "마황",
+    "히페리시초",
+    "청호",
+    "자소엽",
+    "향유",
     "삼백초"
    ],
    "answer": "삼백초",
-   "explanation": "삼백초: glutamate 신경독성으로부터 대뇌피질세포 보호\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)"
+   "explanation": "삼백초: glutamate 신경독성으로부터 대뇌피질세포 보호\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)"
   },
   {
    "id": 17,
    "question": "다음 작용이 있는 생약은?\n— CCl₄ 세포독성으로부터 간세포 보호",
    "choices": [
-    "광곽향",
-    "익모초",
-    "소계",
+    "향유",
     "삼백초",
-    "용아초"
+    "로벨리아초",
+    "용아초",
+    "히페리시초"
    ],
    "answer": "삼백초",
-   "explanation": "삼백초: CCl₄ 세포독성으로부터 간세포 보호 (sauchinone)\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin"
+   "explanation": "삼백초: CCl₄ 세포독성으로부터 간세포 보호 (sauchinone)\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)"
   },
   {
    "id": 18,
    "question": "삼백초에서 다음 작용을 내는 성분은?\n— CCl₄ 세포독성으로부터 간세포 보호",
    "choices": [
-    "decanoylacetaldehyde",
-    "aristolactam A",
-    "sauchinone",
     "methyl n-nonyl ketone",
-    "sodium houttuyfonate"
+    "sodium houttuyfonate",
+    "sauchinone",
+    "decanoylacetaldehyde",
+    "aristolactam A"
    ],
    "answer": "sauchinone",
    "explanation": "삼백초 — CCl₄ 세포독성으로부터 간세포 보호: sauchinone"
@@ -242,24 +242,24 @@
    "id": 19,
    "question": "다음 작용이 있는 생약은?\n— 백혈병 세포(HL-60) 증식 억제·분화 유도",
    "choices": [
-    "광곽향",
-    "용아초",
-    "대마",
     "삼백초",
-    "대계"
+    "소계",
+    "현초",
+    "향유",
+    "자소엽"
    ],
    "answer": "삼백초",
-   "explanation": "삼백초: 백혈병 세포(HL-60) 증식 억제·분화 유도 (saucernetin-7)\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid"
+   "explanation": "삼백초: 백혈병 세포(HL-60) 증식 억제·분화 유도 (saucernetin-7)\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid"
   },
   {
    "id": 20,
    "question": "삼백초에서 다음 작용을 내는 성분은?\n— 백혈병 세포(HL-60) 증식 억제·분화 유도",
    "choices": [
-    "saucernetin-7",
-    "aristolactam A",
     "decanoylacetaldehyde",
-    "methyl n-nonyl ketone",
-    "sodium houttuyfonate"
+    "aristolactam A",
+    "sodium houttuyfonate",
+    "saucernetin-7",
+    "methyl n-nonyl ketone"
    ],
    "answer": "saucernetin-7",
    "explanation": "삼백초 — 백혈병 세포(HL-60) 증식 억제·분화 유도: saucernetin-7"

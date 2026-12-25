@@ -8,24 +8,24 @@
    "id": 1,
    "question": "다음 작용이 있는 생약은?\n— PPAR-γ 활성화(혈당강하)",
    "choices": [
-    "용규",
-    "당약",
-    "향유",
     "박하",
+    "포공영",
+    "로벨리아초",
+    "소계",
     "삼백초"
    ],
    "answer": "삼백초",
-   "explanation": "삼백초: PPAR-γ 활성화(혈당강하) (manassantin)\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)"
+   "explanation": "삼백초: PPAR-γ 활성화(혈당강하) (manassantin)\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid"
   },
   {
    "id": 2,
    "question": "삼백초에서 다음 작용을 내는 성분은?\n— PPAR-γ 활성화(혈당강하)",
    "choices": [
-    "aristolactam A",
-    "sodium houttuyfonate",
-    "decanoylacetaldehyde",
     "manassantin",
-    "methyl n-nonyl ketone"
+    "sodium houttuyfonate",
+    "methyl n-nonyl ketone",
+    "aristolactam A",
+    "decanoylacetaldehyde"
    ],
    "answer": "manassantin",
    "explanation": "삼백초 — PPAR-γ 활성화(혈당강하): manassantin"
@@ -34,24 +34,24 @@
    "id": 3,
    "question": "다음 작용이 있는 생약은?\n— LDL 산화 억제(동맥경화 예방)",
    "choices": [
-    "용규",
-    "빈카",
-    "애엽",
-    "박하",
-    "삼백초"
+    "육종용",
+    "석곡",
+    "삼백초",
+    "당약",
+    "포공영"
    ],
    "answer": "삼백초",
-   "explanation": "삼백초: LDL 산화 억제(동맥경화 예방) (saururin A)\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)"
+   "explanation": "삼백초: LDL 산화 억제(동맥경화 예방) (saururin A)\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid"
   },
   {
    "id": 4,
    "question": "삼백초에서 다음 작용을 내는 성분은?\n— LDL 산화 억제(동맥경화 예방)",
    "choices": [
-    "solasodine",
-    "acteoside",
-    "phenylethanoid glycoside",
+    "sodium houttuyfonate",
+    "aristolactam A",
+    "methyl n-nonyl ketone",
     "saururin A",
-    "solamargine"
+    "decanoylacetaldehyde"
    ],
    "answer": "saururin A",
    "explanation": "삼백초 — LDL 산화 억제(동맥경화 예방): saururin A"
@@ -60,24 +60,24 @@
    "id": 5,
    "question": "다음 작용이 있는 생약은?\n— 이뇨·혈압강하 작용",
    "choices": [
+    "당약",
     "현초",
-    "육종용",
-    "상기생",
-    "구절초",
-    "소계"
+    "소계",
+    "빈카",
+    "상기생"
    ],
    "answer": "상기생",
-   "explanation": "상기생: 이뇨·혈압강하 작용 (avicularin)\n\n보기 풀이\n✔ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside"
+   "explanation": "상기생: 이뇨·혈압강하 작용 (avicularin)\n\n보기 풀이\n✔ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin"
   },
   {
    "id": 6,
    "question": "상기생에서 다음 작용을 내는 성분은?\n— 이뇨·혈압강하 작용",
    "choices": [
-    "rosmarinic acid",
-    "Pf-gp6",
+    "Ukrain",
+    "sanguinarine·chelerythrine",
+    "chelidonine",
     "avicularin",
-    "perillaldehyde",
-    "perillaketone"
+    "protopine"
    ],
    "answer": "avicularin",
    "explanation": "상기생 — 이뇨·혈압강하 작용: avicularin"
@@ -86,50 +86,50 @@
    "id": 7,
    "question": "다음 작용이 있는 생약은?\n— polio·entero·coxsackie 바이러스에 항바이러스",
    "choices": [
-    "당약",
+    "소계",
     "마황",
     "상기생",
-    "소계",
-    "자소엽"
+    "현초",
+    "사향초"
    ],
    "answer": "상기생",
-   "explanation": "상기생: polio·entero·coxsackie 바이러스에 항바이러스\n\n보기 풀이\n✔ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
+   "explanation": "상기생: polio·entero·coxsackie 바이러스에 항바이러스\n\n보기 풀이\n✔ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid"
   },
   {
    "id": 8,
    "question": "다음 작용이 있는 생약은?\n— CCl₄·galactosamine 간독성으로부터 간세포 보호",
    "choices": [
+    "소계",
     "익모초",
-    "백굴채",
     "상기생",
-    "현초",
-    "석곡"
+    "자소엽",
+    "히페리시초"
    ],
    "answer": "상기생",
-   "explanation": "상기생: CCl₄·galactosamine 간독성으로부터 간세포 보호\n\n보기 풀이\n✔ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid"
+   "explanation": "상기생: CCl₄·galactosamine 간독성으로부터 간세포 보호\n\n보기 풀이\n✔ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone"
   },
   {
    "id": 9,
    "question": "다음 작용이 있는 생약은?\n— 면역조절 작용",
    "choices": [
-    "소계",
     "상기생",
-    "향유",
+    "사향초",
+    "로벨리아초",
     "구절초",
-    "마황"
+    "박하"
    ],
    "answer": "상기생",
-   "explanation": "상기생: 면역조절 작용 (lectin)\n\n보기 풀이\n✔ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)"
+   "explanation": "상기생: 면역조절 작용 (lectin)\n\n보기 풀이\n✔ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid"
   },
   {
    "id": 10,
    "question": "상기생에서 다음 작용을 내는 성분은?\n— 면역조절 작용",
    "choices": [
-    "hispidulin 7-O-neohesperidoside",
+    "hyperforin",
     "lectin",
-    "THC",
-    "eupatilin·jaceosidin",
-    "eupatilin"
+    "hypericin",
+    "menthol",
+    "solasodine"
    ],
    "answer": "lectin",
    "explanation": "상기생 — 면역조절 작용: lectin"
@@ -138,24 +138,24 @@
    "id": 11,
    "question": "다음 작용이 있는 생약은?\n— 약간의 해열·진통 작용",
    "choices": [
+    "상기생",
     "석곡",
-    "빈카",
-    "박하",
-    "인진호",
-    "당약"
+    "사향초",
+    "익모초",
+    "인진호"
    ],
    "answer": "석곡",
-   "explanation": "석곡: 약간의 해열·진통 작용 (dendrobine)\n\n보기 풀이\n✔ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin"
+   "explanation": "석곡: 약간의 해열·진통 작용 (dendrobine)\n\n보기 풀이\n✔ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)"
   },
   {
    "id": 12,
    "question": "석곡에서 다음 작용을 내는 성분은?\n— 약간의 해열·진통 작용",
    "choices": [
-    "decanoylacetaldehyde",
     "dendrobine",
-    "vinblastine·vincristine",
-    "vincamine",
-    "geraniin"
+    "rosmarinic acid",
+    "perillaketone",
+    "perillaldehyde",
+    "Pf-gp6"
    ],
    "answer": "dendrobine",
    "explanation": "석곡 — 약간의 해열·진통 작용: dendrobine"
@@ -164,24 +164,24 @@
    "id": 13,
    "question": "다음 작용이 있는 생약은?\n— 폐암·난소암·백혈병 세포주에 세포독성(항종양)",
    "choices": [
-    "로벨리아초",
-    "대마",
-    "마황",
-    "육종용",
-    "석곡"
+    "박하",
+    "당약",
+    "석곡",
+    "향유",
+    "소계"
    ],
    "answer": "석곡",
-   "explanation": "석곡: 폐암·난소암·백혈병 세포주에 세포독성(항종양) (denbinobin)\n\n보기 풀이\n✔ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside"
+   "explanation": "석곡: 폐암·난소암·백혈병 세포주에 세포독성(항종양) (denbinobin)\n\n보기 풀이\n✔ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
   },
   {
    "id": 14,
    "question": "석곡에서 다음 작용을 내는 성분은?\n— 폐암·난소암·백혈병 세포주에 세포독성(항종양)",
    "choices": [
-    "chelidonine",
-    "protopine",
-    "sanguinarine·chelerythrine",
+    "thymol·carvacrol",
     "denbinobin",
-    "Ukrain"
+    "thymol",
+    "lectin",
+    "avicularin"
    ],
    "answer": "denbinobin",
    "explanation": "석곡 — 폐암·난소암·백혈병 세포주에 세포독성(항종양): denbinobin"
@@ -190,24 +190,24 @@
    "id": 15,
    "question": "다음 작용이 있는 생약은?\n— aflatoxin B₁ 등 발암물질에 의한 돌연변이 억제",
    "choices": [
+    "소계",
+    "상기생",
+    "향유",
     "석곡",
-    "광곽향",
-    "용아초",
-    "용규",
-    "자소엽"
+    "사향초"
    ],
    "answer": "석곡",
-   "explanation": "석곡: aflatoxin B₁ 등 발암물질에 의한 돌연변이 억제 (moscatilin)\n\n보기 풀이\n✔ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 광곽향(Pogostemonis Herba) = 꿀풀과 Labiatae, 지상부, 주성분 sesquiterpenoid"
+   "explanation": "석곡: aflatoxin B₁ 등 발암물질에 의한 돌연변이 억제 (moscatilin)\n\n보기 풀이\n✔ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid"
   },
   {
    "id": 16,
    "question": "석곡에서 다음 작용을 내는 성분은?\n— aflatoxin B₁ 등 발암물질에 의한 돌연변이 억제",
    "choices": [
-    "methyl n-nonyl ketone",
-    "quercitrin",
-    "menthol",
+    "Pf-gp6",
+    "perillaldehyde",
+    "perillaketone",
     "moscatilin",
-    "decanoylacetaldehyde"
+    "menthol"
    ],
    "answer": "moscatilin",
    "explanation": "석곡 — aflatoxin B₁ 등 발암물질에 의한 돌연변이 억제: moscatilin"
@@ -216,24 +216,24 @@
    "id": 17,
    "question": "다음 작용이 있는 생약은?\n— GABA·taurine 작용에 길항(picrotoxin 유사 중추흥분)",
    "choices": [
-    "석곡",
-    "용아초",
+    "대계",
+    "육종용",
+    "박하",
     "포공영",
-    "현초",
-    "히페리시초"
+    "석곡"
    ],
    "answer": "석곡",
-   "explanation": "석곡: GABA·taurine 작용에 길항(picrotoxin 유사 중추흥분) (dendrobine)\n\n보기 풀이\n✔ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid"
+   "explanation": "석곡: GABA·taurine 작용에 길항(picrotoxin 유사 중추흥분) (dendrobine)\n\n보기 풀이\n✔ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)"
   },
   {
    "id": 18,
    "question": "석곡에서 다음 작용을 내는 성분은?\n— GABA·taurine 작용에 길항(picrotoxin 유사 중추흥분)",
    "choices": [
+    "vincamine",
+    "capillarisin",
     "dendrobine",
-    "THC",
-    "geraniin",
-    "epimedin",
-    "icariin"
+    "scoparone·capillarisin",
+    "vinblastine·vincristine"
    ],
    "answer": "dendrobine",
    "explanation": "석곡 — GABA·taurine 작용에 길항(picrotoxin 유사 중추흥분): dendrobine"
@@ -242,24 +242,24 @@
    "id": 19,
    "question": "다음 작용이 있는 생약은?\n— T·B 임파구 증식 조절(면역조절)",
    "choices": [
-    "음양곽",
-    "어성초",
-    "포공영",
-    "빈카",
+    "소계",
+    "박하",
+    "마황",
+    "애엽",
     "석곡"
    ],
    "answer": "석곡",
-   "explanation": "석곡: T·B 임파구 증식 조절(면역조절) (dendroside)\n\n보기 풀이\n✔ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid"
+   "explanation": "석곡: T·B 임파구 증식 조절(면역조절) (dendroside)\n\n보기 풀이\n✔ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid"
   },
   {
    "id": 20,
    "question": "석곡에서 다음 작용을 내는 성분은?\n— T·B 임파구 증식 조절(면역조절)",
    "choices": [
-    "scoparone·capillarisin",
-    "hispidulin 7-O-neohesperidoside",
     "dendroside",
-    "lobeline",
-    "capillarisin"
+    "saururin A",
+    "saucernetin-7",
+    "manassantin",
+    "sauchinone"
    ],
    "answer": "dendroside",
    "explanation": "석곡 — T·B 임파구 증식 조절(면역조절): dendroside"

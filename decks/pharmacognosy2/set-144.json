@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-144",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 화·목류",
+ "title": "144. ② 기원·약용부위 / ③ 과 · 화류~목류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "자단향(Santalini Lignum Rubrum)의 약용부위는?",
+   "choices": [
+    "작은 잎",
+    "열매",
+    "가시가 달린 어린 가지",
+    "꽃봉오리와 꽃",
+    "나무줄기의 심재"
+   ],
+   "answer": "나무줄기의 심재",
+   "explanation": "자단향: 나무줄기의 심재\n조구등: 가시가 달린 어린 가지\n괴화: 꽃봉오리와 꽃\n센나엽: 작은 잎\n고추: 열매"
+  },
+  {
+   "id": 2,
+   "question": "소목의 기원식물(학명)은?",
+   "choices": [
+    "Caesalpinia sappan",
+    "Santalum album",
+    "Pterocarpus santalinus",
+    "Akebia quinata",
+    "Aquilaria agallocha"
+   ],
+   "answer": "Caesalpinia sappan",
+   "explanation": "✔ 소목: 소목(Caesalpinia sappan)\n✗ 자단향: 자단(Pterocarpus santalinus)\n✗ 침향: 침향나무(Aquilaria agallocha)\n✗ 목통: 으름덩굴(Akebia quinata)\n✗ 백단향: 백단(Santalum album)"
+  },
+  {
+   "id": 3,
+   "question": "Caesalpinia sappan에서 얻는 생약은?",
+   "choices": [
+    "침향",
+    "백단향",
+    "자단향",
+    "소목",
+    "조구등"
+   ],
+   "answer": "소목",
+   "explanation": "소목 Caesalpinia sappan → 소목 (심재)"
+  },
+  {
+   "id": 4,
+   "question": "소목(Sappan Lignum)의 약용부위는?",
+   "choices": [
+    "심재",
+    "작은 잎",
+    "가시가 달린 어린 가지",
+    "줄기(주피 제거)",
+    "잘 익은 열매껍질(과피)"
+   ],
+   "answer": "심재",
+   "explanation": "소목: 심재\n목통: 줄기(주피 제거)\n조구등: 가시가 달린 어린 가지\n센나엽: 작은 잎\n산초: 잘 익은 열매껍질(과피)"
+  },
+  {
+   "id": 5,
+   "question": "조구등의 기원식물(학명)은?",
+   "choices": [
+    "Caesalpinia sappan",
+    "Pterocarpus santalinus",
+    "Santalum album",
+    "Uncaria sinensis · Uncaria rhynchophylla",
+    "Picrasma quassioides"
+   ],
+   "answer": "Uncaria sinensis · Uncaria rhynchophylla",
+   "explanation": "✔ 조구등: 화구등(Uncaria sinensis) · 조구등(Uncaria rhynchophylla)\n✗ 고목: 소태나무(Picrasma quassioides)\n✗ 자단향: 자단(Pterocarpus santalinus)\n✗ 소목: 소목(Caesalpinia sappan)\n✗ 백단향: 백단(Santalum album)"
+  },
+  {
+   "id": 6,
+   "question": "Uncaria sinensis(화구등)에서 얻는 생약은?",
+   "choices": [
+    "고목",
+    "백단향",
+    "조구등",
+    "목통",
+    "침향"
+   ],
+   "answer": "조구등",
+   "explanation": "화구등 Uncaria sinensis → 조구등 (가시가 달린 어린 가지)"
+  },
+  {
+   "id": 7,
+   "question": "조구등(Uncariae Ramulus cum Uncus)의 약용부위는?",
+   "choices": [
+    "잘 익은 열매(그대로 또는 데치거나 찐 것)",
+    "줄기(주피 제거)",
+    "나무줄기의 심재",
+    "가시가 달린 어린 가지",
+    "줄기껍질"
+   ],
+   "answer": "가시가 달린 어린 가지",
+   "explanation": "조구등: 가시가 달린 어린 가지\n백단향: 나무줄기의 심재\n자단향: 나무줄기의 심재\n목통: 줄기(주피 제거)\n치자: 잘 익은 열매(그대로 또는 데치거나 찐 것)"
+  },
+  {
+   "id": 8,
+   "question": "침향의 기원식물(학명)은?",
+   "choices": [
+    "Akebia quinata",
+    "Aquilaria agallocha",
+    "Uncaria sinensis · Uncaria rhynchophylla",
+    "Pterocarpus santalinus",
+    "Caesalpinia sappan"
+   ],
+   "answer": "Aquilaria agallocha",
+   "explanation": "✔ 침향: 침향나무(Aquilaria agallocha)\n✗ 조구등: 화구등(Uncaria sinensis) · 조구등(Uncaria rhynchophylla)\n✗ 자단향: 자단(Pterocarpus santalinus)\n✗ 목통: 으름덩굴(Akebia quinata)\n✗ 소목: 소목(Caesalpinia sappan) ⓘ"
+  },
+  {
+   "id": 9,
+   "question": "Aquilaria agallocha에서 얻는 생약은?",
+   "choices": [
+    "백단향",
+    "침향",
+    "자단향",
+    "조구등",
+    "목통"
+   ],
+   "answer": "침향",
+   "explanation": "침향나무 Aquilaria agallocha → 침향 (수지가 침착된 수간목)"
+  },
+  {
+   "id": 10,
+   "question": "침향(Aquilariae Lignum)의 약용부위는?",
+   "choices": [
+    "꽃봉오리",
+    "나무줄기의 심재",
+    "가시가 달린 어린 가지",
+    "줄기(주피 제거)",
+    "수지가 침착된 수간목"
+   ],
+   "answer": "수지가 침착된 수간목",
+   "explanation": "침향: 수지가 침착된 수간목\n자단향: 나무줄기의 심재\n조구등: 가시가 달린 어린 가지\n목통: 줄기(주피 제거)\n백단향: 나무줄기의 심재"
+  },
+  {
+   "id": 11,
+   "question": "감국(Chrysanthemi Indici Flos)의 과명은?",
+   "choices": [
+    "콩과 Leguminosae",
+    "국화과 Compositae",
+    "꿀풀과 Labiatae",
+    "목련과 Magnoliaceae",
+    "팥꽃나무과 Thymelaeaceae"
+   ],
+   "answer": "국화과 Compositae",
+   "explanation": "감국 → 국화과 Compositae\n같은 과(중간 범위): 마리아엉겅퀴, 인진호, 시나화, 제충국, 카모밀라, 홍화, 우방자, 창이자, 구절초, 대계, 소계, 애엽, 청호, 포공영, 감국, 선복화"
+  },
+  {
+   "id": 12,
+   "question": "다음 중 국화과 Compositae 생약은?",
+   "choices": [
+    "하고초",
+    "형개",
+    "금은화",
+    "감국",
+    "사프란"
+   ],
+   "answer": "감국",
+   "explanation": "보기 풀이\n✔ 감국 = 국화과 Compositae\n✗ 형개 = 꿀풀과 Labiatae\n✗ 사프란 = 붓꽃과 Iridaceae\n✗ 금은화 = 인동과 Caprifoliaceae\n✗ 하고초 = 꿀풀과 Labiatae"
+  },
+  {
+   "id": 13,
+   "question": "금은화(Lonicerae Flos)의 과명은?",
+   "choices": [
+    "인동과 Caprifoliaceae",
+    "붓꽃과 Iridaceae",
+    "정향나무과 Myrtaceae",
+    "국화과 Compositae",
+    "꿀풀과 Labiatae"
+   ],
+   "answer": "인동과 Caprifoliaceae",
+   "explanation": "금은화 → 인동과 Caprifoliaceae\n같은 과(중간 범위): 금은화"
+  },
+  {
+   "id": 14,
+   "question": "다음 중 인동과 Caprifoliaceae 생약은?",
+   "choices": [
+    "정향",
+    "신이",
+    "홍화",
+    "제충국",
+    "금은화"
+   ],
+   "answer": "금은화",
+   "explanation": "보기 풀이\n✔ 금은화 = 인동과 Caprifoliaceae\n✗ 제충국 = 국화과 Compositae\n✗ 정향 = 정향나무과 Myrtaceae\n✗ 신이 = 목련과 Magnoliaceae\n✗ 홍화 = 국화과 Compositae"
+  },
+  {
+   "id": 15,
+   "question": "선복화(Inulae Flos)의 과명은?",
+   "choices": [
+    "목련과 Magnoliaceae",
+    "콩과 Leguminosae",
+    "국화과 Compositae",
+    "인동과 Caprifoliaceae",
+    "꿀풀과 Labiatae"
+   ],
+   "answer": "국화과 Compositae",
+   "explanation": "선복화 → 국화과 Compositae\n같은 과(중간 범위): 마리아엉겅퀴, 인진호, 시나화, 제충국, 카모밀라, 홍화, 우방자, 창이자, 구절초, 대계, 소계, 애엽, 청호, 포공영, 감국, 선복화"
+  },
+  {
+   "id": 16,
+   "question": "다음 중 국화과 Compositae 생약은?",
+   "choices": [
+    "괴화",
+    "사프란",
+    "선복화",
+    "원화",
+    "금은화"
+   ],
+   "answer": "선복화",
+   "explanation": "보기 풀이\n✔ 선복화 = 국화과 Compositae\n✗ 괴화 = 콩과 Leguminosae\n✗ 금은화 = 인동과 Caprifoliaceae\n✗ 원화 = 팥꽃나무과 Thymelaeaceae\n✗ 사프란 = 붓꽃과 Iridaceae"
+  },
+  {
+   "id": 17,
+   "question": "원화(Genkwa Flos)의 과명은?",
+   "choices": [
+    "꿀풀과 Labiatae",
+    "팥꽃나무과 Thymelaeaceae",
+    "붓꽃과 Iridaceae",
+    "국화과 Compositae",
+    "콩과 Leguminosae"
+   ],
+   "answer": "팥꽃나무과 Thymelaeaceae",
+   "explanation": "원화 → 팥꽃나무과 Thymelaeaceae\n같은 과(중간 범위): 원화, 침향"
+  },
+  {
+   "id": 18,
+   "question": "다음 중 팥꽃나무과 Thymelaeaceae 생약은?",
+   "choices": [
+    "제충국",
+    "시나화",
+    "원화",
+    "하고초",
+    "금은화"
+   ],
+   "answer": "원화",
+   "explanation": "보기 풀이\n✔ 원화 = 팥꽃나무과 Thymelaeaceae\n✗ 하고초 = 꿀풀과 Labiatae\n✗ 제충국 = 국화과 Compositae\n✗ 시나화 = 국화과 Compositae\n✗ 금은화 = 인동과 Caprifoliaceae"
+  },
+  {
+   "id": 19,
+   "question": "형개(Schizonepetae Spica)의 과명은?",
+   "choices": [
+    "꿀풀과 Labiatae",
+    "인동과 Caprifoliaceae",
+    "콩과 Leguminosae",
+    "붓꽃과 Iridaceae",
+    "정향나무과 Myrtaceae"
+   ],
+   "answer": "꿀풀과 Labiatae",
+   "explanation": "형개 → 꿀풀과 Labiatae\n같은 과(중간 범위): 광곽향, 박하, 하고초, 사향초, 익모초, 자소엽, 향유, 형개"
+  },
+  {
+   "id": 20,
+   "question": "다음 중 꿀풀과 Labiatae 생약은?",
+   "choices": [
+    "사프란",
+    "신이",
+    "카모밀라",
+    "괴화",
+    "형개"
+   ],
+   "answer": "형개",
+   "explanation": "보기 풀이\n✔ 형개 = 꿀풀과 Labiatae\n✗ 신이 = 목련과 Magnoliaceae\n✗ 괴화 = 콩과 Leguminosae\n✗ 카모밀라 = 국화과 Compositae\n✗ 사프란 = 붓꽃과 Iridaceae"
+  }
+ ]
+}

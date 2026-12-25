@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-148",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 화·목류",
+ "title": "148. ⑤ 성분 계열 / ⑥ 약리 · 화류~목류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "주성분이 sesquiterpene 정유(santalol)인 생약은?",
+   "choices": [
+    "소목",
+    "백단향",
+    "고목",
+    "목통",
+    "조구등"
+   ],
+   "answer": "백단향",
+   "explanation": "보기 풀이\n✔ 백단향: sesquiterpene 정유(santalol)\n✗ 목통: triterpenoid saponin\n✗ 소목: homoisoflavonoid(brazilin)\n✗ 고목: quassinoid\n✗ 조구등: (oxy)indole alkaloid(rhynchophylline)"
+  },
+  {
+   "id": 2,
+   "question": "자단향의 주성분 계열은?",
+   "choices": [
+    "triterpenoid saponin",
+    "(oxy)indole alkaloid(rhynchophylline)",
+    "sesquiterpenoid(agarofuran)·chromone",
+    "sesquiterpene 정유(santalol)",
+    "색소(santalin)·isoflavonoid"
+   ],
+   "answer": "색소(santalin)·isoflavonoid",
+   "explanation": "자단향 → 색소(santalin)·isoflavonoid: santalin A, santalin B, santalin AC, santalin Y"
+  },
+  {
+   "id": 3,
+   "question": "주성분이 색소(santalin)·isoflavonoid인 생약은?",
+   "choices": [
+    "목통",
+    "자단향",
+    "침향",
+    "조구등",
+    "고목"
+   ],
+   "answer": "자단향",
+   "explanation": "보기 풀이\n✔ 자단향: 색소(santalin)·isoflavonoid\n✗ 조구등: (oxy)indole alkaloid(rhynchophylline)\n✗ 목통: triterpenoid saponin\n✗ 침향: sesquiterpenoid(agarofuran)·chromone\n✗ 고목: quassinoid"
+  },
+  {
+   "id": 4,
+   "question": "소목의 주성분 계열은?",
+   "choices": [
+    "(oxy)indole alkaloid(rhynchophylline)",
+    "triterpenoid saponin",
+    "sesquiterpene 정유(santalol)",
+    "sesquiterpenoid(agarofuran)·chromone",
+    "homoisoflavonoid(brazilin)"
+   ],
+   "answer": "homoisoflavonoid(brazilin)",
+   "explanation": "소목 → homoisoflavonoid(brazilin): brazilin, hematein, protosappanin A·E, sappanone A"
+  },
+  {
+   "id": 5,
+   "question": "주성분이 homoisoflavonoid(brazilin)인 생약은?",
+   "choices": [
+    "조구등",
+    "목통",
+    "침향",
+    "소목",
+    "고목"
+   ],
+   "answer": "소목",
+   "explanation": "보기 풀이\n✔ 소목: homoisoflavonoid(brazilin)\n✗ 침향: sesquiterpenoid(agarofuran)·chromone\n✗ 고목: quassinoid\n✗ 목통: triterpenoid saponin\n✗ 조구등: (oxy)indole alkaloid(rhynchophylline)"
+  },
+  {
+   "id": 6,
+   "question": "조구등의 주성분 계열은?",
+   "choices": [
+    "sesquiterpenoid(agarofuran)·chromone",
+    "sesquiterpene 정유(santalol)",
+    "(oxy)indole alkaloid(rhynchophylline)",
+    "triterpenoid saponin",
+    "색소(santalin)·isoflavonoid"
+   ],
+   "answer": "(oxy)indole alkaloid(rhynchophylline)",
+   "explanation": "조구등 → (oxy)indole alkaloid(rhynchophylline): rhynchophylline, isorhynchophylline, corynoxeine, isocorynoxeine"
+  },
+  {
+   "id": 7,
+   "question": "주성분이 (oxy)indole alkaloid(rhynchophylline)인 생약은?",
+   "choices": [
+    "목통",
+    "침향",
+    "자단향",
+    "소목",
+    "조구등"
+   ],
+   "answer": "조구등",
+   "explanation": "보기 풀이\n✔ 조구등: (oxy)indole alkaloid(rhynchophylline)\n✗ 목통: triterpenoid saponin\n✗ 소목: homoisoflavonoid(brazilin)\n✗ 자단향: 색소(santalin)·isoflavonoid\n✗ 침향: sesquiterpenoid(agarofuran)·chromone"
+  },
+  {
+   "id": 8,
+   "question": "침향의 주성분 계열은?",
+   "choices": [
+    "(oxy)indole alkaloid(rhynchophylline)",
+    "sesquiterpenoid(agarofuran)·chromone",
+    "quassinoid",
+    "triterpenoid saponin",
+    "homoisoflavonoid(brazilin)"
+   ],
+   "answer": "sesquiterpenoid(agarofuran)·chromone",
+   "explanation": "침향 → sesquiterpenoid(agarofuran)·chromone: α-agarofuran, agarospirol, agarol, dihydroagarofuran"
+  },
+  {
+   "id": 9,
+   "question": "다음 작용이 있는 생약은?\n— 해열작용과 모세혈관 저항성 증가",
+   "choices": [
+    "홍화",
+    "원화",
+    "시나화",
+    "제충국",
+    "감국"
+   ],
+   "answer": "감국",
+   "explanation": "감국: 해열작용과 모세혈관 저항성 증가\n\n보기 풀이\n✔ 감국(Chrysanthemi Indici Flos) = 국화과 Compositae, 꽃(두상화), 주성분 flavonoid(acacetin)·sesquiterpene\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 원화(Genkwa Flos) = 팥꽃나무과 Thymelaeaceae, 꽃봉오리, 주성분 flavonoid(genkwanin)·diterpenoid"
+  },
+  {
+   "id": 10,
+   "question": "다음 작용이 있는 생약은?\n— 물추출물이 관상동맥 혈류를 늘리고 EtOH 추출물이 혈압을 내림",
+   "choices": [
+    "감국",
+    "제충국",
+    "홍화",
+    "신이",
+    "시나화"
+   ],
+   "answer": "감국",
+   "explanation": "감국: 물추출물이 관상동맥 혈류를 늘리고 EtOH 추출물이 혈압을 내림\n\n보기 풀이\n✔ 감국(Chrysanthemi Indici Flos) = 국화과 Compositae, 꽃(두상화), 주성분 flavonoid(acacetin)·sesquiterpene\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan"
+  },
+  {
+   "id": 11,
+   "question": "다음 작용이 있는 생약은?\n— 통풍과 관련된 xanthine oxidase 활성 억제(MeOH 추출물)",
+   "choices": [
+    "시나화",
+    "제충국",
+    "원화",
+    "홍화",
+    "감국"
+   ],
+   "answer": "감국",
+   "explanation": "감국: 통풍과 관련된 xanthine oxidase 활성 억제(MeOH 추출물)\n\n보기 풀이\n✔ 감국(Chrysanthemi Indici Flos) = 국화과 Compositae, 꽃(두상화), 주성분 flavonoid(acacetin)·sesquiterpene\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 원화(Genkwa Flos) = 팥꽃나무과 Thymelaeaceae, 꽃봉오리, 주성분 flavonoid(genkwanin)·diterpenoid"
+  },
+  {
+   "id": 12,
+   "question": "다음 작용이 있는 생약은?\n— aldose reductase 활성 억제",
+   "choices": [
+    "정향",
+    "감국",
+    "제충국",
+    "시나화",
+    "홍화"
+   ],
+   "answer": "감국",
+   "explanation": "감국: aldose reductase 활성 억제 (flavone 배당체)\n\n보기 풀이\n✔ 감국(Chrysanthemi Indici Flos) = 국화과 Compositae, 꽃(두상화), 주성분 flavonoid(acacetin)·sesquiterpene\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 13,
+   "question": "감국에서 다음 작용을 내는 성분은?\n— aldose reductase 활성 억제",
+   "choices": [
+    "ergolide",
+    "santonin",
+    "flavone 배당체",
+    "pyrethrinoid",
+    "patuletin·axillarin"
+   ],
+   "answer": "flavone 배당체",
+   "explanation": "감국 — aldose reductase 활성 억제: flavone 배당체"
+  },
+  {
+   "id": 14,
+   "question": "다음 작용이 있는 생약은?\n— 2,4-dinitrochlorobenzene으로 유도한 아토피성 피부염에 효과",
+   "choices": [
+    "감국",
+    "원화",
+    "시나화",
+    "홍화",
+    "제충국"
+   ],
+   "answer": "감국",
+   "explanation": "감국: 2,4-dinitrochlorobenzene으로 유도한 아토피성 피부염에 효과\n\n보기 풀이\n✔ 감국(Chrysanthemi Indici Flos) = 국화과 Compositae, 꽃(두상화), 주성분 flavonoid(acacetin)·sesquiterpene\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 원화(Genkwa Flos) = 팥꽃나무과 Thymelaeaceae, 꽃봉오리, 주성분 flavonoid(genkwanin)·diterpenoid"
+  },
+  {
+   "id": 15,
+   "question": "다음 작용이 있는 생약은?\n— 알코올추출물이 장티푸스균·녹농균·대장균·황색포도상구균 등의 성장을 억제(항세균)",
+   "choices": [
+    "사프란",
+    "신이",
+    "금은화",
+    "괴화",
+    "시나화"
+   ],
+   "answer": "금은화",
+   "explanation": "금은화: 알코올추출물이 장티푸스균·녹농균·대장균·황색포도상구균 등의 성장을 억제(항세균)\n\n보기 풀이\n✔ 금은화(Lonicerae Flos) = 인동과 Caprifoliaceae, 꽃봉오리 또는 막 피기 시작한 꽃, 주성분 phenolic(chlorogenic acid)·iridoid\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan"
+  },
+  {
+   "id": 16,
+   "question": "다음 작용이 있는 생약은?\n— influenza 감염 동물에 투여하면 증상이 호전(항바이러스)",
+   "choices": [
+    "금은화",
+    "시나화",
+    "신이",
+    "괴화",
+    "원화"
+   ],
+   "answer": "금은화",
+   "explanation": "금은화: influenza 감염 동물에 투여하면 증상이 호전(항바이러스) (chlorogenic acid)\n\n보기 풀이\n✔ 금은화(Lonicerae Flos) = 인동과 Caprifoliaceae, 꽃봉오리 또는 막 피기 시작한 꽃, 주성분 phenolic(chlorogenic acid)·iridoid\n✗ 원화(Genkwa Flos) = 팥꽃나무과 Thymelaeaceae, 꽃봉오리, 주성분 flavonoid(genkwanin)·diterpenoid\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone"
+  },
+  {
+   "id": 17,
+   "question": "금은화에서 다음 작용을 내는 성분은?\n— influenza 감염 동물에 투여하면 증상이 호전(항바이러스)",
+   "choices": [
+    "chamazulene·α-bisabolol",
+    "rutin",
+    "rutin·quercetin",
+    "chlorogenic acid",
+    "pyrethrinoid"
+   ],
+   "answer": "chlorogenic acid",
+   "explanation": "금은화 — influenza 감염 동물에 투여하면 증상이 호전(항바이러스): chlorogenic acid"
+  },
+  {
+   "id": 18,
+   "question": "다음 작용이 있는 생약은?\n— croton oil로 유도한 귀 부종 억제(항염증)",
+   "choices": [
+    "신이",
+    "정향",
+    "금은화",
+    "원화",
+    "제충국"
+   ],
+   "answer": "금은화",
+   "explanation": "금은화: croton oil로 유도한 귀 부종 억제(항염증) (loniceroside C)\n\n보기 풀이\n✔ 금은화(Lonicerae Flos) = 인동과 Caprifoliaceae, 꽃봉오리 또는 막 피기 시작한 꽃, 주성분 phenolic(chlorogenic acid)·iridoid\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan\n✗ 원화(Genkwa Flos) = 팥꽃나무과 Thymelaeaceae, 꽃봉오리, 주성분 flavonoid(genkwanin)·diterpenoid\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 19,
+   "question": "금은화에서 다음 작용을 내는 성분은?\n— croton oil로 유도한 귀 부종 억제(항염증)",
+   "choices": [
+    "rutin",
+    "santonin",
+    "rutin·quercetin",
+    "lignan",
+    "loniceroside C"
+   ],
+   "answer": "loniceroside C",
+   "explanation": "금은화 — croton oil로 유도한 귀 부종 억제(항염증): loniceroside C"
+  },
+  {
+   "id": 20,
+   "question": "다음 작용이 있는 생약은?\n— phospholipase A₂ 활성 억제",
+   "choices": [
+    "괴화",
+    "홍화",
+    "사프란",
+    "금은화",
+    "신이"
+   ],
+   "answer": "금은화",
+   "explanation": "금은화: phospholipase A₂ 활성 억제 (ochnaflavone)\n\n보기 풀이\n✔ 금은화(Lonicerae Flos) = 인동과 Caprifoliaceae, 꽃봉오리 또는 막 피기 시작한 꽃, 주성분 phenolic(chlorogenic acid)·iridoid\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  }
+ ]
+}

@@ -8,261 +8,261 @@
    "id": 1,
    "question": "고련피의 성분으로 옳은 것은?",
    "choices": [
-    "paeonol",
+    "paclitaxel(taxol)",
+    "azedarachin A~C",
+    "yohimbine",
     "kuwanon G",
-    "kalopanaxsaponin A·B·I·K",
-    "pelletierine",
-    "azedarachin A~C"
+    "pelletierine"
    ],
    "answer": "azedarachin A~C",
-   "explanation": "azedarachin A~C → 고련피\npaeonol → 목단피\nkuwanon G → 상백피\nkalopanaxsaponin A·B·I·K → 해동피\npelletierine → 석류피"
+   "explanation": "azedarachin A~C → 고련피\npaclitaxel(taxol) → 주목\npelletierine → 석류피\nkuwanon G → 상백피\nyohimbine → 요힘베피"
   },
   {
    "id": 2,
    "question": "paeonol을(를) 함유하는 생약은?",
    "choices": [
-    "후박",
-    "프랑굴라피",
+    "고련피",
     "키나피",
     "목단피",
-    "고련피"
+    "해동피",
+    "프랑굴라피"
    ],
    "answer": "목단피",
-   "explanation": "paeonol = 목단피의 phenol 및 배당체\n\n보기 풀이\n✔ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)"
+   "explanation": "paeonol = 목단피의 phenol 및 배당체\n\n보기 풀이\n✔ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid"
   },
   {
    "id": 3,
    "question": "paeonoside을(를) 함유하는 생약은?",
    "choices": [
-    "요힘베피",
+    "백선피",
     "목단피",
-    "콘두란고피",
-    "카스카라사그라다피",
-    "오가피"
+    "후박",
+    "오가피",
+    "계피"
    ],
    "answer": "목단피",
-   "explanation": "paeonoside = 목단피의 phenol 및 배당체\n\n보기 풀이\n✔ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid"
+   "explanation": "paeonoside = 목단피의 phenol 및 배당체\n\n보기 풀이\n✔ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid"
   },
   {
    "id": 4,
    "question": "apiopaeonoside을(를) 함유하는 생약은?",
    "choices": [
+    "두충",
+    "석류피",
     "목단피",
-    "계피",
-    "후박",
-    "고련피",
-    "키나피"
+    "콘두란고피",
+    "주목"
    ],
    "answer": "목단피",
-   "explanation": "apiopaeonoside = 목단피의 phenol 및 배당체\n\n보기 풀이\n✔ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)"
+   "explanation": "apiopaeonoside = 목단피의 phenol 및 배당체\n\n보기 풀이\n✔ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan"
   },
   {
    "id": 5,
    "question": "목단피의 성분으로 옳은 것은?",
    "choices": [
-    "syringaresinol",
+    "frangulin",
     "quinine",
-    "yohimbine",
+    "pelletierine",
     "paeonol",
-    "kalopanaxsaponin A·B·I·K"
+    "kuwanon G"
    ],
    "answer": "paeonol",
-   "explanation": "paeonol → 목단피\nyohimbine → 요힘베피\nkalopanaxsaponin A·B·I·K → 해동피\nsyringaresinol → 오가피\nquinine → 키나피"
+   "explanation": "paeonol → 목단피\npelletierine → 석류피\nquinine → 키나피\nkuwanon G → 상백피\nfrangulin → 프랑굴라피"
   },
   {
    "id": 6,
    "question": "dictamnine을(를) 함유하는 생약은?",
    "choices": [
-    "후박",
+    "요힘베피",
+    "콘두란고피",
     "백선피",
-    "목단피",
-    "오가피",
-    "황백"
+    "황백",
+    "후박"
    ],
    "answer": "백선피",
-   "explanation": "dictamnine = 백선피의 alkaloid\n\n보기 풀이\n✔ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid"
+   "explanation": "dictamnine = 백선피의 alkaloid\n\n보기 풀이\n✔ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)"
   },
   {
    "id": 7,
    "question": "skimmianine을(를) 함유하는 생약은?",
    "choices": [
     "백선피",
+    "계피",
     "황백",
-    "프랑굴라피",
-    "요힘베피",
-    "두충"
+    "고련피",
+    "주목"
    ],
    "answer": "백선피",
-   "explanation": "skimmianine = 백선피의 alkaloid\n\n보기 풀이\n✔ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan"
+   "explanation": "skimmianine = 백선피의 alkaloid\n\n보기 풀이\n✔ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)"
   },
   {
    "id": 8,
    "question": "γ-fagarine을(를) 함유하는 생약은?",
    "choices": [
+    "저근백피",
     "두충",
+    "상백피",
     "백선피",
-    "황백",
-    "석류피",
-    "해동피"
+    "황백"
    ],
    "answer": "백선피",
-   "explanation": "γ-fagarine = 백선피의 alkaloid\n\n보기 풀이\n✔ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan"
+   "explanation": "γ-fagarine = 백선피의 alkaloid\n\n보기 풀이\n✔ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran"
   },
   {
    "id": 9,
    "question": "백선피의 성분으로 옳은 것은?",
    "choices": [
-    "frangulin",
-    "palmatine",
-    "cinnamaldehyde",
     "ailanthone",
+    "kuwanon G",
+    "pinoresinol diglucoside",
+    "palmatine",
     "dictamnine"
    ],
    "answer": "dictamnine",
-   "explanation": "dictamnine → 백선피\npalmatine → 황백\nfrangulin → 프랑굴라피\ncinnamaldehyde → 계피\nailanthone → 저근백피"
+   "explanation": "dictamnine → 백선피\npalmatine → 황백\nailanthone → 저근백피\npinoresinol diglucoside → 두충\nkuwanon G → 상백피"
   },
   {
    "id": 10,
    "question": "pelletierine을(를) 함유하는 생약은?",
    "choices": [
-    "해동피",
-    "오가피",
     "석류피",
-    "백선피",
-    "키나피"
+    "상백피",
+    "키나피",
+    "프랑굴라피",
+    "백선피"
    ],
    "answer": "석류피",
-   "explanation": "pelletierine = 석류피의 piperidine alkaloid ⓘ\n\n보기 풀이\n✔ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)"
+   "explanation": "pelletierine = 석류피의 piperidine alkaloid ⓘ\n\n보기 풀이\n✔ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid"
   },
   {
    "id": 11,
    "question": "isopelletierine을(를) 함유하는 생약은?",
    "choices": [
-    "고련피",
-    "카스카라사그라다피",
-    "키나피",
+    "상백피",
     "석류피",
-    "주목"
+    "해동피",
+    "프랑굴라피",
+    "목단피"
    ],
    "answer": "석류피",
-   "explanation": "isopelletierine = 석류피의 piperidine alkaloid ⓘ\n\n보기 풀이\n✔ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)"
+   "explanation": "isopelletierine = 석류피의 piperidine alkaloid ⓘ\n\n보기 풀이\n✔ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)\n✗ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)"
   },
   {
    "id": 12,
    "question": "pseudopelletierine을(를) 함유하는 생약은?",
    "choices": [
-    "오가피",
-    "카스카라사그라다피",
     "석류피",
-    "목단피",
-    "백선피"
+    "키나피",
+    "주목",
+    "카스카라사그라다피",
+    "상백피"
    ],
    "answer": "석류피",
-   "explanation": "pseudopelletierine = 석류피의 piperidine alkaloid ⓘ\n\n보기 풀이\n✔ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)"
+   "explanation": "pseudopelletierine = 석류피의 piperidine alkaloid ⓘ\n\n보기 풀이\n✔ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran"
   },
   {
    "id": 13,
    "question": "석류피의 성분으로 옳은 것은?",
    "choices": [
-    "yohimbine",
-    "syringaresinol",
+    "paeonol",
     "pelletierine",
-    "dictamnine",
-    "pinoresinol diglucoside"
+    "ailanthone",
+    "quinine",
+    "azedarachin A~C"
    ],
    "answer": "pelletierine",
-   "explanation": "pelletierine → 석류피\npinoresinol diglucoside → 두충\ndictamnine → 백선피\nyohimbine → 요힘베피\nsyringaresinol → 오가피"
+   "explanation": "pelletierine → 석류피\nquinine → 키나피\npaeonol → 목단피\nailanthone → 저근백피\nazedarachin A~C → 고련피"
   },
   {
    "id": 14,
    "question": "ailanthone을(를) 함유하는 생약은?",
    "choices": [
-    "오가피",
     "목단피",
-    "프랑굴라피",
-    "석류피",
-    "저근백피"
+    "저근백피",
+    "키나피",
+    "오가피",
+    "계피"
    ],
    "answer": "저근백피",
-   "explanation": "ailanthone = 저근백피의 quassinoid(고미성분)\n\n보기 풀이\n✔ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)"
+   "explanation": "ailanthone = 저근백피의 quassinoid(고미성분)\n\n보기 풀이\n✔ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid"
   },
   {
    "id": 15,
    "question": "chaparrinone을(를) 함유하는 생약은?",
    "choices": [
-    "저근백피",
-    "황백",
-    "카스카라사그라다피",
+    "두충",
     "오가피",
-    "상백피"
+    "고련피",
+    "저근백피",
+    "석류피"
    ],
    "answer": "저근백피",
-   "explanation": "chaparrinone = 저근백피의 quassinoid(고미성분)\n\n보기 풀이\n✔ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid"
+   "explanation": "chaparrinone = 저근백피의 quassinoid(고미성분)\n\n보기 풀이\n✔ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin"
   },
   {
    "id": 16,
    "question": "amarolide을(를) 함유하는 생약은?",
    "choices": [
-    "주목",
-    "계피",
-    "키나피",
+    "석류피",
+    "백선피",
+    "카스카라사그라다피",
     "저근백피",
-    "황백"
+    "상백피"
    ],
    "answer": "저근백피",
-   "explanation": "amarolide = 저근백피의 quassinoid(고미성분)\n\n보기 풀이\n✔ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 키나피(Cinchonae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 quinoline alkaloid\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid"
+   "explanation": "amarolide = 저근백피의 quassinoid(고미성분)\n\n보기 풀이\n✔ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 석류피(Granati Cortex) = 석류나무과 Punicaceae, 줄기·가지·뿌리의 껍질(되도록 신선한 것), 주성분 piperidine alkaloid(pelletierine)·tannin\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)"
   },
   {
    "id": 17,
    "question": "저근백피의 성분으로 옳은 것은?",
    "choices": [
-    "kalopanaxsaponin A·B·I·K",
-    "yohimbine",
-    "frangulin",
+    "cascaroside A~D",
+    "palmatine",
     "pinoresinol diglucoside",
+    "pelletierine",
     "ailanthone"
    ],
    "answer": "ailanthone",
-   "explanation": "ailanthone → 저근백피\npinoresinol diglucoside → 두충\nfrangulin → 프랑굴라피\nkalopanaxsaponin A·B·I·K → 해동피\nyohimbine → 요힘베피"
+   "explanation": "ailanthone → 저근백피\ncascaroside A~D → 카스카라사그라다피\npinoresinol diglucoside → 두충\npelletierine → 석류피\npalmatine → 황백"
   },
   {
    "id": 18,
    "question": "cascaroside A~D을(를) 함유하는 생약은?",
    "choices": [
-    "계피",
-    "카스카라사그라다피",
-    "후박",
     "프랑굴라피",
-    "요힘베피"
+    "두충",
+    "황백",
+    "카스카라사그라다피",
+    "콘두란고피"
    ],
    "answer": "카스카라사그라다피",
-   "explanation": "cascaroside A~D = 카스카라사그라다피의 anthrone C-glycoside\n\n보기 풀이\n✔ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)"
+   "explanation": "cascaroside A~D = 카스카라사그라다피의 anthrone C-glycoside\n\n보기 풀이\n✔ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan"
   },
   {
    "id": 19,
    "question": "barbaloin을(를) 함유하는 생약은?",
    "choices": [
-    "카스카라사그라다피",
-    "계피",
-    "고련피",
+    "오가피",
+    "요힘베피",
     "프랑굴라피",
-    "후박"
+    "고련피",
+    "카스카라사그라다피"
    ],
    "answer": "카스카라사그라다피",
-   "explanation": "barbaloin = 카스카라사그라다피의 anthrone C-glycoside\n\n보기 풀이\n✔ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)"
+   "explanation": "barbaloin = 카스카라사그라다피의 anthrone C-glycoside\n\n보기 풀이\n✔ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid\n✗ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)"
   },
   {
    "id": 20,
    "question": "chrysaloin을(를) 함유하는 생약은?",
    "choices": [
-    "주목",
-    "오가피",
-    "프랑굴라피",
-    "저근백피",
-    "카스카라사그라다피"
+    "해동피",
+    "콘두란고피",
+    "카스카라사그라다피",
+    "상백피",
+    "프랑굴라피"
    ],
    "answer": "카스카라사그라다피",
-   "explanation": "chrysaloin = 카스카라사그라다피의 anthrone C-glycoside\n\n보기 풀이\n✔ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 저근백피(Ailanthi Radicis Cortex) = 소태나무과 Simaroubaceae, 주피를 제거한 수피 또는 근피, 주성분 quassinoid(고미성분)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid"
+   "explanation": "chrysaloin = 카스카라사그라다피의 anthrone C-glycoside\n\n보기 풀이\n✔ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran\n✗ 해동피(Kalopanacis Cortex) = 두릅나무과 Araliaceae, 줄기껍질, 주성분 triterpene saponin(kalopanaxsaponin)\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)"
   }
  ]
 }

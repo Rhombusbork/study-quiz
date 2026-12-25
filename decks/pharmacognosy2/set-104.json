@@ -8,37 +8,37 @@
    "id": 1,
    "question": "구절초(Chrysanthemi Zawadskii Herba)의 약용부위는?",
    "choices": [
-    "초질경(草質莖)",
-    "지상부",
+    "꽃이 피었을 때의 지상부",
+    "전초",
     "잎·줄기·가지",
-    "잎 및 어린줄기",
-    "전초"
+    "지상부",
+    "잎 및 어린줄기"
    ],
    "answer": "전초",
-   "explanation": "구절초: 전초\n애엽: 잎 및 어린줄기\n인진호: 지상부\n청호: 지상부\n어성초: 지상부"
+   "explanation": "구절초: 전초\n청호: 지상부\n애엽: 잎 및 어린줄기\n상기생: 잎·줄기·가지\n인진호: 지상부"
   },
   {
    "id": 2,
    "question": "대계의 기원식물(학명)은?",
    "choices": [
-    "Cephalonoplos segetum",
     "Artemisia capillaris",
+    "Taraxacum platycarpum · Taraxacum coreanum",
     "Chrysanthemum zawadskii var. latilobum · Chrysanthemum zawadskii var. coreanum",
-    "Cirsium japonicum var. ussuriense",
-    "Taraxacum platycarpum · Taraxacum coreanum"
+    "Artemisia argyi · Artemisia princeps",
+    "Cirsium japonicum var. ussuriense"
    ],
    "answer": "Cirsium japonicum var. ussuriense",
-   "explanation": "✔ 대계: 엉겅퀴(Cirsium japonicum var. ussuriense)\n✗ 포공영: 민들레(Taraxacum platycarpum) · 흰민들레(Taraxacum coreanum)\n✗ 구절초: 구절초(Chrysanthemum zawadskii var. latilobum) · 산구절초(Chrysanthemum zawadskii var. coreanum)\n✗ 소계: 조뱅이(Cephalonoplos segetum)\n✗ 인진호: 사철쑥(Artemisia capillaris)"
+   "explanation": "✔ 대계: 엉겅퀴(Cirsium japonicum var. ussuriense)\n✗ 애엽: 황해쑥(Artemisia argyi) · 쑥(Artemisia princeps)\n✗ 구절초: 구절초(Chrysanthemum zawadskii var. latilobum) · 산구절초(Chrysanthemum zawadskii var. coreanum)\n✗ 포공영: 민들레(Taraxacum platycarpum) · 흰민들레(Taraxacum coreanum)\n✗ 인진호: 사철쑥(Artemisia capillaris)"
   },
   {
    "id": 3,
    "question": "Cirsium japonicum var. ussuriense(엉겅퀴)에서 얻는 생약은?",
    "choices": [
-    "구절초",
-    "소계",
+    "대계",
     "애엽",
-    "포공영",
-    "대계"
+    "인진호",
+    "청호",
+    "구절초"
    ],
    "answer": "대계",
    "explanation": "엉겅퀴 Cirsium japonicum var. ussuriense → 대계 (전초)"
@@ -47,37 +47,37 @@
    "id": 4,
    "question": "대계(Cirsii Herba)의 약용부위는?",
    "choices": [
-    "초질경(草質莖)",
     "지상부",
+    "육질경",
     "전초",
-    "꽃 피기 전·필 때의 지상부",
+    "꽃이 피었을 때의 지상부",
     "잎 및 어린줄기"
    ],
    "answer": "전초",
-   "explanation": "대계: 전초\n청호: 지상부\n애엽: 잎 및 어린줄기\n인진호: 지상부\n백굴채: 지상부"
+   "explanation": "대계: 전초\n청호: 지상부\n인진호: 지상부\n애엽: 잎 및 어린줄기\n익모초: 꽃이 피었을 때의 지상부"
   },
   {
    "id": 5,
    "question": "소계의 기원식물(학명)은?",
    "choices": [
-    "Artemisia capillaris",
-    "Loranthus parasiticus",
-    "Artemisia argyi · Artemisia princeps",
-    "Cephalonoplos segetum",
-    "Chrysanthemum zawadskii var. latilobum · Chrysanthemum zawadskii var. coreanum"
+    "Artemisia annua · Artemisia apiacea",
+    "Cirsium japonicum var. ussuriense",
+    "Taraxacum platycarpum · Taraxacum coreanum",
+    "Chrysanthemum zawadskii var. latilobum · Chrysanthemum zawadskii var. coreanum",
+    "Cephalonoplos segetum"
    ],
    "answer": "Cephalonoplos segetum",
-   "explanation": "✔ 소계: 조뱅이(Cephalonoplos segetum)\n✗ 구절초: 구절초(Chrysanthemum zawadskii var. latilobum) · 산구절초(Chrysanthemum zawadskii var. coreanum)\n✗ 애엽: 황해쑥(Artemisia argyi) · 쑥(Artemisia princeps)\n✗ 상기생: 뽕나무겨우살이(Loranthus parasiticus)\n✗ 인진호: 사철쑥(Artemisia capillaris) ⓘ"
+   "explanation": "✔ 소계: 조뱅이(Cephalonoplos segetum)\n✗ 대계: 엉겅퀴(Cirsium japonicum var. ussuriense)\n✗ 포공영: 민들레(Taraxacum platycarpum) · 흰민들레(Taraxacum coreanum)\n✗ 구절초: 구절초(Chrysanthemum zawadskii var. latilobum) · 산구절초(Chrysanthemum zawadskii var. coreanum)\n✗ 청호: 개똥쑥(Artemisia annua) · 개사철쑥(Artemisia apiacea) ⓘ"
   },
   {
    "id": 6,
    "question": "Cephalonoplos segetum(조뱅이)에서 얻는 생약은?",
    "choices": [
-    "인진호",
-    "애엽",
-    "대계",
     "소계",
-    "구절초"
+    "구절초",
+    "애엽",
+    "청호",
+    "대계"
    ],
    "answer": "소계",
    "explanation": "조뱅이 Cephalonoplos segetum → 소계 (전초)"
@@ -86,35 +86,35 @@
    "id": 7,
    "question": "소계(Cephalonoplosi Herba)의 약용부위는?",
    "choices": [
-    "지상부",
-    "잎·줄기·가지",
+    "전초",
     "잎 및 어린줄기",
-    "전초"
+    "잎·줄기·가지",
+    "지상부"
    ],
    "answer": "전초",
-   "explanation": "소계: 전초\n애엽: 잎 및 어린줄기\n청호: 지상부\n상기생: 잎·줄기·가지\n삼백초: 지상부"
+   "explanation": "소계: 전초\n인진호: 지상부\n청호: 지상부\n애엽: 잎 및 어린줄기\n어성초: 지상부"
   },
   {
    "id": 8,
    "question": "백굴채의 기원식물(학명)은?",
    "choices": [
     "Chelidonium majus var. asiaticum",
-    "Epimedium koreanum · Epimedium brevicornum",
+    "Lobelia inflata",
+    "Elsholtzia ciliata",
     "Chrysanthemum zawadskii var. latilobum · Chrysanthemum zawadskii var. coreanum",
-    "Leonurus japonicus",
-    "Taraxacum platycarpum · Taraxacum coreanum"
+    "Hypericum perforatum"
    ],
    "answer": "Chelidonium majus var. asiaticum",
-   "explanation": "✔ 백굴채: 애기똥풀(Chelidonium majus var. asiaticum)\n✗ 익모초: 익모초(Leonurus japonicus)\n✗ 음양곽: 삼지구엽초(Epimedium koreanum) · 음양곽(Epimedium brevicornum)\n✗ 구절초: 구절초(Chrysanthemum zawadskii var. latilobum) · 산구절초(Chrysanthemum zawadskii var. coreanum)\n✗ 포공영: 민들레(Taraxacum platycarpum) · 흰민들레(Taraxacum coreanum)"
+   "explanation": "✔ 백굴채: 애기똥풀(Chelidonium majus var. asiaticum)\n✗ 히페리시초: 서양고추나물(Hypericum perforatum)\n✗ 로벨리아초: 로벨리아(Lobelia inflata)\n✗ 구절초: 구절초(Chrysanthemum zawadskii var. latilobum) · 산구절초(Chrysanthemum zawadskii var. coreanum)\n✗ 향유: 향유(Elsholtzia ciliata)"
   },
   {
    "id": 9,
    "question": "Chelidonium majus var. asiaticum(애기똥풀)에서 얻는 생약은?",
    "choices": [
+    "로벨리아초",
+    "용규",
+    "육종용",
     "백굴채",
-    "광곽향",
-    "애엽",
-    "용아초",
     "소계"
    ],
    "answer": "백굴채",
@@ -124,37 +124,37 @@
    "id": 10,
    "question": "백굴채(Chelidonii Herba)의 약용부위는?",
    "choices": [
-    "미숙 과수(암꽃이삭) 및 잎",
-    "초질경(草質莖)",
-    "잎·줄기·가지",
+    "잎 및 어린줄기",
+    "잎 및 끝가지",
     "지상부",
-    "잎 및 어린줄기"
+    "전초",
+    "꽃필 때의 전초"
    ],
    "answer": "지상부",
-   "explanation": "백굴채: 지상부\n상기생: 잎·줄기·가지\n마황: 초질경(草質莖)\n대마: 미숙 과수(암꽃이삭) 및 잎\n애엽: 잎 및 어린줄기"
+   "explanation": "백굴채: 지상부\n대계: 전초\n소계: 전초\n애엽: 잎 및 어린줄기\n로벨리아초: 전초"
   },
   {
    "id": 11,
    "question": "사향초의 기원식물(학명)은?",
    "choices": [
-    "Thymus quinquecostatus · Thymus vulgaris",
-    "Mentha arvensis var. piperascens",
+    "Perilla frutescens var. acuta · Perilla frutescens var. crispa",
+    "Leonurus japonicus",
     "Elsholtzia ciliata",
-    "Pogostemon cablin",
-    "Perilla frutescens var. acuta · Perilla frutescens var. crispa"
+    "Thymus quinquecostatus · Thymus vulgaris",
+    "Pogostemon cablin"
    ],
    "answer": "Thymus quinquecostatus · Thymus vulgaris",
-   "explanation": "✔ 사향초: 백리향(Thymus quinquecostatus) · 타임(Thymus vulgaris)\n✗ 광곽향: 광곽향(Pogostemon cablin)\n✗ 박하: 박하(Mentha arvensis var. piperascens)\n✗ 자소엽: 차즈기(Perilla frutescens var. acuta) · 주름소엽(Perilla frutescens var. crispa)\n✗ 향유: 향유(Elsholtzia ciliata)"
+   "explanation": "✔ 사향초: 백리향(Thymus quinquecostatus) · 타임(Thymus vulgaris)\n✗ 자소엽: 차즈기(Perilla frutescens var. acuta) · 주름소엽(Perilla frutescens var. crispa)\n✗ 향유: 향유(Elsholtzia ciliata)\n✗ 광곽향: 광곽향(Pogostemon cablin)\n✗ 익모초: 익모초(Leonurus japonicus)"
   },
   {
    "id": 12,
    "question": "Thymus quinquecostatus(백리향)에서 얻는 생약은?",
    "choices": [
-    "향유",
-    "사향초",
     "박하",
-    "익모초",
-    "자소엽"
+    "사향초",
+    "자소엽",
+    "광곽향",
+    "향유"
    ],
    "answer": "사향초",
    "explanation": "백리향 Thymus quinquecostatus → 사향초 (전초)"
@@ -163,37 +163,37 @@
    "id": 13,
    "question": "사향초(Thymi Quinquecostati Herba)의 약용부위는?",
    "choices": [
-    "전초",
-    "잎 및 끝가지",
-    "잎 및 어린줄기",
+    "꽃이 피었을 때의 지상부",
+    "잎·줄기·가지",
     "지상부",
-    "꽃이 피었을 때의 지상부"
+    "잎 및 끝가지",
+    "전초"
    ],
    "answer": "전초",
-   "explanation": "사향초: 전초\n광곽향: 지상부\n자소엽: 잎 및 끝가지\n박하: 지상부\n익모초: 꽃이 피었을 때의 지상부"
+   "explanation": "사향초: 전초\n자소엽: 잎 및 끝가지\n익모초: 꽃이 피었을 때의 지상부\n상기생: 잎·줄기·가지\n광곽향: 지상부"
   },
   {
    "id": 14,
    "question": "삼백초의 기원식물(학명)은?",
    "choices": [
+    "Cirsium japonicum var. ussuriense",
+    "Elsholtzia ciliata",
     "Houttuynia cordata",
-    "Saururus chinensis",
-    "Lobelia inflata",
-    "Loranthus parasiticus",
-    "Artemisia argyi · Artemisia princeps"
+    "Cannabis sativa",
+    "Saururus chinensis"
    ],
    "answer": "Saururus chinensis",
-   "explanation": "✔ 삼백초: 삼백초(Saururus chinensis)\n✗ 상기생: 뽕나무겨우살이(Loranthus parasiticus)\n✗ 애엽: 황해쑥(Artemisia argyi) · 쑥(Artemisia princeps)\n✗ 로벨리아초: 로벨리아(Lobelia inflata)\n✗ 어성초: 약모밀(Houttuynia cordata) ⓘ"
+   "explanation": "✔ 삼백초: 삼백초(Saururus chinensis)\n✗ 어성초: 약모밀(Houttuynia cordata)\n✗ 대계: 엉겅퀴(Cirsium japonicum var. ussuriense)\n✗ 향유: 향유(Elsholtzia ciliata)\n✗ 대마: 대마(Cannabis sativa) ⓘ"
   },
   {
    "id": 15,
    "question": "Saururus chinensis에서 얻는 생약은?",
    "choices": [
-    "익모초",
+    "어성초",
+    "포공영",
+    "용아초",
     "삼백초",
-    "청호",
-    "히페리시초",
-    "석곡"
+    "자소엽"
    ],
    "answer": "삼백초",
    "explanation": "삼백초 Saururus chinensis → 삼백초 (지상부)"
@@ -202,36 +202,36 @@
    "id": 16,
    "question": "삼백초(Saururi Herba)의 약용부위는?",
    "choices": [
-    "미숙 과수(암꽃이삭) 및 잎",
+    "육질경",
     "지상부",
+    "전초",
     "꽃이 필 때의 전초",
-    "잎·줄기·가지",
-    "전초"
+    "잎 및 끝가지"
    ],
    "answer": "지상부",
-   "explanation": "삼백초: 지상부\n히페리시초: 전초\n상기생: 잎·줄기·가지\n빈카: 전초\n사향초: 전초"
+   "explanation": "삼백초: 지상부\n자소엽: 잎 및 끝가지\n육종용: 육질경\n히페리시초: 전초\n당약: 꽃이 필 때의 전초"
   },
   {
    "id": 17,
    "question": "상기생의 기원식물(학명)은?",
    "choices": [
-    "Cistanche deserticola · Cistanche tubulosa",
-    "Lobelia inflata",
+    "Catharanthus roseus",
+    "Perilla frutescens var. acuta · Perilla frutescens var. crispa",
+    "Ephedra sinica · Ephedra intermedia",
     "Cephalonoplos segetum",
-    "Chrysanthemum zawadskii var. latilobum · Chrysanthemum zawadskii var. coreanum",
     "Loranthus parasiticus"
    ],
    "answer": "Loranthus parasiticus",
-   "explanation": "✔ 상기생: 뽕나무겨우살이(Loranthus parasiticus)\n✗ 소계: 조뱅이(Cephalonoplos segetum)\n✗ 구절초: 구절초(Chrysanthemum zawadskii var. latilobum) · 산구절초(Chrysanthemum zawadskii var. coreanum)\n✗ 육종용: 종용(Cistanche deserticola) · 관화육종용(Cistanche tubulosa)\n✗ 로벨리아초: 로벨리아(Lobelia inflata) ⓘ"
+   "explanation": "✔ 상기생: 뽕나무겨우살이(Loranthus parasiticus)\n✗ 소계: 조뱅이(Cephalonoplos segetum)\n✗ 마황: 초마황(Ephedra sinica) · 중마황(Ephedra intermedia)\n✗ 빈카: 일일초(Catharanthus roseus)\n✗ 자소엽: 차즈기(Perilla frutescens var. acuta) · 주름소엽(Perilla frutescens var. crispa) ⓘ"
   },
   {
    "id": 18,
    "question": "Loranthus parasiticus(뽕나무겨우살이)에서 얻는 생약은?",
    "choices": [
-    "박하",
-    "당약",
     "구절초",
+    "육종용",
     "상기생",
+    "로벨리아초",
     "소계"
    ],
    "answer": "상기생",
@@ -241,27 +241,26 @@
    "id": 19,
    "question": "상기생(Loranthi Ramulus)의 약용부위는?",
    "choices": [
-    "잎 및 끝가지",
-    "전초",
     "지상부",
-    "잎 및 어린줄기",
+    "전초",
+    "잎 및 끝가지",
     "잎·줄기·가지"
    ],
    "answer": "잎·줄기·가지",
-   "explanation": "상기생: 잎·줄기·가지\n소계: 전초\n애엽: 잎 및 어린줄기\n자소엽: 잎 및 끝가지\n인진호: 지상부"
+   "explanation": "상기생: 잎·줄기·가지\n구절초: 전초\n히페리시초: 전초\n빈카: 전초\n자소엽: 잎 및 끝가지"
   },
   {
    "id": 20,
    "question": "석곡의 기원식물(학명)은?",
    "choices": [
-    "Cephalonoplos segetum",
+    "Saururus chinensis",
     "Dendrobium nobile · Dendrobium loddigesii",
-    "Geranium thunbergii",
-    "Mentha arvensis var. piperascens",
-    "Cirsium japonicum var. ussuriense"
+    "Cistanche deserticola · Cistanche tubulosa",
+    "Elsholtzia ciliata",
+    "Leonurus japonicus"
    ],
    "answer": "Dendrobium nobile · Dendrobium loddigesii",
-   "explanation": "✔ 석곡: 금채석곡(Dendrobium nobile) · 환초석곡(Dendrobium loddigesii)\n✗ 현초: 이질풀(Geranium thunbergii)\n✗ 대계: 엉겅퀴(Cirsium japonicum var. ussuriense)\n✗ 소계: 조뱅이(Cephalonoplos segetum)\n✗ 박하: 박하(Mentha arvensis var. piperascens)"
+   "explanation": "✔ 석곡: 금채석곡(Dendrobium nobile) · 환초석곡(Dendrobium loddigesii)\n✗ 익모초: 익모초(Leonurus japonicus)\n✗ 육종용: 종용(Cistanche deserticola) · 관화육종용(Cistanche tubulosa)\n✗ 삼백초: 삼백초(Saururus chinensis)\n✗ 향유: 향유(Elsholtzia ciliata)"
   }
  ]
 }

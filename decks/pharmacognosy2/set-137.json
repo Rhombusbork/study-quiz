@@ -8,11 +8,11 @@
    "id": 1,
    "question": "카스카라사그라다피의 주성분 계열은?",
    "choices": [
-    "piperidine alkaloid(pelletierine)·tannin",
-    "neolignan",
-    "anthraquinone 배당체(C-glycoside)",
+    "phenylpropanoid(정유)",
     "indole alkaloid",
-    "quinoline alkaloid"
+    "phenol(paeonol)",
+    "anthraquinone 배당체(C-glycoside)",
+    "neolignan"
    ],
    "answer": "anthraquinone 배당체(C-glycoside)",
    "explanation": "카스카라사그라다피 → anthraquinone 배당체(C-glycoside): cascaroside A~D, barbaloin, chrysaloin, emodin"
@@ -21,23 +21,23 @@
    "id": 2,
    "question": "주성분이 anthraquinone 배당체(C-glycoside)인 생약은?",
    "choices": [
-    "백선피",
-    "계피",
-    "상백피",
+    "요힘베피",
+    "오가피",
+    "키나피",
     "주목",
     "카스카라사그라다피"
    ],
    "answer": "카스카라사그라다피",
-   "explanation": "보기 풀이\n✔ 카스카라사그라다피: anthraquinone 배당체(C-glycoside)\n✗ 계피: phenylpropanoid(정유)\n✗ 백선피: alkaloid(dictamnine)·limonoid\n✗ 상백피: prenylflavonoid·benzofuran\n✗ 주목: diterpene alkaloid(taxane)"
+   "explanation": "보기 풀이\n✔ 카스카라사그라다피: anthraquinone 배당체(C-glycoside)\n✗ 오가피: lignan·phenylpropanoid\n✗ 주목: diterpene alkaloid(taxane)\n✗ 요힘베피: indole alkaloid\n✗ 키나피: quinoline alkaloid"
   },
   {
    "id": 3,
    "question": "프랑굴라피의 주성분 계열은?",
    "choices": [
-    "piperidine alkaloid(pelletierine)·tannin",
+    "phenylpropanoid(정유)",
     "quinoline alkaloid",
-    "quassinoid(고미성분)",
     "lignan",
+    "pregnane glycoside(고미성분)",
     "anthraquinone(frangulin)"
    ],
    "answer": "anthraquinone(frangulin)",
@@ -47,24 +47,24 @@
    "id": 4,
    "question": "주성분이 anthraquinone(frangulin)인 생약은?",
    "choices": [
-    "석류피",
-    "고련피",
+    "상백피",
     "황백",
-    "프랑굴라피",
-    "계피"
+    "요힘베피",
+    "석류피",
+    "프랑굴라피"
    ],
    "answer": "프랑굴라피",
-   "explanation": "보기 풀이\n✔ 프랑굴라피: anthraquinone(frangulin)\n✗ 황백: protoberberine alkaloid\n✗ 계피: phenylpropanoid(정유)\n✗ 고련피: limonoid(toosendanin)\n✗ 석류피: piperidine alkaloid(pelletierine)·tannin"
+   "explanation": "보기 풀이\n✔ 프랑굴라피: anthraquinone(frangulin)\n✗ 석류피: piperidine alkaloid(pelletierine)·tannin\n✗ 요힘베피: indole alkaloid\n✗ 상백피: prenylflavonoid·benzofuran\n✗ 황백: protoberberine alkaloid"
   },
   {
    "id": 5,
    "question": "콘두란고피의 주성분 계열은?",
    "choices": [
-    "pregnane glycoside(고미성분)",
-    "phenylpropanoid(정유)",
-    "lignan",
-    "phenol(paeonol)",
-    "protoberberine alkaloid"
+    "anthraquinone(frangulin)",
+    "alkaloid(dictamnine)·limonoid",
+    "neolignan",
+    "indole alkaloid",
+    "pregnane glycoside(고미성분)"
    ],
    "answer": "pregnane glycoside(고미성분)",
    "explanation": "콘두란고피 → pregnane glycoside(고미성분): condurangoglycoside A·C·D₀, condurangoside A·B, sarcostin, drevogenin-D"
@@ -73,24 +73,24 @@
    "id": 6,
    "question": "주성분이 pregnane glycoside(고미성분)인 생약은?",
    "choices": [
-    "황백",
-    "계피",
-    "키나피",
-    "주목",
-    "콘두란고피"
+    "상백피",
+    "콘두란고피",
+    "고련피",
+    "두충",
+    "주목"
    ],
    "answer": "콘두란고피",
-   "explanation": "보기 풀이\n✔ 콘두란고피: pregnane glycoside(고미성분)\n✗ 계피: phenylpropanoid(정유)\n✗ 황백: protoberberine alkaloid\n✗ 주목: diterpene alkaloid(taxane)\n✗ 키나피: quinoline alkaloid"
+   "explanation": "보기 풀이\n✔ 콘두란고피: pregnane glycoside(고미성분)\n✗ 고련피: limonoid(toosendanin)\n✗ 상백피: prenylflavonoid·benzofuran\n✗ 두충: lignan\n✗ 주목: diterpene alkaloid(taxane)"
   },
   {
    "id": 7,
    "question": "해동피의 주성분 계열은?",
    "choices": [
     "triterpene saponin(kalopanaxsaponin)",
-    "pregnane glycoside(고미성분)",
-    "protoberberine alkaloid",
-    "prenylflavonoid·benzofuran",
-    "quinoline alkaloid"
+    "phenylpropanoid(정유)",
+    "indole alkaloid",
+    "diterpene alkaloid(taxane)",
+    "piperidine alkaloid(pelletierine)·tannin"
    ],
    "answer": "triterpene saponin(kalopanaxsaponin)",
    "explanation": "해동피 → triterpene saponin(kalopanaxsaponin): kalopanaxsaponin A·B·I·K, hederasaponin B, pictoside A, liriodendrin"
@@ -99,50 +99,50 @@
    "id": 8,
    "question": "주성분이 triterpene saponin(kalopanaxsaponin)인 생약은?",
    "choices": [
-    "해동피",
     "계피",
-    "황백",
-    "상백피",
-    "주목"
+    "해동피",
+    "두충",
+    "백선피",
+    "상백피"
    ],
    "answer": "해동피",
-   "explanation": "보기 풀이\n✔ 해동피: triterpene saponin(kalopanaxsaponin)\n✗ 주목: diterpene alkaloid(taxane)\n✗ 계피: phenylpropanoid(정유)\n✗ 황백: protoberberine alkaloid\n✗ 상백피: prenylflavonoid·benzofuran"
+   "explanation": "보기 풀이\n✔ 해동피: triterpene saponin(kalopanaxsaponin)\n✗ 두충: lignan\n✗ 백선피: alkaloid(dictamnine)·limonoid\n✗ 계피: phenylpropanoid(정유)\n✗ 상백피: prenylflavonoid·benzofuran"
   },
   {
    "id": 9,
    "question": "다음 작용이 있는 생약은?\n— glucose uptake와 GLUT4 translocation을 늘려 혈당강하",
    "choices": [
-    "영란",
+    "연초",
     "상엽",
-    "해총",
-    "측백엽",
-    "야보란디엽"
+    "은행엽",
+    "청대",
+    "다엽"
    ],
    "answer": "상엽",
-   "explanation": "상엽: glucose uptake와 GLUT4 translocation을 늘려 혈당강하\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 측백엽(Thujae Orientalis Folium) = 측백나무과 Cupressaceae, 어린 가지와 잎, 주성분 diterpene(pinusolide)·flavone\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)\n✗ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)"
+   "explanation": "상엽: glucose uptake와 GLUT4 translocation을 늘려 혈당강하\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone\n✗ 청대(Indigo Pulverata Levis) = 마디풀과 Polygonaceae, 잎을 발효시켜 얻은 가루, 주성분 indigo계 색소\n✗ 다엽(Theae Folium) = 차나무과 Theaceae, 잎, 주성분 catechin·purine alkaloid\n✗ 연초(Nicotianae Folium) = 가지과 Solanaceae, 잎, 주성분 pyridine alkaloid(nicotine)"
   },
   {
    "id": 10,
    "question": "다음 작용이 있는 생약은?\n— 소장 α-glucosidase를 강하게 억제",
    "choices": [
-    "야보란디엽",
     "코카엽",
-    "우바우르시",
-    "측백엽",
-    "상엽"
+    "상엽",
+    "센나엽",
+    "디기탈리스엽",
+    "영란"
    ],
    "answer": "상엽",
-   "explanation": "상엽: 소장 α-glucosidase를 강하게 억제 (1-deoxynojirimycin·fagomine)\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 우바우르시(Uvae Ursi Folium) = 진달래과 Ericaceae, 잎(개화기 4–6월 수집), 주성분 phenolic glycoside\n✗ 측백엽(Thujae Orientalis Folium) = 측백나무과 Cupressaceae, 어린 가지와 잎, 주성분 diterpene(pinusolide)·flavone\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid"
+   "explanation": "상엽: 소장 α-glucosidase를 강하게 억제 (1-deoxynojirimycin·fagomine)\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside\n✗ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)"
   },
   {
    "id": 11,
    "question": "상엽에서 다음 작용을 내는 성분은?\n— 소장 α-glucosidase를 강하게 억제",
    "choices": [
-    "proanthocyanidin 삼량체",
-    "sennoside A·B",
-    "cocaine",
-    "arbutin",
-    "1-deoxynojirimycin·fagomine"
+    "catechin",
+    "pilocarpine",
+    "1-deoxynojirimycin·fagomine",
+    "tannin",
+    "caffeine"
    ],
    "answer": "1-deoxynojirimycin·fagomine",
    "explanation": "상엽 — 소장 α-glucosidase를 강하게 억제: 1-deoxynojirimycin·fagomine"
@@ -151,24 +151,24 @@
    "id": 12,
    "question": "다음 작용이 있는 생약은?\n— tyrosinase를 억제해 멜라닌 생성을 막는 미백작용",
    "choices": [
+    "디기탈리스엽",
     "상엽",
-    "은행엽",
     "청대",
     "코카엽",
-    "연초"
+    "해총"
    ],
    "answer": "상엽",
-   "explanation": "상엽: tyrosinase를 억제해 멜라닌 생성을 막는 미백작용 (mulberroside F)\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 연초(Nicotianae Folium) = 가지과 Solanaceae, 잎, 주성분 pyridine alkaloid(nicotine)\n✗ 은행엽(Ginkgo Folium) = 은행나무과 Ginkgoaceae, 잎, 주성분 biflavonoid·diterpene lactone\n✗ 청대(Indigo Pulverata Levis) = 마디풀과 Polygonaceae, 잎을 발효시켜 얻은 가루, 주성분 indigo계 색소\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid"
+   "explanation": "상엽: tyrosinase를 억제해 멜라닌 생성을 막는 미백작용 (mulberroside F)\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 청대(Indigo Pulverata Levis) = 마디풀과 Polygonaceae, 잎을 발효시켜 얻은 가루, 주성분 indigo계 색소\n✗ 디기탈리스엽(Digitalis Folium) = 현삼과 Scrophulariaceae, 잎(60℃ 이하에서 말리고 잎자루·주맥 제거), 주성분 강심배당체(cardenolide)\n✗ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)\n✗ 코카엽(Cocae Folium) = 코카과 Erythroxylaceae, 잎, 주성분 tropane alkaloid"
   },
   {
    "id": 13,
    "question": "상엽에서 다음 작용을 내는 성분은?\n— tyrosinase를 억제해 멜라닌 생성을 막는 미백작용",
    "choices": [
-    "convallatoxin",
-    "강심배당체",
+    "pinusolide",
     "mulberroside F",
-    "cocaine",
-    "nicotine"
+    "lambertianic acid",
+    "15-methoxypinusolidic acid",
+    "totarol"
    ],
    "answer": "mulberroside F",
    "explanation": "상엽 — tyrosinase를 억제해 멜라닌 생성을 막는 미백작용: mulberroside F"
@@ -178,36 +178,36 @@
    "question": "다음 작용이 있는 생약은?\n— 새로 난 잎 추출물이 티푸스균·포도상구균 증식을 억제",
    "choices": [
     "영란",
-    "측백엽",
+    "상엽",
+    "해총",
     "월귤엽",
-    "야보란디엽",
-    "상엽"
+    "센나엽"
    ],
    "answer": "상엽",
-   "explanation": "상엽: 새로 난 잎 추출물이 티푸스균·포도상구균 증식을 억제\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 야보란디엽(Jaborandi Folium) = 운향과 Rutaceae, 작은 잎, 주성분 imidazole alkaloid\n✗ 월귤엽(Vitis Idaeae Folium) = 진달래과 Ericaceae, 잎(가열 건조), 주성분 phenolic glycoside(arbutin)\n✗ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)\n✗ 측백엽(Thujae Orientalis Folium) = 측백나무과 Cupressaceae, 어린 가지와 잎, 주성분 diterpene(pinusolide)·flavone"
+   "explanation": "상엽: 새로 난 잎 추출물이 티푸스균·포도상구균 증식을 억제\n\n보기 풀이\n✔ 상엽(Mori Folium) = 뽕나무과 Moraceae, 잎, 주성분 flavonoid\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside\n✗ 해총(Scillae Bulbus) = 백합과 Liliaceae, 육질의 비늘잎(인편), 주성분 강심배당체(bufadienolide)\n✗ 영란(Convallariae Herba) = 백합과 Liliaceae, 전초, 주성분 강심배당체(cardenolide)\n✗ 월귤엽(Vitis Idaeae Folium) = 진달래과 Ericaceae, 잎(가열 건조), 주성분 phenolic glycoside(arbutin)"
   },
   {
    "id": 15,
    "question": "다음 작용이 있는 생약은?\n— 피부기생충에 대한 살충작용",
    "choices": [
-    "계피",
-    "주목",
+    "두충",
     "고련피",
-    "후박",
-    "카스카라사그라다피"
+    "오가피",
+    "황백",
+    "콘두란고피"
    ],
    "answer": "고련피",
-   "explanation": "고련피: 피부기생충에 대한 살충작용 (toosendanin)\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)"
+   "explanation": "고련피: 피부기생충에 대한 살충작용 (toosendanin)\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid"
   },
   {
    "id": 16,
    "question": "고련피에서 다음 작용을 내는 성분은?\n— 피부기생충에 대한 살충작용",
    "choices": [
-    "berberine",
-    "magnolol",
-    "toosendanin",
-    "kalopanaxsaponin A·I",
-    "paclitaxel"
+    "pelletierine",
+    "shinjulactone·ailanthone",
+    "ailanthone",
+    "ailanthone·6α-tigloyloxychaparrinone",
+    "toosendanin"
    ],
    "answer": "toosendanin",
    "explanation": "고련피 — 피부기생충에 대한 살충작용: toosendanin"
@@ -216,50 +216,50 @@
    "id": 17,
    "question": "다음 작용이 있는 생약은?\n— 알코올추출물과 중성수지 성분이 가축의 기생충을 구제",
    "choices": [
-    "요힘베피",
+    "콘두란고피",
+    "상백피",
     "고련피",
-    "계피",
-    "주목",
-    "두충"
+    "황백",
+    "주목"
    ],
    "answer": "고련피",
-   "explanation": "고련피: 알코올추출물과 중성수지 성분이 가축의 기생충을 구제\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 요힘베피(Yohimbae Cortex) = 꼭두서니과 Rubiaceae, 줄기껍질, 주성분 indole alkaloid"
+   "explanation": "고련피: 알코올추출물과 중성수지 성분이 가축의 기생충을 구제\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 상백피(Mori Radicis Cortex) = 뽕나무과 Moraceae, 뿌리껍질(주피 제거), 주성분 prenylflavonoid·benzofuran"
   },
   {
    "id": 18,
    "question": "다음 작용이 있는 생약은?\n— 뿌리 EtOH 추출물의 CHCl₃ 분획에 피임작용",
    "choices": [
-    "황백",
-    "오가피",
     "프랑굴라피",
-    "고련피",
-    "두충"
+    "후박",
+    "목단피",
+    "오가피",
+    "고련피"
    ],
    "answer": "고련피",
-   "explanation": "고련피: 뿌리 EtOH 추출물의 CHCl₃ 분획에 피임작용\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid"
+   "explanation": "고련피: 뿌리 EtOH 추출물의 CHCl₃ 분획에 피임작용\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 후박(Magnoliae Cortex) = 목련과 Magnoliaceae, 줄기껍질, 주성분 neolignan\n✗ 목단피(Moutan Radicis Cortex) = 작약과 Paeoniaceae, 뿌리껍질, 주성분 phenol(paeonol)\n✗ 오가피(Acanthopanacis Cortex) = 두릅나무과 Araliaceae, 뿌리껍질 및 줄기껍질, 주성분 lignan·phenylpropanoid\n✗ 프랑굴라피(Frangulae Cortex) = 갈매나무과 Rhamnaceae, 줄기·가지의 껍질(1년 이상 경과품), 주성분 anthraquinone(frangulin)"
   },
   {
    "id": 19,
    "question": "다음 작용이 있는 생약은?\n— iNOS 발현을 억제하는 항염증(RAW 264.7 세포)",
    "choices": [
-    "주목",
-    "고련피",
-    "두충",
     "황백",
-    "백선피"
+    "계피",
+    "백선피",
+    "고련피",
+    "콘두란고피"
    ],
    "answer": "고련피",
-   "explanation": "고련피: iNOS 발현을 억제하는 항염증(RAW 264.7 세포) (4,8-dimethoxy-1-vinyl-β-carboline)\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 두충(Eucommiae Cortex) = 두충과 Eucommiaceae, 줄기껍질(주피 제거), 주성분 lignan\n✗ 주목(Taxi Cortex) = 주목과 Taxaceae, 주피(서양: 줄기껍질), 주성분 diterpene alkaloid(taxane)\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid"
+   "explanation": "고련피: iNOS 발현을 억제하는 항염증(RAW 264.7 세포) (4,8-dimethoxy-1-vinyl-β-carboline)\n\n보기 풀이\n✔ 고련피(Meliae Cortex) = 멀구슬나무과 Meliaceae, 줄기껍질 및 뿌리껍질, 주성분 limonoid(toosendanin)\n✗ 백선피(Dictamni Radicis Cortex) = 운향과 Rutaceae, 뿌리껍질, 주성분 alkaloid(dictamnine)·limonoid\n✗ 콘두란고피(Condurango Cortex) = 박주가리과 Asclepiadaceae, 줄기껍질, 주성분 pregnane glycoside(고미성분)\n✗ 계피(Cinnamomi Cortex) = 녹나무과 Lauraceae, 줄기껍질(그대로 또는 주피를 약간 제거), 주성분 phenylpropanoid(정유)\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid"
   },
   {
    "id": 20,
    "question": "고련피에서 다음 작용을 내는 성분은?\n— iNOS 발현을 억제하는 항염증(RAW 264.7 세포)",
    "choices": [
-    "8-methoxy-N-methylflindersine·skimmianine",
+    "shinjulactone·ailanthone",
+    "ailanthone",
     "4,8-dimethoxy-1-vinyl-β-carboline",
-    "obacunone",
-    "dictamnine",
-    "alkaloid·limonoid 유도체"
+    "ailanthone·6α-tigloyloxychaparrinone",
+    "paclitaxel"
    ],
    "answer": "4,8-dimethoxy-1-vinyl-β-carboline",
    "explanation": "고련피 — iNOS 발현을 억제하는 항염증(RAW 264.7 세포): 4,8-dimethoxy-1-vinyl-β-carboline"

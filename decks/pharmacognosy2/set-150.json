@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-150",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 화·목류",
+ "title": "150. ⑥ 약리 · 목류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "다음 작용이 있는 생약은?\n— 간의 GST 활성을 높여 암예방작용",
+   "choices": [
+    "고목",
+    "소목",
+    "조구등",
+    "백단향",
+    "목통"
+   ],
+   "answer": "백단향",
+   "explanation": "백단향: 간의 GST 활성을 높여 암예방작용\n\n보기 풀이\n✔ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid"
+  },
+  {
+   "id": 2,
+   "question": "다음 작용이 있는 생약은?\n— HSV-1·2의 복제를 억제(바이러스를 죽이지 않고 숙주세포 독성도 없음)",
+   "choices": [
+    "목통",
+    "고목",
+    "조구등",
+    "소목",
+    "백단향"
+   ],
+   "answer": "백단향",
+   "explanation": "백단향: HSV-1·2의 복제를 억제(바이러스를 죽이지 않고 숙주세포 독성도 없음) (백단유)\n\n보기 풀이\n✔ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)"
+  },
+  {
+   "id": 3,
+   "question": "백단향에서 다음 작용을 내는 성분은?\n— HSV-1·2의 복제를 억제(바이러스를 죽이지 않고 숙주세포 독성도 없음)",
+   "choices": [
+    "brazilin",
+    "백단유",
+    "수침액",
+    "savinin",
+    "hematein"
+   ],
+   "answer": "백단유",
+   "explanation": "백단향 — HSV-1·2의 복제를 억제(바이러스를 죽이지 않고 숙주세포 독성도 없음): 백단유"
+  },
+  {
+   "id": 4,
+   "question": "다음 작용이 있는 생약은?\n— Helicobacter pylori에 항균작용",
+   "choices": [
+    "백단향",
+    "목통",
+    "산초",
+    "조구등",
+    "카스카라사그라다피"
+   ],
+   "answer": "백단향",
+   "explanation": "백단향: Helicobacter pylori에 항균작용 (sesquiterpene)\n\n보기 풀이\n✔ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 카스카라사그라다피(Rhamni Purshianae Cortex) = 갈매나무과 Rhamnaceae, 줄기 및 가지의 껍질(1년 경과품 또는 100 ℃ 1시간 가열품), 주성분 anthraquinone 배당체(C-glycoside)\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide"
+  },
+  {
+   "id": 5,
+   "question": "백단향에서 다음 작용을 내는 성분은?\n— Helicobacter pylori에 항균작용",
+   "choices": [
+    "sesquiterpene",
+    "hirsutine·dihydrocorynantheine",
+    "rhynchophylline",
+    "savinin",
+    "geissoschizine methyl ether"
+   ],
+   "answer": "sesquiterpene",
+   "explanation": "백단향 — Helicobacter pylori에 항균작용: sesquiterpene"
+  },
+  {
+   "id": 6,
+   "question": "다음 작용이 있는 생약은?\n— 백색포도상구균은 억제하나 대장균에는 작용 없음",
+   "choices": [
+    "고목",
+    "목통",
+    "조구등",
+    "백단향",
+    "소목"
+   ],
+   "answer": "백단향",
+   "explanation": "백단향: 백색포도상구균은 억제하나 대장균에는 작용 없음\n\n보기 풀이\n✔ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid"
+  },
+  {
+   "id": 7,
+   "question": "다음 작용이 있는 생약은?\n— TNF-α 생산과 T 세포 증식을 억제(항염증)",
+   "choices": [
+    "자단향",
+    "침향",
+    "고목",
+    "괴화",
+    "목통"
+   ],
+   "answer": "자단향",
+   "explanation": "자단향: TNF-α 생산과 T 세포 증식을 억제(항염증) (savinin)\n\n보기 풀이\n✔ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 8,
+   "question": "자단향에서 다음 작용을 내는 성분은?\n— TNF-α 생산과 T 세포 증식을 억제(항염증)",
+   "choices": [
+    "rhynchophylline",
+    "수침액",
+    "savinin",
+    "brazilin",
+    "hematein"
+   ],
+   "answer": "savinin",
+   "explanation": "자단향 — TNF-α 생산과 T 세포 증식을 억제(항염증): savinin"
+  },
+  {
+   "id": 9,
+   "question": "다음 작용이 있는 생약은?\n— EtOH 추출물이 황색포도상구균·대장균 성장 억제",
+   "choices": [
+    "자단향",
+    "목통",
+    "고목",
+    "괴화",
+    "조구등"
+   ],
+   "answer": "자단향",
+   "explanation": "자단향: EtOH 추출물이 황색포도상구균·대장균 성장 억제\n\n보기 풀이\n✔ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 10,
+   "question": "다음 작용이 있는 생약은?\n— 당뇨 동물의 혈당을 glibenclamide보다 효과적으로 낮춤(정상 동물은 그대로)",
+   "choices": [
+    "고목",
+    "조구등",
+    "자단향",
+    "목통",
+    "침향"
+   ],
+   "answer": "자단향",
+   "explanation": "자단향: 당뇨 동물의 혈당을 glibenclamide보다 효과적으로 낮춤(정상 동물은 그대로)\n\n보기 풀이\n✔ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)"
+  },
+  {
+   "id": 11,
+   "question": "다음 작용이 있는 생약은?\n— 항궤양작용, Helicobacter pylori 억제",
+   "choices": [
+    "조구등",
+    "목통",
+    "고목",
+    "침향",
+    "자단향"
+   ],
+   "answer": "자단향",
+   "explanation": "자단향: 항궤양작용, Helicobacter pylori 억제\n\n보기 풀이\n✔ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone"
+  },
+  {
+   "id": 12,
+   "question": "다음 작용이 있는 생약은?\n— 적출심장의 수축력 증가(심장기능이 쇠약할 때 현저)",
+   "choices": [
+    "조구등",
+    "고목",
+    "소목",
+    "백단향",
+    "침향"
+   ],
+   "answer": "소목",
+   "explanation": "소목: 적출심장의 수축력 증가(심장기능이 쇠약할 때 현저)\n\n보기 풀이\n✔ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone"
+  },
+  {
+   "id": 13,
+   "question": "다음 작용이 있는 생약은?\n— 혈관내피세포의 NO 생성 증가",
+   "choices": [
+    "목통",
+    "소목",
+    "고목",
+    "침향",
+    "조구등"
+   ],
+   "answer": "소목",
+   "explanation": "소목: 혈관내피세포의 NO 생성 증가 (brazilin)\n\n보기 풀이\n✔ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin"
+  },
+  {
+   "id": 14,
+   "question": "소목에서 다음 작용을 내는 성분은?\n— 혈관내피세포의 NO 생성 증가",
+   "choices": [
+    "geissoschizine methyl ether",
+    "brazilin",
+    "rhynchophylline",
+    "hirsutine·dihydrocorynantheine",
+    "savinin"
+   ],
+   "answer": "brazilin",
+   "explanation": "소목 — 혈관내피세포의 NO 생성 증가: brazilin"
+  },
+  {
+   "id": 15,
+   "question": "다음 작용이 있는 생약은?\n— 단핵구가 혈관내피에 붙는 것을 막아 동맥경화 개선",
+   "choices": [
+    "침향",
+    "백단향",
+    "고목",
+    "소목",
+    "목통"
+   ],
+   "answer": "소목",
+   "explanation": "소목: 단핵구가 혈관내피에 붙는 것을 막아 동맥경화 개선 (hematein)\n\n보기 풀이\n✔ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid"
+  },
+  {
+   "id": 16,
+   "question": "소목에서 다음 작용을 내는 성분은?\n— 단핵구가 혈관내피에 붙는 것을 막아 동맥경화 개선",
+   "choices": [
+    "sesquiterpene",
+    "hematein",
+    "savinin",
+    "백단유",
+    "α-santalol"
+   ],
+   "answer": "hematein",
+   "explanation": "소목 — 단핵구가 혈관내피에 붙는 것을 막아 동맥경화 개선: hematein"
+  },
+  {
+   "id": 17,
+   "question": "다음 작용이 있는 생약은?\n— MRSA에 항균, 수침액이 디프테리아균·이질간균 등 억제",
+   "choices": [
+    "괴화",
+    "목통",
+    "소목",
+    "센나엽",
+    "조구등"
+   ],
+   "answer": "소목",
+   "explanation": "소목: MRSA에 항균, 수침액이 디프테리아균·이질간균 등 억제\n\n보기 풀이\n✔ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid\n✗ 센나엽(Sennae Folium) = 콩과 Leguminosae, 작은 잎, 주성분 dianthrone glycoside"
+  },
+  {
+   "id": 18,
+   "question": "다음 작용이 있는 생약은?\n— strychnine·cocaine의 중추흥분에 길항(중추신경 억제)",
+   "choices": [
+    "고목",
+    "백단향",
+    "소목",
+    "목통",
+    "침향"
+   ],
+   "answer": "소목",
+   "explanation": "소목: strychnine·cocaine의 중추흥분에 길항(중추신경 억제) (수침액)\n\n보기 풀이\n✔ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone"
+  },
+  {
+   "id": 19,
+   "question": "소목에서 다음 작용을 내는 성분은?\n— strychnine·cocaine의 중추흥분에 길항(중추신경 억제)",
+   "choices": [
+    "hirsutine·dihydrocorynantheine",
+    "savinin",
+    "geissoschizine methyl ether",
+    "수침액",
+    "rhynchophylline"
+   ],
+   "answer": "수침액",
+   "explanation": "소목 — strychnine·cocaine의 중추흥분에 길항(중추신경 억제): 수침액"
+  },
+  {
+   "id": 20,
+   "question": "다음 작용이 있는 생약은?\n— 운동마비·호흡억제를 일으킴(진정·진경)",
+   "choices": [
+    "고목",
+    "조구등",
+    "자단향",
+    "백단향",
+    "소목"
+   ],
+   "answer": "조구등",
+   "explanation": "조구등: 운동마비·호흡억제를 일으킴(진정·진경) (rhynchophylline)\n\n보기 풀이\n✔ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid"
+  }
+ ]
+}

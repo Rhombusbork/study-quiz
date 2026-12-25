@@ -8,24 +8,24 @@
    "id": 1,
    "question": "다음 작용이 있는 생약은?\n— 사구체 혈관간세포 과다증식을 막아 사구체신염 억제",
    "choices": [
-    "마황",
-    "석곡",
-    "삼백초",
+    "애엽",
+    "백굴채",
+    "상기생",
     "자소엽",
-    "상기생"
+    "히페리시초"
    ],
    "answer": "자소엽",
-   "explanation": "자소엽: 사구체 혈관간세포 과다증식을 막아 사구체신염 억제 (rosmarinic acid)\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid"
+   "explanation": "자소엽: 사구체 혈관간세포 과다증식을 막아 사구체신염 억제 (rosmarinic acid)\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)"
   },
   {
    "id": 2,
    "question": "자소엽에서 다음 작용을 내는 성분은?\n— 사구체 혈관간세포 과다증식을 막아 사구체신염 억제",
    "choices": [
-    "thymol",
-    "leonurine",
     "prehispanolone",
+    "menthol",
     "rosmarinic acid",
-    "thymol·carvacrol"
+    "thymol",
+    "leonurine"
    ],
    "answer": "rosmarinic acid",
    "explanation": "자소엽 — 사구체 혈관간세포 과다증식을 막아 사구체신염 억제: rosmarinic acid"
@@ -34,24 +34,24 @@
    "id": 3,
    "question": "다음 작용이 있는 생약은?\n— 항알러지(tranilast보다 강함)",
    "choices": [
-    "익모초",
-    "소계",
+    "상기생",
     "자소엽",
-    "당약",
-    "용아초"
+    "로벨리아초",
+    "익모초",
+    "백굴채"
    ],
    "answer": "자소엽",
-   "explanation": "자소엽: 항알러지(tranilast보다 강함) (rosmarinic acid)\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin"
+   "explanation": "자소엽: 항알러지(tranilast보다 강함) (rosmarinic acid)\n\n보기 풀이\n✔ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid"
   },
   {
    "id": 4,
    "question": "자소엽에서 다음 작용을 내는 성분은?\n— 항알러지(tranilast보다 강함)",
    "choices": [
-    "thymol",
-    "rosmarinic acid",
     "leonurine",
-    "menthol",
-    "prehispanolone"
+    "rosmarinic acid",
+    "prehispanolone",
+    "thymol·carvacrol",
+    "thymol"
    ],
    "answer": "rosmarinic acid",
    "explanation": "자소엽 — 항알러지(tranilast보다 강함): rosmarinic acid"
@@ -60,24 +60,24 @@
    "id": 5,
    "question": "다음 작용이 있는 생약은?\n— 포도상구균·항산성세균·피부사상균에 항균",
    "choices": [
-    "대계",
-    "구절초",
-    "마황",
+    "애엽",
+    "당약",
     "어성초",
+    "현초",
     "빈카"
    ],
    "answer": "어성초",
-   "explanation": "어성초: 포도상구균·항산성세균·피부사상균에 항균 (decanoylacetaldehyde)\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid"
+   "explanation": "어성초: 포도상구균·항산성세균·피부사상균에 항균 (decanoylacetaldehyde)\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
   },
   {
    "id": 6,
    "question": "어성초에서 다음 작용을 내는 성분은?\n— 포도상구균·항산성세균·피부사상균에 항균",
    "choices": [
     "saucernetin-7",
-    "saururin A",
-    "decanoylacetaldehyde",
     "sauchinone",
-    "manassantin"
+    "manassantin",
+    "decanoylacetaldehyde",
+    "saururin A"
    ],
    "answer": "decanoylacetaldehyde",
    "explanation": "어성초 — 포도상구균·항산성세균·피부사상균에 항균: decanoylacetaldehyde"
@@ -88,22 +88,22 @@
    "choices": [
     "어성초",
     "사향초",
-    "용규",
-    "용아초",
-    "현초"
+    "구절초",
+    "익모초",
+    "로벨리아초"
    ],
    "answer": "어성초",
-   "explanation": "어성초: 정유의 influenza virus 등 항바이러스 (methyl n-nonyl ketone)\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)"
+   "explanation": "어성초: 정유의 influenza virus 등 항바이러스 (methyl n-nonyl ketone)\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid"
   },
   {
    "id": 8,
    "question": "어성초에서 다음 작용을 내는 성분은?\n— 정유의 influenza virus 등 항바이러스",
    "choices": [
-    "sauchinone",
-    "vincamine",
-    "saucernetin-7",
     "methyl n-nonyl ketone",
-    "vinblastine·vincristine"
+    "saururin A",
+    "sauchinone",
+    "saucernetin-7",
+    "manassantin"
    ],
    "answer": "methyl n-nonyl ketone",
    "explanation": "어성초 — 정유의 influenza virus 등 항바이러스: methyl n-nonyl ketone"
@@ -112,24 +112,24 @@
    "id": 9,
    "question": "다음 작용이 있는 생약은?\n— 칼륨염과 함께 이뇨작용",
    "choices": [
-    "용아초",
-    "청호",
     "어성초",
-    "대계",
-    "당약"
+    "대마",
+    "용아초",
+    "육종용",
+    "애엽"
    ],
    "answer": "어성초",
-   "explanation": "어성초: 칼륨염과 함께 이뇨작용 (quercitrin)\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone"
+   "explanation": "어성초: 칼륨염과 함께 이뇨작용 (quercitrin)\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 육종용(Cistanchis Herba) = 열당과 Orobanchaceae, 육질경, 주성분 phenylethanoid glycoside"
   },
   {
    "id": 10,
    "question": "어성초에서 다음 작용을 내는 성분은?\n— 칼륨염과 함께 이뇨작용",
    "choices": [
-    "saucernetin-7",
     "quercitrin",
     "manassantin",
     "saururin A",
-    "sauchinone"
+    "sauchinone",
+    "saucernetin-7"
    ],
    "answer": "quercitrin",
    "explanation": "어성초 — 칼륨염과 함께 이뇨작용: quercitrin"
@@ -138,24 +138,24 @@
    "id": 11,
    "question": "다음 작용이 있는 생약은?\n— 항원과 같이 주사하면 항체 생산 증가(면역보조제)",
    "choices": [
-    "청호",
-    "어성초",
+    "자소엽",
     "빈카",
-    "석곡",
-    "마황"
+    "소계",
+    "용아초",
+    "어성초"
    ],
    "answer": "어성초",
-   "explanation": "어성초: 항원과 같이 주사하면 항체 생산 증가(면역보조제) (sodium houttuyfonate)\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone"
+   "explanation": "어성초: 항원과 같이 주사하면 항체 생산 증가(면역보조제) (sodium houttuyfonate)\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin\n✗ 자소엽(Perillae Herba) = 꿀풀과 Labiatae, 잎 및 끝가지, 주성분 정유(perillaldehyde)\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid"
   },
   {
    "id": 12,
    "question": "어성초에서 다음 작용을 내는 성분은?\n— 항원과 같이 주사하면 항체 생산 증가(면역보조제)",
    "choices": [
-    "saucernetin-7",
-    "saururin A",
-    "manassantin",
+    "THC",
     "sodium houttuyfonate",
-    "sauchinone"
+    "hispidulin 7-O-neohesperidoside",
+    "avicularin",
+    "lectin"
    ],
    "answer": "sodium houttuyfonate",
    "explanation": "어성초 — 항원과 같이 주사하면 항체 생산 증가(면역보조제): sodium houttuyfonate"
@@ -164,24 +164,24 @@
    "id": 13,
    "question": "다음 작용이 있는 생약은?\n— 암세포주에 세포독성",
    "choices": [
-    "사향초",
-    "로벨리아초",
-    "대마",
+    "음양곽",
     "어성초",
-    "현초"
+    "로벨리아초",
+    "현초",
+    "익모초"
    ],
    "answer": "어성초",
-   "explanation": "어성초: 암세포주에 세포독성 (aristolactam A)\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin"
+   "explanation": "어성초: 암세포주에 세포독성 (aristolactam A)\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 현초(Geranii Herba) = 쥐손이풀과 Geraniaceae, 꽃 피기 전·필 때의 지상부, 주성분 tannin\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid"
   },
   {
    "id": 14,
    "question": "어성초에서 다음 작용을 내는 성분은?\n— 암세포주에 세포독성",
    "choices": [
     "aristolactam A",
-    "saururin A",
+    "saucernetin-7",
     "sauchinone",
     "manassantin",
-    "saucernetin-7"
+    "saururin A"
    ],
    "answer": "aristolactam A",
    "explanation": "어성초 — 암세포주에 세포독성: aristolactam A"
@@ -190,24 +190,24 @@
    "id": 15,
    "question": "다음 작용이 있는 생약은?\n— 모세혈관 강화",
    "choices": [
-    "석곡",
-    "어성초",
-    "로벨리아초",
-    "상기생",
-    "애엽"
+    "소계",
+    "히페리시초",
+    "대계",
+    "대마",
+    "어성초"
    ],
    "answer": "어성초",
-   "explanation": "어성초: 모세혈관 강화 (rutin)\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid"
+   "explanation": "어성초: 모세혈관 강화 (rutin)\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone"
   },
   {
    "id": 16,
    "question": "어성초에서 다음 작용을 내는 성분은?\n— 모세혈관 강화",
    "choices": [
-    "sauchinone",
-    "saururin A",
-    "saucernetin-7",
     "rutin",
-    "manassantin"
+    "acteoside",
+    "perillaketone",
+    "lobeline",
+    "phenylethanoid glycoside"
    ],
    "answer": "rutin",
    "explanation": "어성초 — 모세혈관 강화: rutin"
@@ -216,50 +216,50 @@
    "id": 17,
    "question": "다음 작용이 있는 생약은?\n— ethyl acetate 분획이 CCl₄ 간독성 억제",
    "choices": [
-    "사향초",
-    "박하",
-    "석곡",
     "어성초",
+    "음양곽",
+    "석곡",
+    "당약",
     "마황"
    ],
    "answer": "어성초",
-   "explanation": "어성초: ethyl acetate 분획이 CCl₄ 간독성 억제\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid"
+   "explanation": "어성초: ethyl acetate 분획이 CCl₄ 간독성 억제\n\n보기 풀이\n✔ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
   },
   {
    "id": 18,
    "question": "다음 작용이 있는 생약은?\n— 포도상구균·용혈성연쇄구균·폐렴쌍구균 등 살균",
    "choices": [
-    "대계",
+    "구절초",
     "청호",
     "소계",
-    "로벨리아초",
-    "포공영"
+    "포공영",
+    "대계"
    ],
    "answer": "포공영",
-   "explanation": "포공영: 포도상구균·용혈성연쇄구균·폐렴쌍구균 등 살균\n\n보기 풀이\n✔ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid"
+   "explanation": "포공영: 포도상구균·용혈성연쇄구균·폐렴쌍구균 등 살균\n\n보기 풀이\n✔ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid"
   },
   {
    "id": 19,
    "question": "다음 작용이 있는 생약은?\n— β-hexosaminidase 유리 억제(항알러지)",
    "choices": [
-    "포공영",
-    "소계",
     "청호",
-    "구절초",
+    "음양곽",
+    "소계",
+    "포공영",
     "대계"
    ],
    "answer": "포공영",
-   "explanation": "포공영: β-hexosaminidase 유리 억제(항알러지) (desacetylmatricarin)\n\n보기 풀이\n✔ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid"
+   "explanation": "포공영: β-hexosaminidase 유리 억제(항알러지) (desacetylmatricarin)\n\n보기 풀이\n✔ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 청호(Artemisiae Annuae Herba) = 국화과 Compositae, 지상부, 주성분 coumarin·sesquiterpene lactone\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
   },
   {
    "id": 20,
    "question": "포공영에서 다음 작용을 내는 성분은?\n— β-hexosaminidase 유리 억제(항알러지)",
    "choices": [
+    "pectolinarin",
+    "eupatilin·jaceosidin",
     "hispidulin 7-O-neohesperidoside",
-    "capillarisin",
     "desacetylmatricarin",
-    "scoparone·capillarisin",
-    "pectolinarin"
+    "eupatilin"
    ],
    "answer": "desacetylmatricarin",
    "explanation": "포공영 — β-hexosaminidase 유리 억제(항알러지): desacetylmatricarin"

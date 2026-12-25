@@ -10,9 +10,9 @@
    "choices": [
     "capsaicinoid",
     "iridoid(배당체)",
+    "betaine(trimethylglycine)",
     "아미노산(비단백 아미노산)",
-    "lignan",
-    "limonoid"
+    "lignan"
    ],
    "answer": "iridoid(배당체)",
    "explanation": "자실 → iridoid(배당체): catalposide, catalpol, catalpin, catalpalactone"
@@ -21,11 +21,11 @@
    "id": 2,
    "question": "지구자의 주성분 계열은?",
    "choices": [
-    "acid amide",
-    "sesquiterpenoid(xanthanolide)",
-    "diarylheptanoid",
-    "flavonoid·triterpenoid saponin",
-    "정유(monoterpenoid)"
+    "iridoid",
+    "phenylpropanoid",
+    "iridoid(배당체)",
+    "betaine(trimethylglycine)",
+    "flavonoid·triterpenoid saponin"
    ],
    "answer": "flavonoid·triterpenoid saponin",
    "explanation": "지구자 → flavonoid·triterpenoid saponin: hovenoside I, hovenidulcioside A₁, hovenidulcioside B₁, hoduloside"
@@ -34,11 +34,11 @@
    "id": 3,
    "question": "청피의 주성분 계열은?",
    "choices": [
-    "flavanone·정유",
-    "유기산",
     "indole alkaloid",
-    "acid amide",
-    "limonoid(고미 성분)·지방유"
+    "flavanone·정유",
+    "limonoid(고미 성분)·지방유",
+    "아미노산(비단백 아미노산)",
+    "acid amide"
    ],
    "answer": "flavanone·정유",
    "explanation": "청피 → flavanone·정유: hesperidin, naringin, (+)-limonene, citrusin I"
@@ -47,11 +47,11 @@
    "id": 4,
    "question": "귤핵의 주성분 계열은?",
    "choices": [
-    "flavanone(배당체)·정유",
     "indole alkaloid",
-    "limonoid(고미 성분)·지방유",
+    "flavanone",
     "flavanone·정유",
-    "flavanone"
+    "flavanone(배당체)·정유",
+    "limonoid(고미 성분)·지방유"
    ],
    "answer": "limonoid(고미 성분)·지방유",
    "explanation": "귤핵 → limonoid(고미 성분)·지방유: limonin, 지방유, 단백질"
@@ -60,10 +60,10 @@
    "id": 5,
    "question": "등피의 주성분 계열은?",
    "choices": [
+    "고미질(acylphloroglucinol)",
+    "유기산",
+    "phenylpropanoid",
     "flavanone(배당체)·정유",
-    "lignan",
-    "betaine(trimethylglycine)",
-    "capsaicinoid",
     "acid amide"
    ],
    "answer": "flavanone(배당체)·정유",
@@ -73,11 +73,11 @@
    "id": 6,
    "question": "지각의 주성분 계열은?",
    "choices": [
-    "triterpenoid(배당체)",
-    "limonoid(고미 성분)·지방유",
+    "phenylpropanoid",
+    "아미노산(비단백 아미노산)",
     "flavanone·정유",
-    "acid amide",
-    "아미노산(비단백 아미노산)"
+    "limonoid(고미 성분)·지방유",
+    "acid amide"
    ],
    "answer": "flavanone·정유",
    "explanation": "지각 → flavanone·정유: hesperidin, naringin, neohesperidin, limonene"
@@ -86,11 +86,11 @@
    "id": 7,
    "question": "백질려의 주성분 계열은?",
    "choices": [
-    "phenylpropanoid",
     "capsaicinoid",
-    "iridoid",
+    "steroidal saponin",
+    "phenylpropanoid",
     "아미노산(quisqualic acid 칼륨염)",
-    "steroidal saponin"
+    "limonoid(고미 성분)·지방유"
    ],
    "answer": "steroidal saponin",
    "explanation": "백질려 → steroidal saponin: terrestrinin A~B, tribulosaponin A~B, protodioscin, tribuloside"
@@ -99,24 +99,24 @@
    "id": 8,
    "question": "주성분이 steroidal saponin인 생약은?",
    "choices": [
-    "여정실",
-    "고추",
+    "영실",
+    "구기자",
+    "지실",
     "백질려",
-    "산초",
-    "익지"
+    "시라자"
    ],
    "answer": "백질려",
-   "explanation": "보기 풀이\n✔ 백질려: steroidal saponin\n✗ 산초: acid amide\n✗ 고추: capsaicinoid\n✗ 익지: 정유(sesquiterpenoid)·diarylheptanoid\n✗ 여정실: iridoid(secoiridoid 배당체)"
+   "explanation": "보기 풀이\n✔ 백질려: steroidal saponin\n✗ 구기자: betaine(trimethylglycine)\n✗ 영실: flavonoid(배당체)\n✗ 시라자: 정유(carvone)\n✗ 지실: flavanone"
   },
   {
    "id": 9,
    "question": "창이자의 주성분 계열은?",
    "choices": [
-    "flavonolignan",
     "sesquiterpenoid(xanthanolide)",
-    "iridoid(secoiridoid 배당체)",
-    "iridoid",
-    "lignan"
+    "steroidal saponin",
+    "lignan",
+    "정유(carvone)",
+    "flavonolignan"
    ],
    "answer": "sesquiterpenoid(xanthanolide)",
    "explanation": "창이자 → sesquiterpenoid(xanthanolide): xanthatin, xanthanol, xanthumin, tomentosin"
@@ -125,11 +125,11 @@
    "id": 10,
    "question": "천련자의 주성분 계열은?",
    "choices": [
-    "정유(sesquiterpenoid)·diarylheptanoid",
+    "정유(monoterpenoid)",
     "limonoid",
-    "flavonoid(배당체)",
-    "triterpenoid",
-    "flavanone(배당체)·정유"
+    "아미노산(비단백 아미노산)",
+    "lignan",
+    "iridoid(배당체)"
    ],
    "answer": "limonoid",
    "explanation": "천련자 → limonoid: toosendanin, meliatoxin A₁, trichilin A, amoorastatin"
@@ -139,10 +139,10 @@
    "question": "시라자의 주성분 계열은?",
    "choices": [
     "정유(carvone)",
-    "flavonoid(배당체)",
+    "sesquiterpenoid(torilin)·coumarin(osthol)",
+    "acid amide",
     "phenylpropanoid",
-    "고미질(acylphloroglucinol)",
-    "sesquiterpenoid(torilin)·coumarin(osthol)"
+    "triterpenoid"
    ],
    "answer": "정유(carvone)",
    "explanation": "시라자 → 정유(carvone): carvone, limonene"
@@ -151,24 +151,24 @@
    "id": 12,
    "question": "다음 작용이 있는 생약은?\n— 이뇨작용 — Na⁺ 배설 증가",
    "choices": [
-    "구기자",
-    "초과",
+    "청피",
+    "지실",
+    "사군자",
     "자실",
-    "오매",
-    "치자"
+    "오미자"
    ],
    "answer": "자실",
-   "explanation": "자실: 이뇨작용 — Na⁺ 배설 증가 (catalposide)\n\n보기 풀이\n✔ 자실(Catalpae Fructus) = 능소화과 Bignoniaceae, 열매, 주성분 iridoid(배당체)\n✗ 치자(Gardeniae Fructus) = 꼭두서니과 Rubiaceae, 잘 익은 열매(그대로 또는 데치거나 찐 것), 주성분 iridoid\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)"
+   "explanation": "자실: 이뇨작용 — Na⁺ 배설 증가 (catalposide)\n\n보기 풀이\n✔ 자실(Catalpae Fructus) = 능소화과 Bignoniaceae, 열매, 주성분 iridoid(배당체)\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan"
   },
   {
    "id": 13,
    "question": "자실에서 다음 작용을 내는 성분은?\n— 이뇨작용 — Na⁺ 배설 증가",
    "choices": [
-    "osthol·imperatorin·xanthotoxin",
-    "piperine·retrofractamide A",
-    "(+)-fenchone",
+    "limonin",
+    "betaine·zeaxanthin dipalmitate",
+    "betaine",
     "catalposide",
-    "dianethole·photoanethole"
+    "multiflorin A"
    ],
    "answer": "catalposide",
    "explanation": "자실 — 이뇨작용 — Na⁺ 배설 증가: catalposide"
@@ -177,24 +177,24 @@
    "id": 14,
    "question": "다음 작용이 있는 생약은?\n— heme oxygenase-1 발현 촉진으로 과산화수소에 의한 신경세포 독성 억제",
    "choices": [
-    "용안육",
+    "예지자",
     "자실",
-    "초두구",
+    "여지핵",
     "사군자",
-    "귤핵"
+    "청피"
    ],
    "answer": "자실",
-   "explanation": "자실: heme oxygenase-1 발현 촉진으로 과산화수소에 의한 신경세포 독성 억제 (catalposide)\n\n보기 풀이\n✔ 자실(Catalpae Fructus) = 능소화과 Bignoniaceae, 열매, 주성분 iridoid(배당체)\n✗ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 귤핵(Citri Unshiu Semen) = 운향과 Rutaceae, 잘 익은 씨, 주성분 limonoid(고미 성분)·지방유\n✗ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)\n✗ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)"
+   "explanation": "자실: heme oxygenase-1 발현 촉진으로 과산화수소에 의한 신경세포 독성 억제 (catalposide)\n\n보기 풀이\n✔ 자실(Catalpae Fructus) = 능소화과 Bignoniaceae, 열매, 주성분 iridoid(배당체)\n✗ 예지자(Akebiae Fructus) = 으름덩굴과 Lardizabalaceae, 잘 익은 열매, 주성분 triterpenoid saponin\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유\n✗ 여지핵(Litchi Semen) = 무환자나무과 Sapindaceae, 씨, 주성분 아미노산(비단백 아미노산)\n✗ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)"
   },
   {
    "id": 15,
    "question": "자실에서 다음 작용을 내는 성분은?\n— heme oxygenase-1 발현 촉진으로 과산화수소에 의한 신경세포 독성 억제",
    "choices": [
-    "tribulusamide A",
-    "katsumadain A",
-    "protodioscin",
-    "정유",
-    "catalposide"
+    "evodiamine",
+    "catalposide",
+    "methylbutenol",
+    "rutaecarpine",
+    "8-prenylnaringenin"
    ],
    "answer": "catalposide",
    "explanation": "자실 — heme oxygenase-1 발현 촉진으로 과산화수소에 의한 신경세포 독성 억제: catalposide"
@@ -203,24 +203,24 @@
    "id": 16,
    "question": "다음 작용이 있는 생약은?\n— LPS가 유도한 TNF-α·IL-1β·IL-6 생산 억제(항염증)",
    "choices": [
-    "산초",
-    "부소맥",
-    "용안육",
     "자실",
-    "사군자"
+    "천련자",
+    "오수유",
+    "여정실",
+    "대추"
    ],
    "answer": "자실",
-   "explanation": "자실: LPS가 유도한 TNF-α·IL-1β·IL-6 생산 억제(항염증) (catalposide)\n\n보기 풀이\n✔ 자실(Catalpae Fructus) = 능소화과 Bignoniaceae, 열매, 주성분 iridoid(배당체)\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 용안육(Longan Arillus) = 무환자나무과 Sapindaceae, 헛씨껍질(가종피), 주성분 아미노산(비단백 아미노산)\n✗ 부소맥(Tritici Immaturi Fructus) = 벼과 Gramineae, 불완전 성숙한 열매(물에 뜨는 것), 주성분 flavonoid(flavone 배당체)\n✗ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)"
+   "explanation": "자실: LPS가 유도한 TNF-α·IL-1β·IL-6 생산 억제(항염증) (catalposide)\n\n보기 풀이\n✔ 자실(Catalpae Fructus) = 능소화과 Bignoniaceae, 열매, 주성분 iridoid(배당체)\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 여정실(Ligustri Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 iridoid(secoiridoid 배당체)\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 천련자(Meliae Fructus) = 멀구슬나무과 Meliaceae, 열매, 주성분 limonoid"
   },
   {
    "id": 17,
    "question": "자실에서 다음 작용을 내는 성분은?\n— LPS가 유도한 TNF-α·IL-1β·IL-6 생산 억제(항염증)",
    "choices": [
+    "corilagin",
+    "tribulusamide A",
+    "adenosine",
     "catalposide",
-    "(+)-fenchone",
-    "piperine·retrofractamide A",
-    "dianethole·photoanethole",
-    "evodiamine"
+    "protodioscin"
    ],
    "answer": "catalposide",
    "explanation": "자실 — LPS가 유도한 TNF-α·IL-1β·IL-6 생산 억제(항염증): catalposide"
@@ -229,22 +229,22 @@
    "id": 18,
    "question": "다음 작용이 있는 생약은?\n— CCl₄·galactosamine/LPS 간독성으로부터 간세포 보호",
    "choices": [
+    "회향",
+    "지구자",
     "대추",
-    "진피",
-    "팔각회향",
-    "지실",
-    "지구자"
+    "예지자",
+    "소두구"
    ],
    "answer": "지구자",
-   "explanation": "지구자: CCl₄·galactosamine/LPS 간독성으로부터 간세포 보호 (hovenitin)\n\n보기 풀이\n✔ 지구자(Hoveniae Semen seu Fructus) = 갈매나무과 Rhamnaceae, 열매자루가 달린 열매 또는 씨, 주성분 flavonoid·triterpenoid saponin\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 진피(Citri Unshiu Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질, 주성분 flavanone\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid"
+   "explanation": "지구자: CCl₄·galactosamine/LPS 간독성으로부터 간세포 보호 (hovenitin)\n\n보기 풀이\n✔ 지구자(Hoveniae Semen seu Fructus) = 갈매나무과 Rhamnaceae, 열매자루가 달린 열매 또는 씨, 주성분 flavonoid·triterpenoid saponin\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 예지자(Akebiae Fructus) = 으름덩굴과 Lardizabalaceae, 잘 익은 열매, 주성분 triterpenoid saponin\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)"
   },
   {
    "id": 19,
    "question": "지구자에서 다음 작용을 내는 성분은?\n— CCl₄·galactosamine/LPS 간독성으로부터 간세포 보호",
    "choices": [
-    "nootkatone",
-    "yakuchinone B",
-    "yakuchinone A",
+    "nobiletin",
+    "hesperidin",
+    "piperine·retrofractamide A",
     "hovenitin",
     "oleamide"
    ],
@@ -255,14 +255,14 @@
    "id": 20,
    "question": "다음 작용이 있는 생약은?\n— 알코올에 의한 근육 이완 억제",
    "choices": [
-    "백질려",
+    "오미자",
     "대추",
     "지구자",
-    "후추",
-    "영실"
+    "오수유",
+    "우방자"
    ],
    "answer": "지구자",
-   "explanation": "지구자: 알코올에 의한 근육 이완 억제 ((+)-ampelopsin)\n\n보기 풀이\n✔ 지구자(Hoveniae Semen seu Fructus) = 갈매나무과 Rhamnaceae, 열매자루가 달린 열매 또는 씨, 주성분 flavonoid·triterpenoid saponin\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 백질려(Tribuli Fructus) = 남가새과 Zygophyllaceae, 열매, 주성분 steroidal saponin\n✗ 후추(Piperis Nigri Fructus) = 후추과 Piperaceae, 채 익기 전의 열매, 주성분 acid amide"
+   "explanation": "지구자: 알코올에 의한 근육 이완 억제 ((+)-ampelopsin)\n\n보기 풀이\n✔ 지구자(Hoveniae Semen seu Fructus) = 갈매나무과 Rhamnaceae, 열매자루가 달린 열매 또는 씨, 주성분 flavonoid·triterpenoid saponin\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid\n✗ 우방자(Arctii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 lignan\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan"
   }
  ]
 }

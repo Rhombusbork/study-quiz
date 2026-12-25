@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-147",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 화·목류",
+ "title": "147. ④ 성분 / ⑤ 성분 계열 · 화류~목류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "자단향의 성분으로 옳은 것은?",
+   "choices": [
+    "santalin A",
+    "brazilin",
+    "α-santalol",
+    "akeboside",
+    "rhynchophylline"
+   ],
+   "answer": "santalin A",
+   "explanation": "santalin A → 자단향\nbrazilin → 소목\nα-santalol → 백단향\nakeboside → 목통\nrhynchophylline → 조구등"
+  },
+  {
+   "id": 2,
+   "question": "brazilin을(를) 함유하는 생약은?",
+   "choices": [
+    "조구등",
+    "자단향",
+    "침향",
+    "고목",
+    "소목"
+   ],
+   "answer": "소목",
+   "explanation": "brazilin = 소목의 homoisoflavonoid\n\n보기 풀이\n✔ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)"
+  },
+  {
+   "id": 3,
+   "question": "hematein을(를) 함유하는 생약은?",
+   "choices": [
+    "고목",
+    "자단향",
+    "목통",
+    "침향",
+    "소목"
+   ],
+   "answer": "소목",
+   "explanation": "hematein = 소목의 homoisoflavonoid\n\n보기 풀이\n✔ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone"
+  },
+  {
+   "id": 4,
+   "question": "protosappanin A·E을(를) 함유하는 생약은?",
+   "choices": [
+    "고목",
+    "조구등",
+    "소목",
+    "자단향",
+    "침향"
+   ],
+   "answer": "소목",
+   "explanation": "protosappanin A·E = 소목의 homoisoflavonoid\n\n보기 풀이\n✔ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid"
+  },
+  {
+   "id": 5,
+   "question": "소목의 성분으로 옳은 것은?",
+   "choices": [
+    "nigakilactone",
+    "santalin A",
+    "brazilin",
+    "α-agarofuran",
+    "rhynchophylline"
+   ],
+   "answer": "brazilin",
+   "explanation": "brazilin → 소목\nsantalin A → 자단향\nα-agarofuran → 침향\nrhynchophylline → 조구등\nnigakilactone → 고목"
+  },
+  {
+   "id": 6,
+   "question": "rhynchophylline을(를) 함유하는 생약은?",
+   "choices": [
+    "자단향",
+    "조구등",
+    "목통",
+    "침향",
+    "백단향"
+   ],
+   "answer": "조구등",
+   "explanation": "rhynchophylline = 조구등의 oxindole alkaloid\n\n보기 풀이\n✔ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid\n✗ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone"
+  },
+  {
+   "id": 7,
+   "question": "isorhynchophylline을(를) 함유하는 생약은?",
+   "choices": [
+    "자단향",
+    "고목",
+    "조구등",
+    "침향",
+    "백단향"
+   ],
+   "answer": "조구등",
+   "explanation": "isorhynchophylline = 조구등의 oxindole alkaloid\n\n보기 풀이\n✔ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone"
+  },
+  {
+   "id": 8,
+   "question": "corynoxeine을(를) 함유하는 생약은?",
+   "choices": [
+    "백단향",
+    "소목",
+    "자단향",
+    "목통",
+    "조구등"
+   ],
+   "answer": "조구등",
+   "explanation": "corynoxeine = 조구등의 oxindole alkaloid\n\n보기 풀이\n✔ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid\n✗ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin"
+  },
+  {
+   "id": 9,
+   "question": "조구등의 성분으로 옳은 것은?",
+   "choices": [
+    "santalin A",
+    "α-santalol",
+    "α-agarofuran",
+    "rhynchophylline",
+    "brazilin"
+   ],
+   "answer": "rhynchophylline",
+   "explanation": "rhynchophylline → 조구등\nsantalin A → 자단향\nbrazilin → 소목\nα-agarofuran → 침향\nα-santalol → 백단향"
+  },
+  {
+   "id": 10,
+   "question": "α-agarofuran을(를) 함유하는 생약은?",
+   "choices": [
+    "백단향",
+    "자단향",
+    "고목",
+    "목통",
+    "침향"
+   ],
+   "answer": "침향",
+   "explanation": "α-agarofuran = 침향의 sesquiterpenoid ⓘ\n\n보기 풀이\n✔ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid"
+  },
+  {
+   "id": 11,
+   "question": "agarospirol을(를) 함유하는 생약은?",
+   "choices": [
+    "고목",
+    "침향",
+    "목통",
+    "소목",
+    "자단향"
+   ],
+   "answer": "침향",
+   "explanation": "agarospirol = 침향의 sesquiterpenoid ⓘ\n\n보기 풀이\n✔ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid"
+  },
+  {
+   "id": 12,
+   "question": "agarol을(를) 함유하는 생약은?",
+   "choices": [
+    "고목",
+    "자단향",
+    "조구등",
+    "침향",
+    "목통"
+   ],
+   "answer": "침향",
+   "explanation": "agarol = 침향의 sesquiterpenoid ⓘ\n\n보기 풀이\n✔ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid"
+  },
+  {
+   "id": 13,
+   "question": "침향의 성분으로 옳은 것은?",
+   "choices": [
+    "brazilin",
+    "rhynchophylline",
+    "santalin A",
+    "α-santalol",
+    "α-agarofuran"
+   ],
+   "answer": "α-agarofuran",
+   "explanation": "α-agarofuran → 침향\nα-santalol → 백단향\nbrazilin → 소목\nsantalin A → 자단향\nrhynchophylline → 조구등"
+  },
+  {
+   "id": 14,
+   "question": "감국의 주성분 계열은?",
+   "choices": [
+    "triterpenoid",
+    "flavonoid(acacetin)·sesquiterpene",
+    "chalcone",
+    "carotenoid",
+    "pyrethrinoid"
+   ],
+   "answer": "flavonoid(acacetin)·sesquiterpene",
+   "explanation": "감국 → flavonoid(acacetin)·sesquiterpene: acacetin, acacetin-7-O-β-D-galactopyranoside, arteglasin A, chrysetunone"
+  },
+  {
+   "id": 15,
+   "question": "금은화의 주성분 계열은?",
+   "choices": [
+    "sesquiterpenoid(정유)",
+    "정유(menthone·pulegone)",
+    "phenylpropanoid(정유)",
+    "phenolic(chlorogenic acid)·iridoid",
+    "sesquiterpene lactone"
+   ],
+   "answer": "phenolic(chlorogenic acid)·iridoid",
+   "explanation": "금은화 → phenolic(chlorogenic acid)·iridoid: chlorogenic acid, isochlorogenic acid, loganin, secologanin"
+  },
+  {
+   "id": 16,
+   "question": "주성분이 phenolic(chlorogenic acid)·iridoid인 생약은?",
+   "choices": [
+    "신이",
+    "제충국",
+    "원화",
+    "홍화",
+    "금은화"
+   ],
+   "answer": "금은화",
+   "explanation": "보기 풀이\n✔ 금은화: phenolic(chlorogenic acid)·iridoid\n✗ 홍화: chalcone\n✗ 원화: flavonoid(genkwanin)·diterpenoid\n✗ 신이: lignan\n✗ 제충국: pyrethrinoid"
+  },
+  {
+   "id": 17,
+   "question": "선복화의 주성분 계열은?",
+   "choices": [
+    "chalcone",
+    "sesquiterpene lactone",
+    "pyrethrinoid",
+    "carotenoid",
+    "phenylpropanoid(정유)"
+   ],
+   "answer": "sesquiterpene lactone",
+   "explanation": "선복화 → sesquiterpene lactone: britannilactone, 1-O-acetylbritannilactone, inulicin, ergolide"
+  },
+  {
+   "id": 18,
+   "question": "원화의 주성분 계열은?",
+   "choices": [
+    "triterpenoid",
+    "sesquiterpene lactone",
+    "정유(menthone·pulegone)",
+    "phenylpropanoid(정유)",
+    "flavonoid(genkwanin)·diterpenoid"
+   ],
+   "answer": "flavonoid(genkwanin)·diterpenoid",
+   "explanation": "원화 → flavonoid(genkwanin)·diterpenoid: genkwanin, 3'-hydroxygenkwanin, apigenin, luteolin"
+  },
+  {
+   "id": 19,
+   "question": "형개의 주성분 계열은?",
+   "choices": [
+    "chalcone",
+    "pyrethrinoid",
+    "정유(menthone·pulegone)",
+    "lignan",
+    "triterpenoid"
+   ],
+   "answer": "정유(menthone·pulegone)",
+   "explanation": "형개 → 정유(menthone·pulegone): (+)-menthone, (-)-pulegone, (-)-isomenthone, (+)-limonene"
+  },
+  {
+   "id": 20,
+   "question": "백단향의 주성분 계열은?",
+   "choices": [
+    "quassinoid",
+    "triterpenoid saponin",
+    "sesquiterpene 정유(santalol)",
+    "(oxy)indole alkaloid(rhynchophylline)",
+    "phenylethanoid glycoside"
+   ],
+   "answer": "sesquiterpene 정유(santalol)",
+   "explanation": "백단향 → sesquiterpene 정유(santalol): α-santalol, β-santalol, teresantalol, α·β-santalene"
+  }
+ ]
+}

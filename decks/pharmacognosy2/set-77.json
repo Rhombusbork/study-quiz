@@ -8,261 +8,261 @@
    "id": 1,
    "question": "Lycii Fructus 의 생약명은?",
    "choices": [
-    "팔각회향",
-    "산수유",
-    "구기자",
+    "지구자",
+    "백질려",
     "고추",
-    "오수유"
+    "구기자",
+    "사인"
    ],
    "answer": "구기자",
-   "explanation": "Lycii Fructus = 구기자\n\n보기 풀이\n✔ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 오수유(Evodiae Fructus) = 운향과 Rutaceae, 거의 익어 벌어지기 전의 열매, 주성분 indole alkaloid\n✗ 산수유(Corni Fructus) = 층층나무과 Cornaceae, 잘 익은 열매에서 씨를 제거한 것(과육), 주성분 iridoid\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid"
+   "explanation": "Lycii Fructus = 구기자\n\n보기 풀이\n✔ 구기자(Lycii Fructus) = 가지과 Solanaceae, 열매, 주성분 betaine(trimethylglycine)\n✗ 고추(Capsici Fructus) = 가지과 Solanaceae, 열매, 주성분 capsaicinoid\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 백질려(Tribuli Fructus) = 남가새과 Zygophyllaceae, 열매, 주성분 steroidal saponin\n✗ 지구자(Hoveniae Semen seu Fructus) = 갈매나무과 Rhamnaceae, 열매자루가 달린 열매 또는 씨, 주성분 flavonoid·triterpenoid saponin"
   },
   {
    "id": 2,
    "question": "구기자의 라틴 생약명은?",
    "choices": [
-    "Corni Fructus",
-    "Evodiae Fructus",
     "Capsici Fructus",
-    "Illicii Veri Fructus",
-    "Lycii Fructus"
+    "Amomi Fructus",
+    "Lycii Fructus",
+    "Hoveniae Semen seu Fructus",
+    "Tribuli Fructus"
    ],
    "answer": "Lycii Fructus",
-   "explanation": "Lycii Fructus = 구기자\nEvodiae Fructus = 오수유\nCorni Fructus = 산수유\nCapsici Fructus = 고추\nIllicii Veri Fructus = 팔각회향"
+   "explanation": "Lycii Fructus = 구기자\nCapsici Fructus = 고추\nAmomi Fructus = 사인\nTribuli Fructus = 백질려\nHoveniae Semen seu Fructus = 지구자"
   },
   {
    "id": 3,
    "question": "Rubi Fructus 의 생약명은?",
    "choices": [
-    "산사",
-    "오매",
     "영실",
-    "복분자",
-    "초두구"
+    "회향",
+    "오매",
+    "산사",
+    "복분자"
    ],
    "answer": "복분자",
-   "explanation": "Rubi Fructus = 복분자\n\n보기 풀이\n✔ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid"
+   "explanation": "Rubi Fructus = 복분자\n\n보기 풀이\n✔ 복분자(Rubi Fructus) = 장미과 Rosaceae, 덜 익은 열매, 주성분 triterpenoid(배당체)\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 영실(Rosae Multiflorae Fructus) = 장미과 Rosaceae, 열매(헛열매, 위과), 주성분 flavonoid(배당체)\n✗ 산사(Crataegi Fructus) = 장미과 Rosaceae, 잘 익은 열매, 주성분 flavonoid\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid"
   },
   {
    "id": 4,
    "question": "복분자의 라틴 생약명은?",
    "choices": [
-    "Rubi Fructus",
-    "Alpiniae Katsumadai Semen",
-    "Rosae Multiflorae Fructus",
+    "Mume Fructus",
     "Crataegi Fructus",
-    "Mume Fructus"
+    "Rubi Fructus",
+    "Foeniculi Fructus",
+    "Rosae Multiflorae Fructus"
    ],
    "answer": "Rubi Fructus",
-   "explanation": "Rubi Fructus = 복분자\nRosae Multiflorae Fructus = 영실\nMume Fructus = 오매\nCrataegi Fructus = 산사\nAlpiniae Katsumadai Semen = 초두구"
+   "explanation": "Rubi Fructus = 복분자\nMume Fructus = 오매\nRosae Multiflorae Fructus = 영실\nCrataegi Fructus = 산사\nFoeniculi Fructus = 회향"
   },
   {
    "id": 5,
    "question": "Tritici Immaturi Fructus 의 생약명은?",
    "choices": [
+    "치자",
+    "청피",
     "부소맥",
-    "사인",
-    "백두구",
-    "시라자",
-    "팔각회향"
+    "대추",
+    "소두구"
    ],
    "answer": "부소맥",
-   "explanation": "Tritici Immaturi Fructus = 부소맥\n\n보기 풀이\n✔ 부소맥(Tritici Immaturi Fructus) = 벼과 Gramineae, 불완전 성숙한 열매(물에 뜨는 것), 주성분 flavonoid(flavone 배당체)\n✗ 팔각회향(Illicii Veri Fructus) = 붓순나무과 Illiciaceae, 열매(그대로 또는 데쳐서 말린 것), 주성분 phenylpropanoid\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)"
+   "explanation": "Tritici Immaturi Fructus = 부소맥\n\n보기 풀이\n✔ 부소맥(Tritici Immaturi Fructus) = 벼과 Gramineae, 불완전 성숙한 열매(물에 뜨는 것), 주성분 flavonoid(flavone 배당체)\n✗ 치자(Gardeniae Fructus) = 꼭두서니과 Rubiaceae, 잘 익은 열매(그대로 또는 데치거나 찐 것), 주성분 iridoid\n✗ 청피(Citri Unshiu Pericarpium Immaturus) = 운향과 Rutaceae, 덜 익은 열매껍질, 주성분 flavanone·정유\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 대추(Zizyphi Fructus) = 갈매나무과 Rhamnaceae, 잘 익은 열매, 주성분 triterpenoid"
   },
   {
    "id": 6,
    "question": "부소맥의 라틴 생약명은?",
    "choices": [
+    "Gardeniae Fructus",
+    "Cardamomi Fructus",
+    "Zizyphi Fructus",
     "Tritici Immaturi Fructus",
-    "Amomi Fructus",
-    "Illicii Veri Fructus",
-    "Anethi Fructus",
-    "Amomi Fructus Rotundus"
+    "Citri Unshiu Pericarpium Immaturus"
    ],
    "answer": "Tritici Immaturi Fructus",
-   "explanation": "Tritici Immaturi Fructus = 부소맥\nIllicii Veri Fructus = 팔각회향\nAmomi Fructus = 사인\nAnethi Fructus = 시라자\nAmomi Fructus Rotundus = 백두구"
+   "explanation": "Tritici Immaturi Fructus = 부소맥\nGardeniae Fructus = 치자\nCitri Unshiu Pericarpium Immaturus = 청피\nCardamomi Fructus = 소두구\nZizyphi Fructus = 대추"
   },
   {
    "id": 7,
    "question": "Quisqualis Fructus 의 생약명은?",
    "choices": [
-    "지구자",
-    "산초",
-    "사인",
+    "산수유",
+    "우방자",
+    "귤핵",
     "사군자",
-    "천련자"
+    "오매"
    ],
    "answer": "사군자",
-   "explanation": "Quisqualis Fructus = 사군자\n\n보기 풀이\n✔ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)\n✗ 천련자(Meliae Fructus) = 멀구슬나무과 Meliaceae, 열매, 주성분 limonoid\n✗ 산초(Zanthoxyli Pericarpium) = 운향과 Rutaceae, 잘 익은 열매껍질(과피), 주성분 acid amide\n✗ 지구자(Hoveniae Semen seu Fructus) = 갈매나무과 Rhamnaceae, 열매자루가 달린 열매 또는 씨, 주성분 flavonoid·triterpenoid saponin\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)"
+   "explanation": "Quisqualis Fructus = 사군자\n\n보기 풀이\n✔ 사군자(Quisqualis Fructus) = 사군자과 Combretaceae, 열매, 주성분 아미노산(quisqualic acid 칼륨염)\n✗ 귤핵(Citri Unshiu Semen) = 운향과 Rutaceae, 잘 익은 씨, 주성분 limonoid(고미 성분)·지방유\n✗ 우방자(Arctii Fructus) = 국화과 Compositae, 잘 익은 열매, 주성분 lignan\n✗ 오매(Mume Fructus) = 장미과 Rosaceae, 덜 익은 열매를 연기에 쬔 것, 주성분 유기산\n✗ 산수유(Corni Fructus) = 층층나무과 Cornaceae, 잘 익은 열매에서 씨를 제거한 것(과육), 주성분 iridoid"
   },
   {
    "id": 8,
    "question": "사군자의 라틴 생약명은?",
    "choices": [
-    "Zanthoxyli Pericarpium",
-    "Quisqualis Fructus",
-    "Hoveniae Semen seu Fructus",
-    "Amomi Fructus",
-    "Meliae Fructus"
+    "Corni Fructus",
+    "Mume Fructus",
+    "Citri Unshiu Semen",
+    "Arctii Fructus",
+    "Quisqualis Fructus"
    ],
    "answer": "Quisqualis Fructus",
-   "explanation": "Quisqualis Fructus = 사군자\nMeliae Fructus = 천련자\nZanthoxyli Pericarpium = 산초\nHoveniae Semen seu Fructus = 지구자\nAmomi Fructus = 사인"
+   "explanation": "Quisqualis Fructus = 사군자\nCitri Unshiu Semen = 귤핵\nArctii Fructus = 우방자\nMume Fructus = 오매\nCorni Fructus = 산수유"
   },
   {
    "id": 9,
    "question": "Cnidii Fructus 의 생약명은?",
    "choices": [
+    "오미자",
+    "시라자",
     "회향",
     "사상자",
-    "지실",
-    "시라자",
-    "마리아엉겅퀴"
+    "홉"
    ],
    "answer": "사상자",
-   "explanation": "Cnidii Fructus = 사상자\n\n보기 풀이\n✔ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid\n✗ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 지실(Ponciri Fructus Immaturus) = 운향과 Rutaceae, 익지 않은 열매, 주성분 flavanone\n✗ 마리아엉겅퀴(Silybi Mariani Fructus) = 국화과 Compositae, 열매, 주성분 flavonolignan"
+   "explanation": "Cnidii Fructus = 사상자\n\n보기 풀이\n✔ 사상자(Cnidii Fructus) = 산형과 Umbelliferae, 열매, 주성분 sesquiterpenoid(torilin)·coumarin(osthol)\n✗ 시라자(Anethi Fructus) = 산형과 Umbelliferae, 열매, 주성분 정유(carvone)\n✗ 홉(Humuli Strobilus) = 삼과 Cannabaceae, 잘 익은 구과(球果), 주성분 고미질(acylphloroglucinol)\n✗ 오미자(Schisandrae Fructus) = 오미자과 Schisandraceae, 잘 익은 열매, 주성분 lignan\n✗ 회향(Foeniculi Fructus) = 산형과 Umbelliferae, 잘 익은 열매, 주성분 phenylpropanoid"
   },
   {
    "id": 10,
    "question": "사상자의 라틴 생약명은?",
    "choices": [
     "Cnidii Fructus",
-    "Ponciri Fructus Immaturus",
-    "Anethi Fructus",
     "Foeniculi Fructus",
-    "Silybi Mariani Fructus"
+    "Anethi Fructus",
+    "Humuli Strobilus",
+    "Schisandrae Fructus"
    ],
    "answer": "Cnidii Fructus",
-   "explanation": "Cnidii Fructus = 사상자\nFoeniculi Fructus = 회향\nAnethi Fructus = 시라자\nPonciri Fructus Immaturus = 지실\nSilybi Mariani Fructus = 마리아엉겅퀴"
+   "explanation": "Cnidii Fructus = 사상자\nAnethi Fructus = 시라자\nHumuli Strobilus = 홉\nSchisandrae Fructus = 오미자\nFoeniculi Fructus = 회향"
   },
   {
    "id": 11,
    "question": "Amomi Fructus 의 생약명은?",
    "choices": [
-    "백두구",
-    "사인",
     "소두구",
-    "초두구",
-    "초과"
+    "익지",
+    "초과",
+    "백두구",
+    "사인"
    ],
    "answer": "사인",
-   "explanation": "Amomi Fructus = 사인\n\n보기 풀이\n✔ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)"
+   "explanation": "Amomi Fructus = 사인\n\n보기 풀이\n✔ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 익지(Alpiniae Oxyphyllae Fructus) = 생강과 Zingiberaceae, 열매, 주성분 정유(sesquiterpenoid)·diarylheptanoid"
   },
   {
    "id": 12,
    "question": "사인의 라틴 생약명은?",
    "choices": [
     "Amomi Fructus Rotundus",
+    "Alpiniae Oxyphyllae Fructus",
+    "Cardamomi Fructus",
     "Amomi Tsao-ko Fructus",
-    "Alpiniae Katsumadai Semen",
-    "Amomi Fructus",
-    "Cardamomi Fructus"
+    "Amomi Fructus"
    ],
    "answer": "Amomi Fructus",
-   "explanation": "Amomi Fructus = 사인\nAmomi Fructus Rotundus = 백두구\nAmomi Tsao-ko Fructus = 초과\nAlpiniae Katsumadai Semen = 초두구\nCardamomi Fructus = 소두구"
+   "explanation": "Amomi Fructus = 사인\nAmomi Fructus Rotundus = 백두구\nCardamomi Fructus = 소두구\nAmomi Tsao-ko Fructus = 초과\nAlpiniae Oxyphyllae Fructus = 익지"
   },
   {
    "id": 13,
    "question": "Cardamomi Fructus 의 생약명은?",
    "choices": [
-    "초과",
     "사인",
-    "익지",
+    "초과",
+    "초두구",
     "소두구",
     "백두구"
    ],
    "answer": "소두구",
-   "explanation": "Cardamomi Fructus = 소두구\n\n보기 풀이\n✔ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 익지(Alpiniae Oxyphyllae Fructus) = 생강과 Zingiberaceae, 열매, 주성분 정유(sesquiterpenoid)·diarylheptanoid\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)"
+   "explanation": "Cardamomi Fructus = 소두구\n\n보기 풀이\n✔ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)"
   },
   {
    "id": 14,
    "question": "소두구의 라틴 생약명은?",
    "choices": [
+    "Amomi Fructus",
     "Amomi Tsao-ko Fructus",
-    "Amomi Fructus Rotundus",
     "Cardamomi Fructus",
-    "Alpiniae Oxyphyllae Fructus",
-    "Amomi Fructus"
+    "Alpiniae Katsumadai Semen",
+    "Amomi Fructus Rotundus"
    ],
    "answer": "Cardamomi Fructus",
-   "explanation": "Cardamomi Fructus = 소두구\nAmomi Fructus = 사인\nAmomi Fructus Rotundus = 백두구\nAlpiniae Oxyphyllae Fructus = 익지\nAmomi Tsao-ko Fructus = 초과"
+   "explanation": "Cardamomi Fructus = 소두구\nAmomi Tsao-ko Fructus = 초과\nAmomi Fructus Rotundus = 백두구\nAlpiniae Katsumadai Semen = 초두구\nAmomi Fructus = 사인"
   },
   {
    "id": 15,
    "question": "Amomi Fructus Rotundus 의 생약명은?",
    "choices": [
-    "사인",
-    "소두구",
     "초과",
+    "사인",
     "익지",
-    "백두구"
+    "백두구",
+    "소두구"
    ],
    "answer": "백두구",
-   "explanation": "Amomi Fructus Rotundus = 백두구\n\n보기 풀이\n✔ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 익지(Alpiniae Oxyphyllae Fructus) = 생강과 Zingiberaceae, 열매, 주성분 정유(sesquiterpenoid)·diarylheptanoid"
+   "explanation": "Amomi Fructus Rotundus = 백두구\n\n보기 풀이\n✔ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 익지(Alpiniae Oxyphyllae Fructus) = 생강과 Zingiberaceae, 열매, 주성분 정유(sesquiterpenoid)·diarylheptanoid\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)"
   },
   {
    "id": 16,
    "question": "백두구의 라틴 생약명은?",
    "choices": [
-    "Amomi Fructus Rotundus",
-    "Amomi Fructus",
     "Amomi Tsao-ko Fructus",
     "Alpiniae Oxyphyllae Fructus",
-    "Cardamomi Fructus"
+    "Amomi Fructus Rotundus",
+    "Cardamomi Fructus",
+    "Amomi Fructus"
    ],
    "answer": "Amomi Fructus Rotundus",
-   "explanation": "Amomi Fructus Rotundus = 백두구\nAmomi Fructus = 사인\nAmomi Tsao-ko Fructus = 초과\nCardamomi Fructus = 소두구\nAlpiniae Oxyphyllae Fructus = 익지"
+   "explanation": "Amomi Fructus Rotundus = 백두구\nCardamomi Fructus = 소두구\nAlpiniae Oxyphyllae Fructus = 익지\nAmomi Tsao-ko Fructus = 초과\nAmomi Fructus = 사인"
   },
   {
    "id": 17,
    "question": "Amomi Tsao-ko Fructus 의 생약명은?",
    "choices": [
-    "백두구",
-    "초두구",
     "소두구",
+    "백두구",
     "사인",
+    "초두구",
     "초과"
    ],
    "answer": "초과",
-   "explanation": "Amomi Tsao-ko Fructus = 초과\n\n보기 풀이\n✔ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)"
+   "explanation": "Amomi Tsao-ko Fructus = 초과\n\n보기 풀이\n✔ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid"
   },
   {
    "id": 18,
    "question": "초과의 라틴 생약명은?",
    "choices": [
-    "Amomi Fructus",
+    "Amomi Fructus Rotundus",
+    "Cardamomi Fructus",
     "Amomi Tsao-ko Fructus",
     "Alpiniae Katsumadai Semen",
-    "Cardamomi Fructus",
-    "Amomi Fructus Rotundus"
+    "Amomi Fructus"
    ],
    "answer": "Amomi Tsao-ko Fructus",
-   "explanation": "Amomi Tsao-ko Fructus = 초과\nAlpiniae Katsumadai Semen = 초두구\nAmomi Fructus = 사인\nCardamomi Fructus = 소두구\nAmomi Fructus Rotundus = 백두구"
+   "explanation": "Amomi Tsao-ko Fructus = 초과\nAmomi Fructus Rotundus = 백두구\nCardamomi Fructus = 소두구\nAmomi Fructus = 사인\nAlpiniae Katsumadai Semen = 초두구"
   },
   {
    "id": 19,
    "question": "Alpiniae Katsumadai Semen 의 생약명은?",
    "choices": [
-    "익지",
     "초두구",
     "사인",
     "백두구",
-    "초과"
+    "초과",
+    "소두구"
    ],
    "answer": "초두구",
-   "explanation": "Alpiniae Katsumadai Semen = 초두구\n\n보기 풀이\n✔ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 익지(Alpiniae Oxyphyllae Fructus) = 생강과 Zingiberaceae, 열매, 주성분 정유(sesquiterpenoid)·diarylheptanoid\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)"
+   "explanation": "Alpiniae Katsumadai Semen = 초두구\n\n보기 풀이\n✔ 초두구(Alpiniae Katsumadai Semen) = 생강과 Zingiberaceae, 씨의 덩어리, 주성분 diarylheptanoid\n✗ 소두구(Cardamomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매(쓸 때는 씨만), 주성분 정유(monoterpenoid)\n✗ 사인(Amomi Fructus) = 생강과 Zingiberaceae, 잘 익은 열매 또는 씨의 덩어리, 주성분 정유(monoterpenoid)\n✗ 백두구(Amomi Fructus Rotundus) = 생강과 Zingiberaceae, 잘 익은 열매(쓰기 전까지 삭과 안에 든 채), 주성분 정유(monoterpenoid)\n✗ 초과(Amomi Tsao-ko Fructus) = 생강과 Zingiberaceae, 잘 익은 열매, 주성분 정유(monoterpenoid)"
   },
   {
    "id": 20,
    "question": "초두구의 라틴 생약명은?",
    "choices": [
     "Amomi Fructus Rotundus",
-    "Alpiniae Oxyphyllae Fructus",
+    "Amomi Tsao-ko Fructus",
+    "Cardamomi Fructus",
     "Alpiniae Katsumadai Semen",
-    "Amomi Fructus",
-    "Amomi Tsao-ko Fructus"
+    "Amomi Fructus"
    ],
    "answer": "Alpiniae Katsumadai Semen",
-   "explanation": "Alpiniae Katsumadai Semen = 초두구\nAmomi Fructus Rotundus = 백두구\nAlpiniae Oxyphyllae Fructus = 익지\nAmomi Fructus = 사인\nAmomi Tsao-ko Fructus = 초과"
+   "explanation": "Alpiniae Katsumadai Semen = 초두구\nCardamomi Fructus = 소두구\nAmomi Fructus = 사인\nAmomi Fructus Rotundus = 백두구\nAmomi Tsao-ko Fructus = 초과"
   }
  ]
 }

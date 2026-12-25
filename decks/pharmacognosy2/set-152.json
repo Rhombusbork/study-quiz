@@ -1,0 +1,216 @@
+{
+ "deckId": "pharmacognosy2-152",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 화·목류",
+ "title": "152. ⑦ 응용·확인 / ⑧ 특기·관련 · 화류~목류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "다음 확인시험을 하는 생약은?\n— 물에는 붉은색이 녹아 나오지 않고 EtOH에는 붉은 색소가 녹아 나옴, ether에는 등황색 색소가 녹고 녹색 형광",
+   "choices": [
+    "침향",
+    "고목",
+    "목통",
+    "자단향",
+    "조구등"
+   ],
+   "answer": "자단향",
+   "explanation": "자단향: 물에는 붉은색이 녹아 나오지 않고 EtOH에는 붉은 색소가 녹아 나옴, ether에는 등황색 색소가 녹고 녹색 형광\n\n보기 풀이\n✔ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin"
+  },
+  {
+   "id": 2,
+   "question": "다음 용도로 쓰는 생약은?\n— 구어혈·항염증·통경·진통약 — 생리불통, 복통, 월경부조, 타박상. 염료로도 많이 씀. 처방: 팔리산",
+   "choices": [
+    "백단향",
+    "괴화",
+    "침향",
+    "고목",
+    "소목"
+   ],
+   "answer": "소목",
+   "explanation": "소목: 구어혈·항염증·통경·진통약 — 생리불통, 복통, 월경부조, 타박상. 염료로도 많이 씀. 처방: 팔리산\n\n보기 풀이\n✔ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 3,
+   "question": "다음 확인시험을 하는 생약은?\n— EtOH 여액에 NaOH 시액 → 진한 붉은색",
+   "choices": [
+    "소목",
+    "고목",
+    "침향",
+    "백단향",
+    "조구등"
+   ],
+   "answer": "소목",
+   "explanation": "소목: EtOH 여액에 NaOH 시액 → 진한 붉은색\n\n보기 풀이\n✔ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone\n✗ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)"
+  },
+  {
+   "id": 4,
+   "question": "다음 용도로 쓰는 생약은?\n— 해열·진정·진경약 — 고혈압 두통·현기증, 뇌동맥경화, 소아경련, 소아 야제(밤에 욺). 처방: 조등산",
+   "choices": [
+    "황백",
+    "고목",
+    "조구등",
+    "연교",
+    "백단향"
+   ],
+   "answer": "조구등",
+   "explanation": "조구등: 해열·진정·진경약 — 고혈압 두통·현기증, 뇌동맥경화, 소아경련, 소아 야제(밤에 욺). 처방: 조등산\n\n보기 풀이\n✔ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 연교(Forsythiae Fructus) = 물푸레나무과 Oleaceae, 열매, 주성분 lignan\n✗ 황백(Phellodendri Cortex) = 운향과 Rutaceae, 줄기껍질(주피 제거), 주성분 protoberberine alkaloid"
+  },
+  {
+   "id": 5,
+   "question": "다음 확인시험을 하는 생약은?\n— MeOH 추출 잔류물의 여액을 여지에 떨어뜨리고 Dragendorff 시액 → 황적색(alkaloid)",
+   "choices": [
+    "조구등",
+    "목통",
+    "고목",
+    "침향",
+    "소목"
+   ],
+   "answer": "조구등",
+   "explanation": "조구등: MeOH 추출 잔류물의 여액을 여지에 떨어뜨리고 Dragendorff 시액 → 황적색(alkaloid)\n\n보기 풀이\n✔ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone"
+  },
+  {
+   "id": 6,
+   "question": "다음 용도로 쓰는 생약은?\n— 진정·해독·건위약 — 히스테리, 기체, 천식, 신장쇠약. 고급 향료 재료",
+   "choices": [
+    "침향",
+    "소목",
+    "자단향",
+    "괴화",
+    "연초"
+   ],
+   "answer": "침향",
+   "explanation": "침향: 진정·해독·건위약 — 히스테리, 기체, 천식, 신장쇠약. 고급 향료 재료\n\n보기 풀이\n✔ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone\n✗ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid\n✗ 연초(Nicotianae Folium) = 가지과 Solanaceae, 잎, 주성분 pyridine alkaloid(nicotine)\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 7,
+   "question": "다음 설명에 해당하는 생약은?\n— 지름 0.3~3 cm의 두상화로 설상화는 1줄·노란색, 관상화는 진한 노란색. 특유한 향기가 있고 맛은 쓰다. sesquiterpene lactone류가 알러지를 일으키기도 한다",
+   "choices": [
+    "홍화",
+    "괴화",
+    "시나화",
+    "제충국",
+    "감국"
+   ],
+   "answer": "감국",
+   "explanation": "감국: 지름 0.3~3 cm의 두상화로 설상화는 1줄·노란색, 관상화는 진한 노란색. 특유한 향기가 있고 맛은 쓰다. sesquiterpene lactone류가 알러지를 일으키기도 한다\n\n보기 풀이\n✔ 감국(Chrysanthemi Indici Flos) = 국화과 Compositae, 꽃(두상화), 주성분 flavonoid(acacetin)·sesquiterpene\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 8,
+   "question": "다음 설명에 해당하는 생약은?\n— 인동덩굴의 잎과 덩굴성 줄기는 인동(Lonicerae Caulis et Folium, loganin 0.1% 이상)이라 한다. 줄기·잎이 5.0% 이상 섞이면 안 된다. 연한 갈색 털이 빽빽하고 수술 5개, 맛은 담담하고 약간 쓰다",
+   "choices": [
+    "사프란",
+    "원화",
+    "괴화",
+    "정향",
+    "금은화"
+   ],
+   "answer": "금은화",
+   "explanation": "금은화: 인동덩굴의 잎과 덩굴성 줄기는 인동(Lonicerae Caulis et Folium, loganin 0.1% 이상)이라 한다. 줄기·잎이 5.0% 이상 섞이면 안 된다. 연한 갈색 털이 빽빽하고 수술 5개, 맛은 담담하고 약간 쓰다\n\n보기 풀이\n✔ 금은화(Lonicerae Flos) = 인동과 Caprifoliaceae, 꽃봉오리 또는 막 피기 시작한 꽃, 주성분 phenolic(chlorogenic acid)·iridoid\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)\n✗ 원화(Genkwa Flos) = 팥꽃나무과 Thymelaeaceae, 꽃봉오리, 주성분 flavonoid(genkwanin)·diterpenoid\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 9,
+   "question": "다음 설명에 해당하는 생약은?\n— 납작한 구형 두상화, 총포편이 기와모양으로 배열하고 흰 융모로 덮여 있다. 3~9 g을 주머니에 싸서 달인다(포전). 한글 식물명 금불초는 일반 명칭",
+   "choices": [
+    "제충국",
+    "선복화",
+    "시나화",
+    "괴화",
+    "홍화"
+   ],
+   "answer": "선복화",
+   "explanation": "선복화: 납작한 구형 두상화, 총포편이 기와모양으로 배열하고 흰 융모로 덮여 있다. 3~9 g을 주머니에 싸서 달인다(포전). 한글 식물명 금불초는 일반 명칭(G)\n\n보기 풀이\n✔ 선복화(Inulae Flos) = 국화과 Compositae, 꽃, 주성분 sesquiterpene lactone\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 10,
+   "question": "다음 설명에 해당하는 생약은?\n— genkwanol A~C는 이 생약에서 처음 발견. 독이 많고 약성이 강해 법제하지 않거나 과량이면 심한 설사·복통. 허약자·임부 금기. 냄새가 약간 있고 맛은 맵고 아리다. 식초로 볶아(초초) 쓰기도 한다",
+   "choices": [
+    "원화",
+    "하고초",
+    "금은화",
+    "형개",
+    "정향"
+   ],
+   "answer": "원화",
+   "explanation": "원화: genkwanol A~C는 원화에서 처음 발견. 독이 많고 약성이 강해 법제하지 않거나 과량이면 심한 설사·복통. 허약자·임부 금기. 냄새가 약간 있고 맛은 맵고 아리다. 식초로 볶아(초초) 쓰기도 한다\n\n보기 풀이\n✔ 원화(Genkwa Flos) = 팥꽃나무과 Thymelaeaceae, 꽃봉오리, 주성분 flavonoid(genkwanin)·diterpenoid\n✗ 형개(Schizonepetae Spica) = 꿀풀과 Labiatae, 이삭(꽃이삭), 주성분 정유(menthone·pulegone)\n✗ 금은화(Lonicerae Flos) = 인동과 Caprifoliaceae, 꽃봉오리 또는 막 피기 시작한 꽃, 주성분 phenolic(chlorogenic acid)·iridoid\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 11,
+   "question": "다음 설명에 해당하는 생약은?\n— 꽃이 피면 (-)-pulegone이 줄고 (+)-menthone이 는다. 입에 넣으면 약간 시원한 느낌. 오래 끓이지 않으며 지혈에는 검게 구워 쓴다",
+   "choices": [
+    "정향",
+    "감국",
+    "제충국",
+    "하고초",
+    "형개"
+   ],
+   "answer": "형개",
+   "explanation": "형개: 꽃이 피면 (-)-pulegone이 줄고 (+)-menthone이 는다. 입에 넣으면 약간 시원한 느낌. 오래 끓이지 않으며 지혈에는 검게 구워 쓴다\n\n보기 풀이\n✔ 형개(Schizonepetae Spica) = 꿀풀과 Labiatae, 이삭(꽃이삭), 주성분 정유(menthone·pulegone)\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 감국(Chrysanthemi Indici Flos) = 국화과 Compositae, 꽃(두상화), 주성분 flavonoid(acacetin)·sesquiterpene\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 12,
+   "question": "다음 설명에 해당하는 생약은?\n— 정유 1.6~6.0%, 그중 santalol이 약 90%. 가로 자른 면에 기름자국이 선명하고 태우면 향기가 더 진해지며 맛은 맵다. 오스트레일리아산 S. spicatum의 정유(Swan River Sandal oil)를 백단유 대용으로 쓴다",
+   "choices": [
+    "소목",
+    "백단향",
+    "고목",
+    "조구등",
+    "목통"
+   ],
+   "answer": "백단향",
+   "explanation": "백단향: 정유 1.6~6.0%, 그중 santalol이 약 90%. 가로 자른 면에 기름자국이 선명하고 태우면 향기가 더 진해지며 맛은 맵다. 오스트레일리아산 S. spicatum의 정유(Swan River Sandal oil)를 백단유 대용으로 쓴다\n\n보기 풀이\n✔ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin"
+  },
+  {
+   "id": 13,
+   "question": "다음 설명에 해당하는 생약은?\n— 적갈색이고 방향이 강한 것이 좋다. 맛은 없다. 접촉성 알러지·결막 자극을 일으킬 수 있고, 고름이 이미 터졌거나 많은 경우 금기",
+   "choices": [
+    "조구등",
+    "침향",
+    "목통",
+    "고목",
+    "자단향"
+   ],
+   "answer": "자단향",
+   "explanation": "자단향: 적갈색이고 방향이 강한 것이 좋다. 맛은 없다. 접촉성 알러지·결막 자극을 일으킬 수 있고, 고름이 이미 터졌거나 많은 경우 금기\n\n보기 풀이\n✔ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid"
+  },
+  {
+   "id": 14,
+   "question": "다음 설명에 해당하는 생약은?\n— 소량에서 작은 동물에 구토·사하·최면, 대량에서 마취작용으로 사망할 수 있다. 임부·설사하는 경우 금기, 어혈 없는 빈혈에 부적합. 변재가 3.0% 이상 섞이면 안 된다",
+   "choices": [
+    "고목",
+    "소목",
+    "목통",
+    "조구등",
+    "침향"
+   ],
+   "answer": "소목",
+   "explanation": "소목: 소량에서 작은 동물에 구토·사하·최면, 대량에서 마취작용으로 사망할 수 있다. 임부·설사하는 경우 금기, 어혈 없는 빈혈에 부적합. 변재가 3.0% 이상 섞이면 안 된다\n\n보기 풀이\n✔ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone"
+  },
+  {
+   "id": 15,
+   "question": "다음 설명에 해당하는 생약은?\n— 짧은 가지에 낚시바늘 모양으로 구부러진 가시 2개가 마주난다. 혈압강하 성분이 열에 약해 20분 이상 끓이면 일부 파괴되므로 나중에 넣어 오래 달이지 않는다. 중국은 이 생약 U. rhynchophylla 등을 쓴다",
+   "choices": [
+    "목통",
+    "고목",
+    "백단향",
+    "조구등",
+    "소목"
+   ],
+   "answer": "조구등",
+   "explanation": "조구등: 짧은 가지에 낚시바늘 모양으로 구부러진 가시 2개가 마주난다. 혈압강하 성분이 열에 약해 20분 이상 끓이면 일부 파괴되므로 나중에 넣어 오래 달이지 않는다. 중국은 조구등 U. rhynchophylla 등을 쓴다\n\n보기 풀이\n✔ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid"
+  },
+  {
+   "id": 16,
+   "question": "다음 설명에 해당하는 생약은?\n— 히말라야 원산, 중국은 백목향 A. sinensis의 수간목을 쓴다. 흑갈색 수지를 함유하고 불 속에 넣으면 상쾌한 향을 내며 탄다. 맛은 쓰다. 달일 때 뒤에 넣는다. 침백산 적응증 '천식'은 OCR이 깨져 추정",
+   "choices": [
+    "소목",
+    "고목",
+    "자단향",
+    "침향",
+    "조구등"
+   ],
+   "answer": "침향",
+   "explanation": "침향: 히말라야 원산, 중국은 백목향 A. sinensis의 수간목을 쓴다. 흑갈색 수지를 함유하고 불 속에 넣으면 상쾌한 향을 내며 탄다. 맛은 쓰다. 달일 때 뒤에 넣는다. 침백산 적응증 '천식'은 OCR이 깨져 추정(G)\n\n보기 풀이\n✔ 침향(Aquilariae Lignum) = 팥꽃나무과 Thymelaeaceae, 수지가 침착된 수간목, 주성분 sesquiterpenoid(agarofuran)·chromone\n✗ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid\n✗ 자단향(Santalini Lignum Rubrum) = 콩과 Leguminosae, 나무줄기의 심재, 주성분 색소(santalin)·isoflavonoid\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)"
+  }
+ ]
+}

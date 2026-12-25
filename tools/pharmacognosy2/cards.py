@@ -790,6 +790,92 @@ t("상엽", "Mori Folium", "엽", [("뽕나무", "Morus alba"), ("산뽕나무",
   "해열·진해·명목약 — 감기, 기침, 두통, 안과질환, 각기, 수종", "MeOH 추출액 TLC, UV 254 nm에서 rutin 표준액과 같은 반점",
   "상백피(뽕나무 뿌리껍질)와 같은 식물의 잎. 질소함유당류가 glycosidase를 억제한다")
 
+# 화·목류 (교재 615–672쪽; 고목·목통은 요약집에 있음)
+SL = "화·목"
+t("감국", "Chrysanthemi Indici Flos", "화", [("감국", "Chrysanthemum indicum")], "꽃(두상화)", ("국화과", "Compositae"), "flavonoid(acacetin)·sesquiterpene",
+  {"flavonoid": ["acacetin", "acacetin-7-O-β-D-galactopyranoside"], "sesquiterpene": ["arteglasin A", "chrysetunone", "tunefulin"], "기타": ["chrysindin A~D", "chrysanthemin"]},
+  [("해열작용과 모세혈관 저항성 증가", ""), ("물추출물이 관상동맥 혈류를 늘리고 EtOH 추출물이 혈압을 내림", ""),
+   ("통풍과 관련된 xanthine oxidase 활성 억제(MeOH 추출물)", ""), ("aldose reductase 활성 억제", "flavone 배당체"),
+   ("2,4-dinitrochlorobenzene으로 유도한 아토피성 피부염에 효과", "")],
+  "해열·해독·진통·소염약 — 감기, 발열, 두통, 목적종통(눈이 붉게 붓고 아픔), 어지러움. 동맥경화·고콜레스테롤혈증에 금은화와 배합, 차로도 씀. 처방: 국화다조산·국화산",
+  "가루를 EtOH와 가열한 여액에 Mg 가루와 HCl → 적자색(flavonoid)",
+  "지름 0.3~3 cm의 두상화로 설상화는 1줄·노란색, 관상화는 진한 노란색. 특유한 향기가 있고 맛은 쓰다. sesquiterpene lactone류가 알러지를 일으키기도 한다")
+t("금은화", "Lonicerae Flos", "화", [("인동덩굴", "Lonicera japonica")], "꽃봉오리 또는 막 피기 시작한 꽃", ("인동과", "Caprifoliaceae"), "phenolic(chlorogenic acid)·iridoid",
+  {"phenolic compound": ["chlorogenic acid", "isochlorogenic acid"], "iridoid": ["loganin", "secologanin", "sweroside"],
+   "flavonoid": ["luteolin", "lonicerin", "luteoloside", "ochnaflavone(biflavonoid)"], "triterpenoid saponin": ["hederagenin", "loniceroside A~C"]},
+  [("알코올추출물이 장티푸스균·녹농균·대장균·황색포도상구균 등의 성장을 억제(항세균)", ""), ("influenza 감염 동물에 투여하면 증상이 호전(항바이러스)", "chlorogenic acid"),
+   ("croton oil로 유도한 귀 부종 억제(항염증)", "loniceroside C"), ("phospholipase A₂ 활성 억제", "ochnaflavone"),
+   ("dextran sulphate sodium으로 유도한 결장염에 효과", "")],
+  "해열·해독약 — 감기 초기의 발열, 옹종(종기). 검게 구운 것은 지혈약, 민간에서는 버섯 중독 해독약. 처방: 은교산",
+  "70% EtOH 추출액 TLC, UV 365 nm에서 Rf 0.3 부근 chlorogenic acid 반점",
+  "인동덩굴의 잎과 덩굴성 줄기는 인동(Lonicerae Caulis et Folium, loganin 0.1% 이상)이라 한다. 줄기·잎이 5.0% 이상 섞이면 안 된다. 연한 갈색 털이 빽빽하고 수술 5개, 맛은 담담하고 약간 쓰다")
+t("선복화", "Inulae Flos", "화", [("금불초", "Inula japonica"), ("구아선복화", "Inula britannica")], "꽃", ("국화과", "Compositae"), "sesquiterpene lactone",
+  {"sesquiterpene lactone": ["britannilactone", "1-O-acetylbritannilactone", "inulicin", "ergolide", "bigelovin", "8-epi-helenalin"],
+   "dimeric sesquiterpene lactone": ["japonicone A~T"], "flavonoid": ["patuletin", "patulitrin", "nepitrin", "axillarin"], "기타": ["taraxasterol", "taraxasteryl acetate"]},
+  [("진해·거담작용과 이뇨작용", ""), ("interferon-γ 생산을 억제해 면역학적으로 유도한 간염을 예방", ""),
+   ("glutamate로 유도한 대뇌피질 세포괴사를 막음(뇌신경세포 보호)", "patuletin·axillarin"),
+   ("NF-κB를 억제해 iNOS·COX-2 발현을 막음(항염증)", "ergolide")],
+  "건위·거담·진해·이뇨약", "가루의 EtOH 여액에 Mg-HCl → 홍색, 물 여액에 FeCl₃ → 남색",
+  "납작한 구형 두상화, 총포편이 기와모양으로 배열하고 흰 융모로 덮여 있다. 3~9 g을 주머니에 싸서 달인다(포전). 한글 식물명 금불초는 일반 명칭(G)", src="T+G")
+t("원화", "Genkwa Flos", "화", [("팥꽃나무", "Daphne genkwa")], "꽃봉오리", ("팥꽃나무과", "Thymelaeaceae"), "flavonoid(genkwanin)·diterpenoid",
+  {"flavonoid": ["genkwanin", "3'-hydroxygenkwanin", "apigenin", "luteolin"], "biflavonoid(spirobiflavonoid)": ["genkwanol A~C"],
+   "diterpenoid": ["genkwadaphnin", "yuanhuadine"], "lignan": ["zuonin B"]},
+  [("체내의 물을 몰아내는 축수작용(사하·이뇨) — 감수·대극과 비슷하며 주로 상부 흉협의 수분을 내보냄", ""),
+   ("폐렴구균·연쇄상구균·인플루엔자간균의 성장 억제", ""), ("사람 폐암 세포주의 증식을 억제", "yuanhuadine"),
+   ("ERK1/2·JNK 경로를 거쳐 LPS 유도 염증을 억제", "zuonin B")],
+  "준하·이수·거담약 — 흉수·복수 등 수종, 살충, 욕창. 처방: 십조탕",
+  "EtOH 여액에 1% FeCl₃ → 곧 짙은 녹색 침전, Mg 가루와 HCl → 붉은색",
+  "genkwanol A~C는 원화에서 처음 발견. 독이 많고 약성이 강해 법제하지 않거나 과량이면 심한 설사·복통. 허약자·임부 금기. 냄새가 약간 있고 맛은 맵고 아리다. 식초로 볶아(초초) 쓰기도 한다")
+t("형개", "Schizonepetae Spica", "화", [("형개", "Schizonepeta tenuifolia")], "이삭(꽃이삭)", ("꿀풀과", "Labiatae"), "정유(menthone·pulegone)",
+  {"정유": ["(+)-menthone", "(-)-pulegone", "(-)-isomenthone", "(+)-limonene"], "sesquiterpenoid": ["caryophyllene", "β-elemene", "β-humulene"],
+   "flavonoid": ["apigenin 7-O-glucoside", "luteolin", "hesperidin", "diosmetin"], "monoterpene glycoside": ["schizonepetoside A~C"]},
+  [("발한으로 체온을 내림(해열)", ""), ("결핵균의 성장 억제", ""), ("검게 태운 형개의 지용성 분획이 혈액응고를 촉진해 지혈", ""),
+   ("초산으로 유도한 통증을 억제(진통)", "(+)-menthone"), ("혈관투과성 억제(항염증)", "(-)-pulegone")],
+  "발한·해열·진경·구풍약 — 감기 처방, 피부질환·소염배농 처방, 산후 중풍, 혈변, 자궁출혈. 처방: 형개연교탕",
+  "증류한 유액에 2,4-dinitrophenylhydrazine → 등적색 침전(aldehyde·ketone)",
+  "꽃이 피면 (-)-pulegone이 줄고 (+)-menthone이 는다. 입에 넣으면 약간 시원한 느낌. 오래 끓이지 않으며 지혈에는 검게 구워 쓴다")
+t("백단향", "Santali Albi Lignum", "목", [("백단", "Santalum album")], "나무줄기의 심재", ("단향과", "Santalaceae"), "sesquiterpene 정유(santalol)",
+  {"정유(sesquiterpene)": ["α-santalol", "β-santalol", "teresantalol", "α·β-santalene", "santalic acid"], "flavonoid": ["vitexin", "isovitexin"],
+   "lignan": ["bilagrewin", "(-)-syringaresinol", "(-)-secoisolariciresinol"]},
+  [("피부암 예방 효과", "α-santalol"), ("간의 GST 활성을 높여 암예방작용", ""), ("HSV-1·2의 복제를 억제(바이러스를 죽이지 않고 숙주세포 독성도 없음)", "백단유"),
+   ("Helicobacter pylori에 항균작용", "sesquiterpene"), ("백색포도상구균은 억제하나 대장균에는 작용 없음", "")],
+  "건위약 — 흉복부 동통, 구토. 현재는 주로 향수 원료인 백단유의 제조 원료",
+  "정유를 Indian sandalwood oil과 TLC, vanillin-H₂SO₄ 가열 → 청록색 반점",
+  "정유 1.6~6.0%, 그중 santalol이 약 90%. 가로 자른 면에 기름자국이 선명하고 태우면 향기가 더 진해지며 맛은 맵다. 오스트레일리아산 S. spicatum의 정유(Swan River Sandal oil)를 백단유 대용으로 쓴다")
+t("자단향", "Santalini Lignum Rubrum", "목", [("자단", "Pterocarpus santalinus")], "나무줄기의 심재", ("콩과", "Leguminosae"), "색소(santalin)·isoflavonoid",
+  {"색소": ["santalin A", "santalin B", "santalin AC", "santalin Y"], "isoflavonoid": ["6-hydroxy-7,2',4',5'-tetramethoxyisoflavone", "pterolinus F~J"],
+   "chalcone": ["isoliquiritigenin"], "lignan": ["savinin", "calocedrin"]},
+  [("TNF-α 생산과 T 세포 증식을 억제(항염증)", "savinin"), ("EtOH 추출물이 황색포도상구균·대장균 성장 억제", ""), ("당뇨 동물의 혈당을 glibenclamide보다 효과적으로 낮춤(정상 동물은 그대로)", ""),
+   ("항궤양작용, Helicobacter pylori 억제", "")],
+  "지혈·진통약 — 창상 출혈, 곽란. 처방: 자단향탕",
+  "물에는 붉은색이 녹아 나오지 않고 EtOH에는 붉은 색소가 녹아 나옴, ether에는 등황색 색소가 녹고 녹색 형광",
+  "적갈색이고 방향이 강한 것이 좋다. 맛은 없다. 접촉성 알러지·결막 자극을 일으킬 수 있고, 고름이 이미 터졌거나 많은 경우 금기")
+t("소목", "Sappan Lignum", "목", [("소목", "Caesalpinia sappan")], "심재", ("콩과", "Leguminosae"), "homoisoflavonoid(brazilin)",
+  {"homoisoflavonoid": ["brazilin", "hematein", "protosappanin A·E", "sappanone A", "4-O-methylsappanol"], "chalcone": ["sappanchalcone", "3-deoxysappanchalcone"],
+   "flavonoid": ["quercetin", "rhamnetin"], "lactone": ["brazilide A"]},
+  [("적출심장의 수축력 증가(심장기능이 쇠약할 때 현저)", ""), ("혈관내피세포의 NO 생성 증가", "brazilin"),
+   ("단핵구가 혈관내피에 붙는 것을 막아 동맥경화 개선", "hematein"), ("MRSA에 항균, 수침액이 디프테리아균·이질간균 등 억제", ""),
+   ("strychnine·cocaine의 중추흥분에 길항(중추신경 억제)", "수침액")],
+  "구어혈·항염증·통경·진통약 — 생리불통, 복통, 월경부조, 타박상. 염료로도 많이 씀. 처방: 팔리산",
+  "EtOH 여액에 NaOH 시액 → 진한 붉은색",
+  "소량에서 작은 동물에 구토·사하·최면, 대량에서 마취작용으로 사망할 수 있다. 임부·설사하는 경우 금기, 어혈 없는 빈혈에 부적합. 변재가 3.0% 이상 섞이면 안 된다")
+t("조구등", "Uncariae Ramulus cum Uncus", "목", [("화구등", "Uncaria sinensis"), ("조구등", "Uncaria rhynchophylla")], "가시가 달린 어린 가지", ("꼭두서니과", "Rubiaceae"), "(oxy)indole alkaloid(rhynchophylline)",
+  {"oxindole alkaloid": ["rhynchophylline", "isorhynchophylline", "corynoxeine", "isocorynoxeine"], "indole alkaloid": ["hirsutine", "hirsuteine", "geissoschizine methyl ether"],
+   "indole alkaloid glucoside": ["cadambine"], "phenolic compound": ["epicatechin", "catechin", "procyanidin B-1"]},
+  [("운동마비·호흡억제를 일으킴(진정·진경)", "rhynchophylline"), ("kainic acid로 유도한 간질발작에 항경련", ""),
+   ("5-HT1A 수용체 작동약, 5-HT2A/2C 수용체 길항약", "geissoschizine methyl ether"), ("혈관 확장·심장 억제로 혈압강하, 심박수 감소", "hirsutine·dihydrocorynantheine"),
+   ("Ca²⁺ 유입을 막아 glutamate 유도 소뇌과립세포 손상을 보호", "")],
+  "해열·진정·진경약 — 고혈압 두통·현기증, 뇌동맥경화, 소아경련, 소아 야제(밤에 욺). 처방: 조등산",
+  "MeOH 추출 잔류물의 여액을 여지에 떨어뜨리고 Dragendorff 시액 → 황적색(alkaloid)",
+  "짧은 가지에 낚시바늘 모양으로 구부러진 가시 2개가 마주난다. 혈압강하 성분이 열에 약해 20분 이상 끓이면 일부 파괴되므로 나중에 넣어 오래 달이지 않는다. 중국은 조구등 U. rhynchophylla 등을 쓴다")
+t("침향", "Aquilariae Lignum", "목", [("침향나무", "Aquilaria agallocha")], "수지가 침착된 수간목", ("팥꽃나무과", "Thymelaeaceae"), "sesquiterpenoid(agarofuran)·chromone",
+  {"sesquiterpenoid": ["α-agarofuran", "agarospirol", "agarol", "dihydroagarofuran", "10-epi-γ-eudesmol"],
+   "2-(2-phenylethyl)chromone": ["flindersiachromone", "6,8-dihydroxy-2-(2-phenylethyl)chromone"], "coumarinolignan": ["aquillochin"]},
+  [("결핵균의 성장을 완전히 억제, 티푸스균에도 강한 항균", ""), ("침향+측백엽(침백산)을 자기 전에 먹으면 기관지 천식에 유효", ""),
+   ("비만세포의 histamine 유리를 억제해 과민반응 억제(물추출물)", "")],
+  "진정·해독·건위약 — 히스테리, 기체, 천식, 신장쇠약. 고급 향료 재료",
+  "", "히말라야 원산, 중국은 백목향 A. sinensis의 수간목을 쓴다. 흑갈색 수지를 함유하고 불 속에 넣으면 상쾌한 향을 내며 탄다. 맛은 쓰다. 달일 때 뒤에 넣는다. 침백산 적응증 '천식'은 OCR이 깨져 추정(G)", src="T+G")
+
 # 기말·교재 추가: 약리·용도가 서로 겹쳐 오답으로 쓰면 복수 정답이 될 수 있는 묶음(⑥⑦에서 서로 오답으로 안 씀)
 OVERLAP = [{"동록유", "박하유", "장뇌", "테레빈유", "유칼리유"}, {"유칼리유", "장뇌", "정향유"}, {"계피유", "오렌지유", "동록유", "박하유"},
            {"천연규산알루미늄", "카올린"}, {"오배자", "명반"}, {"주사", "영사"}, {"우황", "웅담"}, {"동충하초", "영지", "복령"},
@@ -802,7 +888,9 @@ OVERLAP = [{"동록유", "박하유", "장뇌", "테레빈유", "유칼리유"},
            {"애엽", "포공영"}, {"육종용", "자소엽", "구절초"},
            {"영란", "해총", "디기탈리스엽"}, {"월귤엽", "우바우르시"}, {"측백엽", "용아초", "대계", "소계"}, {"측백엽", "해총"},
            {"카스카라사그라다피", "프랑굴라피", "센나엽"}, {"고련피", "천련자", "석류피", "사군자", "용아초"}, {"석류피", "저근백피", "용아초", "측백엽"},
-           {"해동피", "오가피", "백선피"}, {"상엽", "상백피"}, {"콘두란고피", "당약", "키나피", "황백"}, {"목단피", "익모초"}, {"고련피", "저근백피", "해동피", "키나피", "감다"}]  # 피: 사하, 구충, 수렴지사, 류머티즘, 같은 식물, 고미건위, 구어혈, 항말라리아  # 엽: 강심이뇨, arbutin 요로방부, 지혈, 거담  # 전초 2: 같은 균 항균, hexobarbital 수면 연장  # 중간 교재 추가: 생강과 방향성 건위약끼리
+           {"해동피", "오가피", "백선피"}, {"상엽", "상백피"}, {"콘두란고피", "당약", "키나피", "황백"}, {"목단피", "익모초"}, {"고련피", "저근백피", "해동피", "키나피", "감다"},
+           {"백단향", "자단향"}, {"자단향", "소목"}, {"감국", "금은화", "연교", "하고초"}, {"감국", "조구등", "하고초"}, {"형개", "자소엽", "향유", "박하", "카모밀라"},
+           {"소목", "홍화", "목단피", "익모초", "사프란"}, {"원화", "카스카라사그라다피", "프랑굴라피", "센나엽"}, {"침향", "백단향", "정향", "신이"}, {"선복화", "감국", "카모밀라"}, {"원화", "침향"}]  # 화·목: 같은 심재 색소, 콩과 심재, 해열해독, 혈압강하, 발한, 구어혈통경, 사하, 방향 건위, 국화과, 팥꽃나무과  # 피: 사하, 구충, 수렴지사, 류머티즘, 같은 식물, 고미건위, 구어혈, 항말라리아  # 엽: 강심이뇨, arbutin 요로방부, 지혈, 거담  # 전초 2: 같은 균 항균, hexobarbital 수면 연장  # 중간 교재 추가: 생강과 방향성 건위약끼리
 
 GROUPS = ["과실", "전초", "엽", "피", "화", "목", "수지", "은화", "동물", "유지", "정유", "탄수", "광물"]
 GNAME = {"과실": "과실류", "전초": "전초류", "엽": "엽류", "피": "피류", "화": "화류", "목": "목류",

@@ -8,66 +8,66 @@
    "id": 1,
    "question": "다음 설명에 해당하는 생약은?\n— 기원식물 이름은 백리향. 맛이 맵고 혀를 찌르며 향기가 짙다. 유럽에서는 thymol을 방부제·감기시럽에 쓴다",
    "choices": [
-    "포공영",
-    "어성초",
+    "대계",
+    "익모초",
+    "히페리시초",
     "사향초",
-    "음양곽",
-    "익모초"
+    "당약"
    ],
    "answer": "사향초",
-   "explanation": "사향초: 기원식물 이름은 백리향. 맛이 맵고 혀를 찌르며 향기가 짙다. 유럽에서는 thymol을 방부제·감기시럽에 쓴다\n\n보기 풀이\n✔ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
+   "explanation": "사향초: 기원식물 이름은 백리향. 맛이 맵고 혀를 찌르며 향기가 짙다. 유럽에서는 thymol을 방부제·감기시럽에 쓴다\n\n보기 풀이\n✔ 사향초(Thymi Quinquecostati Herba) = 꿀풀과 Labiatae, 전초, 주성분 정유(phenol성 monoterpene)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 대계(Cirsii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid·polyacetylene\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
   },
   {
    "id": 2,
    "question": "다음 설명에 해당하는 생약은?\n— 어성초(약모밀, Houttuynia cordata)와 혼동되기 쉽다. 교재의 기원 줄이 깨져 학명·약용부위는 일반 지식",
    "choices": [
+    "용아초",
+    "소계",
+    "용규",
     "삼백초",
-    "빈카",
-    "구절초",
-    "당약",
-    "석곡"
+    "익모초"
    ],
    "answer": "삼백초",
-   "explanation": "삼백초: 어성초(약모밀, Houttuynia cordata)와 혼동되기 쉽다. 교재의 기원 줄이 깨져 학명·약용부위는 일반 지식\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid"
+   "explanation": "삼백초: 어성초(약모밀, Houttuynia cordata)와 혼동되기 쉽다. 교재의 기원 줄이 깨져 학명·약용부위는 일반 지식\n\n보기 풀이\n✔ 삼백초(Saururi Herba) = 삼백초과 Saururaceae, 지상부, 주성분 lignan\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 소계(Cephalonoplosi Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid\n✗ 용아초(Agrimoniae Herba) = 장미과 Rosaceae, 전초, 주성분 tannin"
   },
   {
    "id": 3,
    "question": "다음 설명에 해당하는 생약은?\n— 중국은 곡기생(Viscum coloratum) 전초를 쓴다. 독성은 매우 적으나 중독되면 발작성 경련으로 호흡이 멎을 수 있다. 과 한글명은 교재 글자가 깨져 일반 지식",
    "choices": [
-    "대마",
-    "용규",
+    "백굴채",
     "상기생",
+    "포공영",
     "음양곽",
-    "구절초"
+    "용규"
    ],
    "answer": "상기생",
-   "explanation": "상기생: 중국은 곡기생(Viscum coloratum) 전초를 쓴다. 독성은 매우 적으나 중독되면 발작성 경련으로 호흡이 멎을 수 있다. 과 한글명은 교재 글자가 깨져 일반 지식\n\n보기 풀이\n✔ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 구절초(Chrysanthemi Zawadskii Herba) = 국화과 Compositae, 전초, 주성분 flavonoid\n✗ 대마(Cannabis Herba) = 삼과 Cannabaceae, 미숙 과수(암꽃이삭) 및 잎, 주성분 cannabinoid\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside"
+   "explanation": "상기생: 중국은 곡기생(Viscum coloratum) 전초를 쓴다. 독성은 매우 적으나 중독되면 발작성 경련으로 호흡이 멎을 수 있다. 과 한글명은 교재 글자가 깨져 일반 지식\n\n보기 풀이\n✔ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 음양곽(Epimedii Herba) = 매자나무과 Berberidaceae, 지상부, 주성분 flavonoid glycoside\n✗ 포공영(Taraxaci Herba) = 국화과 Compositae, 전초, 주성분 sesquiterpenoid(guaianolide)·flavonoid\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid"
   },
   {
    "id": 4,
    "question": "다음 설명에 해당하는 생약은?\n— 중독량에서 경련을 일으킬 수 있다. 신선한 이 생약은 양을 두 배로 쓴다",
    "choices": [
-    "박하",
-    "히페리시초",
     "석곡",
-    "익모초",
-    "빈카"
+    "마황",
+    "로벨리아초",
+    "상기생",
+    "애엽"
    ],
    "answer": "석곡",
-   "explanation": "석곡: 중독량에서 경련을 일으킬 수 있다. 신선한 석곡은 양을 두 배로 쓴다\n\n보기 풀이\n✔ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)\n✗ 익모초(Leonuri Herba) = 꿀풀과 Labiatae, 꽃이 피었을 때의 지상부, 주성분 alkaloid(guanidine계)\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 빈카(Catharanthi Herba) = 협죽도과 Apocynaceae, 전초, 주성분 indole alkaloid"
+   "explanation": "석곡: 중독량에서 경련을 일으킬 수 있다. 신선한 석곡은 양을 두 배로 쓴다\n\n보기 풀이\n✔ 석곡(Dendrobii Herba) = 난초과 Orchidaceae, 지상부, 주성분 sesquiterpene alkaloid\n✗ 로벨리아초(Lobeliae Herba) = 초롱꽃과 Campanulaceae, 전초, 주성분 piperidine alkaloid\n✗ 마황(Ephedrae Herba) = 마황과 Ephedraceae, 초질경(草質莖), 주성분 phenylethylamine alkaloid\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid\n✗ 애엽(Artemisiae Argyi Folium) = 국화과 Compositae, 잎 및 어린줄기, 주성분 flavonoid(methoxyflavone)"
   },
   {
    "id": 5,
    "question": "다음 설명에 해당하는 생약은?\n— solanine은 saponin처럼 적혈구를 용혈시킨다. 덜 익은 열매를 먹고 죽은 예가 있고 싹 난 감자 중독과 같다. 잘 익은 열매에는 alkaloid가 없다",
    "choices": [
+    "백굴채",
+    "박하",
+    "당약",
     "용규",
-    "어성초",
-    "인진호",
-    "향유",
-    "상기생"
+    "히페리시초"
    ],
    "answer": "용규",
-   "explanation": "용규: solanine은 saponin처럼 적혈구를 용혈시킨다. 덜 익은 열매를 먹고 죽은 예가 있고 싹 난 감자 중독과 같다. 잘 익은 열매에는 alkaloid가 없다\n\n보기 풀이\n✔ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid\n✗ 향유(Elsholtziae Herba) = 꿀풀과 Labiatae, 꽃필 때의 전초, 주성분 정유(elsholtziaketone)\n✗ 인진호(Artemisiae Capillaris Herba) = 국화과 Compositae, 지상부, 주성분 chromone·coumarin\n✗ 어성초(Houttuyniae Herba) = 삼백초과 Saururaceae, 지상부, 주성분 flavonoid·정유(aldehyde)\n✗ 상기생(Loranthi Ramulus) = 뽕나무겨우살이과 Loranthaceae, 잎·줄기·가지, 주성분 flavonoid"
+   "explanation": "용규: solanine은 saponin처럼 적혈구를 용혈시킨다. 덜 익은 열매를 먹고 죽은 예가 있고 싹 난 감자 중독과 같다. 잘 익은 열매에는 alkaloid가 없다\n\n보기 풀이\n✔ 용규(Solani Nigri Herba) = 가지과 Solanaceae, 지상부, 주성분 steroidal alkaloid\n✗ 히페리시초(Hyperici Herba) = 물레나물과 Hypericaceae, 전초, 주성분 naphthodianthrone\n✗ 백굴채(Chelidonii Herba) = 양귀비과 Papaveraceae, 지상부, 주성분 isoquinoline alkaloid(benzophenanthridine)\n✗ 당약(Swertiae Herba) = 용담과 Gentianaceae, 꽃이 필 때의 전초, 주성분 secoiridoid\n✗ 박하(Menthae Herba) = 꿀풀과 Labiatae, 지상부, 주성분 monoterpenoid(정유)"
   }
  ]
 }

@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-149",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 화·목류",
+ "title": "149. ⑥ 약리 · 화류~목류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "금은화에서 다음 작용을 내는 성분은?\n— phospholipase A₂ 활성 억제",
+   "choices": [
+    "ochnaflavone",
+    "patuletin·axillarin",
+    "ergolide",
+    "pyrethrinoid",
+    "(+)-menthone"
+   ],
+   "answer": "ochnaflavone",
+   "explanation": "금은화 — phospholipase A₂ 활성 억제: ochnaflavone"
+  },
+  {
+   "id": 2,
+   "question": "다음 작용이 있는 생약은?\n— dextran sulphate sodium으로 유도한 결장염에 효과",
+   "choices": [
+    "금은화",
+    "신이",
+    "원화",
+    "괴화",
+    "제충국"
+   ],
+   "answer": "금은화",
+   "explanation": "금은화: dextran sulphate sodium으로 유도한 결장염에 효과\n\n보기 풀이\n✔ 금은화(Lonicerae Flos) = 인동과 Caprifoliaceae, 꽃봉오리 또는 막 피기 시작한 꽃, 주성분 phenolic(chlorogenic acid)·iridoid\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan\n✗ 원화(Genkwa Flos) = 팥꽃나무과 Thymelaeaceae, 꽃봉오리, 주성분 flavonoid(genkwanin)·diterpenoid\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 3,
+   "question": "다음 작용이 있는 생약은?\n— interferon-γ 생산을 억제해 면역학적으로 유도한 간염을 예방",
+   "choices": [
+    "선복화",
+    "정향",
+    "제충국",
+    "사프란",
+    "시나화"
+   ],
+   "answer": "선복화",
+   "explanation": "선복화: interferon-γ 생산을 억제해 면역학적으로 유도한 간염을 예방\n\n보기 풀이\n✔ 선복화(Inulae Flos) = 국화과 Compositae, 꽃, 주성분 sesquiterpene lactone\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)"
+  },
+  {
+   "id": 4,
+   "question": "다음 작용이 있는 생약은?\n— glutamate로 유도한 대뇌피질 세포괴사를 막음(뇌신경세포 보호)",
+   "choices": [
+    "제충국",
+    "홍화",
+    "신이",
+    "선복화",
+    "시나화"
+   ],
+   "answer": "선복화",
+   "explanation": "선복화: glutamate로 유도한 대뇌피질 세포괴사를 막음(뇌신경세포 보호) (patuletin·axillarin)\n\n보기 풀이\n✔ 선복화(Inulae Flos) = 국화과 Compositae, 꽃, 주성분 sesquiterpene lactone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan"
+  },
+  {
+   "id": 5,
+   "question": "선복화에서 다음 작용을 내는 성분은?\n— glutamate로 유도한 대뇌피질 세포괴사를 막음(뇌신경세포 보호)",
+   "choices": [
+    "santonin",
+    "pyrethrinoid",
+    "patuletin·axillarin",
+    "flavone 배당체",
+    "chamazulene·α-bisabolol"
+   ],
+   "answer": "patuletin·axillarin",
+   "explanation": "선복화 — glutamate로 유도한 대뇌피질 세포괴사를 막음(뇌신경세포 보호): patuletin·axillarin"
+  },
+  {
+   "id": 6,
+   "question": "다음 작용이 있는 생약은?\n— NF-κB를 억제해 iNOS·COX-2 발현을 막음(항염증)",
+   "choices": [
+    "홍화",
+    "하고초",
+    "제충국",
+    "선복화",
+    "시나화"
+   ],
+   "answer": "선복화",
+   "explanation": "선복화: NF-κB를 억제해 iNOS·COX-2 발현을 막음(항염증) (ergolide)\n\n보기 풀이\n✔ 선복화(Inulae Flos) = 국화과 Compositae, 꽃, 주성분 sesquiterpene lactone\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid"
+  },
+  {
+   "id": 7,
+   "question": "선복화에서 다음 작용을 내는 성분은?\n— NF-κB를 억제해 iNOS·COX-2 발현을 막음(항염증)",
+   "choices": [
+    "ergolide",
+    "apigenin·α-bisabolol",
+    "chamazulene·α-bisabolol",
+    "α-bisabolol",
+    "santonin"
+   ],
+   "answer": "ergolide",
+   "explanation": "선복화 — NF-κB를 억제해 iNOS·COX-2 발현을 막음(항염증): ergolide"
+  },
+  {
+   "id": 8,
+   "question": "다음 작용이 있는 생약은?\n— 체내의 물을 몰아내는 축수작용(사하·이뇨) — 감수·대극과 비슷하며 주로 상부 흉협의 수분을 내보냄",
+   "choices": [
+    "형개",
+    "시나화",
+    "원화",
+    "홍화",
+    "감국"
+   ],
+   "answer": "원화",
+   "explanation": "원화: 체내의 물을 몰아내는 축수작용(사하·이뇨) — 감수·대극과 비슷하며 주로 상부 흉협의 수분을 내보냄\n\n보기 풀이\n✔ 원화(Genkwa Flos) = 팥꽃나무과 Thymelaeaceae, 꽃봉오리, 주성분 flavonoid(genkwanin)·diterpenoid\n✗ 형개(Schizonepetae Spica) = 꿀풀과 Labiatae, 이삭(꽃이삭), 주성분 정유(menthone·pulegone)\n✗ 감국(Chrysanthemi Indici Flos) = 국화과 Compositae, 꽃(두상화), 주성분 flavonoid(acacetin)·sesquiterpene\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone"
+  },
+  {
+   "id": 9,
+   "question": "다음 작용이 있는 생약은?\n— 폐렴구균·연쇄상구균·인플루엔자간균의 성장 억제",
+   "choices": [
+    "정향",
+    "홍화",
+    "원화",
+    "제충국",
+    "괴화"
+   ],
+   "answer": "원화",
+   "explanation": "원화: 폐렴구균·연쇄상구균·인플루엔자간균의 성장 억제\n\n보기 풀이\n✔ 원화(Genkwa Flos) = 팥꽃나무과 Thymelaeaceae, 꽃봉오리, 주성분 flavonoid(genkwanin)·diterpenoid\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 10,
+   "question": "다음 작용이 있는 생약은?\n— 사람 폐암 세포주의 증식을 억제",
+   "choices": [
+    "원화",
+    "하고초",
+    "시나화",
+    "제충국",
+    "금은화"
+   ],
+   "answer": "원화",
+   "explanation": "원화: 사람 폐암 세포주의 증식을 억제 (yuanhuadine)\n\n보기 풀이\n✔ 원화(Genkwa Flos) = 팥꽃나무과 Thymelaeaceae, 꽃봉오리, 주성분 flavonoid(genkwanin)·diterpenoid\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 금은화(Lonicerae Flos) = 인동과 Caprifoliaceae, 꽃봉오리 또는 막 피기 시작한 꽃, 주성분 phenolic(chlorogenic acid)·iridoid"
+  },
+  {
+   "id": 11,
+   "question": "원화에서 다음 작용을 내는 성분은?\n— 사람 폐암 세포주의 증식을 억제",
+   "choices": [
+    "santonin",
+    "ergolide",
+    "yuanhuadine",
+    "flavone 배당체",
+    "patuletin·axillarin"
+   ],
+   "answer": "yuanhuadine",
+   "explanation": "원화 — 사람 폐암 세포주의 증식을 억제: yuanhuadine"
+  },
+  {
+   "id": 12,
+   "question": "다음 작용이 있는 생약은?\n— ERK1/2·JNK 경로를 거쳐 LPS 유도 염증을 억제",
+   "choices": [
+    "사프란",
+    "감국",
+    "선복화",
+    "원화",
+    "홍화"
+   ],
+   "answer": "원화",
+   "explanation": "원화: ERK1/2·JNK 경로를 거쳐 LPS 유도 염증을 억제 (zuonin B)\n\n보기 풀이\n✔ 원화(Genkwa Flos) = 팥꽃나무과 Thymelaeaceae, 꽃봉오리, 주성분 flavonoid(genkwanin)·diterpenoid\n✗ 선복화(Inulae Flos) = 국화과 Compositae, 꽃, 주성분 sesquiterpene lactone\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 감국(Chrysanthemi Indici Flos) = 국화과 Compositae, 꽃(두상화), 주성분 flavonoid(acacetin)·sesquiterpene\n✗ 사프란(Croci Stigma) = 붓꽃과 Iridaceae, 암술머리(주두), 주성분 carotenoid"
+  },
+  {
+   "id": 13,
+   "question": "원화에서 다음 작용을 내는 성분은?\n— ERK1/2·JNK 경로를 거쳐 LPS 유도 염증을 억제",
+   "choices": [
+    "rutin·quercetin",
+    "pyrethrinoid",
+    "santonin",
+    "rutin",
+    "zuonin B"
+   ],
+   "answer": "zuonin B",
+   "explanation": "원화 — ERK1/2·JNK 경로를 거쳐 LPS 유도 염증을 억제: zuonin B"
+  },
+  {
+   "id": 14,
+   "question": "다음 작용이 있는 생약은?\n— 발한으로 체온을 내림(해열)",
+   "choices": [
+    "홍화",
+    "형개",
+    "원화",
+    "하고초",
+    "신이"
+   ],
+   "answer": "형개",
+   "explanation": "형개: 발한으로 체온을 내림(해열)\n\n보기 풀이\n✔ 형개(Schizonepetae Spica) = 꿀풀과 Labiatae, 이삭(꽃이삭), 주성분 정유(menthone·pulegone)\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan\n✗ 원화(Genkwa Flos) = 팥꽃나무과 Thymelaeaceae, 꽃봉오리, 주성분 flavonoid(genkwanin)·diterpenoid"
+  },
+  {
+   "id": 15,
+   "question": "다음 작용이 있는 생약은?\n— 초산으로 유도한 통증을 억제(진통)",
+   "choices": [
+    "하고초",
+    "형개",
+    "시나화",
+    "제충국",
+    "원화"
+   ],
+   "answer": "형개",
+   "explanation": "형개: 초산으로 유도한 통증을 억제(진통) ((+)-menthone)\n\n보기 풀이\n✔ 형개(Schizonepetae Spica) = 꿀풀과 Labiatae, 이삭(꽃이삭), 주성분 정유(menthone·pulegone)\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid\n✗ 원화(Genkwa Flos) = 팥꽃나무과 Thymelaeaceae, 꽃봉오리, 주성분 flavonoid(genkwanin)·diterpenoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid"
+  },
+  {
+   "id": 16,
+   "question": "형개에서 다음 작용을 내는 성분은?\n— 초산으로 유도한 통증을 억제(진통)",
+   "choices": [
+    "rutin·quercetin",
+    "flavone 배당체",
+    "(+)-menthone",
+    "lignan",
+    "rutin"
+   ],
+   "answer": "(+)-menthone",
+   "explanation": "형개 — 초산으로 유도한 통증을 억제(진통): (+)-menthone"
+  },
+  {
+   "id": 17,
+   "question": "다음 작용이 있는 생약은?\n— 혈관투과성 억제(항염증)",
+   "choices": [
+    "하고초",
+    "형개",
+    "정향",
+    "제충국",
+    "괴화"
+   ],
+   "answer": "형개",
+   "explanation": "형개: 혈관투과성 억제(항염증) ((-)-pulegone)\n\n보기 풀이\n✔ 형개(Schizonepetae Spica) = 꿀풀과 Labiatae, 이삭(꽃이삭), 주성분 정유(menthone·pulegone)\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid"
+  },
+  {
+   "id": 18,
+   "question": "형개에서 다음 작용을 내는 성분은?\n— 혈관투과성 억제(항염증)",
+   "choices": [
+    "chamazulene·α-bisabolol",
+    "α-bisabolol",
+    "apigenin·α-bisabolol",
+    "flavone 배당체",
+    "(-)-pulegone"
+   ],
+   "answer": "(-)-pulegone",
+   "explanation": "형개 — 혈관투과성 억제(항염증): (-)-pulegone"
+  },
+  {
+   "id": 19,
+   "question": "다음 작용이 있는 생약은?\n— 피부암 예방 효과",
+   "choices": [
+    "조구등",
+    "소목",
+    "백단향",
+    "고목",
+    "목통"
+   ],
+   "answer": "백단향",
+   "explanation": "백단향: 피부암 예방 효과 (α-santalol)\n\n보기 풀이\n✔ 백단향(Santali Albi Lignum) = 단향과 Santalaceae, 나무줄기의 심재, 주성분 sesquiterpene 정유(santalol)\n✗ 소목(Sappan Lignum) = 콩과 Leguminosae, 심재, 주성분 homoisoflavonoid(brazilin)\n✗ 조구등(Uncariae Ramulus cum Uncus) = 꼭두서니과 Rubiaceae, 가시가 달린 어린 가지, 주성분 (oxy)indole alkaloid(rhynchophylline)\n✗ 목통(Akebiae Caulis) = 으름덩굴과 Lardizabalaceae, 줄기(주피 제거), 주성분 triterpenoid saponin\n✗ 고목(Picrasmae Lignum) = 소태나무과 Simaroubaceae, 심재, 주성분 quassinoid"
+  },
+  {
+   "id": 20,
+   "question": "백단향에서 다음 작용을 내는 성분은?\n— 피부암 예방 효과",
+   "choices": [
+    "hematein",
+    "α-santalol",
+    "savinin",
+    "brazilin",
+    "수침액"
+   ],
+   "answer": "α-santalol",
+   "explanation": "백단향 — 피부암 예방 효과: α-santalol"
+  }
+ ]
+}

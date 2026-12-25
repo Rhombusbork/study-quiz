@@ -8,11 +8,11 @@
    "id": 1,
    "question": "Dendrobium nobile에서 얻는 생약은?",
    "choices": [
+    "박하",
     "히페리시초",
-    "소계",
-    "석곡",
-    "용규",
-    "익모초"
+    "현초",
+    "로벨리아초",
+    "석곡"
    ],
    "answer": "석곡",
    "explanation": "금채석곡 Dendrobium nobile → 석곡 (지상부)"
@@ -21,37 +21,37 @@
    "id": 2,
    "question": "석곡(Dendrobii Herba)의 약용부위는?",
    "choices": [
+    "잎 및 어린줄기",
+    "육질경",
     "지상부",
-    "초질경(草質莖)",
-    "잎·줄기·가지",
     "전초",
-    "잎 및 어린줄기"
+    "잎·줄기·가지"
    ],
    "answer": "지상부",
-   "explanation": "석곡: 지상부\n상기생: 잎·줄기·가지\n로벨리아초: 전초\n소계: 전초\n빈카: 전초"
+   "explanation": "석곡: 지상부\n히페리시초: 전초\n육종용: 육질경\n상기생: 잎·줄기·가지\n애엽: 잎 및 어린줄기"
   },
   {
    "id": 3,
    "question": "용규의 기원식물(학명)은?",
    "choices": [
-    "Loranthus parasiticus",
-    "Agrimonia pilosa",
+    "Taraxacum platycarpum · Taraxacum coreanum",
+    "Epimedium koreanum · Epimedium brevicornum",
     "Solanum nigrum",
-    "Artemisia annua · Artemisia apiacea",
-    "Lobelia inflata"
+    "Pogostemon cablin",
+    "Hypericum perforatum"
    ],
    "answer": "Solanum nigrum",
-   "explanation": "✔ 용규: 까마중(Solanum nigrum)\n✗ 로벨리아초: 로벨리아(Lobelia inflata)\n✗ 청호: 개똥쑥(Artemisia annua) · 개사철쑥(Artemisia apiacea)\n✗ 상기생: 뽕나무겨우살이(Loranthus parasiticus)\n✗ 용아초: 짚신나물(Agrimonia pilosa)"
+   "explanation": "✔ 용규: 까마중(Solanum nigrum)\n✗ 포공영: 민들레(Taraxacum platycarpum) · 흰민들레(Taraxacum coreanum)\n✗ 음양곽: 삼지구엽초(Epimedium koreanum) · 음양곽(Epimedium brevicornum)\n✗ 히페리시초: 서양고추나물(Hypericum perforatum)\n✗ 광곽향: 광곽향(Pogostemon cablin)"
   },
   {
    "id": 4,
    "question": "Solanum nigrum(까마중)에서 얻는 생약은?",
    "choices": [
+    "애엽",
+    "박하",
     "용규",
-    "익모초",
-    "광곽향",
-    "어성초",
-    "인진호"
+    "포공영",
+    "삼백초"
    ],
    "answer": "용규",
    "explanation": "까마중 Solanum nigrum → 용규 (지상부)"
@@ -60,102 +60,102 @@
    "id": 5,
    "question": "용규(Solani Nigri Herba)의 약용부위는?",
    "choices": [
-    "육질경",
-    "잎 및 끝가지",
+    "꽃필 때의 전초",
+    "전초",
     "지상부",
-    "잎 및 어린줄기",
-    "전초"
+    "잎 및 끝가지",
+    "잎 및 어린줄기"
    ],
    "answer": "지상부",
-   "explanation": "용규: 지상부\n애엽: 잎 및 어린줄기\n육종용: 육질경\n히페리시초: 전초\n포공영: 전초"
+   "explanation": "용규: 지상부\n자소엽: 잎 및 끝가지\n애엽: 잎 및 어린줄기\n향유: 꽃필 때의 전초\n히페리시초: 전초"
   },
   {
    "id": 6,
    "question": "구절초(Chrysanthemi Zawadskii Herba)의 과명은?",
    "choices": [
-    "삼백초과 Saururaceae",
-    "꿀풀과 Labiatae",
+    "쥐손이풀과 Geraniaceae",
+    "용담과 Gentianaceae",
+    "국화과 Compositae",
     "난초과 Orchidaceae",
-    "장미과 Rosaceae",
-    "국화과 Compositae"
+    "꿀풀과 Labiatae"
    ],
    "answer": "국화과 Compositae",
-   "explanation": "구절초 → 국화과 Compositae\n같은 과(중간 범위): 마리아엉겅퀴, 인진호, 시나화, 제충국, 카모밀라, 홍화, 우방자, 창이자, 구절초, 대계, 소계, 애엽, 청호, 포공영"
+   "explanation": "구절초 → 국화과 Compositae\n같은 과(중간 범위): 마리아엉겅퀴, 인진호, 시나화, 제충국, 카모밀라, 홍화, 우방자, 창이자, 구절초, 대계, 소계, 애엽, 청호, 포공영, 감국, 선복화"
   },
   {
    "id": 7,
    "question": "다음 중 국화과 Compositae 생약은?",
    "choices": [
-    "익모초",
-    "상기생",
-    "구절초",
     "용규",
-    "삼백초"
+    "구절초",
+    "대마",
+    "히페리시초",
+    "상기생"
    ],
    "answer": "구절초",
-   "explanation": "보기 풀이\n✔ 구절초 = 국화과 Compositae\n✗ 상기생 = 뽕나무겨우살이과 Loranthaceae\n✗ 삼백초 = 삼백초과 Saururaceae\n✗ 익모초 = 꿀풀과 Labiatae\n✗ 용규 = 가지과 Solanaceae"
+   "explanation": "보기 풀이\n✔ 구절초 = 국화과 Compositae\n✗ 히페리시초 = 물레나물과 Hypericaceae\n✗ 대마 = 삼과 Cannabaceae\n✗ 용규 = 가지과 Solanaceae\n✗ 상기생 = 뽕나무겨우살이과 Loranthaceae"
   },
   {
    "id": 8,
    "question": "대계(Cirsii Herba)의 과명은?",
    "choices": [
-    "삼백초과 Saururaceae",
+    "열당과 Orobanchaceae",
     "국화과 Compositae",
-    "양귀비과 Papaveraceae",
-    "꿀풀과 Labiatae",
-    "용담과 Gentianaceae"
+    "용담과 Gentianaceae",
+    "협죽도과 Apocynaceae",
+    "마황과 Ephedraceae"
    ],
    "answer": "국화과 Compositae",
-   "explanation": "대계 → 국화과 Compositae\n같은 과(중간 범위): 마리아엉겅퀴, 인진호, 시나화, 제충국, 카모밀라, 홍화, 우방자, 창이자, 구절초, 대계, 소계, 애엽, 청호, 포공영"
+   "explanation": "대계 → 국화과 Compositae\n같은 과(중간 범위): 마리아엉겅퀴, 인진호, 시나화, 제충국, 카모밀라, 홍화, 우방자, 창이자, 구절초, 대계, 소계, 애엽, 청호, 포공영, 감국, 선복화"
   },
   {
    "id": 9,
    "question": "다음 중 국화과 Compositae 생약은?",
    "choices": [
-    "현초",
-    "자소엽",
-    "향유",
+    "로벨리아초",
     "대계",
-    "육종용"
+    "자소엽",
+    "음양곽",
+    "대마"
    ],
    "answer": "대계",
-   "explanation": "보기 풀이\n✔ 대계 = 국화과 Compositae\n✗ 향유 = 꿀풀과 Labiatae\n✗ 육종용 = 열당과 Orobanchaceae\n✗ 자소엽 = 꿀풀과 Labiatae\n✗ 현초 = 쥐손이풀과 Geraniaceae"
+   "explanation": "보기 풀이\n✔ 대계 = 국화과 Compositae\n✗ 자소엽 = 꿀풀과 Labiatae\n✗ 음양곽 = 매자나무과 Berberidaceae\n✗ 로벨리아초 = 초롱꽃과 Campanulaceae\n✗ 대마 = 삼과 Cannabaceae"
   },
   {
    "id": 10,
    "question": "소계(Cephalonoplosi Herba)의 과명은?",
    "choices": [
-    "용담과 Gentianaceae",
-    "국화과 Compositae",
-    "뽕나무겨우살이과 Loranthaceae",
     "꿀풀과 Labiatae",
-    "초롱꽃과 Campanulaceae"
+    "국화과 Compositae",
+    "양귀비과 Papaveraceae",
+    "삼과 Cannabaceae",
+    "난초과 Orchidaceae"
    ],
    "answer": "국화과 Compositae",
-   "explanation": "소계 → 국화과 Compositae\n같은 과(중간 범위): 마리아엉겅퀴, 인진호, 시나화, 제충국, 카모밀라, 홍화, 우방자, 창이자, 구절초, 대계, 소계, 애엽, 청호, 포공영"
+   "explanation": "소계 → 국화과 Compositae\n같은 과(중간 범위): 마리아엉겅퀴, 인진호, 시나화, 제충국, 카모밀라, 홍화, 우방자, 창이자, 구절초, 대계, 소계, 애엽, 청호, 포공영, 감국, 선복화"
   },
   {
    "id": 11,
    "question": "다음 중 국화과 Compositae 생약은?",
    "choices": [
-    "용규",
-    "삼백초",
-    "히페리시초",
     "육종용",
+    "백굴채",
+    "광곽향",
+    "용규",
     "소계"
    ],
    "answer": "소계",
-   "explanation": "보기 풀이\n✔ 소계 = 국화과 Compositae\n✗ 육종용 = 열당과 Orobanchaceae\n✗ 삼백초 = 삼백초과 Saururaceae\n✗ 용규 = 가지과 Solanaceae\n✗ 히페리시초 = 물레나물과 Hypericaceae"
+   "explanation": "보기 풀이\n✔ 소계 = 국화과 Compositae\n✗ 광곽향 = 꿀풀과 Labiatae\n✗ 백굴채 = 양귀비과 Papaveraceae\n✗ 육종용 = 열당과 Orobanchaceae\n✗ 용규 = 가지과 Solanaceae"
   },
   {
    "id": 12,
    "question": "백굴채(Chelidonii Herba)의 과명은?",
    "choices": [
-    "국화과 Compositae",
-    "삼백초과 Saururaceae",
-    "양귀비과 Papaveraceae",
     "꿀풀과 Labiatae",
-    "매자나무과 Berberidaceae"
+    "국화과 Compositae",
+    "물레나물과 Hypericaceae",
+    "쥐손이풀과 Geraniaceae",
+    "양귀비과 Papaveraceae"
    ],
    "answer": "양귀비과 Papaveraceae",
    "explanation": "백굴채 → 양귀비과 Papaveraceae\n같은 과(중간 범위): 백굴채"
@@ -164,50 +164,50 @@
    "id": 13,
    "question": "다음 중 양귀비과 Papaveraceae 생약은?",
    "choices": [
-    "향유",
-    "인진호",
-    "구절초",
     "히페리시초",
-    "백굴채"
+    "석곡",
+    "소계",
+    "백굴채",
+    "상기생"
    ],
    "answer": "백굴채",
-   "explanation": "보기 풀이\n✔ 백굴채 = 양귀비과 Papaveraceae\n✗ 구절초 = 국화과 Compositae\n✗ 인진호 = 국화과 Compositae\n✗ 향유 = 꿀풀과 Labiatae\n✗ 히페리시초 = 물레나물과 Hypericaceae"
+   "explanation": "보기 풀이\n✔ 백굴채 = 양귀비과 Papaveraceae\n✗ 히페리시초 = 물레나물과 Hypericaceae\n✗ 소계 = 국화과 Compositae\n✗ 석곡 = 난초과 Orchidaceae\n✗ 상기생 = 뽕나무겨우살이과 Loranthaceae"
   },
   {
    "id": 14,
    "question": "사향초(Thymi Quinquecostati Herba)의 과명은?",
    "choices": [
-    "난초과 Orchidaceae",
-    "용담과 Gentianaceae",
     "국화과 Compositae",
-    "쥐손이풀과 Geraniaceae",
-    "꿀풀과 Labiatae"
+    "초롱꽃과 Campanulaceae",
+    "꿀풀과 Labiatae",
+    "협죽도과 Apocynaceae",
+    "물레나물과 Hypericaceae"
    ],
    "answer": "꿀풀과 Labiatae",
-   "explanation": "사향초 → 꿀풀과 Labiatae\n같은 과(중간 범위): 광곽향, 박하, 하고초, 사향초, 익모초, 자소엽, 향유"
+   "explanation": "사향초 → 꿀풀과 Labiatae\n같은 과(중간 범위): 광곽향, 박하, 하고초, 사향초, 익모초, 자소엽, 향유, 형개"
   },
   {
    "id": 15,
    "question": "다음 중 꿀풀과 Labiatae 생약은?",
    "choices": [
-    "구절초",
-    "백굴채",
-    "당약",
-    "인진호",
-    "사향초"
+    "현초",
+    "사향초",
+    "포공영",
+    "마황",
+    "소계"
    ],
    "answer": "사향초",
-   "explanation": "보기 풀이\n✔ 사향초 = 꿀풀과 Labiatae\n✗ 구절초 = 국화과 Compositae\n✗ 당약 = 용담과 Gentianaceae\n✗ 백굴채 = 양귀비과 Papaveraceae\n✗ 인진호 = 국화과 Compositae"
+   "explanation": "보기 풀이\n✔ 사향초 = 꿀풀과 Labiatae\n✗ 소계 = 국화과 Compositae\n✗ 포공영 = 국화과 Compositae\n✗ 현초 = 쥐손이풀과 Geraniaceae\n✗ 마황 = 마황과 Ephedraceae"
   },
   {
    "id": 16,
    "question": "삼백초(Saururi Herba)의 과명은?",
    "choices": [
-    "매자나무과 Berberidaceae",
-    "국화과 Compositae",
     "꿀풀과 Labiatae",
-    "장미과 Rosaceae",
-    "삼백초과 Saururaceae"
+    "협죽도과 Apocynaceae",
+    "마황과 Ephedraceae",
+    "삼백초과 Saururaceae",
+    "국화과 Compositae"
    ],
    "answer": "삼백초과 Saururaceae",
    "explanation": "삼백초 → 삼백초과 Saururaceae\n같은 과(중간 범위): 삼백초, 어성초"
@@ -216,11 +216,11 @@
    "id": 17,
    "question": "상기생(Loranthi Ramulus)의 과명은?",
    "choices": [
-    "가지과 Solanaceae",
+    "삼과 Cannabaceae",
     "뽕나무겨우살이과 Loranthaceae",
+    "물레나물과 Hypericaceae",
     "국화과 Compositae",
-    "꿀풀과 Labiatae",
-    "삼백초과 Saururaceae"
+    "꿀풀과 Labiatae"
    ],
    "answer": "뽕나무겨우살이과 Loranthaceae",
    "explanation": "상기생 → 뽕나무겨우살이과 Loranthaceae\n같은 과(중간 범위): 상기생"
@@ -229,24 +229,23 @@
    "id": 18,
    "question": "다음 중 뽕나무겨우살이과 Loranthaceae 생약은?",
    "choices": [
-    "상기생",
-    "대계",
-    "애엽",
-    "향유",
-    "구절초"
+    "어성초",
+    "구절초",
+    "자소엽",
+    "백굴채",
+    "상기생"
    ],
    "answer": "상기생",
-   "explanation": "보기 풀이\n✔ 상기생 = 뽕나무겨우살이과 Loranthaceae\n✗ 구절초 = 국화과 Compositae\n✗ 향유 = 꿀풀과 Labiatae\n✗ 대계 = 국화과 Compositae\n✗ 애엽 = 국화과 Compositae"
+   "explanation": "보기 풀이\n✔ 상기생 = 뽕나무겨우살이과 Loranthaceae\n✗ 구절초 = 국화과 Compositae\n✗ 자소엽 = 꿀풀과 Labiatae\n✗ 어성초 = 삼백초과 Saururaceae\n✗ 백굴채 = 양귀비과 Papaveraceae"
   },
   {
    "id": 19,
    "question": "석곡(Dendrobii Herba)의 과명은?",
    "choices": [
-    "국화과 Compositae",
-    "삼백초과 Saururaceae",
+    "꿀풀과 Labiatae",
     "난초과 Orchidaceae",
-    "매자나무과 Berberidaceae",
-    "가지과 Solanaceae"
+    "국화과 Compositae",
+    "삼백초과 Saururaceae"
    ],
    "answer": "난초과 Orchidaceae",
    "explanation": "석곡 → 난초과 Orchidaceae\n같은 과(중간 범위): 석곡"
@@ -255,14 +254,14 @@
    "id": 20,
    "question": "다음 중 난초과 Orchidaceae 생약은?",
    "choices": [
-    "포공영",
-    "로벨리아초",
+    "현초",
+    "용아초",
     "석곡",
-    "상기생",
-    "소계"
+    "용규",
+    "백굴채"
    ],
    "answer": "석곡",
-   "explanation": "보기 풀이\n✔ 석곡 = 난초과 Orchidaceae\n✗ 소계 = 국화과 Compositae\n✗ 로벨리아초 = 초롱꽃과 Campanulaceae\n✗ 포공영 = 국화과 Compositae\n✗ 상기생 = 뽕나무겨우살이과 Loranthaceae"
+   "explanation": "보기 풀이\n✔ 석곡 = 난초과 Orchidaceae\n✗ 백굴채 = 양귀비과 Papaveraceae\n✗ 용규 = 가지과 Solanaceae\n✗ 용아초 = 장미과 Rosaceae\n✗ 현초 = 쥐손이풀과 Geraniaceae"
   }
  ]
 }

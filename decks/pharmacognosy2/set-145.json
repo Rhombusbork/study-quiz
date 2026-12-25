@@ -1,0 +1,268 @@
+{
+ "deckId": "pharmacognosy2-145",
+ "subject": "생약학",
+ "group": "생약학Ⅱ 중간 교재 추가 · 화·목류",
+ "title": "145. ③ 과 / ④ 성분 · 화류~목류",
+ "questions": [
+  {
+   "id": 1,
+   "question": "인동과의 라틴 과명은?",
+   "choices": [
+    "Schisandraceae",
+    "Caprifoliaceae",
+    "Orchidaceae",
+    "Gramineae",
+    "Compositae"
+   ],
+   "answer": "Caprifoliaceae",
+   "explanation": "인동과 = Caprifoliaceae"
+  },
+  {
+   "id": 2,
+   "question": "팥꽃나무과의 라틴 과명은?",
+   "choices": [
+    "Thymelaeaceae",
+    "Liliaceae",
+    "Rosaceae",
+    "Rubiaceae",
+    "Saxifragaceae"
+   ],
+   "answer": "Thymelaeaceae",
+   "explanation": "팥꽃나무과 = Thymelaeaceae"
+  },
+  {
+   "id": 3,
+   "question": "백단향(Santali Albi Lignum)의 과명은?",
+   "choices": [
+    "꼭두서니과 Rubiaceae",
+    "콩과 Leguminosae",
+    "으름덩굴과 Lardizabalaceae",
+    "팥꽃나무과 Thymelaeaceae",
+    "단향과 Santalaceae"
+   ],
+   "answer": "단향과 Santalaceae",
+   "explanation": "백단향 → 단향과 Santalaceae\n같은 과(중간 범위): 백단향"
+  },
+  {
+   "id": 4,
+   "question": "다음 중 단향과 Santalaceae 생약은?",
+   "choices": [
+    "조구등",
+    "침향",
+    "자단향",
+    "고목",
+    "백단향"
+   ],
+   "answer": "백단향",
+   "explanation": "보기 풀이\n✔ 백단향 = 단향과 Santalaceae\n✗ 고목 = 소태나무과 Simaroubaceae\n✗ 자단향 = 콩과 Leguminosae\n✗ 조구등 = 꼭두서니과 Rubiaceae\n✗ 침향 = 팥꽃나무과 Thymelaeaceae"
+  },
+  {
+   "id": 5,
+   "question": "자단향(Santalini Lignum Rubrum)의 과명은?",
+   "choices": [
+    "소태나무과 Simaroubaceae",
+    "꼭두서니과 Rubiaceae",
+    "콩과 Leguminosae",
+    "단향과 Santalaceae",
+    "으름덩굴과 Lardizabalaceae"
+   ],
+   "answer": "콩과 Leguminosae",
+   "explanation": "자단향 → 콩과 Leguminosae\n같은 과(중간 범위): 센나엽, 괴화, 자단향, 소목"
+  },
+  {
+   "id": 6,
+   "question": "다음 중 콩과 Leguminosae 생약은?",
+   "choices": [
+    "자단향",
+    "백단향",
+    "조구등",
+    "고목",
+    "침향"
+   ],
+   "answer": "자단향",
+   "explanation": "보기 풀이\n✔ 자단향 = 콩과 Leguminosae\n✗ 백단향 = 단향과 Santalaceae\n✗ 침향 = 팥꽃나무과 Thymelaeaceae\n✗ 조구등 = 꼭두서니과 Rubiaceae\n✗ 고목 = 소태나무과 Simaroubaceae"
+  },
+  {
+   "id": 7,
+   "question": "소목(Sappan Lignum)의 과명은?",
+   "choices": [
+    "꼭두서니과 Rubiaceae",
+    "소태나무과 Simaroubaceae",
+    "콩과 Leguminosae",
+    "팥꽃나무과 Thymelaeaceae",
+    "단향과 Santalaceae"
+   ],
+   "answer": "콩과 Leguminosae",
+   "explanation": "소목 → 콩과 Leguminosae\n같은 과(중간 범위): 센나엽, 괴화, 자단향, 소목"
+  },
+  {
+   "id": 8,
+   "question": "다음 중 콩과 Leguminosae 생약은?",
+   "choices": [
+    "침향",
+    "목통",
+    "고목",
+    "소목",
+    "조구등"
+   ],
+   "answer": "소목",
+   "explanation": "보기 풀이\n✔ 소목 = 콩과 Leguminosae\n✗ 침향 = 팥꽃나무과 Thymelaeaceae\n✗ 고목 = 소태나무과 Simaroubaceae\n✗ 조구등 = 꼭두서니과 Rubiaceae\n✗ 목통 = 으름덩굴과 Lardizabalaceae"
+  },
+  {
+   "id": 9,
+   "question": "조구등(Uncariae Ramulus cum Uncus)의 과명은?",
+   "choices": [
+    "꼭두서니과 Rubiaceae",
+    "소태나무과 Simaroubaceae",
+    "으름덩굴과 Lardizabalaceae",
+    "단향과 Santalaceae",
+    "팥꽃나무과 Thymelaeaceae"
+   ],
+   "answer": "꼭두서니과 Rubiaceae",
+   "explanation": "조구등 → 꼭두서니과 Rubiaceae\n같은 과(중간 범위): 치자, 요힘베피, 키나피, 조구등"
+  },
+  {
+   "id": 10,
+   "question": "다음 중 꼭두서니과 Rubiaceae 생약은?",
+   "choices": [
+    "백단향",
+    "침향",
+    "조구등",
+    "소목",
+    "고목"
+   ],
+   "answer": "조구등",
+   "explanation": "보기 풀이\n✔ 조구등 = 꼭두서니과 Rubiaceae\n✗ 백단향 = 단향과 Santalaceae\n✗ 소목 = 콩과 Leguminosae\n✗ 고목 = 소태나무과 Simaroubaceae\n✗ 침향 = 팥꽃나무과 Thymelaeaceae"
+  },
+  {
+   "id": 11,
+   "question": "침향(Aquilariae Lignum)의 과명은?",
+   "choices": [
+    "단향과 Santalaceae",
+    "팥꽃나무과 Thymelaeaceae",
+    "꼭두서니과 Rubiaceae",
+    "소태나무과 Simaroubaceae",
+    "으름덩굴과 Lardizabalaceae"
+   ],
+   "answer": "팥꽃나무과 Thymelaeaceae",
+   "explanation": "침향 → 팥꽃나무과 Thymelaeaceae\n같은 과(중간 범위): 원화, 침향"
+  },
+  {
+   "id": 12,
+   "question": "다음 중 팥꽃나무과 Thymelaeaceae 생약은?",
+   "choices": [
+    "침향",
+    "백단향",
+    "목통",
+    "고목",
+    "조구등"
+   ],
+   "answer": "침향",
+   "explanation": "보기 풀이\n✔ 침향 = 팥꽃나무과 Thymelaeaceae\n✗ 백단향 = 단향과 Santalaceae\n✗ 조구등 = 꼭두서니과 Rubiaceae\n✗ 고목 = 소태나무과 Simaroubaceae\n✗ 목통 = 으름덩굴과 Lardizabalaceae"
+  },
+  {
+   "id": 13,
+   "question": "단향과의 라틴 과명은?",
+   "choices": [
+    "Lauraceae",
+    "Santalaceae",
+    "Erythroxylaceae",
+    "Oleaceae",
+    "Loranthaceae"
+   ],
+   "answer": "Santalaceae",
+   "explanation": "단향과 = Santalaceae"
+  },
+  {
+   "id": 14,
+   "question": "acacetin을(를) 함유하는 생약은?",
+   "choices": [
+    "선복화",
+    "시나화",
+    "제충국",
+    "홍화",
+    "감국"
+   ],
+   "answer": "감국",
+   "explanation": "acacetin = 감국의 flavonoid\n\n보기 풀이\n✔ 감국(Chrysanthemi Indici Flos) = 국화과 Compositae, 꽃(두상화), 주성분 flavonoid(acacetin)·sesquiterpene\n✗ 선복화(Inulae Flos) = 국화과 Compositae, 꽃, 주성분 sesquiterpene lactone\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid"
+  },
+  {
+   "id": 15,
+   "question": "acacetin-7-O-β-D-galactopyranoside을(를) 함유하는 생약은?",
+   "choices": [
+    "선복화",
+    "감국",
+    "제충국",
+    "홍화",
+    "시나화"
+   ],
+   "answer": "감국",
+   "explanation": "acacetin-7-O-β-D-galactopyranoside = 감국의 flavonoid\n\n보기 풀이\n✔ 감국(Chrysanthemi Indici Flos) = 국화과 Compositae, 꽃(두상화), 주성분 flavonoid(acacetin)·sesquiterpene\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 시나화(Cinae Flos) = 국화과 Compositae, 완전히 피기 전의 소화두, 주성분 sesquiterpene lactone\n✗ 선복화(Inulae Flos) = 국화과 Compositae, 꽃, 주성분 sesquiterpene lactone"
+  },
+  {
+   "id": 16,
+   "question": "arteglasin A을(를) 함유하는 생약은?",
+   "choices": [
+    "선복화",
+    "감국",
+    "홍화",
+    "카모밀라",
+    "제충국"
+   ],
+   "answer": "감국",
+   "explanation": "arteglasin A = 감국의 sesquiterpene\n\n보기 풀이\n✔ 감국(Chrysanthemi Indici Flos) = 국화과 Compositae, 꽃(두상화), 주성분 flavonoid(acacetin)·sesquiterpene\n✗ 선복화(Inulae Flos) = 국화과 Compositae, 꽃, 주성분 sesquiterpene lactone\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)"
+  },
+  {
+   "id": 17,
+   "question": "감국의 성분으로 옳은 것은?",
+   "choices": [
+    "santonin",
+    "acacetin",
+    "pyrethrin I·II",
+    "britannilactone",
+    "carthamin(홍색)"
+   ],
+   "answer": "acacetin",
+   "explanation": "acacetin → 감국\nbritannilactone → 선복화\ncarthamin(홍색) → 홍화\nsantonin → 시나화\npyrethrin I·II → 제충국"
+  },
+  {
+   "id": 18,
+   "question": "isochlorogenic acid을(를) 함유하는 생약은?",
+   "choices": [
+    "제충국",
+    "신이",
+    "금은화",
+    "괴화",
+    "카모밀라"
+   ],
+   "answer": "금은화",
+   "explanation": "isochlorogenic acid = 금은화의 phenolic compound\n\n보기 풀이\n✔ 금은화(Lonicerae Flos) = 인동과 Caprifoliaceae, 꽃봉오리 또는 막 피기 시작한 꽃, 주성분 phenolic(chlorogenic acid)·iridoid\n✗ 신이(Magnoliae Flos) = 목련과 Magnoliaceae, 꽃봉오리, 주성분 lignan\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)"
+  },
+  {
+   "id": 19,
+   "question": "secologanin을(를) 함유하는 생약은?",
+   "choices": [
+    "형개",
+    "정향",
+    "하고초",
+    "카모밀라",
+    "금은화"
+   ],
+   "answer": "금은화",
+   "explanation": "secologanin = 금은화의 iridoid\n\n보기 풀이\n✔ 금은화(Lonicerae Flos) = 인동과 Caprifoliaceae, 꽃봉오리 또는 막 피기 시작한 꽃, 주성분 phenolic(chlorogenic acid)·iridoid\n✗ 카모밀라(Chamomillae Flos) = 국화과 Compositae, 활짝 핀 두상화, 주성분 sesquiterpenoid(정유)\n✗ 형개(Schizonepetae Spica) = 꿀풀과 Labiatae, 이삭(꽃이삭), 주성분 정유(menthone·pulegone)\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)\n✗ 하고초(Prunellae Spica) = 꿀풀과 Labiatae, 꽃대(꽃이삭, 화수), 주성분 triterpenoid"
+  },
+  {
+   "id": 20,
+   "question": "lonicerin을(를) 함유하는 생약은?",
+   "choices": [
+    "제충국",
+    "홍화",
+    "금은화",
+    "정향",
+    "괴화"
+   ],
+   "answer": "금은화",
+   "explanation": "lonicerin = 금은화의 flavonoid\n\n보기 풀이\n✔ 금은화(Lonicerae Flos) = 인동과 Caprifoliaceae, 꽃봉오리 또는 막 피기 시작한 꽃, 주성분 phenolic(chlorogenic acid)·iridoid\n✗ 괴화(Sophorae Flos) = 콩과 Leguminosae, 꽃봉오리와 꽃, 주성분 flavonoid\n✗ 홍화(Carthami Flos) = 국화과 Compositae, 관상화, 주성분 chalcone\n✗ 정향(Syzygii Flos) = 정향나무과 Myrtaceae, 꽃봉오리, 주성분 phenylpropanoid(정유)\n✗ 제충국(Pyrethri Flos) = 국화과 Compositae, 개화기의 두상화, 주성분 pyrethrinoid"
+  }
+ ]
+}
