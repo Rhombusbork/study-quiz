@@ -51,7 +51,7 @@
     "정유(carvone)",
     "betaine(trimethylglycine)",
     "고미질(acylphloroglucinol)",
-    "정유(monoterpenoid)"
+    "아미노산(quisqualic acid 칼륨염)"
    ],
    "answer": "betaine(trimethylglycine)",
    "explanation": "구기자 → betaine(trimethylglycine): betaine, physalien(zeaxanthin dipalmitate), cerebroside, N-methylcalystegine B2"
@@ -73,11 +73,11 @@
    "id": 6,
    "question": "복분자의 주성분 계열은?",
    "choices": [
-    "flavonoid",
+    "iridoid",
     "triterpenoid(배당체)",
     "유기산",
     "flavonoid(배당체)",
-    "flavonoid(flavone 배당체)"
+    "아미노산(quisqualic acid 칼륨염)"
    ],
    "answer": "triterpenoid(배당체)",
    "explanation": "복분자 → triterpenoid(배당체): coreanoside F1, nigaichigoside F, 23-hydroxytormentic acid, fupenzic acid"
@@ -100,9 +100,9 @@
    "question": "사군자의 주성분 계열은?",
    "choices": [
     "flavanone",
-    "flavonoid(flavone 배당체)",
-    "flavonoid(배당체)",
     "iridoid(배당체)",
+    "flavonoid(배당체)",
+    "triterpenoid saponin",
     "아미노산(quisqualic acid 칼륨염)"
    ],
    "answer": "아미노산(quisqualic acid 칼륨염)",
@@ -140,9 +140,9 @@
    "choices": [
     "diarylheptanoid",
     "정유(monoterpenoid)",
-    "flavonoid(배당체)",
+    "아미노산(quisqualic acid 칼륨염)",
     "flavonoid(flavone 배당체)",
-    "flavonoid"
+    "고미질(acylphloroglucinol)"
    ],
    "answer": "정유(monoterpenoid)",
    "explanation": "소두구 → 정유(monoterpenoid): terpinyl acetate, α-terpineol, cineole(1,8-cineole), limonene"

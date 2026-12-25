@@ -315,7 +315,7 @@ c("동록유", "Oleum Gaultheriae", "정유", [("동록(윈터그린)", "Gaulthe
   "진통·해열·소염 외용도포제, 과자·치약 향료", "FeCl₃ 시액에 자색(phenol 수산기)", "외용에만 쓰며 피부로 잘 흡수(15분 뒤 소변에서 검출). 비중 1.18로 물보다 무거움", src="T")
 c("박하유", "Oleum Menthae Japonicae", "정유", [("박하", "Mentha arvensis var. piperascens")], "지상부를 수증기 증류한 기름을 냉각해 고형분을 제거한 정유", ("꿀풀과", "Labiatae"), "monoterpene alcohol",
   {"monoterpene alcohol": ["menthol(총 50% 이상)"]},
-  [], "방향성 건위약, 국소자극약 원료 — 복부팽만, 근육통·신경통 외용", "", "어린아이 얼굴, 특히 코 주위에 쓰면 안 됨. 녹박하유(spearmint oil)는 (−)-carvone이 주성분이고 menthol이 없음", src="T")
+  [], "방향성 건위약, 국소자극약 원료 — 복부팽만, 근육통·신경통 외용", "", "어린아이 얼굴, 특히 코 주위에 쓰면 안 됨. spearmint oil은 (−)-carvone이 주성분이고 menthol이 없음", src="T")
 c("오렌지유", "Oleum Aurantii", "정유", [("오렌지(Citrus 속)", "Citrus sinensis")], "열매껍질을 냉압해 얻은 정유", ("운향과", "Rutaceae"), "monoterpene hydrocarbon",
   {"monoterpene": ["(+)-limonene(약 90%)", "n-decylaldehyde", "citral"], "furanocoumarin(압착유)": ["auraptene"]},
   [("유방암세포 증식 억제", "(+)-limonene")],

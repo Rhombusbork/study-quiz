@@ -195,7 +195,11 @@ def gen(NN, term):
         return term == "교재" and any(a in c or c in a for a in kws(d) for c in allw(C[o]["cls"]))
     for d in N:
         N5 = [o for o in N if ismin(o) == ismin(d)]  # 광물은 광물끼리
-        w = list(dict.fromkeys(C[o]["cls"] for o in near(d, [o for o in N5 if base(C[o]["cls"]) != base(C[d]["cls"]) and not clash(d, o)], 8)))[:4]
+        w, seen = [], set()  # 괄호 앞이 같은 계열은 보기 하나만
+        for c in (C[o]["cls"] for o in near(d, [o for o in N5 if base(C[o]["cls"]) != base(C[d]["cls"]) and not clash(d, o)], 8)):
+            if base(c) not in seen:
+                seen.add(base(c)); w.append(c)
+        w = w[:4]
         add("⑤ 성분 계열", d, f"{d}의 주성분" + ("(화학식)은?" if ismin(d) else " 계열은?"), C[d]["cls"], w,
             f"{d} → {C[d]['cls']}: " + ", ".join(allc(d)[:4]))
         same = [o for o in N if base(C[o]["cls"]) == base(C[d]["cls"])]

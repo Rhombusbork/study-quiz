@@ -61,10 +61,10 @@
    "question": "밀전분의 주성분 계열은?",
    "choices": [
     "고무질 다당류(bassorin·tragacanthin)",
-    "lanostane triterpenoid",
+    "bisbenzylisoquinoline alkaloid",
     "저장 다당류(전분)",
-    "고무질 다당류(arabic acid)",
-    "cellulose"
+    "cellulose",
+    "lanostane triterpenoid"
    ],
    "answer": "저장 다당류(전분)",
    "explanation": "밀전분 → 저장 다당류(전분): amylose(α1→4, 20~25%), amylopectin(α1→4·α1→6, 75~85%)"
@@ -74,9 +74,9 @@
    "question": "옥수수전분의 주성분 계열은?",
    "choices": [
     "고무질 다당류(bassorin·tragacanthin)",
-    "고무질 다당류(arabic acid)",
-    "cellulose",
     "sesquiterpene dimer",
+    "cellulose",
+    "담즙 성분(담즙산 UDCA)",
     "저장 다당류(전분)"
    ],
    "answer": "저장 다당류(전분)",
@@ -86,9 +86,9 @@
    "id": 7,
    "question": "탈지면의 주성분 계열은?",
    "choices": [
-    "sesquiterpene dimer",
+    "phenylpropanoid(aldehyde)",
     "고무질 다당류(arabic acid)",
-    "고무질 다당류(bassorin·tragacanthin)",
+    "sesquiterpene dimer",
     "저장 다당류(전분)",
     "cellulose"
    ],
@@ -115,7 +115,7 @@
     "함수규산마그네슘(3MgO·4SiO₂·H₂O)",
     "규산알루미늄(천연, 산성백토)",
     "황화수은(HgS, 천연)",
-    "황화수은(HgS, 합성)",
+    "함수황산칼슘(CaSO₄·2H₂O)",
     "황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)"
    ],
    "answer": "황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)",
@@ -138,7 +138,7 @@
    "id": 11,
    "question": "석고의 주성분(화학식)은?",
    "choices": [
-    "규산알루미늄(천연, 산성백토)",
+    "황화수은(HgS, 합성)",
     "황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)",
     "함수황산칼슘(CaSO₄·2H₂O)",
     "함수규산마그네슘(3MgO·4SiO₂·H₂O)",
@@ -177,10 +177,10 @@
    "id": 14,
    "question": "영사의 주성분(화학식)은?",
    "choices": [
-    "규산알루미늄(함수, kaolinite)",
+    "황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)",
     "황화수은(HgS, 합성)",
     "함수황산칼슘(CaSO₄·2H₂O)",
-    "황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)",
+    "함수규산마그네슘(3MgO·4SiO₂·H₂O)",
     "규산알루미늄(천연, 산성백토)"
    ],
    "answer": "황화수은(HgS, 합성)",
@@ -205,8 +205,8 @@
    "choices": [
     "함수황산칼슘(CaSO₄·2H₂O)",
     "규산알루미늄(함수, kaolinite)",
+    "황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)",
     "함수규산마그네슘(3MgO·4SiO₂·H₂O)",
-    "황화수은(HgS, 합성)",
     "황화수은(HgS, 천연)"
    ],
    "answer": "규산알루미늄(함수, kaolinite)",
@@ -217,9 +217,9 @@
    "question": "활석의 주성분(화학식)은?",
    "choices": [
     "규산알루미늄(천연, 산성백토)",
-    "규산알루미늄(함수, kaolinite)",
-    "함수황산칼슘(CaSO₄·2H₂O)",
     "황화수은(HgS, 합성)",
+    "함수황산칼슘(CaSO₄·2H₂O)",
+    "황산알루미늄칼륨(KAl(SO₄)₂·12H₂O)",
     "함수규산마그네슘(3MgO·4SiO₂·H₂O)"
    ],
    "answer": "함수규산마그네슘(3MgO·4SiO₂·H₂O)",

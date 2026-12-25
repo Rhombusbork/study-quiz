@@ -9,10 +9,10 @@
    "question": "감다의 주성분 계열은?",
    "choices": [
     "indigo계 색소",
-    "강심배당체(bufadienolide)",
+    "정유(monoterpenoid)",
     "dihydroisocoumarin(감미 성분)",
     "강심배당체(cardenolide)",
-    "정유(monoterpenoid)"
+    "diarylheptanoid"
    ],
    "answer": "dihydroisocoumarin(감미 성분)",
    "explanation": "감다 → dihydroisocoumarin(감미 성분): phyllodulcin, hydrangenol, thunberginol A~G, hydrangea glucoside A~C"
@@ -35,9 +35,9 @@
    "question": "영란의 주성분 계열은?",
    "choices": [
     "phenolic glycoside(arbutin)",
-    "dianthrone glycoside",
-    "phenolic glycoside",
     "catechin·purine alkaloid",
+    "dianthrone glycoside",
+    "flavonoid",
     "강심배당체(cardenolide)"
    ],
    "answer": "강심배당체(cardenolide)",
@@ -61,10 +61,10 @@
    "question": "연초의 주성분 계열은?",
    "choices": [
     "pyridine alkaloid(nicotine)",
+    "biflavonoid·diterpene lactone",
     "phenolic glycoside(arbutin)",
-    "강심배당체(bufadienolide)",
     "강심배당체(cardenolide)",
-    "biflavonoid·diterpene lactone"
+    "indigo계 색소"
    ],
    "answer": "pyridine alkaloid(nicotine)",
    "explanation": "연초 → pyridine alkaloid(nicotine): nicotine, nornicotine, anabasine, anatabine"
@@ -126,10 +126,10 @@
    "question": "측백엽의 주성분 계열은?",
    "choices": [
     "강심배당체(cardenolide)",
-    "tropane alkaloid",
+    "dihydroisocoumarin(감미 성분)",
     "phenolic glycoside(arbutin)",
     "diterpene(pinusolide)·flavone",
-    "강심배당체(bufadienolide)"
+    "tropane alkaloid"
    ],
    "answer": "diterpene(pinusolide)·flavone",
    "explanation": "측백엽 → diterpene(pinusolide)·flavone: pinusolide, pinusolidic acid, 15-methoxypinusolidic acid, lambertianic acid"

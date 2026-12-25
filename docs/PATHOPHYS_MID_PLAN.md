@@ -22,4 +22,5 @@ Approved by the user 2026-12-25 ("기전은 생화학식, 분류는 생약학식
 ## Progress
 - [x] plan · [x] sheet ch2–7 (38 topics) · [x] cards ch2–7 · [x] build + check · [x] commit
 - [x] final range ch8, 11–15: 기전 sheet 3–4 (40 topics, 440 q) · 분류 cards 4–6 (21 categories, 542 q; 12-25)
+- [x] final QA (12-25): 30 random items read; blank order fixed (세균 독소), 우심부전 원인 wording
 - [ ] Korean terms vs slides

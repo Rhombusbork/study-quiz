@@ -5,7 +5,7 @@
   "questions": [
     {
       "id": 1,
-      "question": "[73. TAG·인지질 합성과 glyceroneogenesis (21장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는?\n\n지방세포는 glycerol kinase가 거의 없어 pyruvate에서 （①）를 거쳐 glycerol 3-phosphate를 만드는데, 이를 （②）라 한다.",
+      "question": "[73. TAG·인지질 합성과 glyceroneogenesis (21장)] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만들 때의 핵심 효소와, 그 경로 이름은?\n\n지방세포는 glycerol kinase가 거의 없어 pyruvate에서 （①）를 거쳐 glycerol 3-phosphate를 만드는데, 이를 （②）라 한다.",
       "answer": [
         "PEPCK, glyceroneogenesis",
         "PEPCK,glyceroneogenesis",
@@ -16,7 +16,7 @@
         "PEPCK",
         "glyceroneogenesis"
       ],
-      "explanation": "정답: PEPCK, glyceroneogenesis\n\n완성 문장: 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 「PEPCK」를 거쳐 glycerol 3-phosphate를 만드는데, 이를 「glyceroneogenesis」라 한다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는? → 답: glyceroneogenesis이며 PEPCK가 핵심이다.\n📌 예상 ★★"
+      "explanation": "정답: PEPCK, glyceroneogenesis\n\n완성 문장: 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 「PEPCK」를 거쳐 glycerol 3-phosphate를 만드는데, 이를 「glyceroneogenesis」라 한다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만들 때의 핵심 효소와, 그 경로 이름은? → 답: PEPCK가 핵심인 glyceroneogenesis다.\n📌 예상 ★★"
     },
     {
       "id": 2,
@@ -28,7 +28,7 @@
         "phosphatidic acid"
       ],
       "minKeywords": 1,
-      "explanation": "핵심어: phosphatidic acid\n\n모범 답: phosphatidic acid다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는? → 답: glyceroneogenesis이며 PEPCK가 핵심이다.\n📌 예상 ★★"
+      "explanation": "핵심어: phosphatidic acid\n\n모범 답: phosphatidic acid다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만들 때의 핵심 효소와, 그 경로 이름은? → 답: PEPCK가 핵심인 glyceroneogenesis다.\n📌 예상 ★★"
     },
     {
       "id": 3,
@@ -41,7 +41,7 @@
         "TAG"
       ],
       "minKeywords": 2,
-      "explanation": "핵심어: diacylglycerol, TAG\n\n모범 답: diacylglycerol이 되고 TAG가 된다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는? → 답: glyceroneogenesis이며 PEPCK가 핵심이다.\n📌 예상 ★★"
+      "explanation": "핵심어: diacylglycerol, TAG\n\n모범 답: diacylglycerol이 되고 TAG가 된다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만들 때의 핵심 효소와, 그 경로 이름은? → 답: PEPCK가 핵심인 glyceroneogenesis다.\n📌 예상 ★★"
     },
     {
       "id": 4,
@@ -53,20 +53,20 @@
         "CDP-diacylglycerol"
       ],
       "minKeywords": 1,
-      "explanation": "핵심어: CDP-diacylglycerol\n\n모범 답: CDP-diacylglycerol이다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는? → 답: glyceroneogenesis이며 PEPCK가 핵심이다.\n📌 예상 ★★"
+      "explanation": "핵심어: CDP-diacylglycerol\n\n모범 답: CDP-diacylglycerol이다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만들 때의 핵심 효소와, 그 경로 이름은? → 답: PEPCK가 핵심인 glyceroneogenesis다.\n📌 예상 ★★"
     },
     {
       "id": 5,
-      "question": "[73. TAG·인지질 합성과 glyceroneogenesis (21장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는?",
+      "question": "[73. TAG·인지질 합성과 glyceroneogenesis (21장)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만들 때의 핵심 효소와, 그 경로 이름은?",
       "answer": [
-        "glyceroneogenesis이며 PEPCK가 핵심이다."
+        "PEPCK가 핵심인 glyceroneogenesis다."
       ],
       "keywords": [
-        "glyceroneogenesis",
-        "PEPCK"
+        "PEPCK",
+        "glyceroneogenesis"
       ],
       "minKeywords": 2,
-      "explanation": "핵심어: glyceroneogenesis, PEPCK\n\n모범 답: glyceroneogenesis이며 PEPCK가 핵심이다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는? → 답: glyceroneogenesis이며 PEPCK가 핵심이다.\n📌 예상 ★★"
+      "explanation": "핵심어: PEPCK, glyceroneogenesis\n\n모범 답: PEPCK가 핵심인 glyceroneogenesis다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만들 때의 핵심 효소와, 그 경로 이름은? → 답: PEPCK가 핵심인 glyceroneogenesis다.\n📌 예상 ★★"
     },
     {
       "id": 6,
@@ -82,7 +82,7 @@
         "PEPCK",
         "glyceroneogenesis"
       ],
-      "explanation": "핵심어: phosphatidic acid, diacylglycerol, TAG, CDP-diacylglycerol, PEPCK, glyceroneogenesis\n\n모범 답:\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만드는 경로와, 그 경로의 핵심 효소는? → 답: glyceroneogenesis이며 PEPCK가 핵심이다.\n📌 예상 ★★"
+      "explanation": "핵심어: phosphatidic acid, diacylglycerol, TAG, CDP-diacylglycerol, PEPCK, glyceroneogenesis\n\n모범 답:\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n\n— 개념 시트 —\n서술 문제 TAG와 인지질 합성의 공통 전구체(phosphatidic acid)와 갈림길, 지방세포의 glyceroneogenesis 의미를 쓰시오.\n원리 같은 phosphatidic acid에서 인산을 떼면 저장 지방, 머리 작용기를 붙이면 막 지질이 된다.\n답안\n1. glycerol 3-phosphate에 fatty acyl-CoA 2개가 붙어 TAG와 인지질의 공통 전구체 phosphatidic acid가 된다.\n2. phosphatidic acid phosphatase가 인산을 떼면 diacylglycerol이 되고, acyl기 하나가 더 붙어 TAG가 된다.\n3. phosphatidic acid가 CDP-diacylglycerol로 활성화되면(또는 CDP-alcohol을 받으면) 인지질이 된다.\n4. 지방세포는 glycerol kinase가 거의 없어 pyruvate에서 PEPCK를 거쳐 glycerol 3-phosphate를 만드는데, 이를 glyceroneogenesis라 한다.\n질문 사슬\n1. TAG와 인지질 합성의 공통 전구체는? → 답: phosphatidic acid다.\n2. phosphatidic acid에서 인산이 떨어져 생기는 분자와, 거기에 acyl기가 더 붙어 생기는 저장 지질은? → 답: diacylglycerol이 되고 TAG가 된다.\n3. 인지질 합성에서 phosphatidic acid가 활성화되어 생기는 CDP 결합 중간체는? → 답: CDP-diacylglycerol이다.\n4. 지방세포가 pyruvate에서 glycerol 3-phosphate를 만들 때의 핵심 효소와, 그 경로 이름은? → 답: PEPCK가 핵심인 glyceroneogenesis다.\n📌 예상 ★★"
     },
     {
       "id": 7,
