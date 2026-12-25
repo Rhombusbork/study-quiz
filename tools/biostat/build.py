@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
-from concepts import C, UNITS  # noqa: E402
+from concepts import C, UNITS, SHEETS  # noqa: E402
 
 OUT = ROOT / "decks" / "biostat"
 INDEX = ROOT / "decks" / "index.json"
@@ -60,6 +60,9 @@ def build(path):
         ex = d.get("ex", "")
         if c:
             ex = (ex + "\n" if ex else "") + "핵심: " + C[c][1]
+        if c in SHEETS:
+            name, sec = SHEETS[c]
+            ex += f"\n📖 시트: {name} {d.get('sheet', sec)}"
         if ex:
             q["explanation"] = ex
         if d.get("hint"):

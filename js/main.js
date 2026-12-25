@@ -233,6 +233,14 @@ async function start() {
   if (indexError) deckEntries.unshift({ path: "decks/index.json", fatal: indexError });
   qIndex = buildQuestionIndex(deckEntries);
   showHome();
+  // 덱 바로 열기 (2026-12-25): 공부 시트의 ▶ 링크가 ?deck=<deckId> 로 들어오면 그 덱을 연다.
+  // 홈을 먼저 그려 두므로 뒤로가기·홈 버튼은 그 덱의 과목 목록으로 간다.
+  const wanted = new URLSearchParams(location.search).get("deck");
+  const entry = wanted && deckEntries.find((e) => e.deck && e.deck.deckId === wanted);
+  if (entry) {
+    if (!location.hash) history.replaceState(null, "", "#" + encodeURIComponent(entry.deck.subject));
+    showQuiz(entry);
+  }
 }
 
 start();

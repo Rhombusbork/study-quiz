@@ -150,7 +150,7 @@
         "var.equal",
         "var.equal=TRUE"
       ],
-      "explanation": "R의 t.test는 기본이 Welch 검정(var.equal = FALSE)이다. 등분산을 가정하려면 var.equal = TRUE를 넣는다. paired = TRUE는 같은 사람의 전후 자료일 때 쓰는 인자라 여기서는 틀리다.\n핵심: 서로 다른 두 군의 평균은 독립표본 t검정으로 비교하고, 등분산이 아니면 Welch t검정을 쓴다."
+      "explanation": "R의 t.test는 기본이 Welch 검정(var.equal = FALSE)이다. 등분산을 가정하려면 var.equal = TRUE를 넣는다. paired = TRUE는 같은 사람의 전후 자료일 때 쓰는 인자라 여기서는 틀리다.\n핵심: 서로 다른 두 군의 평균은 독립표본 t검정으로 비교하고, 등분산이 아니면 Welch t검정을 쓴다.\n📖 시트: 의약통계_독립t_예시 §2 예제 · §4 카드"
     },
     {
       "id": 16,
