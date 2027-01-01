@@ -10,6 +10,7 @@ bundles/<묶음>.py 형식
      avoid: 세 결과물 어디에도 나오면 안 되는 말. rule: 정규식의 첫 묶음이 나올 때마다 이 값이어야 한다.
      TERMS = [(정규식, 교재 이름, 쪽)]: 덱에서 괄호와 R 출력 밖에 옛 이름이 나오면 걸린다.
      against: [(정규식, 까닭)] 근거표와 어긋나는 설명 문구. 세 결과물 어디에 나와도 걸린다.
+     ALIAS = {"두 독립표본 t-검정": "독립표본 t-검정"}: 교재가 함께 쓰는 짧은 이름. 덱이 짧은 이름을 쓰면 시트와 수업 재료에도 그 이름이 나와야 한다.
      DEFINE = {"T": (정규식, 까닭)}: 책마다 정의가 다른 값. ask 가 이 이름인 직접 쓰는 문제는 지문이 정규식에 맞아야 한다.
   DATA = {"drug": [..], "placebo": [..]}                      R 변수로 그대로 들어간다.
   DECK_DATA = {"dm": {"group": [..], "glu": [..]}}            기존 덱이 싣는 R 출력의 자료. DATA 와 함께 R 에 들어가고 시트에는 나오지 않는다.
@@ -266,6 +267,13 @@ class Bundle:
                     self.loose += 1
                     if extra:
                         self.err("G6", f"{at}: 숫자가 있는데 res 가 없음")
+        for full, short in getattr(self.m, "ALIAS", {}).items():
+            alone = lambda text: short in text.replace(full, "")
+            docs = {p.name for p in sheets + [lesson]}
+            if any(alone(text) for at, text in texts if at not in docs):
+                for at, text in texts:
+                    if at in docs and full in text and not alone(text):
+                        self.err("G6", f"{at}: 덱이 쓰는 이름 '{short}' 이 '{full}' 과 같다는 말이 없음")
         for f in getattr(self.m, "FACTS", []):
             for at, text in texts:
                 for w in f.get("avoid", []):

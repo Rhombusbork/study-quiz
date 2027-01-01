@@ -162,6 +162,7 @@ OUTSIDE = [
 ]
 
 # 옛 이름 → 교재 이름. 앞의 것은 M8 과 같고, 뒤는 이 묶음에서 더한 것.
+ALIAS = load(Path(__file__).with_name("M8.py")).ALIAS
 TERMS = load(Path(__file__).with_name("M8.py")).TERMS + [
     (r"(?<!단)일표본", "단일표본 t-검정", "102쪽"),
     (r"McNemar", "맥니마 검정", "128쪽"),
