@@ -43,11 +43,11 @@
   {
    "id": 5,
    "type": "selfcheck",
-   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m05_q.webp|1-Butanol과 SOCl₂에서 dibutyl sulfite(A)가 생기는 길]]",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m05_q.webp|1-Butanol과 SOCl₂에서 bis(1-butyl) sulfite가 생기는 길]]",
    "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m05_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m05_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m05_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m05_b4.webp|4단계 빈칸]]",
    "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
    "answer": "[[img:drugsynth/images/T02/T02-m05_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m05_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m05_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T02/T02-m05_a4.webp|4단계 해설]]",
-   "explanation": "1단계. 알코올의 산소가 황을 공격\n· 산소의 고립전자쌍이 S로 가고, S–Cl 결합 전자는 Cl로 떠난다\n· 왜: S는 O 하나와 Cl 둘에게 전자를 빼앗겨 δ+다. 이때 C–O 결합은 그대로다\n2단계. Pyridine이 H⁺를 받음\n· Pyridine의 N이 H⁺를 떼어 가고 O–H 결합 전자는 O에 남는다\n· pKa: pyridinium 약 5. 양전하를 띤 O에 붙은 H는 이보다 훨씬 강한 산이다\n3단계. 두 번째 알코올이 황을 공격\n· 1단계와 같은 일이 남은 S–Cl에서 한 번 더 일어난다\n4단계. Pyridine이 H⁺를 받음\n· H⁺가 빠져 A가 된다. 교재는 A와 pyridine 염산염이 함께 분리됐다고 적는다\n· pKa: pyridinium 약 5\n교재에 없음: 교재 그림은 O–S 결합 생성과 H⁺ 이탈을 한 줄로 그린다. 여기서는 두 단계로 나눴다. A가 클로로설파이트로 돌아가는 단계는 교재에 화살표가 없고 외부 근거도 못 찾아 그리지 않았다"
+   "explanation": "1단계. 알코올의 산소가 황을 공격\n· 산소의 고립전자쌍이 S로 가고, S–Cl 결합 전자는 Cl로 떠난다\n· 왜: S는 O 하나와 Cl 둘에게 전자를 빼앗겨 δ+다. 이때 C–O 결합은 그대로다\n2단계. Pyridine이 H⁺를 받음\n· Pyridine의 N이 H⁺를 떼어 가고 O–H 결합 전자는 O에 남는다\n· pKa: pyridinium 약 5. 양전하를 띤 O에 붙은 H는 이보다 훨씬 강한 산이다\n3단계. 두 번째 알코올이 황을 공격\n· 1단계와 같은 일이 남은 S–Cl에서 한 번 더 일어난다\n4단계. Pyridine이 H⁺를 받음\n· H⁺가 빠져 bis(1-butyl) sulfite가 된다. 교재는 이것과 pyridine 염산염이 함께 분리됐다고 적는다\n· pKa: pyridinium 약 5\n교재에 없음: 교재 그림은 O–S 결합 생성과 H⁺ 이탈을 한 줄로 그린다. 여기서는 두 단계로 나눴다. 이 sulfite가 클로로설파이트로 돌아가는 단계는 교재에 화살표가 없고 외부 근거도 못 찾아 그리지 않았다"
   },
   {
    "id": 6,
