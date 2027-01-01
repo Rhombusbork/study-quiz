@@ -54,6 +54,12 @@ Facts and tables carry page numbers, never copied paragraphs: this repo is publi
 ## 4. Verdicts in the 대조표
 `맞음` · `고침` (wrong or not the book's term) · `교재에 없음` (true, not in the book: stays, explanation says so) · `교재 오류` (the book is wrong there: keep the correct answer, explanation names what the book prints) · `보류` (book and outside source differ and it is not settled: take it out of scoring by rewording, list in `확인할_것.md`).
 
+How to choose (M8-b, use for every bundle):
+- What the question asks is not in the book (R functions, Welch as a name, H₀ of Shapiro-Wilk) → `교재에 없음`, also when names need changing.
+- Otherwise `고침` when the question, options, answer or explanation is wrong, lacks an assumption the book requires, shows made-up R output, or uses a name other than the book's (`TERMS` in `bundles/<#>.py`). `t검정` vs `t-검정` is spelling only.
+- 「고칠 내용」 separates `내용:` (something is wrong) from `용어:` (name only).
+- Concepts the book has and no deck asks: `bundles/<#>_빠짐.tsv`, input for the 보충 decks (step g).
+
 ## 5. Gates
 | Gate | Passes when |
 |---|---|
