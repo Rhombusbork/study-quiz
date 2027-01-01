@@ -165,3 +165,40 @@ TERMS = load(Path(__file__).with_name("M8.py")).TERMS + [
     (r"대응 자료|대응이다", "짝진 자료", "106쪽"),
     (r"Q-Q", "정규그림", "201쪽"),
 ]
+
+# 예시 자료. 이상지질혈증 환자 9명의 교차설계, 위약 기간과 신약 기간의 HDL 콜레스테롤 (mg/dL). 같은 자리가 같은 사람이고 차이 0은 없다.
+DATA = {"placebo": [39, 51, 44, 59, 34, 30, 46, 47, 37], "drug": [43, 58, 42, 62, 48, 27, 57, 55, 49]}
+
+# hand 가운데 손으로 구할 수 없는 값(t-검정의 P-value, 샤피로-윌크의 W)은 R 과 따로 scipy 1.18.1 로 구해 적었다.
+RESULTS = {
+    "요약": dict(hand={"m1": "43", "v1": "81", "s1": "9", "m2": "49", "v2": "115", "s2": "10.72", "db": "6", "vd": "36", "sd": "6",
+                     "med": "7", "q1": "3", "q3": "11", "medp": "44", "medd": "49"},
+               extra={"m1": ("x̄", "mean(placebo)"), "v1": ("s²", "var(placebo)"), "s1": ("s", "sd(placebo)"),
+                      "m2": ("신약 기간 평균", "mean(drug)"), "v2": ("신약 기간 분산", "var(drug)"), "s2": ("신약 기간 표준편차", "sd(drug)"),
+                      "db": ("d̄", "mean(drug - placebo)"), "vd": ("s_d²", "var(drug - placebo)"), "sd": ("s_d", "sd(drug - placebo)"),
+                      "med": ("차이의 중앙값", "median(drug - placebo)"), "q1": ("차이의 제1사분위수", "quantile(drug - placebo, .25)"),
+                      "q3": ("차이의 제3사분위수", "quantile(drug - placebo, .75)"),
+                      "medp": ("위약 기간 중앙값", "median(placebo)"), "medd": ("신약 기간 중앙값", "median(drug)")}),
+    "정규성_위약": dict(r="shapiro.test(placebo)", hand={"W": "0.982", "p": "0.976"}),
+    "정규성_차이": dict(r="shapiro.test(drug - placebo)", hand={"W": "0.947", "p": "0.655"}),
+    "단일표본": dict(r="t.test(placebo, mu = 40)", side="two.sided", hand={"t": "1", "df": "8", "p": "0.347", "lo": "36.08", "hi": "49.92",
+                  "se": "3", "crit": "2.306", "half": "6.92"},
+                 extra={"se": ("SE", "x$stderr"), "crit": ("t₀.₀₂₅", "qt(.975, 8)"), "half": ("오차 폭", "qt(.975, 8) * x$stderr")}),
+    "짝진": dict(r="t.test(drug, placebo, paired = TRUE)", side="two.sided", hand={"t": "3", "df": "8", "p": "0.017", "lo": "1.39", "hi": "10.61",
+                "se": "2", "crit": "2.306", "half": "4.61"},
+               extra={"se": ("SE", "x$stderr"), "crit": ("t₀.₀₂₅", "qt(.975, 8)"), "half": ("오차 폭", "qt(.975, 8) * x$stderr")}),
+    "짝무시": dict(r="t.test(drug, placebo, var.equal = TRUE)", side="two.sided", hand={"t": "1.286", "df": "16", "p": "0.217", "lo": "-3.89", "hi": "15.89",
+                 "sp": "9.90", "se": "4.667"},
+                extra={"sp": ("s_pooled", "sqrt((var(drug) + var(placebo)) / 2)"), "se": ("SE", "x$stderr")}),
+    "부호": dict(hand={"n": "9", "pos": "7", "r": "2", "p": "0.180", "lo": "-2", "hi": "12", "cover": "0.961"},
+               extra={"n": ("n′", "sum(drug != placebo)"), "pos": ("양수인 차이의 개수", "sum(drug > placebo)"),
+                      "r": ("r", "min(sum(drug > placebo), sum(drug < placebo))"),
+                      "p": ("p", "binom.test(sum(drug < placebo), sum(drug != placebo))$p.value"),
+                      "lo": ("하한", "sort(drug - placebo)[2]"), "hi": ("상한", "sort(drug - placebo)[8]"),
+                      "cover": ("실제 신뢰수준", "1 - 2 * pbinom(1, 9, .5)")}),
+    "부호순위": dict(r="wilcox.test(drug, placebo, paired = TRUE)", side="two.sided", hand={"V": "41.5", "p": "0.023", "Tp": "41.5", "Tm": "3.5", "T": "3.5",
+                  "sum": "45", "rlo": "5", "rhi": "40"},
+                 extra={"Tp": ("T₊", "{d <- drug - placebo; sum(rank(abs(d))[d > 0])}"), "Tm": ("T₋", "{d <- drug - placebo; sum(rank(abs(d))[d < 0])}"),
+                        "T": ("T", "{d <- drug - placebo; r <- rank(abs(d)); min(sum(r[d > 0]), sum(r[d < 0]))}"), "sum": ("순위의 합", "9 * 10 / 2"),
+                        "rlo": ("유의 범위 아래 끝", "qsignrank(.025, 9) - 1"), "rhi": ("유의 범위 위 끝", "45 - (qsignrank(.025, 9) - 1)")}),
+}

@@ -1,0 +1,122 @@
+> # 예시 자료: 교차설계, 환자 9명의 HDL 콜레스테롤 (mg/dL)
+> placebo <- c(39, 51, 44, 59, 34, 30, 46, 47, 37)
+> drug <- c(43, 58, 42, 62, 48, 27, 57, 55, 49)
+> d <- drug - placebo
+> d
+[1]  4  7 -2  3 14 -3 11  8 12
+> # 1. 요약
+> c(mean(placebo), var(placebo), sd(placebo))
+[1] 43 81  9
+> c(mean(drug), var(drug), sd(drug))
+[1]  49.00000 115.00000  10.72381
+> c(mean(d), var(d), sd(d))
+[1]  6 36  6
+> quantile(d)
+  0%  25%  50%  75% 100% 
+  -3    3    7   11   14 
+> c(median(placebo), median(drug))
+[1] 44 49
+> # 2. 정규성
+> shapiro.test(placebo)
+
+	Shapiro-Wilk normality test
+
+data:  placebo
+W = 0.98245, p-value = 0.9757
+
+> shapiro.test(d)
+
+	Shapiro-Wilk normality test
+
+data:  d
+W = 0.9468, p-value = 0.655
+
+> # 3. 단일표본 t-검정: 위약 기간의 평균이 40인가
+> t.test(placebo, mu = 40)
+
+	One Sample t-test
+
+data:  placebo
+t = 1, df = 8, p-value = 0.3466
+alternative hypothesis: true mean is not equal to 40
+95 percent confidence interval:
+ 36.08199 49.91801
+sample estimates:
+mean of x 
+       43 
+
+> # 4. 짝진 t-검정
+> t.test(drug, placebo, paired = TRUE)
+
+	Paired t-test
+
+data:  drug and placebo
+t = 3, df = 8, p-value = 0.01707
+alternative hypothesis: true mean difference is not equal to 0
+95 percent confidence interval:
+  1.387992 10.612008
+sample estimates:
+mean difference 
+              6 
+
+> t.test(d, mu = 0)
+
+	One Sample t-test
+
+data:  d
+t = 3, df = 8, p-value = 0.01707
+alternative hypothesis: true mean is not equal to 0
+95 percent confidence interval:
+  1.387992 10.612008
+sample estimates:
+mean of x 
+        6 
+
+> # 5. 짝을 무시하고 두 독립표본 t-검정을 하면 (잘못된 분석)
+> t.test(drug, placebo, var.equal = TRUE)
+
+	Two Sample t-test
+
+data:  drug and placebo
+t = 1.2857, df = 16, p-value = 0.2168
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -3.892891 15.892891
+sample estimates:
+mean of x mean of y 
+       49        43 
+
+> # 6. 부호 검정
+> table(sign(d))
+
+-1  1 
+ 2  7 
+> binom.test(2, 9)
+
+	Exact binomial test
+
+data:  2 and 9
+number of successes = 2, number of trials = 9, p-value = 0.1797
+alternative hypothesis: true probability of success is not equal to 0.5
+95 percent confidence interval:
+ 0.02814497 0.60009357
+sample estimates:
+probability of success 
+             0.2222222 
+
+> sort(d)
+[1] -3 -2  3  4  7  8 11 12 14
+> # 7. 윌콕슨의 부호-순위 검정
+> rank(abs(d))
+[1] 4.0 5.0 1.0 2.5 9.0 2.5 7.0 6.0 8.0
+> c(sum(rank(abs(d))[d > 0]), sum(rank(abs(d))[d < 0]))
+[1] 41.5  3.5
+> wilcox.test(drug, placebo, paired = TRUE)
+
+	Wilcoxon signed rank exact test
+
+data:  drug and placebo
+V = 41.5, p-value = 0.02344
+alternative hypothesis: true location shift is not equal to 0
+
+> 
