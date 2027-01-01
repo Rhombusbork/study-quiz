@@ -1,11 +1,11 @@
 """T5 기타 친핵체: 시아노·황·인·nitrite 치환 (4.2.4, 책 233-236쪽).
 그림 9장(p121b_fig1 · n234a 3장 · n235b 3장 · p122a 2장). 수율은 note 에만 적는다.
 단계와 화살표는 b·c 단계에서 mechanisms 로 따로 적는다."""
-from schema import rxn
+from schema import mol, rxn
 
-# 나인-5,7-다이엔-1-일 토실레이트 (책 그림: CH₃-CH=CH-CH=CH-CH₂CH₂CH₂CH₂-OTs)
-DIENE_OTS = "C/C=C/C=C/CCCCOS(=O)(=O)c1ccc(C)cc1"
-DIENE_SPH = "C/C=C/C=C/CCCCSc1ccccc1"
+# (4E,6E)-옥타-4,6-다이엔-1-일 토실레이트 (책 그림: CH₃-CH=CH-CH=CH-CH₂CH₂CH₂-OTs, 사슬 꼭짓점을 세어 확인)
+DIENE_OTS = "C/C=C/C=C/CCCOS(=O)(=O)c1ccc(C)cc1"
+DIENE_SPH = "C/C=C/C=C/CCCSc1ccccc1"
 # thymidine 과 그 5′-dibenzyl phosphate (책 그림의 쐐기를 따름)
 THYMIDINE = "Cc1cn([C@H]2C[C@H](O)[C@@H](CO)O2)c(=O)[nH]c1=O"
 THY_P = "Cc1cn([C@H]2C[C@H](O)[C@@H](COP(=O)(OCc3ccccc3)OCc3ccccc3)O2)c(=O)[nH]c1=O"
@@ -63,8 +63,8 @@ reactions = [
         note="Arbuzov 반응. 인이 CH₃I 를 공격해 phosphonium 중간체가 되고, 떨어져 나온 I⁻가 i-Pr 을 공격해 "
              "isopropyl iodide(CC(C)I)와 phosphonate 가 된다 — 치환이 두 번 일어나는 것이 요점"),
     rxn("r18", "236", THYMIDINE, "PPh₃, DEAD, (PhCH₂O)₂P(O)OH", THY_P, fig="p122a_fig1",
-        note="47%. Mitsunobu 조건. PPh₃와 DEAD 가 만든 중간체 A 가 dibenzyl phosphate 와 반응하고, "
-             "거기에 thymidine 의 5′-OH 가 들어가 phosphate 에스터가 된다. 일차 OH 만 바뀌고 3′-OH 는 남는다. 부산물 Ph₃P=O",
+        note="47%. Mitsunobu 조건. thymidine 의 5′-OH 가 PPh₃ 쪽에 붙어 이탈기가 되고, dibenzyl phosphate 음이온이 그 일차 탄소를 공격한다"
+             "(책 그림의 화살표). 일차 OH 만 바뀌고 3′-OH 는 남는다. 부산물 Ph₃P=O",
         warn="본문은 5-hydroxy기라 적었으나 바른 표기는 5′-hydroxy기(교재 오류 목록 235쪽). 표기는 묻지 않는다"),
     # ── (4) nitrite 치환: 두 자리가 다 친핵체인 음이온 ──
     rxn("r19", "236", "CCCCBr", "AgNO₂", "CCCC[N+](=O)[O-]", cond="ether", fig="p122a_fig2",
@@ -87,6 +87,31 @@ left_out = [
     ("p121b_fig2", "233쪽 위, 4.2.3 락탐의 O-알킬화 그림이라 T4 에서 다뤘다"),
 ]
 
+cards = {
+    "두자리_친핵체": ("자리가 둘인 친핵체: 어느 원자가 공격하느냐로 생성물이 갈린다", [
+        mol("[C-:1]#[N:2]", "cyanide 이온 — 탄소와 질소 양쪽에 고립전자쌍", {1: "nu", 2: "nu"}),
+        mol("*C[C:1]#N", "탄소로 붙으면 나이트릴 (탄소가 하나 는다)"),
+        mol("*C[N+:1]#[C-]", "질소로 붙으면 아이소나이트릴 (부산물)"),
+        mol("[O:1]=[N:2][O-:3]", "nitrite 이온 — 질소와 산소가 모두 공격한다", {2: "nu", 3: "nu"}),
+        mol("*C[N+:2](=O)[O-]", "질소로 붙으면 나이트로 화합물 (일차에서 70%)"),
+        mol("*C[O:3][N:2]=O", "산소로 붙으면 아질산 에스터 (삼차에서 60%)"),
+    ]),
+    "황의_길": ("황: 붙고 나서도 친핵체인가가 갈림길이다", [
+        mol("[SH-:1]", "HS⁻ — 표 4.2 에서 가장 센 친핵체 (n = 5.1)", {1: "nu"}),
+        mol("*C[SH:1]", "thiol — 염기를 만나면 다시 친핵체가 된다", {1: "nu"}),
+        mol("*C[S:1]C*", "dialkyl sulfide — 섞여 나오는 부산물", {1: "nu"}),
+        mol("N[C:2](=[S:1])N", "thiourea — 중성 황이 공격한다", {1: "nu"}),
+        mol("*C[S+:1]=[C:2](N)N", "thiouronium 이온 — 양전하라 더는 공격하지 않는다"),
+        mol("C[S+:1](C)C", "sulfonium 염 — 중성 sulfide 도 CH₃I 에 알킬화된다"),
+    ]),
+    "인의_길": ("인: 중성인데도 좋은 친핵체", [
+        mol("C[P:1](C)C", "삼차 인화합물 — 중성인데도 공격한다 (R 자리에 알킬·아릴·OR)", {1: "nu"}),
+        mol("C[P+:1](C)(C)C", "phosphonium 염 — PPh₃ + CH₃Br 의 생성물, 3장의 Wittig 시약"),
+        mol("CO[P:1](OC)OC", "phosphite — Arbuzov 반응의 출발물"),
+        mol("CO[P:1](C)=O", "phosphonate — I⁻ 가 OCH₃ 의 탄소를 다시 공격한 결과"),
+    ]),
+}
+
 THEME = dict(id="T05", name="기타 친핵체: 시아노·황·인·nitrite", section="4.2.4", pages="233-236",
              reactions=reactions, left_out=left_out, mechanisms=[], concepts=[], facts=[], cells=[],
-             nodes={}, compare=[], cards={})
+             nodes={}, compare=[], cards=cards)
