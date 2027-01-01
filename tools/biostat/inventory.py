@@ -16,7 +16,7 @@ from build import load  # noqa: E402
 CONTENT, BUNDLES = HERE / "content", HERE / "bundles"
 # 묶음 → 개념 코드. U6C3 은 두 묶음에 걸쳐 있어 SPLIT 으로 가른다.
 MAP = {
-    "M1": ["U1C1", "U1C2", "U1C3", "U1C4", "U1C5", "U1C6"], "M2": ["U2C1", "U2C2", "U2C3"], "M3": ["U3C1", "U3C2", "U3C4"], "M4": ["U3C3"],
+    "M1": ["U1C1", "U1C2", "U1C3", "U1C4", "U1C5", "U1C6"], "M2": ["U2C1", "U2C2", "U2C3", "U2C4", "U2C5", "U2C6", "U2C7"], "M3": ["U3C1", "U3C2", "U3C4"], "M4": ["U3C3"],
     "M5": ["U4C1", "U4C2"], "M6": ["U4C3", "U5C1"], "M7": ["U5C2", "U5C3", "U5C4"],
     "M8": ["U6C1", "U6C3"], "M9": ["U6C2", "U6C3", "U6C4", "U6C5"], "M10": ["U7C1", "U7C2", "U7C3"],
     "F1": ["U9C1", "U9C2"], "F2": ["U9C3"], "F3": ["U10C1", "U10C2", "U10C3"], "F4": ["U11C1", "U11C2", "U11C3"],

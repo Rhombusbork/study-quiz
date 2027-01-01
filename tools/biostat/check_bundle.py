@@ -248,6 +248,9 @@ class Bundle:
                 self.need(at, d["q"], ans[0], d["q"] + d.get("ex", ""))
                 if m := re.search(rf"검정\s*[=≈]\s*{N}", texts[-1][1]):
                     self.err("G6", f"{at}: 검정 이름에 숫자를 붙임 '{m[0]}' (통계량 이름을 쓸 것)")
+                label = re.sub(r"\s", "", d.get("label") or (B.C[d["c"]][0] if d.get("c") in B.C else ""))
+                if "ch" not in d and "중 무엇" not in d["q"] and (seen := [a for a in map(str, ans) if len(a) > 1 and re.sub(r"\s", "", a) in label]):
+                    self.err("G6", f"{at}: 지문 앞 이름표 '{label}' 에 정답 {seen} 이 보임 (label= 로 바꿀 것)")
                 if "ch" not in d and "검정" in ans[0] and not d.get("strict"):
                     self.err("G6", f"{at}: 검정 이름을 쓰는 문제인데 strict 가 없음")
                 if "ch" not in d:
