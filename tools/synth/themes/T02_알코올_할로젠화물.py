@@ -22,7 +22,8 @@ reactions = [
     rxn("r07", "213", "OCC1CCCO1", "SOCl₂", "ClCC1CCCO1", cond="pyridine, 60 ℃", fig="p110b_fig1",
         note="73-75%. 고리 ether는 그대로 남는다"),
     rxn("r08", "213", R_OH, "SOCl₂", R_CL, cond="불활성 용매", fig="p110b_fig2", stereo="반전",
-        note="메커니즘 그림: 알킬 클로로설파이트 → Cl⁻의 후면 공격 → SO₂ + Cl⁻"),
+        note="메커니즘 그림: 알킬 클로로설파이트 → Cl⁻의 후면 공격 → SO₂ + Cl⁻",
+        warn="책은 불활성 용매에서 반전이라 하지만 다른 교재는 염기가 없으면 유지, pyridine이 있으면 반전이라 한다(확인할_것 13)"),
     rxn("r09", "213", "CCCCO", "SOCl₂", "CCCCCl", cond="pyridine", fig="p110b_fig3",
         note="메커니즘 그림: bis(1-butyl) sulfite(A) → SOCl₂와 반응해 클로로설파이트 → 1-클로로뷰테인. "
              "A와 pyridine 염산염이 실제로 분리됐다(본문)"),
@@ -198,10 +199,11 @@ mechanisms = [
              [(3, 8), ((7, 8), (7, 2))], say="물이 H⁺를 받고, 남은 C–H 결합 전자가 C=C가 된다", name="E1",
              why="염기가 탄소가 아니라 이웃한 H를 잡으면 치환 대신 제거가 된다")]),
 
-    mech("T02-m04", "SOCl₂로 염화물 만들기: 불활성 용매", "SOCl₂", cond="불활성 용매", reactions=["r08"], page="213",
-         source=SPLIT + ". 기질은 입체를 보려고 (S)-2-butanol로 정했다",
-         steps=chlorosulfite(S_BU, "(S)-2-butanol") + [
-        sulfite_out(S_BU, 18, new("[Cl-:18]", "Cl⁻ (HCl이 내놓은 것)", {18: "nu"}),
+    mech("T02-m04", "SOCl₂로 염화물 만들기: pyridine과 함께", "SOCl₂", cond="pyridine", reactions=["r06", "r07"], page="213",
+         source=SPLIT + ". 기질은 입체를 보려고 (S)-2-butanol로 정했다. Cl⁻의 후면 공격은 교재 213쪽 그림이고, "
+         "pyridine이 있을 때 반전이라는 것은 원리 글의 참고한 자료 [3]을 따랐다",
+         steps=chlorosulfite(S_BU, "(S)-2-butanol", base=True) + [
+        sulfite_out(S_BU, 18, new("[Cl-:18]", "Cl⁻ (pyridinium 염에서 온 것)", {18: "nu"}),
                     mol(f"{R_BU}[Cl:18]", "(R)-2-chlorobutane", {18: "nu"}, turn=(18, 2)),
                     "Cl⁻가 C를 뒤에서 공격한다. C–O 전자는 S=O가 되고, S–Cl 전자는 Cl⁻로 떠난다",
                     title="Cl⁻가 C를 뒤에서 공격", stereo="(S)→(R) 반전. 뒤에서 한 번 공격했다",
