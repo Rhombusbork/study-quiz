@@ -261,6 +261,10 @@ class Bundle:
                     self.err("G6", f"{at}: 숫자를 쓰는 문제인데 strict 가 없음 (정답 4에 14를 써도 통과)")
                 if "ch" not in d and "중 무엇" in d["q"] and not d.get("strict"):
                     self.err("G6", f"{at}: 둘 가운데 고르는 문제인데 strict 가 없음 (두 이름을 다 써도 통과)")
+                if "ch" not in d and not d.get("strict") and (void := [a for a in map(str, ans) if not re.sub(r"\([^()]*\)", "", a).strip()]):
+                    self.err("G6", f"{at}: 괄호뿐인 정답 {void} (앱이 괄호를 떼어 빈 글자로 읽으므로 아무 답이나 맞음)")
+                if "ch" not in d and d.get("strict") and re.search(r"\w\([^()]*\)$", str(ans[0])) and re.search(r"[A-Za-z.]\(", str(ans[0])):
+                    self.err("G6", f"{at}: strict 인데 대표 정답이 함수 꼴 '{ans[0]}' (앱은 똑같이 써도 오답으로 봄: 괄호 안만 빈칸으로 물을 것)")
                 if "ch" not in d and (same := {"σ": "s", "π": "p", "ρ": "r"}.keys() & set(ans)):
                     self.err("G6", f"{at}: 정답이 그리스 문자 {sorted(same)} (앱은 σ에 s, π에 p, ρ에 r을 써도 맞다고 함: 한글 이름을 쓰게 물을 것)")
                 body = "\n".join([d["q"], d["a"] if "ch" in d else "", d.get("ex", "")])
