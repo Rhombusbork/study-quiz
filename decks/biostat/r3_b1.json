@@ -83,11 +83,12 @@
         "8",
         "8.0"
       ],
-      "explanation": "df3$hba1c는 hba1c 열을 벡터 c(7.1, 8.0, 6.9)로 꺼내고, [2]는 그 두 번째 값이다. 따라서 8.0이다(id 열의 2를 답하면 열을 잘못 고른 것이다).\n핵심: c()로 벡터를, data.frame()으로 표를 만들고 $로 열 하나를 꺼낸다."
+      "explanation": "df3$hba1c는 hba1c 열을 벡터 c(7.1, 8.0, 6.9)로 꺼내고, [2]는 그 두 번째 값이다. 따라서 8.0이고, R은 이 값 하나를 8로 찍는다(id 열의 2를 답하면 열을 잘못 고른 것이다).\n핵심: c()로 벡터를, data.frame()으로 표를 만들고 $로 열 하나를 꺼낸다. R 사용법은 교재에 없다.",
+      "strict": true
     },
     {
       "id": 8,
-      "question": "[R 데이터 · 벡터·데이터프레임] 위 출력의 df3는 몇 행 몇 열인가?\n[[code:> df3 <- data.frame(id = 1:3, drug = c(\"A\", \"B\", \"A\"),\n+                   hba1c = c(7.1, 8.0, 6.9))\n> df3\n  id drug hba1c\n1  1    A   7.1\n2  2    B   8.0\n3  3    A   6.9]]",
+      "question": "[R 데이터 · 벡터·데이터프레임] 아래 출력의 df3는 몇 행 몇 열인가?\n[[code:> df3 <- data.frame(id = 1:3, drug = c(\"A\", \"B\", \"A\"),\n+                   hba1c = c(7.1, 8.0, 6.9))\n> df3\n  id drug hba1c\n1  1    A   7.1\n2  2    B   8.0\n3  3    A   6.9]]",
       "answer": "3행 3열",
       "choices": [
         "3행 3열",
@@ -95,11 +96,11 @@
         "1행 9열",
         "9행 1열"
       ],
-      "explanation": "data.frame()은 길이 3인 벡터 id, drug, hba1c를 각각 한 열로 세우므로 3행(환자 3명) × 3열(변수 3개)이다. 값 9개를 한 줄이나 한 열로 늘어놓는 것은 c()로 합쳤을 때의 모양이다.\n핵심: c()로 벡터를, data.frame()으로 표를 만들고 $로 열 하나를 꺼낸다."
+      "explanation": "data.frame()은 길이 3인 벡터 id, drug, hba1c를 각각 한 열로 세우므로 3행(환자 3명) × 3열(변수 3개)이다. 값 9개를 한 줄이나 한 열로 늘어놓는 것은 c()로 합쳤을 때의 모양이다. 한 줄이 한 사람, 한 열이 한 변수인 것이 교재의 입력 형식이다(6쪽).\n핵심: c()로 벡터를, data.frame()으로 표를 만들고 $로 열 하나를 꺼낸다. R 사용법은 교재에 없다."
     },
     {
       "id": 9,
-      "question": "[R 데이터 · 자료형] drug는 1 = 메트포민, 2 = SGLT2, 3 = DPP-4 코드다. 아래 출력을 보고 분석 전에 drug를 고쳐야 하는 이유는?\n[[code:> str(df)\n'data.frame':   200 obs. of  4 variables:\n $ sex  : chr  \"M\" \"F\" \"F\" \"M\" ...\n $ drug : int  1 3 2 1 ...\n $ hba1c: num  7.1 8 6.9 7.4 ...\n $ ctrl : Factor w/ 2 levels \"no\",\"yes\": 2 1 2 2 ...]]",
+      "question": "[R 데이터 · 자료형] drug는 1 = 메트포민, 2 = SGLT2, 3 = DPP-4 코드다. 아래 출력을 보고 분석 전에 drug를 고쳐야 하는 이유는?\n[[code:> str(df)\n'data.frame':   200 obs. of  4 variables:\n $ sex  : chr  \"M\" \"F\" \"F\" \"M\" ...\n $ drug : int  1 3 2 1 2 1 2 2 1 2 ...\n $ hba1c: num  7.1 8 6.9 7.4 6.6 6.4 6.5 6.6 6.8 8.5 ...\n $ ctrl : Factor w/ 2 levels \"no\",\"yes\": 1 1 2 1 2 2 2 2 2 1 ...]]",
       "answer": "int라서 R이 범주가 아닌 숫자로 계산한다",
       "choices": [
         "int라서 R이 범주가 아닌 숫자로 계산한다",
@@ -107,19 +108,20 @@
         "Factor라서 levels를 바꿀 수 없다",
         "num이라서 소수점이 생겨 버린다"
       ],
-      "explanation": "str()에 drug가 int(정수)로 나오므로 R은 1·2·3을 크기가 있는 숫자로 다룬다(예: '평균 약 2.1'). 약 종류는 범주이므로 factor로 바꿔야 한다. chr는 sex, Factor는 ctrl의 자료형이다.\n핵심: R에서 범주형 변수는 factor로 둔다(숫자 코드도 factor()로 바꿔야 범주로 취급)."
+      "explanation": "str()에 drug가 int(정수)로 나오므로 R은 1·2·3을 크기가 있는 숫자로 다룬다(이 예시 자료에서 mean(df$drug)는 2.01인데, 약 종류의 평균이라 뜻이 없다). 약 종류는 범주이므로 factor로 바꿔야 한다. chr는 sex, Factor는 ctrl의 자료형이다. 범주마다 숫자 코드를 정해 입력하는 것은 교재 7쪽에 나온다.\n핵심: R에서 범주형 변수는 factor로 둔다(숫자 코드도 factor()로 바꿔야 범주로 취급). R 사용법은 교재에 없다."
     },
     {
       "id": 10,
-      "question": "[R 데이터 · 자료형] drug 열을 범주형으로 바꾸는 코드의 빈칸은?\n[[code:df$drug <- ______(df$drug, labels = c(\"메트포민\", \"SGLT2\", \"DPP-4\"))]]",
+      "question": "[R 데이터 · 자료형] df의 drug 열은 1 = 메트포민, 2 = SGLT2, 3 = DPP-4 숫자 코드다. 이 열을 범주형으로 바꾸는 코드의 빈칸에 들어갈 함수 이름만 쓰시오.\n[[code:df$drug <- ______(df$drug, labels = c(\"메트포민\", \"SGLT2\", \"DPP-4\"))]]",
       "answer": [
         "factor"
       ],
-      "explanation": "factor(x, labels = ...)는 숫자 코드 1·2·3을 levels로 삼고 이름표를 붙인다. 이후 str(df)에는 drug: Factor w/ 3 levels로 나온다(as.numeric은 거꾸로 숫자로 바꾸는 함수다).\n핵심: R에서 범주형 변수는 factor로 둔다(숫자 코드도 factor()로 바꿔야 범주로 취급)."
+      "explanation": "factor(x, labels = ...)는 숫자 코드 1·2·3을 levels로 삼고 이름표를 붙인다. 이후 str(df)에는 drug: Factor w/ 3 levels로 나온다(as.numeric은 거꾸로 factor에서 수준의 번호를 준다).\n핵심: R에서 범주형 변수는 factor로 둔다(숫자 코드도 factor()로 바꿔야 범주로 취급). R 사용법은 교재에 없다.",
+      "strict": true
     },
     {
       "id": 11,
-      "question": "[R 데이터 · 불러오기·선택·결측] 다음 출력에 대한 설명으로 옳은 것은?\n[[code:> mean(df$hba1c)\n[1] NA\n> sum(is.na(df$hba1c))\n[1] 3]]",
+      "question": "[R 데이터 · 불러오기·선택·결측] 환자 200명의 예시 자료 df에서 아래 출력을 얻었다. 설명으로 옳은 것은?\n[[code:> mean(df$hba1c)\n[1] NA\n> sum(is.na(df$hba1c))\n[1] 3]]",
       "answer": "결측 3개 때문이며 na.rm = TRUE로 빼고 구한다",
       "choices": [
         "결측 3개 때문이며 na.rm = TRUE로 빼고 구한다",
@@ -127,7 +129,7 @@
         "자료가 글자형이라 as.numeric으로 바꾼다",
         "결측 3개를 0으로 바꿔 넣고 평균을 구한다"
       ],
-      "explanation": "is.na()의 합이 3이므로 hba1c에 NA가 3개 있고, 하나라도 NA가 있으면 mean()은 NA를 돌려준다. mean(df$hba1c, na.rm = TRUE)로 197명의 평균을 구한다. NA를 0으로 채우면 평균이 거짓으로 낮아진다.\n핵심: read.csv로 읽고 df[행, 열]로 고르며, 결측 NA가 있으면 mean(x, na.rm = TRUE)처럼 빼고 계산한다."
+      "explanation": "is.na()의 합이 3이므로 hba1c에 NA가 3개 있고, 하나라도 NA가 있으면 mean()은 NA를 돌려준다. mean(df$hba1c, na.rm = TRUE)로 200명 중 3명을 뺀 197명의 평균을 구하면 7.38이다. NA를 0으로 채우면 평균이 거짓으로 낮아진다. 빼고 계산하기 전에 왜 결측이 생겼는지 먼저 살핀다(교재 11쪽).\n핵심: read.csv로 읽고 df[행, 열]로 고르며, 결측 NA가 있으면 mean(x, na.rm = TRUE)처럼 빼고 계산한다. R 사용법은 교재에 없다."
     },
     {
       "id": 12,
@@ -139,7 +141,7 @@
         "df[df$sex = \"M\", \"hba1c\"]",
         "df[, df$sex == \"M\"]"
       ],
-      "explanation": "df[행, 열]에서 행 자리에 조건 df$sex == \"M\", 열 자리에 \"hba1c\"를 쓴다. 순서를 뒤집으면 행·열이 바뀌고, =는 같음을 묻는 비교가 아니라 대입이라 오류가 난다.\n핵심: read.csv로 읽고 df[행, 열]로 고르며, 결측 NA가 있으면 mean(x, na.rm = TRUE)처럼 빼고 계산한다."
+      "explanation": "df[행, 열]에서 행 자리에 조건 df$sex == \"M\", 열 자리에 \"hba1c\"를 쓴다. 순서를 뒤집으면 행·열이 바뀌고, 같은지 묻는 비교는 ==이므로 대괄호 안에서 =를 쓰면 문법 오류가 난다.\n핵심: read.csv로 읽고 df[행, 열]로 고르며, 결측 NA가 있으면 mean(x, na.rm = TRUE)처럼 빼고 계산한다. R 사용법은 교재에 없다."
     },
     {
       "id": 13,

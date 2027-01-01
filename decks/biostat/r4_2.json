@@ -24,10 +24,12 @@
       "answer": [
         "df$age",
         "df[[\"age\"]]",
-        "df[,\"age\"]",
-        "df[, \"age\"]"
+        "df[, \"age\"]",
+        "df[['age']]",
+        "df[, 'age']"
       ],
-      "explanation": "$ 뒤에 열 이름을 쓰면 그 열이 벡터로 나온다. df[\"age\"]처럼 대괄호 하나에 이름만 넣으면 벡터가 아니라 열 하나짜리 데이터프레임이 나온다.\n핵심: c()로 벡터를, data.frame()으로 표를 만들고 $로 열 하나를 꺼낸다."
+      "explanation": "$ 뒤에 열 이름을 쓰면 그 열이 벡터로 나온다. df[\"age\"]처럼 대괄호 하나에 이름만 넣으면 벡터가 아니라 열 하나짜리 데이터프레임이 나온다.\n핵심: c()로 벡터를, data.frame()으로 표를 만들고 $로 열 하나를 꺼낸다. R 사용법은 교재에 없다.",
+      "strict": true
     },
     {
       "id": 3,
@@ -194,7 +196,8 @@
         "na.rm",
         "na.rm=TRUE"
       ],
-      "explanation": "na.rm = TRUE를 주면 NA를 빼고 계산한다. 빼지 않으면 값 하나라도 NA일 때 결과가 NA로 나온다. mean, sd, median 모두 같은 인자를 쓴다.\n핵심: read.csv로 읽고 df[행, 열]로 고르며, 결측 NA가 있으면 mean(x, na.rm = TRUE)처럼 빼고 계산한다."
+      "explanation": "na.rm = TRUE를 주면 NA를 빼고 계산한다. 빼지 않으면 값 하나라도 NA일 때 결과가 NA로 나온다. mean, sd, median 모두 같은 인자를 쓴다.\n핵심: read.csv로 읽고 df[행, 열]로 고르며, 결측 NA가 있으면 mean(x, na.rm = TRUE)처럼 빼고 계산한다. R 사용법은 교재에 없다.",
+      "strict": true
     },
     {
       "id": 19,
