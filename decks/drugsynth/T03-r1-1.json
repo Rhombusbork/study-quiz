@@ -1,0 +1,268 @@
+{
+ "deckId": "drugsynth-T03-r1-1",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T03 산소 친핵체: 알코올·ether·에스터 · 1회전 각인 1",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 주로 생기는 것은?\n[[rxn:N#Cc1ccc(CCl)cc1>>?|H₂O|K₂CO₃, 100 ℃, 2.5 h]]",
+   "choices": [
+    "[[smi:N#Cc1ccc(CCl)c(O)c1]]",
+    "[[smi:O=C(O)c1ccc(CO)cc1]]",
+    "[[smi:N#Cc1ccc(C=O)cc1]]",
+    "[[smi:N#Cc1ccc(CO)cc1]]",
+    "[[smi:O=C(O)c1ccc(CCl)cc1]]"
+   ],
+   "answer": "[[smi:N#Cc1ccc(CO)cc1]]",
+   "explanation": "벤질 탄소의 Cl이 OH로 바뀐다. 벤질 할로젠화물의 가수분해는 잘되고 나이트릴은 그대로 남는다\n· [[smi:O=C(O)c1ccc(CCl)cc1]] → 나이트릴이 먼저 가수분해된다고 봄\n· [[smi:O=C(O)c1ccc(CO)cc1]] → 나이트릴까지 함께 가수분해된다고 봄\n· [[smi:N#Cc1ccc(C=O)cc1]] → 산화까지 일어난다고 봄\n· [[smi:N#Cc1ccc(CCl)c(O)c1]] → 물이 벤젠 고리를 공격한다고 봄\n(교재 221쪽)"
+  },
+  {
+   "id": 2,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 주로 생기는 것은?\n[[rxn:C=CCBr>>?|H₂O|CuSO₄]]",
+   "choices": [
+    "[[smi:C=CC=O]]",
+    "[[smi:CC(O)CBr]]",
+    "[[smi:C=C=C]]",
+    "[[smi:CCCO]]",
+    "[[smi:C=CCO]]"
+   ],
+   "answer": "[[smi:C=CCO]]",
+   "explanation": "알릴 브로민화물의 Br이 OH로 바뀐다. CuSO₄가 있으면 정량적으로 진행된다\n· [[smi:CC(O)CBr]] → 물이 이중결합에 붙는다고 봄\n· [[smi:C=CC=O]] → CuSO₄를 산화제로 봄\n· [[smi:C=C=C]] → HBr이 빠지는 제거로 봄\n· [[smi:CCCO]] → 이중결합까지 환원된다고 봄\n(교재 221쪽)"
+  },
+  {
+   "id": 3,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 주로 생기는 것은?\n[[rxn:Oc1ccccc1>>?|i) NaOH  ii) (CH₃)₂SO₄]]",
+   "choices": [
+    "[[smi:COS(=O)(=O)Oc1ccccc1]]",
+    "[[smi:Cc1ccccc1O]]",
+    "[[smi:Cc1ccccc1]]",
+    "[[smi:O=S(=O)(Oc1ccccc1)Oc1ccccc1]]",
+    "[[smi:COc1ccccc1]]"
+   ],
+   "answer": "[[smi:COc1ccccc1]]",
+   "explanation": "Phenoxide의 산소가 dimethyl sulfate의 메틸 탄소를 공격한다. 이탈기는 CH₃OSO₃⁻다\n· [[smi:Cc1ccccc1O]] → 산소가 아니라 고리의 탄소가 공격한다고 봄\n· [[smi:COS(=O)(=O)Oc1ccccc1]] → 산소가 메틸이 아니라 황을 공격한다고 봄\n· [[smi:Cc1ccccc1]] → OH가 통째로 메틸기로 바뀐다고 봄\n· [[smi:O=S(=O)(Oc1ccccc1)Oc1ccccc1]] → 황이 두 번 공격받는다고 봄\n핵심: Williamson 합성은 산소 음이온이 할로젠화 알킬의 탄소를 공격하는 SN2이다\n(교재 221쪽)"
+  },
+  {
+   "id": 4,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 주로 생기는 것은?\n[[rxn:O=[N+]([O-])c1ccccc1O>>?|CH₃CH₂CH₂CH₂Br]]",
+   "choices": [
+    "[[smi:CCCCc1cccc([N+](=O)[O-])c1O]]",
+    "[[smi:CCCCOc1ccccc1[N+](=O)[O-]]]",
+    "[[smi:CCC(C)Oc1ccccc1[N+](=O)[O-]]]",
+    "[[smi:CCCCOc1ccccc1N]]",
+    "[[smi:CCCCOc1ccccc1O]]"
+   ],
+   "answer": "[[smi:CCCCOc1ccccc1[N+](=O)[O-]]]",
+   "explanation": "약염기 K₂CO₃가 페놀의 H⁺를 떼고, 산소 음이온이 일차 탄소를 공격한다. 나이트로기는 그대로다\n· [[smi:CCC(C)Oc1ccccc1[N+](=O)[O-]]] → 양이온을 거쳐 자리가 옮겨 간다고 봄\n· [[smi:CCCCc1cccc([N+](=O)[O-])c1O]] → 고리의 탄소가 알킬화된다고 봄\n· [[smi:CCCCOc1ccccc1O]] → 나이트로기가 치환된다고 봄\n· [[smi:CCCCOc1ccccc1N]] → 나이트로기가 환원된다고 봄\n핵심: 페놀은 약염기로도 음이온이 되지만 지방족 알코올에는 NaH 같은 센 염기를 쓴다\n(교재 221쪽)"
+  },
+  {
+   "id": 5,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 주로 생기는 것은?\n[[rxn:OCCCCOS(=O)(=O)c1ccc(C)cc1>>?|염기]]",
+   "choices": [
+    "[[smi:C1CCOC1]]",
+    "[[smi:C=CCCO]]",
+    "[[smi:C1CCOCC1]]",
+    "[[smi:C1COC1]]",
+    "[[smi:O=C1CCCO1]]"
+   ],
+   "answer": "[[smi:C1CCOC1]]",
+   "explanation": "산소 음이온이 제 분자의 OTs가 붙은 탄소를 공격한다. 탄소 4개와 산소 1개로 된 5원 고리 tetrahydrofuran이다\n· [[smi:C=CCCO]] → 제거가 일어난다고 봄\n· [[smi:C1COC1]] → 탄소 수를 하나 적게 셈\n· [[smi:C1CCOCC1]] → 탄소 수를 하나 많게 셈\n· [[smi:O=C1CCCO1]] → 산화까지 일어나 락톤이 된다고 봄\n핵심: OH와 이탈기가 한 분자에 있으면 염기를 넣어 고리 ether를 만들 수 있다\n(교재 222쪽)"
+  },
+  {
+   "id": 6,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 염기를 넣었을 때 이 고리 ether가 되는 출발물은?\n[[smi:C1COC1]]",
+   "choices": [
+    "[[smi:OCCOS(=O)(=O)c9ccc(C)cc9]]",
+    "[[smi:CC(CO)OS(=O)(=O)c9ccc(C)cc9]]",
+    "[[smi:OCCCCOS(=O)(=O)c9ccc(C)cc9]]",
+    "[[smi:CCCOS(=O)(=O)c9ccc(C)cc9]]",
+    "[[smi:OCCCOS(=O)(=O)c9ccc(C)cc9]]"
+   ],
+   "answer": "[[smi:OCCCOS(=O)(=O)c9ccc(C)cc9]]",
+   "explanation": "4원 고리의 탄소는 셋이다. OH와 OTs가 탄소 세 개짜리 사슬의 양 끝에 있어야 한다\n· [[smi:OCCOS(=O)(=O)c9ccc(C)cc9]] → 탄소가 하나 모자라 3원 고리가 된다\n· [[smi:OCCCCOS(=O)(=O)c9ccc(C)cc9]] → 탄소가 하나 많아 5원 고리가 된다\n· [[smi:CC(CO)OS(=O)(=O)c9ccc(C)cc9]] → 이웃한 탄소에 이탈기가 있어 메틸이 붙은 3원 고리가 된다\n· [[smi:CCCOS(=O)(=O)c9ccc(C)cc9]] → 공격할 OH가 없다\n핵심: OH와 이탈기가 한 분자에 있으면 염기를 넣어 고리 ether를 만들 수 있다\n(교재 222쪽)"
+  },
+  {
+   "id": 7,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 주로 생기는 것은?\n[[rxn:Brc1ccccc1>>?|t-BuOH, KOt-Bu|DMSO, 125-130 ℃]]",
+   "choices": [
+    "[[smi:c1ccc(-c2ccccc2)cc1]]",
+    "[[smi:CC(C)(C)c1ccccc1]]",
+    "[[smi:Oc1ccccc1]]",
+    "[[smi:CC(C)(C)Oc1ccccc1]]",
+    "[[smi:CC(C)(C)Oc1ccccc1Br]]"
+   ],
+   "answer": "[[smi:CC(C)(C)Oc1ccccc1]]",
+   "explanation": "Br이 있던 고리에 t-BuO가 붙어 aryl ether가 된다. SN2가 아니라 벤자인을 거친다(교재에 없음)\n· [[smi:CC(C)(C)c1ccccc1]] → 산소가 아니라 탄소가 고리에 붙는다고 봄\n· [[smi:Oc1ccccc1]] → HO⁻가 붙은 것으로 봄\n· [[smi:CC(C)(C)Oc1ccccc1Br]] → Br은 두고 고리의 H가 바뀐다고 봄\n· [[smi:c1ccc(-c2ccccc2)cc1]] → 벤젠 고리끼리 이어진다고 봄\n(교재 223쪽)"
+  },
+  {
+   "id": 8,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 주로 생기는 것은?\n[[rxn:Ic1ccccc1>>?|PhOH, KOt-Bu|DMSO, 125-130 ℃]]",
+   "choices": [
+    "[[smi:CC(C)(C)Oc1ccccc1]]",
+    "[[smi:c1ccc(-c2ccccc2)cc1]]",
+    "[[smi:Oc1ccc(-c2ccccc2)cc1]]",
+    "[[smi:c1ccc(Oc2ccccc2)cc1]]",
+    "[[smi:Ic1ccc(Oc2ccccc2)cc1]]"
+   ],
+   "answer": "[[smi:c1ccc(Oc2ccccc2)cc1]]",
+   "explanation": "페놀이 t-BuOH보다 센산이라 phenoxide가 생기고, 이것이 산소 친핵체가 된다. 생성물은 diphenyl ether다\n· [[smi:Oc1ccc(-c2ccccc2)cc1]] → phenoxide의 산소가 아니라 탄소가 붙는다고 봄\n· [[smi:c1ccc(-c2ccccc2)cc1]] → 산소 없이 고리끼리 이어진다고 봄\n· [[smi:Ic1ccc(Oc2ccccc2)cc1]] → I는 두고 고리의 H가 바뀐다고 봄\n· [[smi:CC(C)(C)Oc1ccccc1]] → 염기로 쓴 t-BuO⁻가 주로 붙는다고 봄\n(교재 222-223쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 9,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 주로 생기는 것은?\n[[rxn:OC(c1ccccc1)c1ccccc1>>?|HOCH₂CH₂Cl, H₂SO₄|벤젠]]",
+   "choices": [
+    "[[smi:ClC(c1ccccc1)c1ccccc1]]",
+    "[[smi:ClCCOC(c1ccccc1)c1ccccc1]]",
+    "[[smi:ClCCOCCCl]]",
+    "[[smi:c1ccc(C(OC(c2ccccc2)c2ccccc2)c2ccccc2)cc1]]",
+    "[[smi:OCCOC(c1ccccc1)c1ccccc1]]"
+   ],
+   "answer": "[[smi:ClCCOC(c1ccccc1)c1ccccc1]]",
+   "explanation": "벤젠 고리 둘이 붙은 탄소에서 물이 떠나고 2-chloroethanol의 산소가 붙는다. C–Cl은 그대로 남는다\n· [[smi:c1ccc(C(OC(c2ccccc2)c2ccccc2)c2ccccc2)cc1]] → 같은 알코올끼리 이어지는 것이 주로 일어난다고 봄\n· [[smi:OCCOC(c1ccccc1)c1ccccc1]] → C–Cl까지 가수분해된다고 봄\n· [[smi:ClCCOCCCl]] → 2-chloroethanol끼리 이어진다고 봄\n· [[smi:ClC(c1ccccc1)c1ccccc1]] → Cl이 옮겨 간다고 봄\n(교재 223쪽)"
+  },
+  {
+   "id": 10,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 주로 생기는 것은?\n[[rxn:OC(=O)CCCCC(=O)O>>?|EtOH, H₂SO₄|toluene, 75-80 ℃]]",
+   "choices": [
+    "[[smi:O=C1CCCC1]]",
+    "[[smi:CCOCCCCCCOCC]]",
+    "[[smi:O=C1CCCCC(=O)O1]]",
+    "[[smi:CCOC(=O)CCCCC(=O)O]]",
+    "[[smi:CCOC(=O)CCCCC(=O)OCC]]"
+   ],
+   "answer": "[[smi:CCOC(=O)CCCCC(=O)OCC]]",
+   "explanation": "Adipic acid의 COOH 둘이 모두 ethyl ester가 된다\n· [[smi:CCOC(=O)CCCCC(=O)O]] → COOH 하나만 반응한다고 봄\n· [[smi:CCOCCCCCCOCC]] → C=O까지 없어져 ether가 된다고 봄\n· [[smi:O=C1CCCCC(=O)O1]] → COOH 둘이 물을 잃고 고리 산 무수물이 된다고 봄\n· [[smi:O=C1CCCC1]] → CO₂를 잃고 고리 케톤이 된다고 봄\n핵심: Fischer 반응에서는 알코올의 산소가 에스터에 남고 물의 산소는 카복실산에서 나온다\n(교재 224쪽)"
+  },
+  {
+   "id": 11,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 주로 생기는 것은?\n[[rxn:O=C(O)c1ccccc1O>>?|CH₃OH, H₂SO₄|환류]]",
+   "choices": [
+    "[[smi:COC(=O)c1ccccc1O]]",
+    "[[smi:COc1ccccc1C(=O)O]]",
+    "[[smi:COC(=O)c1ccccc1OC]]",
+    "[[smi:COC(=O)c1ccccc1]]",
+    "[[smi:COc1ccccc1]]"
+   ],
+   "answer": "[[smi:COC(=O)c1ccccc1O]]",
+   "explanation": "COOH만 메틸 에스터가 되어 methyl salicylate가 나온다. 페놀 OH에는 공격받을 C=O가 없다\n· [[smi:COc1ccccc1C(=O)O]] → 페놀 OH가 메틸화된다고 봄\n· [[smi:COC(=O)c1ccccc1OC]] → COOH와 페놀 OH가 모두 메틸화된다고 봄\n· [[smi:COc1ccccc1]] → CO₂가 빠진다고 봄\n· [[smi:COC(=O)c1ccccc1]] → 페놀 OH가 떨어진다고 봄\n핵심: Fischer 반응에서는 알코올의 산소가 에스터에 남고 물의 산소는 카복실산에서 나온다\n(교재 224쪽)"
+  },
+  {
+   "id": 12,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 주로 생기는 것은?\n[[rxn:C=C1CC2C(=O)OC(=O)C12>>?|CH₃OH, ArSO₃H|67-68 ℃]]",
+   "choices": [
+    "[[smi:COC1(C)CC(C(=O)OC)C1C(=O)OC]]",
+    "[[smi:C=C1CC(C(=O)OC)C1C(=O)O]]",
+    "[[smi:C=C1CC(C(=O)O)C1C(=O)O]]",
+    "[[smi:C=C1CC2C(OC)OC(=O)C12]]",
+    "[[smi:C=C1CC(C(=O)OC)C1C(=O)OC]]"
+   ],
+   "answer": "[[smi:C=C1CC(C(=O)OC)C1C(=O)OC]]",
+   "explanation": "메탄올이 무수물 고리를 열면 메틸 에스터 하나와 COOH 하나가 된다. 남은 COOH도 에스터가 된다(순서는 교재에 없음)\n· [[smi:C=C1CC(C(=O)OC)C1C(=O)O]] → 고리가 열린 데서 멈춘다고 봄\n· [[smi:C=C1CC(C(=O)O)C1C(=O)O]] → 메탄올이 아니라 물이 고리를 연다고 봄\n· [[smi:COC1(C)CC(C(=O)OC)C1C(=O)OC]] → 메탄올이 이중결합에도 붙는다고 봄\n· [[smi:C=C1CC2C(OC)OC(=O)C12]] → 고리가 열리지 않고 C=O 하나만 바뀐다고 봄\n(교재 224쪽)"
+  },
+  {
+   "id": 13,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 주로 생기는 것은?\n[[rxn:O=C(O)c1ccc([N+](=O)[O-])cc1>>?|N-nitroso-N-methylurea, Et₃N|DME]]",
+   "choices": [
+    "[[smi:CC(=O)c1ccc([N+](=O)[O-])cc1]]",
+    "[[smi:COc1ccc(C(=O)O)cc1]]",
+    "[[smi:COC(=O)c1ccc([N+](=O)[O-])cc1]]",
+    "[[smi:CNC(=O)c1ccc([N+](=O)[O-])cc1]]",
+    "[[smi:[N-]=[N+]=CC(=O)c1ccc([N+](=O)[O-])cc1]]"
+   ],
+   "answer": "[[smi:COC(=O)c1ccc([N+](=O)[O-])cc1]]",
+   "explanation": "전구 물질과 염기가 CH₂N₂를 만들고, CH₂N₂가 카복실산을 메틸 에스터로 바꾼다\n· [[smi:[N-]=[N+]=CC(=O)c1ccc([N+](=O)[O-])cc1]] → 산 염화물과 CH₂N₂의 반응과 혼동함\n· [[smi:CC(=O)c1ccc([N+](=O)[O-])cc1]] → 메틸기가 산소가 아니라 탄소에 붙는다고 봄\n· [[smi:COc1ccc(C(=O)O)cc1]] → 나이트로기가 치환된다고 봄\n· [[smi:CNC(=O)c1ccc([N+](=O)[O-])cc1]] → 요소의 질소가 붙어 아마이드가 된다고 봄\n핵심: CH₂N₂는 카복실산의 H⁺를 받아 CH₃N₂⁺가 된 뒤 메틸기를 내준다\n(교재 224-225쪽)"
+  },
+  {
+   "id": 14,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 주로 생기는 것은?\n[[rxn:O=[N+]([O-])c1ccc(O)cc1>>?|N-nitroso-N-methylurea, Et₃N|DME]]",
+   "choices": [
+    "[[smi:Cc1ccc([N+](=O)[O-])cc1]]",
+    "[[smi:COc1ccc(O)cc1]]",
+    "[[smi:COc1ccc(N)cc1]]",
+    "[[smi:COc1ccc([N+](=O)[O-])cc1]]",
+    "[[smi:Cc1cc([N+](=O)[O-])ccc1O]]"
+   ],
+   "answer": "[[smi:COc1ccc([N+](=O)[O-])cc1]]",
+   "explanation": "페놀은 CH₂N₂에 H⁺를 줄 만큼 산성이다. 산을 따로 넣지 않아도 O-메틸화가 된다\n· [[smi:Cc1cc([N+](=O)[O-])ccc1O]] → 고리의 탄소가 메틸화된다고 봄\n· [[smi:COc1ccc(O)cc1]] → 나이트로기가 치환된다고 봄\n· [[smi:COc1ccc(N)cc1]] → 나이트로기가 환원된다고 봄\n· [[smi:Cc1ccc([N+](=O)[O-])cc1]] → OH가 통째로 메틸기로 바뀐다고 봄\n핵심: 보통 알코올을 CH₂N₂로 메틸화하려면 HBF₄나 BF₃–Et₂O를 함께 넣는다\n(교재 225쪽)"
+  },
+  {
+   "id": 15,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 주로 생기는 것은?\n[[rxn:CC(C)(C)C(=O)O>>?|CH₃I, CsF|DMF]]",
+   "choices": [
+    "[[smi:COCC(C)(C)C]]",
+    "[[smi:CC(C)(C)C(=O)F]]",
+    "[[smi:COC(=O)C(C)(C)C]]",
+    "[[smi:COC(C)(C)C]]",
+    "[[smi:CC(=O)C(C)(C)C]]"
+   ],
+   "answer": "[[smi:COC(=O)C(C)(C)C]]",
+   "explanation": "Carboxylate의 산소가 CH₃I의 탄소를 공격한다. 입체 장애가 큰 카복실산에도 쓸 수 있는 방법이다\n· [[smi:CC(=O)C(C)(C)C]] → 메틸기가 C=O 탄소에 붙는다고 봄\n· [[smi:CC(C)(C)C(=O)F]] → F⁻가 OH를 밀어낸다고 봄\n· [[smi:COC(C)(C)C]] → CO₂가 빠진다고 봄\n· [[smi:COCC(C)(C)C]] → C=O가 환원된다고 봄\n핵심: Cs⁺는 음이온과 이온쌍을 잘 만들지 않아 carboxylate의 친핵성을 키운다\n(교재 226쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 16,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 알맞은 시약은?\n[[rxn:OC1CCCCC1>>C1CCC(OCc9ccccc9)CC1|?]]",
+   "choices": [
+    "i) NaH  ii) PhBr",
+    "i) SOCl₂  ii) PhCH₃",
+    "i) NaH  ii) PhCH₂Br",
+    "PhCOOH, H₂SO₄",
+    "PhCH₂OH, NaOH"
+   ],
+   "answer": "i) NaH  ii) PhCH₂Br",
+   "explanation": "NaH로 alkoxide를 만들고 벤질 브로민화물을 공격하게 한다\n· i) NaH  ii) PhBr → 벤젠 고리에 바로 붙은 Br도 SN2로 치환된다고 봄\n· i) SOCl₂  ii) PhCH₃ → 이탈기만 만들고 산소 친핵체를 빠뜨림\n· PhCH₂OH, NaOH → 이탈기가 없는 알코올 둘이 염기로 이어진다고 봄\n· PhCOOH, H₂SO₄ → ether가 아니라 에스터를 만드는 시약이다\n핵심: Williamson 합성은 산소 음이온이 할로젠화 알킬의 탄소를 공격하는 SN2이다\n(교재 221쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 17,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 알맞은 시약은?\n[[rxn:CCCCBr>>CCCCO|?]]",
+   "choices": [
+    "PBr₃",
+    "H₂O, CuSO₄",
+    "EtMgBr, THF",
+    "NaOCH₃, CH₃OH",
+    "H₂, 촉매"
+   ],
+   "answer": "H₂O, CuSO₄",
+   "explanation": "지방족 브로민화물도 CuSO₄가 있으면 정량적으로 가수분해된다\n· PBr₃ → 알코올을 브로민화물로 바꾸는 반대 방향의 시약이다\n· NaOCH₃, CH₃OH → 메틸 ether가 된다\n· H₂, 촉매 → 벤질 ether를 끊는 조건과 혼동함\n· EtMgBr, THF → Grignard 시약이 물처럼 OH를 준다고 봄\n(교재 221쪽)"
+  },
+  {
+   "id": 18,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 알맞은 시약은?\n[[rxn:O=C(O)CC1CC1>>COC(=O)CC1CC1|?]]",
+   "choices": [
+    "CH₃I, H₂SO₄",
+    "CH₃MgBr",
+    "CH₃OH, NaOH",
+    "CH₂N₂",
+    "C₂H₅OH, H₂SO₄"
+   ],
+   "answer": "CH₂N₂",
+   "explanation": "카복실산을 메틸 에스터로 빠르고 깨끗하게 바꾼다. 교재는 N-nitroso-N-methylurea에서 바로 만들어 쓴다\n· CH₃OH, NaOH → 염기에서는 carboxylate가 되어 메탄올이 공격하지 못한다\n· CH₃I, H₂SO₄ → 산에서는 친핵체인 carboxylate가 생기지 않는다\n· C₂H₅OH, H₂SO₄ → 메틸이 아니라 ethyl ester가 된다\n· CH₃MgBr → 카복실산의 H⁺만 떼어 간다\n핵심: CH₂N₂는 카복실산의 H⁺를 받아 CH₃N₂⁺가 된 뒤 메틸기를 내준다\n(교재 224-225쪽)"
+  },
+  {
+   "id": 19,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] i) EtOH, HCl  ii) 중화를 거쳐 이 물질이 되는 출발물은?\n[[smi:CCOC(=O)c1ccc(N)cc1]]",
+   "choices": [
+    "[[smi:CCNc1ccc(C(=O)O)cc1]]",
+    "[[smi:Nc1ccccc1C(=O)O]]",
+    "[[smi:Nc1ccc(CO)cc1]]",
+    "[[smi:Nc1ccc(C(=O)O)cc1]]",
+    "[[smi:Nc1ccc(C=O)cc1]]"
+   ],
+   "answer": "[[smi:Nc1ccc(C(=O)O)cc1]]",
+   "explanation": "Fischer 반응으로 COOH만 ethyl ester가 된다. 아미노기는 산에서 염이 되므로 끝에 중화한다(까닭은 교재에 없음)\n· [[smi:Nc1ccc(C=O)cc1]] → 알데하이드도 같은 조건에서 에스터가 된다고 봄\n· [[smi:Nc1ccc(CO)cc1]] → 알코올의 산소 쪽을 거꾸로 봄\n· [[smi:Nc1ccccc1C(=O)O]] → 아미노기의 자리를 잘못 봄\n· [[smi:CCNc1ccc(C(=O)O)cc1]] → 에틸기가 질소에서 옮겨 온다고 봄\n핵심: Fischer 반응에서는 알코올의 산소가 에스터에 남고 물의 산소는 카복실산에서 나온다\n(교재 224쪽)"
+  },
+  {
+   "id": 20,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 변환] 촉매와 H₂로 이 ether를 끊으면 톨루엔과 함께 생기는 것은?\n[[smi:CCCCOCc9ccccc9]]",
+   "choices": [
+    "[[smi:CCCC]]",
+    "[[smi:OCC1CCCCC1]]",
+    "[[smi:CCCC=O]]",
+    "[[smi:CCCCOC]]",
+    "[[smi:CCCCO]]"
+   ],
+   "answer": "[[smi:CCCCO]]",
+   "explanation": "벤질 탄소와 산소 사이가 끊겨 알코올이 되살아난다. 그래서 벤질기를 OH의 보호기로 쓴다\n· [[smi:CCCC]] → 뷰틸기 쪽의 C–O가 끊긴다고 봄\n· [[smi:CCCCOC]] → 벤젠 고리와 CH₂ 사이가 끊긴다고 봄\n· [[smi:CCCC=O]] → 산화가 함께 일어난다고 봄\n· [[smi:OCC1CCCCC1]] → 벤질기가 알코올이 되고 고리가 수소화된다고 봄\n(교재 222쪽. 기질과 톨루엔은 교재에 없음)"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # 의약품합성학Ⅰ — study + deck plan (2027-1, 중간·기말 전체)
 
-> Approved 2027-01-01 for **chapter 4 only** (T1–T10). Running rules: `~/study/system/auto/합성학_4장/자동진행.md`; where they differ from §5 below, that file wins (finer steps a–i).
+> Approved 2027-01-01 for **chapters 4 and 2** (T1–T16; 4장 먼저, then stop). Pilot format (T2) approved as it is: multiple-choice decks + drawing selfcheck decks + PDFs, no typed or blank types. Running rules: `~/study/system/auto/합성학_4장/자동진행.md`; where they differ from §5 below, that file wins (finer steps a–i).
 > Method: `~/study/system/method/의약품합성.md` (per theme B 원리 → C 훑기 → C 축 암기).
 > Scope: `~/study/system/syllabi/시험범위_3학년1학기.md` — 중간 4장 → 2장, 기말 3장 → 6장 → 9장. Our book = 2013 ed., syllabus = 2024 ed.; match by chapter name, never by page.
 
@@ -136,4 +136,5 @@ Before T1: **0단계**
 1. 족보: none for now. 2. Drawing practice: as in 유기반응메커니즘 (app selfcheck decks + 문제지/정답지 PDF). 3. Midterm range first, one chapter at a time; 9장 figure cutting waits until the final range.
 
 ## Progress
-- [x] plan approved (4장만) · [ ] 0-1 · [ ] 0-2 · [ ] 0-3 · [ ] 0-4 T2 시범 승인 · [ ] T1 … T31
+- [x] plan approved (4장·2장) · [x] 0-1 · [x] 0-2 · [x] 0-3 · [x] T2 시범 승인 · [x] T1 · [ ] T3 … T16 (step table: `~/study/system/auto/합성학_4장/진행표.md`) · 3·6·9장: user decides after T16
+- 0-3 in §5 (9장 그림 자르기) not done: waits for the final range.

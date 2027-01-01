@@ -1,0 +1,265 @@
+{
+ "deckId": "drugsynth-T03-r1-2",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T03 산소 친핵체: 알코올·ether·에스터 · 1회전 각인 2",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] Diazomethane의 구조는?",
+   "choices": [
+    "[[smi:C1N=N1]]",
+    "[[smi:C=[N+]=[N-]]]",
+    "[[smi:CN=[N+]=[N-]]]",
+    "[[smi:CN=NC]]",
+    "[[smi:C[N+]#N]]"
+   ],
+   "answer": "[[smi:C=[N+]=[N-]]]",
+   "explanation": "CH₂에 N₂가 붙은 CH₂N₂다. 탄소에 전자가 많아 H⁺를 받는다\n· [[smi:CN=[N+]=[N-]]] → 질소가 셋인 methyl azide와 혼동함\n· [[smi:C[N+]#N]] → H⁺를 받은 뒤의 methyldiazonium 이온과 혼동함\n· [[smi:C1N=N1]] → 질소 둘이 고리에 든 diazirine과 혼동함\n· [[smi:CN=NC]] → 메틸기가 양쪽에 붙은 azomethane과 혼동함\n핵심: CH₂N₂는 카복실산의 H⁺를 받아 CH₃N₂⁺가 된 뒤 메틸기를 내준다\n(교재 224쪽. 전자 이야기는 교재에 없음)"
+  },
+  {
+   "id": 2,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] 카복실산과 CH₂N₂의 반응에서 carboxylate에 메틸기를 주는 것은?",
+   "choices": [
+    "CH₃NH₃⁺",
+    "CH₂N₂",
+    "CH₃N₂⁺",
+    "CH₃⁺",
+    "CH₃OH₂⁺"
+   ],
+   "answer": "CH₃N₂⁺",
+   "explanation": "CH₂N₂가 H⁺를 받은 methyldiazonium 이온이다. N₂가 떠나면서 메틸 탄소에 산소가 붙는다\n· CH₂N₂ → H⁺를 받기 전의 CH₂N₂가 바로 준다고 봄\n· CH₃⁺ → N₂가 먼저 떠나 메틸 양이온이 된다고 봄\n· CH₃NH₃⁺ → 질소 하나가 떨어진 암모늄과 혼동함\n· CH₃OH₂⁺ → 메탄올이 H⁺를 받은 것과 혼동함\n핵심: CH₂N₂는 카복실산의 H⁺를 받아 CH₃N₂⁺가 된 뒤 메틸기를 내준다\n(교재 224쪽)"
+  },
+  {
+   "id": 3,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] N-Nitroso-N-methylurea의 구조는?",
+   "choices": [
+    "[[smi:CNC(=O)NN=O]]",
+    "[[smi:CN(N=O)C(N)=O]]",
+    "[[smi:CN([N+](=O)[O-])C(N)=O]]",
+    "[[smi:CN(N=O)C(C)=O]]",
+    "[[smi:CNC(N)=O]]"
+   ],
+   "answer": "[[smi:CN(N=O)C(N)=O]]",
+   "explanation": "메틸기와 N=O가 요소의 같은 질소에 붙어 있다. 염기를 넣으면 이 메틸 탄소가 CH₂N₂의 탄소가 된다\n· [[smi:CNC(N)=O]] → 나이트로소기가 없는 N-methylurea다\n· [[smi:CN([N+](=O)[O-])C(N)=O]] → 나이트로소기를 나이트로기로 잘못 봄\n· [[smi:CN(N=O)C(C)=O]] → 요소의 NH₂ 자리가 메틸기인 아마이드다\n· [[smi:CNC(=O)NN=O]] → 메틸기와 나이트로소기가 서로 다른 질소에 있다\n(교재 224-225쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 4,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] N-Nitroso-N-methylurea와 Et₃N을 카복실산에 함께 넣는 까닭은?",
+   "choices": [
+    "알코올의 산소를 인에 붙이려고",
+    "카복실산을 아마이드로 바꾸려고",
+    "생긴 물을 붙잡아 평형을 옮기려고",
+    "카복실산을 산 염화물로 바꾸려고",
+    "CH₂N₂를 용기 안에서 만들어 쓰려고"
+   ],
+   "answer": "CH₂N₂를 용기 안에서 만들어 쓰려고",
+   "explanation": "염기가 전구 물질을 분해해 CH₂N₂가 나오고, 생긴 자리에서 바로 카복실산과 반응한다\n· 카복실산을 산 염화물로 바꾸려고 → SOCl₂가 하는 일과 혼동함\n· 알코올의 산소를 인에 붙이려고 → Mitsunobu 반응과 혼동함\n· 생긴 물을 붙잡아 평형을 옮기려고 → Fischer 반응과 혼동함\n· 카복실산을 아마이드로 바꾸려고 → 요소의 질소가 친핵체가 된다고 봄\n핵심: CH₂N₂는 카복실산의 H⁺를 받아 CH₃N₂⁺가 된 뒤 메틸기를 내준다\n(교재 224쪽)"
+  },
+  {
+   "id": 5,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] Trimethylsilyldiazomethane의 구조는?",
+   "choices": [
+    "[[smi:C[Si](C)(C)Cl]]",
+    "[[smi:C[Si](C)(C)C#N]]",
+    "[[smi:C[Si](C)(C)C=[N+]=[N-]]]",
+    "[[smi:C[Si](C)(C)N=[N+]=[N-]]]",
+    "[[smi:CC(C)(C)C=[N+]=[N-]]]"
+   ],
+   "answer": "[[smi:C[Si](C)(C)C=[N+]=[N-]]]",
+   "explanation": "CH₂N₂의 H 하나가 (CH₃)₃Si로 바뀐 것이다\n· [[smi:C[Si](C)(C)N=[N+]=[N-]]] → 질소가 셋인 trimethylsilyl azide와 혼동함\n· [[smi:CC(C)(C)C=[N+]=[N-]]] → 규소 자리에 탄소가 있다\n· [[smi:C[Si](C)(C)C#N]] → trimethylsilyl cyanide와 혼동함\n· [[smi:C[Si](C)(C)Cl]] → 규소 보호기를 붙이는 시약과 혼동함\n(교재 224쪽)"
+  },
+  {
+   "id": 6,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] 교재가 trimethylsilyldiazomethane의 주된 쓰임으로 적은 것은?",
+   "choices": [
+    "H₂SO₄ 대신 Fischer 평형을 앞당긴다",
+    "DEAD 대신 알코올의 배열을 뒤집는다",
+    "NaH 대신 알코올의 H⁺를 떼어 낸다",
+    "알코올의 산소를 규소로 가려 보호한다",
+    "CH₂N₂ 대신 카복실산을 메틸 에스터로 바꾼다"
+   ],
+   "answer": "CH₂N₂ 대신 카복실산을 메틸 에스터로 바꾼다",
+   "explanation": "CH₂N₂의 폭발 위험을 줄이려고 만든 대체 시약이다. 독성은 여전히 커서 조심해야 한다(교재에 없음)\n· DEAD 대신 알코올의 배열을 뒤집는다 → Mitsunobu 반응의 시약과 혼동함\n· NaH 대신 알코올의 H⁺를 떼어 낸다 → 센 염기로 봄\n· H₂SO₄ 대신 Fischer 평형을 앞당긴다 → 산 촉매로 봄\n· 알코올의 산소를 규소로 가려 보호한다 → 이름의 silyl만 보고 보호기 시약으로 봄\n(교재 224쪽)"
+  },
+  {
+   "id": 7,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] 메틸화 시약 dimethyl sulfate의 구조는?",
+   "choices": [
+    "[[smi:CS(C)(=O)=O]]",
+    "[[smi:CS(C)=O]]",
+    "[[smi:COS(C)(=O)=O]]",
+    "[[smi:COS(=O)OC]]",
+    "[[smi:COS(=O)(=O)OC]]"
+   ],
+   "answer": "[[smi:COS(=O)(=O)OC]]",
+   "explanation": "황에 산소가 넷 있고 그 가운데 둘에 메틸이 붙어 있다. 공격받는 것은 산소에 붙은 메틸이다\n· [[smi:CS(C)(=O)=O]] → 메틸이 황에 바로 붙은 dimethyl sulfone이다\n· [[smi:COS(=O)OC]] → 산소가 하나 적은 dimethyl sulfite다\n· [[smi:COS(C)(=O)=O]] → 메틸 하나가 황에 붙은 methyl mesylate다\n· [[smi:CS(C)=O]] → 용매인 DMSO와 혼동함\n(교재 221쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 8,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] Phenoxide에 메틸기를 줄 수 없는 것은?",
+   "choices": [
+    "[[smi:COS(=O)(=O)OC]]",
+    "[[smi:CO]]",
+    "[[smi:COS(=O)(=O)C(F)(F)F]]",
+    "[[smi:COS(=O)(=O)c9ccc(C)cc9]]",
+    "[[smi:CI]]"
+   ],
+   "answer": "[[smi:CO]]",
+   "explanation": "메탄올에서 메틸기를 주려면 HO⁻가 떠나야 한다. HO⁻는 센 염기라 이탈기로 나쁘다\n· [[smi:CI]] → I⁻가 잘 떠나 메틸기를 준다\n· [[smi:COS(=O)(=O)c9ccc(C)cc9]] → tosylate가 잘 떠나 메틸기를 준다\n· [[smi:COS(=O)(=O)OC]] → CH₃OSO₃⁻가 잘 떠나 메틸기를 준다\n· [[smi:COS(=O)(=O)C(F)(F)F]] → triflate가 아주 잘 떠나 메틸기를 준다\n핵심: Williamson 합성은 산소 음이온이 할로젠화 알킬의 탄소를 공격하는 SN2이다\n(교재 221쪽. 메탄올은 교재에 없음)"
+  },
+  {
+   "id": 9,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] Williamson 합성에서 NaH가 하는 일은?",
+   "choices": [
+    "생긴 할로젠화 이온을 붙잡아 없앤다",
+    "알킬기를 산소 대신 먼저 공격한다",
+    "알코올의 산소에 H⁺를 주어 물로 만든다",
+    "할로젠화 알킬에 H⁻를 주어 환원한다",
+    "알코올의 H⁺를 떼고 H₂가 되어 나간다"
+   ],
+   "answer": "알코올의 H⁺를 떼고 H₂가 되어 나간다",
+   "explanation": "H⁻는 아주 센 염기다. H₂가 기체로 빠져나가 alkoxide가 남는다\n· 알코올의 산소에 H⁺를 주어 물로 만든다 → 염기를 산으로 봄\n· 할로젠화 알킬에 H⁻를 주어 환원한다 → 환원제로 봄\n· 생긴 할로젠화 이온을 붙잡아 없앤다 → Na⁺가 반응을 이끈다고 봄\n· 알킬기를 산소 대신 먼저 공격한다 → H⁻를 탄소의 친핵체로 봄\n핵심: 페놀은 약염기로도 음이온이 되지만 지방족 알코올에는 NaH 같은 센 염기를 쓴다\n(교재 221쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 10,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] 고리 ether를 만드는 이 반응에서 EtMgBr이 하는 일은?\n[[rxn:C/C(CCl)=C\\CC/C(C)=C/CCC#CCO>>C/C1=C\\CCC#CCOC/C(C)=C/CC1|EtMgBr|THF]]",
+   "choices": [
+    "OH의 H⁺를 떼는 염기",
+    "C–Cl을 공격하는 탄소 친핵체",
+    "Cl을 물로 바꾸는 산 촉매",
+    "이중결합의 자리를 옮기는 촉매",
+    "삼중결합에 H를 더하는 환원제"
+   ],
+   "answer": "OH의 H⁺를 떼는 염기",
+   "explanation": "Grignard 시약의 탄소는 아주 센 염기라 OH의 H⁺부터 뗀다. 생긴 산소 음이온이 C–Cl의 탄소를 공격해 고리를 닫는다\n· C–Cl을 공격하는 탄소 친핵체 → 에틸기가 분자에 붙는다고 봄\n· 삼중결합에 H를 더하는 환원제 → 삼중결합이 그대로인 것을 놓침\n· Cl을 물로 바꾸는 산 촉매 → Grignard 시약을 산으로 봄\n· 이중결합의 자리를 옮기는 촉매 → 두 이중결합이 그대로인 것을 놓침\n핵심: OH와 이탈기가 한 분자에 있으면 염기를 넣어 고리 ether를 만들 수 있다\n(교재 222쪽)"
+  },
+  {
+   "id": 11,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] Fischer 에스터 합성의 촉매로 알맞은 것은?",
+   "choices": [
+    "[[smi:Cc1ccc(S(N)(=O)=O)cc1]]",
+    "[[smi:Cc1ccc(S(=O)(=O)O)cc1]]",
+    "[[smi:Cc1ccc(S(=O)(=O)[O-])cc1.[Na+]]]",
+    "[[smi:Cc1ccc(S(=O)(=O)Cl)cc1]]",
+    "[[smi:COS(=O)(=O)c1ccc(C)cc1]]"
+   ],
+   "answer": "[[smi:Cc1ccc(S(=O)(=O)O)cc1]]",
+   "explanation": "p-TsOH는 센산이다. 교재는 촉매로 H₂SO₄, HCl, p-TsOH를 든다\n· [[smi:Cc1ccc(S(=O)(=O)Cl)cc1]] → 알코올을 tosylate로 바꾸는 TsCl과 혼동함\n· [[smi:Cc1ccc(S(=O)(=O)[O-])cc1.[Na+]]] → H⁺를 이미 잃은 염이라 산이 아니다\n· [[smi:COS(=O)(=O)c1ccc(C)cc1]] → 메틸화 시약인 methyl tosylate와 혼동함\n· [[smi:Cc1ccc(S(N)(=O)=O)cc1]] → H⁺를 잘 내주지 않는 설폰아마이드다\n핵심: Fischer 반응의 산 촉매는 평형에 이르는 시간을 줄이지만 평형의 위치는 그대로 둔다\n(교재 223쪽)"
+  },
+  {
+   "id": 12,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] 알코올을 PhCOOH, PPh₃, DEAD로 에스터로 만들 때 알코올이던 탄소를 공격하는 것은?",
+   "choices": [
+    "[[smi:c1ccc(P(c2ccccc2)c2ccccc2)cc1]]",
+    "[[smi:[O-]C(=O)c1ccccc1]]",
+    "[[smi:O=P(c1ccccc1)(c1ccccc1)c1ccccc1]]",
+    "[[smi:[O-]c1ccccc1]]",
+    "[[smi:CCOC(=O)[N-]NC(=O)OCC]]"
+   ],
+   "answer": "[[smi:[O-]C(=O)c1ccccc1]]",
+   "explanation": "카복실산이 H⁺를 잃은 benzoate가 친핵체다. PPh₃는 산소에 붙어 이탈기를 만든다\n· [[smi:c1ccc(P(c2ccccc2)c2ccccc2)cc1]] → PPh₃가 탄소를 공격한다고 봄\n· [[smi:CCOC(=O)[N-]NC(=O)OCC]] → DEAD에서 생긴 질소 음이온이 탄소를 공격한다고 봄\n· [[smi:O=P(c1ccccc1)(c1ccccc1)c1ccccc1]] → 떠나는 쪽과 들어오는 쪽을 혼동함\n· [[smi:[O-]c1ccccc1]] → 카복실산을 페놀로 잘못 봄\n핵심: Mitsunobu 반응으로 만든 에스터는 알코올이던 탄소의 배열이 반전되어 있다\n(교재 225쪽)"
+  },
+  {
+   "id": 13,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] Mitsunobu 반응이 끝난 뒤 DEAD는 무엇이 되어 있나?",
+   "choices": [
+    "[[smi:CCOC(=O)NNC(=O)OCC]]",
+    "[[smi:CCOC(N)=O]]",
+    "[[smi:CCOC(=O)OCC]]",
+    "[[smi:CCOC(=O)N(CC)NC(=O)OCC]]",
+    "[[smi:CCOC(=O)N=NC(=O)OCC]]"
+   ],
+   "answer": "[[smi:CCOC(=O)NNC(=O)OCC]]",
+   "explanation": "N=N에 H가 둘 붙어 환원된다. 그 대신 PPh₃는 산화되어 Ph₃P=O가 된다\n· [[smi:CCOC(=O)N=NC(=O)OCC]] → DEAD가 촉매라 그대로 남는다고 봄\n· [[smi:CCOC(N)=O]] → N–N 결합이 끊긴다고 봄\n· [[smi:CCOC(=O)OCC]] → N₂가 빠진다고 봄\n· [[smi:CCOC(=O)N(CC)NC(=O)OCC]] → 에틸기가 질소로 옮겨 온다고 봄\n(교재에 없음)"
+  },
+  {
+   "id": 14,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] RCOOH와 R¹X를 CsF로 이을 때 F⁻가 하는 일은?",
+   "choices": [
+    "카복실산의 H⁺를 받아 carboxylate를 만든다",
+    "생긴 에스터의 산소에 붙어 평형을 옮긴다",
+    "C=O 탄소를 공격해 산 플루오린화물을 만든다",
+    "R¹X의 X와 바뀌어 더 좋은 이탈기가 된다"
+   ],
+   "answer": "카복실산의 H⁺를 받아 carboxylate를 만든다",
+   "explanation": "F⁻는 H⁺를 받는 염기로 일한다. 친핵체는 이렇게 생긴 carboxylate다\n· C=O 탄소를 공격해 산 플루오린화물을 만든다 → F⁻를 탄소의 친핵체로 봄\n· R¹X의 X와 바뀌어 더 좋은 이탈기가 된다 → C–F가 잘 끊긴다고 봄\n· 생긴 에스터의 산소에 붙어 평형을 옮긴다 → Fischer 반응처럼 평형을 옮긴다고 봄\n(교재 226쪽. F⁻의 일은 교재에 없음)"
+  },
+  {
+   "id": 15,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] DMF 속에서 carboxylate의 친핵성을 가장 크게 하는 짝 양이온은?",
+   "choices": [
+    "H⁺",
+    "K⁺",
+    "Na⁺",
+    "Li⁺",
+    "Cs⁺"
+   ],
+   "answer": "Cs⁺",
+   "explanation": "Cs⁺는 염이 잘 녹고 음이온과 이온쌍을 만드는 힘이 매우 약하다\n· Li⁺ → 작을수록 좋다고 봄. 작은 이온은 산소에 단단히 묶인다\n· Na⁺ → 가장 흔한 염이면 충분하다고 봄\n· K⁺ → Cs⁺보다 작아 산소에 더 묶이는 것을 놓침\n· H⁺ → 붙으면 전하가 없는 카복실산이 되어 더 약해진다\n핵심: Cs⁺는 음이온과 이온쌍을 잘 만들지 않아 carboxylate의 친핵성을 키운다\n(교재 226쪽)"
+  },
+  {
+   "id": 16,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] O-벤질기를 떼어 OH를 되살릴 때 쓰는 것은?",
+   "choices": [
+    "NaOH, H₂O",
+    "H₂, 촉매",
+    "K₂CO₃, CH₃OH",
+    "CH₂N₂, HBF₄",
+    "NaH, DMF"
+   ],
+   "answer": "H₂, 촉매",
+   "explanation": "촉매적 수소화로 벤질 C–O가 쉽게 끊어진다\n· NaOH, H₂O → 에스터의 가수분해와 혼동함\n· K₂CO₃, CH₃OH → ether가 약염기에 끊긴다고 봄\n· NaH, DMF → 벤질기를 붙일 때의 염기와 혼동함\n· CH₂N₂, HBF₄ → OH를 메틸화하는 시약과 혼동함\n(교재 222쪽)"
+  },
+  {
+   "id": 17,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] Alkoxide와 할로젠화 알킬로 ether를 만드는 방법의 이름은?",
+   "choices": [
+    "Fischer 합성",
+    "Williamson 합성",
+    "Grignard 반응",
+    "Mitsunobu 반응"
+   ],
+   "answer": "Williamson 합성",
+   "explanation": "교재가 합성에서 대단히 중요하다고 적은 반응이다\n· Fischer 합성 → 산 촉매로 에스터를 만드는 방법이다\n· Mitsunobu 반응 → PPh₃와 DEAD로 알코올의 산소를 떠나보내는 방법이다\n· Grignard 반응 → 마그네슘이 붙은 탄소 친핵체를 쓰는 반응이다\n핵심: Williamson 합성은 산소 음이온이 할로젠화 알킬의 탄소를 공격하는 SN2이다\n(교재 221쪽)"
+  },
+  {
+   "id": 18,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] Bromobenzene이 DMSO 속의 KOt-Bu와 반응해 aryl ether가 될 때 거치는 중간체는?",
+   "choices": [
+    "[[smi:[c+]1ccccc1]]",
+    "[[smi:CC(C)(C)OC1(Br)C=CC=C[CH-]1]]",
+    "[[smi:C1=CC=CC#C1]]",
+    "[[smi:Oc1ccccc1]]"
+   ],
+   "answer": "[[smi:C1=CC=CC#C1]]",
+   "explanation": "센 염기가 이웃한 H를 떼고 Br⁻가 떠나 벤자인이 된다. 여기에 t-BuO⁻가 붙는다. 고리를 활성화할 나이트로기가 없어 첨가가 먼저 일어나기 어렵다\n· [[smi:[c+]1ccccc1]] → Br⁻가 먼저 떠나는 SN1로 봄\n· [[smi:CC(C)(C)OC1(Br)C=CC=C[CH-]1]] → t-BuO⁻가 Br이 있는 탄소에 먼저 붙는다고 봄\n· [[smi:Oc1ccccc1]] → HO⁻가 먼저 Br과 바뀐다고 봄\n(교재 223쪽. 중간체는 교재에 없음)"
+  },
+  {
+   "id": 19,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] Benzoic acid와 CH₃OH의 Fischer 반응에서, 메탄올이 붙은 뒤 물이 떠나기 전의 중성 중간체는?",
+   "choices": [
+    "[[smi:COC(=O)c1ccccc1]]",
+    "[[smi:COC(O)c1ccccc1]]",
+    "[[smi:COC(O)(O)c1ccccc1]]",
+    "[[smi:COC(O)(OC)c1ccccc1]]",
+    "[[smi:OC(O)(O)c1ccccc1]]"
+   ],
+   "answer": "[[smi:COC(O)(O)c1ccccc1]]",
+   "explanation": "C=O가 풀려 OH 둘과 OCH₃ 하나가 한 탄소에 붙은 사면체 중간체다\n· [[smi:COC(=O)c1ccccc1]] → 물이 이미 떠난 생성물이다\n· [[smi:COC(O)c1ccccc1]] → 알데하이드에 메탄올이 붙은 것과 혼동함\n· [[smi:COC(O)(OC)c1ccccc1]] → 메탄올이 두 번 붙는다고 봄\n· [[smi:OC(O)(O)c1ccccc1]] → 메탄올 대신 물이 붙는다고 봄\n핵심: Fischer 반응에서는 알코올의 산소가 에스터에 남고 물의 산소는 카복실산에서 나온다\n(교재에 없음)"
+  },
+  {
+   "id": 20,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 시약] p-Aminobenzoic acid를 EtOH, HCl로 에스터로 만든 직후, 중화하기 전의 모습은?",
+   "choices": [
+    "[[smi:CCOC(=O)c1ccc([NH3+])cc1]]",
+    "[[smi:[O-]C(=O)c1ccc([NH3+])cc1]]",
+    "[[smi:CCOC(=O)c1ccc(N)cc1]]",
+    "[[smi:CCOC(=O)c1ccc([N+]#N)cc1]]",
+    "[[smi:CCOC(=O)c1ccc(NCC)cc1]]"
+   ],
+   "answer": "[[smi:CCOC(=O)c1ccc([NH3+])cc1]]",
+   "explanation": "아미노기가 HCl의 H⁺를 받아 염이 되어 있다. 그래서 둘째 단계에서 중화한다\n· [[smi:CCOC(=O)c1ccc(N)cc1]] → 산 속에서도 아미노기가 중성이라고 봄\n· [[smi:[O-]C(=O)c1ccc([NH3+])cc1]] → 에스터가 되지 않은 쌍극성 이온과 혼동함\n· [[smi:CCOC(=O)c1ccc(NCC)cc1]] → 에탄올이 질소도 알킬화한다고 봄\n· [[smi:CCOC(=O)c1ccc([N+]#N)cc1]] → 아질산으로 만드는 다이아조늄염과 혼동함\n(교재 224쪽. 까닭은 교재에 없음)"
+  }
+ ]
+}

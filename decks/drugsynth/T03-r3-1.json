@@ -1,0 +1,251 @@
+{
+ "deckId": "drugsynth-T03-r3-1",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T03 산소 친핵체: 알코올·ether·에스터 · 3회전 적용 1",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 입체] 주로 생기는 것은?\n[[rxn:COC1OCC=C[C@@H]1O>>?|PhCOOH, PPh₃, DEAD]]",
+   "choices": [
+    "[[smi:COC1OCC=C[C@H]1OC(=O)c1ccccc1]]",
+    "[[smi:COC1OCC(OC(=O)c9ccccc9)C=C1]]",
+    "[[smi:COC1OCC=CC1=O]]",
+    "[[smi:COC1OCC=C[C@@H]1OC(=O)c9ccccc9]]"
+   ],
+   "answer": "[[smi:COC1OCC=C[C@H]1OC(=O)c1ccccc1]]",
+   "explanation": "Benzoate가 뒤에서 들어와 OH가 있던 탄소만 뒤집힌다. 교재의 예에서는 이중결합의 자리가 그대로다\n· [[smi:COC1OCC=C[C@@H]1OC(=O)c9ccccc9]] → 배열이 유지된다고 봄\n· [[smi:COC1OCC(OC(=O)c9ccccc9)C=C1]] → 이중결합의 자리가 옮겨 간다고 봄\n· [[smi:COC1OCC=CC1=O]] → 알코올이 산화된다고 봄\n핵심: Mitsunobu 반응으로 만든 에스터는 알코올이던 탄소의 배열이 반전되어 있다\n(교재 225쪽)"
+  },
+  {
+   "id": 2,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 입체] 3β-OH가 있는 cholest-4-en-3β-ol을 PhCOOH, PPh₃, DEAD와 반응시키면?",
+   "choices": [
+    "3α 자리에 에스터가 생긴다",
+    "3β 자리에 에스터가 생긴다",
+    "3α와 3β 에스터가 반씩 생긴다",
+    "5번 탄소에 에스터가 생긴다"
+   ],
+   "answer": "3α 자리에 에스터가 생긴다",
+   "explanation": "α와 β는 고리의 아래와 위를 가리킨다. 위쪽의 OH가 떠나고 아래쪽에서 benzoate가 들어온다\n· 3β 자리에 에스터가 생긴다 → 배열이 유지된다고 봄\n· 3α와 3β 에스터가 반씩 생긴다 → 평면 양이온을 거친다고 봄\n· 5번 탄소에 에스터가 생긴다 → 이중결합의 자리가 옮겨 간다고 봄\n핵심: Mitsunobu 반응으로 만든 에스터는 알코올이던 탄소의 배열이 반전되어 있다\n(교재 225쪽)"
+  },
+  {
+   "id": 3,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 입체] 주로 생기는 것은?\n[[rxn:O[C@@H]1CCCC[C@H]1Cl>>?|NaOH|H₂O]]",
+   "choices": [
+    "[[smi:O=C1CCCCC1]]",
+    "[[smi:OC1C=CCCC1]]",
+    "[[smi:O[C@@H]1CCCC[C@@H]1O]]",
+    "[[smi:C1CC[C@@H]2O[C@@H]2C1]]"
+   ],
+   "answer": "[[smi:C1CC[C@@H]2O[C@@H]2C1]]",
+   "explanation": "산소 음이온이 이웃 탄소의 C–Cl 뒤쪽을 공격한다. Cl이 있던 탄소가 뒤집혀 산소가 한쪽 면에 걸친 에폭사이드가 된다\n· [[smi:O[C@@H]1CCCC[C@@H]1O]] → HO⁻가 C–Cl을 직접 치환한다고 봄\n· [[smi:O=C1CCCCC1]] → HCl이 빠져 케톤이 된다고 봄\n· [[smi:OC1C=CCCC1]] → HCl이 빠져 알켄이 된다고 봄\n핵심: OH와 이탈기가 한 분자에 있으면 염기를 넣어 고리 ether를 만들 수 있다\n(교재 222쪽. 입체는 교재에 없음)"
+  },
+  {
+   "id": 4,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 입체] NaOH를 넣어도 에폭사이드로 바로 닫히기 어려운 것은?",
+   "choices": [
+    "[[smi:O[C@H]1CCCC[C@H]1Cl]]",
+    "[[smi:CC(O)CCl]]",
+    "[[smi:O[C@@H]1CCCC[C@H]1Cl]]",
+    "[[smi:OCCCl]]"
+   ],
+   "answer": "[[smi:O[C@H]1CCCC[C@H]1Cl]]",
+   "explanation": "cis-2-Chlorocyclohexanol이다. O와 Cl이 같은 쪽에 있어 산소가 C–Cl의 뒤로 들어갈 수 없다\n· [[smi:O[C@@H]1CCCC[C@H]1Cl]] → O와 Cl이 trans라 뒤쪽 공격이 된다\n· [[smi:OCCCl]] → 사슬이 돌아 O가 C–Cl의 뒤에 올 수 있다\n· [[smi:CC(O)CCl]] → 사슬이 돌아 O가 C–Cl의 뒤에 올 수 있다\n핵심: OH와 이탈기가 한 분자에 있으면 염기를 넣어 고리 ether를 만들 수 있다\n(교재에 없음)"
+  },
+  {
+   "id": 5,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 입체] 주로 생기는 것은?\n[[rxn:CC[C@H](C)O>>?|i) NaH  ii) PhCH₂Br]]",
+   "choices": [
+    "[[smi:C/C=C/C]]",
+    "[[smi:CCC(C)Cc1ccccc1]]",
+    "[[smi:CC[C@H](C)OCc9ccccc9]]",
+    "[[smi:CC[C@@H](C)OCc9ccccc9]]"
+   ],
+   "answer": "[[smi:CC[C@H](C)OCc9ccccc9]]",
+   "explanation": "2-Butanol에서는 O–H만 끊긴다. 배열은 (S) 그대로이고 SN2는 벤질 CH₂에서 일어난다\n· [[smi:CC[C@@H](C)OCc9ccccc9]] → 알코올 쪽 탄소가 뒤집힌다고 봄\n· [[smi:CCC(C)Cc1ccccc1]] → 산소 없이 탄소끼리 이어진다고 봄\n· [[smi:C/C=C/C]] → NaH가 알코올에서 물을 빼낸다고 봄\n핵심: Williamson 합성에서 alkoxide가 되는 알코올은 탄소의 배열이 유지된다\n(교재에 없음)"
+  },
+  {
+   "id": 6,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 입체] 제거를 빼고 볼 때, SN2로 생기는 것은?\n[[rxn:CC[C@H](C)OS(=O)(=O)c9ccc(C)cc9>>?|PhCH₂ONa]]",
+   "choices": [
+    "[[smi:CC[C@H](C)OCc9ccccc9]]",
+    "[[smi:CC[C@@H](C)Oc1ccccc1]]",
+    "[[smi:CC[C@@H](C)Cc1ccccc1]]",
+    "[[smi:CC[C@@H](C)OCc9ccccc9]]"
+   ],
+   "answer": "[[smi:CC[C@@H](C)OCc9ccccc9]]",
+   "explanation": "이번에는 입체중심이 공격받는 쪽이라 배열이 뒤집힌다. 이차 탄소라 실제로는 제거도 많이 일어난다\n· [[smi:CC[C@H](C)OCc9ccccc9]] → 이탈기가 있던 탄소의 배열이 유지된다고 봄\n· [[smi:CC[C@@H](C)Oc1ccccc1]] → PhCH₂O⁻를 PhO⁻로 잘못 읽음\n· [[smi:CC[C@@H](C)Cc1ccccc1]] → 벤질의 탄소가 공격한다고 봄\n핵심: Williamson 합성은 산소 음이온이 할로젠화 알킬의 탄소를 공격하는 SN2이다\n(교재에 없음)"
+  },
+  {
+   "id": 7,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 입체] Methyl α-D-glucopyranoside의 OH 네 개를 NaH, PhCH₂Cl로 모두 벤질화하면 당의 입체중심은?",
+   "choices": [
+    "OCH₃가 붙은 탄소만 뒤집힌다",
+    "모든 자리가 라세미화된다",
+    "벤질기가 붙은 자리가 모두 뒤집힌다",
+    "모두 처음 배열 그대로다"
+   ],
+   "answer": "모두 처음 배열 그대로다",
+   "explanation": "당의 산소가 벤질 CH₂를 공격한다. 당의 C–O는 하나도 끊기지 않는다\n· 벤질기가 붙은 자리가 모두 뒤집힌다 → 당의 탄소가 공격받는다고 봄\n· OCH₃가 붙은 탄소만 뒤집힌다 → 아세탈이 염기에 열린다고 봄\n· 모든 자리가 라세미화된다 → 탄소의 H⁺까지 떨어진다고 봄\n핵심: Williamson 합성에서 alkoxide가 되는 알코올은 탄소의 배열이 유지된다\n(교재 222쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 8,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 입체] 3β-Cholestanol을 CH₂N₂, HBF₄로 메틸화하면 3β-OCH₃가 된다. 배열이 유지되는 까닭은?",
+   "choices": [
+    "O–H만 끊기고 C–O는 그대로라서",
+    "3번 탄소에서 반전이 두 번 일어나서",
+    "메톡시기가 3번 탄소의 앞쪽으로 들어와서",
+    "3번 탄소가 평면 양이온을 거쳐서"
+   ],
+   "answer": "O–H만 끊기고 C–O는 그대로라서",
+   "explanation": "알코올의 산소가 CH₃N₂⁺의 메틸 탄소를 공격한다. 3번 탄소는 반응에 끼지 않는다\n· 3번 탄소에서 반전이 두 번 일어나서 → Dioxane 속의 SOCl₂ 반응과 혼동함\n· 메톡시기가 3번 탄소의 앞쪽으로 들어와서 → 3번 탄소가 공격받는다고 봄\n· 3번 탄소가 평면 양이온을 거쳐서 → 양이온이면 배열이 섞인다는 것을 놓침\n핵심: 보통 알코올을 CH₂N₂로 메틸화하려면 HBF₄나 BF₃–Et₂O를 함께 넣는다\n(교재 225쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 9,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 입체] benzoate 이온과 함께 생기는 것은?\n[[rxn:CC[C@@H](C)OC(=O)c9ccccc9>>?|NaOH, H₂O]]",
+   "choices": [
+    "[[smi:CC[C@H](C)O]]",
+    "[[smi:CCC(C)=O]]",
+    "[[smi:CC[C@@H](C)O]]",
+    "[[smi:C/C=C/C]]"
+   ],
+   "answer": "[[smi:CC[C@@H](C)O]]",
+   "explanation": "HO⁻는 C=O 탄소를 공격한다. 아실 C–O가 끊겨 (R)-2-butanol이 그대로 나온다\n· [[smi:CC[C@H](C)O]] → HO⁻가 알킬 탄소를 뒤에서 공격한다고 봄\n· [[smi:C/C=C/C]] → HO⁻가 제거를 일으킨다고 봄\n· [[smi:CCC(C)=O]] → 알코올이 산화된다고 봄\n핵심: 에스터를 NaOH로 가수분해해도 알코올 쪽 탄소의 배열은 그대로 남는다\n(교재 225쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 10,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 입체] PhCOOH, PPh₃, DEAD와 반응해 이 에스터가 되는 알코올은?\n[[smi:CCCC[C@H](C)OC(=O)c9ccccc9]]",
+   "choices": [
+    "[[smi:CCCC[C@@H](C)O]]",
+    "[[smi:CCCCCCO]]",
+    "[[smi:CCCC[C@H](C)O]]",
+    "[[smi:CCC[C@@H](CC)O]]"
+   ],
+   "answer": "[[smi:CCCC[C@@H](C)O]]",
+   "explanation": "생성물이 (S)이므로 뒤집히기 전의 알코올은 (R)이다. 산소가 두 쪽 모두에서 우선순위 첫째라 기호도 바뀐다\n· [[smi:CCCC[C@H](C)O]] → 배열이 유지된다고 보고 거슬러 올라감\n· [[smi:CCC[C@@H](CC)O]] → 산소가 붙은 자리를 잘못 셈\n· [[smi:CCCCCCO]] → 일차 탄소에서 자리가 옮겨 간다고 봄\n핵심: Mitsunobu 반응으로 만든 에스터는 알코올이던 탄소의 배열이 반전되어 있다\n(교재 225쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 11,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 한계] 이 ether를 만들기에 알맞은 짝은?\n[[smi:COC(C)(C)C]]",
+   "choices": [
+    "(CH₃)₃COK + CH₃I",
+    "CH₃ONa + (CH₃)₃CBr",
+    "CH₃ONa + (CH₃)₃COH",
+    "(CH₃)₃COK + CH₃OH"
+   ],
+   "answer": "(CH₃)₃COK + CH₃I",
+   "explanation": "비어 있는 메틸 탄소가 공격받게 한다. 막힌 t-butyl 쪽은 alkoxide로 둔다\n· CH₃ONa + (CH₃)₃CBr → 삼차 탄소라 치환 대신 제거가 일어난다\n· (CH₃)₃COK + CH₃OH → HO⁻가 이탈기로 나쁘다\n· CH₃ONa + (CH₃)₃COH → HO⁻가 이탈기로 나쁘고 삼차 탄소도 막혀 있다\n핵심: Ether를 만들 때는 가지가 많은 쪽을 alkoxide로, 적은 쪽을 할로젠화물로 둔다\n(교재에 없음)"
+  },
+  {
+   "id": 12,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 한계] 주로 생기는 것은?\n[[rxn:CC(C)(C)Br>>?|NaOCH₃|CH₃OH]]",
+   "choices": [
+    "[[smi:COC(C)(C)C]]",
+    "[[smi:CC(C)(C)C]]",
+    "[[smi:C=C(C)C]]",
+    "[[smi:CC(C)C]]",
+    "[[smi:COCC(C)C]]"
+   ],
+   "answer": "[[smi:C=C(C)C]]",
+   "explanation": "삼차 탄소의 뒤쪽이 막혀 CH₃O⁻가 염기로 일한다. 옆 탄소의 H⁺를 떼어 E2로 알켄이 된다\n· [[smi:COC(C)(C)C]] → 삼차 탄소에서도 SN2가 일어난다고 봄\n· [[smi:COCC(C)C]] → 이웃한 일차 탄소에 산소가 붙는다고 봄\n· [[smi:CC(C)C]] → CH₃O⁻가 Br을 H로 바꾼다고 봄\n· [[smi:CC(C)(C)C]] → CH₃O⁻의 탄소가 붙는다고 봄\n핵심: Ether를 만들 때는 가지가 많은 쪽을 alkoxide로, 적은 쪽을 할로젠화물로 둔다\n(교재에 없음)"
+  },
+  {
+   "id": 13,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 한계] 페놀과 K₂CO₃로 만든 phenoxide를 넣어도 ether가 되지 않는 것은?",
+   "choices": [
+    "[[smi:Brc1ccccc1]]",
+    "[[smi:C=CCBr]]",
+    "[[smi:CCCCBr]]",
+    "[[smi:BrCc1ccccc1]]",
+    "[[smi:CI]]"
+   ],
+   "answer": "[[smi:Brc1ccccc1]]",
+   "explanation": "Br이 벤젠 고리에 바로 붙어 있다. 이런 기질로 ether를 만들려면 KOt-Bu와 높은 온도가 필요하다\n· [[smi:BrCc1ccccc1]] → 벤질 탄소라 SN2가 빠르다\n· [[smi:C=CCBr]] → 알릴 탄소라 SN2가 빠르다\n· [[smi:CCCCBr]] → 일차 탄소라 SN2가 일어난다\n· [[smi:CI]] → 메틸이라 SN2가 빠르다\n핵심: Williamson 합성은 산소 음이온이 할로젠화 알킬의 탄소를 공격하는 SN2이다\n(교재 223쪽. 견주기는 교재에 없음)"
+  },
+  {
+   "id": 14,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 한계] EtOH, H₂SO₄를 쓰는 Fischer 반응에 맞지 않는 카복실산은?",
+   "choices": [
+    "[[smi:O=C(O)CCCCC(=O)O]]",
+    "[[smi:O=C(O)c1ccccc1O]]",
+    "[[smi:O=C(O)CCC1OCCO1]]",
+    "[[smi:Nc1ccc(C(=O)O)cc1]]"
+   ],
+   "answer": "[[smi:O=C(O)CCC1OCCO1]]",
+   "explanation": "고리 아세탈은 산에 약하다. 센산과 알코올이 있으면 아세탈이 열리거나 다른 아세탈로 바뀐다\n· [[smi:O=C(O)CCCCC(=O)O]] → COOH 둘이 모두 에스터가 될 뿐이다\n· [[smi:Nc1ccc(C(=O)O)cc1]] → 아미노기는 염이 되었다가 중화하면 돌아온다\n· [[smi:O=C(O)c1ccccc1O]] → 페놀 OH는 그대로 남는다\n(교재 223-224쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 15,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 한계] 2-Methyl-2-butanol을 H₂SO₄와 가열할 때 ether 대신 주로 생기는 것은?",
+   "choices": [
+    "[[smi:CC(C)CCO]]",
+    "[[smi:CC=C(C)C]]",
+    "[[smi:CCC(C)=O]]",
+    "[[smi:CCC(C)C]]",
+    "[[smi:CCC(C)(C)OC(C)(C)CC]]"
+   ],
+   "answer": "[[smi:CC=C(C)C]]",
+   "explanation": "물이 떠나 생긴 삼차 양이온이 H⁺를 잃고 알켄이 된다. 산 촉매로 ether를 만드는 방법은 아무 알코올에나 쓸 수 없다\n· [[smi:CCC(C)(C)OC(C)(C)CC]] → 삼차 탄소끼리도 산소로 쉽게 이어진다고 봄\n· [[smi:CCC(C)=O]] → 산화된다고 봄\n· [[smi:CCC(C)C]] → OH가 H로 바뀐다고 봄\n· [[smi:CC(C)CCO]] → OH의 자리가 옮겨 간다고 봄\n(교재에 없음)"
+  },
+  {
+   "id": 16,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 한계] 입체 장애가 큰 카복실산에는 carboxylate를 R¹X로 알킬화하는 방법이 Fischer 반응보다 유리하다. 까닭은?",
+   "choices": [
+    "알코올이 더 작은 친핵체로 바뀌어 들어온다",
+    "산소가 밖에서 공격해 막힌 C=O 탄소를 피한다",
+    "Cs⁺가 막고 있는 가지를 떼어 내어 길을 연다",
+    "R¹X가 막힌 C=O 탄소의 뒤쪽으로 들어온다"
+   ],
+   "answer": "산소가 밖에서 공격해 막힌 C=O 탄소를 피한다",
+   "explanation": "공격받는 것은 R¹X의 탄소다. Fischer 반응에서는 알코올이 막힌 C=O 탄소까지 들어가야 한다\n· Cs⁺가 막고 있는 가지를 떼어 내어 길을 연다 → Cs⁺가 탄소 골격을 바꾼다고 봄\n· R¹X가 막힌 C=O 탄소의 뒤쪽으로 들어온다 → 공격받는 탄소를 C=O 탄소로 봄\n· 알코올이 더 작은 친핵체로 바뀌어 들어온다 → 이 방법에도 알코올이 친핵체로 든다고 봄\n(교재 226쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 17,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 한계] 카복실산이나 페놀에 CH₂N₂를 넣어 얻을 수 없는 것은?",
+   "choices": [
+    "[[smi:COC(=O)CC1CC1]]",
+    "[[smi:COC(=O)c1ccccc1]]",
+    "[[smi:COc1ccc([N+](=O)[O-])cc1]]",
+    "[[smi:CCOC(=O)c1ccccc1]]"
+   ],
+   "answer": "[[smi:CCOC(=O)c1ccccc1]]",
+   "explanation": "CH₂N₂가 주는 것은 메틸기뿐이다. Ethyl ester는 Fischer 반응이나 C₂H₅X로 만든다\n· [[smi:COC(=O)c1ccccc1]] → benzoic acid에서 얻는다\n· [[smi:COC(=O)CC1CC1]] → cyclopropylacetic acid에서 얻는다\n· [[smi:COc1ccc([N+](=O)[O-])cc1]] → p-nitrophenol에서 얻는다\n핵심: CH₂N₂는 카복실산의 H⁺를 받아 CH₃N₂⁺가 된 뒤 메틸기를 내준다\n(교재 224-225쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 18,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 한계] 주로 생기는 것은?\n[[rxn:O=C(O)c1ccc(CO)cc1>>?|CH₂N₂|산은 넣지 않음]]",
+   "choices": [
+    "[[smi:COCc1ccc(C(=O)OC)cc1]]",
+    "[[smi:CC(=O)c1ccc(CO)cc1]]",
+    "[[smi:COC(=O)c1ccc(CO)cc1]]",
+    "[[smi:COCc1ccc(C(=O)O)cc1]]"
+   ],
+   "answer": "[[smi:COC(=O)c1ccc(CO)cc1]]",
+   "explanation": "카복실산만 CH₂N₂에 H⁺를 줄 만큼 산성이다. 알코올까지 메틸화하려면 HBF₄나 BF₃–Et₂O를 넣는다\n· [[smi:COCc1ccc(C(=O)O)cc1]] → 알코올이 카복실산보다 먼저 반응한다고 봄\n· [[smi:COCc1ccc(C(=O)OC)cc1]] → 알코올도 산 없이 메틸화된다고 봄\n· [[smi:CC(=O)c1ccc(CO)cc1]] → 메틸기가 C=O 탄소에 붙는다고 봄\n핵심: 보통 알코올을 CH₂N₂로 메틸화하려면 HBF₄나 BF₃–Et₂O를 함께 넣는다\n(교재 224-225쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 19,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 한계] Bromobenzene이 SN2로 반응할 수 없는 까닭은?",
+   "choices": [
+    "친핵체가 고리의 H와 수소 결합을 한다",
+    "Br⁻가 벤젠 고리에서는 센 염기가 된다",
+    "C–Br의 뒤쪽이 벤젠 고리에 막혀 있다",
+    "일차 탄소라서 양이온이 생기지 않는다"
+   ],
+   "answer": "C–Br의 뒤쪽이 벤젠 고리에 막혀 있다",
+   "explanation": "뒤쪽 공격을 하려면 고리의 안쪽에서 들어와야 한다\n· Br⁻가 벤젠 고리에서는 센 염기가 된다 → 떠난 뒤의 Br⁻는 어디서나 약한 염기라는 것을 놓침\n· 친핵체가 고리의 H와 수소 결합을 한다 → 고리의 H가 산소를 붙잡는다고 봄\n· 일차 탄소라서 양이온이 생기지 않는다 → SN1의 조건과 혼동하고 탄소의 종류도 잘못 봄\n(교재에 없음)"
+  },
+  {
+   "id": 20,
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 한계] HO(CH₂)₄OTs에 염기를 넣을 때, 분자끼리 이어지는 반응을 줄이고 고리를 더 얻으려면?",
+   "choices": [
+    "염기 대신 산 촉매를 넣는다",
+    "TsO⁻를 많이 넣어 둔다",
+    "출발물을 진하게 해서 반응시킨다",
+    "출발물을 묽게 해서 반응시킨다"
+   ],
+   "answer": "출발물을 묽게 해서 반응시킨다",
+   "explanation": "고리 닫힘은 한 분자 안의 일이라 농도와 상관이 적다. 묽게 하면 분자끼리 만나는 일만 줄어든다\n· 출발물을 진하게 해서 반응시킨다 → 진할수록 다른 분자와 더 자주 만난다\n· 염기 대신 산 촉매를 넣는다 → 산소 음이온이 생기지 않는다\n· TsO⁻를 많이 넣어 둔다 → 떠난 이온을 더 넣으면 고리가 닫힌다고 봄\n핵심: OH와 이탈기가 한 분자에 있으면 염기를 넣어 고리 ether를 만들 수 있다\n(교재에 없음)"
+  }
+ ]
+}
