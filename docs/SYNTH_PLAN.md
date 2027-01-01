@@ -1,6 +1,6 @@
 # 의약품합성학Ⅰ — study + deck plan (2027-1, 중간·기말 전체)
 
-> Plan only (2027-01-01). **No building until the user approves**, per `QUIZ_PLANNING_METHOD.md` 0.
+> Approved 2027-01-01 for **chapter 4 only** (T1–T10). Running rules: `~/study/system/auto/합성학_4장/자동진행.md`; where they differ from §5 below, that file wins (finer steps a–i).
 > Method: `~/study/system/method/의약품합성.md` (per theme B 원리 → C 훑기 → C 축 암기).
 > Scope: `~/study/system/syllabi/시험범위_3학년1학기.md` — 중간 4장 → 2장, 기말 3장 → 6장 → 9장. Our book = 2013 ed., syllabus = 2024 ed.; match by chapter name, never by page.
 
@@ -94,7 +94,7 @@ Everything below comes from **one data file per theme**, `~/study/quiz/tools/syn
 | G2 화학 | round, 앞 답을 덮고 다시 풂 | 두 번째 풀이와 일치; 다르면 책·외부 근거로 판정하고 출처 기록 |
 | G3 눈 | round, 완성 PNG를 연다 | 겹침 없음, 화살표가 고립전자쌍/결합에서 시작해 맞는 원자에서 끝남, 글자 읽힘 |
 | G4 덱 | script | `check_decks.py` ✅ · `smicheck.py` bad 0 · 정답 노출 0 · 보기 중복 0 · 복수정답 0 |
-| G5 사람 | user | 테마 1개(T2)를 먼저 승인한 뒤 나머지 제작 |
+| G5 사람 | user | T2를 시범으로 먼저 내고 알림. 의견은 데이터·생성기에 반영해 전부 다시 만듦 |
 - G1은 계산(원자·전하·연결)만 증명한다. 실제로 그 길로 가는지는 G0·G2가 본다.
 - 교재에 없는 추론은 `교재에 없음`으로 표시한다 (생약 ⓘ와 같은 규칙).
 - 오류를 나중에 찾으면 데이터 파일을 고치고 전부 다시 만든다. 낱개 수정 금지 (교훈 L10).
@@ -132,10 +132,8 @@ Before T1: **0단계**
 - 그림은 유기반응 메커니즘 방식 그대로 + `입체:` 줄.
 - 교재 2013년판 기준. 2024년판 차례를 구하면 빠진 절을 비교해 보충.
 
-## 7. Open questions for the user
-1. 족보를 구할 수 있나? (유형 전체가 여기 달림)
-2. 종이에 그리기 연습을 어느 정도로? (문제지 PDF 인쇄 vs 앱 selfcheck)
-3. 9장 그림 자르기를 먼저 돌릴까, 중간 범위부터 시작하고 기말 전에 할까?
+## 7. Answered by the user (2027-01-01)
+1. 족보: none for now. 2. Drawing practice: as in 유기반응메커니즘 (app selfcheck decks + 문제지/정답지 PDF). 3. Midterm range first, one chapter at a time; 9장 figure cutting waits until the final range.
 
 ## Progress
-- [ ] plan approved · [ ] 0-1 · [ ] 0-2 · [ ] 0-3 · [ ] 0-4 T2 시범 승인 · [ ] T1 … T31
+- [x] plan approved (4장만) · [ ] 0-1 · [ ] 0-2 · [ ] 0-3 · [ ] 0-4 T2 시범 승인 · [ ] T1 … T31
