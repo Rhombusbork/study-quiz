@@ -80,6 +80,8 @@ def draw_mol(d, tint=True):
     maps = {a.GetAtomMapNum(): a.GetIdx() for a in m.GetAtoms() if a.GetAtomMapNum()}
     for a in m.GetAtoms():
         a.SetAtomMapNum(0)
+        if a.GetAtomicNum() == 0:
+            a.SetProp("_displayLabel", "R")
     rdDepictor.SetPreferCoordGen(m.GetNumAtoms() > 2)
     AllChem.Compute2DCoords(m)
     conf = m.GetConformer()
@@ -134,18 +136,21 @@ def _free(ink, p, r=5):
 
 
 def _ports(ink, xy, ref):
-    """화살표가 닿을 수 있는 자리 [(점, 바깥 방향)]: 원자 둘레 빈 곳, 결합은 가운데 양옆."""
+    """화살표가 닿을 수 있는 자리 [(점, 바깥 방향, 벌점)]: 원자 둘레 빈 곳, 결합은 가운데 양옆.
+    벌점 = 원자에서 먼 만큼. 다른 원자에 더 가까운 자리는 어느 원자를 가리키는지 헷갈리므로 뺀다."""
     if isinstance(ref, tuple):
         a, b = xy[ref[0]], xy[ref[1]]
         u = (b - a) / (np.linalg.norm(b - a) or 1)
         nrm = np.array([-u[1], u[0]])
-        return [((a + b) / 2 + s * 8 * nrm, s * nrm) for s in (1, -1)]
+        return [((a + b) / 2 + s * 8 * nrm, s * nrm, 0) for s in (1, -1)]
     out = []
     for k in range(24):
         u = _unit(k * math.pi / 12)
         for r in range(20, 52, 3):               # 글자 밖으로 나갈 때까지 바깥으로
+            p = xy[ref] + u * (r + 6)
             if _free(ink, xy[ref] + u * r):
-                out.append((xy[ref] + u * (r + 6), u))
+                if all(np.linalg.norm(p - q) > 1.3 * (r + 6) for k2, q in xy.items() if k2 != ref):
+                    out.append((p, u, 5 * (r - 20)))
                 break
     assert out, f"원자 {ref} 둘레에 화살표 자리가 없음"
     return out
@@ -155,8 +160,8 @@ def route(ink, xy, src, dst, used):
     """잉크(원자·결합·앞 화살표)를 가장 적게 지나는 곡선."""
     h, w = ink.shape
     best = None
-    for p0, d0 in _ports(ink, xy, src):
-        for p1, d1 in _ports(ink, xy, dst):
+    for p0, d0, far0 in _ports(ink, xy, src):
+        for p1, d1, far1 in _ports(ink, xy, dst):
             L = float(np.linalg.norm(p1 - p0))
             for k in (0.35, 0.6, 0.9, 1.3, 1.8):
                 reach = max(k * L, 34 * (1 + k))
@@ -170,7 +175,7 @@ def route(ink, xy, src, dst, used):
                 v = np.diff(P, axis=0)
                 ang = np.abs(np.diff(np.unwrap(np.arctan2(v[:, 1], v[:, 0]))))
                 sharp = (ang / (np.hypot(*v.T)[1:] + 0.3)).max()      # 가장 급한 굽이 (1/반지름)
-                cost = 12 * hit + 0.25 * arc + 9 * ang.sum() + 3 * max(0, 84 - arc) + 400 * max(0, sharp - 0.05)
+                cost = far0 + 2 * far1 + 12 * hit + 0.25 * arc + 9 * ang.sum() + 3 * max(0, 84 - arc) + 400 * max(0, sharp - 0.05)
                 if best is None or cost < best[0]:
                     best = (cost, P, int(hit))
     assert best, f"화살표 {src}→{dst} 길 없음"
@@ -277,6 +282,7 @@ def row(title, bar, left, right, over, under=(), arrows=(), caps=(), tint=True, 
             text(dr, x + 28, y + 3, ROLES[r], F_SM, GRAY)
             x += 50 + tlen(ROLES[r], F_SM)
         y += 36
+    im.info["body"] = y                          # 밑줄 설명이 시작되는 높이
     if lines:
         dr.line([(20, y + 4), (W - 20, y + 4)], fill=(210, 210, 210), width=2)
         for i, (t, c) in enumerate(lines):
@@ -285,7 +291,7 @@ def row(title, bar, left, right, over, under=(), arrows=(), caps=(), tint=True, 
 
 
 def pictures(m):
-    """메커니즘 하나 → {파일 꼬리: 그림}. q 문제, b1.. 빈칸, s1.. 해설."""
+    """메커니즘 하나 → {파일 꼬리: 그림}. q 문제, b1.. 빈칸, s1.. 해설, a1.. 밑줄 설명을 뺀 해설(앱용: 폰에서는 그림 속 글이 작다)."""
     n = len(m["steps"])
     plain = lambda ds: [dict(d, label="", roles={}) for d in ds]
     s0 = m["steps"][0]
@@ -298,8 +304,9 @@ def pictures(m):
         caps = [(pre + s[f], c) for f, pre, c in LINES if s[f]]
         if m["source"]:
             caps.append((m["source"], GRAY))
-        out[f"s{k}"] = row(f"{k}단계 / {n}  {s['title']}", BAR, s["left"], s["right"], [s["kind"]], [s["under"]],
-                           s["arrows"], caps, legend=True)
+        im = out[f"s{k}"] = row(f"{k}단계 / {n}  {s['title']}", BAR, s["left"], s["right"], [s["kind"]], [s["under"]],
+                                s["arrows"], caps, legend=True)
+        out[f"a{k}"] = im.crop((0, 0, im.width, im.info["body"]))
     return out
 
 

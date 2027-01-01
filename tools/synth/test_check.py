@@ -122,15 +122,16 @@ b8["steps"][0]["left"][1]["roles"] = {2: "e", 7: "lg"}
 fill = iter((b6, b8))
 BAD = [(n, m or next(fill), w) for n, m, w in BAD]
 
-fail = 0
-for n, m in GOOD.items():
-    e = check_mech(m)
-    fail += bool(e)
-    print("✅" if not e else "❌", "옳은 것:", n, *e)
-for n, m, want in BAD:
-    e = check_mech(m)
-    ok = any(want in x for x in e)
-    fail += not ok
-    print("✅" if ok else "❌", "틀린 것:", n, "→", e[0] if e else "못 잡음")
-print(f"\n{'통과' if not fail else '실패'}: 옳은 {len(GOOD)}개 · 틀린 {len(BAD)}개 중 어긋난 것 {fail}개")
-sys.exit(bool(fail))
+if __name__ == "__main__":
+    fail = 0
+    for n, m in GOOD.items():
+        e = check_mech(m)
+        fail += bool(e)
+        print("✅" if not e else "❌", "옳은 것:", n, *e)
+    for n, m, want in BAD:
+        e = check_mech(m)
+        ok = any(want in x for x in e)
+        fail += not ok
+        print("✅" if ok else "❌", "틀린 것:", n, "→", e[0] if e else "못 잡음")
+    print(f"\n{'통과' if not fail else '실패'}: 옳은 {len(GOOD)}개 · 틀린 {len(BAD)}개 중 어긋난 것 {fail}개")
+    sys.exit(bool(fail))

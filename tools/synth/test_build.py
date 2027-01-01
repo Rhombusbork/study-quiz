@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""build.py·map.py·pdf.py 시험: 장난감 테마를 임시 폴더에 만들어 앱 검사기를 돌리고, 일부러 틀린 문항은 모두 잡히는가.
+
+~/study/.tools/venv/bin/python tools/synth/test_build.py [남길 폴더]   (폴더를 주면 결과를 그 안에 남긴다)
+"""
+import copy, json, shutil, sys, tempfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build as B  # noqa: E402
+from schema import cell, concept, fact, load, rxn, table  # noqa: E402
+from test_check import GOOD  # noqa: E402
+
+R = ["C", "CC", "CCC", "CCCC", "CC(C)C", "c1ccccc1C", "C1CCCCC1C", "C=CC", "CC(C)CC", "CCCCC", "COCC"]   # 끝 탄소에 치환기
+
+
+def toy():
+    fs = []
+    for i, r in enumerate(R):
+        s = lambda x: f"[[smi:{r}{x}]]"
+        fs.append(fact(f"a{i}", "①", f"생성물은?\n[[rxn:{r}O>>?|PBr₃]]", s("Br"),
+                       [(s("Cl"), "할로젠을 잘못 봄"), (s("OC"), "에터로 착각"), (s("I"), "아이오딘화와 혼동")], "OH가 Br로 바뀐다",
+                       page="999", concept="c0" if i == 0 else ""))
+        fs.append(fact(f"b{i}", "①", f"이 변환의 시약은? (보기 {i})\n[[rxn:{r}O>>{r}Cl|?]]", "SOCl₂",
+                       [("PBr₃", "Br가 들어간다"), ("NaCl", "OH는 못 떠난다"), (f"시약 {i}", "장난감 오답")], "OH를 떠나기 쉽게 바꾼다", page="999"))
+    cs = [concept(f"c{i}", f"옳은 문장 {i}번이다", f"틀린 문장 {i}번이다", f"까닭 {i}", "999") for i in range(8)]
+    rx = [rxn("x1", "999", "CCO", "HBr", "CCBr"), rxn("x2", "999", "CCO", "PBr₃", "CCBr"),
+          rxn("x3", "999", "CCO", "TsCl", "CCOS(C)(=O)=O"), rxn("x4", "999", "CCO", "?", "CCI", warn="흐림")]
+    return dict(id="T99", name="장난감", section="0.0", pages="999", reactions=rx, left_out=[], concepts=cs, facts=fs,
+                mechanisms=[load("_sample")["mechanisms"][0], dict(GOOD["SN1 t-BuOH + HBr"], title="3차 알코올 + HBr")],
+                nodes={"알코올": "*O", "브로민화 알킬": "*Br", "설폰산 에스터": "*OS(*)(=O)=O"},
+                cells=[cell("알코올", "브로민화 알킬", "할로젠화 수소", "HBr", ["x1"], "3차는 SN1, 1차는 SN2"),
+                       cell("알코올", "브로민화 알킬", "인 시약", "PBr₃", ["x2"], "SN2라 입체가 반전된다"),
+                       cell("알코올", "설폰산 에스터", "설폰일 염화물", "TsCl, 피리딘", ["x3"], "C–O 결합은 그대로라 입체 유지")],
+                compare=[table("비교", ["시약", "입체"], [["HBr", "섞임"], ["PBr₃", "반전"]])])
+
+
+def f0(**kw):
+    def go(t):
+        t["facts"][0].update(kw)
+    return go
+
+
+W = lambda *s: [(x, "오해") for x in s]
+BAD = {  # 이름: (고치는 법, 오류 글에 있어야 하는 말)
+    "깨진 SMILES": (f0(answer="[[smi:C(C]]"), "SMILES 오류"),
+    "같은 구조 보기 둘": (f0(wrong=W("[[smi:BrC]]", "[[smi:CCl]]", "[[smi:CI]]")), "같은 보기"),
+    "입체 표시 빠진 오답": (f0(answer="[[smi:C[C@H](Br)CC]]", wrong=W("[[smi:CC(Br)CC]]", "[[smi:CCl]]", "[[smi:CI]]")), "정답이 둘"),
+    "질문에 정답(글)": (f0(ask="PBr₃ 은 어떤 시약인가?", answer="PBr₃", wrong=W("HBr", "HCl", "HI")), "정답이 드러난다"),
+    "질문에 정답(구조)": (f0(ask="[[rxn:CO>>CBr]] 생성물은?"), "정답이 드러난다"),
+    "정답만 길다": (f0(ask="왜?", answer="아주 길고 자세하게 쓴 정답이라 눈에 띈다", wrong=W("가", "나", "다")), "정답만 길다"),
+    "오해 안 적음": (f0(wrong=[("[[smi:CCl]]", ""), ("[[smi:CF]]", "ㄱ"), ("[[smi:CI]]", "ㄴ")]), "노리는 오해"),
+    "오답 두 개": (f0(wrong=W("[[smi:CCl]]", "[[smi:CI]]")), "오답이 2개"),
+    "쪽 없음": (f0(page=""), "쪽"),
+    "오답 묶음 재사용": (lambda t: t["facts"][1].update(wrong=t["facts"][3]["wrong"]), "똑같다"),
+    "같은 개념 오답 겹침": (lambda t: t["facts"][2].update(concept="c0", wrong=t["facts"][0]["wrong"][:2] + W("[[smi:CCF]]")), "절반"),
+    "없는 개념": (f0(concept="zz"), "개념 zz"),
+    "없는 축": (f0(axis="⑨"), "축"),
+    "금지 글자": (f0(why="**굵게**"), "쓰지 않는 글자"),
+    "지도에 빠진 반응": (lambda t: t["cells"].pop(), "0칸"),
+    "지도에 두 번": (lambda t: t["cells"][0]["reactions"].append("x2"), "2칸"),
+    "지도에 확인 안 된 반응": (lambda t: t["cells"][0]["reactions"].append("x4"), "확인 안 된"),
+    "확인 안 된 반응으로 문항": (f0(reaction="x4"), "확인 안 된"),
+    "비교표 칸 수": (lambda t: t["compare"][0]["rows"].append(["하나"]), "칸 수"),
+    "메커니즘 화살표 빠짐": (lambda t: t["mechanisms"][0]["steps"][0]["arrows"].pop(), "1단계"),
+}
+
+
+def main():
+    fail = 0
+    for name, (change, word) in BAD.items():
+        t = copy.deepcopy(toy())
+        change(t)
+        errs = B.errors(t)
+        ok = any(word in e for e in errs)
+        fail += not ok
+        print("✅" if ok else "❌", "잡음:", name, "" if ok else errs)
+
+    root = Path(sys.argv[1] if len(sys.argv) > 1 else tempfile.mkdtemp())
+    repo = B.HERE.parents[1]
+    (root / "decks").mkdir(parents=True, exist_ok=True)
+    (root / "decks/index.json").write_text('{"decks": [], "pinned": []}')
+    t, ids = toy(), root / "ids.json"
+    done, real = {}, B.mech.pictures             # 두 번째 만들기는 번호만 보므로 같은 그림을 다시 그리지 않는다
+    def once(m):
+        if m["id"] not in done:
+            done[m["id"]] = real(m)
+        return done[m["id"]]
+    B.mech.pictures = once
+    errs = B.errors(t)
+    assert not errs, errs
+    made = B.build(t, root, root / "T99_장난감", ids, "## 원리\n\n장난감 글.")
+    B.report(made, root)
+    read = lambda: {(p, q["id"]): q["question"] + str(q["answer"]) for p in made for q in json.loads((root / "decks" / p).read_text())["questions"]}
+    before = read()
+    ok = B.verify(root, made)
+
+    # 문항 하나를 지우고 하나를 맨 앞에 넣어 다시 만들어도 남은 문항의 번호가 그대로인가
+    gone = t["facts"].pop(3)
+    t["facts"].insert(0, dict(gone, id="new", ask="새 문항?\n[[rxn:CCCCCCO>>CCCCCCCl|?]]"))
+    made = B.build(t, root, root / "T99_장난감", ids)
+    after = read()
+    keep = {v: k for k, v in after.items()}
+    moved = [v for k, v in before.items() if v in keep and keep[v] != k]
+    dead = [k for k, v in before.items() if v not in keep and k in after]
+    print("✅" if not moved and not dead else "❌", f"다시 만들기: 번호가 바뀐 문항 {len(moved)}, 지운 번호를 다시 쓴 것 {len(dead)}")
+    ok &= not moved and not dead and B.verify(root, made)
+    print("덱:", *made)
+    if len(sys.argv) < 2:
+        shutil.rmtree(root)
+    else:
+        for d in ("js", "css", "index.html"):
+            if not (root / d).exists():
+                (root / d).symlink_to(repo / d)
+    print("❌ 실패" if fail or not ok else "✅ 전부 통과")
+    sys.exit(bool(fail or not ok))
+
+
+if __name__ == "__main__":
+    main()

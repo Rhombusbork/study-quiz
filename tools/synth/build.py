@@ -1,0 +1,309 @@
+#!/usr/bin/env python3
+"""테마 데이터 하나 → 퀴즈 덱(회전별 20문항) · 그리기 덱 · 지도 · 공부 기록 · 문제지/정답지 PDF.
+
+~/study/.tools/venv/bin/python tools/synth/build.py T02 [--sheet 폴더]
+검사(check.py G1, map.check, 아래 check_items)에서 하나라도 걸리면 아무것도 쓰지 않는다.
+회전: 1 각인 ①② → 2 구별 ③⑥⑦ → 3 적용 ④⑤. 문항 id 는 tools/synth/ids/<테마>.json 에 남겨,
+데이터를 고쳐 다시 만들어도 사용자의 풀이 기록이 다른 문항에 붙지 않는다. 지운 문항의 번호는 다시 쓰지 않는다.
+"""
+import argparse, json, random, re, subprocess, sys, zlib
+from pathlib import Path
+
+from rdkit import Chem, RDLogger
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import map as tmap, mech, pdf  # noqa: E402
+from check import check_theme  # noqa: E402
+from schema import AXES, load  # noqa: E402
+
+RDLogger.DisableLog("rdApp.*")
+AXIS = dict(zip(AXES, ("변환", "시약", "조건", "입체", "한계", "헷갈리는 짝", "개념")))
+ROUND = {"①": 1, "②": 1, "③": 2, "⑥": 2, "⑦": 2, "④": 3, "⑤": 3}
+RNAME = {1: "각인", 2: "구별", 3: "적용"}
+SUBJECT, GROUP, SIZE = "의약품합성학", "4장 친핵성 치환", 20
+TAG = re.compile(r"\[\[(smi|rxn):(.+?)\]\](?!\])")
+SHEETS = Path.home() / "study/system/읽기/drug_synthesis"
+
+
+def seed(s):
+    return random.Random(zlib.crc32(s.encode()))
+
+
+def page(p):
+    return p if not p or "교재" in p else f"교재 {p}쪽"
+
+
+# ── 문항 ──
+def concept_items(t):
+    """개념마다 '옳은 것'·'옳지 않은 것' 한 문항씩. 나머지 보기는 다른 개념에서, 되도록 안 겹치게 고른다."""
+    cs, out, seen = t["concepts"], [], []
+    if len(cs) < 5:
+        return out
+    for kind, good, bad, ask in (("T", "true", "false", "옳은 설명은?"), ("F", "false", "true", "옳지 않은 설명은?")):
+        for c in cs:
+            r = seed(f"{t['id']}-{c['id']}{kind}")
+            rest = [x["id"] for x in cs if x is not c]
+            tries = [frozenset(r.sample(rest, 4)) for _ in range(60)]
+            pick = min(tries, key=lambda s: max([len(s & o) for k, o in seen if k == kind] or [0]))
+            seen.append((kind, pick))
+            others = [x for x in cs if x["id"] in pick]
+            # 옳은 것 문제의 오답은 틀린 문장이므로 왜 틀렸는지, 반대 문제의 오답은 옳은 문장이므로 그대로 옳다고 적는다
+            out.append(dict(src=f"{c['id']}{kind}", axis="⑦", ask=ask, answer=c[good],
+                            wrong=[(x[bad], x["why"] if kind == "T" else "옳은 설명") for x in others],
+                            why=c["why"], page=c["page"], key="" if kind == "T" else c["true"], concept=c["id"], auto=True))
+    return out
+
+
+def items(t):
+    keys = {c["id"]: c["true"] for c in t["concepts"]}
+    out = [dict(src=f["id"], axis=f["axis"], ask=f["ask"], answer=f["answer"], wrong=f["wrong"], why=f["why"],
+                page=f["page"], key=keys.get(f["concept"], ""), concept=f["concept"], auto=False) for f in t["facts"]]
+    return sorted(out + concept_items(t), key=lambda q: AXES.index(q["axis"]))
+
+
+def smiles(s):
+    """글 안의 분자들 → 표준 SMILES 목록."""
+    out = []
+    for kind, v in TAG.findall(s):
+        for p in [v] if kind == "smi" else re.split(r">>?|\.", v.split("|")[0]):
+            if p.strip() and p.strip() != "?":
+                m = Chem.MolFromSmiles(p.strip())
+                out.append(Chem.MolToSmiles(m) if m else None)
+    return out
+
+
+def same_key(s):
+    """보기 비교용: 구조는 표준 SMILES, 글은 공백을 뺀 글자."""
+    return (re.sub(r"\s", "", TAG.sub("", s)), tuple(map(str, smiles(s))))
+
+
+def flat_key(s):
+    return (same_key(s)[0], tuple(x and Chem.MolToSmiles(Chem.MolFromSmiles(x), isomericSmiles=False) for x in smiles(s)))
+
+
+def centres(s):
+    return sum(x.count("@") + x.count("/") + x.count("\\") > 0 for x in smiles(s) if x)
+
+
+def check_items(t, qs):
+    out, sets = [], {}
+    ids = {c["id"] for c in t["concepts"]}
+    for q in qs:
+        say = lambda e: out.append(f"{q['src']}: {e}")
+        opts = [q["answer"]] + [w for w, _ in q["wrong"]]
+        texts = [q["ask"], q["why"], *opts, *(m for _, m in q["wrong"])]
+        if None in sum(map(smiles, texts), []):
+            say("SMILES 오류")
+            continue
+        if not 3 <= len(q["wrong"]) <= 4:
+            say(f"오답이 {len(q['wrong'])}개 (3~4개)")
+        if len({same_key(o) for o in opts}) < len(opts):
+            say("같은 보기가 둘 있다")
+        for w in opts[1:]:
+            if smiles(w) and flat_key(w) == flat_key(q["answer"]) and centres(w) != centres(q["answer"]):
+                say(f"입체 표시만 빠진 보기라 정답이 둘일 수 있다: {w}")
+        if not all(m.strip() for _, m in q["wrong"]):
+            say("노리는 오해가 빈 오답")
+        if not q["why"].strip() or not q["page"]:
+            say("까닭이나 쪽(책에 없으면 '교재에 없음')이 비었다")
+        if not q["auto"] and q["concept"] and q["concept"] not in ids:
+            say(f"개념 {q['concept']} 가 없다")
+        ans_smi, ask_smi = smiles(q["answer"]), smiles(q["ask"])
+        plain = TAG.sub("", q["answer"]).strip()
+        if (ans_smi and set(ans_smi) <= set(ask_smi)) or (not ans_smi and len(plain) > 1 and plain in q["ask"]):
+            say("질문에 정답이 드러난다")
+        if not ans_smi:
+            a, w = len(plain), max((len(o) for o in opts[1:]), default=0)
+            if a >= 1.4 * w and a - w >= 8:
+                say(f"정답만 길다 ({a}자, 오답 최대 {w}자)")
+        if any("**" in x or "정련" in x or re.search(r"(^|\s)(너는|네가|너의)\s", x) for x in texts):
+            say("쓰지 않는 글자(**, 정련, 너)")
+        ws = frozenset(same_key(w) for w, _ in q["wrong"])
+        for o, (oc, os_) in sets.items():
+            if ws == os_:
+                say(f"오답 묶음이 {o} 와 똑같다")
+            elif not q["auto"] and q["concept"] and q["concept"] == oc and len(ws & os_) > len(ws) / 2:
+                say(f"같은 개념의 {o} 와 오답이 절반 넘게 겹친다")
+        sets[q["src"]] = (q["concept"], ws)
+    return out
+
+
+def question(t, q, qid):
+    opts = [w for w, _ in q["wrong"]]
+    r = seed(f"{t['id']}-{q['src']}")
+    r.shuffle(opts)
+    opts.insert(r.randrange(len(opts) + 1), q["answer"])
+    exp = [q["why"]] + [f"· {w} → {m}" for w, m in q["wrong"]]
+    if q["key"]:
+        exp.append(f"핵심: {q['key']}")
+    exp.append(f"({page(q['page'])})")
+    return dict(id=qid, question=f"[{t['name']} · {AXIS[q['axis']]}] {q['ask']}", choices=opts, answer=q["answer"],
+                explanation="\n".join(exp))
+
+
+def place(ids, rnd, srcs):
+    """{덱 번호: [(src, id)]}. 이미 있던 문항은 제자리, 새 문항은 자리가 남은 덱부터."""
+    old = ids.setdefault(str(rnd), {})
+    decks = {}
+    for s in srcs:
+        if s in old:
+            decks.setdefault(old[s][0], []).append(s)
+    for s in srcs:
+        if s not in old:
+            d = next(n for n in range(1, 999) if len(decks.get(n, [])) < SIZE)
+            old[s] = [d, max([i for n, i in old.values() if n == d] or [0]) + 1]
+            decks.setdefault(d, []).append(s)
+    return {d: sorted(decks[d], key=srcs.index) for d in sorted(decks)}
+
+
+def draw_deck(t, img):
+    """그리기 덱: 문제 그림 → 종이에 그림 → 해설. 힌트 = 빈칸 그림."""
+    pic = lambda m, tail, alt: f"[[img:{img}/{m['id']}_{tail}.webp|{alt}]]"
+    qs = []
+    for m in t["mechanisms"]:
+        n = range(1, len(m["steps"]) + 1)
+        qs.append(dict(type="selfcheck",
+                       question=f"[{t['name']} · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n{pic(m, 'q', m['title'])}",
+                       hint="화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n" + "\n".join(pic(m, f"b{k}", f"{k}단계 빈칸") for k in n),
+                       hintLabel="💡 막히면 빈칸 그림 보기 (H)",
+                       answer="\n".join(pic(m, f"a{k}", f"{k}단계 해설") for k in n),
+                       # 앱은 정답 칸의 줄바꿈을 합치므로 글은 설명 칸에 (그림 속 글은 폰에서 작다)
+                       explanation="\n".join([*(line for k, s in zip(n, m["steps"]) for line in
+                                                [f"{k}단계. {s['title']}", *(f"· {pre}{s[f]}" for f, pre, _ in mech.LINES if s[f])]),
+                                              *([m["source"]] if m["source"] else [])])))
+    return qs
+
+
+def sheet(t, folder, pics, principle):
+    """공부 기록 md: 원리 → 지도 → 비교표 → 메커니즘 해설."""
+    out = [f"# {t['id']} {t['name']}", "", f"교재 {t['section']}절 · {t['pages']}쪽", ""]
+    if principle:
+        out += [principle.strip(), ""]
+    if t.get("cells"):
+        out += ["## 지도", "", "![지도](그림/지도.png)", ""]
+    for c in t.get("compare", []):
+        out += [f"## {c['title']}", "", "| " + " | ".join(c["cols"]) + " |", "|" + "---|" * len(c["cols"])]
+        out += ["| " + " | ".join(r) + " |" for r in c["rows"]] + [""]
+    if pics:
+        out += ["## 메커니즘", ""]
+    for m in t["mechanisms"]:
+        out += [f"### {m['title']}", ""]
+        out += [f"![{k}단계](그림/{m['id']}_s{k}.png)\n" for k in range(1, len(m["steps"]) + 1)]
+    (folder / f"{folder.name}.md").write_text("\n".join(out).rstrip() + "\n", encoding="utf-8")
+
+
+def dump(path, d, indent):
+    path.write_text(json.dumps(d, ensure_ascii=False, indent=indent) + "\n", encoding="utf-8")
+
+
+def errors(t):
+    bad_len = [f"비교표 {c['title']}: 칸 수가 다른 줄" for c in t.get("compare", []) if any(len(r) != len(c["cols"]) for r in c["rows"])]
+    bad_axis = [f"{f['id']}: 없는 축 {f['axis']}" for f in t["facts"] if f["axis"] not in ROUND]
+    return bad_axis or check_theme(t) + tmap.check(t) + bad_len + check_items(t, items(t))
+
+
+def build(t, root, folder, ids_path, principle=""):
+    """검사를 통과한 테마를 쓴다 → 만든 덱 경로들."""
+    root, folder = Path(root), Path(folder)
+    decks = root / "decks"
+    img = f"drugsynth/images/{t['id']}"
+    (decks / img).mkdir(parents=True, exist_ok=True)
+    (folder / "그림").mkdir(parents=True, exist_ok=True)
+    for old in [*(decks / img).glob("*.webp"), *(folder / "그림").glob("*.png")]:
+        old.unlink()
+    pics = {}
+    for m in t["mechanisms"]:
+        pics[m["id"]] = mech.pictures(m)
+        for tail, im in pics[m["id"]].items():
+            if tail[0] != "s":
+                im.save(decks / img / f"{m['id']}_{tail}.webp", quality=88, method=6)
+            if tail[0] == "s":
+                im.save(folder / "그림" / f"{m['id']}_{tail}.png")
+    if t.get("cells"):
+        tmap.draw(t).save(folder / "그림" / "지도.png")
+    if pics:
+        pdf.make([(t, pics)], folder / f"{t['id']}_문제지.pdf", folder / f"{t['id']}_정답지.pdf", f"{t['id']} {t['name']}")
+    sheet(t, folder, pics, principle)
+
+    ids = json.loads(ids_path.read_text(encoding="utf-8")) if ids_path.exists() else {}
+    qs = {q["src"]: q for q in items(t)}
+    made, pre = [], f"drugsynth-{t['id']}"
+
+    def put(tail, title, questions):
+        d = dict(deckId=f"{pre}-{tail}", subject=SUBJECT, group=GROUP, title=title, questions=questions)
+        made.append(f"drugsynth/{t['id']}-{tail}.json")
+        dump(decks / made[-1], d, 1)
+
+    if t["mechanisms"]:
+        place_ = place(ids, "draw", [m["id"] for m in t["mechanisms"]])
+        draws = dict(zip([m["id"] for m in t["mechanisms"]], draw_deck(t, img)))
+        for d, srcs in place_.items():
+            put(f"draw-{d}", f"{t['id']} {t['name']} · 메커니즘 그리기" + (f" {d}" if len(place_) > 1 else ""),
+                [dict(id=ids["draw"][s][1], **draws[s]) for s in srcs])
+    for rnd in RNAME:
+        srcs = [s for s, q in qs.items() if ROUND[q["axis"]] == rnd]
+        for d, part in place(ids, rnd, srcs).items():
+            put(f"r{rnd}-{d}", f"{t['id']} {t['name']} · {rnd}회전 {RNAME[rnd]} {d}",
+                [question(t, qs[s], ids[str(rnd)][s][1]) for s in part])
+            if len(part) < SIZE:
+                print(f"  알림: {rnd}회전 {d}번 덱이 {len(part)}문항 (목표 {SIZE})")
+    ids_path.parent.mkdir(exist_ok=True)
+    dump(ids_path, ids, 1)
+
+    for f in (decks / "drugsynth").glob(f"{t['id']}-*.json"):     # 더는 안 나오는 덱
+        if f"drugsynth/{f.name}" not in made:
+            f.unlink()
+    index = json.loads((decks / "index.json").read_text(encoding="utf-8"))
+    mine = f"drugsynth/{t['id']}-"
+    at = next((i for i, p in enumerate(index["decks"]) if p.startswith(mine)), len(index["decks"]))
+    rest = [p for p in index["decks"] if not p.startswith(mine)]
+    index["decks"] = rest[:at] + made + rest[at:]
+    dump(decks / "index.json", index, 2)
+    return made
+
+
+def verify(root, made):
+    """덱을 쓴 뒤 앱 쪽 검사기 두 개를 돌린다."""
+    a = subprocess.run([sys.executable, str(HERE.parents[1] / ".github/scripts/check_decks.py")], cwd=root, capture_output=True, text=True)
+    b = subprocess.run([sys.executable, str(Path.home() / "study/.tools/smicheck.py"), *(str(Path(root) / "decks" / p) for p in made)],
+                       capture_output=True, text=True)
+    print((a.stdout + a.stderr).strip(), "\nsmicheck", (b.stdout + b.stderr).strip())
+    return a.returncode == 0 and b.stdout.strip() == "bad 0"
+
+
+def report(made, root):
+    """정답이 가장 긴 비율·정답 자리 쏠림: 사람이 볼 숫자."""
+    longest = total = 0
+    pos = {}
+    for p in made:
+        for q in json.loads((Path(root) / "decks" / p).read_text(encoding="utf-8"))["questions"]:
+            if "choices" in q and not TAG.search(q["answer"]):
+                total += 1
+                longest += len(q["answer"]) > max(len(c) for c in q["choices"] if c != q["answer"])
+            if "choices" in q:
+                k = q["choices"].index(q["answer"]) + 1
+                pos[k] = pos.get(k, 0) + 1
+    print(f"정답이 가장 긴 문항 {longest}/{total} · 정답 자리 {dict(sorted(pos.items()))}")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("theme")
+    ap.add_argument("--sheet", type=Path, help="공부 기록 폴더 (기본 읽기/drug_synthesis/<테마 파일 이름>)")
+    a = ap.parse_args()
+    t = load(a.theme)
+    errs = errors(t)
+    if errs:
+        sys.exit("❌ 만들지 않음\n  - " + "\n  - ".join(errs))
+    src = next((HERE / "themes").glob(f"{a.theme}*.py"))
+    md = src.with_suffix(".md")
+    root = HERE.parents[1]
+    made = build(t, root, a.sheet or SHEETS / src.stem, HERE / "ids" / f"{t['id']}.json",
+                 md.read_text(encoding="utf-8") if md.exists() else "")
+    report(made, root)
+    sys.exit(not verify(root, made))
+
+
+if __name__ == "__main__":
+    main()

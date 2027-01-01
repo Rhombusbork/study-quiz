@@ -6,7 +6,11 @@
   left_out   [(그림 파일, 뺀 까닭)]
   mechanisms [mech(...)]     메커니즘 하나 = step(...) 여러 개, 한 단계에 사건 하나
   concepts   [concept(...)]  옳은 문장 / 틀린 문장 / 까닭
-  facts      [fact(...)]     축 ①~⑦ 문항 재료. 오답마다 그 보기가 노리는 오해를 적는다
+  facts      [fact(...)]     축 ①~⑦ 문항 재료. 오답마다 그 보기가 노리는 오해를 적는다 (축 ⑦은 concepts 로도 만들어진다)
+  cells      [cell(...)]     훑기 지도의 칸 (무엇 → 무엇, 어느 방법). warn 없는 반응은 정확히 한 칸에 들어간다
+  nodes      {이름: SMILES}  지도에 그릴 작용기 구조. R 은 * 로 쓴다 ("*O"). 없으면 이름만 나온다
+  compare    [table(...)]    같은 변환을 하는 시약 비교표
+원리 글은 같은 이름의 themes/T<nn>_<이름>.md (build.py 가 공부 기록 맨 앞에 넣는다).
 
 원자 번호: 화살표·색은 SMILES 의 지도 번호([C:2])로 가리킨다. 한 단계 안에서 번호는 겹치지 않고,
 같은 원자는 양쪽(left/right)과 다음 단계에서도 같은 번호를 쓴다. 옮겨지는 H 는 [H:5] 로 드러내 쓴다.
@@ -57,9 +61,19 @@ def concept(id, true, false, why, page=""):
     return dict(id=id, true=true, false=false, why=why, page=page)
 
 
-def fact(id, axis, ask, answer, wrong, why, page="", reaction=""):
-    """wrong = [(보기, 노리는 오해), ...]"""
-    return dict(id=id, axis=axis, ask=ask, answer=answer, wrong=wrong, why=why, page=page, reaction=reaction)
+def fact(id, axis, ask, answer, wrong, why, page="", reaction="", concept=""):
+    """wrong = [(보기, 노리는 오해), ...] 3~4개. concept = 개념 id (해설 끝에 '핵심:' 문장으로 붙는다)."""
+    return dict(id=id, axis=axis, ask=ask, answer=answer, wrong=wrong, why=why, page=page, reaction=reaction,
+                concept=concept)
+
+
+def cell(start, product, family, reagents, reactions, key=""):
+    """지도 한 칸. start/product = 작용기 이름, family = 방법 계열, key = 한 줄 특징(입체·한계)."""
+    return dict(start=start, product=product, family=family, reagents=reagents, reactions=list(reactions), key=key)
+
+
+def table(title, cols, rows):
+    return dict(title=title, cols=cols, rows=rows)
 
 
 def load(name):
