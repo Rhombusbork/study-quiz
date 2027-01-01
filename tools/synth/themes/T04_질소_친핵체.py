@@ -589,13 +589,13 @@ concepts = [
 
 facts = [
     # ── ① 변환 ──
-    fact("a01", "①", made("r04"), S(RX["r04"]["product"]), pics(
-        ("ClCCOCCN1CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1", "이탈기인 Cl이 아니라 OH 쪽 탄소가 공격받는다고 봄"),
-        ("OCCOCCOc1ccc(C(c2ccccc2)N2CCNCC2)cc1", "고리에 붙은 Cl이 치환된다고 봄"),
-        ("OCCOCC[N+]1(CCOCCO)CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1", "질소 둘이 모두 알킬화된다고 봄"),
+    fact("a01", "①", made("r04"), S("O(CCO)CCN1CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1"), pics(
+        ("O(CCCl)CCN1CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1", "이탈기인 Cl이 아니라 OH 쪽 탄소가 공격받는다고 봄"),
+        ("C(OCCO)COc1ccc(C(c2ccccc2)N2CCNCC2)cc1", "고리에 붙은 Cl이 치환된다고 봄"),
+        ("O(CCO)CC[N+]1(CCN(C(c2ccc(cc2)Cl)c2ccccc2)CC1)CCOCCO", "질소 둘이 모두 알킬화된다고 봄"),
         ("CC[N+](CC)(CC)CCOCCO", "염기로 넣은 Et₃N이 알킬화된다고 봄")),
         "피페라진에서 N–H로 남은 질소만 알킬화되어 hydroxyzine이 된다. 고리에 붙은 Cl은 치환되지 않는다", "227", "r04", "c9"),
-    fact("a02", "①", made("r06"), S(RX["r06"]["product"]), pics(
+    fact("a02", "①", eq("CCOC(=O)C(Br)C(=O)OCC", "potassium phthalimide", RX["r06"]["cond"]), S(RX["r06"]["product"]), pics(
         ("CCOC(=O)C(OC1=NC(=O)c2ccccc21)C(=O)OCC", "음전하가 퍼진 산소 쪽에서 반응한다고 봄"),
         ("CCOC(=O)C(Br)C(=O)N1C(=O)c2ccccc2C1=O", "질소가 에스터의 카보닐 탄소를 공격한다고 봄"),
         ("O=C1N(Br)C(=O)c2ccccc21", "질소가 탄소가 아니라 브로민을 공격한다고 봄"),
@@ -616,7 +616,7 @@ facts = [
         "하이드라진이 카보닐 탄소를 공격해 고리가 열렸다 닫히면서 1차 아민이 풀려난다. 배열은 (R) 그대로다", "228", "r08", "c5"),
     fact("a05", "①", made("r10"), S(RX["r10"]["product"]), pics(
         ("NC(C(=O)O)C(=O)O", "에스터까지 함께 가수분해된다고 봄"),
-        ("O=c1[nH][nH]c(=O)c2ccccc12", "떨어져 나오는 쪽을 생성물로 봄"),
+        ("c1cccc2c(=O)[nH][nH]c(=O)c21", "떨어져 나오는 쪽을 생성물로 봄"),
         ("CCOC(=O)CN", "에스터 하나가 떨어져 나간다고 봄"),
         ("CCOC(=O)C(O)C(=O)OCC", "질소 자리가 OH로 바뀐다고 봄")),
         "가수분해로 1차 아민과 phthalhydrazide가 갈라진다. 말론산 에스터 두 개는 그대로 남는다", "228", "r10"),
@@ -681,7 +681,7 @@ facts = [
         ("C1CN1", "산소 자리를 질소가 차지한다고 봄"),
         ("CC(N)=O", "고리가 열리지 않고 아마이드가 된다고 봄")),
         "무리가 걸린 3원 고리라 이탈기가 좋지 않아도 열린다. 생성물은 ethanolamine이다", "230", "r23"),
-    fact("a16", "①", made("r24"), S(RX["r24"]["product"]), pics(
+    fact("a16", "①", made("r24", "ethylene oxide"), S(RX["r24"]["product"]), pics(
         ("OCCN(CCO)CCO", "세 번째까지 붙은 것이 주된 생성물이라고 봄"),
         ("OCCOCCO", "아민이 아니라 OH가 고리를 연다고 봄"),
         ("C1COCCN1", "분자 안에서 고리가 닫힌다고 봄"),
@@ -719,7 +719,7 @@ facts = [
         ("O=C1CCC(=O)N1", "방향족 고리가 없는 succinimide와 혼동함"),
         ("O=C1OC(=O)c2ccccc21", "질소 자리에 산소가 있는 산 무수물과 혼동함"),
         ("NC(=O)c1ccccc1", "카보닐이 하나뿐인 아마이드와 혼동함"),
-        ("O=c1[nH][nH]c(=O)c2ccccc12", "벗길 때 떨어져 나오는 phthalhydrazide와 혼동함")),
+        ("c1cccc2c(=O)[nH][nH]c(=O)c21", "벗길 때 떨어져 나오는 phthalhydrazide와 혼동함")),
         "벤젠 고리에 붙은 카보닐 둘 사이에 N–H가 있다. 이 자리가 산성이라 음이온 친핵체를 만들 수 있다", "227", "r05", "c3"),
     fact("b02", "②", "교재가 phthalimide의 N–H를 떼는 데 쓴 염기는?", "KOH", [
         ("NaH", "2차 아마이드만큼 센 염기가 있어야 한다고 봄"),

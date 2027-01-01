@@ -1,0 +1,268 @@
+{
+ "deckId": "drugsynth-T04-r1-1",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T04 질소 친핵체: 1차·2차 아민의 선택적 합성 · 1회전 각인 1",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:Clc1ccc(C(c2ccccc2)N2CCNCC2)cc1>>?|ClCH₂CH₂OCH₂CH₂OH, Et₃N|toluene, 100 ℃, 15 h]]",
+   "choices": [
+    "[[smi:CC[N+](CC)(CC)CCOCCO]]",
+    "[[smi:O(CCO)CCN1CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1]]",
+    "[[smi:O(CCO)CC[N+]1(CCN(C(c2ccc(cc2)Cl)c2ccccc2)CC1)CCOCCO]]",
+    "[[smi:C(OCCO)COc1ccc(C(c2ccccc2)N2CCNCC2)cc1]]",
+    "[[smi:O(CCCl)CCN1CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1]]"
+   ],
+   "answer": "[[smi:O(CCO)CCN1CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1]]",
+   "explanation": "피페라진에서 N–H로 남은 질소만 알킬화되어 hydroxyzine이 된다. 고리에 붙은 Cl은 치환되지 않는다\n· [[smi:O(CCCl)CCN1CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1]] → 이탈기인 Cl이 아니라 OH 쪽 탄소가 공격받는다고 봄\n· [[smi:C(OCCO)COc1ccc(C(c2ccccc2)N2CCNCC2)cc1]] → 고리에 붙은 Cl이 치환된다고 봄\n· [[smi:O(CCO)CC[N+]1(CCN(C(c2ccc(cc2)Cl)c2ccccc2)CC1)CCOCCO]] → 질소 둘이 모두 알킬화된다고 봄\n· [[smi:CC[N+](CC)(CC)CCOCCO]] → 염기로 넣은 Et₃N이 알킬화된다고 봄\n핵심: 가리개를 씌우는 2차 아민 합성은 질소에 붙일 자리를 하나만 남겨 알킬화를 한 번으로 끝낸다\n(교재 227쪽)"
+  },
+  {
+   "id": 2,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:CCOC(=O)C(Br)C(=O)OCC>>?|potassium phthalimide|110-140 ℃]]",
+   "choices": [
+    "[[smi:CCOC(=O)C(C(=O)OCC)N1C(=O)c2ccccc2C1=O]]",
+    "[[smi:CCOC(=O)C(N)C(=O)OCC]]",
+    "[[smi:CCOC(=O)C(Br)C(=O)N1C(=O)c2ccccc2C1=O]]",
+    "[[smi:CCOC(=O)C(OC1=NC(=O)c2ccccc21)C(=O)OCC]]",
+    "[[smi:O=C1N(Br)C(=O)c2ccccc21]]"
+   ],
+   "answer": "[[smi:CCOC(=O)C(C(=O)OCC)N1C(=O)c2ccccc2C1=O]]",
+   "explanation": "Imide 음이온의 질소가 브로민이 붙은 탄소를 공격한다. 생성물은 N-알킬프탈이미드다\n· [[smi:CCOC(=O)C(OC1=NC(=O)c2ccccc21)C(=O)OCC]] → 음전하가 퍼진 산소 쪽에서 반응한다고 봄\n· [[smi:CCOC(=O)C(Br)C(=O)N1C(=O)c2ccccc2C1=O]] → 질소가 에스터의 카보닐 탄소를 공격한다고 봄\n· [[smi:O=C1N(Br)C(=O)c2ccccc21]] → 질소가 탄소가 아니라 브로민을 공격한다고 봄\n· [[smi:CCOC(=O)C(N)C(=O)OCC]] → 이 단계에서 바로 1차 아민이 나온다고 봄\n핵심: Gabriel 방법에서는 알킬화된 질소가 다시 imide가 되어 두 번째 알킬화가 일어나지 않는다\n(교재 227쪽)"
+  },
+  {
+   "id": 3,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:CCCCCC[C@H](C)O>>?|phthalimide, PPh₃, DEAD]]",
+   "choices": [
+    "[[smi:CCCCCC[C@H](C)OC(=O)c1ccccc1C(N)=O]]",
+    "[[smi:CCCCCC[C@@H](C)N]]",
+    "[[smi:CCCCCC[C@H](C)N1C(=O)c2ccccc2C1=O]]",
+    "[[smi:CC=CCCCCC]]",
+    "[[smi:CCCCCC[C@@H](C)N1C(=O)c2ccccc2C1=O]]"
+   ],
+   "answer": "[[smi:CCCCCC[C@@H](C)N1C(=O)c2ccccc2C1=O]]",
+   "explanation": "Mitsunobu 조건에서 imide 음이온이 알코올이던 탄소를 뒤에서 공격한다. (S)-octan-2-ol에서 (R)-N-알킬프탈이미드가 79%로 나온다\n· [[smi:CCCCCC[C@H](C)N1C(=O)c2ccccc2C1=O]] → 배열이 유지된다고 봄\n· [[smi:CCCCCC[C@H](C)OC(=O)c1ccccc1C(N)=O]] → 알코올이 카보닐 탄소를 공격해 에스터가 된다고 봄\n· [[smi:CC=CCCCCC]] → DEAD를 제거 시약으로 봄\n· [[smi:CCCCCC[C@@H](C)N]] → 한 단계에서 1차 아민까지 나온다고 봄\n핵심: Mitsunobu 조건으로 알코올 자리에 질소를 붙이면 그 탄소의 배열이 반전된다\n(교재 228쪽)"
+  },
+  {
+   "id": 4,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:CCCCCC[C@@H](C)N1C(=O)c2ccccc2C1=O>>?|H₂NNH₂]]",
+   "choices": [
+    "[[smi:CCCCCC[C@H](C)N]]",
+    "[[smi:CCCCCC[C@@H](C)N]]",
+    "[[smi:CCCCCC[C@@H](C)NC(=O)c1ccccc1C(=O)NN]]",
+    "[[smi:CCCCCC[C@@H](C)O]]",
+    "[[smi:CCCCCC[C@@H](C)NN]]"
+   ],
+   "answer": "[[smi:CCCCCC[C@@H](C)N]]",
+   "explanation": "하이드라진이 카보닐 탄소를 공격해 고리가 열렸다 닫히면서 1차 아민이 풀려난다. 배열은 (R) 그대로다\n· [[smi:CCCCCC[C@H](C)N]] → 벗기는 단계에서 배열이 뒤집힌다고 봄\n· [[smi:CCCCCC[C@@H](C)NC(=O)c1ccccc1C(=O)NN]] → 고리가 열린 데서 멈춘다고 봄\n· [[smi:CCCCCC[C@@H](C)O]] → 알킬기의 C–N이 끊겨 알코올로 돌아간다고 봄\n· [[smi:CCCCCC[C@@H](C)NN]] → 하이드라진이 알킬기 쪽으로 옮겨 온다고 봄\n핵심: 하이드라진으로 프탈이미드를 벗길 때는 카보닐 탄소가 공격받으므로 입체중심의 배열이 그대로 남는다\n(교재 228쪽)"
+  },
+  {
+   "id": 5,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:CCOC(=O)C(N=c1[nH][nH]c(=O)c2ccccc12)C(=O)OCC>>?|H₂O, HCl]]",
+   "choices": [
+    "[[smi:CCOC(=O)C(O)C(=O)OCC]]",
+    "[[smi:CCOC(=O)C(N)C(=O)OCC]]",
+    "[[smi:c1cccc2c(=O)[nH][nH]c(=O)c21]]",
+    "[[smi:CCOC(=O)CN]]",
+    "[[smi:NC(C(=O)O)C(=O)O]]"
+   ],
+   "answer": "[[smi:CCOC(=O)C(N)C(=O)OCC]]",
+   "explanation": "가수분해로 1차 아민과 phthalhydrazide가 갈라진다. 말론산 에스터 두 개는 그대로 남는다\n· [[smi:NC(C(=O)O)C(=O)O]] → 에스터까지 함께 가수분해된다고 봄\n· [[smi:c1cccc2c(=O)[nH][nH]c(=O)c21]] → 떨어져 나오는 쪽을 생성물로 봄\n· [[smi:CCOC(=O)CN]] → 에스터 하나가 떨어져 나간다고 봄\n· [[smi:CCOC(=O)C(O)C(=O)OCC]] → 질소 자리가 OH로 바뀐다고 봄\n(교재 228쪽)"
+  },
+  {
+   "id": 6,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:O=C(O)CCBr>>?|hexamethylenetetramine, NaHCO₃|aq. EtOH]]",
+   "choices": [
+    "[[smi:NCCC(=O)O]]",
+    "[[smi:C=CC(=O)O]]",
+    "[[smi:O=C(O)CC[N+]12CN3CN(CN(C3)C1)C2]]",
+    "[[smi:O=C1CCO1]]",
+    "[[smi:O=C(O)CCO]]"
+   ],
+   "answer": "[[smi:O=C(O)CC[N+]12CN3CN(CN(C3)C1)C2]]",
+   "explanation": "육고리 아민의 질소 하나가 탄소를 공격해 사차 암모늄염이 된다. NaHCO₃는 생기는 산을 받는다\n· [[smi:NCCC(=O)O]] → 가수분해까지 한 단계로 일어난다고 봄\n· [[smi:O=C1CCO1]] → 제 분자의 카복실레이트가 공격해 락톤이 된다고 봄\n· [[smi:O=C(O)CCO]] → NaHCO₃가 Br을 OH로 바꾼다고 봄\n· [[smi:C=CC(=O)O]] → 염기가 HBr을 떼는 제거로 봄\n핵심: Delepine 반응은 활성화된 브로민화물이나 아이오딘화물에만 쓸 수 있다\n(교재 228쪽)"
+  },
+  {
+   "id": 7,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:O=C(O)CC[N+]12CN3CN(CN(C3)C1)C2>>?|HCl|EtOH]]",
+   "choices": [
+    "[[smi:O=CNCCC(=O)O]]",
+    "[[smi:O=C(O)CCO]]",
+    "[[smi:NCCC(=O)OCC]]",
+    "[[smi:O=C(O)CC[N+](C)(C)C]]",
+    "[[smi:NCCC(=O)O]]"
+   ],
+   "answer": "[[smi:NCCC(=O)O]]",
+   "explanation": "사차 암모늄염을 산으로 가수분해하면 알킬기에 붙어 있던 질소 하나만 아민으로 남는다. β-alanine이 85%로 나온다\n· [[smi:NCCC(=O)OCC]] → 용매인 EtOH가 에스터를 만든다고 봄\n· [[smi:O=C(O)CCO]] → 질소 자리가 가수분해로 OH가 된다고 봄\n· [[smi:O=CNCCC(=O)O]] → 고리에서 나온 폼알데하이드가 질소에 남는다고 봄\n· [[smi:O=C(O)CC[N+](C)(C)C]] → 고리가 메틸기 셋으로 바뀐다고 봄\n핵심: Delepine 반응은 활성화된 브로민화물이나 아이오딘화물에만 쓸 수 있다\n(교재 228쪽)"
+  },
+  {
+   "id": 8,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:CCCCNS(=O)(=O)CC(=O)Cc1ccccc1>>?|CH₃I, K₂CO₃|acetone]]",
+   "choices": [
+    "[[smi:CCCCN=S(=O)(OC)CC(=O)Cc1ccccc1]]",
+    "[[smi:CCCCNC]]",
+    "[[smi:CCCC[N+](C)(C)S(=O)(=O)CC(=O)Cc1ccccc1]]",
+    "[[smi:CCCCNS(=O)(=O)C(C)C(=O)Cc1ccccc1]]",
+    "[[smi:CCCCN(C)S(=O)(=O)CC(=O)Cc1ccccc1]]"
+   ],
+   "answer": "[[smi:CCCCN(C)S(=O)(=O)CC(=O)Cc1ccccc1]]",
+   "explanation": "약염기가 산도가 커진 N–H를 떼고, 생긴 음이온이 CH₃I를 공격한다. 78%로 한 번만 알킬화된다\n· [[smi:CCCCNS(=O)(=O)C(C)C(=O)Cc1ccccc1]] → 설폰아마이드가 아니라 케톤의 α 자리가 알킬화된다고 봄\n· [[smi:CCCCN=S(=O)(OC)CC(=O)Cc1ccccc1]] → 설포닐의 산소가 알킬화된다고 봄\n· [[smi:CCCC[N+](C)(C)S(=O)(=O)CC(=O)Cc1ccccc1]] → 질소가 한 번 더 알킬화된다고 봄\n· [[smi:CCCCNC]] → 이 단계에서 가리개가 함께 벗겨진다고 봄\n핵심: 설폰아마이드의 N–H는 산도가 커서 acetone 속 K₂CO₃로도 음이온이 된다\n(교재 229쪽)"
+  },
+  {
+   "id": 9,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:CCCCN(C)S(=O)(=O)CC(=O)Cc1ccccc1>>?|Zn, CH₃CO₂H]]",
+   "choices": [
+    "[[smi:O=S(=O)(O)CC(=O)Cc1ccccc1]]",
+    "[[smi:CCCCN]]",
+    "[[smi:CCCCN(C)S(=O)(=O)CC(O)Cc1ccccc1]]",
+    "[[smi:CCCCN(C)S(=O)(=O)C]]",
+    "[[smi:CCCCNC]]"
+   ],
+   "answer": "[[smi:CCCCNC]]",
+   "explanation": "Zn과 초산이 가리개를 벗겨 2차 아민만 남긴다. 알킬기 둘은 그대로 질소에 남는다\n· [[smi:CCCCN]] → 끊기는 자리를 N–CH₃로 봄\n· [[smi:CCCCN(C)S(=O)(=O)C]] → 설포닐의 곁사슬만 잘려 나간다고 봄\n· [[smi:CCCCN(C)S(=O)(=O)CC(O)Cc1ccccc1]] → Zn이 케톤만 환원한다고 봄\n· [[smi:O=S(=O)(O)CC(=O)Cc1ccccc1]] → 떨어져 나오는 쪽을 생성물로 봄\n핵심: 가리개를 씌우는 2차 아민 합성은 질소에 붙일 자리를 하나만 남겨 알킬화를 한 번으로 끝낸다\n(교재 229쪽)"
+  },
+  {
+   "id": 10,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:Nc1ccccc1>>?|(CF₃CO)₂O, Et₃N|CH₂Cl₂, -78 ℃]]",
+   "choices": [
+    "[[smi:Nc1ccc(C(=O)C(F)(F)F)cc1]]",
+    "[[smi:CC[N+](CC)(CC)C(=O)C(F)(F)F]]",
+    "[[smi:O=C(Nc1ccccc1)C(F)(F)F]]",
+    "[[smi:O=C(N(C(=O)C(F)(F)F)c1ccccc1)C(F)(F)F]]",
+    "[[smi:CC(=O)Nc1ccccc1]]"
+   ],
+   "answer": "[[smi:O=C(Nc1ccccc1)C(F)(F)F]]",
+   "explanation": "아닐린의 질소가 무수물의 카보닐을 공격해 아마이드가 된다. 97%로 한 번만 아실화된다\n· [[smi:Nc1ccc(C(=O)C(F)(F)F)cc1]] → 벤젠 고리가 아실화된다고 봄\n· [[smi:O=C(N(C(=O)C(F)(F)F)c1ccccc1)C(F)(F)F]] → 질소가 두 번 아실화된다고 봄\n· [[smi:CC(=O)Nc1ccccc1]] → CF₃가 아니라 CH₃가 붙는다고 봄\n· [[smi:CC[N+](CC)(CC)C(=O)C(F)(F)F]] → 염기로 넣은 Et₃N이 아실화된다고 봄\n핵심: 질소 옆에 카보닐이나 설포닐을 붙이면 친핵성은 줄고 N–H의 산도는 커진다\n(교재 229쪽)"
+  },
+  {
+   "id": 11,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:O=C(Nc1ccccc1)C(F)(F)F>>?|CH₃I, K₂CO₃|acetone]]",
+   "choices": [
+    "[[smi:CN(C(=O)C(F)(F)F)c1ccccc1]]",
+    "[[smi:Cc1ccc(NC(=O)C(F)(F)F)cc1]]",
+    "[[smi:CNc1ccccc1]]",
+    "[[smi:COC(=Nc1ccccc1)C(F)(F)F]]",
+    "[[smi:C[N+](C)(C(=O)C(F)(F)F)c1ccccc1]]"
+   ],
+   "answer": "[[smi:CN(C(=O)C(F)(F)F)c1ccccc1]]",
+   "explanation": "아마이드 음이온의 질소가 CH₃I를 공격한다. 94%로 한 번만 알킬화된다\n· [[smi:Cc1ccc(NC(=O)C(F)(F)F)cc1]] → 벤젠 고리가 메틸화된다고 봄\n· [[smi:COC(=Nc1ccccc1)C(F)(F)F]] → 아마이드의 산소가 메틸화된다고 봄\n· [[smi:CNc1ccccc1]] → 이 단계에서 가리개가 함께 벗겨진다고 봄\n· [[smi:C[N+](C)(C(=O)C(F)(F)F)c1ccccc1]] → 질소가 두 번 메틸화된다고 봄\n핵심: 가리개를 씌우는 2차 아민 합성은 질소에 붙일 자리를 하나만 남겨 알킬화를 한 번으로 끝낸다\n(교재 229쪽)"
+  },
+  {
+   "id": 12,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:CN(C(=O)C(F)(F)F)c1ccccc1>>?|LiAlH₄]]",
+   "choices": [
+    "[[smi:Nc1ccccc1]]",
+    "[[smi:OCC(F)(F)F]]",
+    "[[smi:CNC1CCCCC1]]",
+    "[[smi:CN(CC(F)(F)F)c1ccccc1]]",
+    "[[smi:CNc1ccccc1]]"
+   ],
+   "answer": "[[smi:CNc1ccccc1]]",
+   "explanation": "환원으로 가리개가 떨어져 90%에서 N-methylaniline이 나온다. 질소에는 메틸 하나만 남는다\n· [[smi:Nc1ccccc1]] → N–CH₃까지 함께 끊긴다고 봄\n· [[smi:CN(CC(F)(F)F)c1ccccc1]] → 카보닐이 CH₂로 환원되어 알킬기가 남는다고 봄\n· [[smi:OCC(F)(F)F]] → 떨어져 나오는 쪽을 생성물로 봄\n· [[smi:CNC1CCCCC1]] → 벤젠 고리까지 환원된다고 봄\n핵심: 가리개를 씌우는 2차 아민 합성은 질소에 붙일 자리를 하나만 남겨 알킬화를 한 번으로 끝낸다\n(교재 229쪽)"
+  },
+  {
+   "id": 13,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:CCCC[N+](C)=Cc1ccccc1>>?|H₂O, NaOH]]",
+   "choices": [
+    "[[smi:CCCCN(C)Cc1ccccc1]]",
+    "[[smi:O=Cc1ccccc1]]",
+    "[[smi:CCCCN]]",
+    "[[smi:CCCCNC]]",
+    "[[smi:CCCCN=Cc1ccccc1]]"
+   ],
+   "answer": "[[smi:CCCCNC]]",
+   "explanation": "물이 C=N 탄소를 공격해 benzaldehyde가 떨어져 나가고 2차 아민이 45-53%로 남는다\n· [[smi:CCCCN]] → 붙여 둔 메틸기가 떨어진다고 봄\n· [[smi:CCCCN=Cc1ccccc1]] → 가수분해가 일어나지 않는다고 봄\n· [[smi:CCCCN(C)Cc1ccccc1]] → C=N이 환원되어 벤질기가 남는다고 봄\n· [[smi:O=Cc1ccccc1]] → 떨어져 나오는 쪽을 생성물로 봄\n핵심: 가리개를 씌우는 2차 아민 합성은 질소에 붙일 자리를 하나만 남겨 알킬화를 한 번으로 끝낸다\n(교재 229쪽)"
+  },
+  {
+   "id": 14,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 메탄올과 암모니아를 Al₂O₃ 위에서 400 ℃로 가열하면 주로 생기는 것은?",
+   "choices": [
+    "HCONH₂",
+    "(CH₃)₂NH",
+    "CH₃OCH₃",
+    "CH₃NH₂",
+    "HCHO"
+   ],
+   "answer": "CH₃NH₂",
+   "explanation": "Lewis 산 위에서 센 조건을 주면 이탈능력이 거의 없는 OH도 떠난다. methylamine의 공업적 제법이다\n· CH₃OCH₃ → 암모니아 없이 탈수만 일어난다고 봄\n· HCHO → Al₂O₃를 산화 촉매로 봄\n· HCONH₂ → 탈수소까지 일어나 폼아마이드가 된다고 봄\n· (CH₃)₂NH → 거듭 알킬화된 것이 주된 생성물이라고 봄\n(교재 230쪽)"
+  },
+  {
+   "id": 15,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:C1CO1>>?|NH₃]]",
+   "choices": [
+    "[[smi:NCCO]]",
+    "[[smi:CC(N)=O]]",
+    "[[smi:NCCN]]",
+    "[[smi:C1CN1]]",
+    "[[smi:OCCO]]"
+   ],
+   "answer": "[[smi:NCCO]]",
+   "explanation": "무리가 걸린 3원 고리라 이탈기가 좋지 않아도 열린다. 생성물은 ethanolamine이다\n· [[smi:OCCO]] → 암모니아가 아니라 물이 고리를 연다고 봄\n· [[smi:NCCN]] → 암모니아가 양쪽 탄소를 모두 공격한다고 봄\n· [[smi:C1CN1]] → 산소 자리를 질소가 차지한다고 봄\n· [[smi:CC(N)=O]] → 고리가 열리지 않고 아마이드가 된다고 봄\n(교재 230쪽)"
+  },
+  {
+   "id": 16,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:NCCO>>?|ethylene oxide]]",
+   "choices": [
+    "[[smi:NCCOCCO]]",
+    "[[smi:C1COCCN1]]",
+    "[[smi:OCCOCCO]]",
+    "[[smi:OCCN(CCO)CCO]]",
+    "[[smi:OCCNCCO]]"
+   ],
+   "answer": "[[smi:OCCNCCO]]",
+   "explanation": "생긴 아미노 알코올의 질소가 다시 epoxide를 연다. 아민 알킬화의 거듭되는 성질이 여기서도 나타난다\n· [[smi:OCCN(CCO)CCO]] → 세 번째까지 붙은 것이 주된 생성물이라고 봄\n· [[smi:OCCOCCO]] → 아민이 아니라 OH가 고리를 연다고 봄\n· [[smi:C1COCCN1]] → 분자 안에서 고리가 닫힌다고 봄\n· [[smi:NCCOCCO]] → 질소가 아니라 산소 쪽이 이어진다고 봄\n핵심: 아민을 알킬화하면 생성물도 출발물과 같은 친핵체라 반응이 한 번에서 멈추지 않는다\n(교재 230쪽)"
+  },
+  {
+   "id": 17,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:O=C1CCO1>>?|NH₃]]",
+   "choices": [
+    "[[smi:[NH3+]CC(=O)[O-]]]",
+    "[[smi:[NH3+]CCC(=O)[O-]]]",
+    "[[smi:O=C(O)CCO]]",
+    "[[smi:NC(=O)CCO]]",
+    "[[smi:O=C1CCN1]]"
+   ],
+   "answer": "[[smi:[NH3+]CCC(=O)[O-]]]",
+   "explanation": "무리가 걸린 4원 고리에서 질소가 산소에 붙은 탄소를 공격해 알킬–산소 결합이 끊긴다. β-alanine 쯔비터 이온이 된다\n· [[smi:NC(=O)CCO]] → 카보닐 탄소가 공격받는다고 봄\n· [[smi:O=C(O)CCO]] → 암모니아가 아니라 물이 고리를 연다고 봄\n· [[smi:O=C1CCN1]] → 산소 자리를 질소가 차지한다고 봄\n· [[smi:[NH3+]CC(=O)[O-]]] → 고리의 탄소를 하나 적게 셈\n(교재 230쪽)"
+  },
+  {
+   "id": 18,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:COC1OC(COS(=O)(=O)c2ccc(C)cc2)C2OC(C)(C)OC12>>?|NaN₃|EtOH]]",
+   "choices": [
+    "[[smi:COC1OC(CN=[N+]=[N-])C2OC(C)(C)OC12]]",
+    "[[smi:COC1OC(CN)C2OC(C)(C)OC12]]",
+    "[[smi:COC1OC(CO)C2OC(C)(C)OC12]]",
+    "[[smi:COC1OC(CN=[N+]=[N-])C(O)C1O]]",
+    "[[smi:[N-]=[N+]=NC1OC(COS(=O)(=O)c9ccc(C)cc9)C2OC(C)(C)OC12]]"
+   ],
+   "answer": "[[smi:COC1OC(CN=[N+]=[N-])C2OC(C)(C)OC12]]",
+   "explanation": "1차 탄소의 이탈기만 N₃로 바뀐다. 아세탈과 아세토나이드는 건드리지 않는다\n· [[smi:COC1OC(CO)C2OC(C)(C)OC12]] → 이탈기가 가수분해되어 알코올이 된다고 봄\n· [[smi:[N-]=[N+]=NC1OC(COS(=O)(=O)c9ccc(C)cc9)C2OC(C)(C)OC12]] → 아세탈의 OCH₃ 자리가 치환된다고 봄\n· [[smi:COC1OC(CN)C2OC(C)(C)OC12]] → 아자이드 대신 아민이 바로 붙는다고 봄\n· [[smi:COC1OC(CN=[N+]=[N-])C(O)C1O]] → 아세토나이드까지 벗겨진다고 봄\n핵심: 알킬 아자이드의 질소는 더 알킬화되지 않으므로 환원하면 1차 아민만 나온다\n(교재 231쪽)"
+  },
+  {
+   "id": 19,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:CCOC(=O)CCl>>?|tetramethylguanidinium azide|CHCl₃, 환류]]",
+   "choices": [
+    "[[smi:N#CCC(=O)OCC]]",
+    "[[smi:CCOC(=O)CN]]",
+    "[[smi:CCOC(=O)CO]]",
+    "[[smi:CCOC(=O)CN=[N+]=[N-]]]",
+    "[[smi:CCOC(=O)CN=C(N(C)C)N(C)C]]"
+   ],
+   "answer": "[[smi:CCOC(=O)CN=[N+]=[N-]]]",
+   "explanation": "반응성이 큰 α-halo 에스터에 낮은 비점 용매에서 쓸 수 있는 아자이드 시약이다. 89%로 알킬 아자이드가 된다\n· [[smi:CCOC(=O)CN]] → 아자이드가 이 단계에서 아민이 된다고 봄\n· [[smi:CCOC(=O)CO]] → 가수분해로 OH가 된다고 봄\n· [[smi:N#CCC(=O)OCC]] → 아자이드 이온을 시아노 이온으로 봄\n· [[smi:CCOC(=O)CN=C(N(C)C)N(C)C]] → 구아니딘의 질소가 알킬기를 받는다고 봄\n핵심: 알킬 아자이드의 질소는 더 알킬화되지 않으므로 환원하면 1차 아민만 나온다\n(교재 231쪽)"
+  },
+  {
+   "id": 20,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 변환] 주로 생기는 것은?\n[[rxn:C[n+]1ccccc1OCc1ccccc1>>?|LiN₃]]",
+   "choices": [
+    "[[smi:Cn1ccccc1=O]]",
+    "[[smi:OCc1ccccc1]]",
+    "[[smi:C[n+]1ccccc1N=[N+]=[N-]]]",
+    "[[smi:NCc1ccccc1]]",
+    "[[smi:[N-]=[N+]=NCc1ccccc1]]"
+   ],
+   "answer": "[[smi:[N-]=[N+]=NCc1ccccc1]]",
+   "explanation": "N₃⁻가 벤질 탄소를 공격하고 N-methyl-2-pyridone이 떠난다. 알코올에서 두 단계로 아자이드를 얻은 셈이다\n· [[smi:Cn1ccccc1=O]] → 떠나는 쪽을 생성물로 봄\n· [[smi:OCc1ccccc1]] → 알코올로 되돌아간다고 봄\n· [[smi:C[n+]1ccccc1N=[N+]=[N-]]] → 아자이드가 고리의 2번 탄소를 공격한다고 봄\n· [[smi:NCc1ccccc1]] → 아자이드가 이 단계에서 아민이 된다고 봄\n핵심: 2-Alkoxypyridinium에서 떠나는 N-methyl-2-pyridone은 방향족성을 되찾으므로 좋은 이탈기다\n(교재 232쪽)"
+  }
+ ]
+}

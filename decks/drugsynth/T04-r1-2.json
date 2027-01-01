@@ -1,0 +1,268 @@
+{
+ "deckId": "drugsynth-T04-r1-2",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T04 질소 친핵체: 1차·2차 아민의 선택적 합성 · 1회전 각인 2",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] Gabriel 방법에서 질소를 내놓는 시약의 구조는?",
+   "choices": [
+    "[[smi:O=C1OC(=O)c2ccccc21]]",
+    "[[smi:NC(=O)c1ccccc1]]",
+    "[[smi:c1cccc2c(=O)[nH][nH]c(=O)c21]]",
+    "[[smi:O=C1NC(=O)c2ccccc21]]",
+    "[[smi:O=C1CCC(=O)N1]]"
+   ],
+   "answer": "[[smi:O=C1NC(=O)c2ccccc21]]",
+   "explanation": "벤젠 고리에 붙은 카보닐 둘 사이에 N–H가 있다. 이 자리가 산성이라 음이온 친핵체를 만들 수 있다\n· [[smi:O=C1CCC(=O)N1]] → 방향족 고리가 없는 succinimide와 혼동함\n· [[smi:O=C1OC(=O)c2ccccc21]] → 질소 자리에 산소가 있는 산 무수물과 혼동함\n· [[smi:NC(=O)c1ccccc1]] → 카보닐이 하나뿐인 아마이드와 혼동함\n· [[smi:c1cccc2c(=O)[nH][nH]c(=O)c21]] → 벗길 때 떨어져 나오는 phthalhydrazide와 혼동함\n핵심: Phthalimide의 N–H는 카보닐 둘 사이에 있어 KOH 정도의 염기로도 떨어진다\n(교재 227쪽)"
+  },
+  {
+   "id": 2,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] 교재가 phthalimide의 N–H를 떼는 데 쓴 염기는?",
+   "choices": [
+    "PPh₃",
+    "Et₃N",
+    "KOH",
+    "NaH",
+    "LiAlH₄"
+   ],
+   "answer": "KOH",
+   "explanation": "카보닐 둘 사이의 N–H는 산도가 커서 수산화물로 충분히 떨어진다\n· NaH → 2차 아마이드만큼 센 염기가 있어야 한다고 봄\n· Et₃N → 아민 염기로도 imide 음이온이 된다고 봄\n· LiAlH₄ → 염기가 아니라 환원제다\n· PPh₃ → Mitsunobu 시약과 혼동함\n핵심: Phthalimide의 N–H는 카보닐 둘 사이에 있어 KOH 정도의 염기로도 떨어진다\n(교재 227쪽)"
+  },
+  {
+   "id": 3,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] N-알킬프탈이미드를 벗겨 1차 아민을 내놓는 시약의 구조는?",
+   "choices": [
+    "[[smi:NN]]",
+    "[[smi:N]]",
+    "[[smi:CNN]]",
+    "[[smi:ON]]",
+    "[[smi:NC(N)=O]]"
+   ],
+   "answer": "[[smi:NN]]",
+   "explanation": "질소 둘이 이어진 hydrazine이다. 한 질소가 카보닐을 공격하고 다른 질소가 고리를 닫는다\n· [[smi:N]] → 암모니아로도 벗겨진다고 봄\n· [[smi:ON]] → hydroxylamine과 혼동함\n· [[smi:CNN]] → 메틸기가 붙은 methylhydrazine과 혼동함\n· [[smi:NC(N)=O]] → 요소와 혼동함\n핵심: 하이드라진으로 프탈이미드를 벗길 때는 카보닐 탄소가 공격받으므로 입체중심의 배열이 그대로 남는다\n(교재 228쪽)"
+  },
+  {
+   "id": 4,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] Delepine 반응에서 질소를 내놓는 시약의 구조는?",
+   "choices": [
+    "[[smi:C1CNCCN1]]",
+    "[[smi:CCN(CC)CC]]",
+    "[[smi:c1ncncn1]]",
+    "[[smi:C1COCCN1]]",
+    "[[smi:C1N2CN3CN1CN(C2)C3]]"
+   ],
+   "answer": "[[smi:C1N2CN3CN1CN(C2)C3]]",
+   "explanation": "질소 넷이 든 새장 꼴의 hexamethylenetetramine이다. 질소 하나만 알킬화되고 나머지는 서로 막고 있다\n· [[smi:C1CNCCN1]] → 질소가 둘인 piperazine과 혼동함\n· [[smi:CCN(CC)CC]] → 고리가 아닌 3차 아민으로 봄\n· [[smi:c1ncncn1]] → 방향족 고리인 triazine으로 봄\n· [[smi:C1COCCN1]] → 산소가 든 morpholine과 혼동함\n핵심: Delepine 반응은 활성화된 브로민화물이나 아이오딘화물에만 쓸 수 있다\n(교재 228쪽)"
+  },
+  {
+   "id": 5,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] Delepine 반응의 사차 암모늄염을 1차 아민으로 푸는 시약은?",
+   "choices": [
+    "LiAlH₄",
+    "H₂, 촉매",
+    "H₂NNH₂, 그다음 산",
+    "HCl, EtOH",
+    "Zn, CH₃CO₂H"
+   ],
+   "answer": "HCl, EtOH",
+   "explanation": "산성 알코올에서 가수분해하면 고리가 조각나고 알킬기에 붙은 질소만 아민으로 남는다\n· H₂NNH₂, 그다음 산 → Gabriel 방법의 벗기기와 혼동함\n· Zn, CH₃CO₂H → 설폰아마이드 벗기기와 혼동함\n· LiAlH₄ → 아마이드 벗기기와 혼동함\n· H₂, 촉매 → 수소화로 C–N을 끊는다고 봄\n핵심: Delepine 반응은 활성화된 브로민화물이나 아이오딘화물에만 쓸 수 있다\n(교재 228쪽)"
+  },
+  {
+   "id": 6,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] Mitsunobu 조건에 쓰는 DEAD의 구조는?",
+   "choices": [
+    "[[smi:NC(=O)N=NC(=O)N]]",
+    "[[smi:CCOC(=O)N=NC(=O)OCC]]",
+    "[[smi:CCOC(=O)OCC]]",
+    "[[smi:CCOC(=O)CC(=O)OCC]]",
+    "[[smi:CCOC(=O)NNC(=O)OCC]]"
+   ],
+   "answer": "[[smi:CCOC(=O)N=NC(=O)OCC]]",
+   "explanation": "N=N 양쪽에 ethyl ester가 붙어 있다. 반응에서 PPh₃를 산화시키며 제 N=N은 환원된다\n· [[smi:CCOC(=O)NNC(=O)OCC]] → 반응이 끝난 뒤 환원된 꼴과 혼동함\n· [[smi:CCOC(=O)CC(=O)OCC]] → 질소 자리에 탄소가 있는 말론산 에스터와 혼동함\n· [[smi:NC(=O)N=NC(=O)N]] → 에스터가 아니라 아마이드로 봄\n· [[smi:CCOC(=O)OCC]] → 질소가 없는 carbonate와 혼동함\n(교재 228쪽)"
+  },
+  {
+   "id": 7,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] Mitsunobu 조건에서 알코올의 산소가 붙는 시약은?",
+   "choices": [
+    "[[smi:N(c1ccccc1)(c1ccccc1)c1ccccc1]]",
+    "[[smi:ClP(Cl)Cl]]",
+    "[[smi:CCOC(=O)N=NC(=O)OCC]]",
+    "[[smi:O=P(c1ccccc1)(c1ccccc1)c1ccccc1]]",
+    "[[smi:c1ccc(P(c2ccccc2)c2ccccc2)cc1]]"
+   ],
+   "answer": "[[smi:c1ccc(P(c2ccccc2)c2ccccc2)cc1]]",
+   "explanation": "산소가 인에 붙어 alkoxyphosphonium 염이 되고, 떠날 때 Ph₃P=O가 된다\n· [[smi:CCOC(=O)N=NC(=O)OCC]] → 산소가 DEAD의 질소에 붙는다고 봄\n· [[smi:O=P(c1ccccc1)(c1ccccc1)c1ccccc1]] → 반응이 끝난 뒤 산화된 꼴과 혼동함\n· [[smi:N(c1ccccc1)(c1ccccc1)c1ccccc1]] → 인 자리에 질소가 있는 것으로 봄\n· [[smi:ClP(Cl)Cl]] → 인 시약이면 아무것이나 된다고 봄\n핵심: Mitsunobu 조건으로 알코올 자리에 질소를 붙이면 그 탄소의 배열이 반전된다\n(교재 228쪽)"
+  },
+  {
+   "id": 8,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] Mitsunobu 조건에 phthalimide를 넣었을 때 알코올이던 탄소를 공격하는 것은?",
+   "choices": [
+    "[[smi:c1ccc(P(c2ccccc2)c2ccccc2)cc1]]",
+    "[[smi:O=C1[N-]C(=O)c2ccccc21]]",
+    "[[smi:O=C1NC(=O)c2ccccc21]]",
+    "[[smi:O=P(c1ccccc1)(c1ccccc1)c1ccccc1]]",
+    "[[smi:CCOC(=O)[N-]NC(=O)OCC]]"
+   ],
+   "answer": "[[smi:O=C1[N-]C(=O)c2ccccc21]]",
+   "explanation": "DEAD가 만든 염기가 N–H를 떼고, 생긴 음이온이 친핵체로 일한다\n· [[smi:O=C1NC(=O)c2ccccc21]] → 중성 분자가 그대로 공격한다고 봄\n· [[smi:c1ccc(P(c2ccccc2)c2ccccc2)cc1]] → 인 시약이 탄소를 공격한다고 봄\n· [[smi:CCOC(=O)[N-]NC(=O)OCC]] → DEAD에서 생긴 질소 음이온이 공격한다고 봄\n· [[smi:O=P(c1ccccc1)(c1ccccc1)c1ccccc1]] → 떠나는 쪽과 들어오는 쪽을 혼동함\n핵심: Mitsunobu 조건으로 알코올 자리에 질소를 붙이면 그 탄소의 배열이 반전된다\n(교재 228쪽)"
+  },
+  {
+   "id": 9,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] 설폰아마이드를 acetone 속에서 알킬화할 때 쓰는 염기는?",
+   "choices": [
+    "피리딘",
+    "n-BuLi",
+    "K₂CO₃",
+    "NaH",
+    "Na 금속"
+   ],
+   "answer": "K₂CO₃",
+   "explanation": "SO₂가 전자를 끌어 N–H의 산도를 키웠으므로 약염기로도 음이온이 된다\n· NaH → 센 염기가 있어야 한다고 봄\n· n-BuLi → 아주 센 염기를 써야 한다고 봄\n· Na 금속 → 알코올처럼 금속으로 음이온을 만든다고 봄\n· 피리딘 → 설폰아마이드를 만들 때 쓴 염기를 그대로 쓴다고 봄\n핵심: 설폰아마이드의 N–H는 산도가 커서 acetone 속 K₂CO₃로도 음이온이 된다\n(교재 229쪽)"
+  },
+  {
+   "id": 10,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] 설폰아마이드를 알킬화한 뒤 Zn과 CH₃CO₂H가 하는 일은?",
+   "choices": [
+    "질소에 카보닐을 붙여 조용하게 만든다",
+    "가리개를 떼어 2차 아민을 내놓는다",
+    "곁사슬의 케톤을 알코올로 바꾼다",
+    "질소에 알킬기를 하나 더 붙인다",
+    "N–H를 떼어 음이온을 만든다"
+   ],
+   "answer": "가리개를 떼어 2차 아민을 내놓는다",
+   "explanation": "발생기 수소가 설포닐 쪽을 끊어 2차 아민이 75%로 남는다. 가수분해로 벗겨도 된다\n· 질소에 알킬기를 하나 더 붙인다 → 알킬화제로 봄\n· N–H를 떼어 음이온을 만든다 → 염기로 봄\n· 곁사슬의 케톤을 알코올로 바꾼다 → 환원제라는 말만 보고 C=O를 환원한다고 봄\n· 질소에 카보닐을 붙여 조용하게 만든다 → 가리개를 씌우는 단계와 혼동함\n핵심: 가리개를 씌우는 2차 아민 합성은 질소에 붙일 자리를 하나만 남겨 알킬화를 한 번으로 끝낸다\n(교재 229쪽. 끊기는 결합의 자리는 본문과 그림이 엇갈려 묻지 않음)"
+  },
+  {
+   "id": 11,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] 아닐린의 질소에 가리개를 씌우는 데 쓴 시약의 구조는?",
+   "choices": [
+    "[[smi:O=C(OC(=O)C(F)(F)F)C(F)(F)F]]",
+    "[[smi:CC(=O)OC(C)=O]]",
+    "[[smi:OC(=O)C(F)(F)F]]",
+    "[[smi:O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F]]",
+    "[[smi:O=C(Cl)C(F)(F)F]]"
+   ],
+   "answer": "[[smi:O=C(OC(=O)C(F)(F)F)C(F)(F)F]]",
+   "explanation": "CF₃가 붙은 카보닐 둘이 산소 하나를 사이에 둔 무수물이다. 질소가 카보닐을 공격하면 아마이드가 된다\n· [[smi:OC(=O)C(F)(F)F]] → 무수물이 아니라 산 자체로 봄\n· [[smi:CC(=O)OC(C)=O]] → CF₃가 없는 acetic anhydride와 혼동함\n· [[smi:O=C(Cl)C(F)(F)F]] → 산 염화물과 혼동함\n· [[smi:O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F]] → 설폰산 무수물과 혼동함\n핵심: 질소 옆에 카보닐이나 설포닐을 붙이면 친핵성은 줄고 N–H의 산도는 커진다\n(교재 229쪽)"
+  },
+  {
+   "id": 12,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] 트라이플루오로아세트아마이드 가리개를 떼는 시약은?",
+   "choices": [
+    "Zn, CH₃CO₂H",
+    "NaH",
+    "LiAlH₄",
+    "H₂NNH₂",
+    "H₂O, NaOH"
+   ],
+   "answer": "LiAlH₄",
+   "explanation": "교재의 이 예에서는 환원으로 가리개를 뗀다. 90%로 N-methylaniline이 나온다\n· Zn, CH₃CO₂H → 설폰아마이드 벗기기와 혼동함\n· H₂NNH₂ → 프탈이미드 벗기기와 혼동함\n· H₂O, NaOH → 이민 쪽 가수분해와 혼동함\n· NaH → 염기로 뗀다고 봄\n핵심: 가리개를 씌우는 2차 아민 합성은 질소에 붙일 자리를 하나만 남겨 알킬화를 한 번으로 끝낸다\n(교재 229쪽)"
+  },
+  {
+   "id": 13,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] 1차 아민에 이민 가리개를 씌울 때 쓴 카보닐 화합물의 구조는?",
+   "choices": [
+    "[[smi:O=Cc1ccccc1]]",
+    "[[smi:CC(C)=O]]",
+    "[[smi:OCc1ccccc1]]",
+    "[[smi:OC(=O)c1ccccc1]]",
+    "[[smi:CC(=O)c1ccccc1]]"
+   ],
+   "answer": "[[smi:O=Cc1ccccc1]]",
+   "explanation": "Benzaldehyde다. 질소와 C=N을 만들면 질소에 H가 남지 않는다\n· [[smi:CC(=O)c1ccccc1]] → acetophenone과 혼동함\n· [[smi:CC(C)=O]] → 교재의 예를 케톤으로 기억함\n· [[smi:OC(=O)c1ccccc1]] → benzoic acid로 봄\n· [[smi:OCc1ccccc1]] → 알코올로 봄\n핵심: 가리개를 씌우는 2차 아민 합성은 질소에 붙일 자리를 하나만 남겨 알킬화를 한 번으로 끝낸다\n(교재 229쪽)"
+  },
+  {
+   "id": 14,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] 이미늄 염에서 2차 아민을 풀어내는 조건은?",
+   "choices": [
+    "H₂O, NaOH",
+    "PPh₃, DEAD",
+    "NaBH₄",
+    "H₂, 촉매",
+    "NaN₃"
+   ],
+   "answer": "H₂O, NaOH",
+   "explanation": "물이 C=N 탄소를 공격해 benzaldehyde가 떨어져 나간다\n· NaBH₄ → 환원해서 3차 아민으로 만든다고 봄\n· PPh₃, DEAD → Mitsunobu 조건과 혼동함\n· NaN₃ → 아자이드로 푼다고 봄\n· H₂, 촉매 → 수소화로 벗긴다고 봄\n핵심: 가리개를 씌우는 2차 아민 합성은 질소에 붙일 자리를 하나만 남겨 알킬화를 한 번으로 끝낸다\n(교재 229쪽)"
+  },
+  {
+   "id": 15,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] Azide 이온의 구조는?",
+   "choices": [
+    "[[smi:N#N]]",
+    "[[smi:[C-]#N]]",
+    "[[smi:[N-]=[N+]=[N-]]]",
+    "[[smi:NN]]",
+    "[[smi:[O-]N=O]]"
+   ],
+   "answer": "[[smi:[N-]=[N+]=[N-]]]",
+   "explanation": "질소 셋이 한 줄로 이어진 음이온이다. 작고 센 친핵체로 표 4.2의 n 값이 4.00이다\n· [[smi:N#N]] → 질소 분자와 혼동함\n· [[smi:NN]] → hydrazine과 혼동함\n· [[smi:[O-]N=O]] → 아질산 이온과 혼동함\n· [[smi:[C-]#N]] → 시아노 이온과 혼동함\n핵심: 알킬 아자이드의 질소는 더 알킬화되지 않으므로 환원하면 1차 아민만 나온다\n(교재 231쪽)"
+  },
+  {
+   "id": 16,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] Tetramethylguanidinium azide를 NaN₃ 대신 쓰는 까닭은?",
+   "choices": [
+    "환원까지 한 번에 되어서",
+    "물에서만 반응해서",
+    "낮은 비점 용매에 녹기 때문",
+    "아자이드 이온을 내놓지 않아서",
+    "입체가 유지되어서"
+   ],
+   "answer": "낮은 비점 용매에 녹기 때문",
+   "explanation": "만들기 쉽고 안정하며 CHCl₃ 같은 용매에 녹는다. 반응성이 큰 할로젠화물에 쓴다\n· 아자이드 이온을 내놓지 않아서 → 이름만 보고 아자이드가 없다고 봄\n· 환원까지 한 번에 되어서 → 환원 단계가 필요 없다고 봄\n· 입체가 유지되어서 → 치환인데도 배열이 그대로라고 봄\n· 물에서만 반응해서 → 수용액이 꼭 필요하다고 봄\n핵심: 알킬 아자이드의 질소는 더 알킬화되지 않으므로 환원하면 1차 아민만 나온다\n(교재 231쪽)"
+  },
+  {
+   "id": 17,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] 2-Fluoro-1-methylpyridinium p-tosylate가 알코올에 하는 일은?",
+   "choices": [
+    "보호해 반응하지 않게 한다",
+    "H⁺를 떼어 음이온으로 만든다",
+    "아자이드로 바로 바꾼다",
+    "산화해 카보닐로 만든다",
+    "떠날 수 있는 꼴로 바꾼다"
+   ],
+   "answer": "떠날 수 있는 꼴로 바꾼다",
+   "explanation": "알코올의 산소가 고리의 2번 탄소를 치환해 2-alkoxypyridinium이 된다. 그다음 N₃⁻가 들어온다\n· 산화해 카보닐로 만든다 → 산화제로 봄\n· H⁺를 떼어 음이온으로 만든다 → 염기로 봄\n· 아자이드로 바로 바꾼다 → 질소를 내놓는 시약으로 봄\n· 보호해 반응하지 않게 한다 → 보호기 시약으로 봄\n핵심: 2-Alkoxypyridinium에서 떠나는 N-methyl-2-pyridone은 방향족성을 되찾으므로 좋은 이탈기다\n(교재 232쪽)"
+  },
+  {
+   "id": 18,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] 락탐의 산소 쪽을 알킬화해 iminoester를 주는 시약은?",
+   "choices": [
+    "NaH",
+    "CH₂N₂",
+    "Et₃O⁺BF₄⁻",
+    "PhCH₂Br",
+    "CH₃I"
+   ],
+   "answer": "Et₃O⁺BF₄⁻",
+   "explanation": "알킬화 능력이 더 큰 시약이면 음전하가 더 모인 산소 쪽에서 반응한다. dimethyl sulfate도 같은 결과다\n· CH₃I → 부드러운 시약도 산소를 친다고 봄\n· NaH → 염기를 알킬화제로 봄\n· CH₂N₂ → 카복실산 메틸화 시약과 혼동함\n· PhCH₂Br → 벤질 할로젠화물이면 산소 쪽이라고 봄\n핵심: 락탐 음이온은 CH₃I와는 질소 쪽에서, Et₃O⁺와는 산소 쪽에서 반응한다\n(교재 232-233쪽)"
+  },
+  {
+   "id": 19,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] 2차 아마이드인 락탐의 N–H를 떼는 데 쓴 시약은?",
+   "choices": [
+    "K₂CO₃",
+    "NaN₃",
+    "KOH",
+    "Et₃N",
+    "NaH"
+   ],
+   "answer": "NaH",
+   "explanation": "2차 아마이드의 N–H는 imide만큼 산성이 아니다. 생긴 H₂가 빠져나가 되돌아오지 않는다\n· K₂CO₃ → 설폰아마이드만큼 산도가 크다고 봄\n· KOH → imide와 같은 염기로 된다고 봄\n· Et₃N → 아민 염기로 충분하다고 봄\n· NaN₃ → 아자이드를 염기로 봄\n핵심: Phthalimide의 N–H는 카보닐 둘 사이에 있어 KOH 정도의 염기로도 떨어진다\n(교재 232쪽)"
+  },
+  {
+   "id": 20,
+   "question": "[질소 친핵체: 1차·2차 아민의 선택적 합성 · 시약] 교재가 Gabriel 알킬화에 쓴 할로젠화물의 구조는?",
+   "choices": [
+    "[[smi:Brc1ccccc1]]",
+    "[[smi:CCOC(=O)C(C)Br]]",
+    "[[smi:CCOC(=O)CBr]]",
+    "[[smi:CCOC(=O)CC(=O)OCC]]",
+    "[[smi:CCOC(=O)C(Br)C(=O)OCC]]"
+   ],
+   "answer": "[[smi:CCOC(=O)C(Br)C(=O)OCC]]",
+   "explanation": "에스터 둘 사이의 탄소에 브로민이 붙어 있어 친핵체가 공격하기 쉽다\n· [[smi:CCOC(=O)CC(=O)OCC]] → 브로민이 없는 말론산 에스터와 혼동함\n· [[smi:CCOC(=O)CBr]] → 에스터가 하나뿐인 것으로 봄\n· [[smi:CCOC(=O)C(C)Br]] → 에스터 하나에 메틸이 붙은 것으로 봄\n· [[smi:Brc1ccccc1]] → 치환되지 않는 아릴 브로민화물로 봄\n핵심: Gabriel 방법에서는 알킬화된 질소가 다시 imide가 되어 두 번째 알킬화가 일어나지 않는다\n(교재 227쪽)"
+  }
+ ]
+}

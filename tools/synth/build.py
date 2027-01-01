@@ -104,6 +104,19 @@ def hidden_reagent(r, q):
     return sorted(x for x in names if x in TAG.sub("", q["why"]) and x not in q["ask"] + q["answer"])
 
 
+def bad_scheme(s):
+    """반응식에서 화살표 글자가 SMILES 그대로인 것(C1CO1)과, 홀로 크게 그려지는 이온(K⁺)."""
+    for v in [v for k, v in TAG.findall(s) if k == "rxn"]:
+        eqn, *labels = v.split("|")
+        for x in re.split(r",\s*|\s+", " ".join(labels)):
+            if re.search(r"[(=\[]|[A-Za-z]\d|^[CNO]{3,}$", x) and Chem.MolFromSmiles(x):
+                yield f"화살표 글자가 SMILES 다, 이름으로 쓴다: {x}"
+        for x in re.split(r">>|\.", eqn):
+            m = Chem.MolFromSmiles(x) if x not in ("", "?") else None
+            if m and m.GetNumAtoms() == 1 and m.GetAtomWithIdx(0).GetFormalCharge():
+                yield f"홀로 그려지는 이온, 염은 시약 이름으로 쓴다: {x}"
+
+
 def check_items(t, qs):
     out, sets, rx = [], {}, {r["id"]: r for r in t["reactions"]}
     book = {Chem.MolToSmiles(m) for r in t["reactions"] for k in ("start", "product") for p in r[k].split(".") if (m := Chem.MolFromSmiles(p))}
@@ -117,6 +130,8 @@ def check_items(t, qs):
             continue
         for x in sorted({x for s in texts for x in big_rings(s)} - book):
             say(f"고리 번호가 겹쳐 생긴 큰 고리로 보인다: {x}")
+        for e in sorted({e for x in texts for e in bad_scheme(x)}):
+            say(e)
         for x in hidden_reagent(rx.get(q.get("reaction")), q):
             say(f"해설이 쓰는 시약 {x} 가 질문의 반응식에 없다")
         if not 3 <= len(q["wrong"]) <= 4:
