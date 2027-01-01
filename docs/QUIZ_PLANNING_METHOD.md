@@ -16,7 +16,7 @@
    - Essay-only finals (biochem, ethics, analchem …) → MC is for drilling terms only, and only when the user asks for it.
 1. `ls -lt ~/study/materials/<과목>/` — materials live here since 2026-11-09; read `materials/...` paths in old docs as `~/study/materials/...`.
    The user may have added new material (PPT, past exams, problem books) silently. Check this **first**.
-2. Check the work branch (per semester/exam, e.g. `2026-2-final`). main holds only app code.
+2. Check the work branch (per semester/exam, e.g. `2027-1-midterm`). main holds only app code.
 3. If a plan (`docs/<과목>_FINAL_PLAN.md` …) exists, read its "진행 상황" first and continue.
 
 **Deck layout (user, 2026-12-24):** every deck 20 questions; ~200 questions per 📂 group (`group` header); subject = plain name (`생약학`, `생화학`), no 정련 in names. Branch for 2027-1: `2027-1-midterm`.

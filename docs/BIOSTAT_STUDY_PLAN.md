@@ -1,6 +1,7 @@
 # 의약통계학 — bundle plan: textbook alignment + study set + chat-lesson material (2027-1, 중간·기말)
 
 > Approved by the user 2027-01-01: "1 2 3 한번에 한 묶음마다 하게. 합성학처럼 상세 계획 세우고 차근차근. 범위는 중간 및 기말 범위."
+> **Now: only the unit 두 군의 평균 비교 (M8, M9)** and its 📂 on the site (user 2027-01-01: "한 단원만 완료해줘"); the other bundles wait for the user.
 > Running rules: `~/study/system/auto/의약통계_묶음/자동진행.md` (wins where they differ). Older plan `BIOSTAT_PLAN.md` still holds for concept codes, question types A–E, wrong-option neighbours (1-4) and deck rules (1-6).
 > Study method: `~/study/system/method/의약통계.md`.
 
@@ -35,7 +36,7 @@ All three use the same facts table and the same worked data, so they cannot disa
 17 bundles (중간 10 · 기말 7). Chapter → bundle mapping may be refined in step a; the exam scope may not.
 Chapters outside the syllabus weeks (29, 31–33, 36, 38, 39, 42, 43, 45, 46) get no questions; mention them only where a bundle needs a word from them.
 
-Order: **M8 first as the pilot** (it has every output: hand calculation, assumptions, R output, test choice, a nonparametric partner), then M1 → M7, M9, M10, F1 → F7.
+Order: **M8 first as the pilot** (it has every output: hand calculation, assumptions, R output, test choice, a nonparametric partner), then M9. Later, when the user says so: M1 → M7, M10, F1 → F7.
 
 ## 3. Outputs per bundle
 | Output | Where |
