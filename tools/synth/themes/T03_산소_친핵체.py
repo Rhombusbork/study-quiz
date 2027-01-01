@@ -106,7 +106,22 @@ left_out = [
     ("p118a_fig1", "쪽 머리 글자(반응 그림 아님)"),
 ]
 
-mechanisms, concepts, facts, cells, nodes, compare, cards = [], [], [], [], {}, [], {}
+mechanisms, concepts, facts, cells, nodes, compare = [], [], [], [], {}, []
+
+cards = {
+    "산소_친핵체": ("산소 친핵체: 왼쪽일수록 세고, 오른쪽일수록 만들기 쉽다", [
+        mol("*[O-:1]", "alkoxide (RO⁻)", {1: "nu"}), mol("[O-:1]c1ccccc1", "phenoxide", {1: "nu"}),
+        mol("*C(=O)[O-:1]", "carboxylate (RCOO⁻)", {1: "nu"})]),
+    "메틸화_시약": ("메틸을 주는 시약: 빨강은 공격받는 C", [
+        mol("[CH3:1][I:2]", "CH₃I", {1: "e", 2: "lg"}, turn=(1, 2)),
+        mol("[CH3:1][O:2]S(=O)(=O)c1ccc(C)cc1", "methyl tosylate", {1: "e", 2: "lg"}, turn=(1, 2)),
+        mol("[CH3:1][O:2]S(=O)(=O)OC", "dimethyl sulfate", {1: "e", 2: "lg"}, turn=(1, 2)),
+        mol("[CH3:1][N+:2]#N", "methyldiazonium 이온", {1: "e", 2: "lg"}, turn=(1, 2))]),
+    "다이아조": ("파랑은 H⁺를 받는 C", [
+        mol("[H][C-:1]([H])[N+]#N", "diazomethane (CH₂N₂)", {1: "nu"}),
+        mol("C[Si](C)(C)[C-:1]([H])[N+]#N", "trimethylsilyldiazomethane", {1: "nu"}),
+        mol("CN(N=O)C(N)=O", "N-nitroso-N-methylurea (전구 물질)")]),
+}
 
 THEME = dict(id="T03", name="산소 친핵체: 알코올·ether·에스터", section="4.2.2", pages="221-226",
              reactions=reactions, left_out=left_out, mechanisms=mechanisms, concepts=concepts, facts=facts, cells=cells,
