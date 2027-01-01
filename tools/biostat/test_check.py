@@ -13,7 +13,7 @@ from check_bundle import Bundle  # noqa: E402
 
 # 손계산: 평균 10·7, 분산 2.5·2.5, 합동분산 2.5, SE = √(2.5 × 2/5) = 1, t = 3, df = 8, t₀.₀₂₅(8) = 2.306
 PY = '''
-FACTS = [dict(term="합동분산", page="p.1", avoid=["통합분산"]), dict(term="유의수준", page="p.2", rule=(r"유의수준 ?(0\\.\\d+)", "0.05"))]
+FACTS = [dict(term="합동분산", page="p.1", avoid=["통합분산"], against=[("순위합은 쓸 수 없", "교재는 대안으로 든다")]), dict(term="유의수준", page="p.2", rule=(r"유의수준 ?(0\\.\\d+)", "0.05"))]
 DATA = {"a": [8, 9, 10, 11, 12], "b": [5, 6, 7, 8, 9]}
 RESULTS = {"pooled": dict(r="t.test(a, b, var.equal = TRUE)", side="two.sided",
     hand={"t": "3.00", "df": "8", "p": "0.017", "lo": "0.69", "hi": "5.31"}, extra={"se": ("SE", "x$stderr")})}
@@ -109,6 +109,7 @@ ERRORS = [
     ("대조표 줄 빠짐", (TSV, lambda s: "".join(s.splitlines(True)[:-1])), "대조표에 빠진 문제: r1_b3#3"),
     ("판정 빈칸", sub(TSV, "맞음", ""), "판정 빈칸"),
     ("문제 id 바뀜", (JS, swap), "id 가 바뀜"),
+    ("근거표와 어긋나는 설명", sub(DECKF, "정규성이 깨졌다고 본다.", "정규성이 깨졌다고 본다. 순위합은 쓸 수 없다."), "근거표와 어긋남: 교재는 대안으로 든다"),
     ("시트와 덱 숫자 다름", sub(SH, "p = 0.017", "p = 0.071"), "G6 시트.md: pooled p"),
     # 여덟 가지 밖
     ("R 설정이 단측", sub(PYF, "var.equal = TRUE)", "var.equal = TRUE, alternative = 'greater')"), "인데 R 은 greater"),

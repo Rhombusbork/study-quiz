@@ -8,6 +8,7 @@ bundles/<묶음>.py 형식
   FACTS = [dict(term="합동분산", page="p.210", say="...", warn="확정: ...", avoid=["통합분산"], rule=(r"정규식 (값)", "0.05"))]
      page 필수. warn: 교재의 ⚠️ 자리면 "확정:" 으로 시작해야 쓸 수 있다.
      avoid: 세 결과물 어디에도 나오면 안 되는 말. rule: 정규식의 첫 묶음이 나올 때마다 이 값이어야 한다.
+     against: [(정규식, 까닭)] 근거표와 어긋나는 설명 문구. 세 결과물 어디에 나와도 걸린다.
   DATA = {"drug": [..], "placebo": [..]}                      R 변수로 그대로 들어간다.
   RESULTS = {"welch": dict(r="t.test(drug, placebo)", side="two.sided", hand={"t": "2.68", "df": "43.8", "p": "0.010", "lo": "..", "hi": ".."},
                            extra={"se": ("SE", "sd(drug)/sqrt(length(drug))")})}
@@ -249,6 +250,9 @@ class Bundle:
                 for w in f.get("avoid", []):
                     if w in text:
                         self.err("G6", f"{at}: '{w}' 대신 교재 용어 '{f['term']}'")
+                for pat, why in f.get("against", []):  # 근거표와 어긋나는 설명
+                    if m := re.search(pat, text):
+                        self.err("G6", f"{at}: '{m[0]}' 은 근거표와 어긋남: {why}")
                 if f.get("rule"):
                     for got in re.findall(f["rule"][0], text):
                         if got != f["rule"][1]:
