@@ -16,7 +16,7 @@ All three use the same facts table and the same worked data, so they cannot disa
 ## 2. Bundles (week → concept codes → textbook chapters)
 | # | Exam | Week | Bundle | Codes | Chapters |
 |---|---|---|---|---|---|
-| M1 | 중간 | 1 | 자료의 종류, 모집단과 표본 | U1C1–C3 | 1 (모집단·표본·모수: 10, 42~43쪽; 선택편향: 34) |
+| M1 | 중간 | 1 | 자료의 종류, 모집단과 표본 | U1C1–C3, 보충 덱용 U1C4 비율·비·율 · U1C5 중도절단 자료 · U1C6 표본추출 | 1 (모집단·표본·모수: 10, 42~43쪽; 선택편향: 34) |
 | M2 | 중간 | 2 | R 데이터 관리 | U2C1–C3 | 2, 3 (R itself: 교재에 없음) |
 | M3 | 중간 | 3 | 평균·산포·그림 | U3C1, C2, C4 | 4, 5, 6 |
 | M4 | 중간 | 3 | 연구설계 | U3C3 | 12–16 |
