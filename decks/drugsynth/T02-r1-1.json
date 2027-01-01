@@ -1,0 +1,268 @@
+{
+ "deckId": "drugsynth-T02-r1-1",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T02 알코올 → 할로젠화물·설폰산 에스터 · 1회전 각인 1",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 주로 생기는 것은?\n[[rxn:CC1(O)CCCCC1>>?|HCl(g)|Et₂O, 0 ℃]]",
+   "choices": [
+    "[[smi:CC1(Cl)CCCCC1]]",
+    "[[smi:ClCC1CCCCC1]]",
+    "[[smi:CC1=CCCCC1]]",
+    "[[smi:CC1CCCCC1Cl]]",
+    "[[smi:CCOC1(C)CCCCC1]]"
+   ],
+   "answer": "[[smi:CC1(Cl)CCCCC1]]",
+   "explanation": "삼차 알코올은 HCl 기체와 빠르게 반응해 OH 자리에 Cl이 들어간다\n· [[smi:CC1=CCCCC1]] → 센산이면 언제나 제거가 이긴다고 봄\n· [[smi:CC1CCCCC1Cl]] → Cl이 이웃 탄소에 붙는다고 봄\n· [[smi:ClCC1CCCCC1]] → Cl이 메틸기 탄소에 붙는다고 봄\n· [[smi:CCOC1(C)CCCCC1]] → 용매인 ether가 친핵체로 들어간다고 봄\n핵심: HX 방법은 삼차 알코올에서 빠르지만 산에 안정한 화합물에만 쓸 수 있다\n(교재 211-212쪽)"
+  },
+  {
+   "id": 2,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 주로 생기는 것은?\n[[rxn:COc1ccc(CO)cc1>>?|진한 HCl]]",
+   "choices": [
+    "[[smi:OCc1ccc(Cl)cc1]]",
+    "[[smi:COc1ccc(CCl)cc1]]",
+    "[[smi:COc1ccc(C)cc1]]",
+    "[[smi:COc1ccc(C=O)cc1]]",
+    "[[smi:COc1ccc(CO)cc1Cl]]"
+   ],
+   "answer": "[[smi:COc1ccc(CCl)cc1]]",
+   "explanation": "벤질 알코올은 일차여도 진한 염산으로 염화물이 된다\n· [[smi:COc1ccc(CO)cc1Cl]] → HCl이 벤젠 고리를 염소화한다고 봄\n· [[smi:OCc1ccc(Cl)cc1]] → 메톡시기가 Cl로 바뀐다고 봄\n· [[smi:COc1ccc(C)cc1]] → 벤질 자리가 환원된다고 봄\n· [[smi:COc1ccc(C=O)cc1]] → 벤질 알코올이 산화된다고 봄\n핵심: HX 방법은 삼차 알코올에서 빠르지만 산에 안정한 화합물에만 쓸 수 있다\n(교재 211-212쪽)"
+  },
+  {
+   "id": 3,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 주로 생기는 것은?\n[[rxn:CSCCO>>?|SOCl₂|CHCl₃, 환류, 6 h]]",
+   "choices": [
+    "[[smi:CSCCCl]]",
+    "[[smi:CS(=O)CCO]]",
+    "[[smi:OCCCl]]",
+    "[[smi:CSCCS(=O)Cl]]",
+    "[[smi:CSC=C]]"
+   ],
+   "answer": "[[smi:CSCCCl]]",
+   "explanation": "OH만 Cl로 바뀌고 sulfide는 그대로 남는다\n· [[smi:OCCCl]] → 황 쪽이 이탈기로 떠난다고 봄\n· [[smi:CS(=O)CCO]] → SOCl₂가 황을 산화한다고 봄\n· [[smi:CSC=C]] → 치환 대신 제거가 일어난다고 봄\n· [[smi:CSCCS(=O)Cl]] → 탄소가 황에 바로 붙는다고 봄\n핵심: SOCl₂와 알코올이 알킬 클로로설파이트가 될 때 C–O 결합은 그대로 있다\n(교재 213쪽)"
+  },
+  {
+   "id": 4,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 주로 생기는 것은?\n[[rxn:O=C(c1ccccc1)C(O)c1ccccc1>>?|SOCl₂|pyridine]]",
+   "choices": [
+    "[[smi:OC(c1ccccc1)C(Cl)(Cl)c1ccccc1]]",
+    "[[smi:O=C(Cc1ccccc1)c1ccccc1]]",
+    "[[smi:O=C(Cl)c1ccccc1]]",
+    "[[smi:O=C(c1ccccc1)C(=O)c1ccccc1]]",
+    "[[smi:O=C(c1ccccc1)C(Cl)c1ccccc1]]"
+   ],
+   "answer": "[[smi:O=C(c1ccccc1)C(Cl)c1ccccc1]]",
+   "explanation": "OH만 Cl로 바뀌고 케톤은 남는다\n· [[smi:OC(c1ccccc1)C(Cl)(Cl)c1ccccc1]] → SOCl₂가 케톤을 공격한다고 봄\n· [[smi:O=C(c1ccccc1)C(=O)c1ccccc1]] → 알코올이 산화된다고 봄\n· [[smi:O=C(Cc1ccccc1)c1ccccc1]] → OH가 H로 환원된다고 봄\n· [[smi:O=C(Cl)c1ccccc1]] → 두 탄소 사이가 끊긴다고 봄\n핵심: SOCl₂와 알코올이 알킬 클로로설파이트가 될 때 C–O 결합은 그대로 있다\n(교재 213쪽)"
+  },
+  {
+   "id": 5,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 주로 생기는 것은?\n[[rxn:OCC1CCCO1>>?|SOCl₂|pyridine, 60 ℃]]",
+   "choices": [
+    "[[smi:OCC(O)CCCCl]]",
+    "[[smi:ClCC(Cl)CCCCl]]",
+    "[[smi:ClC1CCCCO1]]",
+    "[[smi:C=C1CCCO1]]",
+    "[[smi:ClCC1CCCO1]]"
+   ],
+   "answer": "[[smi:ClCC1CCCO1]]",
+   "explanation": "일차 OH만 Cl로 바뀌고 고리 ether는 남는다\n· [[smi:OCC(O)CCCCl]] → 고리 ether가 먼저 열린다고 봄\n· [[smi:ClCC(Cl)CCCCl]] → C–O 결합이 모두 C–Cl이 된다고 봄\n· [[smi:C=C1CCCO1]] → pyridine이 제거를 일으킨다고 봄\n· [[smi:ClC1CCCCO1]] → 고리가 넓어지며 재배열한다고 봄\n핵심: SOCl₂와 알코올이 알킬 클로로설파이트가 될 때 C–O 결합은 그대로 있다\n(교재 213쪽)"
+  },
+  {
+   "id": 6,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 주로 생기는 것은?\n[[rxn:C=C(C)CCC(O)C(=C)C>>?|SOCl₂|Et₂O, 25 ℃]]",
+   "choices": [
+    "[[smi:C=C(C)CCC(=O)C(=C)C]]",
+    "[[smi:C=C(C)CC/C=C(C)/CO]]",
+    "[[smi:C=C(C)CCC(Cl)C(=C)C]]",
+    "[[smi:C=C(C)CC/C=C(C)/CCl]]",
+    "[[smi:CC(C)(Cl)CCC(O)C(=C)C]]"
+   ],
+   "answer": "[[smi:C=C(C)CC/C=C(C)/CCl]]",
+   "explanation": "알릴 클로로설파이트에서 Cl이 이중결합 끝 탄소에 붙고 이중결합 자리가 옮겨 간다\n· [[smi:C=C(C)CCC(Cl)C(=C)C]] → 알릴 알코올에서도 Cl이 OH 자리에 들어간다고 봄\n· [[smi:CC(C)(Cl)CCC(O)C(=C)C]] → 떨어져 있는 이중결합에 HCl이 첨가된다고 봄\n· [[smi:C=C(C)CC/C=C(C)/CO]] → OH가 자리만 옮기고 남는다고 봄\n· [[smi:C=C(C)CCC(=O)C(=C)C]] → 알릴 알코올이 산화된다고 봄\n핵심: 알릴 알코올은 설폰산 에스터로 바꾼 뒤 치환하면 이중결합의 자리를 지키기 쉽다\n(교재 214쪽)"
+  },
+  {
+   "id": 7,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 주로 생기는 것은?\n[[rxn:CCN(CC)CCCCC(C)O>>?|SOBr₂|벤젠, 환류]]",
+   "choices": [
+    "[[smi:CCN(CC)CCCCC(C)=O]]",
+    "[[smi:CCN(CC)CCCCC(C)OS(=O)Br]]",
+    "[[smi:CCN(CC)CCCCC(C)Br]]",
+    "[[smi:CCN(CC)CCCC=CC]]",
+    "[[smi:CCN(CC)CCCCC(C)Cl]]"
+   ],
+   "answer": "[[smi:CCN(CC)CCCCC(C)Br]]",
+   "explanation": "SOBr₂는 SOCl₂와 같은 일을 하고 Br를 넣는다\n· [[smi:CCN(CC)CCCC=CC]] → 치환 대신 제거가 일어난다고 봄\n· [[smi:CCN(CC)CCCCC(C)OS(=O)Br]] → 중간체에서 멈춘다고 봄\n· [[smi:CCN(CC)CCCCC(C)=O]] → 이차 알코올이 케톤으로 산화된다고 봄\n· [[smi:CCN(CC)CCCCC(C)Cl]] → SOBr₂를 SOCl₂로 잘못 읽음\n핵심: SOCl₂와 알코올이 알킬 클로로설파이트가 될 때 C–O 결합은 그대로 있다\n(교재 214쪽)"
+  },
+  {
+   "id": 8,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 주로 생기는 것은?\n[[rxn:CC(C)CO>>?|PBr₃|0 ℃ → 실온, 4 h]]",
+   "choices": [
+    "[[smi:CC(C)CBr]]",
+    "[[smi:CC(C)COP(OCC(C)C)OCC(C)C]]",
+    "[[smi:CCC(C)Br]]",
+    "[[smi:CC(C)(C)Br]]",
+    "[[smi:CC(C)=C]]"
+   ],
+   "answer": "[[smi:CC(C)CBr]]",
+   "explanation": "Br⁻가 일차 탄소를 공격해 OH 자리에 Br가 들어간다\n· [[smi:CC(C)(C)Br]] → 탄소양이온을 거쳐 모두 재배열한다고 봄\n· [[smi:CC(C)=C]] → 제거가 주로 일어난다고 봄\n· [[smi:CCC(C)Br]] → 메틸기가 옮겨 간다고 봄\n· [[smi:CC(C)COP(OCC(C)C)OCC(C)C]] → HBr이 있는데도 phosphite에서 멈춘다고 봄\n핵심: PBr₃ 반응에서는 HBr이 phosphite를 양성자화해야 Br⁻가 알킬기를 공격한다\n(교재 214쪽)"
+  },
+  {
+   "id": 9,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 주로 생기는 것은?\n[[rxn:OCC(CO)(CO)CO>>?|PBr₃ (충분한 양)|170-180 ℃, 20 h]]",
+   "choices": [
+    "[[smi:BrCC(CBr)(CBr)CBr]]",
+    "[[smi:OCC(CO)(CO)CBr]]",
+    "[[smi:CC(CBr)(CBr)CBr]]",
+    "[[smi:OCC(CBr)(CBr)CBr]]",
+    "[[smi:BrCC1(CBr)COC1]]"
+   ],
+   "answer": "[[smi:BrCC(CBr)(CBr)CBr]]",
+   "explanation": "네 OH가 모두 일차이고 같은 처지라 시약이 충분하면 모두 바뀐다\n· [[smi:OCC(CO)(CO)CBr]] → OH 하나만 바뀐다고 봄\n· [[smi:OCC(CBr)(CBr)CBr]] → PBr₃의 Br가 셋이니 세 개만 바뀐다고 봄\n· [[smi:BrCC1(CBr)COC1]] → 남은 OH끼리 ether 고리를 만든다고 봄\n· [[smi:CC(CBr)(CBr)CBr]] → OH 하나가 H로 환원된다고 봄\n핵심: PBr₃ 반응에서는 HBr이 phosphite를 양성자화해야 Br⁻가 알킬기를 공격한다\n(교재 214쪽)"
+  },
+  {
+   "id": 10,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 주로 생기는 것은?\n[[rxn:CC(C)=CCC/C(C)=C/CO>>?|CCl₄, PPh₃]]",
+   "choices": [
+    "[[smi:CC(C)(Cl)CCC/C(C)=C/CO]]",
+    "[[smi:CC(C)=CCC/C(C)=C\\CCl]]",
+    "[[smi:CC(C)=CCC/C(C)=C/C(Cl)(Cl)Cl]]",
+    "[[smi:C=CC(C)(Cl)CCC=C(C)C]]",
+    "[[smi:CC(C)=CCC/C(C)=C/CCl]]"
+   ],
+   "answer": "[[smi:CC(C)=CCC/C(C)=C/CCl]]",
+   "explanation": "이 예에서는 OH가 Cl로 바뀌고 이중결합의 자리와 배열이 그대로다\n· [[smi:C=CC(C)(Cl)CCC=C(C)C]] → 알릴 자리에서 이중결합이 옮겨 간다고 봄\n· [[smi:CC(C)=CCC/C(C)=C\\CCl]] → 이중결합의 E 배열이 Z로 바뀐다고 봄\n· [[smi:CC(C)=CCC/C(C)=C/C(Cl)(Cl)Cl]] → CCl₃가 탄소에 붙는다고 봄\n· [[smi:CC(C)(Cl)CCC/C(C)=C/CO]] → HCl이 다른 이중결합에 첨가된다고 봄\n핵심: PPh₃ 계열은 짝 시약이 달라도 모두 alkoxyphosphonium 이온(RO–P⁺Ph₃)을 거친다\n(교재 217쪽)"
+  },
+  {
+   "id": 11,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 주로 생기는 것은?\n[[rxn:O=C1C=C(O)CCC1>>?|CCl₄, PPh₃]]",
+   "choices": [
+    "[[smi:O=C1C=C(C(Cl)(Cl)Cl)CCC1]]",
+    "[[smi:O=C1C=C(Cl)CCC1]]",
+    "[[smi:ClC1=CC(Cl)=CCC1]]",
+    "[[smi:O=C1C=CCCC1]]",
+    "[[smi:O=C1C(Cl)=C(O)CCC1]]"
+   ],
+   "answer": "[[smi:O=C1C=C(Cl)CCC1]]",
+   "explanation": "엔올의 OH가 Cl로 바뀌어 vinyl halide가 된다. 카보닐은 남는다\n· [[smi:O=C1C(Cl)=C(O)CCC1]] → 엔올의 탄소가 Cl을 받는다고 봄\n· [[smi:ClC1=CC(Cl)=CCC1]] → 카보닐의 산소까지 바뀐다고 봄\n· [[smi:O=C1C=C(C(Cl)(Cl)Cl)CCC1]] → CCl₃가 탄소에 붙는다고 봄\n· [[smi:O=C1C=CCCC1]] → OH가 H로 환원된다고 봄\n(교재 217쪽)"
+  },
+  {
+   "id": 12,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 주로 생기는 것은?\n[[rxn:CC(C)=CCO>>?|1) MeLi 2) p-TsCl 3) LiCl]]",
+   "choices": [
+    "[[smi:CC(C)=CCOC]]",
+    "[[smi:CC(C)=CCCl]]",
+    "[[smi:CC(C)=CCOS(=O)(=O)c1ccc(C)cc1]]",
+    "[[smi:CC(C)=CCC]]",
+    "[[smi:C=CC(C)(C)Cl]]"
+   ],
+   "answer": "[[smi:CC(C)=CCCl]]",
+   "explanation": "ROLi → 알릴 tosylate → Cl⁻의 치환. 이중결합은 제자리에 있다\n· [[smi:C=CC(C)(C)Cl]] → 이중결합 자리가 옮겨 간다고 봄\n· [[smi:CC(C)=CCC]] → MeLi의 메틸기가 OH를 밀어낸다고 봄\n· [[smi:CC(C)=CCOC]] → 산소에 메틸기가 붙는다고 봄\n· [[smi:CC(C)=CCOS(=O)(=O)c1ccc(C)cc1]] → LiCl이 tosylate를 치환하지 못한다고 봄\n핵심: 알릴 알코올은 설폰산 에스터로 바꾼 뒤 치환하면 이중결합의 자리를 지키기 쉽다\n(교재 219쪽)"
+  },
+  {
+   "id": 13,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 아민이 HBr을 중화해 반응이 중간에서 멈출 때, ethanol과 PBr₃에서 생기는 인 화합물은?",
+   "choices": [
+    "[[smi:O=[PH](O)O]]",
+    "[[smi:CCOP(OCC)OCC]]",
+    "[[smi:CCOP(=O)(OCC)OCC]]",
+    "[[smi:CCP(CC)CC]]",
+    "[[smi:CCP(=O)(OCC)OCC]]"
+   ],
+   "answer": "[[smi:CCOP(OCC)OCC]]",
+   "explanation": "산소가 인을 세 번 공격해 P(OR)₃, trialkyl phosphite가 된다. 양성자화가 안 되면 알킬기가 공격받지 않는다\n· [[smi:CCOP(=O)(OCC)OCC]] → phosphite와 phosphate를 혼동함\n· [[smi:O=[PH](O)O]] → 알킬기가 모두 떨어진 마지막 물질과 혼동함\n· [[smi:CCP(CC)CC]] → 탄소가 인에 바로 붙는다고 봄\n· [[smi:CCP(=O)(OCC)OCC]] → C–P 결합이 생긴 phosphonate와 혼동함\n핵심: PBr₃ 반응에서는 HBr이 phosphite를 양성자화해야 Br⁻가 알킬기를 공격한다\n(교재 215쪽)"
+  },
+  {
+   "id": 14,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 주로 생기는 것은?\n[[rxn:CCCCO>>?|p-TsCl|pyridine]]",
+   "choices": [
+    "[[smi:CCCCOCCCC]]",
+    "[[smi:CCCCS(=O)(=O)c1ccc(C)cc1]]",
+    "[[smi:CCCCOS(=O)(=O)c1ccc(C)cc1]]",
+    "[[smi:CCCCOc1ccc(C)cc1]]",
+    "[[smi:CCCCOS(=O)c1ccc(C)cc1]]"
+   ],
+   "answer": "[[smi:CCCCOS(=O)(=O)c1ccc(C)cc1]]",
+   "explanation": "알코올의 산소가 황을 공격하고 Cl⁻가 떠나 tosylate가 된다\n· [[smi:CCCCS(=O)(=O)c1ccc(C)cc1]] → 탄소가 황에 바로 붙는다고 봄\n· [[smi:CCCCOS(=O)c1ccc(C)cc1]] → S=O가 하나인 에스터와 혼동함\n· [[smi:CCCCOc1ccc(C)cc1]] → 산소가 벤젠 고리를 공격한다고 봄\n· [[smi:CCCCOCCCC]] → 알코올끼리 ether가 된다고 봄\n핵심: 알코올을 설폰산 에스터로 만들 때 입체중심의 배열은 유지된다\n(교재 219-220쪽)"
+  },
+  {
+   "id": 15,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 주로 생기는 것은?\n[[rxn:CCCCO>>?|(CF₃SO₂)₂O|pyridine]]",
+   "choices": [
+    "[[smi:CCCCF]]",
+    "[[smi:CCCCC(F)(F)F]]",
+    "[[smi:CCCCOS(=O)(=O)C(F)(F)F]]",
+    "[[smi:CCCCOC(=O)C(F)(F)F]]",
+    "[[smi:CCCCOS(=O)(=O)C]]"
+   ],
+   "answer": "[[smi:CCCCOS(=O)(=O)C(F)(F)F]]",
+   "explanation": "무수물의 황을 알코올의 산소가 공격해 triflate가 된다\n· [[smi:CCCCC(F)(F)F]] → CF₃가 탄소에 붙는다고 봄\n· [[smi:CCCCOC(=O)C(F)(F)F]] → trifluoroacetic anhydride와 혼동함\n· [[smi:CCCCOS(=O)(=O)C]] → mesylate와 혼동함\n· [[smi:CCCCF]] → F⁻가 나와 치환한다고 봄\n핵심: 알코올을 설폰산 에스터로 만들 때 입체중심의 배열은 유지된다\n(교재 220쪽)"
+  },
+  {
+   "id": 16,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 알맞은 시약은?\n[[rxn:CCCCO>>CCCCBr|?]]",
+   "choices": [
+    "PPh₃",
+    "Br₂, PPh₃",
+    "Br₂",
+    "NBS, 빛",
+    "NaBr"
+   ],
+   "answer": "Br₂, PPh₃",
+   "explanation": "PPh₃와 Br₂가 Ph₃PBr₂가 되고, 알코올의 산소가 인에 붙은 뒤 Br⁻가 탄소를 공격한다\n· Br₂ → PPh₃ 없이도 OH가 Br로 바뀐다고 봄\n· PPh₃ → Br를 내는 시약이 빠진 것을 놓침\n· NaBr → HO⁻가 그대로 떠난다고 봄\n· NBS, 빛 → 알릴 자리를 라디칼로 브로민화하는 조건과 혼동함\n핵심: PPh₃의 인은 친핵체여서 짝 시약이 있어야 알코올의 산소를 받아들인다\n(교재 216-217쪽)"
+  },
+  {
+   "id": 17,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 알맞은 시약은?\n[[rxn:CC1=C(O)CCC1=O>>CC1=C(Br)CCC1=O|?]]",
+   "choices": [
+    "CCl₄, PPh₃",
+    "CBr₄",
+    "CH₃I, PPh₃, DEAD",
+    "CBr₄, PPh₃",
+    "NaBr"
+   ],
+   "answer": "CBr₄, PPh₃",
+   "explanation": "PPh₃와 CBr₄는 엔올의 OH도 Br로 바꾸어 vinyl bromide를 만든다\n· CCl₄, PPh₃ → 할로젠의 종류를 놓침\n· CH₃I, PPh₃, DEAD → I가 들어가는 조건과 혼동함\n· CBr₄ → PPh₃ 없이도 산소가 떠난다고 봄\n· NaBr → 엔올의 OH가 HO⁻로 떠난다고 봄\n(교재 217쪽)"
+  },
+  {
+   "id": 18,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 알맞은 시약은?\n[[rxn:CCC(=O)c1cn2c(c1CC)CCC[C@@H]2CCO>>CCC(=O)c1cn2c(c1CC)CCC[C@@H]2CCI|?]]",
+   "choices": [
+    "I₂, imidazole",
+    "I₂, PPh₃, imidazole",
+    "PPh₃, imidazole",
+    "CH₃I, imidazole",
+    "NaI, 아세톤"
+   ],
+   "answer": "I₂, PPh₃, imidazole",
+   "explanation": "I₂가 PPh₃를 활성화하고 I⁻가 탄소를 공격한다. 케톤과 피롤 고리는 남는다\n· I₂, imidazole → PPh₃가 산소를 활성화하는 것을 놓침\n· CH₃I, imidazole → CH₃I만으로 OH가 I로 바뀐다고 봄\n· NaI, 아세톤 → HO⁻가 그대로 떠난다고 봄\n· PPh₃, imidazole → I를 내는 시약이 빠진 것을 놓침\n핵심: PPh₃의 인은 친핵체여서 짝 시약이 있어야 알코올의 산소를 받아들인다\n(교재 216쪽)"
+  },
+  {
+   "id": 19,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 출발물은? 시약은 CCl₄, PPh₃이고 생성물은 아래와 같다.\n[[smi:COc1cccc(CCl)c1]]",
+   "choices": [
+    "[[smi:COc1cccc(C(=O)O)c1]]",
+    "[[smi:COc1cccc(CO)c1]]",
+    "[[smi:COc1cccc(COC)c1]]",
+    "[[smi:COc1cccc(C)c1]]",
+    "[[smi:COc1cccc(C=O)c1]]"
+   ],
+   "answer": "[[smi:COc1cccc(CO)c1]]",
+   "explanation": "PPh₃와 CCl₄는 알코올의 OH를 Cl로 바꾼다. 탄소의 산화 단계는 그대로다\n· [[smi:COc1cccc(C)c1]] → 벤질 자리의 라디칼 염소화와 혼동함\n· [[smi:COc1cccc(C=O)c1]] → 알데하이드도 같은 시약으로 CH₂Cl이 된다고 봄\n· [[smi:COc1cccc(C(=O)O)c1]] → 카복실산도 CH₂Cl이 된다고 봄\n· [[smi:COc1cccc(COC)c1]] → ether의 C–O도 바뀐다고 봄\n핵심: PPh₃ 계열은 짝 시약이 달라도 모두 alkoxyphosphonium 이온(RO–P⁺Ph₃)을 거친다\n(교재 217쪽)"
+  },
+  {
+   "id": 20,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 변환] 출발물은? 시약은 1) CH₃SO₂Cl 2) LiCl, DMF이고 생성물은 아래와 같다.\n[[smi:CCCC(=CCCl)CCC]]",
+   "choices": [
+    "[[smi:CCCC(=CCOC)CCC]]",
+    "[[smi:CCCC(CCO)CCC]]",
+    "[[smi:CCCC(=CCCO)CCC]]",
+    "[[smi:CCCC(=CC=O)CCC]]",
+    "[[smi:CCCC(=CCO)CCC]]"
+   ],
+   "answer": "[[smi:CCCC(=CCO)CCC]]",
+   "explanation": "OH가 mesylate가 되고 Cl⁻가 그 자리를 치환한다. 이중결합은 제자리에 있다\n· [[smi:CCCC(=CCCO)CCC]] → 탄소 수가 하나 줄어든다고 봄\n· [[smi:CCCC(CCO)CCC]] → 이중결합이 새로 생긴다고 봄\n· [[smi:CCCC(=CC=O)CCC]] → 알데하이드가 바로 염화물이 된다고 봄\n· [[smi:CCCC(=CCOC)CCC]] → ether가 CH₃SO₂Cl과 반응한다고 봄\n핵심: 알릴 알코올은 설폰산 에스터로 바꾼 뒤 치환하면 이중결합의 자리를 지키기 쉽다\n(교재 219쪽)"
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "deckId": "drugsynth-T02-r1-2",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T02 알코올 → 할로젠화물·설폰산 에스터 · 1회전 각인 2",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] Thionyl chloride의 구조는?",
+   "choices": [
+    "[[smi:O=P(Cl)(Cl)Cl]]",
+    "[[smi:O=S(=O)(Cl)Cl]]",
+    "[[smi:ClSCl]]",
+    "[[smi:O=S(Cl)Cl]]",
+    "[[smi:CS(=O)(=O)Cl]]"
+   ],
+   "answer": "[[smi:O=S(Cl)Cl]]",
+   "explanation": "SOCl₂는 S=O 하나와 S–Cl 둘이다\n· [[smi:O=S(=O)(Cl)Cl]] → sulfuryl chloride와 혼동함\n· [[smi:ClSCl]] → S=O를 빠뜨림\n· [[smi:O=P(Cl)(Cl)Cl]] → POCl₃와 혼동함\n· [[smi:CS(=O)(=O)Cl]] → methanesulfonyl chloride와 혼동함\n(교재 212쪽)"
+  },
+  {
+   "id": 2,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] 이 시약의 이름은?\n[[smi:CCOC(=O)N=NC(=O)OCC]]",
+   "choices": [
+    "diethyl hydrazodicarboxylate",
+    "diethyl azodicarboxylate (DEAD)",
+    "dicyclohexylcarbodiimide (DCC)",
+    "diethyl dicarbonate",
+    "azobisisobutyronitrile (AIBN)"
+   ],
+   "answer": "diethyl azodicarboxylate (DEAD)",
+   "explanation": "N=N(azo) 양쪽에 에틸 에스터가 붙어 있다. Mitsunobu 반응에서 PPh₃와 함께 쓴다\n· diethyl hydrazodicarboxylate → N=N이 N–N으로 환원된 것과 혼동함\n· azobisisobutyronitrile (AIBN) → N=N이 있는 라디칼 개시제와 혼동함\n· diethyl dicarbonate → 질소가 없는 무수물과 혼동함\n· dicyclohexylcarbodiimide (DCC) → N=C=N이 있는 짝지음 시약과 혼동함\n(교재 218쪽)"
+  },
+  {
+   "id": 3,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] Mitsunobu 반응에서 DEAD가 하는 일은?",
+   "choices": [
+    "PPh₃를 산화하고 반응에서 빠져나간다",
+    "알코올을 산화해 카보닐 화합물로 바꾼다",
+    "I⁻를 내놓아 알코올의 탄소를 공격하게 한다",
+    "알코올의 탄소에 붙어 스스로 이탈기가 된다",
+    "PPh₃를 활성화해 알코올의 산소가 인에 붙게 한다"
+   ],
+   "answer": "PPh₃를 활성화해 알코올의 산소가 인에 붙게 한다",
+   "explanation": "DEAD의 질소가 인의 전자쌍을 받아 인이 친전자체가 된다\n· 알코올의 탄소에 붙어 스스로 이탈기가 된다 → 활성화되는 것이 인이라는 점을 놓침\n· 알코올을 산화해 카보닐 화합물로 바꾼다 → N=N을 산화제로만 봄\n· I⁻를 내놓아 알코올의 탄소를 공격하게 한다 → CH₃I가 하는 일과 혼동함\n· PPh₃를 산화하고 반응에서 빠져나간다 → 중간체에 관여하지 않는다고 봄\n핵심: PPh₃의 인은 친핵체여서 짝 시약이 있어야 알코올의 산소를 받아들인다\n(교재 218쪽)"
+  },
+  {
+   "id": 4,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] PPh₃, DEAD로 알코올을 아이오딘화물로 바꿀 때 CH₃I가 하는 일은?",
+   "choices": [
+    "I⁺를 내놓아 PPh₃와 먼저 반응한다",
+    "알코올의 산소에 메틸기를 붙여 떠나게 한다",
+    "PPh₃의 인에 메틸기를 붙여 활성화한다",
+    "질소 음이온에 메틸기를 주고 I⁻를 내놓는다"
+   ],
+   "answer": "질소 음이온에 메틸기를 주고 I⁻를 내놓는다",
+   "explanation": "DEAD에서 온 질소 음이온이 CH₃I에 메틸화되고, 나온 I⁻가 알킬기의 탄소를 공격한다\n· 알코올의 산소에 메틸기를 붙여 떠나게 한다 → 산소를 고치는 것이 PPh₃라는 점을 놓침\n· PPh₃의 인에 메틸기를 붙여 활성화한다 → 인을 활성화하는 것이 DEAD라는 점을 놓침\n· I⁺를 내놓아 PPh₃와 먼저 반응한다 → I₂가 하는 일과 혼동함\n핵심: Mitsunobu 반응은 친핵체를 바꾸면 할로젠화물 말고 다른 작용기도 만든다\n(교재 218쪽)"
+  },
+  {
+   "id": 5,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] N-Bromosuccinimide(NBS)의 구조는?",
+   "choices": [
+    "[[smi:O=C1CC(Br)C(=O)N1]]",
+    "[[smi:O=C1CCC(=O)N1]]",
+    "[[smi:O=C1CCC(=O)N1Cl]]",
+    "[[smi:O=C1CCC(=O)N1Br]]",
+    "[[smi:O=C1c2ccccc2C(=O)N1Br]]"
+   ],
+   "answer": "[[smi:O=C1CCC(=O)N1Br]]",
+   "explanation": "succinimide의 질소에 Br가 붙어 있다\n· [[smi:O=C1CCC(=O)N1Cl]] → NCS와 혼동함\n· [[smi:O=C1CCC(=O)N1]] → Br를 내준 뒤의 succinimide와 혼동함\n· [[smi:O=C1c2ccccc2C(=O)N1Br]] → phthalimide 고리와 혼동함\n· [[smi:O=C1CC(Br)C(=O)N1]] → Br가 탄소에 붙었다고 봄\n(교재 216쪽)"
+  },
+  {
+   "id": 6,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] PPh₃와 함께 쓸 때 NBS가 하는 일은?",
+   "choices": [
+    "알코올의 산소에 Br를 붙여 RO–Br를 만든다",
+    "염기로 일하며 생긴 HBr을 모두 중화한다",
+    "Br⁺를 내주어 PPh₃의 인을 친전자체로 바꾼다",
+    "라디칼 Br·을 내어 알릴 자리를 브로민화한다"
+   ],
+   "answer": "Br⁺를 내주어 PPh₃의 인을 친전자체로 바꾼다",
+   "explanation": "인의 전자쌍이 Br를 받아 P⁺가 되고, 알코올의 산소가 그 인을 공격한다\n· 라디칼 Br·을 내어 알릴 자리를 브로민화한다 → 빛을 쓰는 알릴 브로민화와 혼동함\n· 알코올의 산소에 Br를 붙여 RO–Br를 만든다 → 먼저 반응하는 것이 PPh₃라는 점을 놓침\n· 염기로 일하며 생긴 HBr을 모두 중화한다 → 아민이 하는 일과 혼동함\n핵심: PPh₃의 인은 친핵체여서 짝 시약이 있어야 알코올의 산소를 받아들인다\n(교재 216쪽)"
+  },
+  {
+   "id": 7,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] PPh₃와 함께 넣어도 알코올의 OH를 Br로 바꾸지 못하는 것은?",
+   "choices": [
+    "NaBr",
+    "[[smi:O=C1C(Br)=CC(Br)(Br)C=C1Br]]",
+    "CBr₄",
+    "NBS",
+    "Br₂"
+   ],
+   "answer": "NaBr",
+   "explanation": "NaBr의 Br⁻는 이미 전자가 많아 인의 전자쌍을 받지 못한다. 인이 활성화되지 않는다 (교재에 없음)\n· NBS → Br⁺를 내어 PPh₃를 활성화한다\n· Br₂ → PPh₃와 Ph₃PBr₂를 만든다\n· CBr₄ → PPh₃에 Br를 넘겨 Ph₃P⁺–Br를 만든다\n· [[smi:O=C1C(Br)=CC(Br)(Br)C=C1Br]] → 2,4,4,6-tetrabromocyclohexa-2,5-dienone. NBS처럼 Br⁺를 낸다\n핵심: PPh₃의 인은 친핵체여서 짝 시약이 있어야 알코올의 산소를 받아들인다\n(교재 216-217쪽)"
+  },
+  {
+   "id": 8,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] Ethanol을 PPh₃ 계열로 할로젠화할 때 공통으로 거치는 중간체는?",
+   "choices": [
+    "[[smi:CCO[P+](c1ccccc1)(c1ccccc1)c1ccccc1]]",
+    "[[smi:CCOP(OCC)OCC]]",
+    "[[smi:O=P(c1ccccc1)(c1ccccc1)c1ccccc1]]",
+    "[[smi:CC[P+](c1ccccc1)(c1ccccc1)c1ccccc1]]",
+    "[[smi:Br[P+](c1ccccc1)(c1ccccc1)c1ccccc1]]"
+   ],
+   "answer": "[[smi:CCO[P+](c1ccccc1)(c1ccccc1)c1ccccc1]]",
+   "explanation": "alkoxyphosphonium 이온이다. 친핵체가 탄소를 공격하면 Ph₃P=O가 떠난다\n· [[smi:CC[P+](c1ccccc1)(c1ccccc1)c1ccccc1]] → 탄소가 인에 바로 붙는다고 봄\n· [[smi:Br[P+](c1ccccc1)(c1ccccc1)c1ccccc1]] → 알코올이 붙기 전 단계와 혼동함\n· [[smi:O=P(c1ccccc1)(c1ccccc1)c1ccccc1]] → 마지막에 떠나는 부산물과 혼동함\n· [[smi:CCOP(OCC)OCC]] → PBr₃ 반응의 중간체와 혼동함\n핵심: PPh₃ 계열은 짝 시약이 달라도 모두 alkoxyphosphonium 이온(RO–P⁺Ph₃)을 거친다\n(교재 215-218쪽)"
+  },
+  {
+   "id": 9,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] Ethanol과 SOCl₂에서 생기는 알킬 클로로설파이트의 구조는?",
+   "choices": [
+    "[[smi:CCS(=O)Cl]]",
+    "[[smi:CCOS(=O)OCC]]",
+    "[[smi:CCOS(=O)Cl]]",
+    "[[smi:CCOCl]]",
+    "[[smi:CCOS(=O)(=O)Cl]]"
+   ],
+   "answer": "[[smi:CCOS(=O)Cl]]",
+   "explanation": "산소가 황을 공격하고 Cl⁻ 하나가 떠난 모습이다. S–Cl이 하나 남아 있다\n· [[smi:CCOS(=O)(=O)Cl]] → S=O가 둘인 클로로설페이트와 혼동함\n· [[smi:CCS(=O)Cl]] → 탄소가 황에 바로 붙는다고 봄\n· [[smi:CCOS(=O)OCC]] → 알코올이 둘 붙은 sulfite와 혼동함\n· [[smi:CCOCl]] → 황이 먼저 빠진다고 봄\n핵심: SOCl₂와 알코올이 알킬 클로로설파이트가 될 때 C–O 결합은 그대로 있다\n(교재 213쪽)"
+  },
+  {
+   "id": 10,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] CCl₄ 대신 PPh₃와 함께 써서 알코올을 염화물로 바꾸는 hexachloroacetone의 구조는?",
+   "choices": [
+    "[[smi:O=C(Cl)C(=O)Cl]]",
+    "[[smi:ClC(Cl)(Cl)C(Cl)(Cl)Cl]]",
+    "[[smi:O=C(Cl)Cl]]",
+    "[[smi:O=C(C(Cl)(Cl)Cl)C(Cl)(Cl)Cl]]",
+    "[[smi:O=CC(Cl)(Cl)Cl]]"
+   ],
+   "answer": "[[smi:O=C(C(Cl)(Cl)Cl)C(Cl)(Cl)Cl]]",
+   "explanation": "acetone의 H 여섯 개가 모두 Cl로 바뀐 것이다. CCl₄와 비슷한 메커니즘으로 반응한다\n· [[smi:O=CC(Cl)(Cl)Cl]] → chloral과 혼동함\n· [[smi:O=C(Cl)C(=O)Cl]] → oxalyl chloride와 혼동함\n· [[smi:O=C(Cl)Cl]] → phosgene과 혼동함\n· [[smi:ClC(Cl)(Cl)C(Cl)(Cl)Cl]] → 카보닐이 없는 hexachloroethane과 혼동함\n핵심: PPh₃ 계열은 짝 시약이 달라도 모두 alkoxyphosphonium 이온(RO–P⁺Ph₃)을 거친다\n(교재 217-218쪽)"
+  },
+  {
+   "id": 11,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] 2-Chloro-3-ethylbenzoxazolium 이온의 구조는?",
+   "choices": [
+    "[[smi:CC[n+]1c(Cl)oc2ccccc21]]",
+    "[[smi:CC[n+]1c(Cl)sc2ccccc21]]",
+    "[[smi:CC[n+]1coc2cc(Cl)ccc21]]",
+    "[[smi:CCc1[n+](Cl)c2ccccc2o1]]",
+    "[[smi:Clc1nc2ccccc2o1]]"
+   ],
+   "answer": "[[smi:CC[n+]1c(Cl)oc2ccccc21]]",
+   "explanation": "O와 N⁺ 사이의 2번 탄소에 Cl이 있다. 알코올의 산소가 이 탄소에 붙는다\n· [[smi:CC[n+]1c(Cl)sc2ccccc21]] → 산소 대신 황이 든 고리와 혼동함\n· [[smi:CC[n+]1coc2cc(Cl)ccc21]] → Cl이 벤젠 고리에 있다고 봄\n· [[smi:Clc1nc2ccccc2o1]] → 질소의 에틸기와 양전하를 빠뜨림\n· [[smi:CCc1[n+](Cl)c2ccccc2o1]] → 에틸기와 Cl의 자리를 바꿔 봄\n(교재 219쪽)"
+  },
+  {
+   "id": 12,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] 2-Chloro-3-ethylbenzoxazolium 시약으로 알코올을 염화물로 바꿀 때 함께 나오는 것은?",
+   "choices": [
+    "[[smi:Clc1nc2ccccc2o1]]",
+    "[[smi:CCc1nc2ccccc2o1]]",
+    "[[smi:CCN1C(=O)Oc2ccccc21]]",
+    "[[smi:O=C1Nc2ccccc2O1]]",
+    "[[smi:CCNc1ccccc1O]]"
+   ],
+   "answer": "[[smi:CCN1C(=O)Oc2ccccc21]]",
+   "explanation": "알코올의 산소가 고리의 C=O가 되어 3-ethylbenzoxazolinone으로 떠난다\n· [[smi:CCc1nc2ccccc2o1]] → 에틸기가 2번 탄소에 있다고 봄\n· [[smi:CCNc1ccccc1O]] → 고리가 열린다고 봄\n· [[smi:Clc1nc2ccccc2o1]] → 에틸기가 떨어져 나간다고 봄\n· [[smi:O=C1Nc2ccccc2O1]] → 질소의 에틸기를 빠뜨림\n(교재 219쪽)"
+  },
+  {
+   "id": 13,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] 일차·이차 알코올과 HCl의 반응에서 ZnCl₂가 하는 일은?",
+   "choices": [
+    "염기로 일해 생기는 HCl을 중화한다",
+    "알코올에서 H⁺를 떼어 RO⁻로 만든다",
+    "생긴 알켄에 HCl을 다시 첨가한다",
+    "산소의 전자쌍을 받아 C–O 결합을 약하게 한다"
+   ],
+   "answer": "산소의 전자쌍을 받아 C–O 결합을 약하게 한다",
+   "explanation": "ZnCl₂는 Lewis 산 촉매다. 아연이 산소에 붙어 떠나기 쉽게 한다\n· 염기로 일해 생기는 HCl을 중화한다 → Lewis 산을 염기로 봄\n· 알코올에서 H⁺를 떼어 RO⁻로 만든다 → 산소를 더 나쁜 이탈기로 바꾸는 방향으로 봄\n· 생긴 알켄에 HCl을 다시 첨가한다 → 제거와 첨가를 거친다고 봄\n핵심: 알코올의 산소는 H⁺, S, P 같은 것이 붙어 모습이 바뀐 뒤에야 잘 떠난다\n(교재 212쪽. C–O가 약해진다는 설명은 교재에 없음)"
+  },
+  {
+   "id": 14,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] SOCl₂나 TsCl로 알코올을 바꿀 때 pyridine을 함께 넣는 주된 까닭은?",
+   "choices": [
+    "생기는 HCl을 받아 중화한다",
+    "탄소양이온을 안정하게 한다",
+    "황의 산소를 떼어 낸다",
+    "알코올의 OH를 직접 밀어낸다",
+    "Cl⁺를 내어 알코올을 공격한다"
+   ],
+   "answer": "생기는 HCl을 받아 중화한다",
+   "explanation": "할로젠화 시약의 부산물 HX를 아민이 잡는다\n· 알코올의 OH를 직접 밀어낸다 → OH가 이탈기로 나쁜 것을 놓침\n· 황의 산소를 떼어 낸다 → pyridine을 환원제로 봄\n· 탄소양이온을 안정하게 한다 → SN1을 돕는 것으로 봄\n· Cl⁺를 내어 알코올을 공격한다 → 염소를 내는 시약으로 봄\n(교재 212·220쪽)"
+  },
+  {
+   "id": 15,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] 4-Dimethylaminopyridine(DMAP)의 구조는?",
+   "choices": [
+    "[[smi:CNc1ccncc1]]",
+    "[[smi:CN(C)c1ccccn1]]",
+    "[[smi:Cc1cc(C)nc(C)c1]]",
+    "[[smi:CN(C)c1ccncc1]]",
+    "[[smi:CN(C)c1ccccc1]]"
+   ],
+   "answer": "[[smi:CN(C)c1ccncc1]]",
+   "explanation": "pyridine의 4번 자리에 N(CH₃)₂가 붙어 있다. HX를 잡는 아민으로 쓴다\n· [[smi:Cc1cc(C)nc(C)c1]] → collidine과 혼동함\n· [[smi:CN(C)c1ccccc1]] → 고리의 질소를 빠뜨림\n· [[smi:CN(C)c1ccccn1]] → 치환된 자리를 2번으로 봄\n· [[smi:CNc1ccncc1]] → 메틸기 하나를 빠뜨림\n(교재 212쪽)"
+  },
+  {
+   "id": 16,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] 알코올을 mesylate로 만들 때 쓰는 설폰일 염화물은?",
+   "choices": [
+    "[[smi:CC(=O)Cl]]",
+    "[[smi:Cc1ccc(S(=O)(=O)Cl)cc1]]",
+    "[[smi:CS(=O)Cl]]",
+    "[[smi:O=S(=O)(Cl)C(F)(F)F]]",
+    "[[smi:CS(=O)(=O)Cl]]"
+   ],
+   "answer": "[[smi:CS(=O)(=O)Cl]]",
+   "explanation": "mesyl은 CH₃SO₂다\n· [[smi:CS(=O)Cl]] → S=O가 하나인 sulfinyl chloride와 혼동함\n· [[smi:Cc1ccc(S(=O)(=O)Cl)cc1]] → tosylate를 만드는 TsCl과 혼동함\n· [[smi:O=S(=O)(Cl)C(F)(F)F]] → triflyl chloride와 혼동함\n· [[smi:CC(=O)Cl]] → acetyl chloride와 혼동함\n(교재 219-220쪽)"
+  },
+  {
+   "id": 17,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] 이 설폰산 에스터의 이름은?\n[[smi:CCOS(=O)(=O)c1ccc([N+](=O)[O-])cc1]]",
+   "choices": [
+    "tosylate",
+    "triflate",
+    "mesylate",
+    "nosylate",
+    "brosylate"
+   ],
+   "answer": "nosylate",
+   "explanation": "4-nitrobenzenesulfonate를 nosylate라고 한다\n· tosylate → 고리에 CH₃가 있는 것\n· brosylate → 고리에 Br가 있는 것\n· mesylate → 고리 없이 CH₃만 있는 것\n· triflate → 고리 없이 CF₃만 있는 것\n(교재 219쪽)"
+  },
+  {
+   "id": 18,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] Ethyl brosylate의 구조는?",
+   "choices": [
+    "[[smi:CCOC(=O)c1ccc(Br)cc1]]",
+    "[[smi:CCOS(=O)(=O)c1ccc(C)cc1]]",
+    "[[smi:CCS(=O)(=O)c1ccc(Br)cc1]]",
+    "[[smi:CCOS(=O)(=O)c1ccc(Br)cc1]]",
+    "[[smi:CCOS(=O)(=O)CBr]]"
+   ],
+   "answer": "[[smi:CCOS(=O)(=O)c1ccc(Br)cc1]]",
+   "explanation": "4-bromobenzenesulfonate를 brosylate라고 한다\n· [[smi:CCOS(=O)(=O)c1ccc(C)cc1]] → tosylate와 혼동함\n· [[smi:CCOC(=O)c1ccc(Br)cc1]] → 설폰산이 아니라 카복실산의 에스터로 봄\n· [[smi:CCOS(=O)(=O)CBr]] → bro를 bromomethyl로 읽음\n· [[smi:CCS(=O)(=O)c1ccc(Br)cc1]] → C–O–S의 산소를 빠뜨림\n(교재 219쪽)"
+  },
+  {
+   "id": 19,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] 알코올을 1) MeLi 2) TsCl로 처리할 때 MeLi가 하는 일은?",
+   "choices": [
+    "TsCl의 황에 먼저 메틸기를 붙인다",
+    "알코올의 H⁺를 떼어 ROLi로 만든다",
+    "산소에 메틸기를 붙여 ether로 만든다",
+    "메틸기로 알코올의 OH를 치환한다",
+    "알코올을 환원해 알케인으로 만든다"
+   ],
+   "answer": "알코올의 H⁺를 떼어 ROLi로 만든다",
+   "explanation": "MeLi는 센 염기다. 생긴 lithium 염이 TsCl의 황을 공격한다\n· 메틸기로 알코올의 OH를 치환한다 → MeLi를 탄소 친핵체로만 봄\n· TsCl의 황에 먼저 메틸기를 붙인다 → 넣는 순서를 놓침\n· 산소에 메틸기를 붙여 ether로 만든다 → CH₃I가 하는 일과 혼동함\n· 알코올을 환원해 알케인으로 만든다 → 유기리튬을 환원제로 봄\n핵심: 알코올을 설폰산 에스터로 만들 때 입체중심의 배열은 유지된다\n(교재 220쪽)"
+  },
+  {
+   "id": 20,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 시약] 알코올을 triflate로 만들 때 쓰는 trifluoromethanesulfonic anhydride의 구조는?",
+   "choices": [
+    "[[smi:O=S(=O)(O)C(F)(F)F]]",
+    "[[smi:O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F]]",
+    "[[smi:O=S(=O)(OC(F)(F)F)C(F)(F)F]]",
+    "[[smi:O=C(OC(=O)C(F)(F)F)C(F)(F)F]]",
+    "[[smi:CS(=O)(=O)OS(C)(=O)=O]]"
+   ],
+   "answer": "[[smi:O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F]]",
+   "explanation": "CF₃SO₂ 둘이 산소 하나로 이어져 있다\n· [[smi:O=S(=O)(O)C(F)(F)F]] → 무수물이 아닌 산과 혼동함\n· [[smi:O=C(OC(=O)C(F)(F)F)C(F)(F)F]] → trifluoroacetic anhydride와 혼동함\n· [[smi:CS(=O)(=O)OS(C)(=O)=O]] → 불소가 없는 methanesulfonic anhydride와 혼동함\n· [[smi:O=S(=O)(OC(F)(F)F)C(F)(F)F]] → SO₂ 하나를 빠뜨림\n(교재 220쪽)"
+  }
+ ]
+}

@@ -811,16 +811,16 @@ facts = [
     fact("e03", "④", "주로 생기는 것은?\n[[rxn:CCCCCC[C@H](C)O>>?|SOCl₂|pyridine]]", S("CCCCCC[C@@H](C)Cl"), pics(
         ("CCCCCC[C@H](C)Cl", "dioxane 속 반응처럼 유지된다고 봄"), ("CCCCCC[C@H](C)OS(=O)Cl", "클로로설파이트에서 멈춘다고 봄"), ("CCCCCCCCCl", "끝 탄소에 붙는다고 봄")),
         "pyridinium 염의 Cl⁻가 뒤에서 한 번 공격해 반전된다", "교재에 없음 (원리 글의 참고한 자료 [3])", "r06", "c3"),
-    fact("e04", "④", made("r21", "endo-Norbornanol에서 주로 생기는 것은?"), "exo-2-norbornyl bromide", [
+    fact("e04", "④", "endo-2-Norbornanol(OH가 짧은 다리의 반대쪽을 향함)을 Br₂, PPh₃로 처리할 때 주로 생기는 것은?", "exo-2-norbornyl bromide", [
         ("endo-2-norbornyl bromide", "OH가 있던 endo 쪽에 Br가 들어간다고 봄"), ("7-norbornyl bromide", "다리 탄소에 붙는다고 봄"), ("1-norbornyl bromide", "다리목 탄소에 붙는다고 봄")],
         "endo에 있던 산소의 반대쪽에서 Br⁻가 들어와 exo-norbornyl bromide가 된다", "215-216", "r21", "c7"),
     fact("e05", "④", "3β-OH가 있는 스테로이드(cholestanol)를 2-chloro-3-ethylbenzoxazolium 시약과 반응시키면 3번 탄소는?", "3α-Cl이 된다", [
         ("3β-Cl이 된다", "산소가 있던 쪽에 Cl이 들어간다고 봄"), ("3α-Cl과 3β-Cl이 반씩 된다", "탄소양이온을 거친다고 봄"), ("3α-OH가 된다", "배열만 바뀌고 Cl은 안 들어간다고 봄")],
         "고리에 붙은 산소의 반대쪽에서 Cl⁻가 공격한다. β에서 α로 반전된다", "219", "r37"),
-    fact("e06", "④", made("r23", "주로 생기는 것은? (TBCD는 2,4,4,6-tetrabromocyclohexa-2,5-dienone)", above="TBCD, PPh₃"), S(RX["r23"]["product"]), pics(
-        ("CCCCCCCCCCCC[C@@H](Br)[C@@H]1CCC(=O)O1", "OH가 있던 탄소의 배열이 유지된다고 봄"), ("CCCCCCCCCCCC[C@H](Br)[C@H]1CCC(=O)O1", "반응하지 않은 락톤 탄소까지 뒤집힌다고 봄"),
-        ("CCCCCCCCCCCC[C@@H](Br)[C@H]1CCC(=O)O1", "반응한 자리를 락톤 탄소로 봄")),
-        "C–O가 끊긴 탄소만 반전된다. 락톤의 탄소는 결합이 끊기지 않아 그대로다", "216", "r23", "c7"),
+    fact("e06", "④", "주로 생기는 것은? (TBCD는 2,4,4,6-tetrabromocyclohexa-2,5-dienone)\n[[rxn:CCC[C@@H](O)[C@@H]1CCC(=O)O1>>?|TBCD, PPh₃]]", S("CCC[C@H](Br)[C@@H]1CCC(=O)O1"), pics(
+        ("CCC[C@@H](Br)[C@@H]1CCC(=O)O1", "OH가 있던 탄소의 배열이 유지된다고 봄"), ("CCC[C@H](Br)[C@H]1CCC(=O)O1", "반응하지 않은 락톤 탄소까지 뒤집힌다고 봄"),
+        ("CCC[C@@H](Br)[C@H]1CCC(=O)O1", "반응한 자리를 락톤 탄소로 봄")),
+        "C–O가 끊긴 탄소만 반전된다. 락톤의 탄소는 결합이 끊기지 않아 그대로다. 교재의 반응물은 사슬이 탄소 12개인데 그림이 작아져 3개로 줄여 그렸다", "216", "r23", "c7"),
     fact("e07", "④", f"이 반응에서 입체중심의 기호는 R에서 S로 바뀐다. 까닭은?\n[[rxn:{RX['r22']['start']}>>{RX['r22']['product']}|NBS, PPh₃]]", "배열은 그대로이고 치환기의 우선순위만 바뀌었다", [
         ("Br⁻가 입체중심을 뒤에서 공격해 배열이 뒤집혔다", "반응한 탄소를 입체중심으로 봄"), ("입체중심이 탄소양이온이 되어 배열이 섞였다", "SN1로 봄"), ("입체중심의 H가 빠졌다가 반대쪽에 다시 붙었다", "산·염기 반응으로 봄")],
         "반응한 곳은 입체중심 옆의 CH₂다. CH₂OH가 CH₂Br가 되어 우선순위가 올라갔다", "교재 216쪽. 기호 설명은 교재에 없음", "r22"),

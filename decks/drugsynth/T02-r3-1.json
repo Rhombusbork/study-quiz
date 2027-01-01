@@ -1,0 +1,258 @@
+{
+ "deckId": "drugsynth-T02-r3-1",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T02 알코올 → 할로젠화물·설폰산 에스터 · 3회전 적용 1",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 입체] 주로 생기는 것은?\n[[rxn:CC[C@H](C)O>>?|Br₂, PPh₃]]",
+   "choices": [
+    "[[smi:CC[C@@H](C)Br]]",
+    "[[smi:CCCCBr]]",
+    "[[smi:CC(C)(C)Br]]",
+    "[[smi:CC[C@H](C)Br]]"
+   ],
+   "answer": "[[smi:CC[C@@H](C)Br]]",
+   "explanation": "C–O가 남은 alkoxyphosphonium을 Br⁻가 뒤에서 한 번 공격한다. (S)에서 (R)로 반전된다\n· [[smi:CC[C@H](C)Br]] → Br⁻가 산소가 있던 쪽에서 들어간다고 봄\n· [[smi:CC(C)(C)Br]] → 탄소양이온을 거쳐 재배열한다고 봄\n· [[smi:CCCCBr]] → 덜 막힌 끝 탄소에 붙는다고 봄\n핵심: PPh₃ 계열은 짝 시약이 달라도 모두 alkoxyphosphonium 이온(RO–P⁺Ph₃)을 거친다\n(교재 216-217쪽)"
+  },
+  {
+   "id": 2,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 입체] (S)-2-Butanol을 dioxane 속에서 SOCl₂와 반응시킬 때 생성물과 그 까닭은?",
+   "choices": [
+    "(S)-2-chlorobutane, 반전이 두 번",
+    "(R)-2-chlorobutane, 반전이 한 번",
+    "라세미체, 탄소양이온을 거침",
+    "(S)-2-chlorobutane, 앞쪽에서 한 번 공격"
+   ],
+   "answer": "(S)-2-chlorobutane, 반전이 두 번",
+   "explanation": "dioxane이 뒤에서 들어와 (R)형 옥소늄이 되고, Cl⁻가 다시 뒤에서 들어와 (S)로 돌아온다\n· (R)-2-chlorobutane, 반전이 한 번 → dioxane의 공격을 세지 않음\n· (S)-2-chlorobutane, 앞쪽에서 한 번 공격 → 결과만 보고 반전이 없다고 봄\n· 라세미체, 탄소양이온을 거침 → SN1로 봄\n핵심: Dioxane 속의 SOCl₂ 반응은 반전이 두 번 일어나 처음 배열로 돌아온다\n(교재 214쪽)"
+  },
+  {
+   "id": 3,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 입체] 주로 생기는 것은?\n[[rxn:CCCCCC[C@H](C)O>>?|SOCl₂|pyridine]]",
+   "choices": [
+    "[[smi:CCCCCC[C@H](C)Cl]]",
+    "[[smi:CCCCCCCCCl]]",
+    "[[smi:CCCCCC[C@@H](C)Cl]]",
+    "[[smi:CCCCCC[C@H](C)OS(=O)Cl]]"
+   ],
+   "answer": "[[smi:CCCCCC[C@@H](C)Cl]]",
+   "explanation": "pyridinium 염의 Cl⁻가 뒤에서 한 번 공격해 반전된다\n· [[smi:CCCCCC[C@H](C)Cl]] → dioxane 속 반응처럼 유지된다고 봄\n· [[smi:CCCCCC[C@H](C)OS(=O)Cl]] → 클로로설파이트에서 멈춘다고 봄\n· [[smi:CCCCCCCCCl]] → 끝 탄소에 붙는다고 봄\n핵심: SOCl₂와 알코올이 알킬 클로로설파이트가 될 때 C–O 결합은 그대로 있다\n(교재에 없음 (원리 글의 참고한 자료 [3]))"
+  },
+  {
+   "id": 4,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 입체] endo-2-Norbornanol(OH가 짧은 다리의 반대쪽을 향함)을 Br₂, PPh₃로 처리할 때 주로 생기는 것은?",
+   "choices": [
+    "endo-2-norbornyl bromide",
+    "7-norbornyl bromide",
+    "1-norbornyl bromide",
+    "exo-2-norbornyl bromide"
+   ],
+   "answer": "exo-2-norbornyl bromide",
+   "explanation": "endo에 있던 산소의 반대쪽에서 Br⁻가 들어와 exo-norbornyl bromide가 된다\n· endo-2-norbornyl bromide → OH가 있던 endo 쪽에 Br가 들어간다고 봄\n· 7-norbornyl bromide → 다리 탄소에 붙는다고 봄\n· 1-norbornyl bromide → 다리목 탄소에 붙는다고 봄\n핵심: PPh₃ 계열은 짝 시약이 달라도 모두 alkoxyphosphonium 이온(RO–P⁺Ph₃)을 거친다\n(교재 215-216쪽)"
+  },
+  {
+   "id": 5,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 입체] 3β-OH가 있는 스테로이드(cholestanol)를 2-chloro-3-ethylbenzoxazolium 시약과 반응시키면 3번 탄소는?",
+   "choices": [
+    "3α-Cl이 된다",
+    "3α-OH가 된다",
+    "3β-Cl이 된다",
+    "3α-Cl과 3β-Cl이 반씩 된다"
+   ],
+   "answer": "3α-Cl이 된다",
+   "explanation": "고리에 붙은 산소의 반대쪽에서 Cl⁻가 공격한다. β에서 α로 반전된다\n· 3β-Cl이 된다 → 산소가 있던 쪽에 Cl이 들어간다고 봄\n· 3α-Cl과 3β-Cl이 반씩 된다 → 탄소양이온을 거친다고 봄\n· 3α-OH가 된다 → 배열만 바뀌고 Cl은 안 들어간다고 봄\n(교재 219쪽)"
+  },
+  {
+   "id": 6,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 입체] 주로 생기는 것은? (TBCD는 2,4,4,6-tetrabromocyclohexa-2,5-dienone)\n[[rxn:CCC[C@@H](O)[C@@H]1CCC(=O)O1>>?|TBCD, PPh₃]]",
+   "choices": [
+    "[[smi:CCC[C@@H](Br)[C@@H]1CCC(=O)O1]]",
+    "[[smi:CCC[C@@H](Br)[C@H]1CCC(=O)O1]]",
+    "[[smi:CCC[C@H](Br)[C@H]1CCC(=O)O1]]",
+    "[[smi:CCC[C@H](Br)[C@@H]1CCC(=O)O1]]"
+   ],
+   "answer": "[[smi:CCC[C@H](Br)[C@@H]1CCC(=O)O1]]",
+   "explanation": "C–O가 끊긴 탄소만 반전된다. 락톤의 탄소는 결합이 끊기지 않아 그대로다. 교재의 반응물은 사슬이 탄소 12개인데 그림이 작아져 3개로 줄여 그렸다\n· [[smi:CCC[C@@H](Br)[C@@H]1CCC(=O)O1]] → OH가 있던 탄소의 배열이 유지된다고 봄\n· [[smi:CCC[C@H](Br)[C@H]1CCC(=O)O1]] → 반응하지 않은 락톤 탄소까지 뒤집힌다고 봄\n· [[smi:CCC[C@@H](Br)[C@H]1CCC(=O)O1]] → 반응한 자리를 락톤 탄소로 봄\n핵심: PPh₃ 계열은 짝 시약이 달라도 모두 alkoxyphosphonium 이온(RO–P⁺Ph₃)을 거친다\n(교재 216쪽)"
+  },
+  {
+   "id": 7,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 입체] 이 반응에서 입체중심의 기호는 R에서 S로 바뀐다. 까닭은?\n[[rxn:C[C@H](CO)COC(C)(C)C>>C[C@H](CBr)COC(C)(C)C|NBS, PPh₃]]",
+   "choices": [
+    "입체중심이 탄소양이온이 되어 배열이 섞였다",
+    "입체중심의 H가 빠졌다가 반대쪽에 다시 붙었다",
+    "Br⁻가 입체중심을 뒤에서 공격해 배열이 뒤집혔다",
+    "배열은 그대로이고 치환기의 우선순위만 바뀌었다"
+   ],
+   "answer": "배열은 그대로이고 치환기의 우선순위만 바뀌었다",
+   "explanation": "반응한 곳은 입체중심 옆의 CH₂다. CH₂OH가 CH₂Br가 되어 우선순위가 올라갔다\n· Br⁻가 입체중심을 뒤에서 공격해 배열이 뒤집혔다 → 반응한 탄소를 입체중심으로 봄\n· 입체중심이 탄소양이온이 되어 배열이 섞였다 → SN1로 봄\n· 입체중심의 H가 빠졌다가 반대쪽에 다시 붙었다 → 산·염기 반응으로 봄\n(교재 216쪽. 기호 설명은 교재에 없음)"
+  },
+  {
+   "id": 8,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 입체] 광학 활성 2-butanol을 PBr₃로 브로민화할 때 입체는?",
+   "choices": [
+    "모두 라세미화되어 활성을 잃는다",
+    "주로 반전되고 10-13%는 라세미화된다",
+    "주로 유지되고 10-13%만 반전된다",
+    "모두 반전되고 라세미화는 없다"
+   ],
+   "answer": "주로 반전되고 10-13%는 라세미화된다",
+   "explanation": "Br⁻의 후면 공격이 주된 길이지만 라세미화가 함께 일어난다\n· 모두 반전되고 라세미화는 없다 → 완전한 SN2로 봄\n· 주로 유지되고 10-13%만 반전된다 → 앞쪽 공격으로 봄\n· 모두 라세미화되어 활성을 잃는다 → SN1로 봄\n핵심: PBr₃는 주로 반전을 일으키지만 라세미화와 재배열이 조금 섞일 수 있다\n(교재 215쪽)"
+  },
+  {
+   "id": 9,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 입체] 주로 생기는 것은?\n[[rxn:CC[C@H](C)O>>?|p-TsCl|pyridine]]",
+   "choices": [
+    "[[smi:CC[C@@H](C)Cl]]",
+    "[[smi:CC[C@@H](C)OS(=O)(=O)c1ccc(C)cc1]]",
+    "[[smi:CC[C@H](C)S(=O)(=O)c1ccc(C)cc1]]",
+    "[[smi:CC[C@H](C)OS(=O)(=O)c1ccc(C)cc1]]"
+   ],
+   "answer": "[[smi:CC[C@H](C)OS(=O)(=O)c1ccc(C)cc1]]",
+   "explanation": "산소가 황을 공격하므로 C–O는 그대로다. (S)가 유지된다\n· [[smi:CC[C@@H](C)OS(=O)(=O)c1ccc(C)cc1]] → 에스터를 만들 때 이미 반전된다고 봄\n· [[smi:CC[C@@H](C)Cl]] → Cl⁻가 바로 치환까지 한다고 봄\n· [[smi:CC[C@H](C)S(=O)(=O)c1ccc(C)cc1]] → 산소 없이 탄소가 황에 붙는다고 봄\n핵심: 알코올을 설폰산 에스터로 만들 때 입체중심의 배열은 유지된다\n(교재에 없음 (원리 글의 참고한 자료 [2]))"
+  },
+  {
+   "id": 10,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 입체] 주로 생기는 것은?\n[[rxn:CCCCCC[C@@H](C)O>>?|1) TsCl, pyridine 2) LiBr]]",
+   "choices": [
+    "[[smi:CCCCCC[C@@H](C)OS(=O)(=O)c1ccc(C)cc1]]",
+    "[[smi:CCCCCC[C@@H](C)Br]]",
+    "[[smi:CCCCCCCCBr]]",
+    "[[smi:CCCCCC[C@H](C)Br]]"
+   ],
+   "answer": "[[smi:CCCCCC[C@H](C)Br]]",
+   "explanation": "1단계는 유지, 2단계는 반전이다. 뒤집히는 것은 한 번이라 (R)에서 (S)가 된다\n· [[smi:CCCCCC[C@@H](C)Br]] → 두 단계에서 모두 뒤집힌다고 봄\n· [[smi:CCCCCCCCBr]] → 끝 탄소에 붙는다고 봄\n· [[smi:CCCCCC[C@@H](C)OS(=O)(=O)c1ccc(C)cc1]] → Br⁻가 tosylate를 치환하지 못한다고 봄\n핵심: 알코올을 설폰산 에스터로 만들 때 입체중심의 배열은 유지된다\n(교재에 없음)"
+  },
+  {
+   "id": 11,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 한계] t-Butyl ether를 남기면서 OH만 Br로 바꾸기에 가장 알맞은 것은?\n[[rxn:C[C@H](CO)COC(C)(C)C>>C[C@H](CBr)COC(C)(C)C|?]]",
+   "choices": [
+    "HBr(g), ZnBr₂",
+    "진한 HBr, 가열",
+    "PBr₃",
+    "NBS, PPh₃",
+    "NaBr"
+   ],
+   "answer": "NBS, PPh₃",
+   "explanation": "t-butyl ether는 산에 약하다. PPh₃ 계열은 온화해서 남길 수 있다\n· HBr(g), ZnBr₂ → 센산이 t-butyl ether를 끊는 것을 놓침\n· 진한 HBr, 가열 → 일차 알코올에 맞는 조건만 보고 작용기를 놓침\n· PBr₃ → HBr이 생겨 센산 조건이 되는 것을 놓침\n· NaBr → HO⁻가 떠나지 못하는 것을 놓침\n핵심: PPh₃ 계열은 짝 시약이 달라도 모두 alkoxyphosphonium 이온(RO–P⁺Ph₃)을 거친다\n(교재 215-216쪽. t-butyl ether가 산에 약하다는 설명은 교재에 없음)"
+  },
+  {
+   "id": 12,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 한계] Neopentyl alcohol을 PBr₃로 브로민화할 때, 메틸기가 옮겨 가서 함께 생기는 것은?",
+   "choices": [
+    "[[smi:CC(C)CCBr]]",
+    "[[smi:CCCCCBr]]",
+    "[[smi:CC(C)(C)CBr]]",
+    "[[smi:CC(C)(C)Br]]",
+    "[[smi:CCC(C)(C)Br]]"
+   ],
+   "answer": "[[smi:CCC(C)(C)Br]]",
+   "explanation": "일차 탄소의 뒤쪽이 막혀 있어, 이웃한 메틸기가 옮겨 와 삼차 자리에 Br가 붙은 것이 섞인다\n· [[smi:CC(C)(C)CBr]] → 재배열하지 않은 주생성물과 혼동함\n· [[smi:CCCCCBr]] → 가지가 모두 펴진다고 봄\n· [[smi:CC(C)(C)Br]] → 탄소 하나가 떨어져 나간다고 봄\n· [[smi:CC(C)CCBr]] → Br가 삼차 자리가 아닌 끝에 붙는다고 봄\n핵심: PBr₃는 주로 반전을 일으키지만 라세미화와 재배열이 조금 섞일 수 있다\n(교재 215쪽)"
+  },
+  {
+   "id": 13,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 한계] 3-Methyl-2-butanol을 HCl, ZnCl₂로 처리할 때 H가 옮겨 가서 생기는 재배열 염화물은?",
+   "choices": [
+    "[[smi:CCC(C)(C)Cl]]",
+    "[[smi:CCCC(C)Cl]]",
+    "[[smi:CC(C)C(C)Cl]]",
+    "[[smi:CC(C)CCCl]]",
+    "[[smi:CC(C)(C)CCl]]"
+   ],
+   "answer": "[[smi:CCC(C)(C)Cl]]",
+   "explanation": "이차 탄소양이온의 이웃에서 H가 전자쌍째 옮겨 와 삼차 탄소양이온이 된다\n· [[smi:CC(C)C(C)Cl]] → 재배열하지 않은 염화물과 혼동함\n· [[smi:CC(C)CCCl]] → 일차 자리에 Cl이 붙는다고 봄\n· [[smi:CC(C)(C)CCl]] → 골격의 탄소가 옮겨 간다고 봄\n· [[smi:CCCC(C)Cl]] → 가지가 펴진다고 봄\n핵심: HX 방법은 삼차 알코올에서 빠르지만 산에 안정한 화합물에만 쓸 수 있다\n(교재 212쪽. 이 기질은 교재에 없음)"
+  },
+  {
+   "id": 14,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 한계] Cyclohexanol을 HCl과 가열할 때 제거로 생기는 부산물은?",
+   "choices": [
+    "[[smi:ClC1CCCCC1]]",
+    "[[smi:c1ccccc1]]",
+    "[[smi:O=C1CCCCC1]]",
+    "[[smi:C1CCCCC1]]",
+    "[[smi:C1=CCCCC1]]"
+   ],
+   "answer": "[[smi:C1=CCCCC1]]",
+   "explanation": "물이 떠난 탄소양이온의 이웃에서 H⁺가 빠지면 알켄이 된다\n· [[smi:ClC1CCCCC1]] → 치환 생성물과 혼동함\n· [[smi:c1ccccc1]] → 제거가 세 번 일어난다고 봄\n· [[smi:C1CCCCC1]] → 환원으로 봄\n· [[smi:O=C1CCCCC1]] → 산화로 봄\n핵심: HX 방법은 삼차 알코올에서 빠르지만 산에 안정한 화합물에만 쓸 수 있다\n(교재 212쪽. 이 기질은 교재에 없음)"
+  },
+  {
+   "id": 15,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 한계] 2-Butanol을 PBr₃로 브로민화할 때 골격이 바뀌어 조금 생기는 것은?",
+   "choices": [
+    "[[smi:CCCCBr]]",
+    "[[smi:CCC(C)Br]]",
+    "[[smi:CC(C)=C]]",
+    "[[smi:CC(C)CBr]]",
+    "[[smi:CC(C)(C)Br]]"
+   ],
+   "answer": "[[smi:CC(C)(C)Br]]",
+   "explanation": "t-butyl bromide가 적은 양 생긴다. PBr₃에서도 재배열이 섞일 수 있다\n· [[smi:CCC(C)Br]] → 골격이 그대로인 주생성물과 혼동함\n· [[smi:CCCCBr]] → 골격은 그대로이고 자리만 바뀐 것\n· [[smi:CC(C)CBr]] → 일차 자리에 Br가 붙는다고 봄\n· [[smi:CC(C)=C]] → 브로민화물이 아니라 알켄으로 봄\n핵심: PBr₃는 주로 반전을 일으키지만 라세미화와 재배열이 조금 섞일 수 있다\n(교재 215쪽)"
+  },
+  {
+   "id": 16,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 한계] 주로 생기는 것은?\n[[rxn:CCOCCO>>?|PBr₃]]",
+   "choices": [
+    "[[smi:CCOCCOCCOCC]]",
+    "[[smi:CCOCCBr]]",
+    "[[smi:OCCBr]]",
+    "[[smi:BrCCBr]]",
+    "[[smi:CCOC=C]]"
+   ],
+   "answer": "[[smi:CCOCCBr]]",
+   "explanation": "PBr₃는 보통의 ether를 건드리지 않고 OH만 바꾼다\n· [[smi:OCCBr]] → ether가 끊기고 OH가 남는다고 봄\n· [[smi:BrCCBr]] → ether와 OH가 모두 바뀐다고 봄\n· [[smi:CCOC=C]] → 제거가 일어난다고 봄\n· [[smi:CCOCCOCCOCC]] → 알코올끼리 ether가 된다고 봄\n핵심: PBr₃ 반응에서는 HBr이 phosphite를 양성자화해야 Br⁻가 알킬기를 공격한다\n(교재 214쪽)"
+  },
+  {
+   "id": 17,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 한계] 1-Butanol에 NaBr만 넣으면 1-bromobutane이 생기지 않는다. 까닭은?",
+   "choices": [
+    "C–O의 탄소가 전자를 많이 가지고 있다",
+    "Br⁻에 친핵체가 될 전자쌍이 없다",
+    "Br⁻가 알코올의 H⁺를 모두 떼어 간다",
+    "HO⁻가 센 염기라 이탈기로 나쁘다",
+    "일차 탄소는 막혀 있어 공격받지 못한다"
+   ],
+   "answer": "HO⁻가 센 염기라 이탈기로 나쁘다",
+   "explanation": "약한 염기인 Br⁻가 센 염기인 HO⁻를 밀어내야 하므로 반응이 가지 않는다. 산소를 먼저 고쳐야 한다\n· Br⁻에 친핵체가 될 전자쌍이 없다 → Br⁻가 좋은 친핵체인 것을 놓침\n· 일차 탄소는 막혀 있어 공격받지 못한다 → 일차가 SN2에 가장 유리한 쪽인 것을 놓침\n· C–O의 탄소가 전자를 많이 가지고 있다 → 탄소가 δ+인 것을 놓침\n· Br⁻가 알코올의 H⁺를 모두 떼어 간다 → 약한 염기인 Br⁻를 센 염기로 봄\n핵심: 알코올의 산소는 H⁺, S, P 같은 것이 붙어 모습이 바뀐 뒤에야 잘 떠난다\n(교재 211쪽)"
+  },
+  {
+   "id": 18,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 한계] Triflate가 아주 좋은 이탈기인데도 보통은 tosylate나 mesylate를 쓰는 까닭은?",
+   "choices": [
+    "반응성이 너무 크면 반응이 복잡해질 수 있다",
+    "tosylate가 triflate보다 빨리 떠난다",
+    "triflate는 만들 때 배열이 뒤집힌다",
+    "triflate는 알코올에서 만들 수 없다",
+    "triflate는 친핵체와 반응하지 않는다"
+   ],
+   "answer": "반응성이 너무 크면 반응이 복잡해질 수 있다",
+   "explanation": "이탈기는 필요한 만큼만 좋으면 된다. 특히 좋은 이탈기가 있어야 할 때 triflate를 쓴다\n· triflate는 만들 때 배열이 뒤집힌다 → C–O가 남는 것을 놓침\n· triflate는 알코올에서 만들 수 없다 → (CF₃SO₂)₂O로 만드는 것을 놓침\n· triflate는 친핵체와 반응하지 않는다 → 이탈기의 좋고 나쁨을 거꾸로 봄\n· tosylate가 triflate보다 빨리 떠난다 → 209쪽 표의 순서를 거꾸로 봄\n(교재 209·219쪽)"
+  },
+  {
+   "id": 19,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 한계] PPh₃와 CCl₄로 엔올을 vinyl chloride로 바꾸는 반응을 SN2로 설명할 수 없는 까닭은?",
+   "choices": [
+    "엔올에서는 Ph₃P=O가 생기지 못한다",
+    "엔올의 탄소는 삼차라 너무 막혀 있다",
+    "OH가 붙은 탄소가 sp²라 뒤쪽 공격이 안 된다",
+    "vinyl chloride는 친핵체가 없어야 생긴다",
+    "엔올의 산소에는 고립전자쌍이 없다"
+   ],
+   "answer": "OH가 붙은 탄소가 sp²라 뒤쪽 공격이 안 된다",
+   "explanation": "후면 공격은 sp³ 탄소의 이야기다. 이 반응의 자세한 길은 교재에 나오지 않는다\n· 엔올의 산소에는 고립전자쌍이 없다 → 산소가 인에 붙을 수 있는 것을 놓침\n· 엔올에서는 Ph₃P=O가 생기지 못한다 → 산소를 인이 가져가는 것을 놓침\n· 엔올의 탄소는 삼차라 너무 막혀 있다 → 막힌 정도의 문제로 봄\n· vinyl chloride는 친핵체가 없어야 생긴다 → Cl⁻가 들어가는 것을 놓침\n(교재 217쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 20,
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 한계] 1-Butanol에 PPh₃만 넣으면 아무 일도 일어나지 않는다. 까닭은?",
+   "choices": [
+    "1-butanol의 탄소가 막혀 있어서",
+    "산소와 인이 둘 다 친전자체라서",
+    "PPh₃가 1-butanol보다 센 산이라서",
+    "PPh₃의 인에 고립전자쌍이 없어서",
+    "산소와 인이 둘 다 친핵체라서"
+   ],
+   "answer": "산소와 인이 둘 다 친핵체라서",
+   "explanation": "전자쌍을 받을 자리가 없다. Br₂, CCl₄, DEAD 같은 짝 시약이 인을 친전자체로 바꾸어야 한다\n· 산소와 인이 둘 다 친전자체라서 → 고립전자쌍이 있는 것을 놓침\n· PPh₃의 인에 고립전자쌍이 없어서 → 인의 전자쌍을 빠뜨림\n· 1-butanol의 탄소가 막혀 있어서 → 일차 탄소가 덜 막힌 것을 놓침\n· PPh₃가 1-butanol보다 센 산이라서 → 인 화합물을 산으로 봄\n핵심: PPh₃의 인은 친핵체여서 짝 시약이 있어야 알코올의 산소를 받아들인다\n(교재 216-218쪽. 까닭은 교재에 없음)"
+  }
+ ]
+}
