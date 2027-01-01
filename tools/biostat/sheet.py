@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""시트 만들기: 틀의 빈자리를 R 값·R 출력·자료·근거표로 채운다. 숫자와 R 출력을 손으로 쓰지 않기 위한 것이다.
+
+사용: python3 tools/biostat/sheet.py M8 [시트|수업]     (안 쓰면 틀이 있는 것 모두). 문제가 있으면 저장하지 않고 종료코드 1.
+  bundles/<묶음>_시트.md → ~/study/system/읽기/pharm_statistics/<묶음>_<이름>/시트.md   이름은 bundles/<묶음>.py 의 NAME
+  bundles/<묶음>_수업.md → ~/study/system/수업재료/의약통계/<묶음>.md
+
+틀에 쓰는 빈자리
+  {{welch.t:2}}        RESULTS 의 welch 를 R 로 계산한 t, 소수 2자리 (extra 의 이름도 됨). 반올림해 0이 되는 p 는 "p < 0.001" 로 직접 쓴다.
+  {{R t.test(a, b)}}   <묶음>.Rout 에서 그 명령 줄과 바로 뒤의 출력 (``` 안에 둔다)
+  {{자료}}             DATA 를 군마다 한 줄로. {{자료 짝}} 은 대상마다 한 칸인 표. 군 이름은 LABELS = {"drug": "신약군"}
+  {{쪽 합동분산}}      FACTS 의 쪽수.   {{뜻 합동분산}}  FACTS 의 say
+값을 쓰는 곳은 check_bundle.py 의 <!-- 값: 이름 --> … <!-- /값 --> 로 감싼다.
+시트의 절: SECTIONS 순서대로. 검정이 있는 묶음은 손계산 예제에 ①–⑥, 검정 카드에 ①–⑨ 줄이 모두 있어야 한다.
+"""
+import re, sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+KINDS = ["시트", "수업"]
+SECTIONS = ["전체 구조", "원리", "손계산 예제", "검정 카드", "R 출력 읽기", "헷갈리는 짝"]
+
+
+def template(b, kind):
+    return b.dir / f"{b.name}_{kind}.md"
+
+
+def target(b, kind):
+    if kind == "수업":
+        return b.system / f"수업재료/의약통계/{b.name}.md"
+    root = b.system / "읽기/pharm_statistics"
+    return next(iter(sorted(root.glob(f"{b.name}_*"))), root / f"{b.name}_{getattr(b.m, 'NAME', '').replace(' ', '_')}") / "시트.md"
+
+
+def r_block(b, cmd):
+    """Rout 에서 '> cmd' 로 시작하는 덩어리 (다음 '> ' 앞까지)."""
+    lines = (b.dir / f"{b.name}.Rout").read_text(encoding="utf-8").splitlines()
+    at = [i for i, x in enumerate(lines) if x.strip() == f"> {cmd}"]
+    if len(at) != 1:
+        raise ValueError(f"R 출력에 이 명령이 {len(at)}번 나옴")
+    end = next((i for i in range(at[0] + 1, len(lines)) if re.match(r">( |$)", lines[i])), len(lines))
+    return "\n".join(lines[at[0]:end]).rstrip()
+
+
+def data_table(b, paired):
+    names, data = getattr(b.m, "LABELS", {}), b.m.DATA
+    width = max(map(len, data.values()))
+    if paired and len({len(v) for v in data.values()}) > 1:
+        raise ValueError("군마다 개수가 달라 짝지을 수 없음")
+    head = ["대상", *map(str, range(1, width + 1))] if paired else ["군", "n", "값"]
+    rows = [[names.get(k, k), *map(str, v)] if paired else [names.get(k, k), str(len(v)), ", ".join(map(str, v))]
+            for k, v in data.items()]
+    return "\n".join("| " + " | ".join(r) + " |" for r in [head, ["---"] * len(head), *rows])
+
+
+def fill(b, token):
+    if token in ("자료", "자료 짝"):
+        return data_table(b, token.endswith("짝"))
+    word, _, rest = token.partition(" ")
+    if word == "R" and rest:
+        return r_block(b, rest)
+    if word in ("쪽", "뜻") and rest:
+        hit = [f for f in b.m.FACTS if f["term"] == rest]
+        if len(hit) != 1:
+            raise ValueError(f"FACTS 에 '{rest}' 가 {len(hit)}개")
+        return hit[0]["page" if word == "쪽" else "say"]
+    m = re.fullmatch(r"(\w+)\.([\w-]+):(\d)", token)
+    if not m:
+        raise ValueError("모르는 빈자리")
+    v = b.truth[m[1]]["vals"][m[2]]
+    s = f"{v:.{m[3]}f}"
+    if float(s) == 0 and v:
+        raise ValueError(f"반올림하면 0 (R 은 {v:.3g})")
+    return s.replace("-", "−")
+
+
+def structure(b, text):
+    """시트의 절 순서와 ①–⑥, 카드 ①–⑨."""
+    parts = re.split(r"^## +(?:\d+\. *)?(.+?) *$", text, flags=re.M)
+    heads, body = parts[1::2], dict(zip(parts[1::2], parts[2::2]))
+    bad = [f"'{s}' 절이 없음" for s in SECTIONS if s not in heads]
+    if not bad and [h for h in heads if h in SECTIONS] != SECTIONS:
+        bad.append("절 순서가 다름: " + " → ".join(heads))
+    if any(r.get("side") for r in b.results.values()):
+        bad += [f"손계산 예제에 {c} 가 없음" for c in "①②③④⑤⑥" if c not in body.get("손계산 예제", c)]
+        bad += [f"검정 카드에 {c} 줄이 없거나 비어 있음" for c in "①②③④⑤⑥⑦⑧⑨"
+                if "검정 카드" in body and not re.search(rf"^\| *{c}[^|\n]*\| *[^|\s][^\n]*$", body["검정 카드"], re.M)]
+    return bad
+
+
+def render(b, kind):
+    """(채운 글, 문제 목록)"""
+    bad = []
+
+    def one(m):
+        try:
+            return fill(b, m[1].strip())
+        except (ValueError, KeyError, AttributeError, FileNotFoundError) as e:
+            bad.append(f"{m[0]}: " + (f"없는 이름 {e}" if isinstance(e, KeyError) else str(e)))
+            return m[0]
+    text = re.sub(r"\{\{(.+?)\}\}", one, template(b, kind).read_text(encoding="utf-8"))
+    if kind == "시트":
+        bad += structure(b, text)
+    for src in re.findall(r"!\[[^\]]*\]\(([^)\s]+)\)", text):
+        if "://" not in src and not (target(b, kind).parent / src).exists():
+            bad.append(f"그림 파일 없음 {src}")
+    return text, [f"{template(b, kind).name}: {x}" for x in bad]
+
+
+def check(b):
+    """결과물이 틀에서 만든 그대로인가 (check_bundle G6)."""
+    out = []
+    for kind in KINDS:
+        if not template(b, kind).exists():
+            out.append(f"{template(b, kind).name} 없음")
+            continue
+        text, bad = render(b, kind)
+        out += bad
+        p = target(b, kind)
+        if p.exists() and p.read_text(encoding="utf-8") != text:
+            out.append(f"{p.name}: 틀에서 만든 것과 다름 (sheet.py 다시 돌리기)")
+    return out
+
+
+def main():
+    from check_bundle import Bundle
+    import inventory as I
+    if len(sys.argv) not in (2, 3) or sys.argv[1] not in I.MAP or set(sys.argv[2:]) - set(KINDS):
+        sys.exit(__doc__)
+    if not (Path(__file__).parent / f"bundles/{sys.argv[1]}.py").exists():
+        sys.exit(f"bundles/{sys.argv[1]}.py 가 아직 없음 (근거표 단계에서 만든다)")
+    b = Bundle(sys.argv[1])
+    kinds = sys.argv[2:] or [k for k in KINDS if template(b, k).exists()]
+    if not kinds:
+        sys.exit(f"틀이 없음: {template(b, '시트')}")
+    if "시트" in kinds and not getattr(b.m, "NAME", ""):
+        sys.exit(f"bundles/{b.name}.py 에 NAME 이 없음")
+    fails = 0
+    for kind in kinds:
+        text, bad = render(b, kind) if template(b, kind).exists() else ("", [f"{template(b, kind).name} 없음"])
+        for x in bad:
+            print("  ✗", x)
+        fails += bool(bad)
+        if not bad:
+            p = target(b, kind)
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(text, encoding="utf-8")
+            print(f"{b.name} {kind} → {p}")
+    sys.exit(1 if fails else 0)
+
+
+if __name__ == "__main__":
+    main()

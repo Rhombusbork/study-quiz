@@ -8,6 +8,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import build as B  # noqa: E402
 import inventory as I  # noqa: E402
+import sheet as S  # noqa: E402
 from check_bundle import Bundle  # noqa: E402
 
 # 손계산: 평균 10·7, 분산 2.5·2.5, 합동분산 2.5, SE = √(2.5 × 2/5) = 1, t = 3, df = 8, t₀.₀₂₅(8) = 2.306
@@ -28,15 +29,28 @@ QS = [
 ]
 '''
 SHEET = '''# 시험 시트
-p < 0.05이면 기각합니다. 합동분산을 씁니다.
+## 1. 전체 구조
+p < 0.05이면 기각합니다. 합동분산을 씁니다({{쪽 합동분산}}).
+## 2. 원리
+차이를 표준오차로 나눕니다.
+## 3. 손계산 예제
+{{자료}}
+
+① ② ③ ④ ⑤ ⑥
+## 4. 검정 카드
+| 칸 | 내용 |
+|---|---|
+''' + "".join(f"| {c} | 내용 |\n" for c in "①②③④⑤⑥⑦⑧⑨") + '''## 5. R 출력 읽기
 <!-- 값: pooled -->
-t = 3.00, df = 8, 양측 p = 0.017, 95% 신뢰구간 0.69 ~ 5.31
+t = {{pooled.t:2}}, df = {{pooled.df:0}}, 양측 p = {{pooled.p:3}}, 95% 신뢰구간 {{pooled.lo:2}} ~ {{pooled.hi:2}}
 ```
-%s
+{{R t.test(a, b, var.equal = TRUE)}}
 ```
 <!-- /값 -->
+## 6. 헷갈리는 짝
+대응표본 t검정
 '''
-LESSON = "# 시험 수업\n<!-- 값: pooled -->\nSE = 1.00, p값은 0.017입니다.\n<!-- /값 -->\n"
+LESSON = "# 시험 수업\n<!-- 값: pooled -->\nSE = {{pooled.se:2}}, p값은 {{pooled.p:3}}입니다.\n<!-- /값 -->\n"
 
 
 def make(root):
@@ -49,8 +63,12 @@ def make(root):
     b = Bundle("M8", here, system, str(root / "base"))
     rout = b.r(R)
     (here / "bundles/M8.Rout").write_text(rout)
-    (system / "읽기/pharm_statistics/M8_시험/시트.md").write_text(SHEET.replace("%s", rout.strip()))
-    (system / "수업재료/의약통계/M8.md").write_text(LESSON)
+    (here / "bundles/M8_시트.md").write_text(SHEET)
+    (here / "bundles/M8_수업.md").write_text(LESSON)
+    for kind in S.KINDS:
+        text, bad = S.render(b, kind)
+        assert not bad, bad
+        S.target(b, kind).write_text(text)
     I.write_tsv(here / "bundles/M8_대조.tsv", [r | {"판정": "맞음", "쪽": "1"} for r in I.rows_for("M8", here / "content")])
     rebuild(root)
     shutil.copytree(root / "repo/decks/biostat", root / "base")
@@ -63,6 +81,7 @@ def rebuild(root):
 
 
 PYF, DECKF, TSV = "repo/tools/biostat/bundles/M8.py", "repo/tools/biostat/content/r1_b3.py", "repo/tools/biostat/bundles/M8_대조.tsv"
+SHT = "repo/tools/biostat/bundles/M8_시트.md"
 SH, LE, JS = "system/읽기/pharm_statistics/M8_시험/시트.md", "system/수업재료/의약통계/M8.md", "repo/decks/biostat/r1_b3.json"
 sub = lambda f, a, b: (f, lambda s: s.replace(a, b, 1))
 
@@ -102,6 +121,12 @@ ERRORS = [
     ("저장된 출력이 낡음", sub("repo/tools/biostat/bundles/M8.R", "12)", "13)"), "다시 돌린 출력과 다름"),
     ("교재 용어 아님", sub(SH, "합동분산", "통합분산"), "교재 용어 '합동분산'"),
     ("기준 다름", sub(DECKF, "유의수준 0.05", "유의수준 0.01"), "유의수준 기준이 0.01"),
+    ("시트 손으로 고침", sub(SH, "표준오차로 나눕니다", "표준편차로 나눕니다"), "틀에서 만든 것과 다름"),
+    ("시트 절 빠짐", sub(SHT, "## 2. 원리\n", ""), "'원리' 절이 없음"),
+    ("카드 칸 빠짐", sub(SHT, "| ⑧ | 내용 |\n", ""), "검정 카드에 ⑧"),
+    ("카드 칸 빔", sub(SHT, "| ⑨ | 내용 |", "| ⑨ |  |"), "검정 카드에 ⑨"),
+    ("없는 값 이름", sub(SHT, "{{pooled.df:0}}", "{{pooled.dff:0}}"), "{{pooled.dff:0}}"),
+    ("그림 없음", sub(SHT, "대응표본 t검정", "![짝](그림/없음.png)"), "그림 파일 없음"),
     ("쪽수 없음", sub(PYF, 'page="p.1"', 'page=""'), "쪽수 없음"),
 ]
 

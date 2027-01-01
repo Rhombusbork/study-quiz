@@ -19,6 +19,7 @@ bundles/<묶음>.R 을 다시 돌린 출력은 <묶음>.Rout 과 같아야 하�
   시트·수업 재료: <!-- 값: welch --> … <!-- /값 --> 안의 "t = ", "df = ", "자유도", "p = ", "신뢰구간 a ~ b", extra 이름표를 R 값과 비교한다.
      밖에 이런 숫자가 있으면 문제로 본다. 검정 결과가 아니면 <!-- 값: 없음 이유 --> 로 감싼다.
   덱: 문제 dict 에 res="welch", 숫자를 쓰는 문제면 ask="df" 도. res 없는 숫자는 보충 덱(b_)에서는 문제, 기존 덱에서는 개수만 알린다.
+  시트·수업 재료는 bundles/<묶음>_시트.md, _수업.md 틀에서 sheet.py 가 만든다. 결과물이 틀과 다르면(손으로 고침, 낡음) 문제로 본다.
   틀린 계산을 보이는 문장("틀린", "잘못")은 비교하지 않고 개수를 알린다.
 """
 import json, os, re, subprocess, sys, tempfile
@@ -29,6 +30,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import build as B  # noqa: E402
 import inventory as I  # noqa: E402
+import sheet as S  # noqa: E402
 
 N = r"[−–-]?\d+(?:\.\d+)?(?:[eE][−-]?\d+)?"
 STAT = {"X-squared": "(?:χ²|X-squared)"}          # R 이름 → 글의 이름표 (나머지는 그대로)
@@ -203,6 +205,8 @@ class Bundle:
         if not lesson.exists():
             self.err("G6", "수업 재료 없음")
         self.skipped = self.loose = 0
+        for msg in S.check(self):
+            self.err("G6", msg)
         rout = self.dir / f"{self.name}.Rout"
         have = {x.strip() for x in rout.read_text(encoding="utf-8").splitlines()} if rout.exists() else set()
         texts = []

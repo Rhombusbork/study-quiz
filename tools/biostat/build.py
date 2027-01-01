@@ -2,12 +2,14 @@
 """의약통계학 덱 만들기: content/<key>.py → decks/biostat/<key>.json, decks/index.json 에 없으면 추가.
 
 content 파일 형식:
-    TITLE = "1회전 각인 · B1 기초"          # 덱 제목 (뒤에 "(일반지식 기반)"이 자동으로 붙음)
-    GROUP = "1회전 각인"                     # 홈의 📂 묶음
+    TITLE = "1회전 각인 · B1 기초"          # 덱 제목. 교재와 맞추지 않은 묶음의 문제가 하나라도 있으면 뒤에 "(일반지식 기반)"이 붙음
+    GROUP = "1회전 각인"                     # 홈의 📂 묶음 (보충 덱은 적지 않음: concepts.SUPPLEMENT)
     QS = [dict(c="U6C2", q="문제", ch=["보기1", ...], a="정답", ex="해설", hint="(선택)"), ...]
       - c: concepts.C 의 코드 → 문제 앞에 [단원 · 개념], 해설 끝에 "핵심: ..." 이 붙는다. None 이면 둘 다 안 붙음.
       - ch 가 없으면 입력형. a 는 문자열이나 문자열 목록(여러 표기 허용).
       - 문제 순서 = id. 이미 낸 덱에는 끝에만 추가한다(id 불변).
+보충 덱은 content/b_<묶음>_<번호>.py. 그 묶음의 문제만, 20문제까지, 제목에 "(일반지식 기반)"이 붙지 않는다.
+교재와 맞춘 묶음은 concepts.ALIGNED 에 적는다. 대조표가 빠짐없이 찬 묶음만 적을 수 있다.
 검사: 객관식 정답이 보기에 있음, 보기 중복 없음, 덱 ≤ 30문제, 정답 길이 경고(1.4배·8자). 하나라도 걸리면 종료코드 1.
 사용: python3 tools/biostat/build.py [key ...]   (없으면 content 전체)
 """
@@ -17,7 +19,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
-from concepts import C, UNITS, SHEETS  # noqa: E402
+from concepts import ALIGNED, C, SHEETS, SUPPLEMENT, UNITS  # noqa: E402
 
 OUT = ROOT / "decks" / "biostat"
 INDEX = ROOT / "decks" / "index.json"
@@ -35,12 +37,38 @@ def unit_of(code):
     return code.split("C")[0]
 
 
+def is_aligned(qs, done=None):
+    """모든 문제의 묶음이 교재와 맞춰졌는가. 묶음을 모르는 문제(c=None)가 있으면 아니다."""
+    from inventory import bundle_of            # inventory 가 이 파일을 부르므로 여기서 읽는다
+    return all(bundle_of(d) in (ALIGNED if done is None else done) for d in qs)
+
+
+def check_aligned(done=None):
+    """ALIGNED 에 적은 묶음의 대조표가 정말 다 찼는가."""
+    import inventory as I
+    out = []
+    for b in ALIGNED if done is None else done:
+        path = I.BUNDLES / f"{b}_대조.tsv"
+        have = {r["문제"]: r["판정"] for r in I.read_tsv(path)} if path.exists() else {}
+        left = [r["문제"] for r in I.rows_for(b) if have.get(r["문제"]) not in I.VERDICTS] if b in I.MAP else ["묶음 이름"]
+        if left or not path.exists():
+            out.append(f"ALIGNED {b}: 대조표에 판정이 없는 문제 {len(left)}개 {left[:3]}")
+    return out
+
+
 def build(path):
     m = load(path)
     key = path.stem
     problems, questions = [], []
-    if len(m.QS) > 30:
-        problems.append(f"{key}: 문제 {len(m.QS)}개 (30 초과)")
+    extra = key.split("_")[1] if key.startswith("b_") else None      # 보충 덱이면 묶음 이름
+    limit = 20 if extra else 30
+    if len(m.QS) > limit:
+        problems.append(f"{key}: 문제 {len(m.QS)}개 ({limit} 초과)")
+    if extra:
+        from inventory import MAP
+        for i, d in enumerate(m.QS, 1):
+            if d.get("c") not in MAP.get(extra, []):
+                problems.append(f"{key}#{i}: {extra} 묶음의 개념 코드가 아님 ({d.get('c')})")
     for i, d in enumerate(m.QS, 1):
         c = d.get("c")
         if c and c not in C:
@@ -69,8 +97,8 @@ def build(path):
         if d.get("hint"):
             q["hint"] = d["hint"]
         questions.append(q)
-    deck = {"deckId": f"biostat-{key}", "subject": "의약통계학", "title": f"{m.TITLE} (일반지식 기반)",
-            "group": m.GROUP, "questions": questions}
+    deck = {"deckId": f"biostat-{key}", "subject": "의약통계학", "title": m.TITLE + ("" if extra or is_aligned(m.QS) else " (일반지식 기반)"),
+            "group": SUPPLEMENT.get(extra, "교재 보충") if extra else m.GROUP, "questions": questions}
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{key}.json").write_text(json.dumps(deck, ensure_ascii=False, indent=2) + "\n")
     return key, len(questions), problems
@@ -80,7 +108,7 @@ def main():
     keys = sys.argv[1:]
     files = sorted((HERE / "content").glob("*.py")) if not keys else [HERE / "content" / f"{k}.py" for k in keys]
     idx = json.loads(INDEX.read_text())
-    all_problems = []
+    all_problems = check_aligned()
     for f in files:
         key, n, probs = build(f)
         all_problems += probs
