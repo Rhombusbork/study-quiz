@@ -26,6 +26,7 @@ GROUP = "시험"
 QS = [
     dict(c="U6C1", q="등분산 독립 t검정의 t 는?", a=["3", "3.00"], ex="SE = √(2.5 × 2/5) = 1\\nt = (10 − 7) ÷ 1 = 3.00, 자유도 = 5 + 5 − 2 = 8. SE 를 2로 쓰면 t = 1.5가 되어 틀린다.", res="pooled", ask="t"),
     dict(c="U6C1", q="결론은?", ch=["유의하다", "아니다"], a="유의하다", ex="양측 p = 0.017, 95% 신뢰구간은 (0.69, 5.31)이다. 유의수준 0.05보다 작다.", res="pooled"),
+    dict(c="U6C1", q="등분산이 깨지면 쓰는 검정은?", a=["근사적 t-검정"], ex="분산을 따로 쓴다.", strict=True),
     dict(c="U6C3", q="정규성 검정의 이름은?", ch=["Shapiro-Wilk 검정", "르빈 검정(Levene)"], a="Shapiro-Wilk 검정", ex="p < 0.05이면 정규성이 깨졌다고 본다."),
 ]
 '''
@@ -107,10 +108,11 @@ ERRORS = [
     ("단측·양측 뒤바뀜", sub(PYF, '"p": "0.017"', '"p": "0.0085"'), "단측·양측이 뒤바뀜"),
     ("신뢰구간 한쪽 틀림", sub(PYF, '"hi": "5.31"', '"hi": "5.13"'), "G1 손계산 pooled: pooled hi"),
     ("손계산 글의 t 틀림", sub("repo/tools/biostat/bundles/M8_손계산.md", "3.00", "3.10"), "G1 M8_손계산.md: pooled t"),
-    ("대조표 줄 빠짐", (TSV, lambda s: "".join(s.splitlines(True)[:-1])), "대조표에 빠진 문제: r1_b3#3"),
+    ("대조표 줄 빠짐", (TSV, lambda s: "".join(s.splitlines(True)[:-1])), "대조표에 빠진 문제: r1_b3#4"),
     ("판정 빈칸", sub(TSV, "맞음", ""), "판정 빈칸"),
     ("문제 id 바뀜", (JS, swap), "id 가 바뀜"),
     ("근거표와 어긋나는 설명", sub(DECKF, "정규성이 깨졌다고 본다.", "정규성이 깨졌다고 본다. 순위합은 쓸 수 없다."), "근거표와 어긋남: 교재는 대안으로 든다"),
+    ("이름 문제에 strict 없음", sub(DECKF, ", strict=True", ""), "strict 가 없음"),
     ("옛 이름", sub(DECKF, "르빈 검정(Levene)", "Levene 검정"), "옛 이름 'Levene'"),
     ("시트와 덱 숫자 다름", sub(SH, "p = 0.017", "p = 0.071"), "G6 시트.md: pooled p"),
     # 여덟 가지 밖

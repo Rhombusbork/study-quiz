@@ -238,6 +238,8 @@ class Bundle:
                 ans = d["a"] if isinstance(d["a"], list) else [d["a"]]
                 texts.append((at, "\n".join([d["q"], *d.get("ch", []), ans[0], d.get("ex", ""), core])))      # 나머지 인정 답은 옛 이름이어도 된다
                 self.terms(at, texts[-1][1])
+                if "ch" not in d and "검정" in ans[0] and not d.get("strict"):
+                    self.err("G6", f"{at}: 검정 이름을 쓰는 문제인데 strict 가 없음")
                 body = "\n".join([d["q"], d["a"] if "ch" in d else "", d.get("ex", "")])
                 self.blocks(at, re.findall(r"\[\[code:(.*?)\]\]", body, re.S), have)
                 if d.get("res"):

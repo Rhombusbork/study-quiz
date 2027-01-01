@@ -7,6 +7,8 @@ content 파일 형식:
     QS = [dict(c="U6C2", q="문제", ch=["보기1", ...], a="정답", ex="해설", hint="(선택)"), ...]
       - c: concepts.C 의 코드 → 문제 앞에 [단원 · 개념], 해설 끝에 "핵심: ..." 이 붙는다. None 이면 둘 다 안 붙음.
       - ch 가 없으면 입력형. a 는 문자열이나 문자열 목록(여러 표기 허용).
+      - strict=True: 적어 둔 표기와 같아야 정답. 검정 이름을 쓰는 문제에 꼭 쓴다. 없으면 낱말 일부만 맞아도
+        정답이 된다('윌콕슨의 부호-순위 검정'이 '윌콕슨의 순위합 검정'으로 통과).
       - 문제 순서 = id. 이미 낸 덱에는 끝에만 추가한다(id 불변).
 보충 덱은 content/b_<묶음>_<번호>.py. 그 묶음의 문제만, 20문제까지, 제목에 "(일반지식 기반)"이 붙지 않는다.
 교재와 맞춘 묶음은 concepts.ALIGNED 에 적는다. 대조표가 빠짐없이 찬 묶음만 적을 수 있다.
@@ -96,6 +98,8 @@ def build(path):
             q["explanation"] = ex
         if d.get("hint"):
             q["hint"] = d["hint"]
+        if d.get("strict"):
+            q["strict"] = True
         questions.append(q)
     deck = {"deckId": f"biostat-{key}", "subject": "의약통계학", "title": m.TITLE + ("" if extra or is_aligned(m.QS) else " (일반지식 기반)"),
             "group": SUPPLEMENT.get(extra, "교재 보충") if extra else m.GROUP, "questions": questions}

@@ -50,25 +50,31 @@
       "question": "[섞기] 서로 다른 두 병원 환자의 재원일수가 오른쪽으로 크게 치우쳐 정규성을 만족하지 않는다. 두 군을 비교할 비모수 검정의 이름을 쓰시오.",
       "answer": [
         "윌콕슨의 순위합 검정",
+        "윌콕슨의 순위합",
         "윌콕슨 순위합 검정",
         "윌콕슨 순위합",
-        "윌콕슨의 순위합",
         "순위합 검정",
+        "순위합",
         "맨-휘트니 U 검정",
-        "맨-휘트니 검정",
         "맨-휘트니 U",
+        "맨-휘트니 검정",
         "맨-휘트니",
-        "Mann-Whitney U",
+        "맨-휘트니 U test",
+        "Mann-Whitney U test",
         "Mann-Whitney U 검정",
+        "Mann-Whitney U",
+        "Mann-Whitney test",
         "Mann-Whitney 검정",
         "Mann-Whitney",
-        "Mann-Whitney U test",
-        "Wilcoxon 순위합",
         "Wilcoxon 순위합 검정",
+        "Wilcoxon 순위합",
+        "Wilcoxon의 순위합 검정",
+        "Wilcoxon rank sum test",
         "Wilcoxon rank sum",
-        "Wilcoxon rank sum test"
+        "Wilcoxon's rank sum test"
       ],
-      "explanation": "독립된 두 군이고 정규성이 깨졌으므로 윌콕슨의 순위합 검정(맨-휘트니 U 검정)이다. 윌콕슨의 부호-순위 검정은 같은 대상의 전후처럼 짝지은 자료에 쓰므로 여기서는 틀리다.\n핵심: 정규성이 깨지면 독립 두 군은 윌콕슨의 순위합 검정(맨-휘트니 U 검정), 짝지은 자료는 윌콕슨의 부호-순위 검정을 쓴다."
+      "explanation": "독립된 두 군이고 정규성이 깨졌으므로 윌콕슨의 순위합 검정(맨-휘트니 U 검정)이다. 윌콕슨의 부호-순위 검정은 같은 대상의 전후처럼 짝지은 자료에 쓰므로 여기서는 틀리다.\n핵심: 정규성이 깨지면 독립 두 군은 윌콕슨의 순위합 검정(맨-휘트니 U 검정), 짝지은 자료는 윌콕슨의 부호-순위 검정을 쓴다.",
+      "strict": true
     },
     {
       "id": 6,
