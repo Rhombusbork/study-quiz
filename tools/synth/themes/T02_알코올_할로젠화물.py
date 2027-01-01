@@ -1,6 +1,6 @@
 """T2 알코올 → 할로젠화물·설폰산 에스터 (4.2.1, 책 211-220쪽).
 212-220쪽 그림 21장. 수율은 note 에만 적는다."""
-from schema import mech, mol, rxn, step
+from schema import cell, mech, mol, rxn, step, table
 
 R_OH, R_CL, R_BR = "*O", "*Cl", "*Br"   # R 은 책이 정하지 않은 알킬기
 
@@ -465,9 +465,71 @@ cards = {
         mol("*[CH2:1][O:2]S(=O)(=O)c1ccc(C)cc1", "TsCl (tosylate)", {1: "e", 2: "lg"}, turn=(1, 2))]),
 }
 
+# ── 지도 ── 확인 안 된 r08(불활성 용매의 입체)은 넣지 않는다
+A, AL, CL, BR = "알코올", "알릴 알코올", "염화 알킬", "브로민화 알킬"
+cells = [
+    cell(A, CL, "할로젠화 수소", "HCl (일차·이차는 고온 또는 ZnCl₂)", ["r01", "r02", "r03", "r04"],
+         "삼차와 벤질에서 잘된다. 센산 조건이고 재배열·제거가 따라올 수 있다"),
+    cell(A, CL, "황 시약", "SOCl₂ (흔히 pyridine을 함께)", ["r05", "r06", "r07", "r09"],
+         "일차·이차에 가장 흔히 쓴다. pyridine을 넣으면 반전 (교재에 없음)"),
+    cell(A, CL, "황 시약", "SOCl₂, dioxane", ["r10"], "두 번 뒤집혀 유지"),
+    cell(A, CL, "PPh₃ 계열", "PPh₃ + CCl₄ 또는 hexachloroacetone", ["r28", "r32", "r33"], "온화하다. 반전"),
+    cell(A, CL, "고리 시약", "2-chloro-3-ethylbenzoxazolium", ["r37"], "온화하다. 반전"),
+    cell(A, BR, "황 시약", "SOBr₂", ["r12"], "PBr₃보다 덜 쓴다"),
+    cell(A, BR, "할로젠화 인", "PBr₃", ["r13", "r14", "r15", "r16", "r18", "r19"],
+         "주로 반전. HBr이 나와 센산 조건이 된다. 가지가 많으면 재배열"),
+    cell(A, BR, "PPh₃ 계열", "PPh₃ + Br₂, NBS 또는 tetrabromocyclohexadienone", ["r20", "r21", "r22", "r23", "r25"], "온화하다. 반전"),
+    cell(A, "아이오딘화 알킬", "PPh₃ 계열", "PPh₃ + I₂, imidazole", ["r24"], "온화하다"),
+    cell(A, "아이오딘화 알킬", "Mitsunobu", "PPh₃ + DEAD, CH₃I", ["r34", "r35"], "온화하다. 반전"),
+    cell(A, "알킬 azide", "Mitsunobu", "PPh₃ + DEAD, N₃⁻", ["r36"], "반전. 할로젠 말고 다른 친핵체도 들어간다"),
+    cell(A, "trialkyl phosphite", "할로젠화 인", "PBr₃, HBr을 중화할 아민", ["r17"], "양성자화가 안 되면 여기서 멈춘다. 늘 멈추지는 않는다"),
+    cell(A, "설폰산 에스터", "설폰일 염화물", "R¹SO₂Cl, pyridine (TsCl, MsCl 등)", ["r40"], "C–O가 안 끊겨 배열 유지 (교재에 없음)"),
+    cell(A, "설폰산 에스터", "ROLi를 거쳐", "1) MeLi 또는 n-BuLi  2) R¹SO₂Cl", ["r41"], "C–O가 안 끊겨 배열 유지 (교재에 없음)"),
+    cell(A, "설폰산 에스터", "설폰산 무수물", "(CF₃SO₂)₂O, pyridine 또는 trialkylamine", ["r42"], "Triflate. 특히 잘 떠나는 이탈기"),
+    cell(AL, "자리가 옮겨진 알릴 염화물", "황 시약", "SOCl₂, Et₂O", ["r11"], "이중결합 자리가 옮겨 간다"),
+    cell(AL, "자리를 지킨 알릴 염화물", "설폰산 에스터를 거쳐", "1) 설폰산 에스터로  2) LiCl", ["r38", "r39"], "자리 옮김을 피하는 길"),
+    cell(AL, "자리를 지킨 알릴 염화물", "PPh₃ 계열", "PPh₃ + CCl₄", ["r26", "r27"], "책의 두 예에서는 자리가 그대로다"),
+    cell("엔올", "Vinyl halide", "PPh₃ 계열", "PPh₃ + CCl₄, CBr₄ 또는 I₂", ["r29", "r30", "r31"], "sp² 탄소라 SN2로 설명할 수 없다 (교재에 없음)"),
+]
+nodes = {A: "*O", CL: "*Cl", BR: "*Br", "아이오딘화 알킬": "*I", "알킬 azide": "*N=[N+]=[N-]", "trialkyl phosphite": "*OP(O*)O*",
+         "설폰산 에스터": "*OS([1*])(=O)=O", AL: "*C(O)C=C", "자리가 옮겨진 알릴 염화물": "*/C=C/CCl",
+         "자리를 지킨 알릴 염화물": "*C(Cl)C=C", "엔올": "*C(O)=C*", "Vinyl halide": "*C(Cl)=C*"}
+
+# ── 비교표 ── md 로 나가므로 아래첨자는 <sub>
+SN1, SN2, NB = "S<sub>N</sub>1", "S<sub>N</sub>2", "`교재에 없음`"
+compare = [
+    table("비교: OH를 Cl로", ["시약", "산소가 바뀐 모습", "입체중심에서 반응하면", "조건", "살필 점"], [
+        ["HCl (ZnCl₂)", "R–OH₂⁺, 또는 아연에 붙은 산소", f"{SN1}이면 섞임 ({NB})", "센산", "재배열과 제거. 산에 약한 작용기가 있으면 못 씀"],
+        ["SOCl₂ + pyridine", "RO–S(=O)Cl", f"반전 ({NB}: 교재는 불활성 용매로 설명)", "HCl을 pyridine이 잡음", "알릴 알코올은 이중결합 자리가 옮겨 갈 수 있음"],
+        ["SOCl₂ + dioxane", "RO–S(=O)Cl, 이어서 옥소늄 중간체 A", "유지 (반전 두 번)", "HCl이 나옴", "유지라고 해서 한 번에 들어간 것이 아님"],
+        ["PPh₃ + CCl₄", "RO–P⁺Ph₃", "반전", "온화함", "Ph₃P=O가 함께 나옴"],
+        ["2-chloro-3-ethylbenzoxazolium", "고리에 붙은 산소", "반전", "온화함 (0 ℃)", "3-ethylbenzoxazolinone이 함께 나옴"],
+        ["설폰산 에스터를 만든 뒤 LiCl", "RO–SO₂R¹", f"반전 (만들 때 유지, LiCl에서 반전) ({NB})", "두 단계", "알릴 알코올에서 자리 옮김을 피할 때 씀"],
+    ]),
+    table("비교: OH를 Br로", ["시약", "산소가 바뀐 모습", "입체중심에서 반응하면", "조건", "살필 점"], [
+        ["HBr (ZnBr₂)", "R–OH₂⁺, 또는 아연에 붙은 산소", f"{SN1}이면 섞임 ({NB})", "센산", "재배열과 제거"],
+        ["PBr₃", "양성자화된 P(OR)₃", "주로 반전. 2-butanol에서 10-13% 라세미화", "센산 (HBr이 나옴)", "보통의 ether는 남음. 가지가 많으면 재배열"],
+        ["PPh₃ + Br₂, NBS 등", "RO–P⁺Ph₃", "반전", "온화함", "PPh₃만으로는 반응하지 않고 짝 시약이 있어야 함"],
+    ]),
+    table("비교: PBr₃와 PPh₃ + Br₂", ["견줄 점", "PBr₃", "PPh₃ + Br₂"], [
+        ["인은 처음에", "친전자체. 알코올의 산소가 바로 공격", "친핵체. Br₂를 먼저 공격해 Ph₃PBr₂가 됨"],
+        ["인에 붙는 RO", "세 개까지", "한 개"],
+        ["C–O를 끊기 전에", "HBr이 인을 양성자화해야 함", f"이미 P⁺라서 양성자화가 필요 없음 ({NB})"],
+        ["남는 인 화합물", "H₃PO₃", "Ph₃P=O"],
+        ["산에 약한 작용기", "맞지 않음", "더 온화해서 이쪽을 고름. HBr은 한 분자 나옴"],
+    ]),
+    table("비교: 설폰산 에스터의 종류", ["이름", "R¹", "만드는 시약", "언제 쓰나"], [
+        ["tosylate (OTs)", "4-methylphenyl", "TsCl, pyridine", "주로 쓰는 것"],
+        ["mesylate (OMs)", "CH₃", "CH₃SO₂Cl, pyridine", "주로 쓰는 것"],
+        ["brosylate (OBs)", "4-bromophenyl", "해당 설폰일 염화물, pyridine", "특히 좋은 이탈기가 있어야 할 때"],
+        ["nosylate (ONs)", "4-nitrophenyl", "해당 설폰일 염화물, pyridine", "특히 좋은 이탈기가 있어야 할 때"],
+        ["triflate (OTf)", "CF₃", "(CF₃SO₂)₂O, pyridine 또는 trialkylamine", "특히 좋은 이탈기가 있어야 할 때. 209쪽 표에서 가장 빠름"],
+    ]),
+]
+
 left_out = [
     ("p110a_fig1", "쪽 머리 장식(반응 그림 아님)"),
 ]
 
 THEME = dict(id="T02", name="알코올 → 할로젠화물·설폰산 에스터", section="4.2.1", pages="211-220",
-             reactions=reactions, left_out=left_out, mechanisms=mechanisms, concepts=[], facts=[], cells=[], nodes={}, compare=[], cards=cards)
+             reactions=reactions, left_out=left_out, mechanisms=mechanisms, concepts=[], facts=[], cells=cells, nodes=nodes, compare=compare, cards=cards)

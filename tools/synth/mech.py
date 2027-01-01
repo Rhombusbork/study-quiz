@@ -161,7 +161,8 @@ def draw_mol(d, tint=True):
     for a in m.GetAtoms():
         a.SetAtomMapNum(0)
         if a.GetAtomicNum() == 0:
-            a.SetProp("_displayLabel", "R")
+            a.SetProp("_displayLabel", f"R<sup>{a.GetIsotope()}</sup>" if a.GetIsotope() else "R")     # [1*] = R¹
+            a.SetIsotope(0)
     X = d["xy"] if d.get("xy") is not None else layout(d)
     conf = Chem.Conformer(m.GetNumAtoms())
     conf.Set3D(False)
