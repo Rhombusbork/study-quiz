@@ -1,7 +1,7 @@
 """T1 치환의 요인: 기질의 입체·이탈기·용매·친핵성 (4.1, 책 207-211쪽).
 반응 그림은 207쪽 1장뿐이고 나머지 내용은 표와 본문이다. 표는 BOOK 에 옮겨 적었다(원본 스캔과 한 칸씩 대조).
 상대 속도와 pKa 는 BOOK·note 에만 적는다. quiz=False 인 줄의 숫자는 문항에 쓰지 않는다."""
-from schema import mol, rxn
+from schema import mech, mol, rxn, step
 
 reactions = [
     # ── 두 가지 치환 (207쪽 그림은 Nu⁻·X⁻ 일반식) ──
@@ -95,7 +95,81 @@ BOOK = {
         ], warn=""),
 }
 
-mechanisms, concepts, facts, cells, nodes, compare = [], [], [], [], {}, []
+concepts, facts, cells, nodes, compare = [], [], [], {}, []
+
+
+def new(smi, label="", roles=None, turn=None):
+    return mol(smi, label, roles, turn, reagent=True)
+
+
+# ── 메커니즘 ── 책 207쪽은 일반식 그림 하나뿐이라 기질과 시약은 모두 보충한 것이다
+WATER, WATER2 = "[H:5][O:4][H:6]", "[H:10][O:9][H:11]"
+S_HEX = "[CH3:1][C@:2]({})([CH2:7][CH3:12])[CH2:8][CH2:13][CH3:14]"     # (S): {} 에 Br 이나 산소
+R_HEX = S_HEX.replace("@", "@@")
+PLANE = "[CH3:1][C+:2]([CH2:7][CH3:12])[CH2:8][CH2:13][CH3:14]"
+SN1_SRC = "교재에 없음: 208쪽은 R–Br + H₂O → R–OH + HBr의 속도 비교만 싣는다. "
+
+
+def sn1(id, title, start, start_name, cation, cation_name, oxonium, product, product_name, source, stereo=("", ""), turn=None, why="", **k):
+    """이온화 → 물이 붙음 → 다른 물이 H⁺를 받음. stereo = (1단계, 2단계) 입체 줄."""
+    return mech(id, title, "H₂O", page="207-208", source=source, steps=[
+        step("Br⁻가 떠남", "C–Br 이온화 (느린 단계)",
+             [mol(start, start_name, {3: "lg"}, turn=turn)],
+             [mol(cation, cation_name, {2: "e"}), mol("[Br-:3]", "Br⁻", {3: "lg"})],
+             [((2, 3), 3)], say="C–Br 결합 전자를 Br이 가지고 떠나 탄소 양이온이 생긴다. 물은 아직 들어오지 않았다",
+             why="삼차 탄소 양이온은 이웃 C–H·C–C 결합이 전자를 나누어 주어 안정하다", stereo=stereo[0]),
+        step("물이 양이온에 붙음", "친핵체 결합",
+             [new(WATER, "H₂O", {4: "nu"}), mol(cation, cation_name, {2: "e"})],
+             [mol(oxonium, "ROH₂⁺", {4: "nu"})],
+             [(4, 2)], say="산소의 고립전자쌍이 탄소의 빈 궤도로 들어간다. 산소가 전자쌍을 나누어 +가 된다",
+             stereo=stereo[1], why=why),
+        step("다른 물이 H⁺를 받음", "양성자 이동",
+             [new(WATER2, "H₂O (염기)", {9: "nu"}), mol(oxonium, "ROH₂⁺", {5: "h"})],
+             [mol(product, product_name), mol("[H:10][O+:9]([H:11])[H:5]", "H₃O⁺ (Br⁻와 함께 HBr)", {5: "h"})],
+             [(9, 5), ((4, 5), 4)], say="H⁺가 물로 넘어가 알코올이 남는다. 앞에서 떠난 Br⁻와 합치면 교재 식의 HBr이다",
+             pka="ROH₂⁺ 약 −2 · H₃O⁺ 0. H₃O⁺가 더 약한 산이고 물이 훨씬 많아 H⁺가 물로 간다", name="SN1",
+             stereo="C의 결합은 그대로라 배열도 그대로다" if stereo[1] else "")], **k)
+
+
+mechanisms = [
+    mech("T01-m01", "이차 브로민화물과 azide 이온", "NaN₃", cond="DMF", reactions=["r01"], page="207",
+         source="교재에 없음: 207쪽 그림은 Nu⁻와 R–C–X의 일반식이다. 기질과 시약은 원리 글 9번의 문제를 썼다", steps=[
+        step("N₃⁻가 C를 뒤에서 공격", "SN2",
+             [new("[N-:4]=[N+]=[N-]", "N₃⁻", {4: "nu"}), mol("[CH3:1][C@H:2]([Br:3])[CH2:5][CH3:6]", "(S)-2-bromobutane", {2: "e", 3: "lg"}, turn=(2, 3))],
+             [mol("[CH3:1][C@@H:2]([N:4]=[N+]=[N-])[CH2:5][CH3:6]", "(R)-2-azidobutane", {4: "nu"}, turn=(4, 2)), mol("[Br-:3]", "Br⁻", {3: "lg"})],
+             [(4, 2), ((2, 3), 3)], say="N의 전자쌍이 C로 들어가는 동안 C–Br 결합 전자는 Br이 가지고 떠난다. 한 단계이고 중간체가 없다",
+             stereo="(S)→(R) 반전", name="SN2",
+             why="C–Br을 끊으려면 전자쌍이 Br의 정반대쪽으로 들어가야 한다. DMF는 Na⁺만 붙잡아 N₃⁻가 빠르다")]),
+
+    mech("T01-m02", "카보닐 탄소의 치환: 첨가-제거", "NaOCH₃", reactions=["r02"], page="207",
+         source="사면체 중간체를 거치는 두 단계는 교재 207쪽 그림이다. 화살표와 기질 acetyl chloride, CH₃O⁻는 교재에 없음", steps=[
+        step("CH₃O⁻가 C=O의 탄소에 붙음", "첨가",
+             [new("[CH3:6][O-:5]", "CH₃O⁻", {5: "nu"}), mol("[CH3:1][C:2](=[O:3])[Cl:4]", "acetyl chloride", {2: "e"}, turn=(2, 4))],
+             [mol("[CH3:1][C:2]([O-:3])([Cl:4])[O:5][CH3:6]", "사면체 중간체", {5: "nu"})],
+             [(5, 2), ((2, 3), 3)], say="새 C–O 결합이 생기고 C=O의 π 전자쌍은 산소로 올라가 O⁻가 된다. Cl은 아직 붙어 있다",
+             why="π 결합이 σ 결합보다 약해서 Cl보다 먼저 자리를 내준다"),
+        step("O⁻가 C=O를 되살리며 Cl⁻를 밀어냄", "제거",
+             [mol("[CH3:1][C:2]([O-:3])([Cl:4])[O:5][CH3:6]", "사면체 중간체", {3: "nu", 4: "lg"})],
+             [mol("[CH3:1][C:2](=[O:3])[O:5][CH3:6]", "methyl acetate"), mol("[Cl-:4]", "Cl⁻", {4: "lg"})],
+             [(3, (3, 2)), ((2, 4), 4)], say="O⁻의 전자쌍이 내려와 C=O를 다시 만들고, C–Cl 결합 전자는 Cl이 가지고 떠난다",
+             name="첨가-제거", why="Cl⁻(HCl −7)가 CH₃O⁻(CH₃OH 약 15.5)보다 훨씬 약한 염기라 먼저 떠난다")]),
+
+    sn1("T01-m03", "삼차 브로민화물과 물", "[CH3:1][C:2]([CH3:7])([CH3:8])[Br:3]", "t-butyl bromide",
+        "[CH3:1][C+:2]([CH3:7])[CH3:8]", "t-butyl 양이온", "[CH3:1][C:2]([CH3:7])([CH3:8])[O+:4]([H:5])[H:6]",
+        "[CH3:1][C:2]([CH3:7])([CH3:8])[O:4][H:6]", "t-butyl alcohol", SN1_SRC + "단계는 일반 SN1 메커니즘이다",
+        reactions=["r03"], turn=(2, 3)),
+]
+for _id, _side, _ox, _name, _st, _why in [
+    ("T01-m04", "Br이 있던 쪽의 반대쪽", R_HEX, "(R)-3-methyl-3-hexanol", "평면→(R). 처음과 견주면 배열이 뒤집혔다",
+     "양이온은 평면이라 양쪽이 다 열려 있다. 떠나던 Br⁻가 한쪽을 잠시 가려 이쪽이 조금 더 많을 때가 많다"),
+    ("T01-m05", "Br이 있던 쪽", S_HEX, "(S)-3-methyl-3-hexanol", "평면→(S). 처음과 견주면 배열이 그대로다",
+     "양이온은 평면이라 물이 이쪽으로도 들어온다. 반대쪽 생성물과 섞여 나오므로 입체가 섞인다"),
+]:
+    mechanisms.append(sn1(
+        _id, f"SN1의 입체: 물이 {_side}에서 붙을 때", S_HEX.format("[Br:3]"), "(S)-3-bromo-3-methylhexane", PLANE, "평면인 삼차 양이온",
+        _ox.format("[O+:4]([H:5])[H:6]"), _ox.format("[O:4][H:6]"), _name,
+        SN1_SRC + "기질은 입체를 보려고 정했다. 입체가 섞이고 반전이 0–20% 더 많다는 것은 OpenStax Organic Chemistry 11.4를 따랐다",
+        stereo=("(S)→평면", _st), why=_why, turn=(2, 3)))
 
 # 자동 배치는 사슬이 엇갈려 탄소가 하나 더 있는 것처럼 보인다 → 두 N 사이에 다리 셋을 나란히 놓는다
 CRYPTAND = "[N:1]1([CH2:21][CH2:22][O:23][CH2:24][CH2:25][O:26][CH2:27][CH2:28][N:2]2[CH2:11][CH2:12][O:13][CH2:14][CH2:15][O:16][CH2:17][CH2:18]1)[CH2:31][CH2:32][O:33][CH2:34][CH2:35][O:36][CH2:37][CH2:38]2"

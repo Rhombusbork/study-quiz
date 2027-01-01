@@ -438,6 +438,9 @@ def check_step(st):
     stereo(st, got, L, R)
 
 
+OLD_PKA = re.compile(r"H₃O⁺[^.·]{0,8}[−-]1\.7|(?:H₂O|물)[^.·]{0,8}15\.7")
+
+
 def check_mech(m):
     """→ [오류 글]. 빈 목록이면 통과."""
     out, broken = [], False
@@ -447,6 +450,9 @@ def check_mech(m):
         except Bad as e:
             out.append(f"{m['id']} {k}단계: {e}")
             broken |= "SMILES 오류" in str(e) or "전자 수" in str(e)
+    for k, st in enumerate(m["steps"], 1):   # 테마마다 기준이 섞이지 않게: H₃O⁺ 0, 물 14
+        if OLD_PKA.search(" ".join((st["say"], st["pka"], st["why"]))):
+            out.append(f"{m['id']} {k}단계: 예전 pKa 기준이다. H₃O⁺ 0, 물 14로 적는다")
     if not m["steps"]:
         out.append(f"{m['id']}: 단계가 없다")
     if not broken:
