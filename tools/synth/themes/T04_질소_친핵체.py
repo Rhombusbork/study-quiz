@@ -120,7 +120,23 @@ left_out = [
     ("p121b_fig1", "4.2.4 시아노기 치환(233쪽 아래)의 그림이라 T5에서 다룬다"),
 ]
 
-mechanisms, concepts, facts, cells, nodes, compare, cards = [], [], [], [], {}, [], {}
+mechanisms, concepts, facts, cells, nodes, compare = [], [], [], [], {}, []
+
+cards = {
+    "질소_친핵체": ("질소: 가리개를 달면 조용해지고, H⁺를 떼면 되살아난다", [
+        mol("*[NH2:1]", "아민 — 고립전자쌍이 탄소를 공격한다", {1: "nu"}),
+        mol("*[NH:1]C(C)=O", "아마이드 — 전자쌍이 C=O 쪽으로 끌린다", {}),
+        mol("O=C1[NH:1]C(=O)c2ccccc21", "phthalimide — N–H 의 산도가 가장 크다", {}),
+        mol("O=C1[N-:1]C(=O)c2ccccc21", "imide 음이온 — 되살아난 친핵체", {1: "nu"})]),
+    "가리개": ("2차 아민을 얻는 세 가리개 (한 번 알킬화한 뒤 모습) · 초록은 떼어 낼 자리", [
+        mol("*[N:1]([CH3:3])[S:2](=O)(=O)C", "설폰아마이드 — Zn, CH₃CO₂H 로 N–S 를 끊는다", {2: "lg"}),
+        mol("*[N:1]([CH3:3])[C:2](=O)C(F)(F)F", "트라이플루오로아세트아마이드 — LiAlH₄ 로 환원해 뗀다", {2: "lg"}),
+        mol("*[N+:1]([CH3:3])=[CH:2]c1ccccc1", "이미늄 — 가수분해하면 benzaldehyde 가 떨어진다", {2: "lg"})]),
+    "아자이드": ("아자이드: 붙을 때는 작고 센 친핵체, 쓸 때는 환원해 1차 아민", [
+        mol("[N-:1]=[N+]=[N-]", "azide 이온 (N₃⁻) — 표 4.2 의 n = 4.00", {1: "nu"}),
+        mol("*C[N:1]=[N+]=[N-]", "알킬 아자이드 — 더 알킬화되지 않는다", {}),
+        mol("*C[NH2:1]", "환원하면 1차 아민만 나온다", {1: "nu"})]),
+}
 
 THEME = dict(id="T04", name="질소 친핵체: 1차·2차 아민의 선택적 합성", section="4.2.3", pages="227-233",
              reactions=reactions, left_out=left_out, mechanisms=mechanisms, concepts=concepts, facts=facts, cells=cells,
