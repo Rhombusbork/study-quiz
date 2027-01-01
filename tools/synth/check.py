@@ -43,6 +43,34 @@ def parse(smi):
     return m
 
 
+def as_written(m, smi):
+    """m 의 이중결합을 SMILES 에 적은 자리로. RDKit 은 벤젠 고리의 이중결합을 제 마음대로 놓아 화살표와 어긋난 그림이 된다.
+    c1ccccc1 처럼 적은 고리는 자리를 안 정한 것이므로 RDKit 에 맡긴다."""
+    ps = Chem.SmilesParserParams()
+    ps.removeHs, ps.sanitize = False, False
+    raw, k = Chem.MolFromSmiles(smi, ps), Chem.RWMol(m)
+    for b in k.GetBonds():
+        r = raw.GetBondBetweenAtoms(b.GetBeginAtomIdx(), b.GetEndAtomIdx())
+        if b.GetIsAromatic() and not r.GetIsAromatic():
+            b.SetBondType(r.GetBondType())
+            b.SetIsAromatic(False)
+    for a in k.GetAtoms():
+        a.SetIsAromatic(any(b.GetIsAromatic() for b in a.GetBonds()))
+    Chem.Kekulize(k, clearAromaticFlags=True)
+    return k.GetMol()
+
+
+def drawn(ds):
+    """그림에 나올 결합 차수 {(번호, 번호): 1~3}. 번호가 있는 원자끼리만."""
+    out = {}
+    for d in ds:
+        for b in as_written(parse(d["smi"]), d["smi"]).GetBonds():
+            x, y = sorted((b.GetBeginAtom().GetAtomMapNum(), b.GetEndAtom().GetAtomMapNum()))
+            if x:
+                out[x, y] = ORDER.get(b.GetBondType(), 1)
+    return out
+
+
 def side(ds):
     """한쪽 분자들을 하나로. H 수는 고정해서 화살표가 H를 몰래 만들거나 없애지 못하게 한다."""
     out = Chem.Mol()
@@ -456,6 +484,14 @@ def check_step(st):
         wrong = wrong or got
     else:
         raise Bad("생성물이 화살표와 다르다 — " + diff(wrong, R)) if wrong else err
+    a, b = drawn(st["left"]), drawn(st["right"])
+    move = Counter()
+    for (x, y), d in bond.items():
+        move[min(x, y), max(x, y)] += d
+    for p in sorted(a.keys() | b.keys() | move.keys()):
+        if a.get(p, 0) + move[p] != b.get(p, 0):
+            raise Bad(f"그림의 이중결합 자리: {p[0]}-{p[1]} 결합이 왼쪽 {a.get(p, 0)}, 화살표 {move[p]:+d}, 오른쪽 {b.get(p, 0)} 로 그려진다. "
+                      "고리를 C1=CC=CC=C1 꼴로 적어 자리를 정할 것")
     leaving(L, st["arrows"], gone)
     roles(st, bond, q, gone)
     stereo(st, got, L, R)

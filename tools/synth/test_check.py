@@ -46,7 +46,7 @@ GOOD = {
            ["[CH:1]1([Br:7])[CH+:2][CH:3]=[CH:4][CH:5]=[CH:6]1", "[Br:8][Fe-](Br)(Br)Br"],
            [((2, 1), 7), ((7, 8), 8)])]),
     "벤자인 생성 (고리 결합 차수 +1)": mech("aryne", "", "t-BuO-", [
-        st([mol("[Br:8][c:1]1[c:2]([H:4])cccc1", roles={4: "h", 8: "lg"}),
+        st([mol("[Br:8][C:1]1=[C:2]([H:4])C=CC=C1", roles={4: "h", 8: "lg"}),
             new("[CH3:5][C:6]([CH3:7])([CH3:9])[O-:3]", roles={3: "nu"})],
            ["[C:1]1#[C:2]C=CC=C1", mol("[CH3:5][C:6]([CH3:7])([CH3:9])[O:3][H:4]", roles={4: "h"}),
             mol("[Br-:8]", roles={8: "lg"})],
@@ -132,6 +132,12 @@ BAD.append(("11 이름표의 R/S 가 구조와 다름", b, "이름표"))
 RX = {"r": dict(start="N#Cc1ccc(CCl)cc1", product="N#Cc1ccc(CO)cc1", note="")}
 PARA, META = (dict(mech("x", "", "", [st([f"[Cl:8][CH2:2]{g}", new("[OH-:3]")], [f"[OH:3][CH2:2]{g}", "[Cl-:8]"], [(3, 2), ((2, 8), 8)])]),
                    reactions=["r"]) for g in ("c1ccc(C#N)cc1", "c1cccc(C#N)c1"))
+ANION = "[Br:8][C:1]1=[C-:2]C=CC=C1"
+BAD.append(("12 그림의 이중결합 자리가 화살표와 어긋남", mech("x", "", "KOt-Bu", [
+    st(["[Br:8][C:1]1=[C:2]([H:4])C=CC=C1", new("[OH-:6]")], ["[Br:8][C:1]=1[C-:2]=CC=CC=1", "[OH:6][H:4]"], [(6, 4), ((2, 4), 2)])]), "이중결합 자리"))
+GOOD["벤자인 (이중결합 자리를 적은 대로)"] = mech("x", "", "KOt-Bu", [
+    st(["[Br:8][C:1]1=[C:2]([H:4])C=CC=C1", new("[OH-:6]")], [ANION, "[OH:6][H:4]"], [(6, 4), ((2, 4), 2)]),
+    st([ANION], ["[C:1]1#[C:2]C=CC=C1", "[Br-:8]"], [(2, (2, 1)), ((1, 8), 8)])])
 b6 = skip(SN1, 1)
 b6["steps"][1]["left"][0]["reagent"] = True
 b8 = copy.deepcopy(GOOD[SN2])

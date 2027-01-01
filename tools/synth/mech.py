@@ -17,6 +17,7 @@ from rdkit.Chem import AllChem, rdDepictor
 from rdkit.Chem.Draw import rdMolDraw2D
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from check import as_written  # noqa: E402
 from schema import ROLES, load  # noqa: E402
 
 FONT = "/usr/share/fonts/truetype/nanum/NanumBarunGothicBold.ttf"
@@ -156,7 +157,7 @@ def drawn_stereo(ms):
 
 def draw_mol(d, tint=True):
     """분자 사전 → (그림, {지도번호: (x, y)}). 여백 PAD 를 둔 딱 맞는 크기."""
-    m = parse(d["smi"])
+    m = as_written(parse(d["smi"]), d["smi"])
     maps = {a.GetAtomMapNum(): a.GetIdx() for a in m.GetAtoms() if a.GetAtomMapNum()}
     for a in m.GetAtoms():
         a.SetAtomMapNum(0)
