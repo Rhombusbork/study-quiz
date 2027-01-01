@@ -515,7 +515,84 @@ mechanisms = [
              why="N-알킬화 생성물(아마이드)과 달리 C=N과 C–O가 남아, 탄소 하나에 산소와 질소가 함께 붙은 꼴이 된다")]),
 ]
 
-concepts, facts, cells, nodes, compare = [], [], [], {}, []
+concepts, facts = [], []
+
+# ── 훑기 지도 ── warn 없는 반응 34개가 한 칸씩
+AM1, AM2, AM3 = "일차 아민", "이차 아민", "삼차 아민"
+PHN, PHA = "N-알킬 프탈이미드", "고리가 열린 중간체"
+SULF, SULFN = "설폰아마이드", "알킬기가 붙은 설폰아마이드"
+TFA, TFAN = "CF₃CO 아마이드", "알킬기가 붙은 CF₃CO 아마이드"
+RX, ROH, RN3 = "할로젠화 알킬", "알코올", "알킬 아자이드"
+PYR, LAC = "2-alkoxypyridinium", "락탐"
+NB = "`교재에 없음`"
+cells = [
+    cell(AM1, AM2, "그대로 알킬화", "R′X", ["r01"], "생성물도 같은 친핵체라 여기서 멈추지 않는다"),
+    cell(AM1, "이민", "가리개 씌우기", "benzaldehyde", ["r19"], "질소에 H가 남지 않아 알킬화가 한 번으로 끝난다"),
+    cell(AM1, TFA, "가리개 씌우기", "(CF₃CO)₂O, Et₃N (CH₂Cl₂, −78 ℃)", ["r16"], "97%. 설폰아마이드로 씌우는 길은 시약 표기가 엇갈려 뺌(229쪽)"),
+    cell(AM2, AM3, "그대로 알킬화", "R′X, Et₃N (toluene, 100 ℃)", ["r02", "r04"], "알킬화될 자리가 하나뿐이면 쓸 수 있다 (hydroxyzine 80%)"),
+    cell("phthalimide", "imide 음이온", "탈양성자화", "KOH", ["r05"], "카보닐 둘 사이의 N–H라 약염기로도 떨어진다"),
+    cell("imide 음이온", PHN, "Gabriel 알킬화", "활성 할로젠화물 (110-140 ℃)", ["r06"], "67-71%. 붙고 나면 다시 imide라 두 번째 알킬화가 없다"),
+    cell(ROH, PHN, "Mitsunobu", "phthalimide, PPh₃, DEAD", ["r07"], "79%. 반전 ((S)→(R))"),
+    cell(ROH, PYR, "이탈기로 바꾸기", "2-fluoro-1-methylpyridinium p-tosylate, Et₃N", ["r31"], "OH가 떠날 수 있는 꼴이 된다. Mitsunobu 식 azido화(232쪽)는 그림의 이중결합이 어긋나 뺌"),
+    cell(ROH, AM1, "고온 암모니아", "NH₃, Al₂O₃ (400 ℃)", ["r22"], "methylamine의 공업적 제법. 물이 함께 나온다"),
+    cell(PHN, AM1, "하이드라진으로 벗기기", "H₂NNH₂", ["r08"], "80%. C–N이 끊기지 않아 배열은 그대로"),
+    cell(PHN, PHA, "하이드라진으로 벗기기", "H₂NNH₂ (EtOH, 환류)", ["r09"], "하이드라진이 카보닐 하나를 공격해 고리가 열렸다 닫힌다"),
+    cell(PHA, AM1, "가수분해", "H₂O, HCl", ["r10"], "phthalhydrazide가 갈라져 나온다"),
+    cell(RX, "사차 암모늄염", "Delepine", "hexamethylenetetramine, NaHCO₃ (aq. EtOH)", ["r11"], "고리 안의 나머지 질소는 서로 막혀 더 알킬화되지 않는다"),
+    cell(RX, RN3, "azido화", "NaN₃ (DMSO·DMF 또는 끓는점 높은 알코올)", ["r26", "r27", "r28"], "가장 일반적. 당의 일차 토실레이트만 바뀌고 아세탈은 남는다"),
+    cell(RX, RN3, "azido화", "tetramethylguanidinium azide (CHCl₃, 환류)", ["r29", "r30"], "α-haloketone·α-halo 에스터처럼 반응성이 큰 할로젠화물에"),
+    cell("사차 암모늄염", AM1, "가수분해", "HCl (EtOH)", ["r12"], "85%. 할로젠화물이 allyl·benzyl·phenacyl 브로민화물이나 아이오딘화물이어야 한다"),
+    cell(SULF, SULFN, "음이온 알킬화", "CH₃I, K₂CO₃ (acetone)", ["r14"], "78%. 설포닐이 전자를 끌어 K₂CO₃ 정도로 충분하다"),
+    cell(SULFN, AM2, "가리개 벗기기", "Zn, CH₃CO₂H", ["r15"], "75%. C–S가 끊긴다. 가수분해로 벗겨도 된다"),
+    cell(TFA, TFAN, "음이온 알킬화", "CH₃I, K₂CO₃ (acetone)", ["r17"], "94%. 한 번만 일어난다"),
+    cell(TFAN, AM2, "환원으로 벗기기", "LiAlH₄", ["r18"], "90%. N-methylaniline"),
+    cell("이미늄 염", AM2, "가수분해", "H₂O, NaOH", ["r21"], "45-53%. benzaldehyde가 떨어져 나간다. 이민의 알킬화는 짝이온 표기가 어긋나 뺌(229쪽)"),
+    cell("epoxide", "아미노 알코올", "무리 걸린 고리 열기", "NH₃", ["r23"], "ethanolamine. 생긴 아민이 다시 공격한다"),
+    cell("아미노 알코올", "다이알칸올아민", "무리 걸린 고리 열기", "epoxide", ["r24"], "거듭되는 알킬화가 여기서도 그대로 나타난다"),
+    cell("β-lactone", "β-아미노산", "무리 걸린 고리 열기", "NH₃", ["r25"], "β-alanine. Delepine 반응과 같은 화합물을 다른 길로 얻는다"),
+    cell(PYR, RN3, "치환", "LiN₃", ["r32"], "떠나는 것은 N-methyl-2-pyridone. 방향족성을 되찾아 좋은 이탈기"),
+    cell(PYR, "설파이드 또는 아민", "치환", "thiol 또는 아민", ["r38"], "본문만. 같은 중간체를 azide 말고 다른 친핵체에도 쓴다"),
+    cell(RN3, AM1, "환원", f"환원제는 책에 적히지 않음 ({NB}: LiAlH₄)", ["r34"], "질소가 더 알킬화되지 않으므로 일차 아민만 나온다"),
+    cell(LAC, "락탐 음이온", "탈양성자화", "NaH (benzene)", ["r35"], "imide보다 산도가 약해 NaH가 필요하다"),
+    cell(LAC, "iminoester", "O-알킬화", "Et₃O⁺BF₄⁻ 또는 dimethyl sulfate", ["r37"], "알킬화 능력이 더 큰 시약이면 산소 쪽에서 반응한다"),
+    cell("락탐 음이온", "N-알킬 락탐", "N-알킬화", "CH₃I", ["r36"], "같은 음이온인데 시약에 따라 붙는 자리가 달라진다"),
+]
+nodes = {AM1: "*N", AM2: "*N[1*]", AM3: "*N([1*])[1*]", "이민": "*N=Cc1ccccc1", "이미늄 염": "*[N+]([1*])=Cc1ccccc1",
+         TFA: "*NC(=O)C(F)(F)F", TFAN: "*N([1*])C(=O)C(F)(F)F", SULF: "*NS(=O)(=O)[1*]", SULFN: "*N(C)S(=O)(=O)[1*]",
+         "phthalimide": "O=C1NC(=O)c2ccccc21", "imide 음이온": "O=C1[N-]C(=O)c2ccccc21", PHN: "O=C1N(*)C(=O)c2ccccc21",
+         ROH: "*O", RX: "*Br", RN3: "*N=[N+]=[N-]", "사차 암모늄염": "*[N+]12CN3CN(CN(C3)C1)C2",
+         "epoxide": "C1CO1", "아미노 알코올": "NCCO", "다이알칸올아민": "OCCNCCO",
+         "β-lactone": "O=C1CCO1", "β-아미노산": "[NH3+]CCC(=O)[O-]", PYR: "C[n+]1ccccc1O*",
+         "설파이드 또는 아민": "*S[1*]", LAC: "O=C1CCCCCN1", "락탐 음이온": "O=C1CCCCC[N-]1",
+         "N-알킬 락탐": "*N1CCCCCC1=O", "iminoester": "CCOC1=NCCCCC1"}
+
+# ── 비교표 ── 원리 글의 표(azide 만드는 네 길, 락탐의 N/O 알킬화)와 겹치지 않게 고르는 기준끼리 견준다
+compare = [
+    table("비교: 일차 아민만 얻는 세 길 (227-228·231-232쪽)", ["길", "질소를 내는 쪽", "붙일 때 필요한 것", "푸는 법", "한계"], [
+        ["Gabriel", "phthalimide", "KOH로 음이온을 만든다", "가수분해, 또는 H₂NNH₂ 뒤 산 처리", f"이차 할로젠화물에서는 대개 실패한다 ({NB})"],
+        ["Delepine", "hexamethylenetetramine", "그대로 넣는다", "HCl, EtOH로 가수분해", "allyl·benzyl·phenacyl 브로민화물이나 아이오딘화물만"],
+        ["Azide", "N₃⁻", "NaN₃나 LiN₃를 넣는다", "환원한다", f"저분자 알킬 아자이드는 폭발한다 ({NB})"],
+    ]),
+    table("비교: 이차 아민을 얻는 세 가리개 (229쪽)", ["가리개", "씌우는 시약", "알킬화 조건", "벗기는 법", "책의 수율"], [
+        ["설폰아마이드", "sulfonyl chloride, pyridine", "CH₃I, K₂CO₃ (acetone)", "Zn, CH₃CO₂H 또는 가수분해", "알킬화 78% · 벗기기 75%"],
+        ["트라이플루오로아세트아마이드", "(CF₃CO)₂O, Et₃N (−78 ℃)", "CH₃I, K₂CO₃ (acetone)", "LiAlH₄로 환원", "씌우기 97% · 알킬화 94% · 벗기기 90%"],
+        ["이민", "benzaldehyde", "(CH₃)₂SO₄ (benzene)", "H₂O, NaOH로 가수분해", "마지막 두 단계 45-53%"],
+    ]),
+    table("비교: 알코올에서 바로 C–N 만들기", ["방법", "OH를 무엇으로 바꾸나", "떠나는 것", "넣는 질소 친핵체", "배열"], [
+        ["Mitsunobu + phthalimide", "alkoxyphosphonium 염", "Ph₃P=O", "imide 음이온", "반전 (228쪽)"],
+        ["Mitsunobu + NaN₃", "alkoxyphosphonium 염", "Ph₃P=O", "N₃⁻", "반전 (232쪽 스테로이드)"],
+        ["2-fluoropyridinium + LiN₃", "2-alkoxypyridinium", "N-methyl-2-pyridone", "N₃⁻", f"반전 ({NB})"],
+        ["NH₃, Al₂O₃ (400 ℃)", "바꾸지 않는다", "물", "NH₃", f"책의 예는 methanol ({NB})"],
+    ]),
+    table("비교: 어느 단계에서 배열이 바뀌나", ["단계", "끊기는 결합", "입체중심의 배열"], [
+        ["Mitsunobu로 질소를 붙일 때", "알코올의 C–O", "반전"],
+        ["할로젠화물 + NaN₃", "C–X", f"반전 ({NB})"],
+        ["하이드라진으로 프탈이미드를 벗길 때", "카보닐의 C–N", "그대로 (228쪽 (R)-octylamine)"],
+        ["Zn, CH₃CO₂H로 설폰아마이드를 벗길 때", "N–S", f"그대로 ({NB})"],
+        ["LiAlH₄로 아마이드를 벗길 때", "카보닐의 C–N", f"그대로 ({NB})"],
+        ["epoxide 고리 열기", "공격받는 탄소의 C–O", f"그 탄소만 반전 ({NB})"],
+    ]),
+]
 
 cards = {
     "질소_친핵체": ("질소: 가리개를 달면 조용해지고, H⁺를 떼면 되살아난다", [
