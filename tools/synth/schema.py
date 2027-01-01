@@ -10,6 +10,7 @@
   cells      [cell(...)]     훑기 지도의 칸 (무엇 → 무엇, 어느 방법). warn 없는 반응은 정확히 한 칸에 들어간다
   nodes      {이름: SMILES}  지도에 그릴 작용기 구조. R 은 * 로 쓴다 ("*O"). 없으면 이름만 나온다
   compare    [table(...)]    같은 변환을 하는 시약 비교표
+  cards      {파일 이름: (제목, [mol(...)])}  원리 글에 넣는 구조 모음 그림. 글에서 ![..](그림/<이름>.png)
 원리 글은 같은 이름의 themes/T<nn>_<이름>.md (build.py 가 공부 기록 맨 앞에 넣는다).
 
 원자 번호: 화살표·색은 SMILES 의 지도 번호([C:2])로 가리킨다. 한 단계 안에서 번호는 겹치지 않고,
@@ -35,7 +36,8 @@ AXES = "①②③④⑤⑥⑦"
 
 
 def mol(smi, label="", roles=None, turn=None, reagent=False):
-    """분자 하나. roles {지도번호: "nu"|"e"|"lg"|"h"}, turn (a, b) = 결합 a→b 가 오른쪽을 보게 돌림.
+    """분자 하나. roles {지도번호: "nu"|"e"|"lg"|"h"}, turn (a, b) = 결합 a→b 가 오른쪽을 보게 돌림,
+    turn {지도번호: (x, y)} = 그 자리에 맞춰 놓음(결합 길이 1.5). 비우면 앞 단계에 나온 같은 원자들의 방향을 따른다.
     reagent=True 는 시약에서 온 것: 문제판 출발물로 그리지 않는다(화살표 위 글자에 이미 있음)."""
     return dict(smi=smi, label=label, roles=roles or {}, turn=turn, reagent=reagent)
 
@@ -46,10 +48,11 @@ def step(title, kind, left, right, arrows, say, pka="", name="", why="", stereo=
                 pka=pka, name=name, why=why, stereo=stereo, under=under)
 
 
-def mech(id, title, reagent, steps, cond="", reactions=(), page="", source=""):
-    """문제판에는 첫 단계 left + reagent/cond 만 나온다. source = 책에 없는 단계의 근거('교재에 없음 …')."""
+def mech(id, title, reagent, steps, cond="", reactions=(), page="", source="", start=""):
+    """문제판에는 첫 단계 left + reagent/cond 만 나온다. 첫 단계가 시약끼리의 반응이면 start = 출발물의 이름표.
+    source = 책에 없는 단계의 근거('교재에 없음 …')."""
     return dict(id=id, title=title, reagent=reagent, cond=cond, steps=steps,
-                reactions=list(reactions), page=page, source=source)
+                reactions=list(reactions), page=page, source=source, start=start)
 
 
 def rxn(id, page, start, reagent, product, cond="", stereo="", fig="", note="", warn=""):

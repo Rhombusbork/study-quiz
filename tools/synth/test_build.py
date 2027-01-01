@@ -86,7 +86,7 @@ def main():
         if m["id"] not in done:
             done[m["id"]] = real(m)
         return done[m["id"]]
-    B.mech.pictures = once
+    B.mech.draw_all = lambda ms: {m["id"]: once(m) for m in ms}
     errs = B.errors(t)
     assert not errs, errs
     made = B.build(t, root, root / "T99_장난감", ids, "## 원리\n\n장난감 글.")

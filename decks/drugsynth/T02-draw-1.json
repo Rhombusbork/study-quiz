@@ -1,0 +1,161 @@
+{
+ "deckId": "drugsynth-T02-draw-1",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T02 알코올 → 할로젠화물·설폰산 에스터 · 메커니즘 그리기",
+ "questions": [
+  {
+   "id": 1,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m01_q.webp|삼차 알코올의 염화물 만들기 (HCl)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m01_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m01_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m01_b3.webp|3단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m01_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m01_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m01_a3.webp|3단계 해설]]",
+   "explanation": "1단계. OH가 H⁺를 받음\n· 산소의 고립전자쌍이 H⁺를 받는다. 떠날 조각이 HO⁻에서 H₂O로 바뀐다\n· pKa: HCl −7. ROH₂⁺는 약 −2라서 H⁺가 산소로 넘어간다\n2단계. 물이 떠남\n· C–O 결합 전자를 O가 가지고 떠나 탄소양이온이 생긴다\n· 왜: 삼차 탄소양이온은 이웃 C–H·C–C 결합이 전자를 나누어 주어 안정하다\n3단계. Cl⁻가 양이온에 붙음\n· Cl⁻의 전자쌍이 빈 자리로 들어간다\n· 이름: SN1\n교재에 없음: 212쪽은 반응식만 싣는다. 단계는 일반 SN1 메커니즘이다"
+  },
+  {
+   "id": 2,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m02_q.webp|HX 방법의 부반응: 재배열]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m02_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m02_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m02_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m02_b4.webp|4단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m02_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m02_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m02_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T02/T02-m02_a4.webp|4단계 해설]]",
+   "explanation": "1단계. OH가 H⁺를 받음\n· 산소가 H⁺를 받아 떠날 조각이 물이 된다\n· pKa: HCl −7 · ROH₂⁺ 약 −2\n2단계. 물이 떠남\n· 물이 떠나고 이차 탄소양이온이 생긴다\n3단계. 이웃의 H가 전자쌍째 옮겨 옴\n· C–H 결합 전자쌍이 H와 함께 옆 탄소로 간다. 양전하는 H가 떠난 자리로 옮겨진다\n· 왜: 이차 양이온보다 삼차 양이온이 안정하다\n4단계. Cl⁻가 붙음\n· Cl은 OH가 있던 탄소가 아니라 그 옆 탄소에 붙는다\n교재에 없음: 212쪽 본문은 재배열이 생길 수 있다고만 한다. 기질 3-methyl-2-butanol과 단계는 보충한 것이다"
+  },
+  {
+   "id": 3,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m03_q.webp|HX 방법의 부반응: 제거]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m03_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m03_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m03_b3.webp|3단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m03_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m03_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m03_a3.webp|3단계 해설]]",
+   "explanation": "1단계. OH가 H⁺를 받음\n· 산소가 H⁺를 받아 떠날 조각이 물이 된다\n· pKa: HCl −7 · ROH₂⁺ 약 −2\n2단계. 물이 떠남\n· 물이 떠나고 탄소양이온이 생긴다\n3단계. 이웃 탄소의 H⁺가 빠짐\n· 물이 H⁺를 받고, 남은 C–H 결합 전자가 C=C가 된다\n· 이름: E1\n· 왜: 염기가 탄소가 아니라 이웃한 H를 잡으면 치환 대신 제거가 된다\n교재에 없음: 212쪽 본문은 제거가 생길 수 있다고만 한다. 기질 cyclohexanol과 단계는 보충한 것이다"
+  },
+  {
+   "id": 4,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m04_q.webp|SOCl₂로 염화물 만들기: pyridine과 함께]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m04_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m04_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m04_b3.webp|3단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m04_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m04_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m04_a3.webp|3단계 해설]]",
+   "explanation": "1단계. 알코올의 산소가 황을 공격\n· 산소의 고립전자쌍이 S로 가고, S–Cl 결합 전자는 Cl로 떠난다\n· 왜: S는 O 하나와 Cl 둘에게 전자를 빼앗겨 δ+다. 이때 C–O 결합은 그대로다\n2단계. Pyridine이 H⁺를 받음\n· Pyridine의 N이 H⁺를 떼어 가고 O–H 결합 전자는 O에 남는다\n· pKa: pyridinium 약 5. 양전하를 띤 O에 붙은 H는 이보다 훨씬 강한 산이다\n3단계. Cl⁻가 C를 뒤에서 공격\n· Cl⁻가 C를 뒤에서 공격한다. C–O 전자는 S=O가 되고, S–Cl 전자는 Cl⁻로 떠난다\n· 왜: SO₂는 안정한 중성 분자이고 기체라 빠져나간다\n· 입체: (S)→(R) 반전. 뒤에서 한 번 공격했다\n교재에 없음: 교재 그림은 O–S 결합 생성과 H⁺ 이탈을 한 줄로 그린다. 여기서는 두 단계로 나눴다. 기질은 입체를 보려고 (S)-2-butanol로 정했다. Cl⁻의 후면 공격은 교재 213쪽 그림이고, pyridine이 있을 때 반전이라는 것은 원리 글의 참고한 자료 [3]을 따랐다"
+  },
+  {
+   "id": 5,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m05_q.webp|1-Butanol과 SOCl₂에서 dibutyl sulfite(A)가 생기는 길]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m05_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m05_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m05_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m05_b4.webp|4단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m05_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m05_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m05_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T02/T02-m05_a4.webp|4단계 해설]]",
+   "explanation": "1단계. 알코올의 산소가 황을 공격\n· 산소의 고립전자쌍이 S로 가고, S–Cl 결합 전자는 Cl로 떠난다\n· 왜: S는 O 하나와 Cl 둘에게 전자를 빼앗겨 δ+다. 이때 C–O 결합은 그대로다\n2단계. Pyridine이 H⁺를 받음\n· Pyridine의 N이 H⁺를 떼어 가고 O–H 결합 전자는 O에 남는다\n· pKa: pyridinium 약 5. 양전하를 띤 O에 붙은 H는 이보다 훨씬 강한 산이다\n3단계. 두 번째 알코올이 황을 공격\n· 1단계와 같은 일이 남은 S–Cl에서 한 번 더 일어난다\n4단계. Pyridine이 H⁺를 받음\n· H⁺가 빠져 A가 된다. 교재는 A와 pyridine 염산염이 함께 분리됐다고 적는다\n· pKa: pyridinium 약 5\n교재에 없음: 교재 그림은 O–S 결합 생성과 H⁺ 이탈을 한 줄로 그린다. 여기서는 두 단계로 나눴다. A가 클로로설파이트로 돌아가는 단계는 교재에 화살표가 없고 외부 근거도 못 찾아 그리지 않았다"
+  },
+  {
+   "id": 6,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m06_q.webp|SOCl₂로 염화물 만들기: dioxane 속]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m06_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m06_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m06_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m06_b4.webp|4단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m06_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m06_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m06_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T02/T02-m06_a4.webp|4단계 해설]]",
+   "explanation": "1단계. 알코올의 산소가 황을 공격\n· 산소의 고립전자쌍이 S로 가고, S–Cl 결합 전자는 Cl로 떠난다\n· 왜: S는 O 하나와 Cl 둘에게 전자를 빼앗겨 δ+다. 이때 C–O 결합은 그대로다\n2단계. Cl⁻가 H⁺를 받음\n· H⁺가 떨어져 HCl이 되고 O–H 결합 전자는 O에 남는다\n3단계. Dioxane이 C를 뒤에서 공격\n· Dioxane의 산소가 C를 뒤에서 공격하고 SO₂와 Cl⁻가 떨어진다\n· 입체: (S)→(R) 반전. 첫 번째\n4단계. Cl⁻가 dioxane을 밀어냄\n· Cl⁻가 다시 뒤에서 들어오고 dioxane이 중성 분자로 떠난다\n· 왜: O⁺에 묶인 dioxane은 떠나면 전하 없는 분자가 되므로 좋은 이탈기다\n· 입체: (R)→(S) 반전. 두 번째. 두 번 뒤집혀 처음 배열로 돌아온다\n교재에 없음: 교재 그림은 O–S 결합 생성과 H⁺ 이탈을 한 줄로 그린다. 여기서는 두 단계로 나눴다. 기질은 입체를 보려고 (S)-2-butanol로 정했다"
+  },
+  {
+   "id": 7,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m07_q.webp|알릴 알코올과 SOCl₂: 이중결합 자리 옮김]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m07_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m07_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m07_b3.webp|3단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m07_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m07_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m07_a3.webp|3단계 해설]]",
+   "explanation": "1단계. 알코올의 산소가 황을 공격\n· 산소의 고립전자쌍이 S로 가고, S–Cl 결합 전자는 Cl로 떠난다\n· 왜: S는 O 하나와 Cl 둘에게 전자를 빼앗겨 δ+다. 이때 C–O 결합은 그대로다\n2단계. Cl⁻가 H⁺를 받음\n· H⁺가 떨어져 HCl이 되고 O–H 결합 전자는 O에 남는다\n3단계. 고리 모양으로 전자 세 쌍이 함께 이동\n· Cl이 이중결합의 끝 탄소에 붙고, 이중결합은 한 칸 옮겨 가고, C–O가 끊기며 SO₂가 나온다\n· 왜: Cl–S–O–C–C=C가 여섯 원자 고리 모양으로 모여 Cl이 먼 쪽 탄소에 닿는다\n· 입체: 새 이중결합 →(E)\n교재에 없음: 교재 그림은 O–S 결합 생성과 H⁺ 이탈을 한 줄로 그린다. 여기서는 두 단계로 나눴다"
+  },
+  {
+   "id": 8,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m08_q.webp|알코올과 PBr₃: phosphite 만들기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m08_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m08_b2.webp|2단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m08_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m08_a2.webp|2단계 해설]]",
+   "explanation": "1단계. 알코올의 산소가 인을 공격\n· 산소의 전자쌍이 P로 가고 Br⁻ 하나가 떠난다\n· 왜: P는 Br 셋에게 전자를 빼앗겨 δ+다\n2단계. Br⁻가 H⁺를 받음\n· HBr이 나온다. 두 단계가 두 번 더 되풀이되어 P(OR)₃와 HBr 세 분자가 된다\n교재에 없음: 교재는 P(OR)₃ + 3 HBr을 화살표 하나로 적는다. 나눈 단계는 보충한 것이다"
+  },
+  {
+   "id": 9,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m09_q.webp|Phosphite에서 브로민화물로]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m09_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m09_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m09_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m09_b4.webp|4단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m09_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m09_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m09_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T02/T02-m09_a4.webp|4단계 해설]]",
+   "explanation": "1단계. 인이 H⁺를 받음\n· P의 고립전자쌍이 H⁺를 받는다\n· 왜: P가 양전하를 띠어야 C–O 결합 전자를 받아들일 수 있다. 아민이 HBr을 없애면 이 단계가 막힌다\n2단계. Br⁻가 C를 공격\n· Br⁻가 C를 뒤에서 공격하고 C–O 결합 전자는 P=O가 된다\n· 왜: 강한 P=O 결합이 생기는 것이 C–O를 끊는 원동력이다(교재 215쪽)\n· 입체: 여기서는 CH₂라 변화가 보이지 않는다. 2-butanol이면 주로 뒤집힌다\n3단계. P=O가 H⁺를 받음\n· P=O 결합 전자쌍이 H⁺를 받아 P가 다시 양전하를 띤다\n4단계. Br⁻가 두 번째 알킬기를 공격\n· 2단계와 같다. 한 번 더 되풀이하면 세 알킬기가 모두 RBr이 되고 H₃PO₃가 남는다\n교재에 없음: 교재는 P의 양성자화와 Br⁻의 공격을 한 줄에 그리고, 그다음은 HBr만 적는다. 3-4단계의 화살표는 보충한 것이다"
+  },
+  {
+   "id": 10,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m10_q.webp|Neopentyl alcohol과 PBr₃: 재배열 생성물이 생기는 길]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m10_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m10_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m10_b3.webp|3단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m10_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m10_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m10_a3.webp|3단계 해설]]",
+   "explanation": "1단계. 인이 H⁺를 받음\n· 여기까지는 보통의 PBr₃ 반응과 같다\n2단계. 메틸기가 전자쌍째 옮겨 오며 C–O가 끊김\n· 옆 탄소의 CH₃가 결합 전자쌍과 함께 CH₂로 옮겨 가고 C–O가 끊긴다\n· 왜: 뒤쪽이 메틸 세 개에 막혀 Br⁻의 공격이 느리다. 일차 양이온은 불안정해서 따로 생기지 않고, 이동과 절단이 함께 일어난다\n3단계. Br⁻가 붙음\n· 재배열한 삼차 브로민화물이 된다. 주생성물은 재배열하지 않은 neopentyl bromide다\n교재에 없음: 교재는 생성물과 비율만 싣는다. 메틸 이동은 일반 탄소양이온 재배열로 보충했다"
+  },
+  {
+   "id": 11,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m11_q.webp|PPh₃와 Br₂로 브로민화물 만들기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m11_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m11_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m11_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m11_b4.webp|4단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m11_b5.webp|5단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m11_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m11_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m11_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T02/T02-m11_a4.webp|4단계 해설]]\n[[img:drugsynth/images/T02/T02-m11_a5.webp|5단계 해설]]",
+   "explanation": "1단계. 인이 Br₂를 공격\n· P의 고립전자쌍이 Br을 공격한다. 친핵체였던 P가 친전자체로 바뀐다\n2단계. 알코올의 산소가 인에 붙음\n· 산소의 전자쌍이 P로 간다. C–O 결합은 그대로다\n3단계. Br⁻가 H⁺를 받음\n· O에 남은 H⁺가 빠져 HBr이 된다\n4단계. 인에서 Br⁻가 떨어짐\n· P가 양전하를 띤 alkoxyphosphonium 이온이 된다. 이제 산소가 떠날 준비가 됐다\n5단계. Br⁻가 C를 뒤에서 공격\n· Br⁻가 C에 붙고 C–O 결합 전자는 P=O가 된다\n· 왜: 강한 P=O 결합이 생기고 중성인 Ph₃P=O가 떠난다\n· 입체: (S)→(R) 반전\n교재에 없음: 교재는 Ph₃PBr₂를 P–Br 결합이 둘인 5가로 그리고 알코올이 Br⁻를 밀어낸다고 한 줄로 적는다. 여기서는 이온쌍 Ph₃P⁺–Br·Br⁻로 그리고, 2-4단계로 나눴다"
+  },
+  {
+   "id": 12,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m12_q.webp|PPh₃와 CCl₄로 염화물 만들기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m12_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m12_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m12_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m12_b4.webp|4단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m12_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m12_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m12_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T02/T02-m12_a4.webp|4단계 해설]]",
+   "explanation": "1단계. 인이 CCl₄의 Cl을 공격\n· P는 탄소가 아니라 Cl을 공격한다. C–Cl 결합 전자는 탄소에 남는다\n· 왜: Cl 셋이 음전하를 나누어 가져 ⁻CCl₃가 떨어져 나올 수 있다\n2단계. ⁻CCl₃가 알코올의 H⁺를 가져감\n· ⁻CCl₃가 H⁺를 받아 클로로폼이 되고 산소는 O⁻가 된다\n3단계. O⁻가 인을 공격\n· O–P 결합이 생기고 Cl⁻가 떠난다\n4단계. Cl⁻가 C를 공격\n· Cl⁻가 O가 붙어 있던 CH₂를 공격한다. 이중결합의 자리와 배열은 그대로다\n· 왜: 강한 P=O 결합이 생기고 중성인 Ph₃P=O가 떠난다\n· 입체: CH₂라 변화가 보이지 않는다. 입체중심이면 뒤집힌다\n교재에 없음: 교재 218쪽 그림은 둘째 단계를 'ROH, −HX'로만 적는다. ⁻CCl₃가 H⁺를 받아 HCCl₃가 되는 길은 217쪽 그림의 부산물 HCCl₃와 Appel 반응의 일반 설명(https://en.wikipedia.org/wiki/Appel_reaction, 검색 요약으로 봄)을 따랐다"
+  },
+  {
+   "id": 13,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m13_q.webp|PPh₃·DEAD·CH₃I로 아이오딘화물 만들기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m13_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m13_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m13_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m13_b4.webp|4단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m13_b5.webp|5단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m13_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m13_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m13_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T02/T02-m13_a4.webp|4단계 해설]]\n[[img:drugsynth/images/T02/T02-m13_a5.webp|5단계 해설]]",
+   "explanation": "1단계. 인이 DEAD의 질소를 공격\n· P가 N에 붙고 N=N 전자쌍 하나가 다른 N으로 간다\n· 왜: 생긴 음전하를 옆의 C=O가 나누어 가진다\n2단계. N⁻가 알코올의 H⁺를 가져감\n· N⁻가 염기로 일해 H⁺를 받는다\n3단계. O⁻가 인을 공격\n· O–P 결합이 생기고 P–N이 끊긴다. C–O 결합은 그대로다\n4단계. 질소 음이온이 CH₃I를 공격\n· N이 메틸화되면서 I⁻가 나온다. 이 I⁻가 다음 단계의 친핵체다\n5단계. I⁻가 C를 뒤에서 공격\n· I⁻가 C에 붙고 C–O 결합 전자는 P=O가 된다\n· 이름: Mitsunobu 반응\n· 왜: 강한 P=O 결합이 생기고 중성인 Ph₃P=O가 떠난다\n· 입체: (S)→(R) 반전: 3β → 3α. 고리의 다른 입체중심은 그대로다\n교재에 없음: 교재는 둘째와 셋째 단계를 그림 하나에 함께 그린다. 여기서는 나눴다"
+  },
+  {
+   "id": 14,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m14_q.webp|Benzoxazolium 시약으로 염화물 만들기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m14_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m14_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m14_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m14_b4.webp|4단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m14_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m14_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m14_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T02/T02-m14_a4.webp|4단계 해설]]",
+   "explanation": "1단계. 알코올의 산소가 고리의 C2에 붙음\n· 산소의 전자쌍이 C2로 가고 C=N⁺ 전자쌍은 N으로 간다\n· 왜: C2는 O, N⁺, Cl 사이에 끼어 전자가 몹시 모자란다\n2단계. 염기가 H⁺를 받음\n· 산소에 남은 H⁺를 아민이 받는다\n· pKa: Et₃NH⁺ 약 11. 양전하를 띤 O에 붙은 H는 이보다 훨씬 강한 산이다\n3단계. N이 전자를 밀어 Cl⁻가 떠남\n· N의 고립전자쌍이 C=N⁺로 돌아오고 Cl⁻가 떨어진다. 이 Cl⁻가 다음 단계의 친핵체다\n4단계. Cl⁻가 C를 뒤에서 공격\n· Cl⁻가 C에 붙고, C–O 전자는 C=O가 되고, C=N⁺ 전자는 N으로 돌아간다\n· 왜: 중성인 3-ethylbenzoxazolinone이 떠난다\n· 입체: (S)→(R) 반전: 3β → 3α. 고리의 다른 입체중심은 그대로다\n교재에 없음: 교재는 고리에 O가 붙은 중간체와 Cl⁻만 그린다. 1-3단계로 나눈 것과 염기 Et₃N은 보충했다(TCI 실험법 https://www.tcichemicals.com/CA/en/p/C0905). 기질은 스테로이드의 A·B 고리만 그렸다"
+  },
+  {
+   "id": 15,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m15_q.webp|Tosylate를 만들고 Br⁻로 치환하기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m15_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m15_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m15_b3.webp|3단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m15_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m15_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m15_a3.webp|3단계 해설]]",
+   "explanation": "1단계. 알코올의 산소가 황을 공격\n· O–S 결합이 생기고 Cl⁻가 떠난다. 끊긴 것은 S–Cl이고 C–O는 그대로다\n2단계. Pyridine이 H⁺를 받음\n· H⁺가 빠져 tosylate가 완성된다\n· pKa: pyridinium 약 5\n· 입체: C의 결합이 하나도 끊기지 않아 배열은 (S) 그대로다\n3단계. Br⁻가 C를 뒤에서 공격\n· Br⁻가 들어오고 TsO⁻가 C–O 결합 전자를 가지고 떠난다\n· 왜: TsO⁻는 음전하를 산소 세 개가 나누어 가져 안정하다\n· 입체: (S)→(R) 반전\n교재에 없음: 220쪽은 첫 반응의 반응식만 싣는다. 단계 나눔, 기질, LiBr 치환은 보충한 것이다(219쪽의 LiCl 예와 같은 방식)"
+  },
+  {
+   "id": 16,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m16_q.webp|알릴 알코올을 자리 옮김 없이 염화물로]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m16_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m16_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m16_b3.webp|3단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m16_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m16_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T02/T02-m16_a3.webp|3단계 해설]]",
+   "explanation": "1단계. MeLi가 H⁺를 가져감\n· C–Li 결합 전자가 H⁺를 잡아 메테인이 되고 ROLi가 남는다\n· pKa: ROH 약 16 · CH₄ 약 50. 차이가 커서 완전히 넘어간다\n2단계. O⁻가 황을 공격\n· O–S 결합이 생기고 Cl⁻가 떠난다. 이미 H가 없으므로 따로 염기가 필요 없다\n3단계. Cl⁻가 CH₂를 공격\n· Cl⁻가 O가 붙어 있던 CH₂를 공격한다. 이중결합은 움직이지 않는다\n· 왜: CH₂는 덜 막혔고, 반대쪽 끝 탄소에는 메틸이 둘 있어 막혀 있다\n교재에 없음: 교재는 시약과 중간체 tosylate만 그린다. 화살표는 보충한 것이다"
+  },
+  {
+   "id": 17,
+   "type": "selfcheck",
+   "question": "[알코올 → 할로젠화물·설폰산 에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T02/T02-m17_q.webp|Triflate 만들기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T02/T02-m17_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T02/T02-m17_b2.webp|2단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T02/T02-m17_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T02/T02-m17_a2.webp|2단계 해설]]",
+   "explanation": "1단계. 알코올의 산소가 황을 공격\n· O–S 결합이 생기고 TfO⁻가 떠난다\n· 왜: TfO⁻는 음전하가 산소 셋에 퍼지고 CF₃가 전자를 당겨 매우 안정하다\n2단계. Pyridine이 H⁺를 받음\n· H⁺가 빠져 triflate가 완성된다\n· pKa: pyridinium 약 5\n교재에 없음: 220쪽은 반응식만 싣는다. 단계와 기질 1-butanol은 보충한 것이다"
+  }
+ ]
+}

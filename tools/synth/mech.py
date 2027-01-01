@@ -7,6 +7,7 @@
 여러 후보에서 고르고, 이탈기 화살표는 결합 옆으로 크게 돌아 나간다. 원소 색은 쓰지 않고 역할 색만 쓴다.
 """
 import argparse, io, math, sys, zlib
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -74,6 +75,85 @@ def parse(smi):
     return m
 
 
+def layout(d, refs=()):
+    """원자 좌표. 앞 그림(refs: [{지도번호: 좌표}])과 겹치는 원자가 있으면 그 방향에 맞춰 돌리고 뒤집는다.
+    같은 분자가 단계마다 뒤집히면 입체가 바뀐 것으로 잘못 읽힌다. 쐐기는 그릴 때 RDKit 이 다시 매긴다."""
+    m = parse(d["smi"])
+    maps = {a.GetAtomMapNum(): a.GetIdx() for a in m.GetAtoms() if a.GetAtomMapNum()}
+    rdDepictor.SetPreferCoordGen(m.GetNumAtoms() > 2)
+    AllChem.Compute2DCoords(m)
+    X = m.GetConformer().GetPositions()[:, :2]
+    turn = d["turn"]
+    if isinstance(turn, dict):
+        if len(turn) == m.GetNumAtoms():              # 자리를 다 정해 준 작은 분자
+            return np.array([turn[a.GetAtomMapNum()] for a in m.GetAtoms()], float)
+        refs, turn = [{k: np.array(p, float) for k, p in turn.items()}], None
+    ref = max(reversed(list(refs)), key=lambda r: len(r.keys() & maps.keys()), default={})
+    both = sorted(ref.keys() & maps.keys())
+    idx = [maps[k] for k in both]
+    R = np.array([ref[k] for k in both]) if both else None
+    if turn:
+        v = X[maps[turn[1]]] - X[maps[turn[0]]]
+        t = math.atan2(v[1], v[0])
+        X = X @ np.array([[math.cos(t), -math.sin(t)], [math.sin(t), math.cos(t)]])
+    if len(both) < 2:
+        return X
+    near = np.ones(len(both))
+    if turn and all(k in ref for k in turn):          # 돌려 놓는 분자: 앞 그림도 같이 돌려, 입체중심 둘레가 안 뒤집히는 쪽을 고른다
+        v = ref[turn[1]] - ref[turn[0]]
+        t = math.atan2(v[1], v[0])
+        R = R @ np.array([[math.cos(t), -math.sin(t)], [math.sin(t), math.cos(t)]])
+    if turn:
+        c = next((m.GetAtomWithIdx(maps[k]) for k in turn if m.GetAtomWithIdx(maps[k]).GetChiralTag() != Chem.ChiralType.CHI_UNSPECIFIED), None)
+        ring = {c.GetIdx()} | {a.GetIdx() for a in c.GetNeighbors()} if c else set(idx)
+        near = np.array([1.0 if i in ring else 0.01 for i in idx])
+    best = None
+    for flip in (1, -1):
+        Y = X * (1, flip)
+        A, B = Y[idx] - Y[idx].mean(0), R - R.mean(0)
+        if not turn:                                  # 겹치는 원자에 가장 잘 맞는 회전
+            t = math.atan2((A[:, 0] * B[:, 1] - A[:, 1] * B[:, 0]).sum(), (A * B).sum())
+            rot = np.array([[math.cos(t), math.sin(t)], [-math.sin(t), math.cos(t)]])
+            Y, A = Y @ rot, A @ rot
+        err = (near[:, None] * (A - B) ** 2).sum() + (flip < 0) * 1e-3
+        if best is None or err < best[0]:
+            best = (err, Y)
+    return best[1]
+
+
+def lay_out(steps):
+    """메커니즘 전체의 좌표를 앞에서부터 차례로 맞춘 단계들."""
+    refs, out = [], []
+    for s in steps:
+        s = dict(s)
+        for side in ("left", "right"):
+            s[side] = [dict(d, xy=layout(d, refs)) for d in s[side]]
+            for d in s[side]:
+                refs.append({a.GetAtomMapNum(): d["xy"][a.GetIdx()] for a in parse(d["smi"]).GetAtoms() if a.GetAtomMapNum()})
+        out.append(s)
+    return out
+
+
+def drawn_stereo(ms):
+    """그릴 좌표에서 쐐기를 다시 읽어도 데이터의 입체와 같은가 (탄소와 이중결합)."""
+    out = []
+    for m in ms:
+        for s in lay_out(m["steps"]):
+            for d in s["left"] + s["right"]:
+                q = parse(d["smi"])
+                for a in q.GetAtoms():
+                    a.SetAtomMapNum(0)
+                conf = Chem.Conformer(q.GetNumAtoms())
+                conf.Set3D(False)
+                for i, (x, y) in enumerate(d["xy"]):
+                    conf.SetAtomPosition(i, (float(x), float(y), 0.0))
+                q.RemoveAllConformers()
+                q.AddConformer(conf)
+                if Chem.MolToSmiles(Chem.MolFromMolBlock(Chem.MolToMolBlock(q))) != Chem.MolToSmiles(Chem.RemoveHs(q)):
+                    out.append(f"{m['id']} {s['title']}: 그림의 쐐기가 데이터와 다르다 ({d['label']})")
+    return out
+
+
 def draw_mol(d, tint=True):
     """분자 사전 → (그림, {지도번호: (x, y)}). 여백 PAD 를 둔 딱 맞는 크기."""
     m = parse(d["smi"])
@@ -82,20 +162,22 @@ def draw_mol(d, tint=True):
         a.SetAtomMapNum(0)
         if a.GetAtomicNum() == 0:
             a.SetProp("_displayLabel", "R")
-    rdDepictor.SetPreferCoordGen(m.GetNumAtoms() > 2)
-    AllChem.Compute2DCoords(m)
-    conf = m.GetConformer()
-    if d["turn"]:
-        a, b = (np.array(conf.GetAtomPosition(maps[k])) for k in d["turn"])
-        t = -math.atan2(b[1] - a[1], b[0] - a[0])
-        for i in range(m.GetNumAtoms()):
-            x, y, _ = conf.GetAtomPosition(i)
-            conf.SetAtomPosition(i, (x * math.cos(t) - y * math.sin(t), x * math.sin(t) + y * math.cos(t), 0.0))
+    X = d["xy"] if d.get("xy") is not None else layout(d)
+    conf = Chem.Conformer(m.GetNumAtoms())
+    conf.Set3D(False)
+    for i, (x, y) in enumerate(X):
+        conf.SetAtomPosition(i, (float(x), float(y), 0.0))
+    m.RemoveAllConformers()
+    m.AddConformer(conf)
+    for a in m.GetAtoms():                        # 결합이 오른쪽으로 나가는 음이온: 전하가 결합과 겹치므로 왼쪽에 적는다
+        if a.GetFormalCharge() == -1 and a.GetDegree() == 1 and X[a.GetNeighbors()[0].GetIdx()][0] > X[a.GetIdx()][0] + 0.3:
+            a.SetProp("_displayLabel", f"<sup>-</sup>{a.GetSymbol()}")
     side = 400 + BOND * 2 * m.GetNumAtoms()
     dr = rdMolDraw2D.MolDraw2DCairo(min(side, 2400), min(side, 1600))
     o = dr.drawOptions()
     o.bondLineWidth, o.minFontSize, o.maxFontSize, o.fixedBondLength = 3, 26, 26, BOND
     o.useBWAtomPalette()
+    o.explicitMethyl = m.GetNumHeavyAtoms() <= 2   # CH₃I, MeLi, CH₄ 는 선만 남아 탄소가 안 보인다
     dr.DrawMolecule(m)
     xy = {k: np.array([dr.GetDrawCoords(i).x, dr.GetDrawCoords(i).y]) for k, i in maps.items()}
     dr.FinishDrawing()
@@ -175,7 +257,8 @@ def route(ink, xy, src, dst, used):
                 v = np.diff(P, axis=0)
                 ang = np.abs(np.diff(np.unwrap(np.arctan2(v[:, 1], v[:, 0]))))
                 sharp = (ang / (np.hypot(*v.T)[1:] + 0.3)).max()      # 가장 급한 굽이 (1/반지름)
-                cost = far0 + 2 * far1 + 12 * hit + 0.25 * arc + 9 * ang.sum() + 3 * max(0, 84 - arc) + 400 * max(0, sharp - 0.05)
+                loop = 60 * max(0, ang.sum() - 3.6)                   # 고리처럼 말린 길
+                cost = loop + far0 + 2 * far1 + 12 * hit + 0.25 * arc + 9 * ang.sum() + 3 * max(0, 84 - arc) + 400 * max(0, sharp - 0.05)
                 if best is None or cost < best[0]:
                     best = (cost, P, int(hit))
     assert best, f"화살표 {src}→{dst} 길 없음"
@@ -260,6 +343,7 @@ def row(title, bar, left, right, over, under=(), arrows=(), caps=(), tint=True, 
             xy.update({k: q + (ox, oy) for k, q in pts.items()})
         text(dr, x + (w - tlen(lab, F_SM)) / 2, TOP + H + 4, lab, F_SM)
         x += w
+    hits = []
     if arrows:
         # 잉크 = 검은 글자·선(옅은 역할 색은 빼고) + 제목 띠·이름표 자리
         ink = np.array(im.convert("L")) < 130
@@ -269,7 +353,7 @@ def row(title, bar, left, right, over, under=(), arrows=(), caps=(), tint=True, 
         for src, dst in arrows:
             P, hit = route(near, xy, src, dst, used)
             if hit:
-                print(f"  확인: 화살표 {src}→{dst} 가 선/글자와 {hit}점 겹침 — {title}")
+                hits.append((hit, f"  확인: 화살표 {src}→{dst} 가 선/글자와 {hit}점 겹침 — {title}"))
             if not isinstance(src, tuple):
                 lone_pair(im, P[0], (P[1] - P[0]) / (np.linalg.norm(P[1] - P[0]) or 1))
             m = pen(im, P)
@@ -282,6 +366,7 @@ def row(title, bar, left, right, over, under=(), arrows=(), caps=(), tint=True, 
             text(dr, x + 28, y + 3, ROLES[r], F_SM, GRAY)
             x += 50 + tlen(ROLES[r], F_SM)
         y += 36
+    im.info["hits"] = hits
     im.info["body"] = y                          # 밑줄 설명이 시작되는 높이
     if lines:
         dr.line([(20, y + 4), (W - 20, y + 4)], fill=(210, 210, 210), width=2)
@@ -292,22 +377,65 @@ def row(title, bar, left, right, over, under=(), arrows=(), caps=(), tint=True, 
 
 def pictures(m):
     """메커니즘 하나 → {파일 꼬리: 그림}. q 문제, b1.. 빈칸, s1.. 해설, a1.. 밑줄 설명을 뺀 해설(앱용: 폰에서는 그림 속 글이 작다)."""
-    n = len(m["steps"])
+    steps = lay_out(m["steps"])
+    n = len(steps)
     plain = lambda ds: [dict(d, label="", roles={}) for d in ds]
-    s0 = m["steps"][0]
+    s0 = steps[0]
     start = [d for d in s0["left"] if not d["reagent"]]
+    if m["start"]:
+        start = [next(d for s in steps for d in s["left"] if d["label"] == m["start"])]
     out = {"q": row(m["title"], GRAY, plain(start), [], [m["reagent"]], [m["cond"]],
                     caps=[(f"단계마다 중간체와 굽은 화살표를 그려 보세요. (모두 {n}단계)", (30, 30, 30))])}
-    for k, s in enumerate(m["steps"], 1):
-        out[f"b{k}"] = row(f"{k}단계 / {n}", GRAY, plain(s["left"]), plain(s["right"]), ["(            )"],
-                           caps=[("굽은 화살표와 반응 이름을 채워 보세요.", (30, 30, 30))])
+    for k, s in enumerate(steps, 1):
         caps = [(pre + s[f], c) for f, pre, c in LINES if s[f]]
-        if m["source"]:
+        if m["source"] and k == 1:               # 메커니즘 전체에 대한 말이라 한 번만
             caps.append((m["source"], GRAY))
-        im = out[f"s{k}"] = row(f"{k}단계 / {n}  {s['title']}", BAR, s["left"], s["right"], [s["kind"]], [s["under"]],
+        full = lambda left: row(f"{k}단계 / {n}  {s['title']}", BAR, left, s["right"], [s["kind"]], [s["under"]],
                                 s["arrows"], caps, legend=True)
+        bad = lambda im: sum(h for h, _ in im.info["hits"])
+        left, im = s["left"], full(s["left"])
+        if bad(im) and len(left) > 1:            # 화살표가 결합을 가로지르면 반응물의 좌우를 바꿔 본다
+            other = full(left[::-1])
+            if bad(other) < bad(im):
+                left, im = left[::-1], other
+        for _, note in im.info.pop("hits"):
+            print(note)
+        out[f"s{k}"] = im
+        out[f"b{k}"] = row(f"{k}단계 / {n}", GRAY, plain(left), plain(s["right"]), ["(            )"],
+                           caps=[("굽은 화살표와 반응 이름을 채워 보세요.", (30, 30, 30))])
         out[f"a{k}"] = im.crop((0, 0, im.width, im.info["body"]))
     return out
+
+
+def card(title, mols, cols=4):
+    """구조 모음 그림(원리 글용): 분자마다 이름과 색 칠한 자리."""
+    cells = [(draw_mol(d)[0], d["label"]) for d in mols]
+    w = int(max(max(p.width, tlen(t, F_SM) + 30) for p, t in cells))
+    rows = [cells[i:i + cols] for i in range(0, len(cells), cols)]
+    roles = list(dict.fromkeys(r for d in mols for r in d["roles"].values()))
+    hs = [max(p.height for p, _ in r) + 34 for r in rows]
+    im = Image.new("RGB", (w * cols, TOP + sum(hs) + 44), "white")
+    dr = ImageDraw.Draw(im)
+    dr.rectangle([0, 0, im.width, 50], fill=BAR)
+    text(dr, 20, 8, title, F_BIG, (255, 255, 255))
+    y = TOP
+    for r, h in zip(rows, hs):
+        for i, (p, t) in enumerate(r):
+            im.paste(p, (i * w + (w - p.width) // 2, y + (h - 34 - p.height) // 2))
+            text(dr, i * w + (w - tlen(t, F_SM)) / 2, y + h - 34, t, F_SM)
+        y += h
+    x = 20
+    for r in roles:
+        dr.ellipse([x, y + 10, x + 22, y + 32], fill=TINT[r])
+        text(dr, x + 28, y + 9, ROLES[r], F_SM, GRAY)
+        x += 50 + tlen(ROLES[r], F_SM)
+    return im
+
+
+def draw_all(ms):
+    """메커니즘마다 따로 도는 그림이라 나란히 그린다 → {id: pictures() 결과}."""
+    with ProcessPoolExecutor(6) as ex:
+        return dict(zip([m["id"] for m in ms], ex.map(pictures, ms)))
 
 
 def main():
@@ -317,11 +445,11 @@ def main():
     ap.add_argument("--out", required=True, type=Path)
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
-    for m in load(a.theme)["mechanisms"]:
-        if not a.ids or m["id"] in a.ids:
-            for tail, im in pictures(m).items():
-                im.save(a.out / f"{m['id']}_{tail}.png")
-                print(a.out / f"{m['id']}_{tail}.png", im.size)
+    ms = [m for m in load(a.theme)["mechanisms"] if not a.ids or m["id"] in a.ids]
+    for i, pics in draw_all(ms).items():
+        for tail, im in pics.items():
+            im.save(a.out / f"{i}_{tail}.png")
+    print(f"메커니즘 {len(ms)}개 → {a.out}")
 
 
 if __name__ == "__main__":

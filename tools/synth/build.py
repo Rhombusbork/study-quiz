@@ -197,10 +197,14 @@ def dump(path, d, indent):
     path.write_text(json.dumps(d, ensure_ascii=False, indent=indent) + "\n", encoding="utf-8")
 
 
-def errors(t):
+def errors(t, principle=""):
     bad_len = [f"비교표 {c['title']}: 칸 수가 다른 줄" for c in t.get("compare", []) if any(len(r) != len(c["cols"]) for r in c["rows"])]
     bad_axis = [f"{f['id']}: 없는 축 {f['axis']}" for f in t["facts"] if f["axis"] not in ROUND]
-    return bad_axis or check_theme(t) + tmap.check(t) + bad_len + check_items(t, items(t))
+    bad_card = [f"구조 모음 {n}: 원리 글에 없는 그림" for n in t.get("cards", {}) if f"(그림/{n}.png)" not in principle]
+    bad_card += [f"원리 글: 없는 그림 {n}" for n in re.findall(r"\(그림/(.+?)\.png\)", principle) if n not in t.get("cards", {})]
+    bad_card += [f"{m['id']}: 문제판에 출발물이 없다 (mech 의 start 에 이름표를 적는다)" for m in t["mechanisms"]
+                 if not m["start"] and all(d["reagent"] for d in m["steps"][0]["left"])]
+    return bad_axis or bad_card + (check_theme(t) or mech.drawn_stereo(t["mechanisms"])) + tmap.check(t) + bad_len + check_items(t, items(t))
 
 
 def build(t, root, folder, ids_path, principle=""):
@@ -212,14 +216,15 @@ def build(t, root, folder, ids_path, principle=""):
     (folder / "그림").mkdir(parents=True, exist_ok=True)
     for old in [*(decks / img).glob("*.webp"), *(folder / "그림").glob("*.png")]:
         old.unlink()
-    pics = {}
+    pics = mech.draw_all(t["mechanisms"])
     for m in t["mechanisms"]:
-        pics[m["id"]] = mech.pictures(m)
         for tail, im in pics[m["id"]].items():
             if tail[0] != "s":
                 im.save(decks / img / f"{m['id']}_{tail}.webp", quality=88, method=6)
             if tail[0] == "s":
                 im.save(folder / "그림" / f"{m['id']}_{tail}.png")
+    for name, (title, mols) in t.get("cards", {}).items():
+        mech.card(title, mols).save(folder / "그림" / f"{name}.png")
     if t.get("cells"):
         tmap.draw(t).save(folder / "그림" / "지도.png")
     if pics:
@@ -293,14 +298,14 @@ def main():
     ap.add_argument("--sheet", type=Path, help="공부 기록 폴더 (기본 읽기/drug_synthesis/<테마 파일 이름>)")
     a = ap.parse_args()
     t = load(a.theme)
-    errs = errors(t)
-    if errs:
-        sys.exit("❌ 만들지 않음\n  - " + "\n  - ".join(errs))
     src = next((HERE / "themes").glob(f"{a.theme}*.py"))
     md = src.with_suffix(".md")
+    principle = md.read_text(encoding="utf-8") if md.exists() else ""
+    errs = errors(t, principle)
+    if errs:
+        sys.exit("❌ 만들지 않음\n  - " + "\n  - ".join(errs))
     root = HERE.parents[1]
-    made = build(t, root, a.sheet or SHEETS / src.stem, HERE / "ids" / f"{t['id']}.json",
-                 md.read_text(encoding="utf-8") if md.exists() else "")
+    made = build(t, root, a.sheet or SHEETS / src.stem, HERE / "ids" / f"{t['id']}.json", principle)
     report(made, root)
     sys.exit(not verify(root, made))
 

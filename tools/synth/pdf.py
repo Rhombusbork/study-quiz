@@ -3,7 +3,7 @@ import io
 
 import pymupdf
 
-from mech import FONT, GRAY
+from mech import F_MID, FONT, GRAY, TOP, _runs
 
 W, H = pymupdf.paper_size("a4")
 M, SCALE = 36, 0.42                            # 여백 pt, 그림 1px = 0.42pt (그림 글자 25px → 10.5pt)
@@ -16,7 +16,11 @@ class Sheet:
 
     def write(self, x, y, s, size, color=(0, 0, 0)):
         tw = pymupdf.TextWriter(self.page.rect)
-        tw.append((x, y), s, font=self.font, fontsize=size)
+        for ch, f, dy in _runs(s, F_MID):          # 위·아래 첨자를 그림과 같은 크기로 (글꼴의 첨자 글자는 점처럼 작다)
+            k = size / F_MID.size
+            small = f is not F_MID
+            tw.append((x, y + (size * 0.15 if dy > 0 else -size * 0.35 if small else 0)), ch, font=self.font, fontsize=f.size * k)
+            x += self.font.text_length(ch, f.size * k)
         tw.write_text(self.page, color=color)
 
     def new(self):
@@ -62,7 +66,8 @@ def make(themes, out_q, out_a, name):
     for t, pics in themes:
         for m in t["mechanisms"]:
             n += 1
-            p, k = pics[m["id"]], len(m["steps"])
+            p, k = dict(pics[m["id"]]), len(m["steps"])
+            p["q"] = p["q"].crop((0, TOP - 8, *p["q"].size))       # 제목은 글로 적으므로 그림의 제목 띠는 뺀다
             head = f"{n}. {m['title']}"
             space = min(150 * k, H - 130 - q.size(p["q"])[1])      # 한 단계에 약 5 cm
             q.title(head, q.size(p["q"])[1] + space)
