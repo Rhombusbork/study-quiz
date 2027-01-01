@@ -15,7 +15,7 @@
     "[[smi:O(CCCl)CCN1CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1]]"
    ],
    "answer": "[[smi:O(CCO)CCN1CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1]]",
-   "explanation": "피페라진에서 N–H로 남은 질소만 알킬화되어 hydroxyzine이 된다. 고리에 붙은 Cl은 치환되지 않는다\n· [[smi:O(CCCl)CCN1CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1]] → 이탈기인 Cl이 아니라 OH 쪽 탄소가 공격받는다고 봄\n· [[smi:C(OCCO)COc1ccc(C(c2ccccc2)N2CCNCC2)cc1]] → 고리에 붙은 Cl이 치환된다고 봄\n· [[smi:O(CCO)CC[N+]1(CCN(C(c2ccc(cc2)Cl)c2ccccc2)CC1)CCOCCO]] → 질소 둘이 모두 알킬화된다고 봄\n· [[smi:CC[N+](CC)(CC)CCOCCO]] → 염기로 넣은 Et₃N이 알킬화된다고 봄\n핵심: 가리개를 씌우는 2차 아민 합성은 질소에 붙일 자리를 하나만 남겨 알킬화를 한 번으로 끝낸다\n(교재 227쪽)"
+   "explanation": "피페라진에서 N–H로 남은 질소만 알킬화되어 hydroxyzine이 된다. 고리에 붙은 Cl은 치환되지 않는다\n· [[smi:O(CCCl)CCN1CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1]] → 이탈기인 Cl이 아니라 OH 쪽 탄소가 공격받는다고 봄\n· [[smi:C(OCCO)COc1ccc(C(c2ccccc2)N2CCNCC2)cc1]] → 고리에 붙은 Cl이 치환된다고 봄\n· [[smi:O(CCO)CC[N+]1(CCN(C(c2ccc(cc2)Cl)c2ccccc2)CC1)CCOCCO]] → 질소 둘이 모두 알킬화된다고 봄\n· [[smi:CC[N+](CC)(CC)CCOCCO]] → 염기로 넣은 Et₃N이 알킬화된다고 봄\n핵심: 알킬화될 자리가 하나뿐이면 중성 아민을 그대로 알킬화해도 된다\n(교재 227쪽)"
   },
   {
    "id": 2,

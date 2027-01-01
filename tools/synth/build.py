@@ -181,15 +181,20 @@ def question(t, q, qid):
 
 
 def place(ids, rnd, srcs):
-    """{덱 번호: [(src, id)]}. 이미 있던 문항은 제자리, 새 문항은 자리가 남은 덱부터."""
+    """{덱 번호: [(src, id)]}. 이미 있던 문항은 제자리, 새 문항은 자리가 남은 덱부터.
+
+    남는 문항이 5개 미만이면 토막 덱을 만들지 않고 앞 덱들에 나누어 넣는다 (덱 하나는 최대 SIZE+4)."""
     old = ids.setdefault(str(rnd), {})
+    cap = SIZE
+    if len(srcs) > SIZE and 0 < len(srcs) % SIZE < 5:
+        cap = -(-len(srcs) // (len(srcs) // SIZE))
     decks = {}
     for s in srcs:
         if s in old:
             decks.setdefault(old[s][0], []).append(s)
     for s in srcs:
         if s not in old:
-            d = next(n for n in range(1, 999) if len(decks.get(n, [])) < SIZE)
+            d = next(n for n in range(1, 999) if len(decks.get(n, [])) < cap)
             old[s] = [d, max([i for n, i in old.values() if n == d] or [0]) + 1]
             decks.setdefault(d, []).append(s)
     return {d: sorted(decks[d], key=srcs.index) for d in sorted(decks)}
