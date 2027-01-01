@@ -182,7 +182,17 @@ DECK_DATA = {
 }
 # 예시 자료. 이상지질혈증 환자 9명의 교차설계, 위약 기간과 신약 기간의 HDL 콜레스테롤 (mg/dL). 같은 자리가 같은 사람이고 차이 0은 없다.
 DATA = {"placebo": [39, 51, 44, 59, 34, 30, 46, 47, 37], "drug": [43, 58, 42, 62, 48, 27, 57, 55, 49]}
-LABELS = {"placebo": "위약 기간", "drug": "신약 기간"}
+LABELS = {"placebo": "위약 기간", "drug": "신약 기간", "dbpA": "A약 기간", "dbpB": "B약 기간", "feE": "공복", "feF": "식후", "iopA": "점안액 A를 넣은 눈", "iopB": "점안액 B를 넣은 눈",
+          "tab": "함량", "tgPost": "먹은 뒤", "tgPre": "먹기 전"}
+
+# 수업 재료에서 직접 풀 자료 (예시 자료). 틀에서 {{자료 연습1 짝}} 로 부른다. 같은 자리가 같은 사람이고, 차이는 앞에서 뒤를 뺀다.
+LESSON_DATA = {
+    "연습1": {"dbpA": [82, 99, 91, 85, 78, 79, 90, 84], "dbpB": [84, 98, 87, 75, 73, 80, 89, 78]},          # 이완기혈압 (mmHg), 기각하지 않음
+    "연습2": {"feE": [86, 123, 95, 124, 122], "feF": [76, 110, 92, 105, 107]},                              # 혈청 철 (µg/dL), 완성 문제
+    "연습3": {"iopA": [33, 12, 26, 23, 20, 19, 8, 21, 29, 29], "iopB": [30, 19, 24, 26, 25, 23, 14, 30, 28, 31]},   # 안압 (mmHg), t 가 음수, 짝을 무시하면 판정이 뒤집힘
+    "연습4": {"tab": [49, 50, 48, 48, 46, 47, 51, 45]},                                                     # 정제의 함량 (mg), 단일표본, 50과 비교
+    "연습5": {"tgPost": [297, 108, 293, 170, 257, 213, 191, 147, 214, 207, 221], "tgPre": [316, 176, 284, 185, 261, 199, 204, 157, 214, 204, 224]},   # 중성지방 (mg/dL), 차이가 치우침, 차이 0 하나, 동순위
+}
 
 # hand 가운데 손으로 구할 수 없는 값(t-검정의 P-value, 샤피로-윌크의 W)은 R 과 따로 scipy 1.18.1 로 구해 적었다.
 RESULTS = {
@@ -255,4 +265,37 @@ RESULTS = {
                     extra={"rlo": ("유의 범위 아래 끝", "qsignrank(.025, 12) - 1"), "rhi": ("유의 범위 위 끝", "78 - (qsignrank(.025, 12) - 1)")}),
     "부호순위범위2": dict(hand={"rlo": "8", "rhi": "47"},
                      extra={"rlo": ("유의 범위 아래 끝", "qsignrank(.025, 10) - 1"), "rhi": ("유의 범위 위 끝", "55 - (qsignrank(.025, 10) - 1)")}),
+    # 수업 재료의 연습 자료. p, 신뢰구간, 기준값은 scipy 로, 부호-순위의 p 는 부호 조합 1024개를 모두 세어 따로 구했다.
+    "연습1_요약": dict(hand={"m1": "86", "m2": "83", "db": "3", "vd": "16", "sd": "4"},
+               extra={"m1": ("앞 평균", "mean(dbpA)"), "m2": ("뒤 평균", "mean(dbpB)"), "db": ("d̄", "mean(dbpA - dbpB)"), "vd": ("s_d²", "var(dbpA - dbpB)"), "sd": ("s_d", "sd(dbpA - dbpB)")}),
+    "연습1": dict(r="t.test(dbpA, dbpB, paired = TRUE)", side="two.sided", hand={"t": "2.121", "df": "7", "p": "0.072", "lo": "-0.34", "hi": "6.34", "se": "1.414", "crit": "2.365", "half": "3.34"},
+               extra={"se": ("SE", "x$stderr"), "crit": ("t₀.₀₂₅", "qt(.975, x$parameter)"), "half": ("오차 폭", "qt(.975, x$parameter) * x$stderr")}),
+    "연습1_정규": dict(r="shapiro.test(dbpA - dbpB)", hand={"W": "0.955", "p": "0.766"}),
+    "연습2_요약": dict(hand={"m1": "110", "m2": "98", "db": "12", "vd": "36", "sd": "6"},
+               extra={"m1": ("앞 평균", "mean(feE)"), "m2": ("뒤 평균", "mean(feF)"), "db": ("d̄", "mean(feE - feF)"), "vd": ("s_d²", "var(feE - feF)"), "sd": ("s_d", "sd(feE - feF)")}),
+    "연습2": dict(r="t.test(feE, feF, paired = TRUE)", side="two.sided", hand={"t": "4.472", "df": "4", "p": "0.011", "lo": "4.55", "hi": "19.45", "se": "2.683", "crit": "2.776", "half": "7.45"},
+               extra={"se": ("SE", "x$stderr"), "crit": ("t₀.₀₂₅", "qt(.975, x$parameter)"), "half": ("오차 폭", "qt(.975, x$parameter) * x$stderr")}),
+    "연습3_요약": dict(hand={"m1": "22", "m2": "25", "db": "-3", "vd": "16", "sd": "4"},
+               extra={"m1": ("앞 평균", "mean(iopA)"), "m2": ("뒤 평균", "mean(iopB)"), "db": ("d̄", "mean(iopA - iopB)"), "vd": ("s_d²", "var(iopA - iopB)"), "sd": ("s_d", "sd(iopA - iopB)")}),
+    "연습3": dict(r="t.test(iopA, iopB, paired = TRUE)", side="two.sided", hand={"t": "-2.372", "df": "9", "p": "0.042", "lo": "-5.86", "hi": "-0.14", "se": "1.265", "crit": "2.262", "half": "2.86"},
+               extra={"se": ("SE", "x$stderr"), "crit": ("t₀.₀₂₅", "qt(.975, x$parameter)"), "half": ("오차 폭", "qt(.975, x$parameter) * x$stderr")}),
+    "연습3_정규": dict(r="shapiro.test(iopA - iopB)", hand={"W": "0.959", "p": "0.780"}),
+    "연습3_짝무시": dict(r="t.test(iopA, iopB, var.equal = TRUE)", side="two.sided", hand={"t": "-1.004", "df": "18", "p": "0.329", "lo": "-9.28", "hi": "3.28", "se": "2.989"},
+               extra={"se": ("SE", "x$stderr")}),
+    "연습4_요약": dict(hand={"m": "48", "v": "4", "s": "2"}, extra={"m": ("x̄", "mean(tab)"), "v": ("s²", "var(tab)"), "s": ("s", "sd(tab)")}),
+    "연습4_정규": dict(r="shapiro.test(tab)", hand={"W": "0.983", "p": "0.975"}),
+    "연습4": dict(r="t.test(tab, mu = 50)", side="two.sided", hand={"t": "-2.828", "df": "7", "p": "0.025", "lo": "46.33", "hi": "49.67", "se": "0.707", "crit": "2.365", "half": "1.67"},
+               extra={"se": ("SE", "x$stderr"), "crit": ("t₀.₀₂₅", "qt(.975, x$parameter)"), "half": ("오차 폭", "qt(.975, x$parameter) * x$stderr")}),
+    "연습5_정규": dict(r="shapiro.test(tgPost - tgPre)", hand={"W": "0.796", "p": "0.008"}),
+    "연습5_부호": dict(hand={"n": "10", "r": "3", "p": "0.344", "med": "-4", "lo": "-19", "hi": "9"},
+               extra={"n": ("n′", "sum(tgPost != tgPre)"), "r": ("r", "min(sum(tgPost > tgPre), sum(tgPost < tgPre))"), "p": ("p", "binom.test(3, 10)$p.value"),
+                      "med": ("차이의 중앙값", "median(tgPost - tgPre)"), "lo": ("하한", "sort(tgPost - tgPre)[2]"), "hi": ("상한", "sort(tgPost - tgPre)[10]")}),
+    "연습5": dict(r="{d5 <- tgPost - tgPre; wilcox.test(d5[d5 != 0])}", side="two.sided", hand={"V": "12.5", "p": "0.137", "Tp": "12.5", "Tm": "42.5", "T": "12.5", "sum": "55", "rlo": "8", "rhi": "47"},
+               extra={"Tp": ("T₊", "{d <- (tgPost - tgPre)[tgPost != tgPre]; sum(rank(abs(d))[d > 0])}"), "Tm": ("T₋", "{d <- (tgPost - tgPre)[tgPost != tgPre]; sum(rank(abs(d))[d < 0])}"),
+                      "T": ("T", "{d <- (tgPost - tgPre)[tgPost != tgPre]; r <- rank(abs(d)); min(sum(r[d > 0]), sum(r[d < 0]))}"), "sum": ("순위의 합", "10 * 11 / 2"),
+                      "rlo": ("유의 범위 아래 끝", "qsignrank(.025, 10) - 1"), "rhi": ("유의 범위 위 끝", "55 - (qsignrank(.025, 10) - 1)")}),
+    "연습_부호z": dict(hand={"z": "1.5"}, extra={"z": ("z", "(abs(13 - 36 / 2) - 1 / 2) / (sqrt(36) / 2)")}),
+    "연습_순위z": dict(hand={"mu": "203", "sd": "43.91", "z": "1.65"},
+               extra={"mu": ("n′(n′ + 1)/4", "28 * 29 / 4"), "sd": ("분모", "sqrt(28 * 29 * 57 / 24)"), "z": ("z", "(abs(130 - 28 * 29 / 4) - 1 / 2) / sqrt(28 * 29 * 57 / 24)")}),
+    "paired뺌": dict(r="t.test(drug, placebo)", side="two.sided", hand={"t": "1.286", "df": "15.53", "p": "0.217", "lo": "-3.92", "hi": "15.92"}),
 }

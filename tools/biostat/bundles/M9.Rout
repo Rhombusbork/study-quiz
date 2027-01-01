@@ -204,4 +204,143 @@ data:  after and before
 V = 8, p-value = 0.001526
 alternative hypothesis: true location shift is not equal to 0
 
+> # paired = TRUE 를 빼면
+> t.test(drug, placebo)
+
+	Welch Two Sample t-test
+
+data:  drug and placebo
+t = 1.2857, df = 15.533, p-value = 0.2174
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -3.917141 15.917141
+sample estimates:
+mean of x mean of y 
+       49        43 
+
+> # 수업 재료의 연습 자료 (예시 자료)
+> dbpA <- c(82, 99, 91, 85, 78, 79, 90, 84)
+> dbpB <- c(84, 98, 87, 75, 73, 80, 89, 78)
+> feE <- c(86, 123, 95, 124, 122)
+> feF <- c(76, 110, 92, 105, 107)
+> iopA <- c(33, 12, 26, 23, 20, 19, 8, 21, 29, 29)
+> iopB <- c(30, 19, 24, 26, 25, 23, 14, 30, 28, 31)
+> tab <- c(49, 50, 48, 48, 46, 47, 51, 45)
+> tgPost <- c(297, 108, 293, 170, 257, 213, 191, 147, 214, 207, 221)
+> tgPre <- c(316, 176, 284, 185, 261, 199, 204, 157, 214, 204, 224)
+> shapiro.test(dbpA - dbpB)
+
+	Shapiro-Wilk normality test
+
+data:  dbpA - dbpB
+W = 0.95548, p-value = 0.7661
+
+> t.test(dbpA, dbpB, paired = TRUE)
+
+	Paired t-test
+
+data:  dbpA and dbpB
+t = 2.1213, df = 7, p-value = 0.07158
+alternative hypothesis: true mean difference is not equal to 0
+95 percent confidence interval:
+ -0.3440837  6.3440837
+sample estimates:
+mean difference 
+              3 
+
+> t.test(feE, feF, paired = TRUE)
+
+	Paired t-test
+
+data:  feE and feF
+t = 4.4721, df = 4, p-value = 0.01106
+alternative hypothesis: true mean difference is not equal to 0
+95 percent confidence interval:
+  4.550016 19.449984
+sample estimates:
+mean difference 
+             12 
+
+> shapiro.test(iopA - iopB)
+
+	Shapiro-Wilk normality test
+
+data:  iopA - iopB
+W = 0.95945, p-value = 0.7796
+
+> t.test(iopA, iopB, paired = TRUE)
+
+	Paired t-test
+
+data:  iopA and iopB
+t = -2.3717, df = 9, p-value = 0.04179
+alternative hypothesis: true mean difference is not equal to 0
+95 percent confidence interval:
+ -5.8614276 -0.1385724
+sample estimates:
+mean difference 
+             -3 
+
+> t.test(iopA, iopB, var.equal = TRUE)
+
+	Two Sample t-test
+
+data:  iopA and iopB
+t = -1.0037, df = 18, p-value = 0.3288
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -9.279379  3.279379
+sample estimates:
+mean of x mean of y 
+       22        25 
+
+> shapiro.test(tab)
+
+	Shapiro-Wilk normality test
+
+data:  tab
+W = 0.9828, p-value = 0.9754
+
+> t.test(tab, mu = 50)
+
+	One Sample t-test
+
+data:  tab
+t = -2.8284, df = 7, p-value = 0.02546
+alternative hypothesis: true mean is not equal to 50
+95 percent confidence interval:
+ 46.32796 49.67204
+sample estimates:
+mean of x 
+       48 
+
+> d5 <- tgPost - tgPre
+> shapiro.test(tgPost - tgPre)
+
+	Shapiro-Wilk normality test
+
+data:  tgPost - tgPre
+W = 0.79635, p-value = 0.008423
+
+> binom.test(3, 10)
+
+	Exact binomial test
+
+data:  3 and 10
+number of successes = 3, number of trials = 10, p-value = 0.3438
+alternative hypothesis: true probability of success is not equal to 0.5
+95 percent confidence interval:
+ 0.06673951 0.65245285
+sample estimates:
+probability of success 
+                   0.3 
+
+> wilcox.test(d5[d5 != 0])
+
+	Wilcoxon signed rank exact test
+
+data:  d5[d5 != 0]
+V = 12.5, p-value = 0.1367
+alternative hypothesis: true location is not equal to 0
+
 > 
