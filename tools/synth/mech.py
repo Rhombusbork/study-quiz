@@ -8,6 +8,7 @@
 """
 import argparse, io, math, sys, zlib
 from concurrent.futures import ProcessPoolExecutor
+from itertools import combinations
 from pathlib import Path
 
 import numpy as np
@@ -78,6 +79,20 @@ def parse(smi):
     return m
 
 
+def senses(m, pos):
+    """{(입체중심, 이웃 셋): 그림에서 도는 방향 ±1} (지도번호). 단계 사이에 이 방향이 바뀌면 같은 배열인데 쐐기가 뒤집혀 보인다."""
+    out = {}
+    for a in m.GetAtoms():
+        if a.GetChiralTag() == Chem.ChiralType.CHI_UNSPECIFIED or a.GetAtomMapNum() not in pos:
+            continue
+        nb = sorted(b.GetAtomMapNum() for b in a.GetNeighbors() if b.GetAtomMapNum() in pos)
+        for t in combinations(nb, 3):
+            v = [pos[k] - pos[a.GetAtomMapNum()] for k in t]
+            an = [math.atan2(y, x) for x, y in v]
+            out[a.GetAtomMapNum(), t] = 1 if (an[1] - an[0]) % math.tau < (an[2] - an[0]) % math.tau else -1
+    return out
+
+
 def layout(d, refs=()):
     """원자 좌표. 앞 그림(refs: [{지도번호: 좌표}])과 겹치는 원자가 있으면 그 방향에 맞춰 돌리고 뒤집는다.
     같은 분자가 단계마다 뒤집히면 입체가 바뀐 것으로 잘못 읽힌다. 쐐기는 그릴 때 RDKit 이 다시 매긴다."""
@@ -118,7 +133,9 @@ def layout(d, refs=()):
             t = math.atan2((A[:, 0] * B[:, 1] - A[:, 1] * B[:, 0]).sum(), (A * B).sum())
             rot = np.array([[math.cos(t), math.sin(t)], [-math.sin(t), math.cos(t)]])
             Y, A = Y @ rot, A @ rot
-        err = (near[:, None] * (A - B) ** 2).sum() + (flip < 0) * 1e-3
+        now, was = senses(m, {k: Y[maps[k]] for k in both}), senses(m, ref)
+        turned = sum(now[k] != was[k] for k in now)   # 쐐기가 뒤집혀 보이는 입체중심부터 막는다
+        err = 1000 * turned + (near[:, None] * (A - B) ** 2).sum() + (flip < 0) * 1e-3
         if best is None or err < best[0]:
             best = (err, Y)
     return best[1]
@@ -154,6 +171,22 @@ def drawn_stereo(ms):
                 q.AddConformer(conf)
                 if Chem.MolToSmiles(Chem.MolFromMolBlock(Chem.MolToMolBlock(q))) != Chem.MolToSmiles(Chem.RemoveHs(q)):
                     out.append(f"{m['id']} {s['title']}: 그림의 쐐기가 데이터와 다르다 ({d['label']})")
+    return out
+
+
+def steady_stereo(ms):
+    """이웃이 그대로인 입체중심이 단계 사이에 거울상으로 뒤집혀 그려지지 않는가 (배열은 같은데 쐐기만 바뀐다)."""
+    out = []
+    for m in ms:
+        seen = {}
+        for s in lay_out(m["steps"]):
+            for d in s["left"] + s["right"]:
+                q = parse(d["smi"])
+                pos = {a.GetAtomMapNum(): d["xy"][a.GetIdx()] for a in q.GetAtoms() if a.GetAtomMapNum()}
+                for k, v in senses(q, pos).items():
+                    if seen.setdefault(k, v) != v:
+                        out.append(f"{m['id']} {s['title']}: 입체중심 {k[0]} 이 앞 단계와 뒤집혀 그려진다 ({d['label']})")
+                        seen[k] = v
     return out
 
 
@@ -221,7 +254,7 @@ def _free(ink, p, r=5):
     return r <= x < w - r and r <= y < h - r and not ink[y - r:y + r + 1, x - r:x + r + 1].any()
 
 
-def _ports(ink, xy, ref):
+def _ports(ink, xy, ref, clear=1.3):
     """화살표가 닿을 수 있는 자리 [(점, 바깥 방향, 벌점)]: 원자 둘레 빈 곳, 결합은 가운데 양옆.
     벌점 = 원자에서 먼 만큼. 다른 원자에 더 가까운 자리는 어느 원자를 가리키는지 헷갈리므로 뺀다."""
     if isinstance(ref, tuple):
@@ -235,7 +268,7 @@ def _ports(ink, xy, ref):
         for r in range(20, 52, 3):               # 글자 밖으로 나갈 때까지 바깥으로
             p = xy[ref] + u * (r + 6)
             if _free(ink, xy[ref] + u * r):
-                if all(np.linalg.norm(p - q) > 1.3 * (r + 6) for k2, q in xy.items() if k2 != ref):
+                if all(np.linalg.norm(p - q) > clear * (r + 6) for k2, q in xy.items() if k2 != ref):
                     out.append((p, u, 5 * (r - 20)))
                 break
     assert out, f"원자 {ref} 둘레에 화살표 자리가 없음"
@@ -255,14 +288,27 @@ def _knot(P):
 
 
 def route(ink, xy, src, dst, used):
+    """잉크를 가장 적게 지나는 곡선. 결합→제 원자 화살표가 옆 결합을 가로지르면 더 작게 도는 길도 찾아본다."""
+    P, hit = _route(ink, xy, src, dst, used)
+    if hit and isinstance(src, tuple) and dst in src:
+        try:
+            small = _route(ink, xy, src, dst, used, small=True)
+        except AssertionError:
+            return P, hit
+        if small[1] < hit:
+            return small
+    return P, hit
+
+
+def _route(ink, xy, src, dst, used, small=False):
     """잉크(원자·결합·앞 화살표)를 가장 적게 지나는 곡선."""
     h, w = ink.shape
     best = None
     for p0, d0, far0 in _ports(ink, xy, src):
-        for p1, d1, far1 in _ports(ink, xy, dst):
+        for p1, d1, far1 in _ports(ink, xy, dst, 1.05 if small else 1.3):
             L = float(np.linalg.norm(p1 - p0))
             for k in (0.35, 0.6, 0.9, 1.3, 1.8):
-                reach = max(k * L, 34 * (1 + k))
+                reach = 24 * (0.5 + k) if small else max(k * L, 34 * (1 + k))
                 P = _bez(p0, p0 + d0 * reach, p1 + d1 * reach, p1)
                 x, y = P[:, 0].astype(int), P[:, 1].astype(int)
                 if x.min() < 6 or y.min() < 6 or x.max() >= w - 6 or y.max() >= h - 6:
@@ -274,7 +320,7 @@ def route(ink, xy, src, dst, used):
                 ang = np.abs(np.diff(np.unwrap(np.arctan2(v[:, 1], v[:, 0]))))
                 sharp = (ang / (np.hypot(*v.T)[1:] + 0.3)).max()      # 가장 급한 굽이 (1/반지름)
                 loop = 60 * max(0, ang.sum() - 3.6)                   # 고리처럼 말린 길
-                cost = loop + far0 + 2 * far1 + 12 * hit + 0.25 * arc + 9 * ang.sum() + 3 * max(0, 84 - arc) + 400 * max(0, sharp - 0.05)
+                cost = loop + far0 + 2 * far1 + 12 * hit + 0.25 * arc + 9 * ang.sum() + 3 * max(0, (48 if small else 84) - arc) + 400 * max(0, sharp - 0.05)
                 if (best is None or cost < best[0]) and not (ang.sum() > math.pi and _knot(P)):
                     best = (cost, P, int(hit))
     assert best, f"화살표 {src}→{dst} 길 없음"

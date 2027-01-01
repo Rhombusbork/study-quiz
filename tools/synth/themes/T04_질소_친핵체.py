@@ -128,12 +128,13 @@ def new(smi, label="", roles=None, turn=None):
 PH3 = "(c1ccccc1)(c1ccccc1)c1ccccc1"
 PH3B = "(c5ccccc5)(c6ccccc6)c7ccccc7"   # 스테로이드 고리 번호와 겹치지 않게
 BU = "[CH3:11][CH2:12][CH2:13][CH2:14]"          # n-butyl
-OCTYL = "[C@H:31](C)CCCCCC"                       # (R)-octan-2-일: 앞에 질소가 온다 (r08)
-STER3 = "C[C@]12CC[C@H:2]({X})C[C@@H]1CC[C@@H]1[C@@H]2CC[C@]2(C)[C@@H](" + SIDE + ")CC[C@@H]12"
+OCTYL = "[C@H:31]([CH3:32])[CH2:33]CCCCC"                       # (R)-octan-2-일: 앞에 질소가 온다 (r08)
+STER3 = "[CH3:41][C@:42]12CC[C@H:2]({X})C[C@@H:43]1CC[C@@H]1[C@@H]2CC[C@]2(C)[C@@H](" + SIDE + ")CC[C@@H]12"
 STER_O = STER3.format(X="[O:3][H:4]")
 STER_ALK = STER3.format(X="[O:3][P+:10]" + PH3B)
-STER_AZ = ("C[C@]12CC[C@@H:2]([N:21]=[N+:22]=[N-:23])C[C@@H]1CC[C@@H]1[C@@H]2CC[C@]2(C)[C@@H]("
+STER_AZ = ("[CH3:41][C@:42]12CC[C@@H:2]([N:21]=[N+:22]=[N-:23])C[C@@H:43]1CC[C@@H]1[C@@H]2CC[C@]2(C)[C@@H]("
            + SIDE + ")CC[C@@H]12")
+STEROID = {42: (0, .75), 43: (0, -.75), 2: (-2.6, -.75), 41: (0, 2.25)}    # 스테로이드를 그리는 관례 방향 (C10, C5, C3, C19), T02 와 같음
 
 mechanisms = [
     mech("T04-m01", "중성 아민은 왜 멈추지 않는가 (거듭되는 알킬화)", "CH₃I", reactions=["r01", "r02"], page="227",
@@ -154,7 +155,7 @@ mechanisms = [
              why="풀려 나온 이차 아민은 출발물 못지않은 친핵체라 1단계와 똑같이 또 알킬화된다. "
                  "알킬화제를 조금만 넣어도 1·2·3차 아민과 사차 암모늄염이 섞이는 까닭이다")]),
 
-    mech("T04-m02", "Gabriel 방법: imide 음이온의 알킬화", "i) KOH  ii) BrCH(CO₂Et)₂", cond="110-140 ℃",
+    mech("T04-m02", "Gabriel 방법: phthalimide에 알킬기 달기", "i) KOH  ii) BrCH(CO₂Et)₂", cond="110-140 ℃",
          reactions=["r05", "r06"], page="227",
          source="교재에 없음: 227쪽은 반응식만 싣는다. 단계는 일반 SN2이고 염기는 그림의 KOH를 따랐다", steps=[
         step("염기가 imide의 N–H를 떼어 냄", "양성자 이동",
@@ -239,7 +240,7 @@ mechanisms = [
              pka="아민의 짝산 약 10 · 아실기 둘 사이의 N–H는 그보다 센 산이라 넘어간다",
              stereo="처음부터 끝까지 C–N 결합은 한 번도 끊기지 않아 배열은 (R) 그대로다")]),
 
-    mech("T04-m04", "Delepine 반응: 사차 암모늄염 만들기", "hexamethylenetetramine, NaHCO₃", cond="aq. EtOH",
+    mech("T04-m04", "Delepine 반응: 할로젠화물과 고리 아민의 첫 반응", "hexamethylenetetramine, NaHCO₃", cond="aq. EtOH",
          reactions=["r11"], page="228",
          source="교재에 없음: 228쪽은 반응식만 싣는다. 가수분해 단계(r12)는 책에도 메커니즘이 없고 "
                 "폼알데하이드가 여러 번 떨어져 나가는 긴 길이라 그리지 않았다",
@@ -262,13 +263,13 @@ mechanisms = [
              why="질소가 사차가 되면 더는 친핵체가 아니므로 거기서 멈춘다. 이것을 가수분해하면 일차 아민만 나온다. "
                  "할로젠화물이 활성화되어 있어야 하고 브로민화물·아이오딘화물이어야 한다는 한계가 있다(본문)")]),
 
-    mech("T04-m05", "설폰아마이드 길: 친핵성을 죽였다 되살려 이차 아민 만들기", "i) RSO₂Cl, pyridine  ii) CH₃I, K₂CO₃",
+    mech("T04-m05", "설폰아마이드를 거쳐 이차 아민 만들기: 알킬화까지", "i) RSO₂Cl, pyridine  ii) CH₃I, K₂CO₃",
          reactions=["r14"], page="229",
          source="교재에 없음: 229쪽은 반응식만 싣는다. 황에서의 치환은 부가-제거로 그렸다(교재에 없음). "
                 "Zn/CH₃CO₂H로 C–S를 끊는 마지막 단계(r15)는 발생기 수소가 끼어드는 길이라 그리지 않았다", steps=[
         step("아민의 질소가 설포닐 황을 공격", "황에 부가",
              [mol(f"{BU}[NH2:1]", "n-butylamine", {1: "nu"}),
-              new("[O:4]=[S:2](=[O:5])([Cl:3])[CH2:6][C:7](=[O:8])[CH2:9]c1ccccc1", "설포닐 클로라이드", {2: "e"})],
+              new("[O:4]=[S:2](=[O:5])([Cl:3])[CH2:6][C:7](=[O:8])[CH2:9]c1ccccc1", "sulfonyl chloride", {2: "e"})],
              [mol(f"{BU}[NH2+:1][S:2]([O-:4])(=[O:5])([Cl:3])[CH2:6][C:7](=[O:8])[CH2:9]c1ccccc1",
                   "S에 붙은 쯔비터 이온 중간체")],
              [(1, 2), ((2, 4), 4)], say="질소가 황에 붙고 S=O 전자쌍 하나가 산소로 올라간다",
@@ -305,22 +306,22 @@ mechanisms = [
              why="알킬기가 붙으면 N–H가 없어져 더는 음이온이 되지 못한다. 그래서 딱 한 번만 알킬화되고, "
                  "설포닐기를 떼면 이차 아민만 남는다")]),
 
-    mech("T04-m06", "이민 → 이미늄 → 가수분해로 이차 아민 만들기", "i) (CH₃)₂SO₄  ii) H₂O, NaOH",
-         reactions=["r19", "r21"], page="229", start="N-butylbenzaldimine (A)",
+    mech("T04-m06", "이민을 거쳐 이차 아민 만들기", "i) (CH₃)₂SO₄  ii) H₂O, NaOH",
+         reactions=["r19", "r21"], page="229", start="N-butylbenzaldimine",
          source="교재에 없음: 229쪽은 반응식만 싣는다. 이민을 만드는 앞 단계(아민 + benzaldehyde)는 카보닐 화학이라 "
-                "여기서는 이민 A에서 시작했다. 이미늄의 가수분해 순서는 "
+                "여기서는 이민에서 시작했다. 이미늄의 가수분해 순서는 "
                 "https://en.wikipedia.org/wiki/Iminium 와 일반 카보닐 화학을 따랐다",
          also="물이 들어온 뒤 양성자가 O에서 N으로 바로 옮겨 가는 것으로 묶어 그린 그림", steps=[
         step("이민의 질소가 dimethyl sulfate를 공격", "SN2",
-             [mol(f"{BU}[N:1]=[CH:2]c1ccccc1", "이민 A", {1: "nu"}),
+             [mol(f"{BU}[N:1]=[CH:2]c1ccccc1", "N-butylbenzaldimine", {1: "nu"}),
               new("[CH3:15][O:16][S:17](=[O:18])(=[O:19])[O:20][CH3:21]", "(CH₃)₂SO₄", {15: "e", 16: "lg"},
                   turn=(15, 16))],
-             [mol(f"{BU}[N+:1]([CH3:15])=[CH:2]c1ccccc1", "이미늄 염 B"),
+             [mol(f"{BU}[N+:1]([CH3:15])=[CH:2]c1ccccc1", "이미늄 염"),
               mol("[O-:16][S:17](=[O:18])(=[O:19])[O:20][CH3:21]", "methyl sulfate", {16: "lg"})],
              [(1, 15), ((15, 16), 16)], say="이민 질소의 고립전자쌍이 메틸기를 가져온다",
              why="이민의 질소는 한 번 알킬화되면 C=N⁺가 되어 고립전자쌍이 없다. 그래서 두 번째 알킬화가 일어나지 않는다"),
         step("물이 이미늄 탄소를 공격", "카보닐 식 첨가",
-             [mol(f"{BU}[N+:1]([CH3:15])=[CH:2]c1ccccc1", "이미늄 B", {2: "e"}),
+             [mol(f"{BU}[N+:1]([CH3:15])=[CH:2]c1ccccc1", "이미늄 염", {2: "e"}),
               new("[H:22][O:23][H:24]", "H₂O (친핵체)", {23: "nu"})],
              [mol(f"{BU}[N:1]([CH3:15])[CH:2]([O+:23]([H:22])[H:24])c1ccccc1", "양성자가 남은 aminol")],
              [(23, 2), ((1, 2), 1)], say="C=N⁺의 탄소는 카보닐 탄소처럼 전자가 모자라 물도 공격할 수 있다",
@@ -361,28 +362,27 @@ mechanisms = [
               new("[N:6]([H:7])([H:8])[H:9]", "NH₃ (친핵체)", {6: "nu"})],
              [mol("[H:7][N+:6]([H:8])([H:9])[CH2:2][CH2:4][O-:3]", "쯔비터 이온", {3: "lg"})],
              [(6, 2), ((2, 3), 3)], say="질소가 탄소를 공격하고 C–O가 끊기며 고리가 열린다",
-             why="3원 고리는 결합각이 눌려 있어(무리) 이탈능력이 나쁜 알콕사이드라도 떠난다. "
+             why="3원 고리는 결합각이 눌려 있어(무리) 이탈능력이 나쁜 alkoxide라도 떠난다. "
                  "고리가 열리며 무리가 풀리는 것이 미는 힘이다"),
         step("암모니아가 N⁺–H를 가져감", "양성자 이동",
              [mol("[H:7][N+:6]([H:8])([H:9])[CH2:2][CH2:4][O-:3]", "쯔비터 이온", {7: "h"}),
               new("[N:10]([H:11])([H:12])[H:13]", "또 다른 NH₃", {10: "nu"})],
-             [mol("[N:6]([H:8])([H:9])[CH2:2][CH2:4][O-:3]", "알콕사이드", {3: "nu"}),
+             [mol("[N:6]([H:8])([H:9])[CH2:2][CH2:4][O-:3]", "alkoxide", {3: "nu"}),
               mol("[H:7][N+:10]([H:11])([H:12])[H:13]", "NH₄⁺", {7: "h"})],
              [(10, 7), ((6, 7), 6)], say="양전하를 띤 질소에서 H⁺가 떨어진다",
              pka="NH₄⁺ 9.2. 암모니아가 넉넉히 들어 있어 H⁺를 받아 준다"),
-        step("알콕사이드가 H⁺를 받음", "양성자 이동",
-             [mol("[N:6]([H:8])([H:9])[CH2:2][CH2:4][O-:3]", "알콕사이드", {3: "nu"}),
+        step("alkoxide가 H⁺를 받음", "양성자 이동",
+             [mol("[N:6]([H:8])([H:9])[CH2:2][CH2:4][O-:3]", "alkoxide", {3: "nu"}),
               mol("[H:7][N+:10]([H:11])([H:12])[H:13]", "NH₄⁺", {7: "h"})],
              [mol("[N:6]([H:8])([H:9])[CH2:2][CH2:4][O:3][H:7]", "ethanolamine", {7: "h"}),
               mol("[N:10]([H:11])([H:12])[H:13]", "NH₃ (되살아남)", {10: "nu"})],
-             [(3, 7), ((7, 10), 10)], say="알콕사이드가 H⁺를 받아 ethanolamine이 된다",
+             [(3, 7), ((7, 10), 10)], say="alkoxide가 H⁺를 받아 ethanolamine이 된다",
              pka="알코올 약 16 · NH₄⁺ 9.2. 완전히 넘어간다",
              why="생긴 ethanolamine은 암모니아보다 센 친핵체라 epoxide를 또 열어 diethanolamine이 된다(230쪽)")]),
 
     mech("T04-m08", "β-lactone의 아미노화", "NH₃", reactions=["r25"], page="230",
          source="교재에 없음: 230쪽은 반응식만 싣는다. 암모니아가 아실 탄소가 아니라 β-탄소를 공격해 "
-                "β-alanine이 나오는 것으로 그렸다(아실 쪽을 공격하면 아마이드가 된다)",
-         also="암모니아가 카보닐 탄소를 공격해 아마이드가 되는 길(이 경우 β-alanine이 나오지 않는다)", steps=[
+                "β-alanine이 나오는 것으로 그렸다. 카보닐 탄소를 공격하면 아마이드가 되므로 책의 생성물과 맞지 않는다", steps=[
         step("암모니아가 β-탄소를 공격해 고리가 열림", "SN2 (고리 열림)",
              [mol("[O:1]=[C:2]1[O:3][CH2:4][CH2:5]1", "β-propiolactone", {4: "e", 3: "lg"}),
               new("[N:6]([H:7])([H:8])[H:9]", "NH₃ (친핵체)", {6: "nu"})],
@@ -405,7 +405,7 @@ mechanisms = [
          page="232", start="3β-hydroxy 스테로이드",
          source="교재에 없음: 232쪽 본문은 alkoxytriphenylphosphonium 염이 생기고 azide가 후면에서 공격한다고만 적는다. "
                 "DEAD 음이온이 알코올의 H⁺를 받는 순서는 https://en.wikipedia.org/wiki/Mitsunobu_reaction 를 따랐다. "
-                "책 그림의 C4-C5 이중결합 오식은 포화 골격으로 고쳐 그렸다(교재 오류 목록 232쪽)",
+                "책 그림의 출발물에만 있는 C4-C5 이중결합은 빼고 포화 골격으로 그렸다",
          also="알코올의 O가 인을 먼저 공격하고 나서 H⁺를 잃는 그림", steps=[
         step("인이 DEAD의 질소를 공격", "N=N에 첨가",
              [new(f"[P:10]{PH3}", "PPh₃", {10: "nu"}), new("CCOC(=O)[N:11]=[N:12]C(=O)OCC", "DEAD", {11: "e"})],
@@ -413,14 +413,14 @@ mechanisms = [
              [(10, 11), ((11, 12), 12)], say="P가 N에 붙고 N=N 전자쌍 하나가 다른 N으로 간다",
              why="인은 3주기 원소라 양전하를 잘 견디고, 나중에 강한 P=O를 만들어 반응을 끌고 간다"),
         step("N⁻가 알코올의 H⁺를 가져감", "양성자 이동",
-             [new(STER_O, "3β-hydroxy 스테로이드", {4: "h"}),
+             [new(STER_O, "3β-hydroxy 스테로이드", {4: "h"}, turn=STEROID),
               mol(f"CCOC(=O)[N:11]([P+:10]{PH3})[N-:12]C(=O)OCC", "P⁺–N–N⁻ 중간체", {12: "nu"})],
-             [mol(STER3.format(X="[O-:3]"), "알콕사이드", {3: "nu"}),
+             [mol(STER3.format(X="[O-:3]"), "alkoxide", {3: "nu"}),
               mol(f"CCOC(=O)[N:11]([P+:10]{PH3})[N:12]([H:4])C(=O)OCC", "P⁺–N–NH 중간체", {4: "h"})],
              [(12, 4), ((3, 4), 3)], say="DEAD 쪽 질소 음이온이 염기로 일한다",
              stereo="O–H만 끊겨 C3의 배열은 그대로다"),
-        step("알콕사이드가 인을 공격", "인에서의 치환",
-             [mol(STER3.format(X="[O-:3]"), "알콕사이드", {3: "nu"}),
+        step("alkoxide가 인을 공격", "인에서의 치환",
+             [mol(STER3.format(X="[O-:3]"), "alkoxide", {3: "nu"}),
               mol(f"CCOC(=O)[N:11]([P+:10]{PH3})[N:12]([H:4])C(=O)OCC", "P⁺–N–NH 중간체", {10: "e", 11: "lg"})],
              [mol(STER_ALK, "alkoxytriphenylphosphonium 염"),
               mol("CCOC(=O)[N-:11][N:12]([H:4])C(=O)OCC", "질소 음이온", {11: "lg"})],
@@ -428,7 +428,7 @@ mechanisms = [
              stereo="아직 C–O는 그대로라 C3의 배열도 그대로다",
              why="이 한 걸음으로 떠날 줄 모르던 OH가 Ph₃P=O라는 아주 좋은 이탈기로 바뀐다"),
         step("아자이드가 뒤에서 공격", "SN2",
-             [mol(STER_ALK, "alkoxyphosphonium 염", {2: "e"}, turn=(2, 3)),
+             [mol(STER_ALK, "alkoxytriphenylphosphonium 염", {2: "e"}),
               new("[N-:21]=[N+:22]=[N-:23]", "N₃⁻ (NaN₃)", {21: "nu"})],
              [mol(STER_AZ, "3α-azido 스테로이드"), mol(f"[O:3]=[P:10]{PH3}", "Ph₃P=O (떠나는 쪽)")],
              [(21, 2), ((2, 3), (3, 10))], say="아자이드가 이탈기 반대쪽에서 들어오고 C–O 전자쌍은 P=O가 된다",
@@ -442,7 +442,7 @@ mechanisms = [
         step("알코올의 산소가 피리디늄 2번 탄소를 공격", "SNAr 부가",
              [mol("[H:4][O:3][CH2:2]c1ccccc1", "benzyl alcohol", {3: "nu"}),
               new("[CH3:20][N+:21]1=[C:22]([F:23])[CH:24]=[CH:25][CH:26]=[CH:27]1",
-                  "2-fluoro-1-methylpyridinium (A)", {22: "e"})],
+                  "2-fluoro-1-methylpyridinium", {22: "e"})],
              [mol("[CH3:20][N:21]1[C:22]([F:23])([O+:3]([H:4])[CH2:2]c3ccccc3)[CH:24]=[CH:25][CH:26]=[CH:27]1",
                   "부가 중간체")],
              [(3, 22), ((21, 22), 21)], say="산소가 2번 탄소에 붙고 C=N⁺ 전자쌍은 질소로 간다",
@@ -459,12 +459,12 @@ mechanisms = [
              [mol("[CH3:20][N:21]1[C:22]([F:23])([O:3][CH2:2]c3ccccc3)[CH:24]=[CH:25][CH:26]=[CH:27]1",
                   "중성 부가 중간체", {23: "lg"})],
              [mol("[CH3:20][N+:21]1=[C:22]([O:3][CH2:2]c3ccccc3)[CH:24]=[CH:25][CH:26]=[CH:27]1",
-                  "2-alkoxypyridinium (B)"), mol("[F-:23]", "F⁻", {23: "lg"})],
+                  "2-alkoxypyridinium"), mol("[F-:23]", "F⁻", {23: "lg"})],
              [(21, (21, 22)), ((22, 23), 23)], say="질소가 전자쌍을 밀어 C=N⁺를 되살리고 F⁻가 떠난다",
              why="방향족성을 되찾는 것이 미는 힘이다. 이제 알코올의 산소는 좋은 이탈기에 붙어 있다"),
         step("아자이드가 벤질 탄소를 공격", "SN2",
              [mol("[CH3:20][N+:21]1=[C:22]([O:3][CH2:2]c3ccccc3)[CH:24]=[CH:25][CH:26]=[CH:27]1",
-                  "2-alkoxypyridinium (B)", {2: "e"}, turn=(2, 3)),
+                  "2-alkoxypyridinium", {2: "e"}, turn=(2, 3)),
               new("[N-:31]=[N+:32]=[N-:33]", "N₃⁻ (LiN₃)", {31: "nu"})],
              [mol("[CH2:2]([N:31]=[N+:32]=[N-:33])c1ccccc1", "benzyl azide"),
               mol("[CH3:20][N:21]1[C:22](=[O:3])[CH:24]=[CH:25][CH:26]=[CH:27]1", "N-methyl-2-pyridone", {3: "lg"})],
@@ -472,7 +472,7 @@ mechanisms = [
              why="떠나는 쪽이 중성 N-methyl-2-pyridone이라 아주 좋은 이탈기다. OH를 한 번에 좋은 이탈기로 "
                  "바꿔 주므로 알코올에서 바로 아자이드를 얻을 수 있다")]),
 
-    mech("T04-m12", "이차 아마이드(락탐)의 N-알킬화", "i) NaH  ii) CH₃I", cond="benzene",
+    mech("T04-m12", "락탐과 CH₃I (센 염기를 쓸 때)", "i) NaH  ii) CH₃I", cond="benzene",
          reactions=["r35", "r36"], page="232",
          source="교재에 없음: 232쪽은 반응식만 싣는다. 음이온을 N에 음전하로 그린 것은 책 그림을 따랐다", steps=[
         step("NaH가 락탐의 N–H를 떼어 냄", "양성자 이동",
@@ -491,7 +491,7 @@ mechanisms = [
              why="음전하는 N과 O에 퍼져 있어 두 자리 모두 공격할 수 있다. 부드러운 친전자체인 CH₃I는 "
                  "부드러운 쪽인 질소와 만난다(HSAB)")]),
 
-    mech("T04-m13", "같은 락탐의 O-알킬화 (센 알킬화제)", "Et₃O⁺BF₄⁻", reactions=["r37"], page="233",
+    mech("T04-m13", "같은 락탐과 Et₃O⁺ (염기 없이)", "Et₃O⁺BF₄⁻", reactions=["r37"], page="233",
          source="교재에 없음: 233쪽은 반응식만 싣는다. 산소가 공격하는 것과 질소가 전자쌍을 미는 것을 한 단계로 "
                 "묶어 그렸다. 중화에 쓰는 염기는 책에 없어 HO⁻로 적었다",
          also="양이온을 O⁺=C 쪽 공명 구조로 그린 그림", steps=[

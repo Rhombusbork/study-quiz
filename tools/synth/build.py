@@ -257,7 +257,9 @@ def errors(t, principle=""):
     bad_card += [f"원리 글: 없는 그림 {n}" for n in re.findall(r"\(그림/(.+?)\.png\)", principle) if n not in t.get("cards", {})]
     bad_card += [f"{m['id']}: 문제판에 출발물이 없다 (mech 의 start 에 이름표를 적는다)" for m in t["mechanisms"]
                  if not m["start"] and all(d["reagent"] for d in m["steps"][0]["left"])]
-    return bad_axis or bad_card + (check_theme(t) or mech.drawn_stereo(t["mechanisms"])) + tmap.check(t) + bad_len + book_letters(t, principle) + words(t, principle) + check_items(t, items(t))
+    bad_card += [f"{m['id']}: start '{m['start']}' 와 같은 이름표의 반응물이 없다" for m in t["mechanisms"]
+                 if m["start"] and m["start"] not in {d["label"] for s in m["steps"] for d in s["left"]}]
+    return bad_axis or bad_card + (check_theme(t) or mech.drawn_stereo(t["mechanisms"]) + mech.steady_stereo(t["mechanisms"])) + tmap.check(t) + bad_len + book_letters(t, principle) + words(t, principle) + check_items(t, items(t))
 
 
 def build(t, root, folder, ids_path, principle=""):
