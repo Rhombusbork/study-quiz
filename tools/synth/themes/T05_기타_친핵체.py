@@ -108,7 +108,7 @@ mechanisms = [
               new("[C-:3]#[N:4]", "CN⁻ (NaCN)", {3: "nu"})],
              [mol("[CH2:1](c1ccccc1)[C:3]#[N:4]", "benzyl cyanide"), mol("[Cl-:2]", "Cl⁻", {2: "lg"})],
              [(3, 1), ((1, 2), 2)], say="탄소 음이온이 C–Cl 반대쪽에서 들어오고 Cl⁻ 가 떠난다",
-             why="붙은 탄소는 나이트릴이 되어 사슬이 하나 길어진다. 치환으로 골격을 키우는 드문 길이다")]),
+             why="붙은 탄소는 나이트릴이 되어 사슬이 하나 길어진다. 4장의 치환 가운데 탄소 골격을 키우는 길은 드물다(엔올 음이온으로 키우는 길은 2장)")]),
 
     mech("T05-m02", "같은 CN⁻ 가 질소로 붙으면 (부산물 아이소나이트릴)", "NaCN", page="233",
          source="교재에 없음: 교재는 부산물을 적지 않는다. 자리가 둘인 친핵체라 두 길이 있다는 것은 "
@@ -122,13 +122,14 @@ mechanisms = [
 
     mech("T05-m03", "Na₂S 로 thiol 을 만들면 왜 sulfide 가 섞이는가", "Na₂S", cond="aq. EtOH",
          reactions=["r08"], page="234",
-         source="교재에 없음: 234쪽 본문은 'dialkyl sulfide 가 생성되는 것을 피할 수 없다'고만 적는다. 단계는 SN2 두 번이다", steps=[
+         source="교재에 없음: 234쪽 본문은 'dialkyl sulfide 가 생성되는 것을 피할 수 없다'고만 적는다. 단계는 SN2 두 번이다. 물에서 S²⁻ 가 거의 HS⁻ 로 있다는 것은 https://doi.org/10.1039/C8CC00187A (검색 요약으로 봄)",
+         also="S²⁻ 대신 HS⁻ 로 공격하고 생긴 thiol 이 H⁺ 를 잃는 그림 (물에서는 S²⁻ 가 거의 HS⁻ 로 있습니다)", steps=[
         step("S²⁻ 가 일차 탄소를 공격", "SN2",
              [mol("[CH3:1][CH2:2][CH2:3][Br:4]", "1-bromopropane", {3: "e", 4: "lg"}, turn=(3, 4)),
               new("[S-2:5]", "S²⁻ (Na₂S)", {5: "nu"})],
              [mol("[CH3:1][CH2:2][CH2:3][S-:5]", "propanethiolate", {5: "nu"}), mol("[Br-:4]", "Br⁻", {4: "lg"})],
              [(5, 3), ((3, 4), 4)], say="황이 C–Br 반대쪽에서 들어오고 Br⁻ 가 떠난다",
-             why="HS⁻·S²⁻ 는 표 4.2 에서 가장 센 친핵체다(n = 5.1). 문제는 생성물도 친핵체라는 데 있다"),
+             why="HS⁻ 는 표 4.2 에서 가장 센 친핵체다(n = 5.1). 문제는 생성물도 친핵체라는 데 있다"),
         step("생긴 thiolate 가 남은 할로젠화물을 또 공격", "SN2",
              [mol("[CH3:1][CH2:2][CH2:3][S-:5]", "propanethiolate", {5: "nu"}),
               new("[CH3:11][CH2:12][CH2:13][Br:14]", "또 다른 1-bromopropane", {13: "e", 14: "lg"}, turn=(13, 14))],
@@ -141,7 +142,7 @@ mechanisms = [
          reactions=["r11", "r12"], page="234",
          source="교재에 없음: 234쪽은 반응식 두 개만 싣는다. 기질은 R 대신 1-bromobutane 으로 정했고, "
                 "가수분해를 부가-제거로 나눈 것과 마지막 산 처리는 보탠 것이다 "
-                "(https://en.wikipedia.org/wiki/Isothiouronium 의 설명을 따랐다)",
+                "(thiolate 와 urea 가 나온다는 결과는 https://en.wikipedia.org/wiki/Thiourea . 부가-제거라는 순서는 그 자료에 없고, 염기에서 제거-부가로 간다는 논문 제목도 있다: 확인할_것 34)",
          also="양성자 이동 단계들을 묶어 세 단계로 그린 그림", steps=[
         step("중성 thiourea 의 황이 공격", "SN2",
              [mol("[CH3:11][CH2:12][CH2:13][CH2:14][Br:15]", "1-bromobutane", {14: "e", 15: "lg"}, turn=(14, 15)),
@@ -219,7 +220,7 @@ mechanisms = [
         step("떨어져 나온 I⁻ 가 isopropyl 탄소를 공격", "SN2",
              [mol(f"[CH3:10][P+:1]({IPR})(OC(C)C)OC(C)C", "phosphonium 중간체", {3: "e"}),
               mol("[I-:11]", "I⁻", {11: "nu"})],
-             [mol("[CH3:10][P:1](=[O:2])(OC(C)C)OC(C)C", "isopropyl methylphosphonate"),
+             [mol("[CH3:10][P:1](=[O:2])(OC(C)C)OC(C)C", "diisopropyl methylphosphonate"),
               mol("[I:11][CH:3]([CH3:4])[CH3:5]", "isopropyl iodide")],
              [(11, 3), ((2, 3), (1, 2))], say="I⁻ 가 isopropyl 의 탄소를 뒤에서 공격하고, C–O 전자쌍은 P=O 가 된다",
              name="Arbuzov 반응",
@@ -252,7 +253,7 @@ mechanisms = [
               mol(f"[H:4][O:17][P:16](=[O:19]){BNO}", "dibenzyl phosphate", {4: "h"})],
              [(17, 4), ((3, 4), 3)], say="알코올의 산소가 인을 공격할 수 있게 된다",
              pka="인산 다이에스터 1~2 대 · 알코올 약 16. 아주 조금만 넘어가지만 생긴 alkoxide 를 P⁺ 가 곧바로 붙잡는다",
-             why="3′-OH 도 같은 일을 겪지만, 다음 단계에서 공격받는 자리가 일차인 5′ 쪽이 훨씬 빠르다"),
+             why="3′-OH 도 H⁺ 를 잃을 수 있다. 그러나 부피가 큰 P⁺ 에 붙을 때도, 마지막에 뒤에서 공격받을 때도 일차인 5′ 쪽이 훨씬 빠르다"),
         step("5′-alkoxide 가 인을 공격", "인에서의 치환",
              [mol(THY5.format(X="[CH2:2][O-:3]"), "5′-alkoxide", {3: "nu"}),
               mol(f"CCOC(=O)[N:11]([P+:10]{PH3})[N:12]([H:18])C(=O)OCC", "H 를 받은 중간체", {10: "e", 11: "lg"})],
@@ -303,7 +304,7 @@ mechanisms = [
               new("[O:21]=[N:22][O-:23]", "NO₂⁻", {23: "nu"})],
              [mol("[CH3:11][C:12]([CH3:13])([CH3:14])[O:23][N:22]=[O:21]", "tert-butyl nitrite (60%)")],
              [(23, 12)], say="음전하가 퍼져 있는 산소 쪽이 양이온을 붙잡는다",
-             why="막힌 자리에서는 나이트로 화합물이 아예 나오지 않는다. 같은 친핵체인데 기질이 생성물을 바꾼다")]),
+             why="막힌 자리라 236쪽 반응식에는 nitrite 만 적혀 있다. 같은 친핵체인데 기질이 생성물을 바꾼다")]),
 ]
 
 left_out = [
