@@ -277,8 +277,9 @@ def build(t, root, folder, ids_path, principle=""):
             f.unlink()
     index = json.loads((decks / "index.json").read_text(encoding="utf-8"))
     mine = f"drugsynth/{t['id']}-"
-    at = next((i for i, p in enumerate(index["decks"]) if p.startswith(mine)), len(index["decks"]))
     rest = [p for p in index["decks"] if not p.startswith(mine)]
+    synth = [i for i, p in enumerate(rest) if p.startswith("drugsynth/")]     # 앱 목록은 만든 순서가 아니라 테마 번호 순서
+    at = next((i for i in synth if rest[i] > mine), synth[-1] + 1 if synth else len(rest))
     index["decks"] = rest[:at] + made + rest[at:]
     dump(decks / "index.json", index, 2)
     return made
