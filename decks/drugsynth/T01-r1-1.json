@@ -1,0 +1,268 @@
+{
+ "deckId": "drugsynth-T01-r1-1",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T01 치환의 요인: 기질·이탈기·용매·친핵체 · 1회전 각인 1",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 변환] 주로 생기는 것은?\n[[rxn:CC(=O)Cl>>?|NaOCH₃]]",
+   "choices": [
+    "[[smi:CC(=O)O]]",
+    "[[smi:CC(Cl)(OC)OC]]",
+    "[[smi:COCC(=O)Cl]]",
+    "[[smi:CC(=O)OC]]",
+    "[[smi:CC(=O)C]]"
+   ],
+   "answer": "[[smi:CC(=O)OC]]",
+   "explanation": "CH₃O⁻가 C=O의 탄소에 붙고 Cl⁻가 떠난다. C=O는 되살아나고 Cl 자리만 바뀐다\n· [[smi:CC(=O)C]] → CH₃O⁻의 산소가 아니라 탄소가 붙는다고 봄\n· [[smi:COCC(=O)Cl]] → C=O 옆의 CH₃가 공격받는다고 봄\n· [[smi:CC(Cl)(OC)OC]] → C=O가 되살아나지 않는다고 봄\n· [[smi:CC(=O)O]] → CH₃O⁻를 HO⁻로 잘못 읽음\n핵심: 카보닐 탄소의 치환은 친핵체가 먼저 붙고 이탈기가 나중에 떠난다\n(교재 207쪽. 기질과 시약은 교재에 없음)"
+  },
+  {
+   "id": 2,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 변환] Acetyl chloride와 CH₃O⁻의 반응에서 거치는 중간체는?",
+   "choices": [
+    "[[smi:C[C+]=O]]",
+    "[[smi:CC(O)(Cl)Cl]]",
+    "[[smi:CC([O-])(Cl)OC]]",
+    "[[smi:C=C([O-])Cl]]",
+    "[[smi:CC([O-])(OC)OC]]"
+   ],
+   "answer": "[[smi:CC([O-])(Cl)OC]]",
+   "explanation": "친핵체와 이탈기가 한 탄소에 함께 붙은 사면체 중간체다. O⁻의 전자쌍이 내려오면서 Cl⁻를 밀어낸다\n· [[smi:C[C+]=O]] → Cl⁻가 먼저 떠난다고 봄\n· [[smi:CC([O-])(OC)OC]] → Cl⁻가 떠난 뒤의 에스터가 한 번 더 공격받은 것과 혼동함\n· [[smi:C=C([O-])Cl]] → CH₃O⁻가 염기로 H⁺를 떼는 것으로 봄\n· [[smi:CC(O)(Cl)Cl]] → 떠난 Cl⁻가 다시 붙는다고 봄\n핵심: 카보닐 탄소의 치환은 친핵체가 먼저 붙고 이탈기가 나중에 떠난다\n(교재 207쪽. 기질과 시약은 교재에 없음)"
+  },
+  {
+   "id": 3,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 변환] t-Butyl bromide가 물속에서 SN1로 치환된 생성물은?",
+   "choices": [
+    "[[smi:CC(C)C]]",
+    "[[smi:CC(C)(C)O]]",
+    "[[smi:CC(C)(C)OC(C)(C)C]]",
+    "[[smi:CC(C)CO]]",
+    "[[smi:C=C(C)C]]"
+   ],
+   "answer": "[[smi:CC(C)(C)O]]",
+   "explanation": "Br⁻가 떠나 생긴 삼차 양이온에 물이 붙고, H⁺를 잃어 알코올이 된다\n· [[smi:C=C(C)C]] → 곁반응인 E1 제거의 생성물이다. 치환이 아니다\n· [[smi:CC(C)CO]] → 물이 이웃 탄소에 붙는다고 봄\n· [[smi:CC(C)C]] → 양이온이 H⁻를 받는다고 봄\n· [[smi:CC(C)(C)OC(C)(C)C]] → 물 한 분자에 알킬기가 둘 붙는다고 봄\n핵심: SN1은 생기는 탄소 양이온이 안정할수록 빠르다\n(교재 208쪽)"
+  },
+  {
+   "id": 4,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 변환] t-Butyl bromide가 물속에서 SN1로 반응할 때, Br⁻가 떠난 직후의 중간체는?",
+   "choices": [
+    "[[smi:C[C](C)C]]",
+    "[[smi:CC(C)(C)[OH2+]]]",
+    "[[smi:C[C-](C)C]]",
+    "[[smi:CC(C)[CH2+]]]",
+    "[[smi:C[C+](C)C]]"
+   ],
+   "answer": "[[smi:C[C+](C)C]]",
+   "explanation": "Br이 결합 전자 둘을 모두 가지고 떠나 탄소에 빈 궤도와 +전하가 남는다\n· [[smi:CC(C)(C)[OH2+]]] → 물이 붙은 다음의 중간체와 혼동함\n· [[smi:CC(C)[CH2+]]] → 양전하가 이웃의 일차 탄소에 있다고 봄\n· [[smi:C[C](C)C]] → 결합 전자를 하나씩 나누어 갖는다고 봄\n· [[smi:C[C-](C)C]] → 결합 전자가 탄소에 남는다고 봄\n핵심: SN1은 생기는 탄소 양이온이 안정할수록 빠르다\n(교재 208쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 5,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 변환] 아주 느리게 일어나는 SN2의 생성물은?\n[[rxn:CC(C)(C)CBr>>?|Cl⁻]]",
+   "choices": [
+    "[[smi:CC(C)(C)C]]",
+    "[[smi:CCC(C)(C)Cl]]",
+    "[[smi:CC(C)(C)CCl]]",
+    "[[smi:CC(C)(C)Cl]]",
+    "[[smi:CC(C)(CCl)CBr]]"
+   ],
+   "answer": "[[smi:CC(C)(C)CCl]]",
+   "explanation": "SN2에는 양이온이 없어 탄소 골격이 그대로다. 메틸 셋이 뒤쪽을 막아 느릴 뿐이다\n· [[smi:CCC(C)(C)Cl]] → 양이온을 거쳐 메틸기가 옮겨 간다고 봄\n· [[smi:CC(C)(C)Cl]] → 탄소 하나가 떨어져 나간다고 봄\n· [[smi:CC(C)(C)C]] → Br이 H로 바뀐다고 봄\n· [[smi:CC(C)(CCl)CBr]] → Br은 두고 메틸기의 H가 Cl로 바뀐다고 봄\n핵심: 네오펜틸 브로민화물은 일차이지만 SN2가 이차보다 느리다\n(교재 208쪽)"
+  },
+  {
+   "id": 6,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 변환] 주로 생기는 것은?\n[[rxn:CCCCBr>>?|NaN₃|DMF]]",
+   "choices": [
+    "[[smi:CCC(C)N=[N+]=[N-]]]",
+    "[[smi:CCCCN]]",
+    "[[smi:C=CCC]]",
+    "[[smi:CCCCN(C)C=O]]",
+    "[[smi:CCCCN=[N+]=[N-]]]"
+   ],
+   "answer": "[[smi:CCCCN=[N+]=[N-]]]",
+   "explanation": "N₃⁻는 세고 염기성은 약한 친핵체다. 일차 탄소라 뒤쪽이 비어 있어 SN2로 바뀐다\n· [[smi:CCC(C)N=[N+]=[N-]]] → 양이온을 거쳐 자리가 옮겨 간다고 봄\n· [[smi:C=CCC]] → 치환 대신 제거가 일어난다고 봄\n· [[smi:CCCCN]] → 환원까지 일어나 아민이 된다고 봄\n· [[smi:CCCCN(C)C=O]] → 용매인 DMF의 질소가 붙는다고 봄\n핵심: SN2는 친핵체가 붙으면서 이탈기가 떠나는 한 단계 반응이다\n(교재에 없음)"
+  },
+  {
+   "id": 7,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 변환] DMF 속에서 NaN₃와 SN2로 반응해 이 물질이 되는 출발물은?\n[[smi:CC(C)CN=[N+]=[N-]]]",
+   "choices": [
+    "[[smi:CC(C)CO]]",
+    "[[smi:CC(C)(C)Br]]",
+    "[[smi:CC(C)CBr]]",
+    "[[smi:CCC(C)Br]]",
+    "[[smi:CC(C)CCBr]]"
+   ],
+   "answer": "[[smi:CC(C)CBr]]",
+   "explanation": "SN2는 골격을 바꾸지 않는다. N₃가 붙은 탄소에 Br이 있던 것을 찾으면 된다\n· [[smi:CC(C)(C)Br]] → 삼차 탄소가 공격받고 자리가 옮겨 간다고 봄\n· [[smi:CCC(C)Br]] → 가지의 자리를 잘못 셈\n· [[smi:CC(C)CCBr]] → 탄소 수를 하나 더 셈\n· [[smi:CC(C)CO]] → HO⁻가 이탈기로 잘 떠난다고 봄\n핵심: SN2는 친핵체가 붙으면서 이탈기가 떠나는 한 단계 반응이다\n(교재에 없음)"
+  },
+  {
+   "id": 8,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 변환] 주로 생기는 것은?\n[[rxn:CCCCCCCCBr>>?|NaCN (수용액)|상이동 촉매]]",
+   "choices": [
+    "[[smi:CCCCCCCCO]]",
+    "[[smi:C=CCCCCCC]]",
+    "[[smi:CCCCCCCCC(=O)O]]",
+    "[[smi:CCCCCCCC#N]]",
+    "[[smi:CCCCCCCCC#N]]"
+   ],
+   "answer": "[[smi:CCCCCCCCC#N]]",
+   "explanation": "촉매의 큰 양이온이 CN⁻를 유기층으로 데려오고, CN⁻의 탄소가 일차 탄소를 공격한다. 사슬이 탄소 하나만큼 길어진다\n· [[smi:CCCCCCCCO]] → 수층의 물이 친핵체로 들어간다고 봄\n· [[smi:CCCCCCCC#N]] → CN의 탄소를 세지 않아 사슬이 짧아짐\n· [[smi:C=CCCCCCC]] → CN⁻가 염기로만 일한다고 봄\n· [[smi:CCCCCCCCC(=O)O]] → 생긴 nitrile이 바로 가수분해된다고 봄\n핵심: 상이동 촉매의 양이온은 음이온을 수층에서 유기층으로 옮긴다\n(교재 210쪽. 기질과 시약은 교재에 없음)"
+  },
+  {
+   "id": 9,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 시약] 18-Crown-6의 구조는?",
+   "choices": [
+    "[[smi:C1COCCOCCOCCOCCOCCO1]]",
+    "[[smi:C1COCCOCCOCCO1]]",
+    "[[smi:C1COCCOCCOCCOCCO1]]",
+    "[[smi:C1CSCCSCCSCCSCCSCCS1]]",
+    "[[smi:C1CCC2OCCOCCOC3CCCCC3OCCOCCOC2C1]]"
+   ],
+   "answer": "[[smi:C1COCCOCCOCCOCCOCCO1]]",
+   "explanation": "앞의 18은 고리 원자 수, 뒤의 6은 산소 수다. 탄소 12개와 산소 6개로 된 고리다\n· [[smi:C1COCCOCCOCCOCCO1]] → 산소가 5개인 15-crown-5와 혼동함\n· [[smi:C1COCCOCCOCCO1]] → 산소가 4개인 12-crown-4와 혼동함\n· [[smi:C1CSCCSCCSCCSCCSCCS1]] → 산소 대신 황이 든 고리와 혼동함\n· [[smi:C1CCC2OCCOCCOC3CCCCC3OCCOCCOC2C1]] → dicyclohexano-18-crown-6과 혼동함\n핵심: 크라운 에터는 고리의 산소로 금속 양이온을 붙잡는다\n(교재 210쪽)"
+  },
+  {
+   "id": 10,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 시약] 이 용매의 이름은?\n[[smi:CN(C)P(=O)(N(C)C)N(C)C]]",
+   "choices": [
+    "dimethyl sulfoxide (DMSO)",
+    "N-methylpyrrolidinone (NMP)",
+    "N,N-dimethylacetamide (DMAc)",
+    "hexamethylphosphoramide (HMPA)",
+    "triphenylphosphine oxide"
+   ],
+   "answer": "hexamethylphosphoramide (HMPA)",
+   "explanation": "P=O에 N(CH₃)₂가 셋 붙어 메틸기가 6개다. 이름의 hexamethyl이 이 6개를 가리킨다\n· N,N-dimethylacetamide (DMAc) → P=O를 C=O로 잘못 봄\n· N-methylpyrrolidinone (NMP) → 고리 아마이드와 혼동함\n· triphenylphosphine oxide → P=O가 있는 다른 화합물과 혼동함\n· dimethyl sulfoxide (DMSO) → P=O를 S=O로 잘못 봄\n핵심: DMF와 DMSO는 양이온을 골라 둘러싸 음이온의 친핵성을 높인다\n(교재 209쪽)"
+  },
+  {
+   "id": 11,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 시약] 극성 비양성자성 용매 N-methylpyrrolidinone의 구조는?",
+   "choices": [
+    "[[smi:CN(C)C(C)=O]]",
+    "[[smi:CN1CCCC1=O]]",
+    "[[smi:O=C1CCCN1]]",
+    "[[smi:CN1C(=O)CCC1=O]]",
+    "[[smi:CN1CCCC1]]"
+   ],
+   "answer": "[[smi:CN1CCCC1=O]]",
+   "explanation": "질소를 품은 오각 고리에 C=O가 하나 있고 질소에 메틸기가 있다. N–H가 없어 비양성자성이다\n· [[smi:O=C1CCCN1]] → 질소에 메틸기가 없고 N–H가 있는 pyrrolidinone이다\n· [[smi:CN1CCCC1]] → C=O가 없는 아민과 혼동함\n· [[smi:CN1C(=O)CCC1=O]] → C=O가 둘인 N-methylsuccinimide와 혼동함\n· [[smi:CN(C)C(C)=O]] → 고리가 아닌 N,N-dimethylacetamide와 혼동함\n핵심: DMF와 DMSO는 양이온을 골라 둘러싸 음이온의 친핵성을 높인다\n(교재 209쪽)"
+  },
+  {
+   "id": 12,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 시약] 전하가 없어도 고립전자쌍으로 탄소를 공격할 수 있는 것은?",
+   "choices": [
+    "[[smi:C[N+](C)(C)C]]",
+    "[[smi:C[n+]1ccccc1]]",
+    "[[smi:c1ccncc1]]",
+    "[[smi:c1ccccc1]]",
+    "[[smi:c1cc[nH+]cc1]]"
+   ],
+   "answer": "[[smi:c1ccncc1]]",
+   "explanation": "pyridine이다. 질소의 고립전자쌍이 탄소로 들어간다. n은 3.60으로 Cl⁻(3.04)보다 크다\n· [[smi:c1cc[nH+]cc1]] → 질소의 고립전자쌍을 이미 H⁺에 썼다\n· [[smi:C[n+]1ccccc1]] → 질소의 고립전자쌍을 이미 메틸기에 썼다\n· [[smi:c1ccccc1]] → π 전자는 있지만 고립전자쌍이 없다\n· [[smi:C[N+](C)(C)C]] → 질소의 결합이 넷이라 고립전자쌍이 없다\n(교재 210쪽)"
+  },
+  {
+   "id": 13,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 시약] KF를 쓰는 SN2 반응에 18-crown-6을 넣었을 때 이 시약이 하는 일은?",
+   "choices": [
+    "물을 고리 안에 붙잡아 용액을 말린다",
+    "K⁺를 고리 안에 붙잡아 F⁻를 풀어 준다",
+    "산소로 탄소를 먼저 공격해 중간체가 된다",
+    "이탈기를 붙잡아 탄소에서 먼저 떼어 낸다",
+    "F⁻를 고리 안에 붙잡아 유기층에 녹인다"
+   ],
+   "answer": "K⁺를 고리 안에 붙잡아 F⁻를 풀어 준다",
+   "explanation": "고리 산소의 고립전자쌍이 양이온을 끌어당긴다. F⁻는 K⁺에 덜 묶여 친핵성이 커진다\n· F⁻를 고리 안에 붙잡아 유기층에 녹인다 → 붙잡히는 이온을 거꾸로 봄\n· 이탈기를 붙잡아 탄소에서 먼저 떼어 낸다 → Lewis 산이 하는 일과 혼동함\n· 산소로 탄소를 먼저 공격해 중간체가 된다 → 친핵체로 반응한다고 봄\n· 물을 고리 안에 붙잡아 용액을 말린다 → 건조제로 봄\n핵심: 크라운 에터는 고리의 산소로 금속 양이온을 붙잡는다\n(교재 210쪽. KF는 교재에 없음)"
+  },
+  {
+   "id": 14,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 시약] 상이동 촉매로 쓰기에 알맞은 것은?",
+   "choices": [
+    "[[smi:[NH4+].[Br-]]]",
+    "[[smi:CCCCN(CCCC)CCCC]]",
+    "[[smi:CCCC[N+](CCCC)(CCCC)CCCC.[Br-]]]",
+    "[[smi:[Na+].[Br-]]]",
+    "[[smi:CCCCCCS(=O)(=O)[O-].[Na+]]]"
+   ],
+   "answer": "[[smi:CCCC[N+](CCCC)(CCCC)CCCC.[Br-]]]",
+   "explanation": "탄화수소기가 큰 4차 암모늄이라 유기층에 녹고, +전하가 있어 음이온을 데려간다\n· [[smi:[NH4+].[Br-]]] → 양이온이기만 하면 된다고 봄. 탄화수소기가 없어 유기층에 안 녹는다\n· [[smi:CCCCN(CCCC)CCCC]] → 전하가 없어 음이온을 데려갈 수 없다\n· [[smi:CCCCCCS(=O)(=O)[O-].[Na+]]] → 탄화수소기가 음이온 쪽에 있다\n· [[smi:[Na+].[Br-]]] → 금속 양이온은 수층에 남는다\n핵심: 상이동 촉매의 양이온은 음이온을 수층에서 유기층으로 옮긴다\n(교재 210쪽)"
+  },
+  {
+   "id": 15,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 시약] 상이동 촉매의 양이온에 탄화수소기가 충분히 커야 하는 까닭은?",
+   "choices": [
+    "금속 양이온을 안쪽에 감싸야 해서",
+    "수층에만 머물며 음이온을 잡아 두어야 해서",
+    "음이온의 공격을 입체적으로 막아야 해서",
+    "음이온과 함께 유기층에 녹아야 해서",
+    "알킬기가 기질 대신 치환되어야 해서"
+   ],
+   "answer": "음이온과 함께 유기층에 녹아야 해서",
+   "explanation": "탄화수소기가 크면 지용성이 커져 유기층으로 들어간다. 전하를 맞추려고 음이온이 따라온다\n· 음이온의 공격을 입체적으로 막아야 해서 → 입체 장애가 목적이라고 봄\n· 수층에만 머물며 음이온을 잡아 두어야 해서 → 옮겨 가는 방향을 거꾸로 봄\n· 알킬기가 기질 대신 치환되어야 해서 → 촉매를 알킬화제로 봄\n· 금속 양이온을 안쪽에 감싸야 해서 → 크라운 에터가 하는 일과 혼동함\n핵심: 상이동 촉매의 양이온은 음이온을 수층에서 유기층으로 옮긴다\n(교재 210쪽)"
+  },
+  {
+   "id": 16,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 시약] Methyl triflate가 SN2로 반응할 때 떠나는 이온은?",
+   "choices": [
+    "[[smi:[O-]S(=O)C(F)(F)F]]",
+    "[[smi:[O-]S(C)(=O)=O]]",
+    "[[smi:[O-]C(=O)C(F)(F)F]]",
+    "[[smi:[F-]]]",
+    "[[smi:[O-]S(=O)(=O)C(F)(F)F]]"
+   ],
+   "answer": "[[smi:[O-]S(=O)(=O)C(F)(F)F]]",
+   "explanation": "CH₃와 산소 사이의 결합이 끊겨 triflate가 통째로 떠난다. 음전하는 산소 셋이 나눈다\n· [[smi:[O-]C(=O)C(F)(F)F]] → trifluoroacetate와 혼동함\n· [[smi:[O-]S(C)(=O)=O]] → 불소가 없는 mesylate와 혼동함\n· [[smi:[O-]S(=O)C(F)(F)F]] → S–O 결합이 끊긴다고 봄\n· [[smi:[F-]]] → C–F 결합이 끊긴다고 봄\n핵심: 좋은 이탈기는 떠난 뒤 음전하를 안정하게 떠안는 조각이다\n(교재 209쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 17,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 시약] 이탈기가 p-nitrobenzoate인 에틸 화합물은?",
+   "choices": [
+    "[[smi:CCOS(=O)(=O)c1ccc([N+](=O)[O-])cc1]]",
+    "[[smi:CCOc1ccc([N+](=O)[O-])cc1]]",
+    "[[smi:CCOC(=O)c1ccc([N+](=O)[O-])cc1]]",
+    "[[smi:CCOC(=O)c1ccc(C)cc1]]",
+    "[[smi:CCC(=O)c1ccc([N+](=O)[O-])cc1]]"
+   ],
+   "answer": "[[smi:CCOC(=O)c1ccc([N+](=O)[O-])cc1]]",
+   "explanation": "카복실산 에스터다. 떠나는 이온은 카복실산 음이온이고 표 4.1에서 가장 느리다\n· [[smi:CCOc1ccc([N+](=O)[O-])cc1]] → C=O가 없는 p-nitrophenoxide와 혼동함\n· [[smi:CCOS(=O)(=O)c1ccc([N+](=O)[O-])cc1]] → 설폰산 에스터인 nosylate와 혼동함\n· [[smi:CCOC(=O)c1ccc(C)cc1]] → 나이트로기를 메틸기로 잘못 봄\n· [[smi:CCC(=O)c1ccc([N+](=O)[O-])cc1]] → 산소 없이 탄소에 붙은 케톤과 혼동함\n핵심: 좋은 이탈기는 떠난 뒤 음전하를 안정하게 떠안는 조각이다\n(교재 209쪽)"
+  },
+  {
+   "id": 18,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 시약] 음이온을 수소 결합으로 둘러싸는 용매는?",
+   "choices": [
+    "[[smi:CCO]]",
+    "[[smi:CN(C)C=O]]",
+    "[[smi:CS(C)=O]]",
+    "[[smi:CC#N]]",
+    "[[smi:CC(C)=O]]"
+   ],
+   "answer": "[[smi:CCO]]",
+   "explanation": "δ+인 수소를 내줄 O–H가 있는 것은 ethanol뿐이다. 양성자성 용매라고 부른다\n· [[smi:CS(C)=O]] → 산소가 있으면 모두 수소를 내준다고 봄\n· [[smi:CN(C)C=O]] → C–H의 수소도 같은 수소 결합을 한다고 봄\n· [[smi:CC#N]] → 극성이면 모두 음이온을 둘러싼다고 봄\n· [[smi:CC(C)=O]] → C=O가 음이온을 끌어당긴다고 봄\n핵심: 알코올 용매는 음이온을 강하게 둘러싸 친핵성을 낮춘다\n(교재 209쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 19,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 시약] 교재가 독성을 따로 주의하라고 적은 극성 비양성자성 용매는?",
+   "choices": [
+    "DMSO",
+    "N-methylpyrrolidinone",
+    "DMF",
+    "acetonitrile",
+    "HMPA"
+   ],
+   "answer": "HMPA",
+   "explanation": "교재는 분리와 정제가 어렵다는 단점에 더해 HMPA는 독성이 있다고 적는다. 다른 용매가 안전하다는 뜻은 아니다\n· DMSO → 끓는점이 높은 단점과 독성을 혼동함\n· DMF → 가장 흔히 쓰는 용매와 혼동함\n· N-methylpyrrolidinone → 이름이 나온 다른 용매와 혼동함\n· acetonitrile → 염을 잘 못 녹이는 용매와 혼동함\n(교재 209쪽)"
+  },
+  {
+   "id": 20,
+   "question": "[치환의 요인: 기질·이탈기·용매·친핵체 · 시약] 표 4.2에서 이 음이온의 친핵성은 산소 음이온 가운데 가장 작다. 까닭은?\n[[smi:[O-]c1c([N+](=O)[O-])cc([N+](=O)[O-])cc1[N+](=O)[O-]]]",
+   "choices": [
+    "산소에 고립전자쌍이 남아 있지 않다",
+    "음전하가 고리와 나이트로기로 퍼져 있다",
+    "음전하가 산소 하나에만 모여 있다",
+    "나이트로기가 산소에 전자를 밀어 준다",
+    "짝산인 페놀이 아주 약한 산이다"
+   ],
+   "answer": "음전하가 고리와 나이트로기로 퍼져 있다",
+   "explanation": "2,4,6-trinitrophenoxide다. 전자쌍이 안정할수록 탄소에 내주려 하지 않는다. n은 1.90이고 CH₃COO⁻는 2.72, HO⁻는 4.20이다\n· 음전하가 산소 하나에만 모여 있다 → 전하가 모일수록 약하다고 봄\n· 나이트로기가 산소에 전자를 밀어 준다 → 나이트로기의 효과를 거꾸로 봄\n· 짝산인 페놀이 아주 약한 산이다 → picric acid가 센 편의 산이라는 것을 놓침\n· 산소에 고립전자쌍이 남아 있지 않다 → 음전하가 곧 고립전자쌍이라는 것을 놓침\n(교재 210쪽. 까닭은 교재에 없음)"
+  }
+ ]
+}

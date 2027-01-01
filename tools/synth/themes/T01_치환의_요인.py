@@ -331,7 +331,7 @@ facts = [
     # ── ② 시약 ──
     fact("b01", "②", "18-Crown-6의 구조는?", S("C1COCCOCCOCCOCCOCCO1"), pics(
         ("C1COCCOCCOCCOCCO1", "산소가 5개인 15-crown-5와 혼동함"), ("C1COCCOCCOCCO1", "산소가 4개인 12-crown-4와 혼동함"),
-        ("C1CNCCNCCNCCNCCNCCN1", "산소 대신 질소가 든 고리와 혼동함"), ("C1CCC2OCCOCCOC3CCCCC3OCCOCCOC2C1", "dicyclohexano-18-crown-6과 혼동함")),
+        ("C1CSCCSCCSCCSCCSCCS1", "산소 대신 황이 든 고리와 혼동함"), ("C1CCC2OCCOCCOC3CCCCC3OCCOCCOC2C1", "dicyclohexano-18-crown-6과 혼동함")),
         "앞의 18은 고리 원자 수, 뒤의 6은 산소 수다. 탄소 12개와 산소 6개로 된 고리다", "210", "", "c9"),
     fact("b02", "②", f"이 용매의 이름은?\n{S('CN(C)P(=O)(N(C)C)N(C)C')}", "hexamethylphosphoramide (HMPA)", [
         ("N,N-dimethylacetamide (DMAc)", "P=O를 C=O로 잘못 봄"), ("N-methylpyrrolidinone (NMP)", "고리 아마이드와 혼동함"),
@@ -351,7 +351,7 @@ facts = [
         "고리 산소의 고립전자쌍이 양이온을 끌어당긴다. F⁻는 K⁺에 덜 묶여 친핵성이 커진다", "교재 210쪽. KF는 교재에 없음", "", "c9"),
     fact("b06", "②", "상이동 촉매로 쓰기에 알맞은 것은?", S("CCCC[N+](CCCC)(CCCC)CCCC.[Br-]"), pics(
         ("[NH4+].[Br-]", "양이온이기만 하면 된다고 봄. 탄화수소기가 없어 유기층에 안 녹는다"), ("CCCCN(CCCC)CCCC", "전하가 없어 음이온을 데려갈 수 없다"),
-        ("CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+]", "탄화수소기가 음이온 쪽에 있다"), ("[Na+].[Br-]", "금속 양이온은 수층에 남는다")),
+        ("CCCCCCS(=O)(=O)[O-].[Na+]", "탄화수소기가 음이온 쪽에 있다"), ("[Na+].[Br-]", "금속 양이온은 수층에 남는다")),
         "탄화수소기가 큰 4차 암모늄이라 유기층에 녹고, +전하가 있어 음이온을 데려간다", "210", "", "c10"),
     fact("b07", "②", "상이동 촉매의 양이온에 탄화수소기가 충분히 커야 하는 까닭은?", "음이온과 함께 유기층에 녹아야 해서", [
         ("음이온의 공격을 입체적으로 막아야 해서", "입체 장애가 목적이라고 봄"), ("수층에만 머물며 음이온을 잡아 두어야 해서", "옮겨 가는 방향을 거꾸로 봄"),

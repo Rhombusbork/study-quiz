@@ -3,7 +3,7 @@
 
 ~/study/.tools/venv/bin/python tools/synth/appcheck.py T02 [--out 폴더]   → 덱마다 모아 보기 그림, 틀리면 종료 코드 1
 - 구조식 오류·그림 없음, 화면 밖으로 넘침
-- 글자가 너무 작은 구조(축소율 MIN 아래)
+- 글자가 너무 작은 구조(축소율 MIN 아래), 그림 가장자리에서 잘린 글자
 - 그려진 쐐기를 좌표에서 다시 읽은 배열 = SMILES의 배열 (데이터가 맞아도 그리기 라이브러리가 틀릴 수 있다)
 - 고리 다리(bicyclic) 입체: 평면 그림으로는 endo/exo를 읽을 수 없으니 글로 묻는다
 """
@@ -28,7 +28,9 @@ window.graphs=list=>list.map(s=>{const L=window.SmilesDrawer,w=new L.SvgDrawer({
 window.done=1</script>'''
 LOOK = '''()=>({sw:document.documentElement.scrollWidth,
  bad:document.body.innerText.match(/\\[(구조식 오류|그림 없음)[^\\]]*/g)||[],
- small:[...document.querySelectorAll(".Q > :not(.E) .structure:not(.reaction) svg")].map(e=>[+e.closest(".Q").dataset.id,e.getBoundingClientRect().width/e.viewBox.baseVal.width])})'''
+ small:[...document.querySelectorAll(".Q > :not(.E) .structure:not(.reaction) svg")].map(e=>[+e.closest(".Q").dataset.id,e.getBoundingClientRect().width/e.viewBox.baseVal.width]),
+ cut:[...document.querySelectorAll(".Q .structure svg :is(text,tspan)")].filter(e=>{if(e.children.length)return 0;const t=e.getBoundingClientRect(),s=e.ownerSVGElement.getBoundingClientRect(),h=t.height*.17;
+  return t.width&&(t.left<s.left-2||t.right>s.right+2||t.top+h<s.top-1||t.bottom-h>s.bottom+1)}).map(e=>[+e.closest(".Q").dataset.id,e.textContent])})'''
 
 
 def drawn(smi, g):
@@ -112,6 +114,7 @@ def main():
             info = g.evaluate(LOOK)
             errs += [f"{deck}: {x}" for x in info["bad"]] + ([f"{deck}: 화면 너비를 넘침 {info['sw']}px"] if info["sw"] > W else [])
             errs += sorted({f"{deck} {i}번: 구조 글자가 너무 작다 (축소율 {s:.2f})" for i, s in info["small"] if s < MIN})
+            errs += sorted({f"{deck} {i}번: 그림 가장자리에서 글자가 잘린다 ({x})" for i, x in info["cut"]})
             where = {}
             for q in json.loads((ROOT / f"decks/drugsynth/{deck}.json").read_text(encoding="utf-8"))["questions"]:
                 for kind, v in TAG.findall("\n".join([q["question"], *q.get("choices", []), q["explanation"]])):
