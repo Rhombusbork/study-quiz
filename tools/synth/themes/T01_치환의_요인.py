@@ -1,7 +1,7 @@
 """T1 치환의 요인: 기질의 입체·이탈기·용매·친핵성 (4.1, 책 207-211쪽).
 반응 그림은 207쪽 1장뿐이고 나머지 내용은 표와 본문이다. 표는 BOOK 에 옮겨 적었다(원본 스캔과 한 칸씩 대조).
 상대 속도와 pKa 는 BOOK·note 에만 적는다. quiz=False 인 줄의 숫자는 문항에 쓰지 않는다."""
-from schema import rxn
+from schema import mol, rxn
 
 reactions = [
     # ── 두 가지 치환 (207쪽 그림은 Nu⁻·X⁻ 일반식) ──
@@ -95,7 +95,26 @@ BOOK = {
         ], warn=""),
 }
 
-mechanisms, concepts, facts, cells, nodes, compare, cards = [], [], [], [], {}, [], {}
+mechanisms, concepts, facts, cells, nodes, compare = [], [], [], [], {}, []
+
+# 자동 배치는 사슬이 엇갈려 탄소가 하나 더 있는 것처럼 보인다 → 두 N 사이에 다리 셋을 나란히 놓는다
+CRYPTAND = "[N:1]1([CH2:21][CH2:22][O:23][CH2:24][CH2:25][O:26][CH2:27][CH2:28][N:2]2[CH2:11][CH2:12][O:13][CH2:14][CH2:15][O:16][CH2:17][CH2:18]1)[CH2:31][CH2:32][O:33][CH2:34][CH2:35][O:36][CH2:37][CH2:38]2"
+CRYPT_XY = {1: (-4.5, -0.56), 2: (4.5, 0.56), 11: (3.5, -0.56), 12: (2.5, 0.56), 13: (1.5, -0.56), 14: (0.5, 0.56), 15: (-0.5, -0.56), 16: (-1.5, 0.56), 17: (-2.5, -0.56), 18: (-3.5, 0.56), 21: (-4.32, 0.93), 22: (-3.66, 2.28), 23: (-2.6, 3.34), 24: (-1.25, 4.0), 25: (0.24, 4.18), 26: (1.7, 3.87), 27: (2.99, 3.1), 28: (3.96, 1.96), 31: (-3.96, -1.96), 32: (-2.99, -3.1), 33: (-1.7, -3.87), 34: (-0.24, -4.18), 35: (1.25, -4.0), 36: (2.6, -3.34), 37: (3.66, -2.28), 38: (4.32, -0.93)}
+
+cards = {
+    "이탈기": ("이탈기가 떠난 뒤: 초록은 전자쌍을 떠안은 원자", [
+        mol("[I-:1]", "I⁻", {1: "lg"}), mol("[Br-:1]", "Br⁻", {1: "lg"}), mol("[Cl-:1]", "Cl⁻", {1: "lg"}),
+        mol("[O-:1]C(=O)c1ccc([N+](=O)[O-])cc1", "p-nitrobenzoate", {1: "lg"}),
+        mol("[O-:1]S(=O)(=O)C(F)(F)F", "triflate", {1: "lg"}), mol("[O-:1]S(=O)(=O)C", "mesylate", {1: "lg"}),
+        mol("[O-:1]S(=O)(=O)c1ccc(C)cc1", "tosylate", {1: "lg"}),
+        mol("[O-:1]S(=O)(=O)c1ccc([N+](=O)[O-])cc1", "nosylate", {1: "lg"})]),
+    "용매": ("극성 비양성자성 용매: O–H, N–H가 없다", [
+        mol("CN(C)C=O", "DMF"), mol("CS(C)=O", "DMSO"), mol("CN(C)P(=O)(N(C)C)N(C)C", "HMPA"),
+        mol("CN1CCCC1=O", "N-methylpyrrolidinone")]),
+    "첨가제": ("양이온을 붙잡거나 짝을 바꾸는 첨가제", [
+        mol("C1COCCOCCOCCOCCOCCO1", "18-crown-6"), mol("C1CCC2OCCOCCOC3CCCCC3OCCOCCOC2C1", "dicyclohexano-18-crown-6"),
+        mol(CRYPTAND, "[2.2.2]cryptand", turn=CRYPT_XY), mol("CCCC[N+](CCCC)(CCCC)CCCC", "tetrabutylammonium")]),
+}
 
 THEME = dict(id="T01", name="치환의 요인: 기질·이탈기·용매·친핵체", section="4.1", pages="207-211",
              reactions=reactions, left_out=left_out, mechanisms=mechanisms, concepts=concepts, facts=facts, cells=cells,
