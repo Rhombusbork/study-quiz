@@ -259,6 +259,8 @@ class Bundle:
                         self.err("G6", f"{at}: 지문에 정의가 없음 ({why})")
                 if "ch" not in d and re.fullmatch(N, ans[0]) and not d.get("strict"):
                     self.err("G6", f"{at}: 숫자를 쓰는 문제인데 strict 가 없음 (정답 4에 14를 써도 통과)")
+                if "ch" not in d and (same := {"σ": "s", "π": "p", "ρ": "r"}.keys() & set(ans)):
+                    self.err("G6", f"{at}: 정답이 그리스 문자 {sorted(same)} (앱은 σ에 s, π에 p, ρ에 r을 써도 맞다고 함: 한글 이름을 쓰게 물을 것)")
                 body = "\n".join([d["q"], d["a"] if "ch" in d else "", d.get("ex", "")])
                 self.blocks(at, re.findall(r"\[\[code:(.*?)\]\]", body, re.S), have)
                 if d.get("res"):
