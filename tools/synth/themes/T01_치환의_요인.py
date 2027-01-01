@@ -156,8 +156,9 @@ mechanisms = [
 
     sn1("T01-m03", "삼차 브로민화물과 물", "[CH3:1][C:2]([CH3:7])([CH3:8])[Br:3]", "t-butyl bromide",
         "[CH3:1][C+:2]([CH3:7])[CH3:8]", "t-butyl 양이온", "[CH3:1][C:2]([CH3:7])([CH3:8])[O+:4]([H:5])[H:6]",
-        "[CH3:1][C:2]([CH3:7])([CH3:8])[O:4][H:6]", "t-butyl alcohol", SN1_SRC + "단계는 일반 SN1 메커니즘이다",
-        reactions=["r03"], turn=(2, 3)),
+        "[CH3:1][C:2]([CH3:7])([CH3:8])[O:4][H:6]", "t-butyl alcohol", SN1_SRC + "단계는 일반 SN1 메커니즘이다. 곁반응 E1은 OpenStax Organic Chemistry 11.10을 따랐다",
+        reactions=["r03"], turn=(2, 3),
+        why="탄소의 빈 궤도를 전자쌍이 채운다. 물이 이웃 탄소의 H⁺를 떼면 알켄이 된다(곁반응 E1)"),
 ]
 for _id, _side, _ox, _name, _st, _why in [
     ("T01-m04", "Br이 있던 쪽의 반대쪽", R_HEX, "(R)-3-methyl-3-hexanol", "평면→(R). 처음과 견주면 배열이 뒤집혔다",
