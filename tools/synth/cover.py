@@ -20,7 +20,7 @@ def figures():
         for line in f.read_text().splitlines():
             if m := re.match(r"<!-- \S+ · 책 (\d+)쪽", line):
                 page = m[1]
-            for g in re.findall(r"\(\.\./fig/([^/)]+)\.png\)", line):
+            for g in re.findall(r"\(\.\./fig/([^/)]+)\.(?:png|jpg)\)", line):
                 out[g] = page
     return out
 
