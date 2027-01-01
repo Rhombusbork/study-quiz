@@ -1,7 +1,7 @@
 # 의약통계학 — bundle plan: textbook alignment + study set + chat-lesson material (2027-1, 중간·기말)
 
 > Approved by the user 2027-01-01: "1 2 3 한번에 한 묶음마다 하게. 합성학처럼 상세 계획 세우고 차근차근. 범위는 중간 및 기말 범위."
-> **Now: only the unit 두 군의 평균 비교 (M8, M9)** and its 📂 on the site (user 2027-01-01: "한 단원만 완료해줘"); the other bundles wait for the user.
+> **Now: M1 자료의 종류, 모집단과 표본 and M2 R 데이터 관리** (user 2027-01-01: "통계학 도 다음 두 단원 더 해주면"). Done: 두 군의 평균 비교 (M8, M9) with its 📂 on the site. The other bundles wait for the user.
 > Running rules: `~/study/system/auto/의약통계_묶음/자동진행.md` (wins where they differ). Older plan `BIOSTAT_PLAN.md` still holds for concept codes, question types A–E, wrong-option neighbours (1-4) and deck rules (1-6).
 > Study method: `~/study/system/method/의약통계.md`.
 
@@ -16,7 +16,7 @@ All three use the same facts table and the same worked data, so they cannot disa
 ## 2. Bundles (week → concept codes → textbook chapters)
 | # | Exam | Week | Bundle | Codes | Chapters |
 |---|---|---|---|---|---|
-| M1 | 중간 | 1 | 자료의 종류, 모집단과 표본 | U1C1–C3 | 1 |
+| M1 | 중간 | 1 | 자료의 종류, 모집단과 표본 | U1C1–C3 | 1 (모집단·표본·모수: 10, 42~43쪽; 선택편향: 34) |
 | M2 | 중간 | 2 | R 데이터 관리 | U2C1–C3 | 2, 3 (R itself: 교재에 없음) |
 | M3 | 중간 | 3 | 평균·산포·그림 | U3C1, C2, C4 | 4, 5, 6 |
 | M4 | 중간 | 3 | 연구설계 | U3C3 | 12–16 |
