@@ -307,7 +307,7 @@ class Bundle:
         labels = {n: re.escape(lab) for n, (lab, _) in r.get("extra", {}).items()}
         if t["stat"]:
             labels[t["stat"]] = STAT.get(t["stat"], re.escape(t["stat"]))
-        labels |= {"df": "(?:df|자유도)", "p": r"p(?:-value|-?값)?", "lo": "하한", "hi": "상한"}
+        labels |= {"df": "(?:(?<!num )(?<!denom )df|자유도)", "p": r"p(?:-value|-?값)?", "lo": "하한", "hi": "상한"}
         for sent in re.split(r"(?<=[가-힣)\d])\.\s+|\n", text):
             if WRONG.search(sent):
                 self.skipped += self.has_numbers(sent)
