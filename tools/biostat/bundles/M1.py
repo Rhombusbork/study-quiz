@@ -161,6 +161,32 @@ DATA = {
 LABELS = {"pefAll": "최대호기유속", "erAll": "응급실 방문 횟수", "inhAll": "흡입기를 올바르게 사용", "idA": "표본 1의 번호", "idB": "표본 2의 번호", "blood": "혈액형", "sev": "중증도",
           "age": "연령", "theo": "테오필린 농도", "theoLow": "정량 하한보다 낮음", "month": "추적 기간", "event": "첫 악화"}
 
+
+def _row(name, ids, key):
+    return [name, *(DATA[key][i - 1] for i in ids)]
+
+
+def _freq(head, key, order):
+    v = DATA[key]
+    return [[head, "빈도", "상대빈도"]] + [[k, v.count(k), f"{100 * v.count(k) / len(v):g}%"] for k in order]
+
+
+def _all(ids):
+    return [["번호", *ids], _row("최대호기유속", ids, "pefAll"), _row("응급실 방문 횟수", ids, "erAll"), _row("흡입기를 올바르게 사용", ids, "inhAll")]
+
+
+# 시트와 수업 재료에 {{표 이름}} 으로 들어간다. 모두 DATA 에서 계산한다.
+_end = ["첫 악화" if e else "악화 없이 종료" if m == 12 else "탈락" for e, m in zip(DATA["event"], DATA["month"])]
+TABLES = {
+    "모집단 1": _all(range(1, 11)),
+    "모집단 2": _all(range(11, 21)),
+    "표본 1": [["번호", *DATA["idA"]], ["혈액형", *DATA["blood"]], ["중증도", *DATA["sev"]], ["연령(마지막 생일)", *DATA["age"]],
+             ["테오필린 농도(mg/L)", *("< 2.0" if low else v for v, low in zip(DATA["theo"], DATA["theoLow"]))],
+             ["추적 기간(개월)", *DATA["month"]], ["추적이 끝난 까닭", *_end]],
+    "혈액형": _freq("혈액형", "blood", ["A", "B", "O", "AB"]),
+    "중증도": _freq("중증도", "sev", ["경증", "중등증", "중증"]),
+}
+
 # 기존 덱이 싣는 R 출력의 자료 (예시 자료). dm200 은 r3_b1#6 (당뇨 환자 200명의 당화혈색소 %), 덱에 나온 요약값에 맞춰 만들었다. 값과 사람 수의 짝으로 적는다.
 A1C = {5.6: 1, 5.8: 1, 5.9: 2, 6.0: 3, 6.1: 3, 6.2: 5, 6.3: 6, 6.4: 7, 6.5: 9, 6.6: 10, 6.7: 11, 6.8: 10, 6.9: 11, 7.0: 10, 7.1: 10, 7.2: 11, 7.3: 9, 7.4: 9, 7.5: 7, 7.6: 5, 7.7: 4, 7.8: 4, 7.9: 5, 8.0: 6, 8.2: 5, 8.3: 5, 8.5: 5, 8.7: 5, 8.9: 4, 9.1: 4, 9.4: 4, 9.8: 3, 10.2: 2, 10.7: 2, 11.4: 1, 12.3: 1}
 DECK_DATA = {"dm200": {"hba1c": [v for v, n in A1C.items() for _ in range(n)]}}

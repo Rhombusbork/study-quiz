@@ -10,10 +10,11 @@
   {{R t.test(a, b)}}   <묶음>.Rout 에서 그 명령 줄과 바로 뒤의 출력 (``` 안에 둔다)
   {{자료}}             DATA 를 군마다 한 줄로. {{자료 짝}} 은 대상마다 한 칸인 표. 군 이름은 LABELS = {"drug": "신약군"}
   {{자료 연습1}}       LESSON_DATA 의 연습1 을 군마다 한 줄로. {{자료 연습1 짝}} 도 됨
+  {{표 표본 1}}         <묶음>.py 의 TABLES["표본 1"] (첫 줄이 머리인 줄 목록, DATA 에서 계산해 둔 것)
   {{쪽 합동분산}}      FACTS 의 쪽수.   {{뜻 합동분산}}  FACTS 의 say
 값을 쓰는 곳은 check_bundle.py 의 <!-- 값: 이름 --> … <!-- /값 --> 로 감싼다.
 수업 재료의 절: LESSON 순서대로. '### ' 로 시작하는 메시지마다 '#### 보낼 것', '#### 정답', '#### 채점 기준' 이 차 있어야 한다.
-시트의 절: SECTIONS 순서대로. 검정이 있는 묶음은 손계산 예제에 ①–⑥, 검정 카드에 ①–⑨ 줄이 모두 있어야 한다.
+시트의 절: SECTIONS 순서대로. 손계산 예제에 ①–⑥ 이 모두 있어야 한다. 검정이 있는 묶음은 검정 카드에 ①–⑨ 줄이 있고, 검정이 없는 묶음(side 없음)은 그 절이 공식 카드나 함수 카드다.
 """
 import re, sys
 from pathlib import Path
@@ -22,6 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 KINDS = ["시트", "수업"]
 SECTIONS = ["전체 구조", "원리", "손계산 예제", "검정 카드", "R 출력 읽기", "헷갈리는 짝"]
+CARDS = ["공식 카드", "함수 카드"]      # 검정이 없는 묶음의 카드
 LESSON = ["전체 구조", "상황 비교", "예제와 문제", "왜?", "완성 문제와 혼자 풀기", "빈칸, 질문, 서술", "틀리기 쉬운 해석", "어떤 검정, 왜?"]
 
 
@@ -33,7 +35,7 @@ def target(b, kind):
     if kind == "수업":
         return b.system / f"수업재료/의약통계/{b.name}.md"
     root = b.system / "읽기/pharm_statistics"
-    return next(iter(sorted(root.glob(f"{b.name}_*"))), root / f"{b.name}_{getattr(b.m, 'NAME', '').replace(' ', '_')}") / "시트.md"
+    return next(iter(sorted(root.glob(f"{b.name}_*"))), root / f"{b.name}_{getattr(b.m, 'NAME', '').replace(',', '').replace(' ', '_')}") / "시트.md"
 
 
 def r_block(b, cmd):
@@ -72,6 +74,11 @@ def fill(b, token):
     if word == "자료":
         which = rest.removesuffix("짝").strip()
         return data_table(b, b.m.LESSON_DATA[which] if which else b.m.DATA, rest.endswith("짝"))
+    if word == "표" and rest:
+        head, *rows = b.m.TABLES[rest]
+        if any(len(x) != len(head) for x in rows):
+            raise ValueError("줄마다 칸 수가 다름")
+        return "\n".join("| " + " | ".join(map(str, x)) + " |" for x in [head, ["---"] * len(head), *rows])
     if word == "R" and rest:
         return r_block(b, rest)
     if word in ("쪽", "뜻") and rest:
@@ -93,11 +100,14 @@ def structure(b, text):
     """시트의 절 순서와 ①–⑥, 카드 ①–⑨."""
     parts = re.split(r"^## +(?:\d+\. *)?(.+?) *$", text, flags=re.M)
     heads, body = parts[1::2], dict(zip(parts[1::2], parts[2::2]))
-    bad = [f"'{s}' 절이 없음" for s in SECTIONS if s not in heads]
-    if not bad and [h for h in heads if h in SECTIONS] != SECTIONS:
+    tests = any(r.get("side") for r in b.results.values())
+    card = "검정 카드" if tests else next((h for h in heads if h in CARDS), CARDS[0])
+    want = [card if s == "검정 카드" else s for s in SECTIONS]
+    bad = [f"'{s}' 절이 없음" for s in want if s not in heads]
+    if not bad and [h for h in heads if h in want] != want:
         bad.append("절 순서가 다름: " + " → ".join(heads))
-    if any(r.get("side") for r in b.results.values()):
-        bad += [f"손계산 예제에 {c} 가 없음" for c in "①②③④⑤⑥" if c not in body.get("손계산 예제", c)]
+    bad += [f"손계산 예제에 {c} 가 없음" for c in "①②③④⑤⑥" if c not in body.get("손계산 예제", c)]
+    if tests:
         bad += [f"검정 카드에 {c} 줄이 없거나 비어 있음" for c in "①②③④⑤⑥⑦⑧⑨"
                 if "검정 카드" in body and not re.search(rf"^\| *{c}[^|\n]*\| *[^|\s][^\n]*$", body["검정 카드"], re.M)]
     return bad
