@@ -11,9 +11,11 @@ bundles/<묶음>.py 형식
   DATA = {"drug": [..], "placebo": [..]}                      R 변수로 그대로 들어간다.
   RESULTS = {"welch": dict(r="t.test(drug, placebo)", side="two.sided", hand={"t": "2.68", "df": "43.8", "p": "0.010", "lo": "..", "hi": ".."},
                            extra={"se": ("SE", "sd(drug)/sqrt(length(drug))")})}
-     r 이 htest 면 통계량(R 이름 t·W·V·F·X-squared…), df, p, lo, hi 를 R 에서 꺼낸다. side 는 그때 필수.
+     r 이 htest 면 통계량(R 이름 t·W·V·F·X-squared…), df, p, lo, hi 를 R 에서 꺼낸다. side 는 R 에 단측·양측이 있는 검정이면 필수 (shapiro.test 에는 없다).
      extra: 이름 → (글에서 쓰는 이름표, R 식). 식 안에서 x 는 r 의 결과. hand 는 손계산 값이고 적은 자릿수까지 맞아야 한다.
 bundles/<묶음>.R 을 다시 돌린 출력은 <묶음>.Rout 과 같아야 하고, 그 안에 RESULTS 의 검정 줄이 있어야 한다.
+
+bundles/<묶음>_손계산.md 는 예제 풀이 글이다. 아래 값 표시를 달고, G1 이 R 값과 비교한다. <묶음>_문제.md 는 답 없는 문제(다시 풀기용).
 
 글에서 숫자를 묶는 법
   시트·수업 재료: <!-- 값: welch --> … <!-- /값 --> 안의 "t = ", "df = ", "자유도", "p = ", "신뢰구간 a ~ b", extra 이름표를 R 값과 비교한다.
@@ -117,7 +119,7 @@ class Bundle:
             return self.err("G1", "RESULTS 가 비어 있음")
         for k, r in self.results.items():
             t = self.truth[k]
-            if t["stat"] and not r.get("side"):
+            if t["side"] and not r.get("side"):
                 self.err("G1", f"{k}: side(단측·양측)를 적지 않음")
             elif t["side"] and t["side"] != r.get("side"):
                 self.err("G1", f"{k}: side 는 {r.get('side')} 인데 R 은 {t['side']}")
@@ -128,6 +130,13 @@ class Bundle:
                 self.err("G1", f"{k}: 손계산에 {n} 없음")
             for n, said in r.get("hand", {}).items():
                 self.compare("G1", f"손계산 {k}", k, n, str(said))
+        work = self.dir / f"{self.name}_손계산.md"
+        if not work.exists():
+            self.err("G1", f"{work.name} 없음")
+        else:                                            # 풀이 글의 숫자도 R 값과 맞춘다
+            self.skipped, n = 0, len(self.bad)
+            self.marked(work.name, work.read_text(encoding="utf-8"))
+            self.bad[n:] = [x.replace("G6", "G1", 1) for x in self.bad[n:]]
         script, rout = self.dir / f"{self.name}.R", self.dir / f"{self.name}.Rout"
         if not script.exists() or not rout.exists():
             return self.err("G1", f"{script.name} 또는 {rout.name} 없음")

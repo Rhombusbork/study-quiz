@@ -153,3 +153,31 @@ TERMS = [
     (r"Pearson", "피어슨 상관계수", "136쪽"),
     (r"IQR", "사분위범위", "24쪽"),
 ]
+
+# ── 예제 (한 자료로 끝까지) ── 만든 자료다(예시 자료). 손계산 풀이는 M8_손계산.md, 답 없는 문제는 M8_문제.md, 실제 출력은 M8.Rout.
+LABELS = {"drug": "신약군", "placebo": "위약군"}
+DATA = {"drug": [15, 9, 22, 12, 18, 14], "placebo": [8, 12, 4, 10, 6]}     # 12주 뒤 수축기혈압 강하량 (mmHg)
+
+# hand 가운데 손으로 구할 수 없는 값(P-value, 샤피로-윌크의 W)은 R 과 따로 scipy 1.18.1 로 구해 적었다.
+RESULTS = {
+    "요약": dict(hand={"m1": "15", "m2": "8", "v1": "20.8", "v2": "10", "s1": "4.56", "s2": "3.16", "diff": "7",
+                     "med1": "14.5", "med2": "8", "q1a": "12.5", "q3a": "17.25", "q1b": "6", "q3b": "10"},
+               extra={"m1": ("x̄₁", "mean(drug)"), "m2": ("x̄₂", "mean(placebo)"), "v1": ("s₁²", "var(drug)"), "v2": ("s₂²", "var(placebo)"),
+                      "s1": ("s₁", "sd(drug)"), "s2": ("s₂", "sd(placebo)"), "diff": ("평균 차이", "mean(drug) - mean(placebo)"),
+                      "med1": ("신약군 중앙값", "median(drug)"), "med2": ("위약군 중앙값", "median(placebo)"),
+                      "q1a": ("신약군 제1사분위수", "quantile(drug, .25)"), "q3a": ("신약군 제3사분위수", "quantile(drug, .75)"),
+                      "q1b": ("위약군 제1사분위수", "quantile(placebo, .25)"), "q3b": ("위약군 제3사분위수", "quantile(placebo, .75)")}),
+    "정규성1": dict(r="shapiro.test(drug)", hand={"W": "0.987", "p": "0.980"}),
+    "정규성2": dict(r="shapiro.test(placebo)", hand={"W": "0.987", "p": "0.967"}),
+    "등분산": dict(r="var.test(drug, placebo)", side="two.sided", hand={"F": "2.08", "p": "0.498", "lo": "0.22", "hi": "15.37", "df1": "5", "df2": "4", "crit": "9.36"},
+                extra={"df1": ("df₁", "x$parameter[1]"), "df2": ("df₂", "x$parameter[2]"), "crit": ("F₀.₀₂₅", "qf(.975, 5, 4)")}),
+    "t검정": dict(r="t.test(drug, placebo, var.equal = TRUE)", side="two.sided", hand={"t": "2.890", "df": "9", "p": "0.018", "lo": "1.52", "hi": "12.48",
+                "sp": "4", "se": "2.422", "crit": "2.262", "half": "5.48"},
+               extra={"sp": ("s_pooled", "sqrt((5 * var(drug) + 4 * var(placebo)) / 9)"), "se": ("SE", "x$stderr"),
+                      "crit": ("t₀.₀₂₅", "qt(.975, 9)"), "half": ("오차 폭", "qt(.975, 9) * x$stderr")}),
+    "근사적t": dict(r="t.test(drug, placebo)", side="two.sided", hand={"t": "2.994", "df": "8.78", "p": "0.016", "lo": "1.69", "hi": "12.31", "se": "2.338"},
+                 extra={"se": ("SE", "x$stderr"), "tt": ("t′", "x$statistic")}),
+    "순위합": dict(r="wilcox.test(placebo, drug)", side="two.sided", hand={"W": "2.5", "p": "0.022", "T": "17.5", "TL": "48.5", "rlo": "18", "rhi": "42"},
+                extra={"T": ("T", "sum(rank(c(placebo, drug))[1:5])"), "TL": ("신약군 순위합", "sum(rank(c(placebo, drug))[6:11])"),
+                       "rlo": ("유의 범위 아래 끝", "qwilcox(.025, 5, 6) - 1 + 15"), "rhi": ("유의 범위 위 끝", "60 - (qwilcox(.025, 5, 6) - 1 + 15)")}),
+}

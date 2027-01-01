@@ -59,6 +59,7 @@ def make(root):
         d.mkdir(parents=True)
     (here / "bundles/M8.py").write_text(PY)
     (here / "bundles/M8.R").write_text(R)
+    (here / "bundles/M8_손계산.md").write_text("<!-- 값: pooled -->\nSE = 1, t = 3 / 1 = 3.00, 자유도 = 8\n<!-- /값 -->\n")
     (here / "content/r1_b3.py").write_text(DECK)
     b = Bundle("M8", here, system, str(root / "base"))
     rout = b.r(R)
@@ -104,12 +105,14 @@ ERRORS = [
     ("p 틀림", sub(PYF, '"p": "0.017"', '"p": "0.027"'), "G1 손계산 pooled: pooled p"),
     ("단측·양측 뒤바뀜", sub(PYF, '"p": "0.017"', '"p": "0.0085"'), "단측·양측이 뒤바뀜"),
     ("신뢰구간 한쪽 틀림", sub(PYF, '"hi": "5.31"', '"hi": "5.13"'), "G1 손계산 pooled: pooled hi"),
+    ("손계산 글의 t 틀림", sub("repo/tools/biostat/bundles/M8_손계산.md", "3.00", "3.10"), "G1 M8_손계산.md: pooled t"),
     ("대조표 줄 빠짐", (TSV, lambda s: "".join(s.splitlines(True)[:-1])), "대조표에 빠진 문제: r1_b3#3"),
     ("판정 빈칸", sub(TSV, "맞음", ""), "판정 빈칸"),
     ("문제 id 바뀜", (JS, swap), "id 가 바뀜"),
     ("시트와 덱 숫자 다름", sub(SH, "p = 0.017", "p = 0.071"), "G6 시트.md: pooled p"),
     # 여덟 가지 밖
     ("R 설정이 단측", sub(PYF, "var.equal = TRUE)", "var.equal = TRUE, alternative = 'greater')"), "인데 R 은 greater"),
+    ("단측·양측 안 적음", sub(PYF, 'side="two.sided",', ""), "side(단측·양측)를 적지 않음"),
     ("글만 단측이라 씀", sub(SH, "양측 p", "단측 p"), "글은 단측 p"),
     ("문제 순서 바뀜", (DECKF, reorder), "옮겨짐"),
     ("덱 해설 자유도 틀림", sub(DECKF, "− 2 = 8", "− 2 = 9"), "r1_b3#1: pooled df"),
