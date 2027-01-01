@@ -12,6 +12,8 @@ bundles/<묶음>.py 형식
      against: [(정규식, 까닭)] 근거표와 어긋나는 설명 문구. 세 결과물 어디에 나와도 걸린다.
      ALIAS = {"두 독립표본 t-검정": "독립표본 t-검정"}: 교재가 함께 쓰는 짧은 이름. 덱이 짧은 이름을 쓰면 시트와 수업 재료에도 그 이름이 나와야 한다.
      NEED = [(상황, 정답, 조건, 까닭)]: 지문에 상황, 정답에 그 말이 나오는 문제는 해설에 조건이 있어야 한다. 수업 재료는 메시지마다 본다.
+     PROMPT = [(상황, 조건, 까닭)]: 지문(수업 재료는 '보낼 것')에 상황이 나오면 그 지문 안에 조건도 있어야 한다. 답이 둘로 갈리는 물음을 막는다.
+     RIVAL = [(지문, 보기, 까닭)]: 지문에 맞는 문제의 틀린 보기에 이 말이 있으면 걸린다. 다르게 읽으면 맞는 보기다.
      DEFINE = {"T": (정규식, 까닭)}: 책마다 정의가 다른 값. ask 가 이 이름인 직접 쓰는 문제는 지문이 정규식에 맞아야 한다.
   DATA = {"drug": [..], "placebo": [..]}                      R 변수로 그대로 들어간다.
   DECK_DATA = {"dm": {"group": [..], "glu": [..]}}            기존 덱이 싣는 R 출력의 자료. DATA 와 함께 R 에 들어가고 시트에는 나오지 않는다.
@@ -246,6 +248,7 @@ class Bundle:
                 texts.append((at, "\n".join([d["q"], *d.get("ch", []), ans[0], d.get("ex", ""), core])))      # 나머지 인정 답은 옛 이름이어도 된다
                 self.terms(at, texts[-1][1])
                 self.need(at, d["q"], ans[0], d["q"] + d.get("ex", ""))
+                self.prompt(at, d["q"], [c for c in d.get("ch", []) if c != d["a"]])
                 if m := re.search(rf"검정\s*[=≈]\s*{N}", texts[-1][1]):
                     self.err("G6", f"{at}: 검정 이름에 숫자를 붙임 '{m[0]}' (통계량 이름을 쓸 것)")
                 label = re.sub(r"\s", "", d.get("label") or (B.C[d["c"]][0] if d.get("c") in B.C else ""))
@@ -284,6 +287,7 @@ class Bundle:
             if name == lesson.name:
                 for sec in re.split(r"^### ", text, flags=re.M)[1:]:
                     self.need(f"{name} {sec.split()[0]}", sec, sec, sec)
+                    self.prompt(f"{name} {sec.split()[0]}", sec.split("#### 정답")[0])
         for full, short in getattr(self.m, "ALIAS", {}).items():
             alone = lambda text: short in text.replace(full, "")
             docs = {p.name for p in sheets + [lesson]}
@@ -309,6 +313,15 @@ class Bundle:
         for when, ans, must, why in getattr(self.m, "NEED", []):
             if re.search(when, q) and re.search(ans, a) and not re.search(must, text):
                 self.err("G6", f"{at}: '{must}' 조건이 없음 ({why})")
+
+    def prompt(self, at, q, wrong=()):
+        for when, must, why in getattr(self.m, "PROMPT", []):
+            if re.search(when, q) and not re.search(must, q):
+                self.err("G6", f"{at}: 지문만으로 답이 갈림 ({why})")
+        for when, pat, why in getattr(self.m, "RIVAL", []):
+            for c in wrong:
+                if re.search(when, q) and re.search(pat, c):
+                    self.err("G6", f"{at}: 틀린 보기 '{c}' 도 맞는 말이 됨 ({why})")
 
     def terms(self, at, text):
         """교재 이름 대신 옛 이름을 쓴 자리. 괄호 속에 함께 적은 이름과 R 출력은 괜찮다."""

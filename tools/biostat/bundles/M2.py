@@ -306,3 +306,4 @@ RESULTS = {
                        "n": ("넣은 신약군 평균", "mean(ldl2R[drugR == 2])"), "n2": ("뺀 신약군 평균", "mean(ldl2R[c(2, 3, 6, 8)])"),
                        "d": ("넣은 두 군의 차이", "mean(ldl2R[drugR == 1 & ldl2R != 999]) - mean(ldl2R[drugR == 2])"), "d2": ("뺀 두 군의 차이", "mean(ldl2R[drugR == 1 & ldl2R != 999]) - mean(ldl2R[c(2, 3, 6, 8)])")}),
 }
+RIVAL = [(r"as\.numeric\(", r"작은 것부터|크기 순|큰 것부터", "수준은 작은 값부터 번호가 붙으므로 이 보기도 맞는 말이 된다")]
