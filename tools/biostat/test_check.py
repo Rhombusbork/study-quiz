@@ -16,6 +16,7 @@ PY = '''
 FACTS = [dict(term="합동분산", page="p.1", avoid=["통합분산"], against=[("순위합은 쓸 수 없", "교재는 대안으로 든다")]), dict(term="유의수준", page="p.2", rule=(r"유의수준 ?(0\\.\\d+)", "0.05"))]
 TERMS = [(r"Levene", "르빈 검정", "1쪽")]
 DATA = {"a": [8, 9, 10, 11, 12], "b": [5, 6, 7, 8, 9]}
+LESSON_DATA = {"연습1": {"a1": [1, 2], "b1": [3, 4, 5]}}
 RESULTS = {"pooled": dict(r="t.test(a, b, var.equal = TRUE)", side="two.sided",
     hand={"t": "3.00", "df": "8", "p": "0.017", "lo": "0.69", "hi": "5.31"}, extra={"se": ("SE", "x$stderr")})}
 '''
@@ -52,7 +53,8 @@ t = {{pooled.t:2}}, df = {{pooled.df:0}}, 양측 p = {{pooled.p:3}}, 95% 신뢰�
 ## 6. 헷갈리는 짝
 대응표본 t검정
 '''
-LESSON = "# 시험 수업\n<!-- 값: pooled -->\nSE = {{pooled.se:2}}, p값은 {{pooled.p:3}}입니다.\n<!-- /값 -->\n"
+LESSON = "# 시험 수업\n<!-- 값: pooled -->\nSE = {{pooled.se:2}}, p값은 {{pooled.p:3}}입니다.\n<!-- /값 -->\n" + "".join(
+    f"## {i}. {h}\n### 메시지 {i}\n#### 보낼 것\n{{{{자료 연습1}}}}\n#### 정답\n답 {i}\n#### 채점 기준\n기준 {i}\n" for i, h in enumerate(S.LESSON))
 
 
 def make(root):
@@ -85,6 +87,7 @@ def rebuild(root):
 
 PYF, DECKF, TSV = "repo/tools/biostat/bundles/M8.py", "repo/tools/biostat/content/r1_b3.py", "repo/tools/biostat/bundles/M8_대조.tsv"
 SHT = "repo/tools/biostat/bundles/M8_시트.md"
+LET = "repo/tools/biostat/bundles/M8_수업.md"
 SH, LE, JS = "system/읽기/pharm_statistics/M8_시험/시트.md", "system/수업재료/의약통계/M8.md", "repo/decks/biostat/r1_b3.json"
 sub = lambda f, a, b: (f, lambda s: s.replace(a, b, 1))
 
@@ -134,6 +137,10 @@ ERRORS = [
     ("시트 절 빠짐", sub(SHT, "## 2. 원리\n", ""), "'원리' 절이 없음"),
     ("카드 칸 빠짐", sub(SHT, "| ⑧ | 내용 |\n", ""), "검정 카드에 ⑧"),
     ("카드 칸 빔", sub(SHT, "| ⑨ | 내용 |", "| ⑨ |  |"), "검정 카드에 ⑨"),
+    ("수업 절 빠짐", sub(LET, "## 6. 틀리기 쉬운 해석\n", ""), "'틀리기 쉬운 해석' 절이 없음"),
+    ("수업 정답 빔", sub(LET, "답 3\n", ""), "'메시지 3' 에 정답"),
+    ("수업 채점 기준 빠짐", sub(LET, "#### 채점 기준\n기준 4\n", ""), "'메시지 4' 에 채점 기준"),
+    ("자료 이름 겹침", sub(PYF, '"a1": [1, 2]', '"a": [1, 2]'), "자료 이름이 겹침"),
     ("없는 값 이름", sub(SHT, "{{pooled.df:0}}", "{{pooled.dff:0}}"), "{{pooled.dff:0}}"),
     ("그림 없음", sub(SHT, "대응표본 t검정", "![짝](그림/없음.png)"), "그림 파일 없음"),
     ("쪽수 없음", sub(PYF, 'page="p.1"', 'page=""'), "쪽수 없음"),
@@ -141,7 +148,10 @@ ERRORS = [
 
 
 def run(root):
-    return Bundle("M8", root / "repo/tools/biostat", root / "system", str(root / "base")).run()
+    try:
+        return Bundle("M8", root / "repo/tools/biostat", root / "system", str(root / "base")).run()
+    except ValueError as e:                              # 자료 이름 겹침은 검사를 바로 멈춘다
+        return [str(e)]
 
 
 def plant(tmp, i):

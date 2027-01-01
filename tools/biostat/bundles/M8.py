@@ -158,7 +158,8 @@ TERMS = [
 ]
 
 # ── 예제 (한 자료로 끝까지) ── 만든 자료다(예시 자료). 손계산 풀이는 M8_손계산.md, 답 없는 문제는 M8_문제.md, 실제 출력은 M8.Rout.
-LABELS = {"drug": "신약군", "placebo": "위약군"}
+LABELS = {"drug": "신약군", "placebo": "위약군", "ldlA": "A약", "ldlB": "B약", "gluA": "A약", "gluB": "B약", "recN": "새 마취제", "recO": "기존 마취제",
+          "cmaxA": "제형 A", "cmaxB": "제형 B", "losA": "A병동", "losB": "B병동"}
 # 기존 덱이 싣는 R 출력의 자료 (예시 자료). 시트의 {{자료}} 에는 나오지 않는다. 앞에서부터 첫째 군.
 DECK_DATA = {
     "dm": {"group": ["A"] * 20 + ["B"] * 25, "glu": [124, 132, 112, 116, 147, 121, 155, 142, 132, 116, 125, 128, 113, 129, 114, 135, 134, 144, 125, 124, 114, 146, 115, 108, 127, 113, 105, 135, 112, 134, 117, 131, 120, 136, 109, 140, 115, 117, 126, 129, 120, 101, 129, 129, 112]},
@@ -166,6 +167,15 @@ DECK_DATA = {
     "htn2": {"group": ["A"] * 9 + ["B"] * 9, "renin": [1.7, 11.1, 1.5, 0.4, 0.9, 1.2, 0.3, 0.7, 4.5, 2.3, 3.6, 3.5, 8.1, 2.6, 5.8, 4.8, 15.7, 2.4]},
 }
 DATA = {"drug": [15, 9, 22, 12, 18, 14], "placebo": [8, 12, 4, 10, 6]}     # 12주 뒤 수축기혈압 강하량 (mmHg)
+
+# 수업 재료에서 직접 풀 자료 (예시 자료). 틀에서 {{자료 연습1}} 로 부른다.
+LESSON_DATA = {
+    "연습1": {"ldlA": [26, 29, 30, 32, 37, 38], "ldlB": [19, 25, 28, 32]},                                  # LDL 콜레스테롤 감소량 (mg/dL), 기각하지 않음
+    "연습2": {"gluA": [11, 13, 14, 16, 16], "gluB": [7, 10, 10, 11, 12]},                                   # 공복혈당 감소량 (mg/dL), 완성 문제
+    "연습3": {"recN": [15, 18, 20, 21, 22, 24], "recO": [22, 23, 24, 25, 26, 30]},                          # 마취에서 깨는 시간 (분), t 가 음수
+    "연습4": {"cmaxA": [39, 43, 50, 51, 57], "cmaxB": [37, 38, 38, 39, 40, 40, 41, 42, 42, 43]},            # 최고 혈중농도 (ng/mL), 이분산
+    "연습5": {"losA": [3, 5, 6, 9], "losB": [5, 8, 12, 14, 15, 60]},                                        # 입원일수, 치우침
+}
 
 # hand 가운데 손으로 구할 수 없는 값(P-value, 샤피로-윌크의 W)은 R 과 따로 scipy 1.18.1 로 구해 적었다.
 RESULTS = {
@@ -204,4 +214,41 @@ RESULTS = {
                  extra={"mu": ("μ_T", "10 * (10 + 20 + 1) / 2"), "sd": ("σ_T", "sqrt(20 * 155 / 6)"), "z": ("z", "(105 - 155) / sqrt(20 * 155 / 6)")}),
     "유의범위": dict(hand={"rlo": "65", "rhi": "115"},
                  extra={"rlo": ("유의 범위 아래 끝", "qwilcox(.025, 9, 10) - 1 + 45"), "rhi": ("유의 범위 위 끝", "180 - (qwilcox(.025, 9, 10) - 1 + 45)")}),
+    # 수업 재료의 연습 자료. p, 신뢰구간, 기준값은 scipy 로 따로 구했다.
+    "연습1_요약": dict(hand={"m1": "32", "m2": "26", "v1": "22", "v2": "30", "diff": "6"},
+               extra={"m1": ("x̄₁", "mean(ldlA)"), "m2": ("x̄₂", "mean(ldlB)"), "v1": ("s₁²", "var(ldlA)"), "v2": ("s₂²", "var(ldlB)"), "diff": ("평균 차이", "mean(ldlA) - mean(ldlB)")}),
+    "연습1_정규": dict(hand={"a": "0.614", "b": "0.951"}, extra={"a": ("A약", "shapiro.test(ldlA)$p.value"), "b": ("B약", "shapiro.test(ldlB)$p.value")}),
+    "연습1_등분산": dict(r="var.test(ldlB, ldlA)", side="two.sided", hand={"F": "1.36", "p": "0.709", "lo": "0.18", "hi": "20.30", "df1": "3", "df2": "5", "crit": "7.76"},
+               extra={"df1": ("df₁", "x$parameter[1]"), "df2": ("df₂", "x$parameter[2]"), "crit": ("F₀.₀₂₅", "qf(.975, 3, 5)")}),
+    "연습1": dict(r="t.test(ldlA, ldlB, var.equal = TRUE)", side="two.sided", hand={"t": "1.859", "df": "8", "p": "0.100", "lo": "-1.44", "hi": "13.44", "sp": "5", "se": "3.227", "crit": "2.306", "half": "7.44"},
+               extra={"sp": ("s_pooled", "sqrt((5 * var(ldlA) + 3 * var(ldlB)) / 8)"), "se": ("SE", "x$stderr"), "crit": ("t₀.₀₂₅", "qt(.975, x$parameter)"), "half": ("오차 폭", "qt(.975, x$parameter) * x$stderr")}),
+    "연습2_요약": dict(hand={"m1": "14", "m2": "10", "v1": "4.5", "v2": "3.5", "diff": "4"},
+               extra={"m1": ("x̄₁", "mean(gluA)"), "m2": ("x̄₂", "mean(gluB)"), "v1": ("s₁²", "var(gluA)"), "v2": ("s₂²", "var(gluB)"), "diff": ("평균 차이", "mean(gluA) - mean(gluB)")}),
+    "연습2_등분산": dict(r="var.test(gluA, gluB)", side="two.sided", hand={"F": "1.29", "p": "0.813", "lo": "0.13", "hi": "12.35", "df1": "4", "df2": "4", "crit": "9.60"},
+               extra={"df1": ("df₁", "x$parameter[1]"), "df2": ("df₂", "x$parameter[2]"), "crit": ("F₀.₀₂₅", "qf(.975, 4, 4)")}),
+    "연습2": dict(r="t.test(gluA, gluB, var.equal = TRUE)", side="two.sided", hand={"t": "3.162", "df": "8", "p": "0.013", "lo": "1.08", "hi": "6.92", "sp": "2", "se": "1.265", "crit": "2.306", "half": "2.92"},
+               extra={"sp": ("s_pooled", "sqrt((4 * var(gluA) + 4 * var(gluB)) / 8)"), "se": ("SE", "x$stderr"), "crit": ("t₀.₀₂₅", "qt(.975, x$parameter)"), "half": ("오차 폭", "qt(.975, x$parameter) * x$stderr")}),
+    "연습3_요약": dict(hand={"m1": "20", "m2": "25", "v1": "10", "v2": "8", "diff": "-5"},
+               extra={"m1": ("x̄₁", "mean(recN)"), "m2": ("x̄₂", "mean(recO)"), "v1": ("s₁²", "var(recN)"), "v2": ("s₂²", "var(recO)"), "diff": ("평균 차이", "mean(recN) - mean(recO)")}),
+    "연습3_정규": dict(hand={"a": "0.949", "b": "0.523"}, extra={"a": ("새 마취제", "shapiro.test(recN)$p.value"), "b": ("기존 마취제", "shapiro.test(recO)$p.value")}),
+    "연습3_등분산": dict(r="var.test(recN, recO)", side="two.sided", hand={"F": "1.25", "p": "0.813", "lo": "0.17", "hi": "8.93", "df1": "5", "df2": "5", "crit": "7.15"},
+               extra={"df1": ("df₁", "x$parameter[1]"), "df2": ("df₂", "x$parameter[2]"), "crit": ("F₀.₀₂₅", "qf(.975, 5, 5)")}),
+    "연습3": dict(r="t.test(recN, recO, var.equal = TRUE)", side="two.sided", hand={"t": "-2.887", "df": "10", "p": "0.016", "lo": "-8.86", "hi": "-1.14", "sp": "3", "se": "1.732", "crit": "2.228", "half": "3.86"},
+               extra={"sp": ("s_pooled", "sqrt((5 * var(recN) + 5 * var(recO)) / 10)"), "se": ("SE", "x$stderr"), "crit": ("t₀.₀₂₅", "qt(.975, x$parameter)"), "half": ("오차 폭", "qt(.975, x$parameter) * x$stderr")}),
+    "연습4_요약": dict(hand={"m1": "48", "m2": "40", "v1": "50", "v2": "4", "diff": "8"},
+               extra={"m1": ("x̄₁", "mean(cmaxA)"), "m2": ("x̄₂", "mean(cmaxB)"), "v1": ("s₁²", "var(cmaxA)"), "v2": ("s₂²", "var(cmaxB)"), "diff": ("평균 차이", "mean(cmaxA) - mean(cmaxB)")}),
+    "연습4_정규": dict(hand={"a": "0.844", "b": "0.719"}, extra={"a": ("제형 A", "shapiro.test(cmaxA)$p.value"), "b": ("제형 B", "shapiro.test(cmaxB)$p.value")}),
+    "연습4_등분산": dict(r="var.test(cmaxA, cmaxB)", side="two.sided", hand={"F": "12.5", "p": "0.002", "lo": "2.65", "hi": "111.31", "df1": "4", "df2": "9", "crit": "4.72"},
+               extra={"df1": ("df₁", "x$parameter[1]"), "df2": ("df₂", "x$parameter[2]"), "crit": ("F₀.₀₂₅", "qf(.975, 4, 9)")}),
+    "연습4": dict(r="t.test(cmaxA, cmaxB)", side="two.sided", hand={"t": "2.481", "df": "4.32", "p": "0.064", "lo": "-0.70", "hi": "16.70", "se": "3.225", "crit": "2.696", "half": "8.70"},
+               extra={"se": ("SE", "x$stderr"), "crit": ("t₀.₀₂₅", "qt(.975, x$parameter)"), "half": ("오차 폭", "qt(.975, x$parameter) * x$stderr"), "tt": ("t′", "x$statistic")}),
+    "연습4_묶음": dict(r="t.test(cmaxA, cmaxB, var.equal = TRUE)", side="two.sided", hand={"t": "3.428", "df": "13", "p": "0.004", "lo": "2.96", "hi": "13.04", "sp": "4.26", "se": "2.334", "crit": "2.160", "half": "5.04"},
+               extra={"sp": ("s_pooled", "sqrt((4 * var(cmaxA) + 9 * var(cmaxB)) / 13)"), "se": ("SE", "x$stderr"), "crit": ("t₀.₀₂₅", "qt(.975, x$parameter)"), "half": ("오차 폭", "qt(.975, x$parameter) * x$stderr")}),
+    "연습5_정규": dict(hand={"a": "0.911", "b": "0.003"}, extra={"a": ("A병동", "shapiro.test(losA)$p.value"), "b": ("B병동", "shapiro.test(losB)$p.value")}),
+    "연습5": dict(r="wilcox.test(losA, losB)", side="two.sided", hand={"W": "3.5", "p": "0.076", "T": "13.5", "TL": "41.5", "rlo": "12", "rhi": "32", "med1": "5.5", "med2": "13"},
+               extra={"T": ("T", "sum(rank(c(losA, losB))[1:4])"), "TL": ("B병동 순위합", "sum(rank(c(losA, losB))[5:10])"),
+                      "rlo": ("유의 범위 아래 끝", "qwilcox(.025, 4, 6) - 1 + 10"), "rhi": ("유의 범위 위 끝", "44 - (qwilcox(.025, 4, 6) - 1 + 10)"),
+                      "med1": ("A병동 중앙값", "median(losA)"), "med2": ("B병동 중앙값", "median(losB)")}),
+    "연습z": dict(hand={"mu": "186", "sd": "23.62", "z": "2.07"},
+                extra={"mu": ("μ_T", "12 * (12 + 18 + 1) / 2"), "sd": ("σ_T", "sqrt(18 * 186 / 6)"), "z": ("z", "(235 - 186) / sqrt(18 * 186 / 6)")}),
 }

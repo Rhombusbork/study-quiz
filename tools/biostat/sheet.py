@@ -9,8 +9,10 @@
   {{welch.t:2}}        RESULTS 의 welch 를 R 로 계산한 t, 소수 2자리 (extra 의 이름도 됨). 반올림해 0이 되는 p 는 "p < 0.001" 로 직접 쓴다.
   {{R t.test(a, b)}}   <묶음>.Rout 에서 그 명령 줄과 바로 뒤의 출력 (``` 안에 둔다)
   {{자료}}             DATA 를 군마다 한 줄로. {{자료 짝}} 은 대상마다 한 칸인 표. 군 이름은 LABELS = {"drug": "신약군"}
+  {{자료 연습1}}       LESSON_DATA 의 연습1 을 군마다 한 줄로. {{자료 연습1 짝}} 도 됨
   {{쪽 합동분산}}      FACTS 의 쪽수.   {{뜻 합동분산}}  FACTS 의 say
 값을 쓰는 곳은 check_bundle.py 의 <!-- 값: 이름 --> … <!-- /값 --> 로 감싼다.
+수업 재료의 절: LESSON 순서대로. '### ' 로 시작하는 메시지마다 '#### 보낼 것', '#### 정답', '#### 채점 기준' 이 차 있어야 한다.
 시트의 절: SECTIONS 순서대로. 검정이 있는 묶음은 손계산 예제에 ①–⑥, 검정 카드에 ①–⑨ 줄이 모두 있어야 한다.
 """
 import re, sys
@@ -20,6 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 KINDS = ["시트", "수업"]
 SECTIONS = ["전체 구조", "원리", "손계산 예제", "검정 카드", "R 출력 읽기", "헷갈리는 짝"]
+LESSON = ["전체 구조", "상황 비교", "예제와 문제", "왜?", "완성 문제와 혼자 풀기", "빈칸, 질문, 서술", "틀리기 쉬운 해석", "어떤 검정, 왜?"]
 
 
 def template(b, kind):
@@ -43,8 +46,18 @@ def r_block(b, cmd):
     return "\n".join(lines[at[0]:end]).rstrip()
 
 
-def data_table(b, paired):
-    names, data = getattr(b.m, "LABELS", {}), b.m.DATA
+def all_data(m):
+    """R 에 넣을 자료 전부. 같은 변수 이름을 두 번 쓰면 앞의 것이 덮이므로 막는다."""
+    out = {}
+    for d in (getattr(m, "DATA", {}), getattr(m, "DECK_DATA", {}), *getattr(m, "LESSON_DATA", {}).values()):
+        if set(d) & set(out):
+            raise ValueError(f"자료 이름이 겹침: {set(d) & set(out)}")
+        out |= d
+    return out
+
+
+def data_table(b, data, paired):
+    names = getattr(b.m, "LABELS", {})
     width = max(map(len, data.values()))
     if paired and len({len(v) for v in data.values()}) > 1:
         raise ValueError("군마다 개수가 달라 짝지을 수 없음")
@@ -55,9 +68,10 @@ def data_table(b, paired):
 
 
 def fill(b, token):
-    if token in ("자료", "자료 짝"):
-        return data_table(b, token.endswith("짝"))
     word, _, rest = token.partition(" ")
+    if word == "자료":
+        which = rest.removesuffix("짝").strip()
+        return data_table(b, b.m.LESSON_DATA[which] if which else b.m.DATA, rest.endswith("짝"))
     if word == "R" and rest:
         return r_block(b, rest)
     if word in ("쪽", "뜻") and rest:
@@ -89,6 +103,26 @@ def structure(b, text):
     return bad
 
 
+def lesson(text):
+    """수업 재료의 절 순서와, 메시지마다 보낼 것·정답·채점 기준."""
+    parts = re.split(r"^## +(?:\d+\. *)?(.+?) *$", text, flags=re.M)
+    heads = parts[1::2]
+    bad = [f"'{s}' 절이 없음" for s in LESSON if s not in heads]
+    if not bad and [h for h in heads if h in LESSON] != LESSON:
+        bad.append("절 순서가 다름: " + " → ".join(heads))
+    for h, body in zip(heads, parts[2::2]):
+        if h not in LESSON:
+            continue
+        msgs = re.split(r"^### +(.+?) *$", body, flags=re.M)
+        if len(msgs) < 3:
+            bad.append(f"'{h}' 절에 메시지가 없음")
+        for name, m in zip(msgs[1::2], msgs[2::2]):
+            for part in ("보낼 것", "정답", "채점 기준"):
+                if not re.search(rf"^#### {part} *\n+(?!#)\S", m, re.M):
+                    bad.append(f"'{name}' 에 {part} 이 없거나 비어 있음")
+    return bad
+
+
 def render(b, kind):
     """(채운 글, 문제 목록)"""
     bad = []
@@ -102,6 +136,8 @@ def render(b, kind):
     text = re.sub(r"\{\{(.+?)\}\}", one, template(b, kind).read_text(encoding="utf-8"))
     if kind == "시트":
         bad += structure(b, text)
+    else:
+        bad += lesson(text)
     for src in re.findall(r"!\[[^\]]*\]\(([^)\s]+)\)", text):
         if "://" not in src and not (target(b, kind).parent / src).exists():
             bad.append(f"그림 파일 없음 {src}")

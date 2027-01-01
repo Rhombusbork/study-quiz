@@ -12,6 +12,7 @@ bundles/<묶음>.py 형식
      against: [(정규식, 까닭)] 근거표와 어긋나는 설명 문구. 세 결과물 어디에 나와도 걸린다.
   DATA = {"drug": [..], "placebo": [..]}                      R 변수로 그대로 들어간다.
   DECK_DATA = {"dm": {"group": [..], "glu": [..]}}            기존 덱이 싣는 R 출력의 자료. DATA 와 함께 R 에 들어가고 시트에는 나오지 않는다.
+  LESSON_DATA = {"연습1": {"a1": [..], "b1": [..]}}            수업 재료에서 직접 풀 자료. R 에 들어가고 틀에서 {{자료 연습1}} 로 부른다.
   RESULTS = {"welch": dict(r="t.test(drug, placebo)", side="two.sided", hand={"t": "2.68", "df": "43.8", "p": "0.010", "lo": "..", "hi": ".."},
                            extra={"se": ("SE", "sd(drug)/sqrt(length(drug))")})}
      r 이 htest 면 통계량(R 이름 t·W·V·F·X-squared…), df, p, lo, hi 를 R 에서 꺼낸다. side 는 R 에 단측·양측이 있는 검정이면 필수 (shapiro.test 에는 없다).
@@ -87,7 +88,7 @@ class Bundle:
     def truth(self):
         """RESULTS 를 원자료에서 R 로 다시 계산한다: {이름: {vals, stat, side, lines}}"""
         if self._truth is None:
-            code = ["library(jsonlite)", "D <- fromJSON(%s)" % json.dumps(json.dumps(getattr(self.m, "DATA", {}) | getattr(self.m, "DECK_DATA", {}), ensure_ascii=False), ensure_ascii=False),
+            code = ["library(jsonlite)", "D <- fromJSON(%s)" % json.dumps(json.dumps(S.all_data(self.m), ensure_ascii=False), ensure_ascii=False),
                     "list2env(D, globalenv())", "out <- list()"]
             for k, r in self.results.items():
                 ex = ", ".join(f"{json.dumps(n)} = as.numeric({e})" for n, (_, e) in r.get("extra", {}).items())

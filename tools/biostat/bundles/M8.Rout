@@ -124,4 +124,147 @@ data:  renin by group
 W = 13, p-value = 0.01419
 alternative hypothesis: true location shift is not equal to 0
 
+> # 7. 수업 재료의 연습 자료 (예시 자료)
+> ldlA <- c(26, 29, 30, 32, 37, 38)
+> ldlB <- c(19, 25, 28, 32)
+> var.test(ldlB, ldlA)
+
+	F test to compare two variances
+
+data:  ldlB and ldlA
+F = 1.3636, num df = 3, denom df = 5, p-value = 0.709
+alternative hypothesis: true ratio of variances is not equal to 1
+95 percent confidence interval:
+  0.1756451 20.2974858
+sample estimates:
+ratio of variances 
+          1.363636 
+
+> t.test(ldlA, ldlB, var.equal = TRUE)
+
+	Two Sample t-test
+
+data:  ldlA and ldlB
+t = 1.859, df = 8, p-value = 0.1001
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -1.442596 13.442596
+sample estimates:
+mean of x mean of y 
+       32        26 
+
+> gluA <- c(11, 13, 14, 16, 16)
+> gluB <- c(7, 10, 10, 11, 12)
+> var.test(gluA, gluB)
+
+	F test to compare two variances
+
+data:  gluA and gluB
+F = 1.2857, num df = 4, denom df = 4, p-value = 0.8135
+alternative hypothesis: true ratio of variances is not equal to 1
+95 percent confidence interval:
+  0.1338654 12.3486813
+sample estimates:
+ratio of variances 
+          1.285714 
+
+> t.test(gluA, gluB, var.equal = TRUE)
+
+	Two Sample t-test
+
+data:  gluA and gluB
+t = 3.1623, df = 8, p-value = 0.01335
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ 1.08311 6.91689
+sample estimates:
+mean of x mean of y 
+       14        10 
+
+> recN <- c(15, 18, 20, 21, 22, 24)
+> recO <- c(22, 23, 24, 25, 26, 30)
+> var.test(recN, recO)
+
+	F test to compare two variances
+
+data:  recN and recO
+F = 1.25, num df = 5, denom df = 5, p-value = 0.8125
+alternative hypothesis: true ratio of variances is not equal to 1
+95 percent confidence interval:
+ 0.1749137 8.9329773
+sample estimates:
+ratio of variances 
+              1.25 
+
+> t.test(recN, recO, var.equal = TRUE)
+
+	Two Sample t-test
+
+data:  recN and recO
+t = -2.8868, df = 10, p-value = 0.0162
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -8.85925 -1.14075
+sample estimates:
+mean of x mean of y 
+       20        25 
+
+> cmaxA <- c(39, 43, 50, 51, 57)
+> cmaxB <- c(37, 38, 38, 39, 40, 40, 41, 42, 42, 43)
+> var.test(cmaxA, cmaxB)
+
+	F test to compare two variances
+
+data:  cmaxA and cmaxB
+F = 12.5, num df = 4, denom df = 9, p-value = 0.002036
+alternative hypothesis: true ratio of variances is not equal to 1
+95 percent confidence interval:
+   2.649384 111.308520
+sample estimates:
+ratio of variances 
+              12.5 
+
+> t.test(cmaxA, cmaxB)
+
+	Welch Two Sample t-test
+
+data:  cmaxA and cmaxB
+t = 2.4807, df = 4.3233, p-value = 0.0635
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.6957649 16.6957649
+sample estimates:
+mean of x mean of y 
+       48        40 
+
+> t.test(cmaxA, cmaxB, var.equal = TRUE)
+
+	Two Sample t-test
+
+data:  cmaxA and cmaxB
+t = 3.428, df = 13, p-value = 0.004494
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+  2.958349 13.041651
+sample estimates:
+mean of x mean of y 
+       48        40 
+
+> losA <- c(3, 5, 6, 9)
+> losB <- c(5, 8, 12, 14, 15, 60)
+> shapiro.test(losB)
+
+	Shapiro-Wilk normality test
+
+data:  losB
+W = 0.67367, p-value = 0.003224
+
+> wilcox.test(losA, losB)
+
+	Wilcoxon rank sum exact test
+
+data:  losA and losB
+W = 3.5, p-value = 0.07619
+alternative hypothesis: true location shift is not equal to 0
+
 > 
