@@ -61,6 +61,7 @@ BAD = {  # 이름: (고치는 법, 오류 글에 있어야 하는 말)
     "책 그림 기호(괄호)": (f0(why="sulfite(A)가 된다"), "책 그림 기호"),
     "책 그림 기호(교재의 A)": (f0(why="중간체(교재의 A)를 거친다"), "책 그림 기호"),
     "시트와 덱의 용어": (f0(why="이온이 물층으로 간다"), "책 표기"),
+    "질문에 빠진 시약": (f0(ask="생성물은?\n[[rxn:CCO>>?|염기]]", why="PBr₃의 인에 산소가 붙는다", reaction="x2"), "반응식에 없다"),
     "고리 번호 겹침": (f0(ask="무엇인가?\n[[smi:C1CCC(OCc1ccccc1)CC1]]"), "큰 고리"),
     "지도에 빠진 반응": (lambda t: t["cells"].pop(), "0칸"),
     "지도에 두 번": (lambda t: t["cells"][0]["reactions"].append("x2"), "2칸"),
@@ -112,6 +113,21 @@ def main():
     dead = [k for k, v in before.items() if v not in keep and k in after]
     print("✅" if not moved and not dead else "❌", f"다시 만들기: 번호가 바뀐 문항 {len(moved)}, 지운 번호를 다시 쓴 것 {len(dead)}")
     ok &= not moved and not dead and B.verify(root, made)
+
+    # 그리다가 끊겨도 앞서 만든 그림이 남는가
+    files = lambda: {p: p.read_bytes() for p in root.rglob("*") if p.suffix in (".webp", ".png")}
+    had, card = files(), B.tmap.draw
+    def stop(*_):
+        raise KeyboardInterrupt
+    B.tmap.draw = stop
+    try:
+        B.build(dict(t, cells=t.get("cells") or [1]), root, root / "T99_장난감", ids)
+        kept = False
+    except KeyboardInterrupt:
+        kept = bool(had) and files() == had
+    B.tmap.draw = card
+    print("✅" if kept else "❌", f"그리다가 끊김: 앞 그림 {len(had)}장이 그대로")
+    ok &= kept
     print("덱:", *made)
     if len(sys.argv) < 2:
         shutil.rmtree(root)

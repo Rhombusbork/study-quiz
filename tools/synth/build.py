@@ -6,7 +6,7 @@
 회전: 1 각인 ①② → 2 구별 ③⑥⑦ → 3 적용 ④⑤. 문항 id 는 tools/synth/ids/<테마>.json 에 남겨,
 데이터를 고쳐 다시 만들어도 사용자의 풀이 기록이 다른 문항에 붙지 않는다. 지운 문항의 번호는 다시 쓰지 않는다.
 """
-import argparse, json, random, re, subprocess, sys, zlib
+import argparse, json, random, re, shutil, subprocess, sys, tempfile, zlib
 from pathlib import Path
 
 from rdkit import Chem, RDLogger
@@ -58,7 +58,7 @@ def concept_items(t):
 def items(t):
     keys = {c["id"]: c["true"] for c in t["concepts"]}
     out = [dict(src=f["id"], axis=f["axis"], ask=f["ask"], answer=f["answer"], wrong=f["wrong"], why=f["why"],
-                page=f["page"], key=keys.get(f["concept"], ""), concept=f["concept"], auto=False) for f in t["facts"]]
+                page=f["page"], key=keys.get(f["concept"], ""), concept=f["concept"], reaction=f["reaction"], auto=False) for f in t["facts"]]
     return sorted(out + concept_items(t), key=lambda q: AXES.index(q["axis"]))
 
 
@@ -96,8 +96,16 @@ def big_rings(s):
     return out
 
 
+def hidden_reagent(r, q):
+    """생성물을 묻는 반응식에서 빠졌는데 해설 첫 줄이 쓰는 시약 (책 반응 r 의 시약·조건 가운데)."""
+    if not r or ">>?" not in q["ask"]:
+        return []
+    names = {x for x in re.split(r"[,\s()]+|ii?\)", f"{r['reagent']} {r['cond']}") if re.match(r"[A-Zp(]", x) and len(x) > 2 and x[-1] not in "⁺⁻"}      # NaOCH₃ 와 CH₃O⁻ 는 같은 것
+    return sorted(x for x in names if x in TAG.sub("", q["why"]) and x not in q["ask"] + q["answer"])
+
+
 def check_items(t, qs):
-    out, sets = [], {}
+    out, sets, rx = [], {}, {r["id"]: r for r in t["reactions"]}
     book = {Chem.MolToSmiles(m) for r in t["reactions"] for k in ("start", "product") for p in r[k].split(".") if (m := Chem.MolFromSmiles(p))}
     ids = {c["id"] for c in t["concepts"]}
     for q in qs:
@@ -109,6 +117,8 @@ def check_items(t, qs):
             continue
         for x in sorted({x for s in texts for x in big_rings(s)} - book):
             say(f"고리 번호가 겹쳐 생긴 큰 고리로 보인다: {x}")
+        for x in hidden_reagent(rx.get(q.get("reaction")), q):
+            say(f"해설이 쓰는 시약 {x} 가 질문의 반응식에 없다")
         if not 3 <= len(q["wrong"]) <= 4:
             say(f"오답이 {len(q['wrong'])}개 (3~4개)")
         if len({same_key(o) for o in opts}) < len(opts):
@@ -214,7 +224,8 @@ def dump(path, d, indent):
 LETTER = re.compile(r"\([A-Z]\)(?!-)|중간체 [A-Z](?![A-Za-z])|(?<![A-Za-z0-9⁺·-])A(?=[가는를와의로)]|$| )")
 
 
-WORDS = {"물층": "수층", "브로마이드": "브로민화물", "클로라이드": "염화물", "아이오다이드": "아이오딘화물", "플루오라이드": "플루오린화물", "할라이드": "할로젠화물"}
+WORDS = {"물층": "수층", "브로마이드": "브로민화물", "클로라이드": "염화물", "아이오다이드": "아이오딘화물", "플루오라이드": "플루오린화물", "할라이드": "할로젠화물",
+         "알콕사이드": "alkoxide", "벤조산": "benzoic acid", "에테르": "ether", "부톡사이드": "butoxide", "클로로에탄올": "chloroethanol", "벤즈하이드릴": "benzhydryl", "옥소늄": "oxonium"}
 
 
 def shown(t, principle=""):
@@ -256,19 +267,30 @@ def build(t, root, folder, ids_path, principle=""):
     img = f"drugsynth/images/{t['id']}"
     (decks / img).mkdir(parents=True, exist_ok=True)
     (folder / "그림").mkdir(parents=True, exist_ok=True)
-    for old in [*(decks / img).glob("*.webp"), *(folder / "그림").glob("*.png")]:
-        old.unlink()
-    pics = mech.draw_all(t["mechanisms"])
-    for m in t["mechanisms"]:
-        for tail, im in pics[m["id"]].items():
-            if tail[0] != "s":
-                im.save(decks / img / f"{m['id']}_{tail}.webp", quality=88, method=6)
-            if tail[0] == "s":
-                im.save(folder / "그림" / f"{m['id']}_{tail}.png")
-    for name, (title, mols) in t.get("cards", {}).items():
-        mech.card(title, mols).save(folder / "그림" / f"{name}.png")
-    if t.get("cells"):
-        tmap.draw(t).save(folder / "그림" / "지도.png")
+    with tempfile.TemporaryDirectory() as tmp:     # 모두 그린 뒤에 바꿔 넣는다: 중간에 끊겨도 앞 그림이 남는다
+        todo = []
+
+        def keep(path, im, **kw):
+            todo.append((Path(tmp) / f"{len(todo)}{path.suffix}", path))
+            im.save(todo[-1][0], **kw)
+
+        pics = mech.draw_all(t["mechanisms"])
+        for m in t["mechanisms"]:
+            for tail, im in pics[m["id"]].items():
+                if tail[0] == "s":
+                    keep(folder / "그림" / f"{m['id']}_{tail}.png", im)
+                else:
+                    keep(decks / img / f"{m['id']}_{tail}.webp", im, quality=88, method=6)
+        for name, (title, mols) in t.get("cards", {}).items():
+            keep(folder / "그림" / f"{name}.png", mech.card(title, mols))
+        if t.get("cells"):
+            keep(folder / "그림" / "지도.png", tmap.draw(t))
+        for src, path in todo:
+            shutil.copyfile(src, path)
+        new = {path for _, path in todo}
+        for old in [*(decks / img).glob("*.webp"), *(folder / "그림").glob("*.png")]:
+            if old not in new:
+                old.unlink()
     if pics:
         pdf.make([(t, pics)], folder / f"{t['id']}_문제지.pdf", folder / f"{t['id']}_정답지.pdf", f"{t['id']} {t['name']}")
     sheet(t, folder, pics, principle)
