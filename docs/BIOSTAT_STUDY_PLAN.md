@@ -58,6 +58,7 @@ Facts and tables carry page numbers, never copied paragraphs: this repo is publi
 How to choose (M8-b, use for every bundle):
 - What the question asks is not in the book (R functions, Welch as a name, H₀ of Shapiro-Wilk) → `교재에 없음`, also when names need changing.
 - Otherwise `고침` when the question, options, answer or explanation is wrong, lacks an assumption the book requires, shows made-up R output, or uses a name other than the book's (`TERMS` in `bundles/<#>.py`). `t검정` vs `t-검정` is spelling only. Check the "why not the other option" sentences too: an explanation may not rule out an alternative the book lists (M8-d; patterns go in the fact's `against`, G6 finds them in every deck, sheet and lesson).
+- Counts (개비 수, 횟수) are 이산형, never 연속형. A scale score called 연속형 (통증점수, MMSE) stays: the book says the line between 이산형 and 연속형 is often unclear and rarely changes the analysis (3쪽; M9-d).
 - 「고칠 내용」 separates `내용:` (something is wrong) from `용어:` (name only).
 - Concepts the book has and no deck asks: `bundles/<#>_빠짐.tsv`, input for the 보충 decks; step g fills its last column 「보충 문제」 (no empty cell). Typed answers that are a test name or a number need `strict=True` (G6 checks). Accepted answers never mix two different tests, and a value whose definition differs between books (`DEFINE` in `bundles/<#>.py`, e.g. T) has its definition in the question (M8-i; G6 checks both).
 
