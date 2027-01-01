@@ -1,0 +1,65 @@
+"""의약품합성학 테마 데이터 형식. 그림(mech.py)·검사(check.py)·덱(build.py)이 모두 themes/T<nn>_<이름>.py 하나에서 나온다.
+
+테마 파일은 THEME = dict(...) 하나를 둔다 (보기: themes/_sample.py).
+  id "T02" · name · section "4.2.1" · pages "215-230"
+  reactions  [rxn(...)]      책의 반응. page 필수, 확인 안 된 자리는 warn 에 적고 문항에 쓰지 않는다
+  left_out   [(그림 파일, 뺀 까닭)]
+  mechanisms [mech(...)]     메커니즘 하나 = step(...) 여러 개, 한 단계에 사건 하나
+  concepts   [concept(...)]  옳은 문장 / 틀린 문장 / 까닭
+  facts      [fact(...)]     축 ①~⑦ 문항 재료. 오답마다 그 보기가 노리는 오해를 적는다
+
+원자 번호: 화살표·색은 SMILES 의 지도 번호([C:2])로 가리킨다. 한 단계 안에서 번호는 겹치지 않고,
+같은 원자는 양쪽(left/right)과 다음 단계에서도 같은 번호를 쓴다. 옮겨지는 H 는 [H:5] 로 드러내 쓴다.
+화살표 (출발, 도착): 전자쌍 하나의 이동.
+  7        고립전자쌍 (원자 7)      (2, 3)  결합 2-3 의 전자쌍
+  7 → 2        7-2 새 결합             (2, 3) → 3    결합이 끊기고 전자쌍은 3 에
+  7 → (7, 2)   7=2 처럼 결합 차수 +1    (2, 3) → 9    3-9 새 결합 (둘째로 쓴 원자가 결합을 만든다)
+  (2, 3) → (3, 4)   2-3 차수 -1, 3-4 차수 +1
+"""
+import importlib.util
+from pathlib import Path
+
+ROLES = {"nu": "친핵체", "e": "친전자체", "lg": "이탈기", "h": "옮겨지는 H"}
+AXES = "①②③④⑤⑥⑦"
+
+
+def mol(smi, label="", roles=None, turn=None, reagent=False):
+    """분자 하나. roles {지도번호: "nu"|"e"|"lg"|"h"}, turn (a, b) = 결합 a→b 가 오른쪽을 보게 돌림.
+    reagent=True 는 시약에서 온 것: 문제판 출발물로 그리지 않는다(화살표 위 글자에 이미 있음)."""
+    return dict(smi=smi, label=label, roles=roles or {}, turn=turn, reagent=reagent)
+
+
+def step(title, kind, left, right, arrows, say, pka="", name="", why="", stereo="", under=""):
+    """한 단계. kind = 반응 종류(화살표 위), under = 화살표 아래 조건. 나머지는 그림 밑 줄."""
+    return dict(title=title, kind=kind, left=left, right=right, arrows=arrows, say=say,
+                pka=pka, name=name, why=why, stereo=stereo, under=under)
+
+
+def mech(id, title, reagent, steps, cond="", reactions=(), page="", source=""):
+    """문제판에는 첫 단계 left + reagent/cond 만 나온다. source = 책에 없는 단계의 근거('교재에 없음 …')."""
+    return dict(id=id, title=title, reagent=reagent, cond=cond, steps=steps,
+                reactions=list(reactions), page=page, source=source)
+
+
+def rxn(id, page, start, reagent, product, cond="", stereo="", fig="", note="", warn=""):
+    return dict(id=id, page=page, start=start, reagent=reagent, product=product, cond=cond,
+                stereo=stereo, fig=fig, note=note, warn=warn)
+
+
+def concept(id, true, false, why, page=""):
+    return dict(id=id, true=true, false=false, why=why, page=page)
+
+
+def fact(id, axis, ask, answer, wrong, why, page="", reaction=""):
+    """wrong = [(보기, 노리는 오해), ...]"""
+    return dict(id=id, axis=axis, ask=ask, answer=answer, wrong=wrong, why=why, page=page, reaction=reaction)
+
+
+def load(name):
+    """'T02' 나 '_sample' 처럼 앞부분만 줘도 themes/ 에서 찾는다."""
+    hits = sorted((Path(__file__).parent / "themes").glob(f"{name}*.py"))
+    assert len(hits) == 1, f"테마 {name}: 파일 {len(hits)}개"
+    spec = importlib.util.spec_from_file_location("theme", hits[0])
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m.THEME
