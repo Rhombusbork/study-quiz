@@ -7,7 +7,7 @@ import copy, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check import check_mech  # noqa: E402
+from check import check_mech, substrate  # noqa: E402
 from schema import load, mech, mol, step  # noqa: E402
 
 st = lambda l, r, arrows, **k: step("", "", [x if isinstance(x, dict) else mol(x) for x in l],
@@ -45,6 +45,12 @@ GOOD = {
         st(["[cH:1]1[cH:2][cH:3][cH:4][cH:5][cH:6]1", new("[Br:7][Br+:8][Fe-](Br)(Br)Br")],
            ["[CH:1]1([Br:7])[CH+:2][CH:3]=[CH:4][CH:5]=[CH:6]1", "[Br:8][Fe-](Br)(Br)Br"],
            [((2, 1), 7), ((7, 8), 8)])]),
+    "벤자인 생성 (고리 결합 차수 +1)": mech("aryne", "", "t-BuO-", [
+        st([mol("[Br:8][c:1]1[c:2]([H:4])cccc1", roles={4: "h", 8: "lg"}),
+            new("[CH3:5][C:6]([CH3:7])([CH3:9])[O-:3]", roles={3: "nu"})],
+           ["[C:1]1#[C:2]C=CC=C1", mol("[CH3:5][C:6]([CH3:7])([CH3:9])[O:3][H:4]", roles={4: "h"}),
+            mol("[Br-:8]", roles={8: "lg"})],
+           [(3, 4), ((2, 4), (2, 1)), ((1, 8), 8)])]),
     "페놀 음이온 벤질화": mech("pho", "", "BnCl", [
         st(["[O-:1]c1ccccc1", new("[CH2:2]([Cl:3])c1ccccc1")], ["[O:1]([CH2:2]c1ccccc1)c1ccccc1", "[Cl-:3]"],
            [(1, 2), ((2, 3), 3)])]),
@@ -114,8 +120,18 @@ BAD = [   # (틀린 것, 메커니즘, 오류 글에 꼭 있어야 하는 말)
         st([new("[Br-:1]"), "[CH3:4][CH2:2][OH:3]"], ["[CH3:4][CH2:2][Br:1]", "[OH-:3]"], [(1, 2), ((2, 3), 3)])]), "이탈기:"),
     ("8b 이탈기 틀림 (S–O가 끊김)", edit(SN2, arrows=[(1, 2), ((3, 4), 4)]), "화살표"),
     ("8c 이탈기 색이 틀림", None, "이탈기:"),
+    ("9b 글꼴에 없는 글자", edit(SN2, why="산의 pKₐ"), "글꼴에"),
     ("9 pKa 기준이 섞임", edit(SN2, pka="ROH₂⁺ 약 −2 · H₃O⁺ −1.7"), "예전 pKa"),
 ]
+b = mech("x", "", "NaBr", [st([new("[Br-:1]"), mol("[CH3:4][CH2:2][Cl:3]")], [mol("[CH3:4][CH2:2][Br:1]"), "[Cl-:3]"], [(1, 2), ((2, 3), 3)])])
+b["steps"][0]["right"][0]["roles"] = {4: "h"}
+BAD.append(("10 옮겨지지 않은 원자를 H 색으로", b, "옮겨진 H 가 아니다"))
+b = copy.deepcopy(GOOD[SN2])
+b["steps"][0]["right"][0]["label"] = "(S)-2-bromobutane" if "[C@@H:2]" in b["steps"][0]["right"][0]["smi"] else "(R)-"
+BAD.append(("11 이름표의 R/S 가 구조와 다름", b, "이름표"))
+RX = {"r": dict(start="N#Cc1ccc(CCl)cc1", product="N#Cc1ccc(CO)cc1", note="")}
+PARA, META = (dict(mech("x", "", "", [st([f"[Cl:8][CH2:2]{g}", new("[OH-:3]")], [f"[OH:3][CH2:2]{g}", "[Cl-:8]"], [(3, 2), ((2, 8), 8)])]),
+                   reactions=["r"]) for g in ("c1ccc(C#N)cc1", "c1cccc(C#N)c1"))
 b6 = skip(SN1, 1)
 b6["steps"][1]["left"][0]["reagent"] = True
 b8 = copy.deepcopy(GOOD[SN2])
@@ -134,5 +150,8 @@ if __name__ == "__main__":
         ok = any(want in x for x in e)
         fail += not ok
         print("✅" if ok else "❌", "틀린 것:", n, "→", e[0] if e else "못 잡음")
+    ok = not substrate(PARA, RX) and bool(substrate(META, RX)) and not substrate(dict(META, source="기질은 바꿨다"), RX)
+    fail += not ok
+    print("✅" if ok else "❌", "책 반응과 다른 기질(para 를 meta 로)을 잡고, 밝혀 둔 것은 통과")
     print(f"\n{'통과' if not fail else '실패'}: 옳은 {len(GOOD)}개 · 틀린 {len(BAD)}개 중 어긋난 것 {fail}개")
     sys.exit(bool(fail))

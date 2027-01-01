@@ -94,6 +94,21 @@ def kekules(m):
                     x.GetBondType() == y.GetBondType() for x, y in zip(k.GetBonds(), r.GetBonds())
                     if not m.GetBondWithIdx(x.GetIdx()).GetIsAromatic()):
                 yield r
+        for ring in m.GetRingInfo().BondRings():    # 고리 하나의 단일·이중을 맞바꾼 배치 (공명 공급기가 놓치는 것)
+            if not all(m.GetBondWithIdx(b).GetIsAromatic() for b in ring):
+                continue
+            f, ok = Chem.RWMol(k), True
+            for b in ring:
+                t = f.GetBondWithIdx(b).GetBondType()
+                ok &= t in (S, D)
+                f.GetBondWithIdx(b).SetBondType(D if t == S else S)
+            if not ok:
+                continue
+            try:
+                Chem.SanitizeMol(f, sanitizeOps=Chem.SanitizeFlags.SANITIZE_ALL ^ Chem.SanitizeFlags.SANITIZE_SETAROMATICITY)
+            except Exception:
+                continue
+            yield f.GetMol()
 
 
 def moves(arrows, has):
@@ -235,6 +250,14 @@ def roles(st, bond, q, gone):
     for d in st["right"]:
         if set(d["roles"]) - set(maps(parse(d["smi"]))):
             raise Bad(f"역할 색: {d['smi']} 에 없는 원자를 칠했다")
+        for x, r in d["roles"].items():
+            if r == "h" and x not in moved:
+                raise Bad(f"역할 색: 오른쪽 {x}(h) 는 이 단계에서 옮겨진 H 가 아니다")
+    for d in st["left"] + st["right"]:       # 이름표가 (R)- · (S)- 로 시작하면 그린 구조와 같아야 한다
+        if m := re.match(r"\(([RS])\)-", d["label"]):
+            got = sorted(cip(parse(d["smi"]))[0].values())
+            if got != [m[1]]:
+                raise Bad(f"이름표: '{d['label']}' 인데 그린 구조는 {got or '입체 표시 없음'}")
 
 
 # ── 입체 ──
@@ -441,6 +464,30 @@ def check_step(st):
 OLD_PKA = re.compile(r"H₃O⁺[^.·]{0,8}[−-]1\.7|(?:H₂O|물)[^.·]{0,8}15\.7")
 
 
+def plain(smi):
+    """번호·드러낸 H·입체를 뺀 구조."""
+    m = bare(parse(smi))
+    for a in m.GetAtoms():
+        a.SetAtomMapNum(0)
+    Chem.RemoveStereochemistry(m)
+    return Chem.CanonSmiles(Chem.MolToSmiles(Chem.RemoveHs(m)))
+
+
+def substrate(m, rx):
+    """그린 출발물이나 생성물이 이어 둔 책 반응(R 로 적힌 것은 빼고)과 같은가. 일부러 바꾼 기질이면 source 에 '기질' 이라고 밝힌다."""
+    if not m["reactions"] or "기질" in m["source"]:
+        return []
+    try:
+        seen = [{plain(d["smi"]) for st in m["steps"] for d in st[k]} for k in ("left", "right")]
+        for i in m["reactions"]:
+            if i not in rx or "*" in rx[i]["start"] or plain(rx[i]["start"]) in seen[0] or plain(rx[i]["product"]) in seen[1] \
+                    or any(len(x) > 5 and x in rx[i]["note"] for x in seen[1]):     # note 에 적힌 부생성물
+                return []
+    except Bad:
+        return []                                     # SMILES 오류는 다른 검사가 알린다
+    return [f"{m['id']}: 그린 출발물·생성물이 반응 {', '.join(m['reactions'])} 과 다르다 (일부러 바꿨으면 source 에 '기질'을 밝힌다)"]
+
+
 def check_mech(m):
     """→ [오류 글]. 빈 목록이면 통과."""
     out, broken = [], False
@@ -453,6 +500,8 @@ def check_mech(m):
     for k, st in enumerate(m["steps"], 1):   # 테마마다 기준이 섞이지 않게: H₃O⁺ 0, 물 14
         if OLD_PKA.search(" ".join((st["say"], st["pka"], st["why"]))):
             out.append(f"{m['id']} {k}단계: 예전 pKa 기준이다. H₃O⁺ 0, 물 14로 적는다")
+        if "ₐ" in "".join(v for v in st.values() if isinstance(v, str)):
+            out.append(f"{m['id']} {k}단계: 그림 글꼴에 ₐ 가 없어 빠진다. pKa 로 적는다")
     if not m["steps"]:
         out.append(f"{m['id']}: 단계가 없다")
     if not broken:
@@ -483,7 +532,7 @@ def check_theme(t):
             elif warn[i]:
                 out.append(f"{x['id']}: 확인 안 된 반응 {i} 를 쓴다 ({warn[i]})")
     for m in t["mechanisms"]:
-        out += check_mech(m)
+        out += check_mech(m) + substrate(m, {r["id"]: r for r in t["reactions"]})
     return out
 
 
