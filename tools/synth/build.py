@@ -200,17 +200,29 @@ def dump(path, d, indent):
 LETTER = re.compile(r"\([A-Z]\)(?!-)|중간체 [A-Z](?![A-Za-z])|(?<![A-Za-z0-9⁺·-])A(?=[가는를와의로)]|$| )")
 
 
-def book_letters(t, principle=""):
-    """책 그림에만 있는 기호(중간체 A, (A))는 그 그림을 못 보는 사람에게 뜻이 없고 서로 겹친다. 이름으로 쓴다. note·warn 은 안 보이는 글이라 뺀다."""
+WORDS = {"물층": "수층", "브로마이드": "브로민화물", "클로라이드": "염화물", "아이오다이드": "아이오딘화물", "플루오라이드": "플루오린화물", "할라이드": "할로젠화물"}
+
+
+def shown(t, principle=""):
+    """사람이 읽는 글 전부. note·warn 은 안 보이는 글이라 뺀다."""
     def texts(x):
         if isinstance(x, str):
             yield x
         elif isinstance(x, (list, tuple, dict)):
             for y in ([v for k, v in x.items() if k != "smi"] if isinstance(x, dict) else x):
                 yield from texts(y)
-    shown = [principle, *texts([t.get(k, ()) for k in ("mechanisms", "compare", "facts", "concepts", "cells", "cards")])]
-    bad = [(m, s) for s in shown for m in LETTER.finditer(TAG.sub("", s)) if m.group() not in ("(R)", "(S)", "(E)", "(Z)")]
+    return [principle, *texts([t.get(k, ()) for k in ("mechanisms", "compare", "facts", "concepts", "cells", "cards")])]
+
+
+def book_letters(t, principle=""):
+    """책 그림에만 있는 기호(중간체 A, (A))는 그 그림을 못 보는 사람에게 뜻이 없고 서로 겹친다. 이름으로 쓴다."""
+    bad = [(m, s) for s in shown(t, principle) for m in LETTER.finditer(TAG.sub("", s)) if m.group() not in ("(R)", "(S)", "(E)", "(Z)")]
     return [f"책 그림 기호 '{m.group()}' 를 이름으로 바꿀 것: {TAG.sub('', s)[max(0, m.start() - 20):m.end() + 10]}" for m, s in bad]
+
+
+def words(t, principle=""):
+    """시트와 덱이 같은 것을 다른 말로 부르지 않게 책의 표기 하나로 쓴다."""
+    return [f"용어 '{w}' → 책 표기 '{good}': {s[max(0, s.index(w) - 20):s.index(w) + 15]}" for s in shown(t, principle) for w, good in WORDS.items() if w in s]
 
 
 def errors(t, principle=""):
@@ -220,7 +232,7 @@ def errors(t, principle=""):
     bad_card += [f"원리 글: 없는 그림 {n}" for n in re.findall(r"\(그림/(.+?)\.png\)", principle) if n not in t.get("cards", {})]
     bad_card += [f"{m['id']}: 문제판에 출발물이 없다 (mech 의 start 에 이름표를 적는다)" for m in t["mechanisms"]
                  if not m["start"] and all(d["reagent"] for d in m["steps"][0]["left"])]
-    return bad_axis or bad_card + (check_theme(t) or mech.drawn_stereo(t["mechanisms"])) + tmap.check(t) + bad_len + book_letters(t, principle) + check_items(t, items(t))
+    return bad_axis or bad_card + (check_theme(t) or mech.drawn_stereo(t["mechanisms"])) + tmap.check(t) + bad_len + book_letters(t, principle) + words(t, principle) + check_items(t, items(t))
 
 
 def build(t, root, folder, ids_path, principle=""):
