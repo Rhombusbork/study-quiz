@@ -70,5 +70,5 @@ How to choose (M8-b, use for every bundle):
 | G2 다시 풀기 | a fresh round solves from the raw data without seeing the answers and agrees |
 | G3 전수 | 대조표 rows = number of existing questions with the bundle's codes; no empty verdict |
 | G4 덱 | `build.py` 0 problems, `check_decks.py` ✅; ids and order of published questions unchanged |
-| G5 눈 | sheet opened as rendered, figures readable: `~/study/system/auto/의약통계_묶음/scripts/시트보기.sh <sheet.md> <out dir>`, then look at every png. Figures come from `bundles/<#>_그림.py` (values from `DATA` and R, never typed) |
+| G5 눈 | sheet opened as rendered, figures readable: `~/study/system/auto/의약통계_묶음/scripts/시트보기.sh <sheet.md> <out dir>`, then look at every png. Figures come from `bundles/<#>_그림.py`, with the shared ones (분류표, t-분포) in `figs.py` (values from `DATA` and R, never typed) |
 | G6 일치 | sheet, decks and lesson material give the same term, formula, criterion and number |

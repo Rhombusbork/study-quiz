@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """검사기 시험: 맞는 장난감 묶음은 통과하고, 심은 오류는 하나씩 모두 걸려야 한다. 사용: python3 tools/biostat/test_check.py"""
-import json, os, shutil, sys, tempfile
+import hashlib, json, os, shutil, sys, tempfile
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -151,6 +151,24 @@ ERRORS = [
 ]
 
 
+real_r = Bundle.r
+
+
+def cached_r(self, code):
+    """같은 R 코드는 한 번만 돌린다. 코드가 한 글자라도 다르면 새로 돌린다."""
+    f = self.here.parents[3] / "r" / hashlib.sha256(code.encode()).hexdigest()
+    if not f.exists():
+        out = real_r(self, code)
+        f.parent.mkdir(exist_ok=True)
+        part = f.with_name(f"{f.name}.{os.getpid()}")     # 다른 프로세스가 쓰다 만 파일을 읽지 않게
+        part.write_text(out)
+        part.rename(f)
+    return f.read_text()
+
+
+Bundle.r = cached_r
+
+
 def run(root):
     try:
         return Bundle("M8", root / "repo/tools/biostat", root / "system", str(root / "base")).run()
@@ -176,8 +194,8 @@ def main():
     with tempfile.TemporaryDirectory() as t, ProcessPoolExecutor(min(4, os.cpu_count() or 1)) as pool:
         tmp = Path(t)
         make(tmp / "ok")
-        jobs = [pool.submit(plant, tmp, i) for i in range(len(ERRORS))]
         bad = run(tmp / "ok")
+        jobs = [pool.submit(plant, tmp, i) for i in range(len(ERRORS))]
         fails = int(bool(bad))
         print("맞는 묶음:", "통과" if not bad else f"✗ {bad}")
         for (name, _, want), job in zip(ERRORS, jobs):
