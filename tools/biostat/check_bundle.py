@@ -243,6 +243,8 @@ class Bundle:
                 ans = d["a"] if isinstance(d["a"], list) else [d["a"]]
                 texts.append((at, "\n".join([d["q"], *d.get("ch", []), ans[0], d.get("ex", ""), core])))      # 나머지 인정 답은 옛 이름이어도 된다
                 self.terms(at, texts[-1][1])
+                if m := re.search(rf"검정\s*[=≈]\s*{N}", texts[-1][1]):
+                    self.err("G6", f"{at}: 검정 이름에 숫자를 붙임 '{m[0]}' (통계량 이름을 쓸 것)")
                 if "ch" not in d and "검정" in ans[0] and not d.get("strict"):
                     self.err("G6", f"{at}: 검정 이름을 쓰는 문제인데 strict 가 없음")
                 if "ch" not in d:
