@@ -17,6 +17,7 @@ FACTS = [dict(term="합동분산", page="p.1", avoid=["통합분산"], against=[
 TERMS = [(r"Levene", "르빈 검정", "1쪽")]
 DATA = {"a": [8, 9, 10, 11, 12], "b": [5, 6, 7, 8, 9]}
 LESSON_DATA = {"연습1": {"a1": [1, 2], "b1": [3, 4, 5]}}
+DEFINE = {"t": ("등분산", "t 는 두 가지")}
 RESULTS = {"pooled": dict(r="t.test(a, b, var.equal = TRUE)", side="two.sided",
     hand={"t": "3.00", "df": "8", "p": "0.017", "lo": "0.69", "hi": "5.31"}, extra={"se": ("SE", "x$stderr")})}
 '''
@@ -117,6 +118,8 @@ ERRORS = [
     ("근거표와 어긋나는 설명", sub(DECKF, "정규성이 깨졌다고 본다.", "정규성이 깨졌다고 본다. 순위합은 쓸 수 없다."), "근거표와 어긋남: 교재는 대안으로 든다"),
     ("이름 문제에 strict 없음", sub(DECKF, 'ex="분산을 따로 쓴다.", strict=True', 'ex="분산을 따로 쓴다."'), "검정 이름을 쓰는 문제인데 strict"),
     ("숫자 문제에 strict 없음", sub(DECKF, 'ask="t", strict=True', 'ask="t"'), "숫자를 쓰는 문제인데 strict"),
+    ("다른 검정도 정답", sub(DECKF, 'a=["근사적 t-검정"]', 'a=["근사적 t-검정", "Student t-검정"]'), "서로 다른 검정을 함께 정답으로"),
+    ("지문에 정의 없음", sub(DECKF, 'q="등분산 독립', 'q="독립'), "지문에 정의가 없음"),
     ("옛 이름", sub(DECKF, "르빈 검정(Levene)", "Levene 검정"), "옛 이름 'Levene'"),
     ("시트와 덱 숫자 다름", sub(SH, "p = 0.017", "p = 0.071"), "G6 시트.md: pooled p"),
     # 여덟 가지 밖

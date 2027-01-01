@@ -10,6 +10,7 @@ bundles/<묶음>.py 형식
      avoid: 세 결과물 어디에도 나오면 안 되는 말. rule: 정규식의 첫 묶음이 나올 때마다 이 값이어야 한다.
      TERMS = [(정규식, 교재 이름, 쪽)]: 덱에서 괄호와 R 출력 밖에 옛 이름이 나오면 걸린다.
      against: [(정규식, 까닭)] 근거표와 어긋나는 설명 문구. 세 결과물 어디에 나와도 걸린다.
+     DEFINE = {"T": (정규식, 까닭)}: 책마다 정의가 다른 값. ask 가 이 이름인 직접 쓰는 문제는 지문이 정규식에 맞아야 한다.
   DATA = {"drug": [..], "placebo": [..]}                      R 변수로 그대로 들어간다.
   DECK_DATA = {"dm": {"group": [..], "glu": [..]}}            기존 덱이 싣는 R 출력의 자료. DATA 와 함께 R 에 들어가고 시트에는 나오지 않는다.
   LESSON_DATA = {"연습1": {"a1": [..], "b1": [..]}}            수업 재료에서 직접 풀 자료. R 에 들어가고 틀에서 {{자료 연습1}} 로 부른다.
@@ -43,6 +44,9 @@ STAT = {"X-squared": "(?:χ²|X-squared)"}          # R 이름 → 글의 이름
 RESULT_WORDS = r"(?<![A-Za-z가-힣])(?:t|W|V|F|z|χ²|X-squared|df|자유도|p(?:-value|-?값)?)"
 OUTPUT = re.compile(r"p-value|Pr\(>|percent confidence|^\s*\[1\]|Sum Sq|Coefficients:|sample estimates", re.M)
 WRONG = re.compile(r"틀린|틀리|잘못")
+# 인정 답이 서로 다른 검정을 함께 받으면 안 된다. 위에서부터 먼저 맞는 것으로 본다.
+TESTS = [("근사적 t-검정", r"welch|웰치|근사적|이분산"), ("짝진 t-검정", r"짝진|대응|paired"), ("부호-순위 검정", r"부호|signed"),
+         ("순위합 검정", r"순위합|rank sum|whitney|휘트니"), ("독립표본 t-검정", r"독립|이표본|student|independent|two sample")]
 GATES = ["G0", "G1", "G3", "G6"]
 
 
@@ -241,6 +245,13 @@ class Bundle:
                 self.terms(at, texts[-1][1])
                 if "ch" not in d and "검정" in ans[0] and not d.get("strict"):
                     self.err("G6", f"{at}: 검정 이름을 쓰는 문제인데 strict 가 없음")
+                if "ch" not in d:
+                    kinds = {next((n for n, pat in TESTS if re.search(pat, a, re.I)), None) for a in ans} - {None}
+                    if len(kinds) > 1:
+                        self.err("G6", f"{at}: 서로 다른 검정을 함께 정답으로 받음 {sorted(kinds)}")
+                    pat, why = getattr(self.m, "DEFINE", {}).get(d.get("ask"), ("", ""))
+                    if not re.search(pat, d["q"]):
+                        self.err("G6", f"{at}: 지문에 정의가 없음 ({why})")
                 if "ch" not in d and re.fullmatch(N, ans[0]) and not d.get("strict"):
                     self.err("G6", f"{at}: 숫자를 쓰는 문제인데 strict 가 없음 (정답 4에 14를 써도 통과)")
                 body = "\n".join([d["q"], d["a"] if "ch" in d else "", d.get("ex", "")])

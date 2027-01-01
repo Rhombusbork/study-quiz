@@ -371,9 +371,7 @@
         "independent sample t-test",
         "independent samples t-test",
         "Student t-검정",
-        "Student t-test",
-        "Welch t-검정",
-        "Welch t-test"
+        "Student t-test"
       ],
       "explanation": "① 자료 형태: 서로 다른 두 군, 연속형 결과\n② 가정: 정규성·등분산 만족\n⑥ 결론: 독립표본 t-검정. 첫 문제와 군 나누기는 같지만 결과가 '출혈 있음/없음'(범주형)에서 '헤모글로빈 수치'(연속형)로 바뀌어 카이제곱이 아니다.\n핵심: 서로 다른 두 군의 평균은 정규성과 등분산을 가정하는 독립표본 t-검정으로 비교하고, 등분산이 아니면 근사적 t-검정(Welch)을 쓴다.",
       "strict": true
