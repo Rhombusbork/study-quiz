@@ -11,7 +11,7 @@ content 파일 형식:
 검사: 객관식 정답이 보기에 있음, 보기 중복 없음, 덱 ≤ 30문제, 정답 길이 경고(1.4배·8자). 하나라도 걸리면 종료코드 1.
 사용: python3 tools/biostat/build.py [key ...]   (없으면 content 전체)
 """
-import importlib.util, json, sys
+import json, sys, types
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -24,9 +24,10 @@ INDEX = ROOT / "decks" / "index.json"
 
 
 def load(path):
-    spec = importlib.util.spec_from_file_location(path.stem, path)
-    m = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(m)
+    """원본을 바로 읽는다. import 캐시(.pyc)는 같은 초에 같은 길이로 고친 파일을 놓친다."""
+    m = types.ModuleType(path.stem)
+    m.__file__ = str(path)
+    exec(compile(path.read_text(encoding="utf-8"), str(path), "exec"), m.__dict__)
     return m
 
 
