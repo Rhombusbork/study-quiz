@@ -351,6 +351,7 @@ class Bundle:
             return self.err("G6", f"{at}: RESULTS 에 없는 이름 {res}")
         t, r = self.truth[res], self.results[res]
         labels = {n: re.escape(lab) for n, (lab, _) in r.get("extra", {}).items()}
+        said = [lab for lab, _ in r.get("extra", {}).values()]
         if t["stat"]:
             labels[t["stat"]] = STAT.get(t["stat"], re.escape(t["stat"]))
         labels |= {"df": "(?:(?<!num )(?<!denom )df|자유도)", "p": r"p(?:-value|-?값)?", "lo": "하한", "hi": "상한"}
@@ -359,8 +360,10 @@ class Bundle:
                 self.skipped += self.has_numbers(sent)
                 continue
             for n, lab in labels.items():
-                for m in re.finditer(rf"(?<![A-Za-z가-힣]){lab}(?:은|는|이|가)?\s*(?:([=≈<>])|(?<=[은는이가])\s)\s*([^,;|\n]*)", sent):
-                    self.one(at, res, n, m[1] or "=", m[2])
+                for m in re.finditer(rf"(?<![A-Za-z가-힣])(?P<lab>{lab})(?:은|는|이|가)?\s*(?:([=≈<>])|(?<=[은는이가])\s)\s*([^,;|\n]*)", sent):
+                    if any(len(x) > len(m["lab"]) and sent[:m.end("lab")].endswith(x) for x in said):
+                        continue                          # '연령의 평균' 이 '999를 넣은 연령의 평균' 의 끝부분이면 긴 이름표의 값이다
+                    self.one(at, res, n, m[2] or "=", m[3])
             for m in re.finditer(rf"(?:신뢰구간|CI)[^\n\d−-]{{0,12}}({N})\s*(?:,|~|–|에서|부터)\s*({N})", sent):
                 self.compare("G6", at, res, "lo", m[1])
                 self.compare("G6", at, res, "hi", m[2])

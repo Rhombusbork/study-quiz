@@ -21,7 +21,7 @@ DEFINE = {"t": ("등분산", "t 는 두 가지")}
 ALIAS = {"두 모평균 검정": "모평균 검정"}
 NEED = [("등분산이 깨지면", "근사적", "따로", "조건")]
 RESULTS = {"pooled": dict(r="t.test(a, b, var.equal = TRUE)", side="two.sided",
-    hand={"t": "3.00", "df": "8", "p": "0.017", "lo": "0.69", "hi": "5.31"}, extra={"se": ("SE", "x$stderr")})}
+    hand={"t": "3.00", "df": "8", "p": "0.017", "lo": "0.69", "hi": "5.31"}, extra={"se": ("SE", "x$stderr"), "se2": ("큰 SE", "2 * x$stderr")})}
 '''
 R = "options(echo = TRUE)\na <- c(8, 9, 10, 11, 12)\nb <- c(5, 6, 7, 8, 9)\nt.test(a, b, var.equal = TRUE)\n"
 DECK = '''
@@ -57,7 +57,7 @@ t = {{pooled.t:2}}, df = {{pooled.df:0}}, 양측 p = {{pooled.p:3}}, 95% 신뢰�
 대응표본 t검정
 두 모평균 검정(모평균 검정)
 '''
-LESSON = "# 시험 수업\n<!-- 값: pooled -->\nSE = {{pooled.se:2}}, p값은 {{pooled.p:3}}입니다.\n<!-- /값 -->\n" + "".join(
+LESSON = "# 시험 수업\n<!-- 값: pooled -->\nSE = {{pooled.se:2}}, 큰 SE = {{pooled.se2:2}}, p값은 {{pooled.p:3}}입니다.\n<!-- /값 -->\n" + "".join(
     f"## {i}. {h}\n### 메시지 {i}\n#### 보낼 것\n{{{{자료 연습1}}}}\n#### 정답\n답 {i}\n#### 채점 기준\n기준 {i}\n" for i, h in enumerate(S.LESSON))
 
 
@@ -143,6 +143,7 @@ ERRORS = [
     ("덱 정답 틀림", sub(DECKF, 'a=["3", "3.00"]', 'a=["4"]'), "r1_b3#1: pooled t = 4"),
     ("덱 신뢰구간 틀림", sub(DECKF, "(0.69,", "(0.96,"), "r1_b3#2: pooled lo"),
     ("수업 재료 SE 틀림", sub(LE, "SE = 1.00", "SE = 1.10"), "M8.md: pooled se"),
+    ("다른 이름표로 끝나는 긴 이름표의 값 틀림", sub(LE, "큰 SE = 2.00", "큰 SE = 1.00"), "M8.md: pooled se2"),
     ("표시 밖의 숫자", sub(LE, "# 시험 수업\n", "# 시험 수업\nt = 2.5입니다.\n"), "값 표시 밖"),
     ("손으로 쓴 R 출력", sub(SH, "t = 3, df = 8, p-value = 0.01707", "t = 3, df = 8, p-value = 0.01706"), "실제 R 출력에 없는 줄"),
     ("저장된 출력이 낡음", sub("repo/tools/biostat/bundles/M8.R", "12)", "13)"), "다시 돌린 출력과 다름"),

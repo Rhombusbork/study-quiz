@@ -101,3 +101,56 @@ df3
 df3$hba1c[2]
 str(data.frame(sex = c("F", "M", "F", "F", "M")))
 str(data.frame(sex = factor(c("F", "M", "F", "F", "M"))))
+# 11. 수업 재료: 벡터와 데이터프레임
+c(120, "높음", 128)
+vit <- data.frame(id = 1:4, sex = c("여성", "남성", "여성", "남성"), temp = c(36.5, 38.2, 37.1, 39))
+vit
+vit[2, ]
+vit[, "temp"]
+vit$temp[3]
+vit[vit$sex == "여성", "temp"]
+class(vit$sex)
+levels(vit$sex)
+vit$sex <- factor(vit$sex)
+class(vit$sex)
+levels(vit$sex)
+# 12. 수업 재료: 바꿔 보기
+mean(bp0$sbp3, na.rm = TRUE)
+bp0$id[bp0$weight < 30 | bp0$weight > 200]
+swap <- factor(bp0$drug, labels = c("신약", "위약"))
+table(swap)
+head(swap, 4)
+mean(bp[bp$drug == "위약", "sbp1"])
+bp[bp$id == 3, "sbp3"]
+# 13. 수업 재료의 연습 자료: 당뇨병 환자 10명. 결측은 -99로 입력했다
+writeLines("id,sex,drug,age,height,weight,date,nausea,headache,diarrhea,glu1,glu2,glu3
+1,1,1,63,171,72,2026-04-01,1,0,0,158,155,153
+2,2,2,54,158,56.2,2026-04-02,0,1,0,156,138,130
+3,2,1,-99,160,61,2026-04-06,0,0,1,150,196,-99
+4,1,2,47,175,165,2026-04-08,1,0,0,148,132,124
+5,2,1,66,156,58,2026-04-31,0,0,0,164,160,158
+6,1,2,58,169,7.3,2026-04-14,0,0,0,160,118,-99
+7,2,1,70,155,102,2026-04-16,1,1,0,152,155,-99
+8,1,2,52,178,81,2026-04-20,0,0,0,262,228,209
+9,5,1,63,162,64,2026-04-22,1,0,0,164,158,155
+10,2,2,49,165,61,2026-04-24,0,0,1,152,1290,121", "dm.csv")
+dm <- read.csv("dm.csv", na.strings = "-99")
+str(dm)
+sum(is.na(dm$glu3))
+mean(dm$glu3, na.rm = TRUE)
+table(dm$sex)
+dm$id[dm$weight < 30 | dm$weight > 150]
+dm$id[dm$glu2 < 50 | dm$glu2 > 400]
+dm$sex[dm$id == 9] <- 2
+dm$date[dm$id == 5] <- "2026-04-13"
+dm$glu2[dm$id == 10] <- 129
+dm$weight[dm$id == 4] <- round(165 * 0.4536, 1)
+dm$weight[dm$id == 6] <- NA
+mean(dm$weight, na.rm = TRUE)
+dm$drug <- factor(dm$drug, labels = c("위약", "신약"))
+table(dm$drug)
+mean(dm[dm$drug == "위약", "glu1"])
+nrow(subset(dm, glu3 >= 150))
+nrow(dm[dm$glu3 >= 150, ])
+tapply(dm$glu1, dm$drug, mean)
+tapply(dm$glu1[-8], dm$drug[-8], mean)

@@ -11,6 +11,7 @@
   {{자료}}             DATA 를 군마다 한 줄로. {{자료 짝}} 은 대상마다 한 칸인 표. 군 이름은 LABELS = {"drug": "신약군"}
   {{자료 연습1}}       LESSON_DATA 의 연습1 을 군마다 한 줄로. {{자료 연습1 짝}} 도 됨
   {{표 표본 1}}         <묶음>.py 의 TABLES["표본 1"] (첫 줄이 머리인 줄 목록, DATA 에서 계산해 둔 것)
+  {{파일 bp.csv}}      FILES 의 표를 그 이름의 파일로 만드는 R 명령 (```r 안에 둔다)
   {{쪽 합동분산}}      FACTS 의 쪽수.   {{뜻 합동분산}}  FACTS 의 say
 값을 쓰는 곳은 check_bundle.py 의 <!-- 값: 이름 --> … <!-- /값 --> 로 감싼다.
 수업 재료의 절: LESSON 순서대로 (검정이 없는 묶음은 마지막 절이 '어떤 자료, 왜?'). '### ' 로 시작하는 메시지마다 '#### 보낼 것', '#### 정답', '#### 채점 기준' 이 차 있어야 한다.
@@ -80,6 +81,9 @@ def fill(b, token):
         if any(len(x) != len(head) for x in rows):
             raise ValueError("줄마다 칸 수가 다름")
         return "\n".join("| " + " | ".join(map(str, x)) + " |" for x in [head, ["---"] * len(head), *rows])
+    if word == "파일" and rest:
+        rows = "\n".join(",".join(map(str, x)) for x in b.m.FILES[rest])
+        return f'writeLines("{rows}", "{rest}")'
     if word == "R" and rest:
         return r_block(b, rest)
     if word in ("쪽", "뜻") and rest:
