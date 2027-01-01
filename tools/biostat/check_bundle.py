@@ -11,6 +11,7 @@ bundles/<묶음>.py 형식
      TERMS = [(정규식, 교재 이름, 쪽)]: 덱에서 괄호와 R 출력 밖에 옛 이름이 나오면 걸린다.
      against: [(정규식, 까닭)] 근거표와 어긋나는 설명 문구. 세 결과물 어디에 나와도 걸린다.
      ALIAS = {"두 독립표본 t-검정": "독립표본 t-검정"}: 교재가 함께 쓰는 짧은 이름. 덱이 짧은 이름을 쓰면 시트와 수업 재료에도 그 이름이 나와야 한다.
+     NEED = [(상황, 정답, 조건, 까닭)]: 지문에 상황, 정답에 그 말이 나오는 문제는 해설에 조건이 있어야 한다. 수업 재료는 메시지마다 본다.
      DEFINE = {"T": (정규식, 까닭)}: 책마다 정의가 다른 값. ask 가 이 이름인 직접 쓰는 문제는 지문이 정규식에 맞아야 한다.
   DATA = {"drug": [..], "placebo": [..]}                      R 변수로 그대로 들어간다.
   DECK_DATA = {"dm": {"group": [..], "glu": [..]}}            기존 덱이 싣는 R 출력의 자료. DATA 와 함께 R 에 들어가고 시트에는 나오지 않는다.
@@ -244,6 +245,7 @@ class Bundle:
                 ans = d["a"] if isinstance(d["a"], list) else [d["a"]]
                 texts.append((at, "\n".join([d["q"], *d.get("ch", []), ans[0], d.get("ex", ""), core])))      # 나머지 인정 답은 옛 이름이어도 된다
                 self.terms(at, texts[-1][1])
+                self.need(at, d["q"], ans[0], d["q"] + d.get("ex", ""))
                 if m := re.search(rf"검정\s*[=≈]\s*{N}", texts[-1][1]):
                     self.err("G6", f"{at}: 검정 이름에 숫자를 붙임 '{m[0]}' (통계량 이름을 쓸 것)")
                 if "ch" not in d and "검정" in ans[0] and not d.get("strict"):
@@ -267,6 +269,10 @@ class Bundle:
                     self.loose += 1
                     if extra:
                         self.err("G6", f"{at}: 숫자가 있는데 res 가 없음")
+        for name, text in texts:
+            if name == lesson.name:
+                for sec in re.split(r"^### ", text, flags=re.M)[1:]:
+                    self.need(f"{name} {sec.split()[0]}", sec, sec, sec)
         for full, short in getattr(self.m, "ALIAS", {}).items():
             alone = lambda text: short in text.replace(full, "")
             docs = {p.name for p in sheets + [lesson]}
@@ -287,6 +293,11 @@ class Bundle:
                         if got != f["rule"][1]:
                             self.err("G6", f"{at}: {f['term']} 기준이 {got}, 근거표는 {f['rule'][1]}")
         self.notes.append(f"G6 기존 덱에서 R 값과 묶지 않은 숫자 문제 {self.loose}개 · 틀린 계산을 보이는 문장이라 건너뜀 {self.skipped}곳")
+
+    def need(self, at, q, a, text):
+        for when, ans, must, why in getattr(self.m, "NEED", []):
+            if re.search(when, q) and re.search(ans, a) and not re.search(must, text):
+                self.err("G6", f"{at}: '{must}' 조건이 없음 ({why})")
 
     def terms(self, at, text):
         """교재 이름 대신 옛 이름을 쓴 자리. 괄호 속에 함께 적은 이름과 R 출력은 괜찮다."""
