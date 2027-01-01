@@ -86,8 +86,19 @@ def centres(s):
     return sum(x.count("@") + x.count("/") + x.count("\\") > 0 for x in smiles(s) if x)
 
 
+def big_rings(s):
+    """9원 이상 고리에 이중결합·방향족 결합이 든 분자. SMILES 조각을 이을 때 고리 번호가 겹치면 이렇게 된다 (크라운 에터는 걸리지 않는다)."""
+    out = []
+    for x in filter(None, smiles(s)):
+        m = Chem.MolFromSmiles(x)
+        if any(len(r) >= 9 and any(m.GetBondWithIdx(b).GetBondTypeAsDouble() > 1 for b in r) for r in m.GetRingInfo().BondRings()):
+            out.append(x)
+    return out
+
+
 def check_items(t, qs):
     out, sets = [], {}
+    book = {Chem.MolToSmiles(m) for r in t["reactions"] for k in ("start", "product") for p in r[k].split(".") if (m := Chem.MolFromSmiles(p))}
     ids = {c["id"] for c in t["concepts"]}
     for q in qs:
         say = lambda e: out.append(f"{q['src']}: {e}")
@@ -96,6 +107,8 @@ def check_items(t, qs):
         if None in sum(map(smiles, texts), []):
             say("SMILES 오류")
             continue
+        for x in sorted({x for s in texts for x in big_rings(s)} - book):
+            say(f"고리 번호가 겹쳐 생긴 큰 고리로 보인다: {x}")
         if not 3 <= len(q["wrong"]) <= 4:
             say(f"오답이 {len(q['wrong'])}개 (3~4개)")
         if len({same_key(o) for o in opts}) < len(opts):
