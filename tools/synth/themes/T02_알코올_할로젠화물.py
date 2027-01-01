@@ -1,6 +1,6 @@
 """T2 알코올 → 할로젠화물·설폰산 에스터 (4.2.1, 책 211-220쪽).
 212-220쪽 그림 21장. 수율은 note 에만 적는다."""
-from schema import rxn
+from schema import mech, mol, rxn, step
 
 R_OH, R_CL, R_BR = "*O", "*Cl", "*Br"   # R 은 책이 정하지 않은 알킬기
 
@@ -101,9 +101,353 @@ reactions = [
         note="triflate. 염기는 친핵성 치환을 하지 않는 아민(본문). 그림 대신 글자 반응식"),
 ]
 
+# ── 메커니즘 ── 한 단계에 사건 하나. 책 그림은 여러 사건을 한 줄에 그리므로, 나눈 단계는 source 에 적는다.
+def new(smi, label="", roles=None, turn=None):
+    return mol(smi, label, roles, turn, reagent=True)
+
+
+PH3 = "(c1ccccc1)(c1ccccc1)c1ccccc1"
+S_BU = "[CH3:6][CH2:5][C@H:2]([CH3:7])"      # (S)-2-뷰틸: 뒤에 산소가 온다
+R_BU = "[CH3:6][CH2:5][C@@H:2]([CH3:7])"     # 한 번 반전한 것
+PYR, PYRH = "[n:15]1ccccc1", "[nH0+:15]1([H:4])ccccc1"
+SPLIT = "교재에 없음: 교재 그림은 O–S 결합 생성과 H⁺ 이탈을 한 줄로 그린다. 여기서는 두 단계로 나눴다"
+
+
+def chlorosulfite(r, label, base=False):
+    """ROH + SOCl₂ → 클로로설파이트 두 단계. r = 산소 앞까지의 SMILES, base: pyridine 이 H⁺를 받는다."""
+    first = step("알코올의 산소가 황을 공격", "황에서의 치환",
+                 [mol(f"{r}[O:3][H:4]", label, {3: "nu"}),
+                  new("[Cl:8][S:9](=[O:10])[Cl:11]", "SOCl₂ (S가 친전자 자리)", {9: "e", 11: "lg"})],
+                 [mol(f"{r}[O+:3]([H:4])[S:9](=[O:10])[Cl:8]", "양성자가 남은 중간체"), mol("[Cl-:11]", "Cl⁻", {11: "lg"})],
+                 [(3, 9), ((9, 11), 11)],
+                 say="산소의 고립전자쌍이 S로 가고, S–Cl 결합 전자는 Cl로 떠난다",
+                 why="S는 O 하나와 Cl 둘에게 전자를 빼앗겨 δ+다. 이때 C–O 결합은 그대로다")
+    if base:
+        second = step("Pyridine이 H⁺를 받음", "양성자 이동",
+                      [mol(f"{r}[O+:3]([H:4])[S:9](=[O:10])[Cl:8]", "양성자가 남은 중간체", {4: "h"}), new(PYR, "pyridine (염기)", {15: "nu"})],
+                      [mol(f"{r}[O:3][S:9](=[O:10])[Cl:8]", "알킬 클로로설파이트"), mol(PYRH, "pyridinium (Cl⁻와 염)", {4: "h"})],
+                      [(15, 4), ((3, 4), 3)], say="Pyridine의 N이 H⁺를 떼어 가고 O–H 결합 전자는 O에 남는다",
+                      pka="pyridinium 약 5. 양전하를 띤 O에 붙은 H는 이보다 훨씬 강한 산이다")
+    else:
+        second = step("Cl⁻가 H⁺를 받음", "양성자 이동",
+                      [mol(f"{r}[O+:3]([H:4])[S:9](=[O:10])[Cl:8]", "양성자가 남은 중간체", {4: "h"}), mol("[Cl-:11]", "Cl⁻", {11: "nu"})],
+                      [mol(f"{r}[O:3][S:9](=[O:10])[Cl:8]", "알킬 클로로설파이트"), mol("[Cl:11][H:4]", "HCl", {4: "h"})],
+                      [(11, 4), ((3, 4), 3)], say="H⁺가 떨어져 HCl이 되고 O–H 결합 전자는 O에 남는다")
+    return [first, second]
+
+
+def sulfite_out(r_in, nu, nu_left, nu_right, say, **k):
+    """친핵체(nu)가 클로로설파이트의 C2 를 뒤에서 공격 → SO₂ + Cl⁻."""
+    return step(k.pop("title"), "SN2",
+                [nu_left, mol(f"{r_in}[O:3][S:9](=[O:10])[Cl:8]", "알킬 클로로설파이트", {2: "e", 8: "lg"}, turn=(2, 3))],
+                [nu_right, mol("[O:3]=[S:9]=[O:10]", "SO₂ (기체)"), mol("[Cl-:8]", "Cl⁻", {8: "lg"})],
+                [(nu, 2), ((2, 3), (3, 9)), ((9, 8), 8)], say=say, **k)
+
+
+mechanisms = [
+    mech("T02-m01", "삼차 알코올의 염화물 만들기 (HCl)", "HCl(g)", cond="Et₂O, 0 ℃", reactions=["r01"], page="211-212",
+         source="교재에 없음: 212쪽은 반응식만 싣는다. 단계는 일반 SN1 메커니즘이다", steps=[
+        step("OH가 H⁺를 받음", "양성자 이동",
+             [mol("[CH3:1][C:2]1([O:3][H:4])CCCCC1", "1-methylcyclohexanol", {3: "nu"}), new("[H:5][Cl:6]", "HCl", {5: "h"})],
+             [mol("[CH3:1][C:2]1([O+:3]([H:4])[H:5])CCCCC1", "ROH₂⁺", {5: "h"}), mol("[Cl-:6]", "Cl⁻")],
+             [(3, 5), ((5, 6), 6)], say="산소의 고립전자쌍이 H⁺를 받는다. 떠날 조각이 HO⁻에서 H₂O로 바뀐다",
+             pka="HCl −7. ROH₂⁺는 약 −2라서 H⁺가 산소로 넘어간다"),
+        step("물이 떠남", "C–O 이온화 (느린 단계)",
+             [mol("[CH3:1][C:2]1([O+:3]([H:4])[H:5])CCCCC1", "ROH₂⁺", {3: "lg"})],
+             [mol("[CH3:1][C+:2]1CCCCC1", "삼차 탄소양이온", {2: "e"}), mol("[H:4][O:3][H:5]", "H₂O", {3: "lg"})],
+             [((2, 3), 3)], say="C–O 결합 전자를 O가 가지고 떠나 탄소양이온이 생긴다",
+             why="삼차 탄소양이온은 이웃 C–H·C–C 결합이 전자를 나누어 주어 안정하다"),
+        step("Cl⁻가 양이온에 붙음", "친핵체 결합",
+             [mol("[CH3:1][C+:2]1CCCCC1", "삼차 탄소양이온", {2: "e"}), mol("[Cl-:6]", "Cl⁻", {6: "nu"})],
+             [mol("[CH3:1][C:2]1([Cl:6])CCCCC1", "1-chloro-1-methylcyclohexane", {6: "nu"})],
+             [(6, 2)], say="Cl⁻의 전자쌍이 빈 자리로 들어간다", name="SN1")]),
+
+    mech("T02-m02", "HX 방법의 부반응: 재배열", "HCl", reactions=["r04"], page="212",
+         source="교재에 없음: 212쪽 본문은 재배열이 생길 수 있다고만 한다. 기질 3-methyl-2-butanol과 단계는 보충한 것이다", steps=[
+        step("OH가 H⁺를 받음", "양성자 이동",
+             [mol("[CH3:1][CH:2]([O:3][H:4])[C:7]([H:8])([CH3:9])[CH3:10]", "3-methyl-2-butanol", {3: "nu"}), new("[H:5][Cl:6]", "HCl", {5: "h"})],
+             [mol("[CH3:1][CH:2]([O+:3]([H:4])[H:5])[C:7]([H:8])([CH3:9])[CH3:10]", "ROH₂⁺", {5: "h"}), mol("[Cl-:6]", "Cl⁻")],
+             [(3, 5), ((5, 6), 6)], say="산소가 H⁺를 받아 떠날 조각이 물이 된다", pka="HCl −7 · ROH₂⁺ 약 −2"),
+        step("물이 떠남", "C–O 이온화",
+             [mol("[CH3:1][CH:2]([O+:3]([H:4])[H:5])[C:7]([H:8])([CH3:9])[CH3:10]", "ROH₂⁺", {3: "lg"})],
+             [mol("[CH3:1][CH+:2][C:7]([H:8])([CH3:9])[CH3:10]", "이차 탄소양이온", {2: "e"}), mol("[H:4][O:3][H:5]", "H₂O", {3: "lg"})],
+             [((2, 3), 3)], say="물이 떠나고 이차 탄소양이온이 생긴다"),
+        step("이웃의 H가 전자쌍째 옮겨 옴", "1,2-수소 음이온 이동",
+             [mol("[CH3:1][CH+:2][C:7]([H:8])([CH3:9])[CH3:10]", "이차 탄소양이온", {2: "e", 8: "h"})],
+             [mol("[CH3:1][CH:2]([H:8])[C+:7]([CH3:9])[CH3:10]", "삼차 탄소양이온", {7: "e", 8: "h"})],
+             [((7, 8), 2)], say="C–H 결합 전자쌍이 H와 함께 옆 탄소로 간다. 양전하는 H가 떠난 자리로 옮겨진다",
+             why="이차 양이온보다 삼차 양이온이 안정하다"),
+        step("Cl⁻가 붙음", "친핵체 결합",
+             [mol("[CH3:1][CH:2]([H:8])[C+:7]([CH3:9])[CH3:10]", "삼차 탄소양이온", {7: "e"}), mol("[Cl-:6]", "Cl⁻", {6: "nu"})],
+             [mol("[CH3:1][CH:2]([H:8])[C:7]([Cl:6])([CH3:9])[CH3:10]", "2-chloro-2-methylbutane", {6: "nu"})],
+             [(6, 7)], say="Cl은 OH가 있던 탄소가 아니라 그 옆 탄소에 붙는다")]),
+
+    mech("T02-m03", "HX 방법의 부반응: 제거", "HCl", reactions=["r04"], page="212",
+         source="교재에 없음: 212쪽 본문은 제거가 생길 수 있다고만 한다. 기질 cyclohexanol과 단계는 보충한 것이다", steps=[
+        step("OH가 H⁺를 받음", "양성자 이동",
+             [mol("[CH2:1]1[CH:2]([O:3][H:4])[CH:7]([H:8])CCC1", "cyclohexanol", {3: "nu"}), new("[H:5][Cl:6]", "HCl", {5: "h"})],
+             [mol("[CH2:1]1[CH:2]([O+:3]([H:4])[H:5])[CH:7]([H:8])CCC1", "ROH₂⁺", {5: "h"}), mol("[Cl-:6]", "Cl⁻")],
+             [(3, 5), ((5, 6), 6)], say="산소가 H⁺를 받아 떠날 조각이 물이 된다", pka="HCl −7 · ROH₂⁺ 약 −2"),
+        step("물이 떠남", "C–O 이온화",
+             [mol("[CH2:1]1[CH:2]([O+:3]([H:4])[H:5])[CH:7]([H:8])CCC1", "ROH₂⁺", {3: "lg"})],
+             [mol("[CH2:1]1[CH+:2][CH:7]([H:8])CCC1", "이차 탄소양이온", {2: "e"}), mol("[H:4][O:3][H:5]", "H₂O", {3: "lg"})],
+             [((2, 3), 3)], say="물이 떠나고 탄소양이온이 생긴다"),
+        step("이웃 탄소의 H⁺가 빠짐", "E1 제거",
+             [mol("[CH2:1]1[CH+:2][CH:7]([H:8])CCC1", "이차 탄소양이온", {8: "h"}), mol("[H:4][O:3][H:5]", "H₂O (염기)", {3: "nu"})],
+             [mol("[CH2:1]1[CH:2]=[CH:7]CCC1", "cyclohexene"), mol("[H:4][O+:3]([H:5])[H:8]", "H₃O⁺", {8: "h"})],
+             [(3, 8), ((7, 8), (7, 2))], say="물이 H⁺를 받고, 남은 C–H 결합 전자가 C=C가 된다", name="E1",
+             why="염기가 탄소가 아니라 이웃한 H를 잡으면 치환 대신 제거가 된다")]),
+
+    mech("T02-m04", "SOCl₂로 염화물 만들기: 불활성 용매", "SOCl₂", cond="불활성 용매", reactions=["r08"], page="213",
+         source=SPLIT + ". 기질은 입체를 보려고 (S)-2-butanol로 정했다",
+         steps=chlorosulfite(S_BU, "(S)-2-butanol") + [
+        sulfite_out(S_BU, 18, new("[Cl-:18]", "Cl⁻ (HCl이 내놓은 것)", {18: "nu"}),
+                    mol(f"{R_BU}[Cl:18]", "(R)-2-chlorobutane", {18: "nu"}, turn=(18, 2)),
+                    "Cl⁻가 C를 뒤에서 공격한다. C–O 전자는 S=O가 되고, S–Cl 전자는 Cl⁻로 떠난다",
+                    title="Cl⁻가 C를 뒤에서 공격", stereo="(S)→(R) 반전. 뒤에서 한 번 공격했다",
+                    why="SO₂는 안정한 중성 분자이고 기체라 빠져나간다")]),
+
+    mech("T02-m05", "1-Butanol과 SOCl₂에서 dibutyl sulfite(A)가 생기는 길", "SOCl₂", cond="pyridine", reactions=["r09"], page="213",
+         source=SPLIT + ". A가 클로로설파이트로 돌아가는 단계는 교재에 화살표가 없고 외부 근거도 못 찾아 그리지 않았다",
+         steps=chlorosulfite("[CH3:1]CC[CH2:2]", "1-butanol", base=True) + [
+        step("두 번째 알코올이 황을 공격", "황에서의 치환",
+             [new("[CH3:21]CC[CH2:22][O:23][H:24]", "1-butanol (두 번째)", {23: "nu"}),
+              mol("[CH3:1]CC[CH2:2][O:3][S:9](=[O:10])[Cl:8]", "butyl chlorosulfite", {9: "e", 8: "lg"})],
+             [mol("[CH3:1]CC[CH2:2][O:3][S:9](=[O:10])[O+:23]([H:24])[CH2:22]CC[CH3:21]", "양성자가 남은 중간체"), mol("[Cl-:8]", "Cl⁻", {8: "lg"})],
+             [(23, 9), ((9, 8), 8)], say="1단계와 같은 일이 남은 S–Cl에서 한 번 더 일어난다"),
+        step("Pyridine이 H⁺를 받음", "양성자 이동",
+             [mol("[CH3:1]CC[CH2:2][O:3][S:9](=[O:10])[O+:23]([H:24])[CH2:22]CC[CH3:21]", "양성자가 남은 중간체", {24: "h"}),
+              new("[n:25]1ccccc1", "pyridine (염기)", {25: "nu"})],
+             [mol("[CH3:1]CC[CH2:2][O:3][S:9](=[O:10])[O:23][CH2:22]CC[CH3:21]", "bis(1-butyl) sulfite (A)"),
+              mol("[nH0+:25]1([H:24])ccccc1", "pyridinium (Cl⁻와 염)", {24: "h"})],
+             [(25, 24), ((23, 24), 23)], say="H⁺가 빠져 A가 된다. 교재는 A와 pyridine 염산염이 함께 분리됐다고 적는다",
+             pka="pyridinium 약 5")]),
+
+    mech("T02-m06", "SOCl₂로 염화물 만들기: dioxane 속", "SOCl₂", cond="dioxane", reactions=["r10"], page="214",
+         source=SPLIT + ". 기질은 입체를 보려고 (S)-2-butanol로 정했다",
+         steps=chlorosulfite(S_BU, "(S)-2-butanol") + [
+        sulfite_out(S_BU, 20, new("O1CC[O:20]CC1", "dioxane", {20: "nu"}),
+                    mol(f"{R_BU}[O+:20]1CCOCC1", "옥소늄 중간체 (교재의 A)", {20: "nu"}, turn=(20, 2)),
+                    "Dioxane의 산소가 C를 뒤에서 공격하고 SO₂와 Cl⁻가 떨어진다",
+                    title="Dioxane이 C를 뒤에서 공격", stereo="(S)→(R) 반전. 첫 번째"),
+        step("Cl⁻가 dioxane을 밀어냄", "SN2",
+             [mol("[Cl-:8]", "Cl⁻", {8: "nu"}), mol(f"{R_BU}[O+:20]1CCOCC1", "옥소늄 중간체 (교재의 A)", {2: "e", 20: "lg"}, turn=(2, 20))],
+             [mol(f"{S_BU}[Cl:8]", "(S)-2-chlorobutane", {8: "nu"}, turn=(8, 2)), mol("O1CC[O:20]CC1", "dioxane", {20: "lg"})],
+             [(8, 2), ((2, 20), 20)], say="Cl⁻가 다시 뒤에서 들어오고 dioxane이 중성 분자로 떠난다",
+             stereo="(R)→(S) 반전. 두 번째. 두 번 뒤집혀 처음 배열로 돌아온다",
+             why="O⁺에 묶인 dioxane은 떠나면 전하 없는 분자가 되므로 좋은 이탈기다")]),
+
+    mech("T02-m07", "알릴 알코올과 SOCl₂: 이중결합 자리 옮김", "SOCl₂", cond="Et₂O, 25 ℃", reactions=["r11"], page="214",
+         source=SPLIT, steps=chlorosulfite("C=C(C)CC[CH:2]([C:12](=[CH2:13])[CH3:14])", "알릴 알코올") + [
+        step("고리 모양으로 전자 세 쌍이 함께 이동", "SNi′ (분자 안 치환 + 자리 옮김)",
+             [mol("C=C(C)CC[CH:2]([C:12](=[CH2:13])[CH3:14])[O:3][S:9](=[O:10])[Cl:8]", "알릴 클로로설파이트", {13: "e", 8: "nu"})],
+             [mol("C=C(C)CC/[CH:2]=[C:12](/[CH2:13][Cl:8])[CH3:14]", "자리 옮긴 알릴 염화물", {8: "nu"}), mol("[O:3]=[S:9]=[O:10]", "SO₂")],
+             [((9, 8), 13), ((12, 13), (12, 2)), ((2, 3), (3, 9))],
+             say="Cl이 이중결합의 끝 탄소에 붙고, 이중결합은 한 칸 옮겨 가고, C–O가 끊기며 SO₂가 나온다",
+             stereo="새 이중결합 →(E)", why="Cl–S–O–C–C=C가 여섯 원자 고리 모양으로 모여 Cl이 먼 쪽 탄소에 닿는다")]),
+
+    mech("T02-m08", "알코올과 PBr₃: phosphite 만들기", "PBr₃", reactions=["r13", "r16", "r17"], page="214-215",
+         source="교재에 없음: 교재는 P(OR)₃ + 3 HBr을 화살표 하나로 적는다. 나눈 단계는 보충한 것이다", steps=[
+        step("알코올의 산소가 인을 공격", "인에서의 치환",
+             [mol("[CH3:1][CH:7]([CH3:8])[CH2:2][O:3][H:4]", "2-methyl-1-propanol", {3: "nu"}),
+              new("[P:9]([Br:10])([Br:11])[Br:12]", "PBr₃ (P가 친전자 자리)", {9: "e", 10: "lg"})],
+             [mol("[CH3:1][CH:7]([CH3:8])[CH2:2][O+:3]([H:4])[P:9]([Br:11])[Br:12]", "양성자가 남은 중간체"), mol("[Br-:10]", "Br⁻", {10: "lg"})],
+             [(3, 9), ((9, 10), 10)], say="산소의 전자쌍이 P로 가고 Br⁻ 하나가 떠난다", why="P는 Br 셋에게 전자를 빼앗겨 δ+다"),
+        step("Br⁻가 H⁺를 받음", "양성자 이동",
+             [mol("[CH3:1][CH:7]([CH3:8])[CH2:2][O+:3]([H:4])[P:9]([Br:11])[Br:12]", "양성자가 남은 중간체", {4: "h"}), mol("[Br-:10]", "Br⁻", {10: "nu"})],
+             [mol("[CH3:1][CH:7]([CH3:8])[CH2:2][O:3][P:9]([Br:11])[Br:12]", "ROPBr₂"), mol("[H:4][Br:10]", "HBr", {4: "h"})],
+             [(10, 4), ((3, 4), 3)], say="HBr이 나온다. 두 단계가 두 번 더 되풀이되어 P(OR)₃와 HBr 세 분자가 된다")]),
+
+    mech("T02-m09", "Phosphite에서 브로민화물로", "HBr", reactions=["r13", "r16"], page="215",
+         source="교재에 없음: 교재는 P의 양성자화와 Br⁻의 공격을 한 줄에 그리고, 그다음은 HBr만 적는다. 3-4단계의 화살표는 보충한 것이다", steps=[
+        step("인이 H⁺를 받음", "양성자 이동",
+             [mol("[CH3:1][CH:7]([CH3:8])[CH2:2][O:3][P:9](OCC(C)C)[O:13][CH2:14][CH:15]([CH3:16])[CH3:17]", "P(OR)₃", {9: "nu"}),
+              new("[H:4][Br:10]", "HBr", {4: "h"})],
+             [mol("[CH3:1][CH:7]([CH3:8])[CH2:2][O:3][P+:9]([H:4])(OCC(C)C)[O:13][CH2:14][CH:15]([CH3:16])[CH3:17]", "양성자화된 phosphite", {4: "h"}), mol("[Br-:10]", "Br⁻")],
+             [(9, 4), ((4, 10), 10)], say="P의 고립전자쌍이 H⁺를 받는다",
+             why="P가 양전하를 띠어야 C–O 결합 전자를 받아들일 수 있다. 아민이 HBr을 없애면 이 단계가 막힌다"),
+        step("Br⁻가 C를 공격", "SN2",
+             [mol("[Br-:10]", "Br⁻", {10: "nu"}),
+              mol("[CH3:1][CH:7]([CH3:8])[CH2:2][O:3][P+:9]([H:4])(OCC(C)C)[O:13][CH2:14][CH:15]([CH3:16])[CH3:17]", "양성자화된 phosphite", {2: "e"}, turn=(2, 3))],
+             [mol("[CH3:1][CH:7]([CH3:8])[CH2:2][Br:10]", "1-bromo-2-methylpropane", {10: "nu"}),
+              mol("[O:3]=[P:9]([H:4])(OCC(C)C)[O:13][CH2:14][CH:15]([CH3:16])[CH3:17]", "HP(=O)(OR)₂")],
+             [(10, 2), ((2, 3), (3, 9))], say="Br⁻가 C를 뒤에서 공격하고 C–O 결합 전자는 P=O가 된다",
+             why="강한 P=O 결합이 생기는 것이 C–O를 끊는 원동력이다(교재 215쪽)",
+             stereo="여기서는 CH₂라 변화가 보이지 않는다. 2-butanol이면 주로 뒤집힌다"),
+        step("P=O가 H⁺를 받음", "양성자 이동",
+             [mol("[O:3]=[P:9]([H:4])(OCC(C)C)[O:13][CH2:14][CH:15]([CH3:16])[CH3:17]", "HP(=O)(OR)₂", {3: "nu"}), new("[H:18][Br:19]", "HBr (두 번째)", {18: "h"})],
+             [mol("[H:18][O:3][P+:9]([H:4])(OCC(C)C)[O:13][CH2:14][CH:15]([CH3:16])[CH3:17]", "양성자화된 중간체", {18: "h"}), mol("[Br-:19]", "Br⁻")],
+             [((9, 3), 18), ((18, 19), 19)], say="P=O 결합 전자쌍이 H⁺를 받아 P가 다시 양전하를 띤다"),
+        step("Br⁻가 두 번째 알킬기를 공격", "SN2",
+             [mol("[Br-:19]", "Br⁻", {19: "nu"}),
+              mol("[H:18][O:3][P+:9]([H:4])(OCC(C)C)[O:13][CH2:14][CH:15]([CH3:16])[CH3:17]", "양성자화된 중간체", {14: "e"}, turn=(14, 13))],
+             [mol("[CH3:17][CH:15]([CH3:16])[CH2:14][Br:19]", "1-bromo-2-methylpropane", {19: "nu"}), mol("[H:18][O:3][P:9]([H:4])(OCC(C)C)=[O:13]", "HP(=O)(OH)(OR)")],
+             [(19, 14), ((14, 13), (13, 9))], say="2단계와 같다. 한 번 더 되풀이하면 세 알킬기가 모두 RBr이 되고 H₃PO₃가 남는다")]),
+
+    mech("T02-m10", "Neopentyl alcohol과 PBr₃: 재배열 생성물이 생기는 길", "HBr", reactions=["r19"], page="215",
+         source="교재에 없음: 교재는 생성물과 비율만 싣는다. 메틸 이동은 일반 탄소양이온 재배열로 보충했다", steps=[
+        step("인이 H⁺를 받음", "양성자 이동",
+             [mol("[CH3:1][C:7]([CH3:8])([CH3:5])[CH2:2][O:3][P:9](OCC(C)(C)C)OCC(C)(C)C", "trineopentyl phosphite", {9: "nu"}), new("[H:4][Br:10]", "HBr", {4: "h"})],
+             [mol("[CH3:1][C:7]([CH3:8])([CH3:5])[CH2:2][O:3][P+:9]([H:4])(OCC(C)(C)C)OCC(C)(C)C", "양성자화된 phosphite", {4: "h"}), mol("[Br-:10]", "Br⁻")],
+             [(9, 4), ((4, 10), 10)], say="여기까지는 보통의 PBr₃ 반응과 같다"),
+        step("메틸기가 전자쌍째 옮겨 오며 C–O가 끊김", "1,2-메틸 이동",
+             [mol("[CH3:1][C:7]([CH3:8])([CH3:5])[CH2:2][O:3][P+:9]([H:4])(OCC(C)(C)C)OCC(C)(C)C", "양성자화된 phosphite", {2: "e", 5: "nu"}, turn=(2, 3))],
+             [mol("[CH3:1][C+:7]([CH3:8])[CH2:2][CH3:5]", "삼차 탄소양이온", {7: "e"}), mol("[O:3]=[P:9]([H:4])(OCC(C)(C)C)OCC(C)(C)C", "HP(=O)(OR)₂")],
+             [((7, 5), 2), ((2, 3), (3, 9))], say="옆 탄소의 CH₃가 결합 전자쌍과 함께 CH₂로 옮겨 가고 C–O가 끊긴다",
+             why="뒤쪽이 메틸 세 개에 막혀 Br⁻의 공격이 느리다. 일차 양이온은 불안정해서 따로 생기지 않고, 이동과 절단이 함께 일어난다"),
+        step("Br⁻가 붙음", "친핵체 결합",
+             [mol("[CH3:1][C+:7]([CH3:8])[CH2:2][CH3:5]", "삼차 탄소양이온", {7: "e"}), mol("[Br-:10]", "Br⁻", {10: "nu"})],
+             [mol("[CH3:1][C:7]([Br:10])([CH3:8])[CH2:2][CH3:5]", "2-bromo-2-methylbutane", {10: "nu"})],
+             [(10, 7)], say="재배열한 삼차 브로민화물이 된다. 주생성물은 재배열하지 않은 neopentyl bromide다")]),
+
+    mech("T02-m11", "PPh₃와 Br₂로 브로민화물 만들기", "PPh₃, Br₂", reactions=["r25"], page="216-217",
+         source="교재에 없음: 교재는 Ph₃PBr₂를 P–Br 결합이 둘인 5가로 그리고 알코올이 Br⁻를 밀어낸다고 한 줄로 적는다. "
+                "여기서는 이온쌍 Ph₃P⁺–Br·Br⁻로 그리고, 2-4단계로 나눴다", steps=[
+        step("인이 Br₂를 공격", "Br에서의 치환",
+             [new(f"[P:10]{PH3}", "PPh₃", {10: "nu"}), new("[Br:11][Br:12]", "Br₂", {11: "e", 12: "lg"})],
+             [mol(f"[P+:10]([Br:11]){PH3}", "Ph₃PBr₂ (이온쌍으로 그림)", {10: "e"}), mol("[Br-:12]", "Br⁻", {12: "lg"})],
+             [(10, 11), ((11, 12), 12)], say="P의 고립전자쌍이 Br을 공격한다. 친핵체였던 P가 친전자체로 바뀐다"),
+        step("알코올의 산소가 인에 붙음", "인에 첨가",
+             [new(f"{S_BU}[O:3][H:4]", "(S)-2-butanol", {3: "nu"}), mol(f"[P+:10]([Br:11]){PH3}", "Ph₃PBr₂ (이온쌍으로 그림)", {10: "e"})],
+             [mol(f"{S_BU}[O+:3]([H:4])[P:10]([Br:11]){PH3}", "결합이 다섯인 P")],
+             [(3, 10)], say="산소의 전자쌍이 P로 간다. C–O 결합은 그대로다"),
+        step("Br⁻가 H⁺를 받음", "양성자 이동",
+             [mol(f"{S_BU}[O+:3]([H:4])[P:10]([Br:11]){PH3}", "결합이 다섯인 P", {4: "h"}), mol("[Br-:12]", "Br⁻", {12: "nu"})],
+             [mol(f"{S_BU}[O:3][P:10]([Br:11]){PH3}", "RO–PBrPh₃"), mol("[H:4][Br:12]", "HBr", {4: "h"})],
+             [(12, 4), ((3, 4), 3)], say="O에 남은 H⁺가 빠져 HBr이 된다"),
+        step("인에서 Br⁻가 떨어짐", "P–Br 이온화",
+             [mol(f"{S_BU}[O:3][P:10]([Br:11]){PH3}", "RO–PBrPh₃", {11: "lg"})],
+             [mol(f"{S_BU}[O:3][P+:10]{PH3}", "RO–P⁺Ph₃ (alkoxyphosphonium)"), mol("[Br-:11]", "Br⁻", {11: "lg"})],
+             [((10, 11), 11)], say="P가 양전하를 띤 alkoxyphosphonium 이온이 된다. 이제 산소가 떠날 준비가 됐다"),
+        step("Br⁻가 C를 뒤에서 공격", "SN2",
+             [mol("[Br-:11]", "Br⁻", {11: "nu"}), mol(f"{S_BU}[O:3][P+:10]{PH3}", "RO–P⁺Ph₃", {2: "e"}, turn=(2, 3))],
+             [mol(f"{R_BU}[Br:11]", "(R)-2-bromobutane", {11: "nu"}, turn=(11, 2)), mol(f"[O:3]=[P:10]{PH3}", "Ph₃P=O")],
+             [(11, 2), ((2, 3), (3, 10))], say="Br⁻가 C에 붙고 C–O 결합 전자는 P=O가 된다",
+             stereo="(S)→(R) 반전", why="강한 P=O 결합이 생기고 중성인 Ph₃P=O가 떠난다")]),
+
+    mech("T02-m12", "PPh₃와 CCl₄로 염화물 만들기", "PPh₃, CCl₄", reactions=["r26", "r32"], page="217-218",
+         source="교재에 없음: 교재 218쪽 그림은 둘째 단계를 'ROH, −HX'로만 적는다. ⁻CCl₃가 H⁺를 받아 HCCl₃가 되는 길은 "
+                "217쪽 그림의 부산물 HCCl₃와 Appel 반응의 일반 설명(https://en.wikipedia.org/wiki/Appel_reaction, 검색 요약으로 봄)을 따랐다", steps=[
+        step("인이 CCl₄의 Cl을 공격", "Cl에서의 치환",
+             [new(f"[P:10]{PH3}", "PPh₃", {10: "nu"}), new("[Cl:11][C:12]([Cl:13])([Cl:14])[Cl:15]", "CCl₄", {11: "e", 12: "lg"})],
+             [mol(f"[P+:10]([Cl:11]){PH3}", "Cl–P⁺Ph₃", {10: "e"}), mol("[C-:12]([Cl:13])([Cl:14])[Cl:15]", "⁻CCl₃", {12: "lg"})],
+             [(10, 11), ((11, 12), 12)], say="P는 탄소가 아니라 Cl을 공격한다. C–Cl 결합 전자는 탄소에 남는다",
+             why="Cl 셋이 음전하를 나누어 가져 ⁻CCl₃가 떨어져 나올 수 있다"),
+        step("⁻CCl₃가 알코올의 H⁺를 가져감", "양성자 이동",
+             [mol("[C-:12]([Cl:13])([Cl:14])[Cl:15]", "⁻CCl₃ (염기)", {12: "nu"}), new("CC(C)=CCC/[C:7]([CH3:8])=[CH:5]/[CH2:2][O:3][H:4]", "geraniol", {4: "h"})],
+             [mol("[C:12]([H:4])([Cl:13])([Cl:14])[Cl:15]", "HCCl₃", {4: "h"}), mol("CC(C)=CCC/[C:7]([CH3:8])=[CH:5]/[CH2:2][O-:3]", "알콕사이드", {3: "nu"})],
+             [(12, 4), ((3, 4), 3)], say="⁻CCl₃가 H⁺를 받아 클로로폼이 되고 산소는 O⁻가 된다"),
+        step("O⁻가 인을 공격", "인에서의 치환",
+             [mol("CC(C)=CCC/[C:7]([CH3:8])=[CH:5]/[CH2:2][O-:3]", "알콕사이드", {3: "nu"}), mol(f"[P+:10]([Cl:11]){PH3}", "Cl–P⁺Ph₃", {10: "e", 11: "lg"})],
+             [mol(f"CC(C)=CCC/[C:7]([CH3:8])=[CH:5]/[CH2:2][O:3][P+:10]{PH3}", "RO–P⁺Ph₃"), mol("[Cl-:11]", "Cl⁻", {11: "lg"})],
+             [(3, 10), ((10, 11), 11)], say="O–P 결합이 생기고 Cl⁻가 떠난다"),
+        step("Cl⁻가 C를 공격", "SN2",
+             [mol("[Cl-:11]", "Cl⁻", {11: "nu"}), mol(f"CC(C)=CCC/[C:7]([CH3:8])=[CH:5]/[CH2:2][O:3][P+:10]{PH3}", "RO–P⁺Ph₃", {2: "e"}, turn=(2, 3))],
+             [mol("CC(C)=CCC/[C:7]([CH3:8])=[CH:5]/[CH2:2][Cl:11]", "geranyl chloride", {11: "nu"}), mol(f"[O:3]=[P:10]{PH3}", "Ph₃P=O")],
+             [(11, 2), ((2, 3), (3, 10))], say="Cl⁻가 O가 붙어 있던 CH₂를 공격한다. 이중결합의 자리와 배열은 그대로다",
+             stereo="CH₂라 변화가 보이지 않는다. 입체중심이면 뒤집힌다", why="강한 P=O 결합이 생기고 중성인 Ph₃P=O가 떠난다")]),
+
+    mech("T02-m13", "PPh₃·DEAD·CH₃I로 아이오딘화물 만들기", "PPh₃, DEAD", cond="CH₃I", reactions=["r34", "r35"], page="218",
+         source="교재에 없음: 교재는 둘째와 셋째 단계를 그림 하나에 함께 그린다. 여기서는 나눴다", steps=[
+        step("인이 DEAD의 질소를 공격", "N=N에 첨가",
+             [new(f"[P:10]{PH3}", "PPh₃", {10: "nu"}), new("CCOC(=O)[N:11]=[N:12]C(=O)OCC", "DEAD", {11: "e"})],
+             [mol(f"CCOC(=O)[N:11]([P+:10]{PH3})[N-:12]C(=O)OCC", "P⁺–N–N⁻ 중간체")],
+             [(10, 11), ((11, 12), 12)], say="P가 N에 붙고 N=N 전자쌍 하나가 다른 N으로 간다",
+             why="생긴 음전하를 옆의 C=O가 나누어 가진다"),
+        step("N⁻가 알코올의 H⁺를 가져감", "양성자 이동",
+             [mol(f"CCOC(=O)[N:11]([P+:10]{PH3})[N-:12]C(=O)OCC", "P⁺–N–N⁻ 중간체", {12: "nu"}),
+              new("[CH3:21][C@@:22]12CCCC[C@H:23]1C[C@@H:2]([O:3][H:4])CC2", "3β-알코올", {4: "h"})],
+             [mol(f"CCOC(=O)[N:11]([P+:10]{PH3})[N:12]([H:4])C(=O)OCC", "P⁺–N–NH 중간체", {4: "h"}), mol("[CH3:21][C@@:22]12CCCC[C@H:23]1C[C@@H:2]([O-:3])CC2", "알콕사이드", {3: "nu"})],
+             [(12, 4), ((3, 4), 3)], say="N⁻가 염기로 일해 H⁺를 받는다"),
+        step("O⁻가 인을 공격", "인에서의 치환",
+             [mol("[CH3:21][C@@:22]12CCCC[C@H:23]1C[C@@H:2]([O-:3])CC2", "알콕사이드", {3: "nu"}),
+              mol(f"CCOC(=O)[N:11]([P+:10]{PH3})[N:12]([H:4])C(=O)OCC", "P⁺–N–NH 중간체", {10: "e", 11: "lg"})],
+             [mol(f"[CH3:21][C@@:22]12CCCC[C@H:23]1C[C@@H:2]([O:3][P+:10]{PH3})CC2", "RO–P⁺Ph₃ (교재의 A)"), mol("CCOC(=O)[N-:11][N:12]([H:4])C(=O)OCC", "질소 음이온", {11: "lg"})],
+             [(3, 10), ((10, 11), 11)], say="O–P 결합이 생기고 P–N이 끊긴다. C–O 결합은 그대로다"),
+        step("질소 음이온이 CH₃I를 공격", "SN2 (I⁻를 만드는 단계)",
+             [mol("CCOC(=O)[N-:11][N:12]([H:4])C(=O)OCC", "질소 음이온", {11: "nu"}), new("[CH3:13][I:14]", "CH₃I", {13: "e", 14: "lg"})],
+             [mol("CCOC(=O)[N:11]([CH3:13])[N:12]([H:4])C(=O)OCC", "N-메틸 생성물"), mol("[I-:14]", "I⁻", {14: "lg"})],
+             [(11, 13), ((13, 14), 14)], say="N이 메틸화되면서 I⁻가 나온다. 이 I⁻가 다음 단계의 친핵체다"),
+        step("I⁻가 C를 뒤에서 공격", "SN2",
+             [mol("[I-:14]", "I⁻", {14: "nu"}), mol(f"[CH3:21][C@@:22]12CCCC[C@H:23]1C[C@@H:2]([O:3][P+:10]{PH3})CC2", "RO–P⁺Ph₃ (교재의 A)", {2: "e"}, turn=(2, 3))],
+             [mol("[CH3:21][C@@:22]12CCCC[C@H:23]1C[C@H:2]([I:14])CC2", "3α-아이오딘화물", {14: "nu"}), mol(f"[O:3]=[P:10]{PH3}", "Ph₃P=O")],
+             [(14, 2), ((2, 3), (3, 10))], say="I⁻가 C에 붙고 C–O 결합 전자는 P=O가 된다", name="Mitsunobu 반응",
+             stereo="(S)→(R) 반전: 3β → 3α. 고리의 다른 입체중심은 그대로다", why="강한 P=O 결합이 생기고 중성인 Ph₃P=O가 떠난다")]),
+
+    mech("T02-m14", "Benzoxazolium 시약으로 염화물 만들기", "2-chloro-3-ethylbenzoxazolium BF₄⁻", cond="Et₃N(교재에 없음), CH₂Cl₂, 0 ℃",
+         reactions=["r37"], page="219",
+         source="교재에 없음: 교재는 고리에 O가 붙은 중간체와 Cl⁻만 그린다. 1-3단계로 나눈 것과 염기 Et₃N은 보충했다"
+                "(TCI 실험법 https://www.tcichemicals.com/CA/en/p/C0905). 기질은 스테로이드의 A·B 고리만 그렸다", steps=[
+        step("알코올의 산소가 고리의 C2에 붙음", "C=N⁺에 첨가",
+             [mol("[CH3:21][C@@:22]12CCCC[C@H:23]1C[C@@H:2]([O:3][H:4])CC2", "3β-알코올", {3: "nu"}),
+              new("CC[N+:11]1=[C:10]([Cl:12])[O:13]c2ccccc21", "benzoxazolium 시약", {10: "e"})],
+             [mol("[CH3:21][C@@:22]12CCCC[C@H:23]1C[C@@H:2]([O+:3]([H:4])[C:10]1([Cl:12])[O:13]c3ccccc3[N:11]1CC)CC2", "첨가 중간체")],
+             [(3, 10), ((10, 11), 11)], say="산소의 전자쌍이 C2로 가고 C=N⁺ 전자쌍은 N으로 간다",
+             why="C2는 O, N⁺, Cl 사이에 끼어 전자가 몹시 모자란다"),
+        step("염기가 H⁺를 받음", "양성자 이동",
+             [mol("[CH3:21][C@@:22]12CCCC[C@H:23]1C[C@@H:2]([O+:3]([H:4])[C:10]1([Cl:12])[O:13]c3ccccc3[N:11]1CC)CC2", "첨가 중간체", {4: "h"}),
+              new("CC[N:15](CC)CC", "Et₃N (염기)", {15: "nu"})],
+             [mol("[CH3:21][C@@:22]12CCCC[C@H:23]1C[C@@H:2]([O:3][C:10]1([Cl:12])[O:13]c3ccccc3[N:11]1CC)CC2", "중성 중간체"), mol("CC[N+:15]([H:4])(CC)CC", "Et₃NH⁺", {4: "h"})],
+             [(15, 4), ((3, 4), 3)], say="산소에 남은 H⁺를 아민이 받는다", pka="Et₃NH⁺ 약 11. 양전하를 띤 O에 붙은 H는 이보다 훨씬 강한 산이다"),
+        step("N이 전자를 밀어 Cl⁻가 떠남", "이탈",
+             [mol("[CH3:21][C@@:22]12CCCC[C@H:23]1C[C@@H:2]([O:3][C:10]1([Cl:12])[O:13]c3ccccc3[N:11]1CC)CC2", "중성 중간체", {11: "nu", 12: "lg"})],
+             [mol("[CH3:21][C@@:22]12CCCC[C@H:23]1C[C@@H:2]([O:3][C:10]1=[N+:11](CC)c3ccccc3[O:13]1)CC2", "활성화된 알코올"), mol("[Cl-:12]", "Cl⁻", {12: "lg"})],
+             [(11, (11, 10)), ((10, 12), 12)], say="N의 고립전자쌍이 C=N⁺로 돌아오고 Cl⁻가 떨어진다. 이 Cl⁻가 다음 단계의 친핵체다"),
+        step("Cl⁻가 C를 뒤에서 공격", "SN2",
+             [mol("[Cl-:12]", "Cl⁻", {12: "nu"}), mol("[CH3:21][C@@:22]12CCCC[C@H:23]1C[C@@H:2]([O:3][C:10]1=[N+:11](CC)c3ccccc3[O:13]1)CC2", "활성화된 알코올", {2: "e"}, turn=(2, 3))],
+             [mol("[CH3:21][C@@:22]12CCCC[C@H:23]1C[C@H:2]([Cl:12])CC2", "3α-염화물", {12: "nu"}), mol("[O:3]=[C:10]1[N:11](CC)c2ccccc2[O:13]1", "3-ethylbenzoxazolinone")],
+             [(12, 2), ((2, 3), (3, 10)), ((10, 11), 11)], say="Cl⁻가 C에 붙고, C–O 전자는 C=O가 되고, C=N⁺ 전자는 N으로 돌아간다",
+             stereo="(S)→(R) 반전: 3β → 3α. 고리의 다른 입체중심은 그대로다", why="중성인 3-ethylbenzoxazolinone이 떠난다")]),
+
+    mech("T02-m15", "Tosylate를 만들고 Br⁻로 치환하기", "1) TsCl, pyridine", cond="2) LiBr", reactions=["r40"], page="219-220",
+         source="교재에 없음: 220쪽은 첫 반응의 반응식만 싣는다. 단계 나눔, 기질, LiBr 치환은 보충한 것이다(219쪽의 LiCl 예와 같은 방식)", steps=[
+        step("알코올의 산소가 황을 공격", "황에서의 치환",
+             [mol(f"{S_BU}[O:3][H:4]", "(S)-2-butanol", {3: "nu"}), new("[Cl:11][S:9](=O)(=O)c1ccc(C)cc1", "TsCl", {9: "e", 11: "lg"})],
+             [mol(f"{S_BU}[O+:3]([H:4])[S:9](=O)(=O)c1ccc(C)cc1", "양성자가 남은 중간체"), mol("[Cl-:11]", "Cl⁻", {11: "lg"})],
+             [(3, 9), ((9, 11), 11)], say="O–S 결합이 생기고 Cl⁻가 떠난다. 끊긴 것은 S–Cl이고 C–O는 그대로다"),
+        step("Pyridine이 H⁺를 받음", "양성자 이동",
+             [mol(f"{S_BU}[O+:3]([H:4])[S:9](=O)(=O)c1ccc(C)cc1", "양성자가 남은 중간체", {4: "h"}), new(PYR, "pyridine (염기)", {15: "nu"})],
+             [mol(f"{S_BU}[O:3][S:9](=O)(=O)c1ccc(C)cc1", "(S)-tosylate"), mol(PYRH, "pyridinium", {4: "h"})],
+             [(15, 4), ((3, 4), 3)], say="H⁺가 빠져 tosylate가 완성된다", pka="pyridinium 약 5",
+             stereo="C의 결합이 하나도 끊기지 않아 배열은 (S) 그대로다"),
+        step("Br⁻가 C를 뒤에서 공격", "SN2",
+             [new("[Br-:16]", "Br⁻ (LiBr)", {16: "nu"}), mol(f"{S_BU}[O:3][S:9](=O)(=O)c1ccc(C)cc1", "(S)-tosylate", {2: "e", 3: "lg"}, turn=(2, 3))],
+             [mol(f"{R_BU}[Br:16]", "(R)-2-bromobutane", {16: "nu"}, turn=(16, 2)), mol("[O-:3][S:9](=O)(=O)c1ccc(C)cc1", "TsO⁻", {3: "lg"})],
+             [(16, 2), ((2, 3), 3)], say="Br⁻가 들어오고 TsO⁻가 C–O 결합 전자를 가지고 떠난다",
+             stereo="(S)→(R) 반전", why="TsO⁻는 음전하를 산소 세 개가 나누어 가져 안정하다")]),
+
+    mech("T02-m16", "알릴 알코올을 자리 옮김 없이 염화물로", "1) MeLi  2) p-TsCl", cond="3) LiCl", reactions=["r38", "r41"], page="219-220",
+         source="교재에 없음: 교재는 시약과 중간체 tosylate만 그린다. 화살표는 보충한 것이다", steps=[
+        step("MeLi가 H⁺를 가져감", "양성자 이동",
+             [mol("[CH3:6][C:7]([CH3:8])=[CH:5][CH2:2][O:3][H:4]", "3-methyl-2-buten-1-ol", {4: "h"}), new("[CH3:11][Li:12]", "MeLi (센 염기)", {11: "nu"})],
+             [mol("[CH3:6][C:7]([CH3:8])=[CH:5][CH2:2][O-:3]", "알콕사이드", {3: "nu"}), mol("[CH3:11][H:4]", "CH₄", {4: "h"}), mol("[Li+:12]", "Li⁺")],
+             [((12, 11), 4), ((3, 4), 3)], say="C–Li 결합 전자가 H⁺를 잡아 메테인이 되고 ROLi가 남는다",
+             pka="ROH 약 16 · CH₄ 약 50. 차이가 커서 완전히 넘어간다"),
+        step("O⁻가 황을 공격", "황에서의 치환",
+             [mol("[CH3:6][C:7]([CH3:8])=[CH:5][CH2:2][O-:3]", "알콕사이드", {3: "nu"}), new("[Cl:13][S:9](=O)(=O)c1ccc(C)cc1", "TsCl", {9: "e", 13: "lg"})],
+             [mol("[CH3:6][C:7]([CH3:8])=[CH:5][CH2:2][O:3][S:9](=O)(=O)c1ccc(C)cc1", "알릴 tosylate"), mol("[Cl-:13]", "Cl⁻", {13: "lg"})],
+             [(3, 9), ((9, 13), 13)], say="O–S 결합이 생기고 Cl⁻가 떠난다. 이미 H가 없으므로 따로 염기가 필요 없다"),
+        step("Cl⁻가 CH₂를 공격", "SN2",
+             [new("[Cl-:14]", "Cl⁻ (LiCl)", {14: "nu"}), mol("[CH3:6][C:7]([CH3:8])=[CH:5][CH2:2][O:3][S:9](=O)(=O)c1ccc(C)cc1", "알릴 tosylate", {2: "e", 3: "lg"}, turn=(2, 3))],
+             [mol("[CH3:6][C:7]([CH3:8])=[CH:5][CH2:2][Cl:14]", "1-chloro-3-methyl-2-butene", {14: "nu"}), mol("[O-:3][S:9](=O)(=O)c1ccc(C)cc1", "TsO⁻", {3: "lg"})],
+             [(14, 2), ((2, 3), 3)], say="Cl⁻가 O가 붙어 있던 CH₂를 공격한다. 이중결합은 움직이지 않는다",
+             why="CH₂는 덜 막혔고, 반대쪽 끝 탄소에는 메틸이 둘 있어 막혀 있다")]),
+
+    mech("T02-m17", "Triflate 만들기", "(CF₃SO₂)₂O", cond="pyridine", reactions=["r42"], page="220",
+         source="교재에 없음: 220쪽은 반응식만 싣는다. 단계와 기질 1-butanol은 보충한 것이다", steps=[
+        step("알코올의 산소가 황을 공격", "황에서의 치환",
+             [mol("[CH3:1]CC[CH2:2][O:3][H:4]", "1-butanol", {3: "nu"}), new("FC(F)(F)[S:9](=O)(=O)[O:11][S:12](=O)(=O)C(F)(F)F", "Tf₂O", {9: "e", 11: "lg"})],
+             [mol("[CH3:1]CC[CH2:2][O+:3]([H:4])[S:9](=O)(=O)C(F)(F)F", "양성자가 남은 중간체"), mol("[O-:11][S:12](=O)(=O)C(F)(F)F", "TfO⁻", {11: "lg"})],
+             [(3, 9), ((9, 11), 11)], say="O–S 결합이 생기고 TfO⁻가 떠난다", why="TfO⁻는 음전하가 산소 셋에 퍼지고 CF₃가 전자를 당겨 매우 안정하다"),
+        step("Pyridine이 H⁺를 받음", "양성자 이동",
+             [mol("[CH3:1]CC[CH2:2][O+:3]([H:4])[S:9](=O)(=O)C(F)(F)F", "양성자가 남은 중간체", {4: "h"}), new(PYR, "pyridine (염기)", {15: "nu"})],
+             [mol("[CH3:1]CC[CH2:2][O:3][S:9](=O)(=O)C(F)(F)F", "butyl triflate"), mol(PYRH, "pyridinium", {4: "h"})],
+             [(15, 4), ((3, 4), 3)], say="H⁺가 빠져 triflate가 완성된다", pka="pyridinium 약 5")]),
+]
+
 left_out = [
     ("p110a_fig1", "쪽 머리 장식(반응 그림 아님)"),
 ]
 
 THEME = dict(id="T02", name="알코올 → 할로젠화물·설폰산 에스터", section="4.2.1", pages="211-220",
-             reactions=reactions, left_out=left_out, mechanisms=[], concepts=[], facts=[], cells=[], nodes={}, compare=[])
+             reactions=reactions, left_out=left_out, mechanisms=mechanisms, concepts=[], facts=[], cells=[], nodes={}, compare=[])
