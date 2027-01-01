@@ -51,7 +51,7 @@ def _node(im, t, name, x, y0, y1, fill):
     lines = wrap(name, F_MID, SIDE - 20)
     pic = None
     if t.get("nodes", {}).get(name):
-        pic = draw_mol(mol(t["nodes"][name]), tint=False)[0]
+        pic = draw_mol(n if isinstance(n := t["nodes"][name], dict) else mol(n), tint=False)[0]
         pic = pic.crop((24, 24, pic.width - 24, pic.height - 24))
         k = min(1, (SIDE - 20) / pic.width, (y1 - y0 - 16 - 34 * len(lines)) / pic.height)
         pic = pic.resize((int(pic.width * k), int(pic.height * k)), Image.LANCZOS) if k > 0.3 else None

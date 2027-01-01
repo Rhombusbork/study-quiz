@@ -446,7 +446,78 @@ for s in next(m for m in mechanisms if m["id"] == "T03-m08")["steps"]:
             at = TETRA | {22: (.87, 1.5) if "[O+:21]" in d["smi"] else (-1.6, -.6)} if {3, 21} <= ns else ACID if 3 in ns else ESTER
             d["turn"] = {n: at[n] for n in ns}
 
-concepts, facts, cells, nodes, compare = [], [], [], {}, []
+concepts, facts = [], []
+
+# ── 지도 ── 확인 안 된 r12(6원 고리)는 넣지 않는다
+OH, ETH, ARE, ACID_, EST, OHS = "알코올", "Ether", "Aryl ether", "카복실산", "에스터", "알코올 (입체중심)"
+cells = [
+    cell("할로젠화 알킬", OH, "가수분해", "H₂O, K₂CO₃ (100 ℃)", ["r01"], "벤질 할로젠화물에서 잘된다"),
+    cell("할로젠화 알킬", OH, "가수분해", "H₂O, CuSO₄", ["r02", "r03"], "지방족과 알릴 브로민화물에서 정량적"),
+    cell("벤질 ether", OH, "수소화", "H₂, 촉매", ["r09"], "쉽게 끊어져 벤질기를 OH의 보호기로 쓴다"),
+    cell(EST, OH, "에스터 가수분해", "H₂O와 산 또는 염기 (시약은 교재에 없음)", ["r30"], "아실 C–O가 끊겨 알코올 탄소의 배열은 그대로 (교재에 없음)"),
+    cell(OH, ETH, "Williamson", "NaH, 이어서 R¹X (X = I, Br, Cl, 설폰산 에스터)", ["r04", "r05", "r08"],
+         "R¹ 탄소에서 SN2. 알코올 쪽 배열은 그대로 (교재에 없음)"),
+    cell(OH, ETH, "Diazomethane", "CH₂N₂, HBF₄ 또는 BF₃–Et₂O", ["r27"], "메틸 ether만. 산이 있어야 한다. 알코올 쪽 배열은 그대로"),
+    cell(OH, ETH, "산 촉매 탈수", "다른 알코올, H₂SO₄", ["r17"], "물이 이탈기. 책의 예는 벤젠 고리 둘이 붙은 알코올"),
+    cell("페놀", ARE, "Williamson", "약염기 (K₂CO₃ 등) 또는 NaOH, R¹X 또는 (CH₃)₂SO₄", ["r06", "r07"], "페놀은 더 센산이라 NaH까지 필요 없다"),
+    cell("페놀", ARE, "Diazomethane", "CH₂N₂ (반응 용기 안에서 만든다)", ["r26"], "메틸 ether만. 산을 넣지 않아도 된다"),
+    cell("할로젠화 벤젠", ARE, "벤자인", "R¹OH, KOt-Bu, DMSO (125-130 ℃)", ["r15", "r16"],
+         "SN2가 아니라 제거-첨가 (교재에 없음)"),
+    cell("OH와 이탈기가 한 분자에", "고리 ether", "분자 안 Williamson", "염기 (이탈기는 OTs)", ["r10", "r11"], "고리 크기에 따라 수율이 크게 다르다"),
+    cell("OH와 이탈기가 한 분자에", "고리 ether", "분자 안 Williamson", "NaOH, H₂O (이웃 탄소의 Cl)", ["r13"],
+         "에폭사이드. O와 Cl이 trans여야 한다 (교재에 없음)"),
+    cell("OH와 이탈기가 한 분자에", "고리 ether", "분자 안 Williamson", "EtMgBr, THF (알릴 자리의 Cl)", ["r14"],
+         "13원 고리. Grignard 시약이 염기로 일한다"),
+    cell(ACID_, EST, "Fischer", "R¹OH, 산 촉매 (H₂SO₄, HCl, p-TsOH)", ["r18", "r19", "r20"], "평형 반응. 산에 약한 작용기가 있으면 맞지 않다"),
+    cell(ACID_, EST, "Diazomethane", "CH₂N₂", ["r22", "r24", "r25"], "메틸 에스터만. 빠르고 깨끗하다. 독성과 폭발 위험"),
+    cell(ACID_, EST, "Diazomethane", "(CH₃)₃SiCHN₂", ["r23"], "메틸 에스터만. CH₂N₂를 대신한다. 독성은 크다 (교재에 없음)"),
+    cell(ACID_, EST, "Carboxylate 알킬화", "R¹X, CsF, DMF 또는 acetone", ["r32"], "막힌 카복실산에도 된다. 대량합성에 쓸 수 있다"),
+    cell("고리 산 무수물", "메틸 에스터 둘", "Fischer", "CH₃OH, ArSO₃H", ["r21"], "고리가 열리고, 남은 COOH도 에스터가 된다 (순서는 교재에 없음)"),
+    cell(OHS, "배열이 뒤집힌 에스터", "Mitsunobu", "R²COOH, PPh₃, DEAD", ["r28", "r29"], "반전. 이어서 가수분해하면 뒤집힌 알코올"),
+    cell(OHS, "배열이 뒤집힌 설폰산 에스터", "Mitsunobu", "p-TsOH, PPh₃, DEAD", ["r31"], "반전. R²가 4-methylphenyl인 tosylate. TsCl, pyridine으로 만들면 유지 (교재에 없음)"),
+]
+FLIP = {2: (0, 0), 1: (-.87, .5), 3: (-.87, -.5), 4: (.87, .5), 5: (.5, -.87)}   # 반전이 쐐기 하나로 보이게 세 그림의 자리를 맞춘다
+nodes = {"할로젠화 알킬": "*Br", OH: "*O", "벤질 ether": "*OCc1ccccc1", EST: "*C(=O)O[1*]", ETH: "*O[1*]",
+         "페놀": "Oc1ccccc1", ARE: "[1*]Oc1ccccc1", "할로젠화 벤젠": "Brc1ccccc1",
+         "OH와 이탈기가 한 분자에": "OCCCCOS([1*])(=O)=O", "고리 ether": "C1CCOC1", ACID_: "*C(=O)O",
+         "고리 산 무수물": "O=C1CCC(=O)O1", "메틸 에스터 둘": "COC(=O)CCC(=O)OC",
+         OHS: mol("[*:1][C@:2]([H:5])([1*:3])[OH:4]", turn=FLIP),
+         "배열이 뒤집힌 에스터": mol("[*:1][C@@:2]([H:5])([1*:3])[O:4][C:6]([2*:7])=[O:8]", turn=FLIP | {6: (1.73, 0), 7: (2.6, .5), 8: (1.73, -1)}),
+         "배열이 뒤집힌 설폰산 에스터": mol("[*:1][C@@:2]([H:5])([1*:3])[O:4][S:6]([2*:7])(=[O:8])=[O:9]",
+                                 turn=FLIP | {6: (1.87, .5), 7: (2.87, .5), 8: (1.87, 1.5), 9: (1.87, -.5)})}
+
+# ── 비교표 ── 원리 글의 표(염기 고르기, 에스터의 새 결합, CH₂N₂의 상대)와 겹치지 않게 고르는 기준끼리 견준다
+NB = "`교재에 없음`"
+compare = [
+    table("비교: ether 만드는 방법", ["방법", "산소를 내는 쪽", "탄소를 내는 쪽", "조건", "살필 점"], [
+        ["Williamson, 알코올", "alkoxide", "R¹X", "NaH", f"R¹이 이차나 삼차이면 제거가 앞섬 ({NB})"],
+        ["Williamson, 페놀", "phenoxide", "R¹X, (CH₃)₂SO₄", "K₂CO₃, Na₂CO₃ 등", f"고리에 붙은 할로젠은 이 조건에서 R¹X 노릇을 못 함 ({NB})"],
+        ["Diazomethane", "페놀, 알코올", "CH₂N₂가 H⁺를 받은 CH₃N₂⁺", "페놀은 그대로, 알코올은 HBF₄나 BF₃–Et₂O", "메틸 ether만. 독성과 폭발 위험"],
+        ["산 촉매 탈수", "중성인 알코올", "양성자화된 다른 알코올", "H₂SO₄", f"양전하를 잘 견디는 탄소라야 한 가지 ether가 주로 나옴 ({NB})"],
+        ["할로젠화 벤젠 + KOt-Bu", "t-BuO⁻, PhO⁻", f"벤자인 ({NB})", "DMSO, 125-130 ℃", "센 염기와 높은 온도"],
+    ]),
+    table("비교: 에스터 만드는 방법 고르기", ["방법", "만들 수 있는 에스터", "센산", "이럴 때 고름", "살필 점"], [
+        ["Fischer", "알코올에 따라 여러 가지", "씀", "산에 안정하고 알코올이 흔할 때", "평형이라 알코올을 많이 넣거나 물을 없앰 (" + NB + ")"],
+        ["CH₂N₂", "메틸 에스터만", "안 씀", "적은 양을 빠르고 깨끗하게", "독성과 폭발 위험. 페놀 OH도 메틸화됨"],
+        ["(CH₃)₃SiCHN₂", "메틸 에스터만", "안 씀", "CH₂N₂의 폭발 위험을 피할 때", f"독성은 여전히 큼 ({NB})"],
+        ["Mitsunobu", "알코올에 따라 여러 가지", "안 씀", "알코올의 배열을 뒤집을 때", f"Ph₃P=O와 환원된 DEAD가 함께 남음 ({NB})"],
+        ["RCOOH + R¹X, CsF", "R¹X에 따라 여러 가지", "안 씀", "카복실산이 막혀 있거나 대량일 때", "carboxylate가 약한 친핵체라 DMF, acetone, Cs⁺로 도움"],
+    ]),
+    table("비교: OH에 메틸 붙이기", ["시약", "알코올 (ROH)", "페놀 (ArOH)", "카복실산 (RCOOH)"], [
+        ["CH₃I 또는 (CH₃)₂SO₄ + 염기", "NaH를 쓰면 메틸 ether", "K₂CO₃나 NaOH로 메틸 ether", "CsF, DMF에서 메틸 에스터 (226쪽 R¹X 방법)"],
+        ["CH₂N₂", "HBF₄나 BF₃–Et₂O가 있어야 메틸 ether", "그대로 메틸 ether", "그대로 메틸 에스터"],
+        ["CH₃OH + 산 촉매", "교재에 예 없음", "그대로 남음 (224쪽 salicylic acid)", "메틸 에스터 (Fischer)"],
+    ]),
+    table("비교: 어느 결합이 끊기고 배열은 어떻게 되나", ["반응", "끊기는 결합", "입체중심의 배열"], [
+        ["Williamson, 알코올이던 쪽", "O–H", f"유지 ({NB})"],
+        ["Williamson, R¹X이던 쪽", "C–X", f"반전 ({NB})"],
+        ["알코올 + CH₂N₂, HBF₄", "O–H", "유지 (225쪽 스테로이드)"],
+        ["Fischer의 알코올", "O–H. 산에서는 아실 C–O", f"유지 ({NB})"],
+        ["에스터 가수분해", "아실 C–O", f"유지 ({NB})"],
+        ["Mitsunobu (RCOOH 또는 p-TsOH)", "알코올의 C–O", "반전"],
+        ["2-Chlorocyclohexanol + NaOH", "O–H와 C–Cl", f"Cl이 있던 탄소만 반전 ({NB})"],
+    ]),
+]
 
 cards = {
     "산소_친핵체": ("산소 친핵체: 왼쪽일수록 세고, 오른쪽일수록 만들기 쉽다", [
