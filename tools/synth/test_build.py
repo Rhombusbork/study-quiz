@@ -84,6 +84,8 @@ def main():
     repo = B.HERE.parents[1]
     (root / "decks").mkdir(parents=True, exist_ok=True)
     (root / "decks/index.json").write_text('{"decks": [], "pinned": []}')
+    bez = lambda *q: B.mech._bez(*(B.mech.np.array(x, float) for x in q))     # 제 몸을 가로지르는 화살표를 알아보는가
+    assert B.mech._knot(bez((0, 0), (100, 60), (-60, 60), (40, 0))) and not B.mech._knot(bez((0, 0), (0, 60), (40, 60), (40, 0)))
     t, ids = toy(), root / "ids.json"
     done, real = {}, B.mech.pictures             # 두 번째 만들기는 번호만 보므로 같은 그림을 다시 그리지 않는다
     def once(m):

@@ -38,7 +38,7 @@ AXES = "①②③④⑤⑥⑦"
 
 def mol(smi, label="", roles=None, turn=None, reagent=False):
     """분자 하나. roles {지도번호: "nu"|"e"|"lg"|"h"}, turn (a, b) = 결합 a→b 가 오른쪽을 보게 돌림,
-    turn {지도번호: (x, y)} = 그 자리에 맞춰 놓음(결합 길이 1.5). 비우면 앞 단계에 나온 같은 원자들의 방향을 따른다.
+    turn {지도번호: (x, y)} = 그 자리에 맞춰 놓음(결합 길이 1. 다르면 옆 분자와 크기가 달라 보인다). 비우면 앞 단계에 나온 같은 원자들의 방향을 따른다.
     reagent=True 는 시약에서 온 것: 문제판 출발물로 그리지 않는다(화살표 위 글자에 이미 있음)."""
     return dict(smi=smi, label=label, roles=roles or {}, turn=turn, reagent=reagent)
 
@@ -49,11 +49,11 @@ def step(title, kind, left, right, arrows, say, pka="", name="", why="", stereo=
                 pka=pka, name=name, why=why, stereo=stereo, under=under)
 
 
-def mech(id, title, reagent, steps, cond="", reactions=(), page="", source="", start=""):
+def mech(id, title, reagent, steps, cond="", reactions=(), page="", source="", start="", also=""):
     """문제판에는 첫 단계 left + reagent/cond 만 나온다. 첫 단계가 시약끼리의 반응이면 start = 출발물의 이름표.
-    source = 책에 없는 단계의 근거('교재에 없음 …')."""
+    source = 책에 없는 단계의 근거('교재에 없음 …'). also = 다르게 그려도 맞는 답(스스로 채점할 때 읽는 줄)."""
     return dict(id=id, title=title, reagent=reagent, cond=cond, steps=steps,
-                reactions=list(reactions), page=page, source=source, start=start)
+                reactions=list(reactions), page=page, source=source, start=start, also=also)
 
 
 def rxn(id, page, start, reagent, product, cond="", stereo="", fig="", note="", warn=""):

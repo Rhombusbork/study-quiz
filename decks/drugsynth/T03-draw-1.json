@@ -1,0 +1,125 @@
+{
+ "deckId": "drugsynth-T03-draw-1",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T03 산소 친핵체: 알코올·ether·에스터 · 메커니즘 그리기",
+ "questions": [
+  {
+   "id": 1,
+   "type": "selfcheck",
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T03/T03-m01_q.webp|벤질 할로젠화물의 가수분해]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T03/T03-m01_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m01_b2.webp|2단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T03/T03-m01_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T03/T03-m01_a2.webp|2단계 해설]]",
+   "explanation": "1단계. 물이 벤질 탄소를 뒤에서 공격\n· 물의 산소가 C–Cl 반대쪽에서 들어오고 Cl⁻가 결합 전자를 가지고 떠난다\n· 왜: 벤질 탄소는 옆 고리의 π가 전이 상태의 전하를 나누어 가져 치환이 빠르다. 나이트릴은 멀리 있어 그대로다\n2단계. 탄산 이온이 H⁺를 받음\n· 양전하를 띤 산소에서 H⁺가 떨어져 알코올이 된다\n· pKa: HCO₃⁻ 약 10.3. 양전하를 띤 O에 붙은 H는 이보다 훨씬 센 산이라 넘어간다\n교재에 없음: 221쪽은 반응식만 싣는다. 단계는 일반 SN2 메커니즘이고, 염기는 그림의 K₂CO₃를 따랐다"
+  },
+  {
+   "id": 2,
+   "type": "selfcheck",
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T03/T03-m02_q.webp|Williamson ether 합성: 알코올 쪽 (NaH)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T03/T03-m02_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m02_b2.webp|2단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T03/T03-m02_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T03/T03-m02_a2.webp|2단계 해설]]",
+   "explanation": "1단계. NaH가 O–H의 H⁺를 떼어 냄\n· H⁻가 H⁺를 잡아 H₂가 되고 산소에는 음전하가 남는다\n· pKa: 알코올 약 16 · H₂ 약 35. 차이가 커서 완전히 넘어가고, 생긴 H₂는 기체로 빠져나가 되돌아오지 못한다\n· 입체: 끊긴 것은 O–H뿐이라 C의 배열은 (S) 그대로다\n2단계. 알콕사이드가 벤질 브로민화물을 공격\n· 산소가 벤질 CH₂를 뒤에서 공격하고 Br⁻가 떠난다\n· 이름: Williamson ether 합성\n· 왜: 가지가 많은 쪽을 알콕사이드로, 적은 쪽을 할로젠화물로 둔다. 벤질 CH₂는 비어 있고 떼어 갈 이웃 H가 없어 E2가 일어나지 않는다\n· 입체: 새 C–O는 벤질 CH₂에 생긴다. 2-butanol 쪽 C의 배열은 (S) 그대로다\n교재에 없음: 교재는 두 토막을 글로만 적는다. 기질은 입체를 보려고 (S)-2-butanol로 정했다"
+  },
+  {
+   "id": 3,
+   "type": "selfcheck",
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T03/T03-m03_q.webp|페놀의 O-알킬화 (약염기)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T03/T03-m03_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m03_b2.webp|2단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T03/T03-m03_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T03/T03-m03_a2.webp|2단계 해설]]",
+   "explanation": "1단계. 탄산 이온이 페놀의 H⁺를 받음\n· 약염기가 페놀의 H⁺를 가져간다\n· pKa: 2-nitrophenol 약 7.2 · HCO₃⁻ 약 10.3. 알코올(약 16)과 달리 약염기로도 넘어가므로 NaH가 필요 없다\n· 왜: 나이트로기가 음전하를 나누어 가져 보통 페놀(9.89)보다 센 산이다\n2단계. Phenoxide가 1-브로모뷰테인을 공격\n· 산소가 일차 탄소를 뒤에서 공격한다\n· 왜: Phenoxide는 음전하가 고리로 퍼져 알콕사이드보다 약한 친핵체지만, 일차 탄소라면 넉넉히 공격한다. 공격하는 것은 고리의 탄소가 아니라 산소다\n교재에 없음: 221쪽은 반응식만 싣는다. 단계는 일반 SN2 메커니즘이다"
+  },
+  {
+   "id": 4,
+   "type": "selfcheck",
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T03/T03-m04_q.webp|분자 안 고리 닫힘 (NaOH)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T03/T03-m04_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m04_b2.webp|2단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T03/T03-m04_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T03/T03-m04_a2.webp|2단계 해설]]",
+   "explanation": "1단계. HO⁻가 O–H의 H⁺를 받음\n· 먼저 O–H의 H⁺가 빠져 친핵체가 된다\n· pKa: 알코올 약 16 · 물 14. 완전히 넘어가지는 않지만 생긴 알콕사이드가 곧바로 고리를 닫는다\n2단계. O⁻가 제 분자의 C–Cl 탄소를 뒤에서 공격\n· 산소가 이웃 탄소의 Cl 반대쪽으로 들어가 3원 고리가 닫힌다\n· 왜: 뒤쪽에서 공격해야 하므로 O와 Cl은 고리의 반대쪽(trans)에 있어야 한다. 3원 고리는 무리가 크지만 두 원자가 바로 이웃이라 만날 확률이 매우 높아 빨리 닫힌다\n· 입체: Cl이 있던 탄소만 반전: (R)→(S). 알코올 쪽 탄소는 그대로여서 생성물은 메조다\n교재에 없음: 222쪽은 반응식만 싣는다. 책의 출발물에는 입체 표시가 없어, 뒤쪽 공격이 되는 trans로 그렸다"
+  },
+  {
+   "id": 5,
+   "type": "selfcheck",
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T03/T03-m05_q.webp|큰 고리 ether 만들기 (EtMgBr)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T03/T03-m05_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m05_b2.webp|2단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T03/T03-m05_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T03/T03-m05_a2.webp|2단계 해설]]",
+   "explanation": "1단계. EtMgBr의 탄소가 H⁺를 가져감\n· C–Mg 결합 전자가 H⁺를 잡아 에테인이 되고 알콕사이드가 남는다\n· pKa: 알코올 약 16 · 에테인 약 50. Grignard 시약의 탄소는 친핵체이기 전에 아주 센 염기다\n· 왜: C–Cl을 공격하기 전에 더 센 산인 O–H부터 없앤다\n2단계. O⁻가 제 분자의 알릴 염화물을 공격\n· 사슬 반대쪽 끝의 산소가 알릴 염화물의 CH₂를 공격해 13원 고리가 된다\n· 왜: 공격받는 자리가 알릴 CH₂라 빠르다. 큰 고리라 두 끝이 만나기 어려우므로 묽게 해서 분자끼리의 반응을 줄인다(교재에 없음)\n· 입체: 이중결합 두 개의 배치는 그대로다\n교재에 없음: 222쪽은 반응식만 싣는다. EtMgBr이 염기로 일한다는 것은 본문에 있다"
+  },
+  {
+   "id": 6,
+   "type": "selfcheck",
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T03/T03-m06_q.webp|할로젠화 벤젠과 KOt-Bu]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T03/T03-m06_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m06_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m06_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m06_b4.webp|4단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T03/T03-m06_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T03/T03-m06_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T03/T03-m06_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T03/T03-m06_a4.webp|4단계 해설]]",
+   "explanation": "1단계. t-부톡사이드가 Br 옆자리의 H⁺를 뗌\n· C–H 전자쌍이 탄소에 남아 음전하가 된다\n· pKa: t-BuOH 약 17 · 벤젠의 H 약 43. 아주 조금만 넘어가므로 높은 온도와 DMSO가 필요하다\n· 왜: 고리 뒤쪽이 막혀 SN2가 안 되므로 먼저 H⁺를 떼어 낸다. 전자를 당기는 Br 바로 옆의 H가 가장 잘 떨어진다\n2단계. Br⁻가 떠나며 벤자인이 생김\n· 탄소의 전자쌍이 두 탄소 사이로 들어가고 Br⁻가 결합 전자를 가지고 떠난다\n· 이름: 벤자인\n· 왜: 새로 생긴 세 번째 결합은 고리 평면 안에서 옆으로 겹친 약한 결합이라 친핵체의 공격을 받는다\n3단계. t-부톡사이드가 벤자인에 붙음\n· 산소가 약한 결합을 공격하고 전자쌍은 옆 탄소에 음전하로 남는다\n· 왜: 벤자인은 두 탄소 어느 쪽에서도 공격받을 수 있다. 치환 자리가 섞이는 까닭이 여기에 있다\n4단계. 아릴 음이온이 t-BuOH의 H⁺를 받음\n· 1단계에서 생긴 t-BuOH가 H⁺를 돌려준다. 염기는 되살아난다\n· pKa: t-BuOH 약 17 · 아릴 음이온의 짝산(벤젠) 약 43. 완전히 넘어간다\n이렇게 그려도 맞음: 1단계와 2단계(H⁺가 떨어지고 Br⁻가 떠나는 일)를 한 단계로 묶은 그림\n교재에 없음: 223쪽에는 메커니즘이 없다. 제거-첨가(벤자인)는 OpenStax 16.7과 Clayden의 설명을 따랐다. KNH₂ 반응에서 ¹⁴C 표지가 두 탄소에 반씩 나타난 것이 대칭 중간체의 근거다 (https://openstax.org/books/organic-chemistry/pages/16-7-benzyne). bromobenzene이 DMSO 속 KOt-Bu로도 이 길을 간다는 것은 Clayden에 있다(https://almerja.com/more.php?idm=266101). H⁺가 먼저 떨어지고 Br⁻가 나중에 떠나는 순서도 Clayden을 따랐다"
+  },
+  {
+   "id": 7,
+   "type": "selfcheck",
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T03/T03-m07_q.webp|산을 넣어 알코올 둘을 잇기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T03/T03-m07_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m07_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m07_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m07_b4.webp|4단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T03/T03-m07_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T03/T03-m07_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T03/T03-m07_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T03/T03-m07_a4.webp|4단계 해설]]",
+   "explanation": "1단계. 알코올의 산소가 H⁺를 받음\n· 산소가 H⁺를 받아 떠날 조각이 HO⁻에서 물로 바뀐다\n· pKa: H₂SO₄ 약 −3 · ROH₂⁺ 약 −2\n2단계. 물이 떠남\n· C–O 결합 전자를 산소가 가지고 떠난다\n· 왜: 벤젠 고리 둘이 양전하를 나누어 가져 이 양이온은 꽤 안정하다. 2-chloroethanol 쪽은 그러지 못해 양쪽이 섞이지 않고 한 가지 ether가 주로 나온다\n3단계. 2-클로로에탄올의 산소가 양이온에 붙음\n· 중성인 알코올의 산소가 빈 자리로 들어간다\n· 왜: 산 속에서는 알콕사이드가 남아 있지 못한다. 친핵체는 중성 ROH다. C–Cl은 멀리 있어 그대로다\n4단계. HSO₄⁻가 H⁺를 받음\n· H⁺가 빠져 ether가 완성되고 산이 되살아난다. 산은 촉매다\n· pKa: 양성자가 붙은 ether 약 −3.5 · H₂SO₄ 약 −3. 비슷해서 H⁺가 쉽게 오간다\n이렇게 그려도 맞음: 책처럼 물이 떠나는 일과 산소가 들어오는 일을 한 단계로 묶은 그림\n교재에 없음: 책 그림은 물이 떠나는 일과 산소가 들어오는 일을 화살표 하나로 그린다. 여기서는 벤즈하이드릴 양이온을 거치는 길로 나눠 그렸다. 이 양이온 중간체는 제안일 뿐 확정된 것이 아니다 (https://pubs.rsc.org/en/content/articlepdf/2024/ra/d4ra04712e)"
+  },
+  {
+   "id": 8,
+   "type": "selfcheck",
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T03/T03-m08_q.webp|Fischer 에스터 합성]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T03/T03-m08_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m08_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m08_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m08_b4.webp|4단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m08_b5.webp|5단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m08_b6.webp|6단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T03/T03-m08_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T03/T03-m08_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T03/T03-m08_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T03/T03-m08_a4.webp|4단계 해설]]\n[[img:drugsynth/images/T03/T03-m08_a5.webp|5단계 해설]]\n[[img:drugsynth/images/T03/T03-m08_a6.webp|6단계 해설]]",
+   "explanation": "1단계. C=O의 산소가 H⁺를 받음\n· 카보닐 산소가 H⁺를 받는다\n· 왜: 그냥 두면 옆 OH가 전자를 밀어 주어 카보닐 탄소의 δ+가 약하다. H⁺가 붙으면 탄소가 전자를 훨씬 강하게 당긴다\n2단계. 메탄올의 산소가 카보닐 탄소를 공격\n· 알코올의 산소가 탄소에 붙고 C=O 전자쌍은 산소로 올라간다. 탄소는 sp³가 된다\n3단계. HSO₄⁻가 H⁺를 받음\n· 새로 붙은 산소에서 H⁺가 빠진다\n4단계. 떠날 OH가 H⁺를 받음\n· 원래 있던 OH가 H⁺를 받아 물이 된다. 어느 산소가 떠나는지가 여기서 정해진다\n· 왜: HO⁻는 떠날 수 없지만 물은 떠날 수 있다\n5단계. 물이 떠남\n· 산소가 전자쌍을 밀어 C=O를 되살리고 물이 떠난다\n6단계. HSO₄⁻가 H⁺를 받아 에스터가 완성됨\n· H⁺가 빠져 에스터가 되고 산 촉매가 되살아난다\n· 왜: 모든 단계가 되돌아갈 수 있다. 알코올을 많이 넣거나 물을 없애야 에스터 쪽으로 간다\n교재에 없음: 224쪽은 반응식만 싣는다. 첨가-제거 여섯 단계는 일반 메커니즘이다 (https://openstax.org/books/organic-chemistry/pages/21-3-reactions-of-carboxylic-acids)"
+  },
+  {
+   "id": 9,
+   "type": "selfcheck",
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T03/T03-m09_q.webp|Diazomethane으로 메틸 에스터 만들기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T03/T03-m09_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m09_b2.webp|2단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T03/T03-m09_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T03/T03-m09_a2.webp|2단계 해설]]",
+   "explanation": "1단계. 산의 H⁺가 diazomethane의 탄소로 옮겨 감\n· 음전하를 나누어 가진 탄소가 염기로 일해 H⁺를 받는다\n· pKa: 카복실산 약 5. 페놀(약 10)까지는 되지만 알코올(약 15)은 센산이 따로 있어야 한다\n· 왜: 두 조각이 이온쌍으로 나란히 있게 되어 다음 단계가 매우 빠르다\n2단계. Carboxylate가 메틸 탄소를 공격\n· 약한 친핵체인 carboxylate가 메틸 탄소를 공격하고 N₂가 떠난다\n· 왜: N₂는 매우 안정한 기체라 이보다 나은 이탈기가 없다. 그래서 약한 친핵체로도 깨끗하게 된다\n교재 224쪽 그림이 이온쌍과 N₂ 이탈을 그린다. 여기서는 두 단계로 나눴다"
+  },
+  {
+   "id": 10,
+   "type": "selfcheck",
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T03/T03-m10_q.webp|Diazomethane으로 알코올을 메틸화 (HBF₄ 필요)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T03/T03-m10_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m10_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m10_b3.webp|3단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T03/T03-m10_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T03/T03-m10_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T03/T03-m10_a3.webp|3단계 해설]]",
+   "explanation": "1단계. 센산이 diazomethane에 H⁺를 줌\n· 알코올은 H⁺를 내줄 만큼 센 산이 아니므로 산을 따로 넣는다\n· pKa: 알코올 약 16. 카복실산(약 5)이나 페놀(약 10)과 달리 스스로는 CH₂N₂에 H⁺를 주지 못한다\n2단계. 알코올의 산소가 메틸 탄소를 공격\n· 중성 알코올의 산소가 메틸 탄소를 공격한다\n· 입체: 끊기는 것은 C–N이고 알코올의 C–O는 그대로라 배열이 지켜진다\n3단계. 에테르가 H⁺를 받음\n· H⁺가 빠져 메틸 ether가 되고 산이 되살아난다\n· pKa: 양성자가 붙은 두 ether 모두 약 −3.5. 비슷해서 쉽게 오간다\n· 왜: 짝음이온 BF₄⁻는 친핵성도 염기성도 거의 없어 그림에 넣지 않았다\n· 입체: C의 결합이 하나도 끊기지 않아 배열은 (S) 그대로다\n교재에 없음: 225쪽은 반응식과 '센산이 있어야 한다'는 본문뿐이다. 기질은 입체를 보려고 (S)-2-butanol로 정했다(책의 예는 스테로이드 3β-알코올). HBF₄는 흔히 파는 에테르 용액으로 보고 H⁺가 에테르의 O에 붙은 꼴로 그렸다"
+  },
+  {
+   "id": 11,
+   "type": "selfcheck",
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T03/T03-m11_q.webp|Mitsunobu 반응으로 에스터 만들기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T03/T03-m11_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m11_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m11_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m11_b4.webp|4단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m11_b5.webp|5단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m11_b6.webp|6단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T03/T03-m11_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T03/T03-m11_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T03/T03-m11_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T03/T03-m11_a4.webp|4단계 해설]]\n[[img:drugsynth/images/T03/T03-m11_a5.webp|5단계 해설]]\n[[img:drugsynth/images/T03/T03-m11_a6.webp|6단계 해설]]",
+   "explanation": "1단계. 인이 DEAD의 질소를 공격\n· P가 N에 붙고 N=N 전자쌍 하나가 다른 N으로 간다\n· 왜: 생긴 음전하를 옆의 C=O가 나누어 가진다\n2단계. N⁻가 벤조산의 H⁺를 가져감\n· N⁻가 염기로 일해 산의 H⁺를 받고, 친핵체가 될 benzoate가 생긴다\n· pKa: 벤조산 4.2 · 알코올 약 16. 더 센 산이 먼저 H⁺를 내준다\n· 왜: 산의 pKa가 너무 크면 이 단계가 막혀 반응이 잘 되지 않는다\n3단계. Benzoate가 알코올의 H⁺를 받음\n· 알코올의 산소가 인을 공격할 수 있게 된다\n· pKa: 벤조산 4.2 · 알코올 약 16. 아주 조금만 넘어가지만, 생긴 알콕사이드를 P⁺가 곧바로 붙잡아 앞으로 간다\n· 입체: O–H만 끊겨 배열은 (S) 그대로다\n4단계. O⁻가 인을 공격\n· O–P 결합이 생기고 P–N이 끊긴다. 여기서도 C–O는 그대로다\n· 입체: 아직 C의 결합은 끊기지 않아 (S) 그대로다\n5단계. 질소 음이온이 벤조산의 H⁺를 가져감\n· benzoate가 다시 생겨 친핵체로 쓰인다\n· pKa: 벤조산 4.2. 질소에 붙은 H는 이보다 훨씬 약한 산이라 넘어간다\n6단계. Benzoate가 C를 뒤에서 공격\n· benzoate가 뒤에서 들어오고 C–O 전자는 P=O가 된다\n· 이름: Mitsunobu 반응\n· 왜: 강한 P=O 결합이 생기고 중성인 Ph₃P=O가 떠난다. 산을 p-TsOH로 바꾸면 TsO⁻가 같은 자리로 들어와 (R)-tosylate가 된다(226쪽)\n· 입체: (S)→(R) 반전\n이렇게 그려도 맞음: 알코올의 O가 P를 먼저 공격하고 나서 H⁺를 잃는 그림\n교재에 없음: 225-226쪽은 반응식만 싣는다. 기질은 226쪽의 (S)-2-butanol, 산은 225쪽의 벤조산으로 했다. 산이 먼저 H⁺를 내주는 순서는 https://en.wikipedia.org/wiki/Mitsunobu_reaction 를 따랐다. 테마 2의 CH₃I 조건에는 산이 없어 알코올이 H⁺를 내준다"
+  },
+  {
+   "id": 12,
+   "type": "selfcheck",
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T03/T03-m12_q.webp|Carboxylate를 할로젠화 알킬로 알킬화 (CsF)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T03/T03-m12_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m12_b2.webp|2단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T03/T03-m12_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T03/T03-m12_a2.webp|2단계 해설]]",
+   "explanation": "1단계. F⁻가 카복실산의 H⁺를 받음\n· F⁻가 염기로 일해 carboxylate를 만든다\n· pKa: 물에서 잰 값은 카복실산 약 5 · HF 3.2라 F⁻가 약한 염기로 보인다. DMF는 F⁻를 물처럼 감싸 주지 못해 F⁻가 훨씬 센 염기가 된다\n2단계. Carboxylate가 일차 탄소를 공격\n· carboxylate의 산소가 C–Br의 탄소를 공격한다\n· 왜: Carboxylate는 약한 친핵체라 DMF 같은 극성 비양성자성 용매와 Cs⁺가 필요하다. Cs⁺는 이온쌍을 잘 만들지 않아 음이온이 자유롭다. 공격하는 쪽이 산소라 산이 아무리 막혀 있어도 방해가 적다\n교재에 없음: 226쪽은 조건만 글로 적는다. 기질은 막힌 산의 보기로 pivalic acid와 1-bromobutane을 골랐고, F⁻가 염기로 일한다는 것도 보탠 것이다"
+  },
+  {
+   "id": 13,
+   "type": "selfcheck",
+   "question": "[산소 친핵체: 알코올·ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T03/T03-m13_q.webp|에스터 가수분해 (NaOH)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T03/T03-m13_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m13_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T03/T03-m13_b3.webp|3단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T03/T03-m13_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T03/T03-m13_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T03/T03-m13_a3.webp|3단계 해설]]",
+   "explanation": "1단계. HO⁻가 카보닐 탄소를 공격\n· HO⁻가 카보닐 탄소에 붙고 C=O 전자쌍은 산소로 올라간다\n· 입체: 알킬 쪽 C의 결합은 건드리지 않는다\n2단계. C=O가 되살아나며 알콕사이드가 떠남\n· 산소가 전자쌍을 밀어 C=O를 되살리고 알콕사이드가 떠난다\n· 왜: 끊기는 자리가 알킬 C–O가 아니라 아실 C–O이므로, Mitsunobu로 한 번 뒤집은 배열이 그대로 남는다\n· 입체: 끊긴 것은 아실 C–O다. 알킬 탄소의 배열은 (R) 그대로다\n3단계. 알콕사이드가 산의 H⁺를 가져감\n· 알코올이 나오고 산은 carboxylate가 된다\n· pKa: 카복실산 약 5 · 알코올 약 16. 완전히 넘어가므로 가수분해는 되돌아가지 않는다\n· 입체: (R)-2-butanol이 남는다. 처음 (S)-알코올에서 한 번만 뒤집힌 셈이다\n교재에 없음: 225쪽 본문은 가수분해한다고만 적는다. 아실 C–O가 끊긴다는 것은 https://openstax.org/books/organic-chemistry/pages/21-6-chemistry-of-esters 를 따랐다. 기질은 Mitsunobu 생성물에 이어 (R)-2-butyl benzoate로 했다"
+  }
+ ]
+}

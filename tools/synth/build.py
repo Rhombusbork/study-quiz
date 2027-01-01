@@ -171,6 +171,7 @@ def draw_deck(t, img):
                        # 앱은 정답 칸의 줄바꿈을 합치므로 글은 설명 칸에 (그림 속 글은 폰에서 작다)
                        explanation="\n".join([*(line for k, s in zip(n, m["steps"]) for line in
                                                 [f"{k}단계. {s['title']}", *(f"· {pre}{s[f]}" for f, pre, _ in mech.LINES if s[f])]),
+                                              *([mech.ALSO + m["also"]] if m["also"] else []),
                                               *([m["source"]] if m["source"] else [])])))
     return qs
 

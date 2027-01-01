@@ -26,8 +26,10 @@ TINT = {"nu": (165, 200, 255), "e": (255, 178, 178), "lg": (165, 228, 175), "h":
 BAR, GRAY, INK = (50, 90, 200), (90, 90, 90), (25, 25, 40)
 ARROW = (190, 0, 110)          # 결합(검정)과 헷갈리지 않는 색
 BOND, PAD, TOP, SS = 62, 46, 60, 3   # 결합 길이 px, 분자 둘레 여백, 제목 띠, 화살표 확대 배율
+WIDE = 1900                    # 이보다 넓으면 두 줄 (A4 정답지에서 글자가 7pt 아래로 준다)
 LINES = (("say", "", (30, 30, 30)), ("pka", "pKa: ", (30, 70, 170)), ("name", "이름: ", (30, 120, 60)),
          ("why", "왜: ", (170, 85, 0)), ("stereo", "입체: ", (120, 50, 160)))
+ALSO = "이렇게 그려도 맞음: "
 
 # ── 글자 (위·아래 첨자를 읽을 크기로) ──
 _SUB = {chr(0x2080 + i): str(i) for i in range(10)}
@@ -240,6 +242,18 @@ def _ports(ink, xy, ref):
     return out
 
 
+def _knot(P):
+    """제 몸을 가로지르는 길인가."""
+    Q = P[::3]
+    d = np.diff(Q, axis=0)
+    cross = lambda a, b: a[..., 0] * b[..., 1] - a[..., 1] * b[..., 0]
+    w = Q[:-1][None] - Q[:-1][:, None]
+    den = cross(d[:, None], d[None]) + 1e-9
+    t, u = cross(w, d[None]) / den, cross(w, d[:, None]) / den
+    i, j = np.indices(den.shape)
+    return bool(((j > i + 1) & (t > 0) & (t < 1) & (u > 0) & (u < 1)).any())
+
+
 def route(ink, xy, src, dst, used):
     """잉크(원자·결합·앞 화살표)를 가장 적게 지나는 곡선."""
     h, w = ink.shape
@@ -261,7 +275,7 @@ def route(ink, xy, src, dst, used):
                 sharp = (ang / (np.hypot(*v.T)[1:] + 0.3)).max()      # 가장 급한 굽이 (1/반지름)
                 loop = 60 * max(0, ang.sum() - 3.6)                   # 고리처럼 말린 길
                 cost = loop + far0 + 2 * far1 + 12 * hit + 0.25 * arc + 9 * ang.sum() + 3 * max(0, 84 - arc) + 400 * max(0, sharp - 0.05)
-                if best is None or cost < best[0]:
+                if (best is None or cost < best[0]) and not (ang.sum() > math.pi and _knot(P)):
                     best = (cost, P, int(hit))
     assert best, f"화살표 {src}→{dst} 길 없음"
     return best[1], best[2]
@@ -327,29 +341,35 @@ def row(title, bar, left, right, over, under=(), arrows=(), caps=(), tint=True, 
         if side is left:
             cells.append((_rxn_arrow(over, under), {}, ""))
     widths = [int(max(c[0].width, tlen(c[2], F_SM) + 24)) for c in cells]
-    H = max(c[0].height for c in cells) + (28 if arrows else 0)   # 화살표가 위아래로 돌아갈 자리
-    roles = list(dict.fromkeys(r for d in left + right for r in d["roles"].values())) if legend and tint else []
-    W = max(sum(widths), 640, int(tlen(title, F_BIG)) + 40)
-    lines = [(t, c) for cap, c in caps for t in wrap(cap, F_MID, W - 40)]
+    lhs = len(left) * 2 - 1                      # 굽은 화살표는 왼쪽(반응물)에만
     labH = 36 if any(c[2] for c in cells) else 0
+    spans = [(0, len(cells))] if sum(widths) <= WIDE else [(0, lhs), (lhs, len(cells))]   # 너무 넓으면 생성물을 둘째 줄로
+    hs = [max(c[0].height for c in cells[a:b]) + (28 if arrows and a == 0 else 0) for a, b in spans]   # 화살표가 위아래로 돌아갈 자리
+    H = sum(hs) + labH * (len(hs) - 1)
+    roles = list(dict.fromkeys(r for d in left + right for r in d["roles"].values())) if legend and tint else []
+    W = max(*(sum(widths[a:b]) for a, b in spans), 640, int(tlen(title, F_BIG)) + 40)
+    lines = [(t, c) for cap, c in caps for t in wrap(cap, F_MID, W - 40)]
     im = Image.new("RGB", (W, TOP + H + labH + (36 if roles else 0) + (14 + 36 * len(lines) if lines else 0)), "white")
     dr = ImageDraw.Draw(im)
     dr.rectangle([0, 0, W, 50], fill=bar)
     text(dr, 20, 8, title, F_BIG, (255, 255, 255))
-    x, xy, labels_at = (W - sum(widths)) // 2, {}, []
-    lhs = len(left) * 2 - 1                      # 굽은 화살표는 왼쪽(반응물)에만
-    for i, ((p, pts, lab), w) in enumerate(zip(cells, widths)):
-        ox, oy = x + (w - p.width) // 2, TOP + (H - p.height) // 2
-        im.paste(p, (ox, oy))
-        if i < lhs:
-            xy.update({k: q + (ox, oy) for k, q in pts.items()})
-        text(dr, x + (w - tlen(lab, F_SM)) / 2, TOP + H + 4, lab, F_SM)
-        x += w
+    xy, top = {}, TOP
+    for (a, b), h in zip(spans, hs):
+        x = (W - sum(widths[a:b])) // 2
+        for i in range(a, b):
+            (p, pts, lab), w = cells[i], widths[i]
+            ox, oy = x + (w - p.width) // 2, top + (h - p.height) // 2
+            im.paste(p, (ox, oy))
+            if i < lhs:
+                xy.update({k: q + (ox, oy) for k, q in pts.items()})
+            text(dr, x + (w - tlen(lab, F_SM)) / 2, top + h + 4, lab, F_SM)
+            x += w
+        top += h + labH
     hits = []
     if arrows:
         # 잉크 = 검은 글자·선(옅은 역할 색은 빼고) + 제목 띠·이름표 자리
         ink = np.array(im.convert("L")) < 130
-        ink[:TOP - 4] = ink[TOP + H:] = True
+        ink[:TOP - 4] = ink[TOP + hs[0]:] = True
         near = np.array(Image.fromarray((ink * 255).astype("uint8")).filter(ImageFilter.MaxFilter(7))) > 0
         used = np.zeros_like(ink)
         for src, dst in arrows:
@@ -390,8 +410,8 @@ def pictures(m):
                     caps=[(f"단계마다 중간체와 굽은 화살표를 그려 보세요. (모두 {n}단계)", (30, 30, 30))])}
     for k, s in enumerate(steps, 1):
         caps = [(pre + s[f], c) for f, pre, c in LINES if s[f]]
-        if m["source"] and k == 1:               # 메커니즘 전체에 대한 말이라 한 번만
-            caps.append((m["source"], GRAY))
+        if k == 1:                               # 메커니즘 전체에 대한 말이라 한 번만
+            caps += [(pre + m[f], c) for f, pre, c in (("also", ALSO, (30, 120, 60)), ("source", "", GRAY)) if m[f]]
         full = lambda left: row(f"{k}단계 / {n}  {s['title']}", BAR, left, s["right"], [s["kind"]], [s["under"]],
                                 s["arrows"], caps, legend=True)
         bad = lambda im: sum(h for h, _ in im.info["hits"])
