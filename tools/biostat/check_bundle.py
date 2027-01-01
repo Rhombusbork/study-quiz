@@ -240,6 +240,8 @@ class Bundle:
                 self.terms(at, texts[-1][1])
                 if "ch" not in d and "검정" in ans[0] and not d.get("strict"):
                     self.err("G6", f"{at}: 검정 이름을 쓰는 문제인데 strict 가 없음")
+                if "ch" not in d and re.fullmatch(N, ans[0]) and not d.get("strict"):
+                    self.err("G6", f"{at}: 숫자를 쓰는 문제인데 strict 가 없음 (정답 4에 14를 써도 통과)")
                 body = "\n".join([d["q"], d["a"] if "ch" in d else "", d.get("ex", "")])
                 self.blocks(at, re.findall(r"\[\[code:(.*?)\]\]", body, re.S), have)
                 if d.get("res"):

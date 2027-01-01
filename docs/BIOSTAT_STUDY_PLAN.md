@@ -58,7 +58,7 @@ How to choose (M8-b, use for every bundle):
 - What the question asks is not in the book (R functions, Welch as a name, H₀ of Shapiro-Wilk) → `교재에 없음`, also when names need changing.
 - Otherwise `고침` when the question, options, answer or explanation is wrong, lacks an assumption the book requires, shows made-up R output, or uses a name other than the book's (`TERMS` in `bundles/<#>.py`). `t검정` vs `t-검정` is spelling only. Check the "why not the other option" sentences too: an explanation may not rule out an alternative the book lists (M8-d; patterns go in the fact's `against`, G6 finds them in every deck, sheet and lesson).
 - 「고칠 내용」 separates `내용:` (something is wrong) from `용어:` (name only).
-- Concepts the book has and no deck asks: `bundles/<#>_빠짐.tsv`, input for the 보충 decks (step g).
+- Concepts the book has and no deck asks: `bundles/<#>_빠짐.tsv`, input for the 보충 decks; step g fills its last column 「보충 문제」 (no empty cell). Typed answers that are a test name or a number need `strict=True` (G6 checks).
 
 ## 5. Gates
 | Gate | Passes when |
