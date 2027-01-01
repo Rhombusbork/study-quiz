@@ -8,8 +8,10 @@ bundles/<묶음>.py 형식
   FACTS = [dict(term="합동분산", page="p.210", say="...", warn="확정: ...", avoid=["통합분산"], rule=(r"정규식 (값)", "0.05"))]
      page 필수. warn: 교재의 ⚠️ 자리면 "확정:" 으로 시작해야 쓸 수 있다.
      avoid: 세 결과물 어디에도 나오면 안 되는 말. rule: 정규식의 첫 묶음이 나올 때마다 이 값이어야 한다.
+     TERMS = [(정규식, 교재 이름, 쪽)]: 덱에서 괄호와 R 출력 밖에 옛 이름이 나오면 걸린다.
      against: [(정규식, 까닭)] 근거표와 어긋나는 설명 문구. 세 결과물 어디에 나와도 걸린다.
   DATA = {"drug": [..], "placebo": [..]}                      R 변수로 그대로 들어간다.
+  DECK_DATA = {"dm": {"group": [..], "glu": [..]}}            기존 덱이 싣는 R 출력의 자료. DATA 와 함께 R 에 들어가고 시트에는 나오지 않는다.
   RESULTS = {"welch": dict(r="t.test(drug, placebo)", side="two.sided", hand={"t": "2.68", "df": "43.8", "p": "0.010", "lo": "..", "hi": ".."},
                            extra={"se": ("SE", "sd(drug)/sqrt(length(drug))")})}
      r 이 htest 면 통계량(R 이름 t·W·V·F·X-squared…), df, p, lo, hi 를 R 에서 꺼낸다. side 는 R 에 단측·양측이 있는 검정이면 필수 (shapiro.test 에는 없다).
@@ -85,7 +87,7 @@ class Bundle:
     def truth(self):
         """RESULTS 를 원자료에서 R 로 다시 계산한다: {이름: {vals, stat, side, lines}}"""
         if self._truth is None:
-            code = ["library(jsonlite)", "D <- fromJSON(%s)" % json.dumps(json.dumps(getattr(self.m, "DATA", {}), ensure_ascii=False), ensure_ascii=False),
+            code = ["library(jsonlite)", "D <- fromJSON(%s)" % json.dumps(json.dumps(getattr(self.m, "DATA", {}) | getattr(self.m, "DECK_DATA", {}), ensure_ascii=False), ensure_ascii=False),
                     "list2env(D, globalenv())", "out <- list()"]
             for k, r in self.results.items():
                 ex = ", ".join(f"{json.dumps(n)} = as.numeric({e})" for n, (_, e) in r.get("extra", {}).items())
@@ -234,7 +236,8 @@ class Bundle:
                     continue
                 at, core = f"{f.stem}#{i}", B.C[d["c"]][1] if d.get("c") in B.C else ""
                 ans = d["a"] if isinstance(d["a"], list) else [d["a"]]
-                texts.append((at, "\n".join([d["q"], *d.get("ch", []), *ans, d.get("ex", ""), core])))
+                texts.append((at, "\n".join([d["q"], *d.get("ch", []), ans[0], d.get("ex", ""), core])))      # 나머지 인정 답은 옛 이름이어도 된다
+                self.terms(at, texts[-1][1])
                 body = "\n".join([d["q"], d["a"] if "ch" in d else "", d.get("ex", "")])
                 self.blocks(at, re.findall(r"\[\[code:(.*?)\]\]", body, re.S), have)
                 if d.get("res"):
@@ -258,6 +261,14 @@ class Bundle:
                         if got != f["rule"][1]:
                             self.err("G6", f"{at}: {f['term']} 기준이 {got}, 근거표는 {f['rule'][1]}")
         self.notes.append(f"G6 기존 덱에서 R 값과 묶지 않은 숫자 문제 {self.loose}개 · 틀린 계산을 보이는 문장이라 건너뜀 {self.skipped}곳")
+
+    def terms(self, at, text):
+        """교재 이름 대신 옛 이름을 쓴 자리. 괄호 속에 함께 적은 이름과 R 출력은 괜찮다."""
+        text = re.sub(r"\[\[code:.*?\]\]", "", text, flags=re.S)
+        text = re.sub(r"\([^()]*\)", "", text)
+        for pat, name, page in getattr(self.m, "TERMS", []):
+            if m := re.search(pat, text):
+                self.err("G6", f"{at}: 옛 이름 '{m[0]}' 대신 '{name}' ({page})")
 
     # ── 글 속 숫자 ──────────────────────────────────────────
     def marked(self, at, text):

@@ -266,7 +266,7 @@
         "Welch",
         "웰치"
       ],
-      "explanation": "R의 t.test는 var.equal = FALSE가 기본이라 'Welch Two Sample t-test'를 한다. 등분산을 가정한 Student t검정은 var.equal = TRUE를 넣어야 한다. Welch는 두 군 분산이 달라도 쓸 수 있다.\n핵심: 서로 다른 두 군의 평균은 독립표본 t검정으로 비교하고, 등분산이 아니면 Welch t검정을 쓴다."
+      "explanation": "R의 t.test는 var.equal = FALSE가 기본이라 'Welch Two Sample t-test'를 한다. 교재의 근사적 t-검정과 같은 검정이며, Welch라는 이름과 R의 기본값은 교재에 없다. 등분산을 가정한 t-검정은 var.equal = TRUE를 넣어야 한다. 근사적 t-검정은 두 군 분산이 달라도 쓸 수 있다.\n핵심: 서로 다른 두 군의 평균은 정규성과 등분산을 가정하는 독립표본 t-검정으로 비교하고, 등분산이 아니면 근사적 t-검정(Welch)을 쓴다."
     },
     {
       "id": 26,

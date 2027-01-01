@@ -81,7 +81,7 @@ QS = [
          ex="H₀(효과 없음)가 참인데 기각했으므로 1종 오류(확률 α)다. 효과가 있는 약을 '없다'고 놓치는 것이 2종 오류(β)다."),
     dict(c="U6C1", label=L, q="R에서 t.test(ldl ~ sex, data = df)를 인자 없이 실행했다. 출력 첫 줄에 나오는 검정 이름의 앞 단어(사람 이름)를 쓰시오.",
          a=["Welch", "웰치"],
-         ex="R의 t.test는 var.equal = FALSE가 기본이라 'Welch Two Sample t-test'를 한다. 등분산을 가정한 Student t검정은 var.equal = TRUE를 넣어야 한다. Welch는 두 군 분산이 달라도 쓸 수 있다."),
+         ex="R의 t.test는 var.equal = FALSE가 기본이라 'Welch Two Sample t-test'를 한다. 교재의 근사적 t-검정과 같은 검정이며, Welch라는 이름과 R의 기본값은 교재에 없다. 등분산을 가정한 t-검정은 var.equal = TRUE를 넣어야 한다. 근사적 t-검정은 두 군 분산이 달라도 쓸 수 있다."),
     dict(c="U7C1", label=L, q="세 군(각 10명)의 일원분산분석에서 군내(잔차) 자유도를 쓰시오.",
          a=["27", "df=27"],
          ex="④ 자유도: 전체 N = 30, 군 수 k = 3 → 군간 k − 1 = 2, 군내 N − k = 30 − 3 = 27\nF 분포는 (2, 27) 자유도를 쓴다. 군당 인원에서 1을 뺀 9를 쓰면 틀린다."),

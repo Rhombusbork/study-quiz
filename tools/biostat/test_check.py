@@ -14,6 +14,7 @@ from check_bundle import Bundle  # noqa: E402
 # 손계산: 평균 10·7, 분산 2.5·2.5, 합동분산 2.5, SE = √(2.5 × 2/5) = 1, t = 3, df = 8, t₀.₀₂₅(8) = 2.306
 PY = '''
 FACTS = [dict(term="합동분산", page="p.1", avoid=["통합분산"], against=[("순위합은 쓸 수 없", "교재는 대안으로 든다")]), dict(term="유의수준", page="p.2", rule=(r"유의수준 ?(0\\.\\d+)", "0.05"))]
+TERMS = [(r"Levene", "르빈 검정", "1쪽")]
 DATA = {"a": [8, 9, 10, 11, 12], "b": [5, 6, 7, 8, 9]}
 RESULTS = {"pooled": dict(r="t.test(a, b, var.equal = TRUE)", side="two.sided",
     hand={"t": "3.00", "df": "8", "p": "0.017", "lo": "0.69", "hi": "5.31"}, extra={"se": ("SE", "x$stderr")})}
@@ -25,7 +26,7 @@ GROUP = "시험"
 QS = [
     dict(c="U6C1", q="등분산 독립 t검정의 t 는?", a=["3", "3.00"], ex="SE = √(2.5 × 2/5) = 1\\nt = (10 − 7) ÷ 1 = 3.00, 자유도 = 5 + 5 − 2 = 8. SE 를 2로 쓰면 t = 1.5가 되어 틀린다.", res="pooled", ask="t"),
     dict(c="U6C1", q="결론은?", ch=["유의하다", "아니다"], a="유의하다", ex="양측 p = 0.017, 95% 신뢰구간은 (0.69, 5.31)이다. 유의수준 0.05보다 작다.", res="pooled"),
-    dict(c="U6C3", q="정규성 검정의 이름은?", ch=["Shapiro-Wilk 검정", "Levene 검정"], a="Shapiro-Wilk 검정", ex="p < 0.05이면 정규성이 깨졌다고 본다."),
+    dict(c="U6C3", q="정규성 검정의 이름은?", ch=["Shapiro-Wilk 검정", "르빈 검정(Levene)"], a="Shapiro-Wilk 검정", ex="p < 0.05이면 정규성이 깨졌다고 본다."),
 ]
 '''
 SHEET = '''# 시험 시트
@@ -110,6 +111,7 @@ ERRORS = [
     ("판정 빈칸", sub(TSV, "맞음", ""), "판정 빈칸"),
     ("문제 id 바뀜", (JS, swap), "id 가 바뀜"),
     ("근거표와 어긋나는 설명", sub(DECKF, "정규성이 깨졌다고 본다.", "정규성이 깨졌다고 본다. 순위합은 쓸 수 없다."), "근거표와 어긋남: 교재는 대안으로 든다"),
+    ("옛 이름", sub(DECKF, "르빈 검정(Levene)", "Levene 검정"), "옛 이름 'Levene'"),
     ("시트와 덱 숫자 다름", sub(SH, "p = 0.017", "p = 0.071"), "G6 시트.md: pooled p"),
     # 여덟 가지 밖
     ("R 설정이 단측", sub(PYF, "var.equal = TRUE)", "var.equal = TRUE, alternative = 'greater')"), "인데 R 은 greater"),

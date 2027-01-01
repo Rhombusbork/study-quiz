@@ -19,3 +19,15 @@ t.test(drug, placebo)
 rank(c(placebo, drug))
 sum(rank(c(placebo, drug))[1:5])
 wilcox.test(placebo, drug)
+# 6. 덱에 싣는 출력 (예시 자료)
+dm <- data.frame(group = rep(c("A", "B"), c(20, 25)),
+  glu = c(124, 132, 112, 116, 147, 121, 155, 142, 132, 116, 125, 128, 113, 129, 114, 135, 134, 144, 125, 124,
+          114, 146, 115, 108, 127, 113, 105, 135, 112, 134, 117, 131, 120, 136, 109, 140, 115, 117, 126, 129, 120, 101, 129, 129, 112))
+t.test(glu ~ group, data = dm)
+htn <- data.frame(group = rep(c("drug", "placebo"), each = 25),
+  sbp_change = c(-22, 3, -26, -12, 6, -19, -18, -18, -16, -11, 2, -21, -23, -14, -24, -14, -19, -36, -10, -14, -2, -1, 5, -4, -2,
+                 -14, -15, 12, 3, -13, 0, -4, 1, 4, -2, -11, 1, -19, -21, -1, -5, -12, -7, 1, -5, -8, -3, 5, -9, -8))
+t.test(sbp_change ~ group, data = htn)
+htn2 <- data.frame(group = rep(c("A", "B"), each = 9),
+  renin = c(1.7, 11.1, 1.5, 0.4, 0.9, 1.2, 0.3, 0.7, 4.5, 2.3, 3.6, 3.5, 8.1, 2.6, 5.8, 4.8, 15.7, 2.4))
+wilcox.test(renin ~ group, data = htn2)
