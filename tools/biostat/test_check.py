@@ -205,6 +205,10 @@ def main():
         jobs = [pool.submit(plant, tmp, i) for i in range(len(ERRORS))]
         fails = int(bool(bad))
         print("맞는 묶음:", "통과" if not bad else f"✗ {bad}")
+        plain = type("B", (), {"results": {"빈도": {}}})                # 검정이 없는 묶음은 마지막 절 이름이 다르다
+        ends = [S.lesson(plain, LESSON.replace(S.LESSON[-1], S.LESSON_LAST)) == [], S.lesson(plain, LESSON) == [f"'{S.LESSON_LAST}' 절이 없음"]]
+        fails += ends.count(False)
+        print("검정 없는 묶음의 마지막 절:", "통과" if all(ends) else f"✗ {ends}")
         for (name, _, want), job in zip(ERRORS, jobs):
             bad = job.result()
             hit = any(want in x for x in bad)

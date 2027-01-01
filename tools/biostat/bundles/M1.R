@@ -50,6 +50,29 @@ idC <- which(erAll >= 3)
 idC
 pefAll[idC]
 c(mean(pefAll[idC[1:4]]), mean(pefAll[idC]))
+# 10. 수업 재료: 명령을 바꾸어 보기
+set.seed(1)
+sort(sample(1:20, 4))
+set.seed(2)
+idA2 <- sort(sample(1:20, 8))
+idA2
+mean(pefAll[idA2])
+mean(inhAll[idA] == "아니오")
+mean(theo[!theoLow])
+# 11. 수업 재료의 연습 자료: 당뇨병 환자 15명을 모집단 전체로 본다
+gluAll <- c(120, 170, 130, 140, 180, 125, 135, 160, 145, 190, 130, 150, 175, 125, 175)
+takeAll <- c("예", "아니오", "예", "예", "아니오", "예", "예", "아니오", "예", "아니오", "예", "예", "아니오", "예", "아니오")
+set.seed(4)
+idP <- sort(sample(1:15, 6))
+idQ <- sort(sample(1:15, 6))
+idP
+idQ
+sense <- factor(c("약함", "없음", "심함", "약함", "약함", "심함"), levels = c("없음", "약함", "심함"), ordered = TRUE)
+table(sense)
+100 * prop.table(table(sense))
+mean(gluAll[idP])
+mean(takeAll[idP] == "예")
+c(mean(gluAll), mean(gluAll[idP]), mean(gluAll[idQ]))
 # 기존 덱이 싣는 출력 (예시 자료): 당뇨 환자 200명의 당화혈색소
 dm200 <- data.frame(hba1c = rep(
   c(5.6, 5.8, 5.9, 6.0, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 7.0, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9, 8.0, 8.2, 8.3, 8.5, 8.7, 8.9, 9.1, 9.4, 9.8, 10.2, 10.7, 11.4, 12.3),

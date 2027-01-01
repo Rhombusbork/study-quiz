@@ -13,7 +13,7 @@
   {{표 표본 1}}         <묶음>.py 의 TABLES["표본 1"] (첫 줄이 머리인 줄 목록, DATA 에서 계산해 둔 것)
   {{쪽 합동분산}}      FACTS 의 쪽수.   {{뜻 합동분산}}  FACTS 의 say
 값을 쓰는 곳은 check_bundle.py 의 <!-- 값: 이름 --> … <!-- /값 --> 로 감싼다.
-수업 재료의 절: LESSON 순서대로. '### ' 로 시작하는 메시지마다 '#### 보낼 것', '#### 정답', '#### 채점 기준' 이 차 있어야 한다.
+수업 재료의 절: LESSON 순서대로 (검정이 없는 묶음은 마지막 절이 '어떤 자료, 왜?'). '### ' 로 시작하는 메시지마다 '#### 보낼 것', '#### 정답', '#### 채점 기준' 이 차 있어야 한다.
 시트의 절: SECTIONS 순서대로. 손계산 예제에 ①–⑥ 이 모두 있어야 한다. 검정이 있는 묶음은 검정 카드에 ①–⑨ 줄이 있고, 검정이 없는 묶음(side 없음)은 그 절이 공식 카드나 함수 카드다.
 """
 import re, sys
@@ -25,6 +25,7 @@ KINDS = ["시트", "수업"]
 SECTIONS = ["전체 구조", "원리", "손계산 예제", "검정 카드", "R 출력 읽기", "헷갈리는 짝"]
 CARDS = ["공식 카드", "함수 카드"]      # 검정이 없는 묶음의 카드
 LESSON = ["전체 구조", "상황 비교", "예제와 문제", "왜?", "완성 문제와 혼자 풀기", "빈칸, 질문, 서술", "틀리기 쉬운 해석", "어떤 검정, 왜?"]
+LESSON_LAST = "어떤 자료, 왜?"          # 검정이 없는 묶음의 마지막 절
 
 
 def template(b, kind):
@@ -96,11 +97,15 @@ def fill(b, token):
     return s.replace("-", "−")
 
 
+def has_tests(b):
+    return any(r.get("side") for r in b.results.values())
+
+
 def structure(b, text):
     """시트의 절 순서와 ①–⑥, 카드 ①–⑨."""
     parts = re.split(r"^## +(?:\d+\. *)?(.+?) *$", text, flags=re.M)
     heads, body = parts[1::2], dict(zip(parts[1::2], parts[2::2]))
-    tests = any(r.get("side") for r in b.results.values())
+    tests = has_tests(b)
     card = "검정 카드" if tests else next((h for h in heads if h in CARDS), CARDS[0])
     want = [card if s == "검정 카드" else s for s in SECTIONS]
     bad = [f"'{s}' 절이 없음" for s in want if s not in heads]
@@ -113,15 +118,16 @@ def structure(b, text):
     return bad
 
 
-def lesson(text):
+def lesson(b, text):
     """수업 재료의 절 순서와, 메시지마다 보낼 것·정답·채점 기준."""
     parts = re.split(r"^## +(?:\d+\. *)?(.+?) *$", text, flags=re.M)
     heads = parts[1::2]
-    bad = [f"'{s}' 절이 없음" for s in LESSON if s not in heads]
-    if not bad and [h for h in heads if h in LESSON] != LESSON:
+    want = LESSON if has_tests(b) else [*LESSON[:-1], LESSON_LAST]
+    bad = [f"'{s}' 절이 없음" for s in want if s not in heads]
+    if not bad and [h for h in heads if h in want] != want:
         bad.append("절 순서가 다름: " + " → ".join(heads))
     for h, body in zip(heads, parts[2::2]):
-        if h not in LESSON:
+        if h not in want:
             continue
         msgs = re.split(r"^### +(.+?) *$", body, flags=re.M)
         if len(msgs) < 3:
@@ -147,7 +153,7 @@ def render(b, kind):
     if kind == "시트":
         bad += structure(b, text)
     else:
-        bad += lesson(text)
+        bad += lesson(b, text)
     for src in re.findall(r"!\[[^\]]*\]\(([^)\s]+)\)", text):
         if "://" not in src and not (target(b, kind).parent / src).exists():
             bad.append(f"그림 파일 없음 {src}")
