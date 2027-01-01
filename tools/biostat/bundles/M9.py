@@ -3,6 +3,10 @@
 key: 그 쪽에 실제로 나오는 낱말(정규식). 쪽수 확인은 ~/study/system/auto/의약통계_묶음/scripts/근거쪽확인.py M9.
 warn: 교재의 ⚠️ 자리나 교재 오류. '확정:' 뒤에 바른 내용과 근거.
 """
+from pathlib import Path
+
+from build import load
+
 NAME = "단일 집단과 대응 두 군"
 
 R_TTEST = "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/t.test.html"
@@ -152,4 +156,12 @@ OUTSIDE = [
          say="R 기본에는 부호 검정 함수가 따로 없고, binom.test(r, n′)이 같은 양측 P-value를 준다."),
     dict(term="샤피로-윌크 검정의 귀무가설", src=R_SHAPIRO, near="정규성 검정",
          say="H₀은 '정규분포를 따른다'이므로 P < 0.05이면 정규성이 깨졌다고 본다. 교재는 검정 이름만 든다."),
+]
+
+# 옛 이름 → 교재 이름. 앞의 것은 M8 과 같고, 뒤는 이 묶음에서 더한 것.
+TERMS = load(Path(__file__).with_name("M8.py")).TERMS + [
+    (r"일표본", "단일표본 t-검정", "102쪽"),
+    (r"McNemar", "맥니마 검정", "128쪽"),
+    (r"대응 자료|대응이다", "짝진 자료", "106쪽"),
+    (r"Q-Q", "정규그림", "201쪽"),
 ]
