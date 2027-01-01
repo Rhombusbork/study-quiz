@@ -3,7 +3,7 @@
 상대 속도와 pKa 는 BOOK·note 에만 적는다. quiz=False 인 줄의 숫자는 문항에 쓰지 않는다."""
 import re
 
-from schema import mech, mol, rxn, step
+from schema import cell, mech, mol, rxn, step, table
 
 reactions = [
     # ── 두 가지 치환 (207쪽 그림은 Nu⁻·X⁻ 일반식) ──
@@ -97,7 +97,7 @@ BOOK = {
         ], warn=""),
 }
 
-concepts, facts, cells, nodes, compare = [], [], [], {}, []
+concepts, facts = [], []
 
 
 def new(smi, label="", roles=None, turn=None):
@@ -199,6 +199,56 @@ cards = {
         mol("C1COCCOCCOCCOCCOCCO1", "18-crown-6"), mol("C1CCC2OCCOCCOC3CCCCC3OCCOCCOC2C1", "dicyclohexano-18-crown-6"),
         mol(CRYPTAND, "[2.2.2]cryptand", turn=CRYPT_XY), mol("CCCC[N+](CCCC)(CCCC)CCCC", "tetrabutylammonium")]),
 }
+
+# ── 지도 ── 삼차 + Cl⁻(r11)는 사실상 안 일어나는 짝이라 칸을 두지 않고 네오펜틸 칸에 적는다
+ME, PRI, SEC, NEO, TER = "메틸 브로민화물", "일차 브로민화물", "이차 브로민화물", "네오펜틸 브로민화물", "삼차 브로민화물"
+SP3, ACYL, RCL, ROH = "sp³ 탄소", "카보닐 탄소", "염화 알킬", "알코올"
+cells = [
+    cell(SP3, "Nu가 X 자리에 붙음", "SN1 또는 SN2", "Nu⁻ (예: CH₃O⁻)", ["r01"], "합성에는 입체선택성이 있는 SN2를 주로 쓴다"),
+    cell(ACYL, "C=O가 남고 X만 바뀜", "첨가-제거", "Nu⁻ (예: CH₃O⁻)", ["r02"], "사면체 중간체를 거친다"),
+    cell(ME, RCL, "SN2 · 1위", "Cl⁻", ["r07"], "뒤쪽이 가장 비어 있다. 상대 속도 2,000,000"),
+    cell(PRI, RCL, "SN2 · 2위", "Cl⁻", ["r08"], "상대 속도 40,000"),
+    cell(SEC, RCL, "SN2 · 3위", "Cl⁻", ["r09"], "되지만 느리다. 상대 속도 500"),
+    cell(NEO, RCL, "SN2 · 4위", "Cl⁻", ["r10"], "일차인데 옆 탄소의 메틸이 뒤쪽을 막는다 (교재에 없음). 상대 속도 1(기준). 삼차는 이보다 느려 사실상 안 된다"),
+    cell(TER, ROH, "SN1 · 1위", "H₂O", ["r03"], "양이온이 가장 안정하다. 곁반응 E1 (교재에 없음)"),
+    cell(SEC, ROH, "SN1 · 2위", "H₂O", ["r04"], "상대 속도 12. 기준이 달라 SN2 표의 숫자와 견줄 수 없다"),
+    cell(PRI, ROH, "SN1 · 3위", "H₂O", ["r05"], "상대 속도 1(기준)"),
+    cell(ME, ROH, "SN1 · 4위", "H₂O", ["r06"], "상대 속도 1 미만. 표의 끝자리일 뿐, 메틸은 SN2로 반응시킨다"),
+]
+nodes = {SP3: "*CBr", "Nu가 X 자리에 붙음": "*COC", ACYL: "*C(=O)Cl", "C=O가 남고 X만 바뀜": "*C(=O)OC",
+         ME: "CBr", PRI: "CCBr", SEC: "CC(C)Br", NEO: "CC(C)(C)CBr", TER: "CC(C)(C)Br", RCL: "*Cl", ROH: "*O"}
+
+# ── 비교표 ── md 로 나가므로 아래첨자는 <sub>. 원리 글의 표를 되풀이하지 않고 요인끼리·방법끼리 견준다. 확인할_것 14-16 의 숫자와 순서는 뺐다
+SN1, SN2, NB = "S<sub>N</sub>1", "S<sub>N</sub>2", "`교재에 없음`"
+compare = [
+    table(f"비교: 같은 요인이 {SN2}와 {SN1}에 하는 일", ["요인", SN2, SN1], [
+        ["기질", "메틸 > 일차 > 이차 > 네오펜틸 > 삼차. 뒤쪽이 비어야 빠름", "삼차 > 이차 > 일차. 양이온이 안정해야 빠름"],
+        ["이탈기", "음전하를 잘 견딜수록 빠름", f"마찬가지로 빠름 ({NB})[8]"],
+        ["친핵체", "셀수록 빠름", f"속도에 영향이 없음. 중성인 물로도 됨 ({NB})[8]"],
+        ["용매", "극성 비양성자성(DMF, DMSO)이면 빠름. 음이온을 풀어 줌", f"물, methanol처럼 극성이 크면 빠름. 생기는 양이온을 감싸 줌 ({NB})[8]"],
+        ["입체중심", f"반전 ({NB})", f"섞임 ({NB})"],
+        ["살필 곁반응", "교재 4.1절은 다루지 않음", f"E1 제거 ({NB})[7]"],
+    ]),
+    table("비교: 음이온의 친핵성을 높이는 세 방법", ["견줄 점", "극성 비양성자성 용매", "크라운 에터·cryptand", "상이동 촉매"], [
+        ["보기", "DMF, DMSO, HMPA", "18-crown-6, [2.2.2]cryptand", "4차 암모늄염, phosphonium염"],
+        ["금속 양이온", "용매가 둘러쌈", "고리의 산소가 붙잡음", "물층에 두고, 기름에 녹는 양이온이 짝을 대신함"],
+        ["음이온이 빨라지는 까닭", "용매가 음이온은 둘러싸지 않음", "금속 양이온에 덜 묶임", "유기층에서 용매화가 약함"],
+        ["살필 점", "물에 잘 섞이고 끓는점이 높아 떼어 내기 어려움. HMPA는 독성", f"구멍 크기가 양이온에 맞아야 함. 18-crown-6은 K⁺ ({NB})[5]", "양이온의 탄화수소기가 충분히 커야 유기층에 녹음"],
+    ]),
+    table("비교: 이탈기 고르기", ["이탈기", "음전하를 떠안는 곳", "합성에서"], [
+        ["triflate, mesylate, tosylate", f"산소 세 개가 나눔 ({NB})", "주로 씀. 표 4.1에서 triflate가 가장 빠름"],
+        ["iodide, bromide", "할로젠 원자 하나. 큰 원자라 잘 견딤 (" + NB + ")", "주로 씀. I가 Br보다 2~3.5배 빠름"],
+        ["chloride", "할로젠 원자 하나", "Br보다 40배 느림. 알릴이나 벤질 자리에 주로 씀"],
+        ["p-nitrobenzoate", f"산소 두 개가 나눔 ({NB})", "Br보다 50만 배 느림. 교재가 드는 주된 이탈기에 들지 않음"],
+    ]),
+    table("비교: 친핵성과 염기성", ["견줄 점", "친핵성", "염기성"], [
+        ["공격하는 곳", "탄소", f"H⁺ ({NB})"],
+        ["재는 것", "속도 (표 4.2의 n)", f"평형 (짝산의 pK<sub>a</sub>) ({NB})"],
+        ["HO⁻와 H₂O", "HO⁻가 큼 (4.20과 0.00)", f"HO⁻가 큼 ({NB})"],
+        ["HO⁻와 I⁻", "I⁻가 큼 (4.20과 5.04). 양성자성 용매의 값", f"HO⁻가 훨씬 큼 ({NB})"],
+        ["용매를 바꾸면", "극성 비양성자성 용매에서 할로젠화 이온의 차이가 줄거나 뒤집힘", "이 절에서 다루지 않음"],
+    ]),
+]
 
 THEME = dict(id="T01", name="치환의 요인: 기질·이탈기·용매·친핵체", section="4.1", pages="207-211",
              reactions=reactions, left_out=left_out, mechanisms=mechanisms, concepts=concepts, facts=facts, cells=cells,
