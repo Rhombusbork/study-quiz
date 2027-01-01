@@ -1,5 +1,5 @@
 """T2 알코올 → 할로젠화물·설폰산 에스터 (4.2.1, 책 211-220쪽).
-a1 = 212-215쪽 그림 10장. 216-220쪽은 a2 에서 이어 쓴다. 수율은 note 에만 적는다."""
+212-220쪽 그림 21장. 수율은 note 에만 적는다."""
 from schema import rxn
 
 R_OH, R_CL, R_BR = "*O", "*Cl", "*Br"   # R 은 책이 정하지 않은 알킬기
@@ -45,6 +45,60 @@ reactions = [
         note="적은 양의 t-뷰틸 브로마이드도 생긴다(본문만, 그림 없음)"),
     rxn("r19", "215", "CC(C)(C)CO", "PBr₃", "CC(C)(C)CBr", cond="quinoline", fig="p111b_fig2",
         note="주생성물 63%. 재배열 생성물 CCC(C)(C)Br 26%, CC(C)C(C)Br 11%. 가지가 많을수록 자리 옮김이 는다"),
+    # ── PPh₃ + 할로젠 양이온(X⁺)을 내는 시약 ──
+    rxn("r20", "216", "CCCCO", "Br₂, PPh₃", "CCCCBr", cond="DMF, 55 ℃", fig="p113a_fig1", note="91%. 부산물 Ph₃P=O, HBr"),
+    rxn("r21", "216", "O[C@H]1C[C@H]2CC[C@@H]1C2", "Br₂, PPh₃", "Br[C@@H]1C[C@H]2CC[C@@H]1C2", fig="p113a_fig1",
+        stereo="반전: endo-OH → exo-Br",
+        note="62%. 중간체 알콕시포스포늄을 Br⁻가 뒤에서 공격. 라세미체, SMILES는 한쪽 거울상만 적음"),
+    rxn("r22", "216", "C[C@H](CO)COC(C)(C)C", "NBS, PPh₃", "C[C@H](CBr)COC(C)(C)C", fig="p113a_fig2",
+        stereo="입체중심은 반응 자리가 아니라 배열 그대로",
+        note="R/S 표기만 R→S로 바뀐다(우선순위가 달라져서). t-뷰틸 ether는 그대로 남는다"),
+    rxn("r23", "216", "CCCCCCCCCCCC[C@@H](O)[C@@H]1CCC(=O)O1", "2,4,4,6-tetrabromocyclohexa-2,5-dienone, PPh₃",
+        "CCCCCCCCCCCC[C@H](Br)[C@@H]1CCC(=O)O1", fig="p113a_fig2", stereo="OH가 있던 탄소만 반전",
+        note="락톤(고리 에스터)과 그 입체중심은 그대로 남는다"),
+    rxn("r24", "216", "CCC(=O)c1cn2c(c1CC)CCC[C@@H]2CCO", "I₂, PPh₃", "CCC(=O)c1cn2c(c1CC)CCC[C@@H]2CCI",
+        cond="imidazole, CH₂Cl₂", fig="p113a_fig2", stereo="입체중심은 반응 자리가 아니라 배열 그대로",
+        note="91%. 케톤과 피롤 고리는 그대로 남는다. 할로젠을 내는 것은 I₂이고 imidazole이 아니다(책 본문 오류)"),
+    rxn("r25", "217", R_OH, "Br₂, PPh₃", R_BR, fig="p113b_fig1", stereo="반전(SN2)",
+        note="메커니즘 그림: Ph₃PBr₂(5가) → ROH가 Br⁻를 밀어내 RO-P⁺Ph₃ + HBr → Br⁻의 후면 공격 → Ph₃P=O"),
+    # ── PPh₃ + CX₄ ──
+    rxn("r26", "217", "CC(C)=CCC/C(C)=C/CO", "CCl₄, PPh₃", "CC(C)=CCC/C(C)=C/CCl", fig="p113b_fig2",
+        note="일차 알릴 알코올(geraniol). 이중결합의 자리와 E 배열이 그대로다. 부산물 Ph₃P=O, HCCl₃"),
+    rxn("r27", "217", "C=CC(C)O", "CCl₄, PPh₃", "C=CC(C)Cl", fig="p113b_fig2", note="이차 알릴 알코올. 그림에는 자리 옮김이 없다(확인할_것 5)"),
+    rxn("r28", "217", "COc1cccc(CO)c1", "CCl₄, PPh₃", "COc1cccc(CCl)c1", fig="p113b_fig2", note="벤질 알코올. 메톡시기는 그대로 남는다"),
+    rxn("r29", "217", "O=C1C=C(O)CCC1", "CCl₄, PPh₃", "O=C1C=C(Cl)CCC1", fig="p113b_fig3", note="85%. 엔올 → vinyl halide"),
+    rxn("r30", "217", "CC1=C(O)CCC1=O", "CBr₄, PPh₃", "CC1=C(Br)CCC1=O", fig="p113b_fig3", note="75%. 엔올 → vinyl halide"),
+    rxn("r31", "217", "CC1=C(O)CCCC1=O", "I₂, PPh₃", "CC1=C(I)CCCC1=O", fig="p113b_fig3", note="73%. 엔올 → vinyl halide"),
+    rxn("r32", "218", R_OH, "CCl₄, PPh₃", R_CL, fig="p114a_fig1", stereo="반전(SN2)",
+        note="메커니즘 그림(CX₄, X = Cl·Br·I): X-P⁺Ph₃ + ⁻CX₃ → ROH가 X를 밀어내 RO-P⁺Ph₃ → X⁻가 R을 공격 → Ph₃P=O. "
+             "그림은 빠지는 것을 HX로 적지만 217쪽 그림의 부산물은 HCCl₃다(확인할_것 6)"),
+    rxn("r33", "217", R_OH, "hexachloroacetone, PPh₃", R_CL, note="CCl₄와 비슷한 메커니즘(218쪽). 본문만, 그림 없음"),
+    # ── Mitsunobu: PPh₃ + DEAD ──
+    rxn("r34", "218", "C[C@@]12CCCC[C@H]1C[C@@H](O)CC2", "1) PPh₃, DEAD 2) CH₃I", "C[C@@]12CCCC[C@H]1C[C@H](I)CC2",
+        fig="p114a_fig2", stereo="반전: 3β-OH → 3α-I",
+        note="90%. 책은 스테로이드의 A·B 고리만 그렸다. SMILES도 나머지를 잘라 낸 두 고리로 적음"),
+    rxn("r35", "218", R_OH, "PPh₃, DEAD, CH₃I", "*I", fig="p114a_fig3", stereo="반전(SN2)",
+        note="메커니즘 그림: PPh₃가 DEAD의 N에 붙음 → 음이온 N이 ROH의 H를 받고 O가 P를 공격 → RO-P⁺Ph₃(A). "
+             "남은 N 음이온이 CH₃I에 메틸화되며 I⁻를 내놓고 I⁻가 R을 공격. 그림 속 P⁺PH₃는 P⁺Ph₃의 오식"),
+    rxn("r36", "218", R_OH, "PPh₃, DEAD, N₃⁻", "*N=[N+]=[N-]", stereo="반전(SN2)",
+        note="본문만, 그림 없음. 중간체 A는 azide 말고도 carboxylate, arylsulfonate, sulfonamide와 반응한다"),
+    # ── benzoxazolium ──
+    rxn("r37", "219", "CC(C)CCC[C@@H](C)[C@H]1CC[C@H]2[C@@H]3CC[C@H]4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C",
+        "2-chloro-3-ethylbenzoxazolium BF₄⁻", "CC(C)CCC[C@@H](C)[C@H]1CC[C@H]2[C@@H]3CC[C@H]4C[C@H](Cl)CC[C@]4(C)[C@H]3CC[C@]12C",
+        cond="CH₂Cl₂, 0 ℃, 4 h", fig="p114b_fig1", stereo="반전: 3β-OH → 3α-Cl",
+        note="O가 C2의 Cl을 치환 → 떨어진 Cl⁻가 뒤에서 공격 → 3-ethylbenzoxazolinone. 책 이름은 cholesterol이지만 "
+             "그림에는 이중결합이 없어 3β-cholestanol로 적음(확인할_것 7). 그림에 없는 입체는 천연 cholestanol 배열"),
+    # ── 설폰산 에스터를 거치는 할로젠화 ──
+    rxn("r38", "219", "CC(C)=CCO", "1) MeLi 2) p-TsCl 3) LiCl", "CC(C)=CCCl", fig="p114b_fig2",
+        note="중간체 알릴 토실레이트. 재배열하기 쉬운 알릴 알코올에서 재배열을 피하는 길"),
+    rxn("r39", "219", "CCCC(=CCO)CCC", "1) CH₃SO₂Cl 2) LiCl, DMF", "CCCC(=CCCl)CCC", fig="p114b_fig2",
+        note="83%. 중간체 메실레이트. 책 그림에는 1단계의 염기가 없다"),
+    # ── 설폰산 에스터 만들기 (R¹ 은 SMILES 에서 두 번째 *) ──
+    rxn("r40", "220", R_OH, "R¹SO₂Cl", "*OS(*)(=O)=O", cond="pyridine", fig="p115a_fig1",
+        note="tosyl·nosyl·brosyl·mesyl기를 붙이는 일반 방법"),
+    rxn("r41", "220", R_OH, "1) MeLi 또는 n-BuLi 2) R¹SO₂Cl", "*OS(*)(=O)=O", fig="p115a_fig1", note="ROLi를 거친다"),
+    rxn("r42", "220", R_OH, "(CF₃SO₂)₂O", "*OS(=O)(=O)C(F)(F)F", cond="pyridine 또는 trialkylamine",
+        note="triflate. 염기는 친핵성 치환을 하지 않는 아민(본문). 그림 대신 글자 반응식"),
 ]
 
 left_out = [
