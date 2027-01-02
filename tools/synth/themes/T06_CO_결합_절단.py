@@ -5,7 +5,7 @@
   238쪽 KI + 95% H₃PO₄ = HI 대신 · (CH₃)₂BBr, BF₃ + thiol = 산에 민감한 화합물용 온화한 Lewis 산
   238쪽 BBr₃ + dimethyl sulfide = arylmethyl ether 에 매우 효과적
   239쪽 SiH₂I₂ = TMSI 로는 느린 이차 alkyl ether 용 · phenyltrimethylsilane + I₂ = TMSI 를 반응 중에 만드는 다른 길"""
-from schema import rxn
+from schema import mol, rxn
 
 # nanaomycin A 와 그 ethyl ester. 입체는 PubChem CID 442757 의 (1S,3R). 책 그림(C1 메틸 굵은선, C3 곁사슬 점선)을 읽으면
 # 거울상인 (1R,3S)가 된다: 두 기가 trans 인 것은 같다. 확인할_것 36
@@ -89,5 +89,27 @@ reactions = [
              "앞 단계는 C=O 산소가 규소에 붙은 O-silyloxonium(A)에서 I⁻가 R¹ 을 공격하는 것"),
 ]
 
+cards = {
+    "이탈기_바꾸기": ("산소에 무엇을 붙여 좋은 이탈기로 바꾸는가", [
+        mol("*[O:1][1*]", "ether — 그대로는 RO⁻ 가 떠나야 해서 안 끊긴다", {1: "nu"}),
+        mol("*[OH+:1][1*]", "H⁺ 가 붙은 oxonium (HI, HBr) — ROH 로 떠난다", {1: "lg"}),
+        mol("*[O+:1]([1*])[B-](Br)(Br)Br", "BBr₃ 첨가생성물 — Br⁻ 를 내놓고 RO–BBr₂ 로 떠난다", {1: "lg"}),
+        mol("*[O+:1]([1*])[Si](C)(C)C", "silyl oxonium (TMSI) — silyl ether 로 떠난다", {1: "lg"}),
+        mol("CC(=O)[O+:1](*)[1*]", "acyl oxonium (산 무수물 + Lewis 산) — 에스터로 떠난다", {1: "lg"}),
+    ]),
+    "에스터의_두_자리": ("에스터의 두 C–O: 어느 쪽을 공격하느냐로 끊기는 결합이 갈린다", [
+        mol("*[C:1](=O)O[1*]", "아실 C–O — HO⁻ 는 C=O 탄소를 공격한다", {1: "e"}),
+        mol("*C(=O)O[CH2:2][1*]", "알킬 C–O — TMSI 의 I⁻ 는 산소 옆 알킬 탄소를 공격한다", {2: "e"}),
+    ]),
+    "산_절단의_세_길": ("산에서 에스터가 끊기는 세 길: 가운데에 무엇이 생기는가", [
+        mol("*[C:1](=[OH+])O[1*]", "보통의 에스터 — H⁺ 가 붙은 C=O 를 물이 공격한다", {1: "e"}),
+        mol("C[C+:1](C)C", "t-butyl ester — t-butyl 양이온이 떨어져 나간다", {1: "e"}),
+        mol("Cc1cc(C)cc(C)c1[C:1]#[O+]", "막힌 에스터 — acylium 이온에 물이 붙는다", {1: "e"}),
+    ]),
+    "풀어_볼_기질": ("t-Butyl 3-(4-methoxyphenyl)propanoate", [
+        mol("COc1ccc(CCC(=O)OC(C)(C)C)cc1", "왼쪽은 aryl methyl ether, 오른쪽은 t-butyl ester"),
+    ]),
+}
+
 THEME = dict(id="T06", name="C–O 결합 절단: ether·에스터", section="4.3", pages="237-242",
-             reactions=reactions, left_out=[], mechanisms=[], concepts=[], facts=[], cells=[], compare=[])
+             reactions=reactions, left_out=[], mechanisms=[], concepts=[], facts=[], cells=[], compare=[], cards=cards)

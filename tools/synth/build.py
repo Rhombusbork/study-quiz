@@ -241,7 +241,7 @@ def dump(path, d, indent):
     path.write_text(json.dumps(d, ensure_ascii=False, indent=indent) + "\n", encoding="utf-8")
 
 
-LETTER = re.compile(r"\([A-Z]\)(?![-A-Za-z0-9₀-₉])|중간체 [A-Z](?![A-Za-z])|(?<![A-Za-z0-9⁺·-])A(?=[가는를와의로)]|$| )")
+LETTER = re.compile(r"\([A-Z]\)(?![-A-Za-z0-9₀-₉])|중간체 [A-Z](?![A-Za-z])|(?<![A-Za-z0-9⁺·-])(?<!omycin )A(?=[가는를와의로)]|$| )")
 
 
 WORDS = {"물층": "수층", "브로마이드": "브로민화물", "클로라이드": "염화물", "아이오다이드": "아이오딘화물", "플루오라이드": "플루오린화물", "할라이드": "할로젠화물",
