@@ -509,10 +509,11 @@ facts = [
         ("CP(C)(=O)OC(C)C", "메틸기가 인에 두 번 붙는다고 봄")),
         "인이 CH₃I를 공격하고, 떨어져 나온 I⁻가 isopropyl 하나를 떼어 간다. P–CH₃와 P=O를 가진 phosphonate가 된다",
         "235", "r17", "c10"),
-    fact("a18", "①", made("r18"), S(THY_P), pics(
+    # 정답·오답의 SMILES 순서는 폰 너비에서 글자가 크게 그려지는 것으로 골랐다 (THY_P 와 같은 분자)
+    fact("a18", "①", made("r18"), S("C(OP(=O)(OC[C@H]1O[C@@H](n2cc(c(=O)[nH]c2=O)C)C[C@@H]1O)OCc1ccccc1)c1ccccc1"), pics(
         (f"Cc1cn([C@H]2C[C@H](OP(=O){BNP})[C@@H](CO)O2)c(=O)[nH]c1=O", "이차인 3′-OH가 먼저 반응한다고 봄"),
-        ("Cc1cn([C@H]2C[C@H](O)[C@@H](COP(=O)(O)O)O2)c(=O)[nH]c1=O", "벤질기까지 이 단계에서 떨어진다고 봄"),
-        (f"Cc1cn([C@H]2C[C@H](O)[C@@H](COP{BNP})O2)c(=O)[nH]c1=O", "인산이 아니라 아인산 에스터가 붙는다고 봄")),
+        ("O=P(O)(O)OC[C@H]1O[C@@H](n2c([nH]c(c(C)c2)=O)=O)C[C@@H]1O", "벤질기까지 이 단계에서 떨어진다고 봄"),
+        ("O=c1[nH]c(=O)n([C@@H]2O[C@@H]([C@@H](O)C2)COP(OCc2ccccc2)OCc2ccccc2)cc1C", "인산이 아니라 아인산 에스터가 붙는다고 봄")),
         "일차인 5′-OH가 이탈기로 바뀌고 dibenzyl phosphate 음이온이 그 탄소를 공격한다. 47%이며 3′-OH는 남는다",
         "235-236", "r18", "c11"),
     fact("a19", "①", made("r19"), S("CCCC[N+](=O)[O-]"), pics(
@@ -531,8 +532,8 @@ facts = [
     fact("b01", "②", "Cyanide 염을 유기용매에 녹이려고 교재가 든 18-crown-6의 구조는?", S("C1COCCOCCOCCOCCOCCO1"), pics(
         ("C1COCCOCCOCCO1", "산소가 넷인 12-crown-4와 혼동함"),
         ("C1COCCOCCOCCOCCO1", "산소가 다섯인 15-crown-5와 혼동함"),
-        ("COCCOCCOCCOCCOCCOC", "고리가 아닌 사슬 ether로 봄"),
-        ("C1CNCCNCCNCCNCCNCCN1", "산소 자리에 질소가 있다고 봄")),
+        ("COCCOCCOCCOC", "고리가 아닌 사슬 ether로 봄"),
+        ("C1CSCCSCCSCCSCCSCCS1", "산소 자리에 황이 있다고 봄")),
         "앞의 18은 고리 원자 수, 뒤의 6은 산소 수다. 가운데 구멍에 양이온을 붙잡아 CN⁻를 유기층에 풀어 준다", "233", "r06", "c2"),
     fact("b02", "②", "Bromobenzene을 cyanobenzene으로 바꿀 때 교재가 쓴 시약은?", "무수 CuCN, pyridine", [
         ("KCN, 물-에탄올", "일차 할로젠화물의 기본 조건과 혼동함"),
@@ -725,12 +726,12 @@ facts = [
         ("CCCCC/C=C/C", "CN⁻가 염기로만 일해 알켄이 된다고 봄"),
         ("CCCCCCC(=O)CC#N", "알코올이 먼저 산화된다고 봄")),
         "토실화에서는 C–O가 끊기지 않아 배열이 그대로다. 뒤집히는 것은 CN⁻가 들어오는 한 번뿐이다", NOTB, "r05"),
-    fact("d05", "④", eq("CCCCCC[C@H](C)Br", "1) thiourea  2) NaOH, H₂O", ask="중화한 뒤의 생성물은? (1단계는 SN2)"),
-         S("CCCCCC[C@@H](C)S"), pics(
-        ("CCCCCC[C@H](C)S", "가수분해에서도 뒤집혀 원래대로 돌아온다고 봄"),
-        ("CCCCCC[C@@H](C)O", "가수분해에서 알킬 탄소의 C–S가 끊긴다고 봄"),
-        ("CCCCCC[C@@H](C)NC(N)=S", "질소로 붙고 가수분해되지 않는다고 봄"),
-        ("CCCCCC[C@@H](C)S[C@H](C)CCCCCC", "황이 두 번 알킬화된다고 봄")),
+    fact("d05", "④", eq("CCCC[C@H](C)Br", "1) thiourea  2) NaOH, H₂O", ask="중화한 뒤의 생성물은? (1단계는 SN2)"),
+         S("CCCC[C@@H](C)S"), pics(
+        ("CCCC[C@H](C)S", "가수분해에서도 뒤집혀 원래대로 돌아온다고 봄"),
+        ("CCCC[C@@H](C)O", "가수분해에서 알킬 탄소의 C–S가 끊긴다고 봄"),
+        ("CCCC[C@@H](C)NC(N)=S", "질소로 붙고 가수분해되지 않는다고 봄"),
+        ("CCCC[C@@H](C)S[C@H](C)CCCC", "황이 두 번 알킬화된다고 봄")),
         "황이 들어올 때 한 번 뒤집힌다. 가수분해는 알킬기와 황 사이를 건드리지 않는다", NOTB, "r11", "c6"),
     fact("d06", "④", "Thiourea를 거쳐 thiol을 얻을 때 알킬 탄소의 배열이 바뀔 수 있는 단계는?", "황이 탄소를 공격하는 단계뿐", [
         ("NaOH로 가수분해하는 단계뿐", "알킬 탄소의 C–S가 끊긴다고 봄"),

@@ -1,0 +1,268 @@
+{
+ "deckId": "drugsynth-T05-r1-2",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T05 기타 친핵체: 시아노·황·인·nitrite · 1회전 각인 2",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] Cyanide 염을 유기용매에 녹이려고 교재가 든 18-crown-6의 구조는?",
+   "choices": [
+    "[[smi:COCCOCCOCCOC]]",
+    "[[smi:C1COCCOCCOCCOCCO1]]",
+    "[[smi:C1CSCCSCCSCCSCCSCCS1]]",
+    "[[smi:C1COCCOCCOCCO1]]",
+    "[[smi:C1COCCOCCOCCOCCOCCO1]]"
+   ],
+   "answer": "[[smi:C1COCCOCCOCCOCCOCCO1]]",
+   "explanation": "앞의 18은 고리 원자 수, 뒤의 6은 산소 수다. 가운데 구멍에 양이온을 붙잡아 CN⁻를 유기층에 풀어 준다\n· [[smi:C1COCCOCCOCCO1]] → 산소가 넷인 12-crown-4와 혼동함\n· [[smi:C1COCCOCCOCCOCCO1]] → 산소가 다섯인 15-crown-5와 혼동함\n· [[smi:COCCOCCOCCOC]] → 고리가 아닌 사슬 ether로 봄\n· [[smi:C1CSCCSCCSCCSCCSCCS1]] → 산소 자리에 황이 있다고 봄\n핵심: 상이동 촉매는 유기용매에 잘 녹지 않는 cyanide 염의 CN⁻를 유기층으로 옮겨 준다\n(교재 233쪽)"
+  },
+  {
+   "id": 2,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] Bromobenzene을 cyanobenzene으로 바꿀 때 교재가 쓴 시약은?",
+   "choices": [
+    "무수 CuCN, pyridine",
+    "NaCN, 18-crown-6",
+    "NaCN, DMSO",
+    "HCN, H₂SO₄",
+    "KCN, 물-에탄올"
+   ],
+   "answer": "무수 CuCN, pyridine",
+   "explanation": "구리 염과 200 ℃라는 특수한 조건이 필요하다. Pyridine 대신 quinoline도 쓴다\n· KCN, 물-에탄올 → 일차 할로젠화물의 기본 조건과 혼동함\n· NaCN, DMSO → 용매만 바꾸면 방향족도 된다고 봄\n· NaCN, 18-crown-6 → 상이동 촉매로 해결된다고 봄\n· HCN, H₂SO₄ → 산 촉매로 고리를 치환한다고 봄\n핵심: 방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다\n(교재 234쪽)"
+  },
+  {
+   "id": 3,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] Chloroacetic acid를 KCN과 반응시키기 전에 먼저 넣는 것은?",
+   "choices": [
+    "NaHCO₃",
+    "H₂SO₄",
+    "CH₃I",
+    "LiAlH₄",
+    "SOCl₂"
+   ],
+   "answer": "NaHCO₃",
+   "explanation": "COOH를 카복실산 염으로 바꿔 둔 뒤 KCN을 넣는다\n· SOCl₂ → 산 염화물로 바꾼다고 봄\n· H₂SO₄ → 산성에서 치환한다고 봄\n· CH₃I → 에스터로 보호한다고 봄\n· LiAlH₄ → COOH를 먼저 환원한다고 봄\n핵심: Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다\n(교재 233쪽)"
+  },
+  {
+   "id": 4,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] 1-Chlorooctane과 NaCN의 물-decane 반응에서 넣은 포스포늄 염이 하는 일은?",
+   "choices": [
+    "CN⁻를 유기층으로 나른다",
+    "생긴 나이트릴을 가수분해한다",
+    "C–Cl의 Cl을 산화해 떼어 낸다",
+    "1-chlorooctane을 물에 녹인다",
+    "인이 알킬기를 받아 CN⁻에 넘긴다"
+   ],
+   "answer": "CN⁻를 유기층으로 나른다",
+   "explanation": "큰 유기 양이온이 CN⁻와 짝을 이루어 유기층에 녹는다. 기질은 이미 유기층에 있다\n· C–Cl의 Cl을 산화해 떼어 낸다 → 촉매를 산화제로 봄\n· 인이 알킬기를 받아 CN⁻에 넘긴다 → 포스포늄의 인을 친핵체로 봄\n· 1-chlorooctane을 물에 녹인다 → 옮겨지는 쪽을 거꾸로 봄\n· 생긴 나이트릴을 가수분해한다 → 다음 단계의 시약으로 봄\n핵심: 상이동 촉매는 유기용매에 잘 녹지 않는 cyanide 염의 CN⁻를 유기층으로 옮겨 준다\n(교재 233-234쪽)"
+  },
+  {
+   "id": 5,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] Thiol을 sulfide 없이 얻으려고 쓰는 thiourea의 구조는?",
+   "choices": [
+    "[[smi:N=C(N)N]]",
+    "[[smi:NC(N)=S]]",
+    "[[smi:NNC(N)=S]]",
+    "[[smi:CC(N)=S]]",
+    "[[smi:NC(N)=O]]"
+   ],
+   "answer": "[[smi:NC(N)=S]]",
+   "explanation": "C=S 양쪽에 NH₂가 하나씩 붙어 있다. 공격하는 원자는 황이다\n· [[smi:NC(N)=O]] → 황 자리에 산소가 있는 urea와 혼동함\n· [[smi:N=C(N)N]] → 황이 없는 guanidine과 혼동함\n· [[smi:CC(N)=S]] → 질소가 하나뿐인 thioacetamide와 혼동함\n· [[smi:NNC(N)=S]] → 질소가 하나 더 있는 thiosemicarbazide와 혼동함\n핵심: Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다\n(교재 234쪽)"
+  },
+  {
+   "id": 6,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] Thiouronium 이온에서 thiol을 얻는 시약은?",
+   "choices": [
+    "PPh₃, DEAD",
+    "NaCN, DMSO",
+    "CH₃I",
+    "NaOH, H₂O",
+    "Zn, CH₃CO₂H"
+   ],
+   "answer": "NaOH, H₂O",
+   "explanation": "염기성 수용액으로 가수분해한다. 황과 가운데 탄소 사이가 끊긴다\n· Zn, CH₃CO₂H → 설폰아마이드 가리개 벗기기와 혼동함\n· CH₃I → 황을 한 번 더 알킬화한다고 봄\n· PPh₃, DEAD → Mitsunobu 조건과 혼동함\n· NaCN, DMSO → 황을 CN으로 바꾼다고 봄\n핵심: Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다\n(교재 234쪽)"
+  },
+  {
+   "id": 7,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] Thiouronium 이온을 NaOH 수용액으로 가수분해할 때 thiol과 함께 나오는 것은?",
+   "choices": [
+    "[[smi:NC(N)=O]]",
+    "[[smi:NC(N)=S]]",
+    "[[smi:NNC(N)=O]]",
+    "[[smi:CC(N)=O]]",
+    "[[smi:N=C(N)N]]"
+   ],
+   "answer": "[[smi:NC(N)=O]]",
+   "explanation": "황이 떨어진 자리에 산소가 들어와 urea가 된다\n· [[smi:NC(N)=S]] → 출발 시약이 그대로 돌아온다고 봄\n· [[smi:N=C(N)N]] → 황 자리에 질소가 들어온다고 봄\n· [[smi:CC(N)=O]] → 질소가 하나뿐인 아마이드가 된다고 봄\n· [[smi:NNC(N)=O]] → 질소끼리 이어진다고 봄\n핵심: Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다\n(교재 234쪽. urea는 교재에 없음)"
+  },
+  {
+   "id": 8,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] 2-Chloroethanol에서 CH₃SCH₂CH₂OH를 한 번에 얻는 시약은?",
+   "choices": [
+    "CH₃SNa",
+    "CH₃ONa",
+    "thiourea",
+    "(CH₃)₂S=O",
+    "Na₂S"
+   ],
+   "answer": "CH₃SNa",
+   "explanation": "메틸기가 이미 붙은 thiolate를 쓰면 C–Cl 한 번의 치환으로 끝난다\n· Na₂S → 황만 붙고 메틸기가 없다\n· thiourea → thiouronium 이온에서 멈춘다\n· (CH₃)₂S=O → 용매로 쓰는 DMSO와 혼동함\n· CH₃ONa → 황이 아니라 산소가 붙는다\n(교재 234쪽)"
+  },
+  {
+   "id": 9,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] PhSH로 토실레이트를 치환할 때 교재가 함께 넣은 염기는?",
+   "choices": [
+    "n-BuLi",
+    "NaOCH₃",
+    "NaNH₂",
+    "LiAlH₄",
+    "LDA"
+   ],
+   "answer": "NaOCH₃",
+   "explanation": "Thiol의 S–H는 산도가 커서 alkoxide로 충분히 떨어진다\n· n-BuLi → 아주 센 염기가 있어야 한다고 봄\n· LDA → 엔올 음이온을 만드는 염기와 혼동함\n· LiAlH₄ → 환원제를 염기로 봄\n· NaNH₂ → 알카인의 H를 떼는 염기와 혼동함\n(교재 234쪽)"
+  },
+  {
+   "id": 10,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] Trimethylsulfoxonium 이온의 구조는?",
+   "choices": [
+    "[[smi:CO[S+](C)C]]",
+    "[[smi:CS(C)(=O)=O]]",
+    "[[smi:C[S+](C)(C)=O]]",
+    "[[smi:C[S+](C)C]]",
+    "[[smi:CS(C)=O]]"
+   ],
+   "answer": "[[smi:C[S+](C)(C)=O]]",
+   "explanation": "이름의 ox가 황에 붙은 산소를 가리킨다. 메틸 셋과 산소 하나가 모두 황에 붙어 있다\n· [[smi:C[S+](C)C]] → 산소가 없는 trimethylsulfonium과 혼동함\n· [[smi:CS(C)=O]] → 출발물인 DMSO와 혼동함\n· [[smi:CO[S+](C)C]] → 산소에 메틸기가 붙은 것으로 봄\n· [[smi:CS(C)(=O)=O]] → 산소가 둘인 dimethyl sulfone과 혼동함\n핵심: Sulfoxide는 산소가 전자를 끌어 황의 친핵성이 sulfide보다 작다\n(교재 235쪽)"
+  },
+  {
+   "id": 11,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] Arbuzov 반응의 출발물인 triisopropyl phosphite의 구조는?",
+   "choices": [
+    "[[smi:CC(C)OP(=O)(OC(C)C)OC(C)C]]",
+    "[[smi:CC(C)P(C(C)C)C(C)C]]",
+    "[[smi:CC(C)OP(OC(C)C)OC(C)C]]",
+    "[[smi:CC(C)ON(OC(C)C)OC(C)C]]",
+    "[[smi:CC(C)OP(=O)(C(C)C)OC(C)C]]"
+   ],
+   "answer": "[[smi:CC(C)OP(OC(C)C)OC(C)C]]",
+   "explanation": "P에 OR 셋이 붙고 고립전자쌍이 남아 있다. 이 전자쌍이 친핵체로 일한다\n· [[smi:CC(C)OP(=O)(OC(C)C)OC(C)C]] → P=O가 있는 phosphate와 혼동함\n· [[smi:CC(C)P(C(C)C)C(C)C]] → 산소가 없는 phosphine과 혼동함\n· [[smi:CC(C)OP(=O)(C(C)C)OC(C)C]] → P–C가 있는 phosphonate와 혼동함\n· [[smi:CC(C)ON(OC(C)C)OC(C)C]] → 인 자리에 질소를 둠\n핵심: PPh₃와 trialkyl phosphite는 전하가 없어도 할로젠화 알킬을 공격하는 좋은 친핵체다\n(교재 235쪽)"
+  },
+  {
+   "id": 12,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] Phosphonate에 해당하는 구조는?",
+   "choices": [
+    "[[smi:CCP(CC)CC]]",
+    "[[smi:CCOP(OCC)OCC]]",
+    "[[smi:CCOP(C)(=O)OCC]]",
+    "[[smi:CCOP(=O)(OCC)OCC]]",
+    "[[smi:CC[P+](CC)(CC)CC]]"
+   ],
+   "answer": "[[smi:CCOP(C)(=O)OCC]]",
+   "explanation": "P=O 하나, OR 둘, P–C 하나를 가진다. Arbuzov 반응의 생성물이 이 꼴이다\n· [[smi:CCOP(=O)(OCC)OCC]] → P–C 결합이 없는 phosphate와 혼동함\n· [[smi:CCOP(OCC)OCC]] → P=O가 없는 phosphite와 혼동함\n· [[smi:CCP(CC)CC]] → 산소가 없는 phosphine과 혼동함\n· [[smi:CC[P+](CC)(CC)CC]] → P–C가 넷인 phosphonium과 혼동함\n핵심: Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 O–알킬의 탄소를 공격해 P=O가 생긴다\n(교재 235쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 13,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] Thymidine에 인산기를 붙일 때 쓴 dibenzyl phosphate의 구조는?",
+   "choices": [
+    "[[smi:O=P(O)(OCc8ccccc8)OCc9ccccc9]]",
+    "[[smi:O=P(O)(Oc1ccccc1)Oc1ccccc1]]",
+    "[[smi:O=P(O)(Cc1ccccc1)Cc1ccccc1]]",
+    "[[smi:O=P(OCc7ccccc7)(OCc8ccccc8)OCc9ccccc9]]",
+    "[[smi:O=C(OCc1ccccc1)OCc1ccccc1]]"
+   ],
+   "answer": "[[smi:O=P(O)(OCc8ccccc8)OCc9ccccc9]]",
+   "explanation": "P–OH가 하나 남은 인산 다이에스터다. 이 산성 H가 떨어져야 친핵체가 된다\n· [[smi:O=P(OCc7ccccc7)(OCc8ccccc8)OCc9ccccc9]] → 벤질기가 셋이라 내놓을 H가 없다\n· [[smi:O=P(O)(Oc1ccccc1)Oc1ccccc1]] → benzyl이 아니라 phenyl로 봄\n· [[smi:O=P(O)(Cc1ccccc1)Cc1ccccc1]] → 벤질기가 인에 바로 붙은 것으로 봄\n· [[smi:O=C(OCc1ccccc1)OCc1ccccc1]] → 인이 없는 dibenzyl carbonate와 혼동함\n핵심: Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다\n(교재 235-236쪽)"
+  },
+  {
+   "id": 14,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] PPh₃, DEAD, dibenzyl phosphate 조건에서 thymidine의 5′ 탄소를 공격하는 것은?",
+   "choices": [
+    "[[smi:CCOC(=O)[N-]NC(=O)OCC]]",
+    "[[smi:O=P(c1ccccc1)(c1ccccc1)c1ccccc1]]",
+    "[[smi:[O-]Cc1ccccc1]]",
+    "[[smi:c1ccc(P(c2ccccc2)c2ccccc2)cc1]]",
+    "[[smi:O=P([O-])(OCc8ccccc8)OCc9ccccc9]]"
+   ],
+   "answer": "[[smi:O=P([O-])(OCc8ccccc8)OCc9ccccc9]]",
+   "explanation": "인산 음이온의 산소가 공격하고 Ph₃P=O가 떠난다\n· [[smi:c1ccc(P(c2ccccc2)c2ccccc2)cc1]] → 인 시약이 탄소를 공격한다고 봄\n· [[smi:CCOC(=O)[N-]NC(=O)OCC]] → DEAD에서 생긴 질소 음이온이 공격한다고 봄\n· [[smi:O=P(c1ccccc1)(c1ccccc1)c1ccccc1]] → 떠나는 쪽과 들어오는 쪽을 혼동함\n· [[smi:[O-]Cc1ccccc1]] → 인산에서 벤질옥시기만 떨어져 공격한다고 봄\n핵심: Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다\n(교재 235-236쪽)"
+  },
+  {
+   "id": 15,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] Triisopropyl phosphite와 CH₃I의 반응에서 isopropyl 탄소를 공격하는 것은?",
+   "choices": [
+    "공기 중의 물",
+    "P=O의 산소",
+    "떨어져 나온 I⁻",
+    "또 다른 CH₃I",
+    "인의 고립전자쌍"
+   ],
+   "answer": "떨어져 나온 I⁻",
+   "explanation": "첫 단계의 이탈기가 둘째 단계의 친핵체가 된다. 교재 그림도 이 화살표를 그린다\n· 또 다른 CH₃I → CH₃I가 두 번 쓰인다고 봄\n· 인의 고립전자쌍 → 첫 단계의 친핵체와 혼동함\n· 공기 중의 물 → 가수분해로 떨어진다고 봄\n· P=O의 산소 → 생성물의 산소가 공격한다고 봄\n핵심: Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 O–알킬의 탄소를 공격해 P=O가 생긴다\n(교재 235쪽)"
+  },
+  {
+   "id": 16,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] Triisopropyl phosphite와 CH₃I의 반응에서 phosphonate와 함께 나오는 것은?",
+   "choices": [
+    "[[smi:CC(C)C]]",
+    "[[smi:CC(C)O]]",
+    "[[smi:CC(C)I]]",
+    "[[smi:CCCI]]",
+    "[[smi:CC(C)OC(C)C]]"
+   ],
+   "answer": "[[smi:CC(C)I]]",
+   "explanation": "I⁻가 isopropyl의 탄소를 공격해 C–O가 끊긴다. 2-iodopropane이 떨어진다\n· [[smi:CCCI]] → 이차 탄소가 일차로 재배열한다고 봄\n· [[smi:CC(C)O]] → C–O가 아니라 P–O가 끊긴다고 봄\n· [[smi:CC(C)C]] → 메틸기와 isopropyl이 이어진다고 봄\n· [[smi:CC(C)OC(C)C]] → 떨어진 alkoxide가 알킬화된다고 봄\n핵심: Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 O–알킬의 탄소를 공격해 P=O가 생긴다\n(교재 235쪽)"
+  },
+  {
+   "id": 17,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] 할로젠화 알킬에서 나이트로 화합물과 아질산 에스터를 함께 주는 이온은?",
+   "choices": [
+    "NO₂⁺",
+    "N₃⁻",
+    "HCOO⁻",
+    "NO₂⁻",
+    "OCN⁻"
+   ],
+   "answer": "NO₂⁻",
+   "explanation": "Nitrite 이온은 질소와 산소가 모두 친핵체다. 질소로 붙으면 나이트로, 산소로 붙으면 아질산 에스터다\n· N₃⁻ → 아자이드 이온과 혼동함\n· OCN⁻ → cyanate 이온과 혼동함\n· HCOO⁻ → 질소가 없는 formate와 혼동함\n· NO₂⁺ → 친전자체인 nitronium 이온과 혼동함\n핵심: AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 줄어든다\n(교재 236쪽)"
+  },
+  {
+   "id": 18,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] CN⁻의 질소가 benzyl chloride를 공격했을 때 생기는 부산물은?",
+   "choices": [
+    "[[smi:O=C=NCc1ccccc1]]",
+    "[[smi:[C-]#[N+]Cc1ccccc1]]",
+    "[[smi:N#CCc1ccccc1]]",
+    "[[smi:N=Cc1ccccc1]]",
+    "[[smi:N#COCc1ccccc1]]"
+   ],
+   "answer": "[[smi:[C-]#[N+]Cc1ccccc1]]",
+   "explanation": "질소로 붙으면 아이소나이트릴 R–N≡C가 된다. 보통은 탄소로 붙은 나이트릴이 주로 나온다\n· [[smi:N#CCc1ccccc1]] → 탄소로 붙은 주생성물과 혼동함\n· [[smi:O=C=NCc1ccccc1]] → 산소가 더 있는 isocyanate와 혼동함\n· [[smi:N=Cc1ccccc1]] → 탄소가 늘지 않은 이민으로 봄\n· [[smi:N#COCc1ccccc1]] → 산소로 붙은 cyanate로 봄\n(교재에 없음)"
+  },
+  {
+   "id": 19,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] AgNO₂ 반응에서 산소로 붙은 butyl nitrite의 구조는?",
+   "choices": [
+    "[[smi:CCCCON=O]]",
+    "[[smi:CCCC[N+](=O)[O-]]]",
+    "[[smi:CCCCNO]]",
+    "[[smi:CCCCOC#N]]",
+    "[[smi:CCCCN=O]]"
+   ],
+   "answer": "[[smi:CCCCON=O]]",
+   "explanation": "C–O–N=O 차례로 이어진다. 1-Bromobutane에서 15%가 섞여 나온다\n· [[smi:CCCC[N+](=O)[O-]]] → 질소로 붙은 1-nitrobutane과 혼동함\n· [[smi:CCCCN=O]] → 산소가 하나뿐인 나이트로소로 봄\n· [[smi:CCCCNO]] → 환원된 hydroxylamine으로 봄\n· [[smi:CCCCOC#N]] → 질소만 있는 cyanate로 봄\n핵심: AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 줄어든다\n(교재 236쪽)"
+  },
+  {
+   "id": 20,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 시약] Pentanenitrile을 pentanoic acid로 바꾸는 시약은?",
+   "choices": [
+    "CH₃I, K₂CO₃",
+    "PPh₃, DEAD",
+    "LiAlH₄",
+    "H₂, Ni",
+    "H₃O⁺, 가열"
+   ],
+   "answer": "H₃O⁺, 가열",
+   "explanation": "나이트릴 탄소가 그대로 카복실산의 탄소가 된다. 교재는 이 치환이 카복실산 유도체를 준다고만 적는다\n· LiAlH₄ → 나이트릴을 아민으로 환원한다\n· H₂, Ni → 수소화하면 아민이 된다\n· CH₃I, K₂CO₃ → 알킬화 조건과 혼동함\n· PPh₃, DEAD → Mitsunobu 조건과 혼동함\n핵심: 할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다\n(교재 233쪽. 시약은 교재에 없음)"
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "deckId": "drugsynth-T05-r1-1",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T05 기타 친핵체: 시아노·황·인·nitrite · 1회전 각인 1",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 주로 생기는 것은?\n[[rxn:ClCc1ccccc1>>?|NaCN|H₂O, EtOH, 환류 4 h]]",
+   "choices": [
+    "[[smi:N#CCc1ccccc1]]",
+    "[[smi:[C-]#[N+]Cc1ccccc1]]",
+    "[[smi:OCc1ccccc1]]",
+    "[[smi:NCc1ccccc1]]",
+    "[[smi:N#Cc1ccc(CCl)cc1]]"
+   ],
+   "answer": "[[smi:N#CCc1ccccc1]]",
+   "explanation": "CN⁻의 탄소가 benzyl 탄소를 공격하고 Cl⁻가 떠난다. benzyl cyanide가 80-90%로 나온다\n· [[smi:[C-]#[N+]Cc1ccccc1]] → CN⁻가 주로 질소로 공격한다고 봄\n· [[smi:N#Cc1ccc(CCl)cc1]] → 벤젠 고리의 H가 치환된다고 봄\n· [[smi:NCc1ccccc1]] → CN⁻를 질소만 넘겨주는 시약으로 봄\n· [[smi:OCc1ccccc1]] → 용매인 물이 먼저 치환한다고 봄\n핵심: 할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다\n(교재 233쪽)"
+  },
+  {
+   "id": 2,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 주로 생기는 것은?\n[[rxn:ClCCCBr>>?|KCN|H₂O, EtOH, 환류 1.5 h]]",
+   "choices": [
+    "[[smi:N#CCCCBr]]",
+    "[[smi:[C-]#[N+]CCCCl]]",
+    "[[smi:N#CCCCC#N]]",
+    "[[smi:C=CCCl]]",
+    "[[smi:N#CCCCCl]]"
+   ],
+   "answer": "[[smi:N#CCCCCl]]",
+   "explanation": "Br⁻가 Cl⁻보다 잘 떠나므로 브로민 쪽만 바뀐다. 4-chlorobutanenitrile이 40-50%로 나온다\n· [[smi:N#CCCCBr]] → Cl이 Br보다 좋은 이탈기라고 봄\n· [[smi:N#CCCCC#N]] → 이탈기 둘이 같은 속도로 바뀐다고 봄\n· [[smi:C=CCCl]] → CN⁻가 염기로 일해 HBr을 뗀다고 봄\n· [[smi:[C-]#[N+]CCCCl]] → 자리는 맞지만 질소로 붙는다고 봄\n(교재 233쪽)"
+  },
+  {
+   "id": 3,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 주로 생기는 것은?\n[[rxn:CC(C)=CCCC(C)CCBr>>?|KCN|H₂O, EtOH, 환류 1.5 h]]",
+   "choices": [
+    "[[smi:CC(C)=CCCC(C)CC#N]]",
+    "[[smi:CC(C)=CCCC(C)C=C]]",
+    "[[smi:CC(C)=CCCC(C)CCO]]",
+    "[[smi:CC(C)=CCCC(C)CCC#N]]",
+    "[[smi:CC(C)(C#N)CCCC(C)CCBr]]"
+   ],
+   "answer": "[[smi:CC(C)=CCCC(C)CCC#N]]",
+   "explanation": "일차 브로민화물의 C–Br만 치환된다. 전자가 많은 이중결합은 CN⁻와 반응하지 않는다\n· [[smi:CC(C)=CCCC(C)CC#N]] → 탄소가 하나 늘어나는 것을 놓침\n· [[smi:CC(C)(C#N)CCCC(C)CCBr]] → 이중결합에 HCN이 첨가된다고 봄\n· [[smi:CC(C)=CCCC(C)C=C]] → 일차 탄소에서도 제거가 앞선다고 봄\n· [[smi:CC(C)=CCCC(C)CCO]] → 용매인 물이 먼저 치환한다고 봄\n핵심: 할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다\n(교재 233쪽)"
+  },
+  {
+   "id": 4,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 산으로 처리한 뒤 주로 얻는 것은?\n[[rxn:O=C(O)CCl>>?|i) NaHCO₃  ii) KCN]]",
+   "choices": [
+    "[[smi:OCC(=O)O]]",
+    "[[smi:N#CCC(=O)O]]",
+    "[[smi:N#CC(=O)CCl]]",
+    "[[smi:OC(=O)CC(=O)O]]",
+    "[[smi:[C-]#[N+]CC(=O)O]]"
+   ],
+   "answer": "[[smi:N#CCC(=O)O]]",
+   "explanation": "NaHCO₃가 COOH를 염으로 바꾸고, 그다음 CN⁻가 C–Cl을 치환한다. cyanoacetic acid가 된다\n· [[smi:N#CC(=O)CCl]] → CN⁻가 카보닐 탄소를 공격한다고 봄\n· [[smi:OCC(=O)O]] → NaHCO₃가 Cl을 OH로 바꾼다고 봄\n· [[smi:OC(=O)CC(=O)O]] → 나이트릴의 가수분해까지 함께 일어난다고 봄\n· [[smi:[C-]#[N+]CC(=O)O]] → CN⁻가 질소로 붙는다고 봄\n핵심: Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다\n(교재 233쪽)"
+  },
+  {
+   "id": 5,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 주로 생기는 것은?\n[[rxn:CCCCCl>>?|NaCN|DMSO, 90-160 ℃]]",
+   "choices": [
+    "[[smi:CCCC[S+](C)(C)=O]]",
+    "[[smi:C=CCC]]",
+    "[[smi:CCCCC#N]]",
+    "[[smi:CCCC[N+]#[C-]]]",
+    "[[smi:CCCC#N]]"
+   ],
+   "answer": "[[smi:CCCCC#N]]",
+   "explanation": "DMSO는 CN⁻를 덜 감싸므로 일차 염화물도 빠르게 치환된다. 93%로 pentanenitrile이 나온다\n· [[smi:CCCC#N]] → 탄소가 하나 늘어나는 것을 놓침\n· [[smi:C=CCC]] → 뜨거운 CN⁻가 염기로만 일한다고 봄\n· [[smi:CCCC[N+]#[C-]]] → CN⁻가 주로 질소로 공격한다고 봄\n· [[smi:CCCC[S+](C)(C)=O]] → 용매인 DMSO의 황이 알킬화된다고 봄\n핵심: 할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다\n(교재 234쪽)"
+  },
+  {
+   "id": 6,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 주로 생기는 것은?\n[[rxn:CCCCCCCCCl>>?|NaCN, 상이동 촉매(R₄P⁺Br⁻)|H₂O, decane, 105 ℃, 2 h]]",
+   "choices": [
+    "[[smi:CCCCCCCC#N]]",
+    "[[smi:CCCCCCCCO]]",
+    "[[smi:CCCCCCCC[P+](CCCC)(CCCC)CCCC]]",
+    "[[smi:CCCCCCCCC#N]]",
+    "[[smi:CCCCCCCCBr]]"
+   ],
+   "answer": "[[smi:CCCCCCCCC#N]]",
+   "explanation": "촉매가 CN⁻를 유기층으로 나르고 거기서 C–Cl이 치환된다. 95%로 나이트릴이 된다\n· [[smi:CCCCCCCC#N]] → 탄소가 하나 늘어나는 것을 놓침\n· [[smi:CCCCCCCCBr]] → 촉매의 Br⁻로 바뀐 데서 끝난다고 봄\n· [[smi:CCCCCCCCO]] → 수층의 물이 치환한다고 봄\n· [[smi:CCCCCCCC[P+](CCCC)(CCCC)CCCC]] → 촉매의 인이 친핵체로 일한다고 봄\n핵심: 상이동 촉매는 유기용매에 잘 녹지 않는 cyanide 염의 CN⁻를 유기층으로 옮겨 준다\n(교재 233-234쪽)"
+  },
+  {
+   "id": 7,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 주로 생기는 것은?\n[[rxn:Brc1ccccc1>>?|CuCN, pyridine 또는 quinoline|200 ℃]]",
+   "choices": [
+    "[[smi:[C-]#[N+]c1ccccc1]]",
+    "[[smi:c1cc[n+](-c2ccccc2)cc1]]",
+    "[[smi:N#Cc1ccccc1]]",
+    "[[smi:N#Cc1cccc(Br)c1]]",
+    "[[smi:c1ccc(-c2ccccc2)cc1]]"
+   ],
+   "answer": "[[smi:N#Cc1ccccc1]]",
+   "explanation": "방향족 할로젠은 치환되기 매우 어렵지만 무수 CuCN과 200 ℃로 가열하면 cyanobenzene이 된다\n· [[smi:N#Cc1cccc(Br)c1]] → Br이 아니라 고리의 H가 바뀐다고 봄\n· [[smi:c1ccc(-c2ccccc2)cc1]] → 구리가 고리 둘을 이어 붙인다고 봄\n· [[smi:c1cc[n+](-c2ccccc2)cc1]] → pyridine이 Br을 치환한다고 봄\n· [[smi:[C-]#[N+]c1ccccc1]] → 질소로 붙는다고 봄\n핵심: 방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다\n(교재 234쪽)"
+  },
+  {
+   "id": 8,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 이 반응에서 propane-1-thiol과 함께 섞여 나오는 것은?\n[[rxn:CCCBr>>CCCS|Na₂S|aq. EtOH]]",
+   "choices": [
+    "[[smi:CCCS(=O)CCC]]",
+    "[[smi:CCCSSCCC]]",
+    "[[smi:CCCOCCC]]",
+    "[[smi:CCCS(=O)(=O)CCC]]",
+    "[[smi:CCCSCCC]]"
+   ],
+   "answer": "[[smi:CCCSCCC]]",
+   "explanation": "생긴 propanethiolate가 남은 1-bromopropane을 한 번 더 공격한다. dialkyl sulfide가 섞이는 것을 피할 수 없다\n· [[smi:CCCSSCCC]] → 황끼리 이어지는 산화가 일어난다고 봄\n· [[smi:CCCOCCC]] → 황이 아니라 산소가 두 번 알킬화된다고 봄\n· [[smi:CCCS(=O)CCC]] → 황이 산화되어 나온다고 봄\n· [[smi:CCCS(=O)(=O)CCC]] → 황이 sulfone까지 산화된다고 봄\n핵심: Na₂S로 thiol을 만들면 생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다\n(교재 234쪽)"
+  },
+  {
+   "id": 9,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 주로 생기는 것은?\n[[rxn:OCCCl>>?|CH₃SNa|aq. EtOH]]",
+   "choices": [
+    "[[smi:CSCCSC]]",
+    "[[smi:COCCO]]",
+    "[[smi:CSCCO]]",
+    "[[smi:CSCCCl]]",
+    "[[smi:OCCS]]"
+   ],
+   "answer": "[[smi:CSCCO]]",
+   "explanation": "CH₃S⁻가 C–Cl만 치환한다. 생성물이 중성 sulfide라 한 번에서 거의 멈추고 75-80%가 나온다\n· [[smi:CSCCCl]] → 이탈기인 Cl이 아니라 OH가 치환된다고 봄\n· [[smi:CSCCSC]] → Cl과 OH가 모두 치환된다고 봄\n· [[smi:OCCS]] → 황에 붙은 메틸기가 떨어진다고 봄\n· [[smi:COCCO]] → 친핵체를 CH₃O⁻로 잘못 봄\n(교재 234쪽)"
+  },
+  {
+   "id": 10,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 주로 생기는 것은?\n[[rxn:C/C=C/C=C/CCCOS(=O)(=O)c1ccc(C)cc1>>?|PhSH, NaOCH₃|CH₃OH]]",
+   "choices": [
+    "[[smi:C/C=C/C=C/CC=C]]",
+    "[[smi:C/C=C/C=C\\CCCSc1ccccc1]]",
+    "[[smi:Cc1ccc(S(=O)(=O)Sc2ccccc2)cc1]]",
+    "[[smi:C/C=C/C=C/CCCOC]]",
+    "[[smi:C/C=C/C=C/CCCSc1ccccc1]]"
+   ],
+   "answer": "[[smi:C/C=C/C=C/CCCSc1ccccc1]]",
+   "explanation": "NaOCH₃가 PhSH를 thiolate로 바꾸고, 이것이 토실레이트가 붙은 일차 탄소를 공격한다. 이중결합은 그대로 남아 94%가 나온다\n· [[smi:C/C=C/C=C/CCCOC]] → 염기인 CH₃O⁻가 친핵체로 들어간다고 봄\n· [[smi:C/C=C/C=C/CC=C]] → 토실레이트가 제거된다고 봄\n· [[smi:C/C=C/C=C\\CCCSc1ccccc1]] → 치환하면서 이중결합의 배열이 바뀐다고 봄\n· [[smi:Cc1ccc(S(=O)(=O)Sc2ccccc2)cc1]] → thiolate가 탄소가 아니라 설포닐의 황을 공격한다고 봄\n(교재 234쪽)"
+  },
+  {
+   "id": 11,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 주로 생기는 것은? (음이온은 뺐음)\n[[rxn:CCCCBr>>?|thiourea]]",
+   "choices": [
+    "[[smi:CCCCN]]",
+    "[[smi:CCCCS]]",
+    "[[smi:CCCCSC(N)=[NH2+]]]",
+    "[[smi:CCCCNC(N)=S]]",
+    "[[smi:CCCCSCCCC]]"
+   ],
+   "answer": "[[smi:CCCCSC(N)=[NH2+]]]",
+   "explanation": "중성 thiourea의 황이 C–Br을 치환한다. 생긴 thiouronium 이온은 양전하를 띠어 더 반응하지 않는다\n· [[smi:CCCCNC(N)=S]] → 황이 아니라 질소가 공격한다고 봄\n· [[smi:CCCCSCCCC]] → 황이 두 번 알킬화된다고 봄\n· [[smi:CCCCS]] → 가수분해 없이 바로 thiol이 된다고 봄\n· [[smi:CCCCN]] → thiourea를 질소만 넘겨주는 시약으로 봄\n핵심: Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다\n(교재 234쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 12,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 가수분해하고 중화한 뒤 주로 얻는 것은?\n[[rxn:CCCCSC(N)=[NH2+]>>?|NaOH, H₂O]]",
+   "choices": [
+    "[[smi:CCCCNC(N)=O]]",
+    "[[smi:CCCCSSCCCC]]",
+    "[[smi:CCCCSC(N)=O]]",
+    "[[smi:CCCCO]]",
+    "[[smi:CCCCS]]"
+   ],
+   "answer": "[[smi:CCCCS]]",
+   "explanation": "황과 가운데 탄소 사이가 끊겨 thiol이 풀려난다. 알킬기와 황 사이는 그대로다\n· [[smi:CCCCO]] → 알킬 탄소와 황 사이가 끊긴다고 봄\n· [[smi:CCCCSC(N)=O]] → 질소 하나만 떨어지고 멈춘다고 봄\n· [[smi:CCCCNC(N)=O]] → 알킬기가 질소로 옮겨 간다고 봄\n· [[smi:CCCCSSCCCC]] → 가수분해가 산화까지 일으킨다고 봄\n핵심: Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다\n(교재 234쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 13,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] Dimethyl sulfide에 CH₃I를 넣고 25 ℃에 12-16시간 두면 생기는 것은?",
+   "choices": [
+    "CH₃SSCH₃",
+    "(CH₃)₂S=CH₂",
+    "CH₃SCH₂CH₃",
+    "(CH₃)₂S=O",
+    "(CH₃)₃S⁺ I⁻"
+   ],
+   "answer": "(CH₃)₃S⁺ I⁻",
+   "explanation": "중성 황의 고립전자쌍이 CH₃I의 탄소를 공격한다. trimethylsulfonium iodide가 된다\n· CH₃SCH₂CH₃ → 황이 아니라 탄소가 메틸화된다고 봄\n· (CH₃)₂S=CH₂ → 염기 없이도 H⁺가 떨어져 일라이드가 된다고 봄\n· CH₃SSCH₃ → 황끼리 이어진다고 봄\n· (CH₃)₂S=O → 황이 산화된다고 봄\n핵심: 중성 dialkyl sulfide의 황은 CH₃I로 알킬화되어 sulfonium 염이 된다\n(교재 235쪽)"
+  },
+  {
+   "id": 14,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 주로 생기는 것은? (음이온은 뺐음)\n[[rxn:CN1CCCC1=S>>?|CH₃I|25 ℃, 12 h]]",
+   "choices": [
+    "[[smi:CSC1CCCN1C]]",
+    "[[smi:CN1CCCC1=O]]",
+    "[[smi:C[N+]1(C)CCCC1=S]]",
+    "[[smi:CSC1=[N+](C)CCC1]]",
+    "[[smi:CC1CCN(C)C1=S]]"
+   ],
+   "answer": "[[smi:CSC1=[N+](C)CCC1]]",
+   "explanation": "Thioamide에서는 황이 CH₃I를 공격한다. 질소의 전자쌍이 양전하를 나누어 받아 C=N⁺가 된다\n· [[smi:C[N+]1(C)CCCC1=S]] → 질소의 고립전자쌍이 공격한다고 봄\n· [[smi:CC1CCN(C)C1=S]] → C=S 옆의 탄소가 메틸화된다고 봄\n· [[smi:CN1CCCC1=O]] → C=S가 C=O로 바뀐다고 봄\n· [[smi:CSC1CCCN1C]] → C=S가 환원되면서 메틸화된다고 봄\n(교재 235쪽)"
+  },
+  {
+   "id": 15,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] DMSO에 CH₃I를 넣고 25 ℃에 72시간 두면 생기는 것은?",
+   "choices": [
+    "CH₃SO₂CH₃",
+    "CH₃S(=O)CH₂CH₃",
+    "(CH₃)₃S⁺ I⁻",
+    "(CH₃)₂S⁺–OCH₃ I⁻",
+    "(CH₃)₃S⁺=O I⁻"
+   ],
+   "answer": "(CH₃)₃S⁺=O I⁻",
+   "explanation": "황이 CH₃I를 공격해 trimethylsulfoxonium iodide가 된다. 산소는 그대로 붙어 있다\n· (CH₃)₂S⁺–OCH₃ I⁻ → 산소가 메틸화된 것이 남는다고 봄\n· (CH₃)₃S⁺ I⁻ → sulfide에서 나오는 염과 혼동함\n· CH₃SO₂CH₃ → 황이 sulfone으로 산화된다고 봄\n· CH₃S(=O)CH₂CH₃ → 황 옆의 탄소가 메틸화된다고 봄\n핵심: Sulfoxide는 산소가 전자를 끌어 황의 친핵성이 sulfide보다 작다\n(교재 235쪽)"
+  },
+  {
+   "id": 16,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 주로 생기는 것은? (음이온은 뺐음)\n[[rxn:c1ccc(P(c2ccccc2)c2ccccc2)cc1>>?|CH₃Br|rt, 2 days]]",
+   "choices": [
+    "[[smi:O=P(c1ccccc1)(c1ccccc1)c1ccccc1]]",
+    "[[smi:CP(c1ccccc1)c1ccccc1]]",
+    "[[smi:Br[P+](c1ccccc1)(c1ccccc1)c1ccccc1]]",
+    "[[smi:C[P+](c1ccccc1)(c1ccccc1)c1ccccc1]]",
+    "[[smi:Cc1ccc(P(c2ccccc2)c2ccccc2)cc1]]"
+   ],
+   "answer": "[[smi:C[P+](c1ccccc1)(c1ccccc1)c1ccccc1]]",
+   "explanation": "중성 인이 CH₃Br의 탄소를 공격해 phosphonium 염이 된다. 이 염은 3장 Wittig 반응의 출발물이다\n· [[smi:Br[P+](c1ccccc1)(c1ccccc1)c1ccccc1]] → 인이 탄소가 아니라 Br을 공격한다고 봄\n· [[smi:CP(c1ccccc1)c1ccccc1]] → 페닐기 하나가 밀려난다고 봄\n· [[smi:O=P(c1ccccc1)(c1ccccc1)c1ccccc1]] → 인이 산화된다고 봄\n· [[smi:Cc1ccc(P(c2ccccc2)c2ccccc2)cc1]] → 벤젠 고리가 메틸화된다고 봄\n핵심: PPh₃와 trialkyl phosphite는 전하가 없어도 할로젠화 알킬을 공격하는 좋은 친핵체다\n(교재 235쪽)"
+  },
+  {
+   "id": 17,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 주로 생기는 것은?\n[[rxn:CC(C)OP(OC(C)C)OC(C)C>>?|CH₃I]]",
+   "choices": [
+    "[[smi:CC(C)OP(=O)(OC(C)C)OC(C)C]]",
+    "[[smi:CC(C)OP(C)(=O)OC(C)C]]",
+    "[[smi:CC(C)O[P+](C)(OC(C)C)OC(C)C]]",
+    "[[smi:COP(OC(C)C)OC(C)C]]",
+    "[[smi:CP(C)(=O)OC(C)C]]"
+   ],
+   "answer": "[[smi:CC(C)OP(C)(=O)OC(C)C]]",
+   "explanation": "인이 CH₃I를 공격하고, 떨어져 나온 I⁻가 isopropyl 하나를 떼어 간다. P–CH₃와 P=O를 가진 phosphonate가 된다\n· [[smi:CC(C)O[P+](C)(OC(C)C)OC(C)C]] → 첫 번째 치환에서 반응이 멈춘다고 봄\n· [[smi:CC(C)OP(=O)(OC(C)C)OC(C)C]] → 인이 산화되기만 한다고 봄\n· [[smi:COP(OC(C)C)OC(C)C]] → 인이 아니라 산소가 메틸화된다고 봄\n· [[smi:CP(C)(=O)OC(C)C]] → 메틸기가 인에 두 번 붙는다고 봄\n핵심: Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 O–알킬의 탄소를 공격해 P=O가 생긴다\n(교재 235쪽)"
+  },
+  {
+   "id": 18,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 주로 생기는 것은?\n[[rxn:Cc1cn([C@H]2C[C@H](O)[C@@H](CO)O2)c(=O)[nH]c1=O>>?|PPh₃, DEAD, dibenzyl phosphate]]",
+   "choices": [
+    "[[smi:C(OP(=O)(OC[C@H]1O[C@@H](n2cc(c(=O)[nH]c2=O)C)C[C@@H]1O)OCc1ccccc1)c1ccccc1]]",
+    "[[smi:O=c1[nH]c(=O)n([C@@H]2O[C@@H]([C@@H](O)C2)COP(OCc2ccccc2)OCc2ccccc2)cc1C]]",
+    "[[smi:O=P(O)(O)OC[C@H]1O[C@@H](n2c([nH]c(c(C)c2)=O)=O)C[C@@H]1O]]",
+    "[[smi:Cc1cn([C@H]2C[C@H](OP(=O)(OCc8ccccc8)OCc9ccccc9)[C@@H](CO)O2)c(=O)[nH]c1=O]]"
+   ],
+   "answer": "[[smi:C(OP(=O)(OC[C@H]1O[C@@H](n2cc(c(=O)[nH]c2=O)C)C[C@@H]1O)OCc1ccccc1)c1ccccc1]]",
+   "explanation": "일차인 5′-OH가 이탈기로 바뀌고 dibenzyl phosphate 음이온이 그 탄소를 공격한다. 47%이며 3′-OH는 남는다\n· [[smi:Cc1cn([C@H]2C[C@H](OP(=O)(OCc8ccccc8)OCc9ccccc9)[C@@H](CO)O2)c(=O)[nH]c1=O]] → 이차인 3′-OH가 먼저 반응한다고 봄\n· [[smi:O=P(O)(O)OC[C@H]1O[C@@H](n2c([nH]c(c(C)c2)=O)=O)C[C@@H]1O]] → 벤질기까지 이 단계에서 떨어진다고 봄\n· [[smi:O=c1[nH]c(=O)n([C@@H]2O[C@@H]([C@@H](O)C2)COP(OCc2ccccc2)OCc2ccccc2)cc1C]] → 인산이 아니라 아인산 에스터가 붙는다고 봄\n핵심: Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다\n(교재 235-236쪽)"
+  },
+  {
+   "id": 19,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 주로 생기는 것은?\n[[rxn:CCCCBr>>?|AgNO₂|ether]]",
+   "choices": [
+    "[[smi:CCCCON=O]]",
+    "[[smi:CCCCN=O]]",
+    "[[smi:CCCC[N+](=O)[O-]]]",
+    "[[smi:CCCCN]]",
+    "[[smi:C=CCC]]"
+   ],
+   "answer": "[[smi:CCCC[N+](=O)[O-]]]",
+   "explanation": "일차 브로민화물에서는 질소로 붙은 1-nitrobutane이 70%, butyl nitrite가 15%다\n· [[smi:CCCCON=O]] → 일차 기질에서도 산소 쪽이 앞선다고 봄\n· [[smi:CCCCN=O]] → 산소 하나가 떨어진다고 봄\n· [[smi:CCCCN]] → 나이트로기가 환원까지 된다고 봄\n· [[smi:C=CCC]] → 아질산 이온이 염기로만 일한다고 봄\n핵심: AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 줄어든다\n(교재 236쪽)"
+  },
+  {
+   "id": 20,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 변환] 교재가 60%로 적은 생성물은?\n[[rxn:CC(C)(C)Br>>?|AgNO₂|ether]]",
+   "choices": [
+    "[[smi:CC(C)(C)ON=O]]",
+    "[[smi:CC(C)(C)N=O]]",
+    "[[smi:CC(C)(C)OC(C)(C)C]]",
+    "[[smi:CC(C)(C)[N+](=O)[O-]]]",
+    "[[smi:CC(C)CON=O]]"
+   ],
+   "answer": "[[smi:CC(C)(C)ON=O]]",
+   "explanation": "삼차 브로민화물에서는 산소로 붙은 tert-butyl nitrite만 적혀 있다\n· [[smi:CC(C)(C)[N+](=O)[O-]]] → 일차 기질처럼 질소로 붙는다고 봄\n· [[smi:CC(C)(C)N=O]] → 산소 하나가 떨어진다고 봄\n· [[smi:CC(C)CON=O]] → 탄소 골격이 재배열한다고 봄\n· [[smi:CC(C)(C)OC(C)(C)C]] → 산소 하나에 알킬기 둘이 붙는다고 봄\n핵심: AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 줄어든다\n(교재 236쪽)"
+  }
+ ]
+}

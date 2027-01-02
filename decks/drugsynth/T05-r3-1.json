@@ -1,0 +1,266 @@
+{
+ "deckId": "drugsynth-T05-r3-1",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T05 기타 친핵체: 시아노·황·인·nitrite · 3회전 적용 1",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 입체] SN2로 치환될 때의 생성물은?\n[[rxn:CCCCCC[C@H](C)Br>>?|NaCN|DMSO]]",
+   "choices": [
+    "[[smi:CCCCCC[C@H](C)C#N]]",
+    "[[smi:CCCCCC[C@@H](C)O]]",
+    "[[smi:CCCCCC(C#N)CC]]",
+    "[[smi:CCCCCC[C@@H](C)[N+]#[C-]]]",
+    "[[smi:CCCCCC[C@@H](C)C#N]]"
+   ],
+   "answer": "[[smi:CCCCCC[C@@H](C)C#N]]",
+   "explanation": "CN⁻가 C–Br 반대쪽에서 들어와 배열이 한 번 뒤집힌다\n· [[smi:CCCCCC[C@H](C)C#N]] → 배열이 유지된다고 봄\n· [[smi:CCCCCC(C#N)CC]] → CN이 옆 탄소로 들어간다고 봄\n· [[smi:CCCCCC[C@@H](C)O]] → 반전은 맞지만 산소가 붙는다고 봄\n· [[smi:CCCCCC[C@@H](C)[N+]#[C-]]] → 반전은 맞지만 질소로 붙는다고 봄\n핵심: 할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다\n(교재에 없음)"
+  },
+  {
+   "id": 2,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 입체] SN2로 치환될 때의 생성물은?\n[[rxn:CCCCCC[C@H](C)OS(=O)(=O)c1ccc(C)cc1>>?|PhSH, NaOCH₃|CH₃OH]]",
+   "choices": [
+    "[[smi:CCCCCC[C@H](C)O]]",
+    "[[smi:CCCCCC[C@@H](C)S]]",
+    "[[smi:CCCCCC[C@@H](C)OC]]",
+    "[[smi:CCCCCC[C@H](C)Sc1ccccc1]]",
+    "[[smi:CCCCCC[C@@H](C)Sc1ccccc1]]"
+   ],
+   "answer": "[[smi:CCCCCC[C@@H](C)Sc1ccccc1]]",
+   "explanation": "PhS⁻가 토실레이트 반대쪽에서 탄소를 공격한다. 배열이 한 번 뒤집힌다\n· [[smi:CCCCCC[C@H](C)Sc1ccccc1]] → 배열이 유지된다고 봄\n· [[smi:CCCCCC[C@@H](C)OC]] → CH₃O⁻가 친핵체로 들어간다고 봄\n· [[smi:CCCCCC[C@H](C)O]] → S–O가 끊겨 알코올로 돌아간다고 봄\n· [[smi:CCCCCC[C@@H](C)S]] → 페닐기가 떨어진다고 봄\n(교재에 없음)"
+  },
+  {
+   "id": 3,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 입체] cis-1-Bromo-4-methylcyclohexane을 CH₃SNa로 SN2 치환하면 생기는 sulfide는?",
+   "choices": [
+    "trans-4-메틸 화합물",
+    "cis-3-메틸 화합물",
+    "cis와 trans의 1:1 혼합물",
+    "cis-4-메틸 화합물",
+    "trans-3-메틸 화합물"
+   ],
+   "answer": "trans-4-메틸 화합물",
+   "explanation": "황이 Br 반대쪽 면으로 들어온다. 메틸기는 그대로라 cis가 trans로 바뀐다\n· cis-4-메틸 화합물 → 배열이 유지된다고 봄\n· cis와 trans의 1:1 혼합물 → 탄소 양이온을 거친다고 봄\n· trans-3-메틸 화합물 → 메틸기 쪽으로 자리가 옮겨 간다고 봄\n· cis-3-메틸 화합물 → 자리도 옮겨 가고 배열도 유지된다고 봄\n(교재에 없음)"
+  },
+  {
+   "id": 4,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 입체] 두 단계 뒤의 생성물은? (2단계는 SN2)\n[[rxn:CCCCCC[C@H](C)O>>?|1) TsCl, pyridine  2) NaCN|DMSO]]",
+   "choices": [
+    "[[smi:CCCCCC[C@@H](C)OS(=O)(=O)c1ccc(C)cc1]]",
+    "[[smi:CCCCC/C=C/C]]",
+    "[[smi:CCCCCC[C@H](C)C#N]]",
+    "[[smi:CCCCCCC(=O)CC#N]]",
+    "[[smi:CCCCCC[C@@H](C)C#N]]"
+   ],
+   "answer": "[[smi:CCCCCC[C@@H](C)C#N]]",
+   "explanation": "토실화에서는 C–O가 끊기지 않아 배열이 그대로다. 뒤집히는 것은 CN⁻가 들어오는 한 번뿐이다\n· [[smi:CCCCCC[C@H](C)C#N]] → 토실화에서도 뒤집혀 두 번 반전된다고 봄\n· [[smi:CCCCCC[C@@H](C)OS(=O)(=O)c1ccc(C)cc1]] → 2단계가 일어나지 않고 1단계에서 반전된다고 봄\n· [[smi:CCCCC/C=C/C]] → CN⁻가 염기로만 일해 알켄이 된다고 봄\n· [[smi:CCCCCCC(=O)CC#N]] → 알코올이 먼저 산화된다고 봄\n(교재에 없음)"
+  },
+  {
+   "id": 5,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 입체] 중화한 뒤의 생성물은? (1단계는 SN2)\n[[rxn:CCCC[C@H](C)Br>>?|1) thiourea  2) NaOH, H₂O]]",
+   "choices": [
+    "[[smi:CCCC[C@@H](C)O]]",
+    "[[smi:CCCC[C@@H](C)NC(N)=S]]",
+    "[[smi:CCCC[C@@H](C)S[C@H](C)CCCC]]",
+    "[[smi:CCCC[C@H](C)S]]",
+    "[[smi:CCCC[C@@H](C)S]]"
+   ],
+   "answer": "[[smi:CCCC[C@@H](C)S]]",
+   "explanation": "황이 들어올 때 한 번 뒤집힌다. 가수분해는 알킬기와 황 사이를 건드리지 않는다\n· [[smi:CCCC[C@H](C)S]] → 가수분해에서도 뒤집혀 원래대로 돌아온다고 봄\n· [[smi:CCCC[C@@H](C)O]] → 가수분해에서 알킬 탄소의 C–S가 끊긴다고 봄\n· [[smi:CCCC[C@@H](C)NC(N)=S]] → 질소로 붙고 가수분해되지 않는다고 봄\n· [[smi:CCCC[C@@H](C)S[C@H](C)CCCC]] → 황이 두 번 알킬화된다고 봄\n핵심: Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다\n(교재에 없음)"
+  },
+  {
+   "id": 6,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 입체] Thiourea를 거쳐 thiol을 얻을 때 알킬 탄소의 배열이 바뀔 수 있는 단계는?",
+   "choices": [
+    "황이 탄소를 공격하는 단계뿐",
+    "NaOH로 가수분해하는 단계뿐",
+    "마지막에 중화하는 단계뿐",
+    "두 단계 모두"
+   ],
+   "answer": "황이 탄소를 공격하는 단계뿐",
+   "explanation": "알킬 탄소의 결합이 끊기고 생기는 것은 첫 단계뿐이다\n· NaOH로 가수분해하는 단계뿐 → 알킬 탄소의 C–S가 끊긴다고 봄\n· 두 단계 모두 → 단계마다 치환이 있다고 봄\n· 마지막에 중화하는 단계뿐 → 양성자 이동이 배열을 바꾼다고 봄\n핵심: Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다\n(교재에 없음)"
+  },
+  {
+   "id": 7,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 입체] Arbuzov 반응에서 O에 붙은 이차 알킬기가 할로젠화 알킬로 떨어질 때, 그 탄소의 배열은?",
+   "choices": [
+    "두 번 뒤집혀 원래대로 돌아온다",
+    "입체중심이 아니게 된다",
+    "그대로 유지된다",
+    "뒤집힌다",
+    "완전히 라세미화된다"
+   ],
+   "answer": "뒤집힌다",
+   "explanation": "할로젠 음이온이 O 반대쪽에서 공격하는 SN2다. 그 탄소에서 치환은 한 번뿐이다\n· 그대로 유지된다 → P–O가 끊긴다고 봄\n· 완전히 라세미화된다 → 자유로운 탄소 양이온을 거친다고 봄\n· 두 번 뒤집혀 원래대로 돌아온다 → 그 탄소에서 치환이 두 번 일어난다고 봄\n· 입체중심이 아니게 된다 → 제거가 일어난다고 봄\n핵심: Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 O–알킬의 탄소를 공격해 P=O가 생긴다\n(교재에 없음)"
+  },
+  {
+   "id": 8,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 입체] Thymidine의 5′-OH에 Mitsunobu 조건으로 인산기를 붙일 때 당의 입체중심은?",
+   "choices": [
+    "4′ 탄소만 뒤집힌다",
+    "세 곳 모두 뒤집힌다",
+    "3′ 탄소만 뒤집힌다",
+    "세 곳 모두 그대로다",
+    "1′ 탄소가 라세미화된다"
+   ],
+   "answer": "세 곳 모두 그대로다",
+   "explanation": "공격받는 5′ 탄소는 CH₂라 입체중심이 아니다. 나머지 탄소의 결합은 끊기지 않는다\n· 3′ 탄소만 뒤집힌다 → 3′-OH가 반응한다고 봄\n· 4′ 탄소만 뒤집힌다 → 옆 탄소까지 뒤집힌다고 봄\n· 1′ 탄소가 라세미화된다 → 염기가 떨어졌다 붙는다고 봄\n· 세 곳 모두 뒤집힌다 → Mitsunobu는 늘 분자 전체를 뒤집는다고 봄\n핵심: Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다\n(교재 236쪽 그림. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 9,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 입체] (4E,6E)-다이엔 토실레이트를 PhS⁻로 치환한 뒤 이중결합은?",
+   "choices": [
+    "황이 첨가되어 하나가 없어진다",
+    "하나만 (Z)로 바뀐다",
+    "(Z,Z)로 바뀐다",
+    "황 쪽으로 한 칸 옮겨 간다",
+    "(E,E) 그대로 남는다"
+   ],
+   "answer": "(E,E) 그대로 남는다",
+   "explanation": "공격받는 것은 이탈기가 붙은 sp³ 탄소다. 이중결합의 탄소는 건드리지 않는다\n· (Z,Z)로 바뀐다 → 치환의 반전이 이중결합에도 일어난다고 봄\n· 하나만 (Z)로 바뀐다 → 가까운 이중결합만 뒤집힌다고 봄\n· 황이 첨가되어 하나가 없어진다 → PhS⁻가 이중결합을 공격한다고 봄\n· 황 쪽으로 한 칸 옮겨 간다 → 염기가 이중결합을 옮긴다고 봄\n(교재 234쪽)"
+  },
+  {
+   "id": 10,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 입체] 입체중심인 삼차 탄소의 C–Br이 AgNO₂ 조건에서 먼저 끊겨 탄소 양이온이 된다면 생성물의 배열은?",
+   "choices": [
+    "두 번 뒤집혀 유지된다",
+    "거의 라세미가 된다",
+    "완전히 유지된다",
+    "완전히 뒤집힌다"
+   ],
+   "answer": "거의 라세미가 된다",
+   "explanation": "평면 양이온은 양쪽 면에서 공격받는다. 삼차 탄소는 뒤쪽이 막혀 SN2로 가지 못한다\n· 완전히 뒤집힌다 → 삼차 탄소에서도 SN2라고 봄\n· 완전히 유지된다 → 아질산 이온이 늘 같은 쪽에서 들어온다고 봄\n· 두 번 뒤집혀 유지된다 → 은이 먼저 뒤에서 공격한다고 봄\n(교재에 없음)"
+  },
+  {
+   "id": 11,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 한계] NaCN을 물-에탄올에서 가열해도 나이트릴로 바뀌지 않는 것은?",
+   "choices": [
+    "[[smi:BrCCCCl]]",
+    "[[smi:BrCCc1ccccc1]]",
+    "[[smi:ClCc1ccccc1]]",
+    "[[smi:Brc1ccccc1]]",
+    "[[smi:BrCC1CCCCC1]]"
+   ],
+   "answer": "[[smi:Brc1ccccc1]]",
+   "explanation": "방향족 고리에 바로 붙은 할로젠은 보통 조건에서 치환되지 않는다\n· [[smi:ClCc1ccccc1]] → benzyl 자리라 오히려 잘 된다\n· [[smi:BrCCc1ccccc1]] → 고리에 바로 붙은 것이 아니라 일차 할로젠화물이다\n· [[smi:BrCC1CCCCC1]] → 일차 할로젠화물이라 느려도 치환된다\n· [[smi:BrCCCCl]] → 브로민 쪽이 치환된다\n핵심: 방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다\n(교재 234쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 12,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 한계] NaSH로 할로젠화 알킬에서 thiol을 만들 때의 약점은?",
+   "choices": [
+    "탄소 골격이 재배열한다",
+    "dialkyl sulfide가 섞인다",
+    "산소로 붙은 알코올이 주로 나온다",
+    "thiouronium 염에서 멈춘다",
+    "SH⁻가 너무 약해 반응하지 않는다"
+   ],
+   "answer": "dialkyl sulfide가 섞인다",
+   "explanation": "생성물인 thiol이 thiolate가 되어 남은 기질을 다시 공격한다\n· SH⁻가 너무 약해 반응하지 않는다 → SH⁻의 친핵성을 거꾸로 봄\n· 산소로 붙은 알코올이 주로 나온다 → 황이 아니라 물이 공격한다고 봄\n· 탄소 골격이 재배열한다 → 탄소 양이온을 거친다고 봄\n· thiouronium 염에서 멈춘다 → thiourea 길과 혼동함\n핵심: Na₂S로 thiol을 만들면 생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다\n(교재 234쪽)"
+  },
+  {
+   "id": 13,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 한계] Thiourea 길로 thiol을 만들기 가장 어려운 기질은?",
+   "choices": [
+    "[[smi:C=CCBr]]",
+    "[[smi:CC(C)CCBr]]",
+    "[[smi:CC(C)(C)Br]]",
+    "[[smi:BrCc1ccccc1]]",
+    "[[smi:CCCCBr]]"
+   ],
+   "answer": "[[smi:CC(C)(C)Br]]",
+   "explanation": "첫 단계가 황의 SN2라 삼차 탄소는 뒤쪽이 막혀 있다\n· [[smi:CCCCBr]] → 일차라 SN2가 잘 된다\n· [[smi:BrCc1ccccc1]] → benzyl 자리라 잘 된다\n· [[smi:C=CCBr]] → allyl 자리라 잘 된다\n· [[smi:CC(C)CCBr]] → 가지가 있어도 반응하는 탄소는 일차다\n(교재에 없음)"
+  },
+  {
+   "id": 14,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 한계] 촉매 없이 triethyl phosphite와 가열해도 Arbuzov 반응을 하지 않는 것은?",
+   "choices": [
+    "[[smi:BrCc1ccccc1]]",
+    "[[smi:CCCCI]]",
+    "[[smi:CCOC(=O)CBr]]",
+    "[[smi:C=CCBr]]",
+    "[[smi:Ic1ccccc1]]"
+   ],
+   "answer": "[[smi:Ic1ccccc1]]",
+   "explanation": "첫 단계가 인의 SN2라 sp² 탄소에 붙은 할로젠은 치환되지 않는다\n· [[smi:CCCCI]] → 일차 할로젠화물이라 잘 된다\n· [[smi:BrCc1ccccc1]] → benzyl 자리라 잘 된다\n· [[smi:CCOC(=O)CBr]] → 카보닐 옆의 일차 탄소라 잘 된다\n· [[smi:C=CCBr]] → allyl 자리라 잘 된다\n핵심: PPh₃와 trialkyl phosphite는 전하가 없어도 할로젠화 알킬을 공격하는 좋은 친핵체다\n(교재에 없음)"
+  },
+  {
+   "id": 15,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 한계] 2-Bromopropane과 AgNO₂를 ether에서 반응시킨 교재의 결과는?",
+   "choices": [
+    "두 생성물이 섞이고 수율이 낮다",
+    "2-propanol만 나온다",
+    "아질산 에스터만 60% 나온다",
+    "전혀 반응하지 않는다",
+    "나이트로 화합물만 70% 나온다"
+   ],
+   "answer": "두 생성물이 섞이고 수율이 낮다",
+   "explanation": "나이트로 화합물 20%, 아질산 에스터 30%다. 일차와 삼차의 중간 모습이다\n· 나이트로 화합물만 70% 나온다 → 일차 기질의 결과와 혼동함\n· 아질산 에스터만 60% 나온다 → 삼차 기질의 결과와 혼동함\n· 전혀 반응하지 않는다 → 이차 탄소에서는 치환이 안 된다고 봄\n· 2-propanol만 나온다 → 물이 친핵체라고 봄\n핵심: AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 줄어든다\n(교재 236쪽)"
+  },
+  {
+   "id": 16,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 한계] 주로 생기는 것은?\n[[rxn:CC1(Br)CCCCC1>>?|NaCN|DMSO, 가열]]",
+   "choices": [
+    "[[smi:CC1CCCCC1C#N]]",
+    "[[smi:CC1(O)CCCCC1]]",
+    "[[smi:CC1=CCCCC1]]",
+    "[[smi:CC1(C#N)CCCCC1]]",
+    "[[smi:CC1([N+]#[C-])CCCCC1]]"
+   ],
+   "answer": "[[smi:CC1=CCCCC1]]",
+   "explanation": "삼차 탄소는 뒤쪽이 막혀 CN⁻가 염기로 일한다. HBr이 빠져 알켄이 된다\n· [[smi:CC1(C#N)CCCCC1]] → 삼차 탄소에서도 SN2가 된다고 봄\n· [[smi:CC1(O)CCCCC1]] → DMSO의 산소가 붙어 알코올이 된다고 봄\n· [[smi:CC1CCCCC1C#N]] → CN이 옆 탄소로 들어간다고 봄\n· [[smi:CC1([N+]#[C-])CCCCC1]] → 막힌 자리에는 질소로 붙는다고 봄\n(교재에 없음)"
+  },
+  {
+   "id": 17,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 한계] 1-Bromo-3-chloropropane에서 한쪽만 나이트릴로 바꿀 수 있는 까닭은?",
+   "choices": [
+    "Cl이 CN⁻를 밀어내서",
+    "CN⁻가 Br을 산화해서",
+    "C–Cl 탄소가 이차라서",
+    "Br⁻가 Cl⁻보다 잘 떠나서",
+    "Cl⁻가 떠난 뒤 다시 붙어서"
+   ],
+   "answer": "Br⁻가 Cl⁻보다 잘 떠나서",
+   "explanation": "두 탄소 모두 일차라 이탈기의 차이만 남는다. 그래도 수율은 40-50%다\n· Cl이 CN⁻를 밀어내서 → 전하끼리의 반발로 봄\n· C–Cl 탄소가 이차라서 → 두 탄소가 모두 일차임을 놓침\n· Cl⁻가 떠난 뒤 다시 붙어서 → 되돌아가는 반응으로 봄\n· CN⁻가 Br을 산화해서 → CN⁻를 산화제로 봄\n(교재 233쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 18,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 한계] 25 ℃에서 CH₃I와 염을 만들지 않는 것은?",
+   "choices": [
+    "[[smi:CCN(CC)CC]]",
+    "[[smi:CCOCC]]",
+    "[[smi:c1ccc(P(c2ccccc2)c2ccccc2)cc1]]",
+    "[[smi:CN1CCCC1=S]]",
+    "[[smi:CCSCC]]"
+   ],
+   "answer": "[[smi:CCOCC]]",
+   "explanation": "Ether 산소의 고립전자쌍은 단단히 붙잡혀 있어 CH₃I를 공격하지 못한다\n· [[smi:CCSCC]] → 황은 중성이어도 알킬화된다\n· [[smi:CN1CCCC1=S]] → thioamide의 황이 알킬화된다\n· [[smi:c1ccc(P(c2ccccc2)c2ccccc2)cc1]] → 중성 인은 좋은 친핵체다\n· [[smi:CCN(CC)CC]] → 아민의 질소는 쉽게 알킬화된다\n핵심: 중성 dialkyl sulfide의 황은 CH₃I로 알킬화되어 sulfonium 염이 된다\n(교재 235쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 19,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 한계] Thymidine의 인산화에서 3′-OH가 남는 까닭은?",
+   "choices": [
+    "3′ 탄소가 방향족이라서",
+    "3′-OH가 먼저 산화되어서",
+    "3′-OH가 염기의 N과 결합해서",
+    "이차 탄소라 5′ 쪽보다 가려 있어서",
+    "3′ 탄소에는 OH가 없어서"
+   ],
+   "answer": "이차 탄소라 5′ 쪽보다 가려 있어서",
+   "explanation": "인에 붙을 때도, 뒤에서 공격받을 때도 일차인 5′ 쪽이 빠르다. 2′ 자리에는 OH가 없다\n· 3′-OH가 먼저 산화되어서 → DEAD가 알코올을 산화한다고 봄\n· 3′ 탄소에는 OH가 없어서 → deoxy 자리를 3′으로 봄\n· 3′-OH가 염기의 N과 결합해서 → 고리 사이의 결합으로 봄\n· 3′ 탄소가 방향족이라서 → 당과 염기 고리를 혼동함\n핵심: Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다\n(교재 236쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 20,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 한계] CH₃SNa로 sulfide를 만들 때 과알킬화가 큰 문제가 되지 않는 까닭은?",
+   "choices": [
+    "CH₃SNa가 한 번 쓰이면 분해되어서",
+    "생성물이 중성이라 친핵성이 작아서",
+    "생성물에 고립전자쌍이 없어서",
+    "생성물이 다시 thiolate가 되어서",
+    "생성물이 양전하를 띠어서"
+   ],
+   "answer": "생성물이 중성이라 친핵성이 작아서",
+   "explanation": "CH₃S⁻가 중성 sulfide보다 훨씬 세어 먼저 반응한다. Sulfide도 CH₃I 같은 기질과는 천천히 반응한다\n· 생성물에 고립전자쌍이 없어서 → 황의 전자쌍을 잘못 셈\n· 생성물이 양전하를 띠어서 → thiouronium 이온과 혼동함\n· 생성물이 다시 thiolate가 되어서 → sulfide에도 S–H가 있다고 봄\n· CH₃SNa가 한 번 쓰이면 분해되어서 → 시약의 안정성 문제로 봄\n(교재 234쪽. 까닭은 교재에 없음)"
+  }
+ ]
+}

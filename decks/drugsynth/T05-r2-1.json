@@ -1,0 +1,267 @@
+{
+ "deckId": "drugsynth-T05-r2-1",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T05 기타 친핵체: 시아노·황·인·nitrite · 2회전 구별 1",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 조건] 할로젠화 알킬과 cyanide 염으로 나이트릴을 만드는 교재의 기본 용매는?",
+   "choices": [
+    "무수 ether",
+    "CCl₄",
+    "수용성 알코올",
+    "헥세인",
+    "진한 황산"
+   ],
+   "answer": "수용성 알코올",
+   "explanation": "염과 기질을 함께 녹일 수 있는 물-에탄올에서 가열한다\n· 헥세인 → 염이 녹지 않는 비극성 용매다\n· 진한 황산 → CN⁻가 HCN으로 바뀌어 버린다\n· 무수 ether → nitrite 치환의 용매와 혼동함\n· CCl₄ → 염이 녹지 않는 염소 용매다\n(교재 233쪽)"
+  },
+  {
+   "id": 2,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 조건] Chloroacetic acid를 염으로 바꾼 뒤 KCN과 반응시키는 까닭은?",
+   "choices": [
+    "생긴 나이트릴을 바로 가수분해하려고",
+    "Cl을 더 좋은 이탈기로 바꾸려고",
+    "반응열로 CO₂가 빠지는 것을 막으려고",
+    "COOH가 CN⁻로 치환되는 것을 막으려고",
+    "KCN을 유기층으로 옮겨 주려고"
+   ],
+   "answer": "반응열로 CO₂가 빠지는 것을 막으려고",
+   "explanation": "산에 KCN을 바로 넣으면 격렬하게 반응해 열이 난다. 수율보다 열을 다스리려는 단계다\n· COOH가 CN⁻로 치환되는 것을 막으려고 → COOH를 이탈기로 봄\n· Cl을 더 좋은 이탈기로 바꾸려고 → 염기가 이탈기를 바꾼다고 봄\n· KCN을 유기층으로 옮겨 주려고 → 상이동 촉매의 일과 혼동함\n· 생긴 나이트릴을 바로 가수분해하려고 → 다음 단계의 목적과 혼동함\n핵심: Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다\n(교재 233쪽)"
+  },
+  {
+   "id": 3,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 조건] 1-Chlorobutane과 NaCN의 반응을 가장 빠르게 하는 용매는?",
+   "choices": [
+    "에탄올",
+    "아세트산",
+    "헥세인",
+    "물",
+    "DMSO"
+   ],
+   "answer": "DMSO",
+   "explanation": "극성 비양성자성 용매는 양이온만 잘 감싸고 CN⁻는 풀어 둔다\n· 물 → CN⁻를 수소결합으로 강하게 감싼다\n· 에탄올 → 양성자성이라 CN⁻를 감싼다\n· 아세트산 → CN⁻가 HCN으로 바뀐다\n· 헥세인 → NaCN이 녹지 않는다\n(교재 233-234쪽)"
+  },
+  {
+   "id": 4,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 조건] 할로젠화 알킬과 NaCN의 반응에 상이동 촉매를 넣는 까닭은?",
+   "choices": [
+    "할로젠이 이탈기로 나쁘기 때문에",
+    "cyanide 염이 유기용매에 잘 녹지 않아서",
+    "할로젠화 알킬이 물에서 분해되어서",
+    "생긴 나이트릴이 물에 녹아 버려서",
+    "CN⁻가 너무 세서 속도를 늦추려고"
+   ],
+   "answer": "cyanide 염이 유기용매에 잘 녹지 않아서",
+   "explanation": "기질과 친핵체가 서로 다른 층에 있으면 만나지 못한다. 촉매가 그 둘을 만나게 한다\n· 할로젠화 알킬이 물에서 분해되어서 → 기질을 보호하는 일로 봄\n· CN⁻가 너무 세서 속도를 늦추려고 → 촉매가 반응을 누른다고 봄\n· 생긴 나이트릴이 물에 녹아 버려서 → 생성물을 꺼내는 일로 봄\n· 할로젠이 이탈기로 나쁘기 때문에 → 촉매가 이탈기를 바꾼다고 봄\n핵심: 상이동 촉매는 유기용매에 잘 녹지 않는 cyanide 염의 CN⁻를 유기층으로 옮겨 준다\n(교재 233쪽)"
+  },
+  {
+   "id": 5,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 조건] Bromobenzene과 CuCN의 반응 온도는?",
+   "choices": [
+    "65 ℃",
+    "−78 ℃",
+    "0 ℃",
+    "200 ℃",
+    "25 ℃"
+   ],
+   "answer": "200 ℃",
+   "explanation": "방향족 C–Br은 치환되기 매우 어려워 센 조건이 필요하다\n· −78 ℃ → 낮은 온도에서 음이온을 다루는 반응으로 봄\n· 0 ℃ → 얼음물에서 하는 반응으로 봄\n· 25 ℃ → 일차 할로젠화물처럼 쉽다고 봄\n· 65 ℃ → 낮은 비점 용매의 환류로 봄\n핵심: 방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다\n(교재 234쪽)"
+  },
+  {
+   "id": 6,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 조건] PPh₃와 CH₃Br로 phosphonium 염을 만드는 교재의 조건은?",
+   "choices": [
+    "200 ℃, 2시간",
+    "진한 황산, 가열",
+    "NaOH 수용액, 환류",
+    "실온, 2일",
+    "−78 ℃, NaH"
+   ],
+   "answer": "실온, 2일",
+   "explanation": "중성 인이 이미 좋은 친핵체라 염기도 가열도 필요 없다\n· 200 ℃, 2시간 → 방향족 치환처럼 센 조건이 필요하다고 봄\n· NaOH 수용액, 환류 → 염기가 있어야 한다고 봄\n· −78 ℃, NaH → 인을 음이온으로 만들어야 한다고 봄\n· 진한 황산, 가열 → 산이 이탈기를 바꿔야 한다고 봄\n핵심: PPh₃와 trialkyl phosphite는 전하가 없어도 할로젠화 알킬을 공격하는 좋은 친핵체다\n(교재 235쪽)"
+  },
+  {
+   "id": 7,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 조건] CH₃I와의 반응이 sulfide는 12-16시간, sulfoxide는 72시간 걸리는 까닭은?",
+   "choices": [
+    "산소가 CH₃I를 먼저 분해해서",
+    "sulfoxide에는 고립전자쌍이 없어서",
+    "산소가 황에 전자를 밀어 주어서",
+    "sulfoxide가 CH₃I에 녹지 않아서",
+    "산소가 황의 전자를 끌어당겨서"
+   ],
+   "answer": "산소가 황의 전자를 끌어당겨서",
+   "explanation": "황의 친핵성이 줄어 느려진다. 그래도 반응은 끝까지 간다\n· 산소가 CH₃I를 먼저 분해해서 → 산소를 친핵체 경쟁자로만 봄\n· sulfoxide에는 고립전자쌍이 없어서 → 황의 전자쌍을 잘못 셈\n· sulfoxide가 CH₃I에 녹지 않아서 → 용해도 문제로 봄\n· 산소가 황에 전자를 밀어 주어서 → 전자 효과의 방향을 거꾸로 봄\n핵심: Sulfoxide는 산소가 전자를 끌어 황의 친핵성이 sulfide보다 작다\n(교재 235쪽)"
+  },
+  {
+   "id": 8,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 조건] PhSH로 토실레이트를 치환할 때 NaOCH₃를 함께 넣는 까닭은?",
+   "choices": [
+    "이중결합의 배열을 지키려고",
+    "토실레이트를 먼저 가수분해하려고",
+    "생긴 sulfide를 염으로 바꾸려고",
+    "더 센 친핵체인 PhS⁻로 바꾸려고",
+    "PhSH가 산화되는 것을 막으려고"
+   ],
+   "answer": "더 센 친핵체인 PhS⁻로 바꾸려고",
+   "explanation": "S–H가 떨어진 thiolate는 중성 thiol보다 훨씬 센 친핵체다\n· 토실레이트를 먼저 가수분해하려고 → 염기가 이탈기를 없앤다고 봄\n· 이중결합의 배열을 지키려고 → 염기가 이중결합에 관여한다고 봄\n· PhSH가 산화되는 것을 막으려고 → 염기를 환원제로 봄\n· 생긴 sulfide를 염으로 바꾸려고 → sulfide에 산성 H가 있다고 봄\n(교재 234쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 9,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 헷갈리는 짝] 황 화합물과 CH₃I로 얻는 염을 바르게 짝지은 것은?",
+   "choices": [
+    "둘 다 thiouronium 이온이 된다",
+    "sulfide → thiol, sulfoxide → sulfide",
+    "sulfide → sulfonium, sulfoxide → sulfoxonium",
+    "sulfide → sulfoxide, sulfoxide → sulfone",
+    "sulfide → sulfoxonium, sulfoxide → sulfonium"
+   ],
+   "answer": "sulfide → sulfonium, sulfoxide → sulfoxonium",
+   "explanation": "메틸기가 황에 하나 더 붙을 뿐 산소의 수는 바뀌지 않는다\n· sulfide → sulfoxonium, sulfoxide → sulfonium → 두 이름을 서로 바꿔 외움\n· sulfide → sulfoxide, sulfoxide → sulfone → 알킬화를 산화와 혼동함\n· sulfide → thiol, sulfoxide → sulfide → 알킬기가 떨어진다고 봄\n· 둘 다 thiouronium 이온이 된다 → thiourea의 생성물과 혼동함\n핵심: 중성 dialkyl sulfide의 황은 CH₃I로 알킬화되어 sulfonium 염이 된다\n(교재 235쪽)"
+  },
+  {
+   "id": 10,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 헷갈리는 짝] Phosphonate와 phosphate의 차이는?",
+   "choices": [
+    "phosphonate에는 P=O가 없다",
+    "phosphate에는 P–C 결합이 둘 있다",
+    "phosphonate의 인은 양전하를 띤다",
+    "phosphate는 중성이 될 수 없다",
+    "phosphonate에는 P–C 결합이 있다"
+   ],
+   "answer": "phosphonate에는 P–C 결합이 있다",
+   "explanation": "Arbuzov 반응은 P–C 결합을 만들어 phosphonate를 주고, Mitsunobu 쪽은 C–O–P를 만들어 phosphate를 준다\n· phosphonate에는 P=O가 없다 → phosphite와 혼동함\n· phosphate에는 P–C 결합이 둘 있다 → 두 이름을 거꾸로 외움\n· phosphate는 중성이 될 수 없다 → 에스터를 생각하지 못함\n· phosphonate의 인은 양전하를 띤다 → phosphonium과 혼동함\n핵심: Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 O–알킬의 탄소를 공격해 P=O가 생긴다\n(교재 235-236쪽)"
+  },
+  {
+   "id": 11,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 헷갈리는 짝] 1-Bromobutane에서 sulfide가 섞이지 않은 butane-1-thiol을 얻는 길은?",
+   "choices": [
+    "DMSO, 가열",
+    "Na₂S, 물-에탄올",
+    "CH₃SNa, 물-에탄올",
+    "thiourea, 그다음 NaOH 수용액",
+    "(CH₃)₂S, 그다음 NaOH 수용액"
+   ],
+   "answer": "thiourea, 그다음 NaOH 수용액",
+   "explanation": "첫 생성물이 양이온이라 한 번에서 멈추고, 가수분해하면 thiol만 남는다\n· Na₂S, 물-에탄올 → 생긴 thiolate가 다시 공격한다\n· CH₃SNa, 물-에탄올 → 메틸기가 붙은 sulfide가 된다\n· DMSO, 가열 → DMSO를 thiol 공급원으로 봄\n· (CH₃)₂S, 그다음 NaOH 수용액 → sulfonium 염이 thiol로 간다고 봄\n핵심: Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다\n(교재 234쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 12,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 헷갈리는 짝] Ether 속 AgNO₂와의 반응에서 주로 나오는 것을 바르게 짝지은 것은?",
+   "choices": [
+    "일차는 아질산 에스터, 삼차는 나이트로 화합물",
+    "둘 다 아질산 에스터",
+    "일차는 나이트릴, 삼차는 아이소나이트릴",
+    "일차는 나이트로 화합물, 삼차는 아질산 에스터",
+    "둘 다 나이트로 화합물"
+   ],
+   "answer": "일차는 나이트로 화합물, 삼차는 아질산 에스터",
+   "explanation": "1-Bromobutane은 나이트로 70%, 2-bromo-2-methylpropane은 아질산 에스터 60%다\n· 일차는 아질산 에스터, 삼차는 나이트로 화합물 → 두 경우를 서로 바꿔 외움\n· 둘 다 나이트로 화합물 → 기질이 바뀌어도 같은 쪽이라고 봄\n· 둘 다 아질산 에스터 → nitrite라는 이름만 보고 산소 쪽으로 봄\n· 일차는 나이트릴, 삼차는 아이소나이트릴 → CN⁻의 두 자리와 혼동함\n핵심: AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 줄어든다\n(교재 236쪽)"
+  },
+  {
+   "id": 13,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 헷갈리는 짝] PPh₃와 CH₃Br의 반응이 triisopropyl phosphite와 CH₃I의 반응과 다른 점은?",
+   "choices": [
+    "치환이 두 번 일어난다",
+    "P=O를 가진 생성물이 나온다",
+    "인이 아니라 페닐기가 공격한다",
+    "인이 먼저 음이온이 되어야 한다",
+    "phosphonium 염에서 멈춘다"
+   ],
+   "answer": "phosphonium 염에서 멈춘다",
+   "explanation": "PPh₃에는 떼어 낼 O–알킬기가 없다. Phosphite에서는 떨어진 I⁻가 O–알킬을 공격해 P=O까지 간다\n· 인이 먼저 음이온이 되어야 한다 → 중성 인은 친핵체가 아니라고 봄\n· P=O를 가진 생성물이 나온다 → 두 반응의 생성물을 서로 바꿈\n· 치환이 두 번 일어난다 → Arbuzov 쪽의 특징을 거꾸로 붙임\n· 인이 아니라 페닐기가 공격한다 → 방향족 고리를 친핵체로 봄\n핵심: Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 O–알킬의 탄소를 공격해 P=O가 생긴다\n(교재 235쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 14,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 헷갈리는 짝] Benzyl chloride를 NaCN으로 바꾼 뒤 환원한 아민은, NaN₃로 바꾼 뒤 환원한 아민과 무엇이 다른가?",
+   "choices": [
+    "아민이 아니라 아마이드가 된다",
+    "차이가 없다",
+    "탄소가 하나 더 많다",
+    "탄소가 하나 더 적다",
+    "질소가 하나 더 많다"
+   ],
+   "answer": "탄소가 하나 더 많다",
+   "explanation": "나이트릴의 탄소는 사슬에 남아 2-phenylethylamine이 되고, 아자이드는 질소만 남겨 benzylamine이 된다\n· 질소가 하나 더 많다 → 아자이드의 질소 셋이 남는다고 봄\n· 탄소가 하나 더 적다 → 두 길을 거꾸로 봄\n· 아민이 아니라 아마이드가 된다 → 환원과 가수분해를 혼동함\n· 차이가 없다 → 둘 다 질소만 붙인다고 봄\n핵심: 할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다\n(교재에 없음)"
+  },
+  {
+   "id": 15,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 헷갈리는 짝] 일차 알코올에 인산 에스터를 붙이는 조건은?",
+   "choices": [
+    "PPh₃, DEAD, dibenzyl phosphate",
+    "PPh₃, DEAD, phthalimide",
+    "PPh₃, CH₃Br",
+    "NaCN, 포스포늄 염 촉매",
+    "triisopropyl phosphite, CH₃I"
+   ],
+   "answer": "PPh₃, DEAD, dibenzyl phosphate",
+   "explanation": "Mitsunobu 조건에 산으로 인산 다이에스터를 넣으면 C–O–P가 생긴다\n· triisopropyl phosphite, CH₃I → P–C 결합을 만드는 Arbuzov 반응과 혼동함\n· PPh₃, CH₃Br → phosphonium 염을 만드는 조건과 혼동함\n· PPh₃, DEAD, phthalimide → 같은 조건이지만 질소가 붙는다\n· NaCN, 포스포늄 염 촉매 → 촉매의 인이 생성물에 남는다고 봄\n핵심: Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다\n(교재 235-236쪽)"
+  },
+  {
+   "id": 16,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 헷갈리는 짝] 일차 할로젠화 알킬을 공격할 때 주로 붙는 원자를 바르게 짝지은 것은?",
+   "choices": [
+    "CN⁻는 N, NO₂⁻는 N, thiourea는 N",
+    "CN⁻는 N, NO₂⁻는 O, thiourea는 S",
+    "CN⁻는 C, NO₂⁻는 O, thiourea는 N",
+    "CN⁻는 C, NO₂⁻는 N, thiourea는 S"
+   ],
+   "answer": "CN⁻는 C, NO₂⁻는 N, thiourea는 S",
+   "explanation": "세 친핵체 모두 공격할 수 있는 원자가 둘 이상이다. 삼차 기질에서는 NO₂⁻가 O로 붙는다\n· CN⁻는 N, NO₂⁻는 O, thiourea는 S → 앞의 두 이온을 부산물 쪽으로 외움\n· CN⁻는 C, NO₂⁻는 O, thiourea는 N → 삼차 기질의 결과와 섞어 외움\n· CN⁻는 N, NO₂⁻는 N, thiourea는 N → 질소가 있으면 늘 질소로 붙는다고 봄\n(교재 233-236쪽)"
+  },
+  {
+   "id": 17,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳은 설명은?",
+   "choices": [
+    "할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다",
+    "Chloroacetic acid는 진한 산을 넣은 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다",
+    "상이동 촉매는 물에 잘 녹지 않는 할로젠화 알킬을 수층으로 옮겨 준다",
+    "Sulfoxide는 산소가 전자를 밀어 주어 황의 친핵성이 sulfide보다 크다",
+    "Thiourea를 거치면 첫 알킬화 생성물이 음이온이라 dialkyl sulfide가 많이 생긴다"
+   ],
+   "answer": "할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다",
+   "explanation": "CN⁻는 주로 탄소로 공격한다. 붙은 탄소는 나이트릴이 되고 카복실산 유도체로 바꿀 수 있다\n· 상이동 촉매는 물에 잘 녹지 않는 할로젠화 알킬을 수층으로 옮겨 준다 → 옮겨지는 것은 음이온이다. 큰 양이온이 CN⁻와 짝을 이루어 기질이 있는 유기층으로 데려간다\n· Chloroacetic acid는 진한 산을 넣은 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다 → KCN을 바로 넣으면 격렬하게 반응하고, 그 열로 CO₂가 빠진다\n· Thiourea를 거치면 첫 알킬화 생성물이 음이온이라 dialkyl sulfide가 많이 생긴다 → Thiouronium 이온은 양전하를 띠어 더는 친핵체로 일하지 못한다. 그 뒤 염기성 수용액으로 가수분해해 thiol을 얻는다\n· Sulfoxide는 산소가 전자를 밀어 주어 황의 친핵성이 sulfide보다 크다 → 그래도 CH₃I와 반응하지만 25 ℃에서 72시간이 걸린다. Sulfide는 12-16시간이다\n(교재 233쪽)"
+  },
+  {
+   "id": 18,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳은 설명은?",
+   "choices": [
+    "상이동 촉매는 유기용매에 잘 녹지 않는 cyanide 염의 CN⁻를 유기층으로 옮겨 준다",
+    "할로젠화 알킬을 CN⁻로 치환하면 탄소 수는 그대로이고 질소만 붙는다",
+    "Na₂S로 thiol을 만들면 생긴 thiolate는 친핵성이 없어 반응이 한 번에서 멈춘다",
+    "방향족 고리의 할로젠은 일차 할로젠화 알킬과 같은 조건에서 CN으로 바뀐다",
+    "중성 dialkyl sulfide의 황은 ether의 산소처럼 CH₃I와 반응하지 않는다"
+   ],
+   "answer": "상이동 촉매는 유기용매에 잘 녹지 않는 cyanide 염의 CN⁻를 유기층으로 옮겨 준다",
+   "explanation": "옮겨지는 것은 음이온이다. 큰 양이온이 CN⁻와 짝을 이루어 기질이 있는 유기층으로 데려간다\n· 할로젠화 알킬을 CN⁻로 치환하면 탄소 수는 그대로이고 질소만 붙는다 → CN⁻는 주로 탄소로 공격한다. 붙은 탄소는 나이트릴이 되고 카복실산 유도체로 바꿀 수 있다\n· 방향족 고리의 할로젠은 일차 할로젠화 알킬과 같은 조건에서 CN으로 바뀐다 → sp² 탄소는 뒤쪽에서 공격할 수 없어 보통의 SN2가 일어나지 않는다\n· Na₂S로 thiol을 만들면 생긴 thiolate는 친핵성이 없어 반응이 한 번에서 멈춘다 → 황 음이온은 알킬기가 하나 붙은 뒤에도 센 친핵체다. 아민이 거듭 알킬화되는 것과 같은 문제다\n· 중성 dialkyl sulfide의 황은 ether의 산소처럼 CH₃I와 반응하지 않는다 → 황의 고립전자쌍은 산소의 것보다 느슨해 탄소를 잘 공격한다\n(교재 233쪽)"
+  },
+  {
+   "id": 19,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳은 설명은?",
+   "choices": [
+    "Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 인을 공격해 P–C 결합이 다시 끊긴다",
+    "Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다",
+    "방향족 고리의 할로젠은 일차 할로젠화 알킬과 같은 조건에서 CN으로 바뀐다",
+    "PPh₃와 trialkyl phosphite는 염기로 음이온을 만들어야 할로젠화 알킬을 공격한다",
+    "상이동 촉매는 물에 잘 녹지 않는 할로젠화 알킬을 수층으로 옮겨 준다"
+   ],
+   "answer": "Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다",
+   "explanation": "KCN을 바로 넣으면 격렬하게 반응하고, 그 열로 CO₂가 빠진다\n· 상이동 촉매는 물에 잘 녹지 않는 할로젠화 알킬을 수층으로 옮겨 준다 → 옮겨지는 것은 음이온이다. 큰 양이온이 CN⁻와 짝을 이루어 기질이 있는 유기층으로 데려간다\n· 방향족 고리의 할로젠은 일차 할로젠화 알킬과 같은 조건에서 CN으로 바뀐다 → sp² 탄소는 뒤쪽에서 공격할 수 없어 보통의 SN2가 일어나지 않는다\n· PPh₃와 trialkyl phosphite는 염기로 음이온을 만들어야 할로젠화 알킬을 공격한다 → 인의 고립전자쌍이 그대로 탄소를 공격한다. 뗄 H도 없다\n· Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 인을 공격해 P–C 결합이 다시 끊긴다 → 치환이 두 번 일어난다. 첫 번째에 P–C가 생기고 두 번째에 O–C가 끊긴다\n(교재 233쪽)"
+  },
+  {
+   "id": 20,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳은 설명은?",
+   "choices": [
+    "방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다",
+    "할로젠화 알킬을 CN⁻로 치환하면 탄소 수는 그대로이고 질소만 붙는다",
+    "PPh₃와 trialkyl phosphite는 염기로 음이온을 만들어야 할로젠화 알킬을 공격한다",
+    "Chloroacetic acid는 진한 산을 넣은 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다",
+    "AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 늘어난다"
+   ],
+   "answer": "방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다",
+   "explanation": "sp² 탄소는 뒤쪽에서 공격할 수 없어 보통의 SN2가 일어나지 않는다\n· 할로젠화 알킬을 CN⁻로 치환하면 탄소 수는 그대로이고 질소만 붙는다 → CN⁻는 주로 탄소로 공격한다. 붙은 탄소는 나이트릴이 되고 카복실산 유도체로 바꿀 수 있다\n· Chloroacetic acid는 진한 산을 넣은 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다 → KCN을 바로 넣으면 격렬하게 반응하고, 그 열로 CO₂가 빠진다\n· PPh₃와 trialkyl phosphite는 염기로 음이온을 만들어야 할로젠화 알킬을 공격한다 → 인의 고립전자쌍이 그대로 탄소를 공격한다. 뗄 H도 없다\n· AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 늘어난다 → 교재의 예에서 나이트로는 일차 70%, 이차 20%이고 삼차에서는 아질산 에스터만 60%로 적혀 있다\n(교재 234쪽)"
+  }
+ ]
+}

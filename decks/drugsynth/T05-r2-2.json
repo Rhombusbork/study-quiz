@@ -1,0 +1,268 @@
+{
+ "deckId": "drugsynth-T05-r2-2",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T05 기타 친핵체: 시아노·황·인·nitrite · 2회전 구별 2",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳은 설명은?",
+   "choices": [
+    "Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 산소가 인산의 인을 공격한다",
+    "Sulfoxide는 산소가 전자를 밀어 주어 황의 친핵성이 sulfide보다 크다",
+    "Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 인을 공격해 P–C 결합이 다시 끊긴다",
+    "할로젠화 알킬을 CN⁻로 치환하면 탄소 수는 그대로이고 질소만 붙는다",
+    "Na₂S로 thiol을 만들면 생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다"
+   ],
+   "answer": "Na₂S로 thiol을 만들면 생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다",
+   "explanation": "황 음이온은 알킬기가 하나 붙은 뒤에도 센 친핵체다. 아민이 거듭 알킬화되는 것과 같은 문제다\n· 할로젠화 알킬을 CN⁻로 치환하면 탄소 수는 그대로이고 질소만 붙는다 → CN⁻는 주로 탄소로 공격한다. 붙은 탄소는 나이트릴이 되고 카복실산 유도체로 바꿀 수 있다\n· Sulfoxide는 산소가 전자를 밀어 주어 황의 친핵성이 sulfide보다 크다 → 그래도 CH₃I와 반응하지만 25 ℃에서 72시간이 걸린다. Sulfide는 12-16시간이다\n· Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 인을 공격해 P–C 결합이 다시 끊긴다 → 치환이 두 번 일어난다. 첫 번째에 P–C가 생기고 두 번째에 O–C가 끊긴다\n· Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 산소가 인산의 인을 공격한다 → 알코올의 산소는 PPh₃ 쪽 인에 붙어 Ph₃P=O로 떠난다. 인산의 산소가 그 탄소에 새로 붙는다\n(교재 234쪽)"
+  },
+  {
+   "id": 2,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳은 설명은?",
+   "choices": [
+    "중성 dialkyl sulfide의 황은 ether의 산소처럼 CH₃I와 반응하지 않는다",
+    "상이동 촉매는 물에 잘 녹지 않는 할로젠화 알킬을 수층으로 옮겨 준다",
+    "Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 산소가 인산의 인을 공격한다",
+    "Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다",
+    "Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 인을 공격해 P–C 결합이 다시 끊긴다"
+   ],
+   "answer": "Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다",
+   "explanation": "Thiouronium 이온은 양전하를 띠어 더는 친핵체로 일하지 못한다. 그 뒤 염기성 수용액으로 가수분해해 thiol을 얻는다\n· 상이동 촉매는 물에 잘 녹지 않는 할로젠화 알킬을 수층으로 옮겨 준다 → 옮겨지는 것은 음이온이다. 큰 양이온이 CN⁻와 짝을 이루어 기질이 있는 유기층으로 데려간다\n· 중성 dialkyl sulfide의 황은 ether의 산소처럼 CH₃I와 반응하지 않는다 → 황의 고립전자쌍은 산소의 것보다 느슨해 탄소를 잘 공격한다\n· Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 인을 공격해 P–C 결합이 다시 끊긴다 → 치환이 두 번 일어난다. 첫 번째에 P–C가 생기고 두 번째에 O–C가 끊긴다\n· Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 산소가 인산의 인을 공격한다 → 알코올의 산소는 PPh₃ 쪽 인에 붙어 Ph₃P=O로 떠난다. 인산의 산소가 그 탄소에 새로 붙는다\n(교재 234쪽)"
+  },
+  {
+   "id": 3,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳은 설명은?",
+   "choices": [
+    "Na₂S로 thiol을 만들면 생긴 thiolate는 친핵성이 없어 반응이 한 번에서 멈춘다",
+    "Thiourea를 거치면 첫 알킬화 생성물이 음이온이라 dialkyl sulfide가 많이 생긴다",
+    "Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 인을 공격해 P–C 결합이 다시 끊긴다",
+    "AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 늘어난다",
+    "중성 dialkyl sulfide의 황은 CH₃I로 알킬화되어 sulfonium 염이 된다"
+   ],
+   "answer": "중성 dialkyl sulfide의 황은 CH₃I로 알킬화되어 sulfonium 염이 된다",
+   "explanation": "황의 고립전자쌍은 산소의 것보다 느슨해 탄소를 잘 공격한다\n· Na₂S로 thiol을 만들면 생긴 thiolate는 친핵성이 없어 반응이 한 번에서 멈춘다 → 황 음이온은 알킬기가 하나 붙은 뒤에도 센 친핵체다. 아민이 거듭 알킬화되는 것과 같은 문제다\n· Thiourea를 거치면 첫 알킬화 생성물이 음이온이라 dialkyl sulfide가 많이 생긴다 → Thiouronium 이온은 양전하를 띠어 더는 친핵체로 일하지 못한다. 그 뒤 염기성 수용액으로 가수분해해 thiol을 얻는다\n· Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 인을 공격해 P–C 결합이 다시 끊긴다 → 치환이 두 번 일어난다. 첫 번째에 P–C가 생기고 두 번째에 O–C가 끊긴다\n· AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 늘어난다 → 교재의 예에서 나이트로는 일차 70%, 이차 20%이고 삼차에서는 아질산 에스터만 60%로 적혀 있다\n(교재 235쪽)"
+  },
+  {
+   "id": 4,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳은 설명은?",
+   "choices": [
+    "중성 dialkyl sulfide의 황은 ether의 산소처럼 CH₃I와 반응하지 않는다",
+    "Sulfoxide는 산소가 전자를 끌어 황의 친핵성이 sulfide보다 작다",
+    "PPh₃와 trialkyl phosphite는 염기로 음이온을 만들어야 할로젠화 알킬을 공격한다",
+    "Chloroacetic acid는 진한 산을 넣은 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다",
+    "Thiourea를 거치면 첫 알킬화 생성물이 음이온이라 dialkyl sulfide가 많이 생긴다"
+   ],
+   "answer": "Sulfoxide는 산소가 전자를 끌어 황의 친핵성이 sulfide보다 작다",
+   "explanation": "그래도 CH₃I와 반응하지만 25 ℃에서 72시간이 걸린다. Sulfide는 12-16시간이다\n· Chloroacetic acid는 진한 산을 넣은 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다 → KCN을 바로 넣으면 격렬하게 반응하고, 그 열로 CO₂가 빠진다\n· Thiourea를 거치면 첫 알킬화 생성물이 음이온이라 dialkyl sulfide가 많이 생긴다 → Thiouronium 이온은 양전하를 띠어 더는 친핵체로 일하지 못한다. 그 뒤 염기성 수용액으로 가수분해해 thiol을 얻는다\n· 중성 dialkyl sulfide의 황은 ether의 산소처럼 CH₃I와 반응하지 않는다 → 황의 고립전자쌍은 산소의 것보다 느슨해 탄소를 잘 공격한다\n· PPh₃와 trialkyl phosphite는 염기로 음이온을 만들어야 할로젠화 알킬을 공격한다 → 인의 고립전자쌍이 그대로 탄소를 공격한다. 뗄 H도 없다\n(교재 235쪽)"
+  },
+  {
+   "id": 5,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳은 설명은?",
+   "choices": [
+    "중성 dialkyl sulfide의 황은 ether의 산소처럼 CH₃I와 반응하지 않는다",
+    "방향족 고리의 할로젠은 일차 할로젠화 알킬과 같은 조건에서 CN으로 바뀐다",
+    "Thiourea를 거치면 첫 알킬화 생성물이 음이온이라 dialkyl sulfide가 많이 생긴다",
+    "PPh₃와 trialkyl phosphite는 전하가 없어도 할로젠화 알킬을 공격하는 좋은 친핵체다",
+    "Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 인을 공격해 P–C 결합이 다시 끊긴다"
+   ],
+   "answer": "PPh₃와 trialkyl phosphite는 전하가 없어도 할로젠화 알킬을 공격하는 좋은 친핵체다",
+   "explanation": "인의 고립전자쌍이 그대로 탄소를 공격한다. 뗄 H도 없다\n· 방향족 고리의 할로젠은 일차 할로젠화 알킬과 같은 조건에서 CN으로 바뀐다 → sp² 탄소는 뒤쪽에서 공격할 수 없어 보통의 SN2가 일어나지 않는다\n· Thiourea를 거치면 첫 알킬화 생성물이 음이온이라 dialkyl sulfide가 많이 생긴다 → Thiouronium 이온은 양전하를 띠어 더는 친핵체로 일하지 못한다. 그 뒤 염기성 수용액으로 가수분해해 thiol을 얻는다\n· 중성 dialkyl sulfide의 황은 ether의 산소처럼 CH₃I와 반응하지 않는다 → 황의 고립전자쌍은 산소의 것보다 느슨해 탄소를 잘 공격한다\n· Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 인을 공격해 P–C 결합이 다시 끊긴다 → 치환이 두 번 일어난다. 첫 번째에 P–C가 생기고 두 번째에 O–C가 끊긴다\n(교재 235쪽)"
+  },
+  {
+   "id": 6,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳은 설명은?",
+   "choices": [
+    "Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 O–알킬의 탄소를 공격해 P=O가 생긴다",
+    "Sulfoxide는 산소가 전자를 밀어 주어 황의 친핵성이 sulfide보다 크다",
+    "Thiourea를 거치면 첫 알킬화 생성물이 음이온이라 dialkyl sulfide가 많이 생긴다",
+    "방향족 고리의 할로젠은 일차 할로젠화 알킬과 같은 조건에서 CN으로 바뀐다",
+    "Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 산소가 인산의 인을 공격한다"
+   ],
+   "answer": "Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 O–알킬의 탄소를 공격해 P=O가 생긴다",
+   "explanation": "치환이 두 번 일어난다. 첫 번째에 P–C가 생기고 두 번째에 O–C가 끊긴다\n· 방향족 고리의 할로젠은 일차 할로젠화 알킬과 같은 조건에서 CN으로 바뀐다 → sp² 탄소는 뒤쪽에서 공격할 수 없어 보통의 SN2가 일어나지 않는다\n· Thiourea를 거치면 첫 알킬화 생성물이 음이온이라 dialkyl sulfide가 많이 생긴다 → Thiouronium 이온은 양전하를 띠어 더는 친핵체로 일하지 못한다. 그 뒤 염기성 수용액으로 가수분해해 thiol을 얻는다\n· Sulfoxide는 산소가 전자를 밀어 주어 황의 친핵성이 sulfide보다 크다 → 그래도 CH₃I와 반응하지만 25 ℃에서 72시간이 걸린다. Sulfide는 12-16시간이다\n· Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 산소가 인산의 인을 공격한다 → 알코올의 산소는 PPh₃ 쪽 인에 붙어 Ph₃P=O로 떠난다. 인산의 산소가 그 탄소에 새로 붙는다\n(교재 235쪽)"
+  },
+  {
+   "id": 7,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳은 설명은?",
+   "choices": [
+    "AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 늘어난다",
+    "할로젠화 알킬을 CN⁻로 치환하면 탄소 수는 그대로이고 질소만 붙는다",
+    "Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다",
+    "상이동 촉매는 물에 잘 녹지 않는 할로젠화 알킬을 수층으로 옮겨 준다",
+    "Thiourea를 거치면 첫 알킬화 생성물이 음이온이라 dialkyl sulfide가 많이 생긴다"
+   ],
+   "answer": "Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다",
+   "explanation": "알코올의 산소는 PPh₃ 쪽 인에 붙어 Ph₃P=O로 떠난다. 인산의 산소가 그 탄소에 새로 붙는다\n· 할로젠화 알킬을 CN⁻로 치환하면 탄소 수는 그대로이고 질소만 붙는다 → CN⁻는 주로 탄소로 공격한다. 붙은 탄소는 나이트릴이 되고 카복실산 유도체로 바꿀 수 있다\n· 상이동 촉매는 물에 잘 녹지 않는 할로젠화 알킬을 수층으로 옮겨 준다 → 옮겨지는 것은 음이온이다. 큰 양이온이 CN⁻와 짝을 이루어 기질이 있는 유기층으로 데려간다\n· Thiourea를 거치면 첫 알킬화 생성물이 음이온이라 dialkyl sulfide가 많이 생긴다 → Thiouronium 이온은 양전하를 띠어 더는 친핵체로 일하지 못한다. 그 뒤 염기성 수용액으로 가수분해해 thiol을 얻는다\n· AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 늘어난다 → 교재의 예에서 나이트로는 일차 70%, 이차 20%이고 삼차에서는 아질산 에스터만 60%로 적혀 있다\n(교재 235-236쪽)"
+  },
+  {
+   "id": 8,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳은 설명은?",
+   "choices": [
+    "상이동 촉매는 물에 잘 녹지 않는 할로젠화 알킬을 수층으로 옮겨 준다",
+    "AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 줄어든다",
+    "Chloroacetic acid는 진한 산을 넣은 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다",
+    "Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 산소가 인산의 인을 공격한다",
+    "할로젠화 알킬을 CN⁻로 치환하면 탄소 수는 그대로이고 질소만 붙는다"
+   ],
+   "answer": "AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 줄어든다",
+   "explanation": "교재의 예에서 나이트로는 일차 70%, 이차 20%이고 삼차에서는 아질산 에스터만 60%로 적혀 있다\n· 할로젠화 알킬을 CN⁻로 치환하면 탄소 수는 그대로이고 질소만 붙는다 → CN⁻는 주로 탄소로 공격한다. 붙은 탄소는 나이트릴이 되고 카복실산 유도체로 바꿀 수 있다\n· 상이동 촉매는 물에 잘 녹지 않는 할로젠화 알킬을 수층으로 옮겨 준다 → 옮겨지는 것은 음이온이다. 큰 양이온이 CN⁻와 짝을 이루어 기질이 있는 유기층으로 데려간다\n· Chloroacetic acid는 진한 산을 넣은 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다 → KCN을 바로 넣으면 격렬하게 반응하고, 그 열로 CO₂가 빠진다\n· Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 산소가 인산의 인을 공격한다 → 알코올의 산소는 PPh₃ 쪽 인에 붙어 Ph₃P=O로 떠난다. 인산의 산소가 그 탄소에 새로 붙는다\n(교재 236쪽)"
+  },
+  {
+   "id": 9,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "Na₂S로 thiol을 만들면 생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다",
+    "Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다",
+    "Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 O–알킬의 탄소를 공격해 P=O가 생긴다",
+    "PPh₃와 trialkyl phosphite는 전하가 없어도 할로젠화 알킬을 공격하는 좋은 친핵체다",
+    "할로젠화 알킬을 CN⁻로 치환하면 탄소 수는 그대로이고 질소만 붙는다"
+   ],
+   "answer": "할로젠화 알킬을 CN⁻로 치환하면 탄소 수는 그대로이고 질소만 붙는다",
+   "explanation": "CN⁻는 주로 탄소로 공격한다. 붙은 탄소는 나이트릴이 되고 카복실산 유도체로 바꿀 수 있다\n· Na₂S로 thiol을 만들면 생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다 → 옳은 설명\n· PPh₃와 trialkyl phosphite는 전하가 없어도 할로젠화 알킬을 공격하는 좋은 친핵체다 → 옳은 설명\n· Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 O–알킬의 탄소를 공격해 P=O가 생긴다 → 옳은 설명\n· Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다 → 옳은 설명\n핵심: 할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다\n(교재 233쪽)"
+  },
+  {
+   "id": 10,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 줄어든다",
+    "Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다",
+    "상이동 촉매는 물에 잘 녹지 않는 할로젠화 알킬을 수층으로 옮겨 준다",
+    "할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다",
+    "방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다"
+   ],
+   "answer": "상이동 촉매는 물에 잘 녹지 않는 할로젠화 알킬을 수층으로 옮겨 준다",
+   "explanation": "옮겨지는 것은 음이온이다. 큰 양이온이 CN⁻와 짝을 이루어 기질이 있는 유기층으로 데려간다\n· 할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다 → 옳은 설명\n· 방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다 → 옳은 설명\n· Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다 → 옳은 설명\n· AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 줄어든다 → 옳은 설명\n핵심: 상이동 촉매는 유기용매에 잘 녹지 않는 cyanide 염의 CN⁻를 유기층으로 옮겨 준다\n(교재 233쪽)"
+  },
+  {
+   "id": 11,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "Na₂S로 thiol을 만들면 생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다",
+    "중성 dialkyl sulfide의 황은 CH₃I로 알킬화되어 sulfonium 염이 된다",
+    "Chloroacetic acid는 진한 산을 넣은 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다",
+    "상이동 촉매는 유기용매에 잘 녹지 않는 cyanide 염의 CN⁻를 유기층으로 옮겨 준다",
+    "Sulfoxide는 산소가 전자를 끌어 황의 친핵성이 sulfide보다 작다"
+   ],
+   "answer": "Chloroacetic acid는 진한 산을 넣은 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다",
+   "explanation": "KCN을 바로 넣으면 격렬하게 반응하고, 그 열로 CO₂가 빠진다\n· 상이동 촉매는 유기용매에 잘 녹지 않는 cyanide 염의 CN⁻를 유기층으로 옮겨 준다 → 옳은 설명\n· Na₂S로 thiol을 만들면 생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다 → 옳은 설명\n· 중성 dialkyl sulfide의 황은 CH₃I로 알킬화되어 sulfonium 염이 된다 → 옳은 설명\n· Sulfoxide는 산소가 전자를 끌어 황의 친핵성이 sulfide보다 작다 → 옳은 설명\n핵심: Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다\n(교재 233쪽)"
+  },
+  {
+   "id": 12,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다",
+    "방향족 고리의 할로젠은 일차 할로젠화 알킬과 같은 조건에서 CN으로 바뀐다",
+    "Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다",
+    "AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 줄어든다",
+    "상이동 촉매는 유기용매에 잘 녹지 않는 cyanide 염의 CN⁻를 유기층으로 옮겨 준다"
+   ],
+   "answer": "방향족 고리의 할로젠은 일차 할로젠화 알킬과 같은 조건에서 CN으로 바뀐다",
+   "explanation": "sp² 탄소는 뒤쪽에서 공격할 수 없어 보통의 SN2가 일어나지 않는다\n· 상이동 촉매는 유기용매에 잘 녹지 않는 cyanide 염의 CN⁻를 유기층으로 옮겨 준다 → 옳은 설명\n· Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다 → 옳은 설명\n· Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다 → 옳은 설명\n· AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 줄어든다 → 옳은 설명\n핵심: 방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다\n(교재 234쪽)"
+  },
+  {
+   "id": 13,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 O–알킬의 탄소를 공격해 P=O가 생긴다",
+    "방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다",
+    "Na₂S로 thiol을 만들면 생긴 thiolate는 친핵성이 없어 반응이 한 번에서 멈춘다",
+    "할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다",
+    "Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다"
+   ],
+   "answer": "Na₂S로 thiol을 만들면 생긴 thiolate는 친핵성이 없어 반응이 한 번에서 멈춘다",
+   "explanation": "황 음이온은 알킬기가 하나 붙은 뒤에도 센 친핵체다. 아민이 거듭 알킬화되는 것과 같은 문제다\n· 할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다 → 옳은 설명\n· Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다 → 옳은 설명\n· 방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다 → 옳은 설명\n· Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 O–알킬의 탄소를 공격해 P=O가 생긴다 → 옳은 설명\n핵심: Na₂S로 thiol을 만들면 생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다\n(교재 234쪽)"
+  },
+  {
+   "id": 14,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "Na₂S로 thiol을 만들면 생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다",
+    "AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 줄어든다",
+    "중성 dialkyl sulfide의 황은 CH₃I로 알킬화되어 sulfonium 염이 된다",
+    "할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다",
+    "Thiourea를 거치면 첫 알킬화 생성물이 음이온이라 dialkyl sulfide가 많이 생긴다"
+   ],
+   "answer": "Thiourea를 거치면 첫 알킬화 생성물이 음이온이라 dialkyl sulfide가 많이 생긴다",
+   "explanation": "Thiouronium 이온은 양전하를 띠어 더는 친핵체로 일하지 못한다. 그 뒤 염기성 수용액으로 가수분해해 thiol을 얻는다\n· 할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다 → 옳은 설명\n· Na₂S로 thiol을 만들면 생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다 → 옳은 설명\n· 중성 dialkyl sulfide의 황은 CH₃I로 알킬화되어 sulfonium 염이 된다 → 옳은 설명\n· AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 줄어든다 → 옳은 설명\n핵심: Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다\n(교재 234쪽)"
+  },
+  {
+   "id": 15,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다",
+    "Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다",
+    "중성 dialkyl sulfide의 황은 ether의 산소처럼 CH₃I와 반응하지 않는다",
+    "Sulfoxide는 산소가 전자를 끌어 황의 친핵성이 sulfide보다 작다",
+    "PPh₃와 trialkyl phosphite는 전하가 없어도 할로젠화 알킬을 공격하는 좋은 친핵체다"
+   ],
+   "answer": "중성 dialkyl sulfide의 황은 ether의 산소처럼 CH₃I와 반응하지 않는다",
+   "explanation": "황의 고립전자쌍은 산소의 것보다 느슨해 탄소를 잘 공격한다\n· Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다 → 옳은 설명\n· Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다 → 옳은 설명\n· Sulfoxide는 산소가 전자를 끌어 황의 친핵성이 sulfide보다 작다 → 옳은 설명\n· PPh₃와 trialkyl phosphite는 전하가 없어도 할로젠화 알킬을 공격하는 좋은 친핵체다 → 옳은 설명\n핵심: 중성 dialkyl sulfide의 황은 CH₃I로 알킬화되어 sulfonium 염이 된다\n(교재 235쪽)"
+  },
+  {
+   "id": 16,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "Na₂S로 thiol을 만들면 생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다",
+    "방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다",
+    "Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다",
+    "Sulfoxide는 산소가 전자를 밀어 주어 황의 친핵성이 sulfide보다 크다",
+    "중성 dialkyl sulfide의 황은 CH₃I로 알킬화되어 sulfonium 염이 된다"
+   ],
+   "answer": "Sulfoxide는 산소가 전자를 밀어 주어 황의 친핵성이 sulfide보다 크다",
+   "explanation": "그래도 CH₃I와 반응하지만 25 ℃에서 72시간이 걸린다. Sulfide는 12-16시간이다\n· 방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다 → 옳은 설명\n· Na₂S로 thiol을 만들면 생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다 → 옳은 설명\n· 중성 dialkyl sulfide의 황은 CH₃I로 알킬화되어 sulfonium 염이 된다 → 옳은 설명\n· Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다 → 옳은 설명\n핵심: Sulfoxide는 산소가 전자를 끌어 황의 친핵성이 sulfide보다 작다\n(교재 235쪽)"
+  },
+  {
+   "id": 17,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다",
+    "PPh₃와 trialkyl phosphite는 염기로 음이온을 만들어야 할로젠화 알킬을 공격한다",
+    "Sulfoxide는 산소가 전자를 끌어 황의 친핵성이 sulfide보다 작다",
+    "상이동 촉매는 유기용매에 잘 녹지 않는 cyanide 염의 CN⁻를 유기층으로 옮겨 준다",
+    "Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다"
+   ],
+   "answer": "PPh₃와 trialkyl phosphite는 염기로 음이온을 만들어야 할로젠화 알킬을 공격한다",
+   "explanation": "인의 고립전자쌍이 그대로 탄소를 공격한다. 뗄 H도 없다\n· 상이동 촉매는 유기용매에 잘 녹지 않는 cyanide 염의 CN⁻를 유기층으로 옮겨 준다 → 옳은 설명\n· Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다 → 옳은 설명\n· 방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다 → 옳은 설명\n· Sulfoxide는 산소가 전자를 끌어 황의 친핵성이 sulfide보다 작다 → 옳은 설명\n핵심: PPh₃와 trialkyl phosphite는 전하가 없어도 할로젠화 알킬을 공격하는 좋은 친핵체다\n(교재 235쪽)"
+  },
+  {
+   "id": 18,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "Sulfoxide는 산소가 전자를 끌어 황의 친핵성이 sulfide보다 작다",
+    "Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다",
+    "Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 인을 공격해 P–C 결합이 다시 끊긴다",
+    "방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다",
+    "할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다"
+   ],
+   "answer": "Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 인을 공격해 P–C 결합이 다시 끊긴다",
+   "explanation": "치환이 두 번 일어난다. 첫 번째에 P–C가 생기고 두 번째에 O–C가 끊긴다\n· 할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다 → 옳은 설명\n· 방향족 고리의 할로젠은 무수 CuCN과 200 ℃ 같은 특수 조건에서 CN으로 바뀐다 → 옳은 설명\n· Sulfoxide는 산소가 전자를 끌어 황의 친핵성이 sulfide보다 작다 → 옳은 설명\n· Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다 → 옳은 설명\n핵심: Arbuzov 반응에서는 떨어져 나온 할로젠 음이온이 O–알킬의 탄소를 공격해 P=O가 생긴다\n(교재 235쪽)"
+  },
+  {
+   "id": 19,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "Na₂S로 thiol을 만들면 생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다",
+    "Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다",
+    "Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다",
+    "상이동 촉매는 유기용매에 잘 녹지 않는 cyanide 염의 CN⁻를 유기층으로 옮겨 준다",
+    "Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 산소가 인산의 인을 공격한다"
+   ],
+   "answer": "Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 산소가 인산의 인을 공격한다",
+   "explanation": "알코올의 산소는 PPh₃ 쪽 인에 붙어 Ph₃P=O로 떠난다. 인산의 산소가 그 탄소에 새로 붙는다\n· 상이동 촉매는 유기용매에 잘 녹지 않는 cyanide 염의 CN⁻를 유기층으로 옮겨 준다 → 옳은 설명\n· Chloroacetic acid는 NaHCO₃로 중화한 뒤 KCN과 반응시켜야 탈카복시화를 막을 수 있다 → 옳은 설명\n· Na₂S로 thiol을 만들면 생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다 → 옳은 설명\n· Thiourea를 거치면 첫 알킬화 생성물이 양이온이라 dialkyl sulfide가 생기지 않는다 → 옳은 설명\n핵심: Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다\n(교재 235-236쪽)"
+  },
+  {
+   "id": 20,
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "PPh₃와 trialkyl phosphite는 전하가 없어도 할로젠화 알킬을 공격하는 좋은 친핵체다",
+    "Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다",
+    "AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 늘어난다",
+    "중성 dialkyl sulfide의 황은 CH₃I로 알킬화되어 sulfonium 염이 된다",
+    "할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다"
+   ],
+   "answer": "AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 늘어난다",
+   "explanation": "교재의 예에서 나이트로는 일차 70%, 이차 20%이고 삼차에서는 아질산 에스터만 60%로 적혀 있다\n· 할로젠화 알킬을 CN⁻로 치환하면 탄소 사슬이 하나 길어진다 → 옳은 설명\n· 중성 dialkyl sulfide의 황은 CH₃I로 알킬화되어 sulfonium 염이 된다 → 옳은 설명\n· PPh₃와 trialkyl phosphite는 전하가 없어도 할로젠화 알킬을 공격하는 좋은 친핵체다 → 옳은 설명\n· Mitsunobu 조건에서 인산 다이에스터를 쓰면 알코올의 탄소가 인산 음이온의 공격을 받는다 → 옳은 설명\n핵심: AgNO₂와의 반응에서 기질이 일차에서 삼차로 갈수록 나이트로 화합물의 비율이 줄어든다\n(교재 236쪽)"
+  }
+ ]
+}
