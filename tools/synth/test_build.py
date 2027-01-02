@@ -4,6 +4,7 @@
 ~/study/.tools/venv/bin/python tools/synth/test_build.py [남길 폴더]   (폴더를 주면 결과를 그 안에 남긴다)
 """
 import copy, json, shutil, sys, tempfile
+import numpy as np
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -103,6 +104,14 @@ def main():
     (root / "decks/index.json").write_text('{"decks": [], "pinned": []}')
     bez = lambda *q: B.mech._bez(*(B.mech.np.array(x, float) for x in q))     # 제 몸을 가로지르는 화살표를 알아보는가
     assert B.mech._knot(bez((0, 0), (100, 60), (-60, 60), (40, 0))) and not B.mech._knot(bez((0, 0), (0, 60), (40, 60), (40, 0)))
+    thin = np.zeros((100, 400), bool)                  # 70점 곡선이 건너뛰는 가는 획도 겹침으로 센다
+    thin[:, 200:202] = True
+    assert B.mech._crossed(thin, np.array([[10.0, 50], [390, 50]]), 1) and not B.mech._crossed(thin, np.array([[10.0, 50], [190, 50]]), 1)
+    tet = dict(smi="[CH3:1][C:2]([O-:3])([Cl:4])[O:5]C", xy=np.array([[-1, 0], [0, 0], [.9, .4], [.9, -.4], [0, 1], [1, 2]], float))
+    got = B.mech.reshape(tet, [("spread", 2)])         # 붐비는 중심을 90도씩 벌리고 결합 길이는 그대로
+    arm = got[[0, 2, 3, 4]]
+    assert sorted(round(float(a @ b), 6) for k, a in enumerate(arm / np.linalg.norm(arm, axis=1)[:, None]) for b in (arm / np.linalg.norm(arm, axis=1)[:, None])[k + 1:]) == [-1, -1, 0, 0, 0, 0]
+    assert np.allclose(np.linalg.norm(got[5] - got[4]), np.linalg.norm(tet["xy"][5] - tet["xy"][4]))
     ang = B.mech.charge_angle                    # 전하 자리: 빈 쪽이면 그대로(None), 결합에 붙으면 옮기고, 곧은 N≡C 는 선에서 80도 떨어진다
     assert ang([180, 270]) is None and 70 <= ang([30, 150, 270]) <= 110 and 75 <= ang([0, 180], room=80) <= 105
     room = lambda smi, k: B.mech.sign_room(B.Chem.MolFromSmiles(smi).GetAtomWithIdx(k))

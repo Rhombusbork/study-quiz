@@ -225,9 +225,9 @@ PYONE = "[O:4]=[C:46]1[N:40]([CH3:41])[CH:45]=[CH:44][CH:43]=[CH:42]1"
 mechanisms = [
     mech("T07-m01", "Oxalyl chloride 로 카복실산염을 산염화물로 바꾸기", "(COCl)₂", cond="benzene",
          start="carboxylate (R = CH₃, K⁺ 는 구경만 한다)", reactions=["r03", "r04"], page="243",
-         source="교재 243쪽 그림(p124b_fig3)이 carboxylate 의 공격 → 옥살릴 혼합무수물 → CO₂·CO 와 산염화물까지 그린다. "
+         source="교재 243쪽 그림이 carboxylate 의 공격 → 옥살릴 혼합무수물 → CO₂·CO 와 산염화물까지 그린다. "
                 "마지막 조각남을 한 장으로 그린 것과 Cl⁻ 가 다시 아실 탄소를 치는 차례는 보탠 것이다(교재에 없음)",
-         also="마지막 두 단계를 한 장으로 합쳐 혼합무수물이 곧바로 CO₂·CO·산염화물로 갈라지는 그림", steps=[
+         also="마지막 두 단계를 한 장으로 합쳐 혼합무수물이 곧바로 CO₂·CO·산염화물로 갈라지는 그림", fix=[("spread", 6), ("spread", 2)], steps=[
         step("Carboxylate 의 산소가 oxalyl chloride 를 침", "카보닐 첨가",
              [mol("[CH3:1][C:2](=[O:3])[O-:4]", "carboxylate (R = CH₃, K⁺ 는 구경만 한다)", {4: "nu"}),
               new("[Cl:5][C:6](=[O:7])[C:8](=[O:9])[Cl:10]", "oxalyl chloride", {6: "e"})],
@@ -265,11 +265,11 @@ mechanisms = [
                  "기체 둘(CO₂·CO)이 반응액에서 빠져나가므로 되돌아갈 길이 없고, 부산물이 기체와 HCl 뿐이라 "
                  "뒤처리가 쉽고 산이 쌓이지 않는다 — oxalyl chloride 가 온화한 까닭이다")]),
 
-    mech("T07-m02", "PPh₃ + Br₂ 로 산브로민화물 만들기 (acyloxyphosphonium)", "Ph₃P⁺Br Br⁻ (PPh₃ + Br₂), Et₃N",
+    mech("T07-m02", "PPh₃ + Br₂ 로 산브로민화물 만들기", "Ph₃P⁺Br Br⁻ (PPh₃ + Br₂), Et₃N",
          start="카복실산 (R = CH₃CH₂)", reactions=["r06"], page="244",
          source="교재 244쪽은 Ph₃P⁺Br Br⁻ 가 생기는 것과 acyloxyphosphonium 이온을 거친다는 것을 적고 Mitsunobu 와 같은 틀이라고 말한다. "
                 "염기(Et₃N)로 먼저 양성자를 떼는 단계는 보탠 것이다(교재에 없음) — 양성자가 붙은 채로는 산소가 인을 치기 어렵다. "
-                "PPh₃ 가 Br₂ 를 쳐서 Ph₃P⁺–Br 가 생기는 앞 단계는 따로 그리지 않고 시약으로 적었다(244쪽이 그 이온을 시약으로 적는다)", steps=[
+                "PPh₃ 가 Br₂ 를 쳐서 Ph₃P⁺–Br 가 생기는 앞 단계는 따로 그리지 않고 시약으로 적었다(244쪽이 그 이온을 시약으로 적는다)", fix=[("spread", 20)], steps=[
         step("염기가 카복실산의 양성자를 가져감", "양성자 이동",
              [mol("[CH3:1][CH2:2][C:3](=[O:4])[O:5][H:6]", "카복실산 (R = CH₃CH₂)", {6: "h"}), new(ET3N, "Et₃N", {30: "nu"})],
              [mol("[CH3:1][CH2:2][C:3](=[O:4])[O-:5]", "carboxylate", {5: "nu"}),
@@ -299,7 +299,7 @@ mechanisms = [
              why="몰이 힘은 아주 센 P=O 결합이다(약 544 kJ/mol). 인이 산소를 가져가 버리므로 되돌아가지 않는다 — "
                  "테마 3의 Mitsunobu, 테마 5의 인 화합물과 같은 장치다")]),
 
-    mech("T07-m03", "Pyridine·DMAP 가 아실화를 빠르게 하는 까닭 (촉매 회전)", "DMAP 5 mol%, pyridine, 그다음 R¹OH",
+    mech("T07-m03", "Pyridine·DMAP 가 아실화를 빠르게 하는 까닭 (촉매 회전)", "DMAP 5 mol%, pyridine, 그다음 EtOH",
          start="acetyl chloride (R = CH₃, 친핵체는 에탄올로 적었다)", reactions=["r02", "r07"], page="244",
          source="교재 244쪽은 산할로젠화물 + pyridine → N-acylpyridinium 이 반응성이 큰 아실화제가 된다는 것과 DMAP 의 공명식을 싣는다. "
                 "알코올이 들어와 에스터가 되고 DMAP 가 풀려나는 뒷부분은 같은 쪽의 '촉매' 라는 말을 단계로 푼 것이다(교재에 없음)", steps=[
@@ -347,7 +347,7 @@ mechanisms = [
          source="교재 245쪽은 카복실산 + CDI → 1-acylimidazole + imidazole + CO₂ 와, imidazolide 가 좋은 아실화제인 까닭(N₁ 의 "
                 "고립전자쌍이 고리의 6π 에 묶여 있다는 것)을 적는다. 일곱 단계의 화살표는 그 반응식을 풀어 쓴 것이다(교재에 없음). "
                 "활성화가 혼합무수물(아실 카보네이트)을 거치고 부산물이 CO₂ 라는 것은 "
-                "https://en.wikipedia.org/wiki/Carbonyldiimidazole 도 같게 적는다(본문을 읽음). "
+                "https://en.wikipedia.org/wiki/Carbonyldiimidazole 도 같게 적는다. "
                 "imidazole 고리는 화살표가 고리 전자를 건드리므로 이중결합 자리를 적은 대로 그렸다",
          also="양성자가 오가는 차례를 다르게 그린 그림(실제로는 양성자 이동이 매우 빨라 차례를 정하기 어렵다)", steps=[
         step("카복실산의 산소가 CDI 의 카보닐을 침", "카보닐 첨가",
@@ -369,7 +369,7 @@ mechanisms = [
              [mol(f"[CH3:1][C:2](=[O:3])[O:4][C:10](=[O:11]){IM_A}", "혼합무수물 (아실 카보네이트)"),
               mol(IM_B.replace("[N:14]1", "[N:14]1([H:5])"), "imidazole", {5: "h"})],
              [(14, 5), ((4, 5), 4)], say="음이온이 양성자를 받아 중성 imidazole 이 된다",
-             pka="양성자가 붙은 에스터 약 −6.5 · imidazolium 약 7. 양성자는 질소 쪽으로 간다",
+             pka="양성자가 붙은 에스터 약 −6.5 · imidazole 의 N–H 약 14.5. 양성자는 질소 쪽으로 간다",
              why="떨어져 나온 imidazole 은 버려지지 않는다. 다음 단계에서 친핵체로 되돌아온다"),
         step("Imidazole 이 이번에는 우리 쪽 아실 탄소를 침", "카보닐 첨가",
              [mol(f"[CH3:1][C:2](=[O:3])[O:4][C:10](=[O:11]){IM_A}", "혼합무수물 (아실 카보네이트)", {2: "e"}),
@@ -401,15 +401,15 @@ mechanisms = [
                  "친핵체가 치면 쉽게 끊겨 에스터·아마이드를 준다"),
     ]),
 
-    mech("T07-m05", "DCC 로 에스터 만들기 (Steglich, O-acylisourea)", "DCC, DMAP, EtOH", cond="실온",
+    mech("T07-m05", "DCC 로 에스터 만들기 (Steglich 에스터화)", "DCC, DMAP, EtOH", cond="실온",
          start="diphenylacetic acid", reactions=["r11", "r12"], page="246",
          source="교재 246쪽은 카복실산이 DCC 와 O-acylisourea 를 만들고 알코올이 쳐서 에스터와 요소(DCU)가 된다는 것을 적는다. "
                 "양성자가 어디로 옮겨 가는지는 보탠 것이다(교재에 없음). DCU 가 몰이 힘이라는 것과 DMAP 가 N-acylurea 부반응을 "
-                "막는다는 것은 https://en.wikipedia.org/wiki/Steglich_esterification 를 따랐다(본문을 읽음)",
-         also="DMAP 가 있을 때는 알코올 대신 DMAP 가 먼저 쳐서 acylpyridinium 을 거친 다음 알코올이 친다", steps=[
+                "막는다는 것은 https://en.wikipedia.org/wiki/Steglich_esterification 를 따랐다",
+         also="DMAP 가 있을 때는 알코올 대신 DMAP 가 먼저 쳐서 acylpyridinium 을 거친 다음 알코올이 친다", fix=[("spread", 2), ("swap", 20, 21, 23)], steps=[
         step("카보다이이미드의 질소가 양성자를 받음", "양성자 이동",
-             [mol("[H:5][O:4][C:2](=[O:3])[CH:1](c1ccccc1)c1ccccc1", "diphenylacetic acid", {5: "h"}),
-              new("C1CCCCC1[N:11]=[C:10]=[N:12]C1CCCCC1", "DCC (dicyclohexylcarbodiimide)", {11: "nu"})],
+             [mol("[H:5][O:4][C:2](=[O:3])[CH:1](c1ccccc1)c1ccccc1", "diphenylacetic acid", {5: "h"}, turn=(1, 2)),
+              new("C1CCCCC1[N:11]=[C:10]=[N:12]C1CCCCC1", "DCC (dicyclohexylcarbodiimide)", {11: "nu"}, turn=(11, 10))],
              [mol("[O-:4][C:2](=[O:3])[CH:1](c1ccccc1)c1ccccc1", "carboxylate", {4: "nu"}),
               mol("C1CCCCC1[N+:11]([H:5])=[C:10]=[N:12]C1CCCCC1", "양성자가 붙은 DCC", {5: "h", 10: "e"})],
              [(11, 5), ((4, 5), 4)], say="카복실산이 DCC 에 양성자를 준다",
@@ -420,7 +420,7 @@ mechanisms = [
              [mol("[O-:4][C:2](=[O:3])[CH:1](c1ccccc1)c1ccccc1", "carboxylate", {4: "nu"}),
               mol("C1CCCCC1[N+:11]([H:5])=[C:10]=[N:12]C1CCCCC1", "양성자가 붙은 DCC", {10: "e"})],
              [mol("[CH:1](c1ccccc1)(c1ccccc1)[C:2](=[O:3])[O:4][C:10](=[N:12]C1CCCCC1)[N:11]([H:5])C1CCCCC1",
-                  "O-acylisourea")],
+                  "O-acylisourea", turn=(4, 2))],
              [(4, 10), ((10, 11), 11)], say="산소가 탄소에 붙고 C=N 전자쌍은 질소로 올라가 N–H 가 된다",
              why="이것이 활성화다. 이제 카복실산의 OH 자리에 '요소가 될 조각' 이 붙어 있어 알코올이 칠 수 있다. "
                  "형식으로 보면 에스터화에서 빠져나올 물을 DCC 가 미리 받아 두는 셈이다"),
@@ -450,17 +450,17 @@ mechanisms = [
         step("요소 음이온이 양성자를 받음", "양성자 이동",
              [mol("[CH:1](c1ccccc1)(c1ccccc1)[C:2](=[O+:3][H:21])[O:20][CH2:23][CH3:22]", "양성자가 남은 에스터",
                   {21: "h"}),
-              mol("[O-:4][C:10](=[N:12]C1CCCCC1)[N:11]([H:5])C1CCCCC1", "요소 음이온", {4: "nu"})],
+              mol("[O-:4][C:10](=[N:12]C1CCCCC1)[N:11]([H:5])C1CCCCC1", "요소 음이온", {4: "nu"}, turn=(4, 10))],
              [mol("[CH:1](c1ccccc1)(c1ccccc1)[C:2](=[O:3])[O:20][CH2:23][CH3:22]", "에틸 에스터"),
               mol("[O:4]([H:21])[C:10](=[N:12]C1CCCCC1)[N:11]([H:5])C1CCCCC1", "isourea (DCU 의 토토머)", {21: "h"})],
              [(4, 21), ((3, 21), 3)], say="요소 음이온이 양성자를 받아 간다",
              why="받은 isourea 는 곧 토토머가 바뀌어 요소(DCU, 두 질소에 H 가 하나씩)가 된다 — 한 장 더 그리지 않았다. "
                  "이 단계로 두 분자가 모두 중성이 되어 반응이 끝난다")]),
 
-    mech("T07-m06", "Mukaiyama 시약으로 에스터 만들기 (2-아실옥시피리디늄)",
-         "2-chloro-1-methylpyridinium 염 (Mukaiyama 시약), Et₃N, 그다음 R¹OH",
+    mech("T07-m06", "Mukaiyama 시약으로 에스터 만들기",
+         "2-chloro-1-methylpyridinium 염 (Mukaiyama 시약), Et₃N, 그다음 EtOH",
          start="카복실산 (R = CH₃)", reactions=["r16", "r17"], page="247",
-         source="교재 247쪽 그림(p128b_fig2)은 카복실산이 2-chloro-1-methylpyridinium 염을 쳐서 생기는 첨가 중간체를 대괄호 안에 "
+         source="교재 247쪽 그림은 카복실산이 2-chloro-1-methylpyridinium 염을 쳐서 생기는 첨가 중간체를 대괄호 안에 "
                 "그리고, 친핵체가 들어와 에스터와 1-methylpyridin-2-one 이 되는 것까지 그린다. 염기로 먼저 양성자를 떼는 단계와 "
                 "낱낱의 화살표는 보탠 것이다(교재에 없음). 친핵체는 에탄올로 적었다",
          also="카복실산이 양성자를 단 채로 2번 자리를 치고 나중에 염기가 양성자를 떼어 가는 차례로 그린 그림", steps=[
@@ -515,10 +515,10 @@ mechanisms = [
 
     mech("T07-m07", "Disulfide 와 PPh₃ 로 pyridine-2-thioester 만들기", "2,2'-dipyridyl disulfide, PPh₃",
          start="카복실산 (R = CH₃)", reactions=["r19"], page="248",
-         source="교재 248쪽 그림(p129a_fig1)은 카복실산 + 2,2'-dipyridyl disulfide + PPh₃ → pyridine-2-thioester + O=PPh₃ 와, "
+         source="교재 248쪽 그림은 카복실산 + 2,2'-dipyridyl disulfide + PPh₃ → pyridine-2-thioester + O=PPh₃ 와, "
                 "떨어져 나온 pyridine-2-thiol 이 thione 으로 바뀌어 평형을 미는 것을 적는다. 다섯 단계로 나눈 것과 화살표는 "
                 "보탠 것이다(교재에 없음) — 인이 S–S 를 끊고 들어간 뒤 carboxylate 가 인을 치는 차례는 같은 쪽이 Mitsunobu·"
-                "acyloxyphosphonium 과 한 틀이라고 적은 것을 따랐다", steps=[
+                "acyloxyphosphonium 과 한 틀이라고 적은 것을 따랐다", fix=[("spread", 20), ("spread", 2), ("swap", 2, 3, 1)], steps=[
         step("PPh₃ 가 S–S 결합을 끊고 들어감", "황에서의 치환",
              [new(PPH3, "PPh₃", {20: "nu"}),
               new("[S:60]([S:61]c1ccccn1)c1ccccn1", "2,2'-dipyridyl disulfide", {60: "e", 61: "lg"})],
@@ -558,11 +558,11 @@ mechanisms = [
              why="몰이 힘은 센 P=O 결합이다. 남은 thioester 는 보통 에스터보다 반응성이 커서, 나중에 알코올이나 아민을 "
                  "아실화하고 떨어져 나온 pyridine-2-thiol 이 더 안정한 thione 으로 바뀌며 그 반응까지 앞으로 민다(248쪽)")]),
 
-    mech("T07-m08", "Thiochloroformate 로 같은 thioester 만들기 (CO₂ 가 빠진다)",
+    mech("T07-m08", "Thiochloroformate 로 pyridine-2-thioester 만들기",
          "pyridin-2-yl thiochloroformate, Et₃N", start="카복실산 (R = CH₃)", reactions=["r20"], page="248",
          source="교재 248쪽은 pyridin-2-yl thiochloroformate 로도 같은 thioester 를 얻는다고 적고, 부산물이 CO₂ 와 R₃N·HCl 이라는 "
                 "것을 적는다. 혼합무수물을 거치는 네 단계와 화살표는 그 부산물에서 이끌어 낸 것이다(교재에 없음). "
-                "마지막 조각남을 한 단계로 그린 것은 사면체 중간체를 따로 그리지 않아도 원자와 전하가 맞기 때문이다", steps=[
+                "마지막 조각남을 한 단계로 그린 것은 사면체 중간체를 따로 그리지 않아도 원자와 전하가 맞기 때문이다", fix=[("spread", 71)], steps=[
         step("염기가 카복실산의 양성자를 가져감", "양성자 이동",
              [mol("[CH3:1][C:2](=[O:3])[O:4][H:5]", "카복실산 (R = CH₃)", {5: "h"}),
               new(ET3N, "Et₃N", {30: "nu"})],
@@ -590,15 +590,15 @@ mechanisms = [
               mol("[O:4]=[C:71]=[O:72]", "CO₂ ↑")],
              [((71, 73), 2), ((2, 4), (4, 71))],
              say="황–탄소 전자쌍이 우리 쪽 아실 탄소로 새 결합을 만들고, 끊어지는 C–O 전자쌍은 CO₂ 의 두 번째 이중결합이 된다",
-             why="사면체 중간체를 거치지 않고 다섯 원자가 고리 모양으로 늘어선 채 한 번에 옮겨 간다고 보면 원자와 전하가 모두 맞는다. "
+             why="사면체 중간체를 거치지 않고 네 원자(C·O·C·S)가 고리 모양으로 늘어선 채 한 번에 옮겨 간다고 보면 원자와 전하가 모두 맞는다. "
                  "CO₂ 가 기체로 날아가므로 되돌아갈 길이 없다(248쪽) — 앞의 CDI 와 같은 몰이 힘이고, "
                  "같은 thioester 를 얻는 길이 둘이라는 것이 이 자리의 배울 점이다")]),
 
-    mech("T07-m09", "Yamaguchi 방법: 혼합무수물에서 acylpyridinium 까지",
+    mech("T07-m09", "Yamaguchi 방법 (acylpyridinium 이온이 생기는 데까지)",
          "2,4,6-trichlorobenzoyl chloride, Et₃N, 그다음 DMAP", start="2-methylpentanoic acid",
          reactions=["r22", "r23"], page="249",
          source="교재 248-249쪽은 카복실산이 2,4,6-trichlorobenzoyl chloride 와 혼합 산무수물을 만들고, 그것이 DMAP 와 "
-                "반응해 acylpyridinium 이온이 되어 에스터화된다고 적는다(그림 p129b_fig1 의 대괄호가 그 이온이다). "
+                "반응해 acylpyridinium 이온이 되어 에스터화된다고 적는다(같은 쪽 그림의 대괄호가 그 이온이다). "
                 "다섯 단계의 화살표는 그 문장을 푼 것이다(교재에 없음)",
          also="DMAP 가 어느 쪽을 치는지의 까닭을 다르게 풀이한 그림(대칭 무수물을 거친다는 풀이도 있다) — 어느 풀이든 결과는 같다", steps=[
         step("염기가 카복실산의 양성자를 가져감", "양성자 이동",
@@ -646,7 +646,7 @@ mechanisms = [
                  "이차 알코올(i-PrOH)이 이 이온을 치고 DMAP 가 풀려나며 에스터가 된다. "
                  "아실화제가 양이온이라 막힌 알코올에도 쓸 수 있고, 거대고리 락톤화에 Yamaguchi 방법을 쓰는 까닭이 이것이다")]),
 
-    mech("T07-m10", "TMSOTf 가 산무수물을 활성화하기 (촉매 회전)", "Ac₂O, TMSOTf 2 mol%", cond="0 ℃",
+    mech("T07-m10", "TMSOTf 가 산무수물을 활성화하기 (촉매 회전)", "EtOH, TMSOTf 2 mol%", cond="0 ℃",
          start="acetic anhydride", reactions=["r29", "r30"], page="251",
          source="교재 251쪽은 TMSOTf 가 산무수물을 온화하게 활성화하는 강력한 아실화 촉매이고 이차 알코올 앞에서 일차 알코올을 "
                 "고른다는 것을 적는다. 규소가 카보닐 산소에 붙어 활성화한다는 틀은 249쪽의 금속 triflate 설명(카복실산이 "
@@ -703,7 +703,7 @@ mechanisms = [
         step("TfOH 가 규소를 되찾아 촉매가 돌아옴", "규소에서의 치환 (촉매 회전 닫기)",
              [mol("[CH3:7][C:5](=[O:6])[O:4][Si:10]([CH3:11])([CH3:12])[CH3:13]", "TMS acetate", {4: "lg"}),
               mol("[O:14]([H:23])[S:15](=[O:16])(=[O:17])C(F)(F)F", "TfOH (3단계에서 나온 것)",
-                  {14: "nu", 23: "h"})],
+                  {14: "nu", 23: "h"}, turn=(15, 14))],
              [new("[Si:10]([CH3:11])([CH3:12])([CH3:13])[O:14][S:15](=[O:16])(=[O:17])C(F)(F)F",
                   "TMSOTf (촉매로 돌아옴)"),
               mol("[CH3:7][C:5](=[O:6])[O:4][H:23]", "아세트산")],

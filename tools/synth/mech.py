@@ -141,7 +141,44 @@ def layout(d, refs=()):
     return best[1]
 
 
-def lay_out(steps):
+def reshape(d, fix):
+    """붐비는 중심을 펴는 손질 (mech 의 fix). ("spread", c): c 의 가지들을 차례는 그대로 두고 고른 각도로 벌린다.
+    ("swap", c, a, b): 가지 a 와 b 의 방향을 맞바꾼다. 가지째 돌리므로 결합 길이는 그대로다. 그 원자들이 없거나 이어져 있지 않은 분자는 둔다."""
+    m, X = parse(d["smi"]), np.array(d["xy"], float)
+    maps = {a.GetAtomMapNum(): a.GetIdx() for a in m.GetAtoms() if a.GetAtomMapNum()}
+
+    def branch(c, n):
+        seen, todo = {c, n}, [n]
+        while todo:
+            for b in m.GetAtomWithIdx(todo.pop()).GetNeighbors():
+                if b.GetIdx() not in seen:
+                    seen.add(b.GetIdx())
+                    todo.append(b.GetIdx())
+        return sorted(seen - {c})
+
+    def spin(c, n, t):
+        ix, r = branch(c, n), np.array([[math.cos(t), math.sin(t)], [-math.sin(t), math.cos(t)]])
+        X[ix] = (X[ix] - X[c]) @ r + X[c]
+
+    for kind, *ks in fix:
+        if any(k not in maps for k in ks):
+            continue
+        c = maps[ks[0]]
+        nb = [b.GetIdx() for b in m.GetAtomWithIdx(c).GetNeighbors()]
+        ang = {n: math.atan2(*(X[n] - X[c])[::-1]) for n in nb}
+        if kind == "swap":
+            a, b = maps[ks[1]], maps[ks[2]]
+            if a in nb and b in nb:
+                spin(c, a, ang[b] - ang[a])
+                spin(c, b, ang[a] - ang[b])
+        elif len(nb) == 4:
+            first = max(nb, key=lambda n: len(branch(c, n)))          # 가장 큰 가지는 제자리
+            for i, n in enumerate(sorted(nb, key=lambda n: (ang[n] - ang[first]) % math.tau)):
+                spin(c, n, ang[first] + i * math.tau / 4 - ang[n])
+    return X
+
+
+def lay_out(steps, fix=()):
     """메커니즘 전체의 좌표를 앞에서부터 차례로 맞춘 단계들."""
     refs, out = [], []
     for s in steps:
@@ -149,6 +186,8 @@ def lay_out(steps):
         for side in ("left", "right"):
             s[side] = [dict(d, xy=layout(d, refs)) for d in s[side]]
             for d in s[side]:
+                if fix:
+                    d["xy"] = reshape(d, fix)
                 refs.append({a.GetAtomMapNum(): d["xy"][a.GetIdx()] for a in parse(d["smi"]).GetAtoms() if a.GetAtomMapNum()})
         out.append(s)
     return out
@@ -158,7 +197,7 @@ def drawn_stereo(ms):
     """그릴 좌표에서 쐐기를 다시 읽어도 데이터의 입체와 같은가 (탄소와 이중결합)."""
     out = []
     for m in ms:
-        for s in lay_out(m["steps"]):
+        for s in lay_out(m["steps"], m["fix"]):
             for d in s["left"] + s["right"]:
                 q = parse(d["smi"])
                 for a in q.GetAtoms():
@@ -179,7 +218,7 @@ def steady_stereo(ms):
     out = []
     for m in ms:
         seen = {}
-        for s in lay_out(m["steps"]):
+        for s in lay_out(m["steps"], m["fix"]):
             for d in s["left"] + s["right"]:
                 q = parse(d["smi"])
                 pos = {a.GetAtomMapNum(): d["xy"][a.GetIdx()] for a in q.GetAtoms() if a.GetAtomMapNum()}
@@ -327,6 +366,8 @@ def _knot(P):
 def route(ink, xy, src, dst, used):
     """잉크를 가장 적게 지나는 곡선. 결합→제 원자 화살표가 옆 결합을 가로지르면 더 작게 도는 길도 찾아본다."""
     P, hit = _route(ink, xy, src, dst, used)
+    if not hit and _crossed(ink, P, src):             # 성긴 점 사이로 글자나 선을 지나쳤다: 촘촘히 재어 다시 고른다
+        P, hit = _route(ink, xy, src, dst, used, n=280)
     if hit and isinstance(src, tuple) and dst in src:
         try:
             small = _route(ink, xy, src, dst, used, small=True)
@@ -337,7 +378,15 @@ def route(ink, xy, src, dst, used):
     return P, hit
 
 
-def _route(ink, xy, src, dst, used, small=False):
+def _crossed(ink, P, src):
+    """곡선을 1px 안팎으로 촘촘히 따라가며 지나는 잉크 점 수. 70점 곡선은 긴 화살표에서 글자 획을 건너뛴다."""
+    Q = P[4:] if isinstance(src, tuple) else P
+    s = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(Q, axis=0).T))])
+    t = np.arange(0, s[-1])
+    return int(ink[np.interp(t, s, Q[:, 1]).astype(int), np.interp(t, s, Q[:, 0]).astype(int)].sum())
+
+
+def _route(ink, xy, src, dst, used, small=False, n=70):
     """잉크(원자·결합·앞 화살표)를 가장 적게 지나는 곡선."""
     h, w = ink.shape
     best = None
@@ -346,13 +395,15 @@ def _route(ink, xy, src, dst, used, small=False):
             L = float(np.linalg.norm(p1 - p0))
             for k in (0.35, 0.6, 0.9, 1.3, 1.8):
                 reach = 24 * (0.5 + k) if small else max(k * L, 34 * (1 + k))
-                P = _bez(p0, p0 + d0 * reach, p1 + d1 * reach, p1)
+                P = _bez(p0, p0 + d0 * reach, p1 + d1 * reach, p1, n)
                 x, y = P[:, 0].astype(int), P[:, 1].astype(int)
                 if x.min() < 6 or y.min() < 6 or x.max() >= w - 6 or y.max() >= h - 6:
                     continue
                 arc = float(np.hypot(*np.diff(P, axis=0).T).sum())
-                inner = slice(4, None) if isinstance(src, tuple) else slice(None)
+                inner = slice(4 * n // 70, None) if isinstance(src, tuple) else slice(None)
                 hit = ink[y[inner], x[inner]].sum() + 2 * used[y, x].sum()
+                hit = -(-int(hit) * 70 // n)                          # 촘촘히 재도 벌점의 크기는 같게
+                P = P[::n // 70]
                 v = np.diff(P, axis=0)
                 ang = np.abs(np.diff(np.unwrap(np.arctan2(v[:, 1], v[:, 0]))))
                 sharp = (ang / (np.hypot(*v.T)[1:] + 0.3)).max()      # 가장 급한 굽이 (1/반지름)
@@ -498,7 +549,7 @@ def bare(d):
 
 def pictures(m):
     """메커니즘 하나 → {파일 꼬리: 그림}. q 문제, b1.. 빈칸, s1.. 해설, a1.. 밑줄 설명을 뺀 해설(앱용: 폰에서는 그림 속 글이 작다)."""
-    steps = lay_out(m["steps"])
+    steps = lay_out(m["steps"], m["fix"])
     n = len(steps)
     plain = lambda ds: [dict(d, label="", roles={}) for d in ds]
     s0 = steps[0]

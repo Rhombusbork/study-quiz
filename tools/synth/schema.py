@@ -50,11 +50,12 @@ def step(title, kind, left, right, arrows, say, pka="", name="", why="", stereo=
                 pka=pka, name=name, why=why, stereo=stereo, under=under)
 
 
-def mech(id, title, reagent, steps, cond="", reactions=(), page="", source="", start="", also=""):
+def mech(id, title, reagent, steps, cond="", reactions=(), page="", source="", start="", also="", fix=()):
     """문제판에는 첫 단계 left + reagent/cond 만 나온다. 첫 단계가 시약끼리의 반응이면 start = 출발물의 이름표.
-    source = 책에 없는 단계의 근거('교재에 없음 …'). also = 다르게 그려도 맞는 답(스스로 채점할 때 읽는 줄)."""
+    source = 책에 없는 단계의 근거('교재에 없음 …'). also = 다르게 그려도 맞는 답(스스로 채점할 때 읽는 줄).
+    fix = 붐비는 중심을 펴는 손질 [("spread", 중심), ("swap", 중심, 가지, 가지)], 지도번호로 (mech.reshape)."""
     return dict(id=id, title=title, reagent=reagent, cond=cond, steps=steps,
-                reactions=list(reactions), page=page, source=source, start=start, also=also)
+                reactions=list(reactions), page=page, source=source, start=start, also=also, fix=fix)
 
 
 def rxn(id, page, start, reagent, product, cond="", stereo="", fig="", note="", warn=""):

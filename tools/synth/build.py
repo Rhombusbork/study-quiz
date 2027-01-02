@@ -268,7 +268,7 @@ def book_letters(t, principle=""):
     return [f"책 그림 기호 '{m.group()}' 를 이름으로 바꿀 것: {TAG.sub('', s)[max(0, m.start() - 20):m.end() + 10]}" for m, s in bad]
 
 
-INNER = re.compile(r"(?<![0-9A-Za-z])(?:T\d\d-)?[mr]\d\d(?![0-9A-Za-z])|확인할_것|안한것")
+INNER = re.compile(r"(?<![0-9A-Za-z])(?:T\d\d-)?[mr]\d\d(?![0-9A-Za-z])|확인할_것|안한것|p\d{3}[ab]?_fig\d*|본문을 읽음")
 
 
 def inner_names(t, principle=""):
@@ -309,7 +309,7 @@ def errors(t, principle=""):
     bad_card += [f"{m['id']}: start '{m['start']}' 와 같은 이름표의 반응물이 없다" for m in t["mechanisms"]
                  if m["start"] and m["start"] not in {d["label"] for s in m["steps"] for d in s["left"]}]
     bad_card += [f"{m['id']}: 제목이 문장이다 '{m['title']}' — 문제판에 답이 드러난다. 무엇을 하는 반응인지만 적는다"
-                 for m in t["mechanisms"] if re.search(r"다(?=$|[:,(])", m["title"].replace(" ", ""))]
+                 for m in t["mechanisms"] if re.search(r"다(?=$|[:,()])", m["title"].replace(" ", ""))]
     if principle and not principle.startswith("## 원리"):
         bad_card.append("원리 글: '## 원리' 로 시작해야 한다 (제목과 쪽은 build 가 넣는다)")
     return bad_axis or bad_card + (check_theme(t) or mech.drawn_stereo(t["mechanisms"]) + mech.steady_stereo(t["mechanisms"])) + tmap.check(t) + bad_len + book_letters(t, principle) + words(t, principle) + inner_names(t, principle) + not_taught(t, principle) + check_items(t, items(t))
