@@ -289,6 +289,8 @@ def errors(t, principle=""):
                  if not m["start"] and all(d["reagent"] for d in m["steps"][0]["left"])]
     bad_card += [f"{m['id']}: start '{m['start']}' 와 같은 이름표의 반응물이 없다" for m in t["mechanisms"]
                  if m["start"] and m["start"] not in {d["label"] for s in m["steps"] for d in s["left"]}]
+    if principle and not principle.startswith("## 원리"):
+        bad_card.append("원리 글: '## 원리' 로 시작해야 한다 (제목과 쪽은 build 가 넣는다)")
     return bad_axis or bad_card + (check_theme(t) or mech.drawn_stereo(t["mechanisms"]) + mech.steady_stereo(t["mechanisms"])) + tmap.check(t) + bad_len + book_letters(t, principle) + words(t, principle) + inner_names(t, principle) + check_items(t, items(t))
 
 

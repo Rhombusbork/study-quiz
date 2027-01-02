@@ -27,8 +27,8 @@ reactions = [
         note="93%. 극성 비양성자성 용매에서 훨씬 빠르다. 본문은 일차 alkyl chloride 가 DMSO 120-140 ℃에서 1시간 안에 바뀐다고 적는다"),
     rxn("r06", "234", "CCCCCCCCCl", "NaCN, hexadecyltributylphosphonium bromide",
         "CCCCCCCCC#N", cond="H₂O, decane, 105 ℃, 2 h", fig="n234a_fig1",
-        note="95%. cyanide 염은 유기용매에 잘 안 녹으므로 상이동 촉매(또는 18-crown-6)로 물 층의 CN⁻를 유기층으로 나른다",
-        warn="그림의 촉매는 C₆H₃₃P(C₄H₉)₃로 찍혀 있으나 본문의 hexadecyl 이면 C₁₆H₃₃여야 한다(교재 오류 목록 234쪽). 촉매의 사슬 길이는 묻지 않는다"),
+        note="95%. cyanide 염은 유기용매에 잘 안 녹으므로 상이동 촉매(또는 18-crown-6)로 물 층의 CN⁻를 유기층으로 나른다. "
+             "그림의 C₆H₃₃P(C₄H₉)₃는 오식이고 본문의 hexadecyl 이 C₁₆H₃₃이다(교재 오류 목록 234쪽). 촉매의 사슬 길이는 묻지 않는다"),
     rxn("r07", "234", "Brc1ccccc1", "CuCN, pyridine 또는 quinoline", "N#Cc1ccccc1", cond="200 ℃",
         note="본문만(그림 없음). 방향족 할로젠의 친핵성 치환은 매우 어렵지만 이 특수 조건에서는 된다. "
              "4.2 의 sp³ 치환과 달리 같은 S_N2 로 보지 않는다 — 메커니즘은 책에 없다"),
@@ -64,19 +64,17 @@ reactions = [
              "isopropyl iodide(CC(C)I)와 phosphonate 가 된다 — 치환이 두 번 일어나는 것이 요점"),
     rxn("r18", "236", THYMIDINE, "PPh₃, DEAD, dibenzyl phosphate", THY_P, fig="p122a_fig1",
         note="47%. Mitsunobu 조건. thymidine 의 5′-OH 가 PPh₃ 쪽에 붙어 이탈기가 되고, dibenzyl phosphate 음이온이 그 일차 탄소를 공격한다"
-             "(책 그림의 화살표). 일차 OH 만 바뀌고 3′-OH 는 남는다. 부산물 Ph₃P=O",
-        warn="본문은 5-hydroxy기라 적었으나 바른 표기는 5′-hydroxy기(교재 오류 목록 235쪽). 표기는 묻지 않는다"),
+             "(책 그림의 화살표). 일차 OH 만 바뀌고 3′-OH 는 남는다. 부산물 Ph₃P=O. "
+             "본문의 5-hydroxy기는 5′-hydroxy기의 오식(교재 오류 목록 235쪽)"),
     # ── (4) nitrite 치환: 두 자리가 다 친핵체인 음이온 ──
     rxn("r19", "236", "CCCCBr", "AgNO₂", "CCCC[N+](=O)[O-]", cond="ether", fig="p122a_fig2",
         note="70%(다른 생성물은 butyl nitrite 15%). nitrite 이온은 N 과 O 가 모두 친핵체라(ambident) 두 생성물이 같이 나온다. "
-             "일차 할로젠화물에서는 N 쪽(nitro)이 앞선다",
-        warn="그림의 시약은 AgNO₃로 찍혀 있으나 아질산 이온을 내는 AgNO₂여야 한다(교재 오류 목록 236쪽). 시약의 산화수는 묻지 않는다"),
+             "일차 할로젠화물에서는 N 쪽(nitro)이 앞선다. "
+             "그림의 AgNO₃는 AgNO₂의 오식: 본문이 '금속의 아질산'이라 하고 Meyer 합성도 은 아질산염을 쓴다(교재 오류 목록 236쪽). AgNO₃와 AgNO₂를 가르는 문항은 내지 않는다"),
     rxn("r20", "236", "CC(C)Br", "AgNO₂", "CC(C)[N+](=O)[O-]", cond="ether", fig="p122a_fig2",
-        note="20%(isopropyl nitrite 30%). 이차가 되면 nitro 쪽이 줄고 O 쪽이 늘어난다",
-        warn="r19 와 같은 AgNO₃/AgNO₂ 오식"),
+        note="20%(isopropyl nitrite 30%). 이차가 되면 nitro 쪽이 줄고 O 쪽이 늘어난다. r19 와 같은 오식"),
     rxn("r21", "236", "CC(C)(C)Br", "AgNO₂", "CC(C)(C)ON=O", cond="ether", fig="p122a_fig2",
-        note="60%. 삼차에서는 nitro 화합물이 나오지 않고 nitrite 에스터만 나온다 — 부피가 큰 자리에서는 전하가 퍼진 O 쪽으로 붙는다",
-        warn="r19 와 같은 AgNO₃/AgNO₂ 오식"),
+        note="60%. 삼차에서는 nitro 화합물이 나오지 않고 nitrite 에스터만 나온다 — 부피가 큰 자리에서는 전하가 퍼진 O 쪽으로 붙는다. r19 와 같은 오식"),
     rxn("r22", "236", "*CBr", "NaNO₂", "*C[N+](=O)[O-]", cond="DMF 또는 DMSO",
         note="본문만. 극성 비양성자성 용매를 쓰면 nitro 쪽 비율이 올라간다",
         warn="책은 'nitrite 의 비율을 50%까지 높인다'고 적지만, 외부 자료는 NaNO₂/DMF 가 할로젠을 nitro 로 바꾸는 조건(Kornblum)이라 한다"
@@ -84,7 +82,7 @@ reactions = [
 ]
 
 # -- 메커니즘 --------------------------------------------------------------
-from schema import mech, step   # noqa: E402
+from schema import cell, mech, step, table   # noqa: E402
 
 
 def new(smi, label="", roles=None, turn=None):
@@ -227,7 +225,7 @@ mechanisms = [
                  "첫 단계가 되지 않는다(교재에 없음)")]),
 
     mech("T05-m08", "Mitsunobu 조건에서 인산 에스터 만들기", "PPh₃, DEAD, dibenzyl phosphate",
-         start="thymidine (5′-OH)", page="236",
+         start="thymidine (5′-OH)", reactions=["r18"], page="236",
          source="교재에 없음: 236쪽 그림은 P⁺–N–N⁻ 중간체와 마지막 공격의 화살표만 싣는다. 양성자가 옮겨 가는 순서는 "
                 "https://en.wikipedia.org/wiki/Mitsunobu_reaction 를 따랐다",
          also="알코올의 O 가 인을 먼저 공격하고 나서 H⁺ 를 잃는 그림", steps=[
@@ -275,7 +273,7 @@ mechanisms = [
                                       "이차인 3′-OH 는 그대로 남는다. 테마 3 의 Mitsunobu 와 뼈대가 같고, "
                                       "들어오는 산이 카복실산 대신 인산일 뿐이다")]),
 
-    mech("T05-m09", "AgNO₂ 와 일차 할로젠화물 (주생성물)", "AgNO₂", cond="ether", page="236",
+    mech("T05-m09", "AgNO₂ 와 일차 할로젠화물 (주생성물)", "AgNO₂", cond="ether", reactions=["r19"], page="236",
          source="교재에 없음: 236쪽은 반응식과 수율만 싣는다(그림의 시약 AgNO₃ 는 AgNO₂ 의 오식이다). "
                 "단계는 일반 SN2 다", steps=[
         step("NO₂⁻ 의 질소가 일차 탄소를 공격", "SN2",
@@ -287,7 +285,7 @@ mechanisms = [
              why="막히지 않은 일차 탄소에서는 질소 쪽이 앞선다(236쪽: 70% 대 15%). "
                  "Ag⁺ 가 Br⁻ 를 AgBr 로 붙잡아 반응을 끌고 간다(교재에 없음)")]),
 
-    mech("T05-m10", "같은 AgNO₂ 인데 기질이 삼차라면", "AgNO₂", cond="ether", page="236",
+    mech("T05-m10", "같은 AgNO₂ 인데 기질이 삼차라면", "AgNO₂", cond="ether", reactions=["r21"], page="236",
          source="교재에 없음: 236쪽은 반응식과 수율만 싣는다. 삼차라 탄소 양이온을 거치는 길로 그렸다", steps=[
         step("C–Br 이 저절로 끊겨 삼차 탄소 양이온이 됨", "이온화 (SN1)",
              [mol("[CH3:11][C:12]([CH3:13])([CH3:14])[Br:15]", "2-bromo-2-methylpropane", {15: "lg"})],
@@ -332,6 +330,72 @@ cards = {
     ]),
 }
 
+# ── 훑기 지도 ── 무엇 → (방법·시약) → 무엇. r22 는 어느 쪽이 느는지 판정하지 못해(확인할_것 31) 뺀다
+NB = "`교재에 없음`"
+RX, CN, SUL, SH, TU = "할로젠화 알킬", "나이트릴", "sulfide", "thiol", "thiouronium 이온"
+cells = [
+    cell(RX, CN, "기본 조건", "NaCN 또는 KCN (물-에탄올, 환류)", ["r01", "r02", "r03"], "탄소가 하나 는다. Benzyl chloride 80-90%. Br과 Cl이 함께 있으면 Br 쪽만 바뀐다"),
+    cell(RX, CN, "극성 비양성자성 용매", "NaCN (DMSO, 90-160 ℃)", ["r05"], "1-Chlorobutane 93%. 더 빠르다"),
+    cell(RX, CN, "상이동 촉매", "NaCN, hexadecyltributylphosphonium bromide (물-decane, 105 ℃)", ["r06"], "1-Chlorooctane 95%. 촉매가 CN⁻를 유기층으로 나른다"),
+    cell(RX, SUL, "만들어 둔 thiolate", "CH₃SNa, 또는 PhSH + NaOCH₃", ["r09", "r10"], "75-80%, 94%. 토실레이트도 된다. 사슬의 이중결합은 남는다"),
+    cell(RX, SH, "황을 바로 붙이기", "Na₂S (aq. EtOH)", ["r08"], "생긴 thiolate가 다시 공격해 dialkyl sulfide가 섞인다"),
+    cell(RX, TU, "thiourea 길 ①", "thiourea", ["r11"], "중성 황이 공격한다. 붙고 나면 양전하라 한 번에서 멈춘다"),
+    cell(TU, SH, "thiourea 길 ②", "NaOH, H₂O", ["r12"], "가수분해. sulfide가 섞이지 않은 thiol을 얻는다"),
+    cell("chloroacetic acid", "cyanoacetic acid", "염으로 바꾼 뒤 치환", "i) NaHCO₃  ii) KCN", ["r04"], "KCN을 바로 넣으면 격렬해서 그 열에 CO₂가 빠진다"),
+    cell("bromobenzene", "cyanobenzene", "방향족의 특수 조건", "무수 CuCN, pyridine 또는 quinoline (200 ℃)", ["r07"], "보통 조건의 CN⁻로는 매우 어렵다"),
+    cell("dialkyl sulfide", "sulfonium 염", "중성 황의 알킬화", "CH₃I (25 ℃, 12-16 h)", ["r13"], "산소의 고립전자쌍과 달리 황은 알킬화된다"),
+    cell("thioamide", "S-메틸 이미늄 염", "중성 황의 알킬화", "CH₃I (25 ℃, 12 h)", ["r14"], "황이 공격한다. 질소에는 붙지 않는다"),
+    cell("sulfoxide", "sulfoxonium 염", "중성 황의 알킬화", "CH₃I (25 ℃, 72 h)", ["r15"], "산소가 전자를 끌어 느리지만 황에 붙는다"),
+    cell("삼차 phosphine", "phosphonium 염", "중성 인의 알킬화", "CH₃Br (실온, 2일)", ["r16"], "3장 Wittig 시약의 출발물"),
+    cell("phosphite", "phosphonate", "Arbuzov 반응", "CH₃I", ["r17"], "인이 CH₃I를 공격하고, 떨어진 I⁻가 O–C의 탄소를 공격한다"),
+    cell("일차 알코올", "인산 에스터", "Mitsunobu", "PPh₃, DEAD, dibenzyl phosphate", ["r18"], "47%. Thymidine의 5′-OH만 바뀌고 이차인 3′-OH는 남는다"),
+    cell("일차 브로민화물", "나이트로 화합물", "nitrite 치환", "AgNO₂ (ether)", ["r19"], "70%. 아질산 에스터도 15% 나온다. 책 그림의 AgNO₃는 오식"),
+    cell("이차 브로민화물", "나이트로 화합물과 아질산 에스터가 섞임", "nitrite 치환", "AgNO₂ (ether)", ["r20"], "나이트로 20%, 아질산 에스터 30%"),
+    cell("삼차 브로민화물", "아질산 에스터", "nitrite 치환", "AgNO₂ (ether)", ["r21"], "60%. 반응식에 나이트로 화합물은 없다"),
+]
+nodes = {RX: "*Br", CN: "*C#N", SUL: "*S[1*]", SH: "*S", TU: "*SC(N)=[NH2+]",
+         "chloroacetic acid": "O=C(O)CCl", "cyanoacetic acid": mol("OC(=O)[CH2:1][C:2]#N", turn=(1, 2)), "bromobenzene": "Brc1ccccc1", "cyanobenzene": "N#Cc1ccccc1",
+         "dialkyl sulfide": "CSC", "sulfonium 염": "C[S+](C)C", "thioamide": "CN1CCCC1=S", "S-메틸 이미늄 염": "CSC1=[N+](C)CCC1",
+         "sulfoxide": "CS(C)=O", "sulfoxonium 염": "C[S+](C)(C)=O", "삼차 phosphine": "c1ccc(P(c2ccccc2)c2ccccc2)cc1",
+         "phosphonium 염": "C[P+](c1ccccc1)(c1ccccc1)c1ccccc1", "phosphite": "*OP(O*)O*", "phosphonate": "*OP(C)(=O)O*",
+         "일차 알코올": "*CO", "인산 에스터": "*COP(=O)(O[1*])O[1*]",
+         "일차 브로민화물": "CCCCBr", "이차 브로민화물": "CC(C)Br", "삼차 브로민화물": "CC(C)(C)Br",
+         "나이트로 화합물": "CCCC[N+](=O)[O-]", "아질산 에스터": "CC(C)(C)ON=O"}
+
+# ── 비교표 ── 기질별 nitrite 수율은 원리 글 5번에 있으므로 여기서 되풀이하지 않는다
+compare = [
+    table("비교: 나이트릴 만드는 조건 고르기 (233-234쪽)", ["이럴 때", "조건", "그렇게 하는 까닭", "책의 예"], [
+        ["보통의 할로젠화 알킬", "NaCN·KCN, 물-에탄올, 환류", "염과 기질을 함께 녹인다 (" + NB + ")", "benzyl chloride 80-90%"],
+        ["더 빠르게 하고 싶을 때", "NaCN, DMSO", "극성 비양성자성 용매는 CN⁻를 덜 감싼다 (211쪽)", "1-chlorobutane 93%"],
+        ["사슬이 길어 물에 안 녹을 때", "NaCN, 상이동 촉매, 물-decane", "촉매가 CN⁻를 유기층으로 나른다", "1-chlorooctane 95%"],
+        ["기질에 COOH가 있을 때", "NaHCO₃로 염을 만든 뒤 KCN", "격렬한 반응의 열로 탈카복시화되는 것을 막는다", "chloroacetic acid"],
+        ["방향족 할로젠화물", "무수 CuCN, pyridine 또는 quinoline, 200 ℃", "방향족 할로젠의 친핵성 치환은 매우 어렵다", "bromobenzene"],
+    ]),
+    table("비교: 할로젠화 알킬에 황 붙이기 (234쪽)", ["황 시약", "붙은 직후", "그것이 또 공격하나", "얻는 것"], [
+        ["Na₂S, NaSH", "thiolate 또는 thiol", "한다. 음전하를 띤 thiolate는 센 친핵체다", "thiol + dialkyl sulfide"],
+        ["Thiourea, 그다음 NaOH", "thiouronium 이온", "못 한다. 양전하를 띤다", "thiol"],
+        ["CH₃SNa, PhSH + NaOCH₃", "sulfide", "느리다. 중성 황이다 (" + NB + ")", "sulfide"],
+    ]),
+    table("비교: 자리가 둘 이상인 친핵체는 어느 원자로 붙나", ["친핵체", "이 절에서 붙는 원자", "생성물", "다른 원자로 붙으면"], [
+        ["CN⁻", "C", "나이트릴", "N으로 붙어 아이소나이트릴 (부산물, " + NB + ")"],
+        ["NO₂⁻ + 일차 브로민화물", "주로 N", "나이트로 화합물", "O로 붙어 아질산 에스터"],
+        ["NO₂⁻ + 삼차 브로민화물", "O", "아질산 에스터", "N으로 붙은 것은 반응식에 없음"],
+        ["Thiourea, thioamide", "S", "thiouronium 이온, S-메틸 이미늄 염", "N으로 붙은 것은 책에 없음"],
+        ["DMSO + CH₃I", "S", "trimethylsulfoxonium iodide", "O로 붙은 것은 책에 없음"],
+    ]),
+    table("비교: 이름이 비슷한 황·인 화합물", ["이름", "뼈대", "이 절에서 하는 일"], [
+        ["sulfide", "R–S–R", "CH₃I를 공격해 sulfonium 염이 된다"],
+        ["sulfonium", "R₃S⁺", "sulfide를 알킬화한 생성물"],
+        ["sulfoxide", "R₂S=O", "CH₃I를 72시간에 걸쳐 공격한다"],
+        ["sulfoxonium", "R₃S⁺=O", "sulfoxide를 알킬화한 생성물"],
+        ["phosphine", "R₃P", "할로젠화 알킬을 공격해 phosphonium 염이 된다"],
+        ["phosphonium", "R₄P⁺", "phosphine을 알킬화한 생성물. 상이동 촉매로도 쓴다"],
+        ["phosphite", "P(OR)₃", "Arbuzov 반응의 출발물"],
+        ["phosphonate", "R–P(=O)(OR)₂", "Arbuzov 반응의 생성물. P–C 결합이 하나 있다"],
+        ["phosphate", "O=P(OR)₃", "Mitsunobu 조건에서 만드는 인산 에스터. P–C 결합이 없다"],
+    ]),
+]
+
 THEME = dict(id="T05", name="기타 친핵체: 시아노·황·인·nitrite", section="4.2.4", pages="233-236",
-             reactions=reactions, left_out=left_out, mechanisms=mechanisms, concepts=[], facts=[], cells=[],
-             nodes={}, compare=[], cards=cards)
+             reactions=reactions, left_out=left_out, mechanisms=mechanisms, concepts=[], facts=[], cells=cells,
+             nodes=nodes, compare=compare, cards=cards)
