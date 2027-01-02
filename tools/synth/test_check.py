@@ -142,6 +142,9 @@ b6 = skip(SN1, 1)
 b6["steps"][1]["left"][0]["reagent"] = True
 b8 = copy.deepcopy(GOOD[SN2])
 b8["steps"][0]["left"][1]["roles"] = {2: "e", 7: "lg"}
+BAD.append(("13 공명 구조를 중간체로 그림", mech("x", "", "TMSI", [
+    st(["[CH3:1][C:2](=[O+:3][Si](C)(C)C)[O:4][CH3:5]", new("[I-:6]")], ["[CH3:5][I:6]", "[CH3:1][C:2](=[O+:3][Si](C)(C)C)[O-:4]"],
+       [(6, 5), ((5, 4), 4)])]), "⁻O–C=O⁺"))
 fill = iter((b6, b8))
 BAD = [(n, m or next(fill), w) for n, m, w in BAD]
 

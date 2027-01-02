@@ -21,6 +21,7 @@ PT = Chem.GetPeriodicTable()
 S, D, T, AR = Chem.BondType.SINGLE, Chem.BondType.DOUBLE, Chem.BondType.TRIPLE, Chem.BondType.AROMATIC
 ORDER, TYPE = {S: 1, D: 2, T: 3}, {1: S, 2: D, 3: T}
 CW, CCW = Chem.ChiralType.CHI_TETRAHEDRAL_CW, Chem.ChiralType.CHI_TETRAHEDRAL_CCW
+SPLIT = Chem.MolFromSmarts("[O-]C=[O+]")
 
 
 class Bad(Exception):
@@ -538,6 +539,12 @@ def check_mech(m):
             out.append(f"{m['id']} {k}단계: 예전 pKa 기준이다. H₃O⁺ 0, 물 14로 적는다")
         if "ₐ" in "".join(v for v in st.values() if isinstance(v, str)):
             out.append(f"{m['id']} {k}단계: 그림 글꼴에 ₐ 가 없어 빠진다. pKa 로 적는다")
+    for k, st in enumerate(m["steps"], 1):   # ⁻O–C=O⁺ 는 O=C–O 의 공명 구조일 뿐이라, 따로 그리면 없는 단계가 생긴다
+        for d in st["left"] + st["right"]:
+            g = Chem.MolFromSmiles(d["smi"], sanitize=False)
+            if g and g.HasSubstructMatch(SPLIT):
+                out.append(f"{m['id']} {k}단계: ⁻O–C=O⁺ 로 그렸다. 전자쌍을 C=O 로 보내 O=C–O 로 적는다")
+                break
     if not m["steps"]:
         out.append(f"{m['id']}: 단계가 없다")
     if not broken:
