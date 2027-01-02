@@ -1,0 +1,264 @@
+{
+ "deckId": "drugsynth-T06-r3-1",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T06 C–O 결합 절단: ether·에스터 · 3회전 적용 1",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[C–O 결합 절단: ether·에스터 · 입체] I⁻가 메틸 탄소를 공격할 때, 물로 처리한 뒤의 생성물은?\n[[rxn:CCCCCC[C@H](C)OC>>?|i) TMSI  ii) H₂O]]",
+   "choices": [
+    "[[smi:CCCCCC[C@H](C)I]]",
+    "[[smi:CCCCCC[C@@H](C)O]]",
+    "[[smi:CCCCCCC(C)=O]]",
+    "[[smi:CCCCCC[C@H](C)O]]",
+    "[[smi:CCCCCC[C@@H](C)I]]"
+   ],
+   "answer": "[[smi:CCCCCC[C@H](C)O]]",
+   "explanation": "끊기는 것은 CH₃–O다. 입체중심의 C–O는 그대로라 배열이 남는다\n· [[smi:CCCCCC[C@@H](C)O]] → 입체중심에서도 반전이 일어난다고 봄\n· [[smi:CCCCCC[C@@H](C)I]] → 입체중심 쪽이 SN2로 공격받는다고 봄\n· [[smi:CCCCCC[C@H](C)I]] → 입체중심 쪽이 배열을 지키며 바뀐다고 봄\n· [[smi:CCCCCCC(C)=O]] → 끊기면서 산화된다고 봄\n핵심: TMSI로 ether를 끊을 때 산소는 규소에 붙고 I는 알킬 탄소에 붙는다\n(교재에 없음)"
+  },
+  {
+   "id": 2,
+   "question": "[C–O 결합 절단: ether·에스터 · 입체] 아세트산과 함께 얻는 알코올은?\n[[rxn:CCCCCC[C@H](C)OC(C)=O>>?|i) NaOH, H₂O  ii) H₃O⁺]]",
+   "choices": [
+    "[[smi:CCCCCCCCO]]",
+    "[[smi:CCCCC[C@H](O)CC]]",
+    "[[smi:CCCCCC[C@@H](C)O]]",
+    "[[smi:CCCCCC[C@H](C)OO]]",
+    "[[smi:CCCCCC[C@H](C)O]]"
+   ],
+   "answer": "[[smi:CCCCCC[C@H](C)O]]",
+   "explanation": "아실 C–O가 끊기므로 알코올의 산소는 입체중심에 붙은 채 떨어진다. 배열이 남는다\n· [[smi:CCCCCC[C@@H](C)O]] → HO⁻가 알킬 탄소를 뒤에서 공격한다고 봄\n· [[smi:CCCCCCCCO]] → OH가 끝 탄소로 옮겨 간다고 봄\n· [[smi:CCCCC[C@H](O)CC]] → OH가 옆 탄소로 옮겨 간다고 봄\n· [[smi:CCCCCC[C@H](C)OO]] → 산소가 하나 더 붙는다고 봄\n핵심: 보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다\n(교재에 없음)"
+  },
+  {
+   "id": 3,
+   "question": "[C–O 결합 절단: ether·에스터 · 입체] 입체중심인 삼차 탄소의 C–O가 HI로 끊겨 그 탄소에 I가 붙을 때 배열은?",
+   "choices": [
+    "거의 라세미가 된다",
+    "두 번 뒤집혀 유지된다",
+    "완전히 뒤집힌다",
+    "완전히 유지된다"
+   ],
+   "answer": "거의 라세미가 된다",
+   "explanation": "C–O가 먼저 끊겨 평면인 탄소 양이온이 된다. I⁻는 양쪽 면에서 들어온다\n· 완전히 뒤집힌다 → 삼차 탄소에서도 SN2라고 봄\n· 완전히 유지된다 → I⁻가 떠난 쪽으로만 들어온다고 봄\n· 두 번 뒤집혀 유지된다 → 물이 먼저 뒤에서 공격한다고 봄\n핵심: t-Butyl methyl ether를 HI로 끊으면 I는 주로 t-butyl 쪽에 붙는다\n(교재에 없음)"
+  },
+  {
+   "id": 4,
+   "question": "[C–O 결합 절단: ether·에스터 · 입체] cis-4-Methylcyclohexyl methyl ether를 BBr₃와 물로 처리할 때 Br⁻가 CH₃를 공격하면 생기는 것은?",
+   "choices": [
+    "cis-3-methylcyclohexanol",
+    "trans-4-methylcyclohexanol",
+    "4-methylcyclohexanone",
+    "cis-4-methylcyclohexanol",
+    "trans-1-bromo-4-methylcyclohexane"
+   ],
+   "answer": "cis-4-methylcyclohexanol",
+   "explanation": "고리 탄소의 C–O는 끊기지 않는다. 산소가 그 자리에 남아 cis가 지켜진다\n· trans-4-methylcyclohexanol → 고리 탄소에서 반전이 일어난다고 봄\n· cis-3-methylcyclohexanol → OH가 옆 탄소로 옮겨 간다고 봄\n· trans-1-bromo-4-methylcyclohexane → 고리 탄소가 공격받는다고 봄\n· 4-methylcyclohexanone → 끊기면서 산화된다고 봄\n핵심: BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다\n(교재에 없음)"
+  },
+  {
+   "id": 5,
+   "question": "[C–O 결합 절단: ether·에스터 · 입체] I⁻가 SN2로 공격할 때 생기는 아이오딘화물은?\n[[rxn:CCCCCC[C@H](C)OC(C)=O>>?|TMSI]]",
+   "choices": [
+    "[[smi:CC(=O)I]]",
+    "[[smi:CCCCCCCCI]]",
+    "[[smi:CCCCCC[C@@H](C)I]]",
+    "[[smi:CCCCCC(I)CC]]",
+    "[[smi:CCCCCC[C@H](C)I]]"
+   ],
+   "answer": "[[smi:CCCCCC[C@@H](C)I]]",
+   "explanation": "TMSI에서는 알킬 C–O가 끊긴다. I⁻가 산소 반대쪽에서 들어와 배열이 뒤집힌다\n· [[smi:CCCCCC[C@H](C)I]] → 배열이 유지된다고 봄\n· [[smi:CCCCCC(I)CC]] → I가 옆 탄소로 들어간다고 봄\n· [[smi:CC(=O)I]] → I⁻가 C=O 탄소를 공격한다고 봄\n· [[smi:CCCCCCCCI]] → I가 끝 탄소로 들어간다고 봄\n핵심: TMSI로 에스터를 끊는 속도는 산 쪽보다 알코올 쪽 알킬에 크게 좌우된다\n(교재에 없음)"
+  },
+  {
+   "id": 6,
+   "question": "[C–O 결합 절단: ether·에스터 · 입체] Nanaomycin A의 ethyl ester를 NaOH와 H₃O⁺로 가수분해하면 고리의 두 입체중심은?",
+   "choices": [
+    "메틸이 붙은 쪽만 뒤집힌다",
+    "둘 다 그대로다",
+    "곁사슬이 붙은 쪽만 뒤집힌다",
+    "둘 다 뒤집힌다"
+   ],
+   "answer": "둘 다 그대로다",
+   "explanation": "반응은 곁사슬의 C=O에서만 일어난다. 고리 탄소의 결합은 끊기지 않는다\n· 둘 다 뒤집힌다 → 에스터 가수분해가 반전을 부른다고 봄\n· 메틸이 붙은 쪽만 뒤집힌다 → HO⁻가 고리 탄소를 공격한다고 봄\n· 곁사슬이 붙은 쪽만 뒤집힌다 → 에스터에 가까운 쪽이 바뀐다고 봄\n핵심: 보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다\n(교재 240쪽 그림. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 7,
+   "question": "[C–O 결합 절단: ether·에스터 · 입체] 아미노산 에스터를 염기로 가수분해할 때 α 탄소의 배열이 섞일 수 있는 까닭은?",
+   "choices": [
+    "COOH가 떨어졌다 다시 붙어서",
+    "α 탄소의 H가 떨어졌다 다시 붙어서",
+    "C=O 탄소가 입체중심이 되어서",
+    "아미노기가 떨어졌다 다시 붙어서",
+    "HO⁻가 α 탄소를 뒤에서 공격해서"
+   ],
+   "answer": "α 탄소의 H가 떨어졌다 다시 붙어서",
+   "explanation": "C=O 옆의 H는 염기에 떨어진다. 평면인 음이온이 H⁺를 다시 받을 때 양쪽 면이 모두 열려 있다\n· HO⁻가 α 탄소를 뒤에서 공격해서 → HO⁻가 아미노기를 밀어낸다고 봄\n· 아미노기가 떨어졌다 다시 붙어서 → C–N이 쉽게 끊긴다고 봄\n· COOH가 떨어졌다 다시 붙어서 → 탈카복시화가 되돌아간다고 봄\n· C=O 탄소가 입체중심이 되어서 → 사면체 중간체가 남는다고 봄\n핵심: 염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다\n(교재 240쪽. 까닭은 교재에 없음)"
+  },
+  {
+   "id": 8,
+   "question": "[C–O 결합 절단: ether·에스터 · 입체] 주로 생기는 것은?\n[[rxn:CC(=O)N[C@@H](C)C(=O)OC(C)(C)C>>?|CF₃CO₂H|rt]]",
+   "choices": [
+    "[[smi:CC(=O)N[C@@H](C)C=O]]",
+    "[[smi:CC(=O)N[C@@H](C)C(=O)O]]",
+    "[[smi:CC(=O)N[C@H](C)C(=O)O]]",
+    "[[smi:C[C@H](N)C(=O)OC(C)(C)C]]"
+   ],
+   "answer": "[[smi:CC(=O)N[C@@H](C)C(=O)O]]",
+   "explanation": "t-Butyl 쪽 C–O만 끊긴다. α 탄소의 결합은 건드리지 않아 배열이 남는다\n· [[smi:CC(=O)N[C@H](C)C(=O)O]] → 산이 α 탄소의 배열을 뒤집는다고 봄\n· [[smi:C[C@H](N)C(=O)OC(C)(C)C]] → 에스터 대신 아마이드가 끊긴다고 봄\n· [[smi:CC(=O)N[C@@H](C)C=O]] → 에스터가 환원된다고 봄\n핵심: t-Butyl ester는 알칼리로는 끊기 어렵지만 CF₃CO₂H로는 실온에서 끊긴다\n(교재에 없음)"
+  },
+  {
+   "id": 9,
+   "question": "[C–O 결합 절단: ether·에스터 · 입체] 알코올 쪽 탄소가 입체중심인 에스터를 비누화해도 그 배열이 남는 까닭은?",
+   "choices": [
+    "그 탄소의 C–O가 끊기지 않아서",
+    "HO⁻가 떠난 쪽으로만 들어와서",
+    "그 탄소의 H가 떨어지지 않아서",
+    "그 탄소가 두 번 뒤집혀서",
+    "그 탄소가 평면 양이온이 되어서"
+   ],
+   "answer": "그 탄소의 C–O가 끊기지 않아서",
+   "explanation": "HO⁻는 C=O 탄소에 붙고 끊기는 것은 아실 C–O다\n· 그 탄소가 두 번 뒤집혀서 → 반전이 두 번 일어난다고 봄\n· HO⁻가 떠난 쪽으로만 들어와서 → 그 탄소에서 치환이 일어난다고 봄\n· 그 탄소가 평면 양이온이 되어서 → 양이온이면 오히려 배열이 섞인다\n· 그 탄소의 H가 떨어지지 않아서 → 산 쪽 α 탄소의 라세미화와 혼동함\n핵심: 보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다\n(교재에 없음)"
+  },
+  {
+   "id": 10,
+   "question": "[C–O 결합 절단: ether·에스터 · 입체] 이차 에스터에서 카복실산과 함께, 배열이 뒤집힌 아이오딘화물을 얻는 조건은?",
+   "choices": [
+    "NaBH₄, 그다음 I₂",
+    "진한 HCl, 아세트산",
+    "NaOH 수용액, 그다음 NaI",
+    "TMSI, 그다음 물"
+   ],
+   "answer": "TMSI, 그다음 물",
+   "explanation": "I⁻가 이차 탄소를 SN2로 공격하면 그 자리가 뒤집힌다. 산 쪽은 TMS 에스터를 거쳐 카복실산이 된다\n· NaOH 수용액, 그다음 NaI → 알코올이 나오고, 산 없이는 I로 바뀌지 않는다\n· 진한 HCl, 아세트산 → I가 없는 조건이다\n· NaBH₄, 그다음 I₂ → 환원이 에스터를 끊는다고 봄\n핵심: TMSI로 에스터를 끊는 속도는 산 쪽보다 알코올 쪽 알킬에 크게 좌우된다\n(교재에 없음)"
+  },
+  {
+   "id": 11,
+   "question": "[C–O 결합 절단: ether·에스터 · 한계] NaOH 수용액과 환류해도 C–O가 끊기지 않는 것은?",
+   "choices": [
+    "[[smi:CC(=O)OC1CCCCC1]]",
+    "[[smi:CC(=O)OCC]]",
+    "[[smi:COC1CCCCC1]]",
+    "[[smi:CC(=O)Oc1ccccc1]]",
+    "[[smi:COC(=O)c1ccccc1]]"
+   ],
+   "answer": "[[smi:COC1CCCCC1]]",
+   "explanation": "Ether에는 HO⁻를 받아들일 C=O가 없고 RO⁻는 나쁜 이탈기다\n· [[smi:CC(=O)OCC]] → 에스터라 비누화된다\n· [[smi:COC(=O)c1ccccc1]] → 방향족 산의 에스터도 비누화된다\n· [[smi:CC(=O)OC1CCCCC1]] → 고리 알코올의 에스터도 비누화된다\n· [[smi:CC(=O)Oc1ccccc1]] → 페놀의 에스터도 비누화된다\n핵심: Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다\n(교재 237쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 12,
+   "question": "[C–O 결합 절단: ether·에스터 · 한계] 48% HBr과 환류해도 끊기지 않는 ether는?",
+   "choices": [
+    "[[smi:COC(C)(C)C]]",
+    "[[smi:C1CCOC1]]",
+    "[[smi:COc1ccccc1]]",
+    "[[smi:c1ccc(Oc2ccccc2)cc1]]",
+    "[[smi:CCOCC]]"
+   ],
+   "answer": "[[smi:c1ccc(Oc2ccccc2)cc1]]",
+   "explanation": "산소 양쪽이 모두 아릴이다. sp² 탄소는 SN1도 SN2도 하지 못한다\n· [[smi:COc1ccccc1]] → 메틸 쪽이 끊긴다\n· [[smi:CCOCC]] → 에틸 쪽이 SN2로 끊긴다\n· [[smi:C1CCOC1]] → 고리가 열린다\n· [[smi:COC(C)(C)C]] → t-butyl 쪽이 쉽게 끊긴다\n핵심: Aryl methyl ether를 HBr로 끊으면 페놀과 CH₃Br이 나온다\n(교재에 없음)"
+  },
+  {
+   "id": 13,
+   "question": "[C–O 결합 절단: ether·에스터 · 한계] HCl 기체로 끊기 가장 어려운 ether는?",
+   "choices": [
+    "[[smi:COC(C)(C)C]]",
+    "[[smi:CCCCOCCCC]]",
+    "[[smi:CCOCc1ccccc1]]",
+    "[[smi:C1CCOC1]]",
+    "[[smi:C=CCOCC]]"
+   ],
+   "answer": "[[smi:CCCCOCCCC]]",
+   "explanation": "교재는 벤질, 알릴, 삼차 알킬, 고리 ether를 HCl로 끊을 수 있는 예로 든다. 일차 알킬뿐이면 HI나 BBr₃를 쓴다\n· [[smi:COC(C)(C)C]] → 삼차 알킬이 있어 끊긴다\n· [[smi:C=CCOCC]] → allyl기가 있어 끊긴다\n· [[smi:CCOCc1ccccc1]] → 벤질기가 있어 끊긴다\n· [[smi:C1CCOC1]] → 고리 ether라 끊긴다\n핵심: Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다\n(교재 237쪽. 일차 알킬 ether가 안 되는 것은 교재에 없음)"
+  },
+  {
+   "id": 14,
+   "question": "[C–O 결합 절단: ether·에스터 · 한계] 알칼리성 가수분해가 가장 어려운 것은?",
+   "choices": [
+    "[[smi:CCC(=O)OCC]]",
+    "[[smi:CCC(=O)OC]]",
+    "[[smi:CCC(=O)OC(C)(C)C]]",
+    "[[smi:CCC(=O)Oc1ccccc1]]",
+    "[[smi:CCC(=O)OCc1ccccc1]]"
+   ],
+   "answer": "[[smi:CCC(=O)OC(C)(C)C]]",
+   "explanation": "교재는 t-butyl ester를 알칼리로 가수분해하기 어려운 예로 들고 산을 쓴다\n· [[smi:CCC(=O)OC]] → 메틸 에스터라 잘 된다\n· [[smi:CCC(=O)OCC]] → 에틸 에스터라 잘 된다\n· [[smi:CCC(=O)OCc1ccccc1]] → 일차 탄소의 에스터라 잘 된다\n· [[smi:CCC(=O)Oc1ccccc1]] → 페놀이 좋은 이탈기라 오히려 빠르다\n핵심: t-Butyl ester는 알칼리로는 끊기 어렵지만 CF₃CO₂H로는 실온에서 끊긴다\n(교재 240쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 15,
+   "question": "[C–O 결합 절단: ether·에스터 · 한계] Ethyl α-chlorophenylacetate를 NaOH로 가수분해하지 않는 까닭은?",
+   "choices": [
+    "벤젠 고리가 HO⁻로 치환되어서",
+    "생긴 에탄올이 산화되어서",
+    "α 자리의 Cl도 염기와 반응해서",
+    "카복실산 염이 물에 안 녹아서",
+    "에스터가 염기와 반응하지 않아서"
+   ],
+   "answer": "α 자리의 Cl도 염기와 반응해서",
+   "explanation": "염기와 반응하기 쉬운 할로젠이 있으면 산으로 가수분해한다. 여기서는 진한 HCl과 아세트산을 썼다\n· 에스터가 염기와 반응하지 않아서 → 에스터는 염기에 잘 가수분해된다\n· 벤젠 고리가 HO⁻로 치환되어서 → 고리에 바로 붙은 할로젠이 없다\n· 생긴 에탄올이 산화되어서 → 염기를 산화제로 봄\n· 카복실산 염이 물에 안 녹아서 → 염은 오히려 물에 잘 녹는다\n핵심: 염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다\n(교재 240쪽)"
+  },
+  {
+   "id": 16,
+   "question": "[C–O 결합 절단: ether·에스터 · 한계] TMSI로 끊는 데 가장 오래 걸리는 ether는?",
+   "choices": [
+    "[[smi:COC1CCCCC1]]",
+    "[[smi:CC(C)OC(C)C]]",
+    "[[smi:CC(C)OCc1ccccc1]]",
+    "[[smi:COC(C)(C)C]]",
+    "[[smi:COCCCC]]"
+   ],
+   "answer": "[[smi:CC(C)OC(C)C]]",
+   "explanation": "양쪽이 모두 이차 알킬이라 반응 시간이 길어진다. 이럴 때 SiH₂I₂를 쓴다\n· [[smi:COCCCC]] → 덜 막힌 메틸이 있어 빠르다\n· [[smi:COC1CCCCC1]] → 한쪽이 이차여도 메틸이 공격받아 빠르다\n· [[smi:COC(C)(C)C]] → t-butyl이 있어 매우 빠르다\n· [[smi:CC(C)OCc1ccccc1]] → benzyl이 있어 매우 빠르다\n핵심: TMSI로 ether를 끊을 때 산소는 규소에 붙고 I는 알킬 탄소에 붙는다\n(교재 239쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 17,
+   "question": "[C–O 결합 절단: ether·에스터 · 한계] Methyl 2,4,6-trimethylbenzoate에 물이 직접 붙지 못하는 까닭은?",
+   "choices": [
+    "메틸기 둘이 C=O 양옆을 막아서",
+    "메톡시기가 먼저 산화되어서",
+    "4번 메틸기가 C=O를 가려서",
+    "C=O 옆에 H가 하나도 없어서",
+    "고리의 산소가 물을 밀어내서"
+   ],
+   "answer": "메틸기 둘이 C=O 양옆을 막아서",
+   "explanation": "2번과 6번의 메틸기가 물의 길을 막는다. 그래서 황산으로 먼저 acylium 이온을 만든다\n· 메톡시기가 먼저 산화되어서 → 황산을 산화제로만 봄\n· C=O 옆에 H가 하나도 없어서 → α H가 있어야 가수분해된다고 봄\n· 고리의 산소가 물을 밀어내서 → 고리에 산소가 있다고 봄\n· 4번 메틸기가 C=O를 가려서 → 멀리 있는 메틸기를 원인으로 봄\n핵심: Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다\n(교재 240-241쪽)"
+  },
+  {
+   "id": 18,
+   "question": "[C–O 결합 절단: ether·에스터 · 한계] Cyclohexyl methyl ether에서 알코올을 얻으려 할 때 HI를 과잉으로 쓰면 생기는 문제는?",
+   "choices": [
+    "ether가 양성자화에서 멈춘다",
+    "고리가 열려 사슬이 된다",
+    "알코올이 케톤으로 산화된다",
+    "알코올까지 아이오딘화물이 된다",
+    "CH₃I가 알코올을 다시 메틸화한다"
+   ],
+   "answer": "알코올까지 아이오딘화물이 된다",
+   "explanation": "생긴 알코올이 남은 HI와 한 번 더 반응하는 일이 흔하다\n· 알코올이 케톤으로 산화된다 → HI를 산화제로 봄\n· ether가 양성자화에서 멈춘다 → I⁻가 공격하지 못한다고 봄\n· CH₃I가 알코올을 다시 메틸화한다 → 센 산에서도 alkoxide가 있다고 봄\n· 고리가 열려 사슬이 된다 → 고리 안에 산소가 있다고 봄\n핵심: t-Butyl methyl ether를 HI로 끊으면 I는 주로 t-butyl 쪽에 붙는다\n(교재 238쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 19,
+   "question": "[C–O 결합 절단: ether·에스터 · 한계] 주로 생기는 것은?\n[[rxn:COc1ccc(CCC(=O)OC(C)(C)C)cc1>>?|CF₃CO₂H|rt]]",
+   "choices": [
+    "[[smi:CCc1ccc(OC)cc1]]",
+    "[[smi:COc1ccc(CCC=O)cc1]]",
+    "[[smi:Oc1ccc(CCC(=O)OC(C)(C)C)cc1]]",
+    "[[smi:Oc1ccc(CCC(=O)O)cc1]]",
+    "[[smi:COc1ccc(CCC(=O)O)cc1]]"
+   ],
+   "answer": "[[smi:COc1ccc(CCC(=O)O)cc1]]",
+   "explanation": "t-Butyl ester는 이 조건에서 쉽게 끊긴다. Aryl methyl ether를 끊으려면 48% HBr과 환류나 BBr₃가 필요하다\n· [[smi:Oc1ccc(CCC(=O)OC(C)(C)C)cc1]] → 에스터 대신 aryl ether가 끊긴다고 봄\n· [[smi:Oc1ccc(CCC(=O)O)cc1]] → aryl ether까지 끊긴다고 봄\n· [[smi:COc1ccc(CCC=O)cc1]] → 에스터가 환원된다고 봄\n· [[smi:CCc1ccc(OC)cc1]] → CO₂까지 빠진다고 봄\n핵심: t-Butyl ester는 알칼리로는 끊기 어렵지만 CF₃CO₂H로는 실온에서 끊긴다\n(교재에 없음)"
+  },
+  {
+   "id": 20,
+   "question": "[C–O 결합 절단: ether·에스터 · 한계] 주로 생기는 것은?\n[[rxn:COC(=O)Cc1ccc(OC)cc1>>?|i) NaOH, H₂O  ii) H₃O⁺]]",
+   "choices": [
+    "[[smi:COc1ccc(CCO)cc1]]",
+    "[[smi:COc1ccc(C)cc1]]",
+    "[[smi:Oc1ccc(CC(=O)O)cc1]]",
+    "[[smi:COC(=O)Cc1ccc(O)cc1]]",
+    "[[smi:COc1ccc(CC(=O)O)cc1]]"
+   ],
+   "answer": "[[smi:COc1ccc(CC(=O)O)cc1]]",
+   "explanation": "염기는 에스터만 끊는다. Ether에는 HO⁻가 공격할 C=O가 없다\n· [[smi:Oc1ccc(CC(=O)O)cc1]] → 염기가 ether까지 끊는다고 봄\n· [[smi:COC(=O)Cc1ccc(O)cc1]] → 에스터 대신 ether가 끊긴다고 봄\n· [[smi:COc1ccc(C)cc1]] → CO₂까지 빠진다고 봄\n· [[smi:COc1ccc(CCO)cc1]] → 에스터가 환원된다고 봄\n핵심: 보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다\n(교재에 없음)"
+  }
+ ]
+}

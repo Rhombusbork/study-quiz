@@ -105,9 +105,12 @@ def hidden_reagent(r, q):
 
 
 def bad_scheme(s):
-    """반응식에서 화살표 글자가 SMILES 그대로인 것(C1CO1)과, 홀로 크게 그려지는 이온(K⁺)."""
+    """반응식에서 화살표 글자가 SMILES 그대로인 것(C1CO1), 위아래에 두 번 적힌 것, 홀로 크게 그려지는 이온(K⁺)."""
     for v in [v for k, v in TAG.findall(s) if k == "rxn"]:
         eqn, *labels = v.split("|")
+        part = [{re.sub(r"^i+\)\s*", "", x).strip() for x in re.split(r",\s*|\s+(?=i+\))", l)} - {""} for l in labels]
+        for x in sorted(part[0] & part[1]) if len(part) > 1 else ():
+            yield f"화살표 위아래에 같은 것이 두 번: {x}"
         for x in re.split(r",\s*|\s+", " ".join(labels)):
             if re.search(r"[(=\[]|[A-Za-z]\d|^[CNO]{3,}$", x) and Chem.MolFromSmiles(x):
                 yield f"화살표 글자가 SMILES 다, 이름으로 쓴다: {x}"

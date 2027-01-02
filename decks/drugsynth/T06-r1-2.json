@@ -1,0 +1,268 @@
+{
+ "deckId": "drugsynth-T06-r1-2",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T06 C–O 결합 절단: ether·에스터 · 1회전 각인 2",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] Methoxy기의 정량법(Zeisel 법)에 쓰는 시약은?",
+   "choices": [
+    "BBr₃",
+    "CF₃CO₂H",
+    "NaOH",
+    "HI",
+    "SiH₂I₂"
+   ],
+   "answer": "HI",
+   "explanation": "HI가 methoxy기를 정량적으로 끊는 성질을 이용한다\n· BBr₃ → methyl ether를 잘 끊는 Lewis 산과 혼동함\n· NaOH → 염기가 ether를 끊는다고 봄\n· CF₃CO₂H → t-butyl ester를 끊는 산과 혼동함\n· SiH₂I₂ → 이차 alkyl ether용 시약과 혼동함\n(교재 237쪽)"
+  },
+  {
+   "id": 2,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] Ether를 끊을 때 HI 대신 쓰기도 하는 조합은?",
+   "choices": [
+    "NaI + acetone",
+    "I₂ + NaHCO₃",
+    "KI + 95% H₃PO₄",
+    "I₂ + PPh₃",
+    "KI + NaOH"
+   ],
+   "answer": "KI + 95% H₃PO₄",
+   "explanation": "인산이 H⁺를, KI가 I⁻를 댄다. 반응 중에 HI를 만드는 셈이다\n· KI + NaOH → 산이 있어야 산소에 H⁺가 붙는다\n· I₂ + PPh₃ → 알코올을 아이오딘화물로 바꾸는 시약과 혼동함\n· NaI + acetone → 산 없이 I⁻만 넣는 할로젠 교환 조건이다\n· I₂ + NaHCO₃ → 이중결합에 쓰는 아이오딘 시약과 혼동함\n핵심: Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다\n(교재 238쪽)"
+  },
+  {
+   "id": 3,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] TMSI의 구조는?",
+   "choices": [
+    "[[smi:C[Si](C)(C)C]]",
+    "[[smi:CC(C)(C)I]]",
+    "[[smi:I[SiH2]I]]",
+    "[[smi:C[Si](C)(C)I]]",
+    "[[smi:C[Si](C)(C)Cl]]"
+   ],
+   "answer": "[[smi:C[Si](C)(C)I]]",
+   "explanation": "Trimethylsilyl iodide다. 규소에 메틸 셋과 I 하나가 붙는다\n· [[smi:C[Si](C)(C)C]] → 떨어져 나갈 I가 없는 tetramethylsilane과 혼동함\n· [[smi:C[Si](C)(C)Cl]] → TMSCl과 혼동함\n· [[smi:CC(C)(C)I]] → 규소 자리에 탄소를 둔 t-butyl iodide로 봄\n· [[smi:I[SiH2]I]] → diiodosilane과 혼동함\n핵심: TMSI로 ether를 끊을 때 산소는 규소에 붙고 I는 알킬 탄소에 붙는다\n(교재 238쪽)"
+  },
+  {
+   "id": 4,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] 비싼 TMSI를 반응 중에 만들어 쓰는 시약 짝은?",
+   "choices": [
+    "TMSCl, NaOH",
+    "(CH₃)₄Si, NaI",
+    "TMSCl, NaI",
+    "SiH₂I₂, NaCl",
+    "t-BuCl, NaI"
+   ],
+   "answer": "TMSCl, NaI",
+   "explanation": "규소의 Cl이 I로 바뀐다. Phenyltrimethylsilane과 I₂로 만들기도 한다\n· TMSCl, NaOH → I를 댈 것이 없다\n· (CH₃)₄Si, NaI → 규소에 떨어질 할로젠이 없다\n· t-BuCl, NaI → 규소가 없는 짝이다\n· SiH₂I₂, NaCl → 이차 alkyl ether용 시약과 혼동함\n핵심: TMSI로 ether를 끊을 때 산소는 규소에 붙고 I는 알킬 탄소에 붙는다\n(교재 239쪽)"
+  },
+  {
+   "id": 5,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] TMSI로 오래 걸리는 이차 alkyl ether에 매우 효과적이라고 교재가 적은 시약은?",
+   "choices": [
+    "NaI",
+    "TMSCl",
+    "SiO₂",
+    "(CH₃)₄Si",
+    "SiH₂I₂"
+   ],
+   "answer": "SiH₂I₂",
+   "explanation": "Diiodosilane이다. 메틸이나 t-butyl ether라면 TMSI로 충분하다\n· (CH₃)₄Si → 떨어질 할로젠이 없는 규소 화합물이다\n· TMSCl → TMSI를 만드는 재료와 혼동함\n· SiO₂ → 규소가 들었을 뿐 시약이 아니다\n· NaI → 산소를 붙잡을 규소가 없다\n(교재 239쪽)"
+  },
+  {
+   "id": 6,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] Aryl methyl ether를 끊을 때 BBr₃와 함께 쓰면 매우 효과적인 것은?",
+   "choices": [
+    "acetic anhydride",
+    "phosphoric acid",
+    "sodium iodide",
+    "dimethyl sulfoxide",
+    "dimethyl sulfide"
+   ],
+   "answer": "dimethyl sulfide",
+   "explanation": "교재가 arylmethyl ether에 권하는 조합이다\n· dimethyl sulfoxide → 이름이 비슷한 용매와 혼동함\n· acetic anhydride → acylium 이온을 만드는 길과 혼동함\n· sodium iodide → TMSCl과 짝이 되는 시약과 혼동함\n· phosphoric acid → KI와 짝이 되는 산과 혼동함\n핵심: BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다\n(교재 238쪽)"
+  },
+  {
+   "id": 7,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] BBr₃의 붕소가 ether 산소의 전자쌍을 받을 수 있는 까닭은?",
+   "choices": [
+    "Br이 먼저 모두 떨어져서",
+    "H⁺를 내놓을 수 있어서",
+    "고립전자쌍이 하나 있어서",
+    "바깥 전자가 여섯뿐이라",
+    "음전하를 띠고 있어서"
+   ],
+   "answer": "바깥 전자가 여섯뿐이라",
+   "explanation": "빈 자리가 있어 전자쌍을 받는 Lewis 산이다\n· 음전하를 띠고 있어서 → 전자를 받는 쪽과 주는 쪽을 혼동함\n· 고립전자쌍이 하나 있어서 → 질소나 인과 혼동함\n· H⁺를 내놓을 수 있어서 → 양성자를 주는 산과 혼동함\n· Br이 먼저 모두 떨어져서 → 이온으로 쪼개진 뒤 붙는다고 봄\n핵심: BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다\n(교재에 없음)"
+  },
+  {
+   "id": 8,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] 교재의 BBr₃ 메커니즘에서 ether의 알킬 탄소를 공격하는 것은?",
+   "choices": [
+    "붕소에서 떨어진 Br⁻",
+    "BBr₃의 붕소",
+    "또 다른 ether의 산소",
+    "나중에 넣은 물의 산소",
+    "용매 CH₂Cl₂의 Cl"
+   ],
+   "answer": "붕소에서 떨어진 Br⁻",
+   "explanation": "시약 하나가 산소를 붙잡는 일과 친핵체를 대는 일을 함께 한다\n· 나중에 넣은 물의 산소 → 마무리 단계의 시약과 혼동함\n· BBr₃의 붕소 → 붕소가 붙는 곳은 산소다\n· 또 다른 ether의 산소 → ether를 친핵체로 봄\n· 용매 CH₂Cl₂의 Cl → 용매가 반응한다고 봄\n핵심: BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다\n(교재 238쪽)"
+  },
+  {
+   "id": 9,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] 물음표에 들어갈 시약은?\n[[rxn:COc1cccc2c(F)cccc12>>Oc1cccc2c(F)cccc12|?]]",
+   "choices": [
+    "BBr₃, 그다음 물",
+    "NaBH₄, 그다음 물",
+    "H₂O₂, NaOH",
+    "CH₃I, K₂CO₃",
+    "NaOH 수용액, 그다음 산"
+   ],
+   "answer": "BBr₃, 그다음 물",
+   "explanation": "Aryl methyl ether의 메틸을 온화하게 떼는 조건이다. 97%로 나온다\n· NaOH 수용액, 그다음 산 → 염기는 에스터만 끊는다\n· NaBH₄, 그다음 물 → 환원제로는 ether가 끊기지 않는다\n· CH₃I, K₂CO₃ → 페놀을 메틸화하는 거꾸로 된 반응이다\n· H₂O₂, NaOH → C–B 결합의 산화와 혼동함\n핵심: BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다\n(교재 238쪽)"
+  },
+  {
+   "id": 10,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] 물음표에 들어갈 시약은?\n[[rxn:COC1CCCCC1>>OC1CCCCC1|?]]",
+   "choices": [
+    "NaOH 수용액, 환류",
+    "NaI, acetone",
+    "TMSI, 그다음 물",
+    "TMSCl, pyridine",
+    "LiAlH₄, 그다음 물"
+   ],
+   "answer": "TMSI, 그다음 물",
+   "explanation": "규소가 산소를 붙잡고 I⁻가 CH₃를 떼어 간다. 물이 O–Si를 풀어 알코올이 된다\n· NaI, acetone → 산소를 붙잡을 것이 없어 RO⁻가 떠나지 못한다\n· TMSCl, pyridine → 알코올에 TMS를 씌우는 조건과 혼동함\n· LiAlH₄, 그다음 물 → 수소화물이 ether를 끊는다고 봄\n· NaOH 수용액, 환류 → 염기가 ether를 끊는다고 봄\n핵심: TMSI로 ether를 끊을 때 산소는 규소에 붙고 I는 알킬 탄소에 붙는다\n(교재 239쪽)"
+  },
+  {
+   "id": 11,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] 물음표에 들어갈 시약은?\n[[rxn:C1CCOC1>>OCCCCCl|?]]",
+   "choices": [
+    "Cl₂, 빛",
+    "NaOCl, 물",
+    "HCl 기체, 환류",
+    "CCl₄, PPh₃",
+    "NaCl 수용액, 환류"
+   ],
+   "answer": "HCl 기체, 환류",
+   "explanation": "고리 ether는 HCl 기체로도 끊긴다. 54-57%로 나온다\n· NaCl 수용액, 환류 → H⁺가 없어 산소가 떠나지 못한다\n· Cl₂, 빛 → 고리를 여는 대신 C–H를 염소화한다\n· NaOCl, 물 → 산화제로 고리를 연다고 봄\n· CCl₄, PPh₃ → 알코올을 염화물로 바꾸는 시약과 혼동함\n핵심: Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다\n(교재 237쪽)"
+  },
+  {
+   "id": 12,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] Acetic anhydride와 Lewis 산이 만나 생기는 acylium 이온의 구조는?",
+   "choices": [
+    "[[smi:C=C=O]]",
+    "[[smi:CC(C)=[OH+]]]",
+    "[[smi:CC#[O+]]]",
+    "[[smi:C[CH2+]]]",
+    "[[smi:CC(=O)[O-]]]"
+   ],
+   "answer": "[[smi:CC#[O+]]]",
+   "explanation": "RC≡O⁺로 그린다. 강력한 친전자체라 ether의 산소가 바로 공격한다\n· [[smi:CC(=O)[O-]]] → 함께 떨어지는 음이온 쪽과 혼동함\n· [[smi:CC(C)=[OH+]]] → 양성자가 붙은 케톤과 혼동함\n· [[smi:C=C=O]] → H⁺까지 잃은 ketene과 혼동함\n· [[smi:C[CH2+]]] → 산소가 없는 탄소 양이온으로 봄\n핵심: 산 무수물과 Lewis 산으로 ether를 끊으면 알코올이 아니라 에스터가 남는다\n(교재 239쪽)"
+  },
+  {
+   "id": 13,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] Ether를 끊으려고 acetic anhydride와 함께 쓰는 것으로 교재가 든 것은?",
+   "choices": [
+    "NaBr",
+    "MgBr₂",
+    "CaCl₂",
+    "LiAlH₄",
+    "K₂CO₃"
+   ],
+   "answer": "MgBr₂",
+   "explanation": "교재는 BF₃, FeCl₃, MgBr₂를 든다. 모두 acylium 이온을 만드는 Lewis 산이다\n· K₂CO₃ → 염기가 산 무수물을 활성화한다고 봄\n· NaBr → Br⁻만 있고 Lewis 산이 아니다\n· LiAlH₄ → 환원제다\n· CaCl₂ → 말리는 데 쓰는 염과 혼동함\n핵심: 산 무수물과 Lewis 산으로 ether를 끊으면 알코올이 아니라 에스터가 남는다\n(교재 239쪽)"
+  },
+  {
+   "id": 14,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] 에스터의 염기성 가수분해를 부르는 이름은?",
+   "choices": [
+    "라세미화",
+    "탈카복시화",
+    "에스터화",
+    "비누화",
+    "아실화"
+   ],
+   "answer": "비누화",
+   "explanation": "영어로는 saponification이다\n· 에스터화 → 거꾸로 된 반응이다\n· 아실화 → 아실기를 붙이는 반응이다\n· 탈카복시화 → CO₂가 빠지는 부반응이다\n· 라세미화 → 입체중심의 배열이 섞이는 일이다\n핵심: 비누화가 되돌아가지 않는 것은 생긴 카복실산이 carboxylate로 바뀌기 때문이다\n(교재 240쪽)"
+  },
+  {
+   "id": 15,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] 에스터의 산 가수분해에 쓰는 유기산으로 교재가 든 것은?",
+   "choices": [
+    "ascorbic acid",
+    "stearic acid",
+    "formic acid",
+    "picric acid",
+    "citric acid"
+   ],
+   "answer": "formic acid",
+   "explanation": "p-TsOH와 CF₃COOH도 함께 든다. 무기산으로는 염산과 황산을 쓴다\n· citric acid → 세 자리 산이지만 교재에 없다\n· ascorbic acid → 환원제로 쓰는 산과 혼동함\n· stearic acid → 비누의 재료인 지방산과 혼동함\n· picric acid → 페놀 계열의 산과 혼동함\n핵심: 염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다\n(교재 240쪽)"
+  },
+  {
+   "id": 16,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] 에스터의 산 가수분해에서 물 말고 쓰기도 한다고 교재가 적은 용매는?",
+   "choices": [
+    "헥세인",
+    "아세트산",
+    "diethyl ether",
+    "triethylamine",
+    "pyridine"
+   ],
+   "answer": "아세트산",
+   "explanation": "Ethyl α-chlorophenylacetate를 진한 HCl로 가수분해할 때 쓴 용매다\n· pyridine → 염기라 산을 중화한다\n· triethylamine → 염기라 산을 중화한다\n· 헥세인 → 물과 산이 섞이지 않는다\n· diethyl ether → Grignard 시약의 용매와 혼동함\n(교재 240쪽)"
+  },
+  {
+   "id": 17,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] 물음표에 들어갈 시약은?\n[[rxn:CC(=O)NC(Cc1ccccc1)C(=O)OC(C)(C)C>>CC(=O)NC(Cc1ccccc1)C(=O)O|?]]",
+   "choices": [
+    "NaOH 수용액, 실온",
+    "H₂, Pd/C",
+    "CF₃CO₂H, 실온",
+    "6 N HCl, 110 ℃",
+    "LiAlH₄, ether"
+   ],
+   "answer": "CF₃CO₂H, 실온",
+   "explanation": "t-Butyl ester만 끊기고 아마이드는 남는다\n· NaOH 수용액, 실온 → t-butyl ester는 알칼리로 끊기 어렵다\n· H₂, Pd/C → benzyl ester를 끊는 조건과 혼동함\n· 6 N HCl, 110 ℃ → 아마이드까지 끊긴다\n· LiAlH₄, ether → 에스터가 알코올로 환원된다\n핵심: t-Butyl ester는 알칼리로는 끊기 어렵지만 CF₃CO₂H로는 실온에서 끊긴다\n(교재 240쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 18,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] Methyl acetate와 TMSI가 만나 먼저 생기는 양이온은?",
+   "choices": [
+    "[[smi:COC(C)=[OH+]]]",
+    "[[smi:CC#[O+]]]",
+    "[[smi:C[Si](C)(C)[I+]C]]",
+    "[[smi:CC(=O)[O+](C)[Si](C)(C)C]]",
+    "[[smi:COC(C)=[O+][Si](C)(C)C]]"
+   ],
+   "answer": "[[smi:COC(C)=[O+][Si](C)(C)C]]",
+   "explanation": "C=O의 산소가 규소에 붙는다. 이 상태에서 I⁻가 메틸을 공격한다\n· [[smi:CC(=O)[O+](C)[Si](C)(C)C]] → 메톡시 쪽 산소가 규소에 붙는다고 봄\n· [[smi:CC#[O+]]] → 아실 C–O가 먼저 끊긴다고 봄\n· [[smi:COC(C)=[OH+]]] → 규소가 아니라 H⁺가 붙는다고 봄\n· [[smi:C[Si](C)(C)[I+]C]] → I가 메틸기를 받는다고 봄\n핵심: TMSI로 에스터를 끊는 속도는 산 쪽보다 알코올 쪽 알킬에 크게 좌우된다\n(교재 242쪽. 기질은 교재에 없음)"
+  },
+  {
+   "id": 19,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] TMS 에스터를 물로 가수분해할 때 카복실산과 함께 나오는 것은?",
+   "choices": [
+    "[[smi:C[Si](C)(C)I]]",
+    "[[smi:CC(C)(C)O]]",
+    "[[smi:C[Si](C)(C)C]]",
+    "[[smi:C[SiH](C)C]]",
+    "[[smi:C[Si](C)(C)O]]"
+   ],
+   "answer": "[[smi:C[Si](C)(C)O]]",
+   "explanation": "물의 산소가 규소에 붙어 trimethylsilanol이 된다\n· [[smi:C[Si](C)(C)I]] → 출발 시약이 되살아난다고 봄\n· [[smi:C[SiH](C)C]] → 산소 대신 H가 붙는다고 봄\n· [[smi:C[Si](C)(C)C]] → 메틸기가 하나 더 붙는다고 봄\n· [[smi:CC(C)(C)O]] → 규소 자리에 탄소를 둠\n(교재 242쪽)"
+  },
+  {
+   "id": 20,
+   "question": "[C–O 결합 절단: ether·에스터 · 시약] Clofibrate의 확인시험에서 가수분해한 뒤 확인하는 물질은?",
+   "choices": [
+    "4-chlorobenzoic acid",
+    "4-chlorophenol",
+    "clofibric acid",
+    "salicylic acid",
+    "acetic acid"
+   ],
+   "answer": "clofibric acid",
+   "explanation": "NaOH로 에스터를 가수분해하고 산성으로 바꿔 얻는다. 대한약전에 실린 방법이다\n· 4-chlorophenol → ether 결합까지 끊긴다고 봄\n· 4-chlorobenzoic acid → 산소가 고리에 바로 붙은 산으로 봄\n· salicylic acid → aspirin의 가수분해 산물과 혼동함\n· acetic acid → 에스터의 산 쪽을 아세트산으로 봄\n핵심: 보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다\n(교재 241쪽)"
+  }
+ ]
+}

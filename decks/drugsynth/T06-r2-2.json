@@ -1,0 +1,268 @@
+{
+ "deckId": "drugsynth-T06-r2-2",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T06 C–O 결합 절단: ether·에스터 · 2회전 구별 2",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳은 설명은?",
+   "choices": [
+    "Ether는 I⁻ 같은 센 친핵체만 넣으면 산이 없어도 쉽게 끊긴다",
+    "보통의 에스터를 비누화하면 알킬 C–O가 끊겨 알코올 쪽 탄소의 배열이 뒤집힌다",
+    "BBr₃로 ether를 끊을 때 산소는 Br에 붙고 붕소는 알킬 탄소에 붙는다",
+    "TMSI로 에스터를 끊는 속도는 알코올 쪽보다 산 쪽 알킬에 크게 좌우된다",
+    "TMSI로 ether를 끊을 때 산소는 규소에 붙고 I는 알킬 탄소에 붙는다"
+   ],
+   "answer": "TMSI로 ether를 끊을 때 산소는 규소에 붙고 I는 알킬 탄소에 붙는다",
+   "explanation": "산소가 규소를 공격해 silyl oxonium 이온이 되고, 밀려난 I⁻가 탄소를 공격한다\n· Ether는 I⁻ 같은 센 친핵체만 넣으면 산이 없어도 쉽게 끊긴다 → RO⁻는 나쁜 이탈기다. 산소에 무언가 붙어 양전하를 띠면 훨씬 약한 염기로 떠날 수 있다\n· BBr₃로 ether를 끊을 때 산소는 Br에 붙고 붕소는 알킬 탄소에 붙는다 → 붕소가 산소의 전자쌍을 받고, 떨어져 나온 Br⁻가 알킬 탄소를 공격한다\n· 보통의 에스터를 비누화하면 알킬 C–O가 끊겨 알코올 쪽 탄소의 배열이 뒤집힌다 → HO⁻는 C=O 탄소를 공격한다. 알코올의 산소는 원래 탄소에 붙은 채 떨어진다\n· TMSI로 에스터를 끊는 속도는 알코올 쪽보다 산 쪽 알킬에 크게 좌우된다 → I⁻가 공격하는 탄소가 알코올 쪽에 있다. 메틸 5시간, isopropyl 35시간, t-butyl 0.5시간이다\n(교재 238-239쪽)"
+  },
+  {
+   "id": 2,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳은 설명은?",
+   "choices": [
+    "Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다",
+    "Methyl 2,4,6-trimethylbenzoate는 물을 먼저 받은 다음 황산에서 acylium 이온이 된다",
+    "염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다",
+    "산 무수물과 Lewis 산으로 ether를 끊으면 알코올이 아니라 에스터가 남는다",
+    "BBr₃로 ether를 끊을 때 산소는 Br에 붙고 붕소는 알킬 탄소에 붙는다"
+   ],
+   "answer": "산 무수물과 Lewis 산으로 ether를 끊으면 알코올이 아니라 에스터가 남는다",
+   "explanation": "Acylium 이온이 ether의 산소에 붙고 그 아실기가 끝까지 남는다\n· Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다 → 고리에 붙은 C–O는 끊기지 않고 메틸 쪽만 끊긴다\n· BBr₃로 ether를 끊을 때 산소는 Br에 붙고 붕소는 알킬 탄소에 붙는다 → 붕소가 산소의 전자쌍을 받고, 떨어져 나온 Br⁻가 알킬 탄소를 공격한다\n· 염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다 → 교재는 나이트로기가 있는 에스터, α-·β-ketoester, 라세미화가 염려되는 아미노산도 산을 쓰는 예로 든다\n· Methyl 2,4,6-trimethylbenzoate는 물을 먼저 받은 다음 황산에서 acylium 이온이 된다 → C=O의 양옆이 메틸기로 막혀 있어 물이 직접 붙지 못한다\n(교재 239쪽)"
+  },
+  {
+   "id": 3,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳은 설명은?",
+   "choices": [
+    "Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다",
+    "보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다",
+    "TMSI로 ether를 끊을 때 산소는 I에 붙고 규소는 알킬 탄소에 붙는다",
+    "Methyl 2,4,6-trimethylbenzoate는 물을 먼저 받은 다음 황산에서 acylium 이온이 된다",
+    "비누화가 되돌아가지 않는 것은 생긴 알코올이 alkoxide로 남아 있기 때문이다"
+   ],
+   "answer": "보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다",
+   "explanation": "HO⁻는 C=O 탄소를 공격한다. 알코올의 산소는 원래 탄소에 붙은 채 떨어진다\n· Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다 → 고리에 붙은 C–O는 끊기지 않고 메틸 쪽만 끊긴다\n· TMSI로 ether를 끊을 때 산소는 I에 붙고 규소는 알킬 탄소에 붙는다 → 산소가 규소를 공격해 silyl oxonium 이온이 되고, 밀려난 I⁻가 탄소를 공격한다\n· 비누화가 되돌아가지 않는 것은 생긴 알코올이 alkoxide로 남아 있기 때문이다 → Carboxylate는 음전하를 띠어 alkoxide의 공격을 받지 않는다. 그래서 끝에 산을 넣어야 카복실산이 된다\n· Methyl 2,4,6-trimethylbenzoate는 물을 먼저 받은 다음 황산에서 acylium 이온이 된다 → C=O의 양옆이 메틸기로 막혀 있어 물이 직접 붙지 못한다\n(교재에 없음)"
+  },
+  {
+   "id": 4,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳은 설명은?",
+   "choices": [
+    "t-Butyl ester는 CF₃CO₂H로는 끊기 어렵지만 알칼리로는 실온에서 끊긴다",
+    "Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다",
+    "염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다",
+    "TMSI로 에스터를 끊는 속도는 알코올 쪽보다 산 쪽 알킬에 크게 좌우된다",
+    "비누화가 되돌아가지 않는 것은 생긴 카복실산이 carboxylate로 바뀌기 때문이다"
+   ],
+   "answer": "비누화가 되돌아가지 않는 것은 생긴 카복실산이 carboxylate로 바뀌기 때문이다",
+   "explanation": "Carboxylate는 음전하를 띠어 alkoxide의 공격을 받지 않는다. 그래서 끝에 산을 넣어야 카복실산이 된다\n· Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다 → 고리에 붙은 C–O는 끊기지 않고 메틸 쪽만 끊긴다\n· 염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다 → 교재는 나이트로기가 있는 에스터, α-·β-ketoester, 라세미화가 염려되는 아미노산도 산을 쓰는 예로 든다\n· t-Butyl ester는 CF₃CO₂H로는 끊기 어렵지만 알칼리로는 실온에서 끊긴다 → 펩타이드에서도 몇 분이면 끊기고 펩타이드 결합은 남는다\n· TMSI로 에스터를 끊는 속도는 알코올 쪽보다 산 쪽 알킬에 크게 좌우된다 → I⁻가 공격하는 탄소가 알코올 쪽에 있다. 메틸 5시간, isopropyl 35시간, t-butyl 0.5시간이다\n(교재에 없음)"
+  },
+  {
+   "id": 5,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳은 설명은?",
+   "choices": [
+    "산 무수물과 Lewis 산으로 ether를 끊으면 에스터가 아니라 알코올이 남는다",
+    "TMSI로 ether를 끊을 때 산소는 I에 붙고 규소는 알킬 탄소에 붙는다",
+    "Methyl 2,4,6-trimethylbenzoate는 물을 먼저 받은 다음 황산에서 acylium 이온이 된다",
+    "염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다",
+    "TMSI로 에스터를 끊는 속도는 알코올 쪽보다 산 쪽 알킬에 크게 좌우된다"
+   ],
+   "answer": "염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다",
+   "explanation": "교재는 나이트로기가 있는 에스터, α-·β-ketoester, 라세미화가 염려되는 아미노산도 산을 쓰는 예로 든다\n· TMSI로 ether를 끊을 때 산소는 I에 붙고 규소는 알킬 탄소에 붙는다 → 산소가 규소를 공격해 silyl oxonium 이온이 되고, 밀려난 I⁻가 탄소를 공격한다\n· 산 무수물과 Lewis 산으로 ether를 끊으면 에스터가 아니라 알코올이 남는다 → Acylium 이온이 ether의 산소에 붙고 그 아실기가 끝까지 남는다\n· Methyl 2,4,6-trimethylbenzoate는 물을 먼저 받은 다음 황산에서 acylium 이온이 된다 → C=O의 양옆이 메틸기로 막혀 있어 물이 직접 붙지 못한다\n· TMSI로 에스터를 끊는 속도는 알코올 쪽보다 산 쪽 알킬에 크게 좌우된다 → I⁻가 공격하는 탄소가 알코올 쪽에 있다. 메틸 5시간, isopropyl 35시간, t-butyl 0.5시간이다\n(교재 240쪽)"
+  },
+  {
+   "id": 6,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳은 설명은?",
+   "choices": [
+    "보통의 에스터를 비누화하면 알킬 C–O가 끊겨 알코올 쪽 탄소의 배열이 뒤집힌다",
+    "비누화가 되돌아가지 않는 것은 생긴 알코올이 alkoxide로 남아 있기 때문이다",
+    "염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다",
+    "t-Butyl ester는 알칼리로는 끊기 어렵지만 CF₃CO₂H로는 실온에서 끊긴다",
+    "산 무수물과 Lewis 산으로 ether를 끊으면 에스터가 아니라 알코올이 남는다"
+   ],
+   "answer": "t-Butyl ester는 알칼리로는 끊기 어렵지만 CF₃CO₂H로는 실온에서 끊긴다",
+   "explanation": "펩타이드에서도 몇 분이면 끊기고 펩타이드 결합은 남는다\n· 산 무수물과 Lewis 산으로 ether를 끊으면 에스터가 아니라 알코올이 남는다 → Acylium 이온이 ether의 산소에 붙고 그 아실기가 끝까지 남는다\n· 보통의 에스터를 비누화하면 알킬 C–O가 끊겨 알코올 쪽 탄소의 배열이 뒤집힌다 → HO⁻는 C=O 탄소를 공격한다. 알코올의 산소는 원래 탄소에 붙은 채 떨어진다\n· 비누화가 되돌아가지 않는 것은 생긴 알코올이 alkoxide로 남아 있기 때문이다 → Carboxylate는 음전하를 띠어 alkoxide의 공격을 받지 않는다. 그래서 끝에 산을 넣어야 카복실산이 된다\n· 염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다 → 교재는 나이트로기가 있는 에스터, α-·β-ketoester, 라세미화가 염려되는 아미노산도 산을 쓰는 예로 든다\n(교재 240쪽)"
+  },
+  {
+   "id": 7,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳은 설명은?",
+   "choices": [
+    "BBr₃로 ether를 끊을 때 산소는 Br에 붙고 붕소는 알킬 탄소에 붙는다",
+    "Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다",
+    "t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다",
+    "t-Butyl ester는 CF₃CO₂H로는 끊기 어렵지만 알칼리로는 실온에서 끊긴다",
+    "TMSI로 ether를 끊을 때 산소는 I에 붙고 규소는 알킬 탄소에 붙는다"
+   ],
+   "answer": "Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다",
+   "explanation": "C=O의 양옆이 메틸기로 막혀 있어 물이 직접 붙지 못한다\n· t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다 → 더 안정한 탄소 양이온이 되는 쪽이 끊긴다. 메틸 쪽은 methanol로 남는다\n· BBr₃로 ether를 끊을 때 산소는 Br에 붙고 붕소는 알킬 탄소에 붙는다 → 붕소가 산소의 전자쌍을 받고, 떨어져 나온 Br⁻가 알킬 탄소를 공격한다\n· TMSI로 ether를 끊을 때 산소는 I에 붙고 규소는 알킬 탄소에 붙는다 → 산소가 규소를 공격해 silyl oxonium 이온이 되고, 밀려난 I⁻가 탄소를 공격한다\n· t-Butyl ester는 CF₃CO₂H로는 끊기 어렵지만 알칼리로는 실온에서 끊긴다 → 펩타이드에서도 몇 분이면 끊기고 펩타이드 결합은 남는다\n(교재 240-241쪽)"
+  },
+  {
+   "id": 8,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳은 설명은?",
+   "choices": [
+    "TMSI로 에스터를 끊는 속도는 산 쪽보다 알코올 쪽 알킬에 크게 좌우된다",
+    "Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다",
+    "t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다",
+    "Ether는 I⁻ 같은 센 친핵체만 넣으면 산이 없어도 쉽게 끊긴다",
+    "비누화가 되돌아가지 않는 것은 생긴 알코올이 alkoxide로 남아 있기 때문이다"
+   ],
+   "answer": "TMSI로 에스터를 끊는 속도는 산 쪽보다 알코올 쪽 알킬에 크게 좌우된다",
+   "explanation": "I⁻가 공격하는 탄소가 알코올 쪽에 있다. 메틸 5시간, isopropyl 35시간, t-butyl 0.5시간이다\n· Ether는 I⁻ 같은 센 친핵체만 넣으면 산이 없어도 쉽게 끊긴다 → RO⁻는 나쁜 이탈기다. 산소에 무언가 붙어 양전하를 띠면 훨씬 약한 염기로 떠날 수 있다\n· t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다 → 더 안정한 탄소 양이온이 되는 쪽이 끊긴다. 메틸 쪽은 methanol로 남는다\n· Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다 → 고리에 붙은 C–O는 끊기지 않고 메틸 쪽만 끊긴다\n· 비누화가 되돌아가지 않는 것은 생긴 알코올이 alkoxide로 남아 있기 때문이다 → Carboxylate는 음전하를 띠어 alkoxide의 공격을 받지 않는다. 그래서 끝에 산을 넣어야 카복실산이 된다\n(교재 241쪽)"
+  },
+  {
+   "id": 9,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "TMSI로 에스터를 끊는 속도는 산 쪽보다 알코올 쪽 알킬에 크게 좌우된다",
+    "Ether는 I⁻ 같은 센 친핵체만 넣으면 산이 없어도 쉽게 끊긴다",
+    "Aryl methyl ether를 HBr로 끊으면 페놀과 CH₃Br이 나온다",
+    "TMSI로 ether를 끊을 때 산소는 규소에 붙고 I는 알킬 탄소에 붙는다",
+    "BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다"
+   ],
+   "answer": "Ether는 I⁻ 같은 센 친핵체만 넣으면 산이 없어도 쉽게 끊긴다",
+   "explanation": "RO⁻는 나쁜 이탈기다. 산소에 무언가 붙어 양전하를 띠면 훨씬 약한 염기로 떠날 수 있다\n· Aryl methyl ether를 HBr로 끊으면 페놀과 CH₃Br이 나온다 → 옳은 설명\n· BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다 → 옳은 설명\n· TMSI로 ether를 끊을 때 산소는 규소에 붙고 I는 알킬 탄소에 붙는다 → 옳은 설명\n· TMSI로 에스터를 끊는 속도는 산 쪽보다 알코올 쪽 알킬에 크게 좌우된다 → 옳은 설명\n핵심: Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다\n(교재 237쪽)"
+  },
+  {
+   "id": 10,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다",
+    "비누화가 되돌아가지 않는 것은 생긴 카복실산이 carboxylate로 바뀌기 때문이다",
+    "t-Butyl ester는 알칼리로는 끊기 어렵지만 CF₃CO₂H로는 실온에서 끊긴다",
+    "보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다",
+    "Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다"
+   ],
+   "answer": "t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다",
+   "explanation": "더 안정한 탄소 양이온이 되는 쪽이 끊긴다. 메틸 쪽은 methanol로 남는다\n· 보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다 → 옳은 설명\n· 비누화가 되돌아가지 않는 것은 생긴 카복실산이 carboxylate로 바뀌기 때문이다 → 옳은 설명\n· t-Butyl ester는 알칼리로는 끊기 어렵지만 CF₃CO₂H로는 실온에서 끊긴다 → 옳은 설명\n· Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다 → 옳은 설명\n핵심: t-Butyl methyl ether를 HI로 끊으면 I는 주로 t-butyl 쪽에 붙는다\n(교재 237-238쪽)"
+  },
+  {
+   "id": 11,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다",
+    "염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다",
+    "산 무수물과 Lewis 산으로 ether를 끊으면 알코올이 아니라 에스터가 남는다",
+    "TMSI로 에스터를 끊는 속도는 산 쪽보다 알코올 쪽 알킬에 크게 좌우된다",
+    "t-Butyl methyl ether를 HI로 끊으면 I는 주로 t-butyl 쪽에 붙는다"
+   ],
+   "answer": "Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다",
+   "explanation": "고리에 붙은 C–O는 끊기지 않고 메틸 쪽만 끊긴다\n· t-Butyl methyl ether를 HI로 끊으면 I는 주로 t-butyl 쪽에 붙는다 → 옳은 설명\n· 산 무수물과 Lewis 산으로 ether를 끊으면 알코올이 아니라 에스터가 남는다 → 옳은 설명\n· 염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다 → 옳은 설명\n· TMSI로 에스터를 끊는 속도는 산 쪽보다 알코올 쪽 알킬에 크게 좌우된다 → 옳은 설명\n핵심: Aryl methyl ether를 HBr로 끊으면 페놀과 CH₃Br이 나온다\n(교재 237쪽)"
+  },
+  {
+   "id": 12,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다",
+    "비누화가 되돌아가지 않는 것은 생긴 카복실산이 carboxylate로 바뀌기 때문이다",
+    "BBr₃로 ether를 끊을 때 산소는 Br에 붙고 붕소는 알킬 탄소에 붙는다",
+    "TMSI로 ether를 끊을 때 산소는 규소에 붙고 I는 알킬 탄소에 붙는다",
+    "Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다"
+   ],
+   "answer": "BBr₃로 ether를 끊을 때 산소는 Br에 붙고 붕소는 알킬 탄소에 붙는다",
+   "explanation": "붕소가 산소의 전자쌍을 받고, 떨어져 나온 Br⁻가 알킬 탄소를 공격한다\n· Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다 → 옳은 설명\n· TMSI로 ether를 끊을 때 산소는 규소에 붙고 I는 알킬 탄소에 붙는다 → 옳은 설명\n· 비누화가 되돌아가지 않는 것은 생긴 카복실산이 carboxylate로 바뀌기 때문이다 → 옳은 설명\n· 염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다 → 옳은 설명\n핵심: BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다\n(교재 238쪽)"
+  },
+  {
+   "id": 13,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "t-Butyl ester는 알칼리로는 끊기 어렵지만 CF₃CO₂H로는 실온에서 끊긴다",
+    "BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다",
+    "산 무수물과 Lewis 산으로 ether를 끊으면 알코올이 아니라 에스터가 남는다",
+    "Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다",
+    "TMSI로 ether를 끊을 때 산소는 I에 붙고 규소는 알킬 탄소에 붙는다"
+   ],
+   "answer": "TMSI로 ether를 끊을 때 산소는 I에 붙고 규소는 알킬 탄소에 붙는다",
+   "explanation": "산소가 규소를 공격해 silyl oxonium 이온이 되고, 밀려난 I⁻가 탄소를 공격한다\n· Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다 → 옳은 설명\n· BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다 → 옳은 설명\n· 산 무수물과 Lewis 산으로 ether를 끊으면 알코올이 아니라 에스터가 남는다 → 옳은 설명\n· t-Butyl ester는 알칼리로는 끊기 어렵지만 CF₃CO₂H로는 실온에서 끊긴다 → 옳은 설명\n핵심: TMSI로 ether를 끊을 때 산소는 규소에 붙고 I는 알킬 탄소에 붙는다\n(교재 238-239쪽)"
+  },
+  {
+   "id": 14,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "산 무수물과 Lewis 산으로 ether를 끊으면 에스터가 아니라 알코올이 남는다",
+    "Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다",
+    "보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다",
+    "t-Butyl methyl ether를 HI로 끊으면 I는 주로 t-butyl 쪽에 붙는다",
+    "Aryl methyl ether를 HBr로 끊으면 페놀과 CH₃Br이 나온다"
+   ],
+   "answer": "산 무수물과 Lewis 산으로 ether를 끊으면 에스터가 아니라 알코올이 남는다",
+   "explanation": "Acylium 이온이 ether의 산소에 붙고 그 아실기가 끝까지 남는다\n· Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다 → 옳은 설명\n· t-Butyl methyl ether를 HI로 끊으면 I는 주로 t-butyl 쪽에 붙는다 → 옳은 설명\n· Aryl methyl ether를 HBr로 끊으면 페놀과 CH₃Br이 나온다 → 옳은 설명\n· 보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다 → 옳은 설명\n핵심: 산 무수물과 Lewis 산으로 ether를 끊으면 알코올이 아니라 에스터가 남는다\n(교재 239쪽)"
+  },
+  {
+   "id": 15,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "보통의 에스터를 비누화하면 알킬 C–O가 끊겨 알코올 쪽 탄소의 배열이 뒤집힌다",
+    "Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다",
+    "산 무수물과 Lewis 산으로 ether를 끊으면 알코올이 아니라 에스터가 남는다",
+    "TMSI로 ether를 끊을 때 산소는 규소에 붙고 I는 알킬 탄소에 붙는다",
+    "Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다"
+   ],
+   "answer": "보통의 에스터를 비누화하면 알킬 C–O가 끊겨 알코올 쪽 탄소의 배열이 뒤집힌다",
+   "explanation": "HO⁻는 C=O 탄소를 공격한다. 알코올의 산소는 원래 탄소에 붙은 채 떨어진다\n· Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다 → 옳은 설명\n· TMSI로 ether를 끊을 때 산소는 규소에 붙고 I는 알킬 탄소에 붙는다 → 옳은 설명\n· 산 무수물과 Lewis 산으로 ether를 끊으면 알코올이 아니라 에스터가 남는다 → 옳은 설명\n· Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다 → 옳은 설명\n핵심: 보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다\n(교재에 없음)"
+  },
+  {
+   "id": 16,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다",
+    "염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다",
+    "Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다",
+    "TMSI로 에스터를 끊는 속도는 산 쪽보다 알코올 쪽 알킬에 크게 좌우된다",
+    "비누화가 되돌아가지 않는 것은 생긴 알코올이 alkoxide로 남아 있기 때문이다"
+   ],
+   "answer": "비누화가 되돌아가지 않는 것은 생긴 알코올이 alkoxide로 남아 있기 때문이다",
+   "explanation": "Carboxylate는 음전하를 띠어 alkoxide의 공격을 받지 않는다. 그래서 끝에 산을 넣어야 카복실산이 된다\n· 보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다 → 옳은 설명\n· 염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다 → 옳은 설명\n· Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다 → 옳은 설명\n· TMSI로 에스터를 끊는 속도는 산 쪽보다 알코올 쪽 알킬에 크게 좌우된다 → 옳은 설명\n핵심: 비누화가 되돌아가지 않는 것은 생긴 카복실산이 carboxylate로 바뀌기 때문이다\n(교재에 없음)"
+  },
+  {
+   "id": 17,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다",
+    "TMSI로 에스터를 끊는 속도는 산 쪽보다 알코올 쪽 알킬에 크게 좌우된다",
+    "Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다",
+    "BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다",
+    "t-Butyl ester는 알칼리로는 끊기 어렵지만 CF₃CO₂H로는 실온에서 끊긴다"
+   ],
+   "answer": "염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다",
+   "explanation": "교재는 나이트로기가 있는 에스터, α-·β-ketoester, 라세미화가 염려되는 아미노산도 산을 쓰는 예로 든다\n· BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다 → 옳은 설명\n· t-Butyl ester는 알칼리로는 끊기 어렵지만 CF₃CO₂H로는 실온에서 끊긴다 → 옳은 설명\n· Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다 → 옳은 설명\n· TMSI로 에스터를 끊는 속도는 산 쪽보다 알코올 쪽 알킬에 크게 좌우된다 → 옳은 설명\n핵심: 염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다\n(교재 240쪽)"
+  },
+  {
+   "id": 18,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다",
+    "비누화가 되돌아가지 않는 것은 생긴 카복실산이 carboxylate로 바뀌기 때문이다",
+    "BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다",
+    "t-Butyl ester는 CF₃CO₂H로는 끊기 어렵지만 알칼리로는 실온에서 끊긴다",
+    "t-Butyl methyl ether를 HI로 끊으면 I는 주로 t-butyl 쪽에 붙는다"
+   ],
+   "answer": "t-Butyl ester는 CF₃CO₂H로는 끊기 어렵지만 알칼리로는 실온에서 끊긴다",
+   "explanation": "펩타이드에서도 몇 분이면 끊기고 펩타이드 결합은 남는다\n· Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다 → 옳은 설명\n· t-Butyl methyl ether를 HI로 끊으면 I는 주로 t-butyl 쪽에 붙는다 → 옳은 설명\n· BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다 → 옳은 설명\n· 비누화가 되돌아가지 않는 것은 생긴 카복실산이 carboxylate로 바뀌기 때문이다 → 옳은 설명\n핵심: t-Butyl ester는 알칼리로는 끊기 어렵지만 CF₃CO₂H로는 실온에서 끊긴다\n(교재 240쪽)"
+  },
+  {
+   "id": 19,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다",
+    "비누화가 되돌아가지 않는 것은 생긴 카복실산이 carboxylate로 바뀌기 때문이다",
+    "Methyl 2,4,6-trimethylbenzoate는 물을 먼저 받은 다음 황산에서 acylium 이온이 된다",
+    "BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다",
+    "염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다"
+   ],
+   "answer": "Methyl 2,4,6-trimethylbenzoate는 물을 먼저 받은 다음 황산에서 acylium 이온이 된다",
+   "explanation": "C=O의 양옆이 메틸기로 막혀 있어 물이 직접 붙지 못한다\n· BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다 → 옳은 설명\n· 보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다 → 옳은 설명\n· 비누화가 되돌아가지 않는 것은 생긴 카복실산이 carboxylate로 바뀌기 때문이다 → 옳은 설명\n· 염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다 → 옳은 설명\n핵심: Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다\n(교재 240-241쪽)"
+  },
+  {
+   "id": 20,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳지 않은 설명은?",
+   "choices": [
+    "산 무수물과 Lewis 산으로 ether를 끊으면 알코올이 아니라 에스터가 남는다",
+    "Aryl methyl ether를 HBr로 끊으면 페놀과 CH₃Br이 나온다",
+    "TMSI로 에스터를 끊는 속도는 알코올 쪽보다 산 쪽 알킬에 크게 좌우된다",
+    "보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다",
+    "염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다"
+   ],
+   "answer": "TMSI로 에스터를 끊는 속도는 알코올 쪽보다 산 쪽 알킬에 크게 좌우된다",
+   "explanation": "I⁻가 공격하는 탄소가 알코올 쪽에 있다. 메틸 5시간, isopropyl 35시간, t-butyl 0.5시간이다\n· Aryl methyl ether를 HBr로 끊으면 페놀과 CH₃Br이 나온다 → 옳은 설명\n· 산 무수물과 Lewis 산으로 ether를 끊으면 알코올이 아니라 에스터가 남는다 → 옳은 설명\n· 보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다 → 옳은 설명\n· 염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다 → 옳은 설명\n핵심: TMSI로 에스터를 끊는 속도는 산 쪽보다 알코올 쪽 알킬에 크게 좌우된다\n(교재 241쪽)"
+  }
+ ]
+}

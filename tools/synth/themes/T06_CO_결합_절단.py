@@ -607,7 +607,7 @@ facts = [
         ("OC(=O)C(C)(C)Oc1ccc(O)cc1", "에스터와 고리의 Cl이 모두 바뀐다고 봄"),
         ("CC(C)Oc1ccc(Cl)cc1", "CO₂까지 빠진다고 봄")),
         "에스터만 가수분해되고 aryl ether와 고리의 Cl은 남는다. Clofibrate가 clofibric acid로 바뀌는 반응이다", "241", "r18", "c7"),
-    fact("a13", "①", made("r14", "c-HCl, CH₃CO₂H"), S("OC(=O)C(Cl)c1ccccc1"), pics(
+    fact("a13", "①", made("r14"), S("OC(=O)C(Cl)c1ccccc1"), pics(
         ("OC(=O)C(O)c1ccccc1", "α 자리의 Cl까지 OH로 바뀐다고 봄"),
         ("CCOC(=O)C(O)c1ccccc1", "에스터는 남고 Cl만 바뀐다고 봄"),
         ("O=C(Cl)C(Cl)c1ccccc1", "HCl이 산 염화물을 만든다고 봄"),
