@@ -145,6 +145,9 @@ b8["steps"][0]["left"][1]["roles"] = {2: "e", 7: "lg"}
 BAD.append(("13 공명 구조를 중간체로 그림", mech("x", "", "TMSI", [
     st(["[CH3:1][C:2](=[O+:3][Si](C)(C)C)[O:4][CH3:5]", new("[I-:6]")], ["[CH3:5][I:6]", "[CH3:1][C:2](=[O+:3][Si](C)(C)C)[O-:4]"],
        [(6, 5), ((5, 4), 4)])]), "⁻O–C=O⁺"))
+BAD.append(("14 촉매라고 적고 돌아오는 단계를 안 그림", mech("x", "", "DMAP", [
+    st(["[CH3:1][C:2](=[O:3])[Cl:4]", new("[n:5]1ccc(N(C)C)cc1", label="DMAP (촉매)")],
+       ["[CH3:1][C:2](=[O:3])[n+:5]1ccc(N(C)C)cc1", "[Cl-:4]"], [(5, 2), ((2, 4), 4)])]), "돌아오는 단계가 없다"))
 fill = iter((b6, b8))
 BAD = [(n, m or next(fill), w) for n, m, w in BAD]
 

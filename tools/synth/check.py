@@ -545,6 +545,15 @@ def check_mech(m):
             if g and g.HasSubstructMatch(SPLIT):
                 out.append(f"{m['id']} {k}단계: ⁻O–C=O⁺ 로 그렸다. 전자쌍을 C=O 로 보내 O=C–O 로 적는다")
                 break
+    cats = {d["label"]: d["smi"] for st in m["steps"] for d in st["left"] if "(촉매)" in d["label"]}
+    if cats:                                          # 촉매라고 적었으면 돌아오는 단계가 그려져 있어야 회전이 닫힌다
+        try:
+            back = {plain(d["smi"]) for st in m["steps"] for d in st["right"]}
+            for lab, smi in cats.items():
+                if plain(smi) not in back:
+                    out.append(f"{m['id']}: 촉매 '{lab}' 가 돌아오는 단계가 없다. 회전을 닫든지 '촉매' 라는 말을 빼라")
+        except Bad:
+            pass                                      # SMILES 오류는 다른 검사가 알린다
     if not m["steps"]:
         out.append(f"{m['id']}: 단계가 없다")
     if not broken:
