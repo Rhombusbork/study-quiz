@@ -5,7 +5,7 @@
   238쪽 KI + 95% H₃PO₄ = HI 대신 · (CH₃)₂BBr, BF₃ + thiol = 산에 민감한 화합물용 온화한 Lewis 산
   238쪽 BBr₃ + dimethyl sulfide = arylmethyl ether 에 매우 효과적
   239쪽 SiH₂I₂ = TMSI 로는 느린 이차 alkyl ether 용 · phenyltrimethylsilane + I₂ = TMSI 를 반응 중에 만드는 다른 길"""
-from schema import mech, mol, rxn, step
+from schema import cell, mech, mol, rxn, step, table
 
 # nanaomycin A 와 그 ethyl ester. 입체는 PubChem CID 442757 의 (1S,3R). 책 그림(C1 메틸 굵은선, C3 곁사슬 점선)을 읽으면
 # 거울상인 (1R,3S)가 된다: 두 기가 trans 인 것은 같다. 확인할_것 36
@@ -467,5 +467,63 @@ mechanisms = [
              pka="양전하를 띤 O 의 H 는 매우 센 산 · 카복실산 약 5")]),
 ]
 
+# ── 훑기 지도 ── 무엇 → (방법·시약) → 무엇. 같은 출발물이 이어지게 놓는다
+NB = "`교재에 없음`"
+ETH, AME, EST, TMSE, ACID = "ether", "aryl methyl ether", "에스터", "trimethylsilyl 에스터", "카복실산"
+ROHI, BOR, BOR3 = "알코올과 아이오딘화물", "RO–BBr₂", "붕산 에스터"
+cells = [
+    cell(ETH, ROHI, "할로젠화 수소", "HI", ["r01", "r02"], "안정한 탄소 양이온이 되는 쪽이 끊긴다. HI가 남으면 알코올도 아이오딘화물이 된다"),
+    cell(ETH, ROHI, "규소로 끊기", "TMSI, 그다음 물", ["r10"], "Cyclohexanol 83-89%. I⁻가 덜 막힌 CH₃를 공격한다"),
+    cell(ETH, ROHI, "규소로 끊기", "TMSCl, NaI (CH₃CN, 3분)", ["r11"], "90%. 비싼 TMSI를 반응 중에 만든다"),
+    cell(ETH, EST, "산 무수물과 Lewis 산", "(RCO)₂O + Lewis 산 (BF₃, FeCl₃, MgBr₂ 중 하나)", ["r12"], "Acylium 이온이 산소에 붙는다. 알코올 대신 에스터가 남는다"),
+    cell(ETH, BOR, "붕소로 끊기 ①", "BBr₃", ["r08"], "산소가 붕소에 붙고, 떨어진 Br⁻가 알킬을 공격한다. RBr도 나온다"),
+    cell(BOR, "알코올", "붕소로 끊기 ②", "H₂O", ["r09"], "물을 넣어야 알코올이 나온다"),
+    cell("dibutyl ether", BOR3, "붕소로 끊기 ①", "BBr₃ (100 ℃, 20분)", ["r06"], "Butyl bromide 77%가 함께 나온다"),
+    cell(BOR3, "butanol", "붕소로 끊기 ②", "10% NaOH 수용액", ["r07"], "62%"),
+    cell(AME, "페놀", "할로젠화 수소", "48% HBr (환류, 7-8시간)", ["r03"], "85-95%. CH₃–O만 끊긴다. Aryl bromide는 나오지 않는다"),
+    cell(AME, "페놀", "붕소로 끊기", "i) BBr₃ (CH₂Cl₂, -80 → 25 ℃)  ii) H₂O", ["r05"], "97%. 산에 민감한 화합물에도 쓴다. C–F는 남는다"),
+    cell("THF", "4-chlorobutan-1-ol", "할로젠화 수소", "HCl 기체로 포화 (환류, 4시간)", ["r04"], "54-57%. 고리가 열려 Cl과 OH가 한 분자에 남는다"),
+    cell(EST, ACID, "염기(비누화)", "i) NaOH 수용액  ii) H₃O⁺", ["r13", "r18"], "아실 C–O가 끊긴다. 입체중심과 aryl ether는 남는다"),
+    cell(EST, ACID, "산: 보통의 에스터", "진한 HCl (CH₃CO₂H, 환류 1.5시간)", ["r14"], "80-82%. 염기와 반응하기 쉬운 α-Cl이 있을 때"),
+    cell(EST, ACID, "산: 안정한 양이온이 되는 알킬", "CF₃CO₂H (실온, 몇 분) 또는 98% HCOOH (1시간)", ["r16", "r15"], "t-Butyl, diphenylmethyl ester. 펩타이드 결합과 Cbz는 남는다"),
+    cell(EST, ACID, "산: 막힌 방향족 에스터", "i) H₂SO₄  ii) H₂O", ["r17"], "Acylium 이온을 먼저 만들고 물은 나중에 넣는다"),
+    cell(EST, TMSE, "규소로 끊기 ①", "TMSI", ["r19", "r20", "r21"], "알킬 C–O가 끊기고 R¹I가 나온다. t-Butyl 0.5시간, 메틸 5시간"),
+    cell(TMSE, ACID, "규소로 끊기 ②", "H₂O", ["r22"], "Trimethylsilanol이 함께 나온다"),
+]
+nodes = {ETH: "*O[1*]", ROHI: "*O.[1*]I", EST: "*C(=O)O[1*]", BOR: "*OB(Br)Br", "알코올": "*O", "dibutyl ether": "CCCCOCCCC",
+         BOR3: "*OB(O*)O*", "butanol": "CCCCO", AME: "COc1ccccc1", "페놀": "Oc1ccccc1", "THF": "C1CCOC1",
+         "4-chlorobutan-1-ol": "OCCCCCl", ACID: "*C(=O)O", TMSE: "*C(=O)O[Si](C)(C)C"}
+
+# ── 비교표 ── TMSI 의 알킬별 빠르기, 염기를 못 쓰는 에스터, TMSI 에스터 절단 시간은 원리 글(4·7·8번)에 있어 되풀이하지 않는다
+compare = [
+    table("비교: ether를 끊는 시약 고르기 (237-239쪽)", ["시약", "산소에 붙는 것", "알킬을 공격하는 것", "산소 쪽에 남는 것", "고르는 때"], [
+        ["HI, 48% HBr", "H⁺", "I⁻, Br⁻", "알코올 또는 페놀", "센 산을 견디는 기질"],
+        ["HCl 기체", "H⁺", "Cl⁻", "알코올", "벤질, 알릴, 삼차 알킬 ether와 고리 ether"],
+        ["BBr₃, 그다음 물", "붕소", "떨어져 나온 Br⁻", "알코올 또는 페놀", "산에 민감한 기질, methyl ether"],
+        ["TMSI, 그다음 물", "규소", "떨어져 나온 I⁻", "알코올", "메틸, 벤질, t-butyl ether. 이차 알킬이면 SiH₂I₂"],
+        ["산 무수물 + Lewis 산", "아실기 (acylium 이온)", "X⁻. BF₃이면 짝음이온의 산소 (" + NB + ")", "에스터", "알코올 대신 에스터를 얻을 때"],
+    ]),
+    table("비교: 이 ether는 어느 쪽 C–O가 끊기나", ["기질과 시약", "끊기는 쪽", "나오는 것", "까닭"], [
+        ["t-Butyl methyl ether, HI", "t-butyl 쪽", "t-butyl iodide + methanol", "더 안정한 탄소 양이온이 된다"],
+        ["Cyclohexyl methyl ether, TMSI", "메틸 쪽", "CH₃I + cyclohexanol", "덜 막힌 CH₃를 I⁻가 공격한다"],
+        ["Guaiacol, 48% HBr", "메틸 쪽", "CH₃Br + catechol", "고리 탄소는 S<sub>N</sub>1도 S<sub>N</sub>2도 하지 못한다 (" + NB + ")"],
+        ["Allyl 1-phenylethyl ether, TMSCl + NaI", "allyl 쪽", "1-phenylethanol", "책은 결과만 싣는다"],
+        ["THF, HCl", "고리의 C–O 하나", "4-chlorobutan-1-ol", "두 C–O가 같아 어느 쪽이든 같은 생성물이다"],
+    ]),
+    table("비교: 에스터를 끊는 조건 고르기 (240-242쪽)", ["조건", "끊기는 C–O", "도중에 생기는 것", "맞는 에스터"], [
+        ["NaOH, 그다음 H₃O⁺", "아실 C–O", "사면체 중간체 (" + NB + ")", "염기에 안정한 보통의 에스터. 먼저 생각할 방법"],
+        ["진한 HCl", "아실 C–O", "사면체 중간체 (" + NB + ")", "할로젠, 나이트로기가 있거나 ketoester일 때"],
+        ["CF₃CO₂H", "알킬 C–O", "t-butyl 양이온 (" + NB + ")", "t-butyl ester"],
+        ["H₂SO₄에 녹인 뒤 물", "아실 C–O", "acylium 이온", "C=O 양옆이 막힌 방향족 에스터"],
+        ["TMSI, 그다음 물", "알킬 C–O", "C=O의 산소에 규소가 붙은 양이온", "메틸, t-butyl, benzyl ester. isopropyl은 느리다"],
+    ]),
+    table("비교: 같은 시약을 ether와 에스터에 쓰면", ["시약", "ether", "에스터"], [
+        ["NaOH 수용액", "끊기지 않는다. Clofibrate의 aryl ether도 남는다", "아실 C–O가 끊긴다"],
+        ["센 산", "H⁺가 ether의 산소에 붙고 할로젠 음이온이 알킬을 공격한다", "H⁺가 C=O의 산소에 붙고 물이 C=O 탄소를 공격한다. t-Butyl이면 양이온으로 떨어진다 (" + NB + ")"],
+        ["TMSI", "ether의 산소가 규소에 붙고 I⁻가 알킬을 공격한다. 물을 넣으면 알코올", "C=O의 산소가 규소에 붙고 I⁻가 알코올 쪽 알킬을 공격한다. 물을 넣으면 카복실산"],
+    ]),
+]
+
 THEME = dict(id="T06", name="C–O 결합 절단: ether·에스터", section="4.3", pages="237-242",
-             reactions=reactions, left_out=[], mechanisms=mechanisms, concepts=[], facts=[], cells=[], compare=[], cards=cards)
+             reactions=reactions, left_out=[], mechanisms=mechanisms, concepts=[], facts=[], cells=cells,
+             nodes=nodes, compare=compare, cards=cards)
