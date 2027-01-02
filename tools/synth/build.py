@@ -283,6 +283,22 @@ def words(t, principle=""):
     return [f"용어 '{w}' → 책 표기 '{good}': {s[max(0, s.index(w) - 20):s.index(w) + 15]}" for s in shown(t, principle) for w, good in WORDS.items() if w in s]
 
 
+def not_taught(t, principle):
+    """② 시약 문항의 정답에 든 이름이 공부 기록(원리·지도·비교표·메커니즘)에 한 번도 안 나오면 배울 곳이 없다. 괄호 속 약자가 나오면 된 것으로 본다."""
+    if not principle:
+        return []
+    norm = lambda s: re.sub(r"[\s\-–−⁺⁻]", "", s).lower()
+    have = norm("\n".join(shown({k: t.get(k, ()) for k in ("mechanisms", "compare", "cells")}, principle)))
+    out = []
+    for f in t["facts"]:
+        a = TAG.sub("", f["answer"])
+        if f["axis"] != "②" or any(norm(x) in have for x in re.findall(r"\(([A-Z]{3,})\)", a)):
+            continue
+        miss = [w for w in re.findall(r"[A-Za-z(][A-Za-z0-9₀-₉()⁺⁻\-–]*", a) if len(norm(w)) > 1 and norm(w) not in have]
+        out += [f"{f['id']}: 정답 '{w}' 가 공부 기록에 없다 — 원리 글에 적는다" for w in miss]
+    return out
+
+
 def errors(t, principle=""):
     bad_len = [f"비교표 {c['title']}: 칸 수가 다른 줄" for c in t.get("compare", []) if any(len(r) != len(c["cols"]) for r in c["rows"])]
     bad_axis = [f"{f['id']}: 없는 축 {f['axis']}" for f in t["facts"] if f["axis"] not in ROUND]
@@ -296,7 +312,7 @@ def errors(t, principle=""):
                  for m in t["mechanisms"] if re.search(r"다(?=$|[:,(])", m["title"].replace(" ", ""))]
     if principle and not principle.startswith("## 원리"):
         bad_card.append("원리 글: '## 원리' 로 시작해야 한다 (제목과 쪽은 build 가 넣는다)")
-    return bad_axis or bad_card + (check_theme(t) or mech.drawn_stereo(t["mechanisms"]) + mech.steady_stereo(t["mechanisms"])) + tmap.check(t) + bad_len + book_letters(t, principle) + words(t, principle) + inner_names(t, principle) + check_items(t, items(t))
+    return bad_axis or bad_card + (check_theme(t) or mech.drawn_stereo(t["mechanisms"]) + mech.steady_stereo(t["mechanisms"])) + tmap.check(t) + bad_len + book_letters(t, principle) + words(t, principle) + inner_names(t, principle) + not_taught(t, principle) + check_items(t, items(t))
 
 
 def build(t, root, folder, ids_path, principle=""):

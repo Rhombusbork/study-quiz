@@ -27,7 +27,7 @@
     "[[smi:CC(C)(C)O]]"
    ],
    "answer": "[[smi:CC(C)(C)I]]",
-   "explanation": "처음에는 t-butyl alcohol도 나오지만 남은 HI가 이것도 아이오딘화물로 바꾼다. Ether 하나에서 두 분자가 나온다\n· [[smi:CC(C)(C)O]] → 한쪽만 끊기고 알코올이 남는다고 봄\n· [[smi:CC(C)CI]] → 탄소 골격이 재배열한다고 봄\n· [[smi:CC(C)(C)C(C)(C)C]] → 두 알킬기가 서로 이어진다고 봄\n핵심: t-Butyl methyl ether를 HI로 끊으면 I는 주로 t-butyl 쪽에 붙는다\n(교재 237쪽)"
+   "explanation": "처음에는 t-butyl alcohol도 나오지만 남은 HI가 이것도 아이오딘화물로 바꾼다. Ether 하나에서 두 분자가 나온다\n· [[smi:CC(C)(C)O]] → 한쪽만 끊기고 알코올이 남는다고 봄\n· [[smi:CC(C)CI]] → 탄소 골격이 재배열한다고 봄\n· [[smi:CC(C)(C)C(C)(C)C]] → 두 알킬기가 서로 이어진다고 봄\n핵심: HI를 과잉으로 쓰면 처음 나온 알코올도 아이오딘화물이 된다\n(교재 237쪽)"
   },
   {
    "id": 3,
@@ -182,7 +182,7 @@
     "[[smi:O=C(O)C1CCCN1]]"
    ],
    "answer": "[[smi:O=C(OCc1ccccc1)N1CCCC1C(=O)O]]",
-   "explanation": "Diphenylmethyl ester만 끊기고 질소의 Cbz는 남는다. 98%로 나온다\n· [[smi:O=C(OC(c1ccccc1)c1ccccc1)C1CCCN1]] → 에스터가 남고 Cbz가 떨어진다고 봄\n· [[smi:O=C(O)C1CCCN1]] → 에스터와 Cbz가 모두 떨어진다고 봄\n· [[smi:O=C(OCc1ccccc1)N1CCCC1]] → CO₂까지 빠진다고 봄\n· [[smi:O=CC1CCCN1C(=O)OCc1ccccc1]] → formic acid가 환원한다고 봄\n핵심: 염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다\n(교재 240쪽)"
+   "explanation": "Diphenylmethyl ester만 끊기고 질소의 Cbz는 남는다. 98%로 나온다\n· [[smi:O=C(OC(c1ccccc1)c1ccccc1)C1CCCN1]] → 에스터가 남고 Cbz가 떨어진다고 봄\n· [[smi:O=C(O)C1CCCN1]] → 에스터와 Cbz가 모두 떨어진다고 봄\n· [[smi:O=C(OCc1ccccc1)N1CCCC1]] → CO₂까지 빠진다고 봄\n· [[smi:O=CC1CCCN1C(=O)OCc1ccccc1]] → formic acid가 환원한다고 봄\n핵심: 라세미화가 염려되는 아미노산 에스터는 산으로 가수분해한다\n(교재 240쪽)"
   },
   {
    "id": 15,
@@ -195,7 +195,7 @@
     "[[smi:Cc1cc(C)c(C(=O)OO)c(C)c1]]"
    ],
    "answer": "[[smi:Cc1cc(C)c(C(=O)O)c(C)c1]]",
-   "explanation": "황산에서 메톡시 쪽이 먼저 떨어져 acylium 이온이 되고, 나중에 넣은 물이 붙어 카복실산이 된다\n· [[smi:COC(=O)c1c(C)cc(C)cc1C]] → C=O가 막혀 있어 반응하지 않는다고 봄\n· [[smi:COC(=O)c1c(C)cc(C)c(S(=O)(=O)O)c1C]] → 에스터는 남고 고리만 설폰화된다고 봄\n· [[smi:O=Cc1c(C)cc(C)cc1C]] → 메톡시기가 H로 바뀐다고 봄\n· [[smi:Cc1cc(C)c(C(=O)OO)c(C)c1]] → 과산이 된다고 봄\n핵심: Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다\n(교재 240-241쪽)"
+   "explanation": "황산에서 메톡시 쪽이 먼저 떨어져 acylium 이온이 되고, 나중에 넣은 물이 붙어 카복실산이 된다\n· [[smi:COC(=O)c1c(C)cc(C)cc1C]] → C=O가 막혀 있어 반응하지 않는다고 봄\n· [[smi:COC(=O)c1c(C)cc(C)c(S(=O)(=O)O)c1C]] → 에스터는 남고 고리만 설폰화된다고 봄\n· [[smi:O=Cc1c(C)cc(C)cc1C]] → 메톡시기가 H로 바뀐다고 봄\n· [[smi:Cc1cc(C)c(C(=O)OO)c(C)c1]] → 과산이 된다고 봄\n핵심: 양옆이 막힌 방향족 에스터는 황산에서 acylium 이온이 된 다음 물을 받는다\n(교재 240-241쪽)"
   },
   {
    "id": 16,

@@ -90,6 +90,13 @@ def main():
         fail += not ok
         print("✅" if ok else "❌", "잡음:", name, "" if ok else errs)
 
+    asks = toy()
+    asks["facts"][1]["axis"] = "②"
+    learn = lambda text: [e for e in B.errors(asks, "## 원리\n\n" + text) if "공부 기록에 없다" in e]     # 묻는 시약은 공부 기록에 나와야 한다
+    ok = learn("장난감 글.") and not learn("SOCl₂를 쓴다.")
+    fail += not ok
+    print("✅" if ok else "❌", "잡음: 공부 기록에 없는 시약을 물음")
+
     root = Path(sys.argv[1] if len(sys.argv) > 1 else tempfile.mkdtemp())
     repo = B.HERE.parents[1]
     (root / "decks").mkdir(parents=True, exist_ok=True)

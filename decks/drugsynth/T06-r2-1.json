@@ -79,7 +79,7 @@
     "황산을 넣기 전"
    ],
    "answer": "acylium 이온이 생긴 뒤",
-   "explanation": "먼저 황산만으로 메톡시 쪽을 떼어 낸다. 그다음 넣은 물이 열린 탄소에 붙는다\n· 황산을 넣기 전 → 물이 C=O에 직접 붙는다고 봄\n· 산소에 H⁺가 붙기 전 → 보통의 산 가수분해처럼 봄\n· 카복실산이 생긴 뒤 → 물이 반응물이 아니라고 봄\n핵심: Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다\n(교재 241쪽)"
+   "explanation": "먼저 황산만으로 메톡시 쪽을 떼어 낸다. 그다음 넣은 물이 열린 탄소에 붙는다\n· 황산을 넣기 전 → 물이 C=O에 직접 붙는다고 봄\n· 산소에 H⁺가 붙기 전 → 보통의 산 가수분해처럼 봄\n· 카복실산이 생긴 뒤 → 물이 반응물이 아니라고 봄\n핵심: 양옆이 막힌 방향족 에스터는 황산에서 acylium 이온이 된 다음 물을 받는다\n(교재 241쪽)"
   },
   {
    "id": 7,
@@ -205,59 +205,85 @@
     "THF의 HCl 절단, guaiacol의 HBr 절단"
    ],
    "answer": "산 무수물의 ether 절단, 막힌 에스터의 황산 처리",
-   "explanation": "한쪽은 acylium 이온을 ether의 산소가, 다른 쪽은 물이 공격한다\n· BBr₃의 ether 절단, t-butyl ester의 산 처리 → 각각 붕소 첨가생성물과 t-butyl 양이온을 거친다\n· TMSI의 에스터 절단, clofibrate의 비누화 → 각각 규소가 붙은 양이온과 사면체 중간체를 거친다\n· THF의 HCl 절단, guaiacol의 HBr 절단 → 둘 다 산소에 H⁺가 붙은 oxonium 이온을 거친다\n핵심: Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다\n(교재 239-241쪽)"
+   "explanation": "한쪽은 acylium 이온을 ether의 산소가, 다른 쪽은 물이 공격한다\n· BBr₃의 ether 절단, t-butyl ester의 산 처리 → 각각 붕소 첨가생성물과 t-butyl 양이온을 거친다\n· TMSI의 에스터 절단, clofibrate의 비누화 → 각각 규소가 붙은 양이온과 사면체 중간체를 거친다\n· THF의 HCl 절단, guaiacol의 HBr 절단 → 둘 다 산소에 H⁺가 붙은 oxonium 이온을 거친다\n핵심: 양옆이 막힌 방향족 에스터는 황산에서 acylium 이온이 된 다음 물을 받는다\n(교재 239-241쪽)"
   },
   {
    "id": 17,
    "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳은 설명은?",
    "choices": [
     "Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다",
-    "Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다",
-    "TMSI로 에스터를 끊는 속도는 알코올 쪽보다 산 쪽 알킬에 크게 좌우된다",
     "TMSI로 ether를 끊을 때 산소는 I에 붙고 규소는 알킬 탄소에 붙는다",
+    "TMSI로 에스터를 끊는 속도는 알코올 쪽보다 산 쪽 알킬에 크게 좌우된다",
+    "양옆이 막힌 방향족 에스터는 물을 먼저 받은 다음 황산에서 acylium 이온이 된다",
     "t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다"
    ],
    "answer": "Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다",
-   "explanation": "RO⁻는 나쁜 이탈기다. 산소에 무언가 붙어 양전하를 띠면 훨씬 약한 염기로 떠날 수 있다\n· t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다 → 더 안정한 탄소 양이온이 되는 쪽이 끊긴다. 메틸 쪽은 methanol로 남는다\n· Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다 → 고리에 붙은 C–O는 끊기지 않고 메틸 쪽만 끊긴다\n· TMSI로 ether를 끊을 때 산소는 I에 붙고 규소는 알킬 탄소에 붙는다 → 산소가 규소를 공격해 silyl oxonium 이온이 되고, 밀려난 I⁻가 탄소를 공격한다\n· TMSI로 에스터를 끊는 속도는 알코올 쪽보다 산 쪽 알킬에 크게 좌우된다 → I⁻가 공격하는 탄소가 알코올 쪽에 있다. 메틸 5시간, isopropyl 35시간, t-butyl 0.5시간이다\n(교재 237쪽)"
+   "explanation": "RO⁻는 나쁜 이탈기다. 산소에 무언가 붙어 양전하를 띠면 훨씬 약한 염기로 떠날 수 있다\n· t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다 → 더 안정한 탄소 양이온이 되는 쪽이 끊긴다. 메틸 쪽은 methanol로 남는다\n· TMSI로 ether를 끊을 때 산소는 I에 붙고 규소는 알킬 탄소에 붙는다 → 산소가 규소를 공격해 silyl oxonium 이온이 되고, 밀려난 I⁻가 탄소를 공격한다\n· 양옆이 막힌 방향족 에스터는 물을 먼저 받은 다음 황산에서 acylium 이온이 된다 → Methyl 2,4,6-trimethylbenzoate는 메틸기 둘이 C=O를 가려 물이 직접 붙지 못한다\n· TMSI로 에스터를 끊는 속도는 알코올 쪽보다 산 쪽 알킬에 크게 좌우된다 → I⁻가 공격하는 탄소가 알코올 쪽에 있다. 메틸 5시간, isopropyl 35시간, t-butyl 0.5시간이다\n(교재 237쪽)"
   },
   {
    "id": 18,
    "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳은 설명은?",
    "choices": [
     "Ether는 I⁻ 같은 센 친핵체만 넣으면 산이 없어도 쉽게 끊긴다",
-    "t-Butyl ester는 CF₃CO₂H로는 끊기 어렵지만 알칼리로는 실온에서 끊긴다",
+    "라세미화가 염려되는 아미노산 에스터는 NaOH로 가수분해한다",
     "t-Butyl methyl ether를 HI로 끊으면 I는 주로 t-butyl 쪽에 붙는다",
-    "염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다",
-    "비누화가 되돌아가지 않는 것은 생긴 알코올이 alkoxide로 남아 있기 때문이다"
+    "보통의 에스터를 비누화하면 알킬 C–O가 끊겨 알코올 쪽 탄소의 배열이 뒤집힌다",
+    "Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다"
    ],
    "answer": "t-Butyl methyl ether를 HI로 끊으면 I는 주로 t-butyl 쪽에 붙는다",
-   "explanation": "더 안정한 탄소 양이온이 되는 쪽이 끊긴다. 메틸 쪽은 methanol로 남는다\n· Ether는 I⁻ 같은 센 친핵체만 넣으면 산이 없어도 쉽게 끊긴다 → RO⁻는 나쁜 이탈기다. 산소에 무언가 붙어 양전하를 띠면 훨씬 약한 염기로 떠날 수 있다\n· 비누화가 되돌아가지 않는 것은 생긴 알코올이 alkoxide로 남아 있기 때문이다 → Carboxylate는 음전하를 띠어 alkoxide의 공격을 받지 않는다. 그래서 끝에 산을 넣어야 카복실산이 된다\n· 염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다 → 교재는 나이트로기가 있는 에스터, α-·β-ketoester, 라세미화가 염려되는 아미노산도 산을 쓰는 예로 든다\n· t-Butyl ester는 CF₃CO₂H로는 끊기 어렵지만 알칼리로는 실온에서 끊긴다 → 펩타이드에서도 몇 분이면 끊기고 펩타이드 결합은 남는다\n(교재 237-238쪽)"
+   "explanation": "더 안정한 탄소 양이온이 되는 쪽이 끊긴다. 메틸 쪽은 methanol로 남는다\n· Ether는 I⁻ 같은 센 친핵체만 넣으면 산이 없어도 쉽게 끊긴다 → RO⁻는 나쁜 이탈기다. 산소에 무언가 붙어 양전하를 띠면 훨씬 약한 염기로 떠날 수 있다\n· Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다 → 고리에 붙은 C–O는 끊기지 않고 메틸 쪽만 끊긴다\n· 보통의 에스터를 비누화하면 알킬 C–O가 끊겨 알코올 쪽 탄소의 배열이 뒤집힌다 → HO⁻는 C=O 탄소를 공격한다. 알코올의 산소는 원래 탄소에 붙은 채 떨어진다\n· 라세미화가 염려되는 아미노산 에스터는 NaOH로 가수분해한다 → 염기는 C=O 옆 탄소의 H를 떼어 배열을 섞을 수 있다\n(교재 237-238쪽)"
   },
   {
    "id": 19,
    "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳은 설명은?",
    "choices": [
     "Aryl methyl ether를 HBr로 끊으면 페놀과 CH₃Br이 나온다",
-    "t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다",
-    "Methyl 2,4,6-trimethylbenzoate는 물을 먼저 받은 다음 황산에서 acylium 이온이 된다",
-    "보통의 에스터를 비누화하면 알킬 C–O가 끊겨 알코올 쪽 탄소의 배열이 뒤집힌다",
-    "비누화가 되돌아가지 않는 것은 생긴 알코올이 alkoxide로 남아 있기 때문이다"
+    "BBr₃로 ether를 끊을 때 산소는 Br에 붙고 붕소는 알킬 탄소에 붙는다",
+    "t-Butyl ester는 CF₃CO₂H로는 끊기 어렵지만 알칼리로는 실온에서 끊긴다",
+    "비누화가 되돌아가지 않는 것은 생긴 알코올이 alkoxide로 남아 있기 때문이다",
+    "염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다"
    ],
    "answer": "Aryl methyl ether를 HBr로 끊으면 페놀과 CH₃Br이 나온다",
-   "explanation": "고리에 붙은 C–O는 끊기지 않고 메틸 쪽만 끊긴다\n· t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다 → 더 안정한 탄소 양이온이 되는 쪽이 끊긴다. 메틸 쪽은 methanol로 남는다\n· 보통의 에스터를 비누화하면 알킬 C–O가 끊겨 알코올 쪽 탄소의 배열이 뒤집힌다 → HO⁻는 C=O 탄소를 공격한다. 알코올의 산소는 원래 탄소에 붙은 채 떨어진다\n· 비누화가 되돌아가지 않는 것은 생긴 알코올이 alkoxide로 남아 있기 때문이다 → Carboxylate는 음전하를 띠어 alkoxide의 공격을 받지 않는다. 그래서 끝에 산을 넣어야 카복실산이 된다\n· Methyl 2,4,6-trimethylbenzoate는 물을 먼저 받은 다음 황산에서 acylium 이온이 된다 → C=O의 양옆이 메틸기로 막혀 있어 물이 직접 붙지 못한다\n(교재 237쪽)"
+   "explanation": "고리에 붙은 C–O는 끊기지 않고 메틸 쪽만 끊긴다\n· BBr₃로 ether를 끊을 때 산소는 Br에 붙고 붕소는 알킬 탄소에 붙는다 → 붕소가 산소의 전자쌍을 받고, 떨어져 나온 Br⁻가 알킬 탄소를 공격한다\n· 비누화가 되돌아가지 않는 것은 생긴 알코올이 alkoxide로 남아 있기 때문이다 → Carboxylate는 음전하를 띠어 alkoxide의 공격을 받지 않는다. 그래서 끝에 산을 넣어야 카복실산이 된다\n· 염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다 → 교재는 나이트로기가 있는 에스터, α-·β-ketoester, 라세미화가 염려되는 아미노산도 산을 쓰는 예로 든다\n· t-Butyl ester는 CF₃CO₂H로는 끊기 어렵지만 알칼리로는 실온에서 끊긴다 → 펩타이드에서도 몇 분이면 끊기고 펩타이드 결합은 남는다\n(교재 237쪽)"
   },
   {
    "id": 20,
    "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳은 설명은?",
    "choices": [
-    "산 무수물과 Lewis 산으로 ether를 끊으면 에스터가 아니라 알코올이 남는다",
-    "Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다",
-    "보통의 에스터를 비누화하면 알킬 C–O가 끊겨 알코올 쪽 탄소의 배열이 뒤집힌다",
-    "t-Butyl ester는 CF₃CO₂H로는 끊기 어렵지만 알칼리로는 실온에서 끊긴다",
+    "t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다",
+    "Ether는 I⁻ 같은 센 친핵체만 넣으면 산이 없어도 쉽게 끊긴다",
+    "염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다",
+    "HI를 과잉으로 써도 처음 나온 알코올은 그대로 남는다",
     "BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다"
    ],
    "answer": "BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다",
-   "explanation": "붕소가 산소의 전자쌍을 받고, 떨어져 나온 Br⁻가 알킬 탄소를 공격한다\n· Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다 → 고리에 붙은 C–O는 끊기지 않고 메틸 쪽만 끊긴다\n· 산 무수물과 Lewis 산으로 ether를 끊으면 에스터가 아니라 알코올이 남는다 → Acylium 이온이 ether의 산소에 붙고 그 아실기가 끝까지 남는다\n· 보통의 에스터를 비누화하면 알킬 C–O가 끊겨 알코올 쪽 탄소의 배열이 뒤집힌다 → HO⁻는 C=O 탄소를 공격한다. 알코올의 산소는 원래 탄소에 붙은 채 떨어진다\n· t-Butyl ester는 CF₃CO₂H로는 끊기 어렵지만 알칼리로는 실온에서 끊긴다 → 펩타이드에서도 몇 분이면 끊기고 펩타이드 결합은 남는다\n(교재 238쪽)"
+   "explanation": "붕소가 산소의 전자쌍을 받고, 떨어져 나온 Br⁻가 알킬 탄소를 공격한다\n· Ether는 I⁻ 같은 센 친핵체만 넣으면 산이 없어도 쉽게 끊긴다 → RO⁻는 나쁜 이탈기다. 산소에 무언가 붙어 양전하를 띠면 훨씬 약한 염기로 떠날 수 있다\n· t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다 → 더 안정한 탄소 양이온이 되는 쪽이 끊긴다. 메틸 쪽은 methanol로 남는다\n· 염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다 → 교재는 나이트로기가 있는 에스터, α-·β-ketoester, 라세미화가 염려되는 아미노산도 산을 쓰는 예로 든다\n· HI를 과잉으로 써도 처음 나온 알코올은 그대로 남는다 → 생긴 알코올이 남은 HI와 한 번 더 반응하는 일이 흔하다\n(교재 238쪽)"
+  },
+  {
+   "id": 21,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳은 설명은?",
+   "choices": [
+    "BBr₃로 ether를 끊을 때 산소는 Br에 붙고 붕소는 알킬 탄소에 붙는다",
+    "산 무수물과 Lewis 산으로 ether를 끊으면 에스터가 아니라 알코올이 남는다",
+    "염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다",
+    "TMSI로 ether를 끊을 때 산소는 I에 붙고 규소는 알킬 탄소에 붙는다",
+    "HI를 과잉으로 쓰면 처음 나온 알코올도 아이오딘화물이 된다"
+   ],
+   "answer": "HI를 과잉으로 쓰면 처음 나온 알코올도 아이오딘화물이 된다",
+   "explanation": "생긴 알코올이 남은 HI와 한 번 더 반응하는 일이 흔하다\n· BBr₃로 ether를 끊을 때 산소는 Br에 붙고 붕소는 알킬 탄소에 붙는다 → 붕소가 산소의 전자쌍을 받고, 떨어져 나온 Br⁻가 알킬 탄소를 공격한다\n· TMSI로 ether를 끊을 때 산소는 I에 붙고 규소는 알킬 탄소에 붙는다 → 산소가 규소를 공격해 silyl oxonium 이온이 되고, 밀려난 I⁻가 탄소를 공격한다\n· 산 무수물과 Lewis 산으로 ether를 끊으면 에스터가 아니라 알코올이 남는다 → Acylium 이온이 ether의 산소에 붙고 그 아실기가 끝까지 남는다\n· 염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다 → 교재는 나이트로기가 있는 에스터, α-·β-ketoester, 라세미화가 염려되는 아미노산도 산을 쓰는 예로 든다\n(교재 238쪽)"
+  },
+  {
+   "id": 22,
+   "question": "[C–O 결합 절단: ether·에스터 · 개념] 옳은 설명은?",
+   "choices": [
+    "양옆이 막힌 방향족 에스터는 물을 먼저 받은 다음 황산에서 acylium 이온이 된다",
+    "염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다",
+    "라세미화가 염려되는 아미노산 에스터는 산으로 가수분해한다",
+    "t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다",
+    "Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다"
+   ],
+   "answer": "라세미화가 염려되는 아미노산 에스터는 산으로 가수분해한다",
+   "explanation": "염기는 C=O 옆 탄소의 H를 떼어 배열을 섞을 수 있다\n· t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다 → 더 안정한 탄소 양이온이 되는 쪽이 끊긴다. 메틸 쪽은 methanol로 남는다\n· Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다 → 고리에 붙은 C–O는 끊기지 않고 메틸 쪽만 끊긴다\n· 염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다 → 교재는 나이트로기가 있는 에스터, α-·β-ketoester, 라세미화가 염려되는 아미노산도 산을 쓰는 예로 든다\n· 양옆이 막힌 방향족 에스터는 물을 먼저 받은 다음 황산에서 acylium 이온이 된다 → Methyl 2,4,6-trimethylbenzoate는 메틸기 둘이 C=O를 가려 물이 직접 붙지 못한다\n(교재 240쪽. 까닭은 교재에 없음)"
   }
  ]
 }

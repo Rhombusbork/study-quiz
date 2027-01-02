@@ -47,6 +47,8 @@
 
 처음 나온 알코올도 과잉의 HI를 만나면 아이오딘화물이 됩니다. Di-t-butyl ether에서 t-butyl iodide가 두 개 나오는 까닭입니다. 알코올을 얻으려면 HI를 많이 넣지 않아야 합니다.
 
+HI 대신 KI와 95% H₃PO₄를 함께 쓰기도 합니다. 인산이 H⁺를, KI가 I⁻를 댑니다(역할 풀이는 `교재에 없음`).
+
 페놀은 여기서 멈춥니다. Guaiacol(2-methoxyphenol)을 48% HBr로 7-8시간 환류하면 catechol과 CH₃Br이 85-95%로 나옵니다. 고리 쪽 C–O는 끊기지 않으므로 aryl bromide는 생기지 않습니다. Methoxy기를 정량적으로 끊는 성질은 methoxy기의 정량법(Zeisel 법)으로 쓰입니다.
 
 #### HCl로도 되는 ether
@@ -69,7 +71,7 @@
 - 1-Fluoro-5-methoxynaphthalene: CH₂Cl₂에서 -80 ℃에 시작해 25 ℃까지 올리고 물을 넣으면 5-fluoro-1-naphthol이 97%로 나옵니다. C–F는 남습니다.
 - Dibutyl ether: 100 ℃에서 20분이면 butyl bromide(77%)와 붕산 에스터 (n-BuO)₃B가 나옵니다. 붕산 에스터는 NaOH 수용액으로 풀어 butanol(62%)을 얻습니다.
 
-교재는 methyl ether가 특히 잘 끊기고, aryl methyl ether에는 BBr₃와 dimethyl sulfide를 함께 쓰면 매우 효과적이라고 적습니다.
+교재는 methyl ether가 특히 잘 끊기고, aryl methyl ether에는 BBr₃와 dimethyl sulfide를 함께 쓰면 매우 효과적이라고 적습니다. 온화하게 끊는 시약으로 (CH₃)₂BBr과, thiol을 함께 넣은 BF₃도 듭니다.
 
 ### 4. 규소로 끊기: TMSI (238-239쪽)
 
@@ -83,7 +85,7 @@ Cyclohexyl methyl ether에서는 CH₃I와 cyclohexanol(83-89%)이 나옵니다.
 | 벤질, t-butyl | 매우 빠름 |
 | 이차 알킬 | 오래 걸림. SiH₂I₂가 매우 효과적 |
 
-TMSI는 비쌉니다. 그래서 TMSCl과 NaI를 넣어 반응 중에 만들어 씁니다. Allyl 1-phenylethyl ether는 CH₃CN에서 3분 만에 allyl 쪽이 끊겨 1-phenylethanol이 90%로 나옵니다.
+TMSI는 비쌉니다. 그래서 TMSCl과 NaI를 넣어 반응 중에 만들어 씁니다. Phenyltrimethylsilane과 I₂로 만들기도 합니다. Allyl 1-phenylethyl ether는 CH₃CN에서 3분 만에 allyl 쪽이 끊겨 1-phenylethanol이 90%로 나옵니다.
 
 ### 5. 알코올 대신 에스터가 남는 절단: 산 무수물과 Lewis 산 (239쪽)
 
@@ -125,6 +127,8 @@ Clofibrate는 0.5 N NaOH와 EtOH에서 2시간 환류하면 clofibric acid가 �
 | 아미노산 유도체 | 라세미화가 염려됨 |
 
 아미노산의 라세미화는 염기가 C=O 옆 탄소(α 탄소)의 H를 떼면서 일어납니다. 그 탄소가 평면인 엔올 음이온이 되었다가 H⁺를 다시 받으면 배열이 섞입니다(`교재에 없음`)[9]. t-Butyl ester가 염기에 버티는 것은 큰 기가 C=O 앞을 가리기 때문이라고 흔히 설명합니다(`교재에 없음`, 출처는 찾지 못했습니다).
+
+교재가 드는 산은 염산, 황산 같은 무기산과 p-TsOH, formic acid(HCOOH), CF₃CO₂H 같은 유기산입니다. 용매는 주로 물이고 아세트산을 쓰기도 합니다.
 
 산에서 끊기는 길은 에스터의 모양에 따라 셋입니다. 길의 이름과 구분은 `교재에 없음`이고, 세 번째만 교재에 설명이 있습니다.
 
