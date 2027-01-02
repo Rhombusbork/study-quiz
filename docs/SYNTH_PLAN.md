@@ -136,5 +136,5 @@ Before T1: **0단계**
 1. 족보: none for now. 2. Drawing practice: as in 유기반응메커니즘 (app selfcheck decks + 문제지/정답지 PDF). 3. Midterm range first, one chapter at a time; 9장 figure cutting waits until the final range.
 
 ## Progress
-- [x] plan approved (4장·2장) · [x] 0-1 · [x] 0-2 · [x] 0-3 · [x] T2 시범 승인 · [x] T1 · [x] T3 · [x] T4 · [ ] T5 … T16 (step table: `~/study/system/auto/합성학_4장/진행표.md`) · 3·6·9장: user decides after T16
+- [x] plan approved (4장·2장) · [x] 0-1 · [x] 0-2 · [x] 0-3 · [x] T2 시범 승인 · [x] T1 · [x] T3 · [x] T4 · [x] T5 · [ ] T6 … T16 (step table: `~/study/system/auto/합성학_4장/진행표.md`) · 3·6·9장: user decides after T16
 - 0-3 in §5 (9장 그림 자르기) not done: waits for the final range.

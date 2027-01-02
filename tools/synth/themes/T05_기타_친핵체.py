@@ -74,7 +74,7 @@ reactions = [
     rxn("r20", "236", "CC(C)Br", "AgNO₂", "CC(C)[N+](=O)[O-]", cond="ether", fig="p122a_fig2",
         note="20%(isopropyl nitrite 30%). 이차가 되면 nitro 쪽이 줄고 O 쪽이 늘어난다. r19 와 같은 오식"),
     rxn("r21", "236", "CC(C)(C)Br", "AgNO₂", "CC(C)(C)ON=O", cond="ether", fig="p122a_fig2",
-        note="60%. 삼차에서는 nitro 화합물이 나오지 않고 nitrite 에스터만 나온다 — 부피가 큰 자리에서는 전하가 퍼진 O 쪽으로 붙는다. r19 와 같은 오식"),
+        note="60%. 삼차에서는 nitrite 에스터만 적혀 있고 nitro 화합물은 적혀 있지 않다. r19 와 같은 오식"),
     rxn("r22", "236", "*CBr", "NaNO₂", "*C[N+](=O)[O-]", cond="DMF 또는 DMSO",
         note="본문만. 극성 비양성자성 용매를 쓰면 nitro 쪽 비율이 올라간다",
         warn="책은 'nitrite 의 비율을 50%까지 높인다'고 적지만, 외부 자료는 NaNO₂/DMF 가 할로젠을 nitro 로 바꾸는 조건(Kornblum)이라 한다"
@@ -641,7 +641,7 @@ facts = [
         ("CCCC[N+](=O)[O-]", "질소로 붙은 1-nitrobutane과 혼동함"),
         ("CCCCN=O", "산소가 하나뿐인 나이트로소로 봄"),
         ("CCCCNO", "환원된 hydroxylamine으로 봄"),
-        ("CCCCOC#N", "질소만 있는 cyanate로 봄")),
+        ("CCCCOC#N", "N=O 자리에 C≡N이 있는 cyanate로 봄")),
         "C–O–N=O 차례로 이어진다. 1-Bromobutane에서 15%가 섞여 나온다", "236", "r19", "c12"),
     fact("b20", "②", "Pentanenitrile을 pentanoic acid로 바꾸는 시약은?", "H₃O⁺, 가열", [
         ("LiAlH₄", "나이트릴을 아민으로 환원한다"),
@@ -692,7 +692,7 @@ facts = [
         ("sulfoxide에는 고립전자쌍이 없어서", "황의 전자쌍을 잘못 셈"),
         ("sulfoxide가 CH₃I에 녹지 않아서", "용해도 문제로 봄"),
         ("산소가 황에 전자를 밀어 주어서", "전자 효과의 방향을 거꾸로 봄")],
-        "황의 친핵성이 줄어 느려진다. 그래도 반응은 끝까지 간다", "235", "r15", "c8"),
+        "황의 친핵성이 줄어 느려진다. 그래도 72시간을 두면 염이 된다", "235", "r15", "c8"),
     fact("c08", "③", "PhSH로 토실레이트를 치환할 때 NaOCH₃를 함께 넣는 까닭은?", "더 센 친핵체인 PhS⁻로 바꾸려고", [
         ("토실레이트를 먼저 가수분해하려고", "염기가 이탈기를 없앤다고 봄"),
         ("이중결합의 배열을 지키려고", "염기가 이중결합에 관여한다고 봄"),
