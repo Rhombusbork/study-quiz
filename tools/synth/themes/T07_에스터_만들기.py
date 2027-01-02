@@ -16,7 +16,7 @@ a2 바퀴 = 247-251쪽 그림 10장(p128b 3장 · p129a 2장 · p129b 1장 · p1
   250쪽 Bi(OTf)₃ = acetic anhydride 뿐 아니라 반응성이 낮은 benzoic·pivalic anhydride 도 활성화한다
   251쪽 TMSOTf = 산무수물을 온화하게 활성화하지만 물에 아주 약해 무수 조건이 필요하다
 """
-from schema import rxn
+from schema import rxn, mol
 
 # simvastatin 전구체: TBDMS 로 가린 락톤 + 데칼린의 이차 알코올(책 그림의 쐐기를 따름, 자동 인식 m4).
 SIMVA_OL = "C[C@@H]1C=C2C=C[C@H](C)[C@H](CC[C@@H]3C[C@@H](O[Si](C)(C)C(C)(C)C)CC(=O)O3)C2[C@@H](O)C1"
@@ -200,6 +200,31 @@ reactions = [
              "TMSOTf 는 물에 아주 약해 무수 조건이 필요하다"),
 ]
 
+cards = {
+    "반응성_사다리": ("아실 유도체의 반응성 차례 — 떠나는 것의 짝산 pKa", [
+        mol("*C(=O)[Cl:1]", "산할로젠화물 — Cl⁻ (pKa −7)", {1: "lg"}),
+        mol("*C(=O)[O:1]C(C)=O", "산무수물 — carboxylate (4.76)", {1: "lg"}),
+        mol("*C(=O)[S:1]C", "thioester — RS⁻ (에스터보다 잘 떠난다)", {1: "lg"}),
+        mol("*C(=O)[O:1]C", "에스터 — RO⁻ (15.9)", {1: "lg"}),
+        mol("*C(=O)[N:1](C)C", "아마이드 — R₂N⁻ (38)", {1: "lg"}),
+        mol("*C(=O)[O-]", "carboxylate — 떠날 것이 없다"),
+    ]),
+    "활성화된_아실화제": ("이 절의 시약이 만드는 아실화제 — 초록이 떠나는 조각", [
+        mol("*C(=O)[Cl:1]", "산염화물 (SOCl₂·(COCl)₂) — Cl⁻", {1: "lg"}),
+        mol("*C(=O)[O:1]C(=O)c1c(Cl)cc(Cl)cc1Cl", "혼합 무수물 (Yamaguchi) — trichlorobenzoate", {1: "lg"}),
+        mol("*C(=O)[O:1][P+](c1ccccc1)(c1ccccc1)c1ccccc1", "acyloxyphosphonium (PPh₃+Br₂) — O=PPh₃", {1: "lg"}),
+        mol("*C(=O)[n:1]1ccnc1", "1-acylimidazole (CDI) — imidazole", {1: "lg"}),
+        mol("*C(=O)[O:1]C(=NC1CCCCC1)NC1CCCCC1", "O-acylisourea (DCC) — 요소(DCU)", {1: "lg"}),
+        mol("*C(=O)[O:1]c1cccc[n+]1C", "2-acyloxypyridinium (Mukaiyama) — 1-methylpyridin-2-one", {1: "lg"}),
+        mol("*C(=O)[S:1]c1ccccn1", "pyridine-2-thioester — pyridine-2-thione", {1: "lg"}),
+        mol("*C(=O)[n+:1]1ccc(N(C)C)cc1", "N-acylpyridinium (DMAP) — DMAP", {1: "lg"}),
+    ]),
+    "풀어_볼_기질": ("3-Methylbutane-1,3-diol", [
+        mol("OCCC(C)(C)O", "왼쪽은 일차 알코올, 오른쪽은 삼차 알코올"),
+    ]),
+}
+
+
 THEME = dict(id="T07", name="아실화: 에스터 만들기", section="4.4.1", pages="243-251",
              reactions=reactions,
-             left_out=[("p130b_fig2", "251쪽 Schotten-Baumann 아마이드 합성 — 4.4.2 아마이드(T8)에서 다룬다")], mechanisms=[], concepts=[], facts=[], cells=[], compare=[])
+             left_out=[("p130b_fig2", "251쪽 Schotten-Baumann 아마이드 합성 — 4.4.2 아마이드(T8)에서 다룬다")], cards=cards, mechanisms=[], concepts=[], facts=[], cells=[], compare=[])
