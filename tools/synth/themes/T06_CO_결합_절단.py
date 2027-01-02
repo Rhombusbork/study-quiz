@@ -5,7 +5,7 @@
   238쪽 KI + 95% H₃PO₄ = HI 대신 · (CH₃)₂BBr, BF₃ + thiol = 산에 민감한 화합물용 온화한 Lewis 산
   238쪽 BBr₃ + dimethyl sulfide = arylmethyl ether 에 매우 효과적
   239쪽 SiH₂I₂ = TMSI 로는 느린 이차 alkyl ether 용 · phenyltrimethylsilane + I₂ = TMSI 를 반응 중에 만드는 다른 길"""
-from schema import cell, mech, mol, rxn, step, table
+from schema import cell, concept, fact, mech, mol, rxn, step, table
 
 # nanaomycin A 와 그 ethyl ester. 입체는 PubChem CID 442757 의 (1S,3R). 책 그림(C1 메틸 굵은선, C3 곁사슬 점선)을 읽으면
 # 거울상인 (1R,3S)가 된다: 두 기가 trans 인 것은 같다. 확인할_것 36
@@ -467,6 +467,530 @@ mechanisms = [
              pka="양전하를 띤 O 의 H 는 매우 센 산 · 카복실산 약 5")]),
 ]
 
+# ── 문항 재료 ──
+RXN = {r["id"]: r for r in reactions}
+
+
+def S(smi):
+    return f"[[smi:{smi}]]"
+
+
+def pics(*w):
+    return [(S(s), why) for s, why in w]
+
+
+def eq(start, above, below="", ask="주로 생기는 것은?"):
+    return f"{ask}\n[[rxn:{start}>>?|{above}" + (f"|{below}]]" if below else "]]")
+
+
+def made(rid, above="", ask="주로 생기는 것은?"):
+    """반응 rid 의 생성물을 묻는 반응식."""
+    r = RXN[rid]
+    return eq(r["start"], above or r["reagent"], r["cond"], ask)
+
+
+NOTB = "교재에 없음"
+WHYNOT = "교재 {}쪽. 까닭은 교재에 없음"
+SUB = "교재 {}쪽. 기질은 교재에 없음"
+
+# 묻지 않는 것(확인할_것 36~47): nanaomycin 의 R/S, HCOOH 온도, BBr₃ 의 물 계수, allyl 이 끊기는 까닭, 산무수물 절단의 R¹X,
+# benzyl 의 S_N1/S_N2, BBr₃ 의 두 분자 길, TMSI 의 전이 상태, t-butyl ester 가 염기에 버티는 까닭, TMSI 뒤 물 단계의 순서, diphenylmethyl 의 E1 끝
+concepts = [
+    concept("c1", "Ether는 산소에 H⁺나 Lewis 산을 붙여 이탈기를 바꿔 주어야 끊긴다",
+            "Ether는 I⁻ 같은 센 친핵체만 넣으면 산이 없어도 쉽게 끊긴다",
+            "RO⁻는 나쁜 이탈기다. 산소에 무언가 붙어 양전하를 띠면 훨씬 약한 염기로 떠날 수 있다", "237"),
+    concept("c2", "t-Butyl methyl ether를 HI로 끊으면 I는 주로 t-butyl 쪽에 붙는다",
+            "t-Butyl methyl ether를 HI로 끊으면 I는 주로 메틸 쪽에 붙는다",
+            "더 안정한 탄소 양이온이 되는 쪽이 끊긴다. 메틸 쪽은 methanol로 남는다", "237-238"),
+    concept("c3", "Aryl methyl ether를 HBr로 끊으면 페놀과 CH₃Br이 나온다",
+            "Aryl methyl ether를 HBr로 끊으면 aryl bromide와 methanol이 나온다",
+            "고리에 붙은 C–O는 끊기지 않고 메틸 쪽만 끊긴다", "237"),
+    concept("c4", "BBr₃로 ether를 끊을 때 산소는 붕소에 붙고 Br은 알킬 탄소에 붙는다",
+            "BBr₃로 ether를 끊을 때 산소는 Br에 붙고 붕소는 알킬 탄소에 붙는다",
+            "붕소가 산소의 전자쌍을 받고, 떨어져 나온 Br⁻가 알킬 탄소를 공격한다", "238"),
+    concept("c5", "TMSI로 ether를 끊을 때 산소는 규소에 붙고 I는 알킬 탄소에 붙는다",
+            "TMSI로 ether를 끊을 때 산소는 I에 붙고 규소는 알킬 탄소에 붙는다",
+            "산소가 규소를 공격해 silyl oxonium 이온이 되고, 밀려난 I⁻가 탄소를 공격한다", "238-239"),
+    concept("c6", "산 무수물과 Lewis 산으로 ether를 끊으면 알코올이 아니라 에스터가 남는다",
+            "산 무수물과 Lewis 산으로 ether를 끊으면 에스터가 아니라 알코올이 남는다",
+            "Acylium 이온이 ether의 산소에 붙고 그 아실기가 끝까지 남는다", "239"),
+    concept("c7", "보통의 에스터를 비누화하면 아실 C–O가 끊겨 알코올 쪽 탄소의 배열이 남는다",
+            "보통의 에스터를 비누화하면 알킬 C–O가 끊겨 알코올 쪽 탄소의 배열이 뒤집힌다",
+            "HO⁻는 C=O 탄소를 공격한다. 알코올의 산소는 원래 탄소에 붙은 채 떨어진다", NOTB),
+    concept("c8", "비누화가 되돌아가지 않는 것은 생긴 카복실산이 carboxylate로 바뀌기 때문이다",
+            "비누화가 되돌아가지 않는 것은 생긴 알코올이 alkoxide로 남아 있기 때문이다",
+            "Carboxylate는 음전하를 띠어 alkoxide의 공격을 받지 않는다. 그래서 끝에 산을 넣어야 카복실산이 된다", NOTB),
+    concept("c9", "염기와 반응하기 쉬운 할로젠이 있는 에스터는 산으로 가수분해한다",
+            "염기와 반응하기 쉬운 할로젠이 있는 에스터는 NaOH로 가수분해한다",
+            "교재는 나이트로기가 있는 에스터, α-·β-ketoester, 라세미화가 염려되는 아미노산도 산을 쓰는 예로 든다", "240"),
+    concept("c10", "t-Butyl ester는 알칼리로는 끊기 어렵지만 CF₃CO₂H로는 실온에서 끊긴다",
+            "t-Butyl ester는 CF₃CO₂H로는 끊기 어렵지만 알칼리로는 실온에서 끊긴다",
+            "펩타이드에서도 몇 분이면 끊기고 펩타이드 결합은 남는다", "240"),
+    concept("c11", "Methyl 2,4,6-trimethylbenzoate는 황산에서 acylium 이온이 된 다음 물을 받는다",
+            "Methyl 2,4,6-trimethylbenzoate는 물을 먼저 받은 다음 황산에서 acylium 이온이 된다",
+            "C=O의 양옆이 메틸기로 막혀 있어 물이 직접 붙지 못한다", "240-241"),
+    concept("c12", "TMSI로 에스터를 끊는 속도는 산 쪽보다 알코올 쪽 알킬에 크게 좌우된다",
+            "TMSI로 에스터를 끊는 속도는 알코올 쪽보다 산 쪽 알킬에 크게 좌우된다",
+            "I⁻가 공격하는 탄소가 알코올 쪽에 있다. 메틸 5시간, isopropyl 35시간, t-butyl 0.5시간이다", "241"),
+]
+
+facts = [
+    # ── ① 변환 ──
+    fact("a01", "①", eq("COC(C)(C)C", "HI (1당량)", ask="주로 생기는 두 물질은?"), S("CC(C)(C)I.CO"), pics(
+        ("CC(C)(C)O.CI", "덜 막힌 메틸 쪽이 공격받는다고 봄"),
+        ("CC(C)(C)I.CI", "HI 1당량으로 두 쪽이 모두 바뀐다고 봄"),
+        ("CC(C)CI.CO", "탄소 골격이 재배열한다고 봄"),
+        ("CC(C)(C)O.CO", "I⁻가 아니라 물이 공격한다고 봄")),
+        "산소가 H⁺를 받은 뒤 더 안정한 t-butyl 양이온이 되는 쪽이 끊기고 I⁻가 붙는다. 메틸 쪽은 methanol로 남는다",
+        "237-238", "r01", "c2"),
+    fact("a02", "①", eq("CC(C)(C)OC(C)(C)C", "HI (과잉)", ask="반응이 끝까지 갔을 때 주로 얻는 것은?"), S("CC(C)(C)I"), pics(
+        ("CC(C)(C)O", "한쪽만 끊기고 알코올이 남는다고 봄"),
+        ("CC(C)CI", "탄소 골격이 재배열한다고 봄"),
+        ("CC(C)(C)C(C)(C)C", "두 알킬기가 서로 이어진다고 봄")),
+        "처음에는 t-butyl alcohol도 나오지만 남은 HI가 이것도 아이오딘화물로 바꾼다. Ether 하나에서 두 분자가 나온다", "237", "r02", "c2"),
+    fact("a03", "①", made("r03", ask="벤젠 고리를 가진 주생성물은?"), S("Oc1ccccc1O"), pics(
+        ("Oc1ccccc1Br", "고리 쪽 C–O가 끊긴다고 봄"),
+        ("COc1ccccc1Br", "페놀의 OH가 Br로 바뀐다고 봄"),
+        ("COc1ccc(Br)cc1O", "HBr이 고리를 브로민화한다고 봄"),
+        ("Oc1ccccc1", "메톡시기가 통째로 떨어진다고 봄")),
+        "Br⁻가 메틸 탄소를 공격해 CH₃Br로 떼어 간다. 산소는 고리에 남아 catechol이 85-95%로 나온다", "237", "r03", "c3"),
+    fact("a04", "①", made("r04"), S("OCCCCCl"), pics(
+        ("C=CCCO", "Cl⁻가 염기로 일해 제거된다고 봄"),
+        ("OCCCCO", "Cl⁻가 아니라 물이 고리를 연다고 봄"),
+        ("CC(Cl)CCO", "Cl이 이차 탄소로 옮겨 간다고 봄"),
+        ("ClC1CCCO1", "고리는 남고 H가 Cl로 바뀐다고 봄")),
+        "고리 산소가 H⁺를 받고 Cl⁻가 옆의 CH₂를 공격한다. 두 조각이 사슬로 이어져 있어 Cl과 OH가 한 분자에 남는다", "237", "r04", "c1"),
+    fact("a05", "①", made("r05"), S("Oc1cccc2c(F)cccc12"), pics(
+        ("Brc1cccc2c(F)cccc12", "고리 쪽 C–O가 끊긴다고 봄"),
+        ("COc1cccc2c(Br)cccc12", "ether 대신 C–F가 Br로 바뀐다고 봄"),
+        ("COc1cccc2c(O)cccc12", "F가 물로 치환된다고 봄"),
+        ("Oc1cccc2c(O)cccc12", "ether와 C–F가 모두 끊긴다고 봄")),
+        "메틸 쪽 C–O만 끊기고 C–F는 남는다. 5-fluoro-1-naphthol이 97%로 나온다", "238", "r05", "c4"),
+    fact("a06", "①", eq("CCCCOCCCC", "BBr₃", "100 ℃, 20 min", ask="물을 넣기 전, 붕산 에스터와 함께 생기는 것은?"), S("CCCCBr"), pics(
+        ("CCCCO", "물을 넣기 전에 알코올이 나온다고 봄"),
+        ("CCC(C)Br", "일차 탄소에서 재배열이 일어난다고 봄"),
+        ("CCCCCCCC", "두 알킬기가 서로 이어진다고 봄"),
+        ("C=CCC", "Br⁻가 염기로만 일한다고 봄")),
+        "한쪽 butyl은 Br⁻의 공격을 받아 butyl bromide(77%)가 되고, 다른 쪽은 산소와 함께 붕소에 남는다", "238", "r06", "c4"),
+    fact("a07", "①", made("r07"), S("CCCCO"), pics(
+        ("CCCCOCCCC", "ether로 되돌아간다고 봄"),
+        ("CCCCBr", "앞 단계의 생성물과 혼동함"),
+        ("CCCC=O", "가수분해하면서 산화된다고 봄"),
+        ("CCCCB(O)O", "C–B 결합이 있다고 봄")),
+        "B–O가 끊겨 butanol이 풀려난다. 이 분자에서 탄소는 붕소가 아니라 산소에 붙어 있다", "238", "r07"),
+    fact("a08", "①", eq("COc1ccc(C)cc1", "i) BBr₃  ii) H₂O"), S("Cc1ccc(O)cc1"), pics(
+        ("Cc1ccc(Br)cc1", "고리 쪽 C–O가 끊긴다고 봄"),
+        ("COc1ccc(CBr)cc1", "벤질 자리의 H가 Br로 바뀐다고 봄"),
+        ("Cc1ccc(C)cc1", "메틸기가 산소를 잃고 고리에 붙는다고 봄"),
+        ("COc1ccc(O)cc1", "고리의 메틸기가 OH로 바뀐다고 봄")),
+        "산소가 붕소에 붙고 Br⁻가 OCH₃의 메틸을 떼어 간다. 물을 넣으면 페놀이 된다", SUB.format(238), "r08", "c4"),
+    fact("a09", "①", eq("COC1CCCCC1", "i) TMSI  ii) H₂O", ask="고리를 가진 주생성물은?"), S("OC1CCCCC1"), pics(
+        ("IC1CCCCC1", "막힌 이차 탄소가 공격받는다고 봄"),
+        ("C1=CCCCC1", "I⁻가 염기로 일해 제거된다고 봄"),
+        ("C[Si](C)(C)C1CCCCC1", "규소가 산소가 아니라 탄소에 붙는다고 봄"),
+        ("O=C1CCCCC1", "끊기면서 산화된다고 봄")),
+        "I⁻가 덜 막힌 CH₃를 공격해 CH₃I로 떼어 간다. 산소는 고리에 남아 cyclohexanol이 83-89%로 나온다", "239", "r10", "c5"),
+    fact("a10", "①", made("r11", ask="벤젠 고리를 가진 주생성물은?"), S("CC(O)c1ccccc1"), pics(
+        ("CC(I)c1ccccc1", "allyl 쪽이 아니라 반대쪽이 끊긴다고 봄"),
+        ("CC(=O)c1ccccc1", "끊기면서 산화된다고 봄"),
+        ("C=CCC(C)c1ccccc1", "산소가 빠지고 두 쪽이 이어진다고 봄"),
+        ("CC(OCCCI)c1ccccc1", "이중결합에 HI가 첨가된다고 봄")),
+        "반응 중에 생긴 TMSI가 산소에 붙고 allyl 쪽이 끊긴다. 1-phenylethanol이 90%로 나온다", "239", "r11", "c5"),
+    fact("a11", "①", eq("CCOCC", "(CH₃CO)₂O, BF₃", ask="ether의 산소가 들어 있는 주생성물은?"), S("CCOC(C)=O"), pics(
+        ("CCO", "다른 시약처럼 알코올이 남는다고 봄"),
+        ("CCOC(=O)OCC", "두 에톡시기가 모두 C=O에 붙는다고 봄"),
+        ("CCOCC(C)=O", "아실기가 산소 옆 탄소에 붙는다고 봄")),
+        "Acylium 이온 CH₃C≡O⁺가 산소에 붙고 에틸 하나가 떨어진다. 아실기가 남아 ethyl acetate가 된다", SUB.format(239), "r12", "c6"),
+    fact("a12", "①", made("r18"), S("OC(=O)C(C)(C)Oc1ccc(Cl)cc1"), pics(
+        ("Oc1ccc(Cl)cc1", "ether 결합이 끊긴다고 봄"),
+        ("CCOC(=O)C(C)(C)Oc1ccc(O)cc1", "에스터 대신 고리의 Cl이 치환된다고 봄"),
+        ("OC(=O)C(C)(C)Oc1ccc(O)cc1", "에스터와 고리의 Cl이 모두 바뀐다고 봄"),
+        ("CC(C)Oc1ccc(Cl)cc1", "CO₂까지 빠진다고 봄")),
+        "에스터만 가수분해되고 aryl ether와 고리의 Cl은 남는다. Clofibrate가 clofibric acid로 바뀌는 반응이다", "241", "r18", "c7"),
+    fact("a13", "①", made("r14", "c-HCl, CH₃CO₂H"), S("OC(=O)C(Cl)c1ccccc1"), pics(
+        ("OC(=O)C(O)c1ccccc1", "α 자리의 Cl까지 OH로 바뀐다고 봄"),
+        ("CCOC(=O)C(O)c1ccccc1", "에스터는 남고 Cl만 바뀐다고 봄"),
+        ("O=C(Cl)C(Cl)c1ccccc1", "HCl이 산 염화물을 만든다고 봄"),
+        ("ClCc1ccccc1", "CO₂까지 빠진다고 봄")),
+        "산에서는 에스터만 가수분해되고 α 자리의 Cl은 남는다. 수율은 80-82%다", "240", "r14", "c9"),
+    fact("a14", "①", made("r15"), S("O=C(OCc1ccccc1)N1CCCC1C(=O)O"), pics(
+        ("O=C(OC(c1ccccc1)c1ccccc1)C1CCCN1", "에스터가 남고 Cbz가 떨어진다고 봄"),
+        ("O=C(O)C1CCCN1", "에스터와 Cbz가 모두 떨어진다고 봄"),
+        ("O=C(OCc1ccccc1)N1CCCC1", "CO₂까지 빠진다고 봄"),
+        ("O=CC1CCCN1C(=O)OCc1ccccc1", "formic acid가 환원한다고 봄")),
+        "Diphenylmethyl ester만 끊기고 질소의 Cbz는 남는다. 98%로 나온다", "240", "r15", "c9"),
+    fact("a15", "①", made("r17"), S("Cc1cc(C)c(C(=O)O)c(C)c1"), pics(
+        ("COC(=O)c1c(C)cc(C)cc1C", "C=O가 막혀 있어 반응하지 않는다고 봄"),
+        ("COC(=O)c1c(C)cc(C)c(S(=O)(=O)O)c1C", "에스터는 남고 고리만 설폰화된다고 봄"),
+        ("O=Cc1c(C)cc(C)cc1C", "메톡시기가 H로 바뀐다고 봄"),
+        ("Cc1cc(C)c(C(=O)OO)c(C)c1", "과산이 된다고 봄")),
+        "황산에서 메톡시 쪽이 먼저 떨어져 acylium 이온이 되고, 나중에 넣은 물이 붙어 카복실산이 된다", "240-241", "r17", "c11"),
+    fact("a16", "①", eq("CC(=O)NC(CCC(=O)OC(C)(C)C)C(N)=O", "CF₃CO₂H", "rt, 몇 분"), S("CC(=O)NC(CCC(=O)O)C(N)=O"), pics(
+        ("NC(CCC(=O)OC(C)(C)C)C(N)=O", "에스터 대신 아마이드가 끊긴다고 봄"),
+        ("CC(=O)NC(CCC(=O)OC(C)(C)C)C(=O)O", "끝의 CONH₂가 가수분해된다고 봄"),
+        ("CC(=O)NC(CCC(=O)OC(=O)C(F)(F)F)C(N)=O", "산이 에스터 자리에 바꿔 붙는다고 봄"),
+        ("CC(=O)NC(CCC=O)C(N)=O", "에스터가 환원된다고 봄")),
+        "t-Butyl ester만 끊겨 글루탐산 곁사슬의 COOH가 드러난다. 아마이드 결합은 이 조건에서 남는다", SUB.format(240), "r16", "c10"),
+    fact("a17", "①", made("r20", ask="물을 넣기 전, 규소를 가진 주생성물은?"), S("CC(=O)O[Si](C)(C)C"), pics(
+        ("CC(C)(C)O[Si](C)(C)C", "아실 C–O가 끊긴다고 봄"),
+        ("CC(=O)[Si](C)(C)C", "규소가 산소가 아니라 탄소에 붙는다고 봄"),
+        ("CC(C)(C)[Si](C)(C)C", "규소가 t-butyl 탄소에 붙는다고 봄"),
+        ("CC(OC(C)(C)C)O[Si](C)(C)C", "C=O가 환원된다고 봄")),
+        "C=O의 산소가 규소에 붙고 t-butyl 쪽 C–O가 끊긴다. TMS 에스터와 t-butyl iodide가 된다", "241", "r20", "c12"),
+    fact("a18", "①", made("r21", ask="Trimethylsilyl 에스터와 함께 생기는 것은?"), S("CI"), pics(
+        ("CC(=O)I", "I⁻가 C=O 탄소를 공격한다고 봄"),
+        ("CO", "물 없이도 methanol이 떨어진다고 봄"),
+        ("O=C(C)CI", "I가 α 탄소에 붙는다고 봄"),
+        ("CC", "두 메틸기가 이어진다고 봄")),
+        "I⁻가 알코올 쪽 메틸 탄소를 공격해 CH₃I가 된다. 알킬 C–O가 끊기는 절단이다", "241-242", "r21", "c12"),
+    fact("a19", "①", eq("O=C(Cc1ccccc1)O[Si](C)(C)C", "H₂O", ask="벤젠 고리를 가진 주생성물은?"), S("O=C(O)Cc1ccccc1"), pics(
+        ("OCCc1ccccc1", "가수분해가 아니라 환원된다고 봄"),
+        ("O=CCc1ccccc1", "규소 쪽 산소까지 함께 떨어진다고 봄"),
+        ("Cc1ccccc1", "CO₂까지 빠진다고 봄"),
+        ("O=C(Cc1ccccc1)[Si](C)(C)C", "산소가 빠지고 규소가 C=O에 붙는다고 봄")),
+        "TMS 에스터는 물로 쉽게 가수분해된다. 카복실산과 trimethylsilanol이 나온다", SUB.format(242), "r22"),
+    fact("a20", "①", "HCl 기체로 끊었을 때 이 화합물을 주는 고리 ether는?\n" + S("OCCCCCCl"), S("C1CCOCC1"), pics(
+        ("C1CCOC1", "탄소가 넷이라 4-chlorobutan-1-ol이 된다"),
+        ("C1CCCOCC1", "탄소가 여섯이라 사슬이 하나 길다"),
+        ("CC1CCCO1", "탄소는 다섯이지만 가지가 남는다"),
+        ("C1COCCO1", "산소가 둘이라 사슬에 O가 남는다")),
+        "고리 ether가 열리면 탄소 수가 그대로 사슬 길이가 된다. 탄소 다섯인 tetrahydropyran이다", SUB.format(237), "r04"),
+    # ── ② 시약 ──
+    fact("b01", "②", "Methoxy기의 정량법(Zeisel 법)에 쓰는 시약은?", "HI", [
+        ("BBr₃", "methyl ether를 잘 끊는 Lewis 산과 혼동함"),
+        ("NaOH", "염기가 ether를 끊는다고 봄"),
+        ("CF₃CO₂H", "t-butyl ester를 끊는 산과 혼동함"),
+        ("SiH₂I₂", "이차 alkyl ether용 시약과 혼동함")],
+        "HI가 methoxy기를 정량적으로 끊는 성질을 이용한다", "237", "r01"),
+    fact("b02", "②", "Ether를 끊을 때 HI 대신 쓰기도 하는 조합은?", "KI + 95% H₃PO₄", [
+        ("KI + NaOH", "산이 있어야 산소에 H⁺가 붙는다"),
+        ("I₂ + PPh₃", "알코올을 아이오딘화물로 바꾸는 시약과 혼동함"),
+        ("NaI + acetone", "산 없이 I⁻만 넣는 할로젠 교환 조건이다"),
+        ("I₂ + NaHCO₃", "이중결합에 쓰는 아이오딘 시약과 혼동함")],
+        "인산이 H⁺를, KI가 I⁻를 댄다. 반응 중에 HI를 만드는 셈이다", "238", "r01", "c1"),
+    fact("b03", "②", "TMSI의 구조는?", S("C[Si](C)(C)I"), pics(
+        ("C[Si](C)(C)C", "떨어져 나갈 I가 없는 tetramethylsilane과 혼동함"),
+        ("C[Si](C)(C)Cl", "TMSCl과 혼동함"),
+        ("CC(C)(C)I", "규소 자리에 탄소를 둔 t-butyl iodide로 봄"),
+        ("I[SiH2]I", "diiodosilane과 혼동함")),
+        "Trimethylsilyl iodide다. 규소에 메틸 셋과 I 하나가 붙는다", "238", "r10", "c5"),
+    fact("b04", "②", "비싼 TMSI를 반응 중에 만들어 쓰는 시약 짝은?", "TMSCl, NaI", [
+        ("TMSCl, NaOH", "I를 댈 것이 없다"),
+        ("(CH₃)₄Si, NaI", "규소에 떨어질 할로젠이 없다"),
+        ("t-BuCl, NaI", "규소가 없는 짝이다"),
+        ("SiH₂I₂, NaCl", "이차 alkyl ether용 시약과 혼동함")],
+        "규소의 Cl이 I로 바뀐다. Phenyltrimethylsilane과 I₂로 만들기도 한다", "239", "r11", "c5"),
+    fact("b05", "②", "TMSI로 오래 걸리는 이차 alkyl ether에 매우 효과적이라고 교재가 적은 시약은?", "SiH₂I₂", [
+        ("(CH₃)₄Si", "떨어질 할로젠이 없는 규소 화합물이다"),
+        ("TMSCl", "TMSI를 만드는 재료와 혼동함"),
+        ("SiO₂", "규소가 들었을 뿐 시약이 아니다"),
+        ("NaI", "산소를 붙잡을 규소가 없다")],
+        "Diiodosilane이다. 메틸이나 t-butyl ether라면 TMSI로 충분하다", "239", "r10"),
+    fact("b06", "②", "Aryl methyl ether를 끊을 때 BBr₃와 함께 쓰면 매우 효과적인 것은?", "dimethyl sulfide", [
+        ("dimethyl sulfoxide", "이름이 비슷한 용매와 혼동함"),
+        ("acetic anhydride", "acylium 이온을 만드는 길과 혼동함"),
+        ("sodium iodide", "TMSCl과 짝이 되는 시약과 혼동함"),
+        ("phosphoric acid", "KI와 짝이 되는 산과 혼동함")],
+        "교재가 arylmethyl ether에 권하는 조합이다", "238", "r05", "c4"),
+    fact("b07", "②", "BBr₃의 붕소가 ether 산소의 전자쌍을 받을 수 있는 까닭은?", "바깥 전자가 여섯뿐이라", [
+        ("음전하를 띠고 있어서", "전자를 받는 쪽과 주는 쪽을 혼동함"),
+        ("고립전자쌍이 하나 있어서", "질소나 인과 혼동함"),
+        ("H⁺를 내놓을 수 있어서", "양성자를 주는 산과 혼동함"),
+        ("Br이 먼저 모두 떨어져서", "이온으로 쪼개진 뒤 붙는다고 봄")],
+        "빈 자리가 있어 전자쌍을 받는 Lewis 산이다", NOTB, "r08", "c4"),
+    fact("b08", "②", "교재의 BBr₃ 메커니즘에서 ether의 알킬 탄소를 공격하는 것은?", "붕소에서 떨어진 Br⁻", [
+        ("나중에 넣은 물의 산소", "마무리 단계의 시약과 혼동함"),
+        ("BBr₃의 붕소", "붕소가 붙는 곳은 산소다"),
+        ("또 다른 ether의 산소", "ether를 친핵체로 봄"),
+        ("용매 CH₂Cl₂의 Cl", "용매가 반응한다고 봄")],
+        "시약 하나가 산소를 붙잡는 일과 친핵체를 대는 일을 함께 한다", "238", "r08", "c4"),
+    fact("b09", "②", "물음표에 들어갈 시약은?\n[[rxn:COc1cccc2c(F)cccc12>>Oc1cccc2c(F)cccc12|?]]", "BBr₃, 그다음 물", [
+        ("NaOH 수용액, 그다음 산", "염기는 에스터만 끊는다"),
+        ("NaBH₄, 그다음 물", "환원제로는 ether가 끊기지 않는다"),
+        ("CH₃I, K₂CO₃", "페놀을 메틸화하는 거꾸로 된 반응이다"),
+        ("H₂O₂, NaOH", "C–B 결합의 산화와 혼동함")],
+        "Aryl methyl ether의 메틸을 온화하게 떼는 조건이다. 97%로 나온다", "238", "r05", "c4"),
+    fact("b10", "②", "물음표에 들어갈 시약은?\n[[rxn:COC1CCCCC1>>OC1CCCCC1|?]]", "TMSI, 그다음 물", [
+        ("NaI, acetone", "산소를 붙잡을 것이 없어 RO⁻가 떠나지 못한다"),
+        ("TMSCl, pyridine", "알코올에 TMS를 씌우는 조건과 혼동함"),
+        ("LiAlH₄, 그다음 물", "수소화물이 ether를 끊는다고 봄"),
+        ("NaOH 수용액, 환류", "염기가 ether를 끊는다고 봄")],
+        "규소가 산소를 붙잡고 I⁻가 CH₃를 떼어 간다. 물이 O–Si를 풀어 알코올이 된다", "239", "r10", "c5"),
+    fact("b11", "②", "물음표에 들어갈 시약은?\n[[rxn:C1CCOC1>>OCCCCCl|?]]", "HCl 기체, 환류", [
+        ("NaCl 수용액, 환류", "H⁺가 없어 산소가 떠나지 못한다"),
+        ("Cl₂, 빛", "고리를 여는 대신 C–H를 염소화한다"),
+        ("NaOCl, 물", "산화제로 고리를 연다고 봄"),
+        ("CCl₄, PPh₃", "알코올을 염화물로 바꾸는 시약과 혼동함")],
+        "고리 ether는 HCl 기체로도 끊긴다. 54-57%로 나온다", "237", "r04", "c1"),
+    fact("b12", "②", "Acetic anhydride와 Lewis 산이 만나 생기는 acylium 이온의 구조는?", S("CC#[O+]"), pics(
+        ("CC(=O)[O-]", "함께 떨어지는 음이온 쪽과 혼동함"),
+        ("CC(C)=[OH+]", "양성자가 붙은 케톤과 혼동함"),
+        ("C=C=O", "H⁺까지 잃은 ketene과 혼동함"),
+        ("C[CH2+]", "산소가 없는 탄소 양이온으로 봄")),
+        "RC≡O⁺로 그린다. 강력한 친전자체라 ether의 산소가 바로 공격한다", "239", "r12", "c6"),
+    fact("b13", "②", "Ether를 끊으려고 acetic anhydride와 함께 쓰는 것으로 교재가 든 것은?", "MgBr₂", [
+        ("K₂CO₃", "염기가 산 무수물을 활성화한다고 봄"),
+        ("NaBr", "Br⁻만 있고 Lewis 산이 아니다"),
+        ("LiAlH₄", "환원제다"),
+        ("CaCl₂", "말리는 데 쓰는 염과 혼동함")],
+        "교재는 BF₃, FeCl₃, MgBr₂를 든다. 모두 acylium 이온을 만드는 Lewis 산이다", "239", "r12", "c6"),
+    fact("b14", "②", "에스터의 염기성 가수분해를 부르는 이름은?", "비누화", [
+        ("에스터화", "거꾸로 된 반응이다"),
+        ("아실화", "아실기를 붙이는 반응이다"),
+        ("탈카복시화", "CO₂가 빠지는 부반응이다"),
+        ("라세미화", "입체중심의 배열이 섞이는 일이다")],
+        "영어로는 saponification이다", "240", "r18", "c8"),
+    fact("b15", "②", "에스터의 산 가수분해에 쓰는 유기산으로 교재가 든 것은?", "formic acid", [
+        ("citric acid", "세 자리 산이지만 교재에 없다"),
+        ("ascorbic acid", "환원제로 쓰는 산과 혼동함"),
+        ("stearic acid", "비누의 재료인 지방산과 혼동함"),
+        ("picric acid", "페놀 계열의 산과 혼동함")],
+        "p-TsOH와 CF₃COOH도 함께 든다. 무기산으로는 염산과 황산을 쓴다", "240", "r15", "c9"),
+    fact("b16", "②", "에스터의 산 가수분해에서 물 말고 쓰기도 한다고 교재가 적은 용매는?", "아세트산", [
+        ("pyridine", "염기라 산을 중화한다"),
+        ("triethylamine", "염기라 산을 중화한다"),
+        ("헥세인", "물과 산이 섞이지 않는다"),
+        ("diethyl ether", "Grignard 시약의 용매와 혼동함")],
+        "Ethyl α-chlorophenylacetate를 진한 HCl로 가수분해할 때 쓴 용매다", "240", "r14"),
+    fact("b17", "②", "물음표에 들어갈 시약은?\n[[rxn:CC(=O)NC(Cc1ccccc1)C(=O)OC(C)(C)C>>CC(=O)NC(Cc1ccccc1)C(=O)O|?]]", "CF₃CO₂H, 실온", [
+        ("NaOH 수용액, 실온", "t-butyl ester는 알칼리로 끊기 어렵다"),
+        ("H₂, Pd/C", "benzyl ester를 끊는 조건과 혼동함"),
+        ("6 N HCl, 110 ℃", "아마이드까지 끊긴다"),
+        ("LiAlH₄, ether", "에스터가 알코올로 환원된다")],
+        "t-Butyl ester만 끊기고 아마이드는 남는다", SUB.format(240), "r16", "c10"),
+    fact("b18", "②", "Methyl acetate와 TMSI가 만나 먼저 생기는 양이온은?", S("COC(C)=[O+][Si](C)(C)C"), pics(
+        ("CC(=O)[O+](C)[Si](C)(C)C", "메톡시 쪽 산소가 규소에 붙는다고 봄"),
+        ("CC#[O+]", "아실 C–O가 먼저 끊긴다고 봄"),
+        ("COC(C)=[OH+]", "규소가 아니라 H⁺가 붙는다고 봄"),
+        ("C[Si](C)(C)[I+]C", "I가 메틸기를 받는다고 봄")),
+        "C=O의 산소가 규소에 붙는다. 이 상태에서 I⁻가 메틸을 공격한다", SUB.format(242), "r21", "c12"),
+    fact("b19", "②", "TMS 에스터를 물로 가수분해할 때 카복실산과 함께 나오는 것은?", S("C[Si](C)(C)O"), pics(
+        ("C[Si](C)(C)I", "출발 시약이 되살아난다고 봄"),
+        ("C[SiH](C)C", "산소 대신 H가 붙는다고 봄"),
+        ("C[Si](C)(C)C", "메틸기가 하나 더 붙는다고 봄"),
+        ("CC(C)(C)O", "규소 자리에 탄소를 둠")),
+        "물의 산소가 규소에 붙어 trimethylsilanol이 된다", "242", "r22"),
+    fact("b20", "②", "Clofibrate의 확인시험에서 가수분해한 뒤 확인하는 물질은?", "clofibric acid", [
+        ("4-chlorophenol", "ether 결합까지 끊긴다고 봄"),
+        ("4-chlorobenzoic acid", "산소가 고리에 바로 붙은 산으로 봄"),
+        ("salicylic acid", "aspirin의 가수분해 산물과 혼동함"),
+        ("acetic acid", "에스터의 산 쪽을 아세트산으로 봄")],
+        "NaOH로 에스터를 가수분해하고 산성으로 바꿔 얻는다. 대한약전에 실린 방법이다", "241", "r18", "c7"),
+    # ── ③ 조건 ──
+    fact("c01", "③", "1-Fluoro-5-methoxynaphthalene을 BBr₃로 끊을 때의 온도는?", "−80 ℃에서 시작해 25 ℃까지", [
+        ("25 ℃에서 시작해 −80 ℃까지", "순서를 거꾸로 외움"),
+        ("처음부터 100 ℃에서 20분", "dibutyl ether의 조건과 혼동함"),
+        ("처음부터 환류로 7-8시간", "48% HBr의 조건과 혼동함"),
+        ("0 ℃에서 시작해 200 ℃까지", "방향족 할로젠의 치환 조건과 혼동함")],
+        "낮은 온도에서 섞고 천천히 실온으로 올린다. 용매는 CH₂Cl₂다", "238", "r05", "c4"),
+    fact("c02", "③", "Guaiacol을 48% HBr로 끊을 때의 조건은?", "환류, 7-8시간", [
+        ("실온, 몇 분", "t-butyl ester와 CF₃CO₂H의 조건과 혼동함"),
+        ("실온, 3분", "allyl ether와 TMSCl, NaI의 조건과 혼동함"),
+        ("−80 ℃, 1시간", "BBr₃를 넣을 때의 온도와 혼동함"),
+        ("0 ℃, 10분", "쉽게 끊기는 결합으로 봄")],
+        "센 산과 함께 오래 가열해야 메틸 쪽이 끊긴다", "237", "r03", "c3"),
+    fact("c03", "③", "산에 민감한 화합물의 ether를 끊을 때 HI 대신 BBr₃나 TMSI를 쓰는 까닭은?", "온화한 조건에서 끊을 수 있어서", [
+        ("산소를 건드리지 않고 끊어서", "붕소와 규소가 산소에 붙는 것을 놓침"),
+        ("센 염기로 일해 산을 없애서", "Lewis 산을 염기로 봄"),
+        ("고리 쪽 C–O를 골라 끊어서", "아릴 쪽이 끊긴다고 봄"),
+        ("알코올 대신 에스터를 주어서", "산 무수물을 쓰는 길과 혼동함")],
+        "진한 할로젠화 수소는 산에 민감한 작용기까지 망가뜨린다", "238", "r05", "c1"),
+    fact("c04", "③", "에스터를 NaOH로 가수분해한 뒤 H₃O⁺를 넣는 까닭은?", "카복실산 염을 카복실산으로 바꾸려고", [
+        ("남은 에스터를 마저 가수분해하려고", "산을 두 번째 가수분해 시약으로 봄"),
+        ("생긴 알코올을 에스터로 되돌리려고", "에스터화의 산 촉매와 혼동함"),
+        ("HO⁻의 친핵성을 더 높여 주려고", "산이 염기를 돕는다고 봄"),
+        ("생성물에서 CO₂를 빼내려고", "탈카복시화를 목적으로 봄")],
+        "염기성에서는 생성물이 carboxylate로 녹아 있다. H⁺를 주어야 COOH가 된다", WHYNOT.format(240), "r18", "c8"),
+    fact("c05", "③", "교재가 산 촉매보다 염기 가수분해 뒤 산성화가 안전하다고 적은 까닭은?", "산 촉매에서는 탈카복시화가 따라서", [
+        ("산 촉매에서는 C=O가 환원되어서", "산을 환원제로 봄"),
+        ("산 촉매에서는 라세미화가 심해서", "염기 쪽의 걱정과 혼동함"),
+        ("산 촉매로는 에스터가 안 끊겨서", "산으로도 가수분해된다"),
+        ("산 촉매에서는 아마이드가 생겨서", "질소가 없는데 아마이드가 된다고 봄")],
+        "CO₂가 빠지는 부반응을 피하려는 것이다. Nanaomycin A가 그 예다", "240", "r13", "c8"),
+    fact("c06", "③", "Methyl 2,4,6-trimethylbenzoate를 황산으로 가수분해할 때 물을 넣는 때는?", "acylium 이온이 생긴 뒤", [
+        ("황산을 넣기 전", "물이 C=O에 직접 붙는다고 봄"),
+        ("산소에 H⁺가 붙기 전", "보통의 산 가수분해처럼 봄"),
+        ("카복실산이 생긴 뒤", "물이 반응물이 아니라고 봄")],
+        "먼저 황산만으로 메톡시 쪽을 떼어 낸다. 그다음 넣은 물이 열린 탄소에 붙는다", "241", "r17", "c11"),
+    fact("c07", "③", "펩타이드의 글루탐산 곁사슬 t-butyl ester를 CF₃CO₂H로 끊을 때의 조건은?", "실온, 몇 분", [
+        ("환류, 7-8시간", "guaiacol과 HBr의 조건과 혼동함"),
+        ("환류, 2시간", "clofibrate와 NaOH의 조건과 혼동함"),
+        ("환류, 1.5시간", "진한 HCl과 아세트산의 조건과 혼동함"),
+        ("100 ℃, 20분", "dibutyl ether와 BBr₃의 조건과 혼동함")],
+        "짧고 온화해서 펩타이드 결합이 남는다. 71%로 나온다", "240", "r16", "c10"),
+    fact("c08", "③", "TMSI로 끊는 데 가장 오래 걸리는 acetate는?", S("CC(=O)OC(C)C"), pics(
+        ("CC(=O)OC", "5시간이다"),
+        ("CC(=O)OCC", "20시간이다"),
+        ("CC(=O)OC(C)(C)C", "0.5시간이다. 삼차라 가장 느리다고 보기 쉽다"),
+        ("CC(=O)OCc1ccccc1", "0.5시간이다")),
+        "Isopropyl은 35시간에 37%다. 메틸, 에틸, isopropyl로 갈수록 느려지고 t-butyl에서 다시 빨라진다", "241", "r19", "c12"),
+    # ── ④ 입체 ──
+    fact("d01", "④", eq("CCCCCC[C@H](C)OC", "i) TMSI  ii) H₂O", ask="I⁻가 메틸 탄소를 공격할 때, 물로 처리한 뒤의 생성물은?"),
+         S("CCCCCC[C@H](C)O"), pics(
+        ("CCCCCC[C@@H](C)O", "입체중심에서도 반전이 일어난다고 봄"),
+        ("CCCCCC[C@@H](C)I", "입체중심 쪽이 SN2로 공격받는다고 봄"),
+        ("CCCCCC[C@H](C)I", "입체중심 쪽이 배열을 지키며 바뀐다고 봄"),
+        ("CCCCCCC(C)=O", "끊기면서 산화된다고 봄")),
+        "끊기는 것은 CH₃–O다. 입체중심의 C–O는 그대로라 배열이 남는다", NOTB, "r10", "c5"),
+    fact("d02", "④", eq("CCCCCC[C@H](C)OC(C)=O", "i) NaOH, H₂O  ii) H₃O⁺", ask="아세트산과 함께 얻는 알코올은?"), S("CCCCCC[C@H](C)O"), pics(
+        ("CCCCCC[C@@H](C)O", "HO⁻가 알킬 탄소를 뒤에서 공격한다고 봄"),
+        ("CCCCCCCCO", "OH가 끝 탄소로 옮겨 간다고 봄"),
+        ("CCCCC[C@H](O)CC", "OH가 옆 탄소로 옮겨 간다고 봄"),
+        ("CCCCCC[C@H](C)OO", "산소가 하나 더 붙는다고 봄")),
+        "아실 C–O가 끊기므로 알코올의 산소는 입체중심에 붙은 채 떨어진다. 배열이 남는다", NOTB, "r18", "c7"),
+    fact("d03", "④", "입체중심인 삼차 탄소의 C–O가 HI로 끊겨 그 탄소에 I가 붙을 때 배열은?", "거의 라세미가 된다", [
+        ("완전히 뒤집힌다", "삼차 탄소에서도 SN2라고 봄"),
+        ("완전히 유지된다", "I⁻가 떠난 쪽으로만 들어온다고 봄"),
+        ("두 번 뒤집혀 유지된다", "물이 먼저 뒤에서 공격한다고 봄")],
+        "C–O가 먼저 끊겨 평면인 탄소 양이온이 된다. I⁻는 양쪽 면에서 들어온다", NOTB, "r01", "c2"),
+    fact("d04", "④", "cis-4-Methylcyclohexyl methyl ether를 BBr₃와 물로 처리할 때 Br⁻가 CH₃를 공격하면 생기는 것은?", "cis-4-methylcyclohexanol", [
+        ("trans-4-methylcyclohexanol", "고리 탄소에서 반전이 일어난다고 봄"),
+        ("cis-3-methylcyclohexanol", "OH가 옆 탄소로 옮겨 간다고 봄"),
+        ("trans-1-bromo-4-methylcyclohexane", "고리 탄소가 공격받는다고 봄"),
+        ("4-methylcyclohexanone", "끊기면서 산화된다고 봄")],
+        "고리 탄소의 C–O는 끊기지 않는다. 산소가 그 자리에 남아 cis가 지켜진다", NOTB, "r08", "c4"),
+    fact("d05", "④", eq("CCCCCC[C@H](C)OC(C)=O", "TMSI", ask="I⁻가 SN2로 공격할 때 생기는 아이오딘화물은?"), S("CCCCCC[C@@H](C)I"), pics(
+        ("CCCCCC[C@H](C)I", "배열이 유지된다고 봄"),
+        ("CCCCCC(I)CC", "I가 옆 탄소로 들어간다고 봄"),
+        ("CC(=O)I", "I⁻가 C=O 탄소를 공격한다고 봄"),
+        ("CCCCCCCCI", "I가 끝 탄소로 들어간다고 봄")),
+        "TMSI에서는 알킬 C–O가 끊긴다. I⁻가 산소 반대쪽에서 들어와 배열이 뒤집힌다", NOTB, "r19", "c12"),
+    fact("d06", "④", "Nanaomycin A의 ethyl ester를 NaOH와 H₃O⁺로 가수분해하면 고리의 두 입체중심은?", "둘 다 그대로다", [
+        ("둘 다 뒤집힌다", "에스터 가수분해가 반전을 부른다고 봄"),
+        ("메틸이 붙은 쪽만 뒤집힌다", "HO⁻가 고리 탄소를 공격한다고 봄"),
+        ("곁사슬이 붙은 쪽만 뒤집힌다", "에스터에 가까운 쪽이 바뀐다고 봄")],
+        "반응은 곁사슬의 C=O에서만 일어난다. 고리 탄소의 결합은 끊기지 않는다", "교재 240쪽 그림. 까닭은 교재에 없음", "r13", "c7"),
+    fact("d07", "④", "아미노산 에스터를 염기로 가수분해할 때 α 탄소의 배열이 섞일 수 있는 까닭은?", "α 탄소의 H가 떨어졌다 다시 붙어서", [
+        ("HO⁻가 α 탄소를 뒤에서 공격해서", "HO⁻가 아미노기를 밀어낸다고 봄"),
+        ("아미노기가 떨어졌다 다시 붙어서", "C–N이 쉽게 끊긴다고 봄"),
+        ("COOH가 떨어졌다 다시 붙어서", "탈카복시화가 되돌아간다고 봄"),
+        ("C=O 탄소가 입체중심이 되어서", "사면체 중간체가 남는다고 봄")],
+        "C=O 옆의 H는 염기에 떨어진다. 평면인 음이온이 H⁺를 다시 받을 때 양쪽 면이 모두 열려 있다", WHYNOT.format(240), "r15", "c9"),
+    fact("d08", "④", eq("CC(=O)N[C@@H](C)C(=O)OC(C)(C)C", "CF₃CO₂H", "rt"), S("CC(=O)N[C@@H](C)C(=O)O"), pics(
+        ("CC(=O)N[C@H](C)C(=O)O", "산이 α 탄소의 배열을 뒤집는다고 봄"),
+        ("C[C@H](N)C(=O)OC(C)(C)C", "에스터 대신 아마이드가 끊긴다고 봄"),
+        ("CC(=O)N[C@@H](C)C=O", "에스터가 환원된다고 봄")),
+        "t-Butyl 쪽 C–O만 끊긴다. α 탄소의 결합은 건드리지 않아 배열이 남는다", NOTB, "r16", "c10"),
+    fact("d09", "④", "알코올 쪽 탄소가 입체중심인 에스터를 비누화해도 그 배열이 남는 까닭은?", "그 탄소의 C–O가 끊기지 않아서", [
+        ("그 탄소가 두 번 뒤집혀서", "반전이 두 번 일어난다고 봄"),
+        ("HO⁻가 떠난 쪽으로만 들어와서", "그 탄소에서 치환이 일어난다고 봄"),
+        ("그 탄소가 평면 양이온이 되어서", "양이온이면 오히려 배열이 섞인다"),
+        ("그 탄소의 H가 떨어지지 않아서", "산 쪽 α 탄소의 라세미화와 혼동함")],
+        "HO⁻는 C=O 탄소에 붙고 끊기는 것은 아실 C–O다", NOTB, "r18", "c7"),
+    fact("d10", "④", "이차 에스터에서 카복실산과 함께, 배열이 뒤집힌 아이오딘화물을 얻는 조건은?", "TMSI, 그다음 물", [
+        ("NaOH 수용액, 그다음 NaI", "알코올이 나오고, 산 없이는 I로 바뀌지 않는다"),
+        ("진한 HCl, 아세트산", "I가 없는 조건이다"),
+        ("NaBH₄, 그다음 I₂", "환원이 에스터를 끊는다고 봄")],
+        "I⁻가 이차 탄소를 SN2로 공격하면 그 자리가 뒤집힌다. 산 쪽은 TMS 에스터를 거쳐 카복실산이 된다", NOTB, "r19", "c12"),
+    # ── ⑤ 한계 ──
+    fact("e01", "⑤", "NaOH 수용액과 환류해도 C–O가 끊기지 않는 것은?", S("COC1CCCCC1"), pics(
+        ("CC(=O)OCC", "에스터라 비누화된다"),
+        ("COC(=O)c1ccccc1", "방향족 산의 에스터도 비누화된다"),
+        ("CC(=O)OC1CCCCC1", "고리 알코올의 에스터도 비누화된다"),
+        ("CC(=O)Oc1ccccc1", "페놀의 에스터도 비누화된다")),
+        "Ether에는 HO⁻를 받아들일 C=O가 없고 RO⁻는 나쁜 이탈기다", SUB.format(237), "r18", "c1"),
+    fact("e02", "⑤", "48% HBr과 환류해도 끊기지 않는 ether는?", S("c1ccc(Oc2ccccc2)cc1"), pics(
+        ("COc1ccccc1", "메틸 쪽이 끊긴다"),
+        ("CCOCC", "에틸 쪽이 SN2로 끊긴다"),
+        ("C1CCOC1", "고리가 열린다"),
+        ("COC(C)(C)C", "t-butyl 쪽이 쉽게 끊긴다")),
+        "산소 양쪽이 모두 아릴이다. sp² 탄소는 SN1도 SN2도 하지 못한다", NOTB, "r03", "c3"),
+    fact("e03", "⑤", "HCl 기체로 끊기 가장 어려운 ether는?", S("CCCCOCCCC"), pics(
+        ("COC(C)(C)C", "삼차 알킬이 있어 끊긴다"),
+        ("C=CCOCC", "allyl기가 있어 끊긴다"),
+        ("CCOCc1ccccc1", "벤질기가 있어 끊긴다"),
+        ("C1CCOC1", "고리 ether라 끊긴다")),
+        "교재는 벤질, 알릴, 삼차 알킬, 고리 ether를 HCl로 끊을 수 있는 예로 든다. 일차 알킬뿐이면 HI나 BBr₃를 쓴다",
+        "교재 237쪽. 일차 알킬 ether가 안 되는 것은 교재에 없음", "r04", "c1"),
+    fact("e04", "⑤", "알칼리성 가수분해가 가장 어려운 것은?", S("CCC(=O)OC(C)(C)C"), pics(
+        ("CCC(=O)OC", "메틸 에스터라 잘 된다"),
+        ("CCC(=O)OCC", "에틸 에스터라 잘 된다"),
+        ("CCC(=O)OCc1ccccc1", "일차 탄소의 에스터라 잘 된다"),
+        ("CCC(=O)Oc1ccccc1", "페놀이 좋은 이탈기라 오히려 빠르다")),
+        "교재는 t-butyl ester를 알칼리로 가수분해하기 어려운 예로 들고 산을 쓴다", SUB.format(240), "r16", "c10"),
+    fact("e05", "⑤", "Ethyl α-chlorophenylacetate를 NaOH로 가수분해하지 않는 까닭은?", "α 자리의 Cl도 염기와 반응해서", [
+        ("에스터가 염기와 반응하지 않아서", "에스터는 염기에 잘 가수분해된다"),
+        ("벤젠 고리가 HO⁻로 치환되어서", "고리에 바로 붙은 할로젠이 없다"),
+        ("생긴 에탄올이 산화되어서", "염기를 산화제로 봄"),
+        ("카복실산 염이 물에 안 녹아서", "염은 오히려 물에 잘 녹는다")],
+        "염기와 반응하기 쉬운 할로젠이 있으면 산으로 가수분해한다. 여기서는 진한 HCl과 아세트산을 썼다", "240", "r14", "c9"),
+    fact("e06", "⑤", "TMSI로 끊는 데 가장 오래 걸리는 ether는?", S("CC(C)OC(C)C"), pics(
+        ("COCCCC", "덜 막힌 메틸이 있어 빠르다"),
+        ("COC1CCCCC1", "한쪽이 이차여도 메틸이 공격받아 빠르다"),
+        ("COC(C)(C)C", "t-butyl이 있어 매우 빠르다"),
+        ("CC(C)OCc1ccccc1", "benzyl이 있어 매우 빠르다")),
+        "양쪽이 모두 이차 알킬이라 반응 시간이 길어진다. 이럴 때 SiH₂I₂를 쓴다", SUB.format(239), "r10", "c5"),
+    fact("e07", "⑤", "Methyl 2,4,6-trimethylbenzoate에 물이 직접 붙지 못하는 까닭은?", "메틸기 둘이 C=O 양옆을 막아서", [
+        ("메톡시기가 먼저 산화되어서", "황산을 산화제로만 봄"),
+        ("C=O 옆에 H가 하나도 없어서", "α H가 있어야 가수분해된다고 봄"),
+        ("고리의 산소가 물을 밀어내서", "고리에 산소가 있다고 봄"),
+        ("4번 메틸기가 C=O를 가려서", "멀리 있는 메틸기를 원인으로 봄")],
+        "2번과 6번의 메틸기가 물의 길을 막는다. 그래서 황산으로 먼저 acylium 이온을 만든다", "240-241", "r17", "c11"),
+    fact("e08", "⑤", "Cyclohexyl methyl ether에서 알코올을 얻으려 할 때 HI를 과잉으로 쓰면 생기는 문제는?", "알코올까지 아이오딘화물이 된다", [
+        ("알코올이 케톤으로 산화된다", "HI를 산화제로 봄"),
+        ("ether가 양성자화에서 멈춘다", "I⁻가 공격하지 못한다고 봄"),
+        ("CH₃I가 알코올을 다시 메틸화한다", "센 산에서도 alkoxide가 있다고 봄"),
+        ("고리가 열려 사슬이 된다", "고리 안에 산소가 있다고 봄")],
+        "생긴 알코올이 남은 HI와 한 번 더 반응하는 일이 흔하다", SUB.format(238), "r01", "c2"),
+    fact("e09", "⑤", eq("COc1ccc(CCC(=O)OC(C)(C)C)cc1", "CF₃CO₂H", "rt"), S("COc1ccc(CCC(=O)O)cc1"), pics(
+        ("Oc1ccc(CCC(=O)OC(C)(C)C)cc1", "에스터 대신 aryl ether가 끊긴다고 봄"),
+        ("Oc1ccc(CCC(=O)O)cc1", "aryl ether까지 끊긴다고 봄"),
+        ("COc1ccc(CCC=O)cc1", "에스터가 환원된다고 봄"),
+        ("CCc1ccc(OC)cc1", "CO₂까지 빠진다고 봄")),
+        "t-Butyl ester는 이 조건에서 쉽게 끊긴다. Aryl methyl ether를 끊으려면 48% HBr과 환류나 BBr₃가 필요하다", NOTB, "r16", "c10"),
+    fact("e10", "⑤", eq("COC(=O)Cc1ccc(OC)cc1", "i) NaOH, H₂O  ii) H₃O⁺"), S("COc1ccc(CC(=O)O)cc1"), pics(
+        ("Oc1ccc(CC(=O)O)cc1", "염기가 ether까지 끊는다고 봄"),
+        ("COC(=O)Cc1ccc(O)cc1", "에스터 대신 ether가 끊긴다고 봄"),
+        ("COc1ccc(C)cc1", "CO₂까지 빠진다고 봄"),
+        ("COc1ccc(CCO)cc1", "에스터가 환원된다고 봄")),
+        "염기는 에스터만 끊는다. Ether에는 HO⁻가 공격할 C=O가 없다", NOTB, "r18", "c7"),
+    # ── ⑥ 헷갈리는 짝 ──
+    fact("f01", "⑥", "Ether를 끊고 알코올 대신 에스터를 얻는 조건은?", "(CH₃CO)₂O, BF₃", [
+        ("BBr₃, 그다음 물", "붕소가 떨어져 알코올이 된다"),
+        ("TMSI, 그다음 물", "규소가 떨어져 알코올이 된다"),
+        ("BF₃, thiol", "같은 BF₃지만 아실기를 댈 것이 없다"),
+        ("48% HBr, 환류", "H⁺가 붙어 알코올이나 페놀이 된다")],
+        "Acylium 이온에서 온 아실기가 산소에 그대로 남는다", "238-239", "r12", "c6"),
+    fact("f02", "⑥", "Isopropyl acetate를 끊을 때 시약과 끊기는 결합을 바르게 짝지은 것은?", "NaOH는 아실 C–O, TMSI는 알킬 C–O", [
+        ("NaOH는 알킬 C–O, TMSI는 아실 C–O", "두 시약을 서로 바꿔 외움"),
+        ("NaOH와 TMSI 모두 아실 C–O", "I⁻도 C=O 탄소를 공격한다고 봄"),
+        ("NaOH와 TMSI 모두 알킬 C–O", "HO⁻도 알킬 탄소를 공격한다고 봄")],
+        "HO⁻는 C=O 탄소에 붙고 I⁻는 알코올 쪽 탄소를 공격한다", "교재 242쪽. NaOH 쪽은 교재에 없음", "r19", "c7"),
+    fact("f03", "⑥", "TMSI에서 isopropyl acetate는 35시간, t-butyl acetate는 0.5시간이다. 교재의 풀이는?", "t-butyl 쪽은 SN1으로 간다", [
+        ("t-butyl 쪽도 SN2로 간다", "막힐수록 느려지는 SN2와 맞지 않는다"),
+        ("isopropyl 쪽만 SN1으로 간다", "두 경우를 서로 바꿔 외움"),
+        ("둘 다 C=O 탄소가 공격받는다", "비누화의 길과 혼동함")],
+        "메틸, 에틸, isopropyl로 갈수록 느려지면 SN2다. 더 막힌 t-butyl이 빨라진 것은 길이 바뀌었다는 뜻이다", "241", "r20", "c12"),
+    fact("f04", "⑥", "Ether의 산소에 먼저 붙는 것을 바르게 짝지은 것은?", "HI는 H⁺, BBr₃는 붕소, TMSI는 규소", [
+        ("HI는 I⁻, BBr₃는 Br⁻, TMSI는 I⁻", "친핵체가 산소에 붙는다고 봄"),
+        ("HI는 H⁺, BBr₃는 Br⁻, TMSI는 규소", "BBr₃의 역할만 거꾸로 봄"),
+        ("HI는 H⁺, BBr₃는 붕소, TMSI는 I⁻", "TMSI의 역할만 거꾸로 봄")],
+        "전자가 모자란 쪽이 산소에 붙고, 남은 할로젠 음이온이 탄소를 공격한다", "237-239", "r08", "c1"),
+    fact("f05", "⑥", "산에서 ethyl ester와 t-butyl ester가 끊기는 길의 차이는?", "t-butyl 쪽은 탄소 양이온으로 떨어진다", [
+        ("ethyl 쪽은 탄소 양이온으로 떨어진다", "두 경우를 서로 바꿔 외움"),
+        ("t-butyl 쪽은 H⁺ 없이도 떨어진다", "이탈기를 바꾸는 단계를 놓침"),
+        ("ethyl 쪽은 acylium 이온을 거친다", "막힌 방향족 에스터의 길과 혼동함"),
+        ("t-butyl 쪽은 물이 알킬을 밀어낸다", "삼차 탄소에서 SN2가 된다고 봄")],
+        "Ethyl ester는 물이 C=O 탄소에 붙어 아실 C–O가 끊긴다. t-Butyl은 안정한 양이온이라 알킬 C–O가 끊긴다", NOTB, "r16", "c10"),
+    fact("f06", "⑥", eq("COC(=O)CCC(=O)OC(C)(C)C", "CF₃CO₂H", "rt"), S("COC(=O)CCC(=O)O"), pics(
+        ("OC(=O)CCC(=O)OC(C)(C)C", "메틸 에스터가 먼저 끊긴다고 봄"),
+        ("OC(=O)CCC(=O)O", "두 에스터가 모두 끊긴다고 봄"),
+        ("COC(=O)CCC=O", "t-butyl ester가 환원된다고 봄"),
+        ("COC(=O)CC", "CO₂까지 빠진다고 봄")),
+        "안정한 양이온이 되는 t-butyl 쪽만 끊긴다. 메틸 에스터는 이 조건에서 남는다", NOTB, "r16", "c10"),
+    fact("f07", "⑥", "물음표에 들어갈 시약은?\n[[rxn:COC(=O)CCC(=O)OC(C)(C)C>>OC(=O)CCC(=O)OC(C)(C)C|?]]", "NaOH 수용액, 그다음 약한 산", [
+        ("CF₃CO₂H, 실온", "t-butyl 쪽이 끊긴다"),
+        ("TMSI, 그다음 물", "t-butyl 쪽이 훨씬 빨리 끊긴다"),
+        ("진한 HCl, 환류", "두 에스터가 모두 끊긴다"),
+        ("98% HCOOH, 실온", "산이라 t-butyl 쪽이 먼저 끊긴다")],
+        "t-Butyl ester는 알칼리에 버티므로 메틸 쪽만 비누화된다. 센 산으로 마무리하면 t-butyl 쪽이 위험하다", SUB.format(240), "r16", "c10"),
+    fact("f08", "⑥", "Acylium 이온을 거치는 반응끼리 묶은 것은?", "산 무수물의 ether 절단, 막힌 에스터의 황산 처리", [
+        ("BBr₃의 ether 절단, t-butyl ester의 산 처리", "각각 붕소 첨가생성물과 t-butyl 양이온을 거친다"),
+        ("TMSI의 에스터 절단, clofibrate의 비누화", "각각 규소가 붙은 양이온과 사면체 중간체를 거친다"),
+        ("THF의 HCl 절단, guaiacol의 HBr 절단", "둘 다 산소에 H⁺가 붙은 oxonium 이온을 거친다")],
+        "한쪽은 acylium 이온을 ether의 산소가, 다른 쪽은 물이 공격한다", "239-241", "r17", "c11"),
+]
+
 # ── 훑기 지도 ── 무엇 → (방법·시약) → 무엇. 같은 출발물이 이어지게 놓는다
 NB = "`교재에 없음`"
 ETH, AME, EST, TMSE, ACID = "ether", "aryl methyl ether", "에스터", "trimethylsilyl 에스터", "카복실산"
@@ -525,5 +1049,5 @@ compare = [
 ]
 
 THEME = dict(id="T06", name="C–O 결합 절단: ether·에스터", section="4.3", pages="237-242",
-             reactions=reactions, left_out=[], mechanisms=mechanisms, concepts=[], facts=[], cells=cells,
+             reactions=reactions, left_out=[], mechanisms=mechanisms, concepts=concepts, facts=facts, cells=cells,
              nodes=nodes, compare=compare, cards=cards)
