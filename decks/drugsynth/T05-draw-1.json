@@ -1,0 +1,98 @@
+{
+ "deckId": "drugsynth-T05-draw-1",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T05 기타 친핵체: 시아노·황·인·nitrite · 메커니즘 그리기",
+ "questions": [
+  {
+   "id": 1,
+   "type": "selfcheck",
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T05/T05-m01_q.webp|시아노기 치환: 탄소를 하나 늘린다]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T05/T05-m01_b1.webp|1단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T05/T05-m01_a1.webp|1단계 해설]]",
+   "explanation": "1단계. CN⁻ 의 탄소가 benzyl 탄소를 공격\n· 탄소 음이온이 C–Cl 반대쪽에서 들어오고 Cl⁻ 가 떠난다\n· 왜: 붙은 탄소는 나이트릴이 되어 사슬이 하나 길어진다. 4장의 치환 가운데 탄소 골격을 키우는 길은 드물다(엔올 음이온으로 키우는 길은 2장). 질소로 붙은 아이소나이트릴은 부산물이다\n교재에 없음: 233쪽은 반응식만 싣는다. 단계는 일반 SN2 다"
+  },
+  {
+   "id": 2,
+   "type": "selfcheck",
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T05/T05-m02_q.webp|같은 CN⁻ 가 질소로 붙으면 (부산물 아이소나이트릴)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T05/T05-m02_b1.webp|1단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T05/T05-m02_a1.webp|1단계 해설]]",
+   "explanation": "1단계. CN⁻ 의 질소가 공격\n· 질소가 들어오면 탄소가 음전하를 지고 남는 아이소나이트릴이 된다\n· 왜: 어느 자리로 붙을지는 짝이온과 용매가 정한다. 자유로운 CN⁻ 가 많으면 탄소 쪽(나이트릴)이 앞선다\n교재에 없음: 교재는 부산물을 적지 않는다. 자리가 둘인 친핵체라 두 길이 있다는 것은 https://en.wikipedia.org/wiki/Kolbe_nitrile_synthesis 를 따랐다. 기질은 앞 문제와 같은 benzyl chloride 다"
+  },
+  {
+   "id": 3,
+   "type": "selfcheck",
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T05/T05-m03_q.webp|Na₂S 로 thiol 을 만들면 왜 sulfide 가 섞이는가]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T05/T05-m03_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T05/T05-m03_b2.webp|2단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T05/T05-m03_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T05/T05-m03_a2.webp|2단계 해설]]",
+   "explanation": "1단계. S²⁻ 가 일차 탄소를 공격\n· 황이 C–Br 반대쪽에서 들어오고 Br⁻ 가 떠난다\n· 왜: HS⁻ 는 표 4.2 에서 가장 센 친핵체다(n = 5.1). 문제는 생성물도 친핵체라는 데 있다\n2단계. 생긴 thiolate 가 남은 할로젠화물을 또 공격\n· 두 번째 치환이 일어나 sulfide 가 된다\n· 왜: 테마 4 에서 아민이 거듭 알킬화되던 것과 같은 문제다. 친핵체를 아주 많이 넣어도 완전히 막지는 못한다\n이렇게 그려도 맞음: S²⁻ 대신 HS⁻ 로 공격하고 생긴 thiol 이 H⁺ 를 잃는 그림 (물에서는 S²⁻ 가 거의 HS⁻ 로 있습니다)\n교재에 없음: 234쪽 본문은 'dialkyl sulfide 가 생성되는 것을 피할 수 없다'고만 적는다. 단계는 SN2 두 번이다. 물에서 S²⁻ 가 거의 HS⁻ 로 있다는 것은 https://doi.org/10.1039/C8CC00187A (검색 요약으로 봄)"
+  },
+  {
+   "id": 4,
+   "type": "selfcheck",
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T05/T05-m04_q.webp|Thiourea 를 거쳐 thiol 만 얻기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T05/T05-m04_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T05/T05-m04_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T05/T05-m04_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T05/T05-m04_b4.webp|4단계 빈칸]]\n[[img:drugsynth/images/T05/T05-m04_b5.webp|5단계 빈칸]]\n[[img:drugsynth/images/T05/T05-m04_b6.webp|6단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T05/T05-m04_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T05/T05-m04_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T05/T05-m04_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T05/T05-m04_a4.webp|4단계 해설]]\n[[img:drugsynth/images/T05/T05-m04_a5.webp|5단계 해설]]\n[[img:drugsynth/images/T05/T05-m04_a6.webp|6단계 해설]]",
+   "explanation": "1단계. 중성 thiourea 의 황이 공격\n· 황의 고립전자쌍이 탄소를 공격하고 Br⁻ 가 떠난다\n· 왜: 음전하가 없어도 황은 넉넉한 친핵체다. C=S 가 남아 있어 양전하는 곧 질소로 옮겨 간다\n2단계. 양전하가 질소로 옮겨 감\n· 질소의 고립전자쌍이 C=N 을 만들고 C=S 는 단일결합이 된다\n· 왜: 책 그림이 양전하를 질소에 적은 까닭이다. 어느 쪽으로 그려도 같은 이온이고, 중요한 것은 황이 더는 친핵체가 아니라는 점이다\n3단계. OH⁻ 가 C=N⁺ 의 탄소를 공격\n· 산소가 탄소에 붙고 C=N⁺ 전자쌍은 질소로 올라간다\n· 왜: 양전하를 띤 탄소라 물이나 OH⁻ 를 쉽게 받아들인다\n4단계. OH⁻ 가 O–H 를 가져감\n· 염기성 수용액이라 O–H 가 떨어진다\n· pKa: 알코올 약 16 · 물 14. 조금만 넘어가도 다음 단계가 빨라 앞으로 간다\n5단계. C=O 가 생기며 thiolate 가 떨어져 나감\n· 산소가 전자쌍을 밀어 C=O 를 만들고 C–S 가 끊긴다\n· 왜: 황이 여기서 이탈기로 빠져나온다. 남는 것은 urea 라 다시 알킬화에 끼어들지 않는다\n6단계. 산으로 처리해 thiol 을 얻음\n· thiolate 가 H⁺ 를 받아 thiol 이 된다\n· pKa: thiol 약 10.5 · H₃O⁺ 0. 염기성 그대로 두면 thiolate 로 남는다\n이렇게 그려도 맞음: 양성자 이동 단계들을 묶어 세 단계로 그린 그림\n교재에 없음: 234쪽은 반응식 두 개만 싣는다. 기질은 R 대신 1-bromobutane 으로 정했고, 가수분해를 부가-제거로 나눈 것과 마지막 산 처리는 보탠 것이다 (thiolate 와 urea 가 나온다는 결과는 https://en.wikipedia.org/wiki/Thiourea . 부가-제거라는 순서는 그 자료에 없고, 염기에서 제거-부가로 간다는 논문 제목도 있어 순서는 확정하지 못했다)"
+  },
+  {
+   "id": 5,
+   "type": "selfcheck",
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T05/T05-m05_q.webp|중성 황도 알킬화된다]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T05/T05-m05_b1.webp|1단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T05/T05-m05_a1.webp|1단계 해설]]",
+   "explanation": "1단계. sulfide 의 고립전자쌍이 CH₃I 를 공격\n· 황이 탄소를 공격하고 I⁻ 가 떠난다\n· 왜: 같은 자리의 ether 산소는 이렇게 되지 않는다. 3주기의 황은 전자구름이 잘 찌그러져 중성이어도 친핵체로 일한다. 산소가 붙은 sulfoxide 도 같은 길로 가지만 72시간이 걸린다(235쪽)\n교재에 없음: 235쪽은 반응식만 싣는다. 단계는 일반 SN2 다"
+  },
+  {
+   "id": 6,
+   "type": "selfcheck",
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T05/T05-m06_q.webp|중성 인화합물의 알킬화 (Wittig 시약 만들기)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T05/T05-m06_b1.webp|1단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T05/T05-m06_a1.webp|1단계 해설]]",
+   "explanation": "1단계. PPh₃ 의 고립전자쌍이 CH₃Br 을 공격\n· 인이 탄소를 공격하고 Br⁻ 가 떠난다\n· 왜: 인도 3주기 원소라 중성인데 좋은 친핵체다. 이 염을 염기로 처리하면 3장의 Wittig 시약이 된다\n교재에 없음: 235쪽은 반응식만 싣는다. 단계는 일반 SN2 다"
+  },
+  {
+   "id": 7,
+   "type": "selfcheck",
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T05/T05-m07_q.webp|Arbuzov 반응: phosphite 로 phosphonate 만들기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T05/T05-m07_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T05/T05-m07_b2.webp|2단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T05/T05-m07_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T05/T05-m07_a2.webp|2단계 해설]]",
+   "explanation": "1단계. 인이 CH₃I 를 공격\n· 중성 인이 메틸 탄소를 공격하고 I⁻ 가 떠난다\n· 왜: 여기까지는 PPh₃ 의 알킬화와 같다. 다른 것은 인에 OR 이 붙어 있다는 점이다\n2단계. 떨어져 나온 I⁻ 가 isopropyl 탄소를 공격\n· I⁻ 가 isopropyl 의 탄소를 뒤에서 공격하고, C–O 전자쌍은 P=O 가 된다\n· 이름: Arbuzov 반응\n· 왜: 반응을 끌고 가는 힘은 아주 강한 P=O 결합이다. 삼차 할로젠화물이나 아릴 할로젠화물로는 첫 단계가 되지 않는다(교재에 없음)\n교재 235쪽 그림이 둘째 단계의 화살표(I⁻ 가 isopropyl 을 공격)를 그린다. 첫 단계는 보탠 것이다. 두 단계 모두 SN2 라는 근거는 https://en.wikipedia.org/wiki/Michaelis%E2%80%93Arbuzov_reaction 다"
+  },
+  {
+   "id": 8,
+   "type": "selfcheck",
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T05/T05-m08_q.webp|Mitsunobu 조건에서 인산 에스터 만들기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T05/T05-m08_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T05/T05-m08_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T05/T05-m08_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T05/T05-m08_b4.webp|4단계 빈칸]]\n[[img:drugsynth/images/T05/T05-m08_b5.webp|5단계 빈칸]]\n[[img:drugsynth/images/T05/T05-m08_b6.webp|6단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T05/T05-m08_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T05/T05-m08_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T05/T05-m08_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T05/T05-m08_a4.webp|4단계 해설]]\n[[img:drugsynth/images/T05/T05-m08_a5.webp|5단계 해설]]\n[[img:drugsynth/images/T05/T05-m08_a6.webp|6단계 해설]]",
+   "explanation": "1단계. 인이 DEAD 의 질소를 공격\n· P 가 N 에 붙고 N=N 전자쌍 하나가 다른 N 으로 간다\n· 왜: 인은 양전하를 잘 견디고, 끝에 강한 P=O 를 만들어 반응을 끌고 간다\n2단계. N⁻ 가 인산 다이에스터의 H⁺ 를 가져감\n· N⁻ 가 염기로 일해 산의 H⁺ 를 받는다\n· pKa: 인산 다이에스터는 센 산(pKa 1~2 대, 교재에 없음) · DEAD 쪽 질소 음이온은 센 염기다\n3단계. 인산 음이온이 thymidine 5′-OH 의 H⁺ 를 가져감\n· 알코올의 산소가 인을 공격할 수 있게 된다\n· pKa: 인산 다이에스터 1~2 대 · 알코올 약 16. 아주 조금만 넘어가지만 생긴 alkoxide 를 P⁺ 가 곧바로 붙잡는다\n· 왜: 3′-OH 도 H⁺ 를 잃을 수 있다. 그러나 부피가 큰 P⁺ 에 붙을 때도, 마지막에 뒤에서 공격받을 때도 일차인 5′ 쪽이 훨씬 빠르다\n4단계. 5′-alkoxide 가 인을 공격\n· O–P 결합이 생기고 P–N 이 끊긴다\n· 왜: 이 한 걸음으로 떠날 줄 모르던 5′-OH 가 Ph₃P=O 라는 아주 좋은 이탈기로 바뀐다\n5단계. 질소 음이온이 남은 산의 H⁺ 를 가져감\n· 친핵체가 될 인산 음이온이 다시 생긴다\n· pKa: 인산 다이에스터 1~2 대. 질소에 붙은 H 는 이보다 훨씬 약한 산이라 넘어간다\n6단계. 인산 음이온이 5′ 탄소를 뒤에서 공격\n· 인산 음이온이 들어오고 C–O 전자쌍은 P=O 가 된다\n· 이름: Mitsunobu 반응\n· 왜: 공격받는 5′ 탄소는 일차라 뒤에서 들어가기 쉽다. 이차인 3′-OH 는 그대로 남는다. 테마 3 의 Mitsunobu 와 뼈대가 같고, 들어오는 산이 카복실산 대신 인산일 뿐이다\n이렇게 그려도 맞음: 알코올의 O 가 인을 먼저 공격하고 나서 H⁺ 를 잃는 그림\n교재에 없음: 236쪽 그림은 P⁺–N–N⁻ 중간체와 마지막 공격의 화살표만 싣는다. 양성자가 옮겨 가는 순서는 https://en.wikipedia.org/wiki/Mitsunobu_reaction 를 따랐다"
+  },
+  {
+   "id": 9,
+   "type": "selfcheck",
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T05/T05-m09_q.webp|AgNO₂ 와 일차 할로젠화물 (주생성물)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T05/T05-m09_b1.webp|1단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T05/T05-m09_a1.webp|1단계 해설]]",
+   "explanation": "1단계. NO₂⁻ 의 질소가 일차 탄소를 공격\n· 질소의 고립전자쌍이 탄소를 공격하고 Br⁻ 가 떠난다\n· 왜: 막히지 않은 일차 탄소에서는 질소 쪽이 앞선다(236쪽: 70% 대 15%). Ag⁺ 가 Br⁻ 를 AgBr 로 붙잡아 반응을 끌고 간다(교재에 없음)\n교재에 없음: 236쪽은 반응식과 수율만 싣는다(그림의 시약 AgNO₃ 는 AgNO₂ 의 오식이다). 단계는 일반 SN2 다"
+  },
+  {
+   "id": 10,
+   "type": "selfcheck",
+   "question": "[기타 친핵체: 시아노·황·인·nitrite · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T05/T05-m10_q.webp|같은 AgNO₂ 인데 기질이 삼차라면]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T05/T05-m10_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T05/T05-m10_b2.webp|2단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T05/T05-m10_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T05/T05-m10_a2.webp|2단계 해설]]",
+   "explanation": "1단계. C–Br 이 저절로 끊겨 삼차 탄소 양이온이 됨\n· 결합 전자쌍을 Br 이 가지고 떠난다\n· 왜: 삼차라 양이온이 안정하고, 뒤쪽이 막혀 SN2 로는 공격할 수 없다. Ag⁺ 가 Br⁻ 를 붙잡아 돕는다\n2단계. NO₂⁻ 가 산소 쪽으로 붙음\n· 음전하가 퍼져 있는 산소 쪽이 양이온을 붙잡는다\n· 왜: 막힌 자리라 236쪽 반응식에는 nitrite 만 적혀 있다. 같은 친핵체인데 기질이 생성물을 바꾼다\n교재에 없음: 236쪽은 반응식과 수율만 싣는다. 삼차라 탄소 양이온을 거치는 길로 그렸다"
+  }
+ ]
+}

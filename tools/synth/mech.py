@@ -190,6 +190,15 @@ def steady_stereo(ms):
     return out
 
 
+def charge_angle(bonds, want=30, room=45):
+    """전하를 적을 방향(도, 위쪽이 +). 늘 쓰는 오른쪽 위(want)가 결합과 room 도 안쪽으로 붙으면 가장 가까운 빈 쪽. 안 붙으면 None."""
+    gap = lambda a: min(abs((a - b + 180) % 360 - 180) for b in bonds)
+    if gap(want) >= room:
+        return None
+    most = min(room, max(map(gap, range(360))))       # 결합이 넷이면 45도를 못 비울 수 있다
+    return min((a for a in range(360) if gap(a) >= most - 1), key=lambda a: abs((a - want + 180) % 360 - 180))
+
+
 def draw_mol(d, tint=True):
     """분자 사전 → (그림, {지도번호: (x, y)}). 여백 PAD 를 둔 딱 맞는 크기."""
     m = as_written(parse(d["smi"]), d["smi"])
@@ -209,6 +218,17 @@ def draw_mol(d, tint=True):
     for a in m.GetAtoms():                        # 결합이 오른쪽으로 나가는 음이온: 전하가 결합과 겹치므로 왼쪽에 적는다
         if a.GetFormalCharge() == -1 and a.GetDegree() == 1 and X[a.GetNeighbors()[0].GetIdx()][0] > X[a.GetIdx()][0] + 0.3:
             a.SetProp("_displayLabel", f"<sup>-</sup>{a.GetSymbol()}")
+    signs = []                                    # 가운데 원자(N⁻, P⁺): 전하가 결합선에 붙으면 −가 안 보이고 +가 ±로 보인다
+    for a in m.GetAtoms():
+        if abs(a.GetFormalCharge()) == 1 and a.GetDegree() > 1 and a.GetAtomicNum() != 6 and not a.GetTotalNumHs():
+            v = [X[b.GetIdx()] - X[a.GetIdx()] for b in a.GetNeighbors()]
+            wide = a.GetDegree() == 2 and any(b.GetBondTypeAsDouble() > 1 for b in a.GetBonds())   # 겹선은 두꺼워 45도로는 닿는다 (N≡C)
+            ang = charge_angle([math.degrees(math.atan2(y, x)) for x, y in v], want=210 if d.get("far") else 30, room=80 if wide else 45)
+            if ang is None and d.get("far"):
+                ang = 210
+            if ang is not None:
+                a.SetProp("_displayLabel", a.GetSymbol())
+                signs.append((a.GetIdx(), math.radians(ang), a.GetFormalCharge()))
     side = 400 + BOND * 2 * m.GetNumAtoms()
     dr = rdMolDraw2D.MolDraw2DCairo(min(side, 2400), min(side, 1600))
     o = dr.drawOptions()
@@ -217,8 +237,15 @@ def draw_mol(d, tint=True):
     o.explicitMethyl = m.GetNumHeavyAtoms() <= 2   # CH₃I, MeLi, CH₄ 는 선만 남아 탄소가 안 보인다
     dr.DrawMolecule(m)
     xy = {k: np.array([dr.GetDrawCoords(i).x, dr.GetDrawCoords(i).y]) for k, i in maps.items()}
+    at = [(dr.GetDrawCoords(i), t, q) for i, t, q in signs]
     dr.FinishDrawing()
     im = Image.open(io.BytesIO(dr.GetDrawingText())).convert("RGB")
+    pen_ = ImageDraw.Draw(im)
+    for p, t, q in at:
+        x, y = round(p.x + 21 * math.cos(t)), round(p.y - 21 * math.sin(t))
+        pen_.line([x - 5, y, x + 5, y], fill="black", width=2)
+        if q > 0:
+            pen_.line([x, y - 5, x, y + 5], fill="black", width=2)
     box = ImageChops.invert(im.convert("L")).getbbox()
     box = (box[0] - PAD, box[1] - PAD, box[2] + PAD, box[3] + PAD)
     im, off = im.crop(box), np.array(box[:2])
@@ -344,8 +371,9 @@ def pen(im, P):
     _stroke(mask, P * SS, 3.2 * SS)
     tip, d = P[-1], P[-1] - P[-7]
     a = math.atan2(d[1], d[0]) + math.pi
+    head = min(15, max(8, 0.3 * float(np.hypot(*np.diff(P, axis=0).T).sum())))     # 짧은 화살표에 큰 촉을 달면 꺾인 선처럼 보인다
     for s in (0.48, -0.48):
-        _stroke(mask, np.array([tip + 15 * _unit(a + s), tip]) * SS, 3.2 * SS)
+        _stroke(mask, np.array([tip + head * _unit(a + s), tip]) * SS, 3.2 * SS)
     mask = mask.resize(im.size, Image.LANCZOS)
     im.paste(Image.new("RGB", im.size, ARROW), (0, 0), mask)
     return np.array(mask) > 60
@@ -360,13 +388,16 @@ def lone_pair(im, p, d):
 
 
 # ── 한 줄 (제목 띠 + 분자들 + 반응 화살표 + 밑줄 설명) ──
-def _rxn_arrow(over, under):
+def _rxn_arrow(over, under, both=False):
+    """both: 공명은 반응이 아니므로 ↔ 로 그린다."""
     ov, un = [t for t in over if t], [t for t in under if t]
     w = int(max([170] + [tlen(t, F_MID) + 50 for t in ov] + [tlen(t, F_SM) + 50 for t in un]))
     h = 40 + 2 * max(32 * len(ov), 28 * len(un))
     im, y = Image.new("RGB", (w, h), "white"), h // 2
     dr = ImageDraw.Draw(im)
-    dr.line([(14, y), (w - 26, y)], fill="black", width=4)
+    dr.line([(30 if both else 14, y), (w - 26, y)], fill="black", width=4)
+    if both:
+        dr.polygon([(10, y), (30, y - 11), (30, y + 11)], fill="black")
     dr.polygon([(w - 10, y), (w - 30, y - 11), (w - 30, y + 11)], fill="black")
     for i, t in enumerate(ov):
         text(dr, (w - tlen(t, F_MID)) / 2, y - 38 - 32 * (len(ov) - 1 - i), t, F_MID)
@@ -375,7 +406,7 @@ def _rxn_arrow(over, under):
     return im
 
 
-def row(title, bar, left, right, over, under=(), arrows=(), caps=(), tint=True, labels=True, legend=False):
+def row(title, bar, left, right, over, under=(), arrows=(), caps=(), tint=True, labels=True, legend=False, both=False):
     cells = []                                   # (그림, xy, 이름표)
     for side in (left, right):
         for i, d in enumerate(side):
@@ -385,7 +416,7 @@ def row(title, bar, left, right, over, under=(), arrows=(), caps=(), tint=True, 
                 cells.append((plus, {}, ""))
             cells.append((*draw_mol(d, tint), d["label"] if labels else ""))
         if side is left:
-            cells.append((_rxn_arrow(over, under), {}, ""))
+            cells.append((_rxn_arrow(over, under, both), {}, ""))
     widths = [int(max(c[0].width, tlen(c[2], F_SM) + 24)) for c in cells]
     lhs = len(left) * 2 - 1                      # 굽은 화살표는 왼쪽(반응물)에만
     labH = 36 if any(c[2] for c in cells) else 0
@@ -459,18 +490,23 @@ def pictures(m):
         if k == 1:                               # 메커니즘 전체에 대한 말이라 한 번만
             caps += [(pre + m[f], c) for f, pre, c in (("also", ALSO, (30, 120, 60)), ("source", "", GRAY)) if m[f]]
         full = lambda left: row(f"{k}단계 / {n}  {s['title']}", BAR, left, s["right"], [s["kind"]], [s["under"]],
-                                s["arrows"], caps, legend=True)
+                                s["arrows"], caps, legend=True, both="공명" in s["kind"])
         bad = lambda im: sum(h for h, _ in im.info["hits"])
         left, im = s["left"], full(s["left"])
         if bad(im) and len(left) > 1:            # 화살표가 결합을 가로지르면 반응물의 좌우를 바꿔 본다
             other = full(left[::-1])
             if bad(other) < bad(im):
                 left, im = left[::-1], other
+        if bad(im):                              # 전하 글자가 화살표의 길을 막았으면 전하를 반대쪽에 적어 본다
+            far = [dict(d, far=True) for d in left]
+            other = full(far)
+            if bad(other) < bad(im):
+                left, im = far, other
         for _, note in im.info.pop("hits"):
             print(note)
         out[f"s{k}"] = im
         out[f"b{k}"] = row(f"{k}단계 / {n}", GRAY, plain(left), plain(s["right"]), ["(            )"],
-                           caps=[("굽은 화살표와 반응 이름을 채워 보세요.", (30, 30, 30))])
+                           caps=[("굽은 화살표와 반응 이름을 채워 보세요.", (30, 30, 30))], both="공명" in s["kind"])
         out[f"a{k}"] = im.crop((0, 0, im.width, im.info["body"]))
     return out
 

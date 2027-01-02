@@ -61,6 +61,9 @@ BAD = {  # 이름: (고치는 법, 오류 글에 있어야 하는 말)
     "책 그림 기호": (lambda t: t["compare"][0]["rows"].append(["옥소늄 중간체 A", "유지"]), "책 그림 기호"),
     "책 그림 기호(괄호)": (f0(why="sulfite(A)가 된다"), "책 그림 기호"),
     "책 그림 기호(교재의 A)": (f0(why="중간체(교재의 A)를 거친다"), "책 그림 기호"),
+    "내부 번호": (lambda t: t["mechanisms"][0].update(source="m02 를 보세요"), "내부 이름"),
+    "내부 파일 이름": (f0(why="확인할_것 34 를 본다"), "내부 이름"),
+    "그림 글의 백틱": (lambda t: t["mechanisms"][0].update(source="`교재에 없음`"), "백틱"),
     "시트와 덱의 용어": (f0(why="이온이 물층으로 간다"), "책 표기"),
     "질문에 빠진 시약": (f0(ask="생성물은?\n[[rxn:CCO>>?|염기]]", why="PBr₃의 인에 산소가 붙는다", reaction="x2"), "반응식에 없다"),
     "화살표 위 SMILES": (f0(ask="생성물은?\n[[rxn:NCCO>>?|C1CO1]]"), "화살표 글자가 SMILES"),
@@ -91,6 +94,10 @@ def main():
     (root / "decks/index.json").write_text('{"decks": [], "pinned": []}')
     bez = lambda *q: B.mech._bez(*(B.mech.np.array(x, float) for x in q))     # 제 몸을 가로지르는 화살표를 알아보는가
     assert B.mech._knot(bez((0, 0), (100, 60), (-60, 60), (40, 0))) and not B.mech._knot(bez((0, 0), (0, 60), (40, 60), (40, 0)))
+    ang = B.mech.charge_angle                    # 전하 자리: 빈 쪽이면 그대로(None), 결합에 붙으면 옮기고, 곧은 N≡C 는 선에서 80도 떨어진다
+    assert ang([180, 270]) is None and 70 <= ang([30, 150, 270]) <= 110 and 75 <= ang([0, 180], room=80) <= 105
+    wide = lambda both: B.mech.np.array(B.mech._rxn_arrow(["공명"], [], both))[:, 10:30].min() == 0 and B.mech.np.array(B.mech._rxn_arrow(["공명"], [], both).convert("L"))[:, 29].tolist().count(0) > 10
+    assert wide(True) and not wide(False)        # 공명은 ↔, 반응은 →
     t, ids = toy(), root / "ids.json"
     done, real = {}, B.mech.pictures             # 두 번째 만들기는 번호만 보므로 같은 그림을 다시 그리지 않는다
     def once(m):

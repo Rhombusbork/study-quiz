@@ -242,7 +242,7 @@ mechanisms = [
 
     mech("T04-m04", "Delepine 반응: 할로젠화물과 고리 아민의 첫 반응", "hexamethylenetetramine, NaHCO₃", cond="aq. EtOH",
          reactions=["r11"], page="228",
-         source="교재에 없음: 228쪽은 반응식만 싣는다. 가수분해 단계(r12)는 책에도 메커니즘이 없고 "
+         source="교재에 없음: 228쪽은 반응식만 싣는다. 가수분해 단계는 책에도 메커니즘이 없고 "
                 "폼알데하이드가 여러 번 떨어져 나가는 긴 길이라 그리지 않았다",
          also="NaHCO₃로 산을 먼저 중화하지 않고 카복실산 그대로 알킬화한 그림", steps=[
         step("NaHCO₃가 카복실산의 H⁺를 받음", "양성자 이동",
@@ -266,7 +266,7 @@ mechanisms = [
     mech("T04-m05", "설폰아마이드를 거쳐 이차 아민 만들기: 알킬화까지", "i) RSO₂Cl, pyridine  ii) CH₃I, K₂CO₃",
          reactions=["r14"], page="229",
          source="교재에 없음: 229쪽은 반응식만 싣는다. 황에서의 치환은 부가-제거로 그렸다(교재에 없음). "
-                "Zn/CH₃CO₂H로 C–S를 끊는 마지막 단계(r15)는 발생기 수소가 끼어드는 길이라 그리지 않았다", steps=[
+                "Zn/CH₃CO₂H로 C–S를 끊는 마지막 단계는 발생기 수소가 끼어드는 길이라 그리지 않았다", steps=[
         step("아민의 질소가 설포닐 황을 공격", "황에 부가",
              [mol(f"{BU}[NH2:1]", "n-butylamine", {1: "nu"}),
               new("[O:4]=[S:2](=[O:5])([Cl:3])[CH2:6][C:7](=[O:8])[CH2:9]c1ccccc1", "sulfonyl chloride", {2: "e"})],

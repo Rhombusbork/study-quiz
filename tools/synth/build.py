@@ -265,6 +265,16 @@ def book_letters(t, principle=""):
     return [f"책 그림 기호 '{m.group()}' 를 이름으로 바꿀 것: {TAG.sub('', s)[max(0, m.start() - 20):m.end() + 10]}" for m, s in bad]
 
 
+INNER = re.compile(r"(?<![0-9A-Za-z])(?:T\d\d-)?[mr]\d\d(?![0-9A-Za-z])|확인할_것|안한것")
+
+
+def inner_names(t, principle=""):
+    """우리 파일 안의 번호(m02, r19)와 파일 이름은 보는 사람에게 뜻이 없다. 그림에 들어가는 글의 백틱은 글자 그대로 찍힌다."""
+    texts = [TAG.sub("", s) for s in shown(t, principle) if not re.fullmatch(r"(T\d\d-)?[a-z]+\d+", s)]
+    bad = [f"내부 이름 '{m.group()}': {s[max(0, m.start() - 20):m.end() + 10]}" for s in texts for m in INNER.finditer(s)]
+    return bad + [f"그림 글의 백틱: {s[:40]}" for s in shown({"mechanisms": t["mechanisms"]}) if "`" in s]
+
+
 def words(t, principle=""):
     """시트와 덱이 같은 것을 다른 말로 부르지 않게 책의 표기 하나로 쓴다."""
     return [f"용어 '{w}' → 책 표기 '{good}': {s[max(0, s.index(w) - 20):s.index(w) + 15]}" for s in shown(t, principle) for w, good in WORDS.items() if w in s]
@@ -279,7 +289,7 @@ def errors(t, principle=""):
                  if not m["start"] and all(d["reagent"] for d in m["steps"][0]["left"])]
     bad_card += [f"{m['id']}: start '{m['start']}' 와 같은 이름표의 반응물이 없다" for m in t["mechanisms"]
                  if m["start"] and m["start"] not in {d["label"] for s in m["steps"] for d in s["left"]}]
-    return bad_axis or bad_card + (check_theme(t) or mech.drawn_stereo(t["mechanisms"]) + mech.steady_stereo(t["mechanisms"])) + tmap.check(t) + bad_len + book_letters(t, principle) + words(t, principle) + check_items(t, items(t))
+    return bad_axis or bad_card + (check_theme(t) or mech.drawn_stereo(t["mechanisms"]) + mech.steady_stereo(t["mechanisms"])) + tmap.check(t) + bad_len + book_letters(t, principle) + words(t, principle) + inner_names(t, principle) + check_items(t, items(t))
 
 
 def build(t, root, folder, ids_path, principle=""):

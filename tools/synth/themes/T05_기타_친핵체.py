@@ -101,18 +101,17 @@ THY5 = "Cc1cn([C@H]2C[C@H](O)[C@@H]({X})O2)c(=O)[nH]c1=O"   # thymidine, 5′ �
 mechanisms = [
     mech("T05-m01", "시아노기 치환: 탄소를 하나 늘린다", "NaCN", cond="H₂O, EtOH, 환류",
          reactions=["r01"], page="233",
-         source="교재에 없음: 233쪽은 반응식만 싣는다. 단계는 일반 SN2 다",
-         also="탄소가 아니라 질소로 붙은 아이소나이트릴을 그린 답 (m02 를 보세요)", steps=[
+         source="교재에 없음: 233쪽은 반응식만 싣는다. 단계는 일반 SN2 다", steps=[
         step("CN⁻ 의 탄소가 benzyl 탄소를 공격", "SN2",
              [mol("[CH2:1]([Cl:2])c1ccccc1", "benzyl chloride", {1: "e", 2: "lg"}, turn=(1, 2)),
               new("[C-:3]#[N:4]", "CN⁻ (NaCN)", {3: "nu"})],
              [mol("[CH2:1](c1ccccc1)[C:3]#[N:4]", "benzyl cyanide"), mol("[Cl-:2]", "Cl⁻", {2: "lg"})],
              [(3, 1), ((1, 2), 2)], say="탄소 음이온이 C–Cl 반대쪽에서 들어오고 Cl⁻ 가 떠난다",
-             why="붙은 탄소는 나이트릴이 되어 사슬이 하나 길어진다. 4장의 치환 가운데 탄소 골격을 키우는 길은 드물다(엔올 음이온으로 키우는 길은 2장)")]),
+             why="붙은 탄소는 나이트릴이 되어 사슬이 하나 길어진다. 4장의 치환 가운데 탄소 골격을 키우는 길은 드물다(엔올 음이온으로 키우는 길은 2장). 질소로 붙은 아이소나이트릴은 부산물이다")]),
 
     mech("T05-m02", "같은 CN⁻ 가 질소로 붙으면 (부산물 아이소나이트릴)", "NaCN", page="233",
          source="교재에 없음: 교재는 부산물을 적지 않는다. 자리가 둘인 친핵체라 두 길이 있다는 것은 "
-                "https://en.wikipedia.org/wiki/Kolbe_nitrile_synthesis 를 따랐다. 기질은 m01 과 같게 benzyl chloride 로 했다", steps=[
+                "https://en.wikipedia.org/wiki/Kolbe_nitrile_synthesis 를 따랐다. 기질은 앞 문제와 같은 benzyl chloride 다", steps=[
         step("CN⁻ 의 질소가 공격", "SN2",
              [mol("[CH2:1]([Cl:2])c1ccccc1", "benzyl chloride", {1: "e", 2: "lg"}, turn=(1, 2)),
               new("[C-:3]#[N:4]", "CN⁻ — 질소에도 고립전자쌍이 있다", {4: "nu"})],
@@ -138,11 +137,11 @@ mechanisms = [
              [(5, 13), ((13, 14), 14)], say="두 번째 치환이 일어나 sulfide 가 된다",
              why="테마 4 에서 아민이 거듭 알킬화되던 것과 같은 문제다. 친핵체를 아주 많이 넣어도 완전히 막지는 못한다")]),
 
-    mech("T05-m04", "Thiourea 를 거쳐 thiol 만 얻기", "i) thiourea  ii) NaOH, H₂O",
+    mech("T05-m04", "Thiourea 를 거쳐 thiol 만 얻기", "i) thiourea  ii) NaOH, H₂O  iii) H₃O⁺",
          reactions=["r11", "r12"], page="234",
          source="교재에 없음: 234쪽은 반응식 두 개만 싣는다. 기질은 R 대신 1-bromobutane 으로 정했고, "
                 "가수분해를 부가-제거로 나눈 것과 마지막 산 처리는 보탠 것이다 "
-                "(thiolate 와 urea 가 나온다는 결과는 https://en.wikipedia.org/wiki/Thiourea . 부가-제거라는 순서는 그 자료에 없고, 염기에서 제거-부가로 간다는 논문 제목도 있다: 확인할_것 34)",
+                "(thiolate 와 urea 가 나온다는 결과는 https://en.wikipedia.org/wiki/Thiourea . 부가-제거라는 순서는 그 자료에 없고, 염기에서 제거-부가로 간다는 논문 제목도 있어 순서는 확정하지 못했다)",
          also="양성자 이동 단계들을 묶어 세 단계로 그린 그림", steps=[
         step("중성 thiourea 의 황이 공격", "SN2",
              [mol("[CH3:11][CH2:12][CH2:13][CH2:14][Br:15]", "1-bromobutane", {14: "e", 15: "lg"}, turn=(14, 15)),
@@ -185,7 +184,7 @@ mechanisms = [
              [(5, 41), ((40, 41), 40)], say="thiolate 가 H⁺ 를 받아 thiol 이 된다",
              pka="thiol 약 10.5 · H₃O⁺ 0. 염기성 그대로 두면 thiolate 로 남는다")]),
 
-    mech("T05-m05", "중성 황도 알킬화된다 (sulfonium 염)", "CH₃I", cond="25 ℃, 12-16 h",
+    mech("T05-m05", "중성 황도 알킬화된다", "CH₃I", cond="25 ℃, 12-16 h",
          reactions=["r13"], page="235",
          source="교재에 없음: 235쪽은 반응식만 싣는다. 단계는 일반 SN2 다", steps=[
         step("sulfide 의 고립전자쌍이 CH₃I 를 공격", "SN2",
@@ -206,7 +205,7 @@ mechanisms = [
              [(1, 2), ((2, 3), 3)], say="인이 탄소를 공격하고 Br⁻ 가 떠난다",
              why="인도 3주기 원소라 중성인데 좋은 친핵체다. 이 염을 염기로 처리하면 3장의 Wittig 시약이 된다")]),
 
-    mech("T05-m07", "Arbuzov 반응: 치환이 두 번 일어난다", "CH₃I", reactions=["r17"], page="235",
+    mech("T05-m07", "Arbuzov 반응: phosphite 로 phosphonate 만들기", "CH₃I", reactions=["r17"], page="235",
          source="교재 235쪽 그림이 둘째 단계의 화살표(I⁻ 가 isopropyl 을 공격)를 그린다. 첫 단계는 보탠 것이다. "
                 "두 단계 모두 SN2 라는 근거는 https://en.wikipedia.org/wiki/Michaelis%E2%80%93Arbuzov_reaction 다", steps=[
         step("인이 CH₃I 를 공격", "SN2",
@@ -216,7 +215,7 @@ mechanisms = [
              [mol(f"[CH3:10][P+:1]({IPR})(OC(C)C)OC(C)C", "phosphonium 중간체"),
               mol("[I-:11]", "I⁻", {11: "lg"})],
              [(1, 10), ((10, 11), 11)], say="중성 인이 메틸 탄소를 공격하고 I⁻ 가 떠난다",
-             why="여기까지는 m06 과 같다. 다른 것은 인에 OR 이 붙어 있다는 점이다"),
+             why="여기까지는 PPh₃ 의 알킬화와 같다. 다른 것은 인에 OR 이 붙어 있다는 점이다"),
         step("떨어져 나온 I⁻ 가 isopropyl 탄소를 공격", "SN2",
              [mol(f"[CH3:10][P+:1]({IPR})(OC(C)C)OC(C)C", "phosphonium 중간체", {3: "e"}),
               mol("[I-:11]", "I⁻", {11: "nu"})],
@@ -225,14 +224,12 @@ mechanisms = [
              [(11, 3), ((2, 3), (1, 2))], say="I⁻ 가 isopropyl 의 탄소를 뒤에서 공격하고, C–O 전자쌍은 P=O 가 된다",
              name="Arbuzov 반응",
              why="반응을 끌고 가는 힘은 아주 강한 P=O 결합이다. 삼차 할로젠화물이나 아릴 할로젠화물로는 "
-                 "첫 단계가 되지 않는다(`교재에 없음`)")]),
+                 "첫 단계가 되지 않는다(교재에 없음)")]),
 
     mech("T05-m08", "Mitsunobu 조건에서 인산 에스터 만들기", "PPh₃, DEAD, dibenzyl phosphate",
          start="thymidine (5′-OH)", page="236",
-         source="교재에 없음: 236쪽 그림은 P⁺–N–N⁻ 중간체와 마지막 공격의 화살표만 싣는다(시약이 AgNO₂/AgNO₃ 로 오식된 "
-                "반응과 달리 이 그림은 화살표가 뚜렷하다). 양성자가 옮겨 가는 순서는 "
-                "https://en.wikipedia.org/wiki/Mitsunobu_reaction 를 따랐다. 책의 r18 은 표기 오류(5-OH) 때문에 "
-                "문항에는 쓰지 않으므로 여기서는 반응을 이어 두지 않았다",
+         source="교재에 없음: 236쪽 그림은 P⁺–N–N⁻ 중간체와 마지막 공격의 화살표만 싣는다. 양성자가 옮겨 가는 순서는 "
+                "https://en.wikipedia.org/wiki/Mitsunobu_reaction 를 따랐다",
          also="알코올의 O 가 인을 먼저 공격하고 나서 H⁺ 를 잃는 그림", steps=[
         step("인이 DEAD 의 질소를 공격", "N=N 에 첨가",
              [new(f"[P:10]{PH3}", "PPh₃", {10: "nu"}), new("CCOC(=O)[N:11]=[N:12]C(=O)OCC", "DEAD", {11: "e"})],
@@ -245,7 +242,7 @@ mechanisms = [
              [mol(f"[O-:17][P:16](=[O:19]){BNO}", "인산 음이온 (친핵체)", {17: "nu"}),
               mol(f"CCOC(=O)[N:11]([P+:10]{PH3})[N:12]([H:18])C(=O)OCC", "H 를 받은 중간체", {18: "h"})],
              [(12, 18), ((17, 18), 17)], say="N⁻ 가 염기로 일해 산의 H⁺ 를 받는다",
-             pka="인산 다이에스터는 센 산(pKa 1~2 대, `교재에 없음`) · DEAD 쪽 질소 음이온은 센 염기다"),
+             pka="인산 다이에스터는 센 산(pKa 1~2 대, 교재에 없음) · DEAD 쪽 질소 음이온은 센 염기다"),
         step("인산 음이온이 thymidine 5′-OH 의 H⁺ 를 가져감", "양성자 이동",
              [new(THY5.format(X="[CH2:2][O:3][H:4]"), "thymidine (5′-OH)", {4: "h"}),
               mol(f"[O-:17][P:16](=[O:19]){BNO}", "인산 음이온", {17: "nu"})],
@@ -278,9 +275,9 @@ mechanisms = [
                                       "이차인 3′-OH 는 그대로 남는다. 테마 3 의 Mitsunobu 와 뼈대가 같고, "
                                       "들어오는 산이 카복실산 대신 인산일 뿐이다")]),
 
-    mech("T05-m09", "Nitrite 의 질소가 공격할 때 (일차 할로젠화물)", "AgNO₂", cond="ether", page="236",
+    mech("T05-m09", "AgNO₂ 와 일차 할로젠화물 (주생성물)", "AgNO₂", cond="ether", page="236",
          source="교재에 없음: 236쪽은 반응식과 수율만 싣는다(그림의 시약 AgNO₃ 는 AgNO₂ 의 오식이다). "
-                "단계는 일반 SN2 이고, 책의 반응 r19 는 그 오식 때문에 문항에 쓰지 않으므로 이어 두지 않았다", steps=[
+                "단계는 일반 SN2 다", steps=[
         step("NO₂⁻ 의 질소가 일차 탄소를 공격", "SN2",
              [mol("[CH3:11][CH2:12][CH2:13][CH2:14][Br:15]", "1-bromobutane", {14: "e", 15: "lg"}, turn=(14, 15)),
               new("[O:21]=[N:22][O-:23]", "NO₂⁻ (AgNO₂) — 질소와 산소가 모두 친핵체다", {22: "nu"})],
@@ -288,11 +285,10 @@ mechanisms = [
               mol("[Br-:15]", "Br⁻", {15: "lg"})],
              [(22, 14), ((14, 15), 15)], say="질소의 고립전자쌍이 탄소를 공격하고 Br⁻ 가 떠난다",
              why="막히지 않은 일차 탄소에서는 질소 쪽이 앞선다(236쪽: 70% 대 15%). "
-                 "Ag⁺ 가 Br⁻ 를 AgBr 로 붙잡아 반응을 끌고 간다(`교재에 없음`)")]),
+                 "Ag⁺ 가 Br⁻ 를 AgBr 로 붙잡아 반응을 끌고 간다(교재에 없음)")]),
 
-    mech("T05-m10", "같은 시약인데 삼차에서는 산소가 붙는다", "AgNO₂", cond="ether", page="236",
-         source="교재에 없음: 236쪽은 반응식과 수율만 싣는다. 삼차라 탄소 양이온을 거치는 길로 그렸다(`교재에 없음`). "
-                "책의 반응 r21 은 시약 오식 때문에 이어 두지 않았다", steps=[
+    mech("T05-m10", "같은 AgNO₂ 인데 기질이 삼차라면", "AgNO₂", cond="ether", page="236",
+         source="교재에 없음: 236쪽은 반응식과 수율만 싣는다. 삼차라 탄소 양이온을 거치는 길로 그렸다", steps=[
         step("C–Br 이 저절로 끊겨 삼차 탄소 양이온이 됨", "이온화 (SN1)",
              [mol("[CH3:11][C:12]([CH3:13])([CH3:14])[Br:15]", "2-bromo-2-methylpropane", {15: "lg"})],
              [mol("[CH3:11][C+:12]([CH3:13])[CH3:14]", "삼차 탄소 양이온", {12: "e"}),
