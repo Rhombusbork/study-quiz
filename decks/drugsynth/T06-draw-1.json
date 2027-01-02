@@ -1,0 +1,107 @@
+{
+ "deckId": "drugsynth-T06-draw-1",
+ "subject": "의약품합성학",
+ "group": "4장 친핵성 치환",
+ "title": "T06 C–O 결합 절단: ether·에스터 · 메커니즘 그리기",
+ "questions": [
+  {
+   "id": 1,
+   "type": "selfcheck",
+   "question": "[C–O 결합 절단: ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T06/T06-m01_q.webp|t-Butyl methyl ether 를 HI 로 끊기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T06/T06-m01_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m01_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m01_b3.webp|3단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T06/T06-m01_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T06/T06-m01_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T06/T06-m01_a3.webp|3단계 해설]]",
+   "explanation": "1단계. 산소가 H⁺ 를 받아 oxonium 이 됨\n· 산소의 고립전자쌍이 H⁺ 를 받는다\n· pKa: HI 약 −10 · 양성자가 붙은 ether 약 −3.5. 센 산이라 거의 다 넘어간다\n· 왜: 이탈기가 나쁜 RO⁻ 에서 중성 ROH 로 바뀐다. 이 한 걸음이 없으면 ether 는 I⁻ 와 아무 일도 하지 않는다\n2단계. C–O 가 끊겨 삼차 탄소 양이온이 됨\n· 결합 전자쌍을 산소가 가지고 떠나며 methanol 이 된다\n· 왜: 두 쪽 가운데 더 안정한 양이온이 되는 쪽이 끊긴다. 메틸 양이온은 너무 불안정해 CH₃ 쪽은 끊기지 않는다\n3단계. I⁻ 가 양이온을 붙잡음\n· I⁻ 의 전자쌍이 빈 자리로 들어간다\n· 이름: SN1\n· 왜: HI 가 남아 있으면 함께 생긴 methanol 도 CH₃I 가 된다(238쪽). 메틸 양이온은 생기지 않으므로 이쪽은 SN2 다(교재에 없음)\n교재에 없음: 237쪽 그림은 양성자화와 t-butyl iodide 까지만 그린다. 양성자화 → 이온화 → 포획의 세 단계는 https://www.masterorganicchemistry.com/2014/11/19/ether-cleavage/ 를 따랐다(본문을 읽음)"
+  },
+  {
+   "id": 2,
+   "type": "selfcheck",
+   "question": "[C–O 결합 절단: ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T06/T06-m02_q.webp|Aryl methyl ether 를 HBr 로 끊기 (guaiacol)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T06/T06-m02_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m02_b2.webp|2단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T06/T06-m02_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T06/T06-m02_a2.webp|2단계 해설]]",
+   "explanation": "1단계. 메톡시 산소가 H⁺ 를 받음\n· ether 산소가 H⁺ 를 받는다\n· pKa: HBr 약 −9 · 양성자가 붙은 ether 약 −3.5\n· 왜: 페놀의 OH 도 H⁺ 를 받을 수 있지만, 받아도 끊어질 결합이 없어 되돌아갈 뿐이다(교재에 없음)\n2단계. Br⁻ 가 메틸 탄소를 뒤에서 공격\n· 가장 덜 막힌 메틸 탄소가 공격받고 페놀이 남는다\n· 왜: 고리 쪽 C–O 는 끊기지 않는다. sp² 탄소는 뒤쪽이 고리로 막혀 SN2 가 안 되고 아릴 양이온은 매우 불안정하다(교재에 없음). 그래서 2-bromophenol 이 아니라 catechol 이 나온다\n교재에 없음: 237쪽 그림은 반응식만 싣는다. 메틸 자리의 SN2 는 https://www.masterorganicchemistry.com/2014/11/19/ether-cleavage/ 를 따랐다(본문을 읽음)"
+  },
+  {
+   "id": 3,
+   "type": "selfcheck",
+   "question": "[C–O 결합 절단: ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T06/T06-m03_q.webp|고리 ether 를 HCl 로 끊기 (THF)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T06/T06-m03_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m03_b2.webp|2단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T06/T06-m03_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T06/T06-m03_a2.webp|2단계 해설]]",
+   "explanation": "1단계. 고리 산소가 H⁺ 를 받음\n· 산소가 H⁺ 를 받는다\n· pKa: HCl −7 · 양성자가 붙은 ether 약 −3.5\n· 왜: 고리·벤질·알릴·삼차 alkyl ether 는 HCl 로도 끊긴다(237쪽). 보통의 ether 에는 잘 듣지 않는다(교재에 없음)\n2단계. Cl⁻ 가 일차 탄소를 공격해 고리가 열림\n· Cl 이 들어오고 C–O 가 끊기지만 두 조각은 사슬로 이어져 있다\n· 왜: 사슬 ether 라면 두 조각으로 갈라져 알코올과 할로젠화물이 따로 나온다. 고리라서 한 분자에 둘 다 남는다\n교재에 없음: 237쪽 그림은 반응식만 싣는다. 단계는 앞의 ether 절단과 같다"
+  },
+  {
+   "id": 4,
+   "type": "selfcheck",
+   "question": "[C–O 결합 절단: ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T06/T06-m04_q.webp|BBr₃ 로 ether 끊기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T06/T06-m04_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m04_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m04_b3.webp|3단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T06/T06-m04_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T06/T06-m04_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T06/T06-m04_a3.webp|3단계 해설]]",
+   "explanation": "1단계. ether 산소가 붕소에 붙음\n· 산소의 고립전자쌍이 붕소의 빈 자리로 들어간다\n· 왜: 붕소는 바깥 전자가 여섯뿐이라 전자쌍을 받는다. H⁺ 대신 붕소를 붙이면 센 산을 쓰지 않아도 산소가 양전하를 띤다\n2단계. 붕소에서 Br⁻ 가 떨어져 나옴\n· 붕소에 붙어 있던 Br 하나가 전자쌍을 가지고 떠난다\n· 왜: 이 Br⁻ 가 다음 단계의 친핵체다. 시약 하나가 산소를 붙잡는 일과 친핵체를 대는 일을 함께 한다\n3단계. Br⁻ 가 알킬 탄소를 공격\n· 일차 탄소가 뒤에서 공격받고 붕산 에스터가 남는다\n· 왜: 끊기는 단계는 알킬기에 따라 SN2 이거나 SN1 이다(238쪽). 일차 butyl 이라 SN2 다. 물을 넣으면 RO–BBr₂ 가 알코올이 되고, 여기서는 (n-BuO)₃B 를 NaOH 로 풀어 butanol 을 얻는다\n교재 238쪽 그림이 첨가생성물 → Br⁻ 이탈 → 알킬 공격의 세 줄을 싣는다(일반식 RO–R). 기질은 같은 쪽의 dibutyl ether 로 적었다. RO–BBr₂ 를 물로 푸는 단계는 따로 그리지 않았다(책에 적힌 물의 계수가 맞지 않는다). 바깥 자료는 BBr₃ 가 붙은 분자 둘이 반응하는 길도 적는다(https://en.wikipedia.org/wiki/Boron_tribromide, 해당 문단을 읽음): 어느 길인지는 묻지 않는다"
+  },
+  {
+   "id": 5,
+   "type": "selfcheck",
+   "question": "[C–O 결합 절단: ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T06/T06-m05_q.webp|TMSI 로 ether 끊기 (물로 마무리)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T06/T06-m05_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m05_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m05_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m05_b4.webp|4단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m05_b5.webp|5단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T06/T06-m05_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T06/T06-m05_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T06/T06-m05_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T06/T06-m05_a4.webp|4단계 해설]]\n[[img:drugsynth/images/T06/T06-m05_a5.webp|5단계 해설]]",
+   "explanation": "1단계. 산소가 규소를 공격해 silyl oxonium 이 됨\n· 산소가 규소에 붙고 I⁻ 가 떨어져 나온다\n· 왜: 규소는 산소와 아주 강한 결합을 만든다. 여기서도 나쁜 이탈기 RO⁻ 가 silyl ether 로 바뀐다\n2단계. I⁻ 가 덜 막힌 메틸을 공격\n· 막힌 이차 탄소 대신 메틸이 공격받는다\n· 왜: 메틸·벤질·t-butyl 은 빠르고 이차 alkyl ether 는 느리다(239쪽). 느릴 때는 SiH₂I₂ 를 쓴다\n3단계. silyl ether 의 산소가 H⁺ 를 받음\n· 뒤처리의 산이 산소에 H⁺ 를 준다\n· 왜: 여기서도 RO⁻ 대신 ROH 로 떠나게 만든다. TMSI 가 물을 만나면 HI 가 생겨 산성이 된다(교재에 없음)\n4단계. 물이 규소를 공격하고 알코올이 떠남\n· 물의 산소가 규소에 붙고 Si–O 가 끊긴다\n· 왜: 끊기는 것은 C–O 가 아니라 Si–O 다. 물과 새 Si–O 결합이 생기므로 강한 Si–O 도 끊길 수 있다\n5단계. silanol 이 H⁺ 를 잃음\n· 물이 H⁺ 를 가져가고 산이 되살아난다\n이렇게 그려도 맞음: 물이 규소를 먼저 공격하고 H⁺ 가 나중에 옮겨 가는 그림\n교재 239쪽 그림이 silyl oxonium 과 I⁻ 의 공격을 그린다. 책 그림은 silyl ether 와 그것을 푸는 물 단계를 생략하고 알코올을 바로 적는다(3~5단계는 보탠 것이다: https://en.wikipedia.org/wiki/Trimethylsilyl_iodide 가 'silyl ethers … that can be hydrolyzed to alcohols' 라고 적는다, 본문을 읽음). TMS ether 가 산에 가장 약한 silyl ether 라는 것은 https://pmc.ncbi.nlm.nih.gov/articles/PMC5509224 (검색 요약으로 봄). H⁺ 가 먼저 붙는 순서는 이 테마의 원리로 세운 것이고 직접 적은 자료는 찾지 못했다: 순서는 묻지 않는다"
+  },
+  {
+   "id": 6,
+   "type": "selfcheck",
+   "question": "[C–O 결합 절단: ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T06/T06-m06_q.webp|산무수물과 Lewis 산으로 ether 끊기]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T06/T06-m06_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m06_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m06_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m06_b4.webp|4단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m06_b5.webp|5단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T06/T06-m06_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T06/T06-m06_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T06/T06-m06_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T06/T06-m06_a4.webp|4단계 해설]]\n[[img:drugsynth/images/T06/T06-m06_a5.webp|5단계 해설]]",
+   "explanation": "1단계. 산무수물의 카보닐 산소가 붕소에 붙음\n· 카보닐 산소의 고립전자쌍이 붕소로 들어간다\n· 왜: 붕소가 전자를 끌어당기면 가운데 C–O 가 약해진다\n2단계. C–O 가 끊겨 acylium 이온이 생김\n· 산소가 전자쌍을 밀어 C≡O⁺ 를 만들고, 끊긴 결합의 전자쌍은 반대쪽에서 C=O 가 된다\n· 왜: acylium 이온은 탄소에 양전하가 몰린 아주 센 친전자체다. 직선 모양이라 큰 기 사이로도 들어간다(교재에 없음)\n3단계. ether 산소가 acylium 을 공격\n· ether 산소가 탄소에 붙고 C≡O⁺ 가 C=O 로 돌아온다\n· 왜: 산소에 아실기와 알킬 둘이 붙었다. 이제 알킬 하나만 떨어지면 에스터가 남는다\n4단계. 짝음이온의 산소가 에틸 탄소를 공격\n· 에틸 하나가 떨어져 나가 두 조각 모두 에스터가 된다\n· 왜: 앞의 시약들에서는 산소에 붙었던 것이 마지막에 H 로 바뀌어 알코올이 나왔다. 여기서는 아실기가 그대로 남아 에스터가 된다\n5단계. BF₃ 가 떨어져 나옴\n· O–B 의 전자쌍이 C=O 가 되고 Lewis 산이 풀려난다\n· 왜: Lewis 산은 닳지 않고 다시 쓰인다. 촉매량으로 충분한 까닭이다(교재에 없음)\n이렇게 그려도 맞음: 마지막에 X⁻(FeCl₃·MgBr₂ 의 할로젠)가 R¹ 을 공격해 R¹X 가 나오는 그림 (책 그림의 방식)\n교재 239쪽 그림은 acylium 이온이 생기는 줄과 ether 가 공격해 acyl oxonium 이 되는 줄을 싣고, 마지막 생성물은 손가락에 가려 보이지 않는다. 기질은 책이 R¹–O–R¹ 로만 적어 diethyl ether 로 정했다. 책은 X⁻ 가 R¹ 을 떼어 간다고 적지만 BF₃ 에는 떨어질 X 가 없어 짝음이온의 acetate 산소가 공격하는 것으로 그렸다(교재에 없음). FeCl₃·MgBr₂ 라면 X⁻ 가 공격한다"
+  },
+  {
+   "id": 7,
+   "type": "selfcheck",
+   "question": "[C–O 결합 절단: ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T06/T06-m07_q.webp|에스터의 비누화 (clofibrate)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T06/T06-m07_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m07_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m07_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m07_b4.webp|4단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T06/T06-m07_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T06/T06-m07_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T06/T06-m07_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T06/T06-m07_a4.webp|4단계 해설]]",
+   "explanation": "1단계. HO⁻ 가 카보닐 탄소를 공격\n· HO⁻ 가 탄소에 붙고 C=O 전자쌍이 산소로 올라간다\n· 왜: ether 에는 없는 길이다. C=O 가 있어 친핵체를 받아들일 수 있으므로 산소를 먼저 활성화하지 않아도 된다. 같은 분자의 aryl ether 는 NaOH 에 끄떡없다\n2단계. C=O 가 되살아나며 ethoxide 가 떨어져 나감\n· 산소가 전자쌍을 밀어 C=O 를 되살리고 RO⁻ 가 떠난다\n· 왜: RO⁻ 는 나쁜 이탈기지만 여기서는 옆의 O⁻ 가 전자쌍을 밀어 주고 C=O 가 다시 생기는 이득이 있다(교재에 없음). 끊긴 것은 아실 C–O 다\n3단계. Ethoxide 가 산의 H⁺ 를 가져감\n· 카복실산의 H⁺ 가 alkoxide 로 넘어간다\n· pKa: 카복실산 약 5 · 알코올 약 16. 거의 완전히 넘어간다\n· 왜: 이 단계 때문에 비누화는 되돌아가지 않는다. 음전하를 띤 carboxylate 는 RO⁻ 를 받아들이지 않는다. 그래서 HO⁻ 는 촉매가 아니라 에스터 하나에 하나씩 쓰인다\n4단계. 산을 넣어 카복실산을 꺼냄\n· 염을 산성으로 바꾸면 카복실산이 된다\n· pKa: H₃O⁺ 0 · 카복실산 약 5\n· 왜: 반응식의 ii) H₃O⁺ 가 이 단계다. 대한약전은 이 가수분해로 clofibrate 를 확인한다\n교재에 없음: 240-241쪽은 반응식만 싣는다. 첨가-제거와 마지막 양성자 이동은 https://openstax.org/books/organic-chemistry/pages/21-6-chemistry-of-esters (해당 부분을 읽음)와 https://www.masterorganicchemistry.com/2022/10/03/saponification-of-esters/ 를 따랐다"
+  },
+  {
+   "id": 8,
+   "type": "selfcheck",
+   "question": "[C–O 결합 절단: ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T06/T06-m08_q.webp|산 가수분해 ①: 보통의 에스터]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T06/T06-m08_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m08_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m08_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m08_b4.webp|4단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m08_b5.webp|5단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m08_b6.webp|6단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T06/T06-m08_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T06/T06-m08_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T06/T06-m08_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T06/T06-m08_a4.webp|4단계 해설]]\n[[img:drugsynth/images/T06/T06-m08_a5.webp|5단계 해설]]\n[[img:drugsynth/images/T06/T06-m08_a6.webp|6단계 해설]]",
+   "explanation": "1단계. 카보닐 산소가 H⁺ 를 받음\n· 카보닐 산소가 H⁺ 를 받는다\n· pKa: H₃O⁺ 0 · 양성자가 붙은 에스터 약 −6\n· 왜: 염기가 아니라 산을 쓰므로 센 친핵체가 없다. 대신 탄소를 전자가 더 모자라게 해서 약한 물도 붙을 수 있게 만든다\n2단계. 물이 카보닐 탄소를 공격\n· 물의 산소가 탄소에 붙고 탄소는 sp³ 가 된다\n· 왜: 물은 약한 친핵체라 양성자화되지 않은 에스터는 거의 공격하지 못한다. 물을 많이 넣어 평형을 민다\n3단계. 물이 H⁺ 를 받아 간다\n· 새로 붙은 산소에서 H⁺ 가 빠진다\n· pKa: 양전하를 띤 O 의 H 는 매우 센 산 · H₃O⁺ 0\n4단계. 떠날 OEt 의 산소가 H⁺ 를 받음\n· 어느 산소가 떠날지가 여기서 정해진다\n· 왜: EtO⁻ 로는 떠날 수 없지만 EtOH 로는 떠날 수 있다. 산을 쓰는 길의 핵심이다\n5단계. C=O 가 되살아나며 ethanol 이 떠남\n· 산소가 전자쌍을 밀어 C=O 를 되살리고 알코올이 떠난다\n· 왜: 끊긴 것은 아실 C–O 다. α 자리의 Cl 은 건드리지 않는다 — 염기를 쓰지 못하는 까닭이 이 Cl 이다\n6단계. 물이 H⁺ 를 가져가 카복실산이 됨\n· H⁺ 가 빠져 카복실산이 되고 산이 되살아난다\n· 왜: 모든 단계가 되돌아갈 수 있다. 물을 많이 넣어야 가수분해 쪽으로 간다\n교재에 없음: 240쪽은 반응식만 싣는다. 여섯 단계는 Fischer 에스터화의 역반응이다 (https://openstax.org/books/organic-chemistry/pages/21-6-chemistry-of-esters, 해당 부분을 읽음. https://en.wikipedia.org/wiki/Ester_hydrolysis 도 'the reverse of Fischer esterification' 이라고 적는다)"
+  },
+  {
+   "id": 9,
+   "type": "selfcheck",
+   "question": "[C–O 결합 절단: ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T06/T06-m09_q.webp|산 가수분해 ②: t-Butyl ester]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T06/T06-m09_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m09_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m09_b3.webp|3단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T06/T06-m09_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T06/T06-m09_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T06/T06-m09_a3.webp|3단계 해설]]",
+   "explanation": "1단계. 카보닐 산소가 H⁺ 를 받음\n· 센 산이 카보닐 산소에 H⁺ 를 준다\n· pKa: CF₃CO₂H 0.2 · 보통 카복실산 약 5. 불소 셋이 음전하를 나누어 받아 훨씬 센 산이다\n· 왜: 여기까지는 ① 과 같다. 다음 단계에서 길이 갈린다\n2단계. 알킬 C–O 가 끊겨 t-butyl 양이온이 떨어져 나감\n· C–O 의 전자쌍이 C=O 가 되고, 원래 C=O 의 전자쌍은 H⁺ 가 붙은 산소로 간다\n· 왜: 물이 공격하기를 기다리지 않는다. 삼차라 양이온이 안정해 이 길이 훨씬 빠르고, 그래서 실온 몇 분이면 끝난다. 끊긴 것은 아실 C–O 가 아니라 알킬 C–O 다 — 비누화와 정반대 자리다\n3단계. 양이온이 H⁺ 를 잃어 알켄이 됨\n· 옆 탄소의 H 가 떨어지고 그 전자쌍이 이중결합이 된다\n· 왜: 양이온을 그대로 두면 펩타이드의 다른 자리를 알킬화한다. 그래서 Boc 를 벗길 때는 anisole 같은 붙잡이(scavenger)를 함께 넣는다(교재에 없음)\n이렇게 그려도 맞음: 양이온이 알켄이 되는 대신 anisole 같은 친핵체에 붙잡히는 그림\n교재에 없음: 240쪽은 반응식만 싣고 't-butyl ester 는 알칼리성 가수분해가 어렵다'고만 적는다. 기질은 책의 펩타이드 대신 t-butyl acetate 로 했다. 알킬 C–O 가 끊겨 t-butyl 양이온이 나오는 길은 https://publish.csiro.au/ch/CH9690019 (검색 요약으로 봄). 양이온의 끝은 책에 없다: 알켄이 되거나 다른 친핵체를 알킬화해, Boc 벗기기에서는 scavenger 를 넣는다(https://en.wikipedia.org/wiki/Tert-Butyloxycarbonyl_protecting_group, 'the tendency of the t-butyl cation intermediate to alkylate other nucleophiles', 본문을 읽음)"
+  },
+  {
+   "id": 10,
+   "type": "selfcheck",
+   "question": "[C–O 결합 절단: ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T06/T06-m10_q.webp|산 가수분해 ③: 양옆이 막힌 방향족 에스터]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T06/T06-m10_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m10_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m10_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m10_b4.webp|4단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T06/T06-m10_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T06/T06-m10_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T06/T06-m10_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T06/T06-m10_a4.webp|4단계 해설]]",
+   "explanation": "1단계. 알코올 쪽 산소가 H⁺ 를 받음\n· 떠날 산소 쪽에 H⁺ 가 붙는다\n· pKa: H₂SO₄ 약 −3 · 양성자가 붙은 에스터 약 −6(카보닐 산소에 붙은 것의 값). 진한 황산이라 조금이라도 붙으면 다음이 빠르다\n· 왜: 양쪽 메틸기가 C=O 를 막아 물이 다가갈 수 없다. 첨가부터 할 수 없으니 먼저 떼어 내는 수밖에 없다\n2단계. CH₃OH 가 떠나며 acylium 이온이 생김\n· 카보닐 산소가 전자쌍을 밀어 C≡O⁺ 를 만들고 methanol 이 떠난다\n· 왜: 첨가-제거가 아니라 제거-첨가로 순서가 바뀌었다(교재에 없음). acylium 은 C–C≡O 가 일직선이라 메틸기 사이에도 자리가 난다\n3단계. 나중에 넣은 물이 acylium 을 공격\n· 물이 탄소에 붙고 C≡O⁺ 가 C=O 로 돌아온다\n· 왜: 책이 물을 '나중에 가한다'고 적는 까닭이다. 처음부터 물이 많으면 황산이 묽어져 acylium 이 생기지 않는다(교재에 없음)\n4단계. HSO₄⁻ 가 H⁺ 를 가져감\n· H⁺ 가 빠져 카복실산이 되고 산이 되살아난다\n· 왜: 끊긴 것은 아실 C–O 다. ① 과 끊기는 자리는 같고 순서만 다르다\n이렇게 그려도 맞음: H⁺ 가 카보닐 산소에 먼저 붙은 뒤 OCH₃ 로 옮겨 가는 그림, 마지막에 HSO₄⁻ 대신 물이 H⁺ 를 가져가는 그림\n교재 241쪽 본문이 '황산에 의하여 acylium 이온으로 변환된 다음 가해지는 물에 의하여 카복실산이 된다'고 적고 그림도 acylium 이온을 싣는다. 양성자가 어느 산소에 붙는지와 마지막 탈양성자화는 보탠 것이다(교재에 없음)"
+  },
+  {
+   "id": 11,
+   "type": "selfcheck",
+   "question": "[C–O 결합 절단: ether·에스터 · 그리기] 종이에 단계마다 중간체와 굽은 화살표를 그린 뒤 정답을 보세요.\n[[img:drugsynth/images/T06/T06-m11_q.webp|TMSI 로 에스터 끊기 (물로 마무리)]]",
+   "hint": "화살표만 빠진 그림입니다. 굽은 화살표를 채워 보세요.\n[[img:drugsynth/images/T06/T06-m11_b1.webp|1단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m11_b2.webp|2단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m11_b3.webp|3단계 빈칸]]\n[[img:drugsynth/images/T06/T06-m11_b4.webp|4단계 빈칸]]",
+   "hintLabel": "💡 막히면 빈칸 그림 보기 (H)",
+   "answer": "[[img:drugsynth/images/T06/T06-m11_a1.webp|1단계 해설]]\n[[img:drugsynth/images/T06/T06-m11_a2.webp|2단계 해설]]\n[[img:drugsynth/images/T06/T06-m11_a3.webp|3단계 해설]]\n[[img:drugsynth/images/T06/T06-m11_a4.webp|4단계 해설]]",
+   "explanation": "1단계. 카보닐 산소가 규소를 공격\n· 카보닐 산소가 규소에 붙고 I⁻ 가 떨어져 나온다\n· 왜: ether 때와 같다. 규소가 산소를 붙잡고 I⁻ 를 댄다\n2단계. I⁻ 가 알코올 쪽 알킬 탄소를 공격\n· 공격받는 것은 카보닐 탄소가 아니라 산소 옆 알킬 탄소다\n· 왜: 비누화와 정반대다. 표에서 CH₃ 5 h → Et 20 h → i-Pr 35 h 로 느려지는 것이 SN2 의 증거이고, t-Bu·benzyl 이 0.5 h 로 빨라지는 것은 SN1 로 길이 바뀌었다는 뜻이다(241쪽). 산 쪽 알킬은 영향이 작다. 규소는 처음 붙은 산소에 그대로 있고, C=O 의 자리만 옆 산소로 바뀐다\n3단계. 물이 규소를 공격\n· 물의 산소가 규소에 붙고 Si–O 가 끊긴다\n· 왜: TMS 에스터는 물에 약하다. 뒤처리만으로 카복실산이 나온다\n4단계. carboxylate 가 H⁺ 를 받아 카복실산이 됨\n· 카복실산과 trimethylsilanol 이 남는다\n· pKa: 양전하를 띤 O 의 H 는 매우 센 산 · 카복실산 약 5\n교재 242쪽 그림이 O-silyloxonium → I⁻ 의 공격 → TMS 에스터 → 물로 가수분해를 싣는다(시약 Si(CH₃)₄ 는 TMSI 의 오식이다). 물 단계를 둘로 나눈 것과 양성자 이동은 보탠 것이다(교재에 없음)"
+  }
+ ]
+}

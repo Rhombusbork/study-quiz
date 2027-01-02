@@ -74,6 +74,7 @@ BAD = {  # 이름: (고치는 법, 오류 글에 있어야 하는 말)
     "지도에 확인 안 된 반응": (lambda t: t["cells"][0]["reactions"].append("x4"), "확인 안 된"),
     "확인 안 된 반응으로 문항": (f0(reaction="x4"), "확인 안 된"),
     "비교표 칸 수": (lambda t: t["compare"][0]["rows"].append(["하나"]), "칸 수"),
+    "답이 드러나는 제목": (lambda t: t["mechanisms"][0].update(title="HBr: 삼차 쪽이 끊긴다"), "제목이 문장"),
     "메커니즘 화살표 빠짐": (lambda t: t["mechanisms"][0]["steps"][0]["arrows"].pop(), "1단계"),
 }
 
@@ -96,6 +97,12 @@ def main():
     assert B.mech._knot(bez((0, 0), (100, 60), (-60, 60), (40, 0))) and not B.mech._knot(bez((0, 0), (0, 60), (40, 60), (40, 0)))
     ang = B.mech.charge_angle                    # 전하 자리: 빈 쪽이면 그대로(None), 결합에 붙으면 옮기고, 곧은 N≡C 는 선에서 80도 떨어진다
     assert ang([180, 270]) is None and 70 <= ang([30, 150, 270]) <= 110 and 75 <= ang([0, 180], room=80) <= 105
+    room = lambda smi, k: B.mech.sign_room(B.Chem.MolFromSmiles(smi).GetAtomWithIdx(k))
+    assert room("[I-]", 0) is None and room("CC#[O+]", 2) == 80 and ang([-30], room=80) is not None and room("C[N+]#[C-]", 1) == 80 and room("CC(=O)[O-]", 3) is None and room("C[O+](C)C", 1) == 45
+    for smi in ("[C:2]([CH3:1])([CH3:3])([O:5][H:6])[CH2:4][H:9]", "[CH3:1][CH:2]([H:3])[CH3:4]", "[Br:8][C:1]1=[C:2]([H:4])C=CC=C1"):
+        out = B.mech.parse(B.mech.bare(dict(smi=smi))["smi"])
+        assert not [a for a in out.GetAtoms() if a.GetAtomicNum() == 1 and a.GetNeighbors()[0].GetAtomicNum() == 6], smi
+        assert B.Chem.AddHs(out).GetNumAtoms() == B.Chem.AddHs(B.mech.parse(smi)).GetNumAtoms(), smi
     wide = lambda both: B.mech.np.array(B.mech._rxn_arrow(["공명"], [], both))[:, 10:30].min() == 0 and B.mech.np.array(B.mech._rxn_arrow(["공명"], [], both).convert("L"))[:, 29].tolist().count(0) > 10
     assert wide(True) and not wide(False)        # 공명은 ↔, 반응은 →
     t, ids = toy(), root / "ids.json"

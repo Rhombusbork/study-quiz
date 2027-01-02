@@ -125,7 +125,7 @@ H2SO4 = "O[S:40](=O)(=O)[O:5][H:6]"        # H⁺ 를 줄 H 는 6
 HSO4 = "O[S:40](=O)(=O)[O-:5]"
 
 mechanisms = [
-    mech("T06-m01", "t-Butyl methyl ether 와 HI: 삼차 쪽이 끊긴다", "HI", reactions=["r01"], page="237-238",
+    mech("T06-m01", "t-Butyl methyl ether 를 HI 로 끊기", "HI", reactions=["r01"], page="237-238",
          source="교재에 없음: 237쪽 그림은 양성자화와 t-butyl iodide 까지만 그린다. 양성자화 → 이온화 → 포획의 세 단계는 "
                 "https://www.masterorganicchemistry.com/2014/11/19/ether-cleavage/ 를 따랐다(본문을 읽음)", steps=[
         step("산소가 H⁺ 를 받아 oxonium 이 됨", "양성자 이동",
@@ -146,9 +146,9 @@ mechanisms = [
              [mol("[C+:3]([CH3:4])([CH3:5])[CH3:6]", "t-butyl 양이온", {3: "e"}), mol("[I-:8]", "I⁻", {8: "nu"})],
              [mol("[I:8][C:3]([CH3:4])([CH3:5])[CH3:6]", "t-butyl iodide")],
              [(8, 3)], say="I⁻ 의 전자쌍이 빈 자리로 들어간다", name="SN1",
-             why="HI 가 남아 있으면 함께 생긴 methanol 도 같은 길로 CH₃I 가 된다(238쪽)")]),
+             why="HI 가 남아 있으면 함께 생긴 methanol 도 CH₃I 가 된다(238쪽). 메틸 양이온은 생기지 않으므로 이쪽은 SN2 다(교재에 없음)")]),
 
-    mech("T06-m02", "Guaiacol 과 HBr: 아릴 쪽은 끊기지 않는다", "48% HBr", cond="환류 7-8 h",
+    mech("T06-m02", "Aryl methyl ether 를 HBr 로 끊기 (guaiacol)", "48% HBr", cond="환류 7-8 h",
          reactions=["r03"], page="237", source="교재에 없음: 237쪽 그림은 반응식만 싣는다. 메틸 자리의 SN2 는 "
                 "https://www.masterorganicchemistry.com/2014/11/19/ether-cleavage/ 를 따랐다(본문을 읽음)", steps=[
         step("메톡시 산소가 H⁺ 를 받음", "양성자 이동",
@@ -165,14 +165,14 @@ mechanisms = [
              why="고리 쪽 C–O 는 끊기지 않는다. sp² 탄소는 뒤쪽이 고리로 막혀 SN2 가 안 되고 아릴 양이온은 매우 불안정하다(교재에 없음). "
                  "그래서 2-bromophenol 이 아니라 catechol 이 나온다")]),
 
-    mech("T06-m03", "고리 ether 는 한 분자 안에 Cl 과 OH 를 남긴다", "HCl(g)", cond="반응액에 포화, 환류 4 h",
+    mech("T06-m03", "고리 ether 를 HCl 로 끊기 (THF)", "HCl(g)", cond="반응액에 포화, 환류 4 h",
          reactions=["r04"], page="237", source="교재에 없음: 237쪽 그림은 반응식만 싣는다. 단계는 앞의 ether 절단과 같다", steps=[
         step("고리 산소가 H⁺ 를 받음", "양성자 이동",
              [mol("[CH2:1]1[CH2:2][CH2:3][CH2:4][O:5]1", "THF", {5: "nu"}), new("[H:6][Cl:7]", "HCl", {6: "h"})],
              [mol("[CH2:1]1[CH2:2][CH2:3][CH2:4][O+:5]1[H:6]", "고리 oxonium 이온", {6: "h"}),
               mol("[Cl-:7]", "Cl⁻", {7: "nu"})],
              [(5, 6), ((6, 7), 7)], say="산소가 H⁺ 를 받는다", pka="HCl −7 · 양성자가 붙은 ether 약 −3.5",
-             why="보통의 ether 는 HCl 로 잘 끊기지 않지만 고리 ether·벤질·알릴·삼차는 끊긴다(237쪽)"),
+             why="고리·벤질·알릴·삼차 alkyl ether 는 HCl 로도 끊긴다(237쪽). 보통의 ether 에는 잘 듣지 않는다(교재에 없음)"),
         step("Cl⁻ 가 일차 탄소를 공격해 고리가 열림", "SN2 (고리 열림)",
              [mol("[CH2:1]1[CH2:2][CH2:3][CH2:4][O+:5]1[H:6]", "고리 oxonium 이온", {1: "e", 5: "lg"}),
               mol("[Cl-:7]", "Cl⁻", {7: "nu"})],
@@ -180,10 +180,10 @@ mechanisms = [
              [(7, 1), ((1, 5), 5)], say="Cl 이 들어오고 C–O 가 끊기지만 두 조각은 사슬로 이어져 있다",
              why="사슬 ether 라면 두 조각으로 갈라져 알코올과 할로젠화물이 따로 나온다. 고리라서 한 분자에 둘 다 남는다")]),
 
-    mech("T06-m04", "BBr₃: 붕소가 산소를 붙잡고 Br⁻ 를 댄다", "BBr₃", cond="100 ℃, 20 min",
+    mech("T06-m04", "BBr₃ 로 ether 끊기", "BBr₃", cond="100 ℃, 20 min",
          reactions=["r06", "r08"], page="238",
          source="교재 238쪽 그림이 첨가생성물 → Br⁻ 이탈 → 알킬 공격의 세 줄을 싣는다(일반식 RO–R). 기질은 같은 쪽의 dibutyl ether 로 적었다. "
-                "RO–BBr₂ 를 물로 푸는 단계는 따로 그리지 않았다(r09, 책의 계수가 맞지 않는다: 확인할_것 38). "
+                "RO–BBr₂ 를 물로 푸는 단계는 따로 그리지 않았다(책에 적힌 물의 계수가 맞지 않는다). "
                 "바깥 자료는 BBr₃ 가 붙은 분자 둘이 반응하는 길도 적는다(https://en.wikipedia.org/wiki/Boron_tribromide, 해당 문단을 읽음): 어느 길인지는 묻지 않는다", steps=[
         step("ether 산소가 붕소에 붙음", "Lewis 산-염기 첨가생성물",
              [mol("[CH3:4][CH2:3][CH2:2][CH2:1][O:5][CH2:11][CH2:12][CH2:13][CH3:14]", "dibutyl ether", {5: "nu"}),
@@ -206,9 +206,9 @@ mechanisms = [
               mol("[CH3:14][CH2:13][CH2:12][CH2:11][O:5][B:20]([Br:22])[Br:23]", "BuO–BBr₂", {5: "lg"})],
              [(21, 1), ((1, 5), 5)], say="일차 탄소가 뒤에서 공격받고 붕산 에스터가 남는다",
              why="끊기는 단계는 알킬기에 따라 SN2 이거나 SN1 이다(238쪽). 일차 butyl 이라 SN2 다. "
-                 "물을 넣으면 RO–BBr₂ 가 알코올이 되고, 여기서는 (n-BuO)₃B 를 NaOH 로 풀어 butanol 을 얻는다(r07)")]),
+                 "물을 넣으면 RO–BBr₂ 가 알코올이 되고, 여기서는 (n-BuO)₃B 를 NaOH 로 풀어 butanol 을 얻는다")]),
 
-    mech("T06-m05", "TMSI 로 ether 끊기: 규소는 산소와, 아이오딘은 탄소와", "TMSI", reactions=["r10"], page="238-239",
+    mech("T06-m05", "TMSI 로 ether 끊기 (물로 마무리)", "TMSI", reactions=["r10"], page="238-239",
          source="교재 239쪽 그림이 silyl oxonium 과 I⁻ 의 공격을 그린다. 책 그림은 silyl ether 와 그것을 푸는 물 단계를 생략하고 "
                 "알코올을 바로 적는다(3~5단계는 보탠 것이다: https://en.wikipedia.org/wiki/Trimethylsilyl_iodide 가 "
                 "'silyl ethers … that can be hydrolyzed to alcohols' 라고 적는다, 본문을 읽음). "
@@ -248,12 +248,12 @@ mechanisms = [
               mol("[H:32][O+:20]([H:21])[H:22]", "H₃O⁺ (되살아남)", {32: "h"})],
              [(20, 32), ((30, 32), 30)], say="물이 H⁺ 를 가져가고 산이 되살아난다")]),
 
-    mech("T06-m06", "산무수물 + Lewis 산: 알코올이 아니라 에스터가 남는다", "(CH₃CO)₂O, BF₃",
+    mech("T06-m06", "산무수물과 Lewis 산으로 ether 끊기", "(CH₃CO)₂O, BF₃",
          start="diethyl ether", reactions=["r12"], page="239",
          source="교재 239쪽 그림은 acylium 이온이 생기는 줄과 ether 가 공격해 acyl oxonium 이 되는 줄을 싣고, 마지막 생성물은 손가락에 가려 보이지 않는다. "
                 "기질은 책이 R¹–O–R¹ 로만 적어 diethyl ether 로 정했다. 책은 X⁻ 가 R¹ 을 떼어 간다고 적지만 BF₃ 에는 떨어질 X 가 없어 "
-                "짝음이온의 acetate 산소가 공격하는 것으로 그렸다(교재에 없음, 확인할_것 46). FeCl₃·MgBr₂ 라면 X⁻ 가 공격한다",
-         also="마지막에 X⁻(FeCl₃·MgBr₂ 의 할로젠)가 R¹ 을 공격해 R¹X 가 나오는 그림 — 책 그림의 적은 방식입니다", steps=[
+                "짝음이온의 acetate 산소가 공격하는 것으로 그렸다(교재에 없음). FeCl₃·MgBr₂ 라면 X⁻ 가 공격한다",
+         also="마지막에 X⁻(FeCl₃·MgBr₂ 의 할로젠)가 R¹ 을 공격해 R¹X 가 나오는 그림 (책 그림의 방식)", steps=[
         step("산무수물의 카보닐 산소가 붕소에 붙음", "Lewis 산-염기 첨가생성물",
              [new("[CH3:1][C:2](=[O:3])[O:4][C:5](=[O:6])[CH3:7]", "acetic anhydride", {3: "nu"}),
               new("[B:30]([F:31])([F:32])[F:33]", "BF₃ (Lewis 산)", {30: "e"})],
@@ -286,7 +286,7 @@ mechanisms = [
              [((30, 3), (3, 2)), ((2, 4), 4)], say="O–B 의 전자쌍이 C=O 가 되고 Lewis 산이 풀려난다",
              why="Lewis 산은 닳지 않고 다시 쓰인다. 촉매량으로 충분한 까닭이다(교재에 없음)")]),
 
-    mech("T06-m07", "비누화: HO⁻ 가 아실 C–O 를 끊는다", "i) 0.5 N NaOH  ii) H₃O⁺", cond="EtOH, 환류 2 h",
+    mech("T06-m07", "에스터의 비누화 (clofibrate)", "i) 0.5 N NaOH  ii) H₃O⁺", cond="EtOH, 환류 2 h",
          reactions=["r18"], page="240-241",
          source="교재에 없음: 240-241쪽은 반응식만 싣는다. 첨가-제거와 마지막 양성자 이동은 "
                 "https://openstax.org/books/organic-chemistry/pages/21-6-chemistry-of-esters (해당 부분을 읽음)와 "
@@ -324,7 +324,7 @@ mechanisms = [
              pka="H₃O⁺ 0 · 카복실산 약 5",
              why="반응식의 ii) H₃O⁺ 가 이 단계다. 대한약전은 이 가수분해로 clofibrate 를 확인한다")]),
 
-    mech("T06-m08", "산 가수분해 ①: 보통의 에스터 (Fischer 합성의 역반응)", "c-HCl", cond="CH₃CO₂H, 환류 1.5 h",
+    mech("T06-m08", "산 가수분해 ①: 보통의 에스터", "c-HCl", cond="CH₃CO₂H, 환류 1.5 h",
          reactions=["r14"], page="240",
          source="교재에 없음: 240쪽은 반응식만 싣는다. 여섯 단계는 Fischer 에스터화의 역반응이다 "
                 "(https://openstax.org/books/organic-chemistry/pages/21-6-chemistry-of-esters, 해당 부분을 읽음. "
@@ -347,7 +347,7 @@ mechanisms = [
                   "사면체 중간체 (양전하)", {31: "h"}), mol("[O:21]([H:22])[H:23]", "H₂O", {21: "nu"})],
              [mol("[CH3:1][CH2:2][O:3][C:4]([O:5][H:20])([O:30][H:32])[CH:6]([Cl:7])c1ccccc1", "중성 사면체 중간체"),
               mol("[H:31][O+:21]([H:22])[H:23]", "H₃O⁺", {31: "h"})],
-             [(21, 31), ((30, 31), 30)], say="새로 붙은 산소에서 H⁺ 가 빠진다", pka="양전하를 띤 O 의 H · H₃O⁺ 0"),
+             [(21, 31), ((30, 31), 30)], say="새로 붙은 산소에서 H⁺ 가 빠진다", pka="양전하를 띤 O 의 H 는 매우 센 산 · H₃O⁺ 0"),
         step("떠날 OEt 의 산소가 H⁺ 를 받음", "양성자 이동",
              [mol("[CH3:1][CH2:2][O:3][C:4]([O:5][H:20])([O:30][H:32])[CH:6]([Cl:7])c1ccccc1", "중성 사면체 중간체", {3: "nu"}),
               mol("[H:31][O+:21]([H:22])[H:23]", "H₃O⁺", {31: "h"})],
@@ -370,7 +370,7 @@ mechanisms = [
              [(21, 20), ((20, 5), 5)], say="H⁺ 가 빠져 카복실산이 되고 산이 되살아난다",
              why="모든 단계가 되돌아갈 수 있다. 물을 많이 넣어야 가수분해 쪽으로 간다")]),
 
-    mech("T06-m09", "산 가수분해 ②: t-Butyl ester 는 양이온이 떨어져 나간다", "CF₃CO₂H", cond="rt, 몇 분",
+    mech("T06-m09", "산 가수분해 ②: t-Butyl ester", "CF₃CO₂H", cond="rt, 몇 분",
          reactions=["r16"], page="240",
          source="교재에 없음: 240쪽은 반응식만 싣고 't-butyl ester 는 알칼리성 가수분해가 어렵다'고만 적는다. "
                 "기질은 책의 펩타이드 대신 t-butyl acetate 로 했다. 알킬 C–O 가 끊겨 t-butyl 양이온이 나오는 길은 "
@@ -403,7 +403,7 @@ mechanisms = [
              why="양이온을 그대로 두면 펩타이드의 다른 자리를 알킬화한다. 그래서 Boc 를 벗길 때는 anisole 같은 "
                  "붙잡이(scavenger)를 함께 넣는다(교재에 없음)")]),
 
-    mech("T06-m10", "산 가수분해 ③: 막힌 에스터는 acylium 이온을 거친다", "i) H₂SO₄  ii) H₂O",
+    mech("T06-m10", "산 가수분해 ③: 양옆이 막힌 방향족 에스터", "i) H₂SO₄  ii) H₂O",
          reactions=["r17"], page="241",
          source="교재 241쪽 본문이 '황산에 의하여 acylium 이온으로 변환된 다음 가해지는 물에 의하여 카복실산이 된다'고 적고 그림도 "
                 "acylium 이온을 싣는다. 양성자가 어느 산소에 붙는지와 마지막 탈양성자화는 보탠 것이다(교재에 없음)",
@@ -432,27 +432,27 @@ mechanisms = [
              [(5, 31), ((30, 31), 30)], say="H⁺ 가 빠져 카복실산이 되고 산이 되살아난다",
              why="끊긴 것은 아실 C–O 다. ① 과 끊기는 자리는 같고 순서만 다르다")]),
 
-    mech("T06-m11", "TMSI 로 에스터 끊기: 알킬 C–O 가 끊긴다", "TMSI", cond="5 h",
+    mech("T06-m11", "TMSI 로 에스터 끊기 (물로 마무리)", "TMSI", cond="5 h",
          reactions=["r21", "r22"], page="241-242",
-         source="교재 242쪽 그림이 O-silyloxonium(A) → I⁻ 의 공격 → TMS 에스터(B) → 물로 가수분해를 싣는다(시약 Si(CH₃)₄ 는 TMSI 의 오식: 확인할_것 41). "
+         source="교재 242쪽 그림이 O-silyloxonium → I⁻ 의 공격 → TMS 에스터 → 물로 가수분해를 싣는다(시약 Si(CH₃)₄ 는 TMSI 의 오식이다). "
                 "물 단계를 둘로 나눈 것과 양성자 이동은 보탠 것이다(교재에 없음)", steps=[
         step("카보닐 산소가 규소를 공격", "규소에서의 치환",
              [mol("[CH3:1][C:2](=[O:3])[O:4][CH3:5]", "methyl acetate", {3: "nu"}),
               new(f"[I:14]{TMS}", "TMSI", {10: "e", 14: "lg"})],
-             [mol(f"[CH3:1][C:2](=[O+:3]{TMS})[O:4][CH3:5]", "O-silyloxonium 이온 (A)"), mol("[I-:14]", "I⁻", {14: "lg"})],
+             [mol(f"[CH3:1][C:2](=[O+:3]{TMS})[O:4][CH3:5]", "O-silyloxonium 이온"), mol("[I-:14]", "I⁻", {14: "lg"})],
              [(3, 10), ((10, 14), 14)], say="카보닐 산소가 규소에 붙고 I⁻ 가 떨어져 나온다",
              why="ether 때와 같다. 규소가 산소를 붙잡고 I⁻ 를 댄다"),
         step("I⁻ 가 알코올 쪽 알킬 탄소를 공격", "SN2",
-             [mol(f"[CH3:1][C:2](=[O+:3]{TMS})[O:4][CH3:5]", "O-silyloxonium 이온 (A)", {5: "e"}),
+             [mol(f"[CH3:1][C:2](=[O+:3]{TMS})[O:4][CH3:5]", "O-silyloxonium 이온", {5: "e"}),
               mol("[I-:14]", "I⁻", {14: "nu"})],
              [mol("[CH3:5][I:14]", "CH₃I"),
-              mol(f"[CH3:1][C:2](=[O:4])[O:3]{TMS}", "TMS 에스터 (B)")],
+              mol(f"[CH3:1][C:2](=[O:4])[O:3]{TMS}", "TMS 에스터")],
              [(14, 5), ((5, 4), (4, 2)), ((2, 3), 3)], say="공격받는 것은 카보닐 탄소가 아니라 산소 옆 알킬 탄소다",
              why="비누화와 정반대다. 표에서 CH₃ 5 h → Et 20 h → i-Pr 35 h 로 느려지는 것이 SN2 의 증거이고, "
                  "t-Bu·benzyl 이 0.5 h 로 빨라지는 것은 SN1 로 길이 바뀌었다는 뜻이다(241쪽). 산 쪽 알킬은 영향이 작다. "
                  "규소는 처음 붙은 산소에 그대로 있고, C=O 의 자리만 옆 산소로 바뀐다"),
         step("물이 규소를 공격", "규소에서의 치환",
-             [mol(f"[CH3:1][C:2](=[O:4])[O:3]{TMS}", "TMS 에스터 (B)", {10: "e"}),
+             [mol(f"[CH3:1][C:2](=[O:4])[O:3]{TMS}", "TMS 에스터", {10: "e"}),
               new("[O:20]([H:21])[H:22]", "H₂O", {20: "nu"})],
              [mol("[CH3:1][C:2](=[O:4])[O-:3]", "acetate", {3: "nu"}),
               mol(f"[H:21][O+:20]([H:22]){TMS}", "양성자가 붙은 silanol")],

@@ -6,7 +6,7 @@
 바탕: ~/study/.tools/rxn_draw.py (글자·손글씨 화살표). 고친 것: 굽은 화살표가 원자·결합을 피해 가는 길을
 여러 후보에서 고르고, 이탈기 화살표는 결합 옆으로 크게 돌아 나간다. 원소 색은 쓰지 않고 역할 색만 쓴다.
 """
-import argparse, io, math, sys, zlib
+import argparse, io, math, re, sys, zlib
 from concurrent.futures import ProcessPoolExecutor
 from itertools import combinations
 from pathlib import Path
@@ -199,6 +199,16 @@ def charge_angle(bonds, want=30, room=45):
     return min((a for a in range(360) if gap(a) >= most - 1), key=lambda a: abs((a - want + 180) % 360 - 180))
 
 
+def sign_room(a):
+    """전하를 결합에서 몇 도 띄울지. None = RDKit 이 적는 자리 그대로. 겹선은 두꺼워 45도로는 닿는다 (N≡C, 끝에 있는 acylium 의 O⁺)."""
+    if abs(a.GetFormalCharge()) != 1 or a.GetAtomicNum() == 6 or a.GetTotalNumHs():
+        return None
+    wide = any(b.GetBondTypeAsDouble() > 1 for b in a.GetBonds())
+    if a.GetDegree() < 2:
+        return 80 if wide and a.GetFormalCharge() > 0 else None
+    return 80 if wide and a.GetDegree() == 2 else 45
+
+
 def draw_mol(d, tint=True):
     """분자 사전 → (그림, {지도번호: (x, y)}). 여백 PAD 를 둔 딱 맞는 크기."""
     m = as_written(parse(d["smi"]), d["smi"])
@@ -220,10 +230,10 @@ def draw_mol(d, tint=True):
             a.SetProp("_displayLabel", f"<sup>-</sup>{a.GetSymbol()}")
     signs = []                                    # 가운데 원자(N⁻, P⁺): 전하가 결합선에 붙으면 −가 안 보이고 +가 ±로 보인다
     for a in m.GetAtoms():
-        if abs(a.GetFormalCharge()) == 1 and a.GetDegree() > 1 and a.GetAtomicNum() != 6 and not a.GetTotalNumHs():
+        room = sign_room(a)
+        if room:
             v = [X[b.GetIdx()] - X[a.GetIdx()] for b in a.GetNeighbors()]
-            wide = a.GetDegree() == 2 and any(b.GetBondTypeAsDouble() > 1 for b in a.GetBonds())   # 겹선은 두꺼워 45도로는 닿는다 (N≡C)
-            ang = charge_angle([math.degrees(math.atan2(y, x)) for x, y in v], want=210 if d.get("far") else 30, room=80 if wide else 45)
+            ang = charge_angle([math.degrees(math.atan2(y, x)) for x, y in v], want=210 if d.get("far") else 30, room=room)
             if ang is None and d.get("far"):
                 ang = 210
             if ang is not None:
@@ -474,6 +484,18 @@ def row(title, bar, left, right, over, under=(), arrows=(), caps=(), tint=True, 
     return im
 
 
+def bare(d):
+    """문제판용: 탄소에 따로 그린 H 를 도로 접는다. 그대로 두면 어느 H 가 떨어지는지 미리 알려 준다."""
+    hs = re.findall(r"\[C(?:H\d*)?:\d+\](?:\(\[H:(\d+)\]\)|\[H:(\d+)\]$)", d["smi"])
+    gone = {int(a or b) for a, b in hs}
+    if not gone:
+        return d
+    keep = [a.GetAtomMapNum() not in gone for a in parse(d["smi"]).GetAtoms()]
+    smi = re.sub(r"\[C(?:H(\d*))?:(\d+)\](?:\(\[H:\d+\]\)|\[H:\d+\]$)",
+                 lambda x: f"[CH{1 if x[1] is None else int(x[1] or 1) + 1}:{x[2]}]", d["smi"])
+    return dict(d, smi=smi, xy=None if d.get("xy") is None else np.array(d["xy"])[keep])
+
+
 def pictures(m):
     """메커니즘 하나 → {파일 꼬리: 그림}. q 문제, b1.. 빈칸, s1.. 해설, a1.. 밑줄 설명을 뺀 해설(앱용: 폰에서는 그림 속 글이 작다)."""
     steps = lay_out(m["steps"])
@@ -483,7 +505,7 @@ def pictures(m):
     start = [d for d in s0["left"] if not d["reagent"]]
     if m["start"]:
         start = [next(d for s in steps for d in s["left"] if d["label"] == m["start"])]
-    out = {"q": row(m["title"], GRAY, plain(start), [], [m["reagent"]], [m["cond"]],
+    out = {"q": row(m["title"], GRAY, plain(map(bare, start)), [], [m["reagent"]], [m["cond"]],
                     caps=[(f"단계마다 중간체와 굽은 화살표를 그려 보세요. (모두 {n}단계)", (30, 30, 30))])}
     for k, s in enumerate(steps, 1):
         caps = [(pre + s[f], c) for f, pre, c in LINES if s[f]]

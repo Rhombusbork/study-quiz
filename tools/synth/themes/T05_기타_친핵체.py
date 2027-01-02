@@ -97,7 +97,7 @@ BNO2 = "(OCc5ccccc5)OCc6ccccc6"                           # dibenzyl
 THY5 = "Cc1cn([C@H]2C[C@H](O)[C@@H]({X})O2)c(=O)[nH]c1=O"   # thymidine, 5′ 자리만 번호를 붙인다
 
 mechanisms = [
-    mech("T05-m01", "시아노기 치환: 탄소를 하나 늘린다", "NaCN", cond="H₂O, EtOH, 환류",
+    mech("T05-m01", "시아노기 치환으로 탄소 하나 늘리기", "NaCN", cond="H₂O, EtOH, 환류",
          reactions=["r01"], page="233",
          source="교재에 없음: 233쪽은 반응식만 싣는다. 단계는 일반 SN2 다", steps=[
         step("CN⁻ 의 탄소가 benzyl 탄소를 공격", "SN2",
@@ -182,7 +182,7 @@ mechanisms = [
              [(5, 41), ((40, 41), 40)], say="thiolate 가 H⁺ 를 받아 thiol 이 된다",
              pka="thiol 약 10.5 · H₃O⁺ 0. 염기성 그대로 두면 thiolate 로 남는다")]),
 
-    mech("T05-m05", "중성 황도 알킬화된다", "CH₃I", cond="25 ℃, 12-16 h",
+    mech("T05-m05", "중성 황의 알킬화", "CH₃I", cond="25 ℃, 12-16 h",
          reactions=["r13"], page="235",
          source="교재에 없음: 235쪽은 반응식만 싣는다. 단계는 일반 SN2 다", steps=[
         step("sulfide 의 고립전자쌍이 CH₃I 를 공격", "SN2",
