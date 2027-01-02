@@ -16,7 +16,7 @@ a2 바퀴 = 247-251쪽 그림 10장(p128b 3장 · p129a 2장 · p129b 1장 · p1
   250쪽 Bi(OTf)₃ = acetic anhydride 뿐 아니라 반응성이 낮은 benzoic·pivalic anhydride 도 활성화한다
   251쪽 TMSOTf = 산무수물을 온화하게 활성화하지만 물에 아주 약해 무수 조건이 필요하다
 """
-from schema import rxn, mol, mech, step
+from schema import rxn, mol, mech, step, cell, table
 
 # simvastatin 전구체: TBDMS 로 가린 락톤 + 데칼린의 이차 알코올(책 그림의 쐐기를 따름, 자동 인식 m4).
 SIMVA_OL = "C[C@@H]1C=C2C=C[C@H](C)[C@H](CC[C@@H]3C[C@@H](O[Si](C)(C)C(C)(C)C)CC(=O)O3)C2[C@@H](O)C1"
@@ -742,6 +742,104 @@ cards = {
 }
 
 
+# ── 훑기 지도 ── 카복실산을 무엇으로 올려 두고(활성화) 무엇을 넣어 내려오는가
+ACID, SALT = "카복실산", "카복실산 염"
+ACL, ABR, ANH = "산염화물", "산브로민화물", "산무수물"
+IMID, PYRS, THIO, MIXANH = "imidazolide", "2-acyloxypyridinium 염", "pyridine-2-thioester", "혼합 산무수물"
+EST, AMIDE, LAC = "에스터", "아마이드", "락톤"
+ONEPOT, HOACID = "카복실산 + 알코올", "하이드록시 카복실산"
+cells = [
+    cell(ACID, ACL, "고전적 염소화", "SOCl₂ (PCl₃, PBr₃, PCl₅ 도 같다)", ["r01"],
+         "쉽고 확실하지만 OH 처럼 산에 민감한 작용기가 있으면 쓰지 않는다"),
+    cell(ACID, ACL, "oxalyl chloride", "(COCl)₂", ["r04"],
+         "CO₂ 와 CO 가 빠져 되돌아가지 않고 반응액이 중성으로 남는다"),
+    cell(ACID, ANH, "oxalyl chloride, 당량만 바꿔", "(COCl)₂ 1 eq. (카복실산 2 분자)", ["r05"],
+         "같은 시약으로 산염화물에서 멈추지 않고 산무수물까지 간다"),
+    cell(ACID, ABR, "인으로 올리기", "PPh₃ + Br₂ (또는 CCl₄, PPh₃-NBS)", ["r06"],
+         "Mitsunobu 와 한 틀. 몰이 힘은 센 P=O 결합이다"),
+    cell(ACID, IMID, "CDI", "carbonyldiimidazole", ["r08", "r10"],
+         "CO₂ 가 날아가고 산을 전혀 쓰지 않는다. 산에 약한 화합물에 알맞다"),
+    cell(ACID, PYRS, "Mukaiyama 염", "2-chloro-1-methylpyridinium 염, Et₃N", ["r16"],
+         "고리 2번 자리에 첨가하고 Cl⁻ 가 빠진다(첨가-제거)"),
+    cell(ACID, THIO, "황으로 올리기", "2,2'-dipyridyl disulfide + PPh₃, 또는 pyridin-2-yl thiochloroformate + R₃N", ["r19", "r20"],
+         "입체 장애가 큰 에스터에는 CuSO₄ 같은 2가 구리염을 보탠다"),
+    cell(ACID, MIXANH, "Yamaguchi 1단계", "2,4,6-trichlorobenzoyl chloride, Et₃N", ["r22"],
+         "아실 탄소가 둘인 무수물. 염소 셋이 한쪽 탄소 앞을 막는다"),
+    cell(SALT, ACL, "oxalyl chloride", "(COCl)₂ (benzene)", ["r03"],
+         "rotenone 의 이중결합과 페놀 OH 를 그대로 두고 카복실만 바꾼다"),
+    cell(ACL, EST, "pyridine·DMAP", "pyridine (DMAP 5~20 mol%), 그다음 R¹OH", ["r07", "r02"],
+         "pyridine 은 HCl 만 받는 것이 아니라 N-acylpyridinium 을 만들어 반응을 민다"),
+    cell(PYRS, EST, "친핵체 넣기", "R¹OH (아민이면 아마이드, 싸이올이면 thioester)", ["r17"],
+         "1-Methylpyridin-2-one 이라는 안정한 중성 분자가 떠난다"),
+    cell(MIXANH, EST, "Yamaguchi 2단계", "DMAP (당량), 그다음 알코올", ["r23"],
+         "DMAP 가 덜 막힌 탄소를 쳐서 acylpyridinium 이 된다. 막힌 알코올에도 95% 이상"),
+    cell(IMID, AMIDE, "친핵체 넣기", "아민 (아미노산 에스터)", ["r09"],
+         "같은 아실화제라도 알코올이면 에스터, 아민이면 아마이드다(4.4.2절)"),
+    cell(ONEPOT, EST, "DCC + DMAP (Steglich)", "DCC, DMAP (실온, DMAP·HCl 이면 더 잘 된다)", ["r11", "r12"],
+         "몰이 힘은 아주 안정한 요소(DCU). DMAP 가 없으면 N-acylurea 로 새어 나간다"),
+    cell(ONEPOT, EST, "금속 triflate", "Sc(OTf)₃ (산무수물 또는 D-i-PC·DMAP 와 함께)", ["r25", "r26", "r27"],
+         "막힌 이차 알코올과 삼차 알코올까지 간다. 양쪽 입체중심이 유지된다"),
+    cell(ONEPOT, EST, "금속 triflate", "Bi(OTf)₃ 3 mol% + 막힌 산무수물", ["r28"],
+         "반응성이 낮은 pivalic anhydride 도 활성화한다"),
+    cell("알코올", EST, "TMSOTf", "Ac₂O, TMSOTf 2 mol% (0 ℃)", ["r29", "r30"],
+         "당량과 시간으로 일차 OH 만 또는 이차 OH 까지 고른다. 무수 조건이 필수다"),
+    cell(HOACID, LAC, "DCC + DMAP·HCl", "DCC, DMAP·HCl (묽게)", ["r13", "r14"],
+         "분자간 반응과 경쟁하므로 묽게 해서 자기 꼬리를 만날 확률을 높인다"),
+    cell(HOACID, LAC, "Mukaiyama 염", "2-chloro-1-methylpyridinium iodide, Et₃N", ["r18"],
+         "δ-발레로락톤 89%. 작은 고리에도 같은 시약을 쓴다"),
+    cell(HOACID, LAC, "황으로 올리기", "imidazolyl disulfide, Ph₃P", ["r21"],
+         "민감한 작용기가 많은 거대고리(enterobactin 삼중 락톤 70%)"),
+    cell(HOACID, LAC, "Yamaguchi", "2,4,6-trichlorobenzoyl chloride, i) Et₃N  ii) DMAP", ["r24"],
+         "여러 OH 가운데 한 자리만 고리를 닫는다(67%)"),
+    cell("아세토나이드", "다이올", "아실화가 아니다: 보호기 제거", "Dowex 50W-8H⁺ 수지, MeOH", ["r15"],
+         "락톤을 먼저 닫고 보호기는 나중에 푼다는 순서만 본다(보호기는 T9·T10)"),
+]
+nodes = {ACID: "*C(=O)O", SALT: "*C(=O)[O-].[K+]", ACL: "*C(=O)Cl", ABR: "*C(=O)Br", ANH: "*C(=O)OC(=O)*",
+         IMID: "*C(=O)n1ccnc1", PYRS: "*C(=O)Oc1cccc[n+]1C", THIO: "*C(=O)Sc1ccccn1",
+         MIXANH: "*C(=O)OC(=O)c1c(Cl)cc(Cl)cc1Cl", EST: "*C(=O)O[1*]", AMIDE: "*C(=O)N[1*]",
+         LAC: "O=C1CCCCO1", "알코올": "*O"}
+
+# ── 비교표 ── 산할로젠화물 시약 표(4소절)와 금속 triflate 표(11소절)는 원리 글에 있어 되풀이하지 않는다
+compare = [
+    table("비교: 에스터를 만드는 활성화 시약 고르기 (243-251쪽)",
+          ["시약", "생기는 아실화제", "친핵체가 들어올 때 떠나는 조각", "쓰는 양", "고르는 때"], [
+        ["SOCl₂, PCl₃, PBr₃, PCl₅", "산염화물", "Cl⁻ (또는 Br⁻)", "당량", "산에 민감한 작용기가 없을 때. 가장 쉽고 확실하다"],
+        ["(COCl)₂", "산염화물 (2 : 1 이면 산무수물)", "Cl⁻ (또는 carboxylate)", "당량", "이중결합·페놀이 있어 중성 조건이 필요할 때"],
+        ["PPh₃ + Br₂", "산브로민화물", "Br⁻", "당량", "산브로민화물이 필요할 때"],
+        ["pyridine, DMAP", "N-acylpyridinium", "pyridine (또는 DMAP)", "DMAP 5~20 mol%", "산염화물과 알코올을 이을 때 늘 함께"],
+        ["CDI", IMID, "imidazole", "당량", "산을 전혀 쓸 수 없는 기질"],
+        ["DCC + DMAP", "O-acylisourea", "dicyclohexylurea", "DCC 당량, DMAP 촉매", "실온에서 끝내고 싶을 때, 펩타이드"],
+        ["Mukaiyama 염 + Et₃N", PYRS, "1-methylpyridin-2-one", "당량", "에스터·락톤·thioester·아마이드에 두루"],
+        ["disulfide + PPh₃", THIO, "pyridine-2-thiol → thione", "당량", "민감한 작용기가 많은 거대고리"],
+        ["TCBC + DMAP (Yamaguchi)", MIXANH + " → acylpyridinium", "trichlorobenzoate", "DMAP 도 당량", "입체 장애가 큰 알코올, 거대고리"],
+        ["Sc(OTf)₃·Bi(OTf)₃, TMSOTf", "혼합 무수물 또는 acyl triflate", "carboxylate", "1~3 mol% (삼차 알코올이면 0.6 eq)", "막힌 이차·삼차 알코올, 자리 선택"],
+    ]),
+    table("비교: 알코올이 어떤 것이냐로 고르기",
+          ["알코올", "먼저 생각할 조건", "피할 조건", "교재의 예"], [
+        ["보통의 일차·이차", "DCC + DMAP (실온), 또는 산염화물 + pyridine", "-", "diphenylacetic acid 의 에틸 에스터(246쪽)"],
+        ["막힌 이차", "Yamaguchi, 또는 Sc(OTf)₃ + 산무수물", "그냥 산염화물만으로는 느리다", "멘톨 + propanoic acid >95%(250쪽)"],
+        ["삼차", "Sc(OTf)₃ 0.6 eq + D-i-PC + DMAP", "Fischer 합성(산)은 탈수·제거로 빠진다", "t-BuOH, (20S)-camptothecin 95%(250쪽)"],
+        ["일차와 이차가 함께", "Ac₂O 1.1 eq + TMSOTf 2 mol%, 0 ℃ 짧게", "과량·긴 시간이면 이차까지 아세틸화된다", "스테로이드 21-OH 만 정량적(251쪽)"],
+        ["한 분자 안의 OH (락톤화)", "무엇을 쓰든 묽게", "진하면 분자간 이합체·고분자가 된다", "거대고리 락톤 95%(247쪽)"],
+    ]),
+    table("비교: 같은 시약인데 조건만 바꾸면 생성물이 갈린다",
+          ["시약", "이 조건이면", "저 조건이면", "쪽"], [
+        ["(COCl)₂", "카복실산 1 : 1 → 산염화물", "카복실산 2 : 1 → 산무수물", "243-244쪽"],
+        ["Ac₂O + TMSOTf", "1.1 eq, 0 ℃, 5 분 → 일차 OH 만", "과량, 0.5 시간 → 이차 OH 까지", "251쪽"],
+        ["DMAP", "촉매 5~20 mol% → 산염화물의 아실화를 빠르게", "당량 → Yamaguchi 의 acylpyridinium 을 만든다", "244·249쪽"],
+        ["Sc(OTf)₃", "1 mol% + 산무수물 → 막힌 이차 알코올", "0.6 eq + D-i-PC·DMAP → 삼차 알코올", "250쪽"],
+        ["DCC + DMAP", "보통 농도 → 분자간 에스터", "묽게 → 분자내 락톤", "246-247쪽"],
+    ]),
+    table("비교: 거대고리 락톤을 닫는 네 조건 (246-249쪽)",
+          ["조건", "활성화하는 것", "교재의 예", "읽을 것"], [
+        ["DCC, DMAP·HCl (묽게)", "O-acylisourea", "ω-하이드록시 카복실산 95%, colletodiol 82%(247쪽)", "HCl 이 있으면 더 잘 된다"],
+        ["Mukaiyama 염, Et₃N", PYRS, "δ-발레로락톤 89%(247쪽)", "작은 고리에도 같은 시약을 쓴다"],
+        ["imidazolyl disulfide, Ph₃P", "thioester", "enterobactin 삼중 락톤 70%(248쪽)", "Cbz 와 에스터 셋이 그대로 남는 온화한 조건"],
+        ["TCBC, Et₃N, 그다음 DMAP", MIXANH, "거대고리 락톤 67%(249쪽)", "여러 OH 가운데 한 자리만 닫는다"],
+    ]),
+]
+
+
 THEME = dict(id="T07", name="아실화: 에스터 만들기", section="4.4.1", pages="243-251",
              reactions=reactions,
-             left_out=[("p130b_fig2", "251쪽 Schotten-Baumann 아마이드 합성 — 4.4.2 아마이드(T8)에서 다룬다")], cards=cards, mechanisms=mechanisms, concepts=[], facts=[], cells=[], compare=[])
+             left_out=[("p130b_fig2", "251쪽 Schotten-Baumann 아마이드 합성 — 4.4.2 아마이드(T8)에서 다룬다")], cards=cards, mechanisms=mechanisms, concepts=[], facts=[], cells=cells, nodes=nodes, compare=compare)
